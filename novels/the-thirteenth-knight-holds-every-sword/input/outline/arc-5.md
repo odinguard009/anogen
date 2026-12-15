@@ -1,6 +1,8 @@
 # Arc 5: The Eight Banners (beat sheet, Gate B; rebuild v5, owner order 2026-12-13)
 Status: ARC READY (beats). Chapter cards are written before production reaches this arc; numbers are given then. Register: rules/world-lock.md section 24.
 
+Central theme: A strong center survives its own mistakes only because local people may judge for themselves.
+
 - **Dates and ages:** July PR 115 to June PR 116. Eden 21, 22 on 3 Mar PR 116.
 - **Arc question:** Is the strongest empire strong when it cannot trust its own reports?
 - **Answer at the end:** Its strength is real and brittle; local judgement saves it when the center is misled.
@@ -21,5 +23,7 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Quiet-life scenes:** A winter festival in Kremhold; letters home.
 - **Romance state:** Valerius-Ishani rivalry sharpens; Eden-Lysette disagree well.
 - **Unbinds (kits.md):** Valerius (Esk). Irina's Flicker (Gravewatch feels the Pale under a border well).
+- **Arc shape (Planner, 2026-12-15; 800-chapter plan):** about 50 chapters. Act I (1-10): Volkhovar by daily life: winter, court manners, the Ledger of Souls. Act II (11-24): the Eight Banners as institutions; a peacetime emergency shows a Master's skill. Act III (25-38): the false order sets two Banners against each other; Valerius's Esk. Act IV (39-50): the Banners win by working together; the Frost Hand learns the Reaper uses a lance. Open side threads (at most three, E13): A: Lysette's open method against the Black Ledger's secret method. B: Seraphine charms a court. C: Irina's Flicker and a border well. Clear line: is the strongest empire strong when it cannot trust its own reports? Each act ends on a visible change and one plain "what is going on" line for the reader. Chapter cards and exact numbers come when production reaches the arc.
+- **Arc turns (Planner, 2026-12-15):** Act I ends when winter closes Kremhold and the circle learns the court's rules. MIDPOINT REVERSAL (about ch 26 of the arc, ch 216 overall): the false order is issued and the center waits for confirmation. Act II ends when a Master's skill shows in a peacetime emergency. Act III ends with Valerius's Esk binding even himself. Act IV ends when the Banners win together and the Frost Hand learns the Reaper fights with a lance. Thread A (Lysette's open method against the Black Ledger): opens in Act I, tested in Act II, one win and one loss in Act IV. Thread B (Seraphine at court): Acts II to IV. Thread C (Irina): her Flicker at a border well in Act III.
 - **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** Volkhovar's Ledger of Souls records names but does not keep them; a Banner officer says plainly that a name written down is not a name remembered (the Name Thread's public side). Spinewright armor-smiths serve the Banners.
 - **Exit (why the next arc follows):** A Banner archive points to Aster maintenance records.

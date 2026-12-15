@@ -1,6 +1,8 @@
 # Arc 13: The Living Accord (beat sheet, Gate B; rebuild v5, owner order 2026-12-13)
 Status: ARC READY (beats). Chapter cards are written before production reaches this arc; numbers are given then. Register: rules/world-lock.md section 24.
 
+Central theme: A system that needs no single keeper needs appeal, audit, refusal and repair.
+
 - **Dates and ages:** April PR 124 to March PR 125. Eden 30 to 31.
 - **Arc question:** Can the world build a system that does not need one keeper?
 - **Answer at the end:** Yes, if it has appeal, audit, refusal and repair built in.
@@ -20,5 +22,7 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Quiet-life scenes:** The engagement and how they tell friends.
 - **Romance state:** Eden-Lysette engagement; Valerius-Ishani partnership.
 - **Unbinds (kits.md):** None new. Third awakenings: Valerius and Ishani, both in beat 4 (the pilot test; each shown as power used by consent, with the extended chant and the visible sign of systems.md section 14).
+- **Arc shape (Planner, 2026-12-15; 800-chapter plan):** about 50 chapters. Act I (1-10): the Accord drafted by national priorities. Act II (11-24): appeal, audit, restoration, compensation, the right to refuse. Act III (25-38): a pilot shows a loophole; Valerius and Vehra; Dragomira dies. Act IV (39-50): the fix; the signing under attack; the engagement. Open side threads (at most three, E13): A: Valerius as Vehra's host. B: Eden and Lysette live as a couple. C: Valerius and Ishani's third awakenings. Clear line: can the world build a system that needs no single keeper? Each act ends on a visible change and one plain "what is going on" line for the reader. Chapter cards and exact numbers come when production reaches the arc.
+- **Arc turns (Planner, 2026-12-15):** Act I ends when the draft goes to public consultation. MIDPOINT REVERSAL (about ch 26 of the arc, ch 616 overall): a pilot test shows a loophole. Act II ends when the right to refuse an inheritance is written in. Act III ends when Dragomira dies and Valerius becomes Vehra's host. Act IV ends with the signing under attack and the engagement. Thread A (Valerius and Vehra): opens in Act II, turns in Act III, held in Act IV. Thread B (Eden and Lysette): a couple through routine and conflict, engaged in Act IV. Thread C (Valerius and Ishani's third awakenings): Act III.
 - **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** A Spinewright guild seat in the Accord's audit; the Mage Corps drafts the card-appeal rules. Third awakenings Valerius and Ishani (see Unbinds line).
 - **Exit (why the next arc follows):** The Hush attacks the Accord and the roads that make it real.

@@ -280,7 +280,7 @@ To promote PROPOSED to ADOPTED, record why the story needs it, where it is first
 ### 24a. Story frame
 | Subject | Status | Home | Rule |
 |---|---|---|---|
-| Chapter count | LOCKED | novel.md N8 | No fixed total. The old 600-1000, 620 and 835 plans are not targets. Chapters are added or cut only for cause and pacing. |
+| Chapter count | LOCKED (working target about 800, not a quota; owner 2026-12-15) | novel.md N8 | No fixed total. The old 600-1000, 620 and 835 plans are not targets. Chapters are added or cut only for cause and pacing. |
 | Arc map | ADOPTED | outline/series.md | Sixteen arcs. The number of arcs is OPEN; an arc may be split or merged when its causal chain needs it. |
 | Old 18-arc plan, arc-2 to arc-18 outlines | RETIRED | output/archive/superseded-2026-12-13-pre-restart/ | Reference only. A useful old event returns only through a new arc beat. |
 | Old prose (archived) | RETIRED | the same archive's migration map | Not canon text. Usable scenes are listed in the migration map. |
@@ -317,6 +317,8 @@ To promote PROPOSED to ADOPTED, record why the story needs it, where it is first
 | Umra | LOCKED (Liora's work), ADOPTED (detail) | systems.md 15j | Void frame plus Liora's lattice; at his Unbind it becomes [Duskwreath] / [Halcyon Net]; protects, never makes him unhurt. |
 | Inead and the Gate | LOCKED (Liora's work, limited), ADOPTED (mechanic) | systems.md 15g | One mechanic through Inead; met, named, accepting relics only; [Sepiroth Thread] at Evrin; never any Vault Card. |
 | Vault Cards | LOCKED (definition, owner order 2026-12-14), ADOPTED (mechanism) | systems.md "Vault Cards and custody" | A storage-box key: listed holders call stored weapons, items and armor; not a copier or proof of ownership; no living or perishable contents. |
+| Tenet rare, Kindling | LOCKED (owner 2026-12-14) | systems.md 5, 14 | Only the kindled few have a Tenet; an Unbind needs one; the 13 Unbinds plus 3 newcomers stay; Eden's [Hearth] is secret until arc 15. |
+| Name Thread, Spinewrights, Mage | ADOPTED | systems.md; world.md; creatures.md | Names on forged gear hold; Spinewrights refine true Zerphinia (Kaelthos link secret until arc 12); Mage is a class. |
 | Rowan's arms | LOCKED | kits.md | [Oris] long spear, [Sunward] broad shield, formation style; the short sword is RETIRED. |
 | World Warden Index | ADOPTED (structure), LOCKED (anchors) | systems.md "World Warden Index" | Service record, not power: #1 Dragomira, #3 Aldous, #7 Black Reaper, #8 Marshal Veyr Krov. |
 | Mana bomb | LOCKED (impractical), ADOPTED (Vein Recoil) | systems.md "Why there is no mana bomb" | Well Accord and Sable Basin Recoil are PROPOSED. |

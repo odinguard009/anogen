@@ -19,6 +19,7 @@ from collections import Counter
 
 from common import OPS, ROOT, REPO, STORY, canon_tokens, chapter_files, chapter_path, read, setting_int, word_count, load_json, OUTLINE, RECORDS, CACHE
 import verify_batch
+import card_check
 
 JSON_FILES = ["engine.json", "records/variety-log.json", "cache/ctx-cache.json"]
 COMMON_CAPS = set("""Monday Tuesday Wednesday Thursday Friday Saturday Sunday January February March April May June July August
@@ -185,6 +186,8 @@ def check(lo, hi):
             add('ERROR', 'hooks', msg)
         for msg in story_shape_problems(read(f), f.name):
             add('ERROR', 'story shape', msg)
+        for level, msg in card_check.card_problems(read(f), f.name, card_check.load_pins(), (load_json(STORY / 'rules' / 'text-guard.json', {}) or {}).get('card', {})):
+            add(level, 'cards', msg)
     # E13: at most three open side threads per arc that has chapter rows (warning only)
     arcs_with_rows = sum(1 for f in (STORY / 'outline').glob('arc-*.md')
                          if any(re.match(r"Ch \d+ \|", l) for l in read(f).split(chr(10))))

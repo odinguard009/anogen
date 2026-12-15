@@ -225,6 +225,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Founders
 - Founders' Day
 - Founding Lantern Night
+- Frenna
 - Friday
 - Chill
 - Frost Hand
@@ -488,6 +489,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Orrel
 - Oru
 - Orun
+- Osen
 - Osk
 - Ossuary Reef
 - Ostermark
@@ -676,6 +678,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Twentieth Rule
 - Ubrak
 - Ulrike
+- Ulva
 - Umra
 - Unbind
 - Uncle
@@ -816,6 +819,9 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Morgaun (Hesk) = "morg": grave; "aun": guard. A guard against the grave.
 - Sallowine (Mirren) = "sallow": willow; "wine": a draught. A willow draught that wards a sleeping city.
 - Soravine (Ilm) = "sor": sleep; "avine": vine. The dream that grows like a vine.
+- Aruvane (Osen) = "aru": a line; "vane": to turn. The line that turns a false thing aside.
+- Dremmar (Ulva) = "drem": deep; "mar": ground. The deep ground that speaks.
+- Skorvald (Frenna) = "skor": frost; "vald": to hold. The frost that holds.
 - Caldwyn (Orrin) = "cald": cold; "wyn": held. An oath held under the cold of the crown.
 
 ### Round 7 names (owner order 2026-12-14; roots and meanings)
@@ -830,7 +836,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Vault Beacon = Inead's lightning stored in a Vault item (arc 11).
 - Stillcut is retired; Hiraga Ren's Tenet is Quietsteel (a cut that makes no sound).
 - Gravewatch = Irina Tovar's Tenet (she feels Pale and dead ground).
-- Kiyosuru (Ren's spirit), Winter Wall (Sigrun's Tenet), Watch in Ruin (Irina's first moniker).
+- Rimebear (Sigrun's spirit), Wickhound (Irina's spirit), Kiyosuru (Ren's spirit), Winter Wall (Sigrun's Tenet), Watch in Ruin (Irina's first moniker).
 - Hollow Edge = Ren's long straight blade (kits.md; the Tenet Quietsteel is separate).
 - Armor names for the newcomers: Kagehira Lamellar (Ren), Runeshield Plate (Sigrun), Ward-Tag Coat (Irina).
 - Newcomers: Hiraga Ren (Akizane, male), Sigrun Vold (Skarnheim, female), Irina Tovar (Okarune, female).

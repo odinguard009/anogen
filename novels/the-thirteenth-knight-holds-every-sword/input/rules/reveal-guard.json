@@ -20,7 +20,7 @@
     {
       "id": "hush_flesh",
       "secret": "Gray grafts are Hush flesh from the Tailor",
-      "first_allowed": 91,
+      "first_allowed": 70,
       "patterns": [
         "The Hush in the flesh",
         "gray is flesh",
@@ -31,7 +31,7 @@
     {
       "id": "volkhovar_finances",
       "secret": "Volkhovar finances the Lanternhouse Compact",
-      "first_allowed": 92,
+      "first_allowed": 71,
       "patterns": [
         "has been a partner of the Volkhovar",
         "Volkhovar[^\n]{0,200}(finances|pays for|paid for the grafts)"
@@ -41,7 +41,7 @@
     {
       "id": "rowan_lirenne",
       "secret": "Rowan is of the Lirenne blood (lost heir)",
-      "first_allowed": 107,
+      "first_allowed": 100,
       "patterns": [
         "Lirenne blood",
         "Rowan[^\n]{0,120}Lirenne"
@@ -51,7 +51,7 @@
     {
       "id": "liora_vault",
       "secret": "Liora was a Valkyrie of the Vault; Eden opened the Gate and she sealed him",
-      "first_allowed": 175,
+      "first_allowed": 491,
       "patterns": [
         "Liora[^\n]{0,200}(Vault|Valkyrie)",
         "(Valkyrie|Vault gate)[^\n]{0,200}Liora"
@@ -61,7 +61,7 @@
     {
       "id": "argentine_heir",
       "secret": "Eden is the Argentine heir (the Duke is his father)",
-      "first_allowed": 160,
+      "first_allowed": 138,
       "patterns": [
         "as your father was",
         "\\*Your father,\\*",
@@ -73,7 +73,7 @@
     {
       "id": "merrow_regent",
       "secret": "Merrow is the Regent (owner order 2026-11-30: reveal at ch 150; the office word 'Regent' may appear earlier, but never in a paragraph with Merrow)",
-      "first_allowed": 149,
+      "first_allowed": 117,
       "patterns": [
         "\\bMerrow\\b[^\\n]{0,300}\\bRegent\\b",
         "\\bRegent\\b[^\\n]{0,300}\\bMerrow\\b"
@@ -83,7 +83,7 @@
     {
       "id": "eden_hearth",
       "secret": "Eden has his own Tenet, [Hearth], a door-frame that opens both ways only on another's choice; it sleeps unread because Aiwa cannot read the nothing around him",
-      "first_allowed": 770,
+      "first_allowed": 745,
       "patterns": [
         "\\[Hearth\\]",
         "Eden's (own|real|true) Tenet[^\\n]{0,80}Hearth"
@@ -92,17 +92,21 @@
     },
     {
       "id": "aiwa_planet",
-      "secret": "The planet is alive: Aiwa",
-      "first_allowed": 770,
+      "secret": "The planet is alive: Aiwa (the planet's mind; arc 15). Arc 12 may say a middle name links a person to 'the planet' and that Myrrhen is 'her eldest', but never the planet's mind or the name Aiwa.",
+      "first_allowed": 745,
       "patterns": [
-        "\\bAiwa\\b"
+        "\\bAiwa\\b",
+        "mind of the planet",
+        "planet's mind",
+        "planet (is|was) alive",
+        "(living|conscious) planet"
       ],
       "grandfathered": []
     },
     {
       "id": "corentin_veil",
       "secret": "Corentin Hollen was a Veil that Eden killed",
-      "first_allowed": 45,
+      "first_allowed": 100,
       "patterns": [
         "Corentin[^\n]{0,200}Veil",
         "Veil[^\n]{0,200}Corentin"
@@ -112,7 +116,7 @@
     {
       "id": "liora_letter_ysolde",
       "secret": "Ysolde holds Liora's letter",
-      "first_allowed": 155,
+      "first_allowed": 110,
       "patterns": [
         "Liora's (sealed )?letter",
         "letter from Liora",
@@ -123,7 +127,7 @@
     {
       "id": "lysette_feather",
       "secret": "Liora's feather is in Lysette",
-      "first_allowed": 205,
+      "first_allowed": 291,
       "patterns": [
         "Liora's feather",
         "Liora[^\n]{0,60}feather"
@@ -133,7 +137,7 @@
     {
       "id": "void_host_in_eden",
       "secret": "The Void Host sleeps in Eden",
-      "first_allowed": 290,
+      "first_allowed": 439,
       "patterns": [
         "Void Host[^\n]{0,200}Eden",
         "Eden[^\n]{0,200}Void Host"
@@ -143,7 +147,7 @@
     {
       "id": "romance_confession_eden_lysette",
       "secret": "Eden and Lysette declare love (Lysette at 450; Eden and first kiss at 500)",
-      "first_allowed": 450,
+      "first_allowed": 539,
       "patterns": [
         "(?=.*\\bEden\\b)(?=.*\\bLysette\\b).*(I love you|in love with you|I have loved you)"
       ],
@@ -152,7 +156,7 @@
     {
       "id": "romance_confession_felix_seraphine",
       "secret": "Felix and Seraphine declare love (input/modules/romance/romance-plan.md 3: confession ch 466)",
-      "first_allowed": 466,
+      "first_allowed": 439,
       "patterns": [
         "(?=.*\\bFelix\\b)(?=.*\\bSeraphine\\b).*(I love you|in love with you|I have loved you)"
       ],
@@ -161,7 +165,7 @@
     {
       "id": "dragon_word",
       "secret": "The dream guardian is a dragon (the word itself; rumor from ch 200)",
-      "first_allowed": 200,
+      "first_allowed": 91,
       "patterns": [
         "\\bdragons?\\b"
       ],
@@ -170,7 +174,7 @@
     {
       "id": "sepiroth_name",
       "secret": "The dream guardian is named Sepiroth",
-      "first_allowed": 380,
+      "first_allowed": 241,
       "patterns": [
         "\\bSepiroth\\b"
       ],
@@ -179,7 +183,7 @@
     {
       "id": "sepiroth_sovereign",
       "secret": "Sepiroth is a Sovereign of Keeping (the dream guardian's true rank)",
-      "first_allowed": 425,
+      "first_allowed": 539,
       "patterns": [
         "Sovereign of Keeping",
         "Sovereign Sepiroth"
@@ -188,19 +192,18 @@
     },
     {
       "id": "mother_truth",
-      "secret": "Mother truth: the planet, Myrrhen through Clara (guard from ch 425, the earliest hint; planned reveal ch 480, see outline/reveals.md)",
-      "first_allowed": 425,
+      "secret": "Mother truth, evidence step: Myrrhen speaks through Clara once (arc 12). The planet's mind and name are guarded by aiwa_planet (arc 15).",
+      "first_allowed": 539,
       "patterns": [
         "Myrrhen through Clara",
-        "I am her eldest",
-        "mind of the planet"
+        "I am her eldest"
       ],
       "grandfathered": []
     },
     {
       "id": "eden_young_master",
       "secret": "Eden is the Argentine heir: the household calls him 'young master' only when nobody outside the house can hear",
-      "first_allowed": 160,
+      "first_allowed": 138,
       "patterns": [
         "\\b[Yy]oung master\\b",
         "\\bhis son, Eden\\b"
@@ -220,28 +223,30 @@
     },
     {
       "id": "middle_name_planet",
-      "secret": "A middle name links a person to the planet's mind (Aiwa) and gives a planetary power; Veils cannot speak anyone's middle name",
-      "first_allowed": 300,
+      "secret": "A middle name links a person to the planet and gives a planetary power; Veils cannot speak anyone's middle name (arc 12; the planet's mind and the name Aiwa wait for arc 15, aiwa_planet)",
+      "first_allowed": 539,
       "patterns": [
-        "middle name[^\\n]{0,160}(planet's mind|Aiwa|the planet's gift|links? (a|the) (person|one) to the planet)",
-        "(planet's mind|Aiwa)[^\\n]{0,160}middle name"
+        "middle name[^\\n]{0,160}(the planet's gift|links? (a|the) (person|one) to the planet)",
+        "(the planet's gift)[^\\n]{0,160}middle name"
       ],
       "grandfathered": []
     },
     {
       "id": "spinewright_kaelthos",
       "secret": "The Spinewrights (the Zerphinia smiths) descend from the body of Kaelthos the Forgefather, whose body is the Crownspine",
-      "first_allowed": 300,
+      "first_allowed": 539,
       "patterns": [
         "(Spinewrights?|forge-people)[^\\n]{0,160}(Kaelthos|Forgefather|descend(ed|ant)s? (of|from) (a|the) (dragon|god))",
-        "(Kaelthos|Forgefather)[^\\n]{0,160}(Spinewrights?|forge-people)"
+        "(Kaelthos|Forgefather)[^\\n]{0,160}(Spinewrights?|forge-people)",
+        "Crownspine[^\\n]{0,120}(body of|is the body|Kaelthos|Forgefather)",
+        "(Kaelthos|Forgefather)[^\\n]{0,120}(body|bones?)[^\\n]{0,60}Crownspine"
       ],
       "grandfathered": []
     },
     {
       "id": "planet_rejection",
       "secret": "Ability in people is the planet's reaction against the invasion; the colors of hair and eyes come from it",
-      "first_allowed": 300,
+      "first_allowed": 539,
       "patterns": [
         "planet's reaction",
         "planet[^\\n]{0,80}(rejects|rejection|reacts) (to )?the (invasion|Hush|invaders)",
@@ -251,8 +256,8 @@
     },
     {
       "id": "void_heir_reading",
-      "secret": "Eden's true reading is [Void Heir]; it is a hidden third line on the register, never said aloud (glossary: never said aloud; reveal ch 175)",
-      "first_allowed": 175,
+      "secret": "Eden's true reading is [Void Heir]; it is a hidden third line on the register, never said aloud (glossary: never said aloud; reveal in arc 11, from chapter 491)",
+      "first_allowed": 491,
       "patterns": [
         "\\[Void Heir\\]",
         "\\bVoid Heir\\b"
@@ -262,7 +267,7 @@
     {
       "id": "kept_weapons",
       "secret": "Five Vault weapons from the Long Day rest in the shadows of Eden's friends by his choice",
-      "first_allowed": 786,
+      "first_allowed": 735,
       "patterns": [
         "Shadow Keep",
         "(Rootspear|Bronze Palm|Plumb Line|Spool Hook|Warden Bell)[^\\n]{0,160}(in|from|out of) (her|his|their) (own )?shadow",
@@ -273,14 +278,14 @@
     {
       "id": "melsche_nexus",
       "secret": "Melsche, the Emperor of Void, came from Nexus and was exiled into the void before Elysmar existed (owner order 2026-12-14; reveal arc 16). Not on the page before the reveal.",
-      "first_allowed": 1500,
+      "first_allowed": 790,
       "patterns": [
         "Nexus[^\\n]{0,120}Melsche",
         "Melsche[^\\n]{0,120}Nexus",
         "exiled from Nexus"
       ],
       "grandfathered": [],
-      "note": "interim: 1500 is a placeholder beyond any arc-15 chapter; re-pin when arc 16 is carded (R6 style, owner order 2026-12-14)."
+      "note": "Re-pinned 2026-12-15 to the last arc's final quarter (arc 16 is chapters 759-800 in the 800-chapter plan)."
     },
     {
       "id": "exa_first_use",
@@ -293,5 +298,5 @@
       "grandfathered": []
     }
   ],
-  "_note_2026_12_13": "Rebuild v5: reveals are placed by arc (input/outline/reveals.md). Arc 1 has chapter numbers (1-44). Every first_allowed above 44 is an interim guard from the retired 835-chapter plan, kept so nothing leaks early; each is re-pinned when its arc gets chapter cards (input/proposals.md R6)."
+  "_note_2026_12_13": "Rebuild v5: reveals are placed by arc. Arc 1 has chapter numbers (1-44). From 2026-12-15 every first_allowed above 44 sits inside its reveal arc in the 800-chapter plan (outline/series.md: arc 2 starts at 45, arc 3 at 91, arc 4 at 143, arc 5 at 191, arc 6 at 241, arc 7 at 291, arc 8 at 335, arc 9 at 385, arc 10 at 439, arc 11 at 491, arc 12 at 539, arc 13 at 591, arc 14 at 641, arc 15 at 699, arc 16 at 759); they are refined when each arc gets cards (input/proposals.md R6)."
 }

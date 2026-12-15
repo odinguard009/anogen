@@ -2,7 +2,7 @@
  "_kind": "RULE",
  "_about": "Machine rules for tools/cast_check.py, rhythm_check.py and calendar_check.py (owner order 2026-12-07 after the audit of chapters 1-80). enforce_from = first chapter where a hit is an ERROR; older chapters only WARN (known debt until rewritten on the owner's order). forbidden = wrong names, titles, weapons, eyes (canon: bible/characters.md, kits.md, appearance.md). characters = N13 describe-once ledger: look terms may appear only in the chapter of first mention, unless the outline line says look-change: id.",
  "enforce_from": 1,
- "scene_logic_from": 51,
+ "scene_logic_from": 1,
  "unknown_min_hits": 2,
  "known_extra": [
   "Two",
@@ -204,7 +204,11 @@
   }
  },
  "canon_fix": [
-    {"wrong": "Lysette Ward", "right": "Lysette Hollen", "why": "canon surname (found in old ch 94, archived, 2026-12-10)"},
+  {
+   "wrong": "Lysette Ward",
+   "right": "Lysette Hollen",
+   "why": "canon surname (found in old ch 94, archived, 2026-12-10)"
+  },
   {
    "wrong": "Seraphine Verne",
    "right": "Seraphine Aurenmark",
@@ -267,5 +271,10 @@
   "we",
   "us",
   "our"
- ]
+ ],
+ "card": {
+  "card_required": true,
+  "card_new_names_max": 3,
+  "card_new_terms_max": 2
+ }
 }

@@ -1,6 +1,8 @@
 # Arc 8: The Borrowed Face Season (beat sheet, Gate B; rebuild v5, owner order 2026-12-13)
 Status: ARC READY (beats). Chapter cards are written before production reaches this arc; numbers are given then. Register: rules/world-lock.md section 24.
 
+Central theme: When any face can lie, trust must be built from choices, not from proof.
+
 - **Dates and ages:** PR 119. Eden 24 to 25.
 - **Arc question:** Whom do you believe when any face can lie?
 - **Answer at the end:** Many checks together, honest doubt, and public correction of mistakes.
@@ -20,5 +22,7 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Quiet-life scenes:** Rowan's empty kitchen; Lysette and Eden on the roof at night.
 - **Romance state:** Rowan-Clara apart; Eden-Lysette hurt each other once and repair by changed action.
 - **Unbinds (kits.md):** Seraphine (Vael), Irina (Ulva): the ground contradicts a friend's story at a hearing (it shows bodies, never faces, so it is not a Veil test).
+- **Arc shape (Planner, 2026-12-15; 800-chapter plan):** about 50 chapters. Act I (1-10): the heroes reconstruct the witness's last ordinary days; his face turns up on a Veil, so he is dead (B1). Act II (11-24): cross-checks conflict; Clara is targeted and survives. Act III (25-38): a false accusation; Eden corrects it in public; Ombrevar opens. Act IV (39-50): a Veil wins one encounter through delay and changes policy; Seraphine's Vael; Irina's Ulva. Open side threads (at most three, E13): A: Rowan and Clara apart under strain. B: Eden and Lysette's one real disagreement. C: Seraphine's identity crisis, which her Vael answers (Kaurveth's host is only a plant here, paid in arc 13). Clear line: whom do you believe when any face can lie? Each act ends on a visible change and one plain "what is going on" line for the reader. Chapter cards and exact numbers come when production reaches the arc.
+- **Arc turns (Planner, 2026-12-15):** Act I ends when the witness's face appears on a Veil and the heroes know he is dead. MIDPOINT REVERSAL (about ch 26 of the arc, ch 360 overall): a false accusation in court, and Eden corrects it in public. Act II ends when Clara is targeted by a Veil and survives. Act III ends when Ombrevar opens and a cross-check fails. Act IV ends when a Veil wins an encounter by delay, policy changes, Seraphine's Vael and Irina's Ulva. Thread A (Rowan and Clara apart): opens in Act II, turns in Act III, held in Act IV. Thread B (Eden and Lysette's one real disagreement): opens in Act II, turns in Act III, repaired in Act IV. Thread C (Seraphine): the identity crisis opens in Act II, turns in Act III, her Vael pays it in Act IV. Plant, not a thread: Kaurveth's host, hinted in Act I and Act IV.
 - **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** A middle-name test is shown as private trust, not a public check. Eden's [Hearth] plant is a habit, not a vision: at a doorway or a choice he always steps aside so the other person decides first, and he cannot say why (never named).
 - **Exit (why the next arc follows):** The attack was a test; infrastructure is next.

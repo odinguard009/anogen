@@ -1,6 +1,8 @@
 # Arc 14: The Long Siege (beat sheet, Gate B; rebuild v5, owner order 2026-12-13)
 Status: ARC READY (beats). Chapter cards are written before production reaches this arc; numbers are given then. Register: rules/world-lock.md section 24.
 
+Central theme: A lawful system bends in war and survives only if it refuses shortcuts.
+
 - **Dates and ages:** April PR 125 to March PR 126. Eden 31 to 32.
 - **Arc question:** Can the Accord survive a war fought against it?
 - **Answer at the end:** It bends, is used lawfully under emergency, and survives.
@@ -20,5 +22,7 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Quiet-life scenes:** A recovery interval that checks ages, wounds and the engagement.
 - **Romance state:** Engaged and working; not frictionless.
 - **Unbinds (kits.md):** The king (Orrin). Third awakenings: Ren and Irina (beat 2, their fronts), Rowan and Clara (beat 4, the Long Day), Seraphine (beat 5, the cost scene), Felix (beat 6, the route to the Wound); each is one change, none is an Unbind.
+- **Arc shape (Planner, 2026-12-15; 800-chapter plan):** about 58 chapters. Act I (1-12): different fronts, different goals. Act II (13-28): national forces fight by their doctrine; the Accord is used lawfully under emergency. Act III (29-44): the Long Day and [Vault Rain]; no main character dies. Act IV (45-58): costs in territory and trust; the route to the Wound opens by combined strengths. Open side threads (at most three, E13): A: the king's restraint (Orrin). B: Ren, Irina, Rowan, Clara, Seraphine and Felix's third awakenings. C: the engagement tested by distance. Clear line: can the Accord survive a war fought against it? Each act ends on a visible change and one plain "what is going on" line for the reader. Chapter cards and exact numbers come when production reaches the arc.
+- **Arc turns (Planner, 2026-12-15):** Act I ends when every front is hit in one night (the visible change: the map lights up). Act II ends when the Accord is invoked under emergency and the shortcuts are refused in the open; Idrun opens. MIDPOINT REVERSAL (about ch 29 of the arc, ch 669 overall): the Long Day begins and the plan made in Act I fails on every front, so each commander must use the Accord's rules instead of Eden's power. Act III ends with [Vault Rain] and the Long Day over, no main character dead, the cost counted. Act IV ends when the route to the Wound opens by combined strengths. Thread A (the king): the emergency demand to waive the Accord opens in Act I, Orrin chooses restraint in Act II, his Unbind pays in Act III. Thread B (third awakenings): Ren and Irina on their fronts in Act II, Rowan and Clara on the Long Day in Act III, Seraphine in Act IV, Felix at the route's end. Thread C (the engagement): Lysette is posted to command and law while Eden is in the field (Act I), a missed call during the Long Day tests them (Act III), a plain promise repairs it (Act IV).
 - **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** Cards under the Choir: units draw kit before the hour; the Long Day shows pre-drawn weapons and field forges run by Spinewright journeymen.
 - **Exit (why the next arc follows):** The Door can be reached only if no single authority holds the operation.

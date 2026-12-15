@@ -1655,6 +1655,34 @@ def main():
 
 
 
+    # battle clarity and epigraph gate steps (owner order 2026-12-15)
+    import battle_check as _bc
+    import epigraph_check as _ec
+    _d2 = Path(_tf.mkdtemp())
+    _old_ch = _bc.CHAPTERS; _bc.CHAPTERS = _d2
+    try:
+        (_d2 / "chapter-001.md").write_text("# Chapter 1: T\n\nThe lance's wings opened and took the blow. They folded shut. He drove the lance into the Veil.\n", encoding="utf-8")
+        assert _bc.check(1) == [], "clean wings pass"
+        (_d2 / "chapter-002.md").write_text("# Chapter 2: T\n\nThe lance's wings opened. He drove the lance into the Veil. The Veil fell.\n", encoding="utf-8")
+        assert any("W3" in x for x in _bc.check(2)), "thrust through open wings is an ERROR"
+        (_d2 / "chapter-003.md").write_text("# Chapter 3: T\n\nThe black wings took the blow.\n", encoding="utf-8")
+        assert any("W1" in x for x in _bc.check(3)), "a wing without its owner is an ERROR"
+        (_d2 / "chapter-004.md").write_text("# Chapter 4: T\n\nPlates ran over him in one hard sound.\n", encoding="utf-8")
+        assert any("A1" in x for x in _bc.check(4)), "armor without aura is an ERROR"
+    finally:
+        _bc.CHAPTERS = _old_ch
+    print("  ok battle_check wings and aura")
+    _d3 = Path(_tf.mkdtemp()); (_d3 / "input" / "outline").mkdir(parents=True); (_d3 / "process").mkdir()
+    (_d3 / "input" / "outline" / "epigraphs.md").write_text('Ch 7 | "A fine quote" - Nobody\n', encoding="utf-8")
+    (_d3 / "process" / "engine.json").write_text('{"arcs": {"1": {"start": 7, "end": 9}, "2": {"start": 10, "end": 12}}}', encoding="utf-8")
+    _o_root, _o_ch = _ec.ROOT, _ec.CHAPTERS; _ec.ROOT = _d3; _ec.CHAPTERS = _d3
+    try:
+        assert _ec.planned(7).startswith('"A fine'), "planned epigraph is read"
+        assert _ec.arc_start(10) and not _ec.arc_start(11), "arc first chapters are found"
+    finally:
+        _ec.ROOT, _ec.CHAPTERS = _o_root, _o_ch
+    print("  ok epigraph_check plan and arc start")
+
     print("\nALL TESTS PASSED")
 
 

@@ -36,7 +36,7 @@ It did not crack like glass. It parted at the jaw, a neat grey seam, and somethi
 
 The thing in the dark laughed in Pella's voice. "Oh, Rowan. You were always so kind."
 
-Rowan did not wait. He grabbed the carrying pole from the rack beside him, a long ash shaft with iron hooks at its end, and he swung it round in both hands.
+Rowan did not wait. He grabbed the carrying pole from the rack beside him, a long ash shaft with iron hooks at its end. He swung it round in both hands.
 
 The thing was already moving.
 
@@ -72,35 +72,33 @@ Eden said the seal word of his own armor under his breath, very quietly.
 
 "**[Umra]**."
 
-The black plates came out of his own shadow. They ran over him in one hard sound, from his boots to the top of his helm, and the narrow slit of the visor closed. Cold came off the armor in a long wave. It bit into his fingers, into his wrists, into the bones of his hands, and he knew the Chill would stay with him for days.
+The plates came up out of his own shadow. They closed over him in one hard sound, from his boots to the crown of his helm. The armor settled on him first as weight: black Zerphinia plate, thorned at the arms and legs. It was barbed over both shoulders and ribbed across the chest like a shut hand. Two horns swept back from the helm and touched the edge of his sight. The visor was a narrow slit with a single white thread across it. The long cloak fell cold down his back, its torn edge fraying into shadow. A thin gold line ran along every seam, and in the dark loft it was the only light.
 
-He dropped from the loft.
+The aura came with it. The air around him went still and cold, and the nets above him stiffened with frost. The last lamp-glow from the lake door shrank, as if the dark had drawn it in. His own shadow stretched across the rafters, long and black and perfectly still. The cold bit into his fingers and wrists. He knew the Chill would stay in the bones of his hands for days.
 
-He landed on the crates, and the wood creaked under his weight. The thing turned its head.
+He dropped from the loft and landed on the crates. The wood creaked under his weight, and the thing turned its head.
 
 "Oh," it said, in Pella's voice. "Oh, look. Another knight."
 
-Eden did not answer. He drew **[Exa]** from the shadow at his side, and the long black wings opened from its shaft. The wings took the light from the lake door and turned it dark.
+Eden did not answer. He drew **[Exa]** from the shadow at his side, a black lance with a grey iron ring at its middle. The thing laughed and sprang, and its right claw swung at his visor.
 
-The thing laughed and sprang.
+Eden tapped the ring. **[Exa]**'s wings opened, two tall black plates with a faint gold grain, and swung together in front of him. The claw struck the near wing with a shriek of metal and skidded off. One more tap closed **[Exa]**'s wings back into the lance. With the wings shut, Eden thrust the point up under the thing's jaw. It struck hard enough to lift the grey seam into the air.
 
-Its first claw came for the visor. Eden took it on the nearest wing. The claw skidded off with a shriek of metal, and the wing folded shut in one beat, and the lance came up under the thing's jaw. It struck hard enough to lift the grey seam into the air.
+The thing fell backward off the crates and landed on its feet. Its shadow slid across the planks behind it, a moment late.
 
-The thing fell backward off the crates. It landed on its feet, and its shadow slid across the planks behind it, a moment late.
+Rowan had got to his knees by the door. Blood ran down his left arm in a dark stream. He drew one slow breath, and this time the word came out clear, the seal word of his drill list. The card in his coat went warm against his ribs. A broad shield with a gold sun sealed under its glass slid out of the dark and into his good hand. **[Sunward]**, it was called, and it was his.
 
-Rowan had got to his knees. Blood ran down his arm in a dark stream. He drew one slow breath, and this time the word came out clear, the seal word of his drill list. The card in his coat went warm against his ribs. A broad shield with a gold sun sealed under its glass slid out of the dark and into his good hand. **[Sunward]**, it was called, and it was his.
-
-He raised **[Sunward]** and set his feet. The thing came off the crates and struck the glass, and the sun under it rang like a bell. Rowan held. He did not let the shield drop, even when his shoulder begged him to. He stared up at the black armor, and the shape of the helm, and the lance. His mouth was open. He did not say anything.
+He raised **[Sunward]** and set his feet. The thing came off the crates at him and struck the glass, and the sun under it rang like a bell. Rowan held. He did not let the shield drop, even when his shoulder begged him to. He stared up at the black armor, and the shape of the helm, and the lance. His mouth was open. He did not say anything.
 
 "Get out," Eden said through the helm. His voice came out flat and steady, and it was not his own voice at all, but a deeper one, cold as the lake. "Walk to the door. Do not run."
 
 Rowan stood up and walked. Eden heard his boots on the wet stones, uneven and slow, all the way to the path. He was shaking, and he kept one hand clamped to his shoulder, and he did not look back. The door swung wide. The lake light fell across his back, and then he was gone.
 
-The thing crouched on the boards and began to climb the racks. It went up the boat hulls like a spider, fast, its claws finding every seam. Eden did not chase it. He stood still in the middle of the floor and waited for it to come down.
+The thing crouched on the boards and began to climb the racks. It went up the boat hulls like a spider, fast, its claws finding every seam. Eden did not chase it. He stood still in the middle of the floor, with **[Exa]**'s wings shut and the point low, and waited for it to come down.
 
-It came down on the boat above him, fast, all claws.
+It dropped from the boat above him, both claws out, aimed at his head and shoulders.
 
-Eden stepped under it. The lance drove up through the gap between the claws and went into the thing's chest. The thing screamed in Pella's voice. Its claws tore at the armor, and sparks flew off the black plates. One claw scraped down the side of his helm, and the Chill bit deeper into his hands.
+Eden stepped under it, so that the claws passed on either side of his helm. He drove the point of the lance up between them into the thing's chest. The thing screamed in Pella's voice. Its left claw tore down his right shoulder plate, and sparks flew off the black plate. Its right claw scraped down the side of his helm, and the Chill bit deeper into his hands.
 
 He held the lance steady and did not let go.
 
@@ -108,7 +106,7 @@ The grey seam split wider. The thing's face came apart in slow soft sheets, like
 
 The cap lay on top of the heap. Only the cap was left, and the shape of Pella Dunmore had gone into the grey like smoke into a window.
 
-Eden pulled the lance free. He stared down at the cap for a while. Then he lifted it on the tip of his gauntlet and held it there until the armor sank away. In one long breath the black plates went back into his shadow, and the cold went with them. Only his own coat was left. He put the cap into his pocket, because someone should be able to tell her mother where it had been found.
+Eden pulled the lance free. He stared down at the cap for a while. Then he lifted it on the tip of his gauntlet and held it there until the armor sank away. In one long breath the black plates went back into his shadow. The gold lines went out one after another, and the cold went with them. The frost on the nets began to drip. Only his own coat was left. He put the cap into his pocket, because someone should be able to tell her mother where it had been found.
 
 Then, from the front of the shed, came the sharp click of a hasp snapping shut.
 

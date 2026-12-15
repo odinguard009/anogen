@@ -198,3 +198,7 @@ Factory change: `tools/export.py --upto N` builds chapters 1..N in the novel's o
 
 ## AGENTS.md current-state line (2026-12-15)
 - Item 7 said "No chapter is written yet". Arc 1 is written (ch 1-44). The line now states the arc 1 state and that arc 2 rows and cards are ready but unwritten. Owner order: arc 2 first, arcs 3-4 later.
+
+## 2026-12-15: battle clarity and epigraph gate steps (owner order)
+- Cause found for the missing chapter quotes: the epigraph tool (context_pack, build_epub) only shows a quote when `epigraphs.md` has a `Ch N |` line; since the 2026-12-13 rebuild only ch 1 was keyed, the writer never ran context_pack, and no gate step checked it, so nothing failed. Fix: `tools/epigraph_check.py` (gate step) blocks a chapter whose planned quote is missing and blocks the first chapter of any arc (engine.json arcs) that has no planned quote. Quotes are per arc opening by design. Ch 1, 45, 91, 143 are keyed.
+- Cause of the unclear fights: the armor, aura, wing and figure rules lived only in the bible slices and no tool checked them. Fix: rules moved into `engine/battle.md` part 3 and `roles/writer.md`; `tools/battle_check.py` (gate step, enforced on the chapter being promoted) blocks a wing without its owner, wings left open, a thrust through open wings, armor with no aura sign and body-part figures. Tests added in `tools/test_tools.py`. The style lock files are untouched.

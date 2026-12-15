@@ -76,6 +76,7 @@
   "title": {
     "min_words": 1,
     "max_words": 3,
+    "owner_titles": {"1": "The Rooftop"},
     "banned_first_words": [
       "the",
       "a",

@@ -5,12 +5,12 @@ Format read by tools/context_pack.py. Fictional, original, no spoilers; many gai
 ## Arc openings
 Rebuild v5 (owner order 2026-12-13): an epigraph is keyed to a chapter only when that chapter's card exists. Arc 1 is carded; the others wait in the list below.
 Ch 1 | "Nobody looks up at a roof. That is why the wise sleep there." - Saying of the Hallowcrest groundskeepers
+Ch 91 | "Thirteen chairs, one table, and every knife beneath it polished." - Old Assembly jest
+Ch 143 | "The narrowest water holds the widest grief." - Wall Army watch-song
+Ch 45 | "Count the lanterns in a city and you will know who is afraid of the dark, and who sells the oil." - Lanternhouse ledger, flyleaf
 
 ## Unplaced epigraphs (assign to the first chapter of an arc when its cards are written; then move the line above as 'Ch N | ...')
-- "Count the lanterns in a city and you will know who is afraid of the dark, and who sells the oil." - Lanternhouse ledger, flyleaf (suggested: arc 2 opening)
-- "Thirteen chairs, one table, and every knife beneath it polished." - Old Assembly jest (suggested: arc 3 opening)
 - "A name kept hidden is still a name. It only waits." - Verandel naming rite (suggested: arc 3 opening)
-- "The narrowest water holds the widest grief." - Wall Army watch-song (suggested: arc 4 opening)
 - "What the gray takes, it does not keep. Go and ask for it back." - Mansakar griot verse (suggested: arc 5 opening)
 - "A court can hang a man for being feared. It needs no rope for that." - Inquisitor Theodora, private notes (suggested: arc 7 opening)
 - "The deep refuses what the shallows welcome." - Jayavara sailors' proverb (suggested: arc 9 opening)

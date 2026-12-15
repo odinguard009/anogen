@@ -70,7 +70,7 @@ def check(lo=None, hi=None):
             probs = []
             if not (tcfg.get("min_words", 1) <= len(words) <= tcfg.get("max_words", 3)):
                 probs.append(f"{len(words)} words (need {tcfg.get('min_words', 1)}-{tcfg.get('max_words', 3)})")
-            if words and words[0].lower() in tcfg.get("banned_first_words", []):
+            if words and words[0].lower() in tcfg.get("banned_first_words", []) and tcfg.get("owner_titles", {}).get(str(n)) != title:
                 probs.append(f"starts with '{words[0]}'")
             key = title.lower()
             if tcfg.get("no_repeat") and key in titles:

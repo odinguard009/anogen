@@ -72,3 +72,11 @@ Use these phases in order. Each phase is at least one real paragraph of action.
 - Battles are long. A major battle runs at least two chapters and up to three (section 3). Each chapter of a battle ends on a reversal or a cost. A battle's chapters must not be summarised in one line; the phases of section 2 are each a real paragraph.
 - Length of one chapter stays 2000-2500 words (novel rule E4, owner's plain words only). Longer battles come from more chapters, not from longer chapters.
 - The outline of every battle chapter carries `phases=...; cost=...` (section 3) and a `card:` line. A battle with a named technique in each phase is the default; a fight without one is a skirmish and must be short.
+
+## Part 3: gear, aura, wings and clarity (owner order 2026-12-15; applies to every novel with armor and winged or folding gear)
+1. Armor is dark-fantasy plate: jagged, layered, thorned, with a long cloak that frays at the edge, one colour and one pattern per fighter, a light line in the seams. Describe the full look once (the first time a viewpoint sees it), then use short signs: the seam light, the frost, the cloak. It must look cool, never cute.
+2. Aura at the moment armor is called: the plates come in one beat, and the place around the wearer changes: the light dims, the lamps lean, frost whitens the ground, the air is cold, the shadow stretches. Show it once per scene, then one short sign.
+3. Folding gear (wings, flaps, shields that open): name the owner every time ("the lance's wings", "Exa's wings", never a bare "the wings"), say the moment they open, and the next sentence after the blow says they have folded. Gear that cannot attack while open must be shown closed before the thrust.
+4. Every action sentence has one actor, one tool, one target part, one result. Name real body parts (head, throat, chest, left arm, wrist, knee). No figure of speech for a body part or a fighter. Say where each fighter stands at the start and after every move that changes the ground.
+5. Veil baits: play the victim as real for a full beat (fear, hope, a plea) before the tell; the twist lands only if the reader believed her.
+6. Checks: `tools/battle_check.py` (gate step) blocks a wing without an owner, wings left open, a thrust through open wings, armor with no aura sign and body-part figures.

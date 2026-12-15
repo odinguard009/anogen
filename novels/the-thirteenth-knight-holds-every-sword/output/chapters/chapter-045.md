@@ -1,5 +1,7 @@
 # Chapter 45: Three Files
 
+> "Count the lanterns in a city and you will know who is afraid of the dark, and who sells the oil." - Lanternhouse ledger, flyleaf
+
 The Registry hall in Solmarch smelled of wax, damp paper and the coal that the clerks burned in the iron stove by the door. It was the first week of the spring term, and the hall was almost empty. Eden had been given a table in the far corner, under a window that looked down on the square, and a stack of three cardboard folders that had been tied with red string.
 
 He untied the first one. A dead man's house, a dead man's gear, a dead man's three heirs, each of them with a letter and a claim. The Dunning estate, a house in Solmarch with a garden gone to weeds. Eden read the will twice, then read the inventory, then set the folder to the left.

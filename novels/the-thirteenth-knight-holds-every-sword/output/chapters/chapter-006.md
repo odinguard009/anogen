@@ -62,55 +62,37 @@ Arlo crouched behind the board with his back against the wall, peering round its
 
 Something black came through the door.
 
-It came fast and low, and at first Arlo saw only a tall shape in a hood. Then he saw the flash of a long black lance, held level, with its black wings folded close along the shaft. The figure did not speak. It walked into the hall as if it had counted every step beforehand. In one hard sound, black plate ran over it from its boots to its helm.
+It came fast and low, and at first Arlo saw only a hooded figure, and a lance of black iron carried level. The last lamps along the hall shrank in their glass and leaned toward it. White frost ran out over the boards from its boots, and the air turned cold enough to hurt his teeth. The figure did not speak. In one hard sound, black plate ran over it from its boots to its helm. Two horns swept back from the helm, and barbed plates stood out on the shoulders. A long cloak hung down its back, its torn edge drifting into shadow, and a thin gold line shone along every seam.
 
 The supervisor laughed in the old woman's voice. "Oh, look, a knight. Do you want the boy, knight? Shall Gran tell him a bedtime story?"
 
 The figure did not answer. It lifted the lance.
 
-The supervisor leapt off the rail.
+The supervisor leapt off the rail. He came down in a long grey arc, and his claws slid out of his cardigan sleeves. His right claw swung at the figure's helm.
 
-He came down in a long grey arc, and his claws slid out of his cardigan sleeves. The first claw went for the figure's head. In one beat the black wings opened and took the blow. The claw struck a wing with a bright crack and skidded off, and the supervisor's arm flew wide. The wings folded shut before the lance could move. He landed on the table beside the board. His feet found the brass plugs, and every plug rang at once.
+The figure tapped the ring on the lance. Two black wings sprang from the shaft and rose before the helm. The claw struck them with a bright crack. It skidded off, and the supervisor's arm flew wide. The lance's wings folded back along the shaft, and the figure stood as it had stood before. The supervisor landed on the table beside the board. His feet found the brass plugs, and every plug rang at once.
 
-The figure stepped to the side.
+The figure stepped to the left and swept the lance flat across the aisle. Its tip caught the cords that ran down from the boards, and the cords snapped tight like the strings of a harp. The supervisor's left leg went into them. He yelled in the old woman's voice, and the yell broke into a hiss.
 
-It moved with no wasted weight. The lance came round in a flat sweep.
+He kicked at the cords. Brass plugs flew off the board and hit the floor like hail. The cords pulled tighter, and his knee bent the wrong way. He tore the leg free and came up with both claws out.
 
-The tip caught the cords that ran down from the boards. The cords snapped tight across the aisle, like the strings of a harp. The supervisor's leg went into them. He yelled in the old woman's voice, and the sound broke into a hiss.
+The figure ducked under his right claw, which took the air where its head had been. Arlo found his feet behind the board. He grabbed the stool with both hands and threw it. The stool hit the supervisor between the shoulders and bounced off the drawers, and the supervisor did not even turn. He swung round at last, and his left claw split the stool as it skidded back. Wood flew across the aisle. The figure did not look at Arlo, and its lance did not waver.
 
-He kicked at the cords. Brass plugs flew off the board and hit the floor like hail. The cords pulled tighter, and his knee bent the wrong way.
+The supervisor's right claw came down across the figure's left shoulder. It raked the barbed plate, and sparks jumped off the metal in a thin gold line. The plate bent inward, and a dent opened in it as deep as a thumb. The figure stepped in close, inside the swing of the claws. It struck the supervisor's jaw with the butt of the lance. Something grey flaked from his mouth, and his head snapped back. He fell against the board, and the lamp above swayed. Shadows jumped across the boards.
 
-He twisted free and came up with both claws out.
+The figure drove the point of the lance low into his right side. The supervisor howled, and both claws came up and swung at the helm together. The lance's wings opened and took them, and the claws skidded away with a shriek of metal. The wings folded shut again.
 
-The figure ducked under the first claw. The claw took the air where its head had been. Arlo found his feet behind the board. He grabbed the stool with both hands and threw it. The stool hit the supervisor's back and bounced off the drawers, and the supervisor did not even turn.
-
-He swung round at last, and his claw caught the stool as it skidded back and split it. Wood flew across the aisle and rattled off the boards. The figure did not look at Arlo. Its lance dropped a finger's width toward the boy's side of the board, then rose again, steady and sure.
-
-The second claw came down across the figure's left shoulder. It raked the black plate, and sparks jumped off the metal in a thin gold line. The plate bent inward. A dent opened in it, as deep as a thumb.
-
-The figure stepped in close. Its lance butt struck the supervisor's jaw with a dull crack. Something grey flaked from the supervisor's mouth, and his head snapped back.
-
-The supervisor's back hit the board, and the lamp above swayed. Shadows jumped across the boards. The figure turned with the swing and kept its lance up.
-
-The figure did not stop. It drove the lance low, into the supervisor's side.
-
-The supervisor's claws came up for another swing. The figure's wing opened in one beat and took them, and the claws skidded away with a shriek of metal. The wing folded shut again. The lance came up under the supervisor's chin.
-
-The supervisor reeled back across the desk. He crashed into the drawers, and the drawers flew open. Paper went up into the air like white birds. He hung there for one breath, with the lance point in his ribs. His face was no longer a face. It was grey all the way through, and his eyes had gone the colour of wet slate.
+With the wings closed, the lance could thrust. The figure drove it forward, and the point took the supervisor in the chest and pinned him against the desk. He hung there with his claws lifted. His face was no longer a face. It was grey all the way through, and his eyes had gone the colour of wet slate.
 
 "Gran," he said, in his own voice now, thin and frightened. "Gran, help me."
 
-The figure pushed the lance through him.
-
-It went in at the place where a heart would be, and it came out the other side with a sound like wet cloth tearing. The figure set one boot on the desk and pulled the lance free. The lance slid out with a wet sound. The figure stepped back, and the lamp light fell across its hood. The supervisor sagged, and grey crept along his arms.
-
-The supervisor slid down the shaft and onto the floor. His body went grey from the feet upward, in slow soft lines, like a drawing rubbed out with a finger. Grey dust fell out of his cardigan. It drifted across the desk and settled on the open log, on the white ink of the calls, and on Arlo's hands where they gripped the edge of the board.
+The figure pushed the lance in to the shaft. It went in where a heart would be and came out through his back with a sound like wet cloth tearing. Paper went up from the open drawers like white birds. The figure set one boot on the desk and pulled the lance free. The supervisor slid down onto the floor. His body went grey from the feet upward, in slow soft lines, like a drawing rubbed out with a finger. Grey dust fell out of his cardigan. It drifted across the desk and settled on the open log and on Arlo's hands, where they gripped the edge of the board.
 
 Arlo did not move. He was not sure he could. His hand was still wrapped in the cord, and the brass had cut a line across his palm.
 
 The figure stood over the heap for a moment, the lance still raised. Its head turned slowly toward the place where Arlo crouched. The hood hid whatever was under it. There was no sound in the hall but the slow tick of the last lamp.
 
-Then the figure lowered the lance and turned away. It walked back to the door. The black wings folded in on themselves in one beat, and the shape was gone.
+Then the figure lowered the lance and turned away. It walked back to the door, and the black plates sank down into its own shadow as it went. At the door the frost was already melting, and the shape was gone.
 
 * * *
 

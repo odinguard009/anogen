@@ -195,3 +195,6 @@ Factory change: `tools/export.py --upto N` builds chapters 1..N in the novel's o
 
 ## Context-budget test margin (2026-12-15, Haiku session, arc 1 close)
 - tools/test_tools.py "ctx budget: low-priority section dropped whole": the test used a fixed 500-char margin. The retrieved-memory section for the current novel is now shorter than 500 characters, so dropping it could not reach the budget and the test failed on a pack-size fact, not on the tool. The margin is now the section length plus 20 (capped at 500). The check itself is unchanged: a low-priority section must be dropped whole with a PACK NOTE.
+
+## AGENTS.md current-state line (2026-12-15)
+- Item 7 said "No chapter is written yet". Arc 1 is written (ch 1-44). The line now states the arc 1 state and that arc 2 rows and cards are ready but unwritten. Owner order: arc 2 first, arcs 3-4 later.

@@ -25,3 +25,10 @@ Written 2026-12-15 so any AI that can read files, run python3, commit and push c
 
 ## When something blocks
 Run `python3 tools/ci.py --full`; fix what it names. If a card and a row disagree, the row wins; fix the card. If canon is silent, decide for logic and quality and log it.
+
+## Arc 2 handoff (Planner, 2026-12-15)
+- Arc 2 = ch 45-90 (46 chapters). Rows: input/outline/arc-2.md section 5. Scene cards: process/drafts/cards/ch-045-logic.md to ch-090-logic.md (card check passes). Scorecard: arc-2.md section 10.
+- First chapter: 45 (Tue 9 Feb, the Registry hall, three case files). Production starts only on the owner's writing order ("kerjakan N bab" or "tulis bab berikutnya").
+- Carry-ins from arc 1 used in arc 2: the holders-list page (paid ch 63), Thessa at the Lists (ch 64), Felix's middle name kept private, the Veil's copied slip (not recovered; carried). Carried to arc 3 with a reason: the brass store card, the council watch on the Solmarch cell, Ilsabet Rorke sent south.
+- Reveal guard: rowan_lirenne (first allowed ch 100) means the Lirenne link stays off the page; liora and argentine entries are untouched in arc 2.
+- Arc 3 and arc 4: world packs are drafts; their rows and cards come later, by the owner's order.

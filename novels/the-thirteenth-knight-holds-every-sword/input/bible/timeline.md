@@ -41,11 +41,11 @@ Chapter numbers are given only inside carded arcs (arc 1: outline/arc-1.md). Age
 | 5 The Eight Banners | Jul 115 to Jun 116 | 21-22 | Volkhovar mission; a winter in Kremhold |
 | 6 Aster in Exile | Jul 116 to Jun 117 | 22-23 | the Aster branches; Silverfell |
 | 7 The Quiet Season | Jul 117 to Dec 118 | 23-24 | eighteen months with an anchor scene every season |
-| 8 The Borrowed Face Season | Jan to Dec 119 | 24-25 | Clara taken |
+| 8 The Borrowed Face Season | Jan to Dec 119 | 24-25 | Clara targeted by a Veil, not taken |
 | 9 The Severed Lines | Jan to Dec 120 | 25-26 | the war widens; Felix lost and found |
 | 10 The Twelve Seats | Jan to Dec 121 | 26-27 | the Void Host public |
 | 11 A Vault That Remembers | Jan to Dec 122 | 27-28 | the deep Vault; Evrin |
-| 12 The Name We Choose | Jan 123 to Mar 124 | 28-30 | Clara back; confession late PR 123 (Eden 29) |
+| 12 The Name We Choose | Jan 123 to Mar 124 | 28-30 | Myrrhen speaks through Clara once; confession late PR 123 (Eden 29) |
 | 13 The Living Accord | Apr 124 to Mar 125 | 30-31 | engagement (Eden 30) |
 | 14 The Long Siege | Apr 125 to Mar 126 | 31-32 | the Long Day |
 | 15 The Last Door | Apr 126 to Mar 127 | 32-33 | the final campaign |
@@ -67,7 +67,7 @@ Academy opening and graduation; remembrance day; the first winter ration at the 
 - process/checks/canon_dates.py checks every outline date's weekday against the calendar (ERROR) and flags a weekend date that is not exempt and not marked `weekend: ok` (WARNING).
 
 #### Graduation rule (owner order 2026-11-26; placed by arc 2026-12-13)
-Eden and his circle (Lysette, Rowan, Felix, Clara, Valerius, Seraphine) graduate on 26 June PR 114, at the end of arc 3. Arcs 4-16 are after the academy: knights, postings, war and repair. No academy chapters after arc 3 except flashbacks and visits.
+Eden and his circle (Lysette, Rowan, Felix, Clara, Valerius, Seraphine, and the three Year 6 newcomers Ren, Sigrun and Irina, who arrive on 1 Sept PR 113) graduate on 26 June PR 114, at the end of arc 3. Arcs 4-16 are after the academy: knights, postings, war and repair. No academy chapters after arc 3 except flashbacks and visits.
 
 #### Time-per-chapter rule
 Arc 1: about one day per chapter in the first half, then week by week on the Wall. A chapter that jumps more than a week opens with a one-line dateline in the narration ("Nine days before the Ball."). Writers never invent a date that conflicts with this file.

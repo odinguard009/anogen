@@ -20,5 +20,5 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Quiet-life scenes:** Ordinary life as a couple.
 - **Romance state:** Eden-Lysette confession and first kiss (private, not in battle); Rowan-Clara confess.
 - **Unbinds (kits.md):** None new (training scenes). Trained-use step: Sigrun seats Winter Wall around a refugee column.
-- **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** Reveal (reveal-guard spinewright_kaelthos): the Spinewrights descend from the body of Kaelthos the Forgefather, not from the Crownspine's bone; their elder tells Eden and offers the forge to the Accord. The Tutor's reveal carries the Name Thread's old side without naming Aiwa's secret.
+- **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** Reveal (reveal-guard spinewright_kaelthos): the Crownspine the Spinewrights call their mother is the body of Kaelthos the Forgefather, and Han Shuzhen holds his will; their elder tells Eden and offers the forge to the Accord. The Tutor's reveal carries the Name Thread's old side without naming Aiwa's secret.
 - **Exit (why the next arc follows):** The truth needs a many-nation agreement, not one hero's decree.

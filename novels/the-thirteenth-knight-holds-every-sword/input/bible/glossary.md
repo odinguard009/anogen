@@ -816,6 +816,9 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Morgaun (Hesk) = "morg": grave; "aun": guard. A guard against the grave.
 - Sallowine (Mirren) = "sallow": willow; "wine": a draught. A willow draught that wards a sleeping city.
 - Soravine (Ilm) = "sor": sleep; "avine": vine. The dream that grows like a vine.
+- Aruvane (Osen) = "aru": a line; "vane": to turn. The line that turns a false thing aside.
+- Dremmar (Ulva) = "drem": deep; "mar": ground. The deep ground that speaks.
+- Skorvald (Frenna) = "skor": frost; "vald": to hold. The frost that holds.
 - Caldwyn (Orrin) = "cald": cold; "wyn": held. An oath held under the cold of the crown.
 
 ### Round 7 names (owner order 2026-12-14; roots and meanings)

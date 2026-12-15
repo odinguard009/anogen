@@ -52,7 +52,7 @@ Lysette walked out into the yard with the satchel heavy on her shoulder. The cha
 
 * * *
 
-The Hollen house stood at the top of Carrow Lane, behind a black iron gate and a row of trimmed hedges. Her mother's car was parked by the step, and the front hall smelled of wax and cold coal. The study door was open, and a lamp burned on the desk inside. Lysette paused in the hall and looked down the corridor toward the far end, where the shut door stood. It had been shut for two years. It belonged to her dead brother, Corentin, a young man who had died three years before, and no one had opened it since the funeral.
+The Hollen house stood at the top of Carrow Lane, behind a black iron gate and a row of trimmed hedges. Her mother's car was parked by the step, and the front hall smelled of wax and cold coal. The study door was open, and a lamp burned on the desk inside. Lysette paused in the hall and looked down the corridor toward the far end, where the shut door stood. It had been shut for two years. It belonged to her dead brother, Corentin, a young man who had died two years before, and no one had opened it since the funeral.
 
 Then she went to the study.
 

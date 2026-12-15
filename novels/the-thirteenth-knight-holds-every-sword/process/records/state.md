@@ -1,8 +1,9 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## Baseline (2026-12-14, canon reset S1-S5, arc 1 v6)
-- No chapter is written. Chapters 1-22 are archived in output/archive/superseded-2026-12-14-ch1-22/.
-- Eden Wren (Eden Aster Argentine), 18, Year 5, rank 8, unseen. Start of arc 1: Sun 1 Nov PR 112 (input/outline/arc-1.md, chapter 1 card).
-- The Hush knows nothing of Eden (owner order 2026-12-14). The Tailor is in Norhaven. Strent is innocent.
-- HOLD is active (process/engine.json).
+## After chapter 1 (2026-12-15)
+- Chapter 1 is written (2476 words). Arc 1 has 43 chapters left.
+- Eden (public name, rank 8, Year 5) holds the duty sheet and a staff card taken from the Veil. He is not yet suspected.
+- Lysette Hollen holds Eden's mother's handkerchief and has promised to return it washed. She knows Rowan and Clara's Lantern Ball invitation and has three Year 5 names marked family leave.
+- Corby is alive, a witness to a hooded fighter who killed a Veil. Not yet seen by the Crown Police.
+- HOLD: none. Lock is held by the batch.

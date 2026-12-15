@@ -12,9 +12,9 @@
   - Seraphine because it is hers; without: the owner is unnamed
   - Felix because he is there; without: the first laugh is lost
 - Props:
-  - The hatbox card because it is the object; without: nothing is returned
-  - The shop counter because the card is kept there; without: the shop is empty
-  - Seraphine's hat because it is her joke; without: the laugh has no target
+  - The hatbox because the card lives in it; without: the card has no home to return to
+  - The box because the woman keeps it in the back; without: the stranger has nothing to answer for
+  - The hat because it is Seraphine's joke; without: the laugh has no target
 - Machine: hatbox custody: the card answers its owner
 - Chain: the card is found -> Clara carries it -> the shop owner speaks -> Seraphine claims the hatbox -> Seraphine's joke falls flat
 - Dialogue: Seraphine's joke

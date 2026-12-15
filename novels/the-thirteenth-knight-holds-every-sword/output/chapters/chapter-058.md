@@ -10,7 +10,7 @@ The card had been stolen from a hatbox, which was the first odd thing about it. 
 
 So on Thursday afternoon Clara walked through the lower city with a princess beside her, a girl in a dark wool cloak and a clean pair of gloves, and a little silver locket on a chain that Clara did not think was meant to be seen. They walked past the fish stalls on the lower steps, and the cobblers, and a boy selling chestnuts from a brazier, and Seraphine did not once look over her shoulder, which Clara thought was either brave or foolish.
 
-Felix was waiting at the corner of Pewter Row. He had come on his own, without being asked, and he stood with his hands in his pockets and his rifle case slung over one shoulder, looking at the shop front across the street as if it had personally wronged him.
+Felix Ashgrove was waiting at the corner of Pewter Row. He had come on his own, without being asked, and he stood with his hands in his pockets and his rifle case slung over one shoulder, looking at the shop front across the street as if it had personally wronged him.
 
 "You are late," he said to Seraphine.
 
@@ -21,6 +21,8 @@ Felix looked at her. Clara saw the corner of his mouth move, slightly, and then 
 Seraphine stared at him. Then she burst out laughing, too loud, the way a girl laughs when she has been holding a laugh in for a whole morning and has finally been given permission. Felix went red to the ears. He looked away fast, at the shop, and Clara saw him try hard not to smile.
 
 It was not, Clara thought, a good joke. But it was the first one Felix had made that she had heard him make on purpose.
+
+Clara thought about the card on the walk down the hill. A hatbox card was not like a school card. It did not hold a student's name or a locker's number. It held the owner's word, and the owner's word, once spoken in the wrong mouth, could be taken and used like a key. Clara had seen cards go cold in a patient's hand, and she had felt the fear that came with it. She did not want to think of Seraphine's card going cold in a stranger's pocket.
 
 * * *
 
@@ -85,7 +87,7 @@ Valerius was waiting at the school gate when they came up the hill, standing ver
 
 "I went with Clara," said Seraphine, "and with Felix, who carried the hat when I was too tired to hold it. You may tell Mother all of it, Valerius, except the part where I laughed. Mother will not understand that."
 
-Valerius looked at Felix for a long moment, the way he had looked at him in the practice ring, with the same calm, weighing attention. Felix did not look away. He held the blue box a little higher under his arm.
+Valerius looked at Felix for a moment, the way he had looked at him in the practice ring, with the same calm, weighing attention. Felix did not look away. He held the blue box a little higher under his arm.
 
 "Someone has been saying the word in shops," said Valerius at last. "I had it from the Committee's clerk this morning, who had it from a Registry envoy, who had it from a man in good boots. He asked about the hatbox in particular. He did not ask about the card."
 
@@ -103,6 +105,8 @@ Valerius was silent for a while. Then he nodded, once, the way a man nods when h
 
 "And the man in the good boots?" asked Clara.
 
-"I will find him," said Valerius, "and then I will find out who is paying him, and then I will be very disappointed in everyone who had the chance to tell me sooner." He turned to go, and then stopped, and looked back over his shoulder at Felix. "Your laugh was ridiculous, Ashgrove. My sister has been waiting for it all afternoon. Do not let it go to your head."
+"I will find him," said Valerius, "and then I will find out who is paying him, and then I will be very disappointed in everyone who had the chance to tell me sooner." He turned to go, and then stopped, and looked back over his shoulder at Felix. "Your laugh was ridiculous, Ashgrove. My sister has been waiting for it all afternoon. Do not let the compliment make you vain."
 
 Felix opened his mouth, shut it again, and went red to the ears for the second time that day. Seraphine laughed so hard she had to lean against the gate.
+
+By the time they reached the top of the hill, the lamps were lit along the school wall, and the first bell for supper had begun to ring across the yard. Seraphine walked a little ahead now, humming under her breath, the blue hatbox held against her hip the way a girl carries a bag of sweets. Felix walked beside her and pretended not to notice. Clara thought she had never seen the two of them so easy with each other. She wondered how long the ease would last before the next knock at a door, and whether the next knock would be one they could answer.

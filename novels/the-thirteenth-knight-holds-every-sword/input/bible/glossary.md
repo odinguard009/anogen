@@ -5,6 +5,7 @@ Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home
 ## Names
 - Spinewright — a craft of smiths who bond spirits and whose palms show a fine grain from years of work.
 - Tovi — the Spinewright smith's nephew and apprentice, about fifteen (arc 2, the forge card).
+- Bessel — the Registry annex night watchman, an old man with a cough (arc 2).
 - Dorran Penn — a Crown clerk at the Registry who asks for statements to be sealed (arc 2).
 - Mara Ostrer — the widow of a ferryman, a lower-city woman on Cinder Lane (arc 2).
 - Joram Ostrer — Mara's late husband, a ferryman whose card the Registry holds (arc 2).

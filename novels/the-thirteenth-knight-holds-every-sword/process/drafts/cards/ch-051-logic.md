@@ -3,8 +3,8 @@
 ## Scene 1
 - Purpose: mystery: a Veil in a dead clerk's face
 - Want: Eden wants to know who opened the card the night the clerk vanished
-- Why now: Wed 25 Feb, the ledger's night entry is the lead
-- Location and time: Registry annex, night, Wed 25 Feb
+- Why now: Thu 25 Feb, the ledger's night entry is the lead
+- Location and time: Registry annex, night, Thu 25 Feb
 - Map: Registry annex, night; the doors, the table and the route a witness can use
 - Camera: Eden
 - Present:

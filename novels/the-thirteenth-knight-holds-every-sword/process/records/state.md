@@ -1,8 +1,8 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## After chapter 3 (Wed 4 Nov, dawn)
-- Chapters 1-3 are written. Arc 1 has 41 chapters left.
-- Pella Dunmore is back in the girls' house, a Veil in her face (Lysette believes so). The matron knows the grandfather died in spring.
-- Lysette and the matron have the false call in the roll book. Lysette has not told the Committee.
-- Eden is not in this chapter. His duty sheet is with the Committee (ch 2).
+## After chapter 4 (Wed 4 Nov, night)
+- Chapters 1-4 are written. Arc 1 has 40 chapters left.
+- Lysette has Clara's copied yes slip and Pella's roll-book page. She believes one copyist made both.
+- Eden suspects the duty sheet's night supervisor initials point to the exchange, and he has not told anyone.
+- Felix has his locker board; the locker card and seal word are now shown on the page.

@@ -8,12 +8,12 @@
 - Map: Registry annex; the doors, the table and the route a witness can use
 - Camera: Rowan
 - Present:
-  - Rowan because the Registry sent him to ease it; without: no ruling comes
+  - Rowan because the Registry sent him to ease it; without: the Registry has no ruling
   - the eldest heir because the name is his father's; without: the argument has no owner
-  - Clara because the Registry needs a second witness; without: the name is unchecked
+  - Ilse Dunning because the Registry needs a second witness; without: the name is unchecked
 - Props:
   - The helm because the quarrel is about it; without: the argument is empty
-  - The name cut inside the helm because it is the claim; without: nothing binds the helm
+  - The name because it is the claim; without: nothing binds the helm
   - The Registry ruling sheet because the ruling is written there; without: the ruling does not stand
 - Machine: a name on gear is a record, not ownership
 - Chain: the heirs shout -> Rowan asks for the name -> Clara reads the name -> the eldest heir claims it -> Rowan rules the name a record

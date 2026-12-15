@@ -28578,6 +28578,80 @@
     "Lowe"
    ],
    "links": []
+  },
+  {
+   "id": "CHR-231",
+   "cat": "tokoh",
+   "text": "Captain Ross, Crown Police captain who asked the Assembly-era Founders' Day stops be credited to the Crown; refused by Eden (arc 2, ch 81)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 81",
+   "terms": [
+    "Captain Ross",
+    "Crown Police",
+    "Assembly",
+    "Founders",
+    "Crown",
+    "Eden"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-232",
+   "cat": "tokoh",
+   "text": "Ambassador Brisk, a Verandel ambassador who argued against the border clause in the Assembly (arc 2, ch 87-88)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 87",
+   "terms": [
+    "Ambassador Brisk",
+    "Verandel",
+    "Assembly"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-233",
+   "cat": "tokoh",
+   "text": "Joss Bannick, Ruth Bannick's father, carried a Verandel card for thirty years; his letter in the family box tells Ruth not to sell it cheap (arc 2, ch 90)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 90",
+   "terms": [
+    "Joss Bannick",
+    "Ruth Bannick",
+    "Verandel",
+    "Ruth"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-234",
+   "cat": "tokoh",
+   "text": "Hald, the last of the old pillars, absent from the Ranger roll and watching the Scarp road in the north; one shot through one shadow and out of another (arc 2, ch 86)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 86",
+   "terms": [
+    "Hald",
+    "Ranger",
+    "Scarp"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-235",
+   "cat": "tokoh",
+   "text": "Ambrose Kell, head of the Lanternhouse Compact, bought Ruth Bannick's father's card for forty silver on the afternoon of the vote (arc 2, ch 89)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 89",
+   "terms": [
+    "Ambrose Kell",
+    "Lanternhouse Compact",
+    "Ruth Bannick"
+   ],
+   "links": []
   }
  ],
  "arc_starts": [
@@ -28714,5 +28788,5 @@
    "knows": ""
   }
  ],
- "last_pass": 80
+ "last_pass": 90
 }

@@ -37,8 +37,8 @@ def main():
         sys.exit("missing output file(s): " + ", ".join(missing))
     sha = run(["git", "rev-parse", "HEAD"]).stdout.strip()
     title = f"{st['title']} - chapters 1-{n}"
-    notes = (f"Cumulative {', '.join(ordered)}, chapters 1-{n}. Partial release (arc 1 in progress); "
-             f"the arc release comes when the arc is complete.")
+    notes = (f"Cumulative {', '.join(ordered)}, chapters 1-{n}, built from the commit this tag points to. "
+             f"Each release starts again from chapter 1.")
     run(["gh", "release", "create", tag, *map(str, files), "--target", sha, "--title", title, "--notes", notes])
     url = run(["gh", "release", "view", tag, "--json", "url", "--jq", ".url"]).stdout.strip()
     print(f"RELEASED {tag}: {url}")

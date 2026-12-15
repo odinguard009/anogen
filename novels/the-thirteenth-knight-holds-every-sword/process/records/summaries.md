@@ -28,3 +28,7 @@ On Thursday morning Lysette takes Clara's yes slip from the Committee box to the
 
 hook: threat | open: whether the clerk is a Veil or a copyist for one; who is above her | debts: opened the clerk's identity; paid none | knows: Lysette has seen the clerk keep the honest slips; the clerk knows Lysette is watching | first-use: the Witness (ghost-light replay in the air, a headache after) and the Kindling (a fever at thirteen)
 
+## Ch 6 - Last Lamp
+On Friday night at the Solmarch call exchange, the night supervisor, a Veil in a stolen face, uses the voice of Arlo Fenn's dead grandmother to hold the boy at the board. An armored fighter in black plate comes through the board hall door and kills the Veil at the desk with a lance. Arlo finds his own log: eleven calls to Hallowcrest since Monday, and only one answered, the Tuesday call to the girls' house on the hill.
+
+hook: reveal | open: who the armored fighter is; why only the girls' house call was answered | debts: opened the answered mark in Arlo's log; paid none | knows: Arlo has seen a black armored fighter kill a Veil; Arlo knows which call was answered | first-use: the grandmother's voice trick (a Veil copies a dead voice from the line); the lamps dimming as a clock

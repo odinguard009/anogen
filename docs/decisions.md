@@ -191,3 +191,4 @@ New role `roles/world-architect.md` (E14 in AGENTS.md), strong tier, inline in t
 
 ## 2026-12-15 Partial releases every 10 chapters (owner order in /goal: release EPUB and DOC every 10 chapters, each from chapter 1)
 Factory change: `tools/export.py --upto N` builds chapters 1..N in the novel's ordered formats (outputs `chapters-1-N.*`, no arc-complete gate; E9 still holds for arc releases). New `tools/release_upto.py N` builds those files and creates GitHub release tag `chapters-1-N` on the pushed commit. It never overwrites: an existing tag is refused. Arc releases (`release_epub.py K`) are unchanged. DOCX replaces DOC: LibreOffice (`soffice`) is not installed on this machine, so `.doc` cannot be built; `.docx` is built by the standard library.
+- 2026-12-15 (same batch): `.gitignore` ignores `novels/*/output/books/*` (EPUB, DOCX and other built release files; `.gitkeep` kept). Partial and arc release files go to GitHub Releases only; the repo never tracks them.

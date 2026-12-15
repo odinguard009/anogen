@@ -16,7 +16,7 @@ hook: threat | open: why Rowan's name is circled; who wrote the tip slips; what 
 ## Ch 3 - Night Roll
 On Tuesday night Lysette takes the girls' house roll herself. At the eleventh bell a woman calls the house line asking for Pella Dunmore, Year 4, and says her grandfather is dying. Lysette breaks the call-back rule and sends Pella out with a roll-book line: family emergency, back by dawn. Before dawn Pella returns with a smile and a shadow that come one beat late, and signs the roll in a neat, stiff hand that looks like a copy.
 
-hook: question | open: who called; where Pella was; whether the girl is the girl | debts: opened Pella's identity; paid none | knows: Lysette knows the call was false and the girl came back changed | first-use: late smile and late shadow (the Veil tells, shown on a girl)
+hook: threat | open: who called; where Pella was; whether the girl is the girl | debts: opened Pella's identity; paid none | knows: Lysette knows the call was false and the girl came back changed | first-use: late smile and late shadow (the Veil tells, shown on a girl)
 
 ## Ch 4 - Yes Slips
 On Wednesday afternoon Squad Nine counts the Lantern Ball yes slips in the Committee room. Felix miscounts on purpose and then calls a counting board from his locker with a card and the seal word, instantly. Clara's yes slip carries her own name in a neat, copied hand that she did not write. Lysette sets it beside Pella's roll-book signature: same hand, same closed loop on the C. Clara says she wrote her slip at home and Rowan delivered it to the box. That night Eden remembers the night supervisor's initials on the duty sheet, and Lysette says two hands in one week point to one copyist.

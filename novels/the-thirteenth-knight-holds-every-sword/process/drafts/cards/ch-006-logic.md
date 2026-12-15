@@ -12,9 +12,9 @@
   - The night supervisor at his shoulder, a Veil in a stolen face, because he is the one who steers the calls to the girls' houses; without: the voice trick has no source
   - The armored stranger in the hall door, because he arrives to kill it; without: Arlo is taken and the log never reaches the Committee
 - Props:
-  - The switchboard cords and plugs, because each call is a plug in a hole and the Veil uses them; without: the voice has no line
-  - Arlo's log book, because it holds the eleven calls to Hallowcrest and one marked answered; without: Arlo has no written proof of the eleven calls and the Committee never learns which one was answered
-  - The hanging lamps, because their going out is the clock; without: the fight has no time pressure
+  - The cords because each call is a plug in a hole and the Veil uses them; without: the voice has no line
+  - The log book because it holds the eleven calls to Hallowcrest and one marked answered; without: Arlo has no written proof of the eleven calls and the Committee never learns which one was answered
+  - The lamps because their going out is the clock; without: the fight has no time pressure
 - Machine: the switchboard (cord, plug, hole; fails when the supervisor pulls the lamp fuse)
 - Chain: a call lights a lamp -> Arlo plugs it in -> the supervisor leans in and speaks in Arlo's dead grandmother's voice -> Arlo freezes and nearly pulls the plug -> the supervisor's smile and shadow come late -> the lamps start to go out
 - Dialogue: the supervisor coaxes in the grandmother's voice; Arlo answers like a child; the stranger says nothing until he strikes
@@ -33,8 +33,8 @@
   - The Veil, a supervisor's face splitting at the seams, because it fights through the hall by climbing the boards; without: the stranger has no one to fight and Arlo is taken at his own board
   - The stranger with his lance, because he is the answer to it; without: Arlo and the log are lost
 - Props:
-  - The cords, because the Veil tangles itself and the stranger uses them to pin it; without: the fight has no hall in it
-  - The desk, because the stranger drives the Veil into it; without: the fight ends with no finishing blow and the Veil can still reach the board
+  - The cords because the Veil tangles itself and the stranger uses them to pin it; without: the fight has no hall in it
+  - The desk because the stranger drives the Veil into it; without: the fight ends with no finishing blow and the Veil can still reach the board
 - Machine: none (the lance and the plate are shown, not explained)
 - Chain: the Veil leaps onto the boards -> the stranger's lance turns its claw -> it falls across the desk -> the lance is driven through its core -> gray dust -> a dented shoulder plate
 - Dialogue: none after the first word
@@ -52,7 +52,7 @@
 - Present:
   - Arlo, because he reads his own log; without: the clue is not read
 - Props:
-  - The log, because it lists eleven calls to Hallowcrest and one marked answered; without: the hook has no line
+  - The log because it lists eleven calls to Hallowcrest and one marked answered; without: the hook has no line
 - Machine: none
 - Chain: Arlo reads the log -> eleven calls -> one marked answered
 - Dialogue: none

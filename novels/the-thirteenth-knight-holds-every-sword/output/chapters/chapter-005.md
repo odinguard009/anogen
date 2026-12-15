@@ -42,7 +42,7 @@ Lysette hesitated. She could have said a great many things. She could have told 
 
 She could have told him that the same stiff hand that had signed Pella's roll also lay in the copy of a yes slip for Clara. Instead she only looked at the receipt in her hand, at the neat black signature at the bottom, and she said, "No. That is all."
 
-Strent nodded and went back to his room. The clerk took the copy of the slip from the desk and slid it into the file, and she put the original back in its envelope. Then she looked up and handed Lysette the receipt, and her face was still pleasant.
+Strent nodded and went back to his room. The clerk took the copy of the slip from the desk and slid it into the file, and she put the box slip back in its envelope. Then she looked up and handed Lysette the receipt, and her face was still pleasant.
 
 "You have it all in order," she said. "The Committee will be pleased."
 
@@ -62,7 +62,7 @@ On the stairs she stopped at the landing window and made herself think it throug
 
 At dusk the office was empty. The clerk had gone home, and Strent had gone to the dining hall, and the lamps in the corridor had been turned down to a dull orange glow. Lysette came back alone. She did not know why she had come back. She only knew that she could not sleep, and that the two hands kept coming back to her every time she closed her eyes.
 
-She stood at the counter and laid the receipt on the wood, and beside it she laid the slip, the original, which she had asked the clerk to leave with her. The clerk's hand on both papers was exactly the same. There was no question left about it.
+She stood at the counter and laid the receipt on the wood, and beside it she laid the box slip, which she had asked the clerk to leave with her. The clerk's hand on both papers was exactly the same. There was no question left about it.
 
 Lysette put one finger on the edge of the clerk's desk.
 
@@ -98,6 +98,6 @@ She came back at dawn on Friday, before the clerk had arrived. The sky over the 
 
 "Of course." The clerk went to the desk, pulled open the drawer that would not close, and took out a fresh sheet of paper. She did not hurry. She sat down, dipped her pen, and began to write. Lysette watched the pen and the cuff and the ink on her fingers. The clerk's sleeve had a small brown mark on it, just where the ghost-light had shown it.
 
-The copy was finished in less than a minute. The clerk blew on it and handed it across the counter with a gentle smile. Then she looked at the envelope in Lysette's other hand, at the corner of the original slip showing above its edge, and her smile did not change in the slightest.
+The copy was finished in less than a minute. The clerk blew on it and handed it across the counter with a gentle smile. Then she looked at the envelope in Lysette's other hand, at the corner of the box slip showing above its edge, and her smile did not change in the slightest.
 
 "Do you want the original back?" she asked.

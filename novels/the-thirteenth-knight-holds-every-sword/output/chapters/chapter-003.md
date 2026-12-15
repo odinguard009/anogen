@@ -38,7 +38,7 @@ Lysette looked at the stairs. The matron was asleep, and the file was in the mat
 
 She put the handset down on the hook, and she went up the stairs two at a time.
 
-Pella Dunmore was in Year 4. She slept on the second floor in a room with three other girls, and she was the sort of quiet girl that nobody noticed until she had gone. Lysette had seen her that afternoon in the yard, sitting alone on the low wall with a book she was not reading. Lysette had nodded, and Pella had nodded back a moment too late, which Lysette had put down to the cold. Lysette knocked once and opened the door. Pella was already sitting on the bed, dressed in her grey school skirt and a wool cap pulled over her short fair hair, as if she had been waiting to be called.
+Pella Dunmore was in Year 4. She slept on the second floor in a room with three other girls, and she was the sort of quiet girl that nobody noticed until she had gone. Lysette had seen her that afternoon in the yard, sitting alone on the low wall with a book she was not reading. Lysette had nodded, and Pella had nodded back, quiet and polite, the way she did with everyone. Lysette knocked once and opened the door. Pella was already sitting on the bed, dressed in her grey school skirt and a wool cap pulled over her short fair hair, as if she had been waiting to be called.
 
 "Your mother is on the house line," Lysette said. "Your grandfather is ill."
 

@@ -68,9 +68,13 @@ Lysette put one finger on the edge of the clerk's desk.
 
 It was a plain wooden desk, scarred at the corners, with an ink stain on the top and a drawer that did not close properly. Her finger touched the wood, and the room changed.
 
-The lamps were lit, but not in the way they were now. The light was thinner and whiter, and it hung in the air like smoke. Ghost-light, faint and grey, drifted across the room in a slow, silent replay. Lysette saw the clerk sit down at the desk. She saw her take the Clara slip from the box and lay it flat under a glass pane. She saw the clerk's pen move, copying every letter of the name, with a patience that looked almost like care. The clerk pressed the copy into the box. Then she slipped the original into her cardigan pocket.
+The lamps were lit, but not in the way they were now. The light was thinner and whiter, and it hung in the air like smoke. 
 
-The picture was perfect. Lysette could see the pencil behind the clerk's ear, and a small brown mark on the cuff of her sleeve. She could see the drawer that would not close, which had been pushed shut with a knee, and the faint film on the top of the box.
+Ghost-light, faint and grey, drifted across the room in a slow, silent replay. Lysette saw the clerk sit down at the desk after the office had emptied. She opened the drawer that would not close and took out a grey cardboard folder. Inside were honest yes slips, a dozen or more, each in its student's own careful hand. The clerk laid one flat under a glass pane and copied every letter of the name, with a patience that looked almost like care. Then she put the honest slip back in the folder, and the folder into her cardigan pocket.
+
+The picture was perfect. Lysette could see the pencil behind the clerk's ear, and a small brown mark on the cuff of her sleeve. She could see the drawer that would not close, which had been pushed shut with a knee.
+
+The clerk kept the honest slips, and the Committee got only the copies. The slip in Lysette's envelope, the one she had taken from the box that morning, was a copy too, and Clara had never written it.
 
 Then the picture broke into grey threads and went out.
 
@@ -93,8 +97,6 @@ She came back at dawn on Friday, before the clerk had arrived. The sky over the 
 "I want a copy of the Clara slip," Lysette said. "For my own file."
 
 "Of course." The clerk went to the desk, pulled open the drawer that would not close, and took out a fresh sheet of paper. She did not hurry. She sat down, dipped her pen, and began to write. Lysette watched the pen and the cuff and the ink on her fingers. The clerk's sleeve had a small brown mark on it, just where the ghost-light had shown it.
-
-Lysette had not planned for that question, and for one bad second she had no answer ready.
 
 The copy was finished in less than a minute. The clerk blew on it and handed it across the counter with a gentle smile. Then she looked at the envelope in Lysette's other hand, at the corner of the original slip showing above its edge, and her smile did not change in the slightest.
 

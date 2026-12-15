@@ -1,6 +1,6 @@
 # Chapter 4: Yes Slips
 
-The Committee room sat at the top of the east stair, behind a door with a frosted glass panel. Inside, the air smelled of ink and warm metal from the radiators. Long tables ran down the middle, and on each table stood a wooden box with a slot on top, the same kind as the tip box, only larger. Every box was marked in white paint. Squad Nine's box had a crack along one side that someone had tried to mend with brown tape.
+The Committee room sat at the top of the east stair, behind a door with a frosted glass panel. Inside, the air smelled of ink and warm metal from the radiators. On the far wall hung a chart of the lake, with the boat-store marked in red at its shore. Long tables ran down the middle, and on each table stood a wooden box with a slot on top, the same kind as the tip box, only larger. Every box was marked in white paint. Squad Nine's box had a crack along one side that someone had tried to mend with brown tape.
 
 Eden stood at the third table with Felix on one side of him and Rowan on the other. Clara sat across from them with a pile of slips in her lap. Lysette stood at the head of the room with a clipboard, and she did not sit down once in the whole afternoon.
 
@@ -14,7 +14,11 @@ Eden stood at the third table with Felix on one side of him and Rowan on the oth
 
 "Felix," said Lysette, "count."
 
-Felix sighed the sigh of a martyr and began to count. Eden kept his own tally in his head. The yes slips were small and square, cut from the same grey card as the invitations, and each one carried two names in pen. One name was the one who had asked. The other was the one who had said yes. The Committee wanted the yes to be written by the person who said it. That was why the slips were checked, and why the count was done by the students themselves, in front of a supervisor.
+Felix sighed the sigh of a martyr and began to count. Eden kept his own tally in his head. The yes slips were small and square, cut from plain cream card, and each one carried two names in pen. One name was the one who had asked. The other was the one who had said yes. The Committee wanted the yes to be written by the person who said it. That was why the slips were checked, and why the count was done by the students themselves, in front of a supervisor.
+
+"What happens after a yes?" Felix asked, without looking up.
+
+"The pair builds a big lantern on the night," Lysette said. "The frames and the paper are kept in the boat-store by the lake, and each pair takes its frame there. They float the lantern from the shore, and then they walk up to the glass atrium for the dance. The slip is the only proof that they were allowed to do it."
 
 Eden lifted the slip on top and read the names. He set it on the left pile and lifted the next. His hands knew the work already. Each slip took about as long as a breath, and the piles grew steadily while the radiators ticked behind him.
 

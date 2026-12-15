@@ -34,7 +34,7 @@ It was not a loud voice, but the queue went quiet. Eden watched the back of Rowa
 
 "Tomas Vell," the registrar read. "Family leave, dated the second."
 
-The orb hummed softly in the corner. A girl in front of Eden stepped up to it, and the glass ball gave out a small tone, which climbed and settled. She stared into it and then stepped back, looking pleased.
+The orb hummed softly in the corner. Clara stepped up to it, and the glass ball gave out a small tone, which climbed and settled. She stared into it, then stepped back, looking pleased.
 
 "Mender," Clara said quietly, to nobody. "I always get Mender."
 
@@ -70,9 +70,9 @@ Lysette took the paper and read it twice. He watched her eyes move, first down t
 
 Something moved at the corner of her mouth, and she stopped it. The paper, she said, was in order. "Go to class, Eden. You are late, and I am watching the queue."
 
-She turned her head to the side desk, where the registrar was reading another name, and she spoke over her shoulder in her clear, unhurried voice. "The Committee has three empty seats in their year. The Committee will therefore place an officer with each class group this week, to check attendance. The officer for Squad Nine, the five students Eden sat with, will be me."
+She turned her head to the side desk, where the registrar was reading another name, and she spoke over her shoulder in her clear, unhurried voice. "The Committee has three empty seats in their year. The Committee will therefore place an officer in every squad, to check attendance. The officer for Squad Nine, the group Eden sat with, will be me."
 
-Eden stopped. Behind him, Felix made a noise like a kettle.
+Eden stopped. Behind him, Felix made a noise like a kettle, and for once he did not say anything after it.
 
 "You will be supervising Squad Nine," the registrar said, uncertain.
 
@@ -90,7 +90,7 @@ He did it while Lysette was still turning back to the register. The sheet went t
 
 "That is what I said."
 
-Behind them, Lysette's voice came down the corridor, clear as a bell. "Squad Nine. Lunch by the stair, all five of you. I will be there."
+Behind them, Lysette's voice came down the corridor, clear as a bell. "Squad Nine. Lunch by the stair, all four of you. I will be there."
 
 * * *
 
@@ -106,13 +106,13 @@ Rowan had a bowl on his knees and a spoon in his fist, and he was still talking 
 
 "Then suffer with a spoon," said Clara, and Rowan laughed, and Eden saw that the laugh was real. Rowan was the sort of boy who lived with his whole heart in his face. It was a good heart, and it was easy to read. Eden had seen that on the first day he met him, and he had not stopped seeing it since.
 
-Then Lysette came down the stair with a small paper knife in her hand and a plain box in the other. It was the tip box, carried down from the Committee table and unlocked. She set it on the bench beside Rowan, opened the lid, and began to lay out the papers one by one in a neat row.
+Then Lysette came down the stair with a small paper knife in her hand and a plain box in the other. It was the tip box, carried down from the Committee table and unlocked. She set it on the bench beside Rowan, opened the lid, and began to lay out what was inside.
 
 "Tip box," Felix said, through a mouthful of the stew. "Oh, no. Oh, that is serious."
 
-"Eat your lunch," Lysette said. She did not look up. She counted the papers as she laid them down. Eden counted with her, quietly, from the end of the bench. There were eleven of them, all folded the same way. Ten were small tip slips with one name each, in the same cramped hand. The eleventh was the duty sheet, and Eden knew it at a glance, because its folds were the ones he had made at dawn.
+"Eat your lunch," Lysette said. She did not look up. There was one paper in the box, folded in four, and Eden knew it at a glance, because its folds were the ones he had made at dawn. It was the duty sheet, with eleven names on it in a neat copyist's hand.
 
-Lysette read the slips one by one. Each carried one name in that cramped hand, which was not the copyist's hand from the duty sheet, and was not the neat hand of the register either. Eden could not place it, and he did not like that. Then she reached the duty sheet and stopped. She had gone quite still.
+Lysette unfolded it and read it down the column. Eden watched her from the end of the bench. Then she stopped, and she had gone quite still.
 
 "Rowan," she said.
 

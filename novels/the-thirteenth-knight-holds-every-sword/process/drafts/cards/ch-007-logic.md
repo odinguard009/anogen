@@ -14,9 +14,9 @@
   - Seraphine of Squad One drawing next, because she steals a glance at Eden and gives the arc a girl who likes him; without: a later beat has no root
   - The Committee copy-room clerk at the box, because her wrist tilts it; without: nothing pushes Squad Nine to Monday night and thread B has no first sighting
 - Props:
-  - The box of numbered balls, because it decides each squad's night; without: no draw to watch
-  - The chart of lantern nights, because Monday is the lake store's empty evening and the store is named; without: the lake store has no reason to be named
-  - The boat-store key, because Rowan takes it; without: he cannot go ahead alone
+  - The box because it decides each squad's night; without: no draw to watch
+  - The chart because Monday is the lake store's empty evening and the store is named; without: the lake store has no reason to be named
+  - The key because Rowan takes it; without: he cannot go ahead alone
 - Machine: the draw box (a lid, numbered balls, the clerk's wrist; fails because the clerk tilts it)
 - Chain: Rowan reaches in -> the clerk tilts the box -> Squad Nine draws Monday -> the lake path is empty on Mondays -> Rowan takes the key and says he will bring the frames while the squad finishes the day
 - Dialogue: Rowan jokes; the clerk calls the night; Felix's bad hands at the draw give the comedy
@@ -36,8 +36,8 @@
   - The class lined at the ten-step line, because they sprint and then call; without: the drill has no cost
   - Rowan, because he must hear the rule before he needs it; without: chapter 8's call has no setup
 - Props:
-  - The white posts at ten, thirty and fifty steps, because they show lance, bolt and gun reach; without: distance is a number, not a picture
-  - The lockers with the drill list and duty list, because the callable gear is named here; without: chapter 8 has no rule to obey
+  - The posts because they show lance, bolt and gun reach; without: distance is a number, not a picture
+  - The lockers because the callable gear is named here; without: chapter 8 has no rule to obey
 - Machine: the locker card (spoken word, listed holder; fails when the holder is winded)
 - Chain: the class sprints the yard -> Okoru says call -> the winded students gasp and the call fails -> Okoru says the drill list works any time and the duty plate only on a signed duty
 - Dialogue: Okoru orders and says "Fine." to several students

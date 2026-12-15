@@ -32,3 +32,8 @@ hook: threat | open: whether the clerk is a Veil or a copyist for one; who is ab
 On Friday night at the Solmarch call exchange, the night supervisor, a Veil in a stolen face, uses the voice of Arlo Fenn's dead grandmother to hold the boy at the board. An armored fighter in black plate comes through the board hall door and kills the Veil at the desk with a lance. Arlo finds his own log: eleven calls to Hallowcrest since Monday, and only one answered, the Tuesday call to the girls' house on the hill.
 
 hook: reveal | open: who the armored fighter is; why only the girls' house call was answered | debts: opened the answered mark in Arlo's log; paid none | knows: Arlo has seen a black armored fighter kill a Veil; Arlo knows which call was answered | first-use: the grandmother's voice trick (a Veil copies a dead voice from the line); the lamps dimming as a clock
+
+## Ch 7 - Lantern Night
+On Monday morning in the big hall, the lantern-night draw is rigged: the clerk's wrist tilts the box, and Squad Nine draws Monday. Eden sees the wrist and says nothing. Rowan takes the boat-store key from the tin dish and says he will fetch Clara's frame himself, alone, tonight. In the arms yard, Okoru teaches the reach of a lance (ten steps), a bolt (thirty) and a gun (fifty), and the card call: breath, word, hand. The drill list answers at any time a student may carry; the duty plate answers only on a signed duty. Seraphine of Squad One looks at Eden. Lysette leaves her clipboard on the steps.
+
+hook: threat | open: who rigged the draw; why the lake store is empty on Monday nights | debts: opened the rigged draw; paid none | knows: Eden knows the clerk tilted the box; Rowan has the key | first-use: the battle distances (lance, bolt, gun) and the drill list rule

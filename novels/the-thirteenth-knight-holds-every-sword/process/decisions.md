@@ -1197,3 +1197,6 @@ Intro/name rule: the check reads "squad" followed by a space and a word; "every 
 - Corrected: Eden stays at the top of the cistern stair holding the iron door, out of sight of the vault. A black-armored stranger (the lance Exa, wings of the lance) comes by the old water channel, closes the sprout in silence with the lance's flat, and goes. No one speaks for the stranger; the squad sees only armor.
 - Chapter 34 rewritten in full from the same beats; the record is re-made with bk.py --keep-state and its summary corrected.
 - Void (the Void, the dark country and its soldiers, the Void Knights) is a named world term, not a person: added to intro_ok (Planner, 2026-12-15, ch 42).
+
+## Chapter 19 meta word fix (Planner, 2026-12-15)
+- Chapter 19 narrated the spell words as "not English, and not Latin". That names the language from outside the story world. Replaced with "in no tongue Eden knew". Known open item from the arc 1 close is now resolved.

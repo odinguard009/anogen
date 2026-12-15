@@ -80,7 +80,7 @@ Eden saw the girl at the far end of the room move before anyone else did. She wa
 
 "Hanne," said the steward, in a faint voice. "Please."
 
-Hanne did not answer. She lifted the staff and began to speak in a low, quick rhythm, and Eden heard the air change pitch. The words were not English, and they were not Latin, and they came from somewhere under the floor. A pattern of pale light opened on the stone around the burning chips, a circle of thin silver lines that ran together like a net. The sparks stopped jumping. The smoke thinned and began to sink.
+Hanne did not answer. She lifted the staff and began to speak in a low, quick rhythm, and Eden heard the air change pitch. The words were in no tongue Eden knew, and they came from somewhere under the floor. A pattern of pale light opened on the stone around the burning chips, a circle of thin silver lines that ran together like a net. The sparks stopped jumping. The smoke thinned and began to sink.
 
 "I cannot hold this alone," Hanne said through her teeth. "Somebody guard me. Now. My back is open."
 

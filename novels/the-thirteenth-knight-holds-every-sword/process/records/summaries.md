@@ -38,3 +38,7 @@ On Monday morning in the big hall, the lantern-night draw is rigged: the clerk's
 
 hook: threat | open: who rigged the draw; why the lake store is empty on Monday nights | debts: opened the rigged draw; paid none | knows: Eden knows the clerk tilted the box; Rowan has the key | first-use: the battle distances (lance, bolt, gun) and the drill list rule
 
+## Ch 8 - Boat Store
+On Monday night Rowan goes alone to the lake boat-store for Clara's frame. Inside he meets a girl he knows, Pella Dunmore, who is no longer Pella: her face splits and a Veil attacks. Its first blow drives the air out of Rowan, and a shoulder wound follows. Eden, who slipped in by the water door, speaks the seal word of his armor and comes down from the loft. He is the hooded man of Tallow Row, and the reader now learns it. Eden kills the Veil with his lance. Only the cap is left. Rowan walks out, a new brass padlock is fitted on the front door, and Eden escapes by the water door. At dawn Clara looks up at Eden through the chapel window, and Rowan's bandage lies on the path.
+
+hook: reversal | open: who fitted the padlock and why the store was rigged; where Pella's body is (none found) | debts: opened the padlock and the rigged store; paid the Veil in Pella's face | knows: Rowan saw a black-armored fighter and does not know who; Clara knows Rowan was hurt and that Eden was there; the reader knows Eden is the hooded man, the Thirteenth | first-use: the seal word of Eden's armor (**[Umra]**), the lance **[Exa]** and the shield **[Sunward]** called from a drill card

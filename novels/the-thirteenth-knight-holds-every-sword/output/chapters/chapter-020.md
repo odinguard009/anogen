@@ -22,7 +22,7 @@ Valerius had not noticed her come in. She sat still, with a silver ring turning 
 
 The king sat at the head of the table, and he had not yet said a word. Valerius had heard that the king liked to listen for an hour before he spoke, and that he had once sent a minister home for speaking too soon. Nobody had ever told him whether the story was true, but he had never heard anyone repeat it with a smile.
 
-He was a tall, spare man of perhaps sixty, with thin grey hair and a face that looked as though it had been carved out of old wood. He wore no crown. He wore a plain dark coat, and he had his long fingers laced together on the oak, and he was listening to everyone with the same grave attention, as if each of them were a bell he was trying to tune.
+He was a broad, heavy-shouldered man of about fifty, with dark hair gone gray at the temples and a warm face lined with something like regret. He wore no crown. He wore a plain dark coat and a worn gold signet ring, and he had his heavy fingers laced together on the oak, and he was listening to everyone with the same grave attention, as if each of them were a bell he was trying to tune.
 
 "Cancel it," said the purse minister, "and they will know we are afraid."
 

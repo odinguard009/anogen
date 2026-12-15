@@ -1226,3 +1226,9 @@ Intro/name rule: the check reads "squad" followed by a space and a word; "every 
 - Read, clear enough, left as is: ch 25, 40 (Felix's trail and shot), 41 (shield and Veils), 44. Ch 28 and 29 wording aligned to the new look.
 - Format fixes by hand: ch 21, 30, 31, 32, 33, 47 (merged scene breaks, cut sentences).
 - Not checked: no full read-through of all 44 chapters; pattern checks (gate, battle, format, epigraph) plus the chapters named above.
+
+## 2026-12-15 canon sweep: fixes and conventions (owner order)
+- Years at Hallowcrest: Year 1 to Year 5 counts as FIVE years (owner order, roof: "since Year 1, five years"). Ch 14 (Strent) and ch 54 (Felix, Valerius) now say five years. Ch 27 says "since his first year" (no invented count).
+- Eden's look is shown once in chapter 1 through Lysette: dark black-brown hair, sharp jaw, tall lean frame. Eyes stay unstated until the reveal plan (appearance.md line 7).
+- Fixed on the page to match the bible: Ilsabet's hair dark red-brown (ch 22, 24); Lysette's mother silver hair (ch 46); Valerius's eyes blue (ch 11); King Theodric about fifty, broad, dark hair gray at the temples (ch 20); Ysolde old enough to be Lysette's mother (ch 9); Harrow's eyes unstated (ch 42, 43); Corentin dead about two years, not three (ch 10).
+- Wystan Wren is alive (secrets.md; he appears in person in arc 2). Lines that called him dead were removed from ch 56.

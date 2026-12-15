@@ -92,13 +92,13 @@ Corby ran. He did not look back at the lamp, or at the grey heap on the stone, u
 
 On the roof of the observatory the sky was white with morning, and Eden was still asleep.
 
-He was in the dream again. There was a flat black ground under a white light, and nothing cast a shadow on it. He stood alone on the glassy stone, cold through the soles of his boots. He saw his own face in the black, far below, looking up.
+He was in the dream again. There was a flat black ground under a white light, and nothing cast a shadow on it. He stood alone on the glassy stone. He saw his own face in the black, far below, looking up.
 
 Far away, something huge broke, like a bell cracking.
 
-Behind him, in the white, stood a line of figures in black armor. There were a hundred of them, or a thousand. None of them turned round. He tried to call out, and the word came out of his mouth as gray dust.
+Behind him, in the white, stood a line of figures in black armor, a hundred or a thousand. None of them turned round. He tried to call out, and the word came out of his mouth as gray dust.
 
-He knew the dream was about a war that had ended before he was born, and that he would lose it again tonight, as always. The only thing left was to hold the lance and wait for the bell. He did not like the dream. It never told him anything he could use.
+He knew the dream was about a war that had ended before he was born, and that he would lose it again tonight. The only thing left was to hold the lance and wait for the bell. It never told him anything he could use.
 
 Then he heard someone crying.
 
@@ -114,7 +114,7 @@ He could stay under the coat. That was the easy choice. Nobody would know he had
 
 He sat up anyway. Hiding was easy, and he was good at easy things. But she was crying alone on his roof, and he found he did not want to leave her to it.
 
-The grass was wet, and his back ached from the iron leg of the telescope. He pushed his hair off his face and waited. She did not see him for another few seconds. Then she lifted her head, and her blue-violet eyes went wide. She grabbed the trowel from beside the herbs and held it up in front of her, the way a person holds a knife they have never used.
+The grass was wet, and his back ached from the iron leg of the telescope. He pushed his hair off his face and waited. She did not see him for another few seconds. Then she lifted her head, and her blue-violet eyes went wide. She looked him over: the untidy dark hair, the sharp jaw, the tall, lean frame under a rumpled coat. She grabbed the trowel from beside the herbs and held it up in front of her, the way a person holds a knife they have never used.
 
 "Who are you?" she said. Her voice was rough. "Nobody comes up here."
 

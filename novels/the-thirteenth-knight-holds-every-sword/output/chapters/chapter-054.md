@@ -72,7 +72,7 @@ Valerius did not cheer. He was standing by the rack with his arms folded, watchi
 
 "Then fix it. The tournament does not wait for the second duelist to be comfortable." He unfolded his arms and took a practice sword from the rack, not the one with the lily, and turned it once in his hand. "I will spar with you after lunch, if you like."
 
-Felix looked at him. There was no mockery in the offer, and no kindness either. It was a plain statement, and Felix had learned in four years that Valerius did not waste words on anything he did not mean.
+Felix looked at him. There was no mockery in the offer, and no kindness either. It was a plain statement, and Felix had learned in five years that Valerius did not waste words on anything he did not mean.
 
 "Why?" he said.
 

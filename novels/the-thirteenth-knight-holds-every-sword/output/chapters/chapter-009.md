@@ -6,7 +6,7 @@ Eden stood at the end of the row. Felix stood beside him, sighing softly through
 
 At the head of the table sat the visitor.
 
-Her name was Ysolde Lisle. She was the king's secretary, and she had come up the hill in a dark grey coat with a silver clasp at the throat. She had a thin face, a neat dark braid pinned flat at the nape, and steady grey eyes, and she was not much older than Lysette. Yet she sat as if she had been sitting at tables like this one for twenty years, and she did not fidget or look at the window once. A stack of papers lay in front of her. On top of them lay a small leather log book with a brass corner.
+Her name was Ysolde Lisle. She was the king's secretary, and she had come up the hill in a dark grey coat with a silver clasp at the throat. She had a thin face, a neat dark braid pinned flat at the nape, and steady grey eyes, and she was old enough to be Lysette's mother. Yet she sat as if she had been sitting at tables like this one for twenty years, and she did not fidget or look at the window once. A stack of papers lay in front of her. On top of them lay a small leather log book with a brass corner.
 
 Lysette sat at the side of the table, with the register open and a copied slip beside it. She had not looked up when the visitor came in. She had not looked up at Eden either.
 

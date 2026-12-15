@@ -12,9 +12,9 @@
   - Ambrose Kell because the Lanternhouse is his; without: the market has no head
   - a widow from the border because her husband is missing; without: the cost is invisible
 - Props:
-  - The offer sheet because it is the bait; without: the market is a rumour
-  - Kell's donor list because it shows who pays; without: the payers are hidden
-  - The buyer's pen because the claim is signed with it; without: nothing is sold
+  - The letter because it is the bait; without: the market is a rumour
+  - The first page because it shows who pays; without: the payers are hidden
+  - The receipt because the claim is signed with it; without: the Compact has no proof of the sale
 - Machine: a false-heir market: claims sold before proof
 - Chain: Eden waits -> Kell makes the offer -> the widow signs -> the buyer's pen moves -> Eden copies the donor list
 - Dialogue: Kell's offer

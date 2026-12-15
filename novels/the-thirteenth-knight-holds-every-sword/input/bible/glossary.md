@@ -3,6 +3,7 @@ Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home
 
 
 ## Names
+- Ansel Wick — knight of the Wall's north walk, nine winters on the Wall, a Veil in his face (the knight Felix stops with the Trail).
 - Tobin Crane — garrison sergeant at the Wall, well liked, a Veil in a loved face; the store card thief.
 - Dov — a grey-faced graft patient in the Weaver Street clinic, with grey ring scars on both wrists; says "south, to the Wall" (arc 1).
 - Ranger — a frontier scout of the Crown who patrols the lake and the picket lines (arc 1; see the Rangers in world-lock section 4).

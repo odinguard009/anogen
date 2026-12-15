@@ -1183,3 +1183,6 @@ Intro/name rule: the check reads "squad" followed by a space and a word; "every 
 
 ## Chapter 36 new names (Planner, 2026-12-15)
 - Garrison sergeant "Tobin Crane" is a Veil in a loved face and took the store card (ch 35). Added to input/bible/glossary.md Names. Cadet "Jory Benn" is named in ch 36 (middle name left unsaid). Lysette's Witness shows the copied-hand slip for the holders' list.
+
+## Chapter 40 name change (Planner, 2026-12-15)
+- The arc row for chapter 40 names the Veil knight "Bram". Bram is already the groundskeeper Veil killed in chapter 38, so the knight is renamed Ansel Wick (a trusted knight of the camp wall; Veil in his face). Logged here; the arc row is not changed.

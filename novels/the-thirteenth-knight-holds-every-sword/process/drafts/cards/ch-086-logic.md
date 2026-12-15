@@ -3,8 +3,8 @@
 ## Scene 1
 - Purpose: mystery: shared ledgers and a Ranger report
 - Want: Eden and Lysette want one shared ledger across two cities
-- Why now: Mon 3 Aug, the Ranger report arrives this week
-- Location and time: Registry, Mon 3 Aug
+- Why now: Tue 3 Aug, the Ranger report arrives this week
+- Location and time: Registry, Tue 3 Aug
 - Map: Registry; the doors, the table and the route a witness can use
 - Camera: Eden
 - Present:

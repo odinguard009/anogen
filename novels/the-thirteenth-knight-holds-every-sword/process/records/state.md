@@ -1,7 +1,7 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## After chapter 84 (Wed 7 Jul, night)
-- Chapters 1-84 are written. Arc 2 has 6 chapters left (ch 85-90).
-- Eden has his knife back, mended with a new guard and a bound grip. Wystan and Eden shared a toast to Liora.
-- Liora's habit: she poured the first cup of each evening out for the forge and said "still here".
+## After chapter 85 (Tue 20 Jul, afternoon)
+- Chapters 1-85 are written. Arc 2 has 5 chapters left (ch 86-90).
+- Lysette has two letters: Rowan's, from the frontier fort, which shakes on the word "sleeping"; and her mother's, which reports a Committee gentleman who asked about the bridge and left a card.
+- Lysette will answer Rowan tomorrow. She has not told anyone about the card.

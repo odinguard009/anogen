@@ -26,3 +26,8 @@ Moved forward by the World Architect at every 10-chapter pass and before each ar
 
 ## Period 3: Sep PR 113 to Jun PR 114 (arc 3; beats only)
 The thirteen nations meet at the Verandel Assembly; Volkhovar wants a central soul ledger, Norhaven open markets, Verandel safeguards, Aurelis conscience clauses; the Tailor and Merrow use the hall (a delegate dies, a witness is discredited). Details are written when arc 3 is carded.
+
+## World pass after chapter 40 (Jan, arc 1 end approaching)
+- The Tailor's Veils keep the Choir season: the Southern Wall camp is held by the Wall Army, and the Hush sends its gray Mawgate sprouts under the camp's water. The nest keeps growing one floor below the cistern.
+- The Crown's seal on the storage shed is broken from inside (ch 38). Tobin Crane, Old Bram and Ansel Wick were Veils in loved faces; the Tailor's cell has Desmond Harrow as fire marshal and Ilsabet Rorke gone south.
+- The king's kind word and his order to open the cistern are on the record (ch 33). The Crown's office keeps the Form 13-B file.

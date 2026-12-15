@@ -2014,9 +2014,9 @@
    "id": "ACA-009",
    "cat": "akademi",
    "text": "The Ladder: public year ranking from semester exams (theory, arms, field marks) and sanctioned duels. Top ten wear a bronze pin (\"the Ten\"). Year 5 now: 1 Valerius, 2 Rowan, 3 Clara Belmont, 4 Lysette, 6 Seraphine, 8 Eden (always 7-9, never higher). Felix: 19.",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/world.md > Ranks, exams, life",
+   "source": "ch 31",
    "terms": [
     "The Ladder",
     "Top",
@@ -2150,9 +2150,9 @@
    "id": "ACA-014",
    "cat": "akademi",
    "text": "Squad Nine: Eden, Felix, Lysette (assigned to \"supervise\" him; she takes the seat of Piers Lund, who went missing), Rowan, Clara Belmont (the girl Rowan invited to the Ball).",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/world.md > Year 5 squads",
+   "source": "ch 31",
    "terms": [
     "Squad Nine",
     "Felix",
@@ -2999,9 +2999,9 @@
    "id": "FAC-023",
    "cat": "faksi",
    "text": "Count so far: over 200 Veils killed in five years (owner order 2026-12-14). One was the Veil wearing Corentin Hollen (PR 110).",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/groups.md > The Services of Verandel (reference; plain names, ",
+   "source": "ch 32",
    "terms": [
     "Count",
     "Veils",
@@ -4654,9 +4654,9 @@
    "id": "FAC-115",
    "cat": "faksi",
    "text": "Last Hearth; military medicine, civilian extraction, Pale-edge rescue; Elena Dravik; protected medical corridors, triage, rotation; a false evacuation order or a Veil as a patient",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/groups.md > Volkhovar (LOCKED spelling, Ice Legions and Frost ",
+   "source": "ch 36",
    "terms": [
     "Last Hearth",
     "Pale",
@@ -6702,9 +6702,9 @@
    "id": "MAG-053",
    "cat": "mana",
    "text": "Trail (Felix); Tenet; a thin washed-out line of light shows where boots passed and stone was dragged; needs quiet; crowds blur it; fades where tracks are swept",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/systems.md > 8. Mapping every existing power",
+   "source": "ch 40",
    "terms": [
     "Trail",
     "Felix",
@@ -7035,9 +7035,9 @@
    "id": "MAG-064",
    "cat": "mana",
    "text": "Rowan; Knight: Vanguard; same; a hidden line wakes in arc 12 (reveal plan)",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/systems.md > 11. Class and job table (registered / true)",
+   "source": "ch 40",
    "terms": [
     "Rowan",
     "Knight",
@@ -7497,9 +7497,9 @@
    "id": "MON-026",
    "cat": "monster",
    "text": "Rowan; [Dawn Wall] (technique); [Sunward] planted edge-first on stone, its gold sun open like an eye; a door-wide standing wall of warm gold light turns bolts and bullets; Hushborn cannot cross; he stands behind it and holds still; per arc outline",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/systems.md > 13. Signature attacks and the label",
+   "source": "ch 32",
    "terms": [
     "Rowan",
     "[Dawn Wall]",
@@ -7512,9 +7512,9 @@
    "id": "MAG-087",
    "cat": "mana",
    "text": "Felix; [Long Trail] (technique); a Trail laid on a fleeing man; every shot after it follows his path around walls and corners for one minute; needs a fresh trail; per arc outline",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/systems.md > 13. Signature attacks and the label",
+   "source": "ch 40",
    "terms": [
     "Felix",
     "[Long Trail]",
@@ -9553,9 +9553,9 @@
    "id": "ACA-033",
    "cat": "akademi",
    "text": "Clara (3); 4; line knight as healer: keeps six wounded alive in a fight; three Postings on a Wall hospital line; has lost patients",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/systems.md > 17. Standing: how strong a Year 5 student really i",
+   "source": "ch 31",
    "terms": [
     "Clara",
     "Postings",
@@ -9639,9 +9639,9 @@
    "id": "ACA-038",
    "cat": "akademi",
    "text": "Veils: aura and speed above a senior knight when they drop the face; they are built to kill knights (bible/creatures.md). A line knight facing a Veil in the open dies.",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/systems.md > 17. Standing: how strong a Year 5 student really i",
+   "source": "ch 32",
    "terms": [
     "Veils",
     "Veil"
@@ -11292,9 +11292,9 @@
    "id": "MON-047",
    "cat": "monster",
    "text": "Radio, television; Radio sets and television sets are in most town homes (small gray screens, aerial on the roof); they run on mana tubes; the signal is short range and clear only near a relay tower, so villages have radio only; near a Choir (it takes all sound) radio and phones go silent; The Choir's silence is why orders in a fight go by bellwire sigils on the plate (resonance), not by radio (systems.md section 16)",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/systems.md > 3. The 1980s checklist (each item: 1980s version -",
+   "source": "ch 31",
    "terms": [
     "Radio",
     "Choir",
@@ -11702,9 +11702,9 @@
    "id": "POL-100",
    "cat": "politik",
    "text": "So the Wall is a ward, not a gun line. The Wall Army holds the Southern Wall with ward-lances, mana-lock rifles and knights at the gates. The Engineer Corps builds the wards and the tunnels; the guns are a support, not the answer.",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/systems.md > 4. Why guns and cannon have not ended the Hushborn",
+   "source": "ch 31",
    "terms": [
     "Wall",
     "The Wall Army",
@@ -12666,9 +12666,9 @@
    "id": "MON-056",
    "cat": "monster",
    "text": "Veils and Hushborn (the enemy): a Veil wears a stolen face; it cannot say a true middle name; it is gray dust when killed. The public does not know Veils exist (Form 13-B). The reader must see one Veil fight in the arc 1 card, early, and understand its tells (late smile, late shadow, flat voice).",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/systems.md > What the reader must know by the end of the primer",
+   "source": "ch 32",
    "terms": [
     "Veils",
     "Hushborn",
@@ -12791,9 +12791,9 @@
    "id": "ACA-045",
    "cat": "akademi",
    "text": "1; Mana lamps, armor coming on, Veil tells, the first fight; the Lantern Ball in plain words (a small hand-made paper lantern is the invitation, the yes goes on a slip to the Committee, and each pair later builds a big float lantern); the alley: the lamp, the armor, the lance, the Veil's late smile; the roof: Lysette's own story of Rowan's crooked lantern, put out with Clara's tea",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/systems.md > The schedule (the order in which the primer is tau",
+   "source": "ch 31",
    "terms": [
     "Mana",
     "Veil",
@@ -12829,9 +12829,9 @@
    "id": "MON-057",
    "cat": "monster",
    "text": "3; Veil tells again (late smile, late shadow); the Hush's voice trick; the night roll; the exchange call",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/systems.md > The schedule (the order in which the primer is tau",
+   "source": "ch 39",
    "terms": [
     "Veil",
     "Hush"
@@ -12842,9 +12842,9 @@
    "id": "ACA-046",
    "cat": "akademi",
    "text": "4; The Committee's rules, the slips and the lake float; the locker card; Squad Nine counts the slips for its supervisor; Felix calls a board from his locker",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/systems.md > The schedule (the order in which the primer is tau",
+   "source": "ch 36",
    "terms": [
     "The Committee",
     "Squad Nine",
@@ -12898,9 +12898,9 @@
    "id": "MON-059",
    "cat": "monster",
    "text": "8; Battle clock and cost: the lake store, a fight with a Veil at arm's reach; the lake store; Rowan's pole fight",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/systems.md > The schedule (the order in which the primer is tau",
+   "source": "ch 32",
    "terms": [
     "Battle",
     "Veil",
@@ -12947,9 +12947,9 @@
    "id": "GOD-032",
    "cat": "dewa",
    "text": "11; The Vault Card in a classroom and a first fight (instant, but the spoken seal word and a free hand are the limits; listed holders); a student's locker card in class, the winded-call drill, a shield that comes the moment a gasping Rowan can say the word in the first lake fight, the Pale that kills the link, the Choir that cuts the seal word (placed in the arc 1 card)",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/systems.md > The schedule (the order in which the primer is tau",
+   "source": "ch 31",
    "terms": [
     "The Vault Card",
     "Rowan",
@@ -16000,9 +16000,9 @@
    "id": "MON-204",
    "cat": "monster",
    "text": "A Veil steals the face and identity of a living human (owner decision B1, 2026-12-13). The target is alive before the theft. The Veil takes the target's face and identity through its Hushborn ability. The original human dies as a consequence of that identity-taking process. The Veil then uses the stolen face and identity to infiltrate human society and pass as that dead person.",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/creatures.md > Veils",
+   "source": "ch 32",
    "terms": [
     "Veil",
     "The Veil",
@@ -16017,9 +16017,9 @@
    "id": "MON-205",
    "cat": "monster",
    "text": "The Veil gains face, voice, recent memories, skills, and mana signature. Old feelings come through flat (facts of love, not the feeling). The original person's body is lost to the process; what remains of Veil-work turns to gray dust when destroyed.",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/creatures.md > Veils",
+   "source": "ch 32",
    "terms": [
     "The Veil",
     "Veil"
@@ -18186,9 +18186,9 @@
    "id": "CHR-094",
    "cat": "tokoh",
    "text": "Old Bram (contract groundskeeper at the Wall camp; a Veil; arc 1 card).",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/characters.md > Arc 1 students from the exchange call list (added ",
+   "source": "ch 32",
    "terms": [
     "Old Bram",
     "Wall",
@@ -18329,9 +18329,9 @@
    "id": "ACA-048",
    "cat": "akademi",
    "text": "Lysette; [Rill] (left) and [Tesk] (right); Two short mana-lock pistols, black steel, washed-out glass grips; the left grip has one notch cut in it, the right has none; a thin silver wire round each barrel; Two leather holsters sewn inside the lining of her dark academy coat, under the arms. She draws both at once; the notch counts the shots;",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/equipment.md > The circle (owner order 2026-11-29: each user's ge",
+   "source": "ch 36",
    "terms": [
     "[Rill]",
     "[Tesk]"
@@ -18372,9 +18372,9 @@
    "id": "ECO-113",
    "cat": "ekonomi",
    "text": "Rowan; [Oris] (long spear) and [Sunward] (broad shield) (owner order 2026-12-13); Spear: a steel head on an ash shaft about as tall as he is plus a hand, a gold band below the head that warms before his light. Shield: broad, thick ward-glass in a steel rim, a gold sun sealed under the glass in the center, wide enough to cover him and half the person beside him; The shield rides flat in a leather sleeve on his back;",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/equipment.md > The circle (owner order 2026-11-29: each user's ge",
+   "source": "ch 32",
    "terms": [
     "Rowan",
     "[Oris]",
@@ -18651,9 +18651,9 @@
    "id": "ECO-125",
    "cat": "ekonomi",
    "text": "Rowan / [Sunward] and [Oris] arc 1: \"He pulled a broad glass-faced shield off his back. Its steel rim caught the light, and a gold sun was sealed under the glass. In his other hand the long spear's gold band was already warm.\"",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/equipment.md > The circle (owner order 2026-11-29: each user's ge",
+   "source": "ch 32",
    "terms": [
     "Rowan",
     "[Sunward]",
@@ -18823,9 +18823,9 @@
    "id": "MON-235",
    "cat": "monster",
    "text": "[Bronze Palm]: a pale bronze glove with the palm open. What the palm covers heals at once, and it reaches one pace further than her hand. It does not lighten what she feels when she heals. Question: \"Who do you carry?\" Clara.",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/equipment.md > Vault relics kept in shadows (the Long Day, arc 14",
+   "source": "ch 33",
    "terms": [
     "[Bronze Palm]",
     "What",
@@ -19302,9 +19302,9 @@
    "id": "HIS-022",
    "cat": "sejarah",
    "text": "8 The Borrowed Face Season; Jan to Dec 119; 24-25; Clara targeted by a Veil, not taken",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/timeline.md > Arc calendar and age ledger (rebuild v5, owner ord",
+   "source": "ch 32",
    "terms": [
     "The Borrowed Face Season",
     "Jan",
@@ -20104,9 +20104,9 @@
    "id": "HIS-067",
    "cat": "sejarah",
    "text": "Fri 30 Oct, Sat 31 Oct, Sun 1 Nov PR 112: Ione Marsh, Tomas Vell and Piers Lund are called out one a night through the exchange line (a Veil using a mother's voice) and handed to the Ashen cell, which keeps them alive as \"spare faces\". Family-leave letters dated Mon 2 Nov.",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/timeline.md > Arc 1 missing students (decided 2026-12-08; placed",
+   "source": "ch 39",
    "terms": [
     "Fri",
     "Oct",
@@ -20189,9 +20189,9 @@
    "id": "HIS-071",
    "cat": "sejarah",
    "text": "Thu 28 Jan PR 113: Piers is found alive at the Wall (arc 1 card).",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/timeline.md > Arc 1 missing students (decided 2026-12-08; placed",
+   "source": "ch 31",
    "terms": [
     "Thu",
     "Jan",
@@ -20252,9 +20252,9 @@
    "id": "CHR-098",
    "cat": "tokoh",
    "text": "Squad Nine: 5 students (designation 9th squad) - Eden, Lysette, Rowan, Clara, Felix. It began the term with Piers Lund (one of the three missing students) as its fifth member; on Mon 2 Nov Lysette takes his empty seat as the Committee's supervisor. Squad One includes Valerius and Seraphine.",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/relationships.md > Bonds at start",
+   "source": "ch 31",
    "terms": [
     "Squad Nine",
     "Rowan",
@@ -20320,9 +20320,9 @@
    "id": "CHR-102",
    "cat": "tokoh",
    "text": "Felix and Seraphine (quiet devotion; \"Eaten today?\"): first laugh (arc 2); lost at sea (arc 9); confession (arc 10); wedding (arc 16).",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/relationships.md > Four couples (owner order 2026-12-01: pairs follow",
+   "source": "ch 33",
    "terms": [
     "Felix",
     "Seraphine",
@@ -20336,9 +20336,9 @@
    "id": "CHR-103",
    "cat": "tokoh",
    "text": "Rowan and Clara (steady and kind; the Lantern Ball invitation, arc 1): Ball dance (arc 1); a Veil targets her and fails, and they are apart under the strain (arc 8); Myrrhen speaks through her once and they confess (arc 12); wedding (arc 16). Lysette's first love for Rowan is real and outgrown by arc 2 (owner order 2026-12-13); Rowan is never cruel or foolish about it.",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/relationships.md > Four couples (owner order 2026-12-01: pairs follow",
+   "source": "ch 32",
    "terms": [
     "Rowan",
     "Clara",
@@ -21111,9 +21111,9 @@
    "id": "MAG-222",
    "cat": "mana",
    "text": "Lysette (Witness / [Rill]+[Tesk]+[Tenra]): Witness replay shows exact movement traces and timing (not mind reading); limit = short window, focus cost, headache after overuse. Gun style = precise double-pistol bursts, reload discipline, uses cover and angles. [Tenra] pinch: one-shot disarm/control, no lethal spam.",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/combat.md > Ability/weapon detail parity pass",
+   "source": "ch 36",
    "terms": [
     "Witness",
     "[Rill]",
@@ -21131,9 +21131,9 @@
    "id": "MAG-223",
    "cat": "mana",
    "text": "Rowan ([Sunward]+[Oris] / Dawn): shield-first frontline; Sunward blocks line attacks and bashes to open space; the long spear [Oris] thrusts through the gap between shields and back, stopping an enemy without opening the line. Dawn bursts are short, bright, stamina-taxing; cannot sustain long.",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/combat.md > Ability/weapon detail parity pass",
+   "source": "ch 32",
    "terms": [
     "Rowan",
     "[Sunward]",
@@ -21773,9 +21773,9 @@
    "id": "CUL-033",
    "cat": "budaya",
    "text": "Weapons. [Rill] (left pistol, washed-out grip, one notch on the left grip). [Tesk] (right pistol, washed-out grip, no notch). Each gun has its own name; the two are fired one after the other, never together. Both are short mana-lock pistols that send one heavy slug that passes aura.",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/kits.md > Lysette Maren Hollen",
+   "source": "ch 36",
    "terms": [
     "Weapons",
     "[Rill]",
@@ -21932,9 +21932,9 @@
    "id": "MAG-249",
    "cat": "mana",
    "text": "Weapons (owner order 2026-12-13; replaces the short sword). [Oris]: a long spear, a steel head on an ash shaft about as tall as he is plus a hand, with a gold band below the head that warms before his light. [Sunward]: a broad shield, thick ward-glass in a steel rim with a gold sun sealed under the glass, wide enough to cover him and half the person beside him;",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/kits.md > Rowan Tallis",
+   "source": "ch 32",
    "terms": [
     "Weapons",
     "[Oris]",
@@ -27980,9 +27980,9 @@
    "id": "FAC-150",
    "cat": "faksi",
    "text": "The Committee's tip box: a locked slot box on the Committee table for anonymous reports; only the vice-chair holds the key; reports that name three or more students are read aloud to the full Committee.",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "architect 2026-12-15 (gap filled)",
+   "source": "ch 36",
    "terms": [
     "The Committee",
     "Committee"
@@ -28265,6 +28265,85 @@
     "Graft"
    ],
    "links": []
+  },
+  {
+   "id": "CHR-210",
+   "cat": "tokoh",
+   "text": "Dace — sergeant of the south face at the Southern Wall camp; ran the squad through the Choir silence (ch 32); a loyal, hard soldier.",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 32",
+   "terms": [
+    "Dace",
+    "Southern Wall",
+    "Choir"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-211",
+   "cat": "tokoh",
+   "text": "Corin — a small fair boy of the Year Five squad, rescued from the barracks loft fire by Felix (ch 37).",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 37",
+   "terms": [
+    "Corin",
+    "Year Five",
+    "Felix"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-212",
+   "cat": "tokoh",
+   "text": "Bede — a larger dark-haired boy of the Year Five squad, rescued from the barracks loft fire (ch 37).",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 37",
+   "terms": [
+    "Bede",
+    "Year Five"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-213",
+   "cat": "tokoh",
+   "text": "Pike — the cadet whose helm the armorer named in ration week (ch 35).",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 35",
+   "terms": [
+    "Pike"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-214",
+   "cat": "tokoh",
+   "text": "Gorse — the big grey-haired gate guard of the Wall camp, who asks every man his middle name at the gate (ch 39).",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 39",
+   "terms": [
+    "Gorse",
+    "Wall"
+   ],
+   "links": []
+  },
+  {
+   "id": "GEO-042",
+   "cat": "geografi",
+   "text": "The camp cistern: a stone water store under the north side of the Wall camp, reached by an iron lid on a shaft and a stair of forty steps down to a black pool; the Choir node sank there (ch 31, ch 34).",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 34",
+   "terms": [
+    "Wall",
+    "Choir"
+   ],
+   "links": []
   }
  ],
  "arc_starts": [
@@ -28401,5 +28480,5 @@
    "knows": ""
   }
  ],
- "last_pass": 30
+ "last_pass": 40
 }

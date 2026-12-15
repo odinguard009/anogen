@@ -10,11 +10,9 @@
 - Present:
   - Valerius because the yield was a gift; without: the debt is never named
   - Eden because the truth is owed; without: the debt stays hidden
-  - Rowan because the walls are thin; without: nobody else knows
+  - Rowan because the walls are thin; without: the squad never hears the debt
 - Props:
-  - The final's score sheet because it shows the yield; without: the gift has no proof
-  - Valerius's sword because he carries it; without: the confrontation has no weight
-  - The corridor window because the light falls on them; without: the scene is dark
+  - The window because the light falls on them; without: the scene is dark
 - Machine: a duel won by a gift becomes a debt named aloud
 - Chain: Valerius finds Eden -> the score sheet is shown -> Eden answers once -> Valerius says he knows -> Rowan hears
 - Dialogue: Valerius's single answer

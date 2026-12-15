@@ -2,7 +2,7 @@
 
 The hostages were kneeling in a row on the glass floor, twelve of them, with their hands tied behind their backs. Seraphine could see their faces from the pillar where she crouched. Most were Year Five girls in pale ball dresses, their hair come loose and their skirts torn at the hem. A boy of about ten sat at the far end of the row with his face pressed into his knees, and somebody's fine silk scarf had been wrapped round his neck as if to keep him warm.
 
-Seraphine's hands were shaking. She pressed them flat against the cold stone and breathed slowly, the way she had been taught, and she made herself count to five before she let her breath out.
+Seraphine's hands were shaking, and she pressed them harder against the stone so that the shaking would stop. She had danced with two of the girls kneeling on the floor only an hour earlier, and she could still feel the warmth of their hands in hers. She pressed them flat against the cold stone and breathed slowly, the way she had been taught, and she made herself count to five before she let her breath out.
 
 "Veils on the pool," said Valerius, beside her. His voice was low and even. "Twenty at least. They are waiting for the orders."
 
@@ -20,7 +20,7 @@ Ilsabet Rorke stood at the centre of the floor, in front of the glass pool, with
 
 Seraphine heard the boy at the end of the row begin to cry, a thin hiccuping sound that he tried very hard to stop.
 
-Valerius moved. He stepped out from behind the pillar and set his feet on the glass, and he raised his lance. It was a plain steel lance with a black ring at its base, and it flashed once in the lamplight as he drew it from the rack by the doors. He had called it from his card a moment before, one breath and one word, and the ring at its base had grown warm and bright.
+Valerius moved. He stepped out from behind the pillar and set his feet on the glass, and he raised the lance. It was a plain steel lance with a black ring at its base, and it flashed once in the lamplight as he drew it from the rack by the doors. He had called it from his card a moment before, one breath and one word, and the ring at its base had grown warm and bright.
 
 "Two," said Ilsabet.
 
@@ -56,7 +56,7 @@ Ilsabet's eyes narrowed. "Clever girl."
 
 The reflection lifted its hands. It said, in Seraphine's voice, "Count again, Ilsabet. I am sure you have lost your place."
 
-Ilsabet swung the axe.
+Ilsabet swung the axe. She went on with the count, as if nothing had happened.
 
 The blow went straight through the reflection and struck the glass floor with a shriek of ice. The reflection flickered and grew brighter, and it did not bleed, and it did not fall. The Veils at the rim hissed and turned their heads, all of them at once, toward the bright thin figure. For one moment they were looking everywhere but at the real girl walking along the wall.
 
@@ -66,7 +66,9 @@ Seraphine moved fast. She slipped along the side of the room, past the kneeling 
 
 The boy stared at her with wet eyes, and then he scrambled up and ran. He did not look back.
 
-She cut the next girl's rope. And the next. Her hands were shaking so badly that she nearly dropped the knife, but she kept cutting. The Veils were still staring at the bright reflection in the centre of the floor. Ilsabet was still swinging her axe at it, and each time the blade went through, the reflection laughed and grew more solid, and more confused, and more beautiful.
+Seraphine lunged for the next girl's rope and missed it by a finger. She ran back, pulled the knife from her sleeve, and cut the cord in one stroke.
+
+She cut the next girl's rope. And the next. Her hands were shaking so badly that she nearly dropped the knife, but she kept cutting. The Veils were still staring at the bright reflection in the centre of the floor. Ilsabet was still swinging her axe at it. Each time the blade went through, the reflection laughed. It grew more solid, and more confused, and more beautiful.
 
 "Who is that?" a Veil hissed, in a voice like wet paper.
 
@@ -86,11 +88,11 @@ Ilsabet was smiling. "There you are," she said.
 
 The next moment took less than a breath, and Seraphine would remember it for years.
 
-Ilsabet raised her grey arm. A Veil at her side stepped forward with a blade made of frost, and the blade came down in an arc toward Seraphine's neck. Seraphine threw up her hands, but there was nothing to block with. The Mischief had drained her to the bone. Her knees went weak. She knew she would not get her hands up in time.
+Ilsabet raised her grey arm. A Veil at her side stepped forward with a blade made of frost. The frost blade came down in an arc toward Seraphine's neck. Seraphine threw up her hands, but there was nothing to block with. The Mischief had drained her to the bone. Her knees went weak. She knew she would not get her hands up in time.
 
 Valerius was there.
 
-He came through the doorway in a rush of cold air, his lance flashing, and he drove it into the Veil's arm. The frost blade shattered against the steel. The Veil screamed, and its arm came away in a spray of grey dust. Valerius spun round and struck it across the chest with the flat of his blade. The thing toppled backward into the pool.
+He came through the doorway in a rush of cold air. The lance flashed in his hands, and he drove it into the Veil's arm. The frost blade shattered against the steel. The Veil screamed, and its arm came away in a spray of grey dust. Valerius spun round and struck it across the chest with the flat of his blade. The thing toppled backward into the pool.
 
 He caught Seraphine by the elbow before she could fall. His grip was hard and hot.
 
@@ -112,12 +114,18 @@ Ilsabet's face went very still.
 
 She turned and walked away toward the north lane, without another look at the glass floor. Her Veils followed her, slowly at first, then faster, a grey tide flowing back over the rim of the pool and into the dark of the drain. The frost on the boards began to melt. The lanterns on the black water trembled, and then were still.
 
-Valerius lowered his lance. His arm was shaking, and he rubbed at his neck with his free hand, and his face was grey.
+Valerius watched Ilsabet's back as she walked away. She had fought fair, in her way. She had given a count and kept it, and she had not struck at a child while she was still counting. He did not know whether that made her worse or better, and he suspected she did not care to be either.
+
+Valerius lowered the lance, slowly, and the steel was wet with frost. Behind him the eleven girls had reached the hall doors, and somebody was shouting their names. His arm was shaking, and he rubbed at his neck with his free hand, and his face was grey.
 
 "She is leaving," said Seraphine.
 
 "She is going to the fuse," said Valerius. "Which means the fuse matters more to her than we do."
 
+Seraphine had come to the Ball because she had wanted, for once, to dance without thinking about who was watching. She had not expected to spend the night on her knees beside strangers' ropes. The orchestra had stopped playing an hour before, and the silence since had been worse than any noise.
+
 Seraphine looked at the empty row of ropes on the floor, and at the eleven girls running out through the door, and at the small silk scarf lying in the frost where the boy had dropped it. Her hands had stopped shaking. Now they only felt cold, and very far away from her, like a pair of gloves that belonged to someone else.
+
+Somewhere beyond the north lane, past the glass and the stone and the wet drain, a bell began to toll, slow and heavy, the way a bell tolls for a death. Nobody moved to answer it. The sound rolled down over the glass roof and faded, and in its wake the atrium seemed suddenly very quiet.
 
 "Then we had better find out where the fuse is," she said, "before it finds the pool."

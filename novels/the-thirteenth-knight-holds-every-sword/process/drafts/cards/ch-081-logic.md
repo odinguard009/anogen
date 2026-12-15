@@ -12,9 +12,9 @@
   - the Crown captain because the Crown needs it; without: the credit has no fight
   - Lysette because the rule is hers; without: the credit has no truth
 - Props:
-  - The Crown captain's report because it asks for the credit; without: the claim is unwritten
-  - The rule's list because the catch is on it; without: the proof is missing
-  - The square's flags because the parade ends under them; without: the scene has no close
+  - The cap because it marks the captain's rank; without: the captain has no exit
+  - The list because the catch is on it; without: the proof is missing
+  - The flags because the parade ends under them; without: the scene has no close
 - Machine: credit: the stop is unclaimed
 - Chain: the captain asks for the credit -> Lysette names the rule -> Eden refuses -> the report is filed without a name -> the flags fall
 - Dialogue: the captain's request

@@ -12,9 +12,9 @@
   - Inspector Maud Ferrow because her office is blamed for delay; without: the refusal has no weight
   - Lysette because it is hers; without: the rule has no advocate
 - Props:
-  - The Crown Police reply because it is the refusal; without: nothing is answered
-  - The badge queue plan because the bridges depend on it; without: the queue has no plan
-  - The rule on paper because it binds the queue; without: the checks have no law
+  - The letter because it is the refusal; without: the Committee has no answer to act on
+  - The clerk because he closes the queue; without: the queue closes unseen
+  - The rule because it binds the queue; without: the checks have no law
 - Machine: the rule in the badge queue
 - Chain: Eden presents the rule -> Maud refuses speed -> Lysette backs it -> the queue plan is changed -> the reply comes back as a refusal
 - Dialogue: Maud's refusal

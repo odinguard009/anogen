@@ -12,9 +12,9 @@
   - Felix because he shares the dormitory; without: no one sees the mark
   - Lysette because she comes to the door; without: the box has no second owner
 - Props:
-  - The gift box because it comes from home; without: the gift is nothing
+  - The parcel because it comes from home; without: the gift is nothing
   - The Kettlewick mark because it names the sender; without: the sender is unknown
-  - The second gift for Lysette because it binds the friends; without: the quarrel has no cause
+  - The key because it binds the friends; without: the quarrel has no cause
 - Machine: home gifts are not logged at school
 - Chain: the box arrives -> Eden opens it -> the Kettlewick mark is seen -> Felix finds the second gift -> Lysette's name is on it
 - Dialogue: Felix's teasing

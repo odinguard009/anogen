@@ -1,6 +1,6 @@
 # Chapter 5: Two Hands
 
-The Committee office was on the ground floor, behind the main stair. It had a long wooden counter with a brass bell on it, a row of grey filing cabinets against the wall, and a clerk's desk at the far end with a rubber stamp and a tray of paper. At the back a door stood open onto a smaller room, where Lysette could hear the scratch of a pen and the hiss of a kettle. That was the office of Halvard Strent, the Committee's secretary. Everybody called him kind, and he had earned the word by being kind to everybody.
+The Committee office was on the ground floor, behind the main stair. It had a long wooden counter with a brass bell on it, a row of grey filing cabinets against the wall, and a clerk's desk at the far end with a rubber stamp and a tray of paper. At the back a door stood open onto a smaller room, where Lysette could hear the scratch of a pen and the hiss of a kettle. That was the office of Halvard Strent, the vice-headmaster, who also kept the Committee's papers. Everybody called him kind, and he had earned the word by being kind to everybody.
 
 Lysette stood at the counter at eight o'clock on Thursday morning with Pella Dunmore's file under one arm and Clara's yes slip in an envelope under the other. She had not slept. She had lain awake in the girls' house, listening to the stair clock, and she had thought about one stiff signature until the window turned grey.
 

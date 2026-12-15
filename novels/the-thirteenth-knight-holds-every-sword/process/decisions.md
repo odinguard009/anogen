@@ -1241,3 +1241,5 @@ Kind: RECORD | Owns: findings of the full read of chapters 1-57 against the bibl
 ## Findings
 - ch 5: Halvard Strent described as "tall, stooped, thin grey hair". Bible (appearance.md 21): medium build, neat gray-brown hair, mild brown eyes. Fix: medium height, neat gray-brown hair.
 - ch 7: Seraphine described with "dark braids pinned up". Bible (appearance.md 7): pale-gold hair, often tied with red ribbon. Fix: pale-gold braids.
+- Canon sweep (2026-12-16): Halvard Strent is the vice-headmaster (characters.md, kits.md); chapter 5 now says so. Ch 10 Corentin died two years before. Ch 7 and 16 Seraphine's braids are pale-gold.
+- Canon sweep (2026-12-16): Valerius's real weapon is the greatsword [Kest] (equipment.md 75). Chapter 25's fight now uses [Kest]. Lances in chapters 11 and 16 are training lances in the arms yard and stay.

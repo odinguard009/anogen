@@ -15,7 +15,7 @@
   - A hostage, because Seraphine puts a false self at a Veil's blade to save them; without: the swap has no one to save and no price
 - Props:
   - The frost blade because it comes down on the false Seraphine; without: the false Seraphine has nothing to take and the swap is only a trick
-  - The lance because it arrives at once; without: the card rule is not shown in a set piece
+  - [Kest] because it arrives at once; without: the card rule is not shown in a set piece
   - The count because it is Ilsabet's fairness and the clock; without: Ilsabet's fairness has no clock and her leaving has no cause
 - Machine: Mischief (a swap of places; small tank; honest light shows the swap)
 - Chain: Ilsabet starts the count -> Seraphine swaps a false self into the blade's path -> the hostage is pulled clear -> Valerius's Injunction holds a door -> a runner says the fuse is lit -> Ilsabet leaves for the north lane -> the Veils fall back

@@ -20,7 +20,7 @@ Ilsabet Rorke stood at the centre of the floor, in front of the glass pool, with
 
 Seraphine heard the boy at the end of the row begin to cry, a thin hiccuping sound that he tried very hard to stop.
 
-Valerius moved. He stepped out from behind the pillar and set his feet on the glass, and he raised the lance. It was a plain steel lance with a black ring at its base, and it flashed once in the lamplight as he drew it from the rack by the doors. He had called it from his card a moment before, one breath and one word, and the ring at its base had grown warm and bright.
+Valerius moved. He stepped out from behind the pillar and set his feet on the glass, and he drew [Kest]. It was a greatsword in washed-out wood with a steel edge and a small crown seal on the pommel, and it flashed once in the lamplight as it rose out of the line he had drawn on the glass. He had called it from his card a moment before, one breath and one word, and the ring at its base had grown warm and bright.
 
 "Two," said Ilsabet.
 
@@ -32,7 +32,7 @@ Ilsabet laughed. "Oh, very good. You will not hold it long, boy."
 
 "Long enough," said Valerius, and his face went grey with the effort.
 
-Seraphine saw him swallow hard. She saw the sweat start on his forehead, and the tremor in his lance arm. The Injunction was costing him more than she had seen it cost anybody. He was holding the line with his breath and his jaw and his bones, and he would not give it up.
+Seraphine saw him swallow hard. She saw the sweat start on his forehead, and the tremor in his sword arm. The Injunction was costing him more than she had seen it cost anybody. He was holding the line with his breath and his jaw and his bones, and he would not give it up.
 
 She took a breath and let her own gift wake.
 
@@ -74,7 +74,7 @@ She cut the next girl's rope. And the next. Her hands were shaking so badly that
 
 "Mischief," said the reflection, and laughed again. "Do keep up."
 
-Seraphine cut the last rope. Eleven girls were on their feet. Twelve, with the boy. They were running for the door in a ragged line, sobbing and stumbling, and Valerius had moved to meet them, and his lance was still raised, and his face was white.
+Seraphine cut the last rope. Eleven girls were on their feet. Twelve, with the boy. They were running for the door in a ragged line, sobbing and stumbling, and Valerius had moved to meet them, and his sword was still raised, and his face was white.
 
 Ilsabet turned, slowly, toward the empty row. She looked at the cut ropes on the floor. Then she looked at the reflection, and her face changed.
 
@@ -92,7 +92,7 @@ Ilsabet raised her grey arm. A Veil at her side stepped forward with a blade mad
 
 Valerius was there.
 
-He came through the doorway in a rush of cold air. The lance flashed in his hands, and he drove it into the Veil's arm. The frost blade shattered against the steel. The Veil screamed, and its arm came away in a spray of grey dust. Valerius spun round and struck it across the chest with the flat of his blade. The thing toppled backward into the pool.
+He came through the doorway in a rush of cold air. [Kest] flashed in his hands, and he drove it into the Veil's arm. The frost blade shattered against the steel. The Veil screamed, and its arm came away in a spray of grey dust. Valerius spun round and struck it across the chest with the flat of his blade. The thing toppled backward into the pool.
 
 He caught Seraphine by the elbow before she could fall. His grip was hard and hot.
 
@@ -116,7 +116,7 @@ She turned and walked away toward the north lane, without another look at the gl
 
 Valerius watched Ilsabet's back as she walked away. She had fought fair, in her way. She had given a count and kept it, and she had not struck at a child while she was still counting. He did not know whether that made her worse or better, and he suspected she did not care to be either.
 
-Valerius lowered the lance, slowly, and the steel was wet with frost. Behind him the eleven girls had reached the hall doors, and somebody was shouting their names. His arm was shaking, and he rubbed at his neck with his free hand, and his face was grey.
+Valerius lowered [Kest], slowly, and the steel was wet with frost. Behind him the eleven girls had reached the hall doors, and somebody was shouting their names. His arm was shaking, and he rubbed at his neck with his free hand, and his face was grey.
 
 "She is leaving," said Seraphine.
 

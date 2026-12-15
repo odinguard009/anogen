@@ -44,7 +44,9 @@ The real sergeant was standing in the doorway, with a mug of tea in one hand and
 
 The smile on his face was perfect. The eyes above it were not.
 
-* * * She did not let her hand move to her gun.
+* * *
+
+She did not let her hand move to her gun.
 
 Instead she said, in the same calm voice, "Sergeant Crane, I have a question about the store card."
 
@@ -72,9 +74,9 @@ It was going for the holders' list.
 
 She came around the counter in a rush, boots skidding on the spilled tea. She reached the Veil as it grabbed the list off the wall. Its claws tore through the paper, and the eight names fluttered down in a shower of ink. Lysette raised **[Tesk]** and fired into its face.
 
-The slug went through its skull. The Veil stopped moving. For one long heartbeat, the room was silent except for the drip of tea from the broken mug and the ragged sound of her own breath. Then the ghost-light came back, rising through the planks,
+The slug went through its skull. The Veil stopped moving. For one long heartbeat, the room was silent except for the drip of tea from the broken mug and the ragged sound of her own breath. Then the ghost-light came back, rising through the planks, and she felt the familiar pressure behind her eyes.
 
-The shelves crashed down behind the Veil with a noise like thunder. Tins rolled across the floor, bouncing and spinning, and the stacked boxes slid off the rack in an avalanche of wood and paper. Lysette ducked under the falling edge and rolled sideways into the counter's shadow. Her coat caught on a nail, and she tore it free with a sharp, furious jerk. and she felt the familiar pressure behind her eyes. The room began to turn again.
+The shelves had crashed down behind the Veil with a noise like thunder. Tins rolled across the floor, bouncing and spinning, and the stacked boxes slid off the rack in an avalanche of wood and paper. Lysette ducked under the falling edge and rolled sideways into the counter's shadow. Her coat caught on a nail, and she tore it free with a sharp, furious jerk. The room began to turn again.
 
 She pressed her left hand flat on the counter and held on.
 

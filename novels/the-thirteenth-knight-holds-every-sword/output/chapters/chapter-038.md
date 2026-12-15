@@ -44,7 +44,7 @@ The entry for the twelfth had a second line, written a minute later, in the same
 
 "He has a limp, and a bad hip, and a cough that wakes the whole lower hut. He has swept the yard for eleven years." The quartermaster's face had gone very pale. "He carries a card for the water tanks and the tool room. I signed it over to him myself. He is a harmless old man."
 
-Eden did not answer. He was thinking about the entry itself, and about the groundskeeper's slow walk across the yard every morning with his broom, and about the card's brass face in the lantern light, and about how little time there had been between the two calls, and the minute between the two calls, and the way a clean brass card could be carried through a dark camp and handed on like a glass of water. Crane had taken the card from the hook. Crane had called the store lock with it, and written his own initials, which was careless, or arrogant, or simply what a Veil did when it had grown too sure of its own disguise.
+Eden did not answer. He was thinking, slowly and carefully, about the entry itself, and about the groundskeeper's slow walk across the yard every morning with his broom, and about the card's brass face in the lantern light, and about how little time there had been between the two calls, and the way a clean brass card could be carried through a dark camp and handed on like a glass of water. Crane had taken the card from the hook. Crane had called the store lock with it, and written his own initials, which was careless, or arrogant, or simply what a Veil did when it had grown too sure of its own disguise.
 
 Then Crane had walked the card across the yard to the groundskeeper's shed. He had called the second lock. And Bram had written the letter *B* in the book, because he was the kind of man who wrote things down.
 
@@ -66,7 +66,7 @@ The groundskeeper's shed was a low wooden hut with one window and a sagging roof
 
 Eden stood in the shadow of the water butts and looked at the brass tag on the door. Number seven. It was a plain tag, polished bright, with no wax on it.
 
-He did not knock. He had been taught at the Committee that a knock gave a guilty man a moment to hide, and he had no wish to give this one anything.
+He did not knock. He had been taught at the Committee that a knock gave a guilty man a moment to hide, and he had no wish to give this one anything, least of all a moment.
 
 He pushed the door open with one hand, and his other hand went to his coat, where the knife lay against his ribs, and he kept his weight low and his feet quiet on the cold boards. The shed smelled of oil and wet sacking. Old Bram sat on a stool beside a workbench, with a lantern at his elbow and a brass card in his lap. He was turning the card over and over in his fingers, the way another man might turn a coin.
 

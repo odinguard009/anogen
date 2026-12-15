@@ -13,10 +13,10 @@
   - The cell's Veils coming through the drain, because they enter where the lock is routine; without: the Veils have no way in and the breach table has no vector
   - Ilsabet Rorke walking in by the main doors with an ice axe, because she takes the floor and threatens forty throats; without: the hostages have no threat and the posts have no reason to obey
 - Props:
-  - The fire order, because it pulls the posts from the doors; without: the posts never leave the doors and the atrium never falls
-  - The drain grate and its routine second signature, because the Veils come through it; without: the breach table has no vector
-  - The ice axe, because it is her weapon and her fair-fight sign; without: she is a generic raider
-  - The posts' armory cards, because they call sticks and shields at once at the doors; without: the posts are unarmed and the card rule is not shown
+  - The order because it pulls the posts from the doors; without: the posts never leave the doors and the atrium never falls
+  - The grate because the Veils come through it; without: the breach table has no vector
+  - The axe because it is her weapon and her fair-fight sign; without: she is a generic raider
+  - The armory cards because they call sticks and shields at once at the doors; without: the posts are unarmed and the card rule is not shown
 - Machine: the posts' doors (card calls, one each; fail when a post leaves a door)
 - Chain: a kitchen fire order sounds -> the posts leave the doors -> the drain seal opens on its routine signature -> Veils come up -> Ilsabet walks in -> she says forty throats if the doors open -> the atrium falls to the cell -> Lysette's Witness shows the route they took
 - Dialogue: Ilsabet speaks calmly; Lysette says nothing from the roof

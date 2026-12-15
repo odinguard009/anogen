@@ -14,8 +14,8 @@
   - The black-armored stranger, because he closes the sprout; without: the sprout stays open and the nest below keeps growing
   - Veil knights in camp coats, because they guard the node; without: there are no Veil knights, so the node is broken by no effort
 - Props:
-  - The singing node stone, because breaking it ends the silence; without: the silence continues and the squad has no win
-  - The gray Mawgate sprout, because it must be closed, not burned; without: the Mawgate is never shown and its rule (closed, not burned) is never taught
+  - The stone because breaking it ends the silence; without: the silence continues and the squad has no win
+  - The fronds because it must be closed, not burned; without: the Mawgate is never shown and its rule (closed, not burned) is never taught
 - Machine: the node stone (it sings in the water and feeds the Choir; fails when struck)
 - Chain: the squad descends -> Veil knights hold the water -> Rowan holds the stairs -> Clara clears the water -> Felix shoots the mount -> the stone breaks -> sound returns -> the stranger closes the sprout -> the water runs deeper
 - Dialogue: hand signs and shouts

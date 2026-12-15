@@ -12,9 +12,9 @@
   - a delegate from Aurelis because consent needs an end; without: the vote has no sunset
   - a delegate from Norhaven because markets need certainty; without: the vote has no opposition
 - Props:
-  - The vote ballot because it decides the protocol; without: the vote is empty
   - The sunset clause because the delegates argue it; without: the debate has no point
-  - The loophole in the draft because every delegate can see it; without: the vote is blind
+  - The sunset clause because the delegates argue it; without: the debate has no point
+  - The count because it decides the vote; without: the vote has no result
 - Machine: vote rules: a clause passes or fails
 - Chain: the delegates argue -> the sunset clause is raised -> the Norhaven delegate objects -> the ballot is counted -> the loophole is visible
 - Dialogue: the delegates' arguments

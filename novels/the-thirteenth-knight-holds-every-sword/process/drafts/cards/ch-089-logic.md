@@ -3,8 +3,8 @@
 ## Scene 1
 - Purpose: twist: the protocol passes with a visible loophole
 - Want: Lysette wants the cross-border cards named before the hour closes
-- Why now: Thu 13 Aug, the vote closes at the hour
-- Location and time: Verandel Assembly, Thu 13 Aug
+- Why now: Fri 13 Aug, the vote closes at the hour
+- Location and time: Verandel Assembly, Fri 13 Aug
 - Map: Verandel Assembly; the doors, the table and the route a witness can use
 - Camera: Lysette
 - Present:

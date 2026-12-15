@@ -1,7 +1,7 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## After chapter 87 (Tue 10 Aug, noon)
-- Chapters 1-87 are written. Arc 2 has 3 chapters left (ch 88-90).
-- The provisional draft is sealed. Lysette's Article seven-A is on file as "proposed, not adopted".
-- Ambassador Brisk warned Lysette she will be sorry. The draft goes to vote on Thu 12 Aug.
+## After chapter 88 (Thu 12 Aug, afternoon)
+- Chapters 1-88 are written. Arc 2 has 2 chapters left (ch 89-90).
+- The protocol passed 31 to 30, with the sunset clause in and the border clause out. The note "Article seven-A, proposed, not adopted" is read into the record.
+- Eden and Lysette carry the shared ledger back to the Registry. They have spoken about the loophole, but not about the card.

@@ -12,8 +12,8 @@
   - Lysette with her report, because it reaches the Committee; without: the report never reaches the Committee and the tightening has no cause
   - Felix, because his bread is the comedy; without: the chapter has no light beat
 - Props:
-  - The breach table, because it lists the new rules; without: the new rules are never stated and the arc's consequence is lost
-  - The new post rule, because posts may not leave a door on a fire order without a second officer; without: the fix is not shown
+  - The notice because it lists the new rules; without: the new rules are never stated and the arc's consequence is lost
+  - The rule because posts may not leave a door on a fire order without a second officer; without: the fix is not shown
 - Machine: none
 - Chain: Lysette's report -> the Committee reads -> the drain and posts are tightened -> finals end -> Felix stays for the break
 - Dialogue: Felix jokes about bread

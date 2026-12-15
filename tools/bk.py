@@ -60,6 +60,13 @@ def main():
     print((r.stdout or "")[-200:], (r.stderr or "")[-200:])
     v = subprocess.run([sys.executable, str(ROOT / "tools" / "validate.py"), f"{n}-{n}"], capture_output=True, text=True, cwd=ROOT).stdout
     print([l for l in v.splitlines() if "ERROR" in l or "VALIDATION" in l][:5])
+    # World Architect (owner order 2026-12-15): every 5th chapter run the 0-token world scan and ledger check; every 10th say the pass is due
+    if int(n) % 5 == 0:
+        for tool in ("world_scan.py", "ledger_check.py"):
+            w = subprocess.run([sys.executable, str(ROOT / "tools" / tool), f"{max(1, int(n) - 4)}-{n}"], capture_output=True, text=True, cwd=ROOT)
+            print((w.stdout or "").strip()[-1200:])
+    if int(n) % 10 == 0:
+        print(f"WORLD ARCHITECT PASS DUE after chapter {n}: follow roles/world-architect.md (inline, one role at a time).")
 
 
 if __name__ == "__main__":

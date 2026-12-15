@@ -7,6 +7,7 @@ Goal: turn the owner's ideas into the novel's story pack, arc plans and outline 
 - Before an arc: plan it. When the novel's inbox has ideas: place them.
 
 ## Steps
+0. Before planning arc N: read `input/outline/world-pack-arc-N.md`; if it is missing, build it first (roles/world-architect.md).
 1. Read the novel's `novel.md` (its locked rules), `input/brief.md`, `input/rules/world-lock.md`, `input/inbox.md`, and only the bible files the plan needs (standard files: `docs/standard.md`).
 2. New story: write premise, characters, world, `input/outline/series.md` (ending direction, major twists with planted-by chapters, romance arc), `input/bible/glossary.md` (every new name goes in its `## Names` list), and the novel's `input/novel.md` from `templates/novel/input/novel.md`. Every file keeps its contract header and fixed headings; run `python3 tools/layout_check.py`.
 3. Arc plan: `input/outline/arc-K.md`, one line per chapter, exactly this format:

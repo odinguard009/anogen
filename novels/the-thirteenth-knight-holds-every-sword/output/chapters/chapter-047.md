@@ -40,7 +40,7 @@ The widow picked up a hammer from the bench, wiped her hands on her apron, and w
 
 "Did he tell anyone?"
 
-"He told the card." She lifted the hammer. The hammer was heavy, and she held it the way a woman holds a thing she has held every day for years, without thinking of its weight. Eden had seen that kind of care before, in his grandmother's kitchen in Silverfell, where the old cook had kept her knives in a row and would not let anyone else sharpen them. "That is the only thing he ever really said aloud, and only when he was in pain."
+"He told the card." She lifted the hammer. The hammer was heavy, and she held it the way a woman holds a thing she has held every day for years, without thinking of its weight. Eden had seen that kind of care before, in the kitchen at Silverfell, where the old cook had kept her knives in a row and would not let anyone else sharpen them. "That is the only thing he ever really said aloud, and only when he was in pain."
 
 * * *
 

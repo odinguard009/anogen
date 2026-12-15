@@ -8,13 +8,13 @@
 - Map: bridge badge office; the doors, the table and the route a witness can use
 - Camera: Felix
 - Present:
-  - Felix because he promised; without: Corby stands alone
-  - Corby because she has decided; without: the witness hides
-  - a queue woman because the face is new; without: the courage has no test
+  - Felix because he promised to stand there; without: Corby stands on the cobbles with no one beside him
+  - Corby because he has chosen to be seen; without: the witness hides in the crowd
+  - a queue woman because her face is new; without: the courage has no test
 - Props:
-  - The queue's badge box because it is the bridge's check; without: the queue has no end
-  - Corby's worn coat because it hides her face; without: the fear has no sign
-  - The office lamp because it lights the line; without: the scene is dark
+  - The window because the badge box sits behind it; without: the queue has no end
+  - The shed because the queue watches it; without: the fear has no place
+  - The window because the light falls through it; without: the scene is dark
 - Machine: witness courage: a witness who stands is seen
 - Chain: Corby joins the queue -> Felix stands beside her -> the queue woman looks -> Corby stays -> the box is checked
 - Dialogue: the queue woman's look

@@ -14,11 +14,11 @@
   - Eden in the corner, because Squad Nine's supervisor asked her squad to attend Ball security and he holds the files; without: the chapter has no Eden-eyes
   - Rowan, because his pen tapping is the comedy; without: the room has no light beat and the drain lecture reads as a lecture
 - Props:
-  - Arlo's exchange log, which Ysolde brings, because it shows eleven calls to Hallowcrest and one answered (Pella's) and ties the exchange to the school; without: chapter 6's clue never reaches the Committee and Ysolde has no reason to ask about the night roll
-  - The register, because it names the three missing; without: no ground for Form 13-B
-  - The copied slip, because it carries the clerk's hand; without: no clue passes to Ysolde
-  - The drain plan on the table, because the drain's stone circuit is the teaching beat; without: the later bomb has no setup
-  - Form 13-B, because it seals the facts; without: the secrecy rule is not shown
+  - The log because it shows eleven calls to Hallowcrest and one answered (Pella's) and ties the exchange to the school; without: chapter 6's clue never reaches the Committee and Ysolde has no reason to ask about the night roll
+  - The register because it names the three missing; without: no ground for Form 13-B
+  - The slip because it carries the clerk's hand; without: no clue passes to Ysolde
+  - The drain because the drain's stone circuit is the teaching beat; without: the later bomb has no setup
+  - Form 13-B because it seals the facts; without: the secrecy rule is not shown
 - Machine: the drain's stone circuit (stones, a seal, a routine second signature; a cracked stone is a local bomb, a sound stone is not)
 - Chain: Ysolde reads Lysette for lies -> Lysette gives the copied slip -> the engineer explains the drain -> Ysolde takes the slip and files Form 13-B -> Ysolde knows the routes, not Eden
 - Dialogue: Ysolde asks short questions; Lysette answers plainly; the engineer explains in plain words

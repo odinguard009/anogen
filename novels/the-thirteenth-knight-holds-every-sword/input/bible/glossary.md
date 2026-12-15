@@ -211,7 +211,6 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Felix Perrin Ashgrove
 - Fennick
 - Fennick Ashgrove
-- Frenna
 - Ferryman
 - First Breach
 - First Flame
@@ -226,6 +225,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Founders
 - Founders' Day
 - Founding Lantern Night
+- Frenna
 - Friday
 - Chill
 - Frost Hand

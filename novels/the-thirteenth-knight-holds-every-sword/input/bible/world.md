@@ -42,6 +42,7 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 #### Places in detail (owner order 2026-12-01: every scene gets the place, time, light, sound and one concrete object)
 - **The Old Observatory roof (Hallowcrest).** A flat roof five floors above the yard. Grass in November, green where it should be brown. A dwarf apple tree with four brown leaves; four herb beds with wet soil; a broken telescope as long as a boat, its tube cracked and green with rust. Iron rail on three sides; the fourth side is the roof door with a black sign: ROOF CLOSED TO STUDENTS. Morning light comes low over the city; the bell of the yard and the veinline train are the only sounds.
 - **Hallowcrest yard and halls.** Terraced stone on a plateau above Solmarch. Long halls with tall windows, cold stone floors, the smell of chalk and wet wool. The Long Stair climbs the hill on foot; the vein-stone funicular is the easy way up. Spell Grammar is in the long hall on the first floor; the third row by the window is Lysette's seat.
+- **Refugee entry (Planner, 2026-12-15).** The Verandel Crown pays the fees of a few refugee students from the fallen south, admitted to Hallowcrest by a special assessment before the autumn term; Irina Tovar enters Year 6 this way.
 - **Solmarch.** The capital on a slope down to the river. Gray stone houses with red roofs, trams on veinline rail, mana lamps on iron posts, markets with wet cobbles, bells from every church. Bell Lane is narrow and busy; the Crown Quarter is wide, clean and quiet.
 - **Silverfell (the Argentine palace).** Gray stone on a lake two days north of Solmarch. Tall windows in gray frames; a long gravel drive; frost on the lake in winter; the smell of wood smoke and fish. The west court has a fountain with a bronze heron. The Duke's study has a hook on the back wall for his axe [Garr].
 - **The Wall (Southern Wall on the Teeth).** A black stone line on a cliff. Wind off the sea, gray dust in the cracks, the constant tick of frost on iron. The watch towers have wide slit windows and cold braziers. Below, the camp lights are small and yellow, and the camp's vault house is cut into sound rock behind the Wall, so cards work there but fail on the Pale ground beyond.
@@ -83,7 +84,7 @@ South of Halveren: Middle Sea, then Okarune. South-west: Ruhnmara. South-east: S
 
 #### Okarune (Africa analog), south of Halveren
 - Was savanna, deserts, rainforest, great lakes. Now gray nearly everywhere.
-- Refugee entry (Planner, 2026-12-15): the Verandel Crown pays the fees of a few refugee students from the fallen south, admitted to Hallowcrest by a special assessment before the autumn term; Irina Tovar enters Year 6 this way. Invasion: about 97%. Survivors hold only the Ashen Highlands (Mansakar's mountain fortress-plateau in the north-west, near the Sandneck) and a few walled ports on the Middle Sea.
+- Invasion: about 97%. Survivors hold only the Ashen Highlands (Mansakar's mountain fortress-plateau in the north-west, near the Sandneck) and a few walled ports on the Middle Sea.
 
 #### Selvara (South America analog), south-east
 - Was rainforest and a long mountain range (the Skyspine).

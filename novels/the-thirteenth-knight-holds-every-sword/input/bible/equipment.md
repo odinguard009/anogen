@@ -43,7 +43,7 @@ Kind: FACT | Owns: weapons, armor, objects, daily clothing | Not here: abilities
 
 Rule 1 (one detail and pattern): every named weapon and armor belongs to one user and has ONE visible detail that belongs to that user alone, plus the PATTERN (bible/equipment.md): base color or material, one accent pattern, one light or texture. First use: one plain "what you see" sentence during the action, then the name in brackets, then the plain phrase after.
 
-Rule 2 (storage belongs to the user; five categories: Void, Sepiroth Vault, Stillwater, Vault Card armory box, Tenet or physical; bible/systems.md): every user keeps their gear in a way that fits who they are. No two users store gear the same way. The storage is shown on the page the first time the gear comes out, and does not change unless the chapter shows why.
+Rule 2 (storage belongs to the user; five categories: Void, Sepiroth Vault, Stillwater, Vault Card armory box, Tenet or physical; bible/systems.md): every user keeps their gear in a way that fits who they are. Signature gear is stored in a way that fits its user (no two signature storages alike); ordinary kit and issued plate sit in the Vault Card locker. The storage is shown on the page the first time the gear comes out, and does not change unless the chapter shows why.
 
 Rule 3 (modern setting, 1980s level plus mana engineering): weapons are modern where the job allows it (mana-lock guns, a rifle, a submachine gun). Traditional blades and bows stay only where a character's canon needs them (Valerius's greatsword, Okoru's iron, the Duke's axe, Eden's lance).
 

@@ -12,8 +12,8 @@
   - Commissioner Beatrix Hollen, because she forbids it; without: the chapter has no obstacle and Lysette's choice to double the posts costs nothing
   - A Crown Police engineer, because he explains the Vein Recoil; without: the Vein Recoil is never taught and chapter 24 has no reason to fear the drain
 - Props:
-  - The police copy of the plan, because it shows the shaft; without: the shaft stays an abstraction and the reader never sees what it holds
-  - A sample of cracked stone, because it shows what burns; without: the bomb is only a word and the lesson has no object
+  - The copy because it shows the shaft; without: the shaft stays an abstraction and the reader never sees what it holds
+  - The stone because it shows what burns; without: the bomb is only a word and the lesson has no object
 - Machine: the Vein Recoil (a sound stone is not a bomb; a cracked stone is)
 - Chain: Lysette reads the shaft plan -> the engineer says a cracked stone is a local bomb -> her mother forbids her -> Lysette doubles the posts and asks the drain be watched -> the old glass hall is the target
 - Dialogue: the engineer explains in a few plain lines

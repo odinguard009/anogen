@@ -28168,6 +28168,103 @@
     "Okoru"
    ],
    "links": []
+  },
+  {
+   "id": "CHR-205",
+   "cat": "tokoh",
+   "text": "Jenna: a Year 5 girl who pairs with Felix for the Lantern Ball slips (ch 21)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 21",
+   "terms": [
+    "Jenna",
+    "Felix",
+    "Lantern Ball"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-206",
+   "cat": "tokoh",
+   "text": "Hob: a freezing lookout of the Ashen cell's ice house, complains about his feet (ch 22)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 22",
+   "terms": [
+    "Hob",
+    "Ashen"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-207",
+   "cat": "tokoh",
+   "text": "Tolan Cask: an Ember, a hired door-watcher for the Ashen cell at the ice house (ch 22)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 22",
+   "terms": [
+    "Tolan Cask",
+    "Ember",
+    "Ashen"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-208",
+   "cat": "tokoh",
+   "text": "Jory: a cadet at the Wall picket, frostbitten hands healed by Clara (ch 28, from the Ranger's letter)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 28",
+   "terms": [
+    "Jory",
+    "Wall",
+    "Clara",
+    "Ranger"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-209",
+   "cat": "tokoh",
+   "text": "Dov: a grey-faced graft patient at the Weaver Street clinic; says south, to the Wall (ch 30)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 30",
+   "terms": [
+    "Dov",
+    "Weaver Street",
+    "Wall"
+   ],
+   "links": []
+  },
+  {
+   "id": "ACA-060",
+   "cat": "akademi",
+   "text": "Green Door: the Belmont clinic on Weaver Street, run by Clara's mother and aunt (ch 30)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 30",
+   "terms": [
+    "Green Door",
+    "Belmont",
+    "Weaver Street",
+    "Clara"
+   ],
+   "links": []
+  },
+  {
+   "id": "ECO-192",
+   "cat": "ekonomi",
+   "text": "Graft: a grey stone-like scar sewn into the flesh, holding a cold ring round the bone (ch 30)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 30",
+   "terms": [
+    "Graft"
+   ],
+   "links": []
   }
  ],
  "arc_starts": [
@@ -28304,5 +28401,5 @@
    "knows": ""
   }
  ],
- "last_pass": 20
+ "last_pass": 30
 }

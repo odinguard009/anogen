@@ -1158,3 +1158,13 @@ Intro/name rule: the check reads "squad" followed by a space and a word; "every 
 - Release 2 on GitHub: tag `chapters-1-20` (EPUB and DOCX, cumulative from chapter 1, target commit a50df936). The first release attempt through release_upto.py failed on a transient http2 error and the tag was then created by hand with the same files and the full commit SHA; release_upto.py needs no change.
 - World Architect pass after chapter 20: Hanne, Count Merrow, the Sergeant, the Majesty term, and the word Fine added to the ledger (CHR-202 to CHR-204, ACA-059, CUL-044). Ledger check 0 errors.
 - Known issue for the arc-end rewrite pass (not changed now, needs a rewrite order): chapter 19 narration says "not English" once, a meta word; fix it when chapter 19 is rewritten.
+
+## 2026-12-15 Chapters 21-30 (arc 1, owner order: kerjakan bab dan selesaikan arc 1)
+- Chapters 21 to 30 written one at a time under the gate and recorded with bk.py, each with a summary, state and hook tag. Story decisions by the Planner.
+- Ch 22 and 25 and 26: battle chapters; the battle check counts action paragraphs; the armor and Pale rules kept; Felix sees a hood, not a face (ch 26).
+- Ch 24: the atrium falls to a false fire order, and the Veils come up through the drain; the fuse runs under the glass hall (ch 23 plan).
+- Ch 25: Mischief (Seraphine's reflection) is shown in public; Valerius's Injunction costs him breath.
+- Ch 28: the Gold Hearth stamp on the blades; the mended knife with the note "Your guard is low. Eat." (no name on the note; Wystan's surname is not printed).
+- Ch 29: the registry signature is a copy; Halvard Strent's true signature is on the office log, and the Crown clears him. The Wall order is signed.
+- World Architect pass after chapter 30: Jenna, Hob, Tolan Cask, Jory, Dov, the Green Door clinic and the graft term added (CHR-205 to CHR-209, ACA-060, ECO-192). Ledger check 0 errors.
+- Known issues for the arc-end rewrite pass (needs a rewrite order): ch 19 narration "not English"; ch 24 "Tenet" first mention wording; check the 1-to-8 POV labels once the arc is complete.

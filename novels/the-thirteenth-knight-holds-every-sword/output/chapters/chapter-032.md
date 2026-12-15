@@ -14,7 +14,7 @@ He was not a fool. He had seen the way Eden watched the coat.
 
 Rowan grinned at Felix's absence. Felix would have had something rude to say about the sky, and he would have said it in a voice that made the sergeant laugh. Rowan did not grin for long. The morning was too cold for jokes, and the wall was too high for a boy who could not call his own shield with a word, and the silence of the valley waited below them like an open mouth.
 
-* * * The Choir came at the eleventh bell, with no warning at all.
+* * * The Choir came at the eleventh bell, as the sergeant had promised, and it came without any sign at all.
 
 One moment the wind was whistling over the parapet and the gulls were calling far down the valley. The next, the sound was gone. It was not a fade. It was a cut, as clean as a blade through silk, and the silence it left was so complete that Rowan's own heartbeat seemed to thump in his ears like a drum.
 

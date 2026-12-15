@@ -8,12 +8,12 @@
 - Map: the camp yard in morning light, the road home
 - Camera: Eden
 - Present:
-  - Eden, because he counts; without: no one counts the lived and the arc ends without a resolution
-  - Lysette, because she knows something; without: Lysette's knowledge has no scene and chapter 45 has no link
-  - Felix, because he asks nothing; without: Felix's silence has no listener and the choice is not seen
-  - Valerius, because he asks one question; without: Valerius's question has no voice and Eden's cover is not tested at the end
+  - Eden because he counts; without: no one counts the lived and the arc ends without a resolution
+  - Lysette because she knows something; without: Lysette's knowledge has no scene and chapter 45 has no link
+  - Felix because he asks nothing; without: Felix's silence has no listener and the choice is not seen
+  - Valerius because he asks one question; without: Valerius's question has no voice and Eden's cover is not tested at the end
 - Props:
-  - The names list, because it counts the lived; without: the count has no object and the resolution has no names
+  - The list because it counts the lived; without: the count has no object and the resolution has no names
 - Machine: none
 - Chain: Eden counts -> Lysette knows something -> Felix says nothing -> Valerius asks one question -> the road home
 - Dialogue: Felix's last joke

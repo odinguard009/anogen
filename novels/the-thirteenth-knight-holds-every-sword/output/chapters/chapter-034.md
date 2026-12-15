@@ -1,6 +1,6 @@
 # Chapter 34: Singing Water
 
-The cistern was not a drum. Rowan had seen the black iron lid at the back of the camp and taken it for the top of a water tank, and he had been half right. The lid covered a shaft. The shaft held a stair. The stair ran down forty steps of wet stone to a pool, and the pool was the camp's water, and the king had ordered the iron door at the foot of the north huts opened so that the fifth-year squad could see it.
+The cistern was not a drum. Rowan had seen the black iron lid at the back of the camp and taken it for the top of a water tank, and he had been half right. The lid covered a shaft. The shaft held a stair. The stair ran down forty steps of wet stone to a pool. A second stair came down from the south wall walk. Rowan had seen it on the day of the Choir. It ran into the same vault by a side channel. The pool was the camp's water, and the king had ordered the iron door at the foot of the north huts opened so that the fifth-year squad could see it.
 
 The door was shut again. Two Veils stood in front of it in the grey coats of the camp drivers, and a third sat on an upturned barrel beside them, cleaning a knife.
 
@@ -26,7 +26,7 @@ They went down the stairs at a run.
 
 The first Veil saw them at the top of the steps and swung round. Its boots slid on the wet stone. It dropped its knife to catch its balance, and Rowan hit it with his shield before it could get its feet under it.
 
-The impact knocked the breath out of him. The Veil went down under the glass rim with a crack of bone. Rowan planted his boot on its chest and drove the point of **[Oris]** through the grey cloth. It stopped moving. He pulled the spear free and turned.
+The impact knocked the breath out of him. The Veil went down under the glass rim with a crack of bone. Rowan planted his boot on its chest and drove the point of his spear, **[Oris]**, through the grey cloth. It stopped moving. He pulled the spear free and turned.
 
 The second Veil had come off the barrel. It ran at Ilse, its claws out, its face set in a blank grey mask. Ilse set her spear and held it, the way Okoru had taught them, the butt braced against the stair wall. The Veil hit the point and screamed without a sound. It pushed forward. The spear bent, and the Veil fell on the steel.
 

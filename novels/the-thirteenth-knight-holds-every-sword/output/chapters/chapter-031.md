@@ -24,7 +24,7 @@ Eden had read the letter twice and then folded it into his coat with the mended 
 
 He stood beside a trestle table with a clipboard and a box of paper slips, and he wore a long dark coat that had been scorched brown along one side. His face was red from the wind, and his hands were gloved. He did not smile. He looked along the lorry's line of students with the flat, practised eye of a man who had counted many boys in many cold places, and then he began to call names.
 
-"Pryce. Rourke. Clara Belmont. Rowan Tallis." He held out a slip to each of them in turn. "North hut. The north hut has the chimney. Keep it lit or freeze. Next."
+"Arlo Fenn. Holt. Clara Belmont. Rowan Tallis." He held out a slip to each of them in turn. "North hut. The north hut has the chimney. Keep it lit or freeze. Next."
 
 Eden took his slip when his name was called. The paper was thin and cold, and the ink had smudged where the wind had caught it. The fire marshal's gloved fingers did not touch his, and his eyes did not linger on Eden's face. They moved on as if Eden were a post or a stone or a stack of tins, and Eden was grateful for it. They moved on to the next student in line.
 
@@ -36,7 +36,7 @@ Clara had been watching him from the next line. She said nothing, but her eyes w
 
 * * *
 
-The Choir came on the second afternoon, when the wind had dropped and the sky was low and yellow over the ridge. The squads had been drilling since dawn. Felix's letters from the school had come in the morning post, two of them, both full of complaints about the north gate and one of them full of bread recipes. Eden had read them by the stove and laughed out loud, which had drawn a look from the fire marshal across the hut.
+The Choir came on the second afternoon, when the wind had dropped and the sky was low and yellow over the ridge. The squads had been drilling since dawn, in the slush, under the eyes of the sergeants. Two letters had come for Felix in the morning post, both from his mother, both full of complaints about the weather and one of them full of bread recipes. Eden had read them by the stove and laughed out loud, which had drawn a look from the fire marshal across the hut.
 
 The Choir came on the second afternoon.
 
@@ -70,9 +70,9 @@ The cistern was a squat black drum at the back of the camp, set into a bank of f
 
 Eden stood looking at it with the bucket in his hand. He could smell the wax, sharp and cold, and under it the faint metallic tang of the water in the drum. Someone had sealed that cistern with care, and someone had wanted it to be seen.
 
-Then he took out his pencil and wrote a single line on the back of his slip, in the neat square hand he used for registers. *Cistern sealed with the grey stamp. Fire marshal's coat. Please advise.* He wrote it slowly, with his gloves off and his fingers stiff, and he read it over once to be sure of every word. He sent it that night by the camp messenger, who was too young to ask what it said and too cold to care, a small boy with a satchel, to the Crown's office on the river road, which Eden had once seen in a dream, to the attention of the king's secretary.
+Then he took out his pencil and wrote a single line on the back of his slip, in the neat square hand he used for registers. *Cistern sealed with the grey stamp. Fire marshal's coat. Please advise.* He wrote it slowly, with his gloves off and his fingers stiff, and he read it over once to be sure of every word. He sent it that night by the camp messenger, who was too young to ask what it said and too cold to care, a small boy with a satchel, to the Crown's office on the river road, to the attention of the king's secretary.
 
-The reply came back in two days, in a thick grey envelope with a red stamp.
+The reply came back the next morning, in a thick grey envelope with a red stamp.
 
 *Watch the fire marshal. Do not approach him. He is the only lead to the nest. Keep your kit in the chest, your mouth shut and your hands where they can be seen. Report by slip, and by no other means. Y. L.*
 

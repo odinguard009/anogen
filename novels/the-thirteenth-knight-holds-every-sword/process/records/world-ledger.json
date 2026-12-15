@@ -28510,6 +28510,74 @@
     "Lanternhouse"
    ],
    "links": []
+  },
+  {
+   "id": "CHR-226",
+   "cat": "tokoh",
+   "text": "Holm, a Verandel writer who prints the boy who lost because he was afraid, using a photograph from the north stand (arc 2)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 76",
+   "terms": [
+    "Holm",
+    "Verandel"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-227",
+   "cat": "tokoh",
+   "text": "Elsie Marrow, a seven-year-old Fourth Year guest whose donor pass was used by a Veil escort at Founders' Day (arc 2)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 80",
+   "terms": [
+    "Elsie Marrow",
+    "Fourth Year",
+    "Veil",
+    "Founders"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-228",
+   "cat": "tokoh",
+   "text": "Mrs Ashe, the false escort name on the child's pass; a Veil in grey gloves and a grey travelling coat (arc 2)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 80",
+   "terms": [
+    "Mrs Ashe",
+    "Veil"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-229",
+   "cat": "tokoh",
+   "text": "Alys Tennant, the child used as a cover by the Veil at the first bridge check; the Veil's copied badge read the name Tennant (arc 2)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 78",
+   "terms": [
+    "Alys Tennant",
+    "Veil",
+    "Tennant"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-230",
+   "cat": "tokoh",
+   "text": "Hanna Lowe's niece, a girl of about twelve on the stair of the Lowe house; her aunt's card was called in the spring (arc 2)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 75",
+   "terms": [
+    "Hanna Lowe",
+    "Lowe"
+   ],
+   "links": []
   }
  ],
  "arc_starts": [
@@ -28646,5 +28714,5 @@
    "knows": ""
   }
  ],
- "last_pass": 70
+ "last_pass": 80
 }

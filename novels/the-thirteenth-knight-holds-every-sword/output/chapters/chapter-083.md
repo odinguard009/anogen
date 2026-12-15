@@ -1,4 +1,4 @@
-# Chapter 83: The Duke's Axe
+# Chapter 83: Mended Axe
 
 The Duke's axe was cracked from the eye to the edge, and the man who had cracked it was standing in the doorway of the Gold Hearth with his hands on his hips, explaining to Wystan exactly how it had happened.
 
@@ -12,28 +12,30 @@ The Duke's axe was cracked from the eye to the edge, and the man who had cracked
 
 Eden stood in the far corner of the forge, by the tool racks, with a pile of cooling tubs at his feet and his bandaged hand held carefully against his coat. He had been at the Gold Hearth for a day and a half. He had hauled coal, swept ash, carried the tubs to the river and back until his shoulders ached in a way he had forgotten they could. Nobody had yet asked him to touch the furnace. Nobody had asked him to hammer anything at all.
 
-He had been watching the Duke for a quarter of an hour, and he had decided that the man was not a fool. He was a tall, heavy-set man in a blue riding coat, with a grey beard trimmed close and a pair of spectacles on a ribbon that he kept taking off and putting back on again. He looked like someone who had been told many times that he was the most important person in the room, and who had begun to doubt it.
+He had been watching the Duke for a quarter of an hour, and he had decided that the man was not a fool. He was a tall, heavy-set man in a blue riding coat, with a grey beard trimmed close and a pair of spectacles on a ribbon that he kept taking off and putting back on again. He looked as though he had been told many times that he was the most important person in the room, and who had begun to doubt it.
 
 "Two weeks," said the Duke.
 
 "Three days," said Wystan. "If you stop standing in my light."
 
 
-The Duke was leaving for the capital at the end of the week. He had a council to attend, and a letter to deliver, and a niece in Verandel who had written to him about a boy at the Hallowcrest school who had stood up at a summer assembly and read out the names of the dead. He said all this to Eden, for no reason Eden could see, while Wystan was still turning the axe in the lamplight. Eden said that he was sorry to hear it. The Duke said that the Crown was always full of boys who stood up at assemblies, and that most of them ended up in the wrong sort of trouble, and he looked at Eden with a long, careful interest that made the back of Eden's neck prickle.
+The Duke was leaving for the capital at the end of the week. He had a council to attend, and a letter to deliver, and a niece in Verandel who had written to him about a boy at the Hallowcrest school who had stood up at a summer assembly and read out the names of the dead.
 
-"You are the Wren boy," said the Duke.
+He said all this to Eden, for no reason Eden could see, while Wystan was still turning the axe in the lamplight. Eden said that he was sorry to hear it. The Duke said that the Crown was always full of boys who stood up at assemblies, and that most of them ended up in the wrong sort of trouble, and he looked at Eden with a long, careful interest that made the back of Eden's neck prickle.
+
+"You are the boy from the school," said the Duke.
 
 "Yes, sir."
 
-"Hm." The Duke pushed his spectacles up his nose. "Your mother's people had good hands. I remember that much about the Wrens."
+"Hm." The Duke pushed his spectacles up his nose. "Well. You do not look like a boy who reads names aloud."
 
-Wystan did not look up from the axe. "The Duke remembers a great many things," he said, "most of them wrong, and all of them at the wrong time. Go and fetch the white flux, Eden, before he tells you about his grandfather's horse."
+Wystan did not look up from the axe. "The Duke says a great many things," he said, "most of them wrong, and all of them at the wrong time. Go and fetch the white flux, Eden, before he tells you about his grandfather's horse."
 
-Eden went. He did not look back. But he thought about the careful look all the way across the forge floor, and about the word *Wrens* said aloud in a room where nobody had any reason to say it, and he thought that the Duke was not nearly as stupid as he liked people to believe.
+Eden went. He did not look back. But he thought about the careful look all the way across the forge floor, and he thought that the Duke was not nearly as stupid as he liked people to believe.
 
 * * *
 
-The forge was loud. It was always loud. The bellows breathed in long slow pulls, and the fire in the hearth roared up white and gold whenever the air came through it, and the hammer on the anvil rang out every few breaths with a sound that went right through the wall and into the stones of the street. Eden had grown up with that sound. He had not heard it, really heard it, for almost a year.
+The forge was loud. It was always loud. The bellows breathed in long slow pulls, and the fire in the hearth roared up white and yellow whenever the air came through it, and the hammer on the anvil rang out every few breaths with a sound that went right through the wall and into the stones of the street. Eden had grown up with that sound. He had not heard it, really heard it, for almost a year.
 
 Wystan stood at the anvil in a leather apron scorched brown at the knees. His arms were thick and corded and marked with old burns that had healed white. His hair was long, and gray at the temples, and tied back with a strip of red cloth that had been red once. He did not look at the Duke when he spoke. He looked at the axe, and at the glowing iron, and at the small bright places in the hearth where the heat was steadiest.
 
@@ -63,9 +65,9 @@ Eden crossed the forge floor with the flux pot in both hands, carefully, the way
 
 "Hold it there," said Wystan, and put the axe into his hands, the crack facing up.
 
-The axe was heavier than it looked. Eden felt the weight settle into his wrists and then his forearms, and he tightened his grip without thinking about it, the way he would have on a sword.
+The axe was heavier than it looked. Eden felt the weight settle into his wrists and then his forearms, and he tightened his grip without thinking about it, as he would have on a sword.
 
-"Good," said Wystan. "Not like that. Like a man holding a child who might wriggle."
+"Good," said Wystan. "Not like that. Hold it as if it were a child who might wriggle."
 
 "That is not a helpful instruction."
 
@@ -75,7 +77,7 @@ The axe was heavier than it looked. Eden felt the weight settle into his wrists 
 
 The Duke made a small sound in the doorway, half cough and half laugh. Wystan ignored him.
 
-The rod went into the crack. The flux hissed and smoked and gave off a sharp, sweet smell that caught at the back of Eden's throat. He held the axe steady. He did not look at the Duke, or at the fire, or at the bright gold light spreading through the iron like water through sand. He looked at the crack.
+The rod went into the crack. The flux hissed and smoked and gave off a sharp, sweet smell that caught at the back of Eden's throat. He held the axe steady. He did not look at the Duke, or at the fire, or at the bright yellow light spreading through the iron like water through sand. He looked at the crack.
 
 "Steady," said Wystan. "Steady. Now give it the heat."
 
@@ -87,17 +89,17 @@ They put the axe back in the hearth. The iron glowed. It went from dull red to o
 
 The hammer rang, once and then again.
 
-It was not the hammer Eden had expected. It was lighter, quicker, a sharp bright tap that set the iron singing. Wystan worked the edge slowly, turning the axe a fraction at a time on the anvil, letting each blow fall exactly where the last one had landed. The crack closed under the hammer like a mouth closing on a word. The steel shivered, then went still.
+It was not the hammer Eden had expected. It was lighter and quicker, a sharp bright tap that set the iron singing. Wystan worked the edge slowly, turning the axe a fraction at a time on the anvil, letting each blow fall exactly where the last one had landed. The crack closed under the hammer, slowly, as a mouth closes on a word. The steel shivered, then went still.
 
 "There," said Wystan, after a long while. He lifted the axe and turned it under the lamp. "Look at that."
 
 The Duke leaned forward. His spectacles slipped off his nose and he caught them with one hand and did not put them back.
 
-The crack was gone. Where it had been there was a thin, bright seam, no wider than a hair, running along the grain. It caught the light like a line of gold wire laid into the iron.
+The crack was gone. Where it had been there was a thin, bright seam, no wider than a hair, running along the grain. It caught the light like a thread of fine wire laid into the iron.
 
-"The gold is in there now," said Wystan. "It holds better than the steel did. That is the trick of the Hearth. Anybody can make an axe. Only a few of us can make one that remembers it was broken."
+"The Hearth's metal is in there now," said Wystan. "It holds better than the steel did. That is the trick of the Hearth. Anybody can make an axe. Only a few of us can make one that remembers it was broken."
 
-"That is beautiful," said the Duke, quite sincerely.
+"That is beautiful," said the Duke, quite sincerely. He looked at the seam for a while, the way a man looks at a thing he has been told he cannot afford, and then he laughed again, more quietly this time.
 
 "It is an axe," said Wystan. "Do not let it go to your head. You will want it back in a year, and I will tell you it cannot be mended a second time, and you will argue with me, and then you will come back and beg."
 
@@ -127,8 +129,8 @@ Wystan nodded slowly. He did not move for a moment. Then he picked up the hammer
 
 "Then she is still alive," he said. "Which is what I wanted to know."
 
-He did not say anything else. He went back to the hearth and fed the coals, and the bellows breathed in long slow pulls, and the fire in the grate roared up gold and white. Eden stood by the door with his wet face and his bandaged hand, and listened to the hammer that was not yet ringing.
+He did not say anything else. He went back to the hearth and fed the coals, and the bellows breathed in long slow pulls, and the fire in the grate roared up yellow and white. Eden stood by the door with his wet face and his bandaged hand, and listened to the hammer that was not yet ringing.
 
-Outside, the evening came on over the hills. The Duke's footsteps went away down the street, unhurried and a little pompous. Somewhere a dog barked, and a bell rang for supper, and the smoke from the forge chimney drifted gold over the roofs of Kettlewick.
+Outside, the evening came on over the hills. The Duke's footsteps went away down the street, unhurried and a little pompous. Somewhere a dog barked, and a bell rang for supper, and the smoke from the forge chimney drifted yellow over the roofs of Kettlewick.
 
 Eden found that he was smiling, which he had not expected, and that he could not stop.

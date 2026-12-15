@@ -12,9 +12,8 @@
   - the Duke because Wystan talks about Liora; without: the comic beat has no target
   - Eden because it is his home; without: the comedy has no witness
 - Props:
-  - The Duke's cracked axe because it is the job; without: the forge has no work
-  - The gold hammer mark because the forge stamps its work; without: the forge has no sign
-  - The toasting cups because the men will drink; without: the scene has no drink
+  - The axe because it is the job; without: the forge has no work
+  - The flux pot because the mend needs it; without: the repair has no method
 - Machine: the Gold Hearth: the axe is mended in front of the Duke
 - Chain: Wystan presses the Duke -> the axe is shown -> the Duke is flustered -> Wystan asks about Liora -> the axe is mended
 - Dialogue: Wystan's pressing

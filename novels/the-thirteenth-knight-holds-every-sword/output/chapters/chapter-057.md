@@ -22,7 +22,7 @@ Across the room, the Committee's clerk looked up from his ledger. Eden saw him g
 
 The Registry's envoy came at the second bell. His name was Caddock, and he was the man who had brought the first provisional letter to the Committee earlier this year, the one with the thirty-day hold and the seven-day answer. He had the same dry, careful face as before, and the same gray gloves, which he did not take off to shake hands.
 
-"Miss Lysette Hollen," he said. "Mr. Argentine. You have had our objection."
+"Miss Lysette Hollen," he said. "Eden. You have had our objection."
 
 "We have," said Lysette.
 
@@ -76,7 +76,7 @@ Eden stood up so fast that his chair scraped the floor. "Rowan is alive."
 
 "Then we stop the rule."
 
-"We amend it," said Lysette, "so that the card is protected, and the Registry cannot argue that the missing do not count." She picked up her pen. Her hand was perfectly steady. "Mr. Argentine, you are going to tell me the wording is weak. Tell me now, while there is still time to make it strong."
+"We amend it," said Lysette, "so that the card is protected, and the Registry cannot argue that the missing do not count." She picked up her pen. Her hand was perfectly steady. "Eden, you are going to tell me the wording is weak. Tell me now, while there is still time to make it strong."
 
 Eden did not tell her. He took the pen from her hand, without asking, and bent over the draft, and wrote the new line in the margin in his own small, plain hand.
 

@@ -52,7 +52,7 @@ Lysette had stopped arguing then. She had not started again.
 
 Now Hesk was waiting at the far end of the corridor, by the door with the brass plate, with his spectacles pushed up on his forehead and the wolf box in his hands. He did not look pleased.
 
-"Mr. Argentine," he said, and his voice was dry and precise. "I am informed that you have a second item. A key. The Committee's rule on keys is quite explicit."
+"Eden," he said, and his voice was dry and precise. "I am informed that you have a second item. A key. The Committee's rule on keys is quite explicit."
 
 "It is my key," said Eden.
 
@@ -66,7 +66,7 @@ Eden's jaw tightened, very slightly. He did not reach for his coat. He did not m
 
 "The card stays with me," he said.
 
-"Mr. Argentine—"
+"Eden—"
 
 "It stays with me," said Eden, and his voice was no louder than before, but Hesk stopped talking as if a door had shut in the middle of his sentence.
 

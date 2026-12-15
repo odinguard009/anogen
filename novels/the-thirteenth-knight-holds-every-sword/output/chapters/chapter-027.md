@@ -84,7 +84,7 @@ Valerius was waiting at the foot of the main stair when the papers were collecte
 
 "Thank you, sir."
 
-"Do not thank me. It was not a compliment." He pushed off the banister. "Go home for the break, Argentine. Or Argentine's cousin, or whatever you are calling yourself this week."
+"Do not thank me. It was not a compliment." He pushed off the banister. "Go home for the break, Eden. Or your cousin, or whatever you are calling yourself this week."
 
 Eden did not answer. Valerius walked away up the stair, and he did not look back, and Eden realised he had just been warned.
 

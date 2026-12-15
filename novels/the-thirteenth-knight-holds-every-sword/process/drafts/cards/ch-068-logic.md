@@ -12,9 +12,9 @@
   - the headmaster's deputy Oswin Crane because the school protects its own; without: the rule has no opposition
   - Lysette because the rule covers them; without: the exception is never tested
 - Props:
-  - The school's student list because it is the test; without: the rule has no students
-  - The rule's text because it binds the school; without: the exception has no limit
-  - The Ashen forger's copy of a hand because it shows the forger's copy; without: the threat has no hand
+  - The Year Five box because the cards sit in it; without: the rule has no cards to hold
+  - The rule because it binds the school; without: the exception has no limit
+  - The hand because the forger copies it; without: the threat has no hand
 - Machine: school custody: a rule applies to the school too
 - Chain: Eden reads the rule -> Oswin asks for an exception -> Lysette checks the list -> the copied hand is found -> the exception is refused
 - Dialogue: the exception request

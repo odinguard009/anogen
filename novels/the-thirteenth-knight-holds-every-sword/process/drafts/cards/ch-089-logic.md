@@ -12,9 +12,9 @@
   - Ambrose Kell because the loophole is open; without: the market has no move
   - the Assembly's clerk because the protocol passes; without: the result has no record
 - Props:
-  - The passed protocol because it is the result; without: the vote is unfinished
-  - The bought card because Kell paid for it; without: the loophole is an idea
-  - The border ledger because it records the crossing; without: the purchase has no proof
+  - The ledger because it holds the sale; without: the vote is unfinished
+  - The card because Kell paid for it; without: the loophole is an idea
+  - The seal because it marks the docket; without: the purchase has no proof
 - Machine: a passed protocol with a bought card
 - Chain: the vote closes -> Kell buys the card -> Lysette reads the ledger -> the clerk records the passage -> the docket must go to the Assembly
 - Dialogue: Lysette's reading of the ledger

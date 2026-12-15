@@ -1256,3 +1256,9 @@ Kind: RECORD | Owns: findings of the full read of chapters 1-57 against the bibl
 - Ruth Bannick (fish stall, chapter 49-62) keeps her name; the chapter 62 "widow" wording is restored.
 - Chapter 61: the gig is now a motor car (characters.md: Kettlewick is an hour by motor car from Silverfell). "Cart" and "gig" are not used.
 - Chapter 63: the Crown file says Hanna Lowe left her post; the river report is unfiled in the Commissioner's drawer (decisions for chapter 51 thread).
+
+## 2026-12-16 Canon fix: Liora is dead (ch 83, ch 84 records)
+- Found: ch 83 had Wystan ask "Have you heard from her?" and say "Then she is still alive". The bible (characters.md: Liora, dead, died sealing Eden) and knowledge.md (Wystan knows she died at the bridge) make that a canon error.
+- Fixed by hand in output/chapters/chapter-083.md: Wystan asks "Do you still think of her?"; Eden answers "Every day"; Wystan answers "Then she is still in the forge, in the way that counts."
+- Ch 84 was checked: its memory of Liora uses past tense only (the first cup, "still here" as her habit). No change needed. The summary record lines for ch 83 and 84 were corrected to match.
+- Ch 88 vote and ch 89 border ledger keep the planned facts: the protocol passed 31 to 30 with the border clause out (ch 88); the Lanternhouse bought Ruth's father's card for forty silver on the afternoon of the vote (ch 89).

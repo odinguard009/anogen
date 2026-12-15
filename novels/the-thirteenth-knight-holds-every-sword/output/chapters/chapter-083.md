@@ -119,15 +119,15 @@ Eden went to the trough by the back door and put his face into the cold water. I
 
 When he came back, Wystan was alone at the anvil.
 
-"Have you heard from her?" asked Wystan, without turning round.
+"Do you still think of her?" asked Wystan, without turning round.
 
 Eden did not pretend he did not know who was meant. There was only one *her* that Wystan asked about in that voice.
 
-"No," said Eden. "Not since spring."
+"Every day," said Eden.
 
 Wystan nodded slowly. He did not move for a moment. Then he picked up the hammer and turned it in his hand, testing the weight, and set it down again.
 
-"Then she is still alive," he said. "Which is what I wanted to know."
+"Then she is still in the forge," he said, "in the way that counts. Which is what I wanted to know."
 
 He did not say anything else. He went back to the hearth and fed the coals, and the bellows breathed in long slow pulls, and the fire in the grate roared up yellow and white. Eden stood by the door with his wet face and his bandaged hand, and listened to the hammer that was not yet ringing.
 

@@ -28443,6 +28443,73 @@
     "Ashgrove"
    ],
    "links": []
+  },
+  {
+   "id": "CHR-222",
+   "cat": "tokoh",
+   "text": "Caddock, the Registry envoy who brings the Committee its provisional letters and refuses to take off his gray gloves (arc 2)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 57",
+   "terms": [
+    "Caddock",
+    "Registry",
+    "Committee"
+   ],
+   "links": []
+  },
+  {
+   "id": "GEO-043",
+   "cat": "geografi",
+   "text": "Pewter Row, a lower-city street with a hat shop where the hatbox card was returned to Seraphine (arc 2)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 58",
+   "terms": [
+    "Pewter Row",
+    "Seraphine"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-223",
+   "cat": "tokoh",
+   "text": "Dorric Halden, a dead Kettlewick garrison sergeant; his helm and gauntlets carry a thread that makes wearers take on his name and walk like him (arc 2)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 61",
+   "terms": [
+    "Dorric Halden",
+    "Kettlewick"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-224",
+   "cat": "tokoh",
+   "text": "Aldin, Dorric Halden's heir, who refuses his father's gear in the village of Dorrin (arc 2)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 61",
+   "terms": [
+    "Aldin",
+    "Dorric Halden",
+    "Dorrin"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-225",
+   "cat": "tokoh",
+   "text": "Ruth Bannick, a fish-stall seller whose father's house claim the Lanternhouse offered to buy (arc 2)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 62",
+   "terms": [
+    "Ruth Bannick",
+    "Lanternhouse"
+   ],
+   "links": []
   }
  ],
  "arc_starts": [
@@ -28579,5 +28646,5 @@
    "knows": ""
   }
  ],
- "last_pass": 50
+ "last_pass": 60
 }

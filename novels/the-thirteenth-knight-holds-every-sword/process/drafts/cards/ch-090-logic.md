@@ -9,12 +9,12 @@
 - Camera: Eden
 - Present:
   - Eden because the arc's law is done; without: the docket stays unclosed
-  - Lysette because the absent owner's instructions are in it; without: the second case stays open
-  - the family of the Dunning house because the first case closes; without: the first case has no close
+  - Lysette because the letter is in it; without: the second case stays open
+  - Ruth and her family because the first case closes; without: the first case has no close
 - Props:
-  - The docket because the Assembly takes it; without: the arc has no next step
-  - The absent owner's instructions because they close the missing owner's file; without: the second case has no close
-  - The Dunning house key because the family receives it; without: the first case has no close
+  - The box because the family keeps it; without: the first case has no proof
+  - The lining because the box keeps it; without: the second case has no close
+  - The box because it holds the card; without: the first case has no close
 - Machine: the docket is taken by the Assembly
 - Chain: Eden hands the docket over -> Lysette closes the second file -> the family receives the house key -> the flags fall
 - Dialogue: the hand-over

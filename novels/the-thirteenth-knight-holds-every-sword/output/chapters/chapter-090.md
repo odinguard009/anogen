@@ -1,8 +1,8 @@
 # Chapter 90: Docket
 
-On Saturday morning the rain had gone, and the Verandel square was washed clean and smelled of wet stone and bread.
+On Saturday morning the rain had gone, and the Verandel square was washed clean and smelled of wet stone and bread. Eden came down the steps of the Registry with the shared ledger under his arm and his coat open at the throat, because the sun was already warm on his back and there was nothing in the sky but a few thin white clouds moving slowly east over the rooftops. He had slept for nine hours.
 
-Eden came down the steps of the Registry with the shared ledger under his arm and his coat open at the throat, because the sun was already warm on his back and there was nothing in the sky but a few thin white clouds moving slowly east over the rooftops. He had slept for nine hours. He had not done that since the spring. He felt strange and light and a little foolish, like a boy who had been told the exam results were posted and had found, to his surprise, that he had passed. Lysette was waiting at the bottom of the steps with two cups of coffee and a paper bag of rolls.
+He had not done that since the spring. He felt strange and light and a little foolish, like a boy who had been told the exam results were posted and had found, to his surprise, that he had passed. Lysette was waiting at the bottom of the steps with two cups of coffee and a paper bag of rolls.
 
 "You are late," she said.
 
@@ -18,9 +18,9 @@ Eden came down the steps of the Registry with the shared ledger under his arm an
 
 * * *
 
-They walked down the old lane toward the river, past the chandler's shop with its striped awning and the bakery where the morning loaves came out in long gold rows, and then along the wall of the lower market, where the fish stalls were already open and the shouting had begun again, cheerful and loud, the way it always did after a wet night.
+They walked down the old lane toward the river, past the chandler's shop with its striped awning and the bakery where the morning loaves came out in long golden rows, and then along the wall of the lower market, where the fish stalls were already open and the shouting had begun again, cheerful and loud, the way it always did after a wet night. Ruth Bannick had her stall under the same green awning.
 
-Ruth Bannick had her stall under the same green awning. She was selling cockles, and the little girl was sitting on the crate at her feet with a bowl of bread and milk, eating with great determination and very little care. When she saw Lysette she stood up, wiping her hands on her apron, and her face went through a quick, guarded series of expressions before it settled on something that was almost a smile.
+She was selling cockles, and the little girl was sitting on the crate at her feet with a bowl of bread and milk, eating with great determination and very little care. When she saw Lysette she stood up, wiping her hands on her apron, and her face went through a quick, guarded series of expressions before it settled on something that was almost a smile.
 
 "You came back," she said.
 

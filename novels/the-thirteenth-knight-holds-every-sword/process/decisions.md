@@ -1252,3 +1252,7 @@ Kind: RECORD | Owns: findings of the full read of chapters 1-57 against the bibl
 - Eden enters on his own as a place on the Committee's bench, not as a Squad Nine duelist. He wins round one and round two, and meets Valerius in the final on Fri 26 Mar (chapter 66), where he yields.
 - Valerius is in the first round's bracket above Eden, wins his rounds, and is in the final against Eden.
 - Felix is not in the final and is never Valerius's replacement. Chapter 60 is corrected to say so.
+- 2026-12-16 canon fixes: Eden's house name Argentine must not appear on the page before the arc 3 reveal. Chapters 27, 56 and 57 used it and now say Wren or Eden. appearance-guard.json blocks the word (rule added). Chapter 68 uses Eden and Wren only.
+- Ruth Bannick (fish stall, chapter 49-62) keeps her name; the chapter 62 "widow" wording is restored.
+- Chapter 61: the gig is now a motor car (characters.md: Kettlewick is an hour by motor car from Silverfell). "Cart" and "gig" are not used.
+- Chapter 63: the Crown file says Hanna Lowe left her post; the river report is unfiled in the Commissioner's drawer (decisions for chapter 51 thread).

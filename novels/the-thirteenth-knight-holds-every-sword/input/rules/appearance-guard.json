@@ -71,6 +71,10 @@
     {
       "pattern": "\\bKing Theodric\\b[^\\n]{0,120}\\b(sixty|old wood|thin grey hair|tall, spare)\\b",
       "message": "King Theodric IV is 49, broad, dark hair gray at the temples (bible/appearance.md 28)."
+    },
+    {
+      "pattern": "\\bArgentine\\b",
+      "message": "Eden's house name Argentine is hidden until the arc 3 reveal (reveal-guard argentine_heir); use Eden or Wren on the page."
     }
   ]
 }

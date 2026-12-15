@@ -3110,9 +3110,9 @@
    "id": "FAC-029",
    "cat": "faksi",
    "text": "Order of the Balance (posted in the Crown Police) | a seal with a balance | \"What is sealed is true\" | gold",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/groups.md > Order identities (name | emblem | motto | livery)",
+   "source": "ch 68",
    "terms": [
     "Order",
     "Balance",
@@ -8167,9 +8167,9 @@
    "id": "POL-075",
    "cat": "politik",
    "text": "Third awakening (main circle only; owner order 2026-12-14): the last state on the ladder, after the second awakening, for the main circle only (Eden, Lysette, Rowan, Clara, Valerius, Felix, Seraphine, Ishani, and the three newcomers). One new change; the person's Law stays; an extended chant and a visible sign. Masters have no third awakening. Placement (Planner, 2026-12-15): arc 13 Valerius and Ishani;",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/systems.md > Growth ladder for every main character (owner orde",
+   "source": "ch 66",
    "terms": [
     "Third",
     "Rowan",
@@ -14443,9 +14443,9 @@
    "id": "MON-134",
    "cat": "monster",
    "text": "Aurelune, the Gardener. Beginning. Made the first garden; left a seed \"for when an ending and a keeping agree\". Will: Lysette Hollen (dormant).",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/creatures.md > The Ten (domain; what they made; where body and wi",
+   "source": "ch 68",
    "terms": [
     "Aurelune",
     "Gardener",
@@ -20875,9 +20875,9 @@
    "id": "CHR-135",
    "cat": "tokoh",
    "text": "Strent: an honest vice-headmaster; knows nothing of the Hush; his hand is copied on the false call papers by an Ashen forger (reveal arc 2).",
-   "status": "RAHASIA",
+   "status": "KANON",
    "earliest": 2,
-   "source": "bible/secrets.md > Who suspects what (arc 1; the live state is proces",
+   "source": "ch 68",
    "terms": [
     "Strent",
     "Hush",
@@ -28646,5 +28646,5 @@
    "knows": ""
   }
  ],
- "last_pass": 60
+ "last_pass": 70
 }

@@ -1,8 +1,7 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## After chapter 4 (Wed 4 Nov, night)
-- Chapters 1-4 are written. Arc 1 has 40 chapters left.
-- Lysette has Clara's copied yes slip and Pella's roll-book page. She believes one copyist made both.
-- Eden suspects the duty sheet's night supervisor initials point to the exchange, and he has not told anyone.
-- Felix has his locker board; the locker card and seal word are now shown on the page.
+## After chapter 5 (Fri 6 Nov, dawn)
+- Chapters 1-5 are written. Arc 1 has 39 chapters left.
+- Lysette has seen the clerk copy Clara's slip in a Witness replay. She has the copy and the receipt with the clerk's hand. The clerk knows Lysette is watching.
+- Strent signed the receipt without suspecting the clerk. He does not know what Lysette found.

@@ -3,11 +3,11 @@
 For ANY AI (Claude, GPT, Gemini, DeepSeek, Haiku, small or large). Read this page first, then `input/style/style-pack.md` (the locked style source). If a file disagrees with the style pack, the style pack wins. The owner is not a coder; chat to him in his chat language (engine/owner.json), short. The story is written in the novel's story language (brief.md `story_language`); this guide is written for English, and for another language you apply the same craft principles in that language (the English word lists and checks do not apply).
 
 ## What the owner wants
-A story that is **very easy and fast to read** (A1-A2 English; B1 is already too hard), with the pace of a popular web novel: short paragraphs, clear reactions, no puzzles. Exciting plot, simple language. READER FIRST (owner order 2026-12-10): easy words are not enough; the reader always knows what the hero notices, wants and plans, can draw each scene after its first paragraph, and enjoys watching the hero's plan work while others misread it (the novel's style pack, sections 1, 2 and 2b).
+A story that is **very easy and fast to read** (A1-A2 English; B1 is already too hard), with the pace of a popular web novel: connected paragraphs (not one-line drips), clear reactions, no puzzles. Exciting plot, simple language. READER FIRST (owner order 2026-12-10): easy words are not enough; the reader always knows what the hero notices, wants and plans, can draw each scene after its first paragraph, and enjoys watching the hero's plan work while others misread it (the novel's style pack, sections 1, 2 and 2b).
 
 ## The 10 rules (full text: style-pack.md)
-1. Paragraphs: 1-2 sentences. One reaction = one paragraph. A short line carries a thought, a reaction, a reason or a turn, never silence; never stack four fragments.
-2. Sentences: mostly 8-12 words. Join a cause and its effect with but, so, because, then. Add very short ones (2-5 words) for impact. One longer sentence (up to 20 words) may explain one idea.
+1. Paragraphs (owner order 2026-12-15, no staccato): 3-5 connected sentences around one moment; a one-sentence paragraph only for a real turn (at most a quarter of the narration paragraphs), never three in a row. A short line carries a thought, a reaction, a reason or a turn, never silence; never stack fragments.
+2. Sentences: mostly 10-16 words, varied on purpose. Join a cause and its effect with but, so, because, as, then. Very short ones (2-5 words) are for impact only, never three in a row. A longer sentence (up to 22 words) may carry a cause and its result.
 3. NEVER cut a sentence in the middle. NEVER put a period inside a sentence. Never fix length by splitting with a script.
 4. Everyday words only. Explain a new word in the same sentence. No idioms.
 5. The hero THINKS on the page in short plain lines (what he notices, wants, plans; a dry joke), and the narrator may add a plain remark whenever it helps. No clever or poetic lines.

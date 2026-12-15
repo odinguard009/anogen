@@ -20,4 +20,5 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Quiet-life scenes:** A field wedding of minor characters; Felix's confession.
 - **Romance state:** Felix-Seraphine confess; Eden-Lysette close and careful.
 - **Unbinds (kits.md):** Ishani (Ilm).
+- **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** Hierarchs eat names and memory; a captured Hierarch's name-book shows why the Hush needs names. A Spinewright master identifies Zerphinia that the Hush has stained.
 - **Exit (why the next arc follows):** Only Sepiroth's records explain the network.

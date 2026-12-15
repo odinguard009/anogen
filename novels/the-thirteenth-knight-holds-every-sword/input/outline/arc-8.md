@@ -7,7 +7,7 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Antagonist objective, information and limits:** Veils target witnesses, registrars, adjutants and family go-betweens (B1: identity theft kills the original; no tether/pull-back). Clara is NOT a Veil victim and does not die (owner 2026-12-13). The Hush is testing response times.
 - **Eden's objective and misbelief:** Find the Veils without becoming the danger; he makes a false inference that hurts an innocent and corrects it publicly.
 - **Lysette's own objective:** Her Witness shows events, not inner identity; she cannot prove who someone is alone.
-- **Cast and relationship work:** Seraphine's identity crisis (Vael); Rowan and Clara under pressure; Felix keeps the squad together. (Clara remains alive/not a Veil victim, owner 2026-12-13.)
+- **Cast and relationship work:** Seraphine's identity crisis (Vael); Rowan and Clara under pressure; Felix keeps the squad together; Ombrevar opens (systems 15e). (Clara remains alive/not a Veil victim, owner 2026-12-13.)
 - **Causal beats:**
   1. The witness's ordinary life before the face is taken.
   2. Clara is targeted by danger but survives and is not taken by a Veil (owner 2026-12-13; B1 means identity theft would kill original).
@@ -19,5 +19,6 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Clues planted and paid:** Plants: Kaurveth's host hinted. Pays: arc 7's witness. (Clara not a Veil victim; no Myrrhen-in-Clara thread, owner 2026-12-13.)
 - **Quiet-life scenes:** Rowan's empty kitchen; Lysette and Eden on the roof at night.
 - **Romance state:** Rowan-Clara apart; Eden-Lysette hurt each other once and repair by changed action.
-- **Unbinds (kits.md):** Seraphine (Vael).
+- **Unbinds (kits.md):** Seraphine (Vael), Irina (Ulva): the ground contradicts a friend's story at a hearing (it shows bodies, never faces, so it is not a Veil test).
+- **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** A middle-name test is shown as private trust, not a public check. Eden's [Hearth] plant is a habit, not a vision: at a doorway or a choice he always steps aside so the other person decides first, and he cannot say why (never named).
 - **Exit (why the next arc follows):** The attack was a test; infrastructure is next.

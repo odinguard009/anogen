@@ -16,9 +16,9 @@ import cast_check
 import rhythm_check
 from common import RECORDS, ROOT, write
 
-WEIGHT = {"N13": 1, "short paragraphs": 6, "duplicate": 4, "loop": 5, "double ending": 8, "tic": 2, "floor": 1, "lowercase start": 2,
+WEIGHT = {"N13": 1, "short paragraphs": 6, "one-sentence paragraphs": 6, "staccato": 5, "duplicate": 4, "loop": 5, "double ending": 8, "tic": 2, "floor": 1, "lowercase start": 2,
           "ending": 4, "hook": 3, "calendar": 5, "unknown name": 2}
-STYLE_KEYS = ("short paragraphs", "duplicate", "loop", "double ending", "tic", "floor", "lowercase start", "ending")
+STYLE_KEYS = ("short paragraphs", "one-sentence paragraphs", "staccato", "duplicate", "loop", "double ending", "tic", "floor", "lowercase start", "ending")
 
 
 def kind(msg):

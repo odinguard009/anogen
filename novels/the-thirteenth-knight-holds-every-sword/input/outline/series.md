@@ -39,10 +39,11 @@ Spine question: can a world keep the names, debts and duties of its dead and mis
 | Valerius | rule by law | a lawful order is always right | a king who binds himself by law; Ishani's husband |
 | Seraphine | be liked and free | her act is all she is | Assembly Speaker; her jokes tell the truth |
 | Ishani (from arc 3) | sleep and be free of her host | dreams are hers alone | shares dreams by consent; a scholar of the Hush |
+| Ren, Sigrun, Irina (newcomers, from arc 3) | to be of use to the circle | each carries one stubborn truth (Ren the honest cut, Sigrun the held wall, Irina the true ground) | each stands in the circle by choice, third awakening in arcs 14-15 |
 | Okoru, Hildegard, Ysolde, the Duke, the king | duty in their posts | each trusts the post more than the person | each hands a post on to someone trained |
 
 ## Romance tracks (rules: bible/relationships.md; stages: modules/romance/romance-plan.md)
-Eden-Lysette: met arc 1, friends with friction arcs 2-6 (rupture in arc 3), trust under pressure arcs 7-10, confession arc 12, engagement arc 13, wedding arc 16. Rowan-Clara: arc 1 Ball, apart in arc 8 (Clara's face taken), back in arc 12, wedding arc 16. Felix-Seraphine: arc 1 slow, lost at sea arc 9, confession arc 10-11, wedding arc 16. Valerius-Ishani: meet arc 3, rivals to partners, wedding arc 16.
+Eden-Lysette: met arc 1, friends with friction arcs 2-6 (rupture in arc 3), trust under pressure arcs 7-10, confession arc 12, engagement arc 13, wedding arc 16. Rowan-Clara: arc 1 Ball, apart in arc 8 (Clara targeted but not taken), back in arc 12, wedding arc 16. Felix-Seraphine: arc 1 slow, lost at sea arc 9, confession arc 10-11, wedding arc 16. Valerius-Ishani: meet arc 3, rivals to partners, wedding arc 16.
 
 ## Set pieces (one or more per arc; owner order 2026-12-02)
 1 the Ball and the Mawgate Night. 2 the Founders' Day parade. 3 the sealed Assembly hall. 4 the frozen cache. 5 the false-order exercise. 6 the Aster workshop fire. 7 a small flood. 8 the face in the courtroom. 9 the drained strait. 10 the seven-front map. 11 the Vault floors. 12 the Wound's record. 13 the signing under attack. 14 the Long Day and [Vault Rain]. 15 the Last Door. 16 the Pillars' farewell and the weddings.

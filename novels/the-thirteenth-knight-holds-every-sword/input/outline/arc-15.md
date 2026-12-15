@@ -21,4 +21,5 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Quiet-life scenes:** None inside the campaign; the last night before.
 - **Romance state:** Partners under command; she decides as much as he does.
 - **Unbinds (kits.md):** None new. Third awakening: Eden (Eclipse Sovereign), beat 3. Also Sigrun and Lysette (both beat 4, allies act independently; Eden has beat 3 alone). With arcs 13 and 14 this places all eleven circle members' third awakenings; arc 16 has none.
+- **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** Eclipse Sovereign (beat 3) and [Hearth] (beat 5) are Eden's two new powers in the arc; Aiwa's name-keeping is revealed here (reveal-guard aiwa_planet).
 - **Exit (why the next arc follows):** The war is over; the living world must be repaired.

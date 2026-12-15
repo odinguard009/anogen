@@ -7,7 +7,7 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Antagonist objective, information and limits:** A Hushborn front probes the Southern Wall where a frontier regiment's cache is frozen after its commander vanished (a Veil wore him for a week, then dropped the face). The Hush wants the line to break while lawyers argue; a hostile faction (the Iron Faction's officers) tries to force an illegal unlock and frames the recovery team.
 - **Eden's objective and misbelief:** Serve as a posted knight with wages, leave and a chain of command; protect civilians while lawful temporary custody is negotiated; learn to give orders others carry out.
 - **Lysette's own objective:** Crown Police inquiry officer on the case; she must make the custodian and the field commander cooperate under pressure.
-- **Cast and relationship work:** Rowan's Sunwall Spear Guard holds a retreat (Tirra); Clara's field hospital at triage (Ressa); Valerius learns command is not only orders; Felix's first independent search. Sefa opens (systems 15e).
+- **Cast and relationship work:** Rowan's Sunwall Spear Guard holds a retreat (Tirra); Clara's field hospital at triage (Ressa); Valerius learns command is not only orders; Felix's first independent search; Eden tells Felix the truth in private. Sefa opens (systems 15e).
 - **Causal beats:**
   1. Postings, mentors outside the group, the first pay and the first loss.
   2. A regiment's cache locked by Missing Custody; Field Custodian rules tested.
@@ -15,10 +15,11 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
   4. The illegal unlock attempt and the frame-up.
   5. Rowan's retreat: the shield line holds for the people behind it (Tirra).
   6. Clara's rescue she cannot do alone (Ressa).
-  7. A costly compromise: the regiment saved, one relic stays sealed; an after-action review changes field procedure.
+  7. A costly compromise: Lord Marshal Gideon Valdis dies holding the frontier gate and passes the line to Valerius; the regiment is saved, one relic stays sealed; an after-action review changes field procedure.
 - **Cost and aftermath:** A town lost; Rowan's reputation for caution argued in the press; Clara's exhaustion.
 - **Clues planted and paid:** Plants: Volkhovar's doctrine of custody; the vanished commander's soul-name in a Volkhovar file. Pays: the arc 2 loophole.
 - **Quiet-life scenes:** Leave in Solmarch; the rooftop garden in summer; letters between postings.
 - **Romance state:** Eden-Lysette repair through work; Rowan-Clara grow closer; Felix-Seraphine letters.
-- **Unbinds (kits.md):** Rowan (Tirra), Clara (Ressa).
+- **Unbinds (kits.md):** Rowan (Tirra), Clara (Ressa). Ren's Flicker (his Tenet Quietsteel shows its Law).
+- **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** Cards fail near the Pale (already in beat 3): the unit draws its kit from the field chest before it enters. A Spinewright journeyman repairs plate at the frontier cache. Rowan's and Clara's Unbind scenes each recall their own fever night in one line; Clara's triage shows she feels the ground as well as the wound (the plant for arc 12).
 - **Exit (why the next arc follows):** The case file points to Volkhovar's elite custody doctrine.

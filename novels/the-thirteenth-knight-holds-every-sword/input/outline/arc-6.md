@@ -20,5 +20,6 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Clues planted and paid:** Plants: Liora's four-note mark; the dream Vault's locked floor. Pays: arc 5's archive.
 - **Quiet-life scenes:** Silverfell; the Duke and Eden on the lake.
 - **Romance state:** Eden-Lysette closer through honest limits; Lysette now plainly over Rowan.
-- **Unbinds (kits.md):** The Duke (Durn), Felix (Vant).
+- **Unbinds (kits.md):** The Duke (Durn), Felix (Vant). Sigrun's Flicker (Winter Wall holds at the workshop fire).
+- **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** The maker's workshops: Liora trained with a Spinewright master; a forge-grain smith repairs the Duke's plate before Durn. Plant: Spinewrights keep their own old name-book.
 - **Exit (why the next arc follows):** The route to the deep Vault needs a living Keeper's consent.

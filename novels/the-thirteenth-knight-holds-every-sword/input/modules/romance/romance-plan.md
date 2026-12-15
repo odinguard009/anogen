@@ -32,8 +32,8 @@ Owner design kept: Eden cannot feel at the start; Lysette loves Rowan first, unr
 ## 5. Rowan and Clara (their own track)
 - R0 (arc 1): the Ball invitation (ch 2), the dance, the honest talk on the storm watch (ch 39); Clara challenges his habit of carrying everyone.
 - R1 (arcs 2-7): steady; she is not only protected.
-- R2 (arc 8): her face is taken; he does not stop looking.
-- R3 (arc 12): she is pulled back; they confess; wedding (arc 16).
+- R2 (arc 8): a Veil targets her and fails; they strain apart; he does not stop looking.
+- R3 (arc 12): Myrrhen speaks through her once and she is herself again; they confess; wedding (arc 16).
 
 ## 6. Valerius and Ishani
 - V0 meet (arc 3, the Assembly): rivals over a memo.

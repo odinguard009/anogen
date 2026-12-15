@@ -22,7 +22,7 @@ Rebuild v5 (owner order 2026-12-13): reveals are placed by ARC. A chapter number
 | The Aster line is alive and dispersed | arc 2 (a licensed maker's joke), arc 5 (the archive) | arc 6 | arc 6 |
 | The Void Host sleeps in Eden | arc 4 | arc 9 (first waking) | arc 10 (public) |
 | Eden is Melsche's reincarnation | arc 6 | arc 11 | arc 12 |
-| Clara replaced by a Veil | arc 7 | arc 8 | arc 8; pulled back arc 12 |
+| Clara is targeted by a Veil but not taken (owner 2026-12-13; identity theft would kill the original) | arc 7 | arc 8 | arc 8 (survives, not taken); in arc 12 Myrrhen speaks through her once, as the mother-truth evidence |
 | Kaurveth's will is in Ambrose Kell | arc 2 (donor lists) | arc 10 | arc 13 |
 | Eden's own Tenet is [Hearth] (unread until the Wound) | none (everyone believes the twin-Tenet) | none | arc 15 (awakens), arc 16 (used) |
 | The planet is alive (Aiwa) | arc 1 (green grass out of season) | arc 12 (Myrrhen through Clara) | arc 15 (inside the Wound) |
@@ -60,10 +60,10 @@ The old twist ladders (by chapter) are archived (output/archive/superseded-2026-
 ## Planned deaths
 
 ### Deaths policy (reference)
-- The main circle never dies: Eden, Lysette, Felix, Valerius, Seraphine, Rowan, Clara, Kirana, Han, Ishani, Duke Aldous, the Argentine household (Bertram, Greta, Pim, Odessa, Hammond), King Theodric, Ysolde, Ostwald, Okoru. They grow instead.
+- The main circle never dies: Eden, Lysette, Felix, Valerius, Seraphine, Rowan, Clara, Ren, Sigrun, Irina, Kirana, Han, Ishani, Duke Aldous, the Argentine household (Bertram, Greta, Pim, Odessa, Hammond), King Theodric, Ysolde, Ostwald, Okoru. They grow instead.
 - No death unless it carries clear meaning, is planted ahead, and is given a full scene of weight. Nameless soldiers die in war, but the narration notices them.
 - Tension comes from other costs: lost power, lost memory, broken trust, public cost, injury, strained bonds, tested principles.
-- "Feared dead but alive" is used once, fairly: Felix lost at sea and found (arc 9). Clara's Veil replacement is not a death: she is pulled back from the Hush (arc 12).
+- "Feared dead but alive" is used once, fairly: Felix lost at sea and found (arc 9). Clara is targeted in arc 8 but never replaced; she does not die.
 - Already dead before the story: Liora; Corentin Hollen (cannot be saved).
 
 #### Planned deaths (add only with a purpose line)

@@ -22,4 +22,5 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Quiet-life scenes:** A day at Silverfell after; the Duke hears the keepsake.
 - **Romance state:** Eden-Lysette: the last thing between them is his fear, not secrets.
 - **Unbinds (kits.md):** Eden (Evrin).
+- **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** In the dream Vault the Tutor shows Eden a door-frame of warm light he cannot open ("not yet"; no name, no explanation). Liora's letter mentions that Spinewrights helped her forge the lattice. Trained-use steps: Ren cuts a forged lock-seal on a Vault threshold; Irina reads the dream Vault's floor.
 - **Exit (why the next arc follows):** The Vault's records contradict the official history of the Wound.

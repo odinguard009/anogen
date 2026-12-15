@@ -15,7 +15,7 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 
 #### Planned first uses, arc 1 (from outline/arc-1.md)
 - Veil stage 2 (face splits, shadow ribbons, extra joints) | the Veil | ch 1 | plain "what you see" sentence | limit: clean light, middle name
-- Armor in one beat (unnamed black plate, gold seam) | the stranger | ch 1 | seen from Corby's view only; never named before ch 42 | limit: a heavy blow cracks a plate
+- Armor in one beat (unnamed black plate, gold seam) | the stranger | ch 1 | seen from Corby's view only; never named before the reveal chapter (ch 8) | limit: a heavy blow cracks a plate
 - A lance driven with aura through a Veil's core | the stranger | ch 1 | one action sentence | limit: must reach the core
 - Mana lamp at the alley mouth; clean light | world | ch 1 | one sentence | limit: ordinary lamps are not full white
 - Academy lance (issued, gray) | Eden | ch 11 | plain | limit: no wings, no tricks

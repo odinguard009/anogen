@@ -43,7 +43,7 @@ Kind: FACT | Owns: weapons, armor, objects, daily clothing | Not here: abilities
 
 Rule 1 (one detail and pattern): every named weapon and armor belongs to one user and has ONE visible detail that belongs to that user alone, plus the PATTERN (bible/equipment.md): base color or material, one accent pattern, one light or texture. First use: one plain "what you see" sentence during the action, then the name in brackets, then the plain phrase after.
 
-Rule 2 (storage belongs to the user; four categories in bible/systems.md: Void, Vault, Stillwater, Tenet or physical): every user keeps their gear in a way that fits who they are. No two users store gear the same way. The storage is shown on the page the first time the gear comes out, and does not change unless the chapter shows why.
+Rule 2 (storage belongs to the user; five categories: Void, Sepiroth Vault, Stillwater, Vault Card armory box, Tenet or physical; bible/systems.md): every user keeps their gear in a way that fits who they are. No two users store gear the same way. The storage is shown on the page the first time the gear comes out, and does not change unless the chapter shows why.
 
 Rule 3 (modern setting, 1980s level plus mana engineering): weapons are modern where the job allows it (mana-lock guns, a rifle, a submachine gun). Traditional blades and bows stay only where a character's canon needs them (Valerius's greatsword, Okoru's iron, the Duke's axe, Eden's lance).
 
@@ -116,4 +116,4 @@ Plain first-use sentence for the beast: one sentence of what it looks like and w
 
 Add one line per gear first use to `input/style/techniques.md` when the chapter is written. At most two new gear names per chapter. A gear name that appears on the page must already be in this file and in `bible/glossary.md`.
 
-Timing rules (bible/systems.md, 'Timing of storage'): Clara carries [Mora] by hand until arc 1-2; Seraphine lifts [Liss] out of the hatbox by hand until the Mischief swap after arc 1-2; Felix carries [Nera] on his back until the locker call in arc 1-2; Valerius's [Kest] rises out of his drawn line at first use (arc 1-2).
+Timing rules (bible/systems.md, 'Timing of storage'): Clara carries [Mora] by hand until arc 1-2; Seraphine lifts [Liss] out of the hatbox by hand until the Mischief swap after arc 1-2; Felix keeps [Nera] in his student locker like every student (ordinary Vault Card use, shown from arc 1) but carries it on his back on night watch, because he is on watch and a watcher keeps the rifle in his hands; Valerius's [Kest] rises out of his drawn line at first use (arc 1-2).

@@ -6687,9 +6687,9 @@
    "id": "MON-017",
    "cat": "monster",
    "text": "Dawnbreak (Rowan); Tenet; gold light that burns Hushborn and throws hard shadows; drains warmth; makes him easy to see",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/systems.md > 8. Mapping every existing power",
+   "source": "ch 49",
    "terms": [
     "Dawnbreak",
     "Rowan",
@@ -6770,9 +6770,9 @@
    "id": "MAG-057",
    "cat": "mana",
    "text": "Clara's healing; Tenet (unnamed); closes cuts; wilted things revive near her; she feels each wound she heals",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/systems.md > 8. Mapping every existing power",
+   "source": "ch 49",
    "terms": [
     "Clara",
     "Tenet"
@@ -7072,9 +7072,9 @@
    "id": "MAG-066",
    "cat": "mana",
    "text": "Clara; Mender: Field Healer; same; a hidden line wakes in arc 12 (reveal plan)",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/systems.md > 11. Class and job table (registered / true)",
+   "source": "ch 49",
    "terms": [
     "Clara",
     "Mender",
@@ -12256,9 +12256,9 @@
    "id": "GOD-029",
    "cat": "dewa",
    "text": "Card stolen; holding it gives nothing without a listed holder and the seal word; the owner can strike the stolen holder off and the Registry can block the card; the thief gets the item",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/systems.md > Lifecycle and edge cases",
+   "source": "ch 46",
    "terms": [
     "Card",
     "Registry"
@@ -12297,9 +12297,9 @@
    "id": "GOD-030",
    "cat": "dewa",
    "text": "Owner replaced by a Veil; a Veil copies a listed holder's face and may know the seal word from stolen memory, so it CAN open a standard card; it cannot give a middle name or a sealed consent phrase set before the attack, and it fails a second-officer check over time; the Registry's call ledger records every call, so a call after a death or a disappearance is evidence;",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/systems.md > Lifecycle and edge cases",
+   "source": "ch 46",
    "terms": [
     "Veil",
     "Registry"
@@ -18154,9 +18154,9 @@
    "id": "CHR-092",
    "cat": "tokoh",
    "text": "Corby (a lower-city thug, 30s). Survives the alley; hunted by Embers; taken to the Crown Police by Felix; his statement is the arc's first witness record.",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/characters.md > Arc 1 students from the exchange call list (added ",
+   "source": "ch 50",
    "terms": [
     "Corby",
     "Survives",
@@ -20131,9 +20131,9 @@
    "id": "HIS-068",
    "cat": "sejarah",
    "text": "Night of Sun 1 Nov: the exchange operator's Veil is killed in Tallow Row (arc 1 opening).",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/timeline.md > Arc 1 missing students (decided 2026-12-08; placed",
+   "source": "ch 50",
    "terms": [
     "Sun",
     "Nov",
@@ -26206,9 +26206,9 @@
    "id": "MAG-359",
    "cat": "mana",
    "text": "Class and job. Power source, not a kit. Clara's Tenet comes from her.",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/kits.md > Myrrhen, the Wellmother",
+   "source": "ch 49",
    "terms": [
     "Class",
     "Power",
@@ -28396,6 +28396,53 @@
     "Ilse"
    ],
    "links": []
+  },
+  {
+   "id": "CHR-219",
+   "cat": "tokoh",
+   "text": "Edda Dunning, the Dunning heirs' sister and Registry-reading clerk; Cassius her brother; grandfather Anselm's helm is held by the Registry for a year (arc 2)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 48",
+   "terms": [
+    "Edda Dunning",
+    "Dunning",
+    "Registry",
+    "Cassius",
+    "Anselm"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-220",
+   "cat": "tokoh",
+   "text": "Mara and Pip Ostrer, widow and son of the ferryman Joram; his card is held by the Registry and was called in the night of 18 Feb (arc 2)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 49",
+   "terms": [
+    "Mara",
+    "Pip Ostrer",
+    "Joram",
+    "Registry",
+    "Feb"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-221",
+   "cat": "tokoh",
+   "text": "Dorran Penn, a Crown clerk who seals statements and knows Felix's surname Ashgrove (arc 2)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 50",
+   "terms": [
+    "Dorran Penn",
+    "Crown",
+    "Felix",
+    "Ashgrove"
+   ],
+   "links": []
   }
  ],
  "arc_starts": [
@@ -28532,5 +28579,5 @@
    "knows": ""
   }
  ],
- "last_pass": 40
+ "last_pass": 50
 }

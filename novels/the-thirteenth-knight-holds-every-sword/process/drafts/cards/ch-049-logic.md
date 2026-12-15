@@ -3,8 +3,8 @@
 ## Scene 1
 - Purpose: emotional: a family's grief
 - Want: Clara wants the widow to sleep through the night
-- Why now: Wed 18 Feb, the card's first use since the death is due
-- Location and time: lower-city house, Wed 18 Feb
+- Why now: Thu 18 Feb, the card's first use since the death is due
+- Location and time: lower-city house, Thu 18 Feb
 - Map: lower-city house; the doors, the table and the route a witness can use
 - Camera: Clara
 - Present:

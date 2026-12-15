@@ -5,6 +5,13 @@ Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home
 ## Names
 - Spinewright — a craft of smiths who bond spirits and whose palms show a fine grain from years of work.
 - Tovi — the Spinewright smith's nephew and apprentice, about fifteen (arc 2, the forge card).
+- Dorran Penn — a Crown clerk at the Registry who asks for statements to be sealed (arc 2).
+- Mara Ostrer — the widow of a ferryman, a lower-city woman on Cinder Lane (arc 2).
+- Joram Ostrer — Mara's late husband, a ferryman whose card the Registry holds (arc 2).
+- Pip — Mara's eight-year-old son (arc 2).
+- Cassius Dunning — eldest heir of the Dunning estate, a Solmarch man in his thirties (arc 2).
+- Edda Dunning — younger sister and clerk of the Dunning estate, who reads the Registry rule aloud (arc 2).
+- Anselm Dunning — the dead knight of the South Gate whose helm the heirs argue over (arc 2).
 - Dunning — the Dunning estate, a Solmarch house with three heirs and a sale to a Verandel buyer .
 - Aldo Frane — a Solmarch man who walked out of a tavern in October; his cards are under Missing Custody .
 - Hanna Lowe — a Registry clerk on the October night roster; her initials are on the Frane and Lowe forms .

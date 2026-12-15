@@ -237,3 +237,18 @@ hook: question | open: who wrote the seal rule's margin line; whether the thirty
 Sat 13 Feb, Cutler's Lane, a Spinewright workshop. Eden tests the smith's card, a spirit contract. The card refuses him. The smith's widow tells how a boy's voice taught the forge the seal word. A young man in a too-big clerk's coat, the smith's "nephew", says a seal word one syllable short of the real one; Eden turns the card and reads the old word engraved underneath, one syllable longer. The young man runs. The forge will not burn for paper; Eden must write up the copied word and the clerk's coat.
 
 hook: reveal | open: who the young man is; who copied the list's word; whether the card is needed by the Registry | debts: opened the copied word; the young man escaped | knows: Eden knows the Registry's list was copied; the widow knows the boy's voice taught the forge | first-use: the spirit contract's seal word engraved under the brass
+
+## Ch 48 - Helm Argument
+Tue 16 Feb, the Registry annex. Rowan keeps the peace between the Dunning heirs, Cassius and his sister Edda, over their dead grandfather Anselm's helm with a name cut inside. Rowan rules that a name on gear is a record of the last holder, not ownership; Edda reads her grandfather's second paragraph: the helm goes to the Registry for a year until a grandchild is a knight. The youngest heir holds the helm. Edda warns that the house was sold on a Friday, when the Registry is closed for the stoves. Clara meets Rowan on the steps; he goes back for his gloves and finds the box empty: the helm is gone.
+
+hook: reversal | open: who took the helm; who sold the Dunning house on a Friday | debts: opened the missing helm; paid the heirs' ruling | knows: Rowan knows a name on gear is a record; Edda knows the house sale was timed for a closed Friday | first-use: the Registry rule that a name on gear is a record, not ownership
+
+## Ch 49 - Cold Stove
+Thu 18 Feb, a house on Cinder Lane. Clara carries Joram Ostrer's sealed card from the Registry to his widow Mara and her son Pip. Mara asks for the card for one night; Clara refuses because a card out of its sleeve can be called by anyone. Clara lights the cold stove and stays with the family. Rowan brings bread and waits outside. Near the first bell the sealed card grows hot: someone is calling the dead man's card.
+
+hook: threat | open: who is calling Joram's card; whether the sleeve will hold | debts: opened the call on the held card; paid the widow's night | knows: Clara knows the held card has been called; Mara knows her husband's card is safe | first-use: a card in Registry custody being called
+
+## Ch 50 - Read Aloud
+Tue 23 Feb, the Registry hearing room. Felix sits beside Corby as a companion of the witness. The Crown clerk Dorran Penn asks to seal Corby's statement; Felix argues briefly and the judge lets Corby read it. Corby reads his account of the Tallow Row night and it enters the record without the seal. After, Felix reads Seraphine's letter inviting him to the south garden at dusk. The clerk calls him Mr. Ashgrove, a name Felix never gave.
+
+hook: question | open: how the clerk knows Felix's name; why the Crown wants silence | debts: opened the clerk's knowledge of Felix; paid Corby's statement entered | knows: the Registry record now carries Corby's statement; Felix knows the clerk knows his surname | first-use: the clerk's seal (a sealed statement cannot be read below the rank of Commissioner)

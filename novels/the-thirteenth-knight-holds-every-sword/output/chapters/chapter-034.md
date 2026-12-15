@@ -84,7 +84,7 @@ Clara scrambled away on her hands and knees, gasping. She grabbed the stone from
 
 Then the black figure came down the far pillars.
 
-It came out of the old water channel behind the node, where Rowan had not seen any opening at all. It was armored from head to foot in black plate, smooth and unbroken, and its steps made no sound. A lance was in its hand. The lance was long and black, and on either side of its head a pair of thin dark wings lay folded tight, like the wings of a bird that had decided not to fly. The helm had no face, only a slit, black and empty.
+It came out of the old water channel behind the node, where Rowan had not seen any opening at all. Its black plates drank the light, and the gold lines in their seams were the only bright thing in the dark. Its steps made no sound. The water round its boots turned white with frost, and the lamp at the top of the stairs shrank to a bead. A long black lance was in its hand, and the lance's two black wings lay folded tight along the shaft, like the wings of a bird that had decided not to fly. The helm had no face, only a slit, black and empty.
 
 Rowan could not breathe. He lifted his shield, and his arm shook under the weight of it, and he could not look away.
 

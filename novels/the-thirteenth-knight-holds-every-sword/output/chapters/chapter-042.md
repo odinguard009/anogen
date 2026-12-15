@@ -2,7 +2,9 @@
 
 Eden said the seal word of Umra, his armor, at the top of the stair, before the peak, while the Wall was still loud with the last of the evening drills.
 
-He said it under his breath, and he did not say it to anyone, and the sound of it went no further than his own chest. The word was short. It had been short for a long time. When he spoke it, the cold came first. It was a thin clean cold that ran down his spine and spread through his arms. Then the armor came after it out of the air, black plate closing over his shoulders and his shins, smooth and light and heavier than it looked. The helm settled last. It had no face. It had only a narrow slit, and through the slit the world turned the colour of ink.
+He said it under his breath, and he did not say it to anyone, and the sound of it went no further than his own chest. The word was short. It had been short for a long time. When he spoke it, the cold came first. It was a thin clean cold that ran down his spine and spread through his arms. 
+
+Then the armor came after it out of his shadow. The black plates closed over him from boots to helm in one hard sound, and the gold lines in their seams lit one after another. White frost ran out across the stones round his boots, and the light of the yard dimmed around him. The helm had no face. It had only a narrow slit, and through the slit the world turned the colour of ink.
 
 The Chill was the price. He had known it since the first night on the roof. He did not think about it now.
 
@@ -44,9 +46,9 @@ Eden went forward.
 
 * * *
 
-The second Veil came from the right. He turned on his heel and met it with the lance. The blade of the lance, Exa, was black and long, with the two folded wings along its shaft. The wings lay tight against the steel. They would open only to take a blow, and only for as long as it took the blow to land. Eden had learned that on the roof the first summer, in a storm. The wings had cracked a chimney stack, and he had not known why.
+The second Veil came from the right. He turned on his heel and met it with the lance. The lance, Exa, was black and long, with its two folded wings along the shaft. Exa's wings would open only to take a blow, and then they folded again. Eden had learned that on the roof the first summer, in a storm. Exa's wings had cracked a chimney stack, and he had not known why.
 
-He turned the lance in a short quick arc. The wings snapped open for one instant, dark and broad, and caught the Veil's claw as it came down. Then they folded again, fast, and the lance drove forward into the grey chest with no waste at all. The Veil fell on the stones.
+The Veil's right claw came down at his helm. Exa's wings snapped open for one instant, dark and broad, and caught the claw. They folded again at once. With the wings shut, Eden drove the lance into the grey chest, and the Veil fell on the stones.
 
 The third came from the left, low. A second Void Knight was there, and it took the blow, and the claws went through its shield and into its arm. The knight did not cry out. It stepped back into the dark and was gone, spent, and the Veil turned toward Eden with its grey face blank.
 
@@ -66,15 +68,15 @@ He had been hit in the corridor. Felix's shield had struck him in the corridor, 
 
 Harrow lifted his hand and touched the root beside the mouth, very gently, as a man might stroke a dog. The root shivered.
 
-Eden stepped in between them. The lance came up.
+Eden stepped in between them, and the lance came up.
 
-Harrow's swollen arm swung round. It caught the lance across the shaft and drove it sideways. Eden felt the blow ring through the black plate into the bones of his arm. The Chill came up his arm in a rush. He held on to the lance and let the wings open, wide and dark. They were there to take the second blow, which came low and fast and aimed at his knee.
+Harrow's swollen right arm swung round and struck the lance across the shaft. The blow drove the lance sideways, and Eden felt it ring through the plate into the bones of his arm. The Chill came up his arm in a rush. He held on to the lance.
 
-The wings struck the blow aside, and the impact had no sound at all.
+Harrow's right fist came again, low and fast, at Eden's left knee. Eden tapped the ring. Exa's wings opened and took the fist, and the blow made no sound at all. Exa's wings folded shut against the shaft.
 
-The swollen fist grazed the armor at his hip, and the plate of Umra cracked along one edge, a long thin fracture like ice on a pond. The cold came through the crack in a rush. Eden's breath stopped in his throat. His knees went weak, and he locked them, and drove the point of the lance at Harrow's chest.
+Harrow's other hand, the left, grazed the plate at Eden's hip. The plate of Umra cracked along one edge, a long thin fracture like ice on a pond, and the cold came through the crack in a rush. Eden's breath stopped in his throat. His knees went weak, and he locked them.
 
-The fire marshal did not step back. The lance went in beneath the coat's split seam and stopped against something that was harder than bone and softer than flesh, and Harrow's pale eyes widened for the first time, very slightly, as though he had been surprised.
+With the wings closed, he drove the point of the lance at Harrow's chest. The fire marshal did not step back. The point went in beneath the coat's split seam and stopped against something that was harder than bone and softer than flesh. Harrow's pale eyes widened for the first time, very slightly, as though he had been surprised.
 
 Then he laughed. No sound came out of him, but Eden saw the shoulders shake.
 

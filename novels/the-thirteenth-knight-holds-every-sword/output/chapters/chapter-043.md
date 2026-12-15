@@ -10,7 +10,7 @@ Harrow stood in the middle of the lane with the lance in his chest.
 
 He had not fallen. He should have fallen. The steel had gone in under the coat's split seam and through the swollen flesh, and a dark stain was spreading down his shirt from the wound, and the grey skin around the blade was cracking open like old plaster. But the fire marshal stood upright on his own two feet, and his pale eyes were still calm, and his mouth was moving very slightly, as though he were counting something.
 
-Eden lifted the lance from its braced position and held it level. His arms were steady now, because the Chill had gone past pain into a dull, distant cold. The wings lay folded against the shaft. He did not need them now.
+Eden lifted the lance from its braced position and held it level. His arms were steady now, because the Chill had gone past pain into a dull, distant cold. The lance's wings lay folded against the shaft. He did not need them now.
 
 Harrow looked at the lance. Then he looked up at the black helm, and his expression changed. It was not fear. It was something closer to interest, the look of a man who has been shown a clever trick and is trying to see how it is done.
 
@@ -22,13 +22,13 @@ The sealed cell door was still shut, and the root that had hung over its lock wa
 
 Eden turned his head toward the door, and Harrow moved.
 
-He came in a rush, faster than a man with a lance through his chest had any right to move. Two Veils came up out of the mouth behind him. The first Void Knight stepped between them and the lane, and the Veils raked its shield and bounced off. The second Veil ducked round the knight's flank. Eden saw it coming in the corner of his eye.
+He came in a rush, faster than a man with a lance through his chest had any right to move. Two Veils came up out of the mouth behind him. The first Void Knight stepped between them and the lane, and the Veils raked its shield and bounced off. The second Veil ducked round the knight's flank. Eden saw it in the corner of his eye.
 
-He turned the lance in a short hard arc, and the blade took it across the throat. His swollen arm swung out and caught Eden's shoulder, and the impact drove him back a full step across the frost. The plate of Umra rang under the blow. The crack along its edge ran further, a bright cold thread from the hip to the ribs. The Chill came in through the crack in a single breath.
+He pulled the lance out of Harrow's chest with both hands. The point came free with a wet sound. Eden swung it round and drove it into the second Veil's throat, and the Veil dropped.
 
-Eden's knees almost went. He locked them. He set his weight back on the good plate of his greaves, and the Void Knight beside him raised its black shield again.
+Harrow's swollen right arm swung out and caught Eden's left shoulder, and the blow drove him back a full step across the frost. The plate of Umra rang under it. The crack along its edge ran further, a bright cold thread from the hip to the ribs, and the Chill came in through the crack in a single breath. Eden's knees almost went. He locked them and set his weight back on his right leg, and the Void Knight beside him raised its black shield again.
 
-He drove the lance up. The wings opened for one instant and struck Harrow's raised arm aside. The point caught the coat at the shoulder and ripped it wider. The fire marshal's body split along the seam like an old sack. Something pale and wet moved beneath the skin there, and it was not a man's flesh. It was root. It was thin grey threads, twisted together, and they had been growing under the coat for weeks.
+Harrow struck at the helm with his left fist. Eden tapped the ring. The lance's wings opened and took the fist, and Harrow's arm was thrown wide. The wings folded shut along the shaft, and Eden drove the point up into the coat at the shoulder and ripped it wider. The fire marshal's body split along the seam like an old sack. Something pale and wet moved beneath the skin there, and it was not a man's flesh. It was root. It was thin grey threads, twisted together, and they had been growing under the coat for weeks.
 
 Harrow's pale eyes met the helm's slit, and he smiled.
 
@@ -46,9 +46,9 @@ Harrow's breath rattled in his chest. He was still smiling.
 
 Eden said nothing. He could not speak, not without giving himself away to the men on the wall above, and not without giving the dead man in the frost a reply he did not want. He stood with the lance pointed at the fire marshal's heart, and he waited.
 
-A Veil crawled up out of the mouth at his back. It was slow and dragging, with one arm burned black where the lamp light touched it. It came up faster than he had expected. Eden heard its claws scrape on the stone. He turned, lance first, and the Void Knight at his flank moved with him. The Veil lunged. The knight took the claws on its shield. Eden stepped through the gap and drove the point into the Veil's side. He wrenched it free and struck again. The grey body rolled off the lip of the nest and was still.
+A Veil crawled up out of the mouth at his back, one arm burned black where the lamp light touched it. It lunged at Eden's side. The Void Knight at his flank took the claws on its shield. Eden stepped through the gap and drove the point into the Veil's ribs, wrenched it free, and struck again. The grey body rolled off the lip of the nest and was still.
 
-Another came behind it, then a third. Eden caught the first on the lance's shaft and threw it back down the slope. He pivoted on his heel, swung the blade wide, and cut the third across the arm before it could reach the light. The wings struck once and folded. The cold bit deeper into the crack in his plate, and he felt his knee shake, and he did not let it bend. He thrust again, low and hard, and the third Veil went over the lip and was still. He pulled the lance back and stepped to the side, and the cold came down on him like a wall, and he took it.
+Another came behind it, then a third. Eden caught the second Veil's arm on the shaft of the lance and threw it back down the slope. The third swung its claws at his head, and the lance's wings opened, took the claws, and folded shut. The cold bit deeper into the crack in his plate, and he felt his knee shake and did not let it bend. With the lance's wings shut, he thrust low and hard, and the third Veil went over the lip and was still.
 
 "You will not close the mouth," said Harrow. "Not tonight. Not with those little lamps."
 
@@ -96,4 +96,4 @@ Eden stood at the lip of the mouth, with his lance across his body and his armor
 
 Above him, on the wall, the small lantern swung twice. He did not answer it. The second Void Knight had broken under a claw during the last rush, and it had gone back into the dark with a long, low sigh, so Eden stood alone at the lip of the nest with the light at his feet.
 
-Something stirred in the root below. He did not wait to see what it was. He set the lance, and the wings opened once more. He stayed at the lip, in the warm, sweet, wrong air that rose from the tunnel, and he held the edge of the light with his own body.
+Something stirred in the root below. He did not wait to see what it was. He set the lance across his body, with its wings folded. He stayed at the lip, in the warm, sweet, wrong air that rose from the tunnel, and he held the edge of the light with his own body.

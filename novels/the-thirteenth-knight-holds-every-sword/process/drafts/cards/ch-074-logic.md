@@ -12,9 +12,9 @@
   - Eden because the card was Ysolde's order; without: the secret has no keeper
   - a Committee clerk because it is due; without: the corridor is empty
 - Props:
-  - The brass store card because it is the object of the quarrel; without: the quarrel is abstract
+  - The card because it is the brass card; without: the promise has nothing to keep
   - The parade plan because it needs the holders; without: the plan has no list
-  - Ysolde's order because it forbids the card's show; without: the refusal has no law
+  - The plan because the route is set on it; without: the parade has no order
 - Machine: secrecy: a card held back is a holder hidden
 - Chain: Lysette asks for the card -> Eden cites Ysolde's order -> the clerk carries the plan -> Lysette says she will not carry the secret -> Eden keeps the card
 - Dialogue: Lysette's refusal to carry the secret

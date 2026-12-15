@@ -2,7 +2,7 @@
 
 > "Nobody looks up at a roof. That is why the wise sleep there." - Saying of the Hallowcrest groundskeepers
 
-Corby had stood in Tallow Row, a back alley of the lower city, for an hour and seen no one worth the trouble. The pawnshop at the far end was shut. The mana lamp on its bracket at the street mouth gave a weak yellow light, and the light gave out halfway down the alley, where the crates were stacked. Corby liked it that way. Anyone on the bridge road would have to walk in to see what happened in the dark.
+Corby had stood in Tallow Row, a back alley of the lower city, for an hour and seen no one worth the trouble. The pawnshop at the far end was shut. The mana lamp on its bracket at the street mouth gave a weak yellow light, and the light gave out halfway down the alley, where the crates were stacked. Corby liked it that way.
 
 Then a girl came round the corner at the eleventh bell, walking alone.
 
@@ -80,28 +80,35 @@ The lance's wings opened between them. The claw hit the black gold-grained plate
 
 She bent over it, and her face went grey. Grey dust ran out of her mouth, then her eyes, then her hair. She fell to the wet stone and broke into a heap of grey dust that the lamp light could not warm.
 
-Corby had dropped his knife and did not remember dropping it. The girl's handbag lay open by the crates, its money still inside, and no one reached for it. The cold came off the armored man like wind through an open door.
+Corby had dropped his knife and did not remember dropping it. The girl's handbag lay open by the crates, its money still inside, and no one reached for it.
 
-The armored man crouched by the heap. The plates sank into the shadow at his feet with the same hard sound. The frost on the stone began to melt, and the mana lamp on its bracket stood up straight again. He was a hooded man once more, in a dark coat. He pulled the duty sheet from the grey coat, and the small card on its cord from her neck. He read the duty sheet once. Then he tucked both inside his own dark coat without a word, and he stood up.
+The armored man crouched by the heap. The plates sank into the shadow at his feet with the same hard sound. The frost on the stone began to melt, and the mana lamp on its bracket stood up straight again. He was a hooded man once more, in a dark coat. He pulled the duty sheet from the grey coat, and the small card on its cord from her neck. He read the duty sheet once. Then he tucked both inside his own dark coat and stood up.
 
 "Run," he said, without turning around.
 
 Corby ran. He did not look back at the lamp, or at the grey heap on the stone, until he reached the bridge road and the lights of the lower city. Only then did he stop and bend over with his hands on his knees. Not one of his friends came out of the alley behind him.
+
 * * *
 
 On the roof of the observatory the sky was white with morning, and Eden was still asleep.
 
-He was in the dream again. There was a flat black ground under a white light, and far away something huge broke with a sound like a bell cracking. He did not like the dream. It never told him anything he could use.
+He was in the dream again. There was a flat black ground under a white light, and nothing cast a shadow on it. He stood alone on the glassy stone, cold through the soles of his boots. He saw his own face in the black, far below, looking up.
+
+Far away, something huge broke, like a bell cracking.
+
+Behind him, in the white, stood a line of figures in black armor. There were a hundred of them, or a thousand. None of them turned round. He tried to call out, and the word came out of his mouth as gray dust.
+
+He knew the dream was about a war that had ended before he was born, and that he would lose it again tonight, as always. The only thing left was to hold the lance and wait for the bell. He did not like the dream. It never told him anything he could use.
 
 Then he heard someone crying.
 
-He lay still under his coat. He always left the coat over his face when he slept up here. Five flights of stairs kept most people away before the first bell, and the roof garden had been his for two years: the broken brass telescope, the herb beds, the small apple tree in its cracked barrel. Only he came up here. Now, apparently, somebody else did too.
+He lay still under his coat. Five flights of stairs kept most people off the roof before the first bell, and the roof garden had been his for two years. Now, apparently, somebody else was up here too.
 
 He lifted the edge of the coat one finger wide.
 
-A girl sat on the low wall of the herb beds, a few steps from the telescope. Her long silver hair fell past her shoulders, loose, with a thin braid crossing the top of her head from one temple to the back. A small gold hoop shone in her left ear. She wore the dark academy coat with its white collar, buttoned to the throat, and she had her face turned down into one arm. She was not making much noise. Her shoulders moved, and that was all.
+A girl sat on the low wall of the herb beds, a few steps from the telescope. Her long silver hair fell past her shoulders, loose, with a thin braid crossing the top of her head from one temple to the back. A small gold hoop shone in her left ear. She wore the dark academy coat with its white collar, buttoned to the throat, and she had her face turned down into one arm.
 
-Eden knew her. Everybody at Hallowcrest, the academy on the hill, knew Lysette Hollen. She was the vice-chair of the Discipline Committee, the one who read out the names at assembly in a voice that never rose at the end of a line. This year they had shared the long hall for Spell Grammar. Her seat was the third row by the window, and he sat at the back, where no one looked. In a school of about five hundred and fifty students, they had never once spoken. He had never needed to.
+Eden knew her. Everybody at Hallowcrest, the academy on the hill, knew Lysette Hollen, the vice-chair of the Discipline Committee, who read out the names at assembly in a voice that never rose at the end of a line. Her seat in the lecture hall was the third row by the window. Eden sat at the back, and in a school of about five hundred and fifty students they had never once spoken.
 
 He could stay under the coat. That was the easy choice. Nobody would know he had been up here. If he stayed still, she would cry until she was finished, then go down the stairs, and he could go back to sleep.
 
@@ -151,7 +158,7 @@ Eden did not answer straight away. She had shared his hall all year and never on
 
 "Year five. Rank eight."
 
-She blinked. "Eight. So you are the one who skips Spell Grammar."
+She blinked. "Eight. So you are the one who skips Spell Grammar, the lessons on how spells are written,."
 
 "I have a paper for that."
 

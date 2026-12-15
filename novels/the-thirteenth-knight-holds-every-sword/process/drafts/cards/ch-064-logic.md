@@ -13,8 +13,8 @@
   - Rowan because he is the squad's voice; without: the bout has no crowd
 - Props:
   - Thessa because it is the loaned shield; without: the shield has no story
-  - The bracket sheet because it names the bouts; without: the bout is random
-  - The Mage's staff because she is in the next bracket; without: the Mage is unseen
+  - The officials because it names the bouts; without: the bout is random
+  - The Mage because she is in the next bracket; without: the Mage is unseen
 - Machine: the shield answers only its borrower's middle name
 - Chain: the official asks for the name -> Felix answers in the bout -> Thessa is checked -> Felix wins -> the Mage's staff is seen
 - Dialogue: Mags Rook's question

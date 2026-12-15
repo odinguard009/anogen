@@ -12,9 +12,8 @@
   - the Mage Iset Varr because her guard is fair; without: the loss has no winner
   - Lysette because she is watching the delay; without: nobody reads the draw
 - Props:
-  - The first clean touch count because it decides the bout; without: the loss has no rule
-  - Iset Varr's named robe because it marks her school; without: the Mage has no name
-  - The bracket draw sheet because it shows the delay; without: the midpoint has no evidence
+  - The touch because it decides the bout; without: the loss has no rule
+  - The bracket because it shows the delay; without: the midpoint has no evidence
 - Machine: the first clean touch rule
 - Chain: Rowan enters -> the Mage's guard holds -> the first clean touch is counted -> Rowan loses honourably -> Lysette reads the draw
 - Dialogue: Rowan's honourable bow

@@ -12,9 +12,9 @@
   - Valerius because the yield is counted; without: the Lists have no winner
   - Rowan because he sees Eden's guard drop; without: the yield has no witness
 - Props:
-  - The final's touch count because the yield is counted there; without: the result has no proof
-  - Eden's dropped guard because it shows the yield; without: the yield looks like a loss
-  - Valerius's raised sword because it marks the winner; without: the win is unseen
+  - The rule card because the yield is counted there; without: the result has no proof
+  - The lance because Eden lets it fall; without: the yield looks like a loss
+  - The sword because Valerius drops it; without: the win is unseen
 - Machine: yielding is legal and counted
 - Chain: Valerius presses -> Eden drops his guard -> the touch is counted -> Valerius's sword rises -> Rowan asks who let him win
 - Dialogue: Rowan's question

@@ -33,6 +33,7 @@ Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home
 - Tobin Crane — garrison sergeant at the Wall, well liked, a Veil in a loved face; the store card thief.
 - Dov — a grey-faced graft patient in the Weaver Street clinic, with grey ring scars on both wrists; says "south, to the Wall" (arc 1).
 - Ranger — a frontier scout of the Crown who patrols the lake and the picket lines (arc 1; see the Rangers in world-lock section 4).
+- Hanne Vale — the Mage of the Silver Lists (second bracket); the same mage-class student as Hanne at Hallowcrest. Wins the semifinal half-bracket against Rowan by a touch on the robe and a touch on the arm (arc 2, after the semifinal).
 - Hanne — mage-class student at Hallowcrest with a long dark plait and a wooden staff; smothered the kitchen fire with a silver pattern (arc 1).
 - Ione Marsh — Year 5 student, rescued from the academy boat-store (arc 1); signs a statement in arc 1.
 - Tomas Vell — Year 5 student, rescued with Ione (arc 1); Clara heals his burn.

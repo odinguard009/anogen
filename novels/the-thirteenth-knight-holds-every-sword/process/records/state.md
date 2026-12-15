@@ -1,6 +1,7 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## After chapter 64 (Wed 24 Mar)
-- Chapters 1-64 are written. Arc 2 has 26 chapters left (ch 65-90).
-- Felix has won his first bout at the Silver Lists with Thessa. A Mage in green from the next bracket has looked at him.
+## After chapter 65 (Thu 25 Mar)
+- Chapters 1-65 are written. Arc 2 has 25 chapters left (ch 66-90).
+- Rowan has touched Hanne Vale, the Mage of the second bracket, with a clean touch. The Committee has held the half-bracket final until the sixth bell in pencil.
+- Lysette has seen the delay on the bracket sheet and has not yet told Eden.

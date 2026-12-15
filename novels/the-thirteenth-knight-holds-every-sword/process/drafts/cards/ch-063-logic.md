@@ -13,8 +13,8 @@
   - the archivist Pell because they are archived; without: the lists are missing
 - Props:
   - The holders page because it has eight names; without: the match has no base
-  - The donor lists because they name the payers; without: the payers are hidden
-  - The clerk's signature because it matches the page; without: the name is only a guess
+  - The donor list because they name the payers; without: the payers are hidden
+  - The card room because it matches the page; without: the name is only a guess
 - Machine: donor ledgers name the holder
 - Chain: Lysette opens the page -> Pell brings the lists -> the name matches -> the clerk's signature is seen -> the clerk is identified
 - Dialogue: the archivist's question

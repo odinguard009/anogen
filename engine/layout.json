@@ -525,6 +525,13 @@
       "owns": "mandatory scene-logic checklist (purpose, staging, causality, prop justification, state continuity, reader clarity)",
       "not_here": "story canon -> input/bible/; world rules -> input/rules/world-lock.md; chapter outcomes -> process/records/summaries.md",
       "title": "Scene logic checklist"
+    },
+    {
+      "path": "process/records/production-handoff.md",
+      "kind": "RECORD",
+      "owns": "the exact steps for any AI to continue chapter production from this novel's repo state",
+      "not_here": "the rules themselves -> AGENTS.md, roles/writer.md; chapter outcomes -> process/records/summaries.md",
+      "title": "Production handoff"
     }
   ]
 }

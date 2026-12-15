@@ -328,3 +328,7 @@ Thu 25 Mar, the south ground, the semifinal half-bracket. Rowan fights Hanne Val
 
 hook: reversal | open: who ordered the delay written in pencil; why Hanne was told the touch would decide | debts: opened the Committee's pencil order; paid Rowan's touch | knows: Lysette knows the delay is on the sheet; Hanne was told the match would end by touch | first-use: the Committee's pencil order that holds the half-bracket final until the sixth bell
 
+## Ch 66 - Yield
+Fri 26 Mar, the final of the Silver Lists, at the sixth bell. Eden fights Crown Prince Valerius Aurenmark, the council president, with a practice lance against the armory's copy of Kest. Eden lets Valerius's blunt-wood touch on the forearm count, takes the second bout by a lance touch under the collar, then lets the final's third touch go: the copy's point settles into his ribs and Eden says "Touch to you." The official reads the rule: a yield is counted as a clean touch. Rowan asks Eden why; Eden says Valerius asked him not to yield and he would not promise. Clara says the order to hold the final until the sixth bell was written in pencil under the names.
+
+hook: question | open: who wrote the pencil order to hold the final; what Valerius will do with a win he did not earn | debts: opened the pencil order; paid Valerius the title | knows: Rowan knows Eden yielded on purpose; Clara knows the pencil order exists; Valerius knows he was given the touch | first-use: the rule that a yielded touch counts as a clean touch in the Lists

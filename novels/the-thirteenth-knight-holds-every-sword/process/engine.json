@@ -3,8 +3,8 @@
     "1": {
       "start": 1,
       "end": 44,
-      "name": "The Rooftop",
-      "max": 1000,
+      "name": "Arc 1",
+      "max": 44,
       "status": "writing"
     }
   },
@@ -12,10 +12,10 @@
     "mode": "arc",
     "target": 0,
     "arc": 1,
-    "max": null,
+    "max": 44,
     "start_chapter": 1,
-    "status": "stopped",
-    "stop_reason": "owner 2026-12-14: archive and re-card"
+    "status": "running",
+    "stop_reason": ""
   },
   "hold": {
     "active": false,

@@ -14,10 +14,10 @@ Length: up to 3000 words (owner order 2026-12-15, chapter 1 only; text-guard len
   - The girl in the exchange operator's coat at the wall, because the Veil needs a borrowed face to bait with; without: there is no scene and no tell to show
   - The hooded stranger at the dark edge of the lamp, because he is the only one who knows what she is and he kills it; without: Corby dies in the alley and the duty sheet stays in the Veil's coat
 - Props:
-  - The mana lamp on its bracket, because it is the only light and Veils hate full light so the stranger fights at its edge; without: the late shadow cannot be seen and the stranger has no cover
-  - The girl's handbag, because it is why four men are there; without: the men have no motive and the alley is empty
-  - The duty sheet in the Veil's coat, because it lists eleven Year 5 names and starts the whole evidence chain; without: Eden has nothing to drop in the Committee box in chapter 2
-  - The black lance, because it is the only thing that kills her through the core in one thrust; without: she lives and Corby is dead
+  - The mana lamp on its bracket because it is the only light and Veils hate full light so the stranger fights at its edge; without: the late shadow cannot be seen and the stranger has no cover
+  - The girl's handbag because it is why four men are there; without: the men have no motive and the alley is empty
+  - The duty sheet because it lists eleven Year 5 names and starts the whole evidence chain; without: Eden has nothing to drop in the Committee box in chapter 2
+  - The lance because it is the only thing that kills her through the core in one thrust; without: she lives and Corby is dead
 - Machine: none (the armor is shown, not explained: one flash, one hard sound, plate at once)
 - Chain: the girl begs -> the men close in -> the stranger warns that the dangerous one is her -> her smile comes one beat late and her face splits -> two men run and Corby falls -> the lance turns her claw and the plate comes on -> she is pinned at the lamp's edge and crumbles to gray dust -> the sheet is lifted to the lamp and taken -> Corby runs and later swears a hooded man killed a monster
 - Dialogue: the men threaten her; the girl begs ("Please"); the stranger orders ("Leave her. Walk away." then "Run."); the Veil taunts (the dinner-party line, cold and not funny)
@@ -36,11 +36,11 @@ Length: up to 3000 words (owner order 2026-12-15, chapter 1 only; text-guard len
   - Eden in the grass behind the telescope, because he sleeps here most mornings and nobody climbs five floors; without: there is no meeting, and the reader never sees him choose to sit up when staying hidden was easy
   - Lysette Hollen on the herb-bed wall, because it is the one place the vice-chair of the Discipline Committee can cry unseen, and she tends the herbs here secretly; without: nobody sees her cry, she never has a reason to remember him, and the Ball is never explained in her own voice
 - Props:
-  - Eden's mother's handkerchief with a small silver feather in one corner, because it is the one thing he chooses to give, and her keeping it is the first tie between them; without: there is no bond and no later feather for Lysette to carry
-  - The garden trowel Lysette grabs like a knife, because she is startled and angry and it shows her speed and temper; without: the meeting is soft and she does not seem sharp
-  - The watering can and the thyme, because her secret gardening is what she is embarrassed to be caught at, and the thyme banter is where they first almost laugh; without: the scene has no humor and no secret to trade
-  - The crooked paper lantern, described by her, that caught fire on one side and was put out with Clara's tea, because it explains the invitation in one picture and gives her the laugh she did not mean to give; without: the reader has to be told what a Lantern Ball invitation is
-  - Her register of Year 5 names, because it is how she sees three empty seats at the bell; without: the chapter has no hook
+  - The handkerchief because it is the one thing he chooses to give, and her keeping it is the first tie between them; without: there is no bond and no later feather for Lysette to carry
+  - The trowel because she is startled and angry and it shows her speed and temper; without: the meeting is soft and she does not seem sharp
+  - The thyme because her secret gardening is what she is embarrassed to be caught at, and the thyme banter is where they first almost laugh; without: the scene has no humor and no secret to trade
+  - The Lantern Ball because it explains the invitation in one picture and gives her the laugh she did not mean to give; without: the reader has to be told what a Lantern Ball invitation is
+  - The register because it is how she sees three empty seats at the bell; without: the chapter has no hook
 - Machine: none
 - Chain: Lysette cries without sound -> Eden could stay under the coat and lifts it one finger wide instead -> he sits up -> she crouches with the trowel -> he holds the handkerchief past the telescope and says it is clean -> they trade the roof rule and the thyme -> she tells him why she is here (Rowan, Clara, the lantern, the tea) -> she laughs once -> she asks about the handkerchief and he says it was his mother's ("was") -> she keeps it and says she will wash it and give it back -> she asks his name and class, finds he is skipping Spell Grammar, and says she will check his paper -> the bell rings -> she opens the register and finds three seats marked family leave with today's date
 - Dialogue: Eden offers (dry and short: "It's clean."); Lysette demands (who is there, the roof rule, his name); the two trade the thyme and lantern lines; Eden deflects ("I have a paper for that"); one line that tells the Ball rule plainly (the invitation is a paper lantern; the yes goes on a slip to the Committee)

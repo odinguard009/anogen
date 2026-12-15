@@ -362,6 +362,7 @@ def main():
     g = ap.add_mutually_exclusive_group(required=True)
     g.add_argument("--arc", type=int)
     g.add_argument("--all-complete", action="store_true")
+    g.add_argument("--upto", type=int, help="partial release: chapters 1..N as chapters-1-N (owner order 2026-12-15)")
     ap.add_argument("--force", action="store_true")
     ap.add_argument("--formats", default="")
     a = ap.parse_args()
@@ -370,6 +371,21 @@ def main():
     bad = [x for x in fmts if x not in OUTPUT_FORMATS]
     if bad:
         sys.exit(f"ERROR: unknown format {bad}; available: {', '.join(OUTPUT_FORMATS)}")
+    if a.upto is not None:
+        if a.upto < 1:
+            sys.exit("--upto must be 1 or more")
+        chs = book(list(range(1, a.upto + 1)))
+        title = f"{st['title']} - chapters 1-{a.upto}"
+        code = 0
+        for fmt in fmts:
+            try:
+                path, err = build_format(fmt, chs, title, st["author"], OUT / f"chapters-1-{a.upto}", ["--range", f"1-{a.upto}"])
+            except SystemExit as e:
+                path, err = None, str(e.code)
+            bad = err or (verify(path, fmt) if path else "not built")
+            print(f"{'FAIL' if bad else 'OK'}: {fmt} chapters 1-{a.upto}" + (f": {bad}" if bad else f" -> {path}"))
+            code = code or (1 if bad else 0)
+        sys.exit(code)
     arcs = load_json(OPS / "engine.json", {}).get("arcs", {})
     ks = [a.arc] if a.arc is not None else sorted(int(k) for k, v in arcs.items() if v.get("status") == "complete")
     code = 0

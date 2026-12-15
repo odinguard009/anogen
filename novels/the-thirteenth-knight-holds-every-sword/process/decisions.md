@@ -1130,3 +1130,9 @@ The earlier line that the armory route keeps the Wren risk small is replaced by 
 
 ## 2026-12-15 World Architect initial run (owner one-shot order; HOLD cleared the same day)
 Ledger built from the bible: 1609 facts (11 categories, RAHASIA facts with their earliest arc, explicit keys on nine of them), 19 characters with state, arc starts. 13 gap facts were added (Silver Lists format, Founders' Day route, Port Aldmere, Saint Orrin, Thornmere Hill, Assembly seating, Brennoch's Moot hall, the tip box, the copy-room clerk, the Gold Hearth's order rule, lantern night, name-saying, the Ball slip). Laws: 29. World clock: three periods. Foreshadowing book: 13 seeds. World packs for arc 1 and arc 2. proposals-audit.md lists five settled conflicts; none touches input/proposals.md. No chapter was written or changed.
+
+## 2026-12-15 Output formats and partial releases (owner order: EPUB and DOC every 10 chapters, each release from chapter 1)
+`output_formats` is set to `epub,docx`. `.doc` is not built: no LibreOffice on this machine; DOCX is the Word file. A partial release each 10 chapters (`chapters-1-N`) is cumulative from chapter 1 (owner order /goal 2026-12-15). Arc 1 releases as `arc-1` when complete.
+
+## 2026-12-15 Chapter 1 "Paper Lantern" (first chapter of arc 1, written on the owner's writing order)
+Alley scene is seen by Corby only; the hooded fighter is not named there, and no armor or lance label appears on the roof page (reader secret ladder). Lantern Ball is explained by Lysette: small paper lantern is the invitation, yes goes on a slip to the Committee, big lantern floated on the Ball night. Lysette's register shows three family-leave names from the Year 5 list (not Squad Nine seats: only Piers Lund's seat is Squad Nine's). Chapter length 2476 words (ceiling 3000, chapter 1 only).

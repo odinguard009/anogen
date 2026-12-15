@@ -6,7 +6,7 @@
   "author": "Anogen",
   "story_language": "en",
   "chapter_word": "Chapter",
-  "output_formats": "epub",
+  "output_formats": "epub,docx",
   "chapter_words_min": 2000,
   "chapter_words_max": 2500,
   "context_pack_max_chars": 160000,

@@ -1191,3 +1191,8 @@ Intro/name rule: the check reads "squad" followed by a space and a word; "every 
 - Felix's middle name is "Adair" (spoken to the loaned shield [Thessa]; never said aloud by his father). Recorded as the answer the shield asks for.
 - The shield [Thessa] carries a small feather mark under its boss (the Liora mark, arc F-12). It answers only its borrower's middle name.
 - Harrow (Desmond Harrow, the fire marshal) is in the barracks corridor at the end of ch 41, his coat splitting at a swelling shoulder.
+
+## Chapter 34 correction (Planner, 2026-12-15; found in the advisor review)
+- Chapter 34 as first recorded put Eden in the squad, with the Thirteenth's wings coming out of his back and a closing word spoken in front of Rowan, Felix and Clara. That breaks eden_vigil_spoken (no one outside the knows-list hears him speak for the Vigil before chapter 140) and the arc's objective (the Thirteenth stays unknown until the reader learns it in ch 8 and the characters not before ch 42). The wings are the lance Exa's (they open only to take a blow), never the body's.
+- Corrected: Eden stays at the top of the cistern stair holding the iron door, out of sight of the vault. A black-armored stranger (the lance Exa, wings of the lance) comes by the old water channel, closes the sprout in silence with the lance's flat, and goes. No one speaks for the stranger; the squad sees only armor.
+- Chapter 34 rewritten in full from the same beats; the record is re-made with bk.py --keep-state and its summary corrected.

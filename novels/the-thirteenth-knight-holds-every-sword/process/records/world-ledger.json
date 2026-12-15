@@ -3449,9 +3449,9 @@
    "id": "FAC-048",
    "cat": "faksi",
    "text": "Crown of Kaldmark: Ilsabet Rorke, ice-axe giant of a woman, honorable, first Crown the Thirteenth fights (arc 1); he spares her.",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/groups.md > Known Crowns (more can be added)",
+   "source": "ch 44",
    "terms": [
     "Crown",
     "Kaldmark",
@@ -8424,9 +8424,9 @@
    "id": "MAG-115",
    "cat": "mana",
    "text": "Carry; Two figures hold a wounded person up and walk out; Someone gets out without Eden being seen touching them; Holding it long brings the Chill",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/systems.md > 15b. Fighting with the soldiers (owner order 2026-",
+   "source": "ch 42",
    "terms": [
     "Carry",
     "Someone",
@@ -8789,9 +8789,9 @@
    "id": "MAG-129",
    "cat": "mana",
    "text": "Umra; his own shadow; he must be conscious; Chill while worn; whole body; heavy blows still bruise and crack it; deep cold and long fights drain him; a cracked plate stays cracked until he rests in shadow; the Chill",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/systems.md > 15k. Eden's two powers: limits and costs (owner or",
+   "source": "ch 42",
    "terms": [
     "Umra",
     "Chill"
@@ -9404,9 +9404,9 @@
    "id": "ECO-063",
    "cat": "ekonomi",
    "text": "Eden's own armor: Umra (Void plate drawn from his shadow, silent, costs the Chill) and Aster (his mother's work) are his anti-invader plate; Inead and Exa are his weapons; the army fights beside him.",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/systems.md > 16. Armor: made to fight the Invaders (owner order",
+   "source": "ch 42",
    "terms": [
     "Umra",
     "Void",
@@ -10932,9 +10932,9 @@
    "id": "MON-046",
    "cat": "monster",
    "text": "Only the living call. Veils and Hushborn cannot open any realm. Void Knights cannot use their armor for living purposes; their armor is their soul's shape and never comes off (bible/creatures.md).",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/systems.md > Rules that every call follows",
+   "source": "ch 42",
    "terms": [
     "Veils",
     "Hushborn",
@@ -15242,9 +15242,9 @@
    "id": "GOD-045",
    "cat": "dewa",
    "text": "They are NOT living people. Each is a SOUL. A soul was either trapped in Melsche's power when the Void closed, or it CHOSE to stay inside the Void and its Door (the Vacuss Door, bible/systems.md section 15) rather than pass on. Nothing that lives can be made a Void Knight; only a soul can stay.",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/creatures.md > What they are",
+   "source": "ch 42",
    "terms": [
     "Melsche",
     "Void",
@@ -15324,9 +15324,9 @@
    "id": "MON-168",
    "cat": "monster",
    "text": "If a Void Knight's armor is broken completely, the soul goes back into the Void for good. This is not a death of a living person: no bells ring, no grief is owed, and the soul cannot be called again.",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/creatures.md > The armor",
+   "source": "ch 42",
    "terms": [
     "Void Knight",
     "Void"
@@ -16416,9 +16416,9 @@
    "id": "MON-231",
    "cat": "monster",
    "text": "Veil hunting. A Veil's shadow lags and does not lie flat (creatures, Veil tells). Void Knights track the lag; a Pillar takes the Veil once it is found. A Veil cannot hide in a shadow a Void Knight is already in.",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/creatures.md > Void Knight roles (owner order 2026-12-14)",
+   "source": "ch 42",
    "terms": [
     "Veil",
     "Void Knights",
@@ -17617,9 +17617,9 @@
    "id": "CHR-062",
    "cat": "tokoh",
    "text": "Thessa and Ynde: Vault relics she mended; her feather mark inside (Felix notices it in arc 1; nobody thinks about it).",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/characters.md > Named works (appearance)",
+   "source": "ch 41",
    "terms": [
     "Thessa",
     "Ynde",
@@ -18092,9 +18092,9 @@
    "id": "CHR-089",
    "cat": "tokoh",
    "text": "Tomas Vell (Year 5). Found with Ione; faints on Clara's shoes.",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/characters.md > Arc 1 students from the exchange call list (added ",
+   "source": "ch 43",
    "terms": [
     "Tomas Vell",
     "Found",
@@ -20169,9 +20169,9 @@
    "id": "HIS-070",
    "cat": "sejarah",
    "text": "Tue 17 Nov: Ione and Tomas are found alive in the lake boat-store (arc 1 card). Piers was moved south the night of 16 Nov.",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/timeline.md > Arc 1 missing students (decided 2026-12-08; placed",
+   "source": "ch 43",
    "terms": [
     "Tue",
     "Nov",
@@ -21342,9 +21342,9 @@
    "id": "MAG-234",
    "cat": "mana",
    "text": "Cost: Chill for Eden; the soldiers are spent and must return to the Void; a soldier that is broken goes back for good (creatures, Void Knights).",
-   "status": "RENCANA",
+   "status": "KANON",
    "earliest": 0,
-   "source": "bible/combat.md > When Eden fights with his army (owner order 2026-1",
+   "source": "ch 42",
    "terms": [
     "Cost",
     "Chill",
@@ -28342,6 +28342,58 @@
    "terms": [
     "Wall",
     "Choir"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-215",
+   "cat": "tokoh",
+   "text": "Thessa — a loaned round iron shield with a feather mark under its boss; answers only its borrower's middle name spoken aloud (ch 41).",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 41",
+   "terms": [
+    "Thessa"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-216",
+   "cat": "tokoh",
+   "text": "Ansel Wick — knight of the Wall's north walk; a Veil in his face, shot by Felix; the knights' flower smell (ch 40).",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 40",
+   "terms": [
+    "Ansel Wick",
+    "Wall",
+    "Veil",
+    "Felix"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-217",
+   "cat": "tokoh",
+   "text": "Tobin Crane — garrison sergeant, a Veil in a loved face; took the store card (ch 36).",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 36",
+   "terms": [
+    "Tobin Crane",
+    "Veil"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-218",
+   "cat": "tokoh",
+   "text": "Ilse — a tall fifth-year with a long spear who held the stair in the cistern fight (ch 34).",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 34",
+   "terms": [
+    "Ilse"
    ],
    "links": []
   }

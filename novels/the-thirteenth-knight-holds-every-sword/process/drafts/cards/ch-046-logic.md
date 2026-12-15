@@ -12,9 +12,9 @@
   - Commissioner Beatrix Hollen because her name is on the Crown's warrant; without: the signing dispute has no weight
   - a Committee clerk because paper must move; without: the draft stays on the desk
 - Props:
-  - The draft rule because it is the arc's written law; without: the scene has no law
-  - The signature line because the dispute is about who signs; without: the dispute is abstract
-  - The missing students' card because the rule protects it; without: the rule has no object
+  - The grey folder because it is the arc's written law; without: the scene has no law
+  - The seal because the dispute is about who signs; without: the dispute is abstract
+  - The clerks' corridor because the rule protects it; without: the rule has no object
 - Machine: Missing Custody: a missing owner's card stays safe until proof of death
 - Chain: Lysette writes the rule -> the Crown asks for a second signer -> the Commissioner refuses to sign alone -> the draft goes out with two lines -> the card is named
 - Dialogue: the rule is read aloud in two voices

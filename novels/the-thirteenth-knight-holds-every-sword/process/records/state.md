@@ -1,7 +1,7 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## After chapter 45 (Tue 9 Feb)
-- Chapters 1-45 are written. Arc 2 has 45 chapters left (ch 46-90).
-- Eden has three folders: Dunning, Frane, Lowe. Lysette has the Missing Custody draft.
-- Rowan says Clara is not sleeping (a seed for ch 49).
+## After chapter 46 (Wed 11 Feb)
+- Chapters 1-46 are written. Arc 2 has 44 chapters left (ch 47-90).
+- Lysette has a thirty-day hold clause; the Registry has offered only a letter.
+- Eden has three folders (Dunning, Frane, Lowe). The seal margin's author is unknown.

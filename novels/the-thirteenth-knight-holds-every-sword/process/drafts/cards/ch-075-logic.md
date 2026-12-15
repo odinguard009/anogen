@@ -12,9 +12,9 @@
   - the clerk's mother Agnes Lowe because she needs the money; without: the grief has no edge
   - the clerk's brother Ned Lowe because the clerk gave it to him; without: the card has no keeper
 - Props:
-  - The clerk's last card because it was used last; without: the card is unused
-  - The estate papers because the claim waits on them; without: the claim is empty
-  - The lower-city kitchen because the family sits there; without: the room is cold
+  - The card because the Registry still holds it; without: the claim has no object
+  - The claim because the family must sign or refuse; without: the claim has no choice
+  - The stair because the girl sits on it; without: the room has no seat
 - Machine: grief and law: a family told the truth
 - Chain: Clara arrives -> the mother asks for the estate -> the brother holds the card -> Clara tells them the clerk died in October -> the card's last use is seen
 - Dialogue: Clara's truth

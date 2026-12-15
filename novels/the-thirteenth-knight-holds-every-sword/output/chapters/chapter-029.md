@@ -24,7 +24,7 @@ The girl had come round the corner at the eleventh bell. Corby had thought she w
 
 Then the four men had closed in. Then the girl's smile had come too late, and her shadow had stayed on the wall.
 
-"I did not understand what I was seeing," the clerk read. "I thought she was mad. Then the girl stepped toward the thin one, and her face came apart, and something came out of her that was not a girl at all. It was grey like ash. It had long hands. It laughed in a voice like my mother's. And then a man came out of the dark, a tall man in a hood, with a black lance and two black wings folded along the shaft. He did not speak until the last moment. When he did, he said *Fine*. Not to me. To the thing, as if it had finished a job and he was glad of it."
+"I did not understand what I was seeing," the clerk read. "I thought she was mad. Then the girl stepped toward the thin one, and her face came apart, and something came out of her that was not a girl at all. It was grey like ash. It had long hands. It laughed in a voice like my mother's. And then a man came out of the dark, a tall man in a hood, with a black lance with two black wings folded along the shaft. He did not speak until the last moment. When he did, he said *Fine*. Not to me. To the thing, as if it had finished a job and he was glad of it."
 
 The clerk stopped reading and looked up. His face was pale.
 

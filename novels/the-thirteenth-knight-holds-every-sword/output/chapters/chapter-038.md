@@ -88,7 +88,9 @@ Bram's face changed.
 
 It was the same face, but the mildness was gone. The cheeks sank in. The skin went grey and tight, and the eyes went pale and blank, and the mouth stretched wide in a silent, soundless hiss.
 
-Eden let go of the wrist and stepped back. The Veil came at him from the workbench, claws out, and the lantern swung wildly on its hook. Eden dodged left, under the swing, and the claws slashed the air where his throat had been. He turned, his heel catching on a sack, and the Veil came on again, fast, its grey coat flapping. He ducked. He drove his shoulder into its ribs. The impact jarred his whole arm, and the Veil staggered sideways into the wall, and the wall cracked.
+There was no time to call his armor. The card was sliding toward the lantern, and the Veil's claws were already rising. Eden kept his collar shut against the grey breath and his gloves buttoned over his wrists, and he let go of the wrist and stepped back. 
+
+The Veil came at him from the workbench, claws out, and the lantern swung wildly on its hook. Eden dodged left, under the swing, and the claws slashed the air where his throat had been. He turned, his heel catching on a sack, and the Veil came on again, fast, its grey coat flapping. He ducked. He drove his shoulder into its ribs. The impact jarred his whole arm, and the Veil staggered sideways into the wall, and the wall cracked.
 
 Eden had his knife out now. He did not use it yet. He waited.
 

@@ -1219,3 +1219,10 @@ Intro/name rule: the check reads "squad" followed by a space and a word; "every 
 - Epigraphs are per arc opening by design (ch 1, 45, 91, 143); ch 1 and 45 now carry theirs.
 - Caps stay as before (chapter 1: 3000); every rewritten chapter fits its old cap.
 - Chapter 1 title is "The Rooftop" by owner order 2026-12-15 (world-lock.json title.owner_titles lets a named chapter keep an owner-chosen title that the first-word rule would block; tools/world_check.py).
+
+## 2026-12-15 arc 1 repair: coverage log (owner order)
+- Rewritten by hand: ch 1 (plea, twist, armor before the blow), 6, 8, 22 (whole fight, one actor per sentence), 26, 32, 34, 42, 43 (clear beats, lance wings fold lines, thorn-plate signs).
+- Armor added because world-lock 10c (every fighter armored against Hushborn): ch 24 (Rowan red plate, Clara green robe over mail, Felix green hood), ch 32 and 34 (Rowan), ch 36 (Lysette black plate, silver seams, white mantle). Ch 38: Eden fights unarmored, emergency exception 10b stated on the page. Ch 8 Rowan unarmored by surprise (he came alone for lantern frames).
+- Read, clear enough, left as is: ch 25, 40 (Felix's trail and shot), 41 (shield and Veils), 44. Ch 28 and 29 wording aligned to the new look.
+- Format fixes by hand: ch 21, 30, 31, 32, 33, 47 (merged scene breaks, cut sentences).
+- Not checked: no full read-through of all 44 chapters; pattern checks (gate, battle, format, epigraph) plus the chapters named above.

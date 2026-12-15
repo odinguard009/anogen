@@ -94,7 +94,7 @@ Eden turned the tin in his hands. The cocoa had gone cold, and he did not mind.
 
 Felix was silent for a while. Then he let out a breath, a thin white cloud in the moonlight.
 
-"I saw something in the north lane," he said. "On the night of the Ball. You were not there, I think. You were on the roof, or in your bed, or anywhere else. But I was there. I saw a man in black, with wings, and a face I could not see."
+"I saw something in the north lane," he said. "On the night of the Ball. You were not there, I think. You were on the roof, or in your bed, or anywhere else. But I was there. I saw a man in black armor, with a black lance, and a face I could not see."
 
 Eden kept his hands still on the tin.
 

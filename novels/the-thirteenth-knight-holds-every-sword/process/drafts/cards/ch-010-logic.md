@@ -12,8 +12,8 @@
   - Valerius in the yard, because he holds a boy at the line with a spoken ruling; without: Tenet law and price are not shown in a second character
   - A boy at the yard line, because he is the one held; without: the ruling has no target
 - Props:
-  - The chalk line, because the ruling is the boundary; without: the Verdict has no edge
-  - The three letters, because they are what she carries home; without: she has no reason to be at the house and the typewriter scene has no object
+  - The line because the ruling is the boundary; without: the Verdict has no edge
+  - The family letters because they are what she carries home; without: she has no reason to be at the house and the typewriter scene has no object
 - Machine: Valerius's Verdict (a spoken ruling holds a person at a line; the price is breath and a stiff neck)
 - Chain: the boy steps over the line -> Valerius speaks the ruling -> the boy stops mid-stride -> Valerius presses his neck -> he lets the ruling go
 - Dialogue: Valerius's single sentence of ruling
@@ -32,8 +32,8 @@
   - Lysette at the typewriter, because she tests the letters against it; without: she cannot match the machine and the crushed e is never learned
   - Commissioner Beatrix Hollen at the door, because she forbids it and is the Crown Police; without: her mother has no way to stop her, so thread B never meets the Crown Police
 - Props:
-  - The family typewriter, because its crushed e matches the letters; without: the evidence cannot be tied to one machine
-  - Corentin's old room and Rowan's handkerchief, because they are where she lingers; without: the romance beat has no object
+  - The family typewriter because its crushed e matches the letters; without: the evidence cannot be tied to one machine
+  - The shut door because they are where she lingers; without: the romance beat has no object
 - Machine: none
 - Chain: Lysette types a line -> the crushed e prints -> it matches the letters -> her mother says the Crown Police will not let a student touch them -> she says the warrant needs a Crown Police countersignature
 - Dialogue: her mother speaks flatly; Lysette argues once

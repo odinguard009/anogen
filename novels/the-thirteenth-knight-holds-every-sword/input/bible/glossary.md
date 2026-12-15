@@ -3,6 +3,10 @@ Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home
 
 
 ## Names
+- Dunning — the Dunning estate, a Solmarch house with three heirs and a sale to a Verandel buyer .
+- Aldo Frane — a Solmarch man who walked out of a tavern in October; his cards are under Missing Custody .
+- Hanna Lowe — a Registry clerk on the October night roster; her initials are on the Frane and Lowe forms .
+- Registry — the Crown's record office for cards, claims and the Missing Custody rule.
 - Ambrose Kell — head of the Lanternhouse Compact, which buys disputed claims cheap (arc 2 plan).
 - Bede — a larger dark-haired boy of the Year Five squad, Corin's friend; rescued from the barracks loft fire.
 - Corin — a small fair boy of the Year Five squad; rescued from the barracks loft fire.

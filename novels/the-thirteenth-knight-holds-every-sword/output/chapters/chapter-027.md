@@ -20,7 +20,7 @@ Eden did not smile, but he let the comment stand. Felix had been a useful friend
 
 * * *
 
-The exam hall was on the top floor of the old wing, a long room with high windows and benches arranged in rows like a choir. Each bench had a name card at its end. Eden's card said *Eden, rank eight*, in the neat black letters of the registrar. Across the aisle, Rowan's card said *Rowan, rank two*, and Clara's card, two rows behind, said *Clara, rank three*. Eden had been on the Ladder for three years, and the rank had never moved. He had made sure of that. Eight was a respectable place for a boy who did not care about being seen.
+The exam hall was on the top floor of the old wing, a long room with high windows and benches arranged in rows like a choir. Each bench had a name card at its end. Eden's card said *Eden, rank eight*, in the neat black letters of the registrar. Across the aisle, Rowan's card said *Rowan, rank two*, and Clara's card, two rows behind, said *Clara, rank three*. Eden had been on the Ladder since his first year, and the rank had never moved. He had made sure of that. Eight was a respectable place for a boy who did not care about being seen.
 
 The papers were very difficult. The theory paper asked about mana flow in old stone and the history of the seal wars. The arms paper asked for three drills on the aura block and two on the shield stance. The field paper asked for a map of the lower city, with the bridges marked, the gates named and the exchange shown in the right place by the river.
 

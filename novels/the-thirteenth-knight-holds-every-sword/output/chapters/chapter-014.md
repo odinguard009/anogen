@@ -82,7 +82,7 @@ He had no answer that would not sound strange. She saw him looking at the nurse'
 
 * * *
 
-Halvard Strent came down the ward while the students were being settled. Eden had known him for three years, ever since the first term, when a teacher had sent him to the vice-headmaster's office for a lost pen and had come back with a new one instead. He was the vice-headmaster who remembered every student's birthday and who had once stayed behind after a long assembly to help a first-year pick up a dropped book. Eden had always thought of him as a kind man, and the thought had never troubled him until this week.
+Halvard Strent came down the ward while the students were being settled. Eden had known him for four years, ever since the first term, when a teacher had sent him to the vice-headmaster's office for a lost pen and had come back with a new one instead. He was the vice-headmaster who remembered every student's birthday and who had once stayed behind after a long assembly to help a first-year pick up a dropped book. Eden had always thought of him as a kind man, and the thought had never troubled him until this week.
 
 He wore his grey cardigan over his waistcoat and carried a cup of tea in one hand and a thick sheaf of papers in the other, and he looked tired and pleased to see them. His rimless glasses flashed in the light from the windows as he came close.
 

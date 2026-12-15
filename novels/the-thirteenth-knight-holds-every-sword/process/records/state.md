@@ -1,7 +1,7 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## After chapter 19 (Fri 4 Dec)
-- Chapters 1-19 are written. Arc 1 has 25 chapters left.
-- A sack of cracked mana-stone came in with the school flour, carried by a driver in a burnt coat, with the Ashen stamp on the canvas.
-- Hanne, a mage-class student, saw Eden guard her. Rowan burned his hand but used his hurt arm.
+## After chapter 20 (Mon 7 Dec)
+- Chapters 1-20 are written. Arc 1 has 24 chapters left.
+- The Ball will be held in the old glass hall at Hallowcrest, by the king's order, as bait. The drain's four cracked stones are to be lifted and locked, with a second signature by Halvard Strent.
+- Count Merrow has a white card with a word written on it, left for Valerius to find on the council room chair.

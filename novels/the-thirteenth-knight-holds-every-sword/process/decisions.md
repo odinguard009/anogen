@@ -1171,3 +1171,12 @@ Intro/name rule: the check reads "squad" followed by a space and a word; "every 
 
 ## Chapter 32 name fix (Planner, 2026-12-15)
 - The Wall sergeant of chapter 32 was first written as "Harrow". Desmond Harrow is a canon character (grafted Crown of Gallowmarch, the fire marshal of chapter 31). The sergeant is renamed "Dace" in chapter 32 only. Logged here; chapter re-promoted and re-recorded with bk.py --keep-state.
+
+## Arc 1 fix list (Planner, 2026-12-15; to apply in one pass before arc-complete, not now)
+- Ch 31: the roll call "Pryce. Rourke." is wrong. "Rourke" is too close to canon Ilsabet Rorke; "Pryce" replaces canon Arlo Fenn. Restore Arlo Fenn in the roll call and change "Rourke" to another name.
+- Ch 31: "Felix's letters from the school" arrives in camp, but Felix is in camp. Change to Seraphine's or Felix's own letters from the capital, or cut.
+- Ch 31: "an office Eden had once seen in a dream" is a stray line; cut it.
+- Ch 31: reply "in two days" runs past ch 32's Tuesday; set the timing so the reply comes on the same day as ch 32 or later.
+- Ch 32: "no warning at all" should read as a surprise after the sergeant's warning, not ten minutes after it.
+- Ch 33 card: the inspection is on Fri 8 Jan; the ch 34 card says "two days after the king's order". Change to "the next day" in the ch 34 card.
+- Ch 32 and ch 33 cistern: ch 32's stair from the south walk and ch 34's stair from the north huts must be the same cistern (a shaft and stair under the camp). Add one line in ch 32 or ch 33 saying the south-walk stair runs to the same water. Decide at the arc pass.

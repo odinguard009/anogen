@@ -1,8 +1,10 @@
-# Chapter 84: The First Cup
+# Chapter 84: First Cup
 
 The Gold Hearth closed at the seventh bell on Wednesday, and by the eighth Wystan had lit the lamp in the back room and set two stone cups on the table.
 
-Eden had not seen the back room before. It was small and low and smelled of old oil and dry straw, with a window no bigger than a book, and a long bench along one wall where the apprentices had once sat to eat. Somebody had carved their initials into the bench, dozens of them, some clumsy and some very neat. Eden found his own almost at once. He had cut it in his second year, on a night when the whole school had been sent to bed early and he had been too angry to sleep. The letters were crooked. He had forgotten them completely.
+Eden had not seen the back room before, although he had been in the Gold Hearth a dozen times as a child. It was small and low and smelled of old oil and dry straw, with a window no bigger than a book, and a long bench along one wall where the apprentices had once sat to eat. Somebody had carved their initials into the bench, dozens of them, some clumsy and some very neat.
+
+Eden found his own almost at once, between two names he did not recognise. He had cut it in his second year, on a night when the whole school had been sent to bed early and he had been too angry to sleep. The letters were crooked. He had forgotten them completely.
 
 Wystan poured from a clay jug with a chipped lip. The wine was dark and smelled of plums and smoke.
 
@@ -14,7 +16,7 @@ Eden sat. Wystan took the other stool, which creaked under him, and lifted his c
 
 "To the Duke's axe," said Eden, and drank.
 
-It was good wine. It went down warm and sweet and left a slow fire behind it. Eden felt the day's heat leave his shoulders, and the ache in his bad hand settle to a dull, reasonable throb, and he sat back on the bench and let his eyes close for a moment.
+It was good wine, the kind the Gold Hearth kept for the end of a hard week. It went down warm and sweet and left a slow fire behind it. Eden felt the day's heat leave his shoulders, and the ache in his bad hand settle to a dull, reasonable throb, and he sat back on the bench and let his eyes close for a moment.
 
 When he opened them, Wystan was not drinking.
 
@@ -42,7 +44,7 @@ Eden stood up without meaning to. His stool scraped on the floor.
 
 * * *
 
-Eden sat back down. He did not seem to be able to do anything else. He put his cup on the table and looked at it for a long time, and then he laughed, a short, startled sound that hurt somewhere under his ribs.
+Eden sat back down. He did not seem to be able to do anything else. He put his cup on the table and looked at it for a while, and then he laughed, a short, startled sound that hurt somewhere under his ribs.
 
 "I did not know that," he said.
 
@@ -100,13 +102,13 @@ There was no note. There did not need to be.
 
 Eden held the knife up in the starlight. The seam caught the light once, very faintly, like a thread of fine wire.
 
-He thought of a bench with a worn patch in it. He thought of a woman who had poured out the first cup of every evening for six years, and who had said, to a fire that never answered, that she was still here.
+He thought of a bench with a worn patch in it. He thought of a woman who had poured out the first cup of every evening for six years, and who had said, to a fire that never answered, that she was still here. He thought of the Duke's axe, too, with its thin bright seam, and of how the old smith had said that a thing could be broken and still remember the heat that made it.
 
-He put the knife away carefully, and went in to sleep.
+He put the knife away carefully, and went in to sleep, and for once he did not dream of the bridge.
 
 * * *
 
-In the morning the coal cart came up the yard late, and Eden was there to unload it. He had been awake since the first bird, lying in the narrow bed under the eaves with the knife on the blanket beside him, thinking about the bench and the cup and the small bright splash on the floor.
+In the morning the coal barrow came up the yard late, and Eden was there to unload it. He had been awake since the first bird, lying in the narrow bed under the eaves with the knife on the blanket beside him, thinking about the bench and the cup and the small bright splash on the floor.
 
 Felix found him at the coal shed, sitting on an upturned bucket with the sack across his knees and a cloth round his hands. He had come up from town before breakfast. His coat was buttoned wrong, and his notebook was under his arm, and he looked as though he had been running.
 
@@ -120,9 +122,9 @@ Eden looked at him. Felix had the face he wore when he had decided on something 
 
 "Sit down," said Eden.
 
-Felix sat on the edge of the coal sack, very carefully, with the notebook open on his knee and his pencil ready. Eden told him about the wine, and the initials on the bench, and the cup for the forge. He did not tell him about the smooth patch of wood, or about the words *still here*, and he did not tell him about the knife. He thought he might tell him that later. He did not think he would ever be able to tell anyone the way Wystan had said it.
+Felix sat on the edge of the coal sack, very carefully, with the notebook open on his knee and his pencil ready. Eden told him about the wine, and the initials on the bench, and the cup for the forge. He did not tell him about the smooth patch of wood, or about the words *still here*, and he did not tell him about the knife, which he had turned over in his hands for most of the night before he put it away. He thought he might tell him that later. He did not think he would ever be able to tell anyone the way Wystan had said it.
 
-Felix wrote for a long time. Then he stopped and looked up.
+Felix wrote steadily, filling two pages in small neat letters. Then he stopped and looked up.
 
 "Is that all?"
 
@@ -134,7 +136,7 @@ Felix wrote for a long time. Then he stopped and looked up.
 
 "Why not?"
 
-Eden leaned back against the coal shed wall. The stone was cool through his shirt, and the morning light came over the yard in long gold bars, and somewhere up in the Gold Hearth a hammer started, slow and patient, the way it always did before the day was properly awake.
+Eden leaned back against the coal shed wall. The stone was cool through his shirt, and the morning light came over the yard in long yellow bars, and somewhere up in the Gold Hearth a hammer started, slow and patient, the way it always did before the day was properly awake.
 
 "Because I did not want him to describe her," said Eden. "I wanted him to show me. And he did."
 
@@ -142,4 +144,4 @@ Felix was quiet. Then he tapped the notebook with his pencil, twice, the way the
 
 "I am going to write that down," he said.
 
-"Write the sheep too," said Eden, and closed his eyes.
+"Write the sheep too," said Eden, and closed his eyes. He did not sleep again, but he rested all the same, which was more than he had expected.

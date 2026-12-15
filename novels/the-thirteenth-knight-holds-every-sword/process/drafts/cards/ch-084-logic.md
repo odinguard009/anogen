@@ -12,9 +12,9 @@
   - Wystan Wren because he knew her well; without: the memory has no detail
   - the Duke because the forge's custom asks it; without: the toast has no third voice
 - Props:
-  - The cups because they hold the toast; without: the toast has no sign
-  - Liora's old habit because Wystan names it; without: the memory is generic
-  - The mended gear because Eden's plain gear is mended too; without: the scene has no work left
+  - The cup because it holds the toast; without: the toast has no sign
+  - The first cup because Liora poured it for the forge; without: the memory is generic
+  - The knife because Eden's gear is mended too; without: the scene has no work left
 - Machine: Liora's memory, shared
 - Chain: Wystan lifts the cup -> Eden drinks -> Wystan names Liora's habit -> the Duke raises his cup -> the mended gear is handed back
 - Dialogue: Wystan's toast

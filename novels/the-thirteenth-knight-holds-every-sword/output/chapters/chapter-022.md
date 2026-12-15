@@ -110,11 +110,7 @@ Then he heard a pencil, or a piece of charcoal, scraping across a sheet. It stop
 
 The armored man came down the stairs and stopped at the bottom. The plates were already sinking into the shadow at his feet, the gold lines going out one after another, and what stood there was only a tall man in a hooded black coat. He looked at Tolan for a moment, as one looks at a man who has made a small, sensible choice.
 
-"The woman with the grey arm," he said. "Which boat?"
-
-Tolan thought of his ribs, and of Pell's white hands, and of the leader's voice saying that the plan went out at midnight. "The last boat," he said. "From the lower steps. She is carrying a black box."
-
-The hooded man nodded once. He walked out onto the loading ramp, past the iron door, and into the mist.
+The hooded man gave him one short nod. He walked out onto the loading ramp, past the iron door, and into the mist.
 
 Tolan crawled up the stairs on his knees to the office, because he could not stand not to know. The drawing was pinned to the office wall, still wet with the frost the man had brought in. It showed the river and the old bridge, drawn in a neat hand. A line of charcoal crossed through one of the routes marked in red. The strike was clean and deliberate, and it had been done by someone who did not like wasted effort.
 

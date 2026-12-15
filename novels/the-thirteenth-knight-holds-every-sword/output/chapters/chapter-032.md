@@ -4,7 +4,9 @@ The south face of the Wall was the highest stretch of the camp's defences, a lon
 
 "It is a cold morning for a wall," Dace said, spitting. "Hold it, lads. Hold it till the bell."
 
-Rowan had drawn the kit from the chest before the first light, the way Okoru had taught them. The kit was in his hand now, and it would stay there. as Okoru had taught the class on the parade ground back at school. His shield, **[Sunward]**, hung from his left arm on its new leather straps. His spear, **[Oris]**, rested along his shoulder, its gold band cold under his fingers. He had checked both of them three times, and then a fourth, because the shield's glass face was the only thing between him and a cold drop off the wall, and he had decided long ago that he did not intend to be the boy who dropped it.
+Rowan had drawn the kit from the chest before the first light, the way Okoru had taught them. The kit was in his hand now, and it would stay there. His armor was already on, called in the dark before the first light: deep red plate, ridged and edged with gold, with a crest on the helm like a small flame.
+
+His shield, **[Sunward]**, hung from his left arm on its new leather straps. His spear, **[Oris]**, rested along his shoulder, its gold band cold under his fingers. He had checked both of them three times, and then a fourth, because the shield's glass face was the only thing between him and a cold drop off the wall, and he had decided long ago that he did not intend to be the boy who dropped it.
 
 Clara was on the stairs below, with her bag and her green stone and her sleeves pushed up. The stone was warm in her palm, and she kept her thumb on it the way another girl might have kept her thumb on a rosary. She had been quiet all morning. Rowan had seen her looking at the north hut's chimney, and then at the fire marshal's burnt coat, and then at Eden's back, and then away again. She had said nothing about it. Rowan had not asked.
 
@@ -14,7 +16,9 @@ He was not a fool. He had seen the way Eden watched the coat.
 
 Rowan grinned at Felix's absence. Felix would have had something rude to say about the sky, and he would have said it in a voice that made the sergeant laugh. Rowan did not grin for long. The morning was too cold for jokes, and the wall was too high for a boy who could not call his own shield with a word, and the silence of the valley waited below them like an open mouth.
 
-* * * The Choir came at the eleventh bell, as the sergeant had promised, and it came without any sign at all.
+* * *
+
+The Choir came at the eleventh bell, as the sergeant had promised, and it came without any sign at all.
 
 One moment the wind was whistling over the parapet and the gulls were calling far down the valley. The next, the sound was gone. It was not a fade. It was a cut, as clean as a blade through silk, and the silence it left was so complete that Rowan's own heartbeat seemed to thump in his ears like a drum.
 
@@ -64,7 +68,7 @@ It landed on the walkway between Rowan and the tall Veil, without a sound, ten p
 
 The tall Veil hissed and lunged with both blades at once. Its right blade swung at the helm.
 
-The figure tapped the iron ring on the lance. The lance's wings opened and met in front of the helm, and the blade struck them and rang, and the frost flew off in a glittering spray. The lance's wings folded back along the shaft.
+The figure pressed the ring at the middle of its lance. The wings sprang open and met before the helm. The blade struck them and rang, and the frost flew off in a glittering spray. The lance's wings folded back along the shaft.
 
 The Veil's left blade came in low, at the figure's ribs. The figure turned its chest away, and the blade scraped along the ribbed plate and sparked. It did not cut through. With the wings closed, the figure stepped in and thrust the lance through the Veil's chest, straight and sure. The Veil screamed without a sound, and its grey body slumped over the steel. The figure lifted the lance with one arm, with the Veil on it, and threw it over the wall.
 

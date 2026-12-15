@@ -64,7 +64,7 @@ It was the Choir's first strike, thick and sudden. It pressed against Rowan's ea
 
 They came out of the shadows in a rush. There were five of them, in grey coats and camp boots, with blank faces and claws out and their eyes fixed on the node.
 
-Rowan met the first with his shield, and the impact shook his teeth. The claws screamed along the glass and sent sparks spinning into the water. He pushed, and the Veil staggered back, and he drove his shoulder into it and sent it sprawling into the pool.
+Rowan met the first with his shield. The gold edges of his red plate flashed in the grey light, and the impact shook his teeth. The claws screamed along the glass and sent sparks spinning into the water. He pushed, and the Veil staggered back, and he drove his shoulder into it and sent it sprawling into the pool.
 
 The second came in low, for his legs. Rowan swung his spear down, and **[Oris]** caught it across the arm, and the grey flesh parted with a wet tear. The Veil recoiled. He stabbed again and missed. He gave ground and let the shield take the next blow instead of his body.
 

@@ -112,4 +112,4 @@ He would have to write this up, every line of it. He would have to put a name in
 
 "I always do," she said. "That is the only thing my husband ever asked of me."
 
-Outside, the lane was quiet again, and the card's brass had gone warm in his hand, which he noticed only after he put it in his pocket. and the river moved slowly under the bridge, and somewhere far up the hill a bell began to ring for the end of the morning.
+Outside, the lane was quiet again, and the card's brass had gone warm in his hand, which he noticed only after he put it in his pocket. The river moved slowly under the bridge, and somewhere far up the hill a bell began to ring for the end of the morning.

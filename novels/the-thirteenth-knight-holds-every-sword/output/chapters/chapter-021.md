@@ -24,7 +24,7 @@ There was a knock at the door. It was a light knock, two quick taps and a pause.
 
 Seraphine stood in the doorway and looked at the two of them, and then she smiled. It was the small, private smile Eden had seen on the lantern draw day, and it was not meant for Lysette.
 
-"Morning, Supervisor," Seraphine said. "I am here for the Squad One slips. the boy from the chalk line said I might check my own pair before the list goes to the doormen."
+"Morning, Supervisor," Seraphine said. "I am here for the Squad One slips. The boy from the chalk line said I might check my own pair before the list goes to the doormen."
 
 "That boy is not in charge of the list," Lysette said.
 

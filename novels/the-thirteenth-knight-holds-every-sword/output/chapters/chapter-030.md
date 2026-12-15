@@ -32,7 +32,7 @@ He went. Clara sat back on the stool and breathed slowly, and let the ache in he
 
 "He always needs it, love. That is the trouble with us."
 
-Clara did not answer. She looked down at her hands, at the faint red marks on the palms where her nails had pressed, and she thought that her mother was right, and that she had known it since she was small. and Clara wrapped both hands round it and let the heat soak into her fingers.
+Clara did not answer. She looked down at her hands, at the faint red marks on the palms where her nails had pressed, and she thought that her mother was right, and that she had known it since she was small. Her mother pushed a mug of hot tea across the table, and Clara wrapped both hands round it and let the heat soak into her fingers.
 
 Her Tenet was Myrrhen's gift, though she had never called it that aloud, and her mother had never called it anything. It was a quiet thing. It did not burn or shine or make the air shiver. It only listened, the way a good nurse listens to a sleeping patient, and it knew where the wound was and how it wanted to close. The price was what she felt. Every hurt she healed, she carried for a moment in her own body, the bruise in her own shoulder, the scrape in her own palm. It did not last. But it was always there.
 

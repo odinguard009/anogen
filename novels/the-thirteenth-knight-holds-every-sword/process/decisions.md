@@ -1217,5 +1217,5 @@ Intro/name rule: the check reads "squad" followed by a space and a word; "every 
 ## 2026-12-15: arc 1 repair order (owner)
 - Owner order: pause arc 2; repair arc 1: ch 1 Veil plea and twist, "Exa's wings / the lance's wings" wording and fold lines, thorn-plate armor and aura (bible/equipment.md "Armor look, aura and wing wording"), clear battle beats in every type: battle chapter (1, 6, 8, 22, 24, 25, 26, 32, 34, 36, 40, 41, 42, 43), then rebuild arc-1 and chapters-1-N releases; v2 releases deleted on the owner's yes.
 - Epigraphs are per arc opening by design (ch 1, 45, 91, 143); ch 1 and 45 now carry theirs.
-- Chapter 1 (3000 cap) and chapter 22 (to 2700) may run longer for the plea and the rewritten fight; caps in text-guard.json length_max_by_chapter.
+- Caps stay as before (chapter 1: 3000); every rewritten chapter fits its old cap.
 - Chapter 1 title is "The Rooftop" by owner order 2026-12-15 (world-lock.json title.owner_titles lets a named chapter keep an owner-chosen title that the first-word rule would block; tools/world_check.py).

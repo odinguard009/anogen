@@ -20,7 +20,9 @@ The squads had come to the Wall for the winter picket, six students from each ye
 
 Eden had read the letter twice and then folded it into his coat with the mended knife.
 
-* * * The fire marshal met them at the gate.
+* * *
+
+The fire marshal met them at the gate.
 
 He stood beside a trestle table with a clipboard and a box of paper slips, and he wore a long dark coat that had been scorched brown along one side. His face was red from the wind, and his hands were gloved. He did not smile. He looked along the lorry's line of students with the flat, practised eye of a man who had counted many boys in many cold places, and then he began to call names.
 
@@ -64,7 +66,7 @@ Clara came to stand beside him, quietly. She had her medic's bag on her back, an
 
 The Choir lifted an hour later, all at once, and the ridge seemed to draw a long breath, and the sound came back like a flood through a broken dam. The chant rose again from the ridge, and the sergeant shouted, and the squads broke up in a rush of noise and mud. Eden stood still and breathed the cold air and listened to his own voice coming back to him, rough and strange in his ears. He said a single word under his breath, just to hear it. It was the word for water, and it came out sounding like something he had been carrying for a long time.
 
-He went to the cistern that evening with a bucket, because the boy who usually carried the water had been sent to the infirmary with a cut hand, and because nobody else in the north hut had been willing to walk out past the back wall in the dark. because the north hut needed water for the chimney, and the north hut was the coldest in the camp.
+He went to the cistern that evening with a bucket, because the boy who usually carried the water had been sent to the infirmary with a cut hand, and because nobody else in the north hut had been willing to walk out past the back wall in the dark. The north hut needed water for the chimney, and the north hut was the coldest in the camp.
 
 The cistern was a squat black drum at the back of the camp, set into a bank of frozen earth and capped with an iron lid. The lid was locked with a heavy brass padlock. On the padlock was a seal of wax, cracked and pale with cold, stamped with a broken ring and three letters.
 

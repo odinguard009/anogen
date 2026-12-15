@@ -1683,6 +1683,22 @@ def main():
         _ec.ROOT, _ec.CHAPTERS = _o_root, _o_ch
     print("  ok epigraph_check plan and arc start")
 
+    import format_check as _fc
+    _d4 = Path(_tf.mkdtemp()); _o = _fc.CHAPTERS; _fc.CHAPTERS = _d4
+    try:
+        (_d4 / "chapter-001.md").write_text("# Chapter 1: T\n\nA line.\n\n* * *\n\nNext scene.\n", encoding="utf-8")
+        assert _fc.check(1) == [], "clean format passes"
+        (_d4 / "chapter-002.md").write_text("# Chapter 2: T\n\nA line.\n\n* * * Next scene starts here.\n", encoding="utf-8")
+        assert any("scene break" in x for x in _fc.check(2)), "merged scene break is an ERROR"
+        (_d4 / "chapter-003.md").write_text("# Chapter 3: T\n\nHe left the room. as the sergeant had said.\n", encoding="utf-8")
+        assert any("lower-case" in x for x in _fc.check(3)), "cut sentence is an ERROR"
+    finally:
+        _fc.CHAPTERS = _o
+    print("  ok format_check")
+    import world_check as _wc
+    assert "owner_titles" in Path(_wc.__file__).read_text(encoding="utf-8"), "owner_titles override exists"
+    print("  ok owner_titles")
+
     print("\nALL TESTS PASSED")
 
 

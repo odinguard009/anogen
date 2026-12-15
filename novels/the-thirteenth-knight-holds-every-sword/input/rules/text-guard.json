@@ -272,7 +272,7 @@
   "us",
   "our"
  ],
- "length_max_by_chapter": {"1": 3010, "22": 2700, "26": 2700, "42": 2700, "43": 2700},
+ "length_max_by_chapter": {"1": 3000},
  "card": {
   "card_required": true,
   "card_new_names_max": 3,

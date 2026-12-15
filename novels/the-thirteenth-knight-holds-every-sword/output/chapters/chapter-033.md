@@ -24,7 +24,9 @@ Eden was across the yard, scrubbing the frost off the chimney ladder with a wire
 
 Rowan found the buckle under the crate and fixed it on the second try.
 
-* * * The royal inspection was announced at breakfast on the eighth, which meant it would be held at noon on the eighth, because the Wall never got told anything earlier than it needed to be.
+* * *
+
+The royal inspection was announced at breakfast on the eighth, which meant it would be held at noon on the eighth, because the Wall never got told anything earlier than it needed to be.
 
 By eleven the camp had been scrubbed from end to end. The huts were swept. The tin roofs had been tapped and the loose nails pounded flat.
 

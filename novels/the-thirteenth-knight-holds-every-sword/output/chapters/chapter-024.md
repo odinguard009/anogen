@@ -76,7 +76,9 @@ Ilsabet Rorke heard her. She turned her head, very slowly, and her eyes found Ly
 
 * * *
 
-Rowan came through the north door at a run, with a long spear in his good hand and his broad shield in the other. The shield was glass-faced, and the gold sun under its surface blazed like a torch. Clara came behind him with her medic's bag over her shoulder and a practice staff in her fist. Felix followed, white-faced, with a rifle held crossways in his arms as though he had never seen one before.
+Rowan came through the north door at a run, and plates of deep red metal closed over him in one flash as he came. They were ridged and edged with gold, with a crest on the helm like a small flame, and the air round him warmed. He carried a long spear in his good hand and his broad shield in the other. The shield was glass-faced, and the gold sun under its surface blazed like a torch.
+
+Clara came behind him in a pale green robe over a mail shirt, with her medic's bag over her shoulder and a practice staff in her fist. The hem of the robe stirred like leaves. Felix followed in a dark green suit with a hood, marked by a thin pale line like moss, and it made no sound at all. He held a rifle crossways in his arms, white-faced, as though he had never seen one before.
 
 "Stand fast!" Rowan roared. "Shields up! Clara, get the boy from the pillar!"
 

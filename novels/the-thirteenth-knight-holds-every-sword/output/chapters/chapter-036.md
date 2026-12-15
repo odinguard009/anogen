@@ -58,7 +58,7 @@ The Veil's grin widened, and the loved face began to slide. The beard came off i
 
 It did not answer her question. It moved.
 
-It came through the doorway in a rush, low and fast, its grey arms out and its claws spread wide. Lysette was already moving. She threw herself to the left, behind the first shelf. The claws raked the wood and split it from top to bottom with a crack like a rifle shot. She drew.
+It came through the doorway in a rush, low and fast, its grey arms out and its claws spread wide. Lysette was already moving. She threw herself to the left, behind the first shelf. The claws raked the wood and split it from top to bottom with a crack like a rifle shot. She said the seal word of her armor under her breath. Black plates closed over her from boots to throat in one beat, with silver lines in their seams and a white collar at the neck. A short white mantle with a feathered edge fell from her shoulders. The ghost-light in the shed went quiet, and the motes in the air stopped drifting. She drew.
 
 **[Rill]** came into her right hand, the washed-out grip cold and familiar against her palm. **[Tesk]** came into her left. She did not look at them. She did not need to. She had drilled this a thousand times on the Committee range, with the targets swinging on their wires. Her hands knew the weight of the mana-locked slugs better than they knew her own name. She stepped out from behind the shelf and fired.
 

@@ -31,6 +31,46 @@
     {
       "pattern": "\\bOkoru\\b[^\\n]{0,120}\\biron fingers\\b|\\biron fingers\\b[^\\n]{0,120}\\bOkoru\\b",
       "message": "Tesfane Okoru has scarred knuckles, not iron fingers."
+    },
+    {
+      "pattern": "\\bIlsabet\\b[^\\n,.;]{0,60}\\b(grey|gray|silver|blond|blonde|white) hair\\b|\\b(grey|gray|silver|blond|blonde|white) hair\\b[^\\n,.;]{0,60}\\bIlsabet\\b",
+      "message": "Ilsabet Rorke's hair is dark red-brown, tied back (bible/appearance.md 25). Her grey arm is not hair."
+    },
+    {
+      "pattern": "\\bValerius\\b[^\\n,.;]{0,60}\\b(grey|gray|green|brown) eyes\\b|\\b(grey|gray|green|brown) eyes\\b[^\\n,.;]{0,60}\\bValerius\\b",
+      "message": "Valerius Aurenmark's eyes are blue (bible/appearance.md 6)."
+    },
+    {
+      "pattern": "\\bEden\\b[^\\n,.;]{0,60}\\b(blue|grey|gray|green|brown|violet) eyes\\b|\\b(blue|grey|gray|green|brown|violet) eyes\\b[^\\n,.;]{0,60}\\bEden\\b",
+      "message": "Eden's eyes are gold (bible/appearance.md 1); the reveal plan keeps them unstated until arc 3."
+    },
+    {
+      "pattern": "\\bEden\\b[^\\n,.;]{0,60}\\b(silver|blond|blonde|grey|gray) hair\\b|\\b(silver|blond|blonde|grey|gray) hair\\b[^\\n,.;]{0,60}\\bEden\\b",
+      "message": "Eden's hair is dark black-brown (bible/appearance.md 1)."
+    },
+    {
+      "pattern": "\\bYsolde\\b[^\\n,.;]{0,60}\\b(grey|gray|silver) (braid|hair)\\b",
+      "message": "Ysolde Lisle's hair is dark, pinned back (bible/appearance.md 9)."
+    },
+    {
+      "pattern": "\\bYsolde\\b[^\\n,.;]{0,60}\\bnot much older than\\b|\\bnot much older than Lysette\\b",
+      "message": "Ysolde Lisle is 48; she is old enough to be Lysette's mother (bible/appearance.md 9)."
+    },
+    {
+      "pattern": "roof garden had been his for (two|three|four) years",
+      "message": "Eden has used the roof since Year 1: five years by Year 5 (owner order 2026-12-15)."
+    },
+    {
+      "pattern": "\\bWystan\\b[^\\n]{0,80}\\b(is dead|was dead|died|is buried|funeral|dead for)\\b",
+      "message": "Wystan Wren is alive (bible/secrets.md 13); he appears in person in arc 2."
+    },
+    {
+      "pattern": "school of (about )?(five hundred and fifty|550)\\b",
+      "message": "About 550 students a year group, about 3,300 in all (bible/world.md 219). Never the whole school."
+    },
+    {
+      "pattern": "\\bKing Theodric\\b[^\\n]{0,120}\\b(sixty|old wood|thin grey hair|tall, spare)\\b",
+      "message": "King Theodric IV is 49, broad, dark hair gray at the temples (bible/appearance.md 28)."
     }
   ]
 }

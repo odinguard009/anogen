@@ -65,7 +65,20 @@ def main():
         for tool in ("world_scan.py", "ledger_check.py"):
             w = subprocess.run([sys.executable, str(ROOT / "tools" / tool), f"{max(1, int(n) - 4)}-{n}"], capture_output=True, text=True, cwd=ROOT)
             print((w.stdout or "").strip()[-1200:])
+    # Canon sweep (owner order 2026-12-15, after chapter 1, 9, 10, 11, 14, 20 and 22 carried wrong looks and years): every 10th chapter,
+    # re-run the look, fact and cast checks over the last ten chapters. Errors print as CANON SWEEP ERRORS; the Planner logs them.
     if int(n) % 10 == 0:
+        lo = max(1, int(n) - 9)
+        sweep = []
+        for tool, args in (("appearance_check.py", [f"{lo}-{n}"]), ("cast_check.py", [f"{lo}-{n}"]), ("world_check.py", [f"{lo}-{n}"])):
+            w = subprocess.run([sys.executable, str(ROOT / "tools" / tool)] + args, capture_output=True, text=True, cwd=ROOT)
+            sweep += [l for l in (w.stdout + w.stderr).splitlines() if "ERROR" in l]
+        if sweep:
+            print(f"CANON SWEEP ERRORS chapters {lo}-{n} (fix before the next chapter):")
+            for l in sweep[:20]:
+                print("  " + l[:200])
+        else:
+            print(f"CANON SWEEP OK chapters {lo}-{n}: looks, facts, cast and world checks clean.")
         print(f"WORLD ARCHITECT PASS DUE after chapter {n}: follow roles/world-architect.md (inline, one role at a time).")
 
 

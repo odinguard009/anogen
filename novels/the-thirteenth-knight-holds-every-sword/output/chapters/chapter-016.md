@@ -10,7 +10,7 @@ He had gone there to walk off his temper after bad drills, and there had always 
 
 "You are staring at the lake gate like it owes you money," Seraphine said. She said it from the bench, and she did not look up from her apples.
 
-She had come across the yard with an apple in each hand, and she was tossing one from palm to palm as she walked. She wore a thick grey scarf that made her face look small and pale, and her dark braids were pinned up under a wool cap. She sat down on the bench beside the chalk line and bit into the first apple with a loud crunch.
+She had come across the yard with an apple in each hand, and she was tossing one from palm to palm as she walked. She wore a thick grey scarf that made her face look small and pale, and her pale-gold braids were pinned up under a wool cap. She sat down on the bench beside the chalk line and bit into the first apple with a loud crunch.
 
 "I am not staring," Valerius said.
 

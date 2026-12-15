@@ -1232,3 +1232,12 @@ Intro/name rule: the check reads "squad" followed by a space and a word; "every 
 - Eden's look is shown once in chapter 1 through Lysette: dark black-brown hair, sharp jaw, tall lean frame. Eyes stay unstated until the reveal plan (appearance.md line 7).
 - Fixed on the page to match the bible: Ilsabet's hair dark red-brown (ch 22, 24); Lysette's mother silver hair (ch 46); Valerius's eyes blue (ch 11); King Theodric about fifty, broad, dark hair gray at the temples (ch 20); Ysolde old enough to be Lysette's mother (ch 9); Harrow's eyes unstated (ch 42, 43); Corentin dead about two years, not three (ch 10).
 - Wystan Wren is alive (secrets.md; he appears in person in arc 2). Lines that called him dead were removed from ch 56.
+# Canon baseline read (2026-12-16)
+Kind: RECORD | Owns: findings of the full read of chapters 1-57 against the bible, and what was fixed | Not here: story decisions -> process/decisions.md
+
+## Read so far
+- ch 1-5: read in full. Findings below.
+
+## Findings
+- ch 5: Halvard Strent described as "tall, stooped, thin grey hair". Bible (appearance.md 21): medium build, neat gray-brown hair, mild brown eyes. Fix: medium height, neat gray-brown hair.
+- ch 7: Seraphine described with "dark braids pinned up". Bible (appearance.md 7): pale-gold hair, often tied with red ribbon. Fix: pale-gold braids.

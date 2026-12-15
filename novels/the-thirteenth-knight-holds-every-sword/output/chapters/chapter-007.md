@@ -28,7 +28,7 @@ The hall cheered in its half-hearted way. Felix stood up, hit the bench with his
 
 "Monday is a good night," Felix said. "The lake is lovely this time of year."
 
-Seraphine of Squad One drew next, from the far bench. She was a tall girl with dark braids pinned up, and she drew her ball without any fuss. Her night was Thursday. As she turned away from the box, her eyes passed over the back row and stopped on Eden for a moment. She did not look away at once. Then she smiled, a small, private smile, and went back to her own bench. Felix saw it, and kicked Eden's boot under the bench.
+Seraphine of Squad One drew next, from the far bench. She was a tall girl with pale-gold braids pinned up, and she drew her ball without any fuss. Her night was Thursday. As she turned away from the box, her eyes passed over the back row and stopped on Eden for a moment. She did not look away at once. Then she smiled, a small, private smile, and went back to her own bench. Felix saw it, and kicked Eden's boot under the bench.
 
 "Ignore him," Clara said quietly. "He is always like this."
 

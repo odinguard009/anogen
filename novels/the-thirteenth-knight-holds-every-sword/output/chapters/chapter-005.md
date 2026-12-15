@@ -26,7 +26,7 @@ The clerk's smile did not change. She picked up a pen, dipped it in the inkwell,
 
 "Strent," the clerk called over her shoulder. "Could you sign the receipt, please? The supervisor is here with the Dunmore file."
 
-Strent came to the door of his room. He was a tall, stooped man with thin grey hair and rimless glasses, and he carried a pen in one hand and a cup of tea in the other. He looked at Lysette over the top of his glasses, and his face was warm and attentive, the face of a man who had sat up with many students over many bad marks.
+Strent came to the door of his room. He was a man of middle height, with neat hair going gray and rimless glasses, and he carried a pen in one hand and a cup of tea in the other. He looked at Lysette over the top of his glasses, and his face was warm and attentive, the face of a man who had sat up with many students over many bad marks.
 
 "Lysette," he said. "You look like you have been awake since Tuesday."
 

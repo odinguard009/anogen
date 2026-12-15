@@ -6,7 +6,7 @@ He said it under his breath, and he did not say it to anyone, and the sound of i
 
 The Chill was the price. He had known it since the first night on the roof. He did not think about it now.
 
-Felix was in the corridor below, sitting against the wall with the round shield across his knees. Eden saw him as he passed the barracks door. Felix's leg was bound in a torn sheet, and there was blood on his cheek, and he was breathing in short hard pulls. His eyes came up when the armored shape moved past the door, and they stayed on the black helm for the length of one breath.
+Felix was in the corridor below, sitting against the wall with the round shield across his knees. Eden saw him as he passed the barracks door. Felix's leg was bound in a torn sheet, and there was blood on his cheek, and he was breathing in short hard pulls. Rowan's sling lay on the bench beside him, and Clara's bag was open at his feet, so someone had got him out from under the fire marshal's blow and bound him up before the peak. His eyes came up when the armored shape moved past the door, and they stayed on the black helm for the length of one breath.
 
 Felix said nothing. He looked at the slit of the helm, and then at the shield on his knees, and then back at the helm. He did not call out. He did not ask who it was.
 
@@ -18,7 +18,7 @@ The north lane was narrow and dark, and it stank of wet earth and something swee
 
 The slit was breathing. Eden could see the warmth of it rising in the cold air.
 
-The lamps stood along both edges of the lane, as Dace's wall crew had set them in the afternoon, squat iron cages in a double line, unlit. There were thirty on either side. They were the oldest drill on the Wall, and no one at the camp had ever explained why they were there. The sergeant had only said that they must be laid before the peak, and that a lit line of lamps made an edge that the old things did not cross.
+The lamps stood along both edges of the lane, as Dace's wall crew had set them in the afternoon, squat iron cages in a double line, unlit. There were thirty on either side. They were the oldest drill on the Wall. Their glass was thick, and the flame behind it touched nothing but the air, so the light was the edge and not the fire, and no one at the camp had ever explained why the old things would not cross it. The sergeant had only said that they must be laid before the peak, and that a lit line of lamps made an edge that the old things did not cross.
 
 Eden stopped at the mouth of the lane. He looked up at the wall.
 
@@ -62,7 +62,7 @@ Eden knew him before he saw him. The long scorched coat came first, dragging ove
 
 The fire marshal walked slowly down the lane. He did not look at the lamps. He did not look at the three shadows standing in a line at Eden's back. He looked only at the mouth of the nest, and his pale flat eyes were fixed and calm, and there was a thin, thoughtful smile on his face.
 
-He had been hit in the corridor. Eden had seen Felix's shield take the blow in the corridor, though he had not stopped to watch it. The coat showed the mark of it, a dent in the swollen shoulder, and the mark had already begun to close.
+He had been hit in the corridor. Felix's shield had struck him in the corridor, and Eden had seen the boy's arm still shaking from it. The coat showed the mark of it, a dent in the swollen shoulder, and the mark had already begun to close.
 
 Harrow lifted his hand and touched the root beside the mouth, very gently, as a man might stroke a dog. The root shivered.
 

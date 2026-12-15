@@ -48,7 +48,7 @@ Eden said nothing. He could not speak, not without giving himself away to the me
 
 A Veil crawled up out of the mouth at his back. It was slow and dragging, with one arm burned black where the lamp light touched it. It came up faster than he had expected. Eden heard its claws scrape on the stone. He turned, lance first, and the Void Knight at his flank moved with him. The Veil lunged. The knight took the claws on its shield. Eden stepped through the gap and drove the point into the Veil's side. He wrenched it free and struck again. The grey body rolled off the lip of the nest and was still.
 
-Another came behind it, then a third. Eden caught the first on the lance's shaft and threw it back down the slope. He pivoted on his heel, swung the blade wide, and cut the third across the arm before it could reach the light. The wings struck once and folded. The cold bit deeper into the crack in his plate, and he felt his knee shake, and he did not let it bend.
+Another came behind it, then a third. Eden caught the first on the lance's shaft and threw it back down the slope. He pivoted on his heel, swung the blade wide, and cut the third across the arm before it could reach the light. The wings struck once and folded. The cold bit deeper into the crack in his plate, and he felt his knee shake, and he did not let it bend. He thrust again, low and hard, and the third Veil went over the lip and was still. He pulled the lance back and stepped to the side, and the cold came down on him like a wall, and he took it.
 
 "You will not close the mouth," said Harrow. "Not tonight. Not with those little lamps."
 
@@ -72,7 +72,7 @@ Eden did not answer. He stepped aside from the door, very slowly, and let the co
 
 The boy stared at him. Then, very slowly, he crawled out from the wall and across the stone, and he put one hand on the edge of the doorframe and pulled himself up. He was shaking. He looked out into the lane, at the dead fire marshal, at the scorched brown root and the lit lamps, and at the black armored figure standing still in the frost.
 
-"Piers," he said, to himself, and then, louder, to the figure: "Piers Lund. I am Piers Lund. I was in the Choir's room for nine days. I kept singing the note because it was the only thing that made the wall stop listening."
+"Piers," he said, to himself, and then, louder, to the figure: "Piers Lund. I am Piers Lund. I have been in this room since the snow came. I kept singing the note because it was the only thing that made the wall stop listening."
 
 Eden nodded once. He could not speak. He could only move his lance to point down the lane, toward the gate and the lit lines and the people on the wall.
 
@@ -96,4 +96,4 @@ Eden stood at the lip of the mouth, with his lance across his body and his armor
 
 Above him, on the wall, the small lantern swung twice. He did not answer it. The second Void Knight had broken under a claw during the last rush, and it had gone back into the dark with a long, low sigh, so Eden stood alone at the lip of the nest with the light at his feet.
 
-Something stirred in the root below. He did not wait to see what it was. He set the lance, and the wings opened once more. He stepped down the first grey step into the warm, sweet, wrong air of the tunnel. He held the edge of the light with his own body.
+Something stirred in the root below. He did not wait to see what it was. He set the lance, and the wings opened once more. He stayed at the lip, in the warm, sweet, wrong air that rose from the tunnel, and he held the edge of the light with his own body.

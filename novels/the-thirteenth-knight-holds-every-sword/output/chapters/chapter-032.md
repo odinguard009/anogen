@@ -60,11 +60,11 @@ Rowan did not have time to think about what he had seen, and he did not want to,
 
 Rowan turned to shout, and nothing came out. Then the black figure dropped from the high stone above the wall.
 
-It landed on the walkway between Rowan and the tall Veil, without a sound, and its wings spread out over the stone like the shadow of a bird of prey. Its lance came up in one flat, quick movement, and it struck the tall Veil's blade aside with a clean flash of steel.
+It landed on the walkway between Rowan and the tall Veil, without a sound, and the two folded wings on its lance lay tight along the shaft, black as a bird's shadow on the stone. Its lance, Exa, came up in one flat, quick movement, and it struck the tall Veil's blade aside with a clean flash of steel.
 
 The Veil hissed. It lunged with both blades at once.
 
-The figure took the first blade on its plate. It took the second blade on the wing, and the frost went flying off in a glittering spray. Then it turned, very fast, and the lance went through the Veil's chest in a single thrust, straight and sure. The Veil screamed without a sound, and its grey body slumped over the steel. The figure lifted it off the lance with one arm and threw it down the wall.
+The figure took the first blade on its plate. It took the second blade on the lance's wing, which snapped open for one instant and then folded again, and the frost went flying off in a glittering spray. Then it turned, very fast, and the lance went through the Veil's chest in a single thrust, straight and sure. The Veil screamed without a sound, and its grey body slumped over the steel. The figure lifted it off the lance with one arm and threw it down the wall.
 
 It did not look at Rowan. It stepped over the broken Veil, knelt, and slashed at the cord that bound the stone to the box with one clean stroke. It went straight to the stone box beside the cistern stair. It crouched beside it, and Rowan saw the flash of a knife in its black-gloved hand.
 

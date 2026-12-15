@@ -211,6 +211,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Felix Perrin Ashgrove
 - Fennick
 - Fennick Ashgrove
+- Frenna
 - Ferryman
 - First Breach
 - First Flame
@@ -488,6 +489,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Orrel
 - Oru
 - Orun
+- Osen
 - Osk
 - Ossuary Reef
 - Ostermark
@@ -676,6 +678,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Twentieth Rule
 - Ubrak
 - Ulrike
+- Ulva
 - Umra
 - Unbind
 - Uncle
@@ -833,7 +836,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Vault Beacon = Inead's lightning stored in a Vault item (arc 11).
 - Stillcut is retired; Hiraga Ren's Tenet is Quietsteel (a cut that makes no sound).
 - Gravewatch = Irina Tovar's Tenet (she feels Pale and dead ground).
-- Kiyosuru (Ren's spirit), Winter Wall (Sigrun's Tenet), Watch in Ruin (Irina's first moniker).
+- Rimebear (Sigrun's spirit), Wickhound (Irina's spirit), Kiyosuru (Ren's spirit), Winter Wall (Sigrun's Tenet), Watch in Ruin (Irina's first moniker).
 - Hollow Edge = Ren's long straight blade (kits.md; the Tenet Quietsteel is separate).
 - Armor names for the newcomers: Kagehira Lamellar (Ren), Runeshield Plate (Sigrun), Ward-Tag Coat (Irina).
 - Newcomers: Hiraga Ren (Akizane, male), Sigrun Vold (Skarnheim, female), Irina Tovar (Okarune, female).

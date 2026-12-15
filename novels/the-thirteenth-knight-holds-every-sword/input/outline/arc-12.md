@@ -1,13 +1,15 @@
 # Arc 12: The Name We Choose (beat sheet, Gate B; rebuild v5, owner order 2026-12-13)
 Status: ARC READY (beats). Chapter cards are written before production reaches this arc; numbers are given then. Register: rules/world-lock.md section 24.
 
+Central theme: Power you inherit becomes yours only when you agree to its purpose.
+
 - **Dates and ages:** January PR 123 to March PR 124. Eden 28 to 30.
 - **Arc question:** Is power you inherit power you must use?
 - **Answer at the end:** No; consent to a purpose matters more than the power.
 - **Antagonist objective, information and limits:** Kaurveth's host moves openly; the Ten Thrones' hosts wake; Nihl's test ends.
 - **Eden's objective and misbelief:** Face the difference between inheriting the Emperor's power and agreeing to its purpose; Nihl joins.
 - **Lysette's own objective:** Chooses what truth to publish without exposing living descendants or witnesses.
-- **Cast and relationship work:** Clara, who feels the ground as well as the wound, touches the Wound's record stone and speaks once with Myrrhen's voice (the mother-truth evidence; no possession thread, never a Veil victim); Rowan's Ashkar line; the Tutor's reveal.
+- **Cast and relationship work:** Clara, who feels the ground as well as the wound, touches the Wound's record copied from the deep Vault (arc 11's exit) and speaks once with Myrrhen's voice, since Myrrhen's will is bound in her line (creatures.md) (the mother-truth evidence; no possession thread, never a Veil victim); Rowan's Ashkar line; the Tutor's reveal.
 - **Causal beats:**
   1. Competing records of the Wound, with sources and bias.
   2. Eden confronts inheritance versus consent.

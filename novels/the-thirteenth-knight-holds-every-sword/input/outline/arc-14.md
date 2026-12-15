@@ -1,6 +1,8 @@
 # Arc 14: The Long Siege (beat sheet, Gate B; rebuild v5, owner order 2026-12-13)
 Status: ARC READY (beats). Chapter cards are written before production reaches this arc; numbers are given then. Register: rules/world-lock.md section 24.
 
+Central theme: A lawful system bends in war and survives only if it refuses shortcuts.
+
 - **Dates and ages:** April PR 125 to March PR 126. Eden 31 to 32.
 - **Arc question:** Can the Accord survive a war fought against it?
 - **Answer at the end:** It bends, is used lawfully under emergency, and survives.

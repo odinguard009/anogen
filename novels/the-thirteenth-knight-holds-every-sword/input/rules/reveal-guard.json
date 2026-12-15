@@ -234,7 +234,9 @@
       "first_allowed": 300,
       "patterns": [
         "(Spinewrights?|forge-people)[^\\n]{0,160}(Kaelthos|Forgefather|descend(ed|ant)s? (of|from) (a|the) (dragon|god))",
-        "(Kaelthos|Forgefather)[^\\n]{0,160}(Spinewrights?|forge-people)"
+        "(Kaelthos|Forgefather)[^\\n]{0,160}(Spinewrights?|forge-people)",
+        "Crownspine[^\\n]{0,120}(body of|is the body|Kaelthos|Forgefather)",
+        "(Kaelthos|Forgefather)[^\\n]{0,120}(body|bones?)[^\\n]{0,60}Crownspine"
       ],
       "grandfathered": []
     },

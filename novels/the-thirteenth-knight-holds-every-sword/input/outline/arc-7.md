@@ -1,6 +1,8 @@
 # Arc 7: The Quiet Season (beat sheet, Gate B; rebuild v5, owner order 2026-12-13)
 Status: ARC READY (beats). Chapter cards are written before production reaches this arc; numbers are given then. Register: rules/world-lock.md section 24.
 
+Central theme: New rules prove themselves in ordinary days, not in a crisis.
+
 - **Dates and ages:** July PR 117 to December PR 118 (eighteen months with anchor scenes). Eden 23 to 24.
 - **Arc question:** Do the new rules hold in ordinary life?
 - **Answer at the end:** Mostly; where they fail, the failure is named and fixed in public.
@@ -18,6 +20,6 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Clues planted and paid:** Plants: a verified witness's habits (arc 8). Pays: arc 6's consent.
 - **Quiet-life scenes:** All of it, with anchor scenes each season (timeline.md rule).
 - **Romance state:** Eden-Lysette: shared routines, a book returned, letters; Rowan-Clara settle.
-- **Unbinds (kits.md):** Ysolde (Cathra), Ren (Osen): the small Veil incident, where he cuts a forged holder row off a card (never a face).
+- **Unbinds (kits.md):** Ysolde (Cathra), Ren (Osen): the small Veil incident, where he cuts a forged holder row off a card; the forgery is in an Akizane hand, so the honest cut shames his own school (never a face).
 - **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** A Naming Day festival (children named before the town, "Name it or lose it"); a visit to the Spinewright quarter in Solmarch; a Mage opens a school for white-robed menders.
 - **Exit (why the next arc follows):** A verified witness disappears despite the safeguards.

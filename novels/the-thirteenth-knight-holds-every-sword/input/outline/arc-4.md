@@ -1,6 +1,8 @@
 # Arc 4: The Order of Empty Arms (beat sheet, Gate B; rebuild v5, owner order 2026-12-13)
 Status: ARC READY (beats). Chapter cards are written before production reaches this arc; numbers are given then. Register: rules/world-lock.md section 24.
 
+Central theme: A line holds when authority is shared in the open and someone pays for the delay.
+
 - **Dates and ages:** 1 July PR 114 to June PR 115. Eden 20, 21 on 3 Mar PR 115.
 - **Arc question:** Can a regiment fight when its own arms are locked by a disputed death?
 - **Answer at the end:** Only if custodian and commander share authority in the open, and someone pays for the delay.

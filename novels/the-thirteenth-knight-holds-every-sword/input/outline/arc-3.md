@@ -1,6 +1,8 @@
 # Arc 3: Thirteen Votes, One Name (beat sheet, Gate B; rebuild v5, owner order 2026-12-13)
 Status: ARC READY (beats). Chapter cards are written before production reaches this arc; numbers are given then. Register: rules/world-lock.md section 24.
 
+Central theme: A shared check works only when every nation can still say no.
+
 - **Dates and ages:** Sep PR 113 to graduation, 26 June PR 114 (Year 6; the Assembly sits 27 Oct to 16 Dec and 4 Jan to 7 Feb). Eden 19, 20 on 3 Mar PR 114.
 - **Arc question:** What shared check can thirteen nations accept without giving up their own law?
 - **Answer at the end:** A narrow pilot, with a sunset and a review, and a public answer to who pays when it fails.
@@ -22,5 +24,5 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Quiet-life scenes:** Year 6 classes, Ishani's sleepless nights, the last Lantern Ball skipped by the plot.
 - **Romance state:** Eden-Lysette: truth, rupture, and the first repair at graduation; Valerius-Ishani meet; Rowan-Clara steady.
 - **Unbinds (kits.md):** Lysette (Auda).
-- **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** The Year 6 spirit contracts at Hallowcrest (Clara's [Thistlehare] and the other main students'; the newcomers Ren, Sigrun and Irina arrive as Year 6 exchange students on 1 Sept PR 113 and bond their spirits at the same contract): the knight names the beast with the bond memory and the smith cuts the name in the chest plate. A Verandel Mage Corps delegate. Eden's Argentine name is public by his own choice; the Hush still does not link him to the Thirteenth.
+- **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** The Year 6 spirit contracts at Hallowcrest (Clara's [Thistlehare] and the other main students'; the newcomers Ren, Sigrun and Irina arrive as Year 6 students on 1 Sept PR 113 and bond their spirits at the same contract): the knight names the beast with the bond memory and the smith cuts the name in the chest plate. A Verandel Mage Corps delegate. Eden's Argentine name is public by his own choice; the Hush still does not link him to the Thirteenth.
 - **Exit (why the next arc follows):** Cross-border field recovery is authorized under the pilot; the new knights are posted.

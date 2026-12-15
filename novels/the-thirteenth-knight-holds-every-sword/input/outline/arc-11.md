@@ -2,6 +2,8 @@
 REVENGE BEAT (owner order 2026-12-14): after Evrin's Unbind and the Liora truth, the Duke and Eden fight the wounded Hierarch Vennaq (PROPOSED name) at the Argentine marches. The Duke's revenge and his son's are one battle; the Hierarch dies by their two blades. Cards: write this as one set piece in arc 11 when the arc is carded.
 Status: ARC READY (beats). Chapter cards are written before production reaches this arc; numbers are given then. Register: rules/world-lock.md section 24.
 
+Central theme: What a loved one leaves behind is a choice offered, not an order.
+
 - **Dates and ages:** PR 122. Eden 27 to 28.
 - **Arc question:** What did Liora make, and what did she want him to choose?
 - **Answer at the end:** Tools that let him survive and refuse, not a weapon that obeys.
@@ -22,5 +24,5 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Quiet-life scenes:** A day at Silverfell after; the Duke hears the keepsake.
 - **Romance state:** Eden-Lysette: the last thing between them is his fear, not secrets.
 - **Unbinds (kits.md):** Eden (Evrin).
-- **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** In the dream Vault the Tutor shows Eden a door-frame of warm light he cannot open ("not yet"; no name, no explanation). Liora's letter mentions that Spinewrights helped her forge the lattice. Trained-use steps: Ren cuts a forged lock-seal on a Vault threshold; Irina reads the dream Vault's floor.
+- **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** In the dream Vault the Tutor shows Eden a door-frame of warm light he cannot open ("not yet"; no name, no explanation). Liora's letter mentions that Spinewrights helped her forge the lattice. Trained-use steps: Ren cuts a forged lending-mark off a relic claim in the Vault's record hall (outside the thresholds); Irina reads the ground of Liora's burned workshop, which remembers who stood where.
 - **Exit (why the next arc follows):** The Vault's records contradict the official history of the Wound.

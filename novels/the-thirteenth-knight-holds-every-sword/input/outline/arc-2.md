@@ -1,6 +1,8 @@
 # Arc 2: The Inheritance Docket (beat sheet, Gate B; rebuild v5, owner order 2026-12-13)
 Status: ARC READY (beats). Chapter cards are written before production reaches this arc; numbers are given then. Register: rules/world-lock.md section 24.
 
+Central theme: Nobody owns a name; the law can only keep the place of the missing safe until the truth returns.
+
 - **Dates and ages:** Mon 8 Feb to Aug PR 113 (Year 5 spring term, the Silver Lists in March, Founders' Day 12 June, a summer posting). Eden 18, 19 on 3 Mar PR 113.
 - **Arc question:** Who owns a stolen name, a missing owner's tools, a dead knight's oath?
 - **Answer at the end:** Nobody owns a name; the law can only keep the place of the missing safe until the truth comes back.

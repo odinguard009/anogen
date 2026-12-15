@@ -83,7 +83,7 @@ South of Halveren: Middle Sea, then Okarune. South-west: Ruhnmara. South-east: S
 
 #### Okarune (Africa analog), south of Halveren
 - Was savanna, deserts, rainforest, great lakes. Now gray nearly everywhere.
-- Invasion: about 97%. Survivors hold only the Ashen Highlands (Mansakar's mountain fortress-plateau in the north-west, near the Sandneck) and a few walled ports on the Middle Sea.
+- Refugee entry (Planner, 2026-12-15): the Verandel Crown pays the fees of a few refugee students from the fallen south, admitted to Hallowcrest by a special assessment before the autumn term; Irina Tovar enters Year 6 this way. Invasion: about 97%. Survivors hold only the Ashen Highlands (Mansakar's mountain fortress-plateau in the north-west, near the Sandneck) and a few walled ports on the Middle Sea.
 
 #### Selvara (South America analog), south-east
 - Was rainforest and a long mountain range (the Skyspine).

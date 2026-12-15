@@ -1,6 +1,8 @@
 # Arc 15: The Last Door (beat sheet, Gate B; rebuild v5, owner order 2026-12-13)
 Status: ARC READY (beats). Chapter cards are written before production reaches this arc; numbers are given then. Register: rules/world-lock.md section 24.
 
+Central theme: The strongest act is to give up the power so that nobody has to hold it.
+
 - **Dates and ages:** April PR 126 to March PR 127. Eden 32 to 33.
 - **Arc question:** Will Eden own the Door forever, or change it so no one has to?
 - **Answer at the end:** He changes it, at a cost the rules already set.

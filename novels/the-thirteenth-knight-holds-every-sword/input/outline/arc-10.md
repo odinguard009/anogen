@@ -1,6 +1,8 @@
 # Arc 10: The Twelve Seats (beat sheet, Gate B; rebuild v5, owner order 2026-12-13)
 Status: ARC READY (beats). Chapter cards are written before production reaches this arc; numbers are given then. Register: rules/world-lock.md section 24.
 
+Central theme: To beat an enemy you must first learn what each of them needs.
+
 - **Dates and ages:** PR 121. Eden 26 to 27.
 - **Arc question:** What does each Hierarch want, and what does it need?
 - **Answer at the end:** Seven different minds with seven dependencies; none can be beaten by force alone.

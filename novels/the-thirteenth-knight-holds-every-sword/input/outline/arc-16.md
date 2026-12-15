@@ -1,6 +1,8 @@
 # Arc 16: Names Returned (beat sheet, Gate B; rebuild v5, owner order 2026-12-13)
 Status: ARC READY (beats). Chapter cards are written before production reaches this arc; numbers are given then. Register: rules/world-lock.md section 24.
 
+Central theme: The living repair what was saved by letting each person choose to stay or to go home.
+
 - **Dates and ages:** April PR 127 to April PR 128. Eden 33, 34 on 3 Mar PR 128.
 - **Arc question:** How do the living repair what was saved?
 - **Answer at the end:** Slowly, by name, case by case, with nobody owning everyone.

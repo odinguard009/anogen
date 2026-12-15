@@ -1,6 +1,8 @@
 # Arc 13: The Living Accord (beat sheet, Gate B; rebuild v5, owner order 2026-12-13)
 Status: ARC READY (beats). Chapter cards are written before production reaches this arc; numbers are given then. Register: rules/world-lock.md section 24.
 
+Central theme: A system that needs no single keeper needs appeal, audit, refusal and repair.
+
 - **Dates and ages:** April PR 124 to March PR 125. Eden 30 to 31.
 - **Arc question:** Can the world build a system that does not need one keeper?
 - **Answer at the end:** Yes, if it has appeal, audit, refusal and repair built in.

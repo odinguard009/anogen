@@ -1090,3 +1090,6 @@ Audit round 2 advisor fixes (same day): Ren's Unbind limited to written and seal
 
 ## 2026-12-15 Polish loop, round 1 (Planner, with the advisor)
 Fixed: arc 12 Kaelthos line (the Crownspine is Kaelthos's body; Han holds his will); world-lock register rows (Tenet rare, Name Thread, Spinewrights, Mage); timeline rows for arcs 8 and 12 (Clara) and the graduation line (newcomers); glossary roots for Osen, Ulva and Frenna.
+
+## 2026-12-15 Polish loop, round 2 (Planner, with the advisor)
+Fixed: Central theme line added to arcs 2-16 (E13 required it; only arc 1 had it); Irina's refugee entry has a home (world.md: Crown pays fees, special assessment); full spirit kits for Ren ([Kiyosuru]), Sigrun ([Rimebear]) and Irina ([Wickhound]); Clara's feel-the-ground line added to her kit with its difference from Gravewatch, and her arc 12 Myrrhen moment now rests on Myrrhen's will being bound in her line (creatures.md) and the Wound record copied from the deep Vault (no new object); arc 7 Ren trigger now fires (the forgery is in an Akizane hand); arc 11 trained-use steps moved outside the Vault thresholds; arc 3 "exchange students" corrected; reveal guard now also blocks Crownspine-as-Kaelthos's-body before the arc 12 reveal; glossary index entries for Osen, Ulva, Frenna and the three spirits.

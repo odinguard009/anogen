@@ -1,6 +1,8 @@
 # Arc 9: The Severed Lines (beat sheet, Gate B; rebuild v5, owner order 2026-12-13)
 Status: ARC READY (beats). Chapter cards are written before production reaches this arc; numbers are given then. Register: rules/world-lock.md section 24.
 
+Central theme: A network holds when the people on the spot are trusted to act.
+
 - **Dates and ages:** PR 120. Eden 25 to 26.
 - **Arc question:** Can the coalition keep its roads, wells and voices open?
 - **Answer at the end:** Not everywhere; it chooses, and pays.

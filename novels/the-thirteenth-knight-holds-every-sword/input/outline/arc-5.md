@@ -1,6 +1,8 @@
 # Arc 5: The Eight Banners (beat sheet, Gate B; rebuild v5, owner order 2026-12-13)
 Status: ARC READY (beats). Chapter cards are written before production reaches this arc; numbers are given then. Register: rules/world-lock.md section 24.
 
+Central theme: A strong center survives its own mistakes only because local people may judge for themselves.
+
 - **Dates and ages:** July PR 115 to June PR 116. Eden 21, 22 on 3 Mar PR 116.
 - **Arc question:** Is the strongest empire strong when it cannot trust its own reports?
 - **Answer at the end:** Its strength is real and brittle; local judgement saves it when the center is misled.

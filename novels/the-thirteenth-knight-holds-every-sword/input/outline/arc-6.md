@@ -1,6 +1,8 @@
 # Arc 6: Aster in Exile (beat sheet, Gate B; rebuild v5, owner order 2026-12-13)
 Status: ARC READY (beats). Chapter cards are written before production reaches this arc; numbers are given then. Register: rules/world-lock.md section 24.
 
+Central theme: An inheritance is a duty to be shared, never a privilege to be kept.
+
 - **Dates and ages:** July PR 116 to June PR 117. Eden 22, 23 on 3 Mar PR 117.
 - **Arc question:** Is an inheritance a privilege or a duty that can be shared?
 - **Answer at the end:** A duty, shared by training and consent; blood gives a door, not a right.

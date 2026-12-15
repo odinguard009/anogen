@@ -1127,3 +1127,6 @@ The owner asked for the smith to carry the family name of Liora and Eden. He is 
 
 ## 2026-12-15 Correction: Wystan's surname stays off the page (cover)
 The earlier line that the armory route keeps the Wren risk small is replaced by a firm rule: the surname Wren is never printed on the page in arc 1 or near Hallowcrest (world-lock section 5b, characters.md). He trades as the Gold Hearth of Kettlewick. The owner typed "Wern"; it was read as Wren, the family name of Liora and Eden's public name.
+
+## 2026-12-15 World Architect initial run (owner one-shot order; HOLD cleared the same day)
+Ledger built from the bible: 1609 facts (11 categories, RAHASIA facts with their earliest arc, explicit keys on nine of them), 19 characters with state, arc starts. 13 gap facts were added (Silver Lists format, Founders' Day route, Port Aldmere, Saint Orrin, Thornmere Hill, Assembly seating, Brennoch's Moot hall, the tip box, the copy-room clerk, the Gold Hearth's order rule, lantern night, name-saying, the Ball slip). Laws: 29. World clock: three periods. Foreshadowing book: 13 seeds. World packs for arc 1 and arc 2. proposals-audit.md lists five settled conflicts; none touches input/proposals.md. No chapter was written or changed.

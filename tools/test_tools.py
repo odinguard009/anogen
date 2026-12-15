@@ -1263,6 +1263,44 @@ def setting_audit_tests():
     check("setting_audit ERROR outside bible too (roles, 1890s, retired names)", c == 1 and "bad.md" in o and "roles/x.md" in o.replace(chr(92), "/") and "1890s" in o, o)
 
 
+def world_architect_tests():
+    """World ledger tools (owner order 2026-12-15): world_ledger add, world_scan, ledger_check, world_slice."""
+    root = mkroot()
+    led = {"_kind": "LEDGER", "arc_starts": [1, 45], "chars": [{"name": "Garrick", "status": "dead", "until": "3"}],
+           "facts": [
+               {"id": "GEO-001", "cat": "geografi", "text": "Brindle Harbor lies on the south coast.", "status": "RENCANA", "earliest": 0, "source": "bible", "terms": ["Brindle Harbor"], "links": ["POL-001"]},
+               {"id": "POL-001", "cat": "politik", "text": "Queen Maribel rules Brindle Harbor.", "status": "RENCANA", "earliest": 0, "source": "bible", "terms": ["Maribel", "Brindle Harbor"], "links": []},
+               {"id": "MAG-001", "cat": "mana", "text": "The Hollow Crown can unmake a name.", "status": "RAHASIA", "earliest": 5, "source": "bible", "keys": ["Hollow Crown"], "terms": ["Hollow Crown"], "links": []}]}
+    write(root / "process/records/world-ledger.json", json.dumps(led))
+    write(root / "output/chapters/chapter-001.md", "# Chapter 1: Gate\n\nMara walked to Brindle Harbor and met Tobias Vane by the old pier. The Hollow Crown was only a story.\n")
+    c, o = run(root, "ledger_check.py")
+    check("ledger_check ERROR when a RAHASIA key shows before its arc", c == 1 and "MAG-001" in o and "Hollow Crown" in o, o)
+    c, o = run(root, "world_scan.py")
+    check("world_scan lists a name that is not in the ledger", "Tobias Vane" in o and "Brindle Harbor" not in o, o)
+    led["facts"][0]["links"] = ["XXX-999"]
+    led["facts"][2]["earliest"] = 1
+    write(root / "process/records/world-ledger.json", json.dumps(led))
+    c, o = run(root, "ledger_check.py")
+    check("ledger_check ERROR on a broken link", c == 1 and "broken link" in o, o)
+    led["facts"][0]["links"] = []
+    led["facts"].append(dict(led["facts"][1]))
+    write(root / "process/records/world-ledger.json", json.dumps(led))
+    c, o = run(root, "ledger_check.py")
+    check("ledger_check ERROR on a duplicate ID", c == 1 and "duplicate ID" in o, o)
+    led["facts"].pop()
+    write(root / "process/records/world-ledger.json", json.dumps(led))
+    c, o = run(root, "ledger_check.py")
+    check("ledger_check passes a clean ledger", c == 0 and "0 error(s)" in o, o)
+    c, o = run(root, "world_ledger.py", "add", "geografi", "The Salt Road runs from Brindle Harbor inland.", "--link", "GEO-001")
+    check("world_ledger add prints the next ID", c == 0 and o.strip() == "GEO-002", o)
+    write(root / "input/outline/arc-1.md", "# Arc 1\n\nCh 1 | goal: Mara walks to Brindle Harbor | plants: Maribel\n")
+    c, o = run(root, "world_slice.py", "1-1")
+    check("world_slice prints only facts that share the chapter's terms", "GEO-001" in o and "POL-001" in o and "MAG-001" not in o, o)
+    c, o = run(root, "world_scan.py", "1-1", "--apply")
+    check("world_scan --apply marks a fact KANON when its terms show in a chapter", "marked KANON" in o, o)
+    shutil.rmtree(root, ignore_errors=True)
+
+
 def world_lock_tests():
     """world_check.py (locked settings 27-28): era words, retired names and title rules."""
     root = mkroot()
@@ -1476,6 +1514,7 @@ def main():
     encoding_and_debt_tests()
     words_floor_test()
     world_lock_tests()
+    world_architect_tests()
     layout_tests()
     docs_tests()
     intro_tests()

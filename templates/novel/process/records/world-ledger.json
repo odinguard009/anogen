@@ -1,0 +1,7 @@
+{
+ "_kind": "LEDGER",
+ "_about": "World ledger (World Architect). One fact per entry: id, cat, text, status (KANON, RENCANA, RAHASIA), earliest (arc, for RAHASIA), source, terms, links. Edit through tools/world_ledger.py or the World Architect pass.",
+ "arc_starts": [1],
+ "chars": [],
+ "facts": []
+}

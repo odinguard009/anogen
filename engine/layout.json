@@ -532,6 +532,40 @@
       "owns": "the exact steps for any AI to continue chapter production from this novel's repo state",
       "not_here": "the rules themselves -> AGENTS.md, roles/writer.md; chapter outcomes -> process/records/summaries.md",
       "title": "Production handoff"
+    },
+    {
+      "path": "process/records/world-ledger.json",
+      "kind": "LEDGER",
+      "owns": "world facts with ID, category, status (KANON, RENCANA, RAHASIA), source and links; character states; arc starts",
+      "not_here": "prose canon -> input/bible/; hard laws -> input/rules/world-laws.md; chapter outcomes -> summaries.md"
+    },
+    {
+      "path": "input/rules/world-laws.md",
+      "kind": "RULE",
+      "owns": "the hard laws of the world that no chapter may break",
+      "not_here": "how they are explained -> input/bible/systems.md; word lists -> input/rules/world-lock.md",
+      "title": "World laws"
+    },
+    {
+      "path": "process/records/world-clock.md",
+      "kind": "LEDGER",
+      "owns": "what each nation, antagonist, faction and monster front does off the page, per story period",
+      "not_here": "what the chapters show -> summaries.md; chapter plans -> input/outline/",
+      "title": "World clock"
+    },
+    {
+      "path": "process/records/foreshadowing.md",
+      "kind": "LEDGER",
+      "owns": "seeds planted in chapters, their payoff plan and status",
+      "not_here": "plot threads -> threads.md; secrets and reveal arcs -> input/outline/reveals.md",
+      "title": "Foreshadowing book"
+    },
+    {
+      "path": "input/proposals-audit.md",
+      "kind": "PLAN",
+      "owns": "conflicts the World Architect found that touch an approved decision, written as proposals; work continues without waiting",
+      "not_here": "the decisions themselves -> input/proposals.md; world facts -> process/records/world-ledger.json",
+      "title": "Proposals audit"
     }
   ]
 }

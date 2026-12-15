@@ -18,8 +18,8 @@
     "stop_reason": "owner 2026-12-14: archive and re-card"
   },
   "hold": {
-    "active": true,
-    "reason": "owner 2026-12-14: canon reset S1-S5 in progress; arc 1 re-card required; chapters 1-22 archived; no chapter work"
+    "active": false,
+    "reason": ""
   },
   "quality_gate": {
     "strict": true,

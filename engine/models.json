@@ -21,15 +21,27 @@
       "mode": "inline-stage",
       "when": "writes one chapter at a time and records it (summary block, state, ledgers)",
       "tier": "standard"
+    },
+    "world_architect": {
+      "model": "opus",
+      "mode": "inline-stage",
+      "when": "every 10 chapters inside the Planner's session, and before each new arc (world pack); 0-token scans every 5 chapters",
+      "tier": "strong"
     }
   },
   "scripts_no_model": [
-    "context_pack, precheck, variety, inbox",
+    "context_pack, precheck, variety, inbox, world_scan, ledger_check, world_slice, world_ledger",
     "check_chapter, world_check, reveal_guard, romance_check, validate, gate",
     "build_epub, release_epub, save, lock, status, engine_state, setting_audit"
   ],
   "tiers": {
-    "strong": {"claude": "opus", "other_ai": "your vendor's strongest reasoning model"},
-    "standard": {"claude": "sonnet", "other_ai": "your vendor's mid-tier fast model"}
+    "strong": {
+      "claude": "opus",
+      "other_ai": "your vendor's strongest reasoning model"
+    },
+    "standard": {
+      "claude": "sonnet",
+      "other_ai": "your vendor's mid-tier fast model"
+    }
   }
 }

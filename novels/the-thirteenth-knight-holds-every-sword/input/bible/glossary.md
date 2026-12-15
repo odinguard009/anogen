@@ -3,6 +3,7 @@ Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home
 
 
 ## Names
+- Ranger — a frontier scout of the Crown who patrols the lake and the picket lines (arc 1; see the Rangers in world-lock section 4).
 - Hanne — mage-class student at Hallowcrest with a long dark plait and a wooden staff; smothered the kitchen fire with a silver pattern (arc 1).
 - Ione Marsh — Year 5 student, rescued from the academy boat-store (arc 1); signs a statement in arc 1.
 - Tomas Vell — Year 5 student, rescued with Ione (arc 1); Clara heals his burn.
@@ -845,6 +846,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Newcomers: Hiraga Ren (Akizane, male), Sigrun Vold (Skarnheim, female), Irina Tovar (Okarune, female).
 
 ## Terms
+- Ranger — a frontier scout of the Crown who patrols the lake and the picket lines; Felix's father is a Ranger liaison (arc 1).
 
 
 ### Glossary (plain words for low-level English readers)

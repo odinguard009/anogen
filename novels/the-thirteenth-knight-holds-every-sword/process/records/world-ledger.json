@@ -28060,6 +28060,49 @@
     "Ball"
    ],
    "links": []
+  },
+  {
+   "id": "ACA-058",
+   "cat": "akademi",
+   "text": "Supervisor: the Committee's officer assigned to one squad to check attendance (ch 2: Lysette Hollen takes Squad Nine)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 2",
+   "terms": [
+    "Supervisor",
+    "Committee",
+    "Lysette Hollen",
+    "Squad Nine"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-201",
+   "cat": "tokoh",
+   "text": "Gran: Arlo Fenn's grandmother, who called the Solmarch exchange each night for six years and died in the summer; a Veil copied her voice from the line (ch 6)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 6",
+   "terms": [
+    "Gran",
+    "Arlo Fenn",
+    "Solmarch",
+    "Veil"
+   ],
+   "links": []
+  },
+  {
+   "id": "CUL-043",
+   "cat": "budaya",
+   "text": "Mama: how children at Hallowcrest and in the houses call their mothers (ch 3, ch 9)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 3",
+   "terms": [
+    "Mama",
+    "Hallowcrest"
+   ],
+   "links": []
   }
  ],
  "arc_starts": [
@@ -28196,5 +28239,5 @@
    "knows": ""
   }
  ],
- "last_pass": 0
+ "last_pass": 10
 }

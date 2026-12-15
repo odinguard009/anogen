@@ -1148,3 +1148,7 @@ Intro/name rule: the check reads "squad" followed by a space and a word; "every 
 - Ch 7: decorative lines removed (the clerk's earlier sighting, Felix's handshake, Lysette's clipboard, Eden's breath memory) because nothing on the card pays them. Added a counted-steps exchange with Okoru and Clara's wire.
 - Ch 8 reveal: the reader learns Eden is the hooded man of Tallow Row and the Thirteenth (reveal-guard eden_thirteenth). Eden enters by the water door while Rowan is at the front, so he sees the whole fight from the loft. Rowan's voice call works after the stranger's strike gives him one breath; the shield **[Sunward]** comes from his drill card. Rowan sees a black-armored fighter, not Eden's face. The padlock is fitted on the front door after Rowan leaves; Eden leaves by the water door. Clara sees Eden through the chapel window at dawn; she says nothing yet.
 - Ledger CHR-135 keys set to "Ashen forger" (see the entry for chapters 2-5).
+
+## 2026-12-15 Partial release chapters-1-10 and World Architect pass after chapter 10
+- Released on GitHub as tag `chapters-1-10` (EPUB and DOCX, cumulative from chapter 1, target commit 1c5a0142). DOC was not built: no LibreOffice on this machine, so DOCX is the Word file (owner order in /goal: every 10 chapters, each from chapter 1).
+- World Architect pass after chapter 10: world_scan found three names not in the ledger (Supervisor, Gran, Mama); added as KANON (ACA-058, CHR-201, CUL-043). Ledger check 0 errors. No conflicts found with proposals.md or the world laws. Pass recorded at chapter 10.

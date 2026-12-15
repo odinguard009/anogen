@@ -10,7 +10,9 @@ He had put the brass card in the inside pocket of his coat, against his ribs, wi
 
 Rowan had come up the stair an hour earlier with a tin mug of tea and a grin that did not quite reach his eyes. He had set the mug on the parapet, looked at the card's pocket without asking about it, and said only that the squad had burned a whole tray of biscuits in the cooking hut and was blaming the fire marshal. Then he had winced, shifted his sling, and gone back down before Eden could thank him. Eden had drunk the tea. It was still hot.
 
-He thought about the barracks now, which had never been rebuilt, black and roofless in the yard behind the huts, and about the two boys he had carried down the stairs, and about how little the Wall had said about the fire since. The squad had moved its bunks into the lower store, and the store smelled of smoke and wet wool. Felix had stopped laughing at dinner the night after the fire, and then started again, louder than before, as if he were trying to fill a silence. Corin and Bede slept in the bunks closest to the stove. Clara had sat up with them the first two nights, and had not said much about it to anyone.
+He thought about the barracks now, which the squad had not yet had time to rebuild, black and roofless in the yard behind the huts, and about the two boys he had carried down the stairs, and about how little the Wall had said about the fire since. The squad had moved its bunks into the lower store, and the store smelled of smoke and wet wool.
+
+Felix had stopped laughing at dinner the night after the fire, and then started again, louder than before, as if he were trying to fill a silence. Corin and Bede slept in the bunks closest to the stove. Clara had sat up with them the first two nights, and had not said much about it to anyone.
 
 He set the lamp on the parapet and turned the wick low, shielding it with his body from the wind, and he looked out over the ridge toward the empty road.
 

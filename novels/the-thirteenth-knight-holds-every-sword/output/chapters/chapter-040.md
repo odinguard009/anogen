@@ -102,4 +102,4 @@ Felix looked past her, at the dead Veil by the cistern house wall, with its face
 
 Clara did not answer. She only held his leg steady in her hands, and she did not look at the dead thing by the wall, and across the yard the Choir's bell began to ring for the morning, far away over the ridge, and every face on the wall turned toward the sound.
 
-Tomorrow was the peak, and everyone knew it, so nobody needed to say it aloud.
+The peak was two days off, and everyone knew it, so nobody needed to say it aloud.

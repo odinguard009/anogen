@@ -46,11 +46,11 @@ The doors began to open. They opened one by one, quietly, and the students came 
 
 Corin came first. He was clutching Bede's sleeve with both hands, and he had tears on his face, but he signed *yes* very clearly with his fingers and walked past Felix up the stair without looking back.
 
-Thirty people had gone. Then thirty-five.
+Thirty people had gone. Then thirty-five, and the shield shivered softly on his arm again.
 
 Then the lamps at the far end of the corridor went out, all at once, as if a hand had snuffed them.
 
-Felix dropped into a crouch behind the shield's rim and braced his bad leg against the doorframe. Somewhere below, a Veil hissed, and its claws scraped the stone as it ran.
+Felix dropped into a crouch behind the shield's rim and braced his bad leg against the doorframe. Somewhere below, a Veil moved, and its claws scraped the stone as it ran.
 
 * * *
 
@@ -60,13 +60,13 @@ Felix saw them first as shapes in the dark, grey and silent, moving in a rush wi
 
 He stepped in front of the open door and raised the shield, and Thessa's rim came up with it as if it had been waiting all its life for the lift.
 
-The first Veil hit the iron with a crash that jarred his shoulder to the bone. The leather strap bit into his forearm, and the boss rang like a bell, and the Veil bounced off the face of the shield and sprawled backward on the steps. The second came over its fallen body in a leap.
+The first Veil hit the iron with a blow that jarred his shoulder to the bone. The leather strap bit into his forearm, and the boss shivered under the impact, and the Veil bounced off the face of the shield and sprawled backward on the steps. The second came over its fallen body in a leap.
 
 Felix met it with the shield's rim. The impact knocked him back a full step, and his bad leg buckled under him. He caught himself on the doorframe and set his teeth against the pain. The leg was wet under his trousers. He could feel the old cut opening again.
 
 He did not let go. "Forty out," he said, through his teeth, though no sound came out. He mouthed it at the students still inside. *Forty out. Go.*
 
-The students went. They went up the stair in a rush of bare feet and blankets, and the Veils began to dive for them through the gap.
+The students went. They went up the stair in a rush of bare feet and blankets, silent as the silence itself, and the Veils began to dive for them through the gap.
 
 Felix swung the shield hard. It caught a grey body across the chest and hurled it back down the steps. The body fell against the wall with a sound like breaking bone.
 
@@ -98,11 +98,13 @@ The last of the forty was on the stair above him. He heard the stamp of boots an
 
 Forty out.
 
+Far over the ridge, past the reach of the silence, the Choir's chant had begun again. The node in the cistern was gone, but the ridge held other singers, and their voices came down the valley like a tide.
+
 * * *
 
 The Veils did not stop. They were not the kind of thing that stopped. They came on in a grey tide, dragging themselves over the bodies of their fallen, and Felix held the corridor with the shield and the lance and the silver line in his sight, and he did not give an inch.
 
-His leg gave way at last, and he struck the stone with his knee. He went down on one knee on the stone. A Veil came at him with both claws raised, and the shield came up without his thinking. The claws struck the iron and screamed off it. He drove the lance up under the Veil's arm and twisted the blade. He pulled it free, and the grey body folded onto the steps without a sound.
+His leg gave way at last, and he struck the stone with his knee. He went down on one knee on the stone. A Veil came at him with both claws raised, and the shield came up without his thinking. The claws struck the iron and slid off it. He drove the lance up under the Veil's arm and twisted the blade. He pulled it free, and the grey body folded onto the steps without a sound.
 
 Then a second shadow came down the corridor behind it.
 
@@ -110,7 +112,7 @@ It was tall and broad, and it wore a long dark coat scorched brown along one sid
 
 The fire marshal, a man named Desmond Harrow, stepped over the bodies on the floor. His gloved hands were loose at his sides. His shoulders swelled under the coat as he came, very slowly, as if something beneath his skin had begun to grow.
 
-"Good work, Corporal," said Desmond Harrow softly, and his voice was calm and pleasant and utterly without warmth. "Forty out. Very neat."
+"Good work, Corporal," signed Desmond Harrow, slowly and neatly, his fingers calm and pleasant and utterly without warmth. "Forty out. Very neat."
 
 The Choir was still silent. Felix could not answer him, and he did not look away from the shield's rim. He could only hold the shield up with both hands and wait for the next blow, and watch the coat split along the seam of the swelling shoulder.
 

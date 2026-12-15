@@ -102,7 +102,7 @@ He knew the dream was about a war that had ended before he was born, and that he
 
 Then he heard someone crying.
 
-He lay still under his coat. Five flights of stairs kept most people off the roof before the first bell, and the roof garden had been his for two years. Now, apparently, somebody else was up here too.
+He lay still under his coat. Five flights of stairs kept most people off the roof before the first bell, and the roof garden had been his for five years. Now, apparently, somebody else was up here too.
 
 He lifted the edge of the coat one finger wide.
 

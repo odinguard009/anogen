@@ -1186,3 +1186,8 @@ Intro/name rule: the check reads "squad" followed by a space and a word; "every 
 
 ## Chapter 40 name change (Planner, 2026-12-15)
 - The arc row for chapter 40 names the Veil knight "Bram". Bram is already the groundskeeper Veil killed in chapter 38, so the knight is renamed Ansel Wick (a trusted knight of the camp wall; Veil in his face). Logged here; the arc row is not changed.
+
+## Chapter 41 new canon (Planner, 2026-12-15)
+- Felix's middle name is "Adair" (spoken to the loaned shield [Thessa]; never said aloud by his father). Recorded as the answer the shield asks for.
+- The shield [Thessa] carries a small feather mark under its boss (the Liora mark, arc F-12). It answers only its borrower's middle name.
+- Harrow (Desmond Harrow, the fire marshal) is in the barracks corridor at the end of ch 41, his coat splitting at a swelling shoulder.

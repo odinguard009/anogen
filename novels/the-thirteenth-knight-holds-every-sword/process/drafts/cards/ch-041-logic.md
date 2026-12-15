@@ -8,12 +8,12 @@
 - Map: a narrow corridor, doors, stairs, the yard beyond
 - Camera: Felix
 - Present:
-  - Felix, because he holds the corridor; without: the corridor falls and the forty are lost
+  - Felix because he holds the corridor; without: the corridor falls and the forty are lost
   - Forty people, because they must leave by hand signs; without: the corridor has no one to save and the shield has no purpose
-  - Veils, because they come down the corridor; without: the Veils never reach the corridor and the hold means nothing
+  - Veils because they come down the corridor; without: the Veils never reach the corridor and the hold means nothing
 - Props:
-  - [Thessa], because it leans against the corridor door and answers his middle name before the silence; without: Felix has no shield and the corridor falls
-  - The rifle, because it is useless in a corridor; without: the rifle's uselessness is never shown and the corridor rule is lost
+  - Thessa because it leans against the corridor door and answers his middle name before the silence; without: Felix has no shield and the corridor falls
+  - The rifle because it is useless in a corridor; without: the rifle's uselessness is never shown and the corridor rule is lost
 - Machine: [Thessa] (a round iron shield; answers a borrower's middle name; spoken before the silence falls)
 - Chain: Felix finds the shield -> three taps -> he answers with his middle name -> the Choir takes all sound -> Veils come -> he holds -> forty leave
 - Dialogue: hand signs

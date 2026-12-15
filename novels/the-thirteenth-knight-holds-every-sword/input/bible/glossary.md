@@ -3,6 +3,11 @@ Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home
 
 
 ## Names
+- Bede — a larger dark-haired boy of the Year Five squad, Corin's friend; rescued from the barracks loft fire.
+- Corin — a small fair boy of the Year Five squad; rescued from the barracks loft fire.
+- Gorse — big grey-haired gate guard of the Wall camp.
+- Pike — a cadet whose helm the armorer named in ration week.
+- Dace — sergeant of the south face at the Southern Wall camp.
 - Ansel Wick — knight of the Wall's north walk, nine winters on the Wall, a Veil in his face (the knight Felix stops with the Trail).
 - Tobin Crane — garrison sergeant at the Wall, well liked, a Veil in a loved face; the store card thief.
 - Dov — a grey-faced graft patient in the Weaver Street clinic, with grey ring scars on both wrists; says "south, to the Wall" (arc 1).

@@ -8,7 +8,7 @@ She had been told that the Committee would sign the rule when it had two names o
 
 "Read it aloud," said Beatrix, her mother and the Commissioner.
 
-Lysette looked up. Her mother sat at the head of the table in a dark grey coat, with her grey hair pinned flat and her hands folded on the wood. She had not sat in a meeting with her daughter as a Committee member before this term. She had been very clear about that, and about the reasons, and then she had come anyway.
+Lysette looked up. Her mother sat at the head of the table in a dark grey coat, with her hair pinned flat and her hands folded on the wood. She had not sat in a meeting with her daughter as a Committee member before this term. She had been very clear about that, and about the reasons, and then she had come anyway.
 
 "The draft is short," Lysette said.
 

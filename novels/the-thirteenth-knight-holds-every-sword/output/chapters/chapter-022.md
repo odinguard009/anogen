@@ -12,7 +12,7 @@ Tolan did not answer. He was watching the water instead. The river was black and
 
 Inside the ice house, the lamps were lit. Tolan could see them through the crack under the iron door, a warm thin yellow that lay across the stone floor like a stripe of butter. Men moved in the rooms beyond. He could hear boots and the clink of metal, and the low voice of the leader.
 
-Ilsabet Rorke was the leader, a tall woman with iron-grey hair pulled back tight from her face. Her left arm was grey from the elbow to the fingers, a dull stone colour that did not catch the light, and she kept it tucked inside her coat. He had seen her lift a man with it, too, once, in the yard behind the chandler's shop. He had not asked about the arm, and no one had told him.
+Ilsabet Rorke was the leader, a tall woman with dark red-brown hair pulled back tight from her face. Her left arm was grey from the elbow to the fingers, a dull stone colour that did not catch the light, and she kept it tucked inside her coat. He had seen her lift a man with it, too, once, in the yard behind the chandler's shop. He had not asked about the arm, and no one had told him.
 
 "Tolan," said a voice behind him. It was the leader's. She had come up the ramp without a sound. "The plan goes out at midnight, on the last boat. Stand fast. Nobody comes in through the front, and no one goes out through the loading door until I say."
 

@@ -62,7 +62,7 @@ Harrow came out of the north lane's shadow at the fifth bell of the peak.
 
 Eden knew him before he saw him. The long scorched coat came first, dragging over the frost, torn now down one side. Under it the man's shoulder had swelled to twice its size, and the seam at the collar had split, and the skin there was grey and shiny and stretched taut over something that moved beneath it.
 
-The fire marshal walked slowly down the lane. He did not look at the lamps. He did not look at the three shadows standing in a line at Eden's back. He looked only at the mouth of the nest, and his pale flat eyes were fixed and calm, and there was a thin, thoughtful smile on his face.
+The fire marshal walked slowly down the lane. He did not look at the lamps. He did not look at the three shadows standing in a line at Eden's back. He looked only at the mouth of the nest, and his flat eyes were fixed and calm, and there was a thin, thoughtful smile on his face.
 
 He had been hit in the corridor. Felix's shield had struck him in the corridor, and Eden had seen the boy's arm still shaking from it. The coat showed the mark of it, a dent in the swollen shoulder, and the mark had already begun to close.
 
@@ -76,7 +76,7 @@ Harrow's right fist came again, low and fast, at Eden's left knee. Eden tapped t
 
 Harrow's other hand, the left, grazed the plate at Eden's hip. The plate of Umra cracked along one edge, a long thin fracture like ice on a pond, and the cold came through the crack in a rush. Eden's breath stopped in his throat. His knees went weak, and he locked them.
 
-With the wings closed, he drove the point of the lance at Harrow's chest. The fire marshal did not step back. The point went in beneath the coat's split seam and stopped against something that was harder than bone and softer than flesh. Harrow's pale eyes widened for the first time, very slightly, as though he had been surprised.
+With the wings closed, he drove the point of the lance at Harrow's chest. The fire marshal did not step back. The point went in beneath the coat's split seam and stopped against something that was harder than bone and softer than flesh. Harrow's eyes widened for the first time, very slightly, as though he had been surprised.
 
 Then he laughed. No sound came out of him, but Eden saw the shoulders shake.
 

@@ -28,7 +28,7 @@ He was a tall, spare man of perhaps sixty, with thin grey hair and a face that l
 
 "Postpone it," said the first minister, "and they will know where we are weakest."
 
-Valerius looked at the king, and the king looked back at him, briefly, the way a man might glance at a dog that had barked in a quiet church, and something in the grey eyes made Valerius sit up a little straighter.
+Valerius looked at the king, and the king looked back at him, briefly, the way a man might glance at a dog that had barked in a quiet church, and something in the king's eyes made Valerius sit up a little straighter.
 
 "We keep the Ball," said the king. The room went quiet.
 

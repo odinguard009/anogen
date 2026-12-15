@@ -48,7 +48,7 @@ The first Veil came at the boy with the staff. It moved fast along the rim. It s
 
 Lysette stepped in and swung her clipboard, and the Veil turned its head toward her with a slow, cold curiosity.
 
-Something moved above the pool, quick and heavy, and a figure dropped from the gallery rail onto the floor. It landed with a crack of stone, and the boards buckled under it. Lysette looked up into a tall woman's face, with iron-grey hair pulled back tight. A grey arm lifted in front of her, with the axe clutched in its fingers.
+Something moved above the pool, quick and heavy, and a figure dropped from the gallery rail onto the floor. It landed with a crack of stone, and the boards buckled under it. Lysette looked up into a tall woman's face, with her hair pulled back tight. A grey arm lifted in front of her, with the axe clutched in its fingers.
 
 Ilsabet Rorke smiled.
 

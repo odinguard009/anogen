@@ -8,7 +8,7 @@ The Choir had not stopped. It was still in the silence, a pressure in the air th
 
 Harrow stood in the middle of the lane with the lance in his chest.
 
-He had not fallen. He should have fallen. The steel had gone in under the coat's split seam and through the swollen flesh, and a dark stain was spreading down his shirt from the wound, and the grey skin around the blade was cracking open like old plaster. But the fire marshal stood upright on his own two feet, and his pale eyes were still calm, and his mouth was moving very slightly, as though he were counting something.
+He had not fallen. He should have fallen. The steel had gone in under the coat's split seam and through the swollen flesh, and a dark stain was spreading down his shirt from the wound, and the grey skin around the blade was cracking open like old plaster. But the fire marshal stood upright on his own two feet, and his eyes were still calm, and his mouth was moving very slightly, as though he were counting something.
 
 Eden lifted the lance from its braced position and held it level. His arms were steady now, because the Chill had gone past pain into a dull, distant cold. The lance's wings lay folded against the shaft. He did not need them now.
 
@@ -30,7 +30,7 @@ Harrow's swollen right arm swung out and caught Eden's left shoulder, and the bl
 
 Harrow struck at the helm with his left fist. Eden tapped the ring. The lance's wings opened and took the fist, and Harrow's arm was thrown wide. The wings folded shut along the shaft, and Eden drove the point up into the coat at the shoulder and ripped it wider. The fire marshal's body split along the seam like an old sack. Something pale and wet moved beneath the skin there, and it was not a man's flesh. It was root. It was thin grey threads, twisted together, and they had been growing under the coat for weeks.
 
-Harrow's pale eyes met the helm's slit, and he smiled.
+Harrow's eyes met the helm's slit, and he smiled.
 
 The fire marshal's lips shaped two words, slowly. Eden could read them, though he heard no sound at all. *Well done.*
 
@@ -52,7 +52,7 @@ Another came behind it, then a third. Eden caught the second Veil's arm on the s
 
 "You will not close the mouth," said Harrow. "Not tonight. Not with those little lamps."
 
-Then his knees gave way. He went down slowly, onto his side in the frost, and his split coat fell open around him, and the grey root spilled out of the wound in his chest in a slow, tidal rush of pale threads. The threads dried and blackened in the lamplight as they touched the frost. Harrow's face went still. His eyes stayed open and calm and pale, looking up at the cold stars over the lane.
+Then his knees gave way. He went down slowly, onto his side in the frost, and his split coat fell open around him, and the grey root spilled out of the wound in his chest in a slow, tidal rush of pale threads. The threads dried and blackened in the lamplight as they touched the frost. Harrow's face went still. His eyes stayed open and calm, looking up at the cold stars over the lane.
 
 He did not move again. The cold came off him like smoke.
 

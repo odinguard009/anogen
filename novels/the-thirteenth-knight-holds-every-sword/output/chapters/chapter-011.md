@@ -56,7 +56,7 @@ Valerius lowered his lance at once. "Are you hurt?"
 
 "The sand is loose."
 
-Valerius looked at him for a while, and his grey eyes narrowed a little. Then he shrugged, the way a boy does when he has decided not to argue. "Again."
+Valerius looked at him for a while, and his eyes narrowed a little. Then he shrugged, the way a boy does when he has decided not to argue. "Again."
 
 They went again. Eden lost again. He let the shield drop at the right moment, and he let his stance stiffen when it should have been loose. He took two more hits on the same shoulder, and he made sure the second one looked like a fall and not a stumble. Valerius pressed harder each time, and his breath came shorter at the end of every exchange, just as it had at the chalk line. He did not seem angry. He seemed like a boy who wanted a partner who could fight back, and who was disappointed to find one who could not.
 

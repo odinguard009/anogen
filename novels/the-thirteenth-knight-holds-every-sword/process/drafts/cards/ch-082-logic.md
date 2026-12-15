@@ -12,9 +12,8 @@
   - a Ranger scout because the posting needs a guide; without: the road has no company
   - Felix because he is going home too; without: the farewell is empty
 - Props:
-  - The posting orders because they put him on the road; without: the road has no reason
-  - Kettlewick's gate because home waits there; without: the arrival has no place
-  - The road grit because the summer road is dry; without: the road has no weather
+  - The grey horse because the Ranger rides it; without: Eden cannot ride ahead
+  - The plate because it names the town; without: the arrival has no sign
 - Machine: summer posting: a road home under orders
 - Chain: Eden receives the orders -> the Ranger meets him -> Felix waves -> the road runs -> Kettlewick's gate is seen
 - Dialogue: the scout's greeting

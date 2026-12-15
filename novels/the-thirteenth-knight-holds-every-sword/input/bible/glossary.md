@@ -8,6 +8,7 @@ Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home
 - Bessel — the Registry annex night watchman, an old man with a cough (arc 2).
 - Caddock — the Registry envoy who brings the provisional letters to the Committee (arc 2).
 - Pewter Row — a lower-city street with a hat shop, where the hatbox card was taken back (arc 2).
+- Gold Hearth — the forge at Kettlewick where Wystan works; the Golden Hammer's workshop, where Eden is posted in the summer (arc 2, the summer posting).
 - Aldin — the heir of a dead Kettlewick sergeant, who refuses his father's helm in the village near the Kettlewick road (arc 2).
 - Dorric Halden — a dead Kettlewick garrison sergeant; his badge-name is copied onto the spring procession list at the bridge gate (arc 2).
 - Fourth Year — the school year below Year Five; a boy of the Fourth Year is on the spring procession list (arc 2).

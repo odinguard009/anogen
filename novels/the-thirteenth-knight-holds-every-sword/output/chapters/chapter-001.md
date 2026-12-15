@@ -158,7 +158,7 @@ Eden did not answer straight away. She had shared his hall all year and never on
 
 "Year five. Rank eight."
 
-She blinked. "Eight. So you are the one who skips Spell Grammar, the lessons on how spells are written,."
+She blinked. "Eight. So you are the one who skips Spell Grammar, the lessons on how spells are written."
 
 "I have a paper for that."
 

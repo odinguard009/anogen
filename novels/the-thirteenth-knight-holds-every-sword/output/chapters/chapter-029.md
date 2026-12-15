@@ -8,7 +8,7 @@ They followed him down a corridor lined with wooden benches, past a door where a
 
 The records room was at the end of the corridor. It was long and high and cold, with rows of tall cabinets and a single lamp on a bench by the window. A clerk sat at the bench with a ledger open in front of him. He wore a grey cardigan and round spectacles, and he did not look up until the commissioner cleared her throat.
 
-"Commissioner Hollen," he said, and stood, and bowed. "The statement is ready for you. The lower-city man, Corby. He has beencooperative. He cried for an hour, and then he told us everything."
+"Commissioner Hollen," he said, and stood, and bowed. "The statement is ready for you. The lower-city man, Corby. He has been cooperative. He cried for an hour, and then he told us everything."
 
 "Good," said Lysette's mother. "Read it to us, the clerk. Aloud. My daughter has been waiting a long time to hear it."
 
@@ -20,7 +20,7 @@ Corby's statement was long. Lysette had read the first page on the train from th
 
 Corby had been born in the lower city, on a street that did not appear on any Crown map. He had worked for a pawnbroker and then for a carter and then, for two years, for a man who sold secondhand boots. He had never been to school. He had gone into the alley on the lower city on the night of the first of that autumn because a man had offered him a purse of silver and a warm meal afterward, and because the man had said the job was only to watch a girl in a grey coat and tell him which way she walked.
 
-The girl had come round the corner at the eleventh bell. Corby had thought she was a clerk from the exchange. She had walked as if she wastired, and she had looked at the lamp with the face of someone who did not want to be seen.
+The girl had come round the corner at the eleventh bell. Corby had thought she was a clerk from the exchange. She had walked as if she was tired, and she had looked at the lamp with the face of someone who did not want to be seen.
 
 Then the four men had closed in. Then the girl's smile had come too late, and her shadow had stayed on the wall.
 
@@ -30,7 +30,7 @@ The clerk stopped reading and looked up. His face was pale.
 
 "Read on," said the commissioner.
 
-The clerk read on. Corby had run, he said, and had not looked back. He had told nobody until the tall pale man in the grey suit came to the lower city shop a week laterr with a card and a smile, and asked him in a polite voice whether he had seen the hooded man's face. Corby had said no. The man had nodded, and written something on a white card, and walked away without another word.
+The clerk read on. Corby had run, he said, and had not looked back. He had told nobody until the tall pale man in the grey suit came to the lower city shop a week later with a card and a smile, and asked him in a polite voice whether he had seen the hooded man's face. Corby had said no. The man had nodded, and written something on a white card, and walked away without another word.
 
 Lysette's breath caught in her throat. She had heard that name before, in a whispered sentence on the palace stairs. Merrow. A card on a chair.
 
@@ -48,7 +48,7 @@ Lysette Hollen glanced at her mother. Her mother's face had not moved at all, bu
 
 When the clerk had finished, he laid the sheets down very carefully and squared their edges with both hands. "The statement is complete, Commissioner," he said. "It will be sealed in the Crown's file, and the copy will go to the magistrate's office before the Wall order is read."
 
-"Thank you, the clerk," said the commissioner. "You may bring us the Register's copies now. The vice-headmaster's office log for the first week of that autumn, and the signed page from the staff card registry."
+"Thank you, clerk," said the commissioner. "You may bring us the Register's copies now. The vice-headmaster's office log for the first week of that autumn, and the signed page from the staff card registry."
 
 "Yes, Commissioner."
 

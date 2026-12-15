@@ -88,7 +88,7 @@ Her mother's office was on the top floor of the Crown building, at the end of a 
 
 "I was at the Registry."
 
-"With the first file, and the second file, and an far file that the Registry should not have sent to a student." Her mother put the pencil down. "Sit. You look like someone who has been counting names all night."
+"With the first file, and the second file, and a far file that the Registry should not have sent to a student." Her mother put the pencil down. "Sit. You look like someone who has been counting names all night."
 
 Lysette Hollen sat. She did not take off her coat. On the desk between them lay a folded slip of paper, the same thick cream stock she had seen in the Lanternhouse mark, and her mother's hand rested on it flat, the way one rests a hand on a dog that might bite.
 

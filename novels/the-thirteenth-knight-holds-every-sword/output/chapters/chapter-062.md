@@ -14,7 +14,7 @@ Eden read the letter twice, then laid it face down on the wood and sat looking a
 
 "Claims that have not been paid."
 
-"Claims that have not been *proved*, which is a different thing." She opened the top file and turned it so he could see. "the sergeant's claim. The village house. The old file from the river road. Two widows' houses in the city. A card that is not a claim at all but has been sitting in the queue since the snow. Every one of them has been waiting for a clerk to read it. And every one of them is worth money to someone who does not have to wait."
+"Claims that have not been *proved*, which is a different thing." She opened the top file and turned it so he could see. "The sergeant's claim. The village house. The old file from the river road. Two widows' houses in the city. A card that is not a claim at all but has been sitting in the queue since the snow. Every one of them has been waiting for a clerk to read it. And every one of them is worth money to someone who does not have to wait."
 
 Eden looked at the file. It had the Lanternhouse seal on the cover, stamped in red, and beneath the seal in a neat hand someone had written a number. It was not a case number. It was a price.
 
@@ -28,7 +28,7 @@ Eden looked at the file. It had the Lanternhouse seal on the cover, stamped in r
 
 * * *
 
-The Committee room was cold when they reached it, and the rule text lay on the table where the clerk had left it., and the coal in the grate had burned down to a grey crust. Lysette did not light it. She sat at the head of the long table with the Lanternhouse's sheet in front of her, and the Registry's thirty-day letter beside it, and she read both of them twice without moving her lips. When Eden told her about the overtime and the donors and the changed word, she listened with her hands flat on the wood, and at the end she said only, "He wants them to wait. Waiting is the cheapest weapon in the building."
+The Committee room was cold when they reached it, and the rule text lay on the table where the clerk had left it, and the coal in the grate had burned down to a grey crust. Lysette did not light it. She sat at the head of the long table with the Lanternhouse's sheet in front of her, and the Registry's thirty-day letter beside it, and she read both of them twice without moving her lips. When Eden told her about the overtime and the donors and the changed word, she listened with her hands flat on the wood, and at the end she said only, "He wants them to wait. Waiting is the cheapest weapon in the building."
 
 The widow came to the Lanternhouse office on the Monday with her husband's coat over her arm and a face like a shut door. Eden was there because Lysette had asked him to be, and because he had told Ruth Bannick that if she went to the Lanternhouse alone, she would sign something before she had finished her tea.
 

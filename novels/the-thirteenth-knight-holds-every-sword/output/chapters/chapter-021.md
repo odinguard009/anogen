@@ -108,7 +108,7 @@ So he said nothing, and she seemed to find that a relief.
 
 The roof was cold, and the frost had not yet melted from the tiles on the north side, where the sun never reached in December.
 
-The roof was cold. The sky over the Observatory was white and flat, with a thin wind moving the last leaves across the gutters. Eden came up through the trapdoor and stood among the herb beds for a while, looking at the dead thyme in its wooden tubs and the apple tree in its cracked barrel, and at the broken telescope with its brass leg rusted to the stone.
+The sky over the Observatory was white and flat, with a thin wind moving the last leaves across the gutters. Eden came up through the trapdoor and stood among the herb beds for a while, looking at the dead thyme in its wooden tubs and the apple tree in its cracked barrel, and at the broken telescope with its brass leg rusted to the stone.
 
 He sat down in the grass behind the telescope, where he always sat. He pulled his coat round his knees, and he thought about a pencil line, and a smudged L, and a girl who had asked him to take her slip.
 

@@ -38,7 +38,7 @@ Lysette opened the folder. Eden stood beside her with the ledger box at his feet
 
 "Who keeps the cards after they are cancelled?" Felix asked, in the same low voice. "Surely somebody has to put them in a box."
 
-"Somebody does," Lysette said. "That is the question.
+"Somebody does," Lysette said. "That is the question."
 
 "How what, miss?"
 

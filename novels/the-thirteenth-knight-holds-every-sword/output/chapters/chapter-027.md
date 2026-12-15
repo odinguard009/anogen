@@ -72,7 +72,7 @@ Felix watched her go with narrowed eyes, and then he went back to slicing his br
 
 Eden said nothing. He was watching the window, where the early dark was falling over the yard. The lamps were being lit along the gallery walls, one by one, and the posts were moving into their new places at the gates. Two posts at each gate now, and each one with a card in his hand, and each one looking carefully at the faces that passed.
 
-The breach table had been applied.
+The new rules had been applied.
 
 Eden did not know all the details, but he could see the shape of it in the school's new movements. A post stood at the top of every stair.
 
@@ -90,7 +90,7 @@ Eden did not answer. Valerius walked away up the stair, and he did not look back
 
 On Friday morning the last exam bell rang across the yard. The whole school came out into the cold and stood about on the gravel, talking and laughing and stamping their feet, and then slowly began to drift away toward the gates. Winter break had begun. The gravel was grey with frost, and the bare trees along the drive shivered in a thin wind off the hill. The trains were full. The families were waiting at the bottom of the hill with their cars and their hot tea and their questions.
 
-Felix did not go to the gate. He stopped at the first post on the steps, and the post, who had been on duty since dawn and looked as if he would like to be somewhere warmer, a tall girl with her hair in a plait, and he held out his card and let her look at his face. She looked for a while. Then she nodded, and he went on down the steps with a grin and a loaf of bread under each arm.
+Felix did not go to the gate. He stopped at the first post on the steps. The post had been on duty since dawn and looked as if she would like to be somewhere warmer. She was a tall girl with her hair in a plait. He held out his card and let her look at his face, and she looked for a while. Then she nodded, and he went on down the steps with a grin and a loaf of bread under each arm.
 
 He stood on the steps of the common room with his coat over his arm and a loaf of bread under the other, watching the crowd thin out. His face was tired and oddly serious.
 

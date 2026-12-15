@@ -66,7 +66,7 @@ The Registry's envoy came at two bells. His name was Mr Caddock, and he had the 
 
 Caddock did not look at her. He looked at Lysette.
 
-"The Registry does not recognise a absent person as a legal state," he said. "A card is held by a holder until the holder dies, or until the holder signs it away. If a student disappears, the card remains with the student's name, and the Registry will honour the seal word that the student set. That is the rule. It is an old rule and a good one. It has held for two hundred years."
+"The Registry does not recognise an absent person as a legal state," he said. "A card is held by a holder until the holder dies, or until the holder signs it away. If a student disappears, the card remains with the student's name, and the Registry will honour the seal word that the student set. That is the rule. It is an old rule and a good one. It has held for two hundred years."
 
 "It has held for two hundred years," said Lysette, "because until last autumn nobody in the Registry had watched a Veil wear a clerk's face and open a locker."
 

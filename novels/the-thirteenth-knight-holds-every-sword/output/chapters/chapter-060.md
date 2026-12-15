@@ -8,7 +8,7 @@ The practice ring had been swept that morning, and the sand was raked into neat 
 
 "It is for the discipline of the thing and for the chance to hit you without a witness." Felix pulled his scarf tighter. "I have seen him practise. He stands in the middle of the ring with his sword and says the names of the Crown's ancestors to the wall. He does it in a voice like a bishop."
 
-Valerius came through the gate at the ninth bell, exactly, in a plain practice tunic with the sleeves rolled to the elbow. He carried the long practice greatsword over one shoulder, the blade bound in leather tape and the hilt wrapped in worn cord. It was not the true [Kest], which rose only out of the line he drew on the earth, but it was the same weight and the same length, and it had been made for him by the armory when he was twelve.
+Valerius came through the gate at the ninth bell, exactly, in a plain practice tunic with the sleeves rolled to the elbow. He carried the long practice greatsword over one shoulder, the blade bound in leather tape and the hilt wrapped in worn cord. It was not the true **[Kest]**, which rose only out of the line he drew on the earth, but it was the same weight and the same length, and it had been made for him by the armory when he was twelve.
 
 He saw Felix on the step and stopped.
 

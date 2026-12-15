@@ -10,7 +10,7 @@ The Kettlewick road ran north out of the city through a country of stone walls a
 
 "Then you will have to stitch me," said Rowan, and grinned up at her, and she did not grin back, which was how he knew she was worried.
 
-The gear case was in the back of the motor car, wrapped in oiled canvas and tied with rope. It was not large. It held a helm, a dented dome of iron with a bent crest and a line of letters cut inside the brow, and a pair of gauntlets that had been mended many times. It belonged to a dead man named the dead sergeant, who had been a sergeant of the Kettlewick garrison and had died on the north road in the autumn with his men around him. 
+The gear case was in the back of the motor car, wrapped in oiled canvas and tied with rope. It was not large. It held a helm, a dented dome of iron with a bent crest and a line of letters cut inside the brow, and a pair of gauntlets that had been mended many times. It belonged to a dead man named Dorric Halden, who had been a sergeant of the Kettlewick garrison and had died on the north road in the autumn with his men around him. 
 
 His widow had sent the case to the Registry, and the Registry had sent it to the Committee, and the Committee had sent Rowan, because the Committee said a boy with a shield would be a useful witness, and nobody else would go.
 
@@ -24,7 +24,7 @@ His widow had sent the case to the Registry, and the Registry had sent it to the
 
 * * *
 
-The village of the village sat in a fold of the hills, with a stream running through its middle and a stone bridge that had been built wide enough for two lorries and used by one. The houses were low and gray, with slate roofs and small windows, and the smoke from their chimneys hung in the still air like wool. The people came to their doors to watch the motor car come in. Nobody waved.
+The village sat in a fold of the hills, with a stream running through its middle and a stone bridge that had been built wide enough for two lorries and used by one. The houses were low and gray, with slate roofs and small windows, and the smoke from their chimneys hung in the still air like wool. The people came to their doors to watch the motor car come in. Nobody waved.
 
 The dead sergeant's house was at the end of the lane, past the smithy and the well. It had a green door and a row of pots on the step, and an old woman in a black shawl sat on a stool beside the door with her hands folded in her lap. She did not get up when the motor car stopped.
 
@@ -106,7 +106,7 @@ They drove back toward the city in the late afternoon with the empty motor car a
 
 "You promised him you would stop the claim."
 
-"I cannot stop a claim, Clara. I can only write what happened." Rowan looked at the road ahead, where the frost was going to sand in the thin sun. "But you heard the old woman. The Lanternhouse came to a door in the village, and offered forty silver for a name. Somebody sent them. Somebody gave them the list."
+"I cannot stop a claim, Clara. I can only write what happened." Rowan looked at the road ahead, where the frost was going to melt in the thin sun. "But you heard the old woman. The Lanternhouse came to a door in the village, and offered forty silver for a name. Somebody sent them. Somebody gave them the list."
 
 Clara was quiet for a long time. The engine ran on. The tyres hissed against the frozen ruts, and somewhere behind a stone wall a dog barked twice and stopped.
 

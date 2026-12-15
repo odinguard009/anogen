@@ -56,7 +56,7 @@ The Hollen house stood at the top of Carrow Lane, behind a black iron gate and a
 
 Then she went to the study.
 
-Her mother was standing at the window with her back to the room. Her mother, the commissioner of the Crown Police, the king's own police, wore her dark coat still, buttoned to the throat, buttoned to the throat, with the silver badge on its lapel. Her hair was pinned flat at the nape, and her shoulders were as straight as a ruler.
+Her mother was standing at the window with her back to the room. Her mother, the commissioner of the Crown Police, the king's own police, wore her dark coat still, buttoned to the throat, with the silver badge on its lapel. Her hair was pinned flat at the nape, and her shoulders were as straight as a ruler.
 
 "You are late," her mother said, without turning round.
 

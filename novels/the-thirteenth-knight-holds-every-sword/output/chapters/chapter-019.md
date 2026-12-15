@@ -24,7 +24,7 @@ Rowan stood beside Clara at the scale, with a dusting of flour already on his no
 
 Clara's cheeks went pink, and she turned back to the butter, and Rowan grinned at the dough as if it had told him a joke. Eden watched them from the end of the table, where he had been given the job of counting out the eggs. He had counted eleven of them already, and he was careful with every one. Eggs were the sort of thing that broke when you were not looking.
 
-The flour had come up from the storeroom that morning on a trolley, and it sat in five big canvas sacks by the back door, stencilled with the name of a supplier in faded blue. The steward had checked the count against his board and had found it correct. Seven sacks were on the board. Seven sacks were in the room, and the steward had signed for them himself.
+The flour had come up from the storeroom that morning on a trolley, and it sat in six big canvas sacks by the back door, stencilled with the name of a supplier in faded blue. The steward had checked the count against his board and had found it correct. Seven sacks were on the board. Seven sacks were in the room, and the steward had signed for them himself.
 
 Eden noticed that there were six.
 

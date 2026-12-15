@@ -108,9 +108,7 @@ She went up the stairs without another word. Eden stood at the bottom for a whil
 
 Rowan's name was on the list. Eden did not know yet who had put it there, or why it had been marked for release on a Tuesday, in a Registry hand that no one had signed.
 
-
-
-Eden walked back to the table after the door had closed and stood looking at the empty chair. The Commissioner had sent no word all morning. Her seal was on the amended clause, and her absence was on the register, and he could not tell which of the two was meant as the answer. He thought of the handkerchief in his pocket and the smell of lamp oil on it, and of a clerk who had smiled after her face, and he found that his hand had gone to the place where the copied key lay against his ribs.
+Eden walked back to the table after the door had closed and stood looking at the empty chair. The Commissioner had sent no word all morning. Her seal was on the amended clause, and her absence was on the register, and he could not tell which of the two was meant as the answer. He thought of the handkerchief he had lent Lysette, and of the silver feather in its corner, and of a clerk who had smiled at her across the counter. He found that his hand had gone to the place where the copied key lay against his ribs.
 
 * * *
 

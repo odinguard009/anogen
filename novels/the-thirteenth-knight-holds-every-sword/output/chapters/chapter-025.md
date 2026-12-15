@@ -20,7 +20,7 @@ Ilsabet Rorke stood at the centre of the floor, in front of the glass pool, with
 
 Seraphine heard the boy at the end of the row begin to cry, a thin hiccuping sound that he tried very hard to stop.
 
-Valerius moved. He stepped out from behind the pillar and set his feet on the glass, and he drew [Kest]. It was a greatsword in washed-out wood with a steel edge and a small crown seal on the pommel, and it flashed once in the lamplight as it rose out of the line he had drawn on the glass. He had called it from his card a moment before, one breath and one word, and the ring at its base had grown warm and bright.
+Valerius moved. He stepped out from behind the pillar and set his feet on the glass, and he drew **[Kest]**. It was a greatsword in washed-out wood with a steel edge and a small crown seal on the pommel, and it flashed once in the lamplight as it rose out of the line he had drawn on the glass. He had called it from his card a moment before, one breath and one word, and the ring at its base had grown warm and bright.
 
 "Two," said Ilsabet.
 
@@ -92,7 +92,7 @@ Ilsabet raised her grey arm. A Veil at her side stepped forward with a blade mad
 
 Valerius was there.
 
-He came through the doorway in a rush of cold air. [Kest] flashed in his hands, and he drove it into the Veil's arm. The frost blade shattered against the steel. The Veil screamed, and its arm came away in a spray of grey dust. Valerius spun round and struck it across the chest with the flat of his blade. The thing toppled backward into the pool.
+He came through the doorway in a rush of cold air. **[Kest]** flashed in his hands, and he drove it into the Veil's arm. The frost blade shattered against the steel. The Veil screamed, and its arm came away in a spray of grey dust. Valerius spun round and struck it across the chest with the flat of his blade. The thing toppled backward into the pool.
 
 He caught Seraphine by the elbow before she could fall. His grip was hard and hot.
 
@@ -116,7 +116,7 @@ She turned and walked away toward the north lane, without another look at the gl
 
 Valerius watched Ilsabet's back as she walked away. She had fought fair, in her way. She had given a count and kept it, and she had not struck at a child while she was still counting. He did not know whether that made her worse or better, and he suspected she did not care to be either.
 
-Valerius lowered [Kest], slowly, and the steel was wet with frost. Behind him the eleven girls had reached the hall doors, and somebody was shouting their names. His arm was shaking, and he rubbed at his neck with his free hand, and his face was grey.
+Valerius lowered **[Kest]**, slowly, and the steel was wet with frost. Behind him the eleven girls had reached the hall doors, and somebody was shouting their names. His arm was shaking, and he rubbed at his neck with his free hand, and his face was grey.
 
 "She is leaving," said Seraphine.
 

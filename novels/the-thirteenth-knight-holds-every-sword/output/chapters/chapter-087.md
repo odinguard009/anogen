@@ -56,7 +56,7 @@ She looked up.
 
 Brisk's whiskers lifted. "That is a very dramatic reading, Miss Hollen."
 
-"It is a accurate one," said Lysette, and she heard the murmur in the galleries change tone. "The Committee has a list of holders struck from the Crown rolls this spring. Eleven names. Three of them were checked in two kingdoms and found good in one and bad in the other. They were not void. They were simply gone, for three months, while the courts wrote letters. Two of them have still not come back."
+"It is an accurate one," said Lysette, and she heard the murmur in the galleries change tone. "The Committee has a list of holders struck from the Crown rolls this spring. Eleven names. Three of them were checked in two kingdoms and found good in one and bad in the other. They were not void. They were simply gone, for three months, while the courts wrote letters. Two of them have still not come back."
 
 The Speaker's face had gone very still.
 

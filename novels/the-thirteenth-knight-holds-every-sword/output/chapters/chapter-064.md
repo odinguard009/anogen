@@ -38,7 +38,7 @@ The shield rang. It was a long clear note, like a bell struck under water, and t
 
 "That is the name," the woman said, and made a second mark. "Well. That is the book satisfied, Mr Ashgrove. It is not often we get a shield that answers to a middle name."
 
-"It is a old shield," said Felix faintly.
+"It is an old shield," said Felix faintly.
 
 "Yes. And it is tired of being asked for its papers." She turned the clipboard round so he could see the form. "Sign there. The shield is yours for the day, and it answers to you until the last bell, and then it goes back to the store."
 
@@ -80,9 +80,7 @@ The spear fell out of Osric's hands. It bounced on the grass. Osric looked at it
 
 Rowan had brought a stool from the squad's store, and Clara had made him sit on it with his spear across his knees and his bread roll in his lap, and he sat there now like a judge who had been unexpectedly asked to referee a dance. Every few minutes he turned to look at Felix and nodded, very seriously, as if confirming a fact that the crowd had got wrong.
 
-
 Thessa did not speak, of course. She was a shield, and shields did not speak. But he could feel her attention on the back of his arm, a steady warm pressure that followed the fall of the sun and the movement of the crowd, and it seemed to Felix that she was waiting for him to say something sensible. He could not think of anything sensible to say, so he said nothing, and she seemed to find that acceptable.
-
 
 Behind him, a girl from the second bracket dropped her staff on the grass and laughed at herself so loudly that three officials looked up. Felix liked her at once. He decided that if he lost the next bout he would blame her laugh, which was a thing a boy could say with a straight face in a tournament.
 

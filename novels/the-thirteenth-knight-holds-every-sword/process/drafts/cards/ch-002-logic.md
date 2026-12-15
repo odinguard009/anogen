@@ -15,10 +15,10 @@
   - Felix in the queue behind Eden, because Squad Nine stands together and he reacts to Lysette's news; without: the squad is only two people and the supervisor line has no audience
   - The registrar at a side desk, because she reads the three family-leave letters aloud; without: the three names are never said
 - Props:
-  - The Committee tip box, a locked slot box for anonymous reports, because it is where Eden leaves the duty sheet unsigned so the school's own law can act while he stays unseen; without: the Committee never gets the sheet and chapter 3 has no reason to watch the nights
-  - Eden's paper for Spell Grammar, because it is why Lysette lets him pass; without: no first small win for him and no reason she believes his cover
-  - The orb on its stand, because it measures the tank by tone and the quiet registry line shows class and job only to its owner; without: the reader cannot see that a reading is private
-  - The squad list Lysette reads, because it adds her as supervisor of Squad Nine; without: the group has no natural reason to share rooms for the rest of the arc
+  - The tip box because it is where Eden leaves the duty sheet unsigned so the school's own law can act while he stays unseen; without: the Committee never gets the sheet and chapter 3 has no reason to watch the nights
+  - The paper because it is why Lysette lets him pass; without: no first small win for him and no reason she believes his cover
+  - The orb because it measures the tank by tone and the quiet registry line shows class and job only to its owner; without: the reader cannot see that a reading is private
+  - The register because it adds her as supervisor of Squad Nine; without: the group has no natural reason to share rooms for the rest of the arc
 - Machine: the orb (the mana tank is measured by tone; the registry's quiet line shows class and job to its owner, who may declare it aloud)
 - Chain: Lysette reads the squad rule (the missing seats make the Committee place an officer in every squad) -> she says she takes Squad Nine -> Eden shows his paper and passes -> in passing he drops the sheet in the tip box -> the registrar reads three letters -> three names are said aloud -> Lysette opens the tip box and finds eleven names with Rowan Tallis circled twice
 - Dialogue: Lysette tests (is the paper his), Eden answers short, the registrar informs, Rowan jokes about the stew
@@ -35,11 +35,11 @@
 - Camera: Eden, watching from the side
 - Present:
   - Rowan Tallis, because the sheet circles his name twice; without: the hook has no face
-  - Lysette, because she opens the box and is stiff with him for a reason she will not say; without: the hook cannot happen and the crush tell is lost
+  - Lysette because she opens the box and is stiff with him for a reason she will not say; without: the hook cannot happen and the crush tell is lost
   - Clara at Rowan's side, because she answers his stew joke and shows what he wants to protect; without: the scene has no warmth
 - Props:
-  - The gray stew, because it is the day's comedy (Rowan's complaint); without: no relief before the hook
-  - The sheet with Rowan Tallis circled twice, because it is the hook; without: chapter 3 has no reason for Lysette to watch the nights
+  - The stew because it is the day's comedy (Rowan's complaint); without: no relief before the hook
+  - The duty sheet because it is the hook; without: chapter 3 has no reason for Lysette to watch the nights
 - Machine: none
 - Chain: Rowan complains about stew -> Clara answers kindly -> Lysette opens the box -> she reads the eleven names -> she stops at Rowan Tallis circled twice
 - Dialogue: Rowan jokes, Clara answers, Lysette cuts him short

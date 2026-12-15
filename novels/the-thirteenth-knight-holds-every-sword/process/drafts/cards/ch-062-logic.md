@@ -12,9 +12,9 @@
   - Kell's clerk Corvin Hale because Kell wants it first; without: the leak has no hand
   - the Registry clerk Dorrin Vance because the drawer is the delay; without: the delay has no keeper
 - Props:
-  - The claim drawer because it holds the waiting claims; without: the delay is invisible
-  - The proposed rule text because it is the arc's answer; without: the proposal is empty
-  - Kell's clerk's note because it shows a leak; without: the market stays unseen
+  - The file because it holds the waiting claims; without: the delay is invisible
+  - The rule because the Lanternhouse changed one word in it; without: the proposal has no evidence
+  - The copied sheet because the clerk's copy shows the change; without: the market stays unseen
 - Machine: delay as a weapon: a week's wait pays the buyer
 - Chain: Eden proposes the rule -> the clerk asks for the text -> the drawer is opened -> the note shows the leak -> the proposal is kept
 - Dialogue: the proposal, quoted

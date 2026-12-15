@@ -1180,3 +1180,6 @@ Intro/name rule: the check reads "squad" followed by a space and a word; "every 
 - Ch 32: "no warning at all" should read as a surprise after the sergeant's warning, not ten minutes after it.
 - Ch 33 card: the inspection is on Fri 8 Jan; the ch 34 card says "two days after the king's order". Change to "the next day" in the ch 34 card.
 - Ch 32 and ch 33 cistern: ch 32's stair from the south walk and ch 34's stair from the north huts must be the same cistern (a shaft and stair under the camp). Add one line in ch 32 or ch 33 saying the south-walk stair runs to the same water. Decide at the arc pass.
+
+## Chapter 36 new names (Planner, 2026-12-15)
+- Garrison sergeant "Tobin Crane" is a Veil in a loved face and took the store card (ch 35). Added to input/bible/glossary.md Names. Cadet "Jory Benn" is named in ch 36 (middle name left unsaid). Lysette's Witness shows the copied-hand slip for the holders' list.

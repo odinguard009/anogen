@@ -24,5 +24,6 @@ Central theme: The living repair what was saved by letting each person choose to
 - **Quiet-life scenes:** Most of it.
 - **Romance state:** Weddings.
 - **Unbinds (kits.md):** None. No third awakening: the war ended in arc 15.
+- **Arc shape (Planner, 2026-12-15; 800-chapter plan):** about 42 chapters. Act I (1-8): the dead, the missing and the rescued without blurring. Act II (9-20): estates and Vault cases under the Accord; the Aster branches choose. Act III (21-32): the Pillars' farewell by [Hearth]; a test of the Accord. Act IV (33-42): the weddings; the Pale greens; the quiet record from another world. Open side threads (at most three, E13): A: the Pillars go home by choice. B: the four weddings. C: the Spinewrights rebuild the Wall. Clear line: how do the living repair what was saved? Each act ends on a visible change and one plain "what is going on" line for the reader. Chapter cards and exact numbers come when production reaches the arc.
 - **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** [Hearth] returns names the Hush ate to living people who choose to remember (never the dead); the Spinewrights rebuild the Wall; no new enemy, no Unbind.
 - **Exit (why the next arc follows):** The end.

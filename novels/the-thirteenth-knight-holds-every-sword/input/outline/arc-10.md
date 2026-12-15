@@ -22,5 +22,6 @@ Central theme: To beat an enemy you must first learn what each of them needs.
 - **Quiet-life scenes:** A field wedding of minor characters; Felix's confession.
 - **Romance state:** Felix-Seraphine confess; Eden-Lysette close and careful.
 - **Unbinds (kits.md):** Ishani (Ilm).
+- **Arc shape (Planner, 2026-12-15; 800-chapter plan):** about 52 chapters. Act I (1-10): partial reports, not instant understanding. Act II (11-24): one Hierarch beaten by cutting a dependency; another wins. Act III (25-40): one Hierarch misled by its own limits; Ishani's Ilm; the Void Host seen. Act IV (41-52): the seven-front map; Oriane opens; the trail leads to Sepiroth's records. Open side threads (at most three, E13): A: Felix and Seraphine confess. B: the Void Host in Eden. C: the Hierarch seat map. Clear line: what does each Hierarch want, and what does it need? Each act ends on a visible change and one plain "what is going on" line for the reader. Chapter cards and exact numbers come when production reaches the arc.
 - **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** Hierarchs eat names and memory; a captured Hierarch's name-book shows why the Hush needs names. A Spinewright master identifies Zerphinia that the Hush has stained.
 - **Exit (why the next arc follows):** Only Sepiroth's records explain the network.

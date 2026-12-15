@@ -280,7 +280,7 @@ To promote PROPOSED to ADOPTED, record why the story needs it, where it is first
 ### 24a. Story frame
 | Subject | Status | Home | Rule |
 |---|---|---|---|
-| Chapter count | LOCKED | novel.md N8 | No fixed total. The old 600-1000, 620 and 835 plans are not targets. Chapters are added or cut only for cause and pacing. |
+| Chapter count | LOCKED (working target about 800, not a quota; owner 2026-12-15) | novel.md N8 | No fixed total. The old 600-1000, 620 and 835 plans are not targets. Chapters are added or cut only for cause and pacing. |
 | Arc map | ADOPTED | outline/series.md | Sixteen arcs. The number of arcs is OPEN; an arc may be split or merged when its causal chain needs it. |
 | Old 18-arc plan, arc-2 to arc-18 outlines | RETIRED | output/archive/superseded-2026-12-13-pre-restart/ | Reference only. A useful old event returns only through a new arc beat. |
 | Old prose (archived) | RETIRED | the same archive's migration map | Not canon text. Usable scenes are listed in the migration map. |

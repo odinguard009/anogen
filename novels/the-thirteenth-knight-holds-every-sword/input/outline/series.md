@@ -1,29 +1,29 @@
 # Series map: sixteen arcs, no fixed chapter total (rebuild v5, owner order 2026-12-13)
 Kind: PLAN | Owns: map of arcs and the direction of the ending | Not here: per chapter -> outline/arc-1.md and the other arc files
 
-Chapter policy: no fixed total (novel.md N8). Each arc gets the chapters its causal chain needs; numbers stay provisional until its cards pass the arc gate. Arc 1 has chapter cards; arcs 2-16 have causal beat sheets in `outline/arc-2.md` to `arc-16.md` (Gate B) and get cards before production reaches them. Dates and ages: bible/timeline.md (wins). Register: rules/world-lock.md section 24.
+Chapter policy: working target about 800 chapters (owner order 2026-12-15; novel.md N8), spread as the table shows (arc 1 has 44 carded chapters; arcs 2-16 about 42-60 each, heavier where an arc carries more Unbinds and set pieces). The numbers stay provisional until each arc's cards pass the arc gate. Each arc gets the chapters its causal chain needs; numbers stay provisional until its cards pass the arc gate. Arc 1 has chapter cards; arcs 2-16 have causal beat sheets in `outline/arc-2.md` to `arc-16.md` (Gate B) and get cards before production reaches them. Dates and ages: bible/timeline.md (wins). Register: rules/world-lock.md section 24.
 
 Spine question: can a world keep the names, debts and duties of its dead and missing without letting the living be owned by their names, while the Hush eats its trust from inside?
 
 ## Arc map
-| # | Title | Dates (PR) | Eden | Question | Status |
-|---|---|---|---|---|---|
-| 1 | The Rooftop | Nov 112 - Feb 113 | 18 | Who calls the Year 5 students out, and why their faces? | cards |
-| 2 | The Inheritance Docket | Feb - Aug 113 | 18-19 | Who owns a stolen name, a missing owner's tools, a dead knight's oath? | beats |
-| 3 | Thirteen Votes, One Name | Sep 113 - Jun 114 | 19-20 | What shared check can nations accept without giving up their law? | beats |
-| 4 | The Order of Empty Arms | Jul 114 - Jun 115 | 20-21 | Can a regiment fight when its arms are locked by a disputed death? | beats |
-| 5 | The Eight Banners | Jul 115 - Jun 116 | 21-22 | Is the strongest empire strong when it cannot trust its reports? | beats |
-| 6 | Aster in Exile | Jul 116 - Jun 117 | 22-23 | Is an inheritance a privilege or a duty that can be shared? | beats |
-| 7 | The Quiet Season | Jul 117 - Dec 118 | 23-24 | Do the new rules hold in ordinary life? | beats |
-| 8 | The Borrowed Face Season | 119 | 24-25 | Whom do you believe when any face can lie? | beats |
-| 9 | The Severed Lines | 120 | 25-26 | Can the coalition keep its roads, wells and voices open? | beats |
-| 10 | The Twelve Seats | 121 | 26-27 | What do the Hierarchs each want, and what do they need? | beats |
-| 11 | A Vault That Remembers | 122 | 27-28 | What did Liora make, and what did she want him to choose? | beats |
-| 12 | The Name We Choose | Jan 123 - Mar 124 | 28-30 | Is power you inherit power you must use? | beats |
-| 13 | The Living Accord | Apr 124 - Mar 125 | 30-31 | Can the world build a system that does not need one keeper? | beats |
-| 14 | The Long Siege | Apr 125 - Mar 126 | 31-32 | Can the Accord survive a war fought against it? | beats |
-| 15 | The Last Door | Apr 126 - Mar 127 | 32-33 | Will Eden own the Door forever, or change it so no one has to? | beats |
-| 16 | Names Returned | Apr 127 - Apr 128 | 33-34 | How do the living repair what was saved? | beats |
+| # | Title | Dates (PR) | Eden | Question | Chapters (plan) | Status |
+|---|---|---|---|---|---|---|
+| 1 | The Rooftop | Nov 112 - Feb 113 | 18 | Who calls the Year 5 students out, and why their faces? | 44 (to 44) | cards |
+| 2 | The Inheritance Docket | Feb - Aug 113 | 18-19 | Who owns a stolen name, a missing owner's tools, a dead knight's oath? | 46 (to 90) | beats |
+| 3 | Thirteen Votes, One Name | Sep 113 - Jun 114 | 19-20 | What shared check can nations accept without giving up their law? | 52 (to 142) | beats |
+| 4 | The Order of Empty Arms | Jul 114 - Jun 115 | 20-21 | Can a regiment fight when its arms are locked by a disputed death? | 48 (to 190) | beats |
+| 5 | The Eight Banners | Jul 115 - Jun 116 | 21-22 | Is the strongest empire strong when it cannot trust its reports? | 50 (to 240) | beats |
+| 6 | Aster in Exile | Jul 116 - Jun 117 | 22-23 | Is an inheritance a privilege or a duty that can be shared? | 50 (to 290) | beats |
+| 7 | The Quiet Season | Jul 117 - Dec 118 | 23-24 | Do the new rules hold in ordinary life? | 44 (to 334) | beats |
+| 8 | The Borrowed Face Season | 119 | 24-25 | Whom do you believe when any face can lie? | 50 (to 384) | beats |
+| 9 | The Severed Lines | 120 | 25-26 | Can the coalition keep its roads, wells and voices open? | 54 (to 438) | beats |
+| 10 | The Twelve Seats | 121 | 26-27 | What do the Hierarchs each want, and what do they need? | 52 (to 490) | beats |
+| 11 | A Vault That Remembers | 122 | 27-28 | What did Liora make, and what did she want him to choose? | 48 (to 538) | beats |
+| 12 | The Name We Choose | Jan 123 - Mar 124 | 28-30 | Is power you inherit power you must use? | 52 (to 590) | beats |
+| 13 | The Living Accord | Apr 124 - Mar 125 | 30-31 | Can the world build a system that does not need one keeper? | 50 (to 640) | beats |
+| 14 | The Long Siege | Apr 125 - Mar 126 | 31-32 | Can the Accord survive a war fought against it? | 58 (to 698) | beats |
+| 15 | The Last Door | Apr 126 - Mar 127 | 32-33 | Will Eden own the Door forever, or change it so no one has to? | 60 (to 758) | beats |
+| 16 | Names Returned | Apr 127 - Apr 128 | 33-34 | How do the living repair what was saved? | 42 (to 800) | beats |
 
 ## Cause and effect (arc to arc)
 1 -> 2: Harrow's message and the stolen-face card calls in three cities. 2 -> 3: the cases need a shared standard; Assembly. 3 -> 4: a pilot protocol passes; graduation; postings. 4 -> 5: the case file points to Volkhovar's custody doctrine. 5 -> 6: a Banner archive points to Aster repair records. 6 -> 7: the route to the deep Vault needs a Keeper's consent; a quiet year. 7 -> 8: a verified witness vanishes despite the safeguards. 8 -> 9: the Veil attack was a test of response times; infrastructure is next. 9 -> 10: seven attacks follow one pattern. 10 -> 11: only Sepiroth's records explain the network. 11 -> 12: the Vault's records contradict the history of the Wound. 12 -> 13: the truth needs a many-nation agreement, not one hero. 13 -> 14: the Hush attacks the Accord and its roads. 14 -> 15: the way to the Wound opens only if no single authority holds it. 15 -> 16: the war ends; the dead, the missing and the debts remain.

@@ -13,7 +13,7 @@ Central theme: A shared check works only when every nation can still say no.
 - **Causal beats:**
   1. The Assembly's legitimacy and limits; not every seat is equal.
   2. Each bloc argues from history: privacy, sovereignty, military need, family rights.
-  3. A delegate killed (mid October); a Veil in a translator's face.
+  3. A delegate killed on the eve of the first sitting (26 October); a Veil in a translator's face.
   4. The sealed hall (early February): hostages, the Regent's lawful cover, the students inside.
   5. Lysette's Auda: the whole room's last hour; she says only what she saw.
   6. A pilot protocol passes with a sunset clause; one state abstains and builds its own.
@@ -24,5 +24,6 @@ Central theme: A shared check works only when every nation can still say no.
 - **Quiet-life scenes:** Year 6 classes, Ishani's sleepless nights, the last Lantern Ball skipped by the plot.
 - **Romance state:** Eden-Lysette: truth, rupture, and the first repair at graduation; Valerius-Ishani meet; Rowan-Clara steady.
 - **Unbinds (kits.md):** Lysette (Auda).
+- **Arc shape (Planner, 2026-12-15; 800-chapter plan):** about 52 chapters. Act I (1-12): Year 6, the three newcomers arrive, spirit contracts, the Assembly opens. Act II (13-26): the blocs argue; a delegate is killed on the eve of the first sitting (Monday 26 Oct), which is why the Assembly opens under guard on 27 Oct. Act III (27-40): the sealed hall in January and February; Lysette's Auda; Merrow dies by the Tailor's trap. Act IV (41-52): the pilot passes with a sunset clause; the rupture and first repair; graduation on 26 June. Open side threads (at most three, E13): A: Lysette learns Eden is the Thirteenth, and the rupture. B: Ishani and Valerius meet. C: the newcomers find their place in the circle. Clear line: what check can thirteen nations accept and still keep their own law? Each act ends on a visible change and one plain "what is going on" line for the reader. Chapter cards and exact numbers come when production reaches the arc.
 - **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** The Year 6 spirit contracts at Hallowcrest (Clara's [Thistlehare] and the other main students'; the newcomers Ren, Sigrun and Irina arrive as Year 6 students on 1 Sept PR 113 and bond their spirits at the same contract): the knight names the beast with the bond memory and the smith cuts the name in the chest plate. A Verandel Mage Corps delegate. Eden's Argentine name is public by his own choice; the Hush still does not link him to the Thirteenth.
 - **Exit (why the next arc follows):** Cross-border field recovery is authorized under the pilot; the new knights are posted.

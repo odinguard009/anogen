@@ -12,9 +12,8 @@
   - the child's escort Mirelle Farn because she is paid to; without: the child has no guard
   - the Crown Police captain because the square blocks him; without: the rule has no witness from the Crown
 - Props:
-  - The second badge because it is the second face's pass; without: the catch has no proof
-  - The rule's list entry because the rule names the badge; without: the catch is a guess
-  - The child's blue ribbon because it marks her; without: the child is anonymous
+  - The badge because it is the second face's pass; without: the catch has no proof
+  - The list because the rule names the badge; without: the catch is a guess
 - Machine: rule catch: a badge on the list is refused
 - Chain: Lysette reads the second badge -> the rule's entry matches -> the escort is held -> the captain arrives late -> the second Veil is stopped
 - Dialogue: the rule's call

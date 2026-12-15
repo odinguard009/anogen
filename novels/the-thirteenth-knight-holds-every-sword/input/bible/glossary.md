@@ -11,6 +11,8 @@ Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home
 - Aldin — the heir of a dead Kettlewick sergeant, who refuses his father's helm in the village near the Kettlewick road (arc 2).
 - Dorric Halden — a dead Kettlewick garrison sergeant; his badge-name is copied onto the spring procession list at the bridge gate (arc 2).
 - Fourth Year — the school year below Year Five; a boy of the Fourth Year is on the spring procession list (arc 2).
+- Elsie Marrow — a seven-year-old Fourth Year guest with a donor's badge; the Veil escort tries to take her from the parade (arc 2, the Founders' Day parade).
+- Mrs Ashe — the false escort name on the child's guest pass; the Veil in a grey travelling coat (arc 2, the Founders' Day parade).
 - Osric — a Wall Army spearman who fights Felix in the first bout of the Silver Lists (arc 2).
 - Dorran Penn — a Crown clerk at the Registry who asks for statements to be sealed (arc 2).
 - Tam Orrin — the second duelist of Squad Nine; breaks his wrist on the first morning of practice (arc 2).

@@ -1152,3 +1152,9 @@ Intro/name rule: the check reads "squad" followed by a space and a word; "every 
 ## 2026-12-15 Partial release chapters-1-10 and World Architect pass after chapter 10
 - Released on GitHub as tag `chapters-1-10` (EPUB and DOCX, cumulative from chapter 1, target commit 1c5a0142). DOC was not built: no LibreOffice on this machine, so DOCX is the Word file (owner order in /goal: every 10 chapters, each from chapter 1).
 - World Architect pass after chapter 10: world_scan found three names not in the ledger (Supervisor, Gran, Mama); added as KANON (ACA-058, CHR-201, CUL-043). Ledger check 0 errors. No conflicts found with proposals.md or the world laws. Pass recorded at chapter 10.
+
+## 2026-12-15 Chapters 9-20 (arc 1 production, owner order: kerjakan bab dan selesaikan arc 1)
+- Chapters 9-20 written one at a time under the gate, each recorded with bk.py and its summary, state and hook tag. Story decisions by the Planner (owner order 2026-12-14), logged in each chapter summary.
+- Release 2 on GitHub: tag `chapters-1-20` (EPUB and DOCX, cumulative from chapter 1, target commit a50df936). The first release attempt through release_upto.py failed on a transient http2 error and the tag was then created by hand with the same files and the full commit SHA; release_upto.py needs no change.
+- World Architect pass after chapter 20: Hanne, Count Merrow, the Sergeant, the Majesty term, and the word Fine added to the ledger (CHR-202 to CHR-204, ACA-059, CUL-044). Ledger check 0 errors.
+- Known issue for the arc-end rewrite pass (not changed now, needs a rewrite order): chapter 19 narration says "not English" once, a meta word; fix it when chapter 19 is rewritten.

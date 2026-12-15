@@ -9,12 +9,12 @@
 - Camera: Eden
 - Present:
   - Eden, because he is asked; without: Eden's refusal has nothing to refuse and Seraphine's ask never lands
-  - Seraphine, because she asks; without: Eden has no one to refuse and the roof scene has no cause
+  - Seraphine because she asks; without: Eden has no one to refuse and the roof scene has no cause
   - Lysette at the list, because she writes and erases; without: Lysette's crush has no visible tell
-  - Felix, because his "oh" is the comedy; without: Felix's single light beat is lost
+  - Felix because his "oh" is the comedy; without: Felix's single light beat is lost
 - Props:
-  - The Committee's slip book, because it holds every yes and one blank line; without: the Ball pairs are never fixed on the page
-  - The blank line, because it is the payoff; without: the erased name has no object and Lysette's feeling stays unspoken
+  - The slip book because it holds every yes and one blank line; without: the Ball pairs are never fixed on the page
+  - The line because it is the payoff; without: the erased name has no object and Lysette's feeling stays unspoken
 - Machine: none
 - Chain: Seraphine asks -> Eden refuses -> Lysette writes a name -> she erases it -> Eden goes to the roof -> Lysette says "Then I will know where to find you."
 - Dialogue: Seraphine asks lightly; Eden refuses gently

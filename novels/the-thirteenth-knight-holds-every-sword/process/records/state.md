@@ -1,8 +1,8 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## After chapter 14 (Fri 20 Nov)
-- Chapters 1-14 are written. Arc 1 has 30 chapters left.
-- Ione Marsh and Tomas Vell are on the main infirmary ward with their names written on their beds.
-- Tomas has said "South. To the Wall." in front of Strent. He has not explained it.
-- Strent has seen the students and spoken kindly. Clara and Eden noticed the change in Tomas.
+## After chapter 15 (Tue 24 Nov)
+- Chapters 1-15 are written. Arc 1 has 29 chapters left.
+- Corby is taken to the Crown Police station by Felix. He will give a statement about the black lance and the word "Fine".
+- A black card was pawned on Tallow Row. The pawnbroker has the card's pawn token.
+- Felix's school pin was left on the pawnshop floor. An unknown young man in a long coat, with a brass hook on his lapel, saw Felix.

@@ -20,6 +20,6 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Clues planted and paid:** Plants: an Aster repair mark on a Banner relic. Pays: arc 4's doctrine.
 - **Quiet-life scenes:** A winter festival in Kremhold; letters home.
 - **Romance state:** Valerius-Ishani rivalry sharpens; Eden-Lysette disagree well.
-- **Unbinds (kits.md):** Valerius (Esk).
+- **Unbinds (kits.md):** Valerius (Esk). Irina's Flicker (Gravewatch feels the Pale under a border well).
 - **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** Volkhovar's Ledger of Souls records names but does not keep them; a Banner officer says plainly that a name written down is not a name remembered (the Name Thread's public side). Spinewright armor-smiths serve the Banners.
 - **Exit (why the next arc follows):** A Banner archive points to Aster maintenance records.

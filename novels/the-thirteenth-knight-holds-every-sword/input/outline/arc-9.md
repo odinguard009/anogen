@@ -19,6 +19,6 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Clues planted and paid:** Plants: seven patterns. Pays: arc 8's test.
 - **Quiet-life scenes:** Rationing; Seraphine waiting for news of Felix.
 - **Romance state:** Felix-Seraphine (lost and found); Eden-Lysette trust under pressure.
-- **Unbinds (kits.md):** Okoru (Hesk), Hildegard (Mirren).
+- **Unbinds (kits.md):** Okoru (Hesk), Hildegard (Mirren), Sigrun (Frenna): ordered to carry the wall forward, she plants it where the people are. Three Unbinds in one arc sit in different beats (one gate, one evacuation, one bank).
 - **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** Cards fail along the Choir front (no spoken seal word) and in the Pale; units rely on pre-drawn kit. Spinewright forges are evacuated first, and a smith refuses to leave her anvil.
 - **Exit (why the next arc follows):** Seven simultaneous patterns point to the Hierarchs' plan.

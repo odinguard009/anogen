@@ -18,6 +18,6 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Clues planted and paid:** Plants: a verified witness's habits (arc 8). Pays: arc 6's consent.
 - **Quiet-life scenes:** All of it, with anchor scenes each season (timeline.md rule).
 - **Romance state:** Eden-Lysette: shared routines, a book returned, letters; Rowan-Clara settle.
-- **Unbinds (kits.md):** Ysolde (Cathra).
+- **Unbinds (kits.md):** Ysolde (Cathra), Ren (Osen): the small Veil incident, where he cuts a forged holder row off a card (never a face).
 - **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** A Naming Day festival (children named before the town, "Name it or lose it"); a visit to the Spinewright quarter in Solmarch; a Mage opens a school for white-robed menders.
 - **Exit (why the next arc follows):** A verified witness disappears despite the safeguards.

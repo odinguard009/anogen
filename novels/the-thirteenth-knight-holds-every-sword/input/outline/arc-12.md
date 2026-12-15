@@ -7,18 +7,18 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 - **Antagonist objective, information and limits:** Kaurveth's host moves openly; the Ten Thrones' hosts wake; Nihl's test ends.
 - **Eden's objective and misbelief:** Face the difference between inheriting the Emperor's power and agreeing to its purpose; Nihl joins.
 - **Lysette's own objective:** Chooses what truth to publish without exposing living descendants or witnesses.
-- **Cast and relationship work:** Clara pulled back from the Hush (Myrrhen); Rowan's Ashkar line; the Tutor's reveal.
+- **Cast and relationship work:** Clara, who feels the ground as well as the wound, touches the Wound's record stone and speaks once with Myrrhen's voice (the mother-truth evidence; no possession thread, never a Veil victim); Rowan's Ashkar line; the Tutor's reveal.
 - **Causal beats:**
   1. Competing records of the Wound, with sources and bias.
   2. Eden confronts inheritance versus consent.
   3. Lysette's publication choice.
-  4. Clara is pulled back; Rowan and Clara confess.
+  4. Clara, who feels everything she heals, touches the Wound's record stone and the ground she feels answers once in Myrrhen's voice; Rowan and Clara confess.
   5. A quiet aftermath; Lysette says what she wants without asking for an answer.
   6. Eden's own confession later, in private; they become a couple with honest limits.
 - **Cost and aftermath:** Records that hurt families; Nihl's half lost.
 - **Clues planted and paid:** Pays: the Tutor's board game and B1 identity-theft truth. Plants: the Accord's need. (Clara is not a Veil victim and does not die.)
 - **Quiet-life scenes:** Ordinary life as a couple.
 - **Romance state:** Eden-Lysette confession and first kiss (private, not in battle); Rowan-Clara confess.
-- **Unbinds (kits.md):** None new (training scenes).
+- **Unbinds (kits.md):** None new (training scenes). Trained-use step: Sigrun seats Winter Wall around a refugee column.
 - **Canon update (Planner, 2026-12-15; show on the page, never as a lecture):** Reveal (reveal-guard spinewright_kaelthos): the Spinewrights descend from the body of Kaelthos the Forgefather, not from the Crownspine's bone; their elder tells Eden and offers the forge to the Accord. The Tutor's reveal carries the Name Thread's old side without naming Aiwa's secret.
 - **Exit (why the next arc follows):** The truth needs a many-nation agreement, not one hero's decree.

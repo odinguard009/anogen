@@ -6,6 +6,27 @@
       "name": "Arc 1",
       "max": 44,
       "status": "complete"
+    },
+    "2": {
+      "start": 45,
+      "end": 90,
+      "name": "Inheritance",
+      "max": 60,
+      "status": "planned"
+    },
+    "3": {
+      "start": 91,
+      "end": 142,
+      "name": "Thirteen",
+      "max": 60,
+      "status": "planned"
+    },
+    "4": {
+      "start": 143,
+      "end": 190,
+      "name": "Order",
+      "max": 60,
+      "status": "planned"
     }
   },
   "batch": {

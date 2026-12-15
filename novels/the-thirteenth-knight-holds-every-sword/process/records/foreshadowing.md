@@ -18,7 +18,7 @@ Format: `| F-NN | seed | planted | payoff | status |` ("planted" and "payoff" re
 | F-10 | Corby's statement: a hood, a black lance, "Fine." | ch 15 | ch 29 | PLAN |
 | F-11 | The Aster line joke by a licensed maker | arc 2 | arc 6 | PLAN |
 | F-12 | Liora's feather mark inside [Thessa] (Felix notices) | ch 41 | arc 11 | PLAN |
-| F-13 | Wystan's surname Wren on an old ledger | arc 3 | arc 11 | PLAN |
+| F-13 | Wystan's surname Wren on an old ledger (moved from arc 3 to arc 2, ch 83, by the owner's order 2026-12-15) | arc 2 | arc 11 | PLAN |
 | F-14 | The borrowed face at the north gate (Piers Lund's face, transfer slip) | ch 39 | ch 42-43 | PLAN |
 | F-15 | Felix's Trail costs a nosebleed; Wick's face showed the knights' flower smell | ch 40 | arc 2 | PLAN |
 | F-16 | The brass store card kept by Eden; the copied slip in Crane's pocket | ch 36-39 | ch 41-44 | PLAN |

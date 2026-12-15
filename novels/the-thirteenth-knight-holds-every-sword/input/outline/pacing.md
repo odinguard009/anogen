@@ -52,3 +52,6 @@ Ch 44: calm (calm)
 - A quiet chapter is allowed whenever it changes a relationship, a place or a choice; it is not filler.
 - Battles: about two or three chapters per set piece, with an aftermath chapter.
 - Arc 7 (The Quiet Season) and arc 16 (Names Returned) are mostly quiet by design, with anchor scenes each season.
+
+## Arc 2 rhythm (ch 45-90; rows in arc-2.md section 5)
+Ch 45 tense (mystery), 46 calm (political), 47 calm, 48 calm (comic), 49 emotional, 50 calm (political), 51 tense (mystery), 52 tense (mystery), 53 calm (political), 54 calm, 55 emotional, 56 emotional, 57 calm (political), 58 calm, 59 tense (mystery), 60 calm (comic), 61 emotional, 62 calm (political), 63 tense (mystery), 64 calm, 65 calm (political), 66 calm, 67 tense (battle), 68 tense (battle), 69 emotional, 70 tense (mystery), 71 calm, 72 calm (political), 73 calm, 74 emotional, 75 emotional, 76 calm (political), 77 calm, 78 tense (battle), 79 tense (battle), 80 tense (mystery), 81 calm, 82 calm, 83 calm (comic), 84 emotional, 85 calm, 86 tense (mystery), 87 calm (political), 88 calm (political), 89 calm (twist), 90 calm.

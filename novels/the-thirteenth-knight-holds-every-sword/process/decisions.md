@@ -1200,3 +1200,16 @@ Intro/name rule: the check reads "squad" followed by a space and a word; "every 
 
 ## Chapter 19 meta word fix (Planner, 2026-12-15)
 - Chapter 19 narrated the spell words as "not English, and not Latin". That names the language from outside the story world. Replaced with "in no tongue Eden knew". Known open item from the arc 1 close is now resolved.
+
+## Arcs 2-4 preparation (Planner with World Architect, 2026-12-15)
+- Chapter ranges (global numbers, from each beat sheet's size): arc 2 = ch 45-90 (46 chapters, "about 46" in arc-2.md); arc 3 = ch 91-142 (52, "about 52" in arc-3.md); arc 4 = ch 143-190 (48, "about 48" in arc-4.md). Sizes are open bounds (owner order 2026-12-13); the ranges are the planned sizes.
+- Depth: arc 2 gets full chapter rows now (its cards come before production). Arc 3 gets full rows after the arc 2 consult. Arc 4 gets its world pack and beats now; rows come before arc 4 production.
+- Carry-ins from arc 1 used in these arcs: the brass store card (Eden), the holders-list page (Lysette), the copied slip (Crane's pocket, not recovered), the council watch on the Solmarch cell, Thessa's feather mark (F-12), Ilsabet sent south, Felix's middle name Adair (kept private).
+
+## Arc 2 rows (Planner, 2026-12-15, after the advisor's review)
+- Scope: arc 2 only, as the owner ordered. Arcs 3 and 4 are deferred; their packs (world-pack-arc-3.md, -4.md) are drafts and are not reviewed. Their rows and cards come later.
+- Dates use the story calendar anchored on Mon 4 Jan (arc 1); Mon 8 Feb opens arc 2; the birthday is ch 55 (3 Mar, Act II); the Silver Lists are 24-26 Mar (ch 66-68); Founders' Day is 12 Jun (ch 78-80), with the Act III end at ch 81. Calendar check passes.
+- Threads relabelled to match the header: A = Lysette's rule for missing students' cards; B = Rowan, the Lists and Valerius; C = Eden and Lysette's friction over secrecy. Seraphine's hatbox card and Felix's laugh are minor beats (ch 58).
+- Valerius's "Was it you?" (arc 1 ch 44) is answered in ch 60 with "I cannot say"; Eden lets him win the final (ch 68) and Valerius learns it (ch 69).
+- Hald named in a Ranger report (ch 86) without a reveal; Vesk named to the reader at the parade (ch 78). The reveal guard has no entry for either name.
+- Cards and the scorecard come next; the rows are not yet production-ready until the cards pass.

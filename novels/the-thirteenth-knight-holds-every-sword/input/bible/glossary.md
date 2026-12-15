@@ -3,6 +3,7 @@ Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home
 
 
 ## Names
+- Ambrose Kell — head of the Lanternhouse Compact, which buys disputed claims cheap (arc 2 plan).
 - Bede — a larger dark-haired boy of the Year Five squad, Corin's friend; rescued from the barracks loft fire.
 - Corin — a small fair boy of the Year Five squad; rescued from the barracks loft fire.
 - Gorse — big grey-haired gate guard of the Wall camp.

@@ -66,7 +66,7 @@ def card_problems(text, name="outline", pins=None, limits=None):
     names_max = int(limits.get("card_new_names_max", 3))
     terms_max = int(limits.get("card_new_terms_max", 2))
     required = bool(limits.get("card_required", False))
-    out, state, rows, seen, touched = [], {}, 0, "", set()
+    out, state, rows, seen, touched, terms_seen = [], {}, 0, "", set(), set()
     for line in text.splitlines():
         row = parse_row(line)
         if not row or "htype" not in row[1]:
@@ -120,6 +120,12 @@ def card_problems(text, name="outline", pins=None, limits=None):
                     for nm in [x.strip() for x in re.sub(r"[\[\]]", "", seg.strip()[6:]).split(",") if x.strip()]:
                         if re.search(r"\b" + re.escape(nm) + r"\b", before, re.I):
                             out.append(("ERROR", f"{name}: ch {n} lists {nm!r} as new but an earlier card already names it"))
+            for seg in nw.split(";"):
+                if seg.strip().lower().startswith("terms:"):
+                    for tm in [x.strip().lower() for x in seg.strip()[6:].split(",") if x.strip()]:
+                        if tm in terms_seen:
+                            out.append(("ERROR", f"{name}: ch {n} lists term {tm!r} as new but an earlier card already declared it"))
+                        terms_seen.add(tm)
             if nn > names_max:
                 out.append(("WARNING", f"{name}: ch {n} introduces {nn} names (limit {names_max}): spread them over more chapters"))
             if nt > terms_max:

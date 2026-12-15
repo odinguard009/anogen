@@ -1587,6 +1587,8 @@ def main():
     assert not any('already names' in m for l, m in _cc.card_problems(_row % (1, 1, 'aaa -> bbb', 'main hold', 'none', 'names: Ana', 'the whole town burns down') + chr(10) + _row % (2, 2, 'aaa -> bbb', 'main hold', 'none', 'names: Bo', 'the whole town burns down'), 'x', {}, {})), 'two different new names pass'
     assert any('first-use' in m for l, m in _cc.card_problems(_row % (1, 1, 'aaa -> bbb', 'main hold', 'exa_first_use', 'none', 'the whole town burns down'), 'x', {'exa_first_use': 1}, {})), 'a first-use reveal needs a new item'
     assert not any('first-use' in m for l, m in _cc.card_problems(_row % (1, 1, 'aaa -> bbb', 'main hold', 'exa_first_use', 'terms: Exa', 'the whole town burns down'), 'x', {'exa_first_use': 1}, {})), 'a first-use reveal with a new term passes'
+    assert any('already declared' in m for l, m in _cc.card_problems(_row % (1, 1, 'aaa -> bbb', 'main hold', 'none', 'terms: Kindling', 'the whole town burns down') + chr(10) + _row % (2, 2, 'aaa -> bbb', 'main hold', 'none', 'terms: kindling', 'the whole town burns down'), 'x', {}, {})), 'a term declared new twice is an ERROR'
+    assert not any('already declared' in m for l, m in _cc.card_problems(_row % (1, 1, 'aaa -> bbb', 'main hold', 'none', 'terms: Kindling', 'the whole town burns down') + chr(10) + _row % (2, 2, 'aaa -> bbb', 'main hold', 'none', 'terms: Verdict', 'the whole town burns down'), 'x', {}, {})), 'two different terms pass'
     print('  ok chapter card fields')
 
 

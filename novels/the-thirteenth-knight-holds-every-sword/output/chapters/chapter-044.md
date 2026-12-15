@@ -34,7 +34,7 @@ Clara came across the yard from the infirmary with her medic's bag over one shou
 
 "Tell him to ask the fire marshal," said Felix, in a flat voice that did not sound like a joke. Then he went quiet, and no one said anything for a while.
 
-Clara read the rest. "The sergeant has bruised ribs and is on his feet. Corin and his new friend slept in the same bunk all night and are not speaking to anyone." She put the list down on her knee. "The fire marshal is dead. The surgeon says he has never seen a man keep standing after that much iron through his chest. Everyone in the camp knows it. No one knows what it means."
+Clara read the rest. "The sergeant has bruised ribs and is on his feet. Corin and his new friend slept in the same bunk all night and are not speaking to anyone." She put the list down on her knee. "The fire marshal is dead. Ilsabet Rorke went south on the last supply train with her grey arm bound under her coat, because the order said she was spared and nobody on the Wall wanted to argue with an order. The surgeon says he has never seen a man keep standing after that much iron through his chest. Everyone in the camp knows it. No one knows what it means."
 
 Eden said nothing. He was sitting on the wall step with his cracked armor off and his coat on his shoulders, and the cold in his bones had gone quiet and far away. He did not look up.
 

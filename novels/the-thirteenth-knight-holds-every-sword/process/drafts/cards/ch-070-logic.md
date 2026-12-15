@@ -10,11 +10,10 @@
 - Present:
   - Lysette because it is hers; without: the audit never happens
   - the Registry clerk Iris Vond because she keeps them; without: the lists have no reader
-  - Eden because the rule covers it; without: the gate stays unchecked
 - Props:
-  - The badge list because it has the flagged name; without: the audit finds nothing
-  - The bridge gate's register because it has the same name; without: the name is isolated
-  - The Veil's copied badge because it is a forgery; without: the face is only a rumour
+  - The list because it has the flagged name; without: the audit finds nothing
+  - The sheet because the sentry ticks it; without: the name is isolated
+  - The badge because it is the forgery; without: the face is only a rumour
 - Machine: badge checks: a list flags a stolen face
 - Chain: Lysette starts the audit -> Iris reads the list -> the name is flagged -> the gate register shows the name -> the badge is a copy
 - Dialogue: Iris's report

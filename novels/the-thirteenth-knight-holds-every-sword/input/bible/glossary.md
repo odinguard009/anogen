@@ -9,6 +9,8 @@ Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home
 - Caddock — the Registry envoy who brings the provisional letters to the Committee (arc 2).
 - Pewter Row — a lower-city street with a hat shop, where the hatbox card was taken back (arc 2).
 - Aldin — the heir of a dead Kettlewick sergeant, who refuses his father's helm in the village near the Kettlewick road (arc 2).
+- Dorric Halden — a dead Kettlewick garrison sergeant; his badge-name is copied onto the spring procession list at the bridge gate (arc 2).
+- Fourth Year — the school year below Year Five; a boy of the Fourth Year is on the spring procession list (arc 2).
 - Osric — a Wall Army spearman who fights Felix in the first bout of the Silver Lists (arc 2).
 - Dorran Penn — a Crown clerk at the Registry who asks for statements to be sealed (arc 2).
 - Tam Orrin — the second duelist of Squad Nine; breaks his wrist on the first morning of practice (arc 2).

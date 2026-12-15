@@ -11,10 +11,10 @@
   - Eden, because he follows Rowan; without: no one watches Rowan, so the fair clues and the comedy have no eyes
   - Rowan with ribbons and a broom, because he is rehearsing; without: the Ball's comic beats are lost and the chapter is only lists
   - Clara, because the courtship is two short scenes; without: the Ball pair has no scene and the romance beat is missing
-  - Lysette, because she types the guest list; without: the crushed e is not found
+  - Lysette because she types the guest list; without: the crushed e is not found
 - Props:
-  - The guest list, because it reprints the eleven names from the drop-box sheet; without: the eleven names never reach the Ball and the link from chapter 2 breaks
-  - The Committee typewriter, because its crushed e matches; without: the thread has no machine
+  - The list because it reprints the eleven names from the drop-box sheet; without: the eleven names never reach the Ball and the link from chapter 2 breaks
+  - The typewriter because its crushed e matches; without: the thread has no machine
 - Machine: the typewriter (keys, a crushed e)
 - Chain: Rowan rehearses -> Lysette types the guest list -> it lists the eleven names -> the e prints crushed -> it matches the letters
 - Dialogue: Rowan fumbles; Clara smiles

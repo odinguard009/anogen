@@ -1569,6 +1569,22 @@ def main():
     assert _v.htype_problems('Ch 9 | goal: a | hook: x | pov: eden') == [], 'skeleton lines without htype are not checked'
     print('  ok hook rotation check')
 
+    # chapter card fields (owner order 2026-12-15)
+    import card_check as _cc
+    _row = 'Ch %d | date: Mon | id: A9-%02d | pov: eden | type: calm | htype: question | goal: g | conflict: c | payoff: p | hook: h | romance: none | comedy: none | world: w | plants: x | turn: %s | thread: %s | reveal: %s | new: %s | stakes: %s'
+    _good = _row % (5, 5, 'a quiet day -> a stranger is found', 'A open', 'none', 'names: Ana; terms: seal', 'the stranger dies unseen')
+    assert _cc.card_problems(_good, 'x', {}, {}) == [] or all(l == 'WARNING' for l, _ in _cc.card_problems(_good, 'x', {}, {}))
+    assert any('lacks' in m for l, m in _cc.card_problems('Ch 5 | goal: a | htype: threat | turn: a -> b', 'x', {}, {})), 'a card with only some of the five fields is an ERROR'
+    assert [l for l, m in _cc.card_problems('Ch 5 | goal: a | htype: threat', 'x', {}, {})] == ['WARNING'], 'a card with none of them is a WARNING by default'
+    assert [l for l, m in _cc.card_problems('Ch 5 | goal: a | htype: threat', 'x', {}, {'card_required': True})] == ['ERROR'], 'and an ERROR when the novel requires them'
+    assert any('turn must' in m for l, m in _cc.card_problems(_row % (5, 5, 'nothing changes', 'main hold', 'none', 'none', 'the whole town burns down'), 'x', {}, {})), 'a turn without -> is an ERROR'
+    assert any('turn must' in m for l, m in _cc.card_problems(_row % (5, 5, 'calm -> calm', 'main hold', 'none', 'none', 'the whole town burns down'), 'x', {}, {})), 'a turn with equal sides is an ERROR'
+    assert any('before it is opened' in m for l, m in _cc.card_problems(_row % (5, 5, 'a -> bb', 'B turn', 'none', 'none', 'the whole town burns down'), 'x', {}, {})), 'a thread cannot turn before it opens'
+    assert any('first_allowed' in m for l, m in _cc.card_problems(_row % (5, 5, 'aaa -> bbb', 'main hold', 'secret_one', 'none', 'the whole town burns down'), 'x', {'secret_one': 9}, {})), 'a reveal before its pin is an ERROR'
+    assert any('names' in m and l == 'WARNING' for l, m in _cc.card_problems(_row % (5, 5, 'aaa -> bbb', 'main hold', 'none', 'names: A, B, C, D', 'the whole town burns down'), 'x', {}, {})), 'four new names is a WARNING'
+    assert any('must be' in m for l, m in _cc.card_problems(chr(10).join(_row % (i, i, 'aaa -> bbb', t, 'none', 'none', 'the whole town burns down') for i, t in ((1, 'A open'), (2, 'B open'), (3, 'C open'), (4, 'D open'))), 'x', {}, {})), 'a fourth thread letter is an ERROR'
+    print('  ok chapter card fields')
+
 
 
 

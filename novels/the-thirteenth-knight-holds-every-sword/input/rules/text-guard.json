@@ -204,7 +204,11 @@
   }
  },
  "canon_fix": [
-    {"wrong": "Lysette Ward", "right": "Lysette Hollen", "why": "canon surname (found in old ch 94, archived, 2026-12-10)"},
+  {
+   "wrong": "Lysette Ward",
+   "right": "Lysette Hollen",
+   "why": "canon surname (found in old ch 94, archived, 2026-12-10)"
+  },
   {
    "wrong": "Seraphine Verne",
    "right": "Seraphine Aurenmark",
@@ -267,5 +271,10 @@
   "we",
   "us",
   "our"
- ]
+ ],
+ "card": {
+  "card_required": true,
+  "card_new_names_max": 3,
+  "card_new_terms_max": 2
+ }
 }

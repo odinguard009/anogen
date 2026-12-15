@@ -89,6 +89,7 @@ Arc 1: about one day per chapter in the first half, then week by week on the Wal
 - PR 0-61: Glaceren, then Ruhnmara fall (slow era).
 - BR 288: Hallowcrest founded by the then-king, after the first victory over the Hushborn (about 400 years ago).
 - PR 40: the Tailor first recorded.
+- PR 61 (owner order 2026-12-15): a baby is left at night on the step of Wystan Harl's workshop in Kettlewick (the future Liora). He raises her; at sixteen she leaves for Heaven Gate service. Her Vault years run on the Vault's own time.
 - PR 53: Gerulf Aurenmark crowned at 20. Starts wars at once.
 - PR 53-68: Gerulf conquers all Halveren (eleven kingdoms made duchies; Skarnheim and Aurelis occupied). Becomes the Iron King. At 35 he plans to invade other continents despite the Hush.
 - PR 83: Gerulf 50. Crown Prince Theodric (20) and young Duke Aldous Argentine (21) plot a coup; it fails; Aldous is sent to the Okarune front to die. There he meets Liora, a Valkyrie gleaning relics from a falling city; they fight side by side; she stays for him, sealing her wings. Soldiers call her the Valkyrie of Heaven Gate.

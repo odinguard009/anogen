@@ -3,7 +3,7 @@
 ## Scene 1
 - Purpose: setup-payoff (the Veil's voice trick and the missing rule)
 - Want: Lysette wants a quiet night roll and the girls in bed; Pella wants to answer her mother
-- Why now: Lysette has the Tuesday night roll at the girls' house, and the house line rings at the eleventh bell
+- Why now: one of the three crossed-out names on the tip-box sheet is a girl, so Lysette took the Tuesday night roll at the girls' house herself, and the house line rings at the eleventh bell
 - Location and time: the hall of the girls' house at Hallowcrest, Tue 3 Nov, about the eleventh bell
 - Map: a narrow hall with the house telephone on a shelf by the stairs, one lamp, the roll book on a desk, the front door at the end with its bolt
 - Camera: Lysette, close third
@@ -14,7 +14,7 @@
 - Props:
   - The house telephone, because it carries the mother's voice; without: the Veil has no way to call
   - The roll book, because Lysette writes Pella out and later in; without: the hook line has no page
-  - The bolt on the front door, because Pella lifts it herself; without: she cannot leave unseen
+  - The bolt on the front door, because Pella lifts it herself; without: Pella cannot walk out unseen, so the Veil's call has no way to take her from the house
 - Machine: the house line (handset, bell, the matron's file number; fails because nobody calls back on a number from the file)
 - Chain: the line rings -> a mother's voice asks for Pella -> Lysette fetches her -> Pella listens, says yes, and asks to go -> Lysette writes the roll-book line "family emergency, back by dawn" -> the bolt is lifted -> Pella goes out
 - Dialogue: the voice asks and pleads; Lysette checks (name, relation); Pella answers in a small flat voice
@@ -30,7 +30,7 @@
 - Map: the hall lamp low, the stair, Pella at the door, Lysette at the desk
 - Camera: Lysette
 - Present:
-  - Pella at the door, because she returns; without: no tell to see
+  - Pella at the door, because she returns; without: there is no late smile to see and Lysette has nothing to doubt before the signature
   - Lysette at the desk, because she writes Pella back in; without: the roll line and the stiff signature are lost
 - Props:
   - The stair lamp, because the shadow lags in its light; without: the late shadow cannot be shown

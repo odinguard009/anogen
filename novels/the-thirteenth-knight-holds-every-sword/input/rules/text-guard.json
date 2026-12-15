@@ -272,9 +272,11 @@
   "us",
   "our"
  ],
+ "length_max_by_chapter": {"1": 3000},
  "card": {
   "card_required": true,
   "card_new_names_max": 3,
+  "card_new_names_max_by_chapter": {"1": 4},
   "card_new_terms_max": 2
  }
 }

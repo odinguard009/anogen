@@ -10,10 +10,10 @@
 - Present:
   - Lysette on the parapet, because she took five minutes alone; without: she sees the posts leave from above and has no witness view
   - The atrium posts at the doors, because they hold the doors; without: nothing for the fire order to pull
-  - The cell's Veils coming through the drain, because they enter where the lock is routine; without: no breach
-  - Ilsabet Rorke walking in by the main doors with an ice axe, because she takes the floor and threatens forty throats; without: no hostage threat
+  - The cell's Veils coming through the drain, because they enter where the lock is routine; without: the Veils have no way in and the breach table has no vector
+  - Ilsabet Rorke walking in by the main doors with an ice axe, because she takes the floor and threatens forty throats; without: the hostages have no threat and the posts have no reason to obey
 - Props:
-  - The fire order, because it pulls the posts from the doors; without: no gap
+  - The fire order, because it pulls the posts from the doors; without: the posts never leave the doors and the atrium never falls
   - The drain grate and its routine second signature, because the Veils come through it; without: the breach table has no vector
   - The ice axe, because it is her weapon and her fair-fight sign; without: she is a generic raider
   - The posts' armory cards, because they call sticks and shields at once at the doors; without: the posts are unarmed and the card rule is not shown

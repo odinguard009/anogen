@@ -8,12 +8,12 @@
 - Map: a store room with shelves, a door, the quartermaster's counter
 - Camera: Lysette
 - Present:
-  - Lysette, because she tests; without: no test
-  - The sergeant, because he is the Veil in a loved face; without: no hardest tell
-  - A cadet at roll, because the sergeant cannot say his middle name; without: no tell
+  - Lysette, because she tests; without: the sergeant is never tested and no Veil is found
+  - The sergeant, because he is the Veil in a loved face; without: the Veil in a loved face is never shown and the hardest tell goes untaught
+  - A cadet at roll, because the sergeant cannot say his middle name; without: the middle-name tell has no scene and the sergeant's lie is not exposed
 - Props:
-  - The store card, because it was called; without: no clue
-  - The transfer slip in the copied hand, because it ties to the clerk; without: no link
+  - The store card, because it was called; without: the store card's call has no ground and Lysette has nothing to trace
+  - The transfer slip in the copied hand, because it ties to the clerk; without: the thread of the copied hand has no link to the Wall
 - Machine: Witness (replays the room's last minutes)
 - Chain: Lysette asks a cadet's middle name -> the sergeant cannot say it -> she touches the counter -> Witness shows the store room's last minutes -> the sergeant's face drops -> the strike
 - Dialogue: Lysette asks calmly

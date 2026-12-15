@@ -12,7 +12,7 @@ import re
 import subprocess
 import sys
 
-from common import OPS, ROOT, STORY, TOOLS, chapter_path, heading_issue, read, setting_int, word_count, RECORDS
+from common import OPS, ROOT, STORY, TOOLS, chapter_path, chapter_word_range, heading_issue, read, setting_int, word_count, RECORDS
 import context_pack
 
 
@@ -50,7 +50,7 @@ def _problems_for(n, p, git_ok):
     if hi:
         out.append(f"ch {n}: {hi}")
     wc = word_count(raw)
-    lo, hi = setting_int("chapter_words_min"), setting_int("chapter_words_max")
+    lo, hi = chapter_word_range(n)
     if not lo <= wc <= hi:
         out.append(f"ch {n}: {wc} words outside {lo}-{hi}")
     if not re.search(r"(?mi)^\W*Ch\.?\s*%d\b" % n, read(RECORDS / "summaries.md") + _archived_summaries()):

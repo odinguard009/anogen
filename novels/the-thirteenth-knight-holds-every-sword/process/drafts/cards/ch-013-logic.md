@@ -8,9 +8,9 @@
 - Map: a small side room with two beds, a table, a window, Ysolde in the chair
 - Camera: Eden, close third
 - Present:
-  - Eden at the table taking notes, because he is the detention orderly; without: nobody records
+  - Eden at the table taking notes, because Squad Nine found the students and Ysolde takes statements from the squad that found them, and Lysette gives him the note-taker's pen; without: nobody records and Ysolde has no cover reason to keep Eden in the room the statements and Ysolde's seal has nothing to seal
   - Ysolde, because she presides under Form 13-B; without: the secrecy rule is not shown
-  - Ione and Tomas, because they are the witnesses; without: no testimony
+  - Ione and Tomas, because they are the witnesses; without: the testimony about faces and the mother's voice never reaches the page
   - A school sergeant at the door, because he wants runaways; without: the public story has no voice
 - Props:
   - Form 13-B, because it seals the facts; without: the public order rule is not taught

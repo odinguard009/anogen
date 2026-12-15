@@ -9,10 +9,10 @@
 - Camera: Eden
 - Present:
   - Eden in the exam hall, because he must hold rank 8; without: the cover has no cost
-  - Lysette with her report, because it reaches the Committee; without: no tightening
-  - Felix, because his bread is the comedy; without: no light
+  - Lysette with her report, because it reaches the Committee; without: the report never reaches the Committee and the tightening has no cause
+  - Felix, because his bread is the comedy; without: the chapter has no light beat
 - Props:
-  - The breach table, because it lists the new rules; without: no consequence
+  - The breach table, because it lists the new rules; without: the new rules are never stated and the arc's consequence is lost
   - The new post rule, because posts may not leave a door on a fire order without a second officer; without: the fix is not shown
 - Machine: none
 - Chain: Lysette's report -> the Committee reads -> the drain and posts are tightened -> finals end -> Felix stays for the break

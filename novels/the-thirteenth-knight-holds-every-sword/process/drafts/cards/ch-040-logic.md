@@ -8,13 +8,13 @@
 - Map: lamps along the wall, snow, a door
 - Camera: Felix
 - Present:
-  - Felix, because he trails; without: no proof
-  - Bram, because he is a Veil in a dead man's face; without: no target
+  - Felix, because he trails; without: Bram is never proven and the Choir peak catches the camp unprepared
+  - Bram, because he is a Veil in a dead man's face; without: Bram has no face to drop and the camp has no target
 - Props:
-  - Felix's rifle, because it is a misdirection; without: no cover
-  - The Trail line, because it shows steps; without: no proof
+  - Felix's rifle, because it is a misdirection; without: the rifle gives Bram no reason to move and the Trail has no moment to work
+  - The Trail line, because it shows steps; without: Bram's steps are never shown and the proof is only Felix's word
 - Machine: Trail (a thin light line; needs quiet; price)
-- Chain: Felix sets the rifle as bait -> lays a Trail -> Bram's steps show no shadow -> his face drops -> the Choir peak comes
+- Chain: Felix sets the rifle as bait -> lays a Trail -> Bram's shadow lags behind his steps -> his face drops -> the Choir peak comes
 - Dialogue: Felix's bad aim joke
 - Close: Bram's face shown
 - Terms: Trail

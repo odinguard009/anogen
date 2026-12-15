@@ -812,13 +812,13 @@ Owner order 2026-12-14: the battle system and mana must be explained to the read
 #### The schedule (the order in which the primer is taught; the arc 1 card places each step in a chapter)
 | Step | Teaches | How (on the page) |
 |---|---|---|
-| 1 | Mana lamps, aura sign, armor coming on, Veil tells, the first fight | the alley: the lamp, the armor, the lance, the Veil's late smile; no names of rules yet |
+| 1 | Mana lamps, armor coming on, Veil tells, the first fight; the Lantern Ball in plain words (a hand-made paper lantern is the invitation, the yes goes on a slip to the Committee) | the alley: the lamp, the armor, the lance, the Veil's late smile; the roof: Lysette's own story of Rowan's crooked lantern, put out with Clara's tea |
 | 2 | School life and the mana orb reading (a student's CLASS and job) | the Spell Grammar class; the orb queue at assessment |
 | 3 | Veil tells again (late smile, late shadow); the Hush's voice trick | the night roll; the exchange call |
-| 4 | Lantern Ball and the Committee's rules; mana lamps | the detention room; the slips |
+| 4 | The Committee's rules, the slips and the lake float; the locker card | Squad Nine counts the slips for its supervisor; Felix calls a board from his locker |
 | 5 | Tenet: Lysette's Witness (look, body, cost) | a short Witness use with a headache |
 | 6 | A Veil fight in full: aura, lance reach, a Veil's gray dust | the exchange board fight |
-| 7 | Distance and clock in a school drill; the route as a clock | the draw; the yard drill (Okoru) |
+| 7 | Distance and clock in a school drill; lantern night (each squad's evening to fetch frames) | the draw; the yard drill (Okoru) |
 | 8 | Battle clock and cost: the lake store, a fight with a Veil at arm's reach | the lake store; Rowan's pole fight |
 | 9 | Mana devices and the first mana engineering: the drain, the shaft, why a big charge fails | the discipline room; the Ysolde briefing |
 | 10 | Tenet Law and price in a second character: Valerius's Tenet is Verdict; Injunction is one of its skills | the first full Tenet fight the reader can follow |

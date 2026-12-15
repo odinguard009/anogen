@@ -9,12 +9,12 @@
 - Camera: Felix, from a window
 - Present:
   - Felix at the window, because he is the one who sees the hood; without: the secret has no witness
-  - The armored stranger in the lane, because he cuts the fuse; without: the Ball hall falls
-  - Ilsabet Rorke, because she guards the fuse and is spared; without: no spared Crown
+  - The armored stranger in the lane, because he cuts the fuse; without: the fuse reaches the shaft and the Ball hall falls
+  - Ilsabet Rorke, because she guards the fuse and is spared; without: Eden has no opponent worth sparing and chapter 44's resolution has no Ilsabet
 - Props:
-  - The fuse, because it burns down in one minute; without: no clock
+  - The fuse, because it burns down in one minute; without: the fight has no clock and the cut has no urgency
   - The shaft plate, because Eden pins it; without: the bomb is only cut and not sealed
-  - Ilsabet's ice axe, because it meets the lance; without: no fair fight
+  - Ilsabet's ice axe, because it meets the lance; without: the fair fight has no weapon and the spared Crown has no reason to live
 - Machine: the shaft's fuse (a burning line to a sealed charge; fails when cut)
 - Chain: Ilsabet swings -> the lance turns the axe -> the stranger cuts her wrist and spares her -> she goes -> he cuts the fuse -> he pins the plate -> Felix sees the hood
 - Dialogue: Ilsabet says one line to the stranger

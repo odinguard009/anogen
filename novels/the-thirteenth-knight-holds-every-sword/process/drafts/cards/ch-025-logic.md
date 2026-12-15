@@ -9,14 +9,14 @@
 - Camera: Seraphine Aurenmark, close third, quick and funny
 - Present:
   - Seraphine among the hostages, because her swap saves one; without: no Mischief and no cost
-  - Valerius at a side door, because his Injunction holds it; without: no door hold
+  - Valerius at a side door, because his Injunction holds it; without: the hall door falls and the hostages are lost
   - Ilsabet Rorke, because she gives the count and then leaves; without: no clock and no link to chapter 26
-  - Veils in the ring, because they are the blades; without: no threat
-  - A hostage, because Seraphine puts a false self at a Veil's blade to save them; without: no stake
+  - Veils in the ring, because they are the blades; without: no blade threatens anyone and the swap has nothing to dodge
+  - A hostage, because Seraphine puts a false self at a Veil's blade to save them; without: the swap has no one to save and no price
 - Props:
-  - The Veil's blade, because it comes down on the false Seraphine; without: no swap
+  - The Veil's blade, because it comes down on the false Seraphine; without: the false Seraphine has nothing to take and the swap is only a trick
   - Valerius's lance, called from his card at the atrium door, because it arrives at once; without: the card rule is not shown in a set piece
-  - The count of one hundred, because it is Ilsabet's fairness and the clock; without: no tension
+  - The count of one hundred, because it is Ilsabet's fairness and the clock; without: Ilsabet's fairness has no clock and her leaving has no cause
 - Machine: Mischief (a swap of places; small tank; honest light shows the swap)
 - Chain: Ilsabet starts the count -> Seraphine swaps a false self into the blade's path -> the hostage is pulled clear -> Valerius's Injunction holds a door -> a runner says the fuse is lit -> Ilsabet leaves for the north lane -> the Veils fall back
 - Dialogue: Seraphine's swap joke; Ilsabet's count; the runner's one line

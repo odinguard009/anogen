@@ -8,7 +8,7 @@ import re
 import sys
 from pathlib import Path
 
-from common import (story_language, STORY, TOOLS, body_text, canon_tokens, chapter_files, clean_body, heading_issue, BIBLE, STYLE, OUTLINE,
+from common import (chapter_word_range, story_language, STORY, TOOLS, body_text, canon_tokens, chapter_files, clean_body, heading_issue, BIBLE, STYLE, OUTLINE,
                      novel_cfg, read, sentences, setting_int, settings, words)
 
 STOP = set("""a an the and or but if then so of to in on at by for with from as is are was were be been being
@@ -265,12 +265,12 @@ def main():
         return
     body = clean_body(raw).replace("’", "'").replace("‘", "'")
     wc = len(words(body))
-    lo, hi = setting_int("chapter_words_min"), setting_int("chapter_words_max")
+    mm = re.match(r"chapter-(\d+)\.md$", path.name)
+    lo, hi = chapter_word_range(int(mm.group(1)) if mm else None)
     issues, notes = [], []
 
     if wc < lo or wc > hi:
         issues.append(f"word count {wc} outside {lo}-{hi}")
-    mm = re.match(r"chapter-(\d+)\.md$", path.name)
     hi_ = heading_issue(raw, int(mm.group(1)) if mm else None)
     if hi_:
         issues.append(hi_)

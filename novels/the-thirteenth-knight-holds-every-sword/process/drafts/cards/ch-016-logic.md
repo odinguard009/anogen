@@ -9,12 +9,12 @@
 - Camera: Valerius
 - Present:
   - Valerius, because he is the viewpoint; without: no inside look at his Verdict
-  - Eden, because he is tested; without: no clue about footwork
-  - Seraphine, because she teases and gives the apple comedy; without: the chapter is cold
+  - Eden, because he is tested; without: Valerius has nothing to test and his note on trained footwork has no ground
+  - Seraphine, because she teases and gives the apple comedy; without: the yard test has no foil and the chapter has no warmth
 - Props:
-  - The chalk line, because Injunction holds it; without: no hold
-  - The lake notice, because it is the royal order; without: no reason
-  - The apple, because it is the comedy; without: no light beat
+  - The chalk line, because Injunction holds it; without: the ruling has no edge, so Injunction cannot show its hold
+  - The lake notice, because it is the royal order; without: the lake closure has no cause and Valerius has no reason to be in the yard
+  - The apple, because it is the comedy; without: the teasing has no object and the chapter stays cold
 - Machine: Injunction (a Verdict skill: a spoken line that holds; price a headache)
 - Chain: Valerius sets the line -> Eden steps -> Injunction holds it -> Eden's footwork shows trained -> Valerius gets a headache -> a snow memory of a lodge he cannot place
 - Dialogue: Valerius speaks the line; Seraphine teases

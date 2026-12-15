@@ -8,14 +8,14 @@
 - Map: the camp yard in formation, the armory door, the cistern gate beyond
 - Camera: Rowan
 - Present:
-  - Rowan in the shield-line, because he is picked to show it; without: no comedy
-  - The king, because he orders the cistern opened; without: no turn
+  - Rowan in the shield-line, because he is picked to show it; without: the inspection has no comic beat and Rowan has no way to be seen by the king
+  - The king, because he orders the cistern opened; without: the cistern is never ordered open and chapter 34 has no cause
   - The commander, because he says the cistern is only under repair; without: no lie to see through
-  - Eden in the line, because the king speaks one kind thing to him; without: no covered knowledge
-  - Ysolde at the king's side, because she knows; without: no link
+  - Eden in the line, because the king speaks one kind thing to him; without: the king's kindness has no object and Eden's cover is never tested before him
+  - Ysolde at the king's side, because she knows; without: Ysolde is absent and the link between her watch order and the king is lost
 - Props:
-  - The shield-line, because Rowan shows it; without: no stage
-  - The cistern gate, because the king orders it opened; without: no hook
+  - The shield-line, because Rowan shows it; without: the order has no stage
+  - The cistern gate, because the king orders it opened; without: the cistern stays sealed and the node is never reached
 - Machine: none
 - Chain: the king walks the line -> the commander says the cistern is under repair -> Rowan freezes -> the king asks one dull question -> orders the cistern opened for the Year 5 squad because young eyes miss nothing -> says "Take care of the camp." to Eden
 - Dialogue: the king speaks quietly

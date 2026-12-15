@@ -13,7 +13,7 @@
   - A boy at the yard line, because he is the one held; without: the ruling has no target
 - Props:
   - The chalk line, because the ruling is the boundary; without: the Verdict has no edge
-  - The three letters, because they are what she carries home; without: no goal
+  - The three letters, because they are what she carries home; without: she has no reason to be at the house and the typewriter scene has no object
 - Machine: Valerius's Verdict (a spoken ruling holds a person at a line; the price is breath and a stiff neck)
 - Chain: the boy steps over the line -> Valerius speaks the ruling -> the boy stops mid-stride -> Valerius presses his neck -> he lets the ruling go
 - Dialogue: Valerius's single sentence of ruling
@@ -29,8 +29,8 @@
 - Map: a study with a desk, a typewriter on a side table, her brother Corentin's closed room down the hall
 - Camera: Lysette
 - Present:
-  - Lysette at the typewriter, because she tests the letters against it; without: no match
-  - Commissioner Beatrix Hollen at the door, because she forbids it and is the Crown Police; without: no obstacle
+  - Lysette at the typewriter, because she tests the letters against it; without: she cannot match the machine and the crushed e is never learned
+  - Commissioner Beatrix Hollen at the door, because she forbids it and is the Crown Police; without: her mother has no way to stop her, so thread B never meets the Crown Police
 - Props:
   - The family typewriter, because its crushed e matches the letters; without: the evidence cannot be tied to one machine
   - Corentin's old room and Rowan's handkerchief, because they are where she lingers; without: the romance beat has no object

@@ -12,9 +12,9 @@
   - the heir Joss Dunning because the shame is his father's; without: the inheritance stays open
   - the family's aunt Berta Dunning because the name is theirs; without: the family has no pressure
 - Props:
-  - The helm with the name cut inside because it is the gear in dispute; without: the refusal has no object
-  - The Registry refusal form because it closes the claim; without: the case stays open
-  - The road gate at Kettlewick because the family waits there; without: the scene has no place
+  - The helm because it is the gear in dispute; without: the refusal has no object
+  - The helm because the claim rests on it; without: the family keeps the claim open
+  - The gig because it carries the case back; without: the helm stays in the village
 - Machine: shame and danger in gear: a refused inheritance closes the claim
 - Chain: Rowan arrives with the form -> Joss refuses the helm -> the aunt wants it anyway -> the gate is closed on her -> the refusal stands
 - Dialogue: the refusal, read aloud

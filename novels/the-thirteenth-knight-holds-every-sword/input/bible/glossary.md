@@ -8,6 +8,7 @@ Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home
 - Bessel — the Registry annex night watchman, an old man with a cough (arc 2).
 - Caddock — the Registry envoy who brings the provisional letters to the Committee (arc 2).
 - Pewter Row — a lower-city street with a hat shop, where the hatbox card was taken back (arc 2).
+- Aldin — the heir of a dead Kettlewick sergeant, who refuses his father's helm in the village near the Kettlewick road (arc 2).
 - Dorran Penn — a Crown clerk at the Registry who asks for statements to be sealed (arc 2).
 - Tam Orrin — the second duelist of Squad Nine; breaks his wrist on the first morning of practice (arc 2).
 - Ruth Bannick — a fish-stall woman on the lower market steps whose father's claim the Lanternhouse offered to buy for forty silver (arc 2).

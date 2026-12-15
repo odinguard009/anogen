@@ -12,9 +12,9 @@
   - The Veil in Pella's face waiting among the racks, because it is the cell's bait; without: no fight and Pella's end is not shown
   - The armored stranger arriving late, because he finishes it; without: the fight is lost and the cell keeps its bait alive
 - Props:
-  - The carrying pole, because Rowan fights with it until he can breathe; without: he cannot fight before the call
-  - [Sunward], Rowan's shield from his locker's drill list, because the call must arrive at once; without: the first card call in a fight is not shown
-  - His hand lamp, because it burns down in twenty breaths and is the clock; without: the fight has no clock and the call has no reason to be hurried
+  - The carrying pole because Rowan fights with it until he can breathe; without: he cannot fight before the call
+  - [Sunward] because the call must arrive at once; without: the first card call in a fight is not shown
+  - The lamp because it burns down in twenty breaths and is the clock; without: the fight has no clock and the call has no reason to be hurried
 - Machine: the card call (spoken seal word, listed holder, the shield drops into the hand at once; fails when the winded holder cannot speak)
 - Chain: the Veil strikes -> the first blow drives the air out of Rowan -> he fights with the pole -> he gets a breath -> he says the seal word -> [Sunward] is in his hand -> he holds -> the stranger finishes the Veil
 - Dialogue: the Veil speaks softly in Pella's voice; Rowan grunts
@@ -32,8 +32,8 @@
 - Present:
   - Eden alone, because only the reader may see him unarmored; without: the reveal has no scene
 - Props:
-  - The lance [Exa] on its ring, because it is the first time it is named; without: the exa_first_use pin has no use
-  - The plate dissolving into his shadow, because it shows where the armor lives; without: the reveal is a statement
+  - The lance because it is the first time it is named; without: the exa_first_use pin has no use
+  - The armor because it shows where the armor lives; without: the reveal is a statement
 - Machine: armor-up reversal (plates return to his shadow; Chill sits in his fingers)
 - Chain: Eden drops from the rafter -> the helm and plate sink into his shadow -> the Chill sits in his fingers -> his face is shown to the reader for the first time
 - Dialogue: none
@@ -51,8 +51,8 @@
 - Present:
   - Rowan and Clara, because he tells her and no one else; without: the circle has no first shared secret
 - Props:
-  - The bandage, because it shows cost; without: Rowan's wound is forgotten and the cost of the fight does not reach chapter 9
-  - The new brass lock on the store door, seen at dawn, because it is the hook; without: no link to chapter 12
+  - The bandage because it shows cost; without: Rowan's wound is forgotten and the cost of the fight does not reach chapter 9
+  - The lock because it is the hook; without: no link to chapter 12
 - Machine: none
 - Chain: Clara binds his shoulder -> Rowan tells her about the Veil -> she keeps it -> at dawn they pass the store and see a brass lock fitted from outside
 - Dialogue: Rowan tells; Clara listens

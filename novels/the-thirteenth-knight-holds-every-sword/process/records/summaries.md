@@ -37,3 +37,4 @@ hook: reveal | open: who the armored fighter is; why only the girls' house call 
 On Monday morning in the big hall, the lantern-night draw is rigged: the clerk's wrist tilts the box, and Squad Nine draws Monday. Eden sees the wrist and says nothing. Rowan takes the boat-store key from the tin dish and says he will fetch Clara's frame himself, alone, tonight. In the arms yard, Okoru teaches the reach of a lance (ten steps), a bolt (thirty) and a gun (fifty), and the card call: breath, word, hand. The drill list answers at any time a student may carry; the duty plate answers only on a signed duty. Seraphine of Squad One looks at Eden. Lysette leaves her clipboard on the steps.
 
 hook: threat | open: who rigged the draw; why the lake store is empty on Monday nights | debts: opened the rigged draw; paid none | knows: Eden knows the clerk tilted the box; Rowan has the key | first-use: the battle distances (lance, bolt, gun) and the drill list rule
+

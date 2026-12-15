@@ -8,12 +8,12 @@
 - Map: a narrow clinic, a front room, a back bed
 - Camera: Clara
 - Present:
-  - Clara, because she heals; without: the price of healing is never paid on the page
+  - Clara because she heals; without: the price of healing is never paid on the page
   - A graft patient, because he is a Veil's victim; without: no graft marks and no word "south"
   - Her mother, because she gives the family clinic its life; without: the clinic is a bare room and Clara has no home to protect
 - Props:
-  - The graft marks, because they are scar lines, not metal; without: the myth of metal grafts stands and the graft is never shown as flesh
-  - Clara's own arm, because she feels every wound she heals; without: the cost is told and not shown
+  - The graft because they are scar lines, not metal; without: the myth of metal grafts stands and the graft is never shown as flesh
+  - The wound because she feels every wound she heals; without: the cost is told and not shown
 - Machine: Clara's Tenet (heals; she feels every wound she heals)
 - Chain: Clara heals -> she feels the wound -> the patient says "south"
 - Dialogue: the patient speaks half-delirious

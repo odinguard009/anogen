@@ -92,10 +92,14 @@
     },
     {
       "id": "aiwa_planet",
-      "secret": "The planet is alive: Aiwa",
+      "secret": "The planet is alive: Aiwa (the planet's mind; arc 15). Arc 12 may say a middle name links a person to 'the planet' and that Myrrhen is 'her eldest', but never the planet's mind or the name Aiwa.",
       "first_allowed": 745,
       "patterns": [
-        "\\bAiwa\\b"
+        "\\bAiwa\\b",
+        "mind of the planet",
+        "planet's mind",
+        "planet (is|was) alive",
+        "(living|conscious) planet"
       ],
       "grandfathered": []
     },
@@ -188,12 +192,11 @@
     },
     {
       "id": "mother_truth",
-      "secret": "Mother truth: the planet, Myrrhen through Clara (guard from ch 425, the earliest hint; planned reveal ch 480, see outline/reveals.md)",
+      "secret": "Mother truth, evidence step: Myrrhen speaks through Clara once (arc 12). The planet's mind and name are guarded by aiwa_planet (arc 15).",
       "first_allowed": 539,
       "patterns": [
         "Myrrhen through Clara",
-        "I am her eldest",
-        "mind of the planet"
+        "I am her eldest"
       ],
       "grandfathered": []
     },
@@ -220,11 +223,11 @@
     },
     {
       "id": "middle_name_planet",
-      "secret": "A middle name links a person to the planet's mind (Aiwa) and gives a planetary power; Veils cannot speak anyone's middle name",
+      "secret": "A middle name links a person to the planet and gives a planetary power; Veils cannot speak anyone's middle name (arc 12; the planet's mind and the name Aiwa wait for arc 15, aiwa_planet)",
       "first_allowed": 539,
       "patterns": [
-        "middle name[^\\n]{0,160}(planet's mind|Aiwa|the planet's gift|links? (a|the) (person|one) to the planet)",
-        "(planet's mind|Aiwa)[^\\n]{0,160}middle name"
+        "middle name[^\\n]{0,160}(the planet's gift|links? (a|the) (person|one) to the planet)",
+        "(the planet's gift)[^\\n]{0,160}middle name"
       ],
       "grandfathered": []
     },
@@ -253,8 +256,8 @@
     },
     {
       "id": "void_heir_reading",
-      "secret": "Eden's true reading is [Void Heir]; it is a hidden third line on the register, never said aloud (glossary: never said aloud; reveal ch 175)",
-      "first_allowed": 175,
+      "secret": "Eden's true reading is [Void Heir]; it is a hidden third line on the register, never said aloud (glossary: never said aloud; reveal in arc 11, from chapter 491)",
+      "first_allowed": 491,
       "patterns": [
         "\\[Void Heir\\]",
         "\\bVoid Heir\\b"
@@ -295,5 +298,5 @@
       "grandfathered": []
     }
   ],
-  "_note_2026_12_13": "Rebuild v5: reveals are placed by arc. Arc 1 has chapter numbers (1-44). From 2026-12-15 every first_allowed above 44 is the FIRST chapter of its reveal arc in the 800-chapter plan (outline/series.md: arc 2 starts at 45, arc 3 at 91, arc 4 at 143, arc 5 at 191, arc 6 at 241, arc 7 at 291, arc 8 at 335, arc 9 at 385, arc 10 at 439, arc 11 at 491, arc 12 at 539, arc 13 at 591, arc 14 at 641, arc 15 at 699, arc 16 at 759); they are refined when each arc gets cards (input/proposals.md R6)."
+  "_note_2026_12_13": "Rebuild v5: reveals are placed by arc. Arc 1 has chapter numbers (1-44). From 2026-12-15 every first_allowed above 44 sits inside its reveal arc in the 800-chapter plan (outline/series.md: arc 2 starts at 45, arc 3 at 91, arc 4 at 143, arc 5 at 191, arc 6 at 241, arc 7 at 291, arc 8 at 335, arc 9 at 385, arc 10 at 439, arc 11 at 491, arc 12 at 539, arc 13 at 591, arc 14 at 641, arc 15 at 699, arc 16 at 759); they are refined when each arc gets cards (input/proposals.md R6)."
 }

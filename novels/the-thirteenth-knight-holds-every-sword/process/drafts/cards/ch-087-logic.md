@@ -12,9 +12,9 @@
   - Ambassador Halvard Brisk because Verandel fears the cost; without: the clause has no opponent
   - the clerk of the Assembly because the vote needs it; without: the draft is unfiled
 - Props:
-  - The provisional draft because it is the law in progress; without: nothing is drafted
-  - The border clause because it is the loophole; without: the loophole is hidden
-  - The Assembly's seal because it validates the draft; without: the draft has no authority
+  - The draft because it is the law in progress; without: the vote has nothing to seal
+  - The clause because it is the loophole; without: the loophole is hidden
+  - The seal because it validates the draft; without: the draft has no authority
 - Machine: provisional rules: a draft with a border clause
 - Chain: Lysette drafts the clause -> Brisk refuses -> the clerk files the draft -> the seal is pressed -> the loophole is in the text
 - Dialogue: the Ambassador's refusal

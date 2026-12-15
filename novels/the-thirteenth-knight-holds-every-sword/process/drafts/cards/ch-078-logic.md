@@ -8,13 +8,13 @@
 - Map: first bridge badge check; the doors, the table and the route a witness can use
 - Camera: Lysette
 - Present:
-  - Lysette because the rule flagged its badge; without: the Veil passes
-  - the bridge guard Dolan Pryce because the badge looks right; without: the check has no failure
+  - Lysette because she read the badge aloud; without: the Veil crosses the causeway unseen
+  - the clerk because he ticks the badge; without: the check has no failure
   - the parade crowd because the square is full; without: the stakes have no bodies
 - Props:
-  - The stolen badge because it is the Veil's pass; without: the check has no failure
-  - The Veil's seam at the jaw because it shows the face is borrowed; without: the Veil passes as a citizen
-  - The badge queue because it holds the crowd; without: the stakes have no room
+  - The tray because the brass discs wait in it; without: the check has no failure
+  - The jaw because the seam shows the face is borrowed; without: the Veil passes as a citizen
+  - The table because it holds the queue; without: the stakes have no room
 - Machine: Vesk is named to the reader in the parade crowd
 - Chain: Lysette sees the badge -> the seam at the jaw shows -> the guard waves the Veil -> Lysette calls out -> the Veil is spotted
 - Dialogue: Lysette's call

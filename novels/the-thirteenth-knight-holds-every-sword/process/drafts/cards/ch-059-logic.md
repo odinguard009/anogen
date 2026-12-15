@@ -12,9 +12,9 @@
   - the border clerk because it is his job; without: the seal is unread
   - a Volkhovar courier because the seal is his; without: the slip has no origin
 - Props:
-  - The border slip because it carries the seal; without: no seal is seen
-  - The Volkhovar seal because it marks the card's origin; without: no origin is shown
-  - The border ledger because it records the crossing; without: the crossing is unrecorded
+  - The slip because it carries the seal; without: no seal is seen
+  - The seal because it marks the card's origin; without: no origin is shown
+  - The ledger because it records the crossing; without: the crossing is unrecorded
 - Machine: cross-border cards: no kingdom checks another's card
 - Chain: Eden asks -> the clerk reads the seal -> the courier's slip is checked -> the ledger shows the crossing -> no answer is given
 - Dialogue: the question, asked twice

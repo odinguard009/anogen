@@ -13,8 +13,8 @@
   - Ione and Tomas, because they are the witnesses; without: the testimony about faces and the mother's voice never reaches the page
   - A school sergeant at the door, because he wants runaways; without: the public story has no voice
 - Props:
-  - Form 13-B, because it seals the facts; without: the public order rule is not taught
-  - Ione's mother's voice in her memory of the public box, because it shows the voice trick again; without: the trick is one case
+  - Form 13-B because it seals the facts; without: the public order rule is not taught
+  - The public box because it shows the voice trick again; without: the trick is one case
 - Machine: none
 - Chain: Ione says her mother's voice called her from a public box -> Tomas says the captors want "faces" -> the sergeant says runaways -> Ysolde seals the room under Form 13-B -> Tomas names Piers Lund (Year 5, R6)
 - Dialogue: Ysolde asks dry questions; Tomas whispers

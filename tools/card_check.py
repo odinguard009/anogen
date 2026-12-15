@@ -18,7 +18,8 @@ Fields (all required on a full card; values never contain ' | '):
   stakes:  what is lost if the goal fails, at least four words.
 A row with none of the five fields is a WARNING unless the novel sets "card": {"card_required": true} in input/rules/text-guard.json
 (then it is an ERROR); a row with only some of them is always an ERROR.
-Load rule: a card with three or more teaches items, more than two plants and a romance beat is a WARNING (too much for one chapter).
+Also: a name listed as new must not appear in any earlier card (ERROR); the first card that touches a reveal id ending in _first_use needs `new` not none (ERROR);
+load rule: two or more new terms plus more than two plants plus a romance beat is a WARNING (too much for one chapter).
 """
 import json
 import re
@@ -65,13 +66,15 @@ def card_problems(text, name="outline", pins=None, limits=None):
     names_max = int(limits.get("card_new_names_max", 3))
     terms_max = int(limits.get("card_new_terms_max", 2))
     required = bool(limits.get("card_required", False))
-    out, state, rows = [], {}, 0
+    out, state, rows, seen, touched = [], {}, 0, "", set()
     for line in text.splitlines():
         row = parse_row(line)
         if not row or "htype" not in row[1]:
             continue
         n, f = row
         rows += 1
+        before = seen
+        seen += "\n" + " ".join(v for v in f.values())
         missing = [k for k in REQUIRED if not f.get(k)]
         if missing:
             out.append(("ERROR" if (required or len(missing) < len(REQUIRED)) else "WARNING", f"{name}: ch {n} card lacks {', '.join(missing)}"))
@@ -112,15 +115,24 @@ def card_problems(text, name="outline", pins=None, limits=None):
         nw = f["new"].strip()
         if nw.lower() != "none":
             nn, nt = _count_new(nw)
+            for seg in nw.split(";"):
+                if seg.strip().lower().startswith("names:"):
+                    for nm in [x.strip() for x in re.sub(r"[\[\]]", "", seg.strip()[6:]).split(",") if x.strip()]:
+                        if re.search(r"\b" + re.escape(nm) + r"\b", before, re.I):
+                            out.append(("ERROR", f"{name}: ch {n} lists {nm!r} as new but an earlier card already names it"))
             if nn > names_max:
                 out.append(("WARNING", f"{name}: ch {n} introduces {nn} names (limit {names_max}): spread them over more chapters"))
             if nt > terms_max:
                 out.append(("WARNING", f"{name}: ch {n} introduces {nt} terms (limit {terms_max}): teach fewer things per chapter"))
-        teaches = [x for x in f.get("teaches", "").split(";") if x.strip() and x.strip().lower() != "none"]
+        firsts = [x.strip() for x in rv.split(",") if x.strip().endswith("_first_use") and x.strip() not in touched]
+        touched.update(x.strip() for x in rv.split(","))
+        if firsts and nw.lower() == "none":
+            out.append(("ERROR", f"{name}: ch {n} touches a first-use reveal, so `new` must name what the reader meets first (not none)"))
+        nterms = _count_new(nw)[1] if nw.lower() != "none" else 0
         plants = [x for x in f.get("plants", "").split(";") if x.strip() and x.strip().lower() != "none"]
         romance = f.get("romance", "none").strip().lower()
-        if len(teaches) >= 3 and len(plants) > 2 and not romance.startswith("none"):
-            out.append(("WARNING", f"{name}: ch {n} carries {len(teaches)} teaches, {len(plants)} plants and a romance beat: too much for one chapter"))
+        if nterms >= 2 and len(plants) > 2 and not romance.startswith("none"):
+            out.append(("WARNING", f"{name}: ch {n} carries {nterms} new terms, {len(plants)} plants and a romance beat: too much for one chapter"))
     if rows:
         for key, st in sorted(state.items()):
             if st != "paid":

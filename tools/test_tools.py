@@ -1583,6 +1583,10 @@ def main():
     assert any('first_allowed' in m for l, m in _cc.card_problems(_row % (5, 5, 'aaa -> bbb', 'main hold', 'secret_one', 'none', 'the whole town burns down'), 'x', {'secret_one': 9}, {})), 'a reveal before its pin is an ERROR'
     assert any('names' in m and l == 'WARNING' for l, m in _cc.card_problems(_row % (5, 5, 'aaa -> bbb', 'main hold', 'none', 'names: A, B, C, D', 'the whole town burns down'), 'x', {}, {})), 'four new names is a WARNING'
     assert any('must be' in m for l, m in _cc.card_problems(chr(10).join(_row % (i, i, 'aaa -> bbb', t, 'none', 'none', 'the whole town burns down') for i, t in ((1, 'A open'), (2, 'B open'), (3, 'C open'), (4, 'D open'))), 'x', {}, {})), 'a fourth thread letter is an ERROR'
+    assert any('already names' in m for l, m in _cc.card_problems(_row % (1, 1, 'aaa -> bbb', 'main hold', 'none', 'names: Ana', 'the whole town burns down') + chr(10) + _row % (2, 2, 'aaa -> bbb', 'main hold', 'none', 'names: Ana', 'the whole town burns down'), 'x', {}, {})), 'a name introduced twice is an ERROR'
+    assert not any('already names' in m for l, m in _cc.card_problems(_row % (1, 1, 'aaa -> bbb', 'main hold', 'none', 'names: Ana', 'the whole town burns down') + chr(10) + _row % (2, 2, 'aaa -> bbb', 'main hold', 'none', 'names: Bo', 'the whole town burns down'), 'x', {}, {})), 'two different new names pass'
+    assert any('first-use' in m for l, m in _cc.card_problems(_row % (1, 1, 'aaa -> bbb', 'main hold', 'exa_first_use', 'none', 'the whole town burns down'), 'x', {'exa_first_use': 1}, {})), 'a first-use reveal needs a new item'
+    assert not any('first-use' in m for l, m in _cc.card_problems(_row % (1, 1, 'aaa -> bbb', 'main hold', 'exa_first_use', 'terms: Exa', 'the whole town burns down'), 'x', {'exa_first_use': 1}, {})), 'a first-use reveal with a new term passes'
     print('  ok chapter card fields')
 
 

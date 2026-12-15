@@ -12,9 +12,9 @@
   - Pella Dunmore on the stairs in her nightgown and coat, because the caller asks for her and she will be taken; without: no victim and no cost for the arc
   - The matron asleep in her room, because the rule is that the matron decides and she is not woken; without: the missing rule (no call-back) cannot be shown as a gap
 - Props:
-  - The house telephone, because it carries the mother's voice; without: the Veil has no way to call
-  - The roll book, because Lysette writes Pella out and later in; without: the hook line has no page
-  - The bolt on the front door, because Pella lifts it herself; without: Pella cannot walk out unseen, so the Veil's call has no way to take her from the house
+  - The house line because it carries the mother's voice; without: the Veil has no way to call
+  - The roll book because Lysette writes Pella out and later in; without: the hook line has no page
+  - The bolt because Pella lifts it herself; without: Pella cannot walk out unseen, so the Veil's call has no way to take her from the house
 - Machine: the house line (handset, bell, the matron's file number; fails because nobody calls back on a number from the file)
 - Chain: the line rings -> a mother's voice asks for Pella -> Lysette fetches her -> Pella listens, says yes, and asks to go -> Lysette writes the roll-book line "family emergency, back by dawn" -> the bolt is lifted -> Pella goes out
 - Dialogue: the voice asks and pleads; Lysette checks (name, relation); Pella answers in a small flat voice
@@ -33,8 +33,8 @@
   - Pella at the door, because she returns; without: there is no late smile to see and Lysette has nothing to doubt before the signature
   - Lysette at the desk, because she writes Pella back in; without: the roll line and the stiff signature are lost
 - Props:
-  - The stair lamp, because the shadow lags in its light; without: the late shadow cannot be shown
-  - The roll book, because Pella signs it in a neat stiff hand; without: the hook has no proof
+  - The lamp because the shadow lags in its light; without: the late shadow cannot be shown
+  - The roll book because Pella signs it in a neat stiff hand; without: the hook has no proof
 - Machine: none
 - Chain: the knock -> Lysette opens -> Pella smiles one beat late -> her shadow crosses the wall after her -> she signs in a neat, stiff hand -> Lysette stares at the line
 - Dialogue: Lysette asks if her mother is well; Pella says yes, a beat late

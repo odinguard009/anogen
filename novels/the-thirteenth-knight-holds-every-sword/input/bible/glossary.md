@@ -3,6 +3,7 @@ Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home
 
 
 ## Names
+- Hanne — mage-class student at Hallowcrest with a long dark plait and a wooden staff; smothered the kitchen fire with a silver pattern (arc 1).
 - Ione Marsh — Year 5 student, rescued from the academy boat-store (arc 1); signs a statement in arc 1.
 - Tomas Vell — Year 5 student, rescued with Ione (arc 1); Clara heals his burn.
 - Jory — young cadet at the Wall camp (answers roll call in arc 1; frostbitten hands healed by Clara in arc 1).

@@ -12,9 +12,9 @@
   - the clerk Iris Vond because the rule allows it; without: the sheets stay closed
   - Seraphine because she came to see him; without: the square has no friend
 - Props:
-  - The badge sheets because they hold the names; without: the search has no list
-  - The name he knows because it is a school friend's name; without: the search has no shock
-  - Seraphine's hat because it is her joke; without: the square has no laugh
+  - The sheets because they hold the names; without: the search has no list
+  - The name because it is a school friend's name; without: the search has no shock
+  - The window because Felix sees her from it; without: the square has no sign of her
 - Machine: search rules: a name is recorded when found
 - Chain: Felix reads the sheets -> Iris allows it -> the name is found -> Felix records it -> Seraphine waits
 - Dialogue: the name read aloud

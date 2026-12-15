@@ -11,6 +11,7 @@ C:*
 novels/*/process/cache/*
 !novels/*/process/cache/.gitkeep
 novels/*/process/drafts/cards/*
+novels/*/process/drafts/ch-*.md
 !novels/*/process/drafts/cards/ch-*-logic.md
 novels/*/output/reading-page/index.html
 novels/*/input/research/sources/inbox/

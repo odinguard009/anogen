@@ -206,3 +206,4 @@ Factory change: `tools/export.py --upto N` builds chapters 1..N in the novel's o
 - gate.py docstring and AGENTS.md chapter-flow line now list the epigraph, format and battle clarity steps (2026-12-15).
 - battle_check: 'administration wing' is a building, not Exa's wing (2026-12-15, false positive in ch 56).
 - 2026-12-15 canon sweep: `bk.py` now runs appearance, cast and world checks over the last ten chapters after every 10th chapter (CANON SWEEP OK / ERRORS). The novel's `input/rules/appearance-guard.json` gains pattern rules for its named characters, dates and counts (kept in the novel, not here). The look rule uses one clause (no comma or full stop between the name and the colour) so a neighbour's eyes do not count.
+- 2026-12-16 .gitignore: chapter drafts (process/drafts/ch-*.md) are not committed; a draft exists only until gate.py promotes it. Stops stray drafts from riding along in a record commit (advisor, canon sweep session).

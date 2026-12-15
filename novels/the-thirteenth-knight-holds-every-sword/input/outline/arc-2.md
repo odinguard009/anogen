@@ -3,7 +3,7 @@ Status: ARC READY (beats). Chapter cards are written before production reaches t
 
 Central theme: Nobody owns a name; the law can only keep the place of the missing safe until the truth returns.
 
-- **Wystan Harl (owner order 2026-12-15):** Eden's foster-grandfather the Golden Hammer (Kettlewick, the Gold Hearth) first appears in person in this arc, in the holiday or summer posting: he presses the Duke like a father-in-law, mends the Duke's axe and Eden's plain gear, and the two men drink to Liora's memory. Plan his scenes in the arc's chapter cards.
+- **Wystan Wren (owner order 2026-12-15):** Eden's foster-grandfather the Golden Hammer (Kettlewick, the Gold Hearth) first appears in person in this arc, in the holiday or summer posting: he presses the Duke like a father-in-law, mends the Duke's axe and Eden's plain gear, and the two men drink to Liora's memory. Plan his scenes in the arc's chapter cards.
 - **Dates and ages:** Mon 8 Feb to Aug PR 113 (Year 5 spring term, the Silver Lists in March, Founders' Day 12 June, a summer posting). Eden 18, 19 on 3 Mar PR 113.
 - **Arc question:** Who owns a stolen name, a missing owner's tools, a dead knight's oath?
 - **Answer at the end:** Nobody owns a name; the law can only keep the place of the missing safe until the truth comes back.

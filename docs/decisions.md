@@ -178,7 +178,10 @@ Outline rows gain five fields after `plants:` and `card:`: `turn` (X -> Y), `thr
 `tools/common.chapter_word_range(n)` returns the chapter's word range: the factory band (E4) unless the novel's `input/rules/text-guard.json` lists a higher maximum for that chapter in `length_max_by_chapter`. `check_chapter.py` and `verify_batch.py` use it; the floor never changes. The novel the-thirteenth-knight-holds-every-sword allows 3000 words for chapter 1. Test in tools/test_tools.py; engine lock rehashed.
 
 ## 2026-12-15 Context pack: characters cap 26000 -> 30000
-The Wystan Harl section (owner lore order) pushed bible/characters.md past the pack cap. The cap is raised so the writer pack carries the whole file.
+The Wystan Wren section (owner lore order) pushed bible/characters.md past the pack cap. The cap is raised so the writer pack carries the whole file.
 
 ## 2026-12-15 Short `without:` check; characters cap 33000
 `scene_logic_check.py` now ERRORs when a `without:` clause has three words or fewer (the check hides circular filler). The context pack's characters cap is 33000 so small bible edits do not turn CI red. AGENTS.md E4 now points to the per-chapter ceiling above.
+
+## 2026-12-15 Context pack caps raised
+The novel's pack budget is 160000 characters and the world-lock section cap 54000, because the arc 1 rework and the new lore added bible text the writer must read whole. A production handoff record (process/records/production-handoff.md, layout slot and template) was added so any AI can continue production.

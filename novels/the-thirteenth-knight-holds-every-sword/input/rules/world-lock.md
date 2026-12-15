@@ -89,6 +89,9 @@ The old fantasy name (left) is retired. Use the plain name (right). The reader s
 - **Argentine** is ONLY the family: Duke Aldous Argentine, Eden Aster Argentine. Write "Duke Argentine" or "the Duke", never "Duke of Silverfell".
 - First use of a place in a chapter: its kind in plain words ("the palace of Silverfell", "the kingdom of Verandel").
 
+## 5b. Wystan (Planner, 2026-12-15)
+- The Argentine house smith's name on the page is "Wystan", "Master Wystan", "the Gold Hearth" or "the Golden Hammer". His surname Wren is never printed on the page before arc 3, and never near Hallowcrest: it would tie the cover name Eden Wren to House Argentine.
+
 ## 6. Language rules added by this order
 - FIGURATIVE LANGUAGE [owner order 2026-12-01]: allowed only when EASY (level A2): two common things the reader can see ("as big as a door"). No mood metaphors, no idioms, nothing that needs another culture. At most 10% of the sentences in a chapter may hold a comparison (the checker counts "like a", "as if", "as though", "as ... as"). Do not overdo it.
 - No idioms. A word a 15-year-old non-native reader must look up is replaced.

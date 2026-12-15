@@ -10,11 +10,10 @@
 - Present:
   - Valerius because his pride needs it; without: the yield has no test
   - Eden because he has a plan; without: the reply is empty
-  - Rowan because he is the squad's voice; without: nobody sees the promise
 - Props:
-  - The practice sword because the duel is practised; without: nothing is practised
-  - Eden's reply letter because it says I cannot say; without: the answer has no words
-  - The duel bracket because the final is set on it; without: the duel has no stage
+  - The practice greatsword because it is how the duel is taught; without: the cut has no form to test
+  - The porter because he carries the reply down the hill; without: the reply never leaves the palace without: the answer has no words
+  - The bracket because the final is set on it; without: the duel has no stage
 - Machine: the duel rule: a yield is legal and counted
 - Chain: Valerius asks for a fair duel -> Eden refuses to promise -> the letter is written -> Rowan sees the plan -> the final is planned
 - Dialogue: Valerius's pride

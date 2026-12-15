@@ -12,9 +12,9 @@
   - the Registry officer Halden Voss because the Registry wants proof of death; without: the rule goes through unchanged
   - Eden because he holds the card; without: the card's name is never read
 - Props:
-  - The rule's text because it is the amendment's object; without: nothing is changed
-  - The proof-of-death clause because it is the Registry's wording; without: the objection has no words
-  - Rowan's card because it is missing; without: the rule has no face
+  - The envoy because he carries the sheet; without: the Registry has no reply to amend
+  - The rule because it is the Registry's text; without: the rule has no text to amend
+  - Rowan's card because it is held; without: the rule has no face
 - Machine: Missing Custody amended to cover missing cards
 - Chain: the Registry objects -> Lysette reads the clause -> Rowan's card is named -> the clause is amended -> the reading passes
 - Dialogue: the clause read aloud

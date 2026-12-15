@@ -11,6 +11,9 @@ Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home
 - Scarp — the Scarp road, a high northern road of grass ridges watched by the Rangers; where the rifle shot went through one shadow and out of another (arc 2, the summer Ranger report).
 - Brisk — Halvard Brisk, a Verandel ambassador to the Assembly of Nations who argues against a border clause for cross-border cards (arc 2, the provisional protocol).
 - Gold Hearth — the forge at Kettlewick where Wystan works; the Golden Hammer's workshop, where Eden is posted in the summer (arc 2, the summer posting).
+- Ren Dace — Year 6 newcomer (arrives 1 Sep PR 113), a quiet tall boy whose spirit names itself with a whistle (arc 3).
+- Sigrun Holt — Year 6 newcomer (arrives 1 Sep PR 113), sharp, joins the lantern club on her own terms (arc 3).
+- Irina Vesh — Year 6 newcomer on a Crown refugee grant (arrives 1 Sep PR 113); her grant letter is the thread of arc 3 (arc 3).
 - Aldin — the heir of a dead Kettlewick sergeant, who refuses his father's helm in the village near the Kettlewick road (arc 2).
 - Dorric Halden — a dead Kettlewick garrison sergeant; his badge-name is copied onto the spring procession list at the bridge gate (arc 2).
 - Fourth Year — the school year below Year Five; a boy of the Fourth Year is on the spring procession list (arc 2).

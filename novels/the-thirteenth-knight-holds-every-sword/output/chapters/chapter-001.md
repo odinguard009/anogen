@@ -108,7 +108,7 @@ He lifted the edge of the coat one finger wide.
 
 A girl sat on the low wall of the herb beds, a few steps from the telescope. Her long silver hair fell past her shoulders, loose, with a thin braid crossing the top of her head from one temple to the back. A small gold hoop shone in her left ear. She wore the dark academy coat with its white collar, buttoned to the throat, and she had her face turned down into one arm.
 
-Eden knew her. Everybody at Hallowcrest, the academy on the hill, knew Lysette Hollen, the vice-chair of the Discipline Committee, who read out the names at assembly in a voice that never rose at the end of a line. Her seat in the lecture hall was the third row by the window. Eden sat at the back, and in a school of about five hundred and fifty students they had never once spoken.
+Eden knew her. Everybody at Hallowcrest, the academy on the hill, knew Lysette Hollen, the vice-chair of the Discipline Committee, who read out the names at assembly in a voice that never rose at the end of a line. Her seat in the lecture hall was the third row by the window. Eden sat at the back, and in a year group of about five hundred and fifty students they had never once spoken.
 
 He could stay under the coat. That was the easy choice. Nobody would know he had been up here. If he stayed still, she would cry until she was finished, then go down the stairs, and he could go back to sleep.
 

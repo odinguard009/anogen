@@ -1243,3 +1243,12 @@ Kind: RECORD | Owns: findings of the full read of chapters 1-57 against the bibl
 - ch 7: Seraphine described with "dark braids pinned up". Bible (appearance.md 7): pale-gold hair, often tied with red ribbon. Fix: pale-gold braids.
 - Canon sweep (2026-12-16): Halvard Strent is the vice-headmaster (characters.md, kits.md); chapter 5 now says so. Ch 10 Corentin died two years before. Ch 7 and 16 Seraphine's braids are pale-gold.
 - Canon sweep (2026-12-16): Valerius's real weapon is the greatsword [Kest] (equipment.md 75). Chapter 25's fight now uses [Kest]. Lances in chapters 11 and 16 are training lances in the arms yard and stay.
+
+## 2026-12-16 Silver Lists bracket (planner decision; binds chapters 60, 64, 65, 66)
+- The tournament starts Wed 24 Mar (day one) and runs three days: Wed 24 (round one), Thu 25 (round two and semifinals), Fri 26 (final). On Tue 16 Mar (chapter 60) the tournament is one week away, not three weeks.
+- Squad Nine's pair: first duelist Rowan, second duelist Felix (second place from chapter 54, after Tam Orrin's wrist).
+- Felix wins round one on day one against Osric of the Wall Army (chapter 64) by touch, with Thessa.
+- Rowan wins round one on day one and round two on day two, then meets the Mage (the Mage of the next bracket) in the semifinal on day two and loses by one clean touch (chapter 65). The Mage then reaches the final.
+- Eden enters on his own as a place on the Committee's bench, not as a Squad Nine duelist. He wins round one and round two, and meets Valerius in the final on Fri 26 Mar (chapter 66), where he yields.
+- Valerius is in the first round's bracket above Eden, wins his rounds, and is in the final against Eden.
+- Felix is not in the final and is never Valerius's replacement. Chapter 60 is corrected to say so.

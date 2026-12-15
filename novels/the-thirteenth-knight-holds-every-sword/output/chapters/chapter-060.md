@@ -62,15 +62,15 @@ Eden drilled the cut until the sand under his feet was scuffed in a clean arc, a
 
 After an hour the sweat had soaked through Valerius's tunic, and Eden's arms were trembling from the cut. They stopped by the posts. Valerius drank from a tin cup Felix threw him from the step, without a word of thanks, and then he sat on the sand with his back against a post and his blade across his knees, and looked at the sky.
 
-"The tournament is in three weeks," he said.
+"The tournament is in a week," he said.
 
 "I know."
 
-"You will be in the second round, and I will be in the first, and the first round is mine. The Committee has already written the bracket. I have seen the sheet." He turned the cup in his hands. "The second round is yours, if you want it. Squad Nine's second duelist, Tam Orrin's replacement, and a boy from the Committee's bench who is good with a lance and bad at his nerves."
+"You will come into the bracket from the Committee's bench, alone, and I will be in the same half of the sheet. The Committee has already written it. I have seen the sheet." He turned the cup in his hands. "If you win both rounds, you meet me in the final. Nobody else on that sheet is worth the walk down the lawn."
 
 "Felix is better at nerves than he is at anything."
 
-"Felix would be a disaster in a duel. He would bow and then fall over his own feet." Valerius almost smiled. "I am talking about you."
+"Felix would be a disaster in a duel. He would bow and then fall over his own feet, and Squad Nine would have to pay for the sand." Valerius almost smiled. "I am talking about you, Eden."
 
 Eden said nothing.
 
@@ -100,9 +100,9 @@ Eden did not answer. He had no answer that would not make the promise he had jus
 
 * * *
 
-Eden walked back to the squad room alone after dark. The corridors were cold, and the lamps had been turned low, and somewhere above him a clock struck the tenth bell. He thought about Valerius's hand on his own neck, and about the way the prince had talked of the tournament as if they were the rest of his life. It was not a comfortable thought. He did not share it with Felix, who had already fallen asleep with one shoe still on.
+Eden walked back to the room alone after dark. The corridors were cold, and the lamps had been turned low, and somewhere above him a clock struck the tenth bell. He thought about Valerius's hand on his own neck, and about the way the prince had talked of the tournament as if they were the rest of his life. It was not a comfortable thought. He did not share it with Felix, who had already fallen asleep with one shoe still on.
 
-In the morning the notice board in the hall carried the bracket for the Silver Lists tournament, pinned beneath the Ball's last rule about lanterns. Someone had drawn a small neat line under the second round, in pencil, and the line ran straight to the name *Eden*, with nothing written beside it at all. He had seen the bracket for a moment and then not looked at it again, because the line under his name was the first thing in three weeks that had made him feel anything like fear of his own choices.
+In the morning the notice board in the hall carried the bracket for the Silver Lists tournament, pinned beneath the Ball's last rule about lanterns. Someone had drawn a small neat line under the final, in pencil, and the line ran straight to the name *Eden*, with nothing written beside it at all. He had seen the bracket for a moment and then not looked at it again, because the line under his name was the first thing in a week that had made him feel anything like fear of his own choices.
 
 That night a letter came up the hill from the palace. It was sealed in gold wax and addressed in a fine, slanting hand to *the reader Eden*, and the porter brought it to the squad's room at the eleventh bell, with a face that said he had been told not to read it and had not quite managed it.
 
@@ -122,6 +122,6 @@ The porter took it down the hill. Felix, on his bunk with his boots off, watched
 
 Later, when the lamp had burned down to a blue bead and the squad's room had fallen quiet, Eden lay on his bunk and watched the ceiling. He thought of the three words he had written and sealed, and of the one word he had not. He thought of Lysette in the Committee room, reading a telegram about a far office and a pencil line. He thought that a clean fight was easier to promise than a clean life.
 
-The squad's room smelled of wet wool and liniment. Felix had hung his practice shield on the bedpost to dry, and the leather strap dripped steadily onto the floor, which he said was the only honest sound in the building. Eden sat on the edge of his bunk and rubbed the cord marks from his palms, and listened to the drip, and did not sleep for a long while after the lamp went out, which was a habit he had never managed to break.
+The room smelled of wet wool and liniment. Felix had hung his practice shield on the bedpost to dry, and the leather strap dripped steadily onto the floor, which he said was the only honest sound in the building. Eden sat on the edge of his bunk and rubbed the cord marks from his palms, and listened to the drip, and did not sleep for a long while after the lamp went out, which was a habit he had never managed to break.
 
 Eden did not smile. He was thinking of the clean cut, and of a man's hand on his own neck, and of a promise he had refused to give, because a promise would have been a lie at the moment it was made.

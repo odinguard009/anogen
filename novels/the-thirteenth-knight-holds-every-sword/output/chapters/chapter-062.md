@@ -14,7 +14,7 @@ Eden read the letter twice, then laid it face down on the wood and sat looking a
 
 "Claims that have not been paid."
 
-"Claims that have not been *proved*, which is a different thing." She opened the top file and turned it so he could see. "the Halden claim. The village house. The old file from the river road. Two widows' houses in the city. A card that is not a claim at all but has been sitting in the queue since the snow. Every one of them has been waiting for a clerk to read it. And every one of them is worth money to someone who does not have to wait."
+"Claims that have not been *proved*, which is a different thing." She opened the top file and turned it so he could see. "the sergeant's claim. The village house. The old file from the river road. Two widows' houses in the city. A card that is not a claim at all but has been sitting in the queue since the snow. Every one of them has been waiting for a clerk to read it. And every one of them is worth money to someone who does not have to wait."
 
 Eden looked at the file. It had the Lanternhouse seal on the cover, stamped in red, and beneath the seal in a neat hand someone had written a number. It was not a case number. It was a price.
 
@@ -30,15 +30,15 @@ Eden looked at the file. It had the Lanternhouse seal on the cover, stamped in r
 
 The Committee room was cold when they reached it, and the rule text lay on the table where the clerk had left it., and the coal in the grate had burned down to a grey crust. Lysette did not light it. She sat at the head of the long table with the Lanternhouse's sheet in front of her, and the Registry's thirty-day letter beside it, and she read both of them twice without moving her lips. When Eden told her about the overtime and the donors and the changed word, she listened with her hands flat on the wood, and at the end she said only, "He wants them to wait. Waiting is the cheapest weapon in the building."
 
-The widow came to the Lanternhouse office on the Monday with her husband's coat over her arm and a face like a shut door. Eden was there because Lysette had asked him to be, and because he had told the widow that if she went to the Lanternhouse alone, she would sign something before she had finished her tea.
+The widow came to the Lanternhouse office on the Monday with her husband's coat over her arm and a face like a shut door. Eden was there because Lysette had asked him to be, and because he had told Ruth Bannick that if she went to the Lanternhouse alone, she would sign something before she had finished her tea.
 
 She did not sign. She sat in the waiting room on the same hard wooden chair where he had sat in March, with the coat folded in her lap, and she watched the inner door as if she expected it to open on a bear. When it did, the clerk in the gray coat came out and said her name, and she stood up slowly and walked in with her chin high, and Eden went in after her without being asked.
 
-Kell rose from his low chair by the stove when they came in. He was smiling. He was always smiling. He held out one clean hand to the widow, and when she did not take it, he let it fall with perfect good humor.
+Kell rose from his low chair by the stove when they came in. He was smiling. He was always smiling. He held out one clean hand to Ruth, and when she did not take it, he let it fall with perfect good humor.
 
-"the widow," he said. "How good of you to come. I hope the Registry has been kind."
+"Ruth," he said. "How good of you to come. I hope the Registry has been kind."
 
-"The Registry has put my father's house in a queue," said the widow. "For thirty days, it says. Thirty days is a long time when you have three children and a fish stall."
+"The Registry has put my father's house in a queue," said Ruth. "For thirty days, it says. Thirty days is a long time when you have three children and a fish stall."
 
 "It is a long time," Kell agreed gently. "It is a long time for a family that has waited so long already. Which is why I am so glad to be able to offer you a faster way." He took a folded paper from the mantel and held it out. "A clerk will read your claim this week, if you sign today. The Lanternhouse will pay the Registry's fee. You will have your money in seven days, not thirty. The house will be yours to sell or to keep. All you need do is sign."
 
@@ -46,9 +46,9 @@ The widow looked at the paper. She did not touch it.
 
 "And if I do not sign?"
 
-"Then you will wait," said Kell, softly, "for the Registry to consider. And the Registry, I am afraid, has a great deal to consider. A year, perhaps. Two. The roof of your father's house is not getting any better, the widow. Neither are the children."
+"Then you will wait," said Kell, softly, "for the Registry to consider. And the Registry, I am afraid, has a great deal to consider. A year, perhaps. Two. The roof of your father's house is not getting any better, Ruth. Neither are the children."
 
-Eden watched the widow's hands tighten on the coat. He watched her face, which had gone still and white at the edges, and he saw something in it that was not fear, but a sort of cold, tired anger that had nowhere to go.
+Eden watched Ruth's hands tighten on the coat. He watched her face, which had gone still and white at the edges, and he saw something in it that was not fear, but a sort of cold, tired anger that had nowhere to go.
 
 "Kell," said Eden quietly, from the door, "may I ask a question about the Registry's letter?"
 
@@ -66,17 +66,17 @@ Kell laughed, warmly, as if Eden had made a charming joke. "Our donors, reader. 
 
 For a moment the smile stayed exactly where it was. Then it went slightly still, the way a painted face goes still when the lamp behind it is turned down. Kell looked at Eden with mild, calm interest, as if he had just been shown an interesting insect.
 
-"You are clever for a boy who sits at the back," he said. "Your friend Miss Hollen has said the same thing, in writing, to the Commissioner. It was a well-argued letter."
+"You are clever for a boy who sits at the back," he said. "Your friend Miss Hollen has said the same thing, in writing, to the mother. It was a well-argued letter."
 
 Eden did not answer. The widow had turned to look at him, and so had the clerk in the gray coat.
 
-"the widow," said Kell, turning back to the widow with his smile fully restored. "Take a week. Think about your children. And, if it would help, take a copy of the rule with you. I have had my clerk make one. It is quite short."
+"Mrs. Bannick," said Kell, turning back to Ruth with his smile fully restored. "Take a week. Think about your children. And, if it would help, take a copy of the rule with you. I have had my clerk make one. It is quite short."
 
-He nodded to the clerk, who went to a drawer and came back with a single sheet of paper. He held it out to the widow. She took it, because her hand moved before she could stop it, and she looked down at the print.
+He nodded to the clerk, who went to a drawer and came back with a single sheet of paper. He held it out to Ruth. She took it, because her hand moved before she could stop it, and she looked down at the print.
 
-The copied sheet was headed *Rule for the Early Settlement of Disputed Claims*. It was the Committee's own amended clause, copied in the Lanternhouse's neat hand, with one line changed. Where the Committee had written *a card shall not be released while its owner is absent*, the Lanternhouse had written *a claim may be settled when its owner is presumed*.
+The copied sheet was headed *Rule for the Early Settlement of Claims*. It was the Committee's own amended clause, copied in the Lanternhouse's neat hand, with one line changed. Where the Committee had written *a card shall not be released while its owner is absent*, the Lanternhouse had written *a claim may be settled when its owner is presumed*.
 
-Eden saw the change at once, on the copied sheet, in the same place where the rule had been. He saw the widow see it a moment later, and saw her face go slowly from white to red.
+Eden saw the change at once, on the copied sheet, in the same place where the rule had been. He saw Ruth see it a moment later, and saw her face go slowly from white to red.
 
 "Where did you get this?" he said, evenly.
 
@@ -90,7 +90,7 @@ Kell's pleasant face did not change at all. "From the Registry, reader. Where el
 
 Eden walked the length of the river road that evening with the sheet of the Lanternhouse's rule in his coat, and he did not stop until he reached the old ice house, where the frost had been swept from the steps by somebody who wanted them clear. He stood at the top step and looked down at the black water, and he thought about thirty days, and how a clerk could count them by a lamp rather than by the calendar, and how many families could be made to sit still in that count without ever once being asked whether they agreed.
 
-They walked out into the cold together, Eden and the widow, and the rain had stopped. The street was wet and gray, and the river was running high and brown under the bridge. The widow stood on the step of the warehouse with the single sheet of paper held in both hands, and she did not speak for a long time.
+They walked out into the cold together, Eden and Ruth, and the rain had stopped. The street was wet and gray, and the river was running high and brown under the bridge. The widow stood on the step of the warehouse with the single sheet of paper held in both hands, and she did not speak for a long time.
 
 "He changed one word," she said finally.
 

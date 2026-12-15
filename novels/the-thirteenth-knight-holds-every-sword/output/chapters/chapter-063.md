@@ -38,17 +38,14 @@ Her mother came into the room at the sixth bell without knocking. Lysette had kn
 
 "Nobody. I have not told the Committee. I have not told Eden." Lysette took a breath. "I have not told you until now."
 
-Lysette had not expected her mother to speak of her father at all. The Commissioner had buried him three winters ago, quietly, with a single police escort and no speeches, and she had not mentioned him since except at the funeral. Lysette watched her mother's back, very straight against the window, and wondered what else the Commissioner had buried that nobody had thought to count.
-
 
 Her mother's eyes went very cold. "That is the first sensible thing you have done since the autumn."
 
-Her mother did not sit down. She stood at the window with her back to the room, and she spoke to the glass as if the glass were a witness that could not be cross-examined. "Your father would have said that a donor list is a shopping list with a conscience. He liked that sentence. He said it at dinner every Friday until I begged him to stop." She turned round. "The trouble is that the Lanternhouse has learned to buy the conscience as well as the list."
-
+Her mother did not sit down. She stood at the window with her back to the room, and she spoke to the glass as if the glass were a witness that could not be cross-examined. She turned round. "The trouble is that the Lanternhouse has learned to buy the conscience as well as the list."
 
 "Mama, the clerk is dead."
 
-"Yes. I have the file on her desk. She was found in the river at the weir. The Crown Police closed the file in October, as a drowning, with a note that the family had requested no inquest." The Commissioner's mouth thinned. "I signed the note."
+"Yes. I have the file on her desk. It says she left her post in October, and that her room was found tidy. That is the file the Crown holds." The Commissioner's mouth thinned. "There is a second paper in my drawer, from the river at the weir. It was never filed. The family asked for no inquest, and I signed the request."
 
 Lysette stared at her. "Why?"
 
@@ -66,7 +63,6 @@ She left with the donor list still folded inside her coat and the holders page u
 
 The Committee room was colder than it had been that morning, because the porter had let the fire go out. The donor list was gone from the table, and so was the holders page, and in their place lay a single sheet in the Commissioner's firm, slanting hand. It said only *Tuesday, the card room, nine bells, with the reader and the three logs*. Lysette read it twice, then folded it and put it in her pocket beside the other paper she had taken from the card room, the one with the second line in a different hand.
 
-
 * * *
 
 She did not go to eat. She went down to the card room on the ground floor, which was empty at that hour except for a night clerk asleep on a stool with his head on his arms. She did not wake him. She stood in the card room by the shelves where the logs were kept, and she looked at the spines of the books for a long time, and then she took out the one for the autumn term and opened it at October.
@@ -77,12 +73,13 @@ Lysette put her finger on the words, and the paper was cold under it, and she di
 
 Then she turned the page, and found the next line. It was in a different hand again, pressed very hard into the paper, as though the writer had wanted the words to last.
 
-*Clara's name on the yes slip. Eden's watch at the wall. The reader will see it on the Committee table by morning, and it will be made to look like a clerk's error.*
+*Pencil copy kept in the third row, for whoever reads it next.*
+
+The line was not signed. It did not need to be. A pencil copy, kept in the third row, was the kind of thing a clerk made when he expected a second reader, and the card room had a third row for exactly that purpose. Lysette ran her finger along the shelf to the place where the books stood, and she counted them the way Eden counted stairs, and she found that the third row was empty except for one thin grey folder with no label on its spine, which she did not open, because she had only so much time before the bell.
 
 Lysette closed the book very gently, and her hands were steady now, which surprised her a great deal. She knew what she had to do, and she knew whom she must not do it in front of, and she knew that her mother would be angry with her for doing it at all, and that the anger would last longer than the lesson.
 
 She thought about what a donor was, and how a donor could be a man who was never in the room at all. She thought about the Lanternhouse's neat hand at the top of a page, and about a clerk's sum of twelve silver, paid in October, a week after a river had closed over her. Twelve silver was not much. It was the price of a bad winter's coal, or a pair of boots. It was exactly what a woman who needed money might accept from a kind man who asked nothing in return, and then could never give back.
-
 
 Outside the card room the corridor was dark, and the clock above the stair ticked loudly in the silence. Lysette stood at the foot of the stair with the list of names still in her head, and she thought that a holders page was only as honest as the hand that had written it, and that every hand in the building had been paid, in one way or another, to be quiet. She did not know yet who had paid whom. She only knew that she was going to find out before the Commissioner did, and before the Lanternhouse found out that she had looked.
 

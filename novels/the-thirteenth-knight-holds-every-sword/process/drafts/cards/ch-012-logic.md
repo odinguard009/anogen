@@ -13,10 +13,9 @@
   - Clara with her bag, because she opens the brass lock; without: the brass lock stays shut and Ione and Tomas are never reached
   - A fake guard in a copied Royal Guard coat, because he stands for the Veil's side; without: no obstacle and no card warning
 - Props:
-  - The brass lock, because it is the hook from ch 8 and Clara opens it; without: the lock from chapter 8 is never opened and its hook pays nothing
-  - [Sunward], because Rowan calls it on the lake path with a steady breath; without: the lesson of ch 8 has no echo
-  - The fake guard's own card, because it works too (a Veil can use a stolen listed face); without: the ch 17 warning has no plant
-  - The lantern wire, because Lysette touches it for the Witness; without: the guard's hand is not shown
+  - The padlock because it is the hook from ch 8 and Clara opens it; without: the lock from chapter 8 is never opened and its hook pays nothing
+  - [Sunward] because Rowan calls it on the lake path with a steady breath; without: the lesson of ch 8 has no echo
+  - The card because it works too (a Veil can use a stolen listed face); without: the ch 17 warning has no plant
 - Machine: the card call (spoken, listed holder; works for a Veil with a stolen face)
 - Chain: Rowan calls his shield before the door -> the guard challenges -> his card works too -> Clara opens the lock -> the doors open -> Ione and Tomas are found drugged in the rafters -> Lysette touches the wire -> the guard's hand replays as ghost-light
 - Dialogue: Lysette cites the warrant; the guard bluffs; Tomas whispers
@@ -32,9 +31,9 @@
 - Map: the path, a stretcher
 - Camera: Lysette
 - Present:
-  - Tomas, because he says the word; without: the story loses the word south and Piers's trail ends
+  - Tomas because he says the word; without: the story loses the word south and Piers's trail ends
 - Props:
-  - The stretcher, because it carries him; without: the rescued students must be carried by hand and Tomas cannot whisper to Lysette on the way
+  - The stretcher because it carries him; without: the rescued students must be carried by hand and Tomas cannot whisper to Lysette on the way
 - Machine: none
 - Chain: Tomas says "South. To the Wall." -> Piers was taken south
 - Dialogue: Tomas's whisper

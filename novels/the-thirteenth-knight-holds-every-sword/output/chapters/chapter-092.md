@@ -1,8 +1,10 @@
 # Chapter 92: Bond Memory
 
-The spirit contract room sat at the bottom of the old east tower, where the stone was cold even in September and the light came in grey through a single arched window. Clara had been in the room a dozen times since she was fourteen. She still counted the steps down, because the first one was always wet, and she liked to be ready for it.
+The spirit contract room sat at the bottom of the old east tower, where the stone was cold even in September and the light came in grey through a single arched window. Clara had been in the room a dozen times since she was fourteen. She still tallied the steps down, because the first one was always wet, and she liked to be ready for it.
 
-The spirit contract room had a round floor of pale slate, a ring of iron hooks in the wall, and a brass bowl on a stand in the middle. The smith's table stood under the window. It held a row of chisels, a block of soft grey metal, and a plate of hardened iron as wide as a tray. Every Year 6 knight would cut a name into that plate before the year was out. Clara's own beast, the grey hare they called **[Thistlehare]**, had been named in that same room in her second year. Clara had cut hers in her second year. The letters were small and crooked, and she had never once been able to look at them without smiling.
+The spirit contract room had a round floor of pale slate, a ring of iron hooks in the wall, and a brass bowl on a stand in the middle. The smith's iron plate lay on the table under the window, with the smith's table beside it. It held a row of chisels and a block of soft grey metal, and the iron plate was as wide as a tray.
+
+Every Year 6 knight would cut a name into the smith's iron plate before the year was out. Clara's own beast, the grey hare they called **[Thistlehare]**, had been named in that same room in her second year. Clara had cut hers in her second year. The letters were small and crooked, and she had never once been able to look at them without smiling.
 
 "You are early," said Master Oswen from the doorway. He was a broad old man with forearms like tree roots and a voice that never rose above a murmur. "The newcomers are not early. They are never early. You will have to teach them that too."
 
@@ -20,13 +22,13 @@ Irina came last. She held the rail with both hands and did not let go until she 
 
 "You are the healer," Irina said to Clara, in the spirit contract room, where nobody else could hear. "The one with the bag."
 
-"I am Clara. The bag is for scrapes. Do not worry about it."
+"I am Clara, and the bag is for scrapes, so do not worry about it."
 
 "I am not worried." Irina looked at the bowl, and then at the iron plate on the table, and then at Clara's shoes, which were scuffed at the toe. "I am only trying to understand the room."
 
-"The room is simple," said Clara. "Everyone stands in a ring. Everyone calls their beast by the name it gives itself. Then the smith cuts the name in the plate, and the plate goes on your chest, and the beast knows where you are for the rest of your life."
+"The room is simple," said Clara. "Everyone stands in a ring. Everyone calls their beast by the name it gives itself. Then the smith cuts the name in the plate, and the smith's iron plate goes on your chest, and the plate goes on your chest, and the beast knows where you are for the rest of your life."
 
-Ren laughed, a single short sound that surprised all of them, and then looked as if he regretted it.
+Ren laughed, a single short sound that surprised all of them, and then he looked as if he regretted it. Irina did not smile, but she looked at him for a moment longer than she needed to, as though she were filing the sound away for later.
 
 "That is not simple," said Sigrun. "That is a binding."
 
@@ -34,7 +36,7 @@ Ren laughed, a single short sound that surprised all of them, and then looked as
 
 * * *
 
-The bond was a memory, and every knight had to bring their own. Clara had taught the first-years that a beast did not choose its name from a list. It remembered something the bearer had once done, and it named itself after that memory, if the memory was true enough. Most students were still learning which memories were true.
+The bond was a memory, and every knight had to bring their own, and no knight could bring one that had not already happened to them. Clara had taught the first-years that a beast did not choose its name from a list. It remembered something the bearer had once done, and it named itself after that memory, if the memory was true enough. Most students were still learning which memories were true.
 
 Ren went first. He stood in the ring with his feet apart and his hands loose, and he did not speak. Above him on the iron hooks, a faint grey shape began to gather, like smoke that had decided to take a form. It had long legs and a narrow head, and a thin pale line ran along its back.
 
@@ -64,7 +66,7 @@ It was a heavy, low shape with a broad back and two short horns, and it would no
 
 "Then give it your reasons," said Clara. "Not the nice ones."
 
-Sigrun stood very straight in the ring. Her chin came up, and her eyes went hard. "I counted the windows because I do not trust a room I have not counted," she said, loudly, to the shape above her. "I wrote the register because somebody must. I came here because my mother sent me, and because I was tired of being the only one who could see that the Committee's clerks were lying. That is my memory. It is not pleasant. It is true."
+Sigrun stood very straight in the ring, and because her chin came up, her eyes went hard. "I counted the windows because I do not trust a room I have not counted," she said loudly to the shape above her. "I wrote the register because somebody must. I came here because my mother sent me, and because I was tired of being the only one who could see that the Committee's clerks were lying. That is my memory, and it is not pleasant, but it is true."
 
 The shape stopped circling. It came down slowly, heavy and deliberate, and settled on the iron ring with its horns tilted toward her. Sigrun did not move. She let it look at her for a while, and then she nodded once, as if she had been given a receipt.
 
@@ -98,8 +100,22 @@ Irina stepped out. Her face had gone white. She looked down at her own hand, whi
 
 Irina came. Her hand found Clara's sleeve and held on. Behind them, the smith's plate on the table gave a faint, sharp ring, like a bell tapped once beneath water, and the chisels rolled a little on their rack.
 
-Clara looked at the iron plate. The name Irina had not yet been given was waiting there, bare and blank in the hard grey surface, the way a clean page waits for a hand. She thought of the grey coat, and the clean hands, and of a card that had been stamped on a Crown grant letter by someone who had wanted it to look official.
+Clara looked at the iron plate, where the name Irina had not yet been given was waiting, bare and blank in the hard grey surface, the way a clean page waits for a hand. She thought of the grey coat, and the clean hands, and of a card that had been stamped on a Crown grant letter by someone who had wanted it to look official.
 
-She did not say so. She only held on to Irina's sleeve and waited for the chill to fade.
+She did not say so. She only held on to Irina's sleeve, and waited for the chill to fade. The bowl in the middle of the floor had stopped humming, and the wet step at the bottom of the stair had dried in the grey light, which Clara noticed only because she was watching for it.
 
-It was past the third bell when they climbed back up the stairs. Ren walked at the front with his hands in his pockets and a faint silver thread still curling round his wrist, where Whistler had settled. Sigrun counted the steps aloud the whole way. Irina walked last, with her grant letter pressed to her chest and her eyes on the stone, and she did not once look back at the room where her name was still waiting to be cut.
+Master Oswen waited at the foot of the stair until the last of the newcomers had gone up. Then he touched Clara's arm, very lightly, with two fingers.
+
+"The grey coat," he said. "Did the girl say the grey coat?"
+
+"She said he had clean hands."
+
+"Clean hands are a Registry habit." The old smith's face did not change, but his voice dropped further. "A man who carries papers all day learns to keep his hands clean. A man who carries stones does not. I have seen the Crown's own clerks at the ford. They wrote with gloves on."
+
+"Do you think the grant office sent her here to be tested?"
+
+"I think a grant that pays for board and not for dinners is a grant that somebody has written carefully." Oswen looked up the stair after the others. "Keep the girl close, Clara. Not because she is weak. Because the bond will call for her again, and next time it may not be so polite about it."
+
+* * *
+
+It was past the third bell when they climbed back up the stairs. Ren walked at the front with his hands in his pockets and a faint silver thread still curling round his wrist, where Whistler had settled. Sigrun called the steps aloud the whole way. Irina walked last, with her grant letter pressed to her chest and her eyes on the stone, and she did not once look back at the room where her name was still waiting to be cut.

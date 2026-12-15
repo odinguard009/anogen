@@ -14,7 +14,7 @@
 - Props:
   - spirit contract room because the scene happens there; without: the scene has no place to stand
   - the smith's iron plate because the name is cut into it; without: the bond has no record to show
-  - a refused name -> a name given by the bearer because the turn changes the room; without: nothing moves
+  - the bond because it answers the memory; without: the bond stays silent
 - Machine: no reveal in this chapter
 - Chain: Clara shows the Year 6 spirit contract: the knight names the beast with the bond memory -> the newcomers' beasts refuse to name themselves in the contract room -> a refused name -> a name given by the bearer -> the contract room door shut from inside
 - Dialogue: the newcomers' beasts refuse to name themselves in the contract room

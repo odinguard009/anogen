@@ -457,3 +457,8 @@ hook: question | open: the next session's docket: what the Assembly does with th
 Wed 1 Sep PR 113, Hallowcrest Year 6 hall. Eden keeps his window seat until the three newcomers arrive. Ren Dace (tall, quiet), Sigrun Holt (sharp, counting) and Irina Vesh (Crown refugee grant, letter with a cracked seal) stand by the register table. The teacher checks Irina's grant. Eden gives Irina the window seat. At lunch the newcomers take the corner by the urn; Felix brings bread; Eden says the seat is hers until spring. In spell grammar Eden defends the rule "A spell is named before it is spoken".
 
 hook: question | open: what Irina's grant really pays for; why Sigrun counts the windows | debts: Eden's seat given to Irina until spring | knows: Eden recognised the Crown's refugee seal from a Registry card | first-use: the newcomers' corner by the urn
+
+## Ch 92 - Bond Memory
+Fri 3 Sep PR 113, the spirit contract room in the east tower. Master Oswen runs the ring. Ren names his beast Whistler by whistling two falling notes from his father's dog; Sigrun's beast Thornback comes only when she gives her true reasons. Irina admits the grey coat at the ford with clean hands; the bond goes cold and she steps out. Oswen warns Clara to keep the girl close.
+
+hook: threat | open: who the grey coat at the ford is; why the grant office wrote Irina's papers carefully | debts: Irina's name not yet cut in the plate | knows: the bond refuses a memory tied to the grey coat | first-use: Whistler and Thornback

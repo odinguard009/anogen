@@ -10,14 +10,14 @@
 - Present:
   - Rowan because the scene is Rowan's to carry; without: the scene has no point of view
   - the side that blocks Rowan (Sigrun will not join a circle she did not choose) because the block needs a face; without: the conflict stays abstract
-  - the thread partner for Thread C (the newcomers) because the thread is paid in this scene; without: the thread drops
+  - the thread partner for Thread C (the newcomers) because the thread is paid in this scene; without: the thread has no scene to pay it
 - Props:
-  - Hallowcrest lantern club because the scene happens there; without: the scene has no place
-  - Lirenne crest because it is a plant or a payoff of this arc; without: the plant goes unpaid
-  - a casual rivalry -> a first nod because the turn changes the room; without: nothing moves
+  - Hallowcrest lantern club because the scene happens there; without: the scene has no place to stand
+  - lantern frame wire because it is a plant or a payoff of this arc; without: the plant goes unpaid
+  - a casual rivalry because the turn changes the room; without: nothing in the room moves
 - Machine: no reveal in this chapter
-- Chain: Rowan tries to win Sigrun over at the lantern-work club and loses his spear to her -> Sigrun will not join a circle she did not choose -> a casual rivalry -> a first nod -> Rowan's lineage (Lirenne) is named in a letter
+- Chain: Rowan tries to win Sigrun over at the lantern-work club and loses his spear to her -> Sigrun will not join a circle she did not choose -> a casual rivalry -> a first nod -> Sigrun hangs a lantern frame crooked on purpose
 - Dialogue: Sigrun will not join a circle she did not choose
 - Close: Sigrun joins the lantern club on her own terms
 - Terms: none
-- Risk: Rowan's lineage (Lirenne) is named in a letter
+- Risk: Sigrun hangs a lantern frame crooked on purpose

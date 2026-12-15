@@ -14,6 +14,7 @@ Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home
 - Ren Dace — Year 6 newcomer (arrives 1 Sep PR 113), a quiet tall boy whose spirit names itself with a whistle (arc 3).
 - Sigrun Holt — Year 6 newcomer (arrives 1 Sep PR 113), sharp, joins the lantern club on her own terms (arc 3).
 - Irina Vesh — Year 6 newcomer on a Crown refugee grant (arrives 1 Sep PR 113); her grant letter is the thread of arc 3 (arc 3).
+- Master Oswen — the old smith who keeps the spirit contract room in the east tower at Hallowcrest (arc 3).
 - Aldin — the heir of a dead Kettlewick sergeant, who refuses his father's helm in the village near the Kettlewick road (arc 2).
 - Dorric Halden — a dead Kettlewick garrison sergeant; his badge-name is copied onto the spring procession list at the bridge gate (arc 2).
 - Fourth Year — the school year below Year Five; a boy of the Fourth Year is on the spring procession list (arc 2).

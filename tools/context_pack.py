@@ -308,7 +308,7 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
         gn = read(MODDIR / "genres" / "genres.md").strip() if module_on("genres") else ""
         add("Genres (owner decision 2026-11-30; binding)", gn, 3400, diffable=True)
     if want_s:
-        add("Characters", read(BIBLE / "characters.md"), 26000)
+        add("Characters", read(BIBLE / "characters.md"), 33000)
     if want_d:
         add("Last summaries", last_summaries(n), 5600)  # raised 2026-11-30: the last summaries of arc 3 need about 5 KB; owner informed
         if not no_tail:

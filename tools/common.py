@@ -268,6 +268,19 @@ def settings():
 WORDS_MIN_FLOOR = 2000  # owner order 2026-11-26, rule E4: never lower, whatever a brief says
 
 
+def chapter_word_range(n=None):
+    """(min, max) words for chapter n. The novel may raise the maximum for single chapters in input/rules/text-guard.json
+    `length_max_by_chapter` (owner order 2026-12-15: chapter 1 may run to 3000 words); the floor never changes."""
+    lo, hi = setting_int("chapter_words_min"), setting_int("chapter_words_max")
+    try:
+        ex = (load_json(RULES / "text-guard.json", {}) or {}).get("length_max_by_chapter", {}) or {}
+        if n is not None and str(n) in ex:
+            hi = max(hi, int(ex[str(n)]))
+    except Exception:
+        pass
+    return lo, hi
+
+
 def setting_int(key):
     s = settings()
     try:

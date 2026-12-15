@@ -366,6 +366,8 @@ def canon_tests():
         check("a card with because and without passes the check", not slc.check(1, False), str(slc.check(1, False)))
         (_nb / "cards" / "ch-001-logic.md").write_text(good.replace("; without: no sag, no fall", ""), encoding="utf-8")
         check("a prop line without 'without:' is an ERROR", any("without" in e for e in slc.check(1, False)))
+        (_nb / "cards" / "ch-001-logic.md").write_text(good.replace("; without: no sag, no fall", "; without: no hook"), encoding="utf-8")
+        check("a 'without:' of three words or fewer is an ERROR", any("three words" in e for e in slc.check(1, False)))
         (_nb / "cards" / "ch-001-logic.md").write_text(good.replace("; without: no sag, no fall", "; without: nothing"), encoding="utf-8")
         check("'without: nothing' is not a reason", any("without" in e for e in slc.check(1, False)))
         (_nb / "ch-001.md").write_text("# Chapter 1: T" + nlc + nlc + "Eden turned the crank. The wire sagged." + nlc, encoding="utf-8")
@@ -1589,6 +1591,12 @@ def main():
     assert not any('first-use' in m for l, m in _cc.card_problems(_row % (1, 1, 'aaa -> bbb', 'main hold', 'exa_first_use', 'terms: Exa', 'the whole town burns down'), 'x', {'exa_first_use': 1}, {})), 'a first-use reveal with a new term passes'
     assert any('already declared' in m for l, m in _cc.card_problems(_row % (1, 1, 'aaa -> bbb', 'main hold', 'none', 'terms: Kindling', 'the whole town burns down') + chr(10) + _row % (2, 2, 'aaa -> bbb', 'main hold', 'none', 'terms: kindling', 'the whole town burns down'), 'x', {}, {})), 'a term declared new twice is an ERROR'
     assert not any('already declared' in m for l, m in _cc.card_problems(_row % (1, 1, 'aaa -> bbb', 'main hold', 'none', 'terms: Kindling', 'the whole town burns down') + chr(10) + _row % (2, 2, 'aaa -> bbb', 'main hold', 'none', 'terms: Verdict', 'the whole town burns down'), 'x', {}, {})), 'two different terms pass'
+    import common as _cm
+    _lo1, _hi1 = _cm.chapter_word_range(1)
+    _lo2, _hi2 = _cm.chapter_word_range(2)
+    assert _lo1 == _lo2 and _hi2 == _cm.setting_int('chapter_words_max'), 'other chapters keep the novel maximum'
+    assert _hi1 >= _hi2, 'a per-chapter maximum never lowers the limit'
+    print('  ok chapter length override')
     print('  ok chapter card fields')
 
 

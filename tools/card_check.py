@@ -63,7 +63,8 @@ def card_problems(text, name="outline", pins=None, limits=None):
     """Return [(level, message)] for every full card in `text`."""
     pins = pins or {}
     limits = limits or {}
-    names_max = int(limits.get("card_new_names_max", 3))
+    names_max_default = int(limits.get("card_new_names_max", 3))
+    names_max_by = limits.get("card_new_names_max_by_chapter", {}) or {}
     terms_max = int(limits.get("card_new_terms_max", 2))
     required = bool(limits.get("card_required", False))
     out, state, rows, seen, touched, terms_seen = [], {}, 0, "", set(), set()
@@ -126,6 +127,7 @@ def card_problems(text, name="outline", pins=None, limits=None):
                         if tm in terms_seen:
                             out.append(("ERROR", f"{name}: ch {n} lists term {tm!r} as new but an earlier card already declared it"))
                         terms_seen.add(tm)
+            names_max = int(names_max_by.get(str(n), names_max_default))
             if nn > names_max:
                 out.append(("WARNING", f"{name}: ch {n} introduces {nn} names (limit {names_max}): spread them over more chapters"))
             if nt > terms_max:

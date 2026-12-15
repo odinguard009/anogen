@@ -85,6 +85,8 @@ def check(n, enforce):
                 m = re.search(r"\bwithout\s*:\s*(.+)$", item, re.I)
                 if not m or m.group(1).strip().lower().strip(" .") in EMPTY | {"nothing", "none", "no change", "nothing changes"}:
                     out.append(f"ERROR ch {n} scene {i}: '{lead(item)[:50]}' in {f} has no 'without: <what is lost>' (rule 40: a thing that changes nothing is cut)")
+                elif len(re.findall(r"\w+", m.group(1))) <= 3:
+                    out.append(f"ERROR ch {n} scene {i}: '{lead(item)[:50]}' in {f} has a 'without:' of three words or fewer (\"{m.group(1).strip()}\"): say what concretely breaks, not \"no hook\" or \"no scene\" (rule 40)")
                 name = lead(item).lower()
                 key = name.split()[0] if f == "present" else name
                 if text and key and key not in text:

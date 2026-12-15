@@ -45,6 +45,7 @@ Kind: FACT | Owns: places, societies, institutions, daily life | Not here: speci
 - **Refugee entry (Planner, 2026-12-15).** The Verandel Crown pays the fees of a few refugee students from the fallen south, admitted to Hallowcrest by a special assessment before the autumn term; Irina Tovar enters Year 6 this way.
 - **Solmarch.** The capital on a slope down to the river. Gray stone houses with red roofs, trams on veinline rail, mana lamps on iron posts, markets with wet cobbles, bells from every church. Bell Lane is narrow and busy; the Crown Quarter is wide, clean and quiet.
 - **Silverfell (the Argentine palace).** Gray stone on a lake two days north of Solmarch. Tall windows in gray frames; a long gravel drive; frost on the lake in winter; the smell of wood smoke and fish. The west court has a fountain with a bronze heron. The Duke's study has a hook on the back wall for his axe [Garr].
+- **Kettlewick and the Gold Hearth.** A forge-village on House Argentine's land, about an hour by motor car from Silverfell, outside the town. Smoke from a dozen forges; the Gold Hearth stands last on the lane, a low black-timber workshop with a gold-sooted chimney, a trough of quenching water that glints gold at dusk, a worn step at the door (where the baby was left). Sparks and flame there burn gold. Home of Wystan Harl, the Golden Hammer (bible/characters.md).
 - **The Wall (Southern Wall on the Teeth).** A black stone line on a cliff. Wind off the sea, gray dust in the cracks, the constant tick of frost on iron. The watch towers have wide slit windows and cold braziers. Below, the camp lights are small and yellow, and the camp's vault house is cut into sound rock behind the Wall, so cards work there but fail on the Pale ground beyond.
 
 #### Battle system: jobs, mana, gauge, spirits and moves (world-bible summary, owner check 2026-11-29)
@@ -245,7 +246,7 @@ The Old Observatory's roof garden: grass, a dwarf apple tree, herb beds, a broke
 - Halvard Strent: History of the Breach; a careful, kind teacher with no secret. His hand is copied on the false papers.
 
 #### Year 5 squads
-- Squad Nine: Eden, Felix, Lysette (assigned to "supervise" him), Rowan, Clara Belmont (the girl Rowan invited to the Ball).
+- Squad Nine: Eden, Felix, Lysette (assigned to "supervise" him; she takes the seat of Piers Lund, who went missing), Rowan, Clara Belmont (the girl Rowan invited to the Ball).
 - Squad One: Valerius, Seraphine and three others.
 
 
@@ -287,4 +288,4 @@ Rebuild v5 (owner order 2026-12-13): the old list here named regions as if they 
 
 ### Academy lake and boathouse (added 2026-12-08, arc 1 replan)
 - The Hallowcrest academy has a lower lake below the observatory hill, reached by the north path. A boathouse stands on its west shore, with a store for the Lantern Ball's paper lanterns and oars.
-- The Lantern Ball custom: each pair floats a paper lantern on the lake before the dance, then goes up to the glass atrium.
+- The Lantern Ball custom: the invitation is a small hand-made paper lantern the inviter gives (the invitee's yes goes on a slip to the Committee); on the night each pair builds a big lantern from a store frame and paper, floats it on the lake, then goes up to the glass atrium.

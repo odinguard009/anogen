@@ -173,3 +173,12 @@ Owner order in plain words: avoid staccato (one-sentence paragraphs read as bad 
 
 ## 2026-12-15 Chapter card planning fields and tools/card_check.py (owner request, Planner; the advisor reviewed it after the first implementation and its findings are applied)
 Outline rows gain five fields after `plants:` and `card:`: `turn` (X -> Y), `thread` (main or A/B/C open, hold, turn, pay), `reveal` (reveal-guard ids or none), `new` (names and terms the reader meets first) and `stakes`. They link a chapter to the rest of the book and can be checked; single-scene detail stays in the scene logic card. `tools/card_check.py` checks them (turn has two different sides, thread order and at most three letters, reveal ids exist and are not before first_allowed, at most 3 new names and 2 new terms per chapter as a WARNING, stakes of at least four words, a load warning) and `validate.py` runs it. A novel sets `"card": {"card_required": true}` in `input/rules/text-guard.json` to make a missing field an ERROR; otherwise a row with none of the fields is a WARNING. Tests added in `tools/test_tools.py`. Planner role and the scene logic checklist describe the fields.
+
+## 2026-12-15 Per-chapter length ceiling (owner order, chapter 1 only)
+`tools/common.chapter_word_range(n)` returns the chapter's word range: the factory band (E4) unless the novel's `input/rules/text-guard.json` lists a higher maximum for that chapter in `length_max_by_chapter`. `check_chapter.py` and `verify_batch.py` use it; the floor never changes. The novel the-thirteenth-knight-holds-every-sword allows 3000 words for chapter 1. Test in tools/test_tools.py; engine lock rehashed.
+
+## 2026-12-15 Context pack: characters cap 26000 -> 30000
+The Wystan Harl section (owner lore order) pushed bible/characters.md past the pack cap. The cap is raised so the writer pack carries the whole file.
+
+## 2026-12-15 Short `without:` check; characters cap 33000
+`scene_logic_check.py` now ERRORs when a `without:` clause has three words or fewer (the check hides circular filler). The context pack's characters cap is 33000 so small bible edits do not turn CI red. AGENTS.md E4 now points to the per-chapter ceiling above.

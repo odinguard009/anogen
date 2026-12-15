@@ -121,6 +121,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Veran (Verandel local language)
 - Aurelian
 - Keshari
+- Kettlewick
 - Hanic
 - Noric
 - Tawaric
@@ -754,6 +755,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Wound
 - Wren
 - Wyl
+- Wystan
 - Year 5
 - Year 6
 - Ynde

@@ -28103,6 +28103,71 @@
     "Hallowcrest"
    ],
    "links": []
+  },
+  {
+   "id": "CHR-202",
+   "cat": "tokoh",
+   "text": "Hanne: a mage-class student at Hallowcrest, long dark plait, grey robe, wooden staff; smothered the kitchen fire with a silver pattern and asked for a guard while she chanted (ch 19)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 19",
+   "terms": [
+    "Hanne",
+    "Hallowcrest"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-203",
+   "cat": "tokoh",
+   "text": "Count Merrow: a neat, pale man in a grey suit with a thin black moustache who listens for a living; asks which hall holds the lamps; leaves a white card (ch 20)",
+   "status": "RENCANA",
+   "earliest": 0,
+   "source": "chapter 20",
+   "terms": [
+    "Count Merrow"
+   ],
+   "links": []
+  },
+  {
+   "id": "ACA-059",
+   "cat": "akademi",
+   "text": "Sergeant: a city police sergeant who tried to send the two students home as runaways; turned back by Ysolde's seal (ch 13)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 13",
+   "terms": [
+    "Sergeant",
+    "Ysolde"
+   ],
+   "links": []
+  },
+  {
+   "id": "CUL-044",
+   "cat": "budaya",
+   "text": "Majesty: how the king is addressed in the palace (ch 20)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 20",
+   "terms": [
+    "Majesty"
+   ],
+   "links": []
+  },
+  {
+   "id": "CHR-204",
+   "cat": "tokoh",
+   "text": "Fine: the word a Veil says at the end of a job, as Corby reports it (ch 15, and Okoru's word in the arms yard, ch 11)",
+   "status": "KANON",
+   "earliest": 0,
+   "source": "chapter 15",
+   "terms": [
+    "Fine",
+    "Veil",
+    "Corby",
+    "Okoru"
+   ],
+   "links": []
   }
  ],
  "arc_starts": [
@@ -28239,5 +28304,5 @@
    "knows": ""
   }
  ],
- "last_pass": 10
+ "last_pass": 20
 }

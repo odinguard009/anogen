@@ -1,7 +1,7 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## After chapter 85 (Tue 20 Jul, afternoon)
-- Chapters 1-85 are written. Arc 2 has 5 chapters left (ch 86-90).
-- Lysette has two letters: Rowan's, from the frontier fort, which shakes on the word "sleeping"; and her mother's, which reports a Committee gentleman who asked about the bridge and left a card.
-- Lysette will answer Rowan tomorrow. She has not told anyone about the card.
+## After chapter 86 (Tue 3 Aug, evening)
+- Chapters 1-86 are written. Arc 2 has 4 chapters left (ch 87-90).
+- Eden and Lysette work the shared ledger in the Verandel Registry. A barrel is missing from the salt count.
+- A Ranger report says Hald, an absent Ranger, is in the north on the Scarp road and is not alone. The report is signed only with a drawing and the word "Still".

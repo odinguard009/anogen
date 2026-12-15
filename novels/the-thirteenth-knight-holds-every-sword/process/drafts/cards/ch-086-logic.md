@@ -12,9 +12,9 @@
   - Lysette because she trusts the first; without: the shared ledger has one reader
   - a Ranger courier because the north posts send it; without: the north has no voice
 - Props:
-  - The Ranger report because it names Hald; without: the name has no source
-  - The shared ledger because it joins two cities; without: the work is split
-  - The shot through one shadow because the report describes it; without: Hald is only a name
+  - The report because it names Hald; without: the name has no source
+  - The book because it joins two halves; without: the work is split
+  - The book because the cloth seam joins it; without: the seam has no page
 - Machine: shared ledgers: two cities in one book
 - Chain: Eden opens the ledger -> Lysette checks the second half -> the courier brings the report -> the report names Hald -> the shot is described
 - Dialogue: the courier's report

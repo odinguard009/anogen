@@ -3,8 +3,8 @@
 ## Scene 1
 - Purpose: political: the provisional protocol is drafted
 - Want: Lysette wants a border clause in the Verandel draft
-- Why now: Mon 10 Aug, the vote is set for next week
-- Location and time: Verandel Assembly, Mon 10 Aug
+- Why now: Tue 10 Aug, the vote is set for next week
+- Location and time: Verandel Assembly, Tue 10 Aug
 - Map: Verandel Assembly; the doors, the table and the route a witness can use
 - Camera: Lysette
 - Present:

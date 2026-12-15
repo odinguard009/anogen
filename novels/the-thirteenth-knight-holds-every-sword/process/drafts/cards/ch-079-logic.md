@@ -12,9 +12,8 @@
   - the Veil because it wants the child; without: the threat has no path
   - a child on the bridge because the escort holds her; without: the stakes have no face
 - Props:
-  - The bridge gate because it closes at the bell; without: the crowd has no exit
-  - Eden's torn coat because the crowd tore it; without: the cost has no sign
-  - A second face in the crowd because the Veil has an accomplice; without: the stop ends too soon
+  - The barrier because it holds the crowd back; without: the crowd has no exit
+  - The hat because it marks the second face; without: the stop ends too soon
 - Machine: unseen stop: a shadow the Veil cannot use
 - Chain: the Veil runs -> Eden moves through the crowd -> the escort holds the child -> the second face appears -> the Veil is stopped unseen
 - Dialogue: the crowd's shouts

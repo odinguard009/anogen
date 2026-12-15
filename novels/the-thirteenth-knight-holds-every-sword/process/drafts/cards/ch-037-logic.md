@@ -10,10 +10,10 @@
 - Present:
   - Felix, because he pulls two men out; without: the two men die in the smoke and the squad bond has no source
   - Rowan burned on the arm, because he is the cost; without: the cost has no body on the page
-  - Harrow the fire marshal, first to the fire and strangely calm, because the cell wants the barracks emptied from one side; without: Harrow has no plant and the sealed door is never reached
+  - The fire marshal, because the cell wants the barracks emptied from one side; without: Harrow has no plant and the sealed door is never reached
 - Props:
-  - The roof beam, because it is the clock; without: the fire has no clock and the rescue has no urgency
-  - The sealed door at the north lane, because it rings hollow; without: Piers's cell is never found and thread A has no turn
+  - The beam because it is the clock; without: the fire has no clock and the rescue has no urgency
+  - The door because it rings hollow; without: Piers's cell is never found and thread A has no turn
 - Machine: none
 - Chain: the fire -> Harrow is calm -> Rowan burned -> Felix pulls two men -> a sealed door rings hollow
 - Dialogue: Rowan's burn joke

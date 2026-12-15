@@ -17,13 +17,13 @@
   - A Ball slip, a small card on which the invitee writes yes and both names, because it is the thing being counted and explained; without: the reader still does not know what a slip is
   - Pella's roll book, because its stiff signature is the clue from chapter 3; without: no hand to compare
   - Felix's locker card and a counting board, because the call is the first shown card use; without: the card is not taught before chapter 8
-  - The wall chart of the lake, because it shows the pairs floating one paper lantern each before the dance and the boat-store where frames and paper are kept; without: the Ball is not pictured
+  - The wall chart of the lake, because it shows each pair building a big lantern from a store frame and floating it before the dance and the boat-store where frames and paper are kept; without: the Ball is not pictured
 - Machine: the locker card (the card, the seal word, listed holders; fails if the speaker is not listed)
 - Chain: Squad Nine counts slips -> Felix miscounts then says the seal word -> a counting board drops into his hand at once -> Clara says only people listed on it can call -> Lysette sets the roll book beside Rowan and Clara's slip -> the loops match and Rowan says it is not his hand
 - Dialogue: Felix jokes; Clara explains; Rowan protests; Lysette asks short questions; Eden says almost nothing
 - Close: the counting board is on the table; the slip and the signature lie side by side
 - Terms: Vault Card, Ball slip
-- Risk: the Ball is explained in one plain exchange (a lantern is the invitation, a slip is the yes, pairs float one lantern on the lake, then go to the glass atrium) and the card rule is shown once; Felix's joke must not bury either
+- Risk: the Ball is explained in one plain exchange (a small lantern is the invitation, a slip is the yes, each pair builds and floats a big lantern from a store frame on the lake, then go to the glass atrium) and the card rule is shown once; Felix's joke must not bury either
 
 ## Scene 2
 - Purpose: clue (the duty sheet's initials)

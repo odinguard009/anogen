@@ -3,7 +3,7 @@
 ## Scene 1
 - Purpose: setup-payoff (the squads draw their lantern nights; Rowan goes ahead to the lake store)
 - Want: Eden wants to see who pushes Rowan toward the lake store; Rowan wants to be the one who brings Clara's lantern frame
-- Why now: Mon 9 Nov, the day the squads draw their lantern nights (the evening each squad may fetch its pairs' frames and paper from the boat-store, so the pairs have a month to build)
+- Why now: Mon 9 Nov, the day the squads draw their lantern nights (the evening each squad may fetch its pairs' big-lantern frames and paper from the boat-store, so the pairs have a month to build)
 - Location and time: the Assembly hall at Hallowcrest, Mon 9 Nov morning
 - Map: a hall with a table at the front, a box of numbered balls, Year 5 standing by squads, a chart of the lantern nights on the wall
 - Camera: Eden, close third, flat

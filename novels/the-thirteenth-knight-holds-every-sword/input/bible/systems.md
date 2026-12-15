@@ -153,6 +153,7 @@ Spells are learned mana patterns: a hand shape or drawn sign, a word, and mana. 
 A Choir's silence stops spoken words; hand-sign spells still work, slowly.
 
 #### 5. Gear and god powers (outside the stack)
+- Vault time: time inside the Vault runs far slower than on Elysmar, so a long Mending in the Vault is a few years outside.
 - Relics: holy weapons with a will, from the Vault. Holding one drains a borrower's mana each second (no Tolls); Eden's own use costs nothing. A borrower taps the ring three times and answers with their middle name. "Knock" is not used in any name; it appears only when a character quotes the relic's old wording.
 - Raiments: holy armor. Seven Tolls; the seventh Keeps the wearer forever (bible/equipment.md).
 - Ward-plate: order-issued plate with built-in wards. No Tolls, just weight.
@@ -812,7 +813,7 @@ Owner order 2026-12-14: the battle system and mana must be explained to the read
 #### The schedule (the order in which the primer is taught; the arc 1 card places each step in a chapter)
 | Step | Teaches | How (on the page) |
 |---|---|---|
-| 1 | Mana lamps, armor coming on, Veil tells, the first fight; the Lantern Ball in plain words (a hand-made paper lantern is the invitation, the yes goes on a slip to the Committee) | the alley: the lamp, the armor, the lance, the Veil's late smile; the roof: Lysette's own story of Rowan's crooked lantern, put out with Clara's tea |
+| 1 | Mana lamps, armor coming on, Veil tells, the first fight; the Lantern Ball in plain words (a small hand-made paper lantern is the invitation, the yes goes on a slip to the Committee, and each pair later builds a big float lantern) | the alley: the lamp, the armor, the lance, the Veil's late smile; the roof: Lysette's own story of Rowan's crooked lantern, put out with Clara's tea |
 | 2 | School life and the mana orb reading (a student's CLASS and job) | the Spell Grammar class; the orb queue at assessment |
 | 3 | Veil tells again (late smile, late shadow); the Hush's voice trick | the night roll; the exchange call |
 | 4 | The Committee's rules, the slips and the lake float; the locker card | Squad Nine counts the slips for its supervisor; Felix calls a board from his locker |

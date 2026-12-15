@@ -1,6 +1,6 @@
 {
  "_kind": "LEDGER",
- "_about": "World ledger (World Architect). One fact per entry. status: KANON = on the page; RENCANA = planned, not yet on the page; RAHASIA = not before arc `earliest`. Edit only through tools/world_ledger.py or the World Architect pass.",
+ "_about": "World ledger (World Architect). INDEX, not curated canon: 1596 facts were indexed automatically from the bible by tools/world_seed.py and 13 gap facts were added by hand; where a ledger line and the bible differ, the BIBLE wins (and a written chapter beats both). Categories of auto-indexed facts are heuristic and may be wrong. Fields: id, cat, text, status (KANON = on the page; RENCANA = planned; RAHASIA = not before arc `earliest`), source, terms, links.",
  "facts": [
   {
    "id": "ACA-001",
@@ -28192,5 +28192,6 @@
    "where": "Hierarch at the Mawgate nest; never fought in arc 1",
    "knows": ""
   }
- ]
+ ],
+ "last_pass": 0
 }

@@ -72,6 +72,30 @@ def by_id(d):
     return {f["id"]: f for f in d["facts"] if "id" in f}
 
 
+def due_notes():
+    """Lines for start.py: a World Architect pass is due every 10 chapters; each arc needs its world pack before it starts."""
+    from common import chapter_files, OUTLINE
+    d = load()
+    notes = []
+    chs = [n for n, _ in chapter_files()]
+    last = max(chs) if chs else 0
+    if last and last >= int(d.get("last_pass", 0) or 0) + 10:
+        notes.append(f"WORLD ARCHITECT PASS DUE (latest chapter {last}, last pass at {d.get('last_pass', 0)}): run roles/world-architect.md, then `python3 tools/world_ledger.py pass-done {last}`.")
+    starts = d.get("arc_starts") or [1]
+    nxt = last + 1
+    cur = 1
+    for i, s in enumerate(starts, 1):
+        if nxt >= s:
+            cur = i
+    for k in (cur, cur + 1):
+        if k > len(starts):
+            continue
+        near = k == cur or starts[k - 1] - nxt <= 6
+        if near and not (OUTLINE / f"world-pack-arc-{k}.md").exists():
+            notes.append(f"WORLD PACK MISSING for arc {k}: build input/outline/world-pack-arc-{k}.md first (roles/world-architect.md).")
+    return notes
+
+
 def main():
     ap = argparse.ArgumentParser()
     sub = ap.add_subparsers(dest="cmd", required=True)
@@ -83,6 +107,9 @@ def main():
     a.add_argument("--earliest", type=int, default=0)
     a.add_argument("--source", default="architect")
     a.add_argument("--link", default="")
+    sub.add_parser("due")
+    pd = sub.add_parser("pass-done")
+    pd.add_argument("chapter", type=int)
     s = sub.add_parser("show")
     s.add_argument("id")
     args = ap.parse_args()
@@ -105,6 +132,13 @@ def main():
                            "links": [x for x in args.link.split(",") if x]})
         save(d)
         print(fid)
+    elif args.cmd == "due":
+        notes = due_notes()
+        print("\n".join(notes) if notes else "world: nothing due")
+    elif args.cmd == "pass-done":
+        d["last_pass"] = args.chapter
+        save(d)
+        print(f"world pass recorded at chapter {args.chapter}")
     elif args.cmd == "show":
         f = by_id(d).get(args.id)
         print(json.dumps(f, indent=1, ensure_ascii=False) if f else "not found")

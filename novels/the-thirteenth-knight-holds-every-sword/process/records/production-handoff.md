@@ -9,6 +9,7 @@ Written 2026-12-15 so any AI that can read files, run python3, commit and push c
 3. Orders come from the owner in chat (Odin): "kerjakan N bab" starts N chapters; "generate 1 arc maksimal N bab" starts a whole arc. Without such an order, write no chapter.
 
 ## One chapter (N = the next missing chapter number)
+0. World: run `python3 tools/world_slice.py N-N` (only the world facts this chapter needs). `bk.py` runs `world_scan.py` and `ledger_check.py` every 5th chapter; every 10th chapter is a World Architect pass (roles/world-architect.md); `start.py` says when a pass is due and when the next arc's world pack is missing.
 1. Read the chapter's row in input/outline/arc-1.md (section 5) and its logic card process/drafts/cards/ch-NNN-logic.md. The row wins on date, turn and hook; the card is a skeleton to follow and deepen. Also read the rows just before and after it, the reader's chain (section 9) and the knowledge ledger (process/records/knowledge.md).
 2. Follow roles/writer.md: draft in process/drafts/ch-NNN.md, four revision passes by hand, no one-line-paragraph staccato (the style pack and writer guide say when a short line is allowed).
 3. Length: 2000 to 2500 words; chapter 1 may run to 3000 (input/rules/text-guard.json, length_max_by_chapter).

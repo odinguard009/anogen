@@ -82,13 +82,20 @@ def main():
     if "ON  genres" in out:
         rc, out = run("genre_advisor.py", "--brief")
         print(out.splitlines()[-1] if out else "genre advisor: ?")
+    try:
+        import world_ledger
+        wn = world_ledger.due_notes()
+    except Exception:
+        wn = []
+    for w in wn:
+        print("WORLD:", w)
     print()
     if hold:
         print("NEXT: HOLD is active. Write nothing. Tell the owner the hold reason in 3 lines.")
     elif errs:
         print("NEXT: fix the ERROR lines above first (they are rule breaks, not opinions), then run this again.")
     elif nx.get("writer_range") and nx.get("continue"):
-        print("NEXT: write chapters", nx["writer_range"], "(Production flow, AGENTS.md). Minimum 2000 words each.")
+        print("NEXT:", ("do the WORLD step above first, then " if wn else "") + "write chapters", nx["writer_range"], "(Production flow, AGENTS.md). Minimum 2000 words each.")
     else:
         print('NEXT: no batch is running. Do nothing until the owner gives a writing order ("kerjakan N bab", "tulis bab berikutnya", ...). Never start writing on your own.')
 

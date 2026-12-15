@@ -1298,6 +1298,17 @@ def world_architect_tests():
     check("world_slice prints only facts that share the chapter's terms", "GEO-001" in o and "POL-001" in o and "MAG-001" not in o, o)
     c, o = run(root, "world_scan.py", "1-1", "--apply")
     check("world_scan --apply marks a fact KANON when its terms show in a chapter", "marked KANON" in o, o)
+    write(root / "output/chapters/chapter-011.md", "# Chapter 11: Gate\n\nMara walked on.\n")
+    c, o = run(root, "world_ledger.py", "due")
+    check("a World Architect pass is due ten chapters after the last pass", "PASS DUE" in o and "WORLD PACK MISSING" in o, o)
+    c, o = run(root, "world_ledger.py", "pass-done", "11")
+    write(root / "input/outline/world-pack-arc-1.md", "# Pack\n")
+    c, o = run(root, "world_ledger.py", "due")
+    check("pass-done and a world pack clear the due notes", "nothing due" in o, o)
+    write(root / "input/bible/world.md", "# World\n\n- Brindle Harbor lies on the south coast and trades salt with Queen Maribel's court.\n")
+    write(root / "process/records/world-ledger.json", json.dumps({"_kind": "LEDGER", "facts": []}))
+    c, o = run(root, "world_seed.py")
+    check("world_seed indexes the bible into the ledger", c == 0 and "1" in o.split()[0], o)
     shutil.rmtree(root, ignore_errors=True)
 
 

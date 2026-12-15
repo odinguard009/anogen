@@ -300,7 +300,7 @@
   {
    "id": "wystan_surname",
    "secret": "The Argentine house smith's surname Wren is never printed before arc 3 (it would tie the cover name Eden Wren to House Argentine). Use Wystan, Master Wystan, the Gold Hearth, the Golden Hammer.",
-   "first_allowed": 9999,
+   "first_allowed": 91,
    "patterns": [
     "\\bWystan\\s+Wren\\b"
    ],

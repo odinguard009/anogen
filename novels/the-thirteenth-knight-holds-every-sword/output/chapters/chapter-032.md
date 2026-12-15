@@ -1,8 +1,8 @@
 # Chapter 32: South Face
 
-The south face of the Wall was the highest stretch of the camp's defences, a long grey parapet on top of a stone ramp, with a walkway along its crest and a row of firing slits looking out over the valley. Rowan had been posted there at dawn with four others from fifth year and a Wall sergeant named Harrow, who had a voice the way rusty gate and a habit of spitting over the parapet whenever he was thinking.
+The south face of the Wall was the highest stretch of the camp's defences, a long grey parapet on top of a stone ramp, with a walkway along its crest and a row of firing slits looking out over the valley. Rowan had been posted there at dawn with four others from fifth year and a Wall sergeant named Dace, who had a voice the way rusty gate and a habit of spitting over the parapet whenever he was thinking.
 
-"It is a cold morning for a wall," Harrow said, spitting. "Hold it, lads. Hold it till the bell."
+"It is a cold morning for a wall," Dace said, spitting. "Hold it, lads. Hold it till the bell."
 
 Rowan had drawn the kit from the chest before the first light, the way Okoru had taught them. The kit was in his hand now, and it would stay there. as Okoru had taught the class on the parade ground back at school. His shield, **[Sunward]**, hung from his left arm on its new leather straps. His spear, **[Oris]**, rested along his shoulder, its gold band cold under his fingers. He had checked both of them three times, and then a fourth, because the shield's glass face was the only thing between him and a cold drop off the wall, and he had decided long ago that he did not intend to be the boy who dropped it.
 
@@ -10,7 +10,7 @@ Clara was on the stairs below, with her bag and her green stone and her sleeves 
 
 He was not a fool. He had seen the way Eden watched the coat.
 
-"Choir hour in ten minutes," called Harrow, from the top of the ramp. "You all know the rule. No word. No call. Your kit is your kit, and it stays in your hand. Do not look at the sky. The sky is nothing."
+"Choir hour in ten minutes," called Dace, from the top of the ramp. "You all know the rule. No word. No call. Your kit is your kit, and it stays in your hand. Do not look at the sky. The sky is nothing."
 
 Rowan grinned at Felix's absence. Felix would have had something rude to say about the sky, and he would have said it in a voice that made the sergeant laugh. Rowan did not grin for long. The morning was too cold for jokes, and the wall was too high for a boy who could not call his own shield with a word, and the silence of the valley waited below them like an open mouth.
 
@@ -38,11 +38,11 @@ The boy scrambled back. His eyes were wide and white. He signed, wildly, *thank 
 
 Rowan shook his head and signed *stay*. He set his feet again, and he braced the shield, and he waited for the next rush.
 
-The Veils came over the top of the ramp the way water pours over a weir. Harrow was on his knees, hacking at a grey shape that had got under his guard, and he was cursing silently with every blow. Another lad at the far end of the parapet was down on the stone, clutching his leg, his lance rolling away across the boards. Blood ran between his fingers, dark and bright.
+The Veils came over the top of the ramp the way water pours over a weir. Dace was on his knees, hacking at a grey shape that had got under his guard, and he was cursing silently with every blow. Another lad at the far end of the parapet was down on the stone, clutching his leg, his lance rolling away across the boards. Blood ran between his fingers, dark and bright.
 
 Rowan could not reach him. He could only hold.
 
-Harrow rolled over the parapet's edge, caught the stone with one hand, and swung his cudgel up. It struck the Veil's knee and knocked it sideways. Harrow pulled himself back onto the walkway and kicked the fallen lance across the boards toward the wounded lad.
+Dace rolled over the parapet's edge, caught the stone with one hand, and swung his cudgel up. It struck the Veil's knee and knocked it sideways. Dace pulled himself back onto the walkway and kicked the fallen lance across the boards toward the wounded lad.
 
 The shield bucked under another blow. He felt his left arm start to shake, and the old wound in his shoulder burned like a brand. He gritted his teeth and took the next strike full on the glass. It cracked along one edge with a sharp, bright sound, like ice on a pond. He did not let go. He pushed back with everything he had, and the Veil stumbled, and Rowan drove the point of **[Oris]** into its chest.
 
@@ -70,7 +70,7 @@ It did not look at Rowan. It stepped over the broken Veil, knelt, and slashed at
 
 The box made a soft, cracked sound, like a branch splitting. The humming note died away.
 
-Rowan's breath came out in a long, ragged gasp that he could hear, and he sagged against the parapet, his shield dropping to his side, and the sound of it was suddenly loud in his ears. The silence was lifting. He could feel it draining off the wall like water off a roof. Somewhere below, a voice was shouting, and Harrow was swearing, and the boy with the rabbit face was crying out in a thin, hoarse sob.
+Rowan's breath came out in a long, ragged gasp that he could hear, and he sagged against the parapet, his shield dropping to his side, and the sound of it was suddenly loud in his ears. The silence was lifting. He could feel it draining off the wall like water off a roof. Somewhere below, a voice was shouting, and Dace was swearing, and the boy with the rabbit face was crying out in a thin, hoarse sob.
 
 The figure stood up. It turned its helm toward Rowan for one long heartbeat, and the slit in the helm was black and empty. Then it stepped to the parapet, and it went over the wall, and it was gone.
 

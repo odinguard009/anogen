@@ -1168,3 +1168,6 @@ Intro/name rule: the check reads "squad" followed by a space and a word; "every 
 - Ch 29: the registry signature is a copy; Halvard Strent's true signature is on the office log, and the Crown clears him. The Wall order is signed.
 - World Architect pass after chapter 30: Jenna, Hob, Tolan Cask, Jory, Dov, the Green Door clinic and the graft term added (CHR-205 to CHR-209, ACA-060, ECO-192). Ledger check 0 errors.
 - Known issues for the arc-end rewrite pass (needs a rewrite order): ch 19 narration "not English"; ch 24 "Tenet" first mention wording; check the 1-to-8 POV labels once the arc is complete.
+
+## Chapter 32 name fix (Planner, 2026-12-15)
+- The Wall sergeant of chapter 32 was first written as "Harrow". Desmond Harrow is a canon character (grafted Crown of Gallowmarch, the fire marshal of chapter 31). The sergeant is renamed "Dace" in chapter 32 only. Logged here; chapter re-promoted and re-recorded with bk.py --keep-state.

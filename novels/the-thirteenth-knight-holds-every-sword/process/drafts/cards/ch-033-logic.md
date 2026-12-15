@@ -12,10 +12,10 @@
   - The king, because he orders the cistern opened; without: the cistern is never ordered open and chapter 34 has no cause
   - The commander, because he says the cistern is only under repair; without: no lie to see through
   - Eden in the line, because the king speaks one kind thing to him; without: the king's kindness has no object and Eden's cover is never tested before him
-  - Ysolde at the king's side, because she knows; without: Ysolde is absent and the link between her watch order and the king is lost
+  - The king's side, because she knows; without: Ysolde is absent and the link between her watch order and the king is lost
 - Props:
-  - The shield-line, because Rowan shows it; without: the order has no stage
-  - The cistern gate, because the king orders it opened; without: the cistern stays sealed and the node is never reached
+  - The shield because Rowan shows it; without: the order has no stage
+  - The cistern door because the king orders it opened; without: the cistern stays sealed and the node is never reached
 - Machine: none
 - Chain: the king walks the line -> the commander says the cistern is under repair -> Rowan freezes -> the king asks one dull question -> orders the cistern opened for the Year 5 squad because young eyes miss nothing -> says "Take care of the camp." to Eden
 - Dialogue: the king speaks quietly

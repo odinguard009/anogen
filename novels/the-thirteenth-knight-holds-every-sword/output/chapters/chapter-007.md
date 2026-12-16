@@ -1,125 +1,240 @@
-# Chapter 7: Lantern Night
+# Chapter 7: One Word
 
-The big hall stood at the heart of the school, a round room with a high dome and a stage at one end. On Monday mornings the whole school sat in it on hard benches, and every bench had a name carved on its end. A table stood at the front with a wooden box on it. The box had a lid with a slot and a crank, and inside it rattled a set of numbered balls, one for each night of the lantern week.
+> "A hard voice is not the same as a hard heart." - school note
 
-Eden sat at the back with Squad Nine. Felix sat on his left, cracking his knuckles one at a time. Rowan Tallis sat on his right, with his elbows on his knees and his eyes on the box, the way a boy watches a game he has already decided to win. Clara sat next to Rowan. She had her hands folded in her lap, and she was not watching the box at all. She was watching Rowan.
+The argument started before Lysette even reached the prep room. Eden heard it from the corridor.
 
-On the far wall hung the chart of the lantern nights. It was a grid of squads and dates in neat black ink. Each squad had one night, and each night had a line of tiny writing that said when the boat-store by the lake would open for it. Monday was marked with a small star. Eden read the chart twice. The lake store was always empty that night, because the groundskeeper went home early, and nobody checked the lock until the morning.
+"Just admit it."
 
-"Squad Nine," the clerk called from the table. "Draw your night, please."
+"I didn't touch your stupid straps."
 
-The clerk was a neat woman with ink on her fingers and a pencil behind one ear. She stood beside the box with one hand on the crank. Her wrist was thin and pale, and it moved as easily as a dancer's.
+"Then where are they?"
 
-Rowan stood and walked to the table. He grinned at the clerk, and then at Clara, and then at the whole back row. "Watch this," he said. "I am the luckiest man in the city."
+Eden stepped inside and saw Rowan standing too close to a boy from another squad. Clara was between them with both hands raised.
 
-"Reach in, Tallis," the clerk said pleasantly.
+Felix leaned against the wall like he was watching a play he did not enjoy.
 
-Rowan reached into the box. He rummaged, and the balls clicked together like teeth. He chose one, then looked at it, then put it back with a theatrical frown. He chose another. The clerk's hand stayed on the crank.
+Piers stood behind Clara, holding a practice pad like a shield. The room felt too small. Lysette Hollen entered behind Eden with a clipboard and the missing kit list tucked under her thumb. The missing kit list was longer than it should have been for one week.
 
-Eden watched her wrist. It turned, a fraction of a degree, and the box tilted toward the slot. The balls shifted inside, and the one that rolled to the front was the star.
+The room changed at once, the way a noisy class changed when a teacher stepped in and nobody wanted to be the next one spoken to by name.
 
-Nobody else saw it. Felix was busy looking at his own knuckles, and Clara was looking at Rowan's face. The clerk's face was calm and agreeable. Eden decided he had seen nothing at all, because he had nothing to say that would not sound like an accusation against a Committee clerk.
+"Enough," she said.
 
-"Monday," Rowan said, and held the ball up high. "Monday, Squad Nine. Ha!"
+Not loud. Enough. It was her Tenet, a rare inner power that made her words settle where she put them. She had used it often enough over school disputes that it came easier now, stronger with use, and it asked no price from her. Eden had heard older students talk about rare powers like that taking something back, but Lysette's was not that kind.
 
-The hall cheered in its half-hearted way. Felix stood up, hit the bench with his hands, and then sat down again hard, grimacing. "My hands," he said. "I have bad hands. They shake when I am happy."
+Rowan stepped back. The other boy did too. Lysette looked from one face to the other. "Explain." and Rowan pointed. "Squad Six, another training squad, had our strap kit." and The boy's face went red. "We did not."
 
-"Your hands shake when you are anything," Clara said.
+Clara spoke before Rowan could add fire. "A strap from Squad Six was found on our rack. That is all we know." Her voice stayed level, which helped more than shouting would have.
 
-"Monday is a good night," Felix said. "The lake is lovely this time of year."
+Lysette looked at the boy. "Name."
 
-Seraphine of Squad One drew next, from the far bench. She was a tall girl with pale-gold braids pinned up, and she drew her ball without any fuss. Her night was Thursday. As she turned away from the box, her eyes passed over the back row and stopped on Eden for a moment. She did not look away at once. Then she smiled, a small, private smile, and went back to her own bench. Felix saw it, and kicked Eden's boot under the bench.
+"Merrin," he said.
 
-"Ignore him," Clara said quietly. "He is always like this."
+"Did you touch Squad Nine's rack?"
 
-Eden did not answer. He was watching Rowan, who had sat down again and was turning the ball over in his fingers.
+"No."
 
-The Committee's key hung from a cord around the clerk's neck, but a second key lay in a tin dish on the table, beside the star ball. The tin dish was for the boat-store. Eden saw Rowan's eyes go to it, and saw him lean forward a little, and saw him not take it. Not yet.
+"Did you see anyone near it?"
 
-Clara leaned across Rowan and spoke low, so only the back row could hear. "Do not forget the wire," she said. "The frame needs it on the left side, or the paper sags in the middle."
+Merrin hesitated and eden watched his eyes. Not guilt. Fear of being blamed for something he had not done.
 
-"I know about the wire," Rowan said. "I have made lanterns before, and I have carried them up the hill in the rain."
+"I saw someone," Merrin said. "Yesterday evening."
 
-"You made one that caught fire."
+Rowan leaned in and asked, "Who?" Lysette lifted one finger, so Rowan froze before the next word came out. Merrin swallowed, then said, "I don't know his name. Older year. He was near the storage room carrying straps. I thought he was returning them." Lysette wrote it down as a witness note on her clipboard before the detail could slip. She tapped the witness note once to fix the time in place.
 
-"That was the paper, not the wire."
+Felix stopped leaning on the wall.
 
-Felix laughed behind his hand, and Rowan laughed with him, and Clara sat back with her mouth set, not quite smiling.
+"That is useful," Clara said.
 
-* * *
+Lysette nodded once. The other boy from Squad Six muttered, "This is stupid." Merrin flinched and lysette turned her head. The room got quiet again.
 
-The arms yard was a long sanded square behind the gymnasium. Lockers ran along one wall, grey and tall, with brass card slots and little plates for each owner's name. At the far end stood three rows of white posts, planted in the sand at fixed spaces. A man with one arm stood beside the posts, and he wore a plain grey coat with the sleeve pinned up. He was Okoru, the arms instructor, and he had been at Hallowcrest longer than anyone could say.
+"You are angry," Lysette said to the boy. "Do not make it someone else's problem."
 
-"Ten steps," Okoru said, and tapped the first row of posts with his stump. "That is the reach of a lance. Inside ten steps, a lance wins. Outside ten, it is only a stick in a hand."
+The boy looked down and "Yes." It was quick. Eden had seen Lysette do this before. She did not talk much. She did not need to.
 
-He tapped the second row, and his voice dropped a little. "Thirty steps is the reach of a bolt. A good shot can hit a man there, and a bad one can hit the wall behind him. Thirty is the line where you should be taking cover."
+People expected her to shout and she just cut the noise away. Merrin looked at Lysette. "Am I in trouble?"
 
-He tapped the third row, slowly. "Fifty. A gun. Fifty is far, but not far enough. A gun does not care how brave you are. Remember that when you are proud of your nerve."
+"No," she said.
 
-The class lined up at the ten-step post in a ragged row. Rowan stood at the end with his spear hand flexing. Clara was beside him with her hands on her knees, already breathing hard. Felix bounced on his toes and said nothing at all. Lysette had come out to watch from the gymnasium steps, with her clipboard under her arm and her face calm.
+That helped and lysette looked at the squad. "No accusations in halls and no accusations in rooms. If you have facts, bring facts."
 
-"Sprint to the thirty line," Okoru said. "Then stop. Then call your gear. Clear words, one breath, and your gear comes to your hand. Go."
+Rowan nodded hard. "Yes." Felix saluted with two fingers, but Lysette ignored the salute. She turned to go, then paused when another student ran in.
 
-They ran. The sand sprayed under their boots. Eden ran with them, and he counted his steps, because counting was what he did. At the thirty-step post Felix stopped dead and shouted a word that the card did not catch, and a short black pole dropped into his hand from his locker's direction, far away at the wall. Rowan's breath came in hard gasps, and he tried to call his spear. He managed half the word, and the spear did not come.
+"Committee member Hollen," the student said. "Store room side door is open again."
 
-Behind her, the posts stood in their rows like a fence. Clara bent over at the thirty line with her hands on her knees. She tried to say the seal word, and only a thin wheeze came out. Her locker, forty steps back, stayed shut.
+Lysette closed her eyes for half a second.
 
-"Again," Okoru said. "Clear words. You cannot call with no breath."
+"Again," she said.
 
-Eden stopped at the line with his chest moving evenly. He said the seal word of his drill list in a plain voice, and he did not add anything to it. Somewhere at the wall his locker answered with a click. A long shape came out of the dark inside and slid into his hand, a grey practice lance with its iron tip wrapped in tape. It had taken less than a breath.
+It was not a question. She left. After she was gone, Rowan let out a breath. "I hate this."
 
-"That," Okoru said, and nodded at him. "Clean. Breath first, then the word, then the hand."
+"I know," Clara said.
 
-Rowan wheezed out a laugh between gasps. "Show-off."
+Piers sat on a box and "Can we have one normal day?" Felix looked at Eden and "No." Eden agreed. They left the prep room and walked toward the yard. The school was busy with ball prep. Students carried ribbons, stands, and folded cloth. Someone argued about flower colors near the stairs.
 
-Okoru looked at Eden's boots, where the sand was still settling. "You counted the steps," he said.
+Normal noise. But Eden kept thinking about Merrin's words. An older year and carrying straps. Near evening and not proof. A direction and clara walked beside him. "You got quiet."
 
-"Yes, sir."
+"I am always quiet," Eden said.
 
-"Count them in the dark, then. A lance needs the count more than it needs your eyes."
+"More quiet."
 
-"It is not a show if he is good," Okoru said. He walked slowly down the line. "Hear the rule. Your drill list is yours to call any time you are allowed to carry. Your spear, your practice shield, your rifle if you have one. Any time, in the yard or in the hall, if the word is clear and you have your breath."
+Eden looked ahead. Rowan was telling Felix a story with too many hand motions. Piers was laughing. The sword girl was pretending not to listen.
 
-He stopped in front of Felix. "Your duty plate, Mr Felix, is different. The duty plate is on the duty list. It answers only on a signed duty, and only with a teacher's word behind it. Call it at dinner and the locker will shut you out, and the ledger will write your name."
+For a moment it looked like nothing was wrong. Eden knew better. Now he had missing gear, swapped tags, and a stranger near the storage room, all small enough to explain away and all wrong in the same way. Each piece by itself could be a mistake. Together they felt like a hand moving things on purpose.
 
-"I know," Felix said.
+Different problems, maybe, and none of them felt random anymore. He did not like how often maybe was showing up in a place that was supposed to be ordinary. Ordinary was easier when it stayed ordinary, and he wanted it back.
 
-"You do not, or you would not have tried it at the thirty line." Okoru looked along the row. "Breath. Word. Hand. Say it back."
+Lysette's voice came from behind them.
 
-"Breath, word, hand," the class muttered.
+"Squad Nine."
 
-"Louder."
+They turned. She held her clipboard against her side as if the next answer was already on it.
 
-"Breath, word, hand!"
+"Storage room, and after last bell," she said. "All of you. Bring the storage key from the rack office if the clerk is there." Rowan lifted a hand. "The storage key is still with the clerk?" Lysette gave him one look and he lowered it again.
 
-Lysette, on the steps, wrote something on her clipboard. Eden could not see what. Then she looked up and found him in the line, and her eyes rested on him for a moment before she went back to her page.
+Rowan frowned. "Are we in trouble?"
 
-* * *
+"No," Lysette said.
 
-After the yard the class walked back to the lockers in a long untidy line. Rowan walked at the back, slowly, looking at his hands. His spear was on his shoulder, and his shield was hanging from his other arm, and he had not said a word since the drill ended. Twice he stopped to shake out his fingers, as if the grip had gone numb, and twice Clara waited for him without looking back.
+Then she looked at Eden.
 
-Eden fell into step beside him.
+"You saw the rack early," she said. "Walk with me."
 
-"Monday," Eden said.
+It was not a request, and Eden knew better than to make it one by asking why in front of everyone else right there. Eden handed his practice lance to Felix. Felix gave him a look that said good luck and do not make it worse than it already was right now. Eden followed Lysette down the corridor and she walked fast. He matched her pace.
 
-"Monday is the lantern night," Rowan said. He was smiling, but it did not reach his eyes. "Clara will cry if the frame is late. She said so twice this morning." "I am going to bring Clara's frame. I will bring it myself. It is my job, and I want to be the one who does it."
+For a while she said nothing. Then, without looking at him, she said, "Do not make guesses in front of other students."
 
-"The frame is not heavy."
+"I didn't," Eden said.
 
-"No. But it is mine to carry."
+"Good."
 
-Eden looked down at the sand, where their footprints were already filling with wind-blown grit, and he thought about the pale line the clerk's wrist had made. He thought about the tin dish on the table, and the second key in it, and the clerk's wrist turning the box. He thought about the lake store, empty on Mondays, with its shutters closed and its lock checked only in the morning.
+That was it and they reached the storage hall. Lysette stopped at the side door and the lock was old. The frame was scratched. She touched the edge lightly.
 
-"Take a light," Eden said.
+"Open again," she said.
 
-Rowan laughed. "A light, a spear and a shield. I am going to rescue the lantern from the fishes."
+Her voice was calm and her jaw was tight. Eden looked at the scratches. Someone had been here more than once. Lysette looked at him and "You notice things." Eden said nothing.
 
-When the squad had left the hall, the tin dish beside the box had been empty, and the clerk had been writing in a grey ledger with her back to the room. Eden had seen the ledger open, and had seen the line she wrote, but not the name in it.
+"That can be useful," she said.
 
-They reached the lockers. Rowan stopped and took the spare key from his coat pocket. He turned it over in his fingers, the same way he had turned the ball in the hall, and for a moment he did not seem to know whether it was a joke.
+She turned the handle and pushed the door open. The storage room was dim and quiet. And on the floor, just inside the door, lay a numbered gear tag. Eden looked at it.
 
-"Tonight," he said quietly, mostly to himself. "I will go tonight, after the lamps. Nobody needs to come with me."
+Squad Nine and lysette picked it up. Her face did not change. But the air felt sharper.
 
-Eden said nothing. He watched Rowan put the key into his pocket and button the flap over it. He watched the boy's grin come back, wide and easy, as Felix shouted something from the lockers about supper.
+This time it sounded less like a schedule. It sounded like a line. Eden stood in the doorway for a moment after Lysette left. The storage room smelled like old wood and oil. Light from the hall cut across the floor.
 
-The lantern night was set. Squad Nine had drawn Monday, and the key was in Rowan's pocket, and the lake store would be empty tonight. Eden turned that over in his head as they walked, and he did not like how neat it was.
+The numbered gear tag sat in Lysette's hand. Squad Nine. His squad. That made the case simple in one way. Someone was close. He stepped back into the hall. Lysette locked the side door and tested the handle.
+
+It held.
+
+"Do not tell the others about this tag yet," she said.
+
+Eden looked at her. "Why?"
+
+"Because they will talk," Lysette said.
+
+Fair and rowan would talk. Felix would talk louder and even Piers would talk by accident. Eden nodded and lysette started walking. He followed. They passed the notice board, the stair corner, and a group of younger students carrying flowers for ball prep.
+
+Normal school life. Lysette spoke without turning. "You were on the roof that morning." Eden kept his face still and "Maybe." She gave him a side look and not angry. Not amused either.
+
+"Fine," she said.
+
+That was all. She did not ask for his name again. Eden was not sure if that was respect or suspicion. Maybe both. At the hall, the rest of Squad Nine waited.
+
+Rowan jumped up. "What happened?" Lysette looked at him and said, "A door was open. Now it is not." Rowan waited, but Lysette said nothing else. Felix leaned toward Eden when she walked away. "What happened?"
+
+Eden shrugged and "A door was open." Felix stared at him and "You learned that from her." Clara sighed and "Enough, and we have class." They moved with the crowd. Eden kept his hand near his pocket.
+
+The folded paper was still there. The gear tag was with Lysette now. Two small things and two different pockets. He hoped they stayed different. The next day came with gray clouds.
+
+Eden reached the yard early. Not because Lysette told him to. Because he wanted to see the racks before the crowd. The yard was quiet. A few older students were running laps. The storage door was shut.
+
+He walked past the rack and looked. The hooks were in place and good. He touched one tag and cold metal. Normal.
+
+"Eden."
+
+He turned. Lysette stood a few steps away with her clipboard. She looked tired.
+
+"You are early," she said.
+
+"So are you," he said.
+
+Her eyes narrowed a little and not angry. Just measuring.
+
+"The side door stayed locked last night," she said.
+
+Eden nodded.
+
+"That is good," he said.
+
+"It means the person will move somewhere else."
+
+That was not good and eden looked at the racks again. Lysette was right. A blocked door did not fix a person. It only moved them.
+
+"What do you want us to do?" he asked.
+
+Lysette looked at him for a moment.
+
+"Watch," she said. "Do not be stupid."
+
+Eden almost said that was easy and it was not. The others arrived in pieces and rowan first, loud and hungry. Piers second, still chewing bread. Clara third, already checking her kit. Felix last, with his rifle case and a grin.
+
+"Morning," Felix said. "Any crimes?"
+
+"No," Lysette said.
+
+Felix looked disappointed and clara elbowed him. They started drills. The day stayed normal through the morning. That made Eden uneasy and normal was good. Normal also made people careless. At midday, a messenger student ran up to Lysette.
+
+Lysette read the note and her face changed by a small amount. She looked at Squad Nine.
+
+"Field drill moved to the outer ground," she said.
+
+Rowan groaned. "Why?"
+
+"Because I said so," Lysette said.
+
+Rowan shut up and eden looked toward the storage sheds. Outer ground and near the sheds. He did not like that. Felix noticed his look.
+
+"Bad feeling?" Felix asked.
+
+Eden shook his head. He did not have a bad feeling. He had a pattern and patterns were often worse. Eden did not sleep much. He lay in his bed and listened to the dorm breathing around him.
+
+Someone snored. Someone turned over. A window rattled when the wind pushed it. He thought about the tag Lysette had picked up. Squad Nine and why leave it? A mistake. Or a message.
+
+Or just bad luck. He turned on his side. The folded paper in his coat pocket pressed against the chair beside the bed. He got up, took it, and looked at it in the dark.
+
+Still nothing. He put it back. In the morning, Felix threw a pillow at him.
+
+"Wake up," Felix said. "You look dead."
+
+"Good morning," Eden said.
+
+Felix grinned and "He lives." They went to breakfast and rowan was already talking. Clara was already tired. Piers was already eating. Eden sat down with bread and water. Normal. He let it be normal.
+
+The yard could wait. The shed could wait. For one meal, he could sit with his squad and pretend that was all there was.
+
+Felix caught up with Eden after class.
+
+"You and Lysette went somewhere," Felix said.
+
+"Storage hall."
+
+"And?"
+
+"And a door was open."
+
+Felix made a face and "You are impossible." Eden kept walking. Felix stayed beside him anyway.
+
+"Fine," Felix said and "Keep your secrets. I will keep mine."
+
+Eden glanced at him. "You have secrets?"
+
+"Yes," Felix said. "I ate Piers' bread."
+
+"That is not a secret."
+
+"It is from Piers."
+
+Eden almost smiled. The hall was crowded with students heading to dinner. Normal noise. Eden let it wash over him. Tomorrow the field drill would move near the sheds. He would go.
+
+He would watch. And if something came out of the grass again, he would move. He just hoped it would not be in front of everyone.
+

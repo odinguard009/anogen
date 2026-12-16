@@ -497,3 +497,8 @@ hook: question | open: who the stranger in back row was and why they took notes 
 Tue 28 Sep PR 113, Hallowcrest armory. Rowan finds a hidden key and opens an old armory cage with Clara. Inside is unmarked old gear bearing a tower-water-stars crest and a broken name. Rowan recognizes the crest from his mother's ring but does not explain. He asks Eden about the crest; Eden knows nothing. The cage key goes missing from the board.
 
 hook: question | open: whose crest/name was on the gear and who took the key | debts: Rowan owes Clara an answer; key missing | knows: crest matches Rowan mother's ring; Eden knows nothing | first-use: locked armory cage
+
+## Ch 100 - Unslept
+Fri 1 Oct PR 113, Hallowcrest classrooms/guest rooms. Ishani attends classes on the third sleepless night, keeps herself together, and shares a brief first glance with Valerius. She writes a letter home but does not send it. After a knock from a maid, the letter is missing from her desk.
+
+hook: threat | open: who took Ishani's unsent letter | debts: Ishani's private words stolen | knows: Ishani cannot sleep (third night); letter taken | first-use: Ishani guest room desk

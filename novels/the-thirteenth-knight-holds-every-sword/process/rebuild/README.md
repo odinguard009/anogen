@@ -4,7 +4,7 @@
 - Fix/improve the existing project by rebuilding story production from Arc 0.
 - **Arc 0 = Ch1-10**: intro arc. Introduces battle/mana/class-job/gear/Vault Card normal use/weapon types/skills/aura/Tenet/armor/team coordination through a light, reasonable case.
 - **Arc 1 = after Arc 0**: to be re-outlined after Arc 0 is locked.
-- No Vault-case as main case. No lantern plot. No complicated paperwork mystery.
+- No lantern plot. No complicated paperwork mystery.
 - Eden rank: Ladder 88. Squad Nine is a normal mixed squad (not elite).
 - Lancer (lance) is different from spearman/spear.
 

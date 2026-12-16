@@ -3,7 +3,7 @@ Status: DRAFT (local prep 2026-12-16). Chapters 1-10. Purpose: introduce world s
 
 Central theme: a quiet boy learns that ordinary school life still needs him.
 Central question: can Squad Nine solve a small problem without making it bigger than it is?
-Case (light): during Winter Ball prep, training gear/items for Squad Nine go missing or are swapped. It looks like a mistake at first, then turns out to be a small deliberate theft/mix-up by another student. No missing person, no terror, no Vault-case.
+Case (light): during Winter Ball prep, training gear/items for Squad Nine go missing or are swapped. It looks like a mistake at first, then turns out to be a small deliberate theft/mix-up by another student. No missing person, no terror.
 
 ## Cast/setup
 - Squad Nine (normal mixed training squad, role-balanced, not elite): Eden Wren (Ladder 88, lancer), Rowan Tallis (spear/vanguard), Clara Belmont (healer), Piers Lund (ordinary member), two ordinary Year 5 students (names TBD in draft).
@@ -13,7 +13,6 @@ Case (light): during Winter Ball prep, training gear/items for Squad Nine go mis
 ## Rules
 - Keep world bible canon.
 - No lantern plot.
-- No Vault-case.
 - No Sepiroth "danger sense" for paper clues. Eden's hidden power appears only in real danger/combat (minimal in Arc 0).
 - Tenet/Unbind rule (2026-12-16): most have no price; rare price only; grow stronger with use.
 - Introduce systems through action, not lectures.

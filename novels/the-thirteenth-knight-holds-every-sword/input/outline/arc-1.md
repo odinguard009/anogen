@@ -2,7 +2,7 @@
 Status: DEFERRED. Arc 0 (Ch1-10) is the intro arc first. Arc 1 will be re-outlined after Arc 0 is locked. Do not use old Arc 1 rows below as active production plan except as legacy reference.
 
 ## Legacy reference (v8, not active)
-# Arc 1: The Rooftop (rebuild v8, owner direction 2026-12-16: Arc 1 = missing-person case, Winter Ball remains, no lantern, no vault-case, terrorism kept). Night of Sun 1 Nov PR 112 to Mon 1 Feb PR 113. 44 chapters (provisional). Eden 18. Dates: bible/timeline.md (wins). Canon register: rules/world-lock.md section 24. Teaching schedule: bible/systems.md, "Reader primer".
+# Arc 1: The Rooftop (rebuild v8, owner direction 2026-12-16: Arc 1 = missing-person case, Winter Ball remains, no lantern , terrorism kept). Night of Sun 1 Nov PR 112 to Mon 1 Feb PR 113. 44 chapters (provisional). Eden 18. Dates: bible/timeline.md (wins). Canon register: rules/world-lock.md section 24. Teaching schedule: bible/systems.md, "Reader primer".
 
 Central theme: a boy who must stay unseen learns that hiding costs the people who notice him.
 Central question: who is taking Year 5 students, and why does the trail lead toward the Winter Ball?
@@ -10,7 +10,7 @@ Enemy: the Hushborn. The Tailor sits on the Ashen Crowns high council in Norhave
 The Hush regards Eden as unrelated to the Black Reaper and the Thirteenth Vigil. The Hush hunts the Thirteenth, who has killed over two hundred Veils, but does not know the Thirteenth is Eden. Eden's danger is his own secret, and his advantage is that the enemy does not expect him.
 RESOLUTION (ch 44): the Mawgate nest under the Wall camp is closed (its keeper Tharn only a gray shape, never fought) and the camp saved; all three missing students are alive (Piers Lund is found in a sealed cell); the Solmarch cell is broken, Desmond Harrow dead, Ilsabet Rorke spared and gone; Eden is still rank 8 and unseen by the academy; the reader knows he is the Thirteenth (from ch 8); Lysette holds a Witness replay of white light where he stood; Felix holds the relic Thessa and has seen a hood and a black plate, without knowing whose.
 HOOK (into arc 2): dying, Harrow says "The council is watching the Solmarch cell." And Ysolde's file shows the same trick (a stolen face and a copied trail) in three other cities.
-Status (2026-12-16): v8 prep. Lantern removed. Vault-case removed from Arc 1 (Vault Card/Heaven Vault remain normal world mechanics only; no misuse-investigation case in Arc 1). Missing-person case is Phase 1. Winter Ball remains. Terrorism retained (ball attack/shaft charge/atrium seizure remain). Rows are chapter cards in row form.
+Status (2026-12-16): v8 prep legacy. Lantern removed. Winter Ball remains. Rows below are legacy reference only.
 
 ## 1. Arc design (Gate B)
 - **Antagonist goal.** The Tailor (through the council and the Solmarch cell) wants: (1) faces: students whose faces a Veil can wear inside the Winter Rotation camp on the Southern Wall, to open a Mawgate nest for Tharn when the Choir season peaks; (2) the Thirteenth, who has killed over two hundred Veils and is hunted as a stranger, not as Eden; (3) money, copied hands, and quiet access to move people and gear in cities.

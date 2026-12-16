@@ -211,3 +211,6 @@ Factory change: `tools/export.py --upto N` builds chapters 1..N in the novel's o
 ## 2026-12-16 release_upto.py release note
 - The note said "arc 1 in progress" for every partial release. It now says the release is cumulative from chapter 1 and built from the tagged commit, which is true for arc 2 as well. Only the note text changed; the release logic is the same.
 - 2026-12-16 tools/test_tools.py "ctx budget" check: the budget margin was min(500, section+20). With the current memory section (262 chars) that margin is smaller than the PACK NOTE, so the pack can never be cut by dropping only the memory section and the test failed. The margin is now min(120, max(50, section//2)), which passes (checked: margins 100-200 give rc 0 with the note and no memory section; 240 gives rc 4). The check itself (dropping the low-priority memory section) is unchanged.
+
+## 2026-12-16 Handoff to opencode
+AGENTS.md item 7 updated to the arc 3 state; production-handoff.md of the novel got an "Arc 3 handoff" section (state, blocked chapter 94, release routine, gate rules learned). Owner is moving production to another AI (opencode).

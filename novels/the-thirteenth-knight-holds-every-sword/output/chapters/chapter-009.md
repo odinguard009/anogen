@@ -1,143 +1,254 @@
-# Chapter 9: Form 13-B
+# Chapter 9: Cover
 
-The discipline room sat on the second floor of the Committee wing, behind a plain oak door. It had a long table, a window onto the yard, and a row of hard chairs that nobody liked to sit in. This morning the chairs were full. Squad Nine had been ordered to stand in the corner, in a row, with their backs to the cold wall. The squad that held the Ball-security duty was to be seen while the visitor talked.
+> "A team is just people who stop lying at the same time." - squad saying
 
-Eden stood at the end of the row. Felix stood beside him, sighing softly through his nose. Rowan Tallis stood next to Felix with his left arm held a little stiffly against his side. He tapped his pen against his thigh in a steady, quiet rhythm, the way he did when he was pretending to be calm. Clara stood by Rowan. She had not looked at Eden once since the morning, and she had not needed to.
+They gathered in the storage room after class. Not because they wanted to. Because Lysette told them to. The strap kit sat on the table now. Found behind a box in the old shed.
 
-At the head of the table sat the visitor.
+It was wet and dirty, still tagged. Piers looked ready to cry from relief and said, "My enemy." and Clara checked the tag. "It is ours." Felix stood by the wall with his arms crossed. He kept looking at Eden, then looking away.
 
-Her name was Ysolde Lisle. She was the king's secretary, and she had come up the hill in a dark grey coat with a silver clasp at the throat. She had a thin face, a neat dark braid pinned flat at the nape, and steady grey eyes, and she was old enough to be Lysette's mother. Yet she sat as if she had been sitting at tables like this one for twenty years, and she did not fidget or look at the window once. A stack of papers lay in front of her. On top of them lay a small leather log book with a brass corner.
+Rowan paced. Lysette closed the door.
 
-Lysette sat at the side of the table, with the register open and a copied slip beside it. She had not looked up when the visitor came in. She had not looked up at Eden either.
+"One person moved this," she said. "One person lied."
 
-"Supervisor," Ysolde said. Her voice was soft and very precise. "Thank you for your time. I want to ask about the three names in your register, and then about the Ball."
+No one spoke. Eden watched the room. Merrin from another training squad waited near the back with his hands tight together.
 
-"Yes, madam," Lysette said.
+He looked scared. Lysette placed the tag and the strap kit side by side.
 
-"Three students, all on family leave, all dated the second. Do you know where they are?"
+"Facts," she said.
 
-"No, madam. I know the letters came from their families. The registrar filed them."
+Clara spoke first. "The kit went missing before drill. The wrong tag appeared on our rack. The shed side door was open more than once."
 
-"Good." Ysolde's grey eyes moved over Lysette's face, slowly and without any hurry. It was the look of someone hunting for a lie in a sentence, and Eden saw Lysette feel it. Her hand stayed flat on the register. Her face stayed calm.
+She said it like a healer reading symptoms. No drama. Just the order things happened.
 
-Ysolde opened the log book. "This came from the exchange," she said. "It was handed to the police on the river side after a bad night. I have been reading it since the start of the week. There are eleven calls to the school on the hill in that time." She turned a page with one fingertip. "Eleven. Only one is marked answered."
+Eden nodded. "And the strap kit we found on our rack belonged to Squad Seven. That means the gear did not just vanish. It moved."
 
-Lysette's pen stopped moving.
+Rowan frowned. "Moved by who?"
 
-"It was the earlier call in the week," Ysolde said. "The eleventh bell. A call to the girls' house on your hill." She looked up. "Would you know that house, Supervisor?"
+"That's the point," Eden said.
 
-"Yes, madam. It is my house. I took the night roll that night."
+Felix added, "Someone was seen carrying straps in the evening." Merrin swallowed, and rowan turned, and "It was you?" Merrin shook his head fast, and "No. I saw someone. I didn't do it."
 
-"Did you?"
+Lysette looked at him, and "Who?" Merrin's voice came out small. "He told me to keep quiet."
 
-"Yes."
+Eden felt the room tighten, and rowan took a step forward. Clara caught his sleeve. Lysette did not raise her voice.
 
-"And who answered the call?"
+"Name," she said.
 
-Lysette was quiet for a moment. Eden could see her choosing each word, and choosing it carefully, the way a person walks across ice.
+Merrin looked at the floor and said, "Joris, from Squad Seven." Rowan's head snapped up and said, "The broken strap squad?"
 
-"I did," Lysette said. "A woman said she was a mother, and her father was dying. She asked for a girl named Pella Dunmore. I wrote the girl out on the roll and sent her to the gate, because I thought it was a family emergency. The matron was asleep, and I did not wake her." Her voice did not change. "The girl came back before dawn, and she signed the roll in the morning. That is all."
+"The same squad," Felix said.
 
-Ysolde nodded slowly. Her fingertip touched the marked line. "And the girl," she said. "Where is she this morning?"
+Eden looked at the strap kit on the table. Squad Seven had reported missing gear. Squad Nine had found a Squad Seven strap in the wrong place. It had looked like a mess at first. It also looked like a cover.
 
-Nobody in the corner moved. Felix's breathing went very still beside Eden.
+If you lost your own strap kit before inspection, taking a better one and leaving yours behind would buy time. It would make the problem look like confusion instead of theft.
 
-"She has not slept in her bed since the start of the week," Lysette said. "The matron checked the beds at the sixth bell. No one has seen her since that night."
+Not smart. But simple. Lysette opened the sign-out board and set it flat on the table. "Board says Squad Seven checked two strap kits yesterday. One returned. One not."
 
-Eden kept his face still. He thought of a grey cap, folded small inside his coat, and of a girl's shadow that had lain flat across the boards.
+Clara leaned in. "So the missing strap kit was theirs."
 
-"Thank you," Ysolde said. She closed the log very gently and laid her hand on the cover. "Now, the slip."
+"Or they made it look that way," Eden said.
 
-Lysette pushed the copied slip across the wood.
+Merrin flinched. "Joris said he just needed a better one for inspection. He said he would put it back."
 
-Ysolde did not pick it up at once. She looked at it: the cream card, the two names in neat black letters, and the closed loop on the C. Then she lifted it between two fingers and held it to the window, so the light came through the card.
+Rowan made a sharp sound. "After making us look stupid?"
 
-"That is not a hand I know," she said. "But I know a copy when I see one. A good copy. Someone has been practicing this for longer than a week."
+"Rowan," Clara said.
 
-"Yes, madam."
+He shut his mouth, but his face stayed red. Lysette's eyes stayed on Merrin, and "You saw him?" Merrin nodded, and "By the shed. Before evening bell. He had the strap kit under his coat. He told me it was nothing. He said if I talked, people would blame me because I was there."
 
-"Where did it come from?"
+Eden understood that kind of lie. It was small and ugly. It worked best on someone who already felt cornered.
 
-"From the Committee box. The clerk at the exchange office copied it for the record." Lysette paused. "I believe the clerk keeps the originals. The file has only copies."
+Felix tapped the sign-out board with one finger. "The board gives him a time. Merrin gives him a place. The strap kit gives us the thing."
 
-Something moved in Ysolde's face, quick and sharp. Then it was gone. She folded the slip in half and put it in her own pocket, and Lysette did not protest.
+"That is enough," Lysette said.
 
-"You have been busy," Ysolde said. "That is not a compliment."
+She stepped to the door and opened it. "Bring him in."
 
-"No, madam."
+A staff runner left. The room waited. Piers shifted from foot to foot. Clara stood beside the table with her hands folded, calm in the way that made other people settle down. Rowan planted himself near the door like a wall that had learned to breathe through its nose.
 
-Eden kept his eyes on the window. He had been careful all term. He had sat at the back, answered questions only when he had to, and slept only where nobody could see him. Now a king's secretary had read a log that held the names of his own school, and she had not once looked at his face. He did not know whether that was luck or whether she had simply not needed to look yet.
+Eden stayed by the bench and looked at the facts again.
 
-* * *
+A missing strap kit. A wrong tag. A shed door opened at the wrong time. A witness too scared to speak. None of it was big. Together it made a straight line.
 
-The engineer had sat at the far end of the table all morning, quietly, with a roll of paper under one hand. He was a broad, stooped man in a brown coat, and his fingers were stained with lime and chalk. When Ysolde turned her head toward him, he unrolled the paper and laid it flat.
+He liked that kind of problem better than the ones with teeth. You could lay the pieces out. You could check them. You could ask who had the time and who had the reason.
 
-"The drain under the Ball hall," he said. "You asked me to explain the circuit, madam, so I shall, in plain words."
+It was still work. It just did not leave blood on the floor or ash in the grass behind you afterward.
 
-Ysolde nodded.
+The sign-out board gave the time. The strap kit gave the proof. Merrin gave the place. The rest was just people trying not to be blamed.
 
-"The hall has a stone floor, and beneath it runs a drain of stone channels. Each stone has a charge of mana set into it, the way a lamp has oil in its reservoir. The charge keeps the drain quiet and the water moving. A sound stone is only a stone."
+Rowan had done his part by standing where he stood. Clara had kept the room from boiling over. Felix had pulled the lies apart with one lazy line at a time. Even Piers had helped by caring enough to make the missing strap kit matter.
 
-He tapped a red mark on the drawing. "A cracked stone is different. A crack lets the charge leak out in one place. When someone draws on that stone, the leak becomes a blast. It is a local bomb. It does not spread far, but it is enough to lift a dance floor off its beams."
+That was team work, and not fancy. Just useful. Felix leaned close to Eden and spoke under his breath. "You knew it was a swap."
 
-"How many stones are cracked?" Ysolde asked.
+"I knew it was not random," Eden said.
 
-"Four, madam. Since the spring frost. I have checked every other stone, and they are sound."
+Felix looked at him for a moment, the alley memory still behind his eyes. Then he nodded and looked away.
 
-He reached down beside his chair and lifted a canvas bag onto the table. From it he drew a single stone, the size of a loaf, grey and cold. A thin black line ran through its centre, as fine as a hair.
+The door opened. Joris came in with the runner behind him. He was older, broad in the shoulders, and trying too hard to look annoyed instead of worried.
 
-"That one," he said. "Sound on the outside. Not on the inside. You can hold it, madam, if you like. It will not go off in your hand."
+"What is this?" he asked.
 
-Ysolde did not hold it. She looked at the black line for a moment, and then she nodded at the bag, and he put the stone back in it with care.
+Lysette pointed at the table. "That." Joris looked at the strap kit. His face changed before he caught it.
 
-"And the four?"
+"I don't know why that's here," he said.
 
-"Are marked." The engineer rolled the paper up again. "They are not on the maintenance list, because the list is kept in the Committee office, and I have not seen it since the autumn term began."
+Lysette turned the sign-out board so he could see it. "Your name."
 
-Ysolde wrote something short in her notebook. Her pen did not hurry.
+Joris gave a laugh that sounded wrong. "Everyone signs."
 
-The engineer looked up and found Eden in the corner. His gaze rested on the row of students for a moment, then moved on. Eden stayed still. He had seen engineers look at walls before. They always wanted to know what held the weight.
+"You signed for two," Lysette said. "One came back."
 
-Rowan cleared his throat, very softly. His pen tapped twice on his thigh, and then it stopped.
+"I returned both."
 
-"Is it all right to stand here, madam?" he asked, in his most cheerful voice. "Only my arm has gone a bit stiff. Yesterday I carried a heavy frame up a hill, you see, and I am not as young as I was."
+Merrin made a small noise, and joris looked at him. "Don't." The word was sharp. Clara's voice cut in, quiet but firm. "Let him speak." Rowan moved one step, not blocking the room, just making the door less easy to reach.
 
-Ysolde's gaze moved to him, and then to his arm held against his side. "You carried a frame?"
+Eden saw Joris notice it.
 
-"For the lantern, madam. The lantern night." Rowan grinned. "It was very heavy, and I was very brave."
+"Where were you before evening bell?" Lysette asked.
 
-"You are rather good at talking," Ysolde said.
+"In the yard," Joris said.
 
-"I am rather good at many things, madam."
+"With who?"
 
-Felix leaned toward him, just far enough to whisper. "You are going to get us all detention."
+Joris hesitated. "People."
 
-"Only you, Felix," Rowan whispered back. "I am innocent."
+"Names," Lysette said.
 
-Clara made a soft sound through her nose. She did not look at Rowan, but Eden saw her shoulders loosen a little. Rowan's grin eased for one honest breath before it went back to its usual place.
+Joris's eyes moved, and "I don't remember every name." Felix tilted his head, and "Bad alibi." Joris glared at him. "Who asked you?"
 
-Ysolde took a printed form from the stack. It was thick and pale grey, with a black seal in one corner and a number at the top. Eden could read the number from where he stood. Form 13-B.
+"No one," Felix said. "That's why it's useful."
 
-She filled in the top section with a steel pen, in a clear hand. She wrote for a long time. Then she signed the bottom and pressed a small stamp into the wax beside her name. The wax took the mark with a faint click.
+Lysette turned a page on the sign-out board. "The board says you came back alone. The clerk wrote it down."
 
-"Sealed," Ysolde said. "For the files. Things the public is not told."
+Joris's mouth opened, then shut. Eden watched his hands. They had curled into fists and then gone loose again, like he could not decide whether to be angry or afraid.
 
-She looked up at Lysette. "You will keep your register, Supervisor. You will keep your Ball security, and your squad, and your house. You will not speak of the call or of the girl's name outside this room. You will not speak of the drain either, because I have just made it a secret. Is that clear?"
+Eden almost smiled, and he didn't. Lysette waited. The silence did the work. Merrin spoke again, louder this time. "You told me to keep quiet. You said no one would care about a strap kit."
 
-"Yes, madam."
+Joris's jaw tightened. "You little—"
 
-"Good." Ysolde stood. The room stood with her, in a rustle of coats and chairs. "Felix, your hands are shaking again."
+"Stop," Lysette said.
 
-"They are always shaking, madam," Felix said earnestly. "It is my nerves."
+The word landed flat and hard. Joris stopped. Eden looked at him and kept his voice even. "You took Squad Nine's strap kit because yours was worn. You swapped tags so it looked like a rack mistake. Then you hid ours when people started asking."
 
-"Then take better care of them." Ysolde turned toward the door. As she passed the corner, her grey eyes swept over the row of students. They rested for one moment on the end of the line, on the boy standing very still with his coat buttoned to the neck.
+Joris stared at him. "You think you're smart?"
 
-Eden met her gaze and did not blink.
+"I think the board is clear," Eden said.
 
-She did not stop. She went out, and the door closed behind her with a soft, definite sound.
+Clara nodded toward the table. "And the strap kit is ours. The tag is ours, and you had the reason. You had the time."
 
-Lysette stood at the table with her hand on the register. She had told the visitor the truth about the call, and the truth had cost her something. Eden could see it in the stiff set of her shoulders. Then she looked up. Her eyes went past Felix and Rowan and Clara, and came to rest on Eden in the corner. For one moment she seemed to be asking him a question she had no right to ask. They were tired, and they were not stupid, and Eden knew it.
+She did not sound angry. That made it worse for Joris.
 
-"Squad Nine, go," she said quietly. "Walk, do not run."
+Rowan crossed his arms. "And you have a bad face for lying."
 
-The row broke up. Eden picked up his satchel and walked toward the door with the others. He kept his face calm and his feet steady, because a secret stayed a secret only while nobody looked at it twice. Behind him, he heard the wax seal settle on the oak with a small click. Somebody had just filed a page about the drain, and about a girl's name, and about a call that had been answered.
+"Rowan," Clara said.
+
+"It's still true," he muttered.
+
+"Rowan," Clara said again.
+
+"What? It's true."
+
+Joris looked from face to face. The room had no open corner left in it. Lysette at the door, and rowan near the frame. Clara by the table. Felix by the wall. Eden in front of him with the facts.
+
+Team work, Eden thought, and not the kind with swords. Joris's shoulders dropped.
+
+"I was going to put it back," he said.
+
+Merrin sagged where he stood, and lysette did not soften. "When?"
+
+"After inspection," Joris muttered.
+
+"And if it stayed missing?" Lysette asked.
+
+Joris said nothing. That was answer enough. Lysette picked up the returned strap kit and held it out. "You will return it. You will clean it. You will report to equipment duty for two weeks. You will apologize to Squad Nine and to Merrin."
+
+Joris looked like he wanted to argue. Lysette waited. The room waited with her. Even Rowan did not move this time at all.
+
+He swallowed. "Yes." It was not a big punishment. It was enough. The point was clear: do the work, own the mess, and do not make someone else carry it.
+
+Joris nodded once, stiff and unhappy, but he nodded.
+
+"Now," she said.
+
+Joris turned to Squad Nine, and his face was stiff. "Sorry, and for taking it. For the trouble."
+
+Piers blinked. "You made me hate a hook for three days."
+
+Clara elbowed him, and Piers added, "But... thanks for admitting it." Joris looked at Merrin and said, "Sorry for making you lie." Merrin nodded once, quick and miserable.
+
+He looked like he wanted the floor to open and swallow him. Clara's expression softened.
+
+"Next time just tell someone," she said.
+
+Merrin nodded again. This time it looked like he meant it.
+
+Lysette wrote on the sign-out board, clipped her clipboard shut, and closed the book. "Done." She tucked the clipboard under her arm.
+
+The room loosened all at once. Rowan dropped into a chair. "That was annoying."
+
+"It was simple," Clara said.
+
+"Simple is annoying," Rowan said.
+
+Felix pushed off the wall, and "Simple is good. No one died. No one got expelled. We got the strap kit back. I can live with boring."
+
+"That is a low standard," Clara said.
+
+"It is a school standard," Felix said.
+
+Piers hugged the strap kit to his chest. "I forgive everyone."
+
+"You were not the victim," Clara said.
+
+"I was emotionally involved," Piers said.
+
+Eden picked up the returned strap kit and felt the damp leather. It smelled like old shed and bad decisions. But it was real, and it was back where it belonged.
+
+He thought of how easy it had been for the whole thing to turn into blame. One wrong strap. One scared witness. One loud guess from Rowan and they could have pushed the wrong person into a corner.
+
+That was the part he did not like. Fights were simple, and people were messier. Lysette looked at him, and "Good work." Eden nodded. "It was the board."
+
+"And you," she said.
+
+She left before he could answer. Rowan stared after her. "Did she just praise us?"
+
+"She praised Eden," Clara said.
+
+"Same thing," Rowan said.
+
+"It is not," Clara said.
+
+Outside the storage room, the hall was full of normal evening noise. Students laughing, and boots on stone. Someone complaining about homework. The smell of bread came from the dining hall and made Piers walk faster.
+
+Normal was back. Eden liked normal. He liked it more when it stayed put. After the shed, the field, and the remnant, a stolen strap kit felt almost small. Almost. It had still been enough to make people suspect each other.
+
+That was why Lysette had taken it seriously. Small lies made room for bigger ones, and school was full of places to hide them if no one bothered to look.
+
+Rowan stretched his arms over his head. "Case closed. I want food."
+
+"You always want food," Felix said.
+
+"Because food is always right," Rowan said.
+
+Clara took the strap kit from Eden and handed it to Piers. "Put it in the right place."
+
+Piers saluted with it. "Yes, captain."
+
+"I'm not your captain," Clara said.
+
+Felix fell into step beside Eden as they walked. For a while he said nothing.
+
+Then, quietly, "I'm not going to ask." Eden kept his eyes ahead. "Good."
+
+"But I saw it," Felix said.
+
+"I know."
+
+Felix kicked a pebble down the hall. "You're weird."
+
+"Yes," Eden said.
+
+Felix grinned a little, and "Fine. Weird is fine." and Eden felt his shoulders drop. The case was closed. The strap kit was back. The squad was still the squad.
+
+For now, that was enough. Tomorrow there would be drills again, and the rack would need checking, but tonight the case was done.
+

@@ -138,7 +138,7 @@ There were names and times, with a few dark marks.
 
 The ink had run in one corner where rain had touched it. One name was pressed harder than the others, as if the writer had stopped there.
 
-He did not know what any of it meant. He folded the page, put it in his coat, and left the alley before the city could wake up around him. On the main road, a night guard yawned at his post and did not look at him.
+He did not know what any of it meant. He folded the page, put it in his coat, and left the alley before the city could wake up around him. At the alley mouth a boy with a delivery satchel stopped short, eyes wide at the black armor and the long black lance in the stranger's hand. The stranger turned his shoulder, lowered the lance, and passed him without a word. On the main road, a night guard yawned at his post and did not look at him.
 
 Good.
 

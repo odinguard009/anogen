@@ -56,40 +56,7 @@ hook: quiet | open: Arc 1 re-outline pending; Felix holds Eden secret | debts: n
 
 ## Legacy pre-rebuild summaries (Ch4+ retained; not active Arc 0 canon)
 
-## Ch 4 - Yes Slips
-On Wednesday afternoon Squad Nine counts the Lantern Ball yes slips in the Committee room. Felix miscounts on purpose and then calls a counting board from his locker with a card and the seal word, instantly. Clara's yes slip carries her own name in a neat, copied hand that she did not write. Lysette sets it beside Pella's roll-book signature: same hand, same closed loop on the C. Clara says she wrote her slip at home and Rowan delivered it to the box. That night Eden remembers the night supervisor's initials on the duty sheet, and Lysette says two hands in one week point to one copyist.
-
-hook: question | open: who copied Clara's name and Pella's signature; the initials of the exchange night supervisor | debts: opened the copied hand; paid none | knows: Lysette and Eden both suspect one copyist; Squad Nine has seen the copied name | first-use: the locker card call (seal word, instant, only listed people may call)
-
-## Ch 5 - Two Hands
-On Thursday morning Lysette takes Clara's yes slip from the Committee box to the office. The clerk copies it for the file and returns the box slip to Lysette in an envelope. Halvard Strent, the Committee's secretary, signs the receipt kindly. At dusk Lysette touches the clerk's desk and uses her Tenet, the Witness, which replays the room's last minutes: the clerk takes honest yes slips from a grey folder and copies them, keeping the honest ones. The Witness gives Lysette a headache. Her Kindling is a fever at thirteen that woke the gift. At dawn on Friday she asks for a copy, and the clerk asks, "Do you want the original back?"
-
-hook: threat | open: whether the clerk is a Veil or a copyist for one; who is above her | debts: opened the clerk's identity; paid none | knows: Lysette has seen the clerk keep the honest slips; the clerk knows Lysette is watching | first-use: the Witness (ghost-light replay in the air, a headache after) and the Kindling (a fever at thirteen)
-
-## Ch 6 - Last Lamp
-On Friday night at the Solmarch call exchange, the night supervisor, a Veil in a stolen face, uses the voice of Arlo Fenn's dead grandmother to hold the boy at the board. An armored fighter in black plate comes through the board hall door and kills the Veil at the desk with a lance. Arlo finds his own log: eleven calls to Hallowcrest since Monday, and only one answered, the Tuesday call to the girls' house on the hill.
-
-hook: reveal | open: who the armored fighter is; why only the girls' house call was answered | debts: opened the answered mark in Arlo's log; paid none | knows: Arlo has seen a black armored fighter kill a Veil; Arlo knows which call was answered | first-use: the grandmother's voice trick (a Veil copies a dead voice from the line); the lamps dimming as a clock
-
-## Ch 7 - Lantern Night
-On Monday morning in the big hall, the lantern-night draw is rigged: the clerk's wrist tilts the box, and Squad Nine draws Monday. Eden sees the wrist and says nothing. Rowan takes the boat-store key from the tin dish and says he will fetch Clara's frame himself, alone, tonight. In the arms yard, Okoru teaches the reach of a lance (ten steps), a bolt (thirty) and a gun (fifty), and the card call: breath, word, hand. The drill list answers at any time a student may carry; the duty plate answers only on a signed duty. Seraphine of Squad One looks at Eden. Lysette leaves her clipboard on the steps.
-
-hook: threat | open: who rigged the draw; why the lake store is empty on Monday nights | debts: opened the rigged draw; paid none | knows: Eden knows the clerk tilted the box; Rowan has the key | first-use: the battle distances (lance, bolt, gun) and the drill list rule
-
-## Ch 8 - Boat Store
-On Monday night Rowan goes alone to the lake boat-store for Clara's frame. Inside he meets a girl he knows, Pella Dunmore, who is no longer Pella: her face splits and a Veil attacks. Its first blow drives the air out of Rowan, and a shoulder wound follows. Eden, who slipped in by the water door, speaks the seal word of his armor and comes down from the loft. He is the hooded man of Tallow Row, and the reader now learns it. Eden kills the Veil with his lance. Only the cap is left. Rowan walks out, a new brass padlock is fitted on the front door, and Eden escapes by the water door. At dawn Clara looks up at Eden through the chapel window, and Rowan's bandage lies on the path.
-
-hook: reversal | open: who fitted the padlock and why the store was rigged; where Pella's body is (none found) | debts: opened the padlock and the rigged store; paid the Veil in Pella's face | knows: Rowan saw a black-armored fighter and does not know who; Clara knows Rowan was hurt and that Eden was there; the reader knows Eden is the hooded man, the Thirteenth | first-use: the seal word of Eden's armor (**[Umra]**), the lance **[Exa]** and the shield **[Sunward]** called from a drill card
-
-## Ch 9 - Form 13-B
-On Thursday morning Squad Nine stands in the Committee's discipline room while Ysolde Lisle, the king's secretary, reads the exchange log: eleven calls to the school since the start of the week, one marked answered. Lysette admits she took the girls' house call and let Pella out on a false family emergency. Pella has not slept in her bed since that night. Ysolde takes the copied slip, which she calls a good copy, and the engineer shows a cracked drain stone: a local bomb, four cracks since the spring frost and not on the maintenance list. Ysolde files Form 13-B, sealed for the Crown's files, and looks at the boy at the end of the row for one moment.
-
-hook: threat | open: who holds the four cracked stones; where Pella is; what Ysolde saw in Eden | debts: opened the cracked drain and the sealed form; paid Lysette's false call on the record | knows: Ysolde knows about the call, the copied slip and the drain; Lysette knows Ysolde suspects the clerk | first-use: the drain circuit (stone charge, cracked stone as a local bomb) and Form 13-B
-
-## Ch 10 - Chalk Line
-On Friday at dusk, from the Committee window, Lysette watches Valerius hold a thin boy at a chalk line with one spoken sentence. The Tenet costs him breath and a stiff neck. On the stairs Valerius tells her that someone has to stand at the line, and that she will one day write the list. At the Hollen house Lysette types one line on the family typewriter: the e has a crushed dent that matches all three family letters, so one machine wrote them. Her mother, the commissioner of the Crown Police, takes the letters as Crown evidence and forbids Lysette to touch them. A warrant needs a Crown countersignature, and her mother will ask for it in the morning.
-
-hook: question | open: whether the countersignature comes; who wrote the three family letters; what the four cracked stones have to do with the Committee | debts: opened the typewriter match; paid the family letters to the Crown | knows: Lysette and her mother know the three letters were typed on one machine; Valerius knows Lysette watched | first-use: Valerius's Verdict (a spoken ruling holds a person at a line; the cost is breath and a stiff neck) and Lysette's Witness is not used here
+(Old Ch4-Ch10 summaries removed as duplicates of Arc 0 rebuilt summaries above. Legacy Ch11+ retained below.)
 
 ## Ch 11 - Aura Block
 On Monday in the arms yard Valerius asks for Eden as his partner. Okoru teaches the aura block: the blow must beat the aura at the edge of the shield before it can touch the body. Eden loses on purpose, slipping on loose sand, and takes hits on the same shoulder. Felix guesses he lost on purpose and says he will keep quiet. Okoru says "Fine" to several students. After class Eden finds fresh heavy boot marks on the lake path, leading to the boat-store and stopping at the padlock, which someone has oiled.

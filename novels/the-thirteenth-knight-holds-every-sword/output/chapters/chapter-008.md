@@ -180,6 +180,8 @@ Eden kept walking.
 
 "The one in your head," Felix said at once. "He hit it with his head. Never mind."
 
+When Rowan looked away, Felix whispered, "I saw that black armor and lance at the alley mouth. Same movement."
+
 Felix made a face, and "Don't do that." Eden looked at him, and felix's voice dropped. "The black armor. The lance. I didn't see your face then. But I saw the way you moved now."
 
 Eden stopped. The others were far enough ahead. He could lie, and he could say nothing. He chose the second, and felix waited. The wind moved the grass.
@@ -222,9 +224,9 @@ Felix nodded. He looked at the stars.
 
 "But if that thing comes back," Felix said, "I am standing behind you."
 
-"Good," Eden said. "Behind me is the right place."
 
-Felix snorted, and for a moment the normal sound of it made the yard feel like a school yard again.
+
+
 
 Eden looked at him, and felix grinned. "Far behind you." That sounded more honest. Eden looked back at the city.
 

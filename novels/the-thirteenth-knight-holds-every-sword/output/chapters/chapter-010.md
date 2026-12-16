@@ -18,7 +18,7 @@ Felix sat down and yawned. "You love drama."
 
 Eden put his practice lance on the rack and listened to them argue.
 
-It felt normal. That was strange after the last few days. A missing strap kit, and swapped tags. A bad drill. A Veil remnant on the field. A boy lying in a storage room because he was scared of getting blamed.
+It felt normal. That was strange after the last few days. A missing strap kit, and swapped tags. A bad drill. A cut strap in armor practice. A boy lying in a storage room because he was scared of getting blamed.
 
 It had all sounded small when Lysette first brought them to the shed. Then each piece had led to another one.
 
@@ -30,7 +30,7 @@ He could just be a Year 5 student with a practice lance and a place in line.
 
 That was the whole point of Hallowcrest on paper. Learn the work. Learn the rules. Learn how to stand next to other people before someone put real steel in your hands.
 
-Some days that felt boring. After this week, boring sounded good. Eden rolled his shoulder once. The place where the remnant had scraped his practice armor was still a little sore, but the skin was fine. Clara had been right. Light armor had done its job.
+Some days that felt boring. After this week, boring sounded good. Eden rolled his shoulder once. The place where the falling plate had hit him in drill was still a little sore, but the skin was fine. Clara had been right. Light armor had been easier to move in than heavy plate.
 
 He took the practice lance down again when the instructor called them to the floor.
 
@@ -72,7 +72,7 @@ He could feel Felix watching him once in a while. Not all the time. Just enough.
 
 Eden was grateful for that. In the afternoon they went back to the hall for simple pair work.
 
-No remnant. No missing gear. Just wooden weapons and tired arms.
+No cut straps. No missing gear. Just wooden weapons and tired arms.
 
 Rowan and Eden took the center again. Clara called the count. Piers tried to look serious and failed every few minutes.
 
@@ -162,9 +162,11 @@ Piers tore his bread in half. "I still don't trust hooks."
 
 Felix leaned back on his elbows. "Trust is expensive." Eden ate quietly and watched the yard. The storage shed stood across the grass. Its door was shut. The lock hung where it should hang.
 
-No remnant, and no wrong tag. No one running, and just a school yard. Felix followed his look. For a moment neither of them said anything. They both knew what the other was thinking. Not the shed. Not the strap kit.
+No panic, and no wrong tag. No one running, and just a school yard. Felix followed his look.
 
-The field. The remnant had come fast and ugly, and Eden had moved without thinking. Just for a breath, just enough. He had pulled it back, but not before Felix saw.
+"The strap mess is really over?" Felix asked.
+
+"For now," Eden said.
 
 Felix had not told anyone. Eden still did not know what to do with that. Then Felix said, "You're still weird." Eden took another bite of bread. "Eat."
 
@@ -196,8 +198,7 @@ Eden looked at it anyway. Felix noticed.
 
 "I know," Eden said.
 
-And he did know, and the case was closed. The strap kit was back, and joris had cleaned his mess. The remnant was gone.
-
+And he did know, and the case was closed. The strap kit was back, and joris had cleaned his mess. 
 Still, once you saw how fast ordinary could crack, you did not forget it.
 
 That was not fear, and just a habit now. Look, and check. Keep moving. It was the same thing on a rack and in a fight, only with different stakes and different mistakes to pay for.
@@ -230,9 +231,16 @@ He meant it, and the yard was loud. The rack was full. The strap kit was back on
 
 Eden kept his pace with the others and let the noise carry him.
 
-He still had secrets. He still had the memory of the alley, the weight of the lance, and the way Felix had looked at him on the field.
+He still had his own habits to break. Lysette was watching him now, and he knew she meant it.
+
+That was almost funny.
+
+Almost.
+
+If Lysette caught him skipping again, she would drag him down the stairs herself. She had said it once, and she did not sound like someone who forgot things like that at all, not even for a day.
 
 But not today. Today was just drills, bread, and a hook in the right place.
 
 For now, that was enough for Eden. He touched the rack hook once as he passed, just to be sure, then followed the others into the noise and light of the hall.
 
+For now, that was enough.

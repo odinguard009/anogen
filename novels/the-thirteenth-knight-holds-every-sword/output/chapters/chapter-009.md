@@ -220,7 +220,7 @@ She left before he could answer. Rowan stared after her. "Did she just praise us
 
 Outside the storage room, the hall was full of normal evening noise. Students laughing, and boots on stone. Someone complaining about homework. The smell of bread came from the dining hall and made Piers walk faster.
 
-Normal was back. Eden liked normal. He liked it more when it stayed put. After the shed, the field, and the remnant, a stolen strap kit felt almost small. Almost. It had still been enough to make people suspect each other.
+Normal was back. Eden liked normal. He liked it more when it stayed put. After the shed, the cut strap, and the drill-yard scare, a stolen strap kit felt almost small. Almost. It had still been enough to make people suspect each other.
 
 That was why Lysette had taken it seriously. Small lies made room for bigger ones, and school was full of places to hide them if no one bothered to look.
 

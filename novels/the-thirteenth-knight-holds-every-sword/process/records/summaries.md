@@ -5,54 +5,54 @@ Kind: RECORD | Owns: one block per written chapter with tags (written by bk.py) 
 (2026-12-16 rebuild: intro arc, gate-promoted. Old Ch1-3 pre-rebuild summaries removed; old Ch4+ summaries retained below as legacy history, not active Arc 0 canon.)
 
 ## Ch 1 - The Rooftop
-On a Tallow Row alley night, a hooded stranger saves Lysette Hollen from a gray-skinned Veil that imitates a girl; the stranger kills it with a black lance and leaves before city watch arrives. Next morning at Hallowcrest observatory roof, Eden Wren finds Lysette crying after watching Rowan give Clara a Winter Ball invitation. Eden gives her his mother's handkerchief, they trade a few dry lines, and Lysette leaves first; Eden keeps his secret.
+On a Tallow Row alley night, a hooded stranger saves himself and bystanders from a Veil disguised as a pleading girl; the Veil reveals a monstrous gray body and the stranger kills it with black armor and a black lance, then leaves unnamed. Next morning at Hallowcrest observatory roof, Lysette Hollen catches Eden skipping on the roof, scolds him, and warns she will keep watching so he does not skip again.
 
-hook: quiet | open: who the alley stranger was; why Veil appeared near Hallowcrest | debts: opened alley stranger identity (hidden from reader name); paid none | knows: Lysette was saved by a stranger in Tallow Row; Eden met Lysette on roof and gave handkerchief | first-use: Veil (gray skin, wrong smile, gray dust); stranger black lance/armor shown not named
+hook: question | open: who the alley stranger was; can Eden avoid trouble | debts: none | knows: stranger killed Veil in Tallow Row; Lysette is watching Eden's attendance | first-use: Veil (gray flesh, split face, teeth/claws, gray dust); stranger black lance/armor shown not named
 
 ## Ch 2 - Squad Nine
-Eden joins a normal Squad Nine training morning: Rowan Tallis (spear/vanguard), Clara Belmont (healer), Piers Lund, Eden Wren (lancer) and two other Year 5 students drill under mixed roles. Lysette appears as Discipline Committee supervisor, not regular squad member. The chapter establishes squad rhythm, weapon roles, and low-stakes school life.
+Eden goes through morning routine and mana-orb reading. Okoru assigns Squad Nine (Rowan rank 12, Clara rank 48, Piers, Eden rank 88, Mira, Tomas). Lysette supervises as top-ten student. The squad finds a strap kit missing.
 
-hook: quiet | open: Eden keeps low profile | debts: none | knows: Squad Nine roster/roles established | first-use: class/job roles; lance vs spear drill rhythm
+hook: question | open: missing strap kit | debts: opened missing strap kit case | knows: Squad Nine roster/roles established; strap kit missing | first-use: mana orb; class/job/rank reading
 
 ## Ch 3 - Missing Kit
-During routine prep, Squad Nine finds a strap kit missing and a wrong tag/gear in the wrong place. The issue is treated as a small practical problem, not danger. Eden notices details while the squad checks racks and storage.
+Squad Nine tries to call the missing strap kit by Vault Card and checks storage. No sign-out and an empty clean slot point to deliberate removal.
 
-hook: question | open: who moved/misplaced gear | debts: opened missing strap kit case | knows: Squad Nine strap kit missing; wrong tag appeared | first-use: Vault/gear handling routine; equipment tags
+hook: question | open: who moved kit | debts: advanced missing-kit case | knows: Vault Card works; strap kit slot empty; no sign-out | first-use: normal Vault Card use
 
 ## Ch 4 - Long and Short
-Weapon drill contrasts lance and spear use. Squad Nine compares reach/role and discovers another wrong gear placement, deepening the strap-kit case. No culprit yet.
+Weapon drill contrasts lance and spear roles. Wrong gear/strap mismatch causes trouble and deepens the case.
 
-hook: question | open: gear swap pattern | debts: advanced missing-kit case | knows: wrong gear/strap appears in wrong place | first-use: lancer vs spearman role distinction
+hook: question | open: gear swap pattern | debts: advanced missing-kit case | knows: wrong gear in wrong place | first-use: lancer vs spearman role distinction
 
 ## Ch 5 - Bad Drill
-A drill goes wrong from bad setup and Piers gets a small scrape; Clara treats it with healer kit. The squad reviews access/timing and suspects the gear issue was deliberate, not accident.
+Bad setup during drill causes a small injury; Piers is scraped and Clara treats him. Timing/access clues suggest the problem was not an accident.
 
-hook: question | open: who had early access | debts: advanced case timing clue | knows: injury minor; early access likely | first-use: basic skill roles; healer treatment in drill
+hook: question | open: who had early access | debts: advanced case timing clue | knows: injury minor; early access likely | first-use: healer treatment in drill
 
 ## Ch 6 - Line Held
-Sparring day shows aura as mana shield and the fatigue cost of holding it. Eden controls himself to avoid standing out. After spar, swapped gear/tag evidence is confirmed.
+Sparring shows aura control and mana fatigue. Eden holds back to avoid standing out. Swapped gear/tag evidence is confirmed after spar.
 
 hook: question | open: who swapped tags | debts: advanced case evidence | knows: aura costs mana; swap confirmed | first-use: aura/mana fatigue in spar
 
 ## Ch 7 - One Word
-A blame argument nearly turns ugly; Lysette uses her Tenet (rare inner power) to settle the room. Tenet is shown as stronger with use and no price for her. A witness note points to someone older near storage with straps.
+A blame argument nearly turns ugly; Lysette uses calm authority/Tenet pressure lightly to stop it. A witness points toward an older student near storage.
 
-hook: question | open: identity of older student near storage | debts: advanced witness clue | knows: Lysette has Tenet; witness saw older student near storage | first-use: Tenet (Lysette), witness-note procedure
+hook: question | open: identity of older student near storage | debts: advanced witness clue | knows: Lysette can settle room; witness saw older student | first-use: Tenet shown lightly
 
 ## Ch 8 - Light and Plate
-Field drill near storage turns dangerous when a small Veil remnant appears. Eden fights with lance and light practice armor; Felix recognizes Eden's movement as the alley stranger from Ch1. Afterward Squad Nine/Lysette find tracks and gear-tag evidence near storage crate.
+Armor/field-gear drill turns dangerous when a sabotaged strap fails on Piers's heavy plate. Eden and Rowan catch the plate before worse injury. Lysette secures cut strap and hidden bundle near shed.
 
-hook: turn | open: will Felix expose Eden; who left gear trail | debts: paid alley-stranger identity reveal to Felix (private); advanced case evidence | knows: Felix knows Eden was alley stranger; remnant appeared near storage; mud track/gear tag found | first-use: light practice armor in field; Veil remnant
+hook: turn | open: who sabotaged strap | debts: advanced case evidence | knows: cut strap and hidden bundle found; sabotage was deliberate | first-use: armor vs field gear lesson
 
 ## Ch 9 - Cover
-In storage room confrontation, Squad Nine and Lysette compare sign-out board, witness account, and returned strap kit. Joris (Squad Seven) admits swapping/taking strap kit to cover his own inspection problem. Lysette assigns fair consequence; case closes.
+In storage room confrontation, Squad Nine and Lysette compare sign-out board, witness account, and returned strap kit. Joris (Squad Seven) admits taking/swapping strap kit to cover his own inspection problem. Lysette assigns fair consequence; case closes.
 
-hook: quiet | open: Eden/Felix secret remains | debts: paid missing strap kit case | knows: Joris responsible; strap kit returned; Lysette handled by procedure | first-use: sign-out board/alibi check in case resolution
+hook: reveal | open: Eden still watched by Lysette | debts: paid missing strap kit case | knows: Joris responsible; strap kit returned; Lysette handled by procedure | first-use: sign-out board/alibi check in case resolution
 
 ## Ch 10 - Normal Morning
-Routine returns: drills, rack order, and normal school noise. Eden keeps low profile while Felix quietly keeps the secret. Arc 0 closes on ordinary calm with a small hidden-thread tension.
+Routine returns: drills, rack order, and normal school noise. Eden keeps low profile while Lysette keeps watching him. Arc 0 closes on ordinary calm.
 
-hook: quiet | open: Arc 1 re-outline pending; Felix holds Eden secret | debts: none | knows: squad routine restored; case closed | first-use: routine payoff/arc close
+hook: quiet | open: Arc 1 re-outline pending; Lysette keeps watching Eden | debts: none | knows: squad routine restored; case closed | first-use: routine payoff/arc close
 
 ## Legacy pre-rebuild summaries (Ch4+ retained; not active Arc 0 canon)
 

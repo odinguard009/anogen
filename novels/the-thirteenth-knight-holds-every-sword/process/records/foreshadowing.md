@@ -2,7 +2,7 @@
 Kind: LEDGER | Owns: seeds planted in chapters, their payoff plan and status | Not here: the threads of the plot -> threads.md; secrets and reveal arcs -> input/outline/reveals.md
 
 ## Arc 0 rebuild status (2026-12-16)
-- Arc 0 (Ch1-10) rebuilt and locked. Keep Felix-knows-Eden-secret as quiet carry-forward hook; no lantern/terror/missing-person Arc 0 plot.
+- Arc 0 (Ch1-10) rebuilt and locked. No Veil-inside-school incident, no secret reveal to Felix. Carry forward: Eden low profile, Lysette watching.
 - Older entries below may belong to legacy pre-rebuild arc line.
 
 

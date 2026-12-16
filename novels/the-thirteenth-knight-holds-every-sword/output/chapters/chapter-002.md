@@ -46,9 +46,17 @@ Eden moved. Felix, his friend, waited just past the door with a rifle case on hi
 
 Felix looked disappointed. "That would have been more interesting."
 
-They walked into the training hall where Squad Nine had been told to gather. The hall smelled of oil and old wood. Practice dummies stood along one wall and weapon racks lined the other.
+They walked into the training hall where the Squad Nine list was posted. The hall smelled of oil and old wood. Practice dummies stood along one wall and weapon racks lined the other.
 
-Squad Nine was not an elite squad. It was a normal mixed training squad, built for balance rather than fame.
+Okoru, the one-armed training instructor, stood by the board with a chalk stub in his hand.
+
+"Squad Nine," he said.
+
+Names followed.
+
+"Rowan Tallis, rank twelve. Clara Belmont, rank forty-eight. Piers. Eden. Mira. Tomas."
+
+No one cheered. It was a normal mixed training squad, built for balance rather than fame.
 
 Rowan, a loud spear student, stood at the front with a practice spear and badly tied hair. Clara, a healer student, sat on a bench beside a kit and checked bandage rolls with careful fingers. Piers, another squadmate, leaned against the wall eating a bun he was not supposed to have.
 
@@ -72,7 +80,11 @@ It was an ordinary squad on an ordinary morning. Eden liked that. A woman in a c
 
 Lysette, the committee student from the roof morning. She looked as neat as she had on the roof, hair tied back and face calm. Only her eyes paused on Eden for half a breath.
 
-He looked away first. Lysette stopped in front of the group. "Squad Nine," she said. "Attendance check."
+He looked away first.
+
+Lysette Hollen stopped in front of the group. She was the only top-ten student in their year assigned to watch Squad Nine, which made her the supervisor whether Rowan liked it or not.
+
+"Squad Nine," she said. "Attendance check."
 
 Her voice was short and clear. Rowan straightened. Clara closed her kit. Felix stopped talking, which was rare.
 
@@ -228,13 +240,11 @@ Lysette wrote that down.
 
 They shook their heads. Felix said, "I borrowed Jory's patience once. It was not on the shelf."
 
-Lysette did not look at him. The girl muttered, "Please stop talking." Lysette closed the clipboard. "Do not touch the other boxes. I will ask the storage clerk."
+Lysette did not look at him. Hanna, the shield carrier, muttered, "Please stop talking." Lysette closed the clipboard. "Do not touch the other boxes. I will ask the storage clerk."
 
 Rowan gave a quick salute. "Thank you, supervisor."
 
-"I am not your supervisor," Lysette said.
-
-Rowan blinked. "You are supervising right now."
+Lysette gave him a flat look. "Then listen like it matters."
 
 Lysette gave him a look that could have ended a war, and Rowan nodded. "Right. No."
 

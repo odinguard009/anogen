@@ -1,55 +1,55 @@
 # Chapter 1 logic card (Arc 0 / A0-01)
-Title: The Rooftop (setting kept, feel improved)
+Title: The Rooftop
 
-## Scene 1 (night, alley)
-- Terms: Veil (monster wearing a human face); mana lamp (street light powered by mana).
-- Risk: stranger dies or reveals hidden power.
-- Purpose: hook by action + establish Eden's hidden danger.
-- POV: close third (stranger, identity hidden; no name on page).
-- Camera: close on Eden, low alley angles, lamp edge.
-- Want: the stranger wants to pass by unnoticed; then wants the Veil dead before it kills.
-- Why now: he takes a shortcut through Tallow Row after leaving market late.
-- Location and time: Tallow Row back alley, lower Solmarch, rainy night.
-- Map: alley mouth with mana lamp, crates, closed pawnshop, blind wall, wet stone.
+## Scene 1 (alley)
+- Purpose: open with danger and show stranger's hidden combat ability without naming him.
+- POV: stranger (close third).
+- Camera: close, alley.
+- Want: stranger wants to pass through alley unnoticed.
+- Why now: he is returning late from lower city market.
+- Location and time: Tallow Row alley, Sat 31 Oct PR 112, night.
+- Map: alley mouth lamp, crates, pawnshop door, wet stone.
 - Present:
-  - stranger because he took a late shortcut, without: no one would intervene in the alley
-  - three men because they corner the girl, without: the stranger would keep walking past
-  - Veil because it is hunting in human shape, without: the night would stay only a robbery
-- Machine: warning -> Veil reveal -> close fight -> armor/lance turn -> kill -> take paper -> leave.
-- Chain: hears voices -> sees cornered girl -> warns men -> girl reveals as Veil -> men flee -> Eden fights -> forced to use armor/lance -> kills Veil -> finds paper -> leaves.
-- Dialogue: short warnings and one line from robber; mostly action.
-- Conflict: men corner a girl -> girl is a Veil -> Eden forced to fight.
-- Beats: warning ignored; Veil reveal (late smile/shadow/tear); close fight; The stranger uses black armor/lance only when forced; Veil killed; he takes folded paper; leaves.
-- Teaches: basic battle (distance/move/strike/retreat), lance in hand, armor appears as protection.
+  - Stranger because he is passing through, without: no one stops the Veil
+  - Three thugs because they corner the bait, without: the Veil has no prey cover and no reason to lure the stranger
+  - Veil disguised as girl because it hunts, without: the alley encounter has no hidden danger to reveal
+- Machine: plea -> stranger warns -> Veil reveals -> fight -> Veil killed -> stranger leaves.
+- Chain: stranger sees thugs -> girl begs for help -> stranger says dangerous one is her -> girl laughs and transforms -> fight -> stranger kills Veil and leaves.
+- Dialogue: short pleas/threats; stranger gives one warning line.
+- Conflict: Veil attacks; stranger must survive without exposing identity.
+- Beats: bait plea; reveal; monster description; armor/lance appear; close fight; Veil turns to gray dust.
+- Teaches: basic battle flow, lance handling, armor protection.
 - Props:
-  - mana lamp because edge light shows danger, without: the alley would be blind
-  - folded paper because clue drives next thread, without: no mystery thread remains
-- Close: alley quiet again; stranger pockets paper and returns to normal streets unseen.
-- End: The stranger escapes unseen, paper in pocket.
+  - lance because it is the stranger's weapon, without: the stranger cannot kill the Veil at reach
+  - black armor because it protects him, without: the Veil's claws would tear him open
+- Terms: Veil (monster that mimics people).
+- Risk: stranger dies or is exposed.
+- Close: Veil turns to gray dust.
+- End: stranger leaves before guard notices.
+- Hook: morning aftermath at school.
 
-## Scene 2 (morning, roof)
-- Terms: Hallowcrest (knight academy above Solmarch); Discipline Committee (student rule office).
-- Risk: awkward encounter exposes stranger's face/habit.
-- Purpose: human intro stranger-Lysette (identity still hidden).
-- POV: close third (stranger, unnamed).
-- Camera: close, quiet rooftop morning.
-- Want: the stranger wants quiet; Lysette wants to not be seen crying.
-- Why now: morning before class after the alley night.
-- Location and time: Hallowcrest observatory roof garden, morning.
-- Map: broken telescope, grass, low wall, herb bed, stair door.
+## Scene 2 (observatory roof)
+- Purpose: establish Eden's school cover and Lysette's watchful supervisor role.
+- POV: Eden close third.
+- Camera: close, roof.
+- Want: Eden wants to keep skipping/resting unnoticed.
+- Why now: morning after alley night, before class bell.
+- Location and time: Hallowcrest observatory roof, Sun 1 Nov PR 112, morning.
+- Map: stone roof, herb boxes, stair door, yard below.
 - Present:
-  - stranger because he sleeps there, without: Lysette would cry alone unseen
-  - Lysette because she came alone to cry, without: the stranger would stay only a fighter
-- Machine: stranger wakes -> hears Lysette -> offers handkerchief -> short exchange -> bell -> Lysette leaves without getting his name.
-- Chain: stranger wakes on roof -> hears controlled breathing -> sees Lysette crying -> offers handkerchief -> brief exchange -> bell rings -> Lysette leaves before learning his name.
-- Dialogue: short, defensive Lysette lines; stranger brief.
-- Conflict: awkward encounter; Lysette embarrassed and sharp.
-- Beats: stranger wakes under coat; hears crying; chooses to sit up; offers mother's handkerchief; short dry exchange about Winter Ball invitation; bell rings; Lysette leaves before he gives a name.
-- Dialogue rule: Lysette speaks short/defensive; no long explanations. Narrator carries context.
-- Teaches: none (character/world tone).
+  - Eden because he sleeps on roof, without: the school morning has no hidden rule-breaker to pressure
+  - Lysette because Discipline Committee catches him, without: Eden keeps skipping with no one forcing him back
+- Machine: Lysette finds Eden -> scolds him -> orders him to class -> warns she will keep checking.
+- Chain: Lysette catches Eden skipping -> argument in short lines -> Lysette says she will watch him -> Eden goes to class.
+- Dialogue: short, dry, natural.
+- Conflict: Eden wants to hide; Lysette enforces rules.
+- Beats: roof routine; skipping/scolding; Lysette promises to watch him; Eden returns to normal.
+- Teaches: school rules/discipline pressure.
 - Props:
-  - handkerchief because it opens contact, without: the stranger would have no reason to speak
-  - herb bed because roof feels lived-in, without: the roof would feel like any random roof
-  - broken telescope because roof hides sleeper, without: the stranger would have no place to sleep
-- Close: Lysette leaves without his name; stranger keeps paper and goes to class with calm face.
-- End: stranger goes to class with folded paper still in pocket. Quiet unease.
+  - herb boxes because they show Eden's roof habit, without: the roof loses its lived-in hiding place
+  - stair door because it frames Lysette's arrival, without: Lysette has no clear way to catch Eden
+- Terms: Discipline Committee (school rule enforcers).
+- Risk: Eden gets reported and loses low profile.
+- Close: Eden agrees to go to class.
+- End: Eden goes down to class.
+- Hook: Lysette will keep watching him.

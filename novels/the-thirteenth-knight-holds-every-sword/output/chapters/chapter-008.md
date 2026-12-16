@@ -1,123 +1,244 @@
-# Chapter 8: Boat Store
+# Chapter 8: Light and Plate
 
-The boat-store stood at the end of the lake path, a long low shed of black timber with a water door at the back and a loft under the roof. Rowan Tallis had walked there a hundred times in his life, always in daylight, always with a crowd. Tonight the path was empty. The lamp in his hand made a small yellow circle on the wet stones, and beyond the circle the lake was a dark sheet with no shape to it.
+> "Good armor does not make you brave. It gives bravery time." - field drill note
 
-He stopped at the door and listened. Water lapped against the piles under the shed. Somewhere behind him a bird made a short hard noise and then went quiet.
+The outer drill ground sat behind the storage sheds, where grass met packed dirt. Eden arrived with Squad Nine under a pale morning sky. The air smelled like wet grass and iron.
 
-Rowan fitted the key in the lock. It turned easily, and the door swung in on a smell of tar, cold wood and old rope. He lifted his lamp and stepped inside.
+Field drill day, and clara carried the healer kit. Rowan carried his spear, and felix had his practice rifle. Eden held the practice lance.
 
-The store was bigger inside than it looked from the path. Boats hung in racks along both walls, their hulls upside down like sleeping animals. Oars leaned in bundles against the posts. At the far end, under the loft ladder, the frame crates were stacked three high, each one stencilled with a number in faded paint. He found the crate for Squad Nine without trouble, because Clara had told him the number a hundred times.
+The two other squadmates checked their straps and complained about the cold. Lysette stood near the shed with a clipboard and a hard face.
 
-"Right," he said to the empty shed. "Frames, paper, wire on the left. Easy."
+"Stay in line," she said. "No wandering."
 
-He set the lamp on a bench and reached for the top crate. Clara would be waiting in the chapel study room, pretending she was not worried. He wanted to bring her the frame himself, with the wire fixed on the left side the way she liked it.
+Rowan saluted. "Yes, supervisor."
 
-A voice spoke behind him, soft and polite.
+"I am not your supervisor."
 
-"Rowan? Is that you?"
+"Yes."
 
-He turned round, and his heart gave a jump of pure relief. It was a girl, standing in the shadow between two boat racks. She had short fair hair under a wool cap, and a grey school coat buttoned to the neck. She looked cold, and a bit lost, and very young. Rowan knew her face. She was Pella Dunmore, a quiet Year 4 girl who sat alone in the library and never said much.
+The instructor told them to run movement in light gear first. Eden wore light practice armor, a plate over his coat. It was easier to move in than full plate. Full plate gave better cover but took more strength and slowed the body.
 
-"Pella," he said. "What are you doing out here? It is freezing."
+That was the lesson, and protection had weight. They moved through the drill, and step. Guard. Turn. The shield carrier took the front. Rowan held the line. Eden kept the point ready.
 
-She smiled. The smile came one beat late, and it did not quite reach her eyes.
+Clara stayed back with the kit, watching feet and hands the way she always did.
 
-Rowan saw the lamp light on the boards behind her. Her shadow lay across the planks, long and thin. When she took one step toward him, the shadow stayed where it was.
+For a while it was only drill. Then Felix stopped, and he did not joke. He did not call out. He just went still, eyes on the mud track by the shed.
 
-Cold ran down his back like water.
+Eden saw it too. At the edge of the grass, near the storage shed, something moved low behind a crate.
 
-"Pella," Rowan said again, more quietly. He picked up the lamp and held it high. "Pella, what is wrong with your face?"
+Not a student, and a thin shape crawled out. Its face looked wrong. A Veil remnant, a small leftover monster. Small, and fast, and ugly, and the instructor shouted. "Back!" Students stumbled. The remnant rushed low and fast, claws scraping stone as students shouted and fell back.
 
-"Nothing is wrong with it, Rowan," she said pleasantly. "Look."
+Rowan stepped forward on instinct with his practice spear up.
 
-Her face split.
+"No," Eden said.
 
-It did not crack like glass. It parted at the jaw, a neat grey seam, and something underneath pushed out through it. The girl's cap fell off onto the boards. Rowan dropped the lamp. It hit the floor and went out, and the store went black except for the thin grey light from the lake door.
+Too late. The thing jumped, small enough to miss in a crowd and quick enough to hurt someone before they understood it. Eden moved before he let himself think about the watching eyes. He stepped in, set his back foot, and brought the practice lance across the line of the jump.
 
-The thing in the dark laughed in Pella's voice. "Oh, Rowan. You were always so kind."
+The wooden shaft hit the remnant in the side and knocked it off course. It rolled, hit the grass, and came up again at once.
 
-Rowan did not wait. He grabbed the carrying pole from the rack beside him, a long ash shaft with iron hooks at its end. He swung it round in both hands.
+Eden kept the lance point between it and Rowan. His mana tightened around him in a thin aura, more habit than decision. The pressure sat over his arms and chest, light but real.
 
-The thing was already moving.
+The remnant darted left. Eden shifted with it, one short step, then another. He kept the point low and followed the movement with his shoulders, not just his arms.
 
-It came across the boards faster than a girl could ever run. Its claw swept down toward his head. Rowan threw up the carrying pole, and the claw struck the wood with a crack. Splinters flew into his face. He stumbled back a step, and then the second blow hit him in the shoulder, hard.
+It feinted back toward Rowan. Eden cut the line off and forced it away with the shaft. The remnant hissed, scraped across the dirt, and came in again.
 
-Pain went through him like a hot wire. His breath went out in one rush, all of it, and he could not get any back.
+He did not swing wide.
 
-He tried to say the seal word for his shield. The sound would not come out of his throat. His chest was empty, and his mouth opened and closed on nothing.
+It lunged at his knee. Eden dropped the point, caught the remnant's shoulder, and shoved it back into the dirt. The impact ran up his arms. He kept his feet anyway, let the line carry through, and turned the shaft before the thing could climb it.
 
-"Oh, you cannot call, can you?" The thing grinned with Pella's mouth. "No breath, no word. Your friend Okoru taught you that, didn't he?"
+The remnant slashed back. Eden blocked the claws with the shaft, shoved hard, and kicked dirt into its face. It flinched. He stabbed low, missed by a hand, then slashed again and pulled the point back before it could catch the wood.
 
-Rowan swung the pole again. He swung it low, at the thing's knees, and it jumped over the blow easily and landed on the crates. The crate splintered under its weight. Frame sticks flew across the floor in a clatter.
+The remnant clawed at the shaft and scraped up toward his arm. The light practice armor took the hit with a harsh sound. Eden felt the blow through the plate, dull and sharp at once, but the metal held.
 
-Blood ran warm down Rowan's arm, under his coat. He could feel it soaking into his shirt.
+"Get back!" the instructor shouted.
 
-He got one good breath. It was small and ragged, but it was enough. He filled his lungs and shouted, as loud as he could, the seal word of his shield.
+Eden did not get back.
 
-Nothing happened, and he tried again, and his voice cracked on the second syllable. The thing crouched on the crates above him, its claws spread wide, its face a seam of grey, and it began to laugh again. Then its claw came down toward his head.
+He slid his grip lower, pulled the lance free, and struck the remnant across the jaw as it sprang again. The blow snapped its head aside and threw gray spit into the air.
 
-* * *
+The remnant hit the ground, rolled, and came up on all fours. It rushed him again, faster this time, straight for his ribs. Eden braced, caught the charge on the shaft, and shoved the remnant sideways before it could sink its claws in.
 
-Eden had come along the lake path ten minutes behind Rowan, in the dark, with his coat buttoned to the throat. He had not told anyone where he was going. He had slipped in through the water door at the back of the shed while Rowan was still at the front, and he had climbed the loft ladder without a sound. From the rafters where the old nets hung he could see the whole floor. Outside, a bell rang eleven times over the town.
+Eden met it with his feet set and the lance angled down. He took the first hit on the shaft, felt the wood shudder, and twisted to keep the claws off his neck. The remnant's weight slammed into him. His boots slid in the grass.
 
-He had heard Rowan's key in the lock below. He had heard the girl's voice, soft and polite, and he had seen her shadow lie still across the boards. He had seen the lamp drop and go out, and he had seen Rowan's shoulder go down under the claw.
+He planted his heel, bent his knees, and held the line. The aura flared thin over his forearms as he shoved back. For a moment it was just strength against weight, wood against claw.
 
-Eden's hand closed on the rope of the loft hatch. He thought about the rule he had made for himself on the first night of the school year: stay unseen, and let the school's law do its work. He thought about the duty sheet in the tip box, and about the night supervisor's initials, and about a girl's shadow that lay still when she moved.
+The remnant snapped at his shoulder. He turned the plate into the bite, felt the practice armor take it, and used the opening to ram the shaft up under its chin.
 
-He thought, too, about the alley on Tallow Row, and the grey dust settling under the lamp. Eden was the hooded man of that alley. He was the Thirteenth, and no one in this shed knew it.
+He drove his shoulder forward, pushed the thing off the line, and spun the point back in hard.
 
-The rule was worth nothing now. Rowan was on the floor, and the thing was standing over him.
+The remnant snapped at his wrist. Eden yanked his hand back and let the shaft take the bite instead of flesh. Wood chipped under the teeth.
 
-Eden said the seal word of his own armor under his breath, very quietly.
+He answered with a short thrust to the face. The point struck and drove the remnant back a step. It shrieked and circled him again, low to the grass, looking for another opening.
 
-"**[Umra]**."
+Eden turned with it. His boots slipped once on the torn turf, and he had to catch himself with a quick step. He kept the lance tip moving, small controlled cuts that kept the remnant from getting inside his reach.
 
-The plates came up out of his own shadow. They closed over him in one hard sound, from his boots to the crown of his helm. The armor settled on him first as weight: black Zerphinia plate, thorned at the arms and legs. It was barbed over both shoulders and ribbed across the chest like a shut hand. Two horns swept back from the helm and touched the edge of his sight. The visor was a narrow slit with a single white thread across it. The long cloak fell cold down his back, its torn edge fraying into shadow. A thin gold line ran along every seam, and in the dark loft it was the only light.
+The remnant jumped again. Eden knocked it aside with the middle of the shaft, then drove the butt into its chest and pushed it down.
 
-The aura came with it. The air around him went still and cold, and the nets above him stiffened with frost. The last lamp-glow from the lake door shrank, as if the dark had drawn it in. His own shadow stretched across the rafters, long and black and perfectly still. The cold bit into his fingers and wrists. He knew the Chill would stay in the bones of his hands for days.
+It clawed up at his leg. He stepped back, stamped the claw into the dirt, and cut down hard with the lance point and struck.
 
-He dropped from the loft and landed on the crates. The wood creaked under his weight, and the thing turned its head.
+The blade bit stone. Sparks jumped. The remnant twisted away and raked at his calf. Eden pulled his leg back, swung the shaft low, and swept the thing off balance.
 
-"Oh," it said, in Pella's voice. "Oh, look. Another knight."
+The remnant thrashed under the blow. Eden pressed the shaft down, pinned its shoulder, and felt it scrape against the wood. He leaned his weight in and kept the point close.
 
-Eden did not answer. He drew **[Exa]** from the shadow at his side, a black lance with a grey iron ring at its middle. The thing laughed and sprang, and its right claw swung at his visor.
+Rowan shouted his name. Eden did not look. He watched the shoulders and the next jump, then shifted his feet for the last strike.
 
-Eden tapped the ring. **[Exa]**'s wings opened, two tall black plates with a faint gold grain, and swung together in front of him. The claw struck the near wing with a shriek of metal and skidded off. One more tap closed **[Exa]**'s wings back into the lance. With the wings shut, Eden thrust the point up under the thing's jaw. It struck hard enough to lift the grey seam into the air.
+It came anyway. He stepped inside its reach, too close for a clean spear drill and too close for anyone else to help. The aura around him tightened for one breath when he forced mana into the move. He drove the butt of the lance into the ground, pivoted, and put the point through the remnant's chest as it leapt.
 
-The thing fell backward off the crates and landed on its feet. Its shadow slid across the planks behind it, a moment late.
+The point hit. The shaft shuddered. Eden held it there until the thing stopped moving.
 
-Rowan had got to his knees by the door. Blood ran down his left arm in a dark stream. He drew one slow breath, and this time the word came out clear, the seal word of his drill list. The card in his coat went warm against his ribs. A broad shield with a gold sun sealed under its glass slid out of the dark and into his good hand. **[Sunward]**, it was called, and it was his.
+The remnant broke apart into gray dust. Silence hit the yard. Students stared. Felix stared hardest because he had seen the movement. The speed of it. For one breath, when Eden forced mana into the strike, a dark edge had flickered over the practice armor.
 
-He raised **[Sunward]** and set his feet. The thing came off the crates at him and struck the glass, and the sun under it rang like a bell. Rowan held. He did not let the shield drop, even when his shoulder begged him to. He stared up at the black armor, and the shape of the helm, and the lance. His mouth was open. He did not say anything.
+Not full, and not clear. Enough. Eden stepped back and let the aura fade. His breathing was too controlled.
 
-"Get out," Eden said through the helm. His voice came out flat and steady, and it was not his own voice at all, but a deeper one, cold as the lake. "Walk to the door. Do not run."
+Rowan breathed hard. "What was that?"
 
-Rowan stood up and walked. Eden heard his boots on the wet stones, uneven and slow, all the way to the path. He was shaking, and he kept one hand clamped to his shoulder, and he did not look back. The door swung wide. The lake light fell across his back, and then he was gone.
+"A remnant," the instructor said, though he was looking at Eden now.
 
-The thing crouched on the boards and began to climb the racks. It went up the boat hulls like a spider, fast, its claws finding every seam. Eden did not chase it. He stood still in the middle of the floor, with **[Exa]**'s wings shut and the point low, and waited for it to come down.
+Felix looked at Eden, and Eden met his eyes. No words. Felix's mouth opened, then closed.
 
-It dropped from the boat above him, both claws out, aimed at his head and shoulders.
+Lysette said, "Medic check."
 
-Eden stepped under it, so that the claws passed on either side of his helm. He drove the point of the lance up between them into the thing's chest. The thing screamed in Pella's voice. Its left claw tore down his right shoulder plate, and sparks flew off the black plate. Its right claw scraped down the side of his helm, and the Chill bit deeper into his hands.
+"Are you hit?" she asked.
 
-He held the lance steady and did not let go.
+"No," Eden said.
 
-The grey seam split wider. The thing's face came apart in slow soft sheets, like wet paper peeling, and the screaming dropped to a whisper and then to nothing. Grey dust poured down the lance and onto his gauntlets. It drifted down across the boards and settled into a heap at his feet.
+The drill ground was a mess of footprints. Lysette looked at the storage shed. Felix followed her gaze. There, by the storage crate, was a gear tag in the dirt beside a mud track.
 
-The cap lay on top of the heap. Only the cap was left, and the shape of Pella Dunmore had gone into the grey like smoke into a window.
+Felix picked it up carefully.
 
-Eden pulled the lance free. He stared down at the cap for a while. Then he lifted it on the tip of his gauntlet and held it there until the armor sank away. In one long breath the black plates went back into his shadow. The gold lines went out one after another, and the cold went with them. The frost on the nets began to drip. Only his own coat was left. He put the cap into his pocket, because someone should be able to tell her mother where it had been found.
+"Squad Nine," he said.
 
-Then, from the front of the shed, came the sharp click of a hasp snapping shut.
+Lysette took the gear tag, and the case had come back into focus.
 
-Eden did not go to the front door. He went down the loft ladder, out through the water door at the back, and along the wet piles into the reeds, where the mud took his boots and the lake light did not reach him. Behind him, on the front path, someone walked away quickly.
+So had the past. Eden could feel Felix's eyes on him from across the shed. He did not look back. The alley stranger was no longer just a stranger, not to Felix.
 
-* * *
+After the instructor cleared the field, Squad Nine sat on the bench near the wall.
 
-At dawn the lake lay flat and grey, and mist sat on the water like wool. Eden walked back along the path in his ordinary coat, with the Chill still aching in his hands. Past the chapel, a study window glowed yellow. Through the glass he saw Clara in her chair, and Rowan on a stool beside her, his arm bound in fresh white cloth. Rowan was talking low and fast. Clara's hand stayed on his good shoulder, and she did not look away from him.
+No one talked much. Clara checked Eden's arm where the remnant had scraped the plate. The metal was marked. The skin under it was only red. "Breathe," she said, and only then did Eden notice he had been holding his breath.
 
-Then she looked up, and her eyes met Eden's through the glass. She did not nod. She only turned back to Rowan and put her other hand over his.
+"Light practice armor did its job," Clara said.
 
-The boat-store door was shut. The brass padlock hung from its hasp, new and bright. On the path a strip of white cloth lay in the wet grass. It was the bandage, torn from a sleeve and stained brown at one end, and it was Rowan's. Eden picked up the bandage, folded it small, and put it in his pocket beside the cap.
+Eden nodded. Rowan looked at the plate, then at Eden. "You moved fast." 
 
-He stood in front of the door and looked at the lock. It was a good lock, the kind the Committee bought for its own store.
+Eden kept his voice flat, and "I moved first." Felix said nothing. That was worse than questions. Lysette came over and looked at the squad, then at the broken grass, then at the storage crate. "No one leaves," she said.
+
+"Storage room," she said. "Now."
+
+They went. The shed smelled of old wood and damp rope. Lysette set the strap tag on a storage crate.
+
+"This was near where the remnant came out," she said.
+
+Felix pointed to the dirt by the door. "There are tracks." He crouched lower, and Clara leaned in beside him. "Two kinds." Rowan frowned and asked, "Students and monster?"
+
+"Maybe," Clara said.
+
+Eden looked at the tracks. One set was small and sharp, like the remnant. The other was a boot print.
+
+It was a normal boot. Felix looked at the gear tag again. "So someone came here, dropped gear, and ran." Lysette's jaw tightened. "Yes." 
+
+Lysette picked up the tag, and "I will report the remnant. You will not tell stories."
+
+Rowan nodded, and felix nodded too. Eden said nothing. Outside, the yard was quiet again. The normal drill was over. The day was not. The instructor made everyone sit before asking questions.
+
+That helped. Students were shaken. A Veil remnant near school grounds was not a small thing, even if it was weak.
+
+Eden sat on the bench with his hands on his knees. His heart had slowed. His shoulder ached where the plate had taken the hit. He could still feel the old habit in his body. Move first. End it fast.
+
+That habit was useful, and it was also dangerous. Felix sat beside him. Too close.
+
+"You had armor," Felix said quietly as they walked back toward the others. "In the alley too. I remember the sound."
+
+Eden looked at the field, and "Practice armor. Practice plate. Good enough for a small thing."
+
+"Not that."
+
+Eden said nothing, and felix leaned back. "I saw something black."
+
+"You're tired," Eden said.
+
+Felix gave a short laugh, and "I am. But I saw it." Clara came back with water. She handed a cup to Eden first.
+
+"Drink," she said.
+
+He drank. The water tasted like stone dust and metal. Rowan sat down on Eden's other side.
+
+"That was fast," Rowan said.
+
+Eden shrugged, and rowan bumped his shoulder lightly. "Good fast." and Eden nodded. That was easier, and praise was easier than suspicion. Lysette returned with the instructor.
+
+"The remnant is gone," the instructor said. "The field is clear."
+
+Students began to relax, and lysette did not. She looked at Eden once, and then at Felix. Then at the shed. Eden followed her eyes. The case had started as missing straps. Now there was a Veil remnant near the same shed.
+
+Maybe connected, and maybe not. He hated maybe. When the group was dismissed, Felix walked with Eden behind the others.
+
+"You went into the alley that night," Felix said.
+
+Eden kept walking.
+
+"What alley?" Rowan asked, catching the last word.
+
+"The one in your head," Felix said at once. "He hit it with his head. Never mind."
+
+Felix made a face, and "Don't do that." Eden looked at him, and felix's voice dropped. "The black armor. The lance. I didn't see your face then. But I saw the way you moved now."
+
+Eden stopped. The others were far enough ahead. He could lie, and he could say nothing. He chose the second, and felix waited. The wind moved the grass.
+
+"Say nothing," Eden said.
+
+Felix's eyes widened a little. Not because Eden had denied it. Because he hadn't, and felix let out a breath. "Okay."
+
+"Okay?" Eden asked.
+
+"Okay," Felix said. "For now."
+
+Eden looked at him, and felix shrugged. "You saved us." It was not a clean answer. It was enough, and they walked after the others. Eden's shoulder hurt. The secret hurt more. Later, in the wash room, Eden ran water over his arm.
+
+The red mark was small, and it would fade. The memory would not, and felix had seen too much. Not everything. Enough. Eden dried his arm and pulled his sleeve down. In the hall, Rowan was retelling the remnant fight to anyone who would listen.
+
+"It jumped out, and I was ready. Eden was faster."
+
+That part was true. Clara passed by and said, "You were not ready." Rowan placed a hand on his chest. "I was ready in spirit." Piers laughed. The sound made the hall feel normal again.
+
+Eden stood by the wall and watched. Normal was good. Normal was also thin. A Veil remnant had come out of the grass near the shed. That meant the school was not as safe as everyone wanted it to be.
+
+He looked at the strap tag in Lysette's hand as she passed. The case was not over.
+
+And Felix now knew one thing. The stranger from the alley had a face. Eden would have to live with that, but for now there was still a shed, a tag, and a muddy track to answer for.
+
+Eden's face. He would have to be careful. More careful than before. That night, Eden went to the roof again. He did not sleep there, and he just sat. The city lights were low. The school was quieter.
+
+Felix found him there. Eden heard him on the stairs and did not move. Felix sat down a little away.
+
+"You come up here a lot?" Felix asked.
+
+"Sometimes."
+
+Felix nodded. He looked at the stars.
+
+"I won't ask," he said.
+
+"Good."
+
+"But if that thing comes back," Felix said, "I am standing behind you."
+
+"Good," Eden said. "Behind me is the right place."
+
+Felix snorted, and for a moment the normal sound of it made the yard feel like a school yard again.
+
+Eden looked at him, and felix grinned. "Far behind you." That sounded more honest. Eden looked back at the city.
+
+"Fine," he said.
+
+Felix stayed for a while, and then he left. Eden stayed longer. The folded paper was in his pocket. The memory of the remnant was in his arm. Two threads. He would keep them both quiet.
+
+For now. Eden stood with the others while Lysette gave orders. The drill was over.
+
+Rowan kicked a clump of dirt and missed. "I hate this case," he said.
+
+Clara nudged Rowan's elbow before he could complain again. "Feet," she said. "Watch where you step."
+
+Rowan looked down at the muddy track and stepped back at once. "Right. Evidence."
+
+Felix almost smiled. Almost. Eden tightened the strap on his practice armor and waited for Lysette to tell them where to go next.
+

@@ -1,253 +1,227 @@
 # Chapter 1: The Rooftop
 
-> "Nobody looks up at a roof. That is why the wise sleep there." - Saying of the Hallowcrest groundskeepers
+> "Nobody looks up at a roof. That is why the wise sleep there." - Saying of the academy groundskeepers
 
-Corby had stood in Tallow Row, a back alley of the lower city, for an hour and seen no one worth the trouble. The pawnshop at the far end was shut. The mana lamp on its bracket at the street mouth gave a weak yellow light, and the light gave out halfway down the alley, where the crates were stacked. Corby liked it that way. He stayed close to the crates and away from the mana lamp on its bracket.
+The rain had stopped, but Tallow Row still smelled like wet stone. A stranger walked through the narrow back alley with his collar up and his hands in his pockets. He had left the lower city market too late. Again. The road back to Hallowcrest, the knight academy above the city, was still open. The quiet alleys were faster.
 
-Then a girl came round the corner at the eleventh bell, walking alone. She wore a grey exchange coat, too big in the shoulders. The girl's handbag was held tight against her chest. Corby knew the coat: the night operators at the city exchange all wore one. She looked at the lamp, then at the dark, and then she did a stupid thing. She stepped into the dark.
+He liked faster. Faster meant fewer people.
 
-"Lost?" Corby said.
+At Hallowcrest, even silence had rules. Bells and names ruled the halls. Down here the rain did most of the talking, and the city let him pass if he kept his head down.
 
-She stopped. Her eyes went to the knife in his hand, then to the three men who stepped out from behind the crates. Corby's friends were not clever, but they were quick. They blocked the way back, and the girl backed away until the pawnshop wall touched her shoulders.
+He had almost made it through the night without trouble. A mana lamp burned at the alley mouth, weak and yellow. The mana lamp made a small circle of light, and past it the lane fell into shadow. Crates sat against one wall, with a closed pawnshop door on the other.
 
-"Please," the girl said. Her voice shook. "I have only a little money. Take it and let me go."
+Voices came from the dark. He slowed. Three men stood around a girl near the pawnshop. She wore a gray exchange coat too big for her shoulders and held a small bag to her chest. One man blocked the way out, another watched the street, and the third stood closest to her with a knife at his side.
 
-"Give us the bag," Corby said.
+"Give it here," he said.
 
-The thin one beside him laughed under his breath. "Give it over, and we will see about the rest," he said. The girl pressed the handbag harder to her chest. Her eyes were wet. She looked small in the too-big coat, and for a moment Corby thought this would be easy.
+The girl said nothing. Her shoulders shook once. He watched the man's hand and saw no guard badge, only a knife hanging loose at his side. The girl's bag looked old and heavy, not worth a knife and not worth three men in a dark alley.
 
-He had done this before: a scare, a grab, and a run into the dark streets before anyone cared. This one should have been the same. Then a voice came from the edge of the lamp's light.
+He stayed at the edge of the lamp light. He could keep walking. No one knew he was here. He had done that before.
 
-"Leave her. Walk away."
-
-Corby turned. A tall figure stood just past the point where the yellow light died. A dark hood hid the face. One hand held a long black lance low at the side. The stranger did not step forward.
-
-"Walk on, friend," said the thin one, without turning his head. "This is not your business."
-
-"Go home before you get hurt," Corby added.
-
-The stranger did not move.
-
-"The dangerous one in this lane is not them," the stranger said.
-
-The girl looked at the hooded man.
-
-"Please," she said.
-
-The thin one laughed. "You hear that? One hero and three of us." He pulled his knife. Corby's other two friends moved in with him.
-
-The girl smiled. It came one beat too late. The smile stretched wider than it should have. Her wet eyes stayed the same, but the smile kept growing. When she laughed, the sound was too loud for the narrow alley.
-
-"I almost had my dinner," she said.
-
-Corby blinked. Her face split. It did not cut like skin. It tore like wet paper. A line opened at the cheek, then another at the jaw, and the pale face slid out of place. Her shadow rose off the stones in black ribbons. Her fingers bent the wrong way and grew extra joints that clicked as they opened.
-
-Corby fell back. One of his friends ran at once. The other froze with his knife in the air. The thing in the exchange coat reached for Corby's face.
-
-A black lance cracked across its arm. The claw missed Corby's nose by a hand's width and hit the wet stone. Sparks jumped from the stone. The hooded stranger stepped in, kicked the thing in the stomach, and threw it into the crates.
-
-"Run," the stranger said.
-
-Corby ran. He slipped once, caught himself on the alley wall, and ran again. Behind him wood broke. Something screamed. The scream sounded like two voices fighting in one throat.
-
-Corby reached the street mouth and looked back. He should not have looked back. The thing climbed the blind wall on all fours, fast as a spider. It dropped from above. The hooded stranger moved under the lamp light, not into the dark, and the lance met the falling body with a hard sound.
-
-Then the stranger changed. It happened in one beat. The shadow under the hood deepened. The air gave a low snap. Black plate armor closed over the stranger's body, piece by piece, as if the dark itself had hardened. A thin gold line ran along the seams. A narrow helm slit was all the face that remained.
-
-Corby could not breathe. The thing in the torn coat dragged one claw across the black back plate. The blow threw the stranger into the wall. Stone dust fell.
-
-Corby thought the stranger would stay down. The stranger came off the wall at once and kept the lamp at his back. The Veil, the face-stealing thing, hissed.
-
-It rushed low this time, fast across the wet stones. The lance came down, but the thing slid under it and cut at the stranger's leg. Metal rang. The stranger turned with the blow and slammed the butt of the lance into the thing's shoulder.
-
-The Veil did not feel pain the way people did. It grabbed the lance shaft with both hands. For a breath they held there, close together in the weak lamp light. Corby could hear the scrape of claws on black metal. He could smell wet stone and something old and sour.
-
-The stranger kicked the thing's knee. He drove his boot in hard, then yanked the lance free before the claws could lock around it again. The Veil stumbled back into a crate and came up snarling, gray dust spilling from its torn side. The knee bent backward. The Veil let go and jumped again, up to the crates, then to the wall, then down behind the stranger.
-
-Corby shouted before he meant to. The stranger was already moving. He dropped to one knee, turned, and the lance swept in a black arc. The point cut across the Veil's ribs and tore the stolen coat open. Gray dust leaked out instead of blood.
-
-The thing screamed and swung wild. It came again anyway, claws raking for his helm. Eden caught the strike on the lance shaft, felt the shock in his arms, and shoved back hard. He stepped on the Veil's torn coat to pin it, drove the lance point down, and forced the thing back when it tried to rise. Its claw caught the stranger's shoulder plate and threw sparks. The stranger stepped in, not back. He used the lamp light like a wall. Every time the Veil tried to slip past him into the dark, he moved first and cut the way off.
-
-The Veil lunged for the dark. This time the stranger met it head on. The lance went through its chest.
-
-The scream stopped. The extra voices inside it broke one by one, like threads pulled loose. The body fell apart into gray dust. The exchange coat dropped empty on the wet stones.
-
-The alley was quiet again. Corby stood shaking at the street mouth, his breath loud in his ears. The armored stranger bent over the empty coat. He picked up a folded paper from inside the torn pocket.
-
-Paper.
-
-Not money. Not a key. Just a folded page, dirty at the edges. The girl's handbag lay forgotten in the dirt beside the coat.
-
-He opened the folded page under the lamp by the street mouth.
-
-Names. Dates. Marks in dark ink.
-
-Corby could not read them from where he stood, but he saw the stranger's head tilt slightly as he read the page once.
+The girl made a small sound, thin and afraid. He looked at the knife and the dark street behind him. Then he let out a breath through his nose.
 
 "Fine," he said.
 
-Corby ran before the stranger could look up.
+He stepped into the alley.
+
+"Leave her alone," he said.
+
+The three men turned. The nearest one had a knife. He looked the stranger up and down and smiled like he had been given a joke for free.
+
+He saw the school coat and the tired face.
+
+"Go home, school boy," he said.
+
+He did not move.
+
+"Last chance," the knife man said.
+
+The words were still in his mouth when the girl lifted her face. For one second she looked scared. Then she smiled.
+
+The smile came late. It stretched too wide for her face. The skin at her cheek split like wet paper. Dark shadow rose from the stones under her feet, thin and wrong.
+
+The man with the knife stopped smiling.
+
+"What..." he said.
+
+The girl moved first. Her arm bent the wrong way and shot for his throat. He moved on instinct. He grabbed the man's coat and pulled him back hard as claws cut the air.
+
+"Run!" the stranger shouted.
+
+The three men ran. One fell and scrambled up before running again.
+
+A Veil, a thing wearing a dead human face, turned to him with that broken smile. He stepped back into the edge of the lamp light. His heart hit once, hard. The old weight inside him stirred, cold and familiar.
+
+Not here. Not in front of anyone. The thing tilted its head, as if listening to something he could not hear.
+
+Then it smiled wider and came for him. The thing rushed him. He dropped low. Claws passed over his head and scraped the wall.
+
+He drove his shoulder into its body and felt something crack under the coat.
+
+They hit the crates together. Wood broke. The sound was sharp in the narrow lane.
+
+The thing grabbed his sleeve. Cold fingers dug in hard. He caught its wrist with both hands as his boots slid on the wet stone.
+
+He twisted the wrist away and shoved the thing back.
+
+It came again at once. This time it went low. He barely got his arm up. Claws tore cloth at his elbow and missed skin by little.
+
+He kicked at its knee. The leg bent, then snapped back into place with a wet sound.
+
+His stomach tightened. The thing swung again. He ducked under the arm and hit its ribs with his fist. The hit should have hurt it. It only made the smile wider.
+
+It caught him by the coat and threw him into the crates. He hit hard. A board cracked under his shoulder. Pain flashed down his side.
+
+The thing climbed after him, fast and sure. He rolled off the crates and came up on one knee with a broken piece of wood. He swung it hard into the thing's face.
+
+The wood snapped. The thing did not even blink. It stepped on the broken wood and reached for him.
+
+He pushed off the wall and moved to the side. The claws hit stone where his head had been. Chips of wall fell.
+
+He had no room and no weapon.
+
+The thing came in close, both hands reaching. He caught one wrist and slammed his forearm into its throat. The head snapped back. For half a breath he thought it would stop.
+
+It did not stop. The smile came back up. Cold fingers closed around his collar.
+
+He drove his knee into its stomach and pulled free. The cloth at his collar tore. He stumbled back on wet boots and hit the wall again.
+
+His breath went out of him. For a moment the alley tilted, shadow and rain smell.
+
+He pushed himself off the wall and ran for the open side of the alley. The thing dropped from the crates and cut him off. He stopped short and barely ducked under its arm.
+
+He grabbed a crate lid and swung it up. The claws split the wood in two. The impact numbed his hands.
+
+He threw the broken lid aside and backed toward the pawnshop wall. His boot hit a loose stone. He caught himself with one hand on the wet brick.
+
+The thing came in again, low and fast. He jumped aside and its shoulder slammed into the wall beside him and cracked stone. The thing shook the hit off and turned, smiling through the broken face. It slashed again. He leaned back and felt the air move past his throat.
+
+His chest burned. His sleeve was wet with rain and blood.
+
+He had no room left, no weapon, and no good excuse.
+
+The thing climbed the crates again, ready to jump. He made his choice. He stopped holding the weight back.
+
+Black armor came over him in one hard beat. It rose from shadow and locked into place, piece by piece as a thin gold line flashed across the plates.
+
+The thing jumped. Claws hit his shoulder plate and scraped across metal instead of skin. The force still drove him back a step.
+
+He caught its arm, twisted hard, and threw it off him. It hit the wet stone, rolled, and came up on all fours. He stepped in and drove the lance butt into its shoulder before it could rise fully.
+
+He stood up. A black lance formed in his hand. Its weight settled into his grip like it had always been there.
+
+He hated how natural it felt. The thing turned its head toward him. The broken smile twitched, as if it was trying to remember how faces worked.
+
+Rainwater ran down the lance shaft. It lunged low across the stones. He stepped back and knocked its claws aside with the lance shaft. The impact rang through his arms.
+
+The thing circled left. He turned with it, keeping the point between them.
+
+It feinted at his legs, then sprang at his shoulder. He dropped the butt of the lance and caught the leap in the ribs. The thing slid off, hit the wall, and climbed at once.
+
+It dug its fingers into stone and pushed off from above. He shifted his feet. He did not swing wild. He watched the drop, waited one beat, then turned the lance into its path.
+
+The point took it in the chest. The thing grabbed the lance shaft with both hands. Gray dust leaked between its fingers. It tried to push itself forward, closer to him.
+
+He planted his back foot and pushed. The point went through. The thing hung there for a breath, still smiling.
+
+Then it broke apart into gray dust. The gray coat fell empty on the stones. He stayed still and listened.
+
+No footsteps. No voices. Only rainwater dripping from a pipe.
+
+He stood there a little longer, lance low, waiting for another sound. Nothing came. The armor sank back into shadow. The lance faded.
+
+The cold stayed in his fingers. He flexed his hand once, then made himself breathe slowly. He looked down at the empty coat.
+
+The smell of wet gray dust and something burnt hung in the air. A folded paper stuck out from the inside pocket. He picked it up and opened the folded paper under the lamp.
+
+There were names and times, with a few dark marks.
+
+The ink had run in one corner where rain had touched it. One name was pressed harder than the others, as if the writer had stopped there.
+
+He did not know what any of it meant. He folded the page, put it in his coat, and left the alley before the city could wake up around him. On the main road, a night guard yawned at his post and did not look at him.
+
+Good.
 
 * * *
 
-Eden woke to the sound of someone crying. For a moment he did not know where he was. He knew the cold first. Then the smell of grass and old stone. Then the broken telescope above him.
+Morning came soft over Hallowcrest. The stranger lay behind the old broken telescope on the observatory roof, his coat over his face on the cold stone. The broken telescope had been dead for years. The grass smelled damp. From here, the school bells sounded far away.
 
-The observatory roof. He lay still with his coat over his face and listened. The crying was close. Soft. The kind of sound someone made when they were trying very hard not to make it.
+It was the best place he knew. He had found this roof in his first year at Hallowcrest, when the halls were too loud and the dorm room had felt like a box. Five years later, the grass was still patchy, the telescope was still broken, and nobody came up here unless they were lost.
 
-Eden lifted the edge of his coat one finger wide. A girl sat on the low wall by the herb bed. She had long silver hair, loose over her shoulders, with one thin braid across the top of her head. She wore a school coat with a white band at the sleeve. Her hands were locked together in her lap. Her shoulders shook once, then stopped, as if she had scolded them.
+Up here the wind moved through the herb beds and made the leaves brush each other. The city looked far away. The school looked far away too, even though it was under him.
 
-Eden knew her. Lysette Hollen, Year 5, Discipline Committee. Sharp eyes, sharp voice, and the sort of person who always knew where she was supposed to be.
+He was almost asleep when he heard someone breathing too carefully. Not crying. Not yet. Just breath held too tight, the way people breathed when they did not want to make a sound.
 
-She did not know he was there. Eden could stay still, because that was the easy choice. It was always the easy choice: pull the coat back down, wait, let her cry and leave, and let the morning forget this happened.
+He lifted the edge of his coat. A girl sat on the low wall by the herb bed. Long silver hair fell over her shoulders, with one thin braid across the top of her head. Her school coat was neat. Her hands were clenched in her lap.
 
-He looked at the sky above the broken telescope. Gray morning on a quiet roof with no one else there.
+She looked like she was trying very hard not to cry. He recognized the Discipline Committee badge on her coat. Lysette Hollen, a Year 5 student from that committee.
 
-He sat up, and the girl froze. Her head turned fast. Her eyes were red, but her face changed at once, like a door closing.
+He lowered the coat again, then sat up as Lysette turned at once. Her eyes were red, but her face went sharp fast.
 
 "Who is there?" she said.
 
-Eden raised both hands a little.
+"Sorry," he said. He raised both hands. "I was sleeping."
 
-"Sorry," he said.
+Her eyes moved to the grass behind the telescope, then back to him.
 
-Lysette stood in one sharp movement. Her hand went to the garden trowel on the wall. Eden looked at the trowel. She looked at the trowel too.
+"On the roof?"
 
-Her cheeks went red.
+"Yes."
 
-"It is for plants," she said.
+She stared at him as if that answer made no sense. He took a handkerchief from his pocket. It was old and soft, with a small silver feather stitched at one corner.
 
-"All right," Eden said.
+He held it out. Lysette looked at it.
 
-They stared at each other. The wind moved the thyme in the herb bed. The smell of thyme was sharp in the cold air. Somewhere below, the school bell had not rung yet. Lysette wiped her face with the back of her hand and turned away.
+"For your face," he said.
 
-"You should not be up here," she said. "This roof is not for students."
+"My face is fine."
 
-"You are up here," Eden said.
+He kept holding the handkerchief. He did not say anything else. If he said the wrong thing, she would leave or bite his head off. Maybe both.
 
-She gave him a look that could have cut glass.
+After a moment, she took it. She wiped under one eye, quick and neat, then looked at the cloth as if she was not sure what to do with kindness.
 
-"I am on the Committee," she said.
-
-"That sounds hard."
-
-"It is."
-
-The answer came too fast. She seemed to hear it herself and looked annoyed by it. Eden stood slowly. His back hurt from the stone roof. He picked up his satchel, then stopped.
-
-Lysette's eyes were wet again. She blinked hard and looked at the city as if the city had insulted her. Eden reached into his coat. He had one clean handkerchief. Old, soft, washed too many times. In one corner there was a small silver feather stitched by hand.
-
-It had been his mother's. He held it out past the broken telescope. Lysette looked at the cloth as if it might bite.
-
-"What is that?" she asked.
-
-"A handkerchief," Eden said.
-
-"I can see that."
-
-"Then take it."
-
-She did not move.
-
-"It is clean," Eden said.
-
-That made her mouth twitch. Not a smile, but almost.
-
-She took it. Her fingers were careful, as if she did not want to touch more than she had to.
-
-"Thank you," she said. The words sounded stiff, like she had borrowed them.
-
-Eden nodded. He sat back down on the low wall, far enough away not to crowd her. Lysette dabbed her eyes once, then twice. She folded the handkerchief in a neat square and sat back against the wall by the thyme.
-
-"I will wash it and give it back," she said.
-
-"You can keep it," Eden said.
-
-"No."
+"I will return it," she said.
 
 "All right."
 
-They sat in silence for a while. The city below was waking up with wheels, voices, and a bell somewhere far away.
+She folded the cloth in her lap. The wind moved the herb leaves beside her.
 
-Lysette looked at the folded cloth in her hands.
+He looked at the stone, not at her.
 
-"It has a feather," she said.
+"Bad morning?" he asked.
 
-"My mother's," Eden said.
+Lysette's fingers tightened on the handkerchief.
 
-The word *was* stayed in the air. Lysette's fingers stopped moving. She did not ask, and that was kind of her.
+"Just stupid," she said.
 
-"I saw something stupid," she said instead.
+He waited. She looked away toward the yard below.
 
-"In the yard," she said. "Before I came up here. Someone gave a dance invitation for the Winter Ball. The Winter Ball was all anyone cared about. In front of everyone. It was awkward and loud and there was tea everywhere."
+"Someone gave an invitation in front of everyone," she said. "Not to me."
 
-Eden tried to picture it, then asked, "Did it work?"
+That was all. He nodded. The bell rang from the school tower. Lysette stood up at once, face dry again.
 
-Lysette let out a breath through her nose.
+"Do not sleep on roofs," she said.
 
-"Yes," she said. "That is the annoying part."
+"All right."
 
-Eden looked down at the herb bed so she would not have to see his face.
+She looked like she wanted to say more, but she didn't. "Your name?"
 
-"I see," he said.
+He paused.
 
-Lysette turned the handkerchief once in her hands.
+The bell rang again below, louder.
 
-"You are strange," she said.
+"Late," he said, and took the stair door after her.
 
-"People say that."
+Then she went down the stairs. He listened to her steps fade. He sat alone for a moment.
 
-"Do they?"
+The herb bed smelled like wet leaves. The stone under his hand was still cold.
 
-"No," Eden said. "I just wanted to say something."
+The city below looked normal. Students crossed the yard. Voices carried up from the doors.
 
-This time she did laugh. It was small and quick, and she looked angry at herself for it.
+The folded paper was still in his coat. It felt light. It still bothered him.
 
-"Do not do that," she said.
+He stood, put the coat on, and went down after her. At the stair door he paused, listened to the school waking up, and pulled his face back into its usual calm. Then he joined the crowd like he had never been anywhere else.
 
-"Do what?"
+That part was easy. The hard part was the folded paper in his pocket, and the feeling that the night had followed him into the morning. He did not know the names on it.
 
-"Make me laugh when I am trying to be upset."
-
-"I will try," Eden said.
-
-The first bell rang from the school tower. Lysette stood at once. The Committee came back into her face like armor.
-
-"You are in Year 5," she said. "You should be in Spell Grammar class."
-
-"I have a paper for that," Eden said.
-
-"I will check," she said.
-
-Of course she would. She paused at the stair door and looked back.
-
-"What is your name?" she asked.
-
-"Eden," he said.
-
-She said it once in her head, he could tell.
-
-"Lysette Hollen," she said, though he already knew.
-
-Then she went down the stairs. Eden sat alone on the roof. The place where she had cried still felt warm in a strange way.
-
-He touched his coat pocket. The folded page was there, creased and dirty from the alley.
-
-He had taken it from the dead Veil's coat in the alley. He had not read every name yet. He only knew one thing.
-
-A page like that in a monster's coat meant the night was not over.
-
-Eden closed his hand around the folded paper. The paper was soft from damp and old folds. It should have felt like nothing.
-
-It did not.
-
-The first bell faded. Eden stood, put on his satchel, and went down the stairs. At the bottom, Lysette was already in the hall with the register open. She looked down the register list, pen in hand.
-
-Her pen stopped. She touched one line, then another.
-
-Then a third. Three names in Year 5, and three empty seats.
-
-All marked the same way.
-
-*Family leave.*
-
-Lysette looked up. For a moment her eyes found Eden across the hall. He looked away first.
+He was afraid that one day he would. For now, he kept walking and kept his face calm. He kept his eyes forward and his steps easy. Nothing on his face gave him away. Not yet.

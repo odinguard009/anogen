@@ -1,112 +1,253 @@
-# Chapter 3: Night Roll
+# Chapter 3: Missing Kit
 
-The hall of the girls' house was narrow and warm at night. One lamp stood on the desk by the front door, and its light reached the stairs and not much further. On the wall by the stairs hung the house line, a black box with a brass bell on top and a handset on a hook. The line was the only way to call the house after the gate closed at ten. At the far end of the hall the front door had a heavy iron bolt, and the bolt was shot every night by the last person awake.
+> "A good tool is like a good answer. It appears when called." - storehouse saying
 
-Lysette had taken the Tuesday night roll herself. She told the matron that it was her duty as the Committee's supervisor, which was true, and she did not tell the matron why, which was also true. One of the three names crossed out on the tip-box sheet belonged to a girl. Ione Marsh had been in the girls' house, two doors from the stairs, and her bed had been made that morning as neatly as a bed made by a stranger. Lysette wanted to see the girls' roll herself, with her own eyes, before the week got any worse.
+The prep room smelled of oil and gray dust. Eden stood with Squad Nine around a long table while wooden gear boxes waited on the shelves. The missing strap kit from the day before had not come back. The sign-out board still had no name for it.
 
-She opened the roll book on the desk and ran her finger down the names. Every girl was marked in. The matron was asleep in her room at the back, and the rule of the house was that she was not woken unless there was a fire.
+Rowan tapped the table with two fingers. "Maybe it grew legs."
 
-The bell rang at the eleventh bell.
+"Boxes do not grow legs," Clara said.
 
-Lysette let it ring twice. Then she lifted the handset, because a night call was her duty, and the house rule said so.
+"Bad boxes do."
 
-"Hallowcrest girls' house," she said. "Night roll."
+Felix leaned on a bench and yawned. "Can we blame the box and go to breakfast?"
 
-A woman's voice answered, level and quiet. "I am calling for Pella Dunmore. Could you fetch her, please?"
+"No," Clara said.
 
-"It is very late," Lysette said. "What is your name?"
+Eden looked at the shelf marks. The empty place was still there. He had hoped, for no good reason, that morning would fix it.
 
-"Her mother."
+It had not. Lysette came in with a clipboard and a ring of keys. She looked at the shelf once, then at the squad.
 
-"Her mother's name, please. The house needs it for the file."
+"You still do not have the strap kit," she said.
 
-The woman paused before she went on, and Lysette could hear nothing behind the voice, no street noise and no wind, only a faint hum like the lamps in a distant room. "Please," the woman said. "Her grandfather is dying, and he is asking for her. I need her at the gate before he goes, and I cannot wait until morning."
+Piers lifted his hands. "We did not hide it."
 
-Lysette's hand tightened on the handset. She knew the house rule, and she knew the matron had written it on the first page of every roll book in the house. A night caller was called back on the number in the girl's file, and no girl left the house after the gate closed without the call-back. It was a simple rule. It took two minutes, and it kept girls safe from strangers who knew their names.
+"I know," Lysette said.
 
-"Where is the hospital, then?" Lysette asked. "Which one is he in?"
+That was all. She set a small metal card on the table. A vault card, a metal card for calling stored gear.
 
-"The one on the river road." The woman's answer came quickly, before Lysette had finished asking.
+It was plain steel with a dull edge and a stamped mark. To most students it was just school gear. A listed holder could use it to call stored equipment from a storage box.
 
-"I will call you back," Lysette said. "Give me the number in her file."
+"Summon what you need," Lysette said. "We are already late."
 
-"The number in her file is my husband's shop," the woman said. "It is shut at night. Nobody will answer it, and he will be gone before anyone does." Her voice broke for the first time, a small crack in the level tone. "Please. I cannot lose him waiting for a number."
+Rowan reached first. "I like this part." Clara pulled his wrist back and said, "Read the tag before you call the wrong thing."
 
-Lysette looked at the stairs. The matron was asleep, and the file was in the matron's room, behind a locked door. To fetch it she would have to wake the matron and explain a call about a dying man. That would take twenty minutes, and every one of those minutes would be a minute the woman had to wait. Lysette knew how that felt, although she had never said so to anyone.
+Rowan looked offended. "I never call the wrong thing." Felix coughed, and Rowan pointed at him. "That was one time." Eden picked up the vault card. It was cool and heavier than it looked. The rule was simple. A listed holder, a clear seal word, one free hand. The gear came from the storage box to the holder.
 
-"Wait there," she said.
+He held the card flat.
 
-She put the handset down on the hook, and she went up the stairs two at a time.
+"Practice lance," he said.
 
-Pella Dunmore was in Year 4. She slept on the second floor in a room with three other girls, and she was the sort of quiet girl that nobody noticed until she had gone. Lysette had seen her that afternoon in the yard, sitting alone on the low wall with a book she was not reading. Lysette had nodded, and Pella had nodded back, quiet and polite, the way she did with everyone. Lysette knocked once and opened the door. Pella was already sitting on the bed, dressed in her grey school skirt and a wool cap pulled over her short fair hair, as if she had been waiting to be called.
+The air above the table tightened for a breath. Then the lance appeared in a dull flash and settled across his hands.
 
-"Your mother is on the house line," Lysette said. "Your grandfather is ill."
+The weight was familiar. Rowan whistled and said, "I still like that." He took the card next.
 
-Pella did not look surprised. She stood up and followed Lysette down the stairs without a word.
+"Practice spear."
 
-In the hall the handset lay on its hook, and the line had gone quiet. Lysette picked it up and held it out. Pella took it in both hands and put it to her ear.
+The spear appeared. Clara called her healer kit. The shield carrier called a shield. The sword girl called her short blade. Piers called a bundle of pads.
 
-"Yes, Mama," she said.
+One by one, the gear came. Then Rowan frowned.
 
-Her voice was small and flat, the way a child's voice goes when she is trying hard. She listened for a long time. Lysette stood beside her with the roll book open on the desk, and she watched the girl's face in the lamplight. It did not change. It was pale and steady, and it looked straight at the front door.
+"Strap kit," he said.
 
-"Yes," Pella said again. "Yes, I know the gate."
+Nothing happened. He tried again, slower.
 
-She put the handset back on its hook, very gently, as if it might break. Her own hands were steady now, which surprised her. Then she looked up at Lysette.
+"Strap kit."
 
-"I have to go," she said. "Please let me go. My grandfather is asking for me."
+The table stayed empty. Felix stopped leaning on the bench. Clara looked at the card. "Maybe the word is wrong."
 
-Lysette hesitated for one breath. Every rule she had been taught said no. A girl could not leave the house at night without a call-back, and a call-back could not be made. But the woman's voice was still in her ears, and Pella was standing there, waiting with a face that looked perfectly calm. Lysette thought, with an odd flat clarity, that she would not forgive herself if the old man died while she counted rules.
+Lysette took the card, checked the back, and read the listed name. "The seal word is right."
 
-She picked up the pen from the desk and wrote in the roll book. She wrote the time, the girl's name, and the reason in her own neat hand. Family emergency. Back by dawn. Then she signed the line with her initials, and she turned the book round so that Pella could see.
+She handed it back. Rowan called again.
 
-"Back by dawn," Lysette said. "I am writing it down, and I am writing that I let you go."
+"Strap kit."
 
-Pella nodded. She went to the front door and put her hand on the iron bolt. She lifted it herself, the way a girl lifts a latch she has seen many times, and the bolt slid back with a dull clank. She opened the door, and the cold night came in along the floor. Then she stepped out into the dark and was gone.
+Still nothing. The room was quiet except for someone breathing near the door. Piers rubbed his neck. "So it is not in the box."
 
-Lysette stood in the doorway until the street was empty. Then she shot the bolt again, hard, and the sound rang through the house. She told herself the girl would be home by dawn, because the roll said so. The roll was the only thing in the house she trusted that night, and she had written it herself.
+"Or not listed," Felix said.
 
-The house line on the wall was silent. Lysette looked at it, and she did not pick it up. Her hand had not stopped shaking since the bolt went home, and she did not want to hear that level voice again until she could think.
+Lysette shook her head. "It is listed. I checked this morning," she said.
 
-* * *
+Eden looked at the empty space above the table. When a vault card worked, the result was simple. The item came. When it did not come, there was a reason.
 
-She did not go back to bed.
+No magic and no drama, just absence. Clara set her healer kit down. "Can we open the box?"
 
-She sat at the desk with the lamp turned low and the roll book open, and she listened to the house breathe. The clock on the stair ticked. Somewhere upstairs a girl turned over in her sleep, and the springs of her bed creaked, and then there was nothing again.
+Lysette nodded once. They went to the back wall where the storage box sat in a metal frame. It looked like a cabinet and a safe at the same time, heavy and ordinary.
 
-Lysette thought about the woman's voice on the line. It had been level and sensible, and it had not once asked her to hurry, which was odd for a mother with a dying father. Lysette had been told to listen for things that did not fit, and this had not fitted. The hum behind the woman's voice kept coming back to her too, like the hum of the lamps in the Committee corridor.
+Lysette used her key and pulled the drawer. Inside were rows of tagged slots. Most were full.
 
-The grey light came slowly through the front window. It turned the glass pale and made the lamp look yellow. She waited with the lamp turned low and her eyes on the bolt. At the first hint of dawn a knock sounded on the door.
+One slot was not. The strap kit slot was empty, and Felix leaned in. "Well. That is clear."
 
-Lysette stood up. She went to the bolt and lifted it, and she opened the door a hand's width first, the way the matron had taught them all to do.
+Rowan scratched his head. "Could a clerk have moved it?"
 
-Pella stood on the step in her grey skirt and her wool cap. Her cheeks were pink from the cold, and her breath made small white clouds. She smiled at Lysette, a polite small smile.
+"Then there would be a sign-out," Clara said.
 
-It came one beat late.
+Piers looked at the sign-out board by the door. "There is no sign-out." Lysette closed the drawer.
 
-Lysette saw it clearly. Pella's face moved first, the mouth beginning to curve, and then the smile arrived after it, as if the girl had been waiting to be reminded how to do it. Lysette did not step back. She stayed exactly where she was, with one hand on the door and the other on the bolt. Then she looked past Pella, down the steps and onto the wet stone of the street.
+"No one took it through the record," she said.
 
-The stair lamp behind them threw light across the step, and the lamp on the corner threw more. Pella's shadow lay on the stone, and then it moved. It did not move with her. It slid across the step behind her a moment after she had shifted her weight, lagging, like a dog that was slow to come when it was called.
+That made it worse. A missing item could be a mistake. A missing record made it a choice.
 
-"Good morning," Pella said. Her voice was flat.
+They carried the summoned gear back to the table. Eden set the lance down and rolled his shoulder once. The cut under his sleeve pulled, then settled.
 
-"How is your grandfather?" Lysette said.
+Rowan looked around the room. "So someone came in, took it, and did not write it down."
 
-"He is better." Pella's smile stayed exactly where it was. "He is sleeping now. He does not need me any more."
+"Yes," Clara said.
 
-"I am glad," Lysette said, and she did not mean it at all. "Is your mother with you?"
+"That is stupid," Rowan said.
 
-"Yes," Pella said. Her eyes went to the empty street before she answered, and the answer came a beat late.
+"It is also annoying," Felix said.
 
-She stepped aside and let the girl in, and she shut the door, and she shot the bolt. Pella walked past the lamp without looking at it. Pella walked to the desk and picked up the pen. Lysette watched her write. The girl's hand moved in short, careful strokes, and the letters came out neat and upright, with every loop closed and every line the same height. It was a perfect signature. It was so perfect that Lysette found herself staring at it.
+Lysette gave him a flat look. Felix raised both hands. "I mean it is wrong."
 
-Pella's name was in the same place as her name always was, between two others, in the same order. The stroke of the P was an exact copy of the P at the top of the page, from the first night of the term. The loops were the same. The pressure was the same. Nothing about it was shaky or quick or tired, the way a sleepy girl's hand would be at dawn.
+The hall outside was getting louder as other squads passed. Morning practice was close.
 
-"Thank you," Pella said, and she turned and went up the stairs.
+Lysette picked up her clipboard.
 
-Her shadow went up after her, a moment late.
+"Do not accuse anyone," she said.
 
-Lysette sat down slowly at the desk. She pulled the roll book towards her and looked at the two lines side by side: the girl's signature, and the copy of it that the house had kept since September. They were the same. They were too much the same. Lysette had spent a week reading the Committee's slips, and she knew how a real hand wobbled when it was tired, and this hand had not wobbled at all.
+Rowan opened his mouth.
 
-She closed the book. Then she opened it again, and she put her own finger on the line, very lightly, the way a person touches a wound to see whether it is cold.
+"Especially you," she added.
 
+Rowan shut his mouth and Eden almost smiled. Lysette looked at the group. "I will ask the storage clerk. You will do drill with what you have."
+
+Piers frowned. "The strap kit holds the paired tags."
+
+"I know," Lysette said.
+
+Her voice stayed even. She was worried, or irritated, maybe both. With Lysette it was hard to tell.
+
+After she left, Squad Nine stood around the table and Felix spoke first. "So. Not a mistake."
+
+"Maybe," Rowan said, but he did not sound like he believed it. Clara checked the box list again. "If it was a mistake, someone would have noticed by now."
+
+Piers looked miserable. "It was my count yesterday."
+
+"It is not your fault," Clara said.
+
+Piers did not look convinced. Eden touched the vault card with one finger. The card had worked for every other item. That meant the system was fine.
+
+The missing piece was the human part. Someone had walked in. Someone had taken the strap kit. Someone had left no name.
+
+A small thing. Still a choice.
+
+"Come on," Rowan said, lifting his spear. "If we stand here long enough, Lysette will come back and make us fill forms."
+
+Felix groaned. "Not forms." Piers swallowed and asked, "So what do we do?"
+
+"We train," Lysette said. "With what we have."
+
+Rowan looked at the empty slot. "And the kit?"
+
+"I will ask," Lysette said.
+
+That was the end of her help. She left with the clipboard under her arm. Squad Nine stood in the prep room for a moment longer.
+
+Felix picked up a practice strap from another box. "Could someone have summoned it and forgotten?"
+
+Clara shook her head. "Summoned gear goes to the holder. It does not vanish from record."
+
+"And if they carried it out?" Rowan asked.
+
+"Then the board should still show it," Clara said.
+
+Piers leaned against the table. "Maybe someone took it before this morning."
+
+"Before the board was checked?" Felix asked.
+
+Piers shrugged. He looked tired of being the one with bad answers. Eden understood the feeling. He looked at the vault card on the table. People liked to blame magic when they did not understand things. But the vault card was not mysterious. It was a tool. It did what it was told.
+
+A listed holder spoke the seal word. The storage box answered. The item came.
+
+That made the whole thing annoying because someone had used normal hands, normal timing, and a normal door.
+
+No monster and no secret spell, just a person.
+
+"Maybe we should search the other shelves," Clara said.
+
+They checked the next row, then the next. They looked behind old pauldrons, under folded mats, and inside a box full of blunt arrows.
+
+No strap kit. Rowan found a cracked helmet and held it up. "Can I blame this?"
+
+"No," Clara said.
+
+Felix found a broom and held it up. "Can I blame this?" Clara took the broom away. Eden checked the bench by the wall. There were gray dust marks where boxes had been dragged and set down. A few boot prints crossed the floor.
+
+Too many to mean anything. He stepped back. This was why he did not like small mysteries. They made people stare at gray dust and hope it became an answer.
+
+Clara closed the last box. "It is not here." Rowan let out a breath and said, "Fine. We tell Lysette, we train, we eat."
+
+"In that order?" Felix asked.
+
+"In the order that keeps us alive," Rowan said.
+
+They left the prep room together. In the corridor, students passed with practice gear and loud voices. Normal school morning.
+
+Eden walked behind the others and looked once at the storage door. No broken lock. No sign of force.
+
+Just a missing strap kit and a blank board. He did not like it. He liked simple problems. This one was trying to become a different kind.
+
+At the training yard, the other squads were already moving. Wood hit wood. Someone shouted a count. A healer student ran past with a box of bandages bouncing against her hip.
+
+Squad Nine found an open space near the rack. Rowan planted his spear butt on the ground. "All right. We work with what we have."
+
+"That is what we always do," Felix said.
+
+"Yes, but today say it with spirit."
+
+Felix stared at him, and Rowan nodded. "No spirit. Fine." Clara set the kit down and checked the straps on the borrowed pads. "We can still practice forms. We just can't do paired tag drills."
+
+"Which is the one thing we need," Piers said.
+
+Piers looked like he wanted the ground to eat him. Eden set his practice lance against the rack and watched the yard. The vault card had made everything else easy. Card, word, item. Clean.
+
+That was the strange part. If the strap kit had been lost by accident, it would be somewhere stupid, under a bench or in the wrong box.
+
+If it had been taken through the system, there would be a record. This was neither. It sat in the middle, where people made bad choices.
+
+Lysette came out of the office building with the storage clerk behind her. The clerk was an older man with ink on his fingers and keys on his belt.
+
+They spoke by the door. Lysette did not gesture much because she never did. She asked something short, the clerk answered, and he checked his own board before shrugging.
+
+Lysette's face did not change. When the clerk left, she came over to Squad Nine.
+
+"No record," she said. "No clerk movement."
+
+Rowan frowned. "So someone just walked in?"
+
+"Yes," Lysette said.
+
+Felix looked at the storage door. "That's rude." Lysette ignored that. "Stay together during drills this week. If you see your gear in the wrong place, tell me."
+
+Clara nodded. "Understood." Lysette's eyes moved over them, quick and practical. When they reached Eden, they stopped for a moment.
+
+"Your sleeve is torn," she said.
+
+Eden looked down. The seam near his elbow had split where he had sewn it in a hurry.
+
+"It's fine," he said.
+
+Lysette's expression said she did not believe in fine.
+
+"Fix it properly," she said.
+
+Then she walked away, and Rowan leaned toward Eden. "She likes you."
+
+"She likes rules," Eden said.
+
+"Same thing," Felix said.
+
+Clara gave them both a look. "Can we practice before someone gets hurt?"
+
+They could. They did. Eden took his place in the line, lowered the practice lance, and went through the first form.
+
+Step, set, point, pull back. The movements were simple because his body knew them. Around him, Squad Nine moved through their own shapes. Rowan's spear cut wide arcs. Clara shifted light on her feet and kept close to the kit. Piers fumbled once, cursed under his breath, then fixed his grip.
+
+Normal. Useful. Eden let the rhythm settle his thoughts. The missing strap kit was still missing. But for now, the line held. When practice ended, Eden put the lance back on the rack.
+
+His hands were warm from the drill. His shoulder ached a little. Around him, the squad laughed over something Rowan said. Normal noise. Normal sweat.
+
+He looked once toward the storage building. A small problem could stay small. He just did not think this one would stay that way for long.
+
+He picked up his coat and followed the others inside, keeping his face plain and his thoughts to himself for now.

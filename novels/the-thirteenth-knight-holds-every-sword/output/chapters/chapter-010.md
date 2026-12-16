@@ -1,129 +1,238 @@
-# Chapter 10: Chalk Line
+# Chapter 10: Normal Morning
 
-The Committee's window on the second floor looked down over the yard. At dusk the lamps were lit one by one along the wall, and their light pooled yellow on the flagstones. Someone had drawn a long white chalk line across the yard, from the gymnasium door to the water trough. No one had told Lysette why. She had asked, once, and the answer had been a shrug.
+> "The good days are the ones no one writes down." - Hallowcrest saying
 
-Lysette Hollen stood at the window with the three family letters pressed flat under her hand. She had been packing the family letters into her satchel when she saw the crowd gather at the line, and she had stopped with the envelope half in, and she had not moved since.
+The strap kit was back on its hook. Piers stood in front of it like a man looking at a rescued pet.
 
-There were perhaps twenty students in the yard. Most of them were Year 5. They stood in a loose ring around the chalk, talking in low voices, and the talk died away as a tall boy walked to the middle of the line.
+"You're home," he said.
 
-Lysette knew him. Everyone did. His name was Valerius, and he had the top rank on the Ladder for Year 5, and a bronze pin on his coat to show it. He had close-cropped dark hair and a long straight back. He stood with his hands loose at his sides, and he did not look like a boy who had anything to prove.
+Clara walked past him. "It's a strap."
 
-Opposite him stood another student, a thin boy with a scarf pulled up to his chin. Lysette did not know his name. The boy had a look on his face that she recognised, a look of a person who has already decided to be brave and is now regretting the decision.
+"It's my strap," Piers said.
 
-"Cross it," Valerius said. He did not raise his voice. "Walk over the chalk, and I will see what you are made of."
+Rowan dropped his bag on the bench. "Can we stop having drama over equipment?"
 
-The thin boy laughed, too loudly. Then he stepped over the line.
+Felix sat down and yawned. "You love drama."
 
-Valerius spoke a single sentence. Lysette could not hear the words from the window. She did not need to hear them, because she saw the effect at once.
+"I love useful drama," Rowan said. "Missing gear is stupid drama."
 
-The boy stopped in mid-stride, with one foot on the far side of the chalk and the other still behind it. He stood there like a figure in a painting. His arms were out from his sides, his mouth was open, and he did not move. The ring of watching students went very quiet.
+Eden put his practice lance on the rack and listened to them argue.
 
-Valerius took a breath. It was a slow breath, but Lysette saw his chest rise and fall too fast at the end of it. He lifted one hand and pressed two fingers hard against the side of his own neck, as though something inside him had pulled a muscle. His jaw tightened. The fingers stayed where they were for a moment too long.
+It felt normal. That was strange after the last few days. A missing strap kit, and swapped tags. A bad drill. A Veil remnant on the field. A boy lying in a storage room because he was scared of getting blamed.
 
-Then he let the ruling go.
+It had all sounded small when Lysette first brought them to the shed. Then each piece had led to another one.
 
-The thin boy stumbled forward, caught himself, and stared down at his feet as if he had never seen them before. He backed off the line, rubbing his arms. No one laughed at him. No one spoke at all.
+Now the hall smelled like wood oil and sweat again, and Piers was talking to leather.
 
-Valerius rolled his shoulders and stepped away from the chalk. He looked up at the Committee window, very briefly, and Lysette had the strange feeling that he had known she was watching the whole time.
+Normal. Eden liked normal. He liked the way it asked less from him. No one needed a fast answer in a normal morning. No one needed him to move before he thought.
 
-She stepped back from the glass.
+He could just be a Year 5 student with a practice lance and a place in line.
 
-That was what a Tenet looked like when it was used in public. It was a spoken law, drawn in breath and sealed by a single sentence, and it cost the person who said it. Lysette had her own Tenet, which made her see what other people had done. She had never once watched another person pay the price of theirs in front of a crowd.
+That was the whole point of Hallowcrest on paper. Learn the work. Learn the rules. Learn how to stand next to other people before someone put real steel in your hands.
 
-She picked up the letters and went down the stairs.
+Some days that felt boring. After this week, boring sounded good. Eden rolled his shoulder once. The place where the remnant had scraped his practice armor was still a little sore, but the skin was fine. Clara had been right. Light armor had done its job.
 
-Valerius was waiting at the foot of the stairs, with a grey towel slung round his neck. He did not look like a boy who had just stopped another boy in mid-stride. He looked tired, and a little pale under the lamp.
+He took the practice lance down again when the instructor called them to the floor.
 
-"You saw," he said.
+"Routine," the instructor said, and "Feet, guard, hands. No hero work."
 
-"Yes."
+Rowan looked offended by the last part. They lined up, and step, and guard. Turn. The old rhythm settled into Eden's body. Left foot, and set the shaft. Breathe. Move.
 
-"Good. Then you will not need it explained." He rubbed the side of his neck, the same place his fingers had pressed. "It catches at the end, every time. Three weeks ago it caught so hard I could not turn my head for a day."
+It was easier to hide in routine than in a fight. In routine everyone looked the same if they tried hard enough.
 
-"Why do you do it?" Lysette asked. "The line, and the ruling. No one made you."
+Rowan still tried too hard. He pushed every movement like the dummy had insulted him.
 
-Valerius considered the question with a seriousness that surprised her. "Because someone has to stand at the line," he said. "Otherwise the boys who want to cross it do it when no one is looking. I would rather they did it in front of me."
+"Light," Clara said from behind him.
 
-He walked past her toward the yard door. At the threshold he stopped, and he looked back over his shoulder, and his voice was quieter. "The thin one will be fine. He only wanted someone to notice him. Remember that, Hollen, when you are the one writing the list."
+"I'm being light," Rowan said.
 
-The door swung shut behind him, and the cold came in along the floor.
+"You are being loud," Felix said.
 
-Lysette walked out into the yard with the satchel heavy on her shoulder. The chalk line had been scuffed by many feet, but a faint white arc still showed where the thin boy had stopped. She thought about the price on Valerius's neck, and about the list he had mentioned, and she did not like how easily her own name had come to mind when he said it.
+Piers, two places down, lifted his shield a beat late and had to hurry to catch up. Clara tapped the back of his shoulder with two fingers.
 
-* * *
+"Eyes up," she said.
 
-The Hollen house stood at the top of Carrow Lane, behind a black iron gate and a row of trimmed hedges. Her mother's car was parked by the step, and the front hall smelled of wax and cold coal. The study door was open, and a lamp burned on the desk inside. Lysette paused in the hall and looked down the corridor toward the far end, where the shut door stood. It had been shut for two years. It belonged to her dead brother, Corentin, a young man who had died two years before, and no one had opened it since the funeral.
+"My eyes are up," Piers said. "They just don't agree with my feet."
 
-Then she went to the study.
+Rowan laughed and got told to keep moving. Eden watched the line for a moment and felt something ease in his chest. This was the same squad. Loud, uneven, and still moving together.
 
-Her mother was standing at the window with her back to the room. Her mother, the commissioner of the Crown Police, the king's own police, wore her dark coat still, buttoned to the throat, with the silver badge on its lapel. Her hair was pinned flat at the nape, and her shoulders were as straight as a ruler.
+The case had not changed that. If anything, it had made the shape of the group easier to see. Rowan stepped first, and clara watched the gaps. Felix saw too much. Piers complained and still showed up. Eden stayed quiet and tried to keep everything from tipping over.
 
-"You are late," her mother said, without turning round.
+Not a perfect squad. A real one. Piers missed a step and bumped into the boy beside him. "Sorry. My feet forgot."
 
-"I was at the Committee."
+"Your feet were never invited," Felix said.
 
-"I know where you were. I have a telephone in this house, and the Committee's secretary rang me at six." She turned at last. Her face was tired and stern, and her eyes went straight to the satchel in Lysette's hand. "Put that down."
+Clara gave Felix a look, and he raised both hands. "Helpful look. That was a helpful look."
 
-"These are the family letters, Mama. The three from the register."
+Eden kept his face plain and went through the drill again.
 
-"I know what they are. They are Crown evidence now. You will put them on the desk, and you will leave them there."
+Thrust, and pull back. Reset. The practice lance moved where he wanted it to. No aura, and no rush. Just wood, hands, and breath.
 
-Lysette did not put them down. She crossed the room instead, to the side table by the window, where the family typewriter sat under its black cover. She lifted the cover of the family typewriter and set it aside. The keys were old and yellow, worn smooth by years of use.
+He could feel Felix watching him once in a while. Not all the time. Just enough. When Eden turned at the end of the line, Felix looked away first and asked Piers something stupid about lunch.
 
-"Lysette."
+Eden was grateful for that. In the afternoon they went back to the hall for simple pair work.
 
-"One line, Mama. Only one."
+No remnant. No missing gear. Just wooden weapons and tired arms.
 
-She took a sheet from the drawer, rolled it onto the roller, and typed a short sentence about the weather. The keys struck with a dull clatter. When she lifted the sheet, the letter e in the last word had a small crushed dent in its loop, as if the hammer had hit a grain of sand.
+Rowan and Eden took the center again. Clara called the count. Piers tried to look serious and failed every few minutes.
 
-Lysette took the first family letter from her satchel and held it beside the sheet, under the lamp. The e in the words on the letter had the same dent. It was in the same place. The same dent had been in the second letter, and in the third.
+"Again," the instructor said.
 
-Her mother had not yet looked at the letters properly. Lysette could see it in the way her eyes skipped along the lines. Lysette had always been the one who read everything twice. Her mother had always been the one who read only what she needed. It had made them good at the same work and bad at living in the same house.
+Eden stepped in, tapped Rowan's guard, and stepped back.
 
-"One machine," Lysette said quietly. "All three. Written on this typewriter, or on one exactly like it."
+"Again."
 
-Her mother came across the room. She did not hurry. She looked at the two sheets side by side, and for a moment her face did not change at all, and then something in her jaw went hard.
+Rowan came harder. Eden let him, turned the practice lance, and caught the shaft aside.
 
-"Where did you get these?"
+"Again."
 
-"From the register, Mama. From the girls' house roll. From a clerk who copies everything and keeps the originals."
+It went on until sweat ran down Rowan's neck and Piers was sitting on the floor asking if water counted as a weapon.
 
-"Do not say that word in this house."
+"It counts as survival," Clara said.
 
-"Which word?"
+She handed him a flask. Eden leaned on his practice lance and breathed. His arms ached in a good way. The normal kind.
 
-"Clerk." Her mother's voice was very low. "And do not say anything else about this to anyone. You have seen three letters and typed one line. That is all you have done."
+Felix passed by and muttered, "Try not to be amazing."
 
-"That is not all."
+"I'm not," Eden said.
 
-"It is all you are allowed to do." Her mother reached out and took the letter from Lysette's fingers. She folded it once, with great care, and laid it on the desk. Then she took the typed sheet and laid it on top. "These are evidence now. The Crown Police will take them tomorrow, with a proper seal and a proper form. You will not touch them again."
+Felix gave him a look that said he did not believe that at all.
 
-"Then who will look at the machine?"
+But he let it go. That mattered more than the look. After drills, they put the gear back. The rack room was cooler than the hall. Fine stone dust motes hung in the light from the high narrow window above. The smell of oil was stronger here, mixed with leather and old wood.
 
-"The people whose job it is."
+Piers checked the strap kit twice before hanging it on the rack hook.
 
-"And if they do not?"
+Clara saw him. "If you touch it again, I'm taking it."
 
-Her mother's eyes went very cold. "Then it is not your problem, Lysette. It is the Crown's."
+Piers stepped back from the rack hook with both hands up. "I'm just making sure."
 
-Her mother's voice dropped lower still. "Do you know what the Crown does to a student who is in the wrong room with the wrong paper?"
+"It is on the hook," Clara said.
 
-"No, Mama."
+"The right hook," Rowan added.
 
-"Neither do I. And I intend to keep it that way."
+"That matters now," Felix said.
 
-Lysette stood still. She remembered Corentin at this same desk, years ago, with his sleeves rolled up and his hair falling over his eyes. He had taught her to type with two fingers, and he had laughed every time she hit the wrong key. She had not thought about that laugh in a long while, and it made her throat tight. She had been twelve, and he had been twenty, and he had said that she would be a far better typist than he ever was, if only she stopped looking at the keys.
+They all looked at the rack for a second. It was funny, in a tired way. A week ago nobody had cared which hook held which strap. Now the rack looked like a place where things could go wrong.
 
-Her hands were shaking, and she pushed them into her coat pockets. Her fingers found something soft in the lining, folded small. It was the handkerchief she had carried for a week, a white square with a silver feather stitched in one corner. She had washed it twice. She had meant to give it back to its owner, and every time she had reached the roof, somebody else had been sitting there, or she had not been able to bring herself to climb the stairs.
+Eden rested the practice lance against his shoulder and looked down the line of hooks. Everything was where it belonged, and the tags matched. The straps hung straight.
 
-"A warrant needs a countersignature," Lysette said slowly. "From the Crown Police. Before anyone can open the machine. Is that right?"
+Simple. Good. He set the practice lance into its place and felt the small click as the butt settled on the stone.
 
-"Yes."
+"See?" and Piers said. "Back to normal."
 
-"Then countersign it, Mama. Tonight. Let me see you do it."
+"Don't say that too loud," Felix said.
 
-Her mother said nothing for a while. The lamp hissed softly on the desk. Down the corridor, the shut door at the end of the hall seemed to listen.
+"Why?"
 
-"Tomorrow," her mother said at last. "I will ask for the countersignature in the morning. Put the satchel down, Lysette. Go to bed."
+"Because the world hears you," Felix said.
 
-Lysette put the satchel on the floor. She thought of the cold stone under the Ball hall and the black line in it, and of the four cracks that no one had written on the maintenance list. She did not go to bed. She stood at the study window while the lamp burned lower and her mother sat down at the desk with a pen in her hand, and she watched the reflection of the yard in the glass, where the chalk line still lay pale under the lamps.
+Rowan threw a cloth at him. Felix let it hit his face and did not even bother to dodge.
+
+Then Rowan snorted. "We are all broken."
+
+"Speak for yourself," Clara said.
+
+Eden hung the practice lance in its place and made sure the strap sat flat. The rack looked ordinary again, and wood, tags, hooks, metal rings. No missing piece. No wrong strap hanging where it should not be.
+
+It felt good. He had not known a rack could feel good. But after enough wrong things in a row, even a plain rack could feel like proof that the day was holding together.
+
+Eden stepped back and let the others file out. For once, there was nothing to solve. No missing strap, and no swapped tag. No tracks in the dirt.
+
+Just a rack hook holding the right thing. Lysette passed the open hall door with her clipboard under her arm. She looked in, counted heads, and kept walking.
+
+No one got called out. That also felt good. She had not said much after the case closed. Just the work, the rule, and the next thing to do. Eden liked that about her. She did not make a speech when the job was done.
+
+Felix watched her pass too.
+
+"Think she slept?" he asked.
+
+"No," Clara said.
+
+"Fair," Felix said.
+
+At midday they sat on the yard steps with bread and dried fruit. The sun was warm on the stone. Students crossed the yard in loose groups, laughing, complaining, trading bites of food.
+
+Rowan lay back on the steps like he had survived a war.
+
+"It was one strap kit," Clara said.
+
+"It was a week," Rowan said.
+
+Piers tore his bread in half. "I still don't trust hooks."
+
+Felix leaned back on his elbows. "Trust is expensive." Eden ate quietly and watched the yard. The storage shed stood across the grass. Its door was shut. The lock hung where it should hang.
+
+No remnant, and no wrong tag. No one running, and just a school yard. Felix followed his look. For a moment neither of them said anything. They both knew what the other was thinking. Not the shed. Not the strap kit.
+
+The field. The remnant had come fast and ugly, and Eden had moved without thinking. Just for a breath, just enough. He had pulled it back, but not before Felix saw.
+
+Felix had not told anyone. Eden still did not know what to do with that. Then Felix said, "You're still weird." Eden took another bite of bread. "Eat."
+
+Felix grinned. "That's not a no." He tossed a dried plum at Eden. Eden caught it without looking.
+
+Felix pointed at him, and "See. Weird."
+
+"Lucky," Eden said.
+
+"Sure," Felix said, but he was smiling now.
+
+Rowan sat up. "What are you two talking about?"
+
+"Food," Felix said.
+
+Rowan accepted that at once. Clara looked at Eden, then at Felix, then back to her bread. Maybe she noticed something, and maybe she didn't. She let it pass.
+
+Eden was glad. He did not want more questions. The strap kit case was over. The squad was back to normal. That was enough trouble solved for one week.
+
+If Felix kept quiet, Eden could keep being ordinary. Ordinary was a lot of work. But it was better than the other thing. When the bell rang, they stood and brushed crumbs from their clothes.
+
+"Class," Clara said.
+
+Rowan groaned. Piers stuffed the rest of his bread into his mouth. They crossed the yard together. Near the storage shed, a staff worker carried a box inside and shut the door behind him. The lock clicked, and a small sound. An ordinary one.
+
+Eden looked at it anyway. Felix noticed.
+
+"Relax," Felix said quietly. "It's just a shed."
+
+"I know," Eden said.
+
+And he did know, and the case was closed. The strap kit was back, and joris had cleaned his mess. The remnant was gone.
+
+Still, once you saw how fast ordinary could crack, you did not forget it.
+
+That was not fear, and just a habit now. Look, and check. Keep moving. It was the same thing on a rack and in a fight, only with different stakes and different mistakes to pay for.
+
+Lysette came down the steps from the hall and passed them.
+
+She stopped for half a step.
+
+"Rack check was clean," she said.
+
+Piers beamed. "Because I am responsible."
+
+"Because Clara checked," Lysette said.
+
+Clara nodded once, and lysette looked at Eden. He expected a question. She only said, "Good work this week." Then she walked on. Rowan leaned toward Eden after she was gone. "That was almost nice."
+
+"Don't ruin it," Felix said.
+
+Eden almost smiled. The sun was warm on the stone steps behind them. The yard noise rolled on like nothing had happened. Somewhere in the hall someone dropped a practice shield and swore, and someone else laughed.
+
+Normal morning. Normal noise. Normal trouble, if it had to come at all later.
+
+He could carry that much. And if the next strange thing came, he would deal with it then, one piece at a time.
+
+Felix bumped Eden's shoulder lightly as they walked. "Normal morning."
+
+"Yes," Eden said.
+
+He meant it, and the yard was loud. The rack was full. The strap kit was back on the right hook. Squad Nine was still Squad Nine.
+
+Eden kept his pace with the others and let the noise carry him.
+
+He still had secrets. He still had the memory of the alley, the weight of the lance, and the way Felix had looked at him on the field.
+
+But not today. Today was just drills, bread, and a hook in the right place.
+
+For now, that was enough for Eden. He touched the rack hook once as he passed, just to be sure, then followed the others into the noise and light of the hall.
+

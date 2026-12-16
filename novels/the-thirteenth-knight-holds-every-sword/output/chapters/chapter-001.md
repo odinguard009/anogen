@@ -72,15 +72,17 @@ The Veil lunged for the dark. This time the stranger met it head on. The lance w
 
 The scream stopped. The extra voices inside it broke one by one, like threads pulled loose. The body fell apart into gray dust. The exchange coat dropped empty on the wet stones.
 
-The alley was quiet again. Corby stood shaking at the street mouth, his breath loud in his ears. The armored stranger bent over the empty coat. He picked up a folded paper and a thin metal card.
+The alley was quiet again. Corby stood shaking at the street mouth, his breath loud in his ears. The armored stranger bent over the empty coat. He picked up a folded paper from inside the torn pocket.
 
-A card. Corby had seen cards like that in better hands than his. Vault Cards. The kind rich students and city guards used to call gear out of thin air. The girl's handbag lay forgotten in the dirt beside the coat.
+Paper.
 
-The stranger turned the card once in the lamplight. It looked wrong in a dead Veil's coat. Too clean. Too important.
+Not money. Not a key. Just a folded duty sheet, dirty at the edges. The girl's handbag lay forgotten in the dirt beside the coat.
 
-He opened the folded paper next. Names, dates, and marks in dark ink filled the page.
+He opened the folded duty sheet under the lamp by the street mouth.
 
-Corby could not read them from where he stood, but he saw the stranger's head tilt slightly. The stranger held the card and paper under the lamp. He read the page once.
+Names. Dates. Marks in dark ink.
+
+Corby could not read them from where he stood, but he saw the stranger's head tilt slightly as he read the page once.
 
 "Fine," he said.
 
@@ -92,7 +94,7 @@ Eden woke to the sound of someone crying. For a moment he did not know where he 
 
 The observatory roof. He lay still with his coat over his face and listened. The crying was close. Soft. The kind of sound someone made when they were trying very hard not to make it.
 
-Eden lifted the edge of his coat one finger wide. A girl sat on the low wall by the herb bed. She had dark brown hair pulled back in a neat knot, and a school coat with a white band at the sleeve. Her hands were locked together in her lap. Her shoulders shook once, then stopped, as if she had scolded them.
+Eden lifted the edge of his coat one finger wide. A girl sat on the low wall by the herb bed. She had long silver hair, loose over her shoulders, with one thin braid across the top of her head. She wore a school coat with a white band at the sleeve. Her hands were locked together in her lap. Her shoulders shook once, then stopped, as if she had scolded them.
 
 Eden knew her. Lysette Hollen, Year 5, Discipline Committee. Sharp eyes, sharp voice, and the sort of person who always knew where she was supposed to be.
 
@@ -228,13 +230,15 @@ She said it once in her head, he could tell.
 
 Then she went down the stairs. Eden sat alone on the roof. The place where she had cried still felt warm in a strange way.
 
-He touched his coat pocket. The duty sheet was there, folded, creased, and dirty from the alley. The duty sheet mattered more than the card alone. The thin Vault Card was there too.
+He touched his coat pocket. The folded duty sheet was there, creased and dirty from the alley.
 
-He had taken both from the dead Veil's coat in the alley. He had not looked at the card for long. He only knew one thing.
+He had taken it from the dead Veil's coat in the alley. He had not read every name yet. He only knew one thing.
 
-It was not supposed to be there. A Vault Card in a monster's coat meant someone had used a name that was not theirs. Or someone had lost more than a card.
+A duty sheet in a monster's coat meant the night was not over.
 
-Eden closed his hand around it. The metal was warm from his pocket now. It should have felt like nothing. It did not.
+Eden closed his hand around the folded paper. The paper was soft from damp and old folds. It should have felt like nothing.
+
+It did not.
 
 The first bell faded. Eden stood, put on his satchel, and went down the stairs. At the bottom, Lysette was already in the hall with the register open. She looked down the register list, pen in hand.
 

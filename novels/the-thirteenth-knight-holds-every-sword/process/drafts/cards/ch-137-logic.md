@@ -10,11 +10,11 @@
 - Present:
   - Eden because the scene is Eden's to carry; without: the scene has no point of view
   - the side that blocks Eden (neither of them trusts the other fully) because the block needs a face; without: the conflict stays abstract
-  - the thread partner for Thread A (Lysette and Eden) because the thread is paid in this scene; without: the thread drops
+  - the thread partner for Thread A (Lysette and Eden) because the thread is paid in this scene; without: the thread has no scene to pay it
 - Props:
-  - Hallowcrest gate because the scene happens there; without: the scene has no place
+  - Hallowcrest gate because the scene happens there; without: the scene has no place to stand
   - repair talk because it is a plant or a payoff of this arc; without: the plant goes unpaid
-  - a silence -> a promise because the turn changes the room; without: nothing moves
+  - a silence because the turn changes the room; without: nothing in the room moves
 - Machine: no reveal in this chapter
 - Chain: Eden answers Lysette in person at the gate; they agree to tell each other which shadow they walk through -> neither of them trusts the other fully -> a silence -> a promise -> Lysette asks if he will say it at graduation
 - Dialogue: neither of them trusts the other fully

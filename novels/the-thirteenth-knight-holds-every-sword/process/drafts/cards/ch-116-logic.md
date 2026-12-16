@@ -10,12 +10,12 @@
 - Present:
   - Lysette because the scene is Lysette's to carry; without: the scene has no point of view
   - the side that blocks Lysette (the translator's cover is the Regent's own seal) because the block needs a face; without: the conflict stays abstract
-  - the thread partner for Thread A (Lysette and Eden) because the thread is paid in this scene; without: the thread drops
+  - the thread partner for Thread A (Lysette and Eden) because the thread is paid in this scene; without: the thread has no scene to pay it
 - Props:
-  - Verandel Assembly hall because the scene happens there; without: the scene has no place
+  - Verandel Assembly hall because the scene happens there; without: the scene has no place to stand
   - the Regent's seal because it is a plant or a payoff of this arc; without: the plant goes unpaid
-  - a cover -> a refusal because the turn changes the room; without: nothing moves
-- Machine: Act II ends: the Regent's cover is shown
+  - a cover because the turn changes the room; without: nothing in the room moves
+- Machine: no reveal in this chapter
 - Chain: A translator Veil shows the Regent's cover in the hall and the first sitting closes on 16 Dec -> the translator's cover is the Regent's own seal -> a cover -> a refusal -> the Committee refuses to read it before the closing session
 - Dialogue: the translator's cover is the Regent's own seal
 - Close: Lysette moves the evidence to the Committee

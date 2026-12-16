@@ -462,3 +462,8 @@ hook: question | open: what Irina's grant really pays for; why Sigrun counts the
 Fri 3 Sep PR 113, the spirit contract room in the east tower. Master Oswen runs the ring. Ren names his beast Whistler by whistling two falling notes from his father's dog; Sigrun's beast Thornback comes only when she gives her true reasons. Irina admits the grey coat at the ford with clean hands; the bond goes cold and she steps out. Oswen warns Clara to keep the girl close.
 
 hook: threat | open: who the grey coat at the ford is; why the grant office wrote Irina's papers carefully | debts: Irina's name not yet cut in the plate | knows: the bond refuses a memory tied to the grey coat | first-use: Whistler and Thornback
+
+## Ch 93 - Lantern Club
+Tue 7 Sep PR 113, the lantern club shed behind the gymnasium. Rowan tries to win Sigrun over and loses every argument to her. Her frame hangs crooked on purpose: it tilts toward the lake so the paper never catches from the lamp. Rowan laughs, offers his hand, and Sigrun joins on her own terms. Tobin the secretary posts the rafter list; Sigrun sketches Rowan's wolf wire with the word tilt. Irina watches the exits with a hand over her grant letter. Clara tells Rowan to keep being kind to Sigrun.
+
+hook: reversal | open: what Irina keeps under her hand; why Sigrun measures the room | debts: Rowan's wolf must stay away from Sigrun's wire | knows: Sigrun joined by choice, not by title | first-use: the lantern club shed; Tobin the secretary

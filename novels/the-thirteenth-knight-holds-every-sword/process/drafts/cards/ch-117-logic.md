@@ -10,12 +10,12 @@
 - Present:
   - Lysette because the scene is Lysette's to carry; without: the scene has no point of view
   - the side that blocks Lysette (the old hall's gates are shut by the Crown's guard) because the block needs a face; without: the conflict stays abstract
-  - the thread partner for Thread A (Lysette and Eden) because the thread is paid in this scene; without: the thread drops
+  - the thread partner for Thread A (Lysette and Eden) because the thread is paid in this scene; without: the thread has no scene to pay it
 - Props:
-  - old hall, Verandel because the scene happens there; without: the scene has no place
+  - old hall, Verandel because the scene happens there; without: the scene has no place to stand
   - old hall key log because it is a plant or a payoff of this arc; without: the plant goes unpaid
-  - a sitting -> a locked hall because the turn changes the room; without: nothing moves
-- Machine: Midpoint reversal: the second sitting in the old hall
+  - a sitting because the turn changes the room; without: nothing in the room moves
+- Machine: no reveal in this chapter
 - Chain: The second sitting opens in the old hall; the doors are locked from outside in early February -> the old hall's gates are shut by the Crown's guard -> a sitting -> a locked hall -> the key log is blank for the last week
 - Dialogue: the old hall's gates are shut by the Crown's guard
 - Close: Lysette asks for the old hall's key log

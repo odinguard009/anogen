@@ -10,11 +10,11 @@
 - Present:
   - Lysette because the scene is Lysette's to carry; without: the scene has no point of view
   - the side that blocks Lysette (her mother says the Thirteenth was a name the Crown tried to erase) because the block needs a face; without: the conflict stays abstract
-  - the thread partner for Thread A (Lysette and Eden) because the thread is paid in this scene; without: the thread drops
+  - the thread partner for Thread A (Lysette and Eden) because the thread is paid in this scene; without: the thread has no scene to pay it
 - Props:
-  - Hollen house because the scene happens there; without: the scene has no place
+  - Hollen house because the scene happens there; without: the scene has no place to stand
   - first repair letter because it is a plant or a payoff of this arc; without: the plant goes unpaid
-  - a letter -> a silence because the turn changes the room; without: nothing moves
+  - a letter because the turn changes the room; without: nothing in the room moves
 - Machine: no reveal in this chapter
 - Chain: Lysette learns more of the Thirteenth from her mother and starts the first repair -> her mother says the Thirteenth was a name the Crown tried to erase -> a letter -> a silence -> the letter is not answered
 - Dialogue: her mother says the Thirteenth was a name the Crown tried to erase

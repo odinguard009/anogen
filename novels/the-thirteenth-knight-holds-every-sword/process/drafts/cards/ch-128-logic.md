@@ -10,12 +10,12 @@
 - Present:
   - Lysette because the scene is Lysette's to carry; without: the scene has no point of view
   - the side that blocks Lysette (her own evidence, not his confession) because the block needs a face; without: the conflict stays abstract
-  - the thread partner for Thread A (Lysette and Eden) because the thread is paid in this scene; without: the thread drops
+  - the thread partner for Thread A (Lysette and Eden) because the thread is paid in this scene; without: the thread has no scene to pay it
 - Props:
-  - sealed old hall because the scene happens there; without: the scene has no place
+  - sealed old hall because the scene happens there; without: the scene has no place to stand
   - Auda because it is a plant or a payoff of this arc; without: the plant goes unpaid
-  - a last hour -> a black helm because the turn changes the room; without: nothing moves
-- Machine: Lysette learns Eden is the Thirteenth from her own evidence
+  - a last hour because the turn changes the room; without: nothing in the room moves
+- Machine: eden_thirteenth
 - Chain: Lysette's Auda: she sees the room's last hour and it shows Eden killing a Veil -> her own evidence, not his confession -> a last hour -> a black helm -> the Auda shows the black helm
 - Dialogue: her own evidence, not his confession
 - Close: Lysette says only what she saw

@@ -10,12 +10,12 @@
 - Present:
   - Lysette because the scene is Lysette's to carry; without: the scene has no point of view
   - the side that blocks Lysette (the Regent's lawful cover holds the doors) because the block needs a face; without: the conflict stays abstract
-  - the thread partner for Thread A (Lysette and Eden) because the thread is paid in this scene; without: the thread drops
+  - the thread partner for Thread A (Lysette and Eden) because the thread is paid in this scene; without: the thread has no scene to pay it
 - Props:
-  - sealed old hall because the scene happens there; without: the scene has no place
+  - sealed old hall because the scene happens there; without: the scene has no place to stand
   - sealed hall because it is a plant or a payoff of this arc; without: the plant goes unpaid
-  - a lock -> a missing student because the turn changes the room; without: nothing moves
-- Machine: Act III: the sealed hall
+  - a lock because the turn changes the room; without: nothing in the room moves
+- Machine: no reveal in this chapter
 - Chain: The doors are locked from outside; the hall is sealed with the students inside -> the Regent's lawful cover holds the doors -> a lock -> a missing student -> one student is missing
 - Dialogue: the Regent's lawful cover holds the doors
 - Close: Lysette counts the students inside

@@ -10,11 +10,11 @@
 - Present:
   - Clara because the scene is Clara's to carry; without: the scene has no point of view
   - the side that blocks Clara (the second delegate is the Norhaven clerk) because the block needs a face; without: the conflict stays abstract
-  - the thread partner for Thread C (the newcomers) because the thread is paid in this scene; without: the thread drops
+  - the thread partner for Thread C (the newcomers) because the thread is paid in this scene; without: the thread has no scene to pay it
 - Props:
-  - old hall infirmary because the scene happens there; without: the scene has no place
+  - old hall infirmary because the scene happens there; without: the scene has no place to stand
   - second poisoning because it is a plant or a payoff of this arc; without: the plant goes unpaid
-  - a poison -> a quarantine because the turn changes the room; without: nothing moves
+  - a poison because the turn changes the room; without: nothing in the room moves
 - Machine: no reveal in this chapter
 - Chain: Clara finds a second poisoned delegate and the poison matches the Ball's flour -> the second delegate is the Norhaven clerk -> a poison -> a quarantine -> the chair says the source is already known
 - Dialogue: the second delegate is the Norhaven clerk

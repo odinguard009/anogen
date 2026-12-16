@@ -10,12 +10,12 @@
 - Present:
   - Ishani because the scene is Ishani's to carry; without: the scene has no point of view
   - the side that blocks Ishani (the ledger would make every name a Volkhovar record) because the block needs a face; without: the conflict stays abstract
-  - the thread partner for Thread B (Ishani and Valerius) because the thread is paid in this scene; without: the thread drops
+  - the thread partner for Thread B (Ishani and Valerius) because the thread is paid in this scene; without: the thread has no scene to pay it
 - Props:
-  - Assembly hall because the scene happens there; without: the scene has no place
+  - Assembly hall because the scene happens there; without: the scene has no place to stand
   - Volkhovar custody doctrine because it is a plant or a payoff of this arc; without: the plant goes unpaid
-  - a speech -> a name from her own house because the turn changes the room; without: nothing moves
-- Machine: Volkhovar's custody doctrine (planted)
+  - a speech because the turn changes the room; without: nothing in the room moves
+- Machine: no reveal in this chapter
 - Chain: Volkhovar argues for a central soul ledger -> the ledger would make every name a Volkhovar record -> a speech -> a name from her own house -> the delegate answers with a name from Ishani's own house
 - Dialogue: the ledger would make every name a Volkhovar record
 - Close: Ishani asks the delegate what the ledger costs the dead

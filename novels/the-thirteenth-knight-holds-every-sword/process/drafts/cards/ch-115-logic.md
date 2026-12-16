@@ -10,11 +10,11 @@
 - Present:
   - Clara because the scene is Clara's to carry; without: the scene has no point of view
   - the side that blocks Clara (the widow asks for her husband's papers) because the block needs a face; without: the conflict stays abstract
-  - the thread partner for Thread C (the newcomers) because the thread is paid in this scene; without: the thread drops
+  - the thread partner for Thread C (the newcomers) because the thread is paid in this scene; without: the thread has no scene to pay it
 - Props:
-  - Solmarch hotel because the scene happens there; without: the scene has no place
+  - Solmarch hotel because the scene happens there; without: the scene has no place to stand
   - the Regent's page because it is a plant or a payoff of this arc; without: the plant goes unpaid
-  - grief -> a page because the turn changes the room; without: nothing moves
+  - grief because the turn changes the room; without: nothing in the room moves
 - Machine: no reveal in this chapter
 - Chain: Clara sits with a delegate's widow after the poisoned delegate dies -> the widow asks for her husband's papers -> grief -> a page -> a page in the papers names the Regent
 - Dialogue: the widow asks for her husband's papers

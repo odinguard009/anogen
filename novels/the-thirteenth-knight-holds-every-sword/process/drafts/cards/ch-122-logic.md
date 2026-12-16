@@ -10,11 +10,11 @@
 - Present:
   - Seraphine because the scene is Seraphine's to carry; without: the scene has no point of view
   - the side that blocks Seraphine (the Crown wants her to speak for the Regent) because the block needs a face; without: the conflict stays abstract
-  - the thread partner for Thread B (Ishani and Valerius) because the thread is paid in this scene; without: the thread drops
+  - the thread partner for Thread B (Ishani and Valerius) because the thread is paid in this scene; without: the thread has no scene to pay it
 - Props:
-  - old hall gallery because the scene happens there; without: the scene has no place
+  - old hall gallery because the scene happens there; without: the scene has no place to stand
   - Seraphine's public voice because it is a plant or a payoff of this arc; without: the plant goes unpaid
-  - a speech -> a refusal because the turn changes the room; without: nothing moves
+  - a speech because the turn changes the room; without: nothing in the room moves
 - Machine: no reveal in this chapter
 - Chain: Seraphine becomes the Assembly's public voice for the newcomers' rights -> the Crown wants her to speak for the Regent -> a speech -> a refusal -> the Regent's secretary offers her a seat
 - Dialogue: the Crown wants her to speak for the Regent

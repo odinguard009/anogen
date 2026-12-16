@@ -10,11 +10,11 @@
 - Present:
   - Valerius because the scene is Valerius's to carry; without: the scene has no point of view
   - the side that blocks Valerius (the toast turns into a debate) because the block needs a face; without: the conflict stays abstract
-  - the thread partner for Thread B (Ishani and Valerius) because the thread is paid in this scene; without: the thread drops
+  - the thread partner for Thread B (Ishani and Valerius) because the thread is paid in this scene; without: the thread has no scene to pay it
 - Props:
-  - Hallowcrest hall because the scene happens there; without: the scene has no place
+  - Hallowcrest hall because the scene happens there; without: the scene has no place to stand
   - graduation toast because it is a plant or a payoff of this arc; without: the plant goes unpaid
-  - a rehearsal -> a shared cup because the turn changes the room; without: nothing moves
+  - a rehearsal because the turn changes the room; without: nothing in the room moves
 - Machine: no reveal in this chapter
 - Chain: Valerius and Ishani rehearse the graduation toast as rivals -> the toast turns into a debate -> a rehearsal -> a shared cup -> Ishani raises hers to Valerius's Injunction
 - Dialogue: the toast turns into a debate

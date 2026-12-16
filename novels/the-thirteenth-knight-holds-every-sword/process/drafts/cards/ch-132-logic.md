@@ -10,11 +10,11 @@
 - Present:
   - Eden because the scene is Eden's to carry; without: the scene has no point of view
   - the side that blocks Eden (the gift is a knife with the Gold Hearth stamp) because the block needs a face; without: the conflict stays abstract
-  - the thread partner for Thread A (Lysette and Eden) because the thread is paid in this scene; without: the thread drops
+  - the thread partner for Thread A (Lysette and Eden) because the thread is paid in this scene; without: the thread has no scene to pay it
 - Props:
-  - Hallowcrest dormitory because the scene happens there; without: the scene has no place
+  - Hallowcrest dormitory because the scene happens there; without: the scene has no place to stand
   - birthday gift because it is a plant or a payoff of this arc; without: the plant goes unpaid
-  - a gift -> a note because the turn changes the room; without: nothing moves
+  - a gift because the turn changes the room; without: nothing in the room moves
 - Machine: no reveal in this chapter
 - Chain: Eden turns twenty; a gift arrives from home and he cannot explain it at school -> the gift is a knife with the Gold Hearth stamp -> a gift -> a note -> the note inside is in Wystan's hand
 - Dialogue: the gift is a knife with the Gold Hearth stamp

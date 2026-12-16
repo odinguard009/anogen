@@ -10,12 +10,12 @@
 - Present:
   - Lysette because the scene is Lysette's to carry; without: the scene has no point of view
   - the side that blocks Lysette (the blocs argue who should answer for the dead translator) because the block needs a face; without: the conflict stays abstract
-  - the thread partner for Thread A (Lysette and Eden) because the thread is paid in this scene; without: the thread drops
+  - the thread partner for Thread A (Lysette and Eden) because the thread is paid in this scene; without: the thread has no scene to pay it
 - Props:
-  - Verandel Assembly hall because the scene happens there; without: the scene has no place
+  - Verandel Assembly hall because the scene happens there; without: the scene has no place to stand
   - the blocs' seats because it is a plant or a payoff of this arc; without: the plant goes unpaid
-  - an opening -> the first accusation because the turn changes the room; without: nothing moves
-- Machine: Lysette's objective: separate a flawed witness from evidence
+  - an opening because the turn changes the room; without: nothing in the room moves
+- Machine: no reveal in this chapter
 - Chain: The Assembly opens under guard; Lysette watches each bloc take its seat -> the blocs argue who should answer for the dead translator -> an opening -> the first accusation -> the chair asks for the name and she refuses
 - Dialogue: the blocs argue who should answer for the dead translator
 - Close: Lysette names the Veil's face to the chair

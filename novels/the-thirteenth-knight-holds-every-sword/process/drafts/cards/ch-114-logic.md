@@ -10,12 +10,12 @@
 - Present:
   - Eden because the scene is Eden's to carry; without: the scene has no point of view
   - the side that blocks Eden (Ishani asks why he knows the seating before the Committee) because the block needs a face; without: the conflict stays abstract
-  - the thread partner for Thread B (Ishani and Valerius) because the thread is paid in this scene; without: the thread drops
+  - the thread partner for Thread B (Ishani and Valerius) because the thread is paid in this scene; without: the thread has no scene to pay it
 - Props:
-  - Assembly gallery because the scene happens there; without: the scene has no place
+  - Assembly gallery because the scene happens there; without: the scene has no place to stand
   - seating plan because it is a plant or a payoff of this arc; without: the plant goes unpaid
-  - a secret -> a glove sign because the turn changes the room; without: nothing moves
-- Machine: Eden's misbelief: keep the Thirteenth unknown
+  - a secret because the turn changes the room; without: nothing in the room moves
+- Machine: no reveal in this chapter
 - Chain: Eden tells Ishani the safe seat for her delegation without telling her why -> Ishani asks why he knows the seating before the Committee -> a secret -> a glove sign -> Ishani sees the Thirteenth's sign on his glove
 - Dialogue: Ishani asks why he knows the seating before the Committee
 - Close: Eden says the seat is for the delegates' safety

@@ -10,12 +10,12 @@
 - Present:
   - Lysette because the scene is Lysette's to carry; without: the scene has no point of view
   - the side that blocks Lysette (he killed the Veil that took her brother's face) because the block needs a face; without: the conflict stays abstract
-  - the thread partner for Thread A (Lysette and Eden) because the thread is paid in this scene; without: the thread drops
+  - the thread partner for Thread A (Lysette and Eden) because the thread is paid in this scene; without: the thread has no scene to pay it
 - Props:
-  - Hallowcrest roof because the scene happens there; without: the scene has no place
+  - Hallowcrest roof because the scene happens there; without: the scene has no place to stand
   - rupture because it is a plant or a payoff of this arc; without: the plant goes unpaid
-  - a truth -> a door closed because the turn changes the room; without: nothing moves
-- Machine: Thread A: the rupture
+  - a truth because the turn changes the room; without: nothing in the room moves
+- Machine: no reveal in this chapter
 - Chain: The rupture: Lysette confronts Eden with the Auda and he does not deny it -> he killed the Veil that took her brother's face -> a truth -> a door closed -> Eden keeps the copied key
 - Dialogue: he killed the Veil that took her brother's face
 - Close: Lysette leaves the hall without a word

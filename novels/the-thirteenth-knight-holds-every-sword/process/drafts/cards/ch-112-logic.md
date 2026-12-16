@@ -10,11 +10,11 @@
 - Present:
   - Rowan because the scene is Rowan's to carry; without: the scene has no point of view
   - the side that blocks Rowan (the house has his mother's crest on the gate) because the block needs a face; without: the conflict stays abstract
-  - the thread partner for Thread C (the newcomers) because the thread is paid in this scene; without: the thread drops
+  - the thread partner for Thread C (the newcomers) because the thread is paid in this scene; without: the thread has no scene to pay it
 - Props:
-  - Lirenne house because the scene happens there; without: the scene has no place
+  - Lirenne house because the scene happens there; without: the scene has no place to stand
   - Lirenne crest because it is a plant or a payoff of this arc; without: the plant goes unpaid
-  - a gate -> a letter because the turn changes the room; without: nothing moves
+  - a gate because the turn changes the room; without: nothing in the room moves
 - Machine: no reveal in this chapter
 - Chain: Rowan spends the break at the Lirenne family's rented house -> the house has his mother's crest on the gate -> a gate -> a letter -> his mother's name is on a letter he never opened
 - Dialogue: the house has his mother's crest on the gate

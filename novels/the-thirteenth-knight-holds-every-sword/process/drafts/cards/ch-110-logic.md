@@ -10,11 +10,11 @@
 - Present:
   - Felix because the scene is Felix's to carry; without: the scene has no point of view
   - the side that blocks Felix (the stamp is the same as the Ball's blue stamp) because the block needs a face; without: the conflict stays abstract
-  - the thread partner for Thread A (Lysette and Eden) because the thread is paid in this scene; without: the thread drops
+  - the thread partner for Thread A (Lysette and Eden) because the thread is paid in this scene; without: the thread has no scene to pay it
 - Props:
-  - Assembly kitchen because the scene happens there; without: the scene has no place
+  - Assembly kitchen because the scene happens there; without: the scene has no place to stand
   - the blue stamp because it is a plant or a payoff of this arc; without: the plant goes unpaid
-  - a stamp -> an empty office because the turn changes the room; without: nothing moves
+  - a stamp because the turn changes the room; without: nothing in the room moves
 - Machine: no reveal in this chapter
 - Chain: Felix checks the flour delivery and finds the mill stamp again -> the stamp is the same as the Ball's blue stamp -> a stamp -> an empty office -> the mill's office is empty
 - Dialogue: the stamp is the same as the Ball's blue stamp

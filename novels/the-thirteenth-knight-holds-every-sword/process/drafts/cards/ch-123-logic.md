@@ -10,11 +10,11 @@
 - Present:
   - Rowan because the scene is Rowan's to carry; without: the scene has no point of view
   - the side that blocks Rowan (the grant was paid from the Regent's office) because the block needs a face; without: the conflict stays abstract
-  - the thread partner for Thread C (the newcomers) because the thread is paid in this scene; without: the thread drops
+  - the thread partner for Thread C (the newcomers) because the thread is paid in this scene; without: the thread has no scene to pay it
 - Props:
-  - Crown office, Solmarch because the scene happens there; without: the scene has no place
+  - Crown office, Solmarch because the scene happens there; without: the scene has no place to stand
   - Irina's grant because it is a plant or a payoff of this arc; without: the plant goes unpaid
-  - a grant -> a wrong name because the turn changes the room; without: nothing moves
+  - a grant because the turn changes the room; without: nothing in the room moves
 - Machine: no reveal in this chapter
 - Chain: Rowan finds Irina's grant letter in the Regent's file -> the grant was paid from the Regent's office -> a grant -> a wrong name -> the letter has Irina's name spelled wrong
 - Dialogue: the grant was paid from the Regent's office

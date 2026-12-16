@@ -10,11 +10,11 @@
 - Present:
   - Lysette because the scene is Lysette's to carry; without: the scene has no point of view
   - the side that blocks Lysette (the clerk says he signed nothing) because the block needs a face; without: the conflict stays abstract
-  - the thread partner for Thread A (Lysette and Eden) because the thread is paid in this scene; without: the thread drops
+  - the thread partner for Thread A (Lysette and Eden) because the thread is paid in this scene; without: the thread has no scene to pay it
 - Props:
-  - Registry annex because the scene happens there; without: the scene has no place
+  - Registry annex because the scene happens there; without: the scene has no place to stand
   - the cable clerk because it is a plant or a payoff of this arc; without: the plant goes unpaid
-  - a clerk -> her mother's hand because the turn changes the room; without: nothing moves
+  - a clerk because the turn changes the room; without: nothing in the room moves
 - Machine: no reveal in this chapter
 - Chain: Lysette finds that the Registry clerk who signed the cable is alive -> the clerk says he signed nothing -> a clerk -> her mother's hand -> the signature is her mother's hand
 - Dialogue: the clerk says he signed nothing

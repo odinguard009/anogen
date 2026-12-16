@@ -10,11 +10,11 @@
 - Present:
   - Valerius because the scene is Valerius's to carry; without: the scene has no point of view
   - the side that blocks Valerius (the Regent's guard asks for the delegates' names) because the block needs a face; without: the conflict stays abstract
-  - the thread partner for Thread B (Ishani and Valerius) because the thread is paid in this scene; without: the thread drops
+  - the thread partner for Thread B (Ishani and Valerius) because the thread is paid in this scene; without: the thread has no scene to pay it
 - Props:
-  - sealed old hall corridor because the scene happens there; without: the scene has no place
+  - sealed old hall corridor because the scene happens there; without: the scene has no place to stand
   - hostage night because it is a plant or a payoff of this arc; without: the plant goes unpaid
-  - a list -> a shared lamp because the turn changes the room; without: nothing moves
+  - a list because the turn changes the room; without: nothing in the room moves
 - Machine: no reveal in this chapter
 - Chain: The hostage night: Ishani and Valerius share a corridor and a single lamp -> the Regent's guard asks for the delegates' names -> a list -> a shared lamp -> the guard writes it down
 - Dialogue: the Regent's guard asks for the delegates' names

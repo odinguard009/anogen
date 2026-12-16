@@ -502,3 +502,8 @@ hook: question | open: whose crest/name was on the gear and who took the key | d
 Fri 1 Oct PR 113, Hallowcrest classrooms/guest rooms. Ishani attends classes on the third sleepless night, keeps herself together, and shares a brief first glance with Valerius. She writes a letter home but does not send it. After a knock from a maid, the letter is missing from her desk.
 
 hook: threat | open: who took Ishani's unsent letter | debts: Ishani's private words stolen | knows: Ishani cannot sleep (third night); letter taken | first-use: Ishani guest room desk
+
+## Ch 101 - Changed List
+Sat 23 Oct PR 113, Committee office / school grounds. Lysette finds the assembly guard list changed after committee sign-off: Post Three reassigned to unknown Mera Dain and signed by Duchess Elen Hollen. She cannot find Mera Dain in any index. Lysette asks Eden to watch the east gallery stair.
+
+hook: threat | open: who is Mera Dain and why did Elen sign the change | debts: Eden watching hall for Lysette | knows: guard list changed post-sign; Mera Dain unknown; Elen signature on change | first-use: changed assembly guard list

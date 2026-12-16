@@ -1,9 +1,10 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## After chapter 100 (Fri 1 Oct PR 113)
-- Chapters 1-100 are written. Arc 3 has 42 chapters left (ch 101-142).
-- Ishani's third sleepless night; she wrote an unsent letter home and it went missing from her guest-room desk.
+## After chapter 101 (Sat 23 Oct PR 113)
+- Chapters 1-101 are written. Arc 3 has 41 chapters left (ch 102-142).
+- Lysette found assembly guard list changed after sign-off (Post Three -> Mera Dain) with Duchess Elen Hollen signature; Eden asked to watch east gallery stair.
+- Ishani's third sleepless night; unsent letter home missing from guest-room desk.
 - Rowan found hidden armory cage gear with tower-water-stars crest and broken name; key vanished after relock. Eden knows nothing.
 - Seraphine's speech in glass hall was observed by unknown stranger taking notes.
 - Unknown observer name "M. Serrin" remains on the seating list (no crown/office/seal).

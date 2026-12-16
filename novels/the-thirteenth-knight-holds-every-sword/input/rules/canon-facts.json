@@ -124,8 +124,8 @@
     },
     {
       "file": "input/bible/systems.md",
-      "what": "Vault Card is a storage-box key: listed holders call stored items; not a copier or proof of ownership",
-      "pattern": "A \\*\\*Vault Card\\*\\* is a storage key"
+      "what": "Vault Card is an instant summon card from a Heaven Vault box: listed holders summon stored items; not a copier or proof of ownership",
+      "pattern": "A \\*\\*Vault Card\\*\\* is an instant summon card"
     },
     {
       "file": "input/bible/characters.md",
@@ -140,7 +140,7 @@
     {
       "file": "input/outline/arc-1.md",
       "what": "Chapter 1 opens in the back alley with a Veil (owner order 2026-12-13)",
-      "pattern": "Hampir saja aku merayakan pesta makan malam"
+      "pattern": "Tallow Row, a back alley"
     },
     {
       "file": "input/bible/systems.md",

@@ -1,8 +1,9 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## After chapter 102 (Tue 26 Oct PR 113)
-- Chapters 1-102 are written. Arc 3 has 40 chapters left (ch 103-142).
+## After chapter 103 (Wed 27 Oct PR 113)
+- Chapters 1-103 are written. Arc 3 has 39 chapters left (ch 104-142).
+- Assembly opened under guard; Lysette named Holt's stolen face to Chair Halden but refused to give an unproven name (Mera Dain/Elen lead withheld).
 - Valerius found translator Meren Holt dead; a Veil wearing Holt's face escaped into the hall despite Valerius's Injunction. Eden responded.
 - Lysette found assembly guard list changed after sign-off (Post Three -> Mera Dain) with Duchess Elen Hollen signature; Eden asked to watch east gallery stair.
 - Ishani's third sleepless night; unsent letter home missing from guest-room desk.

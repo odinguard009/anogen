@@ -512,3 +512,8 @@ hook: threat | open: who is Mera Dain and why did Elen sign the change | debts: 
 Tue 26 Oct PR 113, Assembly corridor. Valerius finds translator Meren Holt dead before the first sitting and discovers a Veil wearing Holt's face. He holds the translator Veil with Injunction until Eden arrives, but it breaks free and escapes into the hall.
 
 hook: threat | open: where did the Holt Veil go in the hall | debts: assembly security breached; Holt dead | knows: Veil stole Holt's face/identity; Injunction cannot hold long | first-use: translator Veil in assembly corridor
+
+## Ch 103 - Open Under Guard
+Wed 27 Oct PR 113, Verandel Assembly hall. The Assembly opens under guard after Holt's death. Blocs accuse each other over the dead translator. Lysette names Meren Holt's face to Chair Halden but refuses to give another name she cannot prove. Eden-Lysette remain cold.
+
+hook: question | open: will Lysette reveal Mera Dain / Elen link | debts: Lysette withholding name | knows: Assembly under guard; Holt named; Lysette refused to name suspect | first-use: Verandel Assembly hall opening

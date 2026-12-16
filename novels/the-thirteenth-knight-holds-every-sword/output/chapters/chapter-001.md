@@ -4,141 +4,101 @@
 
 The rain had stopped, but Tallow Row still smelled like wet stone. A stranger walked through the narrow back alley with his collar up and his hands in his pockets. He had left the lower city market too late. Again. The road back to Hallowcrest, the knight academy above the city, was still open. The quiet alleys were faster.
 
-He liked faster. Faster meant fewer people.
-
-At Hallowcrest, even silence had rules. Bells and names ruled the halls. Down here the rain did most of the talking, and the city let him pass if he kept his head down.
+He liked faster. Faster meant fewer people. At Hallowcrest, even silence had rules. Bells and names ruled the halls. Down here the rain did most of the talking, and the city let him pass if he kept his head down.
 
 He had almost made it through the night without trouble. A mana lamp burned at the alley mouth, weak and yellow. The mana lamp made a small circle of light, and past it the lane fell into shadow. Crates sat against one wall, with a closed pawnshop door on the other.
 
-Voices came from the dark. He slowed. Three men stood around a girl near the pawnshop. She wore a gray exchange coat too big for her shoulders and held a small bag to her chest. One man blocked the way out, another watched the street, and the third stood closest to her with a knife at his side.
+Voices came from the dark. He slowed. Three men stood around a girl near the pawnshop. She wore a gray exchange coat too big for her shoulders and held a small bag to her chest. One man blocked the way out, another watched the street, and the third reached for her wrist.
 
-"Give it here," he said.
+"Please," the girl said. Her voice shook. She looked past the men and saw the stranger at the edge of the light. "Please help me."
 
-The girl said nothing. Her shoulders shook once. He watched the man's hand and saw no guard badge, only a knife hanging loose at his side. The girl's bag looked old and heavy, not worth a knife and not worth three men in a dark alley.
+The stranger stopped. The girl's eyes were wet. She pressed herself against the door like she had nowhere left to go.
 
-He stayed at the edge of the lamp light. He could keep walking. No one knew he was here. He had done that before.
+"Help me," she said again, softer. "Please."
 
-The girl made a small sound, thin and afraid. He looked at the knife and the dark street behind him. Then he let out a breath through his nose.
+The man holding her wrist laughed. "Keep walking." The stranger looked at the three men, then at the girl.
 
-"Fine," he said.
+"The dangerous one here isn't you," he said.
 
-He stepped into the alley.
+The men blinked. The one by the street frowned. "What?" The stranger's eyes stayed on the girl.
 
-"Leave her alone," he said.
+"It's her."
 
-The three men turned. The nearest one had a knife. He looked the stranger up and down and smiled like he had been given a joke for free.
+For a moment no one moved. Then the girl laughed. It was not a scared sound. It came out too wide, too loose, scraping up from her throat like something wet being dragged over stone.
 
-He saw the school coat and the tired face.
+The men's smiles died. The girl's fingers tightened on the bag. Her shoulders shook once, then again, and the laugh kept going.
 
-"Go home, school boy," he said.
+Her face slipped. Not fell. Slipped, like skin over something that did not fit under it. The mana lamp flickered. The pretty mouth stretched too far. The cheeks split at the corners. Gray flesh showed beneath the torn skin, wet and ridged like old meat. One eye stayed in place while the other dragged lower, then snapped back up with a dull click.
 
-He did not move.
+The thugs stumbled back.
 
-"Last chance," the knife man said.
+"What in the hells—"
 
-The words were still in his mouth when the girl lifted her face. For one second she looked scared. Then she smiled.
+The girl's jaw unhinged. Teeth crowded out in uneven rows, long and thin, made for biting through bone. Her neck bent the wrong way. Her arms lengthened with a sick crack, fingers splitting into hard gray claws.
 
-The smile came late. It stretched too wide for her face. The skin at her cheek split like wet paper. Dark shadow rose from the stones under her feet, thin and wrong.
+A Veil, and not a girl. Not even close. Under the torn coat the body was thin and wrong. Ribs pressed out under gray skin. The belly hung low and wet, as if something inside it had never stopped moving. Its shadow on the wall twitched late, out of step with the body.
 
-The man with the knife stopped smiling.
+The thing that had worn her face moved first. It lunged at the nearest thug and drove him into the wall. He screamed once. The sound cut off when claws punched through his coat and into his shoulder.
 
-"What..." he said.
+Blood hit the stone, and the other two ran. The Veil let them go. It had easier prey. Its head turned toward the stranger instead, moving too far, too smooth. The torn face smiled again, hanging half off the gray skull beneath it.
 
-The girl moved first. Her arm bent the wrong way and shot for his throat. He moved on instinct. He grabbed the man's coat and pulled him back hard as claws cut the air.
+The stranger stepped back once. His hand closed on empty air. A thin seam of light opened behind his shoulder, dark and cold. Black metal came out of it piece by piece, locking over his arm, his chest, his legs. The plates moved fast and tight, like they knew where to go.
 
-"Run!" the stranger shouted.
+A cold pulse of aura tightened around him as the last plate closed over his face. A long black lance followed into his hand. He held it low, point steady, and waited for the next move. The Veil hissed. The sound rattled in the narrow alley like broken glass in a throat. Up close, the smell was worse. Rot, wet iron, and something sour under it, like old blood left in a closed room.
 
-The three men ran. One fell and scrambled up before running again.
+It rushed him. The stranger lowered the lance and met it head-on. The first hit drove the point into the Veil's chest. Gray flesh split. Black fluid burst out and smoked where it hit the stone.
 
-A Veil, a thing wearing a dead human face, turned to him with that broken smile. He stepped back into the edge of the lamp light. His heart hit once, hard. The old weight inside him stirred, cold and familiar.
+The Veil did not stop. It climbed the lance shaft with both claws, mouth opening wider, rows of teeth snapping for his throat. Its breath came cold and wet. The human skin on its face hung loose, flapping as it moved, while the gray jaw beneath it kept biting.
 
-Not here. Not in front of anyone. The thing tilted its head, as if listening to something he could not hear.
+The stranger planted his boots and pushed. The lance tore through its shoulder and pinned it to the wall. The Veil shrieked. The sound hit the alley walls and made the stranger's teeth ache.
 
-Then it smiled wider and came for him. The thing rushed him. He dropped low. Claws passed over his head and scraped the wall.
+It tore itself free. Gray flesh ripped. More black fluid spilled down the stone. The thing dropped to all fours, joints bending backward, and came at him low like an animal.
 
-He drove his shoulder into its body and felt something crack under the coat.
+The stranger stepped aside. Claws scraped sparks off the cobbles where his legs had been. He turned the lance and struck the Veil across the back. The impact cracked bone. The monster rolled, hit a crate, and came up again too fast.
 
-They hit the crates together. Wood broke. The sound was sharp in the narrow lane.
+He did not give it room.
 
-The thing grabbed his sleeve. Cold fingers dug in hard. He caught its wrist with both hands as his boots slid on the wet stone.
+He drove the point down before it could stand. The Veil twisted away and the lance punched into wood instead. The crate split.
 
-He twisted the wrist away and shoved the thing back.
+The monster kicked off the broken crate and slashed at his chest. He caught the claws on the lance shaft and shoved back. The impact rang through his arms.
 
-It came again at once. This time it went low. He barely got his arm up. Claws tore cloth at his elbow and missed skin by little.
+He cut left, then right, forcing it away from the open street. The Veil snapped at the steel and left black spit on the blade.
 
-He kicked at its knee. The leg bent, then snapped back into place with a wet sound.
+It swung again. He blocked, turned the shaft, and hammered the point hard into its shoulder again and again hard.
 
-His stomach tightened. The thing swung again. He ducked under the arm and hit its ribs with his fist. The hit should have hurt it. It only made the smile wider.
+The monster lunged from the side. The stranger yanked the lance free and caught the Veil in the ribs. The shaft bent under the weight. He shoved hard, boots sliding on wet stone, and threw it back into the wall.
 
-It caught him by the coat and threw him into the crates. He hit hard. A board cracked under his shoulder. Pain flashed down his side.
+The Veil bounced off the stone and came again. He met it with a short thrust to the throat, then a second to the chest. Both hits landed. Neither stopped it.
 
-The thing climbed after him, fast and sure. He rolled off the crates and came up on one knee with a broken piece of wood. He swung it hard into the thing's face.
+It clawed at his helmet. He ducked, drove his shoulder into the monster, and pushed it off him.
 
-The wood snapped. The thing did not even blink. It stepped on the broken wood and reached for him.
+It hit hard and slid down, leaving a black smear. For a moment it only twitched. Then its arms snapped out and pulled it forward again, dragging its broken chest across the ground. The hanging girl-face smiled through the blood and gray dust.
 
-He pushed off the wall and moved to the side. The claws hit stone where his head had been. Chips of wall fell.
+The stranger stepped in and cut low. The lance blade took one claw off. The Veil screamed and swung the other claw at his leg. He jumped back, felt the air tear under the strike, and slammed the butt of the lance into its jaw.
 
-He had no room and no weapon.
+The jaw broke sideways, and the thing still came.
 
-The thing came in close, both hands reaching. He caught one wrist and slammed his forearm into its throat. The head snapped back. For half a breath he thought it would stop.
+He kicked its wounded shoulder, drove it back a step, and reset the lance.
 
-It did not stop. The smile came back up. Cold fingers closed around his collar.
+The Veil lunged again anyway.
 
-He drove his knee into its stomach and pulled free. The cloth at his collar tore. He stumbled back on wet boots and hit the wall again.
+The stranger thrust up. The lance went through its jaw and out the top of its skull. The body hung there, twitching on the steel, black fluid running down the shaft.
 
-His breath went out of him. For a moment the alley tilted, shadow and rain smell.
+He pulled the lance free, stepped in, and drove it through the Veil's neck. The body jerked once. Then it broke apart into gray dust. The gray dust fell over the wet stone and the torn exchange coat. The small bag lay open beside the wall.
 
-He pushed himself off the wall and ran for the open side of the alley. The thing dropped from the crates and cut him off. He stopped short and barely ducked under its arm.
+No bones. No blood left behind. Just gray dust and the smell of rot fading in the rain.
 
-He grabbed a crate lid and swung it up. The claws split the wood in two. The impact numbed his hands.
+The stranger stood still, listening, and no city bells. No running boots. Only rainwater dripping from a broken gutter. He waited one more breath and let his heartbeat slow. The black armor fell away into shadow. The lance went with it.
 
-He threw the broken lid aside and backed toward the pawnshop wall. His boot hit a loose stone. He caught himself with one hand on the wet brick.
+He looked down at the bag. A folded page stuck out from inside. He picked it up, and names. Dates. A mark he did not know. The thugs were gone. The one on the ground groaned once and did not move again.
 
-The thing came in again, low and fast. He jumped aside and its shoulder slammed into the wall beside him and cracked stone. The thing shook the hit off and turned, smiling through the broken face. It slashed again. He leaned back and felt the air move past his throat.
+The alley was quiet except for the drip of water and the soft settle of gray dust on stone. The smell of rot was already fading into the wet dark.
 
-His chest burned. His sleeve was wet with rain and blood.
+He folded the page, put it in his coat, and left the alley before the city could wake up around him.
 
-He had no room left, no weapon, and no good excuse.
+At the alley mouth a boy with a delivery satchel stopped short, eyes wide at the black armor and the long black lance in the stranger's hand.
 
-The thing climbed the crates again, ready to jump. He made his choice. He stopped holding the weight back.
-
-Black armor came over him in one hard beat. It rose from shadow and locked into place, piece by piece as a thin gold line flashed across the plates.
-
-The thing jumped. Claws hit his shoulder plate and scraped across metal instead of skin. The force still drove him back a step.
-
-He caught its arm, twisted hard, and threw it off him. It hit the wet stone, rolled, and came up on all fours. He stepped in and drove the lance butt into its shoulder before it could rise fully.
-
-He stood up. A black lance formed in his hand. Its weight settled into his grip like it had always been there.
-
-He hated how natural it felt. The thing turned its head toward him. The broken smile twitched, as if it was trying to remember how faces worked.
-
-Rainwater ran down the lance shaft. It lunged low across the stones. He stepped back and knocked its claws aside with the lance shaft. The impact rang through his arms.
-
-The thing circled left. He turned with it, keeping the point between them.
-
-It feinted at his legs, then sprang at his shoulder. He dropped the butt of the lance and caught the leap in the ribs. The thing slid off, hit the wall, and climbed at once.
-
-It dug its fingers into stone and pushed off from above. He shifted his feet. He did not swing wild. He watched the drop, waited one beat, then turned the lance into its path.
-
-The point took it in the chest. The thing grabbed the lance shaft with both hands. Gray dust leaked between its fingers. It tried to push itself forward, closer to him.
-
-He planted his back foot and pushed. The point went through. The thing hung there for a breath, still smiling.
-
-Then it broke apart into gray dust. The gray coat fell empty on the stones. He stayed still and listened.
-
-No footsteps. No voices. Only rainwater dripping from a pipe.
-
-He stood there a little longer, lance low, waiting for another sound. Nothing came. The armor sank back into shadow. The lance faded.
-
-The cold stayed in his fingers. He flexed his hand once, then made himself breathe slowly. He looked down at the empty coat.
-
-The smell of wet gray dust and something burnt hung in the air. A folded paper stuck out from the inside pocket. He picked it up and opened the folded paper under the lamp.
-
-There were names and times, with a few dark marks.
-
-The ink had run in one corner where rain had touched it. One name was pressed harder than the others, as if the writer had stopped there.
-
-He did not know what any of it meant. He folded the page, put it in his coat, and left the alley before the city could wake up around him. At the alley mouth a boy with a delivery satchel stopped short, eyes wide at the black armor and the long black lance in the stranger's hand. The stranger turned his shoulder, lowered the lance, and passed him without a word. On the main road, a night guard yawned at his post and did not look at him.
+The stranger turned his shoulder, lowered the lance, and passed him without a word. On the main road, a night guard yawned at his post and did not look at him.
 
 Good.
 
@@ -150,7 +110,9 @@ It was the best place he knew. He had found this roof in his first year at Hallo
 
 Up here the wind moved through the herb beds and made the leaves brush each other. The city looked far away. The school looked far away too, even though it was under him.
 
-He was almost asleep when he heard someone breathing too carefully. Not crying. Not yet. Just breath held too tight, the way people breathed when they did not want to make a sound.
+He was almost asleep when he heard someone breathing too carefully. Not crying. Not yet.
+
+The academy bell rang once more, and he went down the steps with the others into the yard. Just breath held too tight, the way people breathed when they did not want to make a sound.
 
 He lifted the edge of his coat. A girl sat on the low wall by the herb bed. Long silver hair fell over her shoulders, with one thin braid across the top of her head. Her school coat was neat. Her hands were clenched in her lap.
 
@@ -160,7 +122,7 @@ He lowered the coat again, then sat up as Lysette turned at once. Her eyes were 
 
 "Who is there?" she said.
 
-"Sorry," he said. He raised both hands. "I was sleeping."
+"Sorry," he said, and he raised both hands. "I was sleeping."
 
 Her eyes moved to the grass behind the telescope, then back to him.
 
@@ -204,11 +166,7 @@ That was all. He nodded. The bell rang from the school tower. Lysette stood up a
 
 "All right."
 
-She looked like she wanted to say more, but she didn't. "Your name?"
-
-He paused.
-
-The bell rang again below, louder.
+She looked like she wanted to say more, but she didn't. "Your name?" He paused. The bell rang again below, louder.
 
 "Late," he said, and took the stair door after her.
 
@@ -216,12 +174,13 @@ Then she went down the stairs. He listened to her steps fade. He sat alone for a
 
 The herb bed smelled like wet leaves. The stone under his hand was still cold.
 
-The city below looked normal. Students crossed the yard. Voices carried up from the doors.
+The city below looked normal. Students crossed the yard. Voices carried up from the doors. Somewhere a bell rang, late and loud.
 
-The folded paper was still in his coat. It felt light. It still bothered him.
+The folded paper was still in his coat. It felt light. It still bothered him more than it should have.
 
 He stood, put the coat on, and went down after her. At the stair door he paused, listened to the school waking up, and pulled his face back into its usual calm. Then he joined the crowd like he had never been anywhere else.
 
-That part was easy. The hard part was the folded paper in his pocket, and the feeling that the night had followed him into the morning. He did not know the names on it.
+That part was easy. The hard part was the folded paper in his pocket, and the feeling that the night had followed him into the morning. He did not know the names on it, and he did not want to.
 
 He was afraid that one day he would. For now, he kept walking and kept his face calm. He kept his eyes forward and his steps easy. Nothing on his face gave him away. Not yet.
+

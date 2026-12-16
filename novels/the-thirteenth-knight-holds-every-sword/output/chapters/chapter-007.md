@@ -10,7 +10,7 @@ The argument started before Lysette even reached the prep room. Eden heard it fr
 
 "Then where are they?"
 
-Eden stepped inside and saw Rowan standing too close to a boy from another squad. Clara was between them with both hands raised.
+Eden stepped inside and saw Rowan standing too close to a spear student from Squad Six, another training squad,. Clara was between them with both hands raised.
 
 Felix leaned against the wall like he was watching a play he did not enjoy.
 
@@ -22,7 +22,7 @@ The room changed at once, the way a noisy class changed when a teacher stepped i
 
 Not loud. Enough. It was her Tenet, a rare inner power that made her words settle where she put them. She had used it often enough over school disputes that it came easier now, stronger with use, and it asked no price from her. Eden had heard older students talk about rare powers like that taking something back, but Lysette's was not that kind.
 
-Rowan stepped back. The other boy did too. Lysette looked from one face to the other. "Explain." and Rowan pointed. "Squad Six, another training squad, had our strap kit." and The boy's face went red. "We did not."
+Rowan stepped back. The other boy did too. Lysette looked from one face to the other. "Explain." and Rowan pointed. "Squad Six had our strap kit." and The boy's face went red. "We did not."
 
 Clara spoke before Rowan could add fire. "A strap from Squad Six was found on our rack. That is all we know." Her voice stayed level, which helped more than shouting would have.
 
@@ -102,7 +102,7 @@ Then she looked at Eden.
 
 It was not a request, and Eden knew better than to make it one by asking why in front of everyone else right there. Eden handed his practice lance to Felix. Felix gave him a look that said good luck and do not make it worse than it already was right now. Eden followed Lysette down the corridor and she walked fast. He matched her pace.
 
-For a while she said nothing. Then, without looking at him, she said, "Do not make guesses in front of other students."
+For a while she said nothing. Then, without looking at him, she said, "Do not make guesses in front of the whole room."
 
 "I didn't," Eden said.
 

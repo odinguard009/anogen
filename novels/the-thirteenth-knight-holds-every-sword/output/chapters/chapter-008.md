@@ -6,7 +6,7 @@ The outer drill ground sat behind the storage sheds, where grass met packed dirt
 
 Field drill day, and clara carried the healer kit. Rowan carried his spear, and felix had his practice rifle. Eden held the practice lance.
 
-The two other squadmates checked their straps and complained about the cold. Lysette stood near the shed with a clipboard and a hard face.
+The shield carrier and the runner from Squad Nine checked their straps and complained about the cold. Lysette stood near the shed with a clipboard and a hard face.
 
 "Stay in line," she said. "No wandering."
 

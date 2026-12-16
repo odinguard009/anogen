@@ -102,9 +102,9 @@ Lysette's pen paused. For a moment he thought she might ask something. She did n
 
 "Here," Piers said through bread.
 
-"The two others."
+"Back row."
 
-"Here," they said together.
+"Here," said the shield carrier. "Here," said the runner beside him.
 
 Lysette checked the last box. "Ball prep starts this week. Training gear will be inspected after class. Do not waste my time."
 

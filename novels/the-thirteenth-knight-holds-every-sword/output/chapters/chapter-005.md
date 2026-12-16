@@ -76,15 +76,23 @@ Clara packed the kit. "You need to watch your footing."
 
 Eden leaned his lance against the bench. The mistake had been small. But it had happened because the setup was bad. The borrowed gear did not fit right. The spacing was off. Everyone was trying to work around a missing piece.
 
-Small problems did that, and they spread. Felix lowered his voice. "Who set up the rack this morning?" Piers frowned, and "I did. With the clerk."
+Small problems did that. They spread.
+
+Felix lowered his voice. "Who set up the rack this morning?"
+
+Piers frowned. "I did, with the clerk."
 
 "Was anyone else there?"
 
-Piers thought, and "Some boys from Squad Five, another training squad. And a girl from Squad Three, another one. Maybe."
+Piers thought for a moment. "Two boys from Squad Five, another training squad, came by. A fencer from Squad Three, another training squad, checked the hook row. Maybe."
 
-"That is everyone," the sword girl said.
+"That is everyone," the Squad Five fencer said from the bench.
 
-Piers winced. "Sorry." Clara looked at Eden and asked, "You were there early?" Eden nodded. He had come to the yard before most of the squad. He liked the quiet before noise.
+Piers winced. "Sorry."
+
+Clara looked at Eden. "You were there early?"
+
+Eden nodded. He had come to the yard before most of the squad. He liked the quiet before noise.
 
 "I saw the rack," he said. "The strap hooks were already wrong."
 

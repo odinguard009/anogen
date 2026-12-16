@@ -1,6 +1,11 @@
 # Foreshadowing book
 Kind: LEDGER | Owns: seeds planted in chapters, their payoff plan and status | Not here: the threads of the plot -> threads.md; secrets and reveal arcs -> input/outline/reveals.md
 
+## Arc 0 rebuild status (2026-12-16)
+- Arc 0 (Ch1-10) rebuilt and locked. Keep Felix-knows-Eden-secret as quiet carry-forward hook; no lantern/terror/missing-person Arc 0 plot.
+- Older entries below may belong to legacy pre-rebuild arc line.
+
+
 Status: PLAN = to be planted; OPEN = planted, not paid; PAID = paid. The World Architect updates it at every 10-chapter pass and marks any OPEN seed past its payoff as late or forgotten (ledger_check.py warns).
 Format: `| F-NN | seed | planted | payoff | status |` ("planted" and "payoff" read `ch N`, `arc K` or `-`).
 

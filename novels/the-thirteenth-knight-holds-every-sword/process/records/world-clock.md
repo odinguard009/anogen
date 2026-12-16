@@ -3,6 +3,18 @@ Kind: LEDGER | Owns: what each nation, antagonist, faction and monster front doe
 
 Moved forward by the World Architect at every 10-chapter pass and before each arc. Each line is a MOVE (what they do for their own reasons) and a SEED (a story event or hook it can feed). Moves never contradict a chapter; written chapters win.
 
+## Period 0 (Arc 0 rebuilt, Ch1-10, locked)
+| Actor | Motive | Off-screen move | Seed |
+|---|---|---|---|
+| Eden Wren / Thirteenth Knight | keep low profile at Hallowcrest | stops alley threat in Tallow Row, then returns to routine as Year 5 lancer; avoids attention after remnant fight | Felix knows he was the alley stranger |
+| Lysette Hollen (Discipline Committee) | keep school order and fair process | tracks gear irregularities, records witness/clerk facts, closes strap-kit case by procedure | storage/security habits remain a watch point |
+| Squad Nine (Rowan/Clara/Piers/Eden + 2 Year 5) | pass drills and survive normal school trouble | learns roles/coordination through drills, spar, field gear, and case follow-up | squad trust forms; ordinary routine restored |
+| Unnamed petty gear thief (Joris, Squad Seven) | avoid inspection trouble | swaps/steals strap kit and leaves confusing trail; admits when confronted | small-case precedent for school discipline |
+| Veil remnants / outer threats | random pressure near edges | one small remnant reaches outer drill ground near storage area | reminder that danger can touch ordinary days |
+
+## Legacy periods (pre-rebuild arc line; keep for reference, not active Arc 0 canon)
+
+
 ## Period 1: Nov PR 112 to Feb PR 113 (arc 1)
 | Actor | Motive | Off-screen move | Seed |
 |---|---|---|---|

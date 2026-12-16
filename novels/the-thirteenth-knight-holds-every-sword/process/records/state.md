@@ -1,16 +1,11 @@
 # State now
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-## After chapter 103 (Wed 27 Oct PR 113)
-- Chapters 1-103 are written. Arc 3 has 39 chapters left (ch 104-142).
-- Assembly opened under guard; Lysette named Holt's stolen face to Chair Halden but refused to give an unproven name (Mera Dain/Elen lead withheld).
-- Valerius found translator Meren Holt dead; a Veil wearing Holt's face escaped into the hall despite Valerius's Injunction. Eden responded.
-- Lysette found assembly guard list changed after sign-off (Post Three -> Mera Dain) with Duchess Elen Hollen signature; Eden asked to watch east gallery stair.
-- Ishani's third sleepless night; unsent letter home missing from guest-room desk.
-- Rowan found hidden armory cage gear with tower-water-stars crest and broken name; key vanished after relock. Eden knows nothing.
-- Seraphine's speech in glass hall was observed by unknown stranger taking notes.
-- Unknown observer name "M. Serrin" remains on the seating list (no crown/office/seal).
-- Lysette holds two cable copies (one struck) naming the Black Ledger; filed as copied, not real.
-- Steward ledger oddity: second private dinner request same hour under a different name.
-- Saravant delegation of eleven housed in guest blocks facing children's east dormitory; Ishani holds seal word of sealed rooms.
-- Valerius owes Ishani an answer in a month.
+## After chapter 10 (Arc 0 rebuilt, locked)
+- Arc 0 (Ch1-10 intro arc) rebuilt and gate-promoted. Chapters 1-103 files still exist in output from prior arc line, but active canon direction is Arc 0 rebuild; Arc 1 must be re-outlined after Arc 0 lock (old arc-1 outline marked legacy/deferred).
+- Eden Wren (Year 5, lancer, Ladder 88, low-profile) keeps his Thirteenth Knight identity hidden. In Ch1 a stranger saves Lysette Hollen in Tallow Row alley; in Ch8 Felix recognizes Eden as that stranger during a Veil remnant field-drill incident. Felix keeps the secret for now.
+- Squad Nine (normal mixed squad): Rowan Tallis (spear/vanguard, loud), Clara Belmont (healer, calm), Piers Lund (support, anxious), Eden Wren (lancer), plus two ordinary Year 5 students. Lysette Hollen = Discipline Committee supervisor (not regular member). Felix is Eden's close friend, not fixed Squad Nine member.
+- Arc 0 case closed (Ch3-9): missing Squad Nine strap kit / swapped tags / wrong rack / shed access lead to Joris (Squad Seven) admitting he took it for inspection; Lysette assigns return/clean/equipment duty/apologies. No terror plot, no missing person, no lantern plot.
+- Minor injuries only: Piers scraped hand in drill (Ch5, treated by Clara); Eden's practice armor takes a remnant scrape (Ch8), no serious wound.
+- Open threads (quiet): Felix knows Eden was the alley stranger; Eden remains low-profile; small wrong-gear case resolved but school storage/security remains ordinary concern; Arc 1 re-outline pending.
+- Vault rule update (2026-12-16): registered Vault items stored in vault dimension slot (not physical box in Elsymar); sworn Vault Keepers at neutral vault houses handle registration/transfer; two Zerphinia Vault Cards issued; oath-bound (betrayal = death, soul returns to Aiwa).

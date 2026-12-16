@@ -76,9 +76,9 @@ The alley was quiet again. Corby stood shaking at the street mouth, his breath l
 
 Paper.
 
-Not money. Not a key. Just a folded duty sheet, dirty at the edges. The girl's handbag lay forgotten in the dirt beside the coat.
+Not money. Not a key. Just a folded page, dirty at the edges. The girl's handbag lay forgotten in the dirt beside the coat.
 
-He opened the folded duty sheet under the lamp by the street mouth.
+He opened the folded page under the lamp by the street mouth.
 
 Names. Dates. Marks in dark ink.
 
@@ -230,11 +230,11 @@ She said it once in her head, he could tell.
 
 Then she went down the stairs. Eden sat alone on the roof. The place where she had cried still felt warm in a strange way.
 
-He touched his coat pocket. The folded duty sheet was there, creased and dirty from the alley.
+He touched his coat pocket. The folded page was there, creased and dirty from the alley.
 
 He had taken it from the dead Veil's coat in the alley. He had not read every name yet. He only knew one thing.
 
-A duty sheet in a monster's coat meant the night was not over.
+A page like that in a monster's coat meant the night was not over.
 
 Eden closed his hand around the folded paper. The paper was soft from damp and old folds. It should have felt like nothing.
 

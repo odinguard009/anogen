@@ -507,3 +507,8 @@ hook: threat | open: who took Ishani's unsent letter | debts: Ishani's private w
 Sat 23 Oct PR 113, Committee office / school grounds. Lysette finds the assembly guard list changed after committee sign-off: Post Three reassigned to unknown Mera Dain and signed by Duchess Elen Hollen. She cannot find Mera Dain in any index. Lysette asks Eden to watch the east gallery stair.
 
 hook: threat | open: who is Mera Dain and why did Elen sign the change | debts: Eden watching hall for Lysette | knows: guard list changed post-sign; Mera Dain unknown; Elen signature on change | first-use: changed assembly guard list
+
+## Ch 102 - Borrowed Face
+Tue 26 Oct PR 113, Assembly corridor. Valerius finds translator Meren Holt dead before the first sitting and discovers a Veil wearing Holt's face. He holds the translator Veil with Injunction until Eden arrives, but it breaks free and escapes into the hall.
+
+hook: threat | open: where did the Holt Veil go in the hall | debts: assembly security breached; Holt dead | knows: Veil stole Holt's face/identity; Injunction cannot hold long | first-use: translator Veil in assembly corridor

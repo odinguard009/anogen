@@ -1,103 +1,251 @@
-# Chapter 5: Two Hands
+# Chapter 5: Bad Drill
 
-The Committee office was on the ground floor, behind the main stair. It had a long wooden counter with a brass bell on it, a row of grey filing cabinets against the wall, and a clerk's desk at the far end with a rubber stamp and a tray of paper. At the back a door stood open onto a smaller room, where Lysette could hear the scratch of a pen and the hiss of a kettle. That was the office of Halvard Strent, the vice-headmaster, who also kept the Committee's papers. Everybody called him kind, and he had earned the word by being kind to everybody.
+> "A skill is only useful when it comes out on time." - training hall wall
 
-Lysette stood at the counter at eight o'clock on Thursday morning with Pella Dunmore's file under one arm and Clara's yes slip in an envelope under the other. She had not slept. She had lain awake in the girls' house, listening to the stair clock, and she had thought about one stiff signature until the window turned grey.
+The next drill day was worse. Eden knew it before anyone said a word because Rowan was smiling too much. That usually meant trouble. Squad Nine gathered in the training yard with borrowed gear and bad sleep. The missing strap kit was still missing. The swapped strap from Squad Seven had been handed over, but it had not fixed anything.
 
-The clerk looked up from the desk. She was a woman of about forty with combed-flat hair and a cardigan buttoned to the throat. There was ink on the first two fingers of her right hand, and she had a pencil behind one ear.
+Lysette had told them to stay normal. Rowan had heard that as a challenge.
 
-"Morning, Supervisor," the clerk said. "You are early for a Thursday."
+"Normal practice," Rowan said, lifting his spear. "Fast, clean, good."
 
-"I have two papers for the file," Lysette said. "I need a receipt for both."
+Felix rubbed his face. "Pick one." Clara set her healer kit on the bench and opened it. Bandages, and small salve jar. Clean cloth. She checked each item with the same calm care she used on people.
 
-"Of course. Give them here."
+Piers rolled his shoulders. "As long as no one hits me in the face."
 
-Lysette set the file on the counter and opened it. She took out the Dunmore roll page, and then she took out the slip, unfolded it and laid it flat beside the page. Then she waited. The clerk did not look at the papers at first. She looked at Lysette, who had not expected that, and then she smiled.
+"No promises," the sword girl said.
 
-"Is something wrong with them?" the clerk asked.
+The shield carrier thumped his shield once. "I can block."
 
-"I want them logged as they are," Lysette said. "Both of them, in the Committee's book. The date, the names, and the note that the two signatures were examined on the fifth of November."
+"Please do," Piers said.
 
-"Examined by whom?"
+Eden took his place with the practice lance. The instructor gave them a simple drill. Move, strike, recover, and support where needed. No hero moves.
 
-"By me."
+It should have been easy. For the first round, it was. Rowan went in with the spear and hit the target clean. The shield carrier stepped up and took the return swing. The sword girl moved in from the side and tapped the target with control.
 
-The clerk's smile did not change. She picked up a pen, dipped it in the inkwell, and began to write. Lysette watched the pen move across the form in quick, neat strokes. She watched the clerk's fingers, and the ink on them, and the way the wrist turned as it went down the page.
+Clara watched their feet and hands.
 
-"Strent," the clerk called over her shoulder. "Could you sign the receipt, please? The supervisor is here with the Dunmore file."
+"Too fast, Rowan," she said.
 
-Strent came to the door of his room. He was a man of middle height, with neat hair going gray and rimless glasses, and he carried a pen in one hand and a cup of tea in the other. He looked at Lysette over the top of his glasses, and his face was warm and attentive, the face of a man who had sat up with many students over many bad marks.
+Rowan was already going again. He pushed harder on the second pass. The spear hit, but his foot slid on a patch of loose sand.
 
-"Lysette," he said. "You look like you have been awake since Tuesday."
+The shield carrier shifted to cover him. The sword girl came in at the same time with her practice blade, too fast to pull back cleanly.
 
-"Since Tuesday night," Lysette said.
+There was a tangle of wood and bad timing in the narrow space. Piers yelped and fell back on his hands. Everyone stopped.
 
-"Then sit down before you fall down." He came to the counter and held out a hand, and she gave him the receipt the clerk had written. He read it carefully, the way he read everything, and then he signed it with a flourish at the bottom. "There. The Committee has it on paper, which makes it true."
+"Idiot," the sword girl said, but she looked worried.
 
-"Thank you," Lysette said.
+Clara was already moving. She knelt beside Piers and took his wrist. "Where?"
 
-"No thanks needed. Is there anything else I can do for you?"
+"My hand," Piers said. "And my pride."
 
-Lysette hesitated. She could have said a great many things. She could have told him that a girl had walked out of the girls' house at night on a dead man's excuse, and that the girl had come back with a smile arriving late.
+"Your pride is fine," Clara said.
 
-She could have told him that the same stiff hand that had signed Pella's roll also lay in the copy of a yes slip for Clara. Instead she only looked at the receipt in her hand, at the neat black signature at the bottom, and she said, "No. That is all."
+Eden lowered his lance. The scrape from the practice blade on Piers' palm was not deep. Just skin and dirt. Still, it could ruin a drill day if it got worse.
 
-Strent nodded and went back to his room. The clerk took the copy of the slip from the desk and slid it into the file, and she put the box slip back in its envelope. Then she looked up and handed Lysette the receipt, and her face was still pleasant.
+Clara cleaned it with water and wrapped it. Her hands were quick and gentle.
 
-"You have it all in order," she said. "The Committee will be pleased."
+"Hold still," she said.
 
-Lysette took the receipt and folded it once.
+"I am holding still."
 
-The paper was thick and cream-coloured, and the writing on it was the clerk's: upright, quick, and neat, with every letter closed. But the signature at the bottom was Strent's, big and loose and full of confidence. The two hands sat side by side on one sheet of paper, and they were nothing alike. Lysette stared at the top line, where the clerk had written the date and the two names. Then she looked down at the copy of the slip, which the clerk had taken from the file and was now holding in her inked fingers.
+"You are talking."
 
-The copy of Clara's name was in the clerk's hand. It was the same closed loop on the C. It was the same tidy spacing between the letters, and the same pressure. Lysette did not need to measure it. She had spent a week with the roll book, and she knew what she was seeing.
+Piers shut his mouth, and Felix watched from the side. "See? Skills." Clara tied the bandage,  "Basic skill. Anyone can learn it."
 
-The clerk had copied the yes slip. She had copied it so well that the copy had been put back into the box as an honest slip, and then taken out again and copied once more for the record. The receipt was the honest part. The clerk had written her own name on it in her own hand, and she had not thought to disguise it. Lysette could not decide whether that was careless or brave.
+"Not me," Felix said.
 
-She put the receipt in her coat pocket and walked out of the office without another word.
+"That is because you do not listen," Clara said.
 
-On the stairs she stopped at the landing window and made herself think it through, slowly, the way she would check a column of numbers. Strent had been kind to her. He had signed without reading the copy, because he trusted the clerk who had written the copy. That was the trouble with kind people. They believed the paper in front of them, and the paper was the only thing a clerk ever had to fake. Lysette did not think Strent was guilty of anything except trust. She still did not know who else in the building would trust him, and she did not like that she had to ask.
+Rowan rubbed the back of his neck. "My fault."
 
-* * *
+"Yes," Clara and Felix said together.
 
-At dusk the office was empty. The clerk had gone home, and Strent had gone to the dining hall, and the lamps in the corridor had been turned down to a dull orange glow. Lysette came back alone. She did not know why she had come back. She only knew that she could not sleep, and that the two hands kept coming back to her every time she closed her eyes.
+Rowan looked at Eden for help, and eden looked back. "It was your fault." Rowan groaned. The instructor came over, checked Piers' hand, and told them to reset. After the drill, Squad Nine sat on the bench in a tired row.
 
-She stood at the counter and laid the receipt on the wood, and beside it she laid the box slip, which she had asked the clerk to leave with her. The clerk's hand on both papers was exactly the same. There was no question left about it.
+Piers flexed his wrapped hand. "I lived."
 
-Lysette put one finger on the edge of the clerk's desk.
+"Congratulations," Felix said.
 
-It was a plain wooden desk, scarred at the corners, with an ink stain on the top and a drawer that did not close properly. Her finger touched the wood, and the room changed.
+Clara packed the kit. "You need to watch your footing."
 
-The lamps were lit, but not in the way they were now. The light was thinner and whiter, and it hung in the air like smoke. 
+"I was watching," Piers said.
 
-Ghost-light, faint and grey, drifted across the room in a slow, silent replay. Lysette saw the clerk sit down at the desk after the office had emptied. She opened the drawer that would not close and took out a grey cardboard folder. Inside were honest yes slips, a dozen or more, each in its student's own careful hand. The clerk laid one flat under a glass pane and copied every letter of the name, with a patience that looked almost like care. Then she put the honest slip back in the folder, and the folder into her cardigan pocket.
+"You were watching the sky."
 
-The picture was perfect. Lysette could see the pencil behind the clerk's ear, and a small brown mark on the cuff of her sleeve. She could see the drawer that would not close, which had been pushed shut with a knee.
+"It was a nice sky."
 
-The clerk kept the honest slips, and the Committee got only the copies. The slip in Lysette's envelope, the one she had taken from the box that morning, was a copy too, and Clara had never written it.
+Eden leaned his lance against the bench. The mistake had been small. But it had happened because the setup was bad. The borrowed gear did not fit right. The spacing was off. Everyone was trying to work around a missing piece.
 
-Then the picture broke into grey threads and went out.
+Small problems did that, and they spread. Felix lowered his voice. "Who set up the rack this morning?" Piers frowned, and "I did. With the clerk."
 
-Lysette took her finger from the wood. Her head hurt at once, a dull hard pain behind her left eye, and her mouth tasted of metal. She sat down on the step by the counter and breathed slowly until the room stopped turning.
+"Was anyone else there?"
 
-Her Tenet, a rare gift of the mind, was called the Witness, and it had come to her on the night of her fever, the year she turned thirteen. She had lain in her bed at home with the curtains shut and a wet cloth on her forehead, and she had burned for three days.
+Piers thought, and "Some boys from Squad Five, another training squad. And a girl from Squad Three, another one. Maybe."
 
-On the third night the fever broke, and she had woken up knowing things she had not seen. The room had been full of small grey memories, faint and fast, which were not hers. Her mother had called it a Kindling, a sign that the blood had woken. The school kept a list of children who had woken that way, and Lysette's name was on it, halfway down the page.
+"That is everyone," the sword girl said.
 
-Few people had a Tenet at all. Fewer still had one that could show a room's last hour in colour, as the Witness did when she was well. Most people who had one kept it quiet, because a Tenet that the Committee knew about could be used by the Committee. The Committee had found that useful, and it had also found it dangerous. That was the reason Lysette had never once used it in public. She used it now only because the office was empty and nobody could see her sitting on the step with her eyes shut.
+Piers winced. "Sorry." Clara looked at Eden and asked, "You were there early?" Eden nodded. He had come to the yard before most of the squad. He liked the quiet before noise.
 
-She stayed there until the headache eased to a thin ache at the back of her skull. Then she got to her feet, picked up the receipt and the slip, and put them in her coat.
+"I saw the rack," he said. "The strap hooks were already wrong."
 
-* * *
+Felix sat up. "Already wrong?"
 
-She came back at dawn on Friday, before the clerk had arrived. The sky over the yard was the colour of wet slate, and a bell far off began to ring for the first lesson. The counter was cold and the lamps had gone out. Lysette stood at the wood with her hands in her pockets and waited, and at last the door opened and the clerk walked in with her cardigan on and a damp umbrella in her hand. She stopped when she saw Lysette, and she did not look surprised at all.
+"Yes."
 
-"Early again, Supervisor," the clerk said pleasantly. She hung the umbrella on its hook. "You are going to wear yourself out."
+That changed the shape of it. If the hooks were wrong before Piers arrived, then it was not Piers. Rowan frowned,  "So someone came before us." Clara nodded slowly. "Early." The sword girl looked toward the school building. "Storage opens before first bell." Piers nodded toward the schedule board by the rack. "And the schedule board says who gets the early slot."
 
-"I want a copy of the Clara slip," Lysette said. "For my own file."
+Felix made a face, and "Of course it does." Eden watched the yard. Students were laughing, drinking water, putting gear away. Normal morning. Someone had still come early enough to move gear and leave before the first drill.
 
-"Of course." The clerk went to the desk, pulled open the drawer that would not close, and took out a fresh sheet of paper. She did not hurry. She sat down, dipped her pen, and began to write. Lysette watched the pen and the cuff and the ink on her fingers. The clerk's sleeve had a small brown mark on it, just where the ghost-light had shown it.
+Not a ghost and not bad luck either. A person with access, enough time, and no reason to rush while everyone else was still waking up.
 
-The copy was finished in less than a minute. The clerk blew on it and handed it across the counter with a gentle smile. Then she looked at the envelope in Lysette's other hand, at the corner of the box slip showing above its edge, and her smile did not change in the slightest.
+Lysette passed the edge of the yard with her clipboard. Rowan raised a hand. Clara pulled it down.
 
-"Do you want the original back?" she asked.
+"Do not wave at her like that," Clara said.
+
+"Why?"
+
+"Because you look guilty."
+
+"I am not guilty."
+
+"You look guilty," Felix said.
+
+Lysette saw them anyway and came over.
+
+"What now?" she asked.
+
+Clara answered, and "Small accident, and piers scraped his hand. But we noticed something." Lysette looked at the bandage, then at Clara. "What?"
+
+"The rack hooks were wrong before Piers set up," Clara said.
+
+Lysette's eyes sharpened a little.
+
+"Are you sure?" she asked.
+
+Eden nodded. "I saw them." Lysette held his gaze for one second. Then she wrote on her clipboard.
+
+"Do not guess," she said, and "Do not accuse. Keep your eyes open."
+
+She left, and rowan let out a breath. "She said keep your eyes open. That means we are detectives."
+
+"It means keep your eyes open," Clara said.
+
+Felix grinned, and "Detectives." Eden picked up his lance. He did not want to be a detective. He wanted the missing kit to show up so everyone could stop thinking about it.
+
+But as they walked back to the rack, he looked at the hooks again. Wrong before dawn. Someone had been here early. And in a school full of students, early meant one thing.
+
+The person wanted to be unseen. They stayed in the yard after the instructor left. Piers sat on the bench and tested his wrapped hand. Clara watched him do it and made a face every time he moved too fast.
+
+"I said slowly," she said.
+
+"This is slowly," Piers said.
+
+"That is not slowly."
+
+Rowan sat on the ground and drank water. "At least we learned something," he said, while Felix looked over. "We learned Piers falls down."
+
+"I learned that years ago," Piers said.
+
+Eden stood with the lance resting against his shoulder. He was thinking about the hooks. If the rack was wrong before Piers came, then the person had moved early. Early meant before class noise. Before witnesses.
+
+He looked toward the storage building. A person who knew the schedule could do that. A student could do that, and that was the worst part. It made everyone possible. Clara packed the healer kit. "We should tell Lysette everything we saw."
+
+"We did," Rowan said.
+
+"Then we should stop guessing."
+
+Felix raised an eyebrow. "You are no fun."
+
+"I am practical," Clara said.
+
+Eden nodded. Practical was good. Practical kept people from blaming the wrong person. Rowan stood and stretched, and "Fine, and practical. We watch the rack tomorrow."
+
+"From a distance," Clara said.
+
+"From a cool distance," Rowan said.
+
+"There is no cool distance," Felix said.
+
+Piers stood up too. "Can the cool distance be near breakfast?" They started walking, and the yard was quieter now. Most squads had gone, and eden looked once at the rack. Wrong before dawn.
+
+He remembered the feeling from the alley, the moment before a bad thing moved. This was smaller. Still, the same lesson. Some people liked to act when no one was looking.
+
+Eden adjusted his sleeve over the sewn cut. He would look. Quietly. They took the long way around the yard. Eden wanted to see the storage building once more. The side door was shut now. A new lock hung on it, bright against old wood.
+
+Clara noticed his look. "Lysette works fast."
+
+"She looked angry," Piers said.
+
+"She looked normal," Felix said.
+
+"That was angry," Piers replied.
+
+Rowan kicked a pebble. "If I find the person, I am going to ask why."
+
+"Ask from far away," Clara said.
+
+"I can ask up close."
+
+"That is how people get hit," she said.
+
+Eden looked at the lock. A new lock meant someone had noticed the pattern too. That was good. It also meant the easy door was gone. If someone wanted to move gear now, they would need another way.
+
+People always found another way. He said nothing. They reached the dining hall and got in line. The food was stew and bread. Rowan looked at it with deep suspicion. "This stew is gray."
+
+"Do not start," Clara said.
+
+"It is gray."
+
+"Eat the bread."
+
+Piers took two pieces of bread. "I trust bread." Felix sat down and dropped his tray. "So, and someone came early, and someone knows storage. Someone likes moving straps."
+
+"That is not enough," Clara said.
+
+"It's a start," Felix said.
+
+Eden broke his bread in half, and he thought about early morning. The yard before noise, and the hall before crowds. He knew those hours, and he used them. The idea made him uncomfortable.
+
+Not because it meant he was guilty. Because it meant he understood the person a little. He ate quietly. Around him, Squad Nine argued about stew and class. The normal sounds helped.
+
+After lunch, Clara made them go back to the board and check the schedule.
+
+"Drill tomorrow," she said, and "Same yard. We come early."
+
+Rowan pointed at her. "Now you sound like a detective."
+
+"I sound like a student who does not want another accident," Clara said.
+
+Felix smiled, and "Detective." Clara ignored him. Eden read the schedule, and early yard. Fine. If someone came early again, he would be there. He did not know if that was good luck or bad.
+
+That evening, Eden went to the roof. The broken telescope was still there. The herb bed smelled damp after a light rain.
+
+He sat with his back to the stone and took out the folded paper. The names meant nothing, and the times meant nothing. He folded it again. Below him, the school lights came on one by one.
+
+Students crossed the yard in groups, and someone laughed. Someone called for a friend, and normal. He put the paper away. A missing strap kit was still the main problem. He should be glad.
+
+A small problem was better than a dark alley. But he had learned not to trust better. He stayed on the roof until the bell for evening count. Then he went down.
+
+In the dorm hall, Felix was waiting with two apples.
+
+"Stolen," Felix said.
+
+"Borrowed," Eden said.
+
+"Stolen from the kitchen."
+
+Eden took one, and Felix grinned, and "See? Crime." and Eden bit the apple. It was sour, but he ate it anyway. Some things were simple. Before lights out, Lysette posted a notice on the hall board.
+
+Eden read it on the way back from the roof. STORAGE ACCESS: by schedule only, and report moved gear to Committee. Short, and clear, and Felix read it over his shoulder. "She is really mad."
+
+"She is efficient," Eden said.
+
+"Same thing."
+
+Eden looked at the notice again. A locked door and a posted rule would slow someone down. It would also make the next move more careful. He wondered if the person would stop.
+
+He doubted it. People who did small wrong things usually stopped only when it cost them something. He went to his room, and the dorm was warm and noisy. Someone was arguing about socks. Someone else was laughing into a pillow.
+
+Eden lay down and stared at the ceiling. Tomorrow they would come early, and tomorrow they would watch the rack. A simple plan. He closed his eyes. For a moment he saw the alley again.
+
+The smile that came too late, and he opened his eyes. Different problem. He needed to keep them separate. He turned over and made himself breathe slowly until sleep came.

@@ -1,137 +1,245 @@
-# Chapter 4: Yes Slips
+# Chapter 4: Long and Short
 
-The Committee room sat at the top of the east stair, behind a door with a frosted glass panel. Inside, the air smelled of ink and warm metal from the radiators. On the far wall hung a chart of the lake, with the boat-store marked in red at its shore. Long tables ran down the middle, and on each table stood a wooden box with a slot on top, the same kind as the tip box, only larger. Every box was marked in white paint. Squad Nine's box had a crack along one side that someone had tried to mend with brown tape.
+> "A long weapon makes a brave man. Distance makes him smarter." - yard instructor
 
-Eden stood at the third table with Felix on one side of him and Rowan on the other. Clara sat across from them with a pile of slips in her lap. Lysette stood at the head of the room with a clipboard, and she did not sit down once in the whole afternoon.
+The training yard was loud by the time Squad Nine arrived. Wood struck wood. Boots scraped stone. An instructor shouted numbers while students moved in lines.
 
-"The Lantern Ball slips," Lysette said. "Every yes goes into its box. Every box is tallied by the team that owns it. That is the Committee's rule, and it is not my rule, so do not come to me with complaints."
+Rowan rolled his shoulders and grinned at the noise. "Good. Real practice." Eden carried the practice lance to the rack line and checked the blunt tip. The lance was longer than Rowan's spear and heavier at the front. It asked for a straight line and a clear choice.
 
-"Who wrote that rule?" Felix said.
+Rowan spun his spear once and nearly hit Piers. Piers jumped back. "Do that again and I will eat your breakfast forever."
 
-"The Committee."
+"You do that anyway," Rowan said.
 
-"Who in the Committee?"
+Clara set the healer kit on the bench and looked at them. "Please keep the weapons pointed at the air."
 
-"Felix," said Lysette, "count."
+Felix arrived with his practice rifle and a yawn. "If someone gets stabbed before noon, I am going home."
 
-Felix sighed the sigh of a martyr and began to count. Eden kept his own tally in his head. The yes slips were small and square, cut from plain cream card, and each one carried two names in pen. One name was the one who had asked. The other was the one who had said yes. The Committee wanted the yes to be written by the person who said it. That was why the slips were checked, and why the count was done by the students themselves, in front of a supervisor.
+"We are at home," Piers said.
 
-"What happens after a yes?" Felix asked, without looking up.
+"Then I am going somewhere else."
 
-"The pair builds a big lantern on the night," Lysette said. "The frames and the paper are kept in the boat-store by the lake, and each pair takes its frame there. They float the lantern from the shore, and then they walk up to the glass atrium for the dance. The slip is the only proof that they were allowed to do it."
+Eden almost smiled and took his place. The instructor called for paired movement drills. Squad Nine formed up in the open yard. Rowan and Eden stood in front because they had the long weapons.
 
-Eden lifted the slip on top and read the names. He set it on the left pile and lifted the next. His hands knew the work already. Each slip took about as long as a breath, and the piles grew steadily while the radiators ticked behind him.
+"Long weapons," the instructor said. "Show me distance."
 
-The Ball was on the twelfth of December. It was still five weeks away. The invitations had been going out for a week, and the yes slips had been coming in for three days, and the Committee wanted every slip counted by Friday. Eden did not know how many people in the school wanted to go to a dance. He had never thought about it before. Now he watched the piles grow on the table in front of him and found that a good many people did.
+Rowan went first. He planted his feet and moved the spear in quick, clean motions. The spear was good for keeping space. He could thrust, pull back, and turn the shaft to block.
 
-"Forty-one," Felix said, too loudly. "Forty-one yes slips in this box, I am absolutely certain."
+When he finished, he looked at Eden. "Your turn, lancer." Eden nodded. He set the lance under his arm, took one step, and let the point move forward. The lance reached farther than the spear, but it was less forgiving. If he missed the line, recovery took longer.
 
-"You had thirty-nine," Clara said quietly.
+The instructor grunted. "Different tools, different jobs." Rowan leaned on his spear and said, "Mine is better." Eden pulled the lance back and said, "Mine is longer." Felix laughed. "That sounds like a bad argument."
 
-"I am sure it was forty-one."
+Clara hid a smile behind her hand. They switched to role drills because it mattered, and clara stayed back with the kit. Piers practiced short movement with pads. The shield carrier held a line while the sword girl worked around him.
 
-"You counted thirty-nine, Felix. I was watching you."
+Eden watched the yard and learned the shape of the squad. Rowan liked the front. Clara watched everyone. Felix talked too much but saw more than people thought.
 
-Felix looked wounded. He tapped the pile with one finger, and then he tapped it again, and then he pushed a slip off the top of the stack onto the floor. Eden saw him do it. Felix's face stayed perfectly innocent.
+It was a normal squad. That was still good. The instructor made them run the line again.
 
-"Oops," Felix said. "Forty-two, then. I dropped one."
+This time he called out mistakes by weapon.
 
-Lysette did not look up from her clipboard. "Pick it up, and count again, and count slowly. A miscount is a Committee matter. Remember that."
+"Spears, too wide. Lancers, stop overreaching, and shields, eyes up."
 
-Felix picked up the slip, and his eyes met Eden's over the top of the pile. There was nothing in them but mischief. Eden knew that look well. It was the same look Felix wore on the stairs when he was trying to make a teacher laugh by accident.
+Rowan muttered, "Too wide," under his breath and tightened his grip. Eden reset his feet. The lance wanted space. Too close and the shaft became clumsy. Too far and the point missed everything that mattered.
 
-"Forty-one," Felix said again, quite calmly, and this time he meant it.
+He stepped in, struck the padded target, and pulled back before the return swing. The target shook.
 
-* * *
+"Again," the instructor said.
 
-Clara had stopped counting. She sat with a slip in her hand, and she had gone very still, the way she had at the orb queue, when she had read a line in the glass that she did not like.
+Eden went again. His arms burned a little by the fifth pass. Not bad. Just enough to remind him that a body had limits.
 
-"Clara?" Rowan said.
+Beside him, Rowan was laughing through his own effort. The spear suited him. He liked the reach and the rhythm.
 
-"It's my name," Clara said. "Look. That is my name."
+When they switched places, Rowan tapped Eden's lance with his spear shaft.
 
-She held out the slip. Eden leaned across the table and took it, and he read the two names. The first was Rowan's, written in his usual hard scrawl, too big and too slanted, like a man running to a bus. The second name was Clara's. It sat beside his in the place where a yes was written, and it was neat, small and upright, with the letters all the same height.
+"How do you not trip over this thing?"
 
-"That is my name," Clara said again. "But I did not write it like that. I never write my name like that."
+"Carefully," Eden said.
 
-Rowan leaned over the slip. He was quiet for a moment, which was unusual for him. Then he said, "It looks like a copy."
+Rowan grinned. "Bad answer."
 
-"It looks like a copy," Lysette said.
+"True answer."
 
-She had come down from the head of the room without anyone hearing her. She held out a hand, and Eden gave her the slip, and she laid it on the table beside her clipboard. Then she took a small black roll book from under her arm, the sort the girls' house kept for night roll, and she opened it at a page near the back. Eden could read the line from where he stood. It was a signature, written in a neat upright hand, with each loop closed.
+Clara called from the bench, "Both of you drink water before you fall over."
 
-Lysette laid the open book beside the slip, so the two names sat side by side. She did not say anything for a while. Then she put one finger on the stroke of the capital letter on the slip, and then on the same stroke in the book.
+"We are not falling over," Rowan said.
 
-"Same hand," she said quietly. "Same pressure. The same closed loop on the C."
+Piers sat down hard on the bench. "I am falling over." Felix handed him a flask and said, "Then do it quietly." After drills, the instructor sent them to return gear. Rowan reached the rack and stopped. "Huh."
 
-"That is the girls' house roll," Felix said. "Why have you got the girls' roll?"
+Eden came up beside him. A wrong strap kit hung on the wrong hook. It was not their missing one. This one had a tag from another squad.
 
-"That," Lysette said, "is not your business, Felix."
+Rowan lifted the wrong strap by its loop and said, "This is Squad Seven's." Felix leaned in. "Then where is Squad Seven's missing strap?" Piers blinked. "How do you know theirs is missing?"
 
-"It is my business if my name is on it."
+Felix pointed at the board near the rack. "Because I read things when I am bored."
 
-"Your name is not on it."
+Clara checked the board. "Squad Seven reported a missing strap yesterday afternoon." Eden looked at the tag again. Wrong place, wrong hook, wrong squad. That was not an accident, and Rowan frowned. "So somebody moved gear around."
 
-Felix shrugged, and he looked at Eden, and his face went serious for a second. "She has been asking about the night roll all morning," he said, in a low voice. "I heard her in the corridor. She has not slept."
+"Or swapped it," Eden said.
 
-Eden said nothing. He was watching Lysette's hand, which had not moved from the page. Her face was calm, but her finger was pressing down on the book a little too hard, so the paper creased under it.
+Clara looked at him. "Swapped?" Eden nodded toward the rack and said, "One goes missing. Another appears where it should not be."
 
-"Who wrote your name, Clara?" Lysette asked. She did not look up. "Did you give this slip to anyone? Did you leave a blank one lying in the common room?"
+Felix whistled softly. "That's messy." Piers rubbed his neck and asked, "Why would anyone do that?" Nobody had a good answer. Rowan held the wrong strap up like evidence in a crime play. "We should tell Lysette."
 
-"No," said Clara. "I wrote mine at home, in my room, with the door shut. It went in the box. Rowan took it to the Committee himself."
+"Yes," Clara said before he could make it dramatic.
 
-"I took it," Rowan said, very softly. "I took it right to the box. I did not give it to anybody else, Lysette, I swear."
+They carried the strap to the bench where Lysette was checking attendance sheets. She listened, looked at the tag, and wrote one line on her clipboard.
 
-"I believe you," Lysette said, and she meant it, which was the odd part. "But somebody did."
+"Do not touch anything else," she said.
 
-She shut the roll book. The sound was flat and final, and it made Clara jump. Lysette put the book under her arm, took the slip, and folded it once.
+Rowan opened his mouth.
 
-"Keep counting," she said. "All of you. We are behind."
+"Yes, that includes you," she added.
 
-* * *
+Rowan closed his mouth while Lysette walked away toward storage. Felix looked at Eden and said, "See? Boring mystery."
 
-The fire in the common room had burned low by the time Squad Nine came back from supper. The room was long and low, with a stone hearth at one end and five worn chairs in a half circle. Felix had claimed the one nearest the lamp. Rowan sat on the floor with his back against Clara's chair, drawing a wolf on the back of a spare slip, and Clara had her feet tucked up under her with a book she was not reading.
+Eden watched the strap tag swing from Rowan's hand. It did not feel boring. It felt like someone was moving pieces around the school and hoping no one would notice the pattern.
 
-Eden sat at the window with his coat across his knees. The Committee had given Squad Nine its lockers for the year, and Felix had his in the corridor. He had been going on about it since lunch.
+"Come on," Clara said. "We still have class."
 
-"The locker," Felix said suddenly, sitting up. "I'll show you the locker. I'll show you how a real locker works."
+Eden picked up his lance and followed. The yard noise went on around them, normal and loud. But now the missing kit was not just missing.
 
-"Felix," Clara said, "do not."
+It had company. They still had to finish class. That was the annoying part about school. Even when something strange happened, the schedule kept moving.
 
-"I am going to show them," Felix said, already on his feet. "It is important. You should know how it works. It is the only useful thing about this school."
+The instructor called them back into line and made them run footwork until Piers looked ready to lie down on the stones.
 
-He walked to the corridor door, and the others followed, because they always followed Felix when he had that look. Eden went last. The corridor outside was cold and empty, lit only by a window at the end. Felix's locker stood against the wall, a tall grey box with a brass card slot and a small plate for the owner's name.
+"Again," the instructor said.
 
-Felix took a plain white card from his pocket and held it to the slot. "Board, counting, two-fifty-two," he said clearly, and then he added a word Eden did not catch, a short hard sound like a knock on wood.
+Piers made a sound like a dying animal. Clara handed him water. "Breathe."
 
-The locker opened with a click. A flat board of pale wood slid out of the dark inside and dropped neatly into Felix's hand, as if it had been waiting for him. It had holes along one edge and a row of counting pegs, and it looked like the kind of thing a clerk used for sums.
+"I am breathing," Piers said. "Sadly."
 
-It had taken less than a breath. There had been no delay at all, no hum, no sign of anything except the click and the board.
+Rowan laughed and got told to run another lap while Eden went through the movements again: step, plant, extend, pull.
 
-"The seal word," Clara said quietly, as if she were explaining a fact in a lesson. "It has to be said out loud, clearly, by whoever holds the card. Then the locker answers. If you cannot speak, you cannot call, and if you are not listed on the card, the locker will not answer you at all."
+The lance was honest. It did not care about gossip or missing kits. It only cared about distance and timing.
 
-"Only people listed on it can call," Rowan said, admiring the board. "That is why Felix is the only one who can open his locker."
+He liked that. When the drill ended, the class broke into small groups. Felix sat on the bench and cleaned his practice rifle with a cloth. "So. Swapped tags."
 
-"And I am the only one who can open it," said Felix, grinning, "because I am the best."
+Clara nodded. "Looks like it." Rowan dropped beside them and said, "Why swap? Just steal it."
 
-Eden watched the board turn in Felix's hand. Its wood was smooth. The pegs did not rattle. He thought about the card in his own coat, the one the Committee had issued on his first day, and how easy it would be for a stranger with the right voice and the right name to make it open. Then he thought about the duty sheet, which he had read three times at dawn. At its foot, below the eleven names, there had been a single line of initials and a time. Night supervisor, exchange. He had not thought much about it then.
+"Stealing is obvious," Felix said.
 
-He thought about it now, standing in the cold corridor, while Felix made the board spin on one finger and Clara and Rowan argued softly about the wolf.
+"Swapping is obvious too," Rowan said.
 
-The copy of Clara's name had been made by a hand that knew how to copy. The copy of Pella Dunmore's signature had been made by the same hand, Lysette had said so, with a closed loop on the C. And the night supervisor's initials on the duty sheet were not the initials of anyone in Squad Nine.
+"Not at first," Eden said.
 
-Lysette came out into the corridor and stopped beside him. She looked at the wooden board in Felix's hand for a long second, and then at the empty locker.
+They looked at him. He kept his eyes on the lance tip. "If something is missing, people search. If something is in the wrong place, people get confused first."
 
-"Put that away before a teacher hears it," she said.
+Felix pointed at him and said, "That is it. Confusing is smarter."
 
-"It is a counting board," Felix said. "It is perfectly legal."
+"Confusing is cowardly," Rowan said.
 
-"It is a card with a grudge." She turned to Eden, and her voice dropped. "You counted faster than anyone in that room."
+Clara folded the cloth in her lap. "It also means they know the storage room."
 
-"I count things."
+Piers groaned. "Great. So it is someone who knows shelves."
 
-"Then count this," Lysette said, and she held up the roll book for a moment, and let it fall shut again. "Two hands in one week. Think about who can copy a signature that well, Eden, and who would want to."
+"That is every student," Felix said.
 
-Eden looked back down the corridor. Lysette had gone to the door of the common room, the roll book still in her hand, and she was watching them with a careful, tired face.
+"Great again," Piers said.
 
-She had seen it too. He could tell from the way she held the book. She had seen the same hand twice, and now she was holding it tight, the way a person holds on to a rail on a moving stair.
+Eden watched a pair of older students carry target dummies across the yard. Merrin's year? Maybe.
+
+He did not know enough. That was the problem with small clues. They looked useful until you tried to hold them.
+
+When the bell rang from the main hall, students began packing up and Rowan stood and stretched, then said, "Fine. We watch. We train, and we catch the idiot."
+
+Clara gave him a look. "We do not chase anyone."
+
+"I can chase a little."
+
+"No."
+
+Rowan sighed. "You take all the fun out of crime."
+
+"It is not our crime," Clara said.
+
+Felix slung the rifle case over his shoulder. "Yet." Eden picked up the lance. As they left the yard, he looked once more at the rack. The wrong tag was gone now. Lysette had taken it.
+
+But the hook still looked empty to him. Not because something was missing. Because someone had touched it and thought they got away with it.
+
+On the way back, they passed the storage shed and saw the side door shut. Piers pointed at it and said, "See? Closed. Normal."
+
+Felix looked at the lock. "It was open yesterday."
+
+"Maybe they fixed it," Rowan said.
+
+"Maybe," Felix said.
+
+Clara stopped for a moment and looked at the ground near the step. There were marks in the gray dirt. Too many to read.
+
+She stepped back. "We should not stand here." Rowan frowned and asked, "Why not?"
+
+"Because Lysette said do not touch anything else," Clara said.
+
+Rowan looked at his own hands like they had betrayed him. "I am not touching."
+
+"Your face is touching the crime," Felix said.
+
+"That is not a thing."
+
+"It is now."
+
+Eden stood a little behind them because it mattered, and the shed looked ordinary. Wood, lock, gray dust. He had seen ordinary places hide bad things before. The alley had looked ordinary too. He pushed that thought away.
+
+This was a school with missing gear, swapped tags, and a small mess. He could handle a small mess, so when Clara started walking again and said, "Come on. Food," Piers brightened at once.
+
+Rowan followed because it mattered, and "Food is justice." and Felix groaned. "Do not make it weird." Eden took one last look at the shed and followed the squad. The lance rested on his shoulder. The day stayed bright.
+
+The question did not go away. At lunch, Squad Nine took a table near the wall. Rowan talked with his mouth full. Clara told him to stop. Felix ignored both and drew a crooked map on a napkin.
+
+"Storage. Yard, and rack," Felix said, and "All places with moving gear."
+
+"That is every place," Piers said.
+
+"Yes," Felix said. "Annoying."
+
+Eden ate slowly and listened. The good thing about loud friends was that they made cover. No one looked at the quiet one when Rowan was being Rowan.
+
+He used that cover to think. The swapped tag meant someone wanted confusion. The missing strap kit meant someone wanted a specific thing. Those were different.
+
+Maybe. He looked at his hands and saw lance hands, not detective hands. Still, he had seen the rack early. He had seen the wrong hook because it mattered, and clara looked at him. "You are doing the quiet face."
+
+"This is my face," Eden said.
+
+Felix grinned because it mattered, and "He means the thinking face." and Eden said nothing. Outside the dining hall, a bell rang for afternoon class. Rowan stood. "Back to suffering."
+
+"Back to learning," Clara corrected.
+
+"Same thing," Piers said.
+
+They carried their trays away. Eden followed, but he looked once toward the committee board on the wall. No new notices.
+
+No answer. Just a normal school day with one missing piece that refused to stay small for very much longer at all. Back in the classroom, the lesson was weapon care.
+
+The instructor made them oil hinges, check wooden shafts, and count practice heads. It was boring work.
+
+Boring was useful. Eden sat with the lance across his knees and ran a cloth down the shaft. He checked for cracks. He checked the wrap.
+
+Rowan was beside him doing the same with his spear.
+
+"Yours is still longer," Rowan said.
+
+"Yes," Eden said.
+
+"Annoying."
+
+Eden rubbed oil into the wood. "You can stand farther back with a spear too."
+
+"Not the same," Rowan said.
+
+He was right. A spear was good in tight lines. It could jab, pull, and guard. A lance wanted a committed line and a cleaner run.
+
+Different jobs. Felix looked over from the next bench. "Are you two having a weapon romance?"
+
+Rowan threw a cloth at him. Clara caught the cloth in the air without looking. "Do not throw things."
+
+Felix pointed. "She has eyes in the back of her head."
+
+"That is why she is still alive," Clara said.
+
+Piers leaned close to Eden. "Do you think the strap kit thing is done?" Eden wiped the lance tip because it mattered, and "No." and Piers sighed. "I was afraid you would say that."
+
+The class ended with the bell. As they filed out, Eden saw Lysette at the hall board pinning a notice. She stepped back, read it once, and walked away.
+
+Eden did not go read it because he already knew what kind of notice it would be. Be careful, report missing gear, follow procedure.
+
+Good advice. It would not stop someone who wanted to move in quiet.
+
+

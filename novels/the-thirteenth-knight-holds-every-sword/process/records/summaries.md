@@ -492,3 +492,8 @@ hook: question | open: who M. Serrin is and who put the name on the list | debts
 Fri 24 Sep PR 113, glass hall. Seraphine rehearses her first public speech and keeps stumbling on the word "law". Felix arrives, listens, and makes her laugh for the first time. She finishes the speech alone to an empty gallery. A stranger in the back row takes notes and leaves quietly.
 
 hook: question | open: who the stranger in back row was and why they took notes | debts: speech now observed by unknown person | knows: Seraphine can deliver speech; stranger recorded it | first-use: glass hall back-row stranger
+
+## Ch 99 - Locked Cage
+Tue 28 Sep PR 113, Hallowcrest armory. Rowan finds a hidden key and opens an old armory cage with Clara. Inside is unmarked old gear bearing a tower-water-stars crest and a broken name. Rowan recognizes the crest from his mother's ring but does not explain. He asks Eden about the crest; Eden knows nothing. The cage key goes missing from the board.
+
+hook: question | open: whose crest/name was on the gear and who took the key | debts: Rowan owes Clara an answer; key missing | knows: crest matches Rowan mother's ring; Eden knows nothing | first-use: locked armory cage

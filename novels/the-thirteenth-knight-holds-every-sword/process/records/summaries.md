@@ -472,3 +472,23 @@ hook: reversal | open: what Irina keeps under her hand; why Sigrun measures the 
 Fri 10 Sep PR 113, the Hallowcrest arrival gate. Valerius receives the Saravant delegation (four motor cars). Ishani, the delegation's secretary, calls him a rule that walks in a Crown coat. Her papers name eleven members and the guest rooms by block and floor, and refuse any room that sleeps under children. With Eden he notices that the guest blocks' tall windows face the children's east dormitory. Ishani holds the seal word of the sealed rooms; a clerk writes that he was not allowed to ask and that she came to the table herself. She tells Valerius there is a debt on the windows and a debt on the rooms, and asks him again in a month whether he is a rule or a man.
 
 hook: question | open: what the debt on the windows and the sealed rooms is; the price of Valerius's Injunction | debts: Valerius owes Ishani an answer in a month | knows: Ishani holds the seal word of the sealed rooms | first-use: Ishani; Saravant's delegation papers
+
+## Ch 95 - Struck Copy
+Tue 14 Sep PR 113, registry annex. Lysette finds two copies of the same cable: one clean says "Black Ledger holds the name," the other has "Black Ledger" struck out. The struck copy carries a delivery mark to an assembly desk. Eden confirms it is not a cable-office seal. The clerk says the sender name is a dead initial and cannot be spoken. Lysette files the cable as copied, not real, and keeps both copies. On the staff list the dead clerk's row is marked notified with no name filled in.
+
+hook: mystery | open: who struck the name and who was notified of the clerk's death | debts: copied cable filed, original still missing | knows: two copies exist; delivery mark points to assembly desk | first-use: registry annex cable file
+
+## Ch 96 - Dinner Bill
+Fri 17 Sep PR 113, Hallowcrest kitchen/hall. Felix tries to host Irina's welcome dinner, but the steward says Irina's Crown refugee grant covers board and hall meals, not private dinners or extra service. Sigrun reads the grant corners; Eden refuses to spend coin and shifts the plan to a normal hall table. The group eats bread and pickles together and Irina relaxes. Afterward the steward finds a second private dinner request for the same hour under a different name.
+
+hook: reversal | open: who made the second dinner request | debts: Felix owes no fee but the hall ledger is wrong | knows: grant covers board, not private dinners | first-use: steward ledger/private dinner rule
+
+## Ch 97 - Seating Plan
+Tue 21 Sep PR 113, Verandel Assembly hall. Eden and Lysette review seating list and find Saravant and Volkhovar placed side by side. Eden argues delegates are protected by seat, not rank, and moves Saravant to a gallery observer chair with a written reason. Saravant accepts it as a better view. On the second list Eden finds an unknown observer name, M. Serrin, with no crown, office, or seal.
+
+hook: question | open: who M. Serrin is and who put the name on the list | debts: Saravant moved; Volkhovar may react | knows: unknown observer name on seating list | first-use: Verandel Assembly hall seating plan
+
+## Ch 98 - First Speech
+Fri 24 Sep PR 113, glass hall. Seraphine rehearses her first public speech and keeps stumbling on the word "law". Felix arrives, listens, and makes her laugh for the first time. She finishes the speech alone to an empty gallery. A stranger in the back row takes notes and leaves quietly.
+
+hook: question | open: who the stranger in back row was and why they took notes | debts: speech now observed by unknown person | knows: Seraphine can deliver speech; stranger recorded it | first-use: glass hall back-row stranger

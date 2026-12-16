@@ -316,11 +316,11 @@ To promote PROPOSED to ADOPTED, record why the story needs it, where it is first
 | Subject | Status | Home | Rule |
 |---|---|---|---|
 | Limits on Eden | LOCKED (owner order 2026-12-13) | bible/systems.md 15k | Every ability has prerequisite, cost, range, counter, failure and aftermath. The 2026-12-02 "no limit" rule is RETIRED; restraint by choice stays. |
-| Unbind | LOCKED | systems.md 14; kits.md table | The one awakening system; no fixed limit, grows stronger with use/training (owner 2026-12-13). First use placed by arc and trigger; chapters 201-350 RETIRED. |
+| Unbind | LOCKED | systems.md 14; kits.md table | The one awakening system; no fixed limit, grows stronger with use/training (owner 2026-12-13/2026-12-16). Most Unbinds/Tenets have no price to pay (a price is rare). First use placed by arc and trigger; chapters 201-350 RETIRED. |
 | Umra | LOCKED (Liora's work), ADOPTED (detail) | systems.md 15j | Void frame plus Liora's lattice; at his Unbind it becomes [Duskwreath] / [Halcyon Net]; protects, never makes him unhurt. |
 | Inead and the Gate | LOCKED (Liora's work, limited), ADOPTED (mechanic) | systems.md 15g | One mechanic through Inead; met, named, accepting relics only; [Sepiroth Thread] at Evrin; never any Vault Card. |
 | Vault Cards | LOCKED (definition, owner order 2026-12-16), ADOPTED (mechanism) | systems.md "Vault Cards and custody" | An instant summon card: a listed holder calls a stored weapon, armor, or item from their Heaven Vault box into hand at once. Not a copier or proof of ownership; no living or perishable contents; Sepiroth Vault is separate and never uses a Vault Card. |
-| Tenet rare, Kindling | LOCKED (owner 2026-12-14) | systems.md 5, 14 | Only the kindled few have a Tenet; an Unbind needs one; the 13 Unbinds plus 3 newcomers stay; Eden's [Hearth] is secret until arc 15. |
+| Tenet rare, Kindling | LOCKED (owner 2026-12-14/2026-12-16) | systems.md 5, 14 | Only the kindled few have a Tenet; an Unbind needs one; the 13 Unbinds plus 3 newcomers stay; Eden's [Hearth] is secret until arc 15. Most Tenets/Unbinds have no price to pay; use makes them stronger. |
 | Name Thread, Spinewrights, Mage | ADOPTED | systems.md; world.md; creatures.md | Names on forged gear hold; Spinewrights refine true Zerphinia (Kaelthos link secret until arc 12); Mage is a class. |
 | Rowan's arms | LOCKED | kits.md | [Oris] long spear, [Sunward] broad shield, formation style; the short sword is RETIRED. |
 | World Warden Index | ADOPTED (structure), LOCKED (anchors) | systems.md "World Warden Index" | Service record, not power: #1 Dragomira, #3 Aldous, #7 Black Reaper, #8 Marshal Veyr Krov. |

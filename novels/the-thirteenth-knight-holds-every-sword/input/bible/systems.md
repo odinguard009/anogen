@@ -63,7 +63,7 @@ This file is the ONE power file: rules for everyone (sections 1-14, 16-19), Eden
 10. The planet is conscious: Aiwa, mother of all beings including the Ten Gods. The registry is her. This is a big secret, revealed much later.
 11. Every power gets a first-use description (look, use, effect, limit). Signature attacks are written **[Name]** when they happen (max 1-2 per chapter). The peak awakening is UNBIND: rare, not a rank, spoken with a chant and an Awakening name (not the middle name; see section 14).
 12. 'Door' and 'Gate' are only names. Eden's real powers: (a) command of shadow knights through his opened Pillars (the Sleeping Legions behind them are the Void Emperor's power), (b) calling relics from the Sepiroth Vault that he has met and that accept him (the Dragon's power). Both have limits and costs (section 15k).
-13. Armor is made against the Invaders (the Hush) so the wearer avoids their side effects: poison blood, silence, memory fog, cold. Armor applies at once, Garo-style. Tolls/costs follow Raiment rules (section 16); Tenets and Unbind have no fixed numeric limit; each has its own price and failure mode (owner 2026-12-13).
+13. Armor is made against the Invaders (the Hush) so the wearer avoids their side effects: poison blood, silence, memory fog, cold. Armor applies at once, Garo-style. Tolls/costs follow Raiment rules (section 16); Tenets and Unbind have no fixed numeric limit. Most have no price to pay; a price is rare. They grow stronger the more they are used (owner 2026-12-16).
 #### Ringkasan untuk Odin
 1. Ada empat lapis, selalu urutannya sama: MANA -> AURA -> TENET -> CLASS/JOB.
 2. MANA = bahan bakar. Disimpan di "inti" di belakang tulang dada. Mana orb hanya mengukur besar tangki, bukan kekuatan, bukan peringkat.
@@ -110,14 +110,14 @@ An AURA MOMENT in the story means a person lets their aura out fully, on purpose
 #### 3. TENET: the one unique power
 A Tenet is a person's signature, written in power.
 A Tenet is rare and special (owner order 2026-12-14): not everyone has one, and most knights have none. Some children have the Kindling, a fever night between age 12 and 14; those who do are kindled and get one Tenet. Most children never have the fever night, and nothing is wrong with them. The Tenet grows from the kindled child's deepest conviction or wound; a wound is not required, a conviction held (love, duty, pride in a craft) is enough. The named cast are exceptions by the story's choice, not the rule. Knights without a Tenet are full knights: aura, class, job, gear and spirit are theirs. UNBIND is rarer still (owner order 2026-12-14): only a Tenet-bearer can reach one, and few do. Eden is the one named exception for most of the story: his own Tenet, [Hearth], sleeps unread until arc 15 (section 15c), so he seems to have none, and his Unbind in arc 11 is the seal opening, rising from the god powers of the Door and the Gate (section 15). Rarity (the Planner's default, logged): across the world an Unbind is a few per generation of an order, and most knights, even Tenet-bearers, never reach one. The story follows the people this war gathers around Eden, so the named cast holds more than its share; the 13 owner-fixed Unbinds in kits.md stay (the three newcomers' Unbinds are added on top, named 2026-12-15), each planted by an Omen and a Flicker, and each is told as an event, never as a routine rank. Anatomy: Theme (the idea), Look (how it shows), Law (one rule it never breaks). It deepens only when the owner is tested and chooses the conviction again.
-GROWTH WITH USE (owner order 2026-12-13, like a bankai): every real use deepens the Tenet, so its Look widens and its reach grows. The growth shows on the page at the arc beats in kits.md. The Tenet has no use cap and no time limit.
+GROWTH WITH USE (owner order 2026-12-16, overrides simple-price rule): every real use deepens the Tenet, so its Look widens and its reach grows. The more it is used, the stronger it becomes. Most Tenets and Unbinds have no price to pay; a price is rare and only for special cases. The Tenet has no use cap and no time limit.
 Stages of use (descriptive, never a rank; a person can be strong at an early stage and win):
 - It reacts (old word: Spark): it works by itself when the owner is moved.
 - It obeys (Shape): the owner can call it on purpose.
 - It invents (Keen): the owner finds new uses.
 - It spreads (Reach): it changes the space around the owner.
 - It rewrites (Lord): it bends a world rule in a small space. Almost nobody alive.
-Cost: each Tenet has its own price, shown on the page (Witness: headache, then nosebleed).
+Cost: most Tenets have no price to pay. A price is rare and special, not the default.
 - NOT: a level or a job. Use deepens it; drilling only refines control.
 
 #### 4. CLASS AND JOB: the registered role
@@ -173,7 +173,7 @@ Who wins is never settled by this list. A small tank used well is better than a 
 #### 7. Rules of battle (10)
 1. Say the distance in steps. Guns and bolts rule from fifty steps; spells from thirty; blades and Tenets mostly inside ten.
 2. Aura stops fast and light, not slow and heavy. Knights fear crossbows, axes and falling stone more than pistols.
-3. Every action spends mana: a spell is a sprint, holding aura is a full bucket, a Tenet costs its own price. Show tiredness rising.
+3. Every action spends mana: a spell is a sprint, holding aura is a full bucket. Most Tenets cost no extra price beyond mana/focus, and they grow stronger with use. Show tiredness rising.
 4. Aura is the base; spells and Tenets go on top. Hitting a knight's body means first beating their aura: a heavy blow, an aura-pushed blade, a sigil, or a trick.
 5. Spells need breaths; in a close fight, a fast blade beats a slow spell. Prepared wards beat both.
 6. A Tenet bends the fight's rules once in a clever way, inside its law. Show the law.
@@ -194,13 +194,13 @@ Who wins is never settled by this list. A small tank used well is better than a 
 | Umra | Door gear (the Void frame) with Liora's lattice | black plate rising from his shadow, silent, gold seams that flash once; the gold seams are Liora's Keepforged lattice woven into the Void frame (section 15j) | Chill; it turns claws and blades but heavy blows still bruise and crack it; reads as the Thirteenth to anyone who sees |
 | Aster | Vault Raiment (Tolls; seventh keeps the wearer) | silver line at every joint, covers the body in one beat | Tolls; reads as Thirteenth Vigil to anyone who sees |
 | Twelve Pillars | Door summons | each has own aura, skills and voice | never kill humans (the Emperor's law) |
-| Witness (Lysette) | Tenet | replays a place's last minutes as ghost-light | still place, time; headache at half a minute, nosebleed at five |
+| Witness (Lysette) | Tenet | replays a place's last minutes as ghost-light | still place, time; grows stronger with use |
 | Dawnbreak (Rowan) | Tenet | gold light that burns Hushborn and throws hard shadows | drains warmth; makes him easy to see |
 | Trail (Felix) | Tenet | a thin washed-out line of light shows where boots passed and stone was dragged | needs quiet; crowds blur it; fades where tracks are swept |
-| Verdict (Valerius) | Tenet | a spoken ruling becomes a washed-out barrier of force | one breath per ruling; can be baited into ruling too much |
+| Verdict (Valerius) | Tenet | a spoken ruling becomes a washed-out barrier of force | can be baited into ruling too much; grows stronger with use |
 | Mischief (Seraphine) | Tenet | small illusions; swaps places with someone within about ten steps | small tank; fails in honest light |
 | Stitch (Okoru) | Tenet | he feels a knot in any wound he touches and sees through acts; threads from his iron arm bind a wound, a rope or a limb | needs touch or a rope; one arm; he sees a wound but cannot heal it |
-| Clara's healing | Tenet (unnamed) | closes cuts; wilted things revive near her | she feels each wound she heals |
+| Clara's healing | Tenet (unnamed) | closes cuts; wilted things revive near her | grows stronger with use; focus and mana still matter |
 
 #### 9. The Hush and its creatures
 - The Hush: a silent gray dimension taking over land from the south pole. It drinks mana. Land it eats turns Pale (gray, dead, cold).

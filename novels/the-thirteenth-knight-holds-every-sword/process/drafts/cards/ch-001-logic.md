@@ -2,7 +2,7 @@
 Length: up to 3000 words (owner order 2026-12-15, chapter 1 only; text-guard length_max_by_chapter). Plan about 1100 words for scene 1 and 1700 to 1800 for scene 2: the roof scene is where the feeling lives. Write in connected paragraphs (no staccato); model the roof scene on the beats of the old first chapter "Forty Minutes of Grass" (output/archive/old-chapter-001.md: the thyme, the dance invitation that caught fire, Clara's tea, the single laugh, "it was my mother's", "I will wash it") but in close third person, Eden flat.
 
 ## Scene 1
-- Purpose: setup-payoff (the Veil's tells, the stranger's lance and armor, the stolen duty sheet)
+- Purpose: setup-payoff (the Veil's tells, the stranger's lance and armor, the stolen folded paper)
 - Want: Corby wants the girl's handbag and an easy night; the stranger wants the girl away from the men before she feeds
 - Why now: an exchange operator walks the lane at the eleventh bell alone in her uniform coat; the Veil is baiting, and four men have just closed in
 - Location and time: Tallow Row, a back alley of the lower city of Solmarch behind a closed pawnshop, the night of Sun 1 Nov PR 112, about the eleventh bell
@@ -12,11 +12,11 @@ Length: up to 3000 words (owner order 2026-12-15, chapter 1 only; text-guard len
   - Corby at the girl's left with a knife in a shaking hand, because he is the one witness the Crown Police will later hear; without: nobody lives to report the first Veil anyone has seen
   - Three friends at her right and behind, because four men make the threat real and make the stranger's warning sound mad; without: the girl is not cornered and the Veil has no reason to drop its face
   - The girl in the exchange operator's coat at the wall, because the Veil needs a borrowed face to bait with; without: there is no scene and no tell to show
-  - The hooded stranger at the dark edge of the lamp, because he is the only one who knows what she is and he kills it; without: Corby dies in the alley and the duty sheet stays in the Veil's coat
+  - The hooded stranger at the dark edge of the lamp, because he is the only one who knows what she is and he kills it; without: Corby dies in the alley and the folded paper stays in the Veil's coat
 - Props:
   - The mana lamp on its bracket because it is the only light and Veils hate full light so the stranger fights at its edge; without: the late shadow cannot be seen and the stranger has no cover
   - The girl's handbag because it is why four men are there; without: the men have no motive and the alley is empty
-  - The duty sheet because it lists eleven Year 5 names and starts the whole evidence chain; without: Eden has nothing to drop in the Committee box in chapter 2
+  - The folded paper because it lists eleven Year 5 names and starts the whole evidence chain; without: Eden has nothing to drop in the Committee box in chapter 2
   - The lance because it is the only thing that kills her through the core in one thrust; without: she lives and Corby is dead
 - Machine: none (the armor is shown, not explained: one flash, one hard sound, plate at once)
 - Chain: the girl begs -> the men close in -> the stranger warns that the dangerous one is her -> her smile comes one beat late and her face splits -> two men run and Corby falls -> the lance turns her claw and the plate comes on -> she is pinned at the lamp's edge and crumbles to gray dust -> the sheet is lifted to the lamp and taken -> Corby runs and later swears a hooded man killed a monster

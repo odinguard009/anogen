@@ -67,7 +67,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Class and job.** Registered: Mender; Field Healer (systems.md section 11). True reading: same; a hidden line wakes in arc 12 (Myrrhen; reveal plan).
 - **Armor.** **[Mirrorbloom Robe]**: light green robe over a mail shirt, covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), applied at once; the hem turns to green leaves when she heals.
 - **Weapons.** **[Mora]**: green-grained wood staff with a brass cap worn on one side. She plants the butt in any stone floor and the staff stands by itself while she heals; it goes back into the stone when she leaves. The green print it leaves in the stone keeps growing for a minute: moss, then shoots, then a few small flowers. **[Renn]**: compact mana-lock sidearm pistol (matte black, green cord wrap) in a hip holster from the start; defensive use when the healing line is threatened. Vault relic taken on the Long Day (arc 14) and kept in her shadow, a secret until arc 16 (bible/equipment.md, [Shadow Keep]): **[Bronze Palm]**: a pale bronze glove, palm open; what the palm covers heals at once and it reaches one pace past her hand; it does not lighten what she feels.
-- **Tenet.** Myrrhen's healing (dormant): wilted things revive near her. Limit: each heal costs her the wound she feels (her weakness in combat.md). She feels the living ground as well as the body (plants in arcs 4 and 12; Myrrhen's will is bound in her line, creatures.md); that differs from Irina's Gravewatch, which reads dead and Pale ground.
+- **Tenet.** Myrrhen's healing (dormant): wilted things revive near her. It grows stronger with use. She feels the living ground as well as the body (plants in arcs 4 and 12; Myrrhen's will is bound in her line, creatures.md); that differs from Irina's Gravewatch, which reads dead and Pale ground.
 - **Skills.** Stitchless Heal (close a wound without a scar; limit: she feels the wound for an hour after). Green Line (living ground that Husks cannot cross; limit: only on ground that can grow). Wellspring (late story; a well of green that fills a valley). Green Cradle (roots rise from the green print and weave a cradle round a wounded person, holding the wound closed and the body off the ground until she can heal; limit: she must be within ten steps and touching the ground).
 - **Signature.** **[Wyl]** (the green line Husks cannot cross).
 - **Unbind.** **[Unbind: Ressa Mirenne]**, first unlock: arc 4 (trigger: a rescue she cannot do alone; she holds the group so others can act). Chant: "Green root, hold. Living breath, return. Ressa." No time limit; it grows with each use. Conviction: she will not leave the living behind. Effect: green line across a hundred steps; Husks cannot cross; the fallen and near-dead in range are stabilized (it never raises the dead). Visible sign: chant, green aura bloom. No permanent price. Plants: at least two earlier scenes, set in the arc outlines.
@@ -78,7 +78,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 - **Class and job.** Registered: Knight; Duelist, Commander (systems.md section 11). Hidden line: Vehra's host in a late arc (reveal plan).
 - **Armor.** **[Iron Edict Plate]**: black plate covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots), a silver crown seal on the shoulder, applied at once.
 - **Weapons.** **[Kest]**: greatsword in washed-out wood with a steel edge; square guard with a small crown seal on the pommel. Rests point-down in the line he draws on the earth. When he rules, the square guard slides open into a flat black bar that locks across an enemy's blade, and the crown seal on the pommel burns white. Vault relic taken on the Long Day (arc 14) and kept in his shadow, a secret until arc 16 (bible/equipment.md, [Shadow Keep]): **[Plumb Line]**: a steel plumb weight on a long gray cord; swung and held still it draws one straight line on the ground that no Hushborn can cross while he holds the weight.
-- **Tenet.** Verdict: a spoken ruling becomes force ("This line is not crossed." becomes a wall). Limit: every ruling costs breath, and he is rigid when a ruling is wrong.
+- **Tenet.** Verdict: a spoken ruling becomes force ("This line is not crossed." becomes a wall). It grows stronger with use. He can be rigid when a ruling is wrong.
 - **Skills.** Injunction (a barrier of force from a ruling; limit: holds only while he speaks). Sentence of Silence (mutes a Choir for one breath; limit: one breath). Karum Ruling (with the Karum, a later arc). Writ of Binding (a ruling written in light along his blade; the man he names cannot lift his weapon above the line it draws for three breaths; limit: he must name the man aloud).
 - **Signature.** **[Injunction]**.
 - **Unbind.** **[Unbind: Esk Thorvane]**, first unlock: arc 5 (trigger: a lawful order that is wrong; his ruling binds even himself). Chant: "By word and line. By law, stand. Esk." No time limit; it grows with each use. Conviction: the law binds even the one who makes it. Effect: spoken ruling becomes law across a field. Visible sign: chant, gold-rule aura lines. No permanent price. Plants: at least two earlier scenes, set in the arc outlines.
@@ -308,7 +308,7 @@ Owner order 2026-12-01 (newest governs): every main person has a finished kit BE
 ## Unbind and the Pillars
 
 ### Unbind table: the main people (owner revision 2026-12-06)
-Rules (owner order 2026-12-13): no time limit, no cap on uses, no permanent price, no once-only use, no mandatory hollow after-state. Unbind can be used repeatedly and grows stronger with each use, like a bankai. Each use requires a chant + name invocation. Only the scene's own counters stop it (systems.md section 14).
+Rules (owner order 2026-12-16, overrides simple-price rule): no time limit, no cap on uses. Most Tenets and Unbinds have no price to pay; a price is rare. They grow stronger with use, like a bankai. Each Unbind use requires a chant + name invocation. Only the scene's own counters and limits stop it (systems.md section 14).
 
 | Person | Awakening | Shown on page (arc; masters hold it from the start) | Time limit | Chant (short) | Effect | Trigger (the conviction tested) |
 |---|---|---|---:|---|---|---|
@@ -401,7 +401,7 @@ These are the Pillars and the hosts. Their kits are power sources, not fighters'
 - **Armor.** **[Frostbloom Mail]**: black Void armor covering head to toe (helm or hood, gorget, cuirass, gauntlets, greaves, boots); frost rims the joints.
 - **Weapons.** None (the healer's hand).
 - **Tenet.** Chill healing (heals wounds and Chill).
-- **Skills.** Chill Mend (limit: costs Chill to the one healed).
+- **Skills.** Chill Mend (uses the Chill; grows stronger with use).
 - **Unbind.** (none). **Spirit.** (none).
 - **First on page.** set by the arc outlines (input/outline/arc-1.md for arc 1).
 

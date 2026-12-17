@@ -138,7 +138,7 @@ She was not fine. Her head hurt and the light from Felix's lamp felt too bright.
 
 "That man put the lock on," she said. "From outside. He was waiting for someone."
 
-Clara's tools clicked. The lock opened. The door swung inward. The room smelled of wet rope, old plank, and lake mud. Frame crates stood near the wall. Oars leaned in a bundle. At first it looked empty.
+Clara's tools clicked, the lock opened, and the door swung inward. The room smelled of wet rope, old plank, and lake mud. Frame crates stood near the wall, oars leaned in a bundle, and at first it looked empty.
 
 Too empty. Lysette stepped in behind Felix's lamp and listened. No footsteps. No breathing. Just water touching stone somewhere under the floorboards by the water door.
 
@@ -194,7 +194,7 @@ Oren's lips moved. His throat worked.
 
 The lamp crackled softly. Lysette felt the words settle into the room like stones.
 
-South. To the Wall. Oren's eyes closed again.
+South to the Wall. Oren's eyes closed again.
 
 Clara checked his pulse once more. "He's out."
 
@@ -222,7 +222,7 @@ Lysette looked down at Oren's pale face and thought of the warrant in her pocket
 
 It was not enough. It had to be enough to start. Behind her, Clara eased Oren onto a folded blanket and checked his breathing again. Rowan stood over them with his shield on his arm, as if the store room might try something else.
 
-Felix came back up the path at a run, breath hard. "Infirmary is coming. Two orderlies. I told them no bells."
+Felix came back up the path at a run, breath hard. "Infirmary is coming, two orderlies. I told them no bells."
 
 "Good," Lysette said.
 

@@ -48,7 +48,7 @@ Okoru made them repeat it, feet, and shield.. Elbow. Breath. He walked down the 
 
 "Good," Okoru said, which from him sounded like an insult that had failed.
 
-He pointed with his chin. "Mira. Tomas. Show the class."
+He pointed with his chin. "Mira, Tomas, show the class."
 
 Mira Voss stepped forward with a blunt shield and set her feet. Tomas Rellan took the practice lance opposite her. He looked nervous, which made sense because Tomas looked nervous in most situations that involved moving objects.
 
@@ -64,7 +64,7 @@ Mira nodded. "It pushed first."
 
 A few students laughed.
 
-Okoru did not smile. "You two. Up."
+Okoru did not smile. "You two, up."
 
 Eden felt the plan tighten.
 
@@ -114,7 +114,7 @@ Valerius came in with less speed this time and more care. He was testing him. Ed
 
 So Eden gave him what he expected. He made the next block rough. He let his back foot drag. When Valerius pressed, Eden caught the strike, lost the angle, and went down on one knee in the dirt.
 
-The yard went quiet for a breath. Eden stayed there. It would have been easy to turn the fall into a sweep. One hook behind Valerius's ankle. One shove. Done.
+The yard went quiet for a breath as Eden stayed there. It would have been easy to turn the fall into a sweep: one hook behind Valerius's ankle, one shove, done.
 
 He did not do it. He let the point stand.
 
@@ -140,7 +140,7 @@ Valerius watched him for one more moment, then turned back to his place. Eden we
 
 His heart was steady, his hands were steady, and that was good.. The lie had worked.
 
-Felix leaned in. "Beautiful fall. Very moving."
+Felix leaned in with a grin. "Beautiful fall. Very moving."
 
 "Thank you," Eden said.
 

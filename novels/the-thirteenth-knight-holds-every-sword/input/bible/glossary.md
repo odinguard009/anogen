@@ -12,7 +12,7 @@ Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home
 - Brisk — Halvard Brisk, a Verandel ambassador to the Assembly of Nations who argues against a border clause for cross-border cards (arc 2, the provisional protocol).
 - Gold Hearth — the forge at Kettlewick where Wystan works; the Golden Hammer's workshop, where Eden is posted in the summer (arc 2, the summer posting).
 - Ren Dace — Year 6 newcomer (arrives 1 Sep PR 113), a quiet tall boy whose spirit names itself with a whistle (arc 3).
-- Sigrun Holt — Year 6 newcomer (arrives 1 Sep PR 113), sharp, joins the lantern club on her own terms (arc 3).
+- Sigrun Holt — Year 6 newcomer (arrives 1 Sep PR 113), sharp, joins the Winter Ball prep crew on her own terms (arc 3).
 - Irina Vesh — Year 6 newcomer on a Crown refugee grant (arrives 1 Sep PR 113); her grant letter is the thread of arc 3 (arc 3).
 - Master Oswen — the old smith who keeps the spirit contract room in the east tower at Hallowcrest (arc 3).
 - Aldin — the heir of a dead Kettlewick sergeant, who refuses his father's helm in the village near the Kettlewick road (arc 2).
@@ -417,7 +417,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Squad One
 - squads
 - Landlord
-- Lantern Ball
+- Winter Ball
 - Lantern Night
 - Lantern Rig
 - Lantern Ward
@@ -992,7 +992,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 #### Other
 - Thirteenth Vigil = Eden (leader, reincarnation of Emperor Melsche) + 12 Pillars = 13; secret order that kills Veils; a half-believed legend.
 - Ashen Crowns = a network of heirs of conquered kingdoms.
-- Ball = the school dance (Lantern Ball).
+- Ball = the school dance (Winter Ball).
 - Rotation = the winter posting on the Southern Wall.
 - Form 13-B = a form for reporting a Veil or a strange thing.
 - Chill = the cold that comes after wearing Umra.

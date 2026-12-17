@@ -57,7 +57,7 @@ READER FIRST (owner order 2026-12-10, decisions D1-D7 in input/proposals.md): ea
 - Armor-up and fights follow input/bible/equipment.md and engine/battle.md.
 
 ## 7. Chapter shape
-- 2000-2500 words, never padded. Real beats only. Scene breaks: `* * *`.
+- 2000-3000 words, never padded. Real beats only. Scene breaks: `* * *`.
 - First line `# Chapter N: Title` (title 1-3 words, never starting with The/A/An, never repeated; world-lock.md section 7). End on an action, an object, or a line of dialogue; no moral.
 - No sex, no ecchi, no harem (hard limit).
 

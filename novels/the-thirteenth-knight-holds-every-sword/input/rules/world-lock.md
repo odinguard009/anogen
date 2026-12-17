@@ -203,7 +203,7 @@ Rules: Pillars are the souls of fallen generals who could not rest; bound by cov
 - **Relics/Vault gear:** ancient/Vault/holy arms may be masterwork Zerphinia or Zerphinia-alloy relics; they still follow the same material canon unless explicitly foreign/otherworld.
 - **Other nations:** each nation has its own military doctrine, weapon forms, armor silhouettes, and Zerphinia forging tradition matching its culture/geography. Do not make all armies look the same.
 ## 11. Production checklist [owner direction 2026-12-06]
-- Per chapter: read outline beat + state/summaries/knowledge/bible/rules -> draft scene-first (2000-2500) -> manual clarity/canon pass -> `check_chapter.py --strict` -> `gate.py` -> update summaries/state -> commit+push chapter+records only.
+- Per chapter: read outline beat + state/summaries/knowledge/bible/rules -> draft scene-first (2000-3000) -> manual clarity/canon pass -> `check_chapter.py --strict` -> `gate.py` -> update summaries/state -> commit+push chapter+records only.
 - Do not stop between chapters except hard blocker (e.g. GitHub 403) or owner instruction. If context is full, checkpoint and continue.
 - Rewrites preserve plot beats/continuity unless the beat is the bug; fix with minimal ripple.
 ## 21. Security model and breach table (plot fix, owner order 2026-12-08: "logis, tidak ada plothole")

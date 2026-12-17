@@ -16,7 +16,7 @@ Kind: FACT | Owns: bonds that exist at the start: family, history, rivalries | N
 - Eden and Lysette (slow, reciprocal, earned; the handkerchief): first meeting on the roof (arc 1); roof dance at the Ball (arc 1); rupture when she learns he is the Thirteenth and that he killed her brother's Veil (arc 3); friends with friction (arcs 4-6); trust under pressure (arcs 7-10); confession and first kiss (arc 12); engagement (arc 13, well before the final battle); wedding (arc 16, after the war).
 - Valerius and Ishani (rivals, then partners): meet (arc 3); partnership (arc 13); wedding (arc 16).
 - Felix and Seraphine (quiet devotion; "Eaten today?"): first laugh (arc 2); lost at sea (arc 9); confession (arc 10); wedding (arc 16).
-- Rowan and Clara (steady and kind; the Lantern Ball invitation, arc 1): Ball dance (arc 1); a Veil targets her and fails, and they are apart under the strain (arc 8); Myrrhen speaks through her once and they confess (arc 12); wedding (arc 16). Lysette's first love for Rowan is real and outgrown by arc 2 (owner order 2026-12-13); Rowan is never cruel or foolish about it.
+- Rowan and Clara (steady and kind; the Winter Ball invitation, arc 1): Ball dance (arc 1); a Veil targets her and fails, and they are apart under the strain (arc 8); Myrrhen speaks through her once and they confess (arc 12); wedding (arc 16). Lysette's first love for Rowan is real and outgrown by arc 2 (owner order 2026-12-13); Rowan is never cruel or foolish about it.
 
 #### Rules
 - Pure romance. No sexual content. No ecchi. No harem. Slow and earned (owner order 2026-12-13): the relationship grows through shared experience, disagreement, repair, respect and separate lives; never because a quota says a beat is due.

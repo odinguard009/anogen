@@ -31,7 +31,7 @@ Written by the World Architect on 2026-12-15 from the bible. A law changes only 
 19. Institutions carry plain Earth names of their job (Crown Police, Royal Guard, Navy...) (world-lock 4).
 20. The Argentine family name is never a place; Silverfell is the palace. Write "Duke Argentine" or "the Duke" (world-lock 5).
 21. The Argentine house smith appears as "Wystan", "Master Wystan", "the Gold Hearth" or "the Golden Hammer"; his surname is not printed before arc 3 and never near Hallowcrest (world-lock 5b).
-22. The Lantern Ball: a small hand-made lantern is the invitation, the yes goes on a slip to the Committee, each pair builds a big lantern from a store frame and floats it before the dance; squads draw lantern nights (arc 1 file, systems.md primer).
+22. The Winter Ball: a written invitation is given, the yes goes on a slip to the Committee, pairs attend the formal dance in the glass atrium; squads draw gear-prep/store duty nights as needed (arc 1 file, systems.md primer). No lantern custom.
 23. Squad Nine is Eden, Felix, Rowan, Clara and Lysette (she took Piers Lund's seat); Squad One is Valerius, Seraphine and three others (world.md).
 
 ## Secrets and reveals

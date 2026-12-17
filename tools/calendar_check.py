@@ -33,12 +33,17 @@ def outline_dates():
             m = re.match(r"^Ch (\d+) \|\s*date:\s*([^|]+)", ln)
             if not m:
                 continue
+            ch = int(m.group(1))
             raw = m.group(2).strip()
             wd = {DAYS.index(d.lower()) for d in re.findall(r"\b(Mon|Tue|Wed|Thu|Fri|Sat|Sun)\b", raw)}
             mo = re.search(r"\b(Jan|Feb|Mar|Apr|May|Jun|Jul|Aug|Sep|Oct|Nov|Dec)\b", raw)
             dn = re.search(r"\b(\d{1,2})\b", raw)
             md = (MONTHS.index(mo.group(1).lower()), int(dn.group(1))) if mo and dn else None
-            out[int(m.group(1))] = (wd, md, raw)
+            # Do not let later outline files overwrite an existing chapter mapping.
+            # Active arcs (arc-0/arc-1) take precedence over future-plan arc files
+            # that may still use legacy numbering.
+            if ch not in out:
+                out[ch] = (wd, md, raw)
     return out
 
 

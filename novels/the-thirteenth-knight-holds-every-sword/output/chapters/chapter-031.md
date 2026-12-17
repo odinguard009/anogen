@@ -6,7 +6,7 @@ Felix sat beside the stack with a pencil behind his ear and counted slips the wa
 
 "Rowan Tallis and Clara Belmont," she said, and wrote the pair down without looking up. "If either of you changes this after I ink it, I will make you carry chairs until your arms fall off."
 
-Rowan grinned. "You heard that, Clara? We're official."
+Rowan grinned at Clara. "You heard that? We're official."
 
 "It is a slip, not a wedding," Clara said, but her ears went pink and she did not take her hand off the table when Rowan's sleeve brushed it.
 

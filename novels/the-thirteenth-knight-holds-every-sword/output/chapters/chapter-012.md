@@ -82,7 +82,7 @@ Rowan jumped. "I hate when you do that without warning."
 
 Eden looked at the card, then at the board. The trick was ordinary school magic, the kind every student with a registered slot used. A listed holder, a spoken word, a free hand, and the thing came. It was still useful to watch people do it when they were not thinking about being watched.
 
-Piers clapped his hands once. "Good. Felix has the board. Mira, Tomas, take the left side. Rowan, carry the frames. Clara, check the cloth. Eden, help me with the signs."
+Piers clapped his hands once. "Good, Felix has the board. Mira and Tomas, take the left side. Rowan, carry the frames, Clara, check the cloth, and Eden, help me with the signs."
 
 Eden stood up and took the signs. The work was simple, which was what he wanted. He held paper corners while Piers measured, moved frames when Rowan got distracted, and stayed out of Lysette's line of sight when he could.
 

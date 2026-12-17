@@ -186,7 +186,7 @@ His eyes opened a slit. He looked at Clara, then past her, as if the room was to
 
 "South," he said.
 
-Lysette crouched down. "Oren. Where is Perrin Lott?"
+Lysette crouched down. "Oren, where is Perrin Lott?"
 
 Oren's lips moved. His throat worked.
 

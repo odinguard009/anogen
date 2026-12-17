@@ -62,7 +62,7 @@ He counted again because counting once was how people got surprised. Seven. He l
 
 "Clara," he said. "How many sacks came?"
 
-Clara looked over. "Six. The steward said six."
+Clara looked over. "Six, the steward said six."
 
 Eden tapped the board with his finger. "There are seven."
 

@@ -148,7 +148,7 @@ The boy blinked. The wind moved the torch flame.
 
 The boy's mouth opened. No sound came, and he tried again. His lips moved, but the name was not there.
 
-The guard frowned. "Come on, lad. You know your own name."
+The guard frowned. "Come on, lad, you know your own name."
 
 The boy looked down at his boots as if the answer might be written in the snow. Lysette took one step forward.
 

@@ -6,9 +6,7 @@ Trunks rolled over the stone floors. Students shouted for coats, gloves, and mis
 
 Eden stayed because the roof was his. Felix stayed because Felix had looked at the sign-out sheet, looked at Eden, and written his own name under it as if that settled the matter.
 
-"It settles the matter," Felix had said.
-
-"It settles nothing."
+"It settles the matter," Felix had said. "It settles nothing."
 
 "You would eat snow if no one watched you."
 
@@ -22,23 +20,15 @@ Eden liked it. He did not say that. Saying it would make Felix stay on purpose, 
 
 Felix stood at the rail with his hands wrapped around a tin cup. He had come off night watch an hour ago and still looked cold. The skin around his fingers was white where the cold had bitten in, and he kept opening and closing them slowly, as if he did not trust them.
 
-"You should go inside," Eden said.
+"You should go inside," Eden said. "I am inside," Felix said.
 
-"I am inside," Felix said.
+"This is outside." "It's a roof. Roofs are half-inside."
 
-"This is outside."
-
-"It's a roof. Roofs are half-inside."
-
-Eden looked at him.
-
-Felix lifted the cup. "Also I have tea."
+Eden looked at him. Felix lifted the cup. "Also I have tea."
 
 The tea smelled like hot water that had once met a leaf and regretted it.
 
-"That is not tea," Eden said.
-
-"It is warm."
+"That is not tea," Eden said. "It is warm."
 
 That, unfortunately, was true.
 
@@ -60,11 +50,7 @@ He knew that mark. The armory master pried the crate open with a crowbar. Inside
 
 Felix came up beside Eden, rubbing his hands through his gloves.
 
-"New toys," Felix said.
-
-"School blades."
-
-"Same thing, less fun."
+"New toys," Felix said. "School blades." "Same thing, less fun."
 
 The armory master lifted the wrapped bundles out one by one. Under the last layer there was a smaller package, tied with plain cord and tucked against the side as if it belonged there.
 
@@ -90,9 +76,7 @@ A folded note lay under it. The paper was rough. The writing was stiff and hard,
 
 *Your guard is low, eat.* No name, no greeting, and he read it once. The words hit him in a place he kept locked. He folded the note before Felix could lean close enough.
 
-"What is it?" Felix asked.
-
-"A repair."
+"What is it?" Felix asked. "A repair."
 
 Felix squinted at the stamp on the crate. "Gold Hearth. Kettlewick. Same maker as the practice racks. My uncle says their smith is some old monster with a golden hammer."
 
@@ -104,9 +88,7 @@ He said it the way people said stories they liked and did not need to believe. E
 
 Gold Hearth. A golden hammer. A stiff hand that told him to eat. He tucked the knife into his coat and the note into his pocket.
 
-"Looks like a knife," Felix said.
-
-"It is a knife."
+"Looks like a knife," Felix said. "It is a knife."
 
 "You're very good at answers."
 
@@ -120,13 +102,9 @@ Eden went up after lights-out because sleep would not come. The halls below were
 
 Felix was already there. He sat on the stone bench near the rail, wrapped in his coat, with a blanket over his shoulders and his tin cup beside him. His watch shift was over, but he had not gone down.
 
-"You're supposed to be asleep," Eden said.
+"You're supposed to be asleep," Eden said. "So are you," Felix said.
 
-"So are you," Felix said.
-
-"I asked first."
-
-"That is not a rule."
+"I asked first." "That is not a rule."
 
 Eden stood by the rail and looked out over the school. The mana lamps along the outer walk burned low. The lake beyond the grounds was a dark sheet under the clouds.
 
@@ -144,9 +122,7 @@ They sat with the bread between them and the cold around them. For a while Felix
 
 When he spoke, he did not look at Eden.
 
-"At the ball," Felix said.
-
-Eden's hand stopped on the bread.
+"At the ball," Felix said. Eden's hand stopped on the bread.
 
 "The north lane," Felix said. "The window on the stair."
 
@@ -154,9 +130,7 @@ The words were careful. He was choosing them the way he chose his shots. Eden wa
 
 Felix's breath came out white. "I saw a hood."
 
-The roof seemed to get colder.
-
-Eden kept his voice level. "A hood."
+The roof seemed to get colder. Eden kept his voice level. "A hood."
 
 "Black plate," Felix said. "A lance. Fast. I saw him cut the fuse."
 
@@ -164,15 +138,11 @@ Him. Felix said it like a guess, not a fact.
 
 Eden looked at the dark school grounds so he would not look at Felix's face. "Lots of people wear hoods."
 
-"Not like that."
-
-The bread felt too hard in Eden's hand.
+"Not like that." The bread felt too hard in Eden's hand.
 
 Felix was quiet again. Then he said, "I didn't tell anyone."
 
-Eden's chest tightened once, sharp and small.
-
-"Why?" he asked.
+Eden's chest tightened once, sharp and small. "Why?" he asked.
 
 Felix gave a tired shrug under the blanket. "Because I don't know what I saw. And because if I say it wrong, people get hurt."
 
@@ -192,15 +162,11 @@ Eden made his voice dry. "Your brain should rest."
 
 Felix finally looked at him. His eyes were tired, but the question in them was awake.
 
-"Can I ask something stupid?"
-
-"You always do."
+"Can I ask something stupid?" "You always do."
 
 Felix huffed, almost a laugh. "When we were kids, did you ever have the fever night?"
 
-The question came from nowhere and hit everywhere.
-
-Eden kept his face still. "The what?"
+The question came from nowhere and hit everywhere. Eden kept his face still. "The what?"
 
 "You know," Felix said. "The Kindling. The bad fever some kids get. Twelve, thirteen, fourteen. My aunt says only some children get it. Most don't. The ones who do wake up different."
 
@@ -236,9 +202,7 @@ Felix pulled the blanket tighter around his shoulders. "I still didn't tell anyo
 
 "Good," Felix said. "Because if I did, I'd have to explain why I was watching from a stair window instead of being in bed. And then you'd owe me."
 
-"I don't owe you."
-
-"You owe me bread."
+"I don't owe you." "You owe me bread."
 
 Eden looked at the hard loaf between them. "This is not bread. This is a weapon."
 
@@ -254,13 +218,9 @@ The message inside was short. *Winter Rotation, southern Wall camp, and report d
 
 He read it twice. The Southern Wall camp. Not a school drill, not a city post, and the Wall.. Eden folded the letter and put it in his pocket with the note from Kettlewick.
 
-Felix looked over. "Bad news?"
+Felix looked over. "Bad news?" "Cold news," Eden said.
 
-"Cold news," Eden said.
-
-Felix lifted his package. "My mother sent socks."
-
-"That may be the better letter."
+Felix lifted his package. "My mother sent socks." "That may be the better letter."
 
 Felix smiled, but his eyes went to Eden's pocket and stayed there for a beat too long. Eden looked out through the office window at the empty yard. Winter break had made the school quiet.
 

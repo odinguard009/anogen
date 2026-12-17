@@ -58,9 +58,7 @@ The man looked at Felix's pin. Felix saw the look and knew he had made a mistake
 
 He should have kept his coat closed. Too late now.
 
-"School pin," the man said. "the school."
-
-"My mother likes it," Felix said.
+"School pin," the man said. "the school." "My mother likes it," Felix said.
 
 The man with the card stepped closer. He smelled of smoke and metal. Up close, the ash mark on the card was clear: a black crown pressed into black paper.
 
@@ -100,13 +98,9 @@ Felix straightened. "You can say it again."
 
 "I saw a monster," Corby said. His voice went high and cracked. "It wore a face and then it didn't. And the man in black came and said one word and killed it."
 
-Felix kept his face still.
+Felix kept his face still. "What word?" he asked.
 
-"What word?" he asked.
-
-Corby swallowed.
-
-"Fine," he said.
+Corby swallowed. "Fine," he said.
 
 The street noise went on around them while a tram bell rang somewhere nearby. Felix felt the cold settle in his stomach.
 
@@ -140,17 +134,13 @@ Corby tried to stand up.
 
 Felix pushed him back down by the shoulder. "Sit."
 
-"I hate stations," Corby said.
-
-"Good," Felix said. "Then talk fast."
+"I hate stations," Corby said. "Good," Felix said. "Then talk fast."
 
 "I have a witness," Felix said. "Tallow row. The alley near the exchange. He says he saw a Veil."
 
 The desk sergeant looked at the school pin. "Name."
 
-"Felix Ashgrove."
-
-The sergeant's pen paused. "Ashgrove, rangers?"
+"Felix Ashgrove." The sergeant's pen paused. "Ashgrove, rangers?"
 
 "My father's side," Felix said. "The tip came through them."
 

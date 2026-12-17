@@ -4,9 +4,7 @@ The path from the side room to the main infirmary ran along a covered corridor w
 
 Ione could walk if Clara kept a hand near her elbow. Oren could walk too, but only in the way a chair could walk if someone argued with it enough.
 
-"Left foot," Rowan said.
-
-Oren moved his right foot.
+"Left foot," Rowan said. Oren moved his right foot.
 
 "Other left," Rowan said.
 
@@ -14,9 +12,7 @@ Oren looked down at both feet as if he had never owned them before.
 
 Clara held the cup of water in her free hand and did not spill it. "Rowan, stop giving him numbers."
 
-"I'm helping," Rowan said.
-
-"You are making him do math."
+"I'm helping," Rowan said. "You are making him do math."
 
 Felix came from the front with a folded blanket over one arm. "Visiting families at the turn. A lot of them. Two mothers, one baby, and a man with flowers."
 
@@ -24,21 +20,15 @@ Eden looked ahead. The corridor bend was crowded. People stood in little groups,
 
 Lysette was not with them. Ysolde had taken her to sign papers. That left the squad and two pale students.
 
-"Normal," Eden said.
-
-Rowan looked at him. "This is normal?"
+"Normal," Eden said. Rowan looked at him. "This is normal?"
 
 "Walk like it is normal," Eden said.
 
 Rowan nodded hard and immediately made it worse. He lifted Oren's arm over his own shoulders like he was carrying a wounded hero from a ballad. Oren's head tipped forward.
 
-"Rescue," Rowan declared.
+"Rescue," Rowan declared. "Do not say rescue," Clara said.
 
-"Do not say rescue," Clara said.
-
-One of the visiting mothers turned.
-
-Rowan smiled at her. "School drill."
+One of the visiting mothers turned. Rowan smiled at her. "School drill."
 
 The mother pulled her child closer. Eden looked at the floor and kept walking.
 
@@ -54,19 +44,13 @@ Clara closed her eyes for one breath. "It is fine."
 
 Rowan looked around at the staring families. "Rescue complete."
 
-"Rowan," Eden said.
-
-"Yes?"
-
-"Stop talking."
+"Rowan," Eden said. "Yes?" "Stop talking."
 
 Rowan shut his mouth. Eden and Felix got Oren up by the arms. Ione pressed her blanket to her own mouth, and Eden realized she was trying not to laugh.
 
 That helped. A little, and they moved again. Halfway down the corridor, a cluster of visitors blocked the way around a bench. A woman in a green coat was crying into a cloth while a boy from year two tried to explain that he had only lost his timetable.
 
-"It was my best cloth," the woman said.
-
-"It was paper," the boy said.
+"It was my best cloth," the woman said. "It was paper," the boy said.
 
 Eden stopped. Rowan tried to steer Oren around the bench. Oren's shoulder hit the wall.
 
@@ -74,9 +58,7 @@ Eden stopped. Rowan tried to steer Oren around the bench. Oren's shoulder hit th
 
 The crying woman looked up and saw Oren's pale face. Her tears stopped at once.
 
-"Oh, dear," she said. "Is he sick?"
-
-"Fever," Clara said.
+"Oh, dear," she said. "Is he sick?" "Fever," Clara said.
 
 The woman reached for Oren's forehead.
 
@@ -92,9 +74,7 @@ Eden took Oren's other arm. "Excuse us."
 
 They got past the bench by inches. The year two boy used the chance to escape his mother. On the next stretch, a little girl pointed at Ione's blanket.
 
-"Is she cold?" she asked.
-
-"Yes," Ione said softly.
+"Is she cold?" she asked. "Yes," Ione said softly.
 
 The girl nodded as if this was a good answer and went back to swinging her feet.
 
@@ -102,9 +82,7 @@ Eden looked straight ahead and kept walking. The corridor felt twice as long as 
 
 Near the infirmary turn, Piers came the other way carrying a box of clean cups. He stopped when he saw them.
 
-"Do you need-" Piers began.
-
-"No," Eden said.
+"Do you need-" Piers began. "No," Eden said.
 
 Piers looked at Oren, at Clara's wet sleeve, at Rowan's heroic face. "Right. I saw nothing."
 
@@ -112,9 +90,7 @@ Piers looked at Oren, at Clara's wet sleeve, at Rowan's heroic face. "Right. I s
 
 Piers kept walking. At the infirmary door, Halvard Strent was coming out with a stack of papers under one arm. He looked tired in the kind way, hair neat, coat buttoned, worry sitting in his face before he even spoke. He saw Oren's pale face and stopped.
 
-"What happened?" Strent asked.
-
-"Fever," Clara said at once.
+"What happened?" Strent asked. "Fever," Clara said at once.
 
 Strent looked at Oren's eyes, then at the blanket, then at Clara's wet hand.
 
@@ -126,9 +102,7 @@ Strent's face softened. "Bring them in. The visiting hall is no place for sick s
 
 He stepped aside and held the door open himself. It was a small thing. Eden noticed small things anyway. Strent could have asked for forms. He could have asked why they were in this corridor. He could have made them wait.
 
-He did not.
-
-"Thank you," Clara said.
+He did not. "Thank you," Clara said.
 
 Strent nodded. "Thank the nurse. And tell whoever brought them through the crowd that I saw nothing heroic."
 
@@ -148,17 +122,13 @@ She was a thin woman with gray hair pulled back tight and sleeves rolled to the 
 
 Rowan bent to pull them off and nearly tipped over with one.
 
-"I have it," he said.
-
-"No, you do not," Clara said.
+"I have it," he said. "No, you do not," Clara said.
 
 She took the boot from him and set it down neatly.
 
 The nurse looked at the muddy print on the floor. "If you break this room, I will make you mop it."
 
-Rowan sat up straighter. "Yes, ma'am."
-
-Rowan opened his mouth.
+Rowan sat up straighter. "Yes, ma'am." Rowan opened his mouth.
 
 "No speeches," she said again, without looking at him.
 
@@ -166,19 +136,11 @@ Rowan closed it. Clara helped Ione to the next bed. Felix put the blanket down. 
 
 The nurse wrote Ione Marsh on a white card and slid it into the slot at the foot of the bed. She wrote Oren Vell on the second card. Then she tapped the card once.
 
-"Name," she said to Ione.
+"Name," she said to Ione. Ione blinked. "What?" "Say your name," the nurse said. "Out loud."
 
-Ione blinked. "What?"
+Ione looked confused, but she answered. "Ione Marsh." The nurse nodded and turned to Oren. "You."
 
-"Say your name," the nurse said. "Out loud."
-
-Ione looked confused, but she answered. "Ione Marsh."
-
-The nurse nodded and turned to Oren. "You."
-
-"Oren Vell," he said.
-
-The nurse looked satisfied.
+"Oren Vell," he said. The nurse looked satisfied.
 
 Clara saw Eden watching and lowered her voice. "Name it or lose it," she said. "That's what the old nurses say. The Hush eats memory and names. If a name is written and spoken, it holds better."
 
@@ -200,9 +162,7 @@ Rowan took the bench by the wall and tried to sit quietly. It lasted less than a
 
 "Do you think they will let us put a sign on the bench?" he asked.
 
-Felix looked at him. "What sign?"
-
-"'Oren fell here,'" Rowan said. "For history."
+Felix looked at him. "What sign?" "'Oren fell here,'" Rowan said. "For history."
 
 "No," Clara and Eden said together.
 

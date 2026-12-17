@@ -10,13 +10,9 @@ He had spent the last ten minutes standing still, which was enough time for his 
 
 Piers stood two places down, breathing through his mouth like a man trying not to exist.
 
-"Stop looking guilty," Piers whispered.
+"Stop looking guilty," Piers whispered. "I am not guilty," Rowan whispered back.
 
-"I am not guilty," Rowan whispered back.
-
-"Then why do you look like that?"
-
-"This is my face."
+"Then why do you look like that?" "This is my face."
 
 "Bad luck."
 
@@ -64,9 +60,7 @@ Rowan set his feet. He brought [Sunward] up to the proper angle, spear back, sho
 
 He held. The king watched him, and rowan held harder. The commander looked ready to jump in with helpful words, which would have made it worse. The king raised one hand. The commander stopped.
 
-"You are Rowan Tallis," the king said.
-
-Rowan swallowed. "Yes, Your Majesty."
+"You are Rowan Tallis," the king said. Rowan swallowed. "Yes, Your Majesty."
 
 "The shield is heavy?"
 
@@ -82,13 +76,9 @@ The king let him stand there one more breath, then looked down the line. His eye
 
 Rowan felt the change, though he could not have named it. The king's face did not become soft. It did not become sharp either. It became careful.
 
-"And you," the king said. "Eden."
+"And you," the king said. "Eden." Eden stepped forward one pace. "Yes, Your Majesty."
 
-Eden stepped forward one pace. "Yes, Your Majesty."
-
-"Rank eight."
-
-"Yes, Your Majesty."
+"Rank eight." "Yes, Your Majesty."
 
 The commander smiled too fast. "A hard worker, Your Majesty, very quiet."
 
@@ -152,21 +142,15 @@ Rowan let out the breath he had been holding and lowered [Sunward]. His arm ache
 
 Mira leaned in from behind him. "You looked very brave."
 
-"I looked like a chair," Rowan said.
+"I looked like a chair," Rowan said. "Yes," Mira said. "A brave chair."
 
-"Yes," Mira said. "A brave chair."
-
-Piers nodded. "I believed in you."
-
-"That makes one of us."
+Piers nodded. "I believed in you." "That makes one of us."
 
 Eden stepped back into place.
 
 Rowan leaned toward him. "Why did he ask if you ate?"
 
-Eden looked straight ahead. "Because he is old."
-
-Rowan considered this. "Maybe."
+Eden looked straight ahead. "Because he is old." Rowan considered this. "Maybe."
 
 Felix made a quiet sound through his nose that might have been a laugh. The inspection broke apart by noon. The royal party rode on to the upper posts, the commander went with them, and the yard returned to its normal mess of boots, orders, and cold food.
 
@@ -194,15 +178,11 @@ He looked at the front, then at Eden. Eden kept his face still.
 
 Rowan bumped Felix with an elbow. "Go on. If she wrote it, it is probably important."
 
-"Or loud," Felix said.
-
-"Same thing," Piers said.
+"Or loud," Felix said. "Same thing," Piers said.
 
 Clara gave them both a look. "Let him read." 
 
-Felix broke the seal and read.
-
-"From Seraphine," he said.
+Felix broke the seal and read. "From Seraphine," he said.
 
 Rowan grinned. "Read it."
 
@@ -212,9 +192,7 @@ Felix looked back at the page. His ears went a little pink. He read in a plain v
 
 "'Felix. I hope the Wall is still standing and that you are still remembering to eat. The academy is dull without people doing stupid brave things in front of me. Do not let Rowan freeze. Do not let Eden vanish. Do not stand in front of a door if someone can shoot through it. That is all. Seraphine.'"
 
-There was a small pause.
-
-Rowan nodded. "That sounded like her."
+There was a small pause. Rowan nodded. "That sounded like her."
 
 "She told you not to stand in front of doors," Clara said.
 

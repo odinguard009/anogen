@@ -8,9 +8,7 @@ The winter ball was two days gone, and Hallowcrest smelled like soap. That was w
 
 Eden kept his hands in his coat pockets and his face in its usual shape.
 
-"Name," the post at the door said.
-
-"Eden."
+"Name," the post at the door said. "Eden."
 
 The man looked down the list, found the line, and made a small mark. "Year five, Squad Nine. Go on."
 
@@ -22,31 +20,21 @@ She looked like she had not slept much. Her silver hair was pinned back tighter 
 
 She saw Eden and pointed her pen at him.
 
-"You're late," she said.
-
-"The bell hasn't rung."
-
-"It will."
+"You're late," she said. "The bell hasn't rung." "It will."
 
 "Then I'm early."
 
 Lysette's eyes narrowed. The old look passed between them, the one from the roof and from a dozen mornings after it. She watched him, he gave her nothing, and it was not friendship.. It was not war. It was the tired agreement of two people who had learned where the other one stood.
 
-"Exam hall," she said. "Don't wander."
-
-"I never wander."
+"Exam hall," she said. "Don't wander." "I never wander."
 
 Felix, coming down the stair with bread in his mouth, made a noise that sounded like a laugh trying to become a cough. Lysette looked at him.
 
-Felix swallowed. "He wanders," he said.
-
-Eden looked at him.
+Felix swallowed. "He wanders," he said. Eden looked at him.
 
 "What?" Felix said. "I was asked by your face."
 
-"No one asked."
-
-"My mistake."
+"No one asked." "My mistake."
 
 Lysette pressed the pen to the clipboard hard enough to click. "Both of you. Hall."
 
@@ -74,9 +62,7 @@ He made his handwriting a little messier and moved on. A middle answer was its o
 
 Felix stared at him. "You let me be wrong?"
 
-"You were wrong before I let you."
-
-"That's not how friendship works."
+"You were wrong before I let you." "That's not how friendship works."
 
 "It is how exams work."
 
@@ -86,9 +72,7 @@ It was the same bread he had been carrying since morning. Maybe since yesterday.
 
 "Winter bread," he said. "It gets better when it gets old."
 
-"It gets hard when it gets old."
-
-"Hard is a kind of better."
+"It gets hard when it gets old." "Hard is a kind of better."
 
 Eden took the bread anyway.
 
@@ -98,19 +82,9 @@ The practical exam came on Wednesday. The yard had been cleared of snow, but the
 
 "Distance," Okoru said. "Say it before you move. If you do not know where you are, you are already hit."
 
-He pointed at a first line. "Spear."
+He pointed at a first line. "Spear." "Ten steps," the line answered.
 
-"Ten steps," the line answered.
-
-"Bolt."
-
-"Thirty."
-
-"Rifle."
-
-"Fifty."
-
-Felix muttered, "Now he says fifty."
+"Bolt." "Thirty." "Rifle." "Fifty." Felix muttered, "Now he says fifty."
 
 Eden said nothing. The bread in his pocket felt like a rock.
 
@@ -130,13 +104,9 @@ Eden let it pass. He took the hit on the shaft instead, stepped back one pace, a
 
 Eden bowed his head and returned the lance to the table. Lysette checked the number on the shaft against her list. Her pen paused.
 
-"You held back," she said without looking up.
+"You held back," she said without looking up. Eden kept his face flat. "I passed."
 
-Eden kept his face flat. "I passed."
-
-"That is not what I said."
-
-"The list says pass or fail."
+"That is not what I said." "The list says pass or fail."
 
 Lysette's pen tapped once on the paper. Then she made the mark and handed the list to the next officer.
 
@@ -180,9 +150,7 @@ Eden believed him. Lysette turned another page. Her voice stayed level, but her 
 
 The teacher looked at her. "That came from your report?"
 
-"Yes."
-
-"And the Committee accepted it?"
+"Yes." "And the Committee accepted it?"
 
 "The Committee accepted the table," Lysette said. "Not the reason."
 
@@ -204,21 +172,15 @@ Felix came back first.
 
 "Thirty-second in Spell Grammar," he said. "I am a scholar."
 
-"You guessed three signs."
-
-"I guessed three correct signs."
+"You guessed three signs." "I guessed three correct signs."
 
 Eden stepped up to the board. His name sat where it should sit.
 
 Eden, year five, and rank 8.. No jump. No drop, and no teacher's note. No line asking him to explain himself. Good.
 
-Felix looked over his shoulder. "Still eight."
+Felix looked over his shoulder. "Still eight." "Still eight."
 
-"Still eight."
-
-"One day you'll surprise everyone and be nine."
-
-"Don't curse me."
+"One day you'll surprise everyone and be nine." "Don't curse me."
 
 Felix grinned and tore off another piece of hard bread. He offered it like a reward. Eden took it because refusing would have made it a thing.
 
@@ -238,8 +200,6 @@ Eden looked at him.
 
 "For break," Felix said. "I'm staying. Someone has to make sure you don't turn into a roof ghost."
 
-"I'm not a ghost."
-
-"You eat like one."
+"I'm not a ghost." "You eat like one."
 
 Eden put the last of the bread in his mouth and let the insult pass. Winter break had come, and Felix was staying.

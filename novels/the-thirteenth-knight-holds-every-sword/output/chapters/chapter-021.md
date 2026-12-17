@@ -8,9 +8,7 @@ That was the whole plan. He would block, step, lose cleanly, and go back to bein
 
 Rowan stood two places down, shoulder wrapped under his coat and grin too wide for a boy who had come back bleeding. Clara kept looking at that shoulder as if she could see through cloth.
 
-"Stop moving," Clara said.
-
-"I am standing still," Rowan said.
+"Stop moving," Clara said. "I am standing still," Rowan said.
 
 "You are standing loudly."
 
@@ -40,9 +38,7 @@ The boy fixed it.
 
 "That is a shield stance," Okoru said. "It is boring. Boring keeps your teeth in your head."
 
-Felix whispered, "I like boring."
-
-"For once," Eden said.
+Felix whispered, "I like boring." "For once," Eden said.
 
 Okoru made them repeat it, feet, and shield.. Elbow. Breath. He walked down the line and shoved a shoulder here, kicked a heel there, and told one girl her shield looked like a scared umbrella. By the time he was done, even Rowan was standing the way he was supposed to.
 
@@ -56,23 +52,17 @@ Mira Voss stepped forward with a blunt shield and set her feet. Tomas Rellan too
 
 Tomas came in with a careful thrust. Mira caught it on the shield and slid one foot back.
 
-"Better," Okoru said. "You felt that?"
-
-Mira nodded. "It pushed first."
+"Better," Okoru said. "You felt that?" Mira nodded. "It pushed first."
 
 "That is the aura," Okoru said. "Then the wood. Then your bad habits. In that order."
 
-A few students laughed.
-
-Okoru did not smile. "You two, up."
+A few students laughed. Okoru did not smile. "You two, up."
 
 Eden felt the plan tighten. Crown Prince Valerius Aurenmark stepped out from the first row. He was tall and straight-backed, neat even in the cold, his practice blade held like it belonged in a better room. He looked at Eden with the same calm interest he gave a problem he meant to solve.
 
 Eden picked up the issued practice lance from the slot. It was plain school metal, heavier than it looked, with a blunt tip wrapped in cloth. He had used it all term. In his hands it still felt too light, like a tool made for someone else's war.
 
-Valerius took the other lane.
-
-"Begin," Okoru said.
+Valerius took the other lane. "Begin," Okoru said.
 
 Valerius came in fast. The first strike was clean and straight, aimed at Eden's shoulder. Eden lifted the lance shaft, set his feet the way Okoru had shown, and let his aura meet it.
 
@@ -86,19 +76,13 @@ That was the problem. If he answered the way he wanted to, the class would stop 
 
 Valerius struck a third time, harder. Eden let the block come late. Not late enough to look stupid. Just late enough to be pushed off line. The practice blade slid down his shaft, bumped his ribs, and made him step back.
 
-"Point," Okoru said.
-
-Valerius lowered his blade a little. "Again."
+"Point," Okoru said. Valerius lowered his blade a little. "Again."
 
 Eden nodded. They reset. Around them, other pairs clacked wood on wood. Rowan was laughing at something Piers said and getting scolded for it. Clara called his name from the side. Mira held a shield in front of Tomas and told him to stop leaning back.
 
-"Eyes up, Tomas," Mira said.
+"Eyes up, Tomas," Mira said. "I'm looking," Tomas said.
 
-"I'm looking," Tomas said.
-
-"You're looking at the ground."
-
-"The ground is where I fall."
+"You're looking at the ground." "The ground is where I fall."
 
 "Then stop planning it," Mira said.
 
@@ -134,29 +118,19 @@ His heart was steady, his hands were steady, and that was good.. The lie had wor
 
 Felix leaned in with a grin. "Beautiful fall. Very moving."
 
-"Thank you," Eden said.
-
-"I think I cried."
-
-"Do it quieter."
+"Thank you," Eden said. "I think I cried." "Do it quieter."
 
 Rowan came over during the water break, still grinning. "You almost had him."
 
-"No," Eden said.
-
-"You did. I saw it."
+"No," Eden said. "You did. I saw it."
 
 Clara handed Rowan his cup before he could keep talking. "Drink. And stop moving your shoulder when you lie."
 
-"I'm not lying," Rowan said.
-
-"You are always lying a little," Clara said.
+"I'm not lying," Rowan said. "You are always lying a little," Clara said.
 
 Rowan drank, then looked at her over the cup. "You stayed up last night fixing the banner cloth."
 
-Clara's face warmed. "That was committee work."
-
-"It looked nice," Rowan said.
+Clara's face warmed. "That was committee work." "It looked nice," Rowan said.
 
 Eden watched the dirt and gave them the mercy of not looking up.
 
@@ -170,9 +144,7 @@ That was perfect. Near the end of class, Okoru made them hold the shield stance 
 
 Lysette stood at the yard edge with her folder, watching the rows. She was on committee duty, not in the drill, but she still looked like she could grade every foot out of place. When Okoru dismissed them, she walked over to Rowan first.
 
-"You are favoring the shoulder," she said.
-
-"It's fine," Rowan said.
+"You are favoring the shoulder," she said. "It's fine," Rowan said.
 
 "It is not fine," Clara said at the same time.
 

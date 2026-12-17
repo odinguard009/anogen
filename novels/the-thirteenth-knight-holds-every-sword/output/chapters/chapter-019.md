@@ -6,9 +6,7 @@ It was Tuesday morning, 17 November. The corridor outside still smelled of wet s
 
 Lysette had arrived before him. She checked the register, checked the copy slip in her folder, checked the desk, then checked the register again. When Eden came in, she looked at him as if he had made the room untidy by existing.
 
-"Stay by the door," she said.
-
-Eden took the place by the door.
+"Stay by the door," she said. Eden took the place by the door.
 
 "You do not know why we were called," Lysette said.
 
@@ -28,11 +26,7 @@ Lysette gave her the register first. "Squad Nine's section is marked. The absenc
 
 Ysolde turned the pages without hurry. Eden watched her eyes instead of her hands. Her eyes moved like she was counting something the page had not written.
 
-"You're the supervisor," Ysolde said.
-
-"Yes."
-
-"You keep these yourself."
+"You're the supervisor," Ysolde said. "Yes." "You keep these yourself."
 
 "I keep copies," Lysette said. "The office keeps the originals."
 
@@ -66,9 +60,7 @@ Lysette's hand flattened on the desk. "Pella is missing."
 
 She said it like a fact, not a comfort. Ysolde let the silence sit long enough to make the point. Then she turned another page in her folder and brought out a copy of a slip. Eden recognized the shape before he saw the writing. A ball slip, on committee paper.
 
-Lysette recognized it too.
-
-"That is Pella Dunmore's copy," Lysette said.
+Lysette recognized it too. "That is Pella Dunmore's copy," Lysette said.
 
 "You gave the office the original," Ysolde said.
 
@@ -76,9 +68,7 @@ Lysette recognized it too.
 
 Ysolde held the paper up to the lamp. "Who took the original?"
 
-"The clerk," Lysette said. "He signed the receipt."
-
-"Did he give the original back?"
+"The clerk," Lysette said. "He signed the receipt." "Did he give the original back?"
 
 Lysette paused. Eden remembered the office, the tray, the too-neat loops on the form. He remembered Lysette asking for the file and being made to wait.
 
@@ -126,15 +116,11 @@ Eden looked at the little circles on the map. They were only marks on paper. In 
 
 Eden kept still. A cracked stone was not a story. It was a bad piece in a machine. That was worse. Machines were everywhere.
 
-"And a sound stone?" Ysolde asked.
-
-Lysette said, "It is just a stone."
+"And a sound stone?" Ysolde asked. Lysette said, "It is just a stone."
 
 "Good," Ysolde said. "Remember that. People panic at words. I need people who can read a map."
 
-She rolled the drain map halfway, then stopped.
-
-"Show me the service hall," she said.
+She rolled the drain map halfway, then stopped. "Show me the service hall," she said.
 
 Lysette pointed with a pencil. "Kitchen wing here, service hall here. The drain line runs under both and comes up behind the atrium screen."
 
@@ -142,9 +128,7 @@ Ysolde followed the line with her eyes. "And the guard posts?"
 
 "Two at the atrium doors," Lysette said. "One at the kitchen hall. One on the stair. committee officers inside."
 
-"Night of the ball?"
-
-"Same posts. More people in the hall."
+"Night of the ball?" "Same posts. More people in the hall."
 
 "royal guard?" Ysolde asked.
 
@@ -156,11 +140,7 @@ Lysette did not answer. She did not need to.
 
 Lysette's grip on the pencil tightened. "I asked for extra staff."
 
-"Did you get them?"
-
-"Not yet."
-
-"Ask again," Ysolde said. "In writing."
+"Did you get them?" "Not yet." "Ask again," Ysolde said. "In writing."
 
 Lysette gave a short nod. Eden could tell from her face that she had already asked twice and hated having to ask again.
 
@@ -180,9 +160,7 @@ Eden watched Ysolde's face when the name was said. Nothing moved in it. If the n
 
 "Maintenance," Lysette said. "committee officers. The school head's office. the police if there is an order."
 
-"That is too many hands," Ysolde said.
-
-Lysette did not argue. "Yes."
+"That is too many hands," Ysolde said. Lysette did not argue. "Yes."
 
 Ysolde tapped the map once more. "A cracked stone does not need a speech. It needs a hand, a box, and time."
 
@@ -190,11 +168,7 @@ The sentence made the room feel smaller. Eden looked at the map's little circles
 
 Ysolde looked at Eden for the first time. He felt the look settle on him and made himself bored under it. Rank eighty-eight, late, and quiet.. Not worth the trouble.
 
-"You are Eden," she said.
-
-"Yes, ma'am."
-
-"Squad Nine."
+"You are Eden," she said. "Yes, ma'am." "Squad Nine."
 
 "Yes."
 
@@ -214,15 +188,11 @@ Lysette's chin lifted. "My students are missing."
 
 "That is why your mouth stays shut," Ysolde said. "If this becomes a story, the people making it will move."
 
-The words were plain. They were also ugly.
-
-Lysette swallowed once. "Understood."
+The words were plain. They were also ugly. Lysette swallowed once. "Understood."
 
 Ysolde stood. She tucked the folder under her arm and smoothed her coat.
 
-"There is one more thing," Lysette said.
-
-Ysolde waited.
+"There is one more thing," Lysette said. Ysolde waited.
 
 "The original slip," Lysette said. "The one the clerk kept. I want it back."
 
@@ -234,13 +204,9 @@ Lysette stood by the desk after she left, looking down at the drain map. Eden wa
 
 He knew where the copy had gone now. Not into the office tray. Not into a pile where it could be lost by accident. It had gone to Ysolde Lisle, and now the copy belonged to her office, not the school.
 
-"She took everything," Lysette said.
+"She took everything," Lysette said. "She took enough," Eden said.
 
-"She took enough," Eden said.
-
-Lysette looked at him. "That is not comforting."
-
-"It wasn't meant to be."
+Lysette looked at him. "That is not comforting." "It wasn't meant to be."
 
 For a moment her tired eyes stayed on him, sharp and searching. Then she rolled the map shut.
 

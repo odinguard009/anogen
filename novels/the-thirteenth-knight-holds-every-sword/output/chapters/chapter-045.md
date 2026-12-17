@@ -4,9 +4,7 @@ Ration week made the camp meaner in small ways. Eden noticed it at breakfast, wh
 
 Rowan stared into his cup as if he could make more food appear by sadness.
 
-"This is soup," he said.
-
-"It is breakfast," Clara said.
+"This is soup," he said. "It is breakfast," Clara said.
 
 "It is hot water with a memory of beans."
 
@@ -24,9 +22,7 @@ Eden liked trouble that stayed at that size.
 
 A quartermaster clerk waved him over. "You there, Eden. You can count."
 
-That was not a compliment.
-
-"Yes," Eden said.
+That was not a compliment. "Yes," Eden said.
 
 The stores were a low stone room behind the armory, lined with shelves and iron cages. Crates sat in rows with chalk marks on the sides. Flour, salt, and dried meat.. Lamp oil, nails, and bandage rolls.. Every useful thing in the camp seemed to pass through this room and become smaller.
 
@@ -44,15 +40,11 @@ Simple. Counted. Hard to steal from if the ledger was honest.
 
 The clerk tapped the board. "Camp storage runs on cards and ledgers," she said. "Card opens. Ledger proves. If one is wrong, I shout."
 
-"Good system," Eden said.
-
-"It is when people are not stupid."
+"Good system," Eden said. "It is when people are not stupid."
 
 That left room for trouble. They worked down the row, the clerk called the slot, and Eden tallied the boxes. Piers carried sacks and complained about the weight of hunger. Rowan was told to move a crate and asked whether moving it counted as lunch.
 
-"It counts as moving a crate," Mira said.
-
-Rowan lifted it anyway.
+"It counts as moving a crate," Mira said. Rowan lifted it anyway.
 
 At the armory table near the side wall, the camp armorer was fitting a helm for a Wall soldier. He was a short man with thick arms and old burn marks up to his wrists. When he turned the helm in his hands, the light caught the grain in his palms.
 
@@ -68,17 +60,9 @@ The armorer did not look up. "Because if you drop it, the name stays with the he
 
 He handed the helm back. The soldier nodded, satisfied by sense. Eden looked back to the ledger. Cards and ledgers. Names in the right place. It all worked when people did the boring parts.
 
-The clerk opened the next cage.
+The clerk opened the next cage. "Salt," she said.
 
-"Salt," she said.
-
-Eden made the count. "Twelve."
-
-"Good."
-
-The next.
-
-"Dry meat."
+Eden made the count. "Twelve." "Good." The next. "Dry meat."
 
 Eden checked the row. "Eight."
 
@@ -86,27 +70,19 @@ The clerk frowned at the board. "Should be ten."
 
 Rowan, passing with a crate, said, "Maybe the meat left because it heard about the soup."
 
-The clerk did not smile.
-
-Eden counted again. "Eight."
+The clerk did not smile. Eden counted again. "Eight."
 
 She made a mark and muttered something about cooks. They moved on. The next cage held soap bars and cloth. Eden went through them while Piers tried to stack the bars into a tower.
 
-The tower fell.
+The tower fell. "That was a test," Piers said.
 
-"That was a test," Piers said.
-
-"What did it test?" Mira asked.
-
-"My spirit."
+"What did it test?" Mira asked. "My spirit."
 
 Mira picked up two bars and put them on the shelf. "Your spirit failed."
 
 Rowan came back from the yard with another crate and set it down too hard. The clerk looked at him.
 
-"Sorry," Rowan said. "The crate is angry."
-
-"Crates are not angry," the clerk said.
+"Sorry," Rowan said. "The crate is angry." "Crates are not angry," the clerk said.
 
 "This one is. It misses lunch."
 
@@ -144,9 +120,7 @@ Mira did not look up. "You dropped the beans."
 
 Eden checked the next line. Lamp oil. The cage should have held six tins.
 
-It held four. The clerk's frown deepened.
-
-"That is wrong too," she said.
+It held four. The clerk's frown deepened. "That is wrong too," she said.
 
 She checked her own board, then the wall ledger, then the board again. Eden waited. He did not like the shape this was making.
 
@@ -158,9 +132,7 @@ The clerk closed the cage and walked fast to the back table.
 
 The quartermaster was a thin man with ink on his fingers and a tired neck. He patted his coat.
 
-Then he patted it again. His face changed.
-
-"It was here," he said.
+Then he patted it again. His face changed. "It was here," he said.
 
 The clerk waited. The quartermaster checked the other pocket. He checked the table. He looked under the ledger board, as if a Vault Card might be hiding from shame.
 
@@ -174,9 +146,7 @@ Harrow. The name sat in Eden's mind like a stone in a boot. He kept his face sti
 
 The clerk swore under her breath. "You lost a store card in ration week?"
 
-"I did not lose it."
-
-"You do not have it."
+"I did not lose it." "You do not have it."
 
 The quartermaster looked at the cages, then at the line outside, then at the ledger. Eden looked too.
 
@@ -192,13 +162,9 @@ Eden went back down the row with her. He counted the flour sacks by touch, hand 
 
 Small things, easy to carry, and easy to hide..
 
-"Could be kitchen," Piers offered.
+"Could be kitchen," Piers offered. "Kitchen does not take lamp wick," Mira said.
 
-"Kitchen does not take lamp wick," Mira said.
-
-"Maybe they are making a very sad cake."
-
-Mira stared at him.
+"Maybe they are making a very sad cake." Mira stared at him.
 
 He looked down at his sack. "I will stop helping."
 

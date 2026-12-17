@@ -10,9 +10,7 @@ Ysolde Lisle sat in the only comfortable chair. She had arrived with a clerk, tw
 
 A sergeant stood by the door. He was broad, tired, and impatient in the way men got when paper had made them miss breakfast.
 
-"Runaways," he said.
-
-Lysette's head turned. "No."
+"Runaways," he said. Lysette's head turned. "No."
 
 The man lifted one hand. "Miss Hollen, I know the family names, and I know the age. They were missing, now they are found outside school grounds. It happens."
 
@@ -44,9 +42,7 @@ Rowan nodded hard. "If someone used my mother's voice, I would run out too."
 
 Felix looked at him. "You would run out if someone used a pie."
 
-"That is different," Rowan said.
-
-"It is not," Felix said.
+"That is different," Rowan said. "It is not," Felix said.
 
 Ysolde lifted her pen a little. The room quieted again.
 
@@ -62,9 +58,7 @@ Ysolde's pen did not stop. "What happened then?"
 
 "I went outside the gate," Ione said. "I thought I would see her across the road. There was a woman by the lamp. She had a coat. I don't remember the face right. After that it was dark. I woke up in the store room."
 
-Rowan's hands closed into fists at his sides.
-
-Ysolde nodded once. "Thank you."
+Rowan's hands closed into fists at his sides. Ysolde nodded once. "Thank you."
 
 She wrote for a moment, then looked up again. "Did the woman at the lamp touch you?"
 
@@ -100,25 +94,17 @@ Ysolde did not even glance at him. "What did you hear?"
 
 Oren's fingers picked at the blanket edge. "They said Perrin was ready."
 
-Lysette went very still. "Perrin Lott?"
-
-Oren nodded.
-
-"When?" Ysolde asked.
+Lysette went very still. "Perrin Lott?" Oren nodded. "When?" Ysolde asked.
 
 "Before us," Oren said. "Or before me. I don't know the day, and i was in the dark. They said Perrin was ready and the next one had to be clean."
 
 The room got quieter. Clara's hand stopped on the water cup. Eden felt the words line up with the folded paper he had taken from the alley. Names. Times, and marks, and a route.
 
-He kept his face empty.
-
-"Ready for what?" Ysolde asked.
+He kept his face empty. "Ready for what?" Ysolde asked.
 
 Oren's mouth opened. Then he shut it hard. He looked at the sergeant, at the door, at Lysette's folder.
 
-"Faces," he said.
-
-The sergeant frowned. "Faces?"
+"Faces," he said. The sergeant frowned. "Faces?"
 
 Oren nodded once, sharp and miserable. "They said keep the faces. They said some were already ready."
 
@@ -144,9 +130,7 @@ Eden saw the title before she turned it. FORM 13-B. Ysolde laid it on the table 
 
 The sergeant stared at her. "I have never filed a 13-B."
 
-"Then today is educational," Ysolde said.
-
-Lysette found her voice. "Why seal it?"
+"Then today is educational," Ysolde said. Lysette found her voice. "Why seal it?"
 
 Ysolde looked at her. The answer came plain, with no drama.
 
@@ -174,15 +158,11 @@ Eden looked at the wall so no one would look at his face. Faces. Ready.
 
 He had the paper from the alley in his room. He had seen the Veil in Pella's stolen shape at the lake store. He knew what ready could mean.
 
-Ysolde closed the form folder.
-
-"That is enough for this morning," she said.
+Ysolde closed the form folder. "That is enough for this morning," she said.
 
 The sergeant left first. The clerk followed with the papers. When the door shut, the room felt too small for what had been said. Clara gave Ione the water cup. Rowan stood by Oren's bed like a guard who did not know where to put his shield.
 
-Lysette looked at Ysolde. "Perrin Lott is south."
-
-"Yes," Ysolde said.
+Lysette looked at Ysolde. "Perrin Lott is south." "Yes," Ysolde said.
 
 "To the Wall," Lysette said.
 
@@ -234,9 +214,7 @@ Ione nodded anyway. When Lysette came back in, her face was controlled and angry
 
 "She said keep the statement inside this room," Lysette said.
 
-"That's all?"
-
-"That's all she gave us."
+"That's all?" "That's all she gave us."
 
 Felix leaned back in his chair. "So the secret has a number now."
 

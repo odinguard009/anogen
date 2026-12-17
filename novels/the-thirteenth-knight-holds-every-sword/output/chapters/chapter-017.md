@@ -38,9 +38,7 @@ The hall went quieter. Gear prep was dull work, but it was the kind of dull work
 
 Okoru tapped the box. "Each squad draws one night. You go to the store room, check the assigned gear, count it, lock it, return the key. No trading after the draw. No stories after the draw."
 
-Felix whispered, "I have a story already."
-
-"No," Eden said.
+Felix whispered, "I have a story already." "No," Eden said.
 
 Okoru's eyes moved toward their row. Felix stood straighter. A committee clerk sat behind the box with the draw slips. He was young, with ink on his fingers and a neat collar that did not fit his neck. Eden had seen him in the office before, carrying papers and looking useful.
 
@@ -60,9 +58,7 @@ The clerk looked at it before Rowan did. That was another small thing.
 
 There were a few laughs from the older rows. Monday was the first night, the cold one, the one before people had settled into the week.
 
-Felix clapped once. "We get it over with."
-
-Clara looked at Rowan. "That means tonight."
+Felix clapped once. "We get it over with." Clara looked at Rowan. "That means tonight."
 
 "Tonight is fine," Rowan said. He said it too fast, the way he said things when he had already decided to be useful.
 
@@ -126,15 +122,11 @@ The boy was still bent over, sucking air. He lifted his card, fumbled his grip, 
 
 "Sun-" He coughed, dragged in breath, and tried again. "Sunw-"
 
-Nothing came. The yard stayed empty.
-
-The boy's face went red. "I have it."
+Nothing came. The yard stayed empty. The boy's face went red. "I have it."
 
 "I can see that," Okoru said. "Your lungs do not."
 
-He waited until the boy stood straighter.
-
-"Breathe first," Okoru said. "Then speak."
+He waited until the boy stood straighter. "Breathe first," Okoru said. "Then speak."
 
 The boy swallowed, lifted the card again, and said, "Sunward."
 
@@ -178,13 +170,9 @@ Eden looked back at Okoru.
 
 Felix leaned close, voice low. "You think too much."
 
-"Someone should," Eden said.
+"Someone should," Eden said. Felix grinned. "Not me, my hands are bad."
 
-Felix grinned. "Not me, my hands are bad."
-
-Eden nodded. "Your hands are bad," he agreed.
-
-Felix looked pleased to be right.
+Eden nodded. "Your hands are bad," he agreed. Felix looked pleased to be right.
 
 When the drill broke up, Rowan slid the practice lance back into the issue slot and turned to Clara. "I'll get the frames before supper. You can fix the cloth. Then tomorrow we don't run around."
 

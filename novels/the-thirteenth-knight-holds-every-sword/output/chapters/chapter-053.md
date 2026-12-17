@@ -56,9 +56,7 @@ That was enough. The camp had been searching while this room stayed shut under t
 
 He gave Perrin a moment to find his balance. The boy's hands were raw where the rope had rubbed. Eden filed that away with the rest of it. Rope, no light, food brought down by someone who knew the way.
 
-This had been planned, not improvised.
-
-"We need to move," Eden said.
+This had been planned, not improvised. "We need to move," Eden said.
 
 Perrin held on to the wall and looked past him into the corridor. "Harrow," he said. "He comes down here."
 
@@ -82,9 +80,7 @@ Harrow straightened with effort.
 
 "That face was useful," he said, looking at Perrin. "A live one is hard to keep."
 
-Perrin's fingers tightened on Eden's arm.
-
-Eden kept his voice low. "Why his face?"
+Perrin's fingers tightened on Eden's arm. Eden kept his voice low. "Why his face?"
 
 Harrow laughed, and the laugh turned into a cough. "Because the camp is stupid," he said. "Students come and go. Transfer slips, and new lists, and new faces. Put the right face at the gate and nobody looks twice."
 
@@ -136,9 +132,7 @@ The words were clear. Then his breath went out and did not come back.
 
 Eden stood over him for one long moment, lance ready, until he was sure. Harrow did not move again.
 
-Perrin stared from the wall. "Is he dead?"
-
-"Yes," Eden said.
+Perrin stared from the wall. "Is he dead?" "Yes," Eden said.
 
 The word was plain. There was no gentler one that was also true.
 
@@ -156,9 +150,7 @@ Eden shifted his body so the helm stayed in shadow.
 
 It was the only answer he could give. He took Perrin up the passage, past the dead root and the broken stone, until the stair light showed ahead. Voices carried from above now. Real voices. The camp was waking back into itself.
 
-Eden stopped in the dark.
-
-"Go," he said.
+Eden stopped in the dark. "Go," he said.
 
 Perrin looked back once, then climbed toward the light. Eden waited until the boy's shape reached the top step and other hands found him.
 

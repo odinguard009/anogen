@@ -92,7 +92,7 @@ Rowan leaned slightly toward Eden and whispered, "Do you know her?"
 
 "Not really," Eden said.
 
-He knew her name because everyone knew the top ten. He knew the discipline committee coat and the way people made room for her. He had spoken to her once on the rooftop, and that was not the same thing as knowing her.
+He knew her name because everyone knew the top ten. He knew the discipline committee coat and the way people made room for her. They had spoken on the rooftop more than once, when she came looking for him, but that was not the same thing as knowing her.
 
 Lysette stepped down from the platform and stopped in front of him. "Cadet Eden."
 

@@ -1,31 +1,28 @@
 # Chapter 8 logic card (Arc 0 / A0-08)
-Title: Light and Plate
+Title: River Path
 
-## Scene 1 (armor drill yard)
-- Purpose: teach armor/field gear differences and turn case B into a real danger.
+## Scene 1 (riverside off-grounds)
+- Purpose: Veil fight #3 and gear lesson.
 - POV: Eden close third.
-- Camera: close, yard near storage shed.
-- Want: Eden wants to finish drill safely and keep low profile.
-- Why now: field armor drill uses straps and storage gear after missing-kit case.
-- Location and time: Hallowcrest drill yard near storage shed, Sat 7 Nov PR 112, morning.
-- Map: chalk lines, wooden posts, storage shed, rack, bench.
+- Camera: close, riverside workshed.
+- Want: confirm path safely.
+- Why now: timing clue.
+- Location and time: riverside maintenance path off-grounds, Sat 7 Nov PR 112 pre-dawn.
+- Map: fog, workshed, drain, path.
 - Present:
-  - Eden because he is in Squad Nine drill, without: no controlled competent response
-  - Piers because he wears damaged plate, without: no danger from sabotage
-  - Lysette because she supervises and handles evidence, without: the sabotage is missed and nobody secures the proof
-  - Rowan and Clara because they support rescue and treatment, without: Piers drops with the plate and gets hurt worse
-- Machine: armor lesson -> strap checked -> strap fails -> Eden/Rowan catch plate -> evidence found.
-- Chain: instructor explains gear -> Piers strap found cut -> strap breaks -> Eden catches plate with Rowan -> Lysette secures evidence -> hidden bundle found.
-- Dialogue: short practical orders and questions.
-- Conflict: sabotaged strap endangers Piers during armor drill.
-- Beats: field gear vs armor lesson; cut strap discovered; plate slips; Eden and Rowan lift it clear; Clara checks injury; Lysette finds hidden bundle.
-- Teaches: armor and field gear differences.
+  - Eden because he scouts and fights secretly, without: squad walks into Veil
+  - Veil because off-grounds danger, without: no third fight
+- Machine: scout -> Veil emerges -> fight -> hide traces -> return.
+- Chain: Eden scouts -> Veil attacks -> Eden kills -> residue washed away -> Eden reports clear.
+- Dialogue: minimal.
+- Conflict: Veil attack under time pressure.
+- Beats: light armor/field gear movement; Veil fight #3; no public learns.
+- Teaches: armor vs field gear differences.
 - Props:
-  - practice armor because it creates the danger, without: sabotage has no consequence
-  - cut strap because it proves tampering, without: incident looks like accident
-  - hidden bundle because it links to case B, without: no trail to follow
-- Terms: field gear (light kit for movement), armor (heavy protection).
-- Risk: Piers gets badly hurt and culprit escapes blame.
-- Close: Piers bruised but safe; evidence secured.
-- End: Lysette takes evidence to office.
-- Hook: someone close to drill wanted a small failure.
+  - practice armor because movement/protection contrast matters, without: lesson abstract
+  - lance because Eden finishes Veil, without: fight drags on
+- Terms: field gear (light, mobile), armor (protective, heavier).
+- Risk: Eden exposed.
+- Close: path clear.
+- End: exchange point confirmed.
+- Hook: human culprit trail.

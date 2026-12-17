@@ -1,54 +1,28 @@
 # Chapter 6 logic card (Arc 0 / A0-06)
-Title: Line Held
+Title: Depot Check
 
-## Scene 1
-- Purpose: show aura and mana fatigue.
+## Scene 1 (off-grounds depot)
+- Purpose: Veil fight #2 and human evidence.
 - POV: Eden close third.
-- Camera: close.
-- Want: Eden wants to pass spar without exposing strength.
-- Why now: sparring day.
-- Location and time: sparring hall.
-- Map: circle marks, racks, benches.
+- Camera: close, tram depot.
+- Want: check lead without exposure.
+- Why now: witness tip.
+- Location and time: abandoned tram depot off-grounds, Thu 5 Nov PR 112 dusk.
+- Map: depot doors, crates, shadowed track.
 - Present:
-  - Eden because he hides strength, without: the spar would not show his control problem
-  - Rowan because he spars hard, without: Eden would have no pressure to reveal too much
-  - Clara because she watches fatigue, without: the mana cost of aura would go unremarked
-- Machine: spar starts -> aura blocks -> fatigue rises -> Eden holds back.
-- Chain: enter hall -> spar -> aura blocks hits -> Eden wins carefully.
-- Dialogue: short.
-- Conflict: Eden may show too much.
-- Beats: aura blocks before body; fatigue shown.
-- Teaches: aura and mana fatigue.
+  - Eden because he can stop Veil secretly, without: squad endangered
+  - Veil because threat appears off-grounds, without: no fight
+- Machine: perimeter check -> Veil attacks -> Eden kills -> rejoins team.
+- Chain: Eden separates -> Veil emerges -> short fight -> Veil dusts -> Eden reports clear.
+- Dialogue: minimal.
+- Conflict: Veil attack and secrecy.
+- Beats: aura use, mana fatigue, black lance/armor in secret, Veil killed, no public evidence.
+- Teaches: aura, mana fatigue.
 - Props:
-  - practice lance because Eden fights in role, without: the spar would not show his lancer habits under pressure
-  - water flask because fatigue matters, without: the physical cost after mana use would be less visible
-- Terms: aura (mana shield around body).
-- Risk: Eden exposes power.
-- Close: Eden holds back.
-- End: swap suggests intent.
-
-## Scene 2
-- Purpose: move case clue.
-- POV: Eden close third.
-- Camera: close.
-- Want: Eden wants to end mess.
-- Why now: after spar.
-- Location and time: hall rack area.
-- Map: rack, tags, bench.
-- Present:
-  - Eden because he notices details, without: the swapped tag would be missed again
-  - Felix because he compares tags, without: no one would connect the gear to the right squad
-  - Rowan because he reacts, without: the clue would not create pressure to act
-- Machine: check rack -> find swapped tag.
-- Chain: cool down -> inspect gear -> see wrong tag -> suspect swap.
-- Dialogue: short.
-- Conflict: clue points to someone.
-- Beats: swapped gear confirmed.
-- Teaches: reading gear tags.
-- Props:
-  - gear tag because swap is proven, without: the swap would remain a guess
-  - rack because gear was moved, without: there would be no physical place to compare the kit
-- Terms: swap (one item replaced by another).
-- Risk: accusation without proof.
-- Close: swap confirmed.
-- End: witness clue needed.
+  - black lance because Eden kills Veil, without: no finish
+  - torn ledger scrap because human case continues, without: case stalls
+- Terms: aura fatigue (mana drain after aura use).
+- Risk: Eden exposed.
+- Close: Veil gone; human evidence found.
+- End: team finds ledger scrap/boot marks.
+- Hook: smuggling/blackmail motive.

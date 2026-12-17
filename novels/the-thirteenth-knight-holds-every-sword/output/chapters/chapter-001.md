@@ -2,31 +2,45 @@
 
 > "Nobody looks up at a roof. That is why the wise sleep there." - Saying of the academy groundskeepers
 
-The rain had stopped, but Tallow Row still smelled like wet stone. A stranger walked through the narrow back alley with his collar up and his hands in his pockets. He had left the lower city market too late, again, and the road back to Hallowcrest, the knight academy above the city, was still open. The quiet alleys were faster. He liked faster because faster meant fewer people.
+The rain had stopped, but Tallow Row, a backstreet below Hallowcrest, the knight academy, still smelled like wet stone.
 
-At Hallowcrest, even silence had rules. Bells and names ruled the halls. Down here the rain did most of the talking, and the city let him pass if he kept his head down.
+The girl pressed her back to the pawnshop door and held the small bag to her chest like it was the only thing keeping her standing. Her gray exchange coat was too big for her shoulders. Rainwater dripped from the hem.
 
-He had almost made it through the night without trouble. A mana lamp burned at the alley mouth, weak and yellow. The mana lamp made a small circle of light, and past it the lane fell into shadow. Crates sat against one wall, with a closed pawnshop door on the other.
+Three men had her boxed in.
 
-Voices came from the dark. He slowed.
+One blocked the alley mouth. One watched the street. The third kept close, smiling with his teeth.
 
-Three men stood around a girl near the pawnshop. She wore a gray exchange coat too big for her shoulders and held a small bag to her chest. One man blocked the way out, another watched the street, and the third reached for her wrist.
+"Easy," he said. "Just give it here."
 
-"Please," the girl said. Her voice shook. She looked past the men and saw the stranger at the edge of the light. "Please help me."
+The girl's breath shook. She looked from one man to the next, then past them to the weak yellow mana lamp at the alley mouth.
 
-The stranger stopped. The girl's eyes were wet. She pressed herself against the door like she had nowhere left to go.
+No one was there.
+
+"Please," she said. Her voice broke in the right place. "Please help me."
+
+The man by the street laughed. "No one's coming."
+
+She made her eyes wet. She let her shoulders curl in. She pressed harder against the door as if she had nowhere left to go.
 
 "Help me," she said again, softer. "Please."
 
-The man holding her wrist laughed. "Keep walking."
+The closest thug reached for her wrist. "Keep quiet."
 
-The stranger looked at the three men, then at the girl.
+A voice came from the edge of the lamp light.
 
-"The dangerous one here isn't you," he said.
+"The dangerous one here isn't you."
 
-The men blinked. The one by the street frowned. "What?"
+The thugs turned.
 
-The stranger's eyes stayed on the girl. "It's her."
+A man stood where the light thinned into shadow, collar up, hands in his pockets. He looked like someone who had taken the wrong alley and wanted to leave.
+
+The girl saw him too. Hope rushed into her face so fast it looked real.
+
+The closest thug frowned. "What?"
+
+The man's eyes stayed on the girl.
+
+"It's her."
 
 For a moment no one moved. Then the girl laughed.
 
@@ -50,9 +64,9 @@ Blood hit the stone. The other two ran.
 
 The Veil let them go. It had easier prey.
 
-Its head turned toward the stranger instead, moving too far, too smooth. The torn face smiled again, hanging half off the gray skull beneath it.
+Its head turned toward the man instead, moving too far, too smooth. The torn face smiled again, hanging half off the gray skull beneath it.
 
-The stranger stepped back once. His hand closed on empty air.
+The man stepped back once. His hand closed on empty air.
 
 A thin seam of light opened behind his shoulder, dark and cold. Black metal came out of it piece by piece, locking over his arm, his chest, his legs. The plates moved fast and tight, like they knew where to go.
 
@@ -62,17 +76,17 @@ A long black lance followed into his hand. He held it low, point steady, and wai
 
 The Veil hissed. The sound rattled in the narrow alley like broken glass in a throat. Up close, the smell was worse. Rot, wet iron, and something sour under it, like old blood left in a closed room.
 
-It rushed him. The stranger lowered the lance and met it head-on.
+It rushed him. The man lowered the lance and met it head-on.
 
 The first hit drove the point into the Veil's chest. Gray flesh split. Black fluid burst out and smoked where it hit the stone.
 
 The Veil did not stop. It climbed the lance shaft with both claws, mouth opening wider, rows of teeth snapping for his throat. Its breath came cold and wet. The human skin on its face hung loose, flapping as it moved, while the gray jaw beneath it kept biting.
 
-The stranger planted his boots and pushed. The lance tore through its shoulder and pinned it to the wall.
+The man planted his boots and pushed. The lance tore through its shoulder and pinned it to the wall.
 
-The Veil shrieked. The sound hit the alley walls and made the stranger's teeth ache. It tore itself free.
+The Veil shrieked. The sound hit the alley walls and made the man's teeth ache. It tore itself free.
 
-Gray flesh ripped. More black fluid spilled down the stone. The thing dropped to all fours, joints bending backward, and came at him low like an animal. The stranger stepped aside.
+Gray flesh ripped. More black fluid spilled down the stone. The thing dropped to all fours, joints bending backward, and came at him low like an animal. The man stepped aside.
 
 Claws scraped sparks off the cobbles where his legs had been. He turned the lance and struck the Veil across the back. The impact cracked bone. The monster rolled, hit a crate, and came up again too fast.
 
@@ -84,9 +98,9 @@ He cut left, then right, forcing it away from the open street. The Veil snapped 
 
 It swung again. He blocked, turned the shaft, and drove the point hard into its shoulder again.
 
-The Veil snapped its broken jaw and rushed in close. The stranger met it with the lance butt to the face, then cut across its arm. Gray skin opened. Black fluid sprayed the wall.
+The Veil snapped its broken jaw and rushed in close. The man met it with the lance butt to the face, then cut across its arm. Gray skin opened. Black fluid sprayed the wall.
 
-The monster lunged from the side. The stranger yanked the lance free and caught the Veil in the ribs. The shaft bent under the weight. He shoved hard, boots sliding on wet stone, and threw it back into the wall.
+The monster lunged from the side. The man yanked the lance free and caught the Veil in the ribs. The shaft bent under the weight. He shoved hard, boots sliding on wet stone, and threw it back into the wall.
 
 The Veil bounced off the stone and came again. He met it with a short thrust to the throat, then a second to the chest. Both hits landed. Neither stopped it.
 
@@ -94,17 +108,17 @@ It came on anyway, claws wide. He stepped in under the swing, drove his knee int
 
 He ripped the lance free and spun the shaft. The Veil grabbed for him again. He struck its wrist, broke the grip, and slammed the point into its thigh to pin it for a breath. Then he yanked the blade out, cut across its chest, and drove the monster back with two fast hard thrusts.
 
-It clawed at his helmet. He ducked, drove his shoulder into the monster, and pushed it off him. It hit hard and slid down, leaving a black smear. For a moment it only twitched. Then its arms snapped out and pulled it forward again, dragging its broken chest across the ground. The hanging girl-face smiled through the blood and gray dust. The stranger stepped in and cut low. The lance blade took one claw off. The Veil screamed and swung the other claw at his leg.
+It clawed at his helmet. He ducked, drove his shoulder into the monster, and pushed it off him. It hit hard and slid down, leaving a black smear. For a moment it only twitched. Then its arms snapped out and pulled it forward again, dragging its broken chest across the ground. The hanging girl-face smiled through the blood and gray dust. The man stepped in and cut low. The lance blade took one claw off. The Veil screamed and swung the other claw at his leg.
 
 He jumped back, felt the air tear under the strike, and slammed the butt of the lance into its jaw. The jaw broke sideways, and the thing still came.
 
 He kicked its wounded shoulder, drove it back a step, and reset the lance. The Veil lunged again anyway.
 
-The stranger thrust up. The lance went through its jaw and out the top of its skull. The body hung there, twitching on the steel, black fluid running down the shaft.
+The man thrust up. The lance went through its jaw and out the top of its skull. The body hung there, twitching on the steel, black fluid running down the shaft.
 
 He pulled the lance free, stepped in, and drove it through the Veil's neck. The body jerked once. Then it broke apart into gray dust. The gray dust fell over the wet stone and the torn exchange coat. The small bag lay open beside the wall.
 
-No bones. No blood left behind. Just gray dust and the smell of rot fading in the rain. The stranger stood still, listening.
+No bones. No blood left behind. Just gray dust and the smell of rot fading in the rain. The man stood still, listening.
 
 No city bells. No running boots. Only rainwater dripping from a broken gutter. He waited one more breath and let his heartbeat slow.
 
@@ -112,7 +126,7 @@ The black armor fell away into shadow. The lance went with it. The thugs were go
 
 The alley was quiet except for the drip of water and the soft settle of gray dust on stone. The smell of rot was already fading into the wet dark. He left the alley before the city could wake up around him. The streets were still empty. Shutters closed. Rainwater sat in the cracks between stones. On the main road, a night guard yawned at his post and did not look at him.
 
-Good. By the time the city woke, there would be no black armor, no lance, and no stranger to point at. Just a dead alley and men who would rather forget what they had seen.
+Good. By the time the city woke, there would be no black armor, no lance, and no man to point at. Just a dead alley and men who would rather forget what they had seen.
 
 * * *
 

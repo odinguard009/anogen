@@ -14,9 +14,7 @@ Eden kept his hands in his coat pockets and his face in its usual shape.
 
 The man looked down the list, found the line, and made a small mark. "Year five. Squad nine. Go on."
 
-Eden went on.
-
-Inside, the hallways were full of tired students carrying books and rumors. Finals week did not care that the atrium had nearly become a grave. The blackboards had been cleaned. The exam bells had been rehung. A notice board near the stair had three fresh sheets pinned in a row.
+Eden went on. Inside, the hallways were full of tired students carrying books and rumors. Finals week did not care that the atrium had nearly become a grave. The blackboards had been cleaned. The exam bells had been rehung. A notice board near the stair had three fresh sheets pinned in a row.
 
 New drain rule, night post order, and winter break sign-out.. Someone had underlined winter break sign-out twice, as if the ink could make students obey. Lysette stood by the board with a clipboard and a pen.
 
@@ -212,9 +210,7 @@ Felix came back first.
 
 Eden stepped up to the board. His name sat where it should sit.
 
-Eden, year five, and rank 8.. No jump. No drop, and no teacher's note. No line asking him to explain himself.
-
-Good.
+Eden, year five, and rank 8.. No jump. No drop, and no teacher's note. No line asking him to explain himself. Good.
 
 Felix looked over his shoulder. "Still eight."
 

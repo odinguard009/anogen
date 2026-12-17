@@ -120,9 +120,7 @@ A runner from the office brought a folded note and handed it to the quartermaste
 
 The armorer called from his table, "Boy with the quiet face. Hold this."
 
-Eden looked up. The armorer meant him.
-
-He went to the table and held the helm while the Spinewright turned it. The brass lines in the man's palms caught the light again. When he pressed his thumb to a dent, the metal gave under it like stiff clay and then held its new shape.
+Eden looked up. The armorer meant him. He went to the table and held the helm while the Spinewright turned it. The brass lines in the man's palms caught the light again. When he pressed his thumb to a dent, the metal gave under it like stiff clay and then held its new shape.
 
 "Spinewright work?" Eden asked.
 

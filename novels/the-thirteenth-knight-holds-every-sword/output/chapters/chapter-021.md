@@ -66,9 +66,7 @@ A few students laughed.
 
 Okoru did not smile. "You two, up."
 
-Eden felt the plan tighten.
-
-Crown Prince Valerius Aurenmark stepped out from the first row. He was tall and straight-backed, neat even in the cold, his practice blade held like it belonged in a better room. He looked at Eden with the same calm interest he gave a problem he meant to solve.
+Eden felt the plan tighten. Crown Prince Valerius Aurenmark stepped out from the first row. He was tall and straight-backed, neat even in the cold, his practice blade held like it belonged in a better room. He looked at Eden with the same calm interest he gave a problem he meant to solve.
 
 Eden picked up the issued practice lance from the slot. It was plain school metal, heavier than it looked, with a blunt tip wrapped in cloth. He had used it all term. In his hands it still felt too light, like a tool made for someone else's war.
 
@@ -92,9 +90,7 @@ Valerius struck a third time, harder. Eden let the block come late. Not late eno
 
 Valerius lowered his blade a little. "Again."
 
-Eden nodded. They reset.
-
-Around them, other pairs clacked wood on wood. Rowan was laughing at something Piers said and getting scolded for it. Clara called his name from the side. Mira held a shield in front of Tomas and told him to stop leaning back.
+Eden nodded. They reset. Around them, other pairs clacked wood on wood. Rowan was laughing at something Piers said and getting scolded for it. Clara called his name from the side. Mira held a shield in front of Tomas and told him to stop leaning back.
 
 "Eyes up, Tomas," Mira said.
 
@@ -106,9 +102,7 @@ Around them, other pairs clacked wood on wood. Rowan was laughing at something P
 
 "Then stop planning it," Mira said.
 
-Eden kept his eyes on Valerius.
-
-Valerius came in with less speed this time and more care. He was testing him. Eden could feel it in the angle of the strikes, in the way Valerius watched his feet instead of his face. It was good work, clean, and patient..
+Eden kept his eyes on Valerius. Valerius came in with less speed this time and more care. He was testing him. Eden could feel it in the angle of the strikes, in the way Valerius watched his feet instead of his face. It was good work, clean, and patient..
 
 So Eden gave him what he expected. He made the next block rough. He let his back foot drag. When Valerius pressed, Eden caught the strike, lost the angle, and went down on one knee in the dirt.
 
@@ -204,9 +198,7 @@ Eden crouched. The marks were deep at the heel and clean at the edge. Not studen
 
 He put his own boot beside one print without pressing down. Bigger. He looked toward the store roof through the trees. He could not see anyone. He could not hear anyone.
 
-That did not mean the path was empty.
-
-A crow called once from the wall and went quiet. The yard noise sounded far away now, softened by stone and trees. Eden stayed crouched one breath longer and listened for anything that did not belong: a branch moving back, cloth on bark, a boot on wet leaves.
+That did not mean the path was empty. A crow called once from the wall and went quiet. The yard noise sounded far away now, softened by stone and trees. Eden stayed crouched one breath longer and listened for anything that did not belong: a branch moving back, cloth on bark, a boot on wet leaves.
 
 Nothing. He stood, shifted the straps on his shoulder, and walked back toward the hall like he had seen nothing.
 

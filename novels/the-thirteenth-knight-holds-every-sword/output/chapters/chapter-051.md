@@ -1,6 +1,6 @@
 # Chapter 51: Borrowed Shield
 
-The barracks corridor at the Wall camp was long and narrow, with doors on both sides and a stone stair at the far end. On Wednesday the twenty-seventh of January the yard outside was full of noise and moving coats, because the Choir peak was coming and everyone had been told to be ready before it hit. Felix stood by the middle door with [Nera] on his back and counted the people he could still move, because that was the only job that mattered.
+The barracks corridor at the Wall camp was long and narrow, with doors on both sides and a stone stair at the far end. On Wednesday the twenty-seventh of January the yard outside was full of noise and moving coats, because the Choir peak was coming and everyone had been told to be ready before it hit. Felix stood by the middle door with [Nera] on his back and took stock of the people he could still move, because that was the only job that mattered.
 
 Rowan was at the stair with [Oris] in both hands, holding the lane clear. Clara stood behind him with [Mora] pressed to her chest and her eyes on the nearest door. Mira and Piers were pushing students and camp workers out of the side rooms, one by one, with quick hand signs and hard pulls. Felix had already sent twelve people down the stair, then ten more, then eight, and the count in his head kept changing as new faces came out of the doors.
 
@@ -44,7 +44,7 @@ Rowan gave him a quick nod. "And if something comes down the hall?"
 
 That was the whole plan. It was not a good one, but it fit the corridor.
 
-Felix went to the first closed door and kicked it once with his heel. It opened on a storage room full of folded blankets and two camp runners who had decided that hiding behind a shelf counted as a plan. He pointed them out with two hard taps of his finger. They ran.
+Felix went to the first closed door and kicked it once with his heel. It opened on a storage room full of folded blankets and two camp runners who had decided that hiding behind a shelf passed for a plan. He pointed them out with two hard taps of his finger. They ran.
 
 The second room had a clerk and three kitchen hands. The third had no one, only a table and cups still shaking from the far hum.
 
@@ -66,7 +66,7 @@ The first sign of the Choir peak was not a sound. It was the loss of one.
 
 The yard bell outside struck, Felix saw the hammer move, and no ring came after it. A shout from the stair opened into nothing. The air still moved, boots still hit stone, but the world had gone flat and dead around every movement.
 
-Felix raised his hand. Forty. He had counted forty in the yard and the rooms. Twenty-six were already down the stair or through the side door. Fourteen were still behind him.
+Felix raised his hand. Forty. He had tallied forty in the yard and the rooms. Twenty-six were already down the stair or through the side door. Fourteen were still behind him.
 
 A Veil came around the far corner.
 
@@ -104,7 +104,7 @@ Felix stepped on its wrist with his boot and pinned it to the stone. The thing t
 
 Six became three.
 
-The corridor smelled of stone dust, wet wool, and old iron. Felix's arm shook now. The shield was holding, but every hit took something from him. He counted the last three with his eyes. A runner, a boy from the stores, and mira..
+The corridor smelled of stone dust, wet wool, and old iron. Felix's arm shook now. The shield was holding, but every hit took something from him. He marked the last three with his eyes. A runner, a boy from the stores, and mira..
 
 Mira pushed the boy first. The runner slipped, caught the rail, and went.
 
@@ -140,7 +140,7 @@ Then Clara was there at the stair edge, waving both hands hard. Her face was whi
 
 Piers appeared behind her, counted on his fingers, then held up both hands twice. Twenty. Twenty already down.
 
-No. Felix had counted forty in total. Twenty-six before the silence, fourteen in the hall, and that made forty..
+No. Felix had tallied forty in total. Twenty-six before the silence, fourteen in the hall, and that made forty..
 
 Piers was counting the ones he could see below. Good. He was still counting.
 
@@ -164,7 +164,7 @@ At the stair head he turned [Thessa] once more and held the opening while Rowan 
 
 When his boot hit the lower floor, Clara grabbed his coat and pulled him aside. Rowan slammed the door. The lock bar fell into place.
 
-Felix stood with his back to the wall and the shield still up, his breath tearing in and out of him. The yard beyond the doors was moving again in silent panic, but the people were moving away. He counted them by habit, by heads and coats and the gaps between them.
+Felix stood with his back to the wall and the shield still up, his breath tearing in and out of him. The yard beyond the doors was moving again in silent panic, but the people were moving away. He tracked them by habit, by heads and coats and the gaps between them.
 
 Forty. He had counted them out, and forty. Clara touched his side and looked at the blood on her hand.
 

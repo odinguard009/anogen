@@ -46,9 +46,7 @@ They made it three steps past the first bench. Then Oren's knees folded.
 
 He did not fall in a dramatic way. He just stopped being upright. Clara grabbed his coat, Rowan grabbed his middle, and Oren slid down in a slow heap and landed sitting on Clara's shoes.
 
-The water cup tipped. Clara saved it by instinct. Water still splashed over her fingers.
-
-For a moment no one moved.
+The water cup tipped. Clara saved it by instinct. Water still splashed over her fingers. For a moment no one moved.
 
 Oren blinked up at her from her shoes. "Sorry."
 
@@ -64,9 +62,7 @@ Rowan looked around at the staring families. "Rescue complete."
 
 Rowan shut his mouth. Eden and Felix got Oren up by the arms. Ione pressed her blanket to her own mouth, and Eden realized she was trying not to laugh.
 
-That helped. A little, and they moved again.
-
-Halfway down the corridor, a cluster of visitors blocked the way around a bench. A woman in a green coat was crying into a cloth while a boy from year two tried to explain that he had only lost his timetable.
+That helped. A little, and they moved again. Halfway down the corridor, a cluster of visitors blocked the way around a bench. A woman in a green coat was crying into a cloth while a boy from year two tried to explain that he had only lost his timetable.
 
 "It was my best cloth," the woman said.
 
@@ -114,9 +110,7 @@ Piers looked at Oren, at Clara's wet sleeve, at Rowan's heroic face. "Right. I s
 
 "Good man," Rowan said.
 
-Piers kept walking.
-
-At the infirmary door, Halvard Strent was coming out with a stack of papers under one arm. He looked tired in the kind way, hair neat, coat buttoned, worry sitting in his face before he even spoke. He saw Oren's pale face and stopped.
+Piers kept walking. At the infirmary door, Halvard Strent was coming out with a stack of papers under one arm. He looked tired in the kind way, hair neat, coat buttoned, worry sitting in his face before he even spoke. He saw Oren's pale face and stopped.
 
 "What happened?" Strent asked.
 
@@ -142,9 +136,7 @@ Rowan looked proud.
 
 Strent pointed a finger at him. "That was not praise."
 
-Rowan stopped looking proud.
-
-Inside, the main infirmary was brighter than the side room. Six beds stood in a row with white curtains tied back. Each bed had a small board at the foot and a name card slot. The windows looked out on the garden, where bare branches moved in the wind.
+Rowan stopped looking proud. Inside, the main infirmary was brighter than the side room. Six beds stood in a row with white curtains tied back. Each bed had a small board at the foot and a name card slot. The windows looked out on the garden, where bare branches moved in the wind.
 
 The nurse took one look at Oren and pointed at the nearest bed.
 
@@ -214,9 +206,7 @@ Felix looked at him. "What sign?"
 
 "No," Clara and Eden said together.
 
-Rowan looked pleased to have united them.
-
-Eden sat on the other end of the bench and let the room settle around him. The infirmary smelled of soap and broth. A clock ticked above the desk. Outside the window, a family crossed the garden path with a wrapped cake.
+Rowan looked pleased to have united them. Eden sat on the other end of the bench and let the room settle around him. The infirmary smelled of soap and broth. A clock ticked above the desk. Outside the window, a family crossed the garden path with a wrapped cake.
 
 Normal life kept going around them without a pause, as if none of this had happened. It did not know about sealed forms or missing boys or stolen faces at all.
 

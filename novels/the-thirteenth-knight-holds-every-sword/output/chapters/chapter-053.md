@@ -34,9 +34,7 @@ The door loosened. Eden put his shoulder to it and pushed. The cracked back plat
 
 He went in with [Exa] up. The cell was small and bare. One bucket. One blanket. Scratch marks on the wall where someone had counted days and then stopped.
 
-Eden swept the room once with the lance point before he knelt. No second body. No hidden Veil in the corner. Only the boy.
-
-Cold air came out.
+Eden swept the room once with the lance point before he knelt. No second body. No hidden Veil in the corner. Only the boy. Cold air came out.
 
 A boy lay on the floor inside, curled on his side with his hands tied in front of him. He was thin, dirty, and still breathing. When the light from the burning lane reached his face, Eden knew him from the missing list.
 

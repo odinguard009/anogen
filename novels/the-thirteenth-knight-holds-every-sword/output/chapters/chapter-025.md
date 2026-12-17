@@ -38,9 +38,7 @@ Old habits. His father's side of the family called it ranger sense. Felix called
 
 Two men came out first. They were not city guards. Their coats were too dark and too clean for this street. One of them held something small and black between two fingers as he laughed.
 
-A card. The third man came out behind them.
-
-He was thin and pale, with his cap pulled low and his shoulders hunched like he expected the sky to hit him. Felix knew the face from Lysette's description and from the alley report that had gone around the school in whispers.
+A card. The third man came out behind them. He was thin and pale, with his cap pulled low and his shoulders hunched like he expected the sky to hit him. Felix knew the face from Lysette's description and from the alley report that had gone around the school in whispers.
 
 Corby. The man from Tallow row. The one who had seen the hooded man kill a Veil.
 
@@ -48,9 +46,7 @@ Felix crossed the street. Running made people stupid, so he kept his pace.
 
 He walked up behind the two dark-coated men and said, "Police business."
 
-It was not true. Both men turned.
-
-Up close, the card in the one's hand was black with a stamped ash mark. An ashen black card. Felix had seen one once on his father's desk, in a drawer he was not supposed to open. The ashen crowns used them as signs and payments inside their own lines.
+It was not true. Both men turned. Up close, the card in the one's hand was black with a stamped ash mark. An ashen black card. Felix had seen one once on his father's desk, in a drawer he was not supposed to open. The ashen crowns used them as signs and payments inside their own lines.
 
 The man with the card smiled without warmth. "Schoolboy."
 
@@ -68,9 +64,7 @@ He should have kept his coat closed. Too late now.
 
 The man with the card stepped closer. He smelled of smoke and metal. Up close, the ash mark on the card was clear: a black crown pressed into black paper.
 
-Felix's stomach tightened. An ashen black card. Not a toy, and not a game piece.
-
-The second man grabbed Corby by the sleeve.
+Felix's stomach tightened. An ashen black card. Not a toy, and not a game piece. The second man grabbed Corby by the sleeve.
 
 Corby made a thin sound. "No, no, no, I gave it back. I gave it back."
 

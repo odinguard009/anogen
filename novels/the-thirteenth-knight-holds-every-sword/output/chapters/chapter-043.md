@@ -230,9 +230,7 @@ Lysette tapped the clerk's note against her glove. "Enough, bring lamps and tool
 
 Rowan looked across the yard again. Harrow was by the cistern now, speaking to two guards. He pointed at the seal, then at the notice, then at the squad.
 
-He did not look pleased. One of the guards shook his head. Harrow answered him with a short sharp gesture and sent him away.
-
-Lysette watched that too.
+He did not look pleased. One of the guards shook his head. Harrow answered him with a short sharp gesture and sent him away. Lysette watched that too.
 
 "Before dusk," she said again, quieter this time.
 

@@ -64,9 +64,7 @@ Lysette's hand flattened on the desk. "Pella is missing."
 
 "Yes," Ysolde said.
 
-She said it like a fact, not a comfort.
-
-Ysolde let the silence sit long enough to make the point. Then she turned another page in her folder and brought out a copy of a slip. Eden recognized the shape before he saw the writing. A ball slip, on committee paper.
+She said it like a fact, not a comfort. Ysolde let the silence sit long enough to make the point. Then she turned another page in her folder and brought out a copy of a slip. Eden recognized the shape before he saw the writing. A ball slip, on committee paper.
 
 Lysette recognized it too.
 
@@ -188,9 +186,7 @@ Lysette did not argue. "Yes."
 
 Ysolde tapped the map once more. "A cracked stone does not need a speech. It needs a hand, a box, and time."
 
-The sentence made the room feel smaller.
-
-Eden looked at the map's little circles and thought of the atrium full of students in dress coats and borrowed shoes. He thought of music covering small sounds. He thought of how easy it was to call a machine problem an accident.
+The sentence made the room feel smaller. Eden looked at the map's little circles and thought of the atrium full of students in dress coats and borrowed shoes. He thought of music covering small sounds. He thought of how easy it was to call a machine problem an accident.
 
 Ysolde looked at Eden for the first time. He felt the look settle on him and made himself bored under it. Rank eighty-eight, late, and quiet.. Not worth the trouble.
 
@@ -236,9 +232,7 @@ That was not yes. It was also not no. Ysolde stepped past Eden into the corridor
 
 Lysette stood by the desk after she left, looking down at the drain map. Eden waited by the door.
 
-He knew where the copy had gone now. Not into the office tray. Not into a pile where it could be lost by accident.
-
-It had gone to Ysolde Lisle, and now the copy belonged to her office, not the school.
+He knew where the copy had gone now. Not into the office tray. Not into a pile where it could be lost by accident. It had gone to Ysolde Lisle, and now the copy belonged to her office, not the school.
 
 "She took everything," Lysette said.
 

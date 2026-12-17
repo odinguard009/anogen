@@ -50,9 +50,7 @@ That feeling was inconvenient. He put it beside the other inconvenient things an
 
 * * *
 
-On Monday the winter shipment came.
-
-Eden was crossing the yard with a box of chalk from the store office when he heard the truck at the armory gate. The armory master was complaining at the driver. The driver was complaining at the cold. A post stood nearby looking bored and official.
+On Monday the winter shipment came. Eden was crossing the yard with a box of chalk from the store office when he heard the truck at the armory gate. The armory master was complaining at the driver. The driver was complaining at the cold. A post stood nearby looking bored and official.
 
 It was normal school noise. Eden would have walked past if he had not seen the stamp on the nearest crate.
 
@@ -84,17 +82,13 @@ Eden's shoulders went tight before he could stop them.
 
 "Supply note has your name on it," the master said, already losing interest. "Must be a repair return."
 
-He held the package out. Eden took it. The cloth was oiled and warm from the storeroom. Inside was a knife.
-
-His knife.
+He held the package out. Eden took it. The cloth was oiled and warm from the storeroom. Inside was a knife. His knife.
 
 The grip had been mended so neatly that only he would know where the old crack had been. The edge was clean. The balance was right. It felt like a thing that had come home and was annoyed about the journey.
 
 A folded note lay under it. The paper was rough. The writing was stiff and hard, pressed deep into the page.
 
-*Your guard is low, eat.* No name, and no greeting. Eden read it once. The words hit him in a place he kept locked.
-
-He folded the note before Felix could lean close enough.
+*Your guard is low, eat.* No name, and no greeting. Eden read it once. The words hit him in a place he kept locked. He folded the note before Felix could lean close enough.
 
 "What is it?" Felix asked.
 
@@ -108,9 +102,7 @@ Felix shrugged. "A story, the Golden Hammer. People say the sparks at that forge
 
 He said it the way people said stories they liked and did not need to believe. Eden looked at the little hammer mark on the twine.
 
-Gold Hearth. A golden hammer. A stiff hand that told him to eat.
-
-He tucked the knife into his coat and the note into his pocket.
+Gold Hearth. A golden hammer. A stiff hand that told him to eat. He tucked the knife into his coat and the note into his pocket.
 
 "Looks like a knife," Felix said.
 
@@ -254,17 +246,13 @@ Felix smiled, tired and real. "Winter bread."
 
 * * *
 
-The letter came on Tuesday.
-
-It was waiting in the morning mail tray by the empty staff office, a plain envelope with Eden's name written in a neat hand he did not know. No crest. No seal he recognized. Just paper and a line of dark ink.
+The letter came on Tuesday. It was waiting in the morning mail tray by the empty staff office, a plain envelope with Eden's name written in a neat hand he did not know. No crest. No seal he recognized. Just paper and a line of dark ink.
 
 Felix was beside him, reading the label on a package from his mother. Eden slid the envelope open.
 
 The message inside was short. *Winter Rotation, southern Wall camp, and report date to follow.. Bring warm kit.*
 
-He read it twice. The Southern Wall camp. Not a school drill, not a city post, and the Wall..
-
-Eden folded the letter and put it in his pocket with the note from Kettlewick.
+He read it twice. The Southern Wall camp. Not a school drill, not a city post, and the Wall.. Eden folded the letter and put it in his pocket with the note from Kettlewick.
 
 Felix looked over. "Bad news?"
 

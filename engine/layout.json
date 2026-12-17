@@ -648,6 +648,59 @@
       "not_here": {
         "chapter text": "output/chapters/"
       }
+    },
+    {
+      "path": "process/records/knowledge-matrix.md",
+      "kind": "RECORD",
+      "about": "Who knows what per chapter/arc (anti spoiler/leak).",
+      "contains": [
+        "Fact/secret",
+        "Per-character knowledge",
+        "Source/trigger"
+      ],
+      "not_here": {
+        "chapter text": "output/chapters/"
+      }
+    },
+    {
+      "path": "process/records/foreshadow-payoff-ledger.md",
+      "kind": "RECORD",
+      "about": "Setup plants and payoff tracking.",
+      "contains": [
+        "Plant",
+        "Expected window",
+        "Paid chapter",
+        "Status"
+      ],
+      "not_here": {
+        "chapter text": "output/chapters/"
+      }
+    },
+    {
+      "path": "process/records/continuity-ledger.md",
+      "kind": "RECORD",
+      "about": "Item/location/injury/relationship/faction state deltas.",
+      "contains": [
+        "Entity",
+        "Before/after",
+        "Notes"
+      ],
+      "not_here": {
+        "chapter text": "output/chapters/"
+      }
+    },
+    {
+      "path": "process/records/war-epic-plan.md",
+      "kind": "RECORD",
+      "about": "War-scale and epic battle setpiece distribution per arc.",
+      "contains": [
+        "Scale targets",
+        "Arc distribution",
+        "Battle logging rule"
+      ],
+      "not_here": {
+        "chapter text": "output/chapters/"
+      }
     }
   ]
 }

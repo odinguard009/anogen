@@ -22,7 +22,7 @@ He stood, brushed crumbs from his coat, and crossed the yard at an easy pace. Th
 
 Eden liked trouble that stayed at that size.
 
-A quartermaster clerk waved him over. "You there. Eden. You can count."
+A quartermaster clerk waved him over. "You there, Eden. You can count."
 
 That was not a compliment.
 
@@ -48,7 +48,7 @@ The clerk tapped the board. "Camp storage runs on cards and ledgers," she said. 
 
 "It is when people are not stupid."
 
-That left room for trouble. They worked down the row, the clerk called the slot, and eden counted boxes.. Piers carried sacks and complained about the weight of hunger. Rowan was told to move a crate and asked whether moving it counted as lunch.
+That left room for trouble. They worked down the row, the clerk called the slot, and Eden tallied the boxes. Piers carried sacks and complained about the weight of hunger. Rowan was told to move a crate and asked whether moving it counted as lunch.
 
 "It counts as moving a crate," Mira said.
 
@@ -72,7 +72,7 @@ The clerk opened the next cage.
 
 "Salt," she said.
 
-Eden counted. "Twelve."
+Eden made the count. "Twelve."
 
 "Good."
 
@@ -80,7 +80,7 @@ The next.
 
 "Dry meat."
 
-Eden counted. "Eight."
+Eden checked the row. "Eight."
 
 The clerk frowned at the board. "Should be ten."
 
@@ -90,7 +90,7 @@ The clerk did not smile.
 
 Eden counted again. "Eight."
 
-She made a mark and muttered something about cooks. They moved on. The next cage held soap bars and cloth. Eden counted them while Piers tried to stack the bars into a tower.
+She made a mark and muttered something about cooks. They moved on. The next cage held soap bars and cloth. Eden went through them while Piers tried to stack the bars into a tower.
 
 The tower fell.
 
@@ -112,7 +112,7 @@ Rowan came back from the yard with another crate and set it down too hard. The c
 
 The clerk pointed at the ledger. "If you have energy to talk, you have energy to carry."
 
-Rowan saluted with the wrong hand and picked up the next crate. Eden counted the cloth rolls, twelve, and he marked the board.. The work was dull, but dull work let him watch the room.
+Rowan saluted with the wrong hand and picked up the next crate. Eden checked the cloth rolls, twelve, and marked the board. The work was dull, but dull work let him watch the room.
 
 He watched who came in. Who waited. Who looked at the cages too long.
 
@@ -170,7 +170,7 @@ No card. Eden watched his hands, they were not acting, and the worry was real..
 
 "Where did you last use it?" the clerk asked.
 
-"Morning," the quartermaster said. "I opened the flour cage. I counted the oil with Harrow's runner. Then I came back here."
+"Morning," the quartermaster said. "I opened the flour cage. I checked the oil with Harrow's runner. Then I came back here."
 
 Harrow. The name sat in Eden's mind like a stone in a boot. He kept his face still.
 
@@ -190,7 +190,7 @@ The clerk shut the store room door halfway to keep the line from hearing. It did
 
 "We checked the cages," the clerk said. "The cages are not the problem."
 
-Eden went back down the row with her. He counted the flour sacks by touch, hand to canvas, one by one. The count stayed wrong, he counted the oil tins, and wrong.. He checked the rope bin. The rope was there, but a coil of lamp wick was gone.
+Eden went back down the row with her. He counted the flour sacks by touch, hand to canvas, one by one. The count stayed wrong, he checked the oil tins, and wrong. He looked over the rope bin. The rope was there, but a coil of lamp wick was gone.
 
 Small things, easy to carry, and easy to hide..
 

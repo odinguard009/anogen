@@ -90,7 +90,7 @@ Eden stepped forward one pace. "Yes, Your Majesty."
 
 "Yes, Your Majesty."
 
-The commander smiled too fast. "A hard worker, Your Majesty. Very quiet."
+The commander smiled too fast. "A hard worker, Your Majesty, very quiet."
 
 The king did not look at the commander. He looked at Eden the way a man looks at a thing he is glad to see still in one piece. Rowan blinked.
 
@@ -230,7 +230,7 @@ Piers looked disappointed. "Coward."
 
 Felix's ears went pinker.
 
-Lysette tapped the clerk's note against her glove. "Enough. Bring lamps, and bring tools. The king gave an order."
+Lysette tapped the clerk's note against her glove. "Enough, bring lamps and tools. The king gave an order."
 
 Rowan looked across the yard again. Harrow was by the cistern now, speaking to two guards. He pointed at the seal, then at the notice, then at the squad.
 

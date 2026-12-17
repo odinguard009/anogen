@@ -26,9 +26,7 @@ Clara looked at him for one second, then looked away. "Yes. You did not."
 
 Eden watched the line move. Princess Seraphine of Crown Aurenmark came up from the front row when the committee called her house group. She wore a red ribbon at her wrist and carried her slip between two fingers, smiling as if the whole room had been arranged for her. When she passed Eden's row, her eyes moved once to him and then away.
 
-It was quick. Most people would have missed it.
-
-Eden did not miss it. He also did not give it anything back. A look could turn into talk, and talk could turn into trouble. He kept his eyes on the stage and let the moment pass like it belonged to someone else.
+It was quick. Most people would have missed it. Eden did not miss it. He also did not give it anything back. A look could turn into talk, and talk could turn into trouble. He kept his eyes on the stage and let the moment pass like it belonged to someone else.
 
 Lysette Hollen stood by the side wall with a folder against her coat, doing committee rounds. She was not smiling. She watched the table, the line, and the students who thought nobody was watching them. When her eyes passed over Eden, he looked at the stage like a man with no thoughts at all.
 
@@ -44,9 +42,7 @@ Felix whispered, "I have a story already."
 
 "No," Eden said.
 
-Okoru's eyes moved toward their row. Felix stood straighter.
-
-A committee clerk sat behind the box with the draw slips. He was young, with ink on his fingers and a neat collar that did not fit his neck. Eden had seen him in the office before, carrying papers and looking useful.
+Okoru's eyes moved toward their row. Felix stood straighter. A committee clerk sat behind the box with the draw slips. He was young, with ink on his fingers and a neat collar that did not fit his neck. Eden had seen him in the office before, carrying papers and looking useful.
 
 The first squads went up. Some boys cheered when they got later nights. One girl groaned when she got Thursday and made it sound like she had been sent to war.
 

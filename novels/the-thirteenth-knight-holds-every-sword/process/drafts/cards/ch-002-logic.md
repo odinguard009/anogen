@@ -10,9 +10,9 @@ Title: Squad Nine
 - Location and time: Hallowcrest training hall, Sun 1 Nov PR 112.
 - Map: orb line, hall board, squad group.
 - Present:
-  - Eden because he must be measured, without: no rank/class baseline
-  - Okoru because he assigns squads, without: Squad Nine has no clear authority
-  - Lysette because she supervises attendance, without: no watching pressure
+  - Eden because he must be measured, without: Eden's public ability has no measured baseline
+  - Okoru because he assigns squads, without: Squad Nine has no official assignment or leader
+  - Lysette because she supervises attendance, without: Eden skips class with no one forcing him back
 - Machine: orb reading -> Okoru assigns Squad Nine -> Lysette supervises.
 - Chain: Eden reads private rank -> Okoru calls Squad Nine names -> Lysette takes attendance.
 - Dialogue: short, practical.
@@ -20,8 +20,8 @@ Title: Squad Nine
 - Beats: mana orb; class/job/rank shown privately; Squad Nine assigned by Okoru; Lysette watches Eden.
 - Teaches: mana tank, class/job.
 - Props:
-  - mana orb because it shows reading, without: class/rank remains abstract
-  - Vault Card because gear routine is introduced, without: storage tech is missing
+  - mana orb because it shows reading, without: the mana reading and rank stay abstract
+  - Vault Card because gear routine is introduced, without: the storage method is never shown in practice
 - Terms: mana orb (measures mana tank/class reading).
 - Risk: Eden draws attention.
 - Close: squad formed.

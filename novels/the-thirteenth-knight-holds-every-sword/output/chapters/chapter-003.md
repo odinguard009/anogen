@@ -1,267 +1,212 @@
-# Chapter 3: Missing Kit
+# Chapter 3: Card Drill
 
-> "A good tool is like a good answer. It appears when called." - storehouse saying
+The next morning, the squad was back in the west yard before the first bell finished ringing. The stone was still damp from night rain. A thin line of mist hung over the training field, and the mana lamps along the wall had not fully dimmed. Okoru stood by the same metal table as the day before, one hand behind his back, his pinned sleeve still in the cold air.
 
-The prep room smelled of oil and gray dust. Eden stood with Squad Nine around a long table while wooden gear boxes waited on the shelves. The missing strap kit from the day before had not come back. The sign-out board still had no name for it. Rowan tapped the table with two fingers. "Maybe it grew legs."
+Six metal cards lay on the table. Eden stopped with the others and looked at them. Yesterday had been quick: summon, return, move on. Today the cards were laid out in a neat row, as if Okoru wanted everyone to understand exactly what they were holding.
 
-"Boxes do not grow legs," Clara said.
+"Vault card drill," Okoru said, and "No running. No shouting. You learn this until it is boring."
 
-"Bad boxes do."
+Rowan yawned into his fist. "Sir, some of us were born boring."
 
-Felix leaned on a bench and yawned. "Can we blame the box and go to breakfast?"
+Clara elbowed him lightly. "You were not."
 
-"No," Clara said.
+"That hurts," Rowan said, grinning.
 
-Eden looked at the shelf marks. The empty place was still there. He had hoped, for no good reason, that morning would fix it.
+Okoru ignored them. He picked up the first card. "This is a normal vault card," he said. "Metal. Bound to one Heaven Vault slot. The slot belongs to a school armory issue line, and your names are on the holder list for this drill."
 
-It had not. Lysette came in with a clipboard and a ring of keys. She looked at the shelf once, then at the squad.
+He turned the card so they could all see its face. A picture of a round practice shield was etched into the metal. Below it, in plain stamped letters, was the name: practice shield.
 
-"You still do not have the strap kit," she said.
+"The picture tells you what is stored," Okoru said. "The name tells you what to say. If you hold the wrong card, the picture and name should stop you before you make a fool of yourself."
 
-Piers lifted his hands. "We did not hide it."
+Mira leaned in. "So we don't have to guess."
 
-"I know," Lysette said.
+"You should never guess," Okoru said.
 
-She set a small metal card on the table. A vault card, a metal card for calling stored gear.
+He set the shield card down and picked up another. It showed a folded runner's kit and the name runner kit. Another showed a healer's staff. Another showed a spear. The last two showed a support kit and a training lance. Eden's eyes rested on the lance card for a moment. The etched picture was plain and clean. No special mark. No hidden edge. Just a school weapon in a school slot.
 
-It was plain steel with a dull edge and a stamped mark. To most students it was just school gear. A listed holder could use it to call stored equipment from the assigned vault slot. Eden had seen vault cards used a hundred times in class, in drills, and on the yard. The trick was never the card. The trick was keeping your hand steady and saying the seal word clean when everyone was looking at you.
+Okoru tapped the table with one knuckle. "The item is not inside the card," he said. "I said this yesterday. I will say it until it stays in your heads. The item is in a Heaven Vault slot, in a vault dimension. The card calls it to your hand."
 
-Rowan liked being looked at. That helped. Lysette placed the card in Rowan's palm.
+Piers frowned. "A whole dimension?"
 
-"Call the practice set," she said.
+"A storage dimension," Okoru said. "Not a place you crawl into. You don't need to understand the whole thing to use the card. You need to understand the rules."
 
-Rowan stood straighter. "All of it?"
+He held up one finger, and "One. You must be a listed holder."
 
-"The set," Lysette said.
+A second finger. "Two. You must say the seal word clearly. For school cards, the seal word is the item name."
 
-Eden watched Rowan's grip. The card only answered the listed holder, and only for the assigned slot. If Rowan fumbled the seal word, nothing would come out.
+A third finger, and "Three. You must have a free hand."
 
-"Do not drop it," Felix said.
+Rowan lifted his own hand. "What if I have two free hands and a good attitude?"
 
-"I am not going to drop it," Rowan said.
+"Then you still need to say the word," Okoru said.
 
-He dropped it. The card clinked on the table.
+Mira's mouth twitched. Okoru gave the shield card to her. "Mira. Start."
 
-Felix looked at the ceiling.
+Mira stepped forward and planted her feet. She passed her strap bag to Tomas so her left hand was empty. The card sat flat in her right palm. She looked at the picture once, then at the name.
 
-Rowan picked the card up, face red. "That did not happen." "It happened," Clara said.
+"Practice shield," she said.
 
-"Call the set," Lysette said again. Rowan held the card, touched the mark, and spoke the seal word.
+Light flashed above her open hand. The shield came down into her grip with a solid weight. The sound was not loud, just a clean thump of metal and wood settling into place. Mira bent her knees under the weight and adjusted her hold.
 
-The air above the table gave a short hum. A practice spear appeared first. It dropped onto the wood with a solid thump.
+"Good," Okoru said. "Return it."
 
-Then a shield.
+Mira lifted the card again. "Practice shield."
 
-Then two practice blades and a coil of rope.
+The shield broke into pale light and vanished. Her hand stayed where it was for a beat, as if her body expected the weight to remain.
 
-Each item came out clean and in order, the way it should. The strap kit did not appear.
+"Again," Okoru said. "The return is part of the drill. People forget that when they get excited."
 
-The space where it should have landed stayed empty. Rowan waited, card still raised as if he could pull the missing piece out by effort.
+Mira repeated the summon and return twice more. By the third time, her movement was smooth.
 
-Nothing came, so Piers leaned over the table. "Maybe say it again."
+"Clara," Okoru said.
 
-Rowan gave him a look. "It is not a door."
+Clara stepped up and took the staff card. She held it carefully, as if it might bruise. Her free hand hovered near her chest.
 
-He said the seal word again anyway. The hum came and went. The table stayed the same.
+"Read the card first," Okoru said.
 
-No strap kit, no tag bundle, nothing at all.
+Clara nodded. "Healer's staff."
 
-Clara checked the list on her board. "Spear, shield, two blades, rope, strap kit. Five here. One missing."
+"Good. Now summon."
 
-"Maybe it came out somewhere else," Piers said.
+Clara took a breath. "Healer's staff."
 
-Clara looked under the table. Rowan checked behind the bench.
+The staff appeared in a soft line of light. She caught it with both hands, then remembered and let one hand go so the card remained alone in the other. Her cheeks colored.
 
-Nothing. "It did not come out," Clara said.
+"Sorry," she said.
 
-Eden looked at the empty space where the strap kit should have been. When a vault card worked, the result was simple. The item came. When it did not come, there was a reason.
+"Do not be sorry," Okoru said. "Fix it."
 
-No magic and no drama, just absence.
+Clara adjusted her grip, and the next summon was cleaner while the return was cleaner still. On the third try, she made it look easy.
 
-"Can we open the storage box?" Clara asked.
+Tomas went after her. He called the runner kit, checked the buckles by habit, then sent it back. He was quick, but he did not rush the words. That was good. Runners who rushed words caused trouble.
 
-Lysette nodded once.
+Then Okoru looked at Eden. "Eden."
 
-They went to the back wall where the storage box sat in a metal frame. It looked like a cabinet and a safe at the same time, heavy and ordinary.
+Eden stepped forward and took the lance card. The metal was cool from the table. The etched lance on its face was the same one he had called yesterday. He wrapped his fingers around the edge and kept his other hand open at his side.
 
-Lysette used her key and pulled the drawer.
+He could feel Lysette watching from the walkway above the yard. She was not part of the drill, but she was there anyway, slate under her arm, eyes on the squad. On him. He made his breathing normal.
 
-Inside were rows of tagged slots. Most were full. One slot was not.
+"Training lance," he said.
 
-Felix leaned in. "The strap kit slot is empty."
+The light flashed, and the lance dropped into his hand. The weight was familiar. School iron, plain balance, no surprises. He let it settle, checked the shaft once like any careful cadet would, and nodded.
 
-He said it like a joke, but he did not smile.
+"Return," Okoru said.
 
-Eden looked at the tag on the empty slot. The number was clear. The hook inside was bare.
+"Training lance."
 
-Rowan scratched his head. "Could a clerk have moved it?"
+The lance vanished.
 
-"Then there would be a sign-out," Clara said.
+"Again."
 
-Piers looked at the sign-out board by the door. He scanned the lines once, then again slower. "There is no sign-out."
+Eden did it again. And again. He kept his face plain and his movements simple. No flourish. No speed that would make Rowan whistle. Just a cadet following instructions.
 
-Lysette closed the drawer.
+Okoru watched him for a moment longer than Eden liked. "Acceptable," Okoru said at last.
 
-"No one took it through the record," she said.
+It was the best kind of praise.
 
-That made it worse. A missing item could be a mistake. A missing record meant someone chose not to leave a name.
+"Piers," Okoru said.
 
-Lysette stood with the key in her hand, looking at the open drawer. Her face gave away nothing.
+Piers wiped his hands on his trousers before taking the support kit card. That was his first mistake. The second was trying to hold the card while still digging through his satchel for a pencil.
 
-Eden looked past her shoulder. Each slot had a small number plate and a hook. The strap-kit hook was bare metal, clean, with no gray dust caught on it.
+"Piers," Okoru said.
 
-"Someone took it recently," he said.
+"Yes, sir. Sorry. I just thought I should write down-"
 
-Lysette looked at him. "Why?"
+"Free hand."
 
-"No gray dust on the hook," Eden said.
+Piers froze, looked at his full hands, and gave the satchel to Tomas. "Right. Free hand."
 
-Clara leaned in, saw it, and nodded. "He is right."
+He held up the card, and his voice came out too fast. "Supportkit."
 
-Lysette held his eyes for one second, then looked back at the drawer.
+Nothing happened.
 
-"Lock it," she said.
+Rowan bit his lip. Clara gave Piers an encouraging look that somehow made him more nervous.
 
-Clara pushed the drawer shut. The metal clicked into place. They carried the summoned gear back to the table. Eden set the spear down and rolled his shoulder once. The cut under his sleeve pulled, then settled.
+Piers cleared his throat. "Support kit."
 
-He looked at the gear laid out in a neat row: spear, shield, blades, rope.
+The light flashed late, as if it had needed the words to arrive in the right order. A metal case appeared in his hand. He grabbed it too hard, fumbled, and nearly dropped it. Mira caught the edge before it hit the stone.
 
-The row looked wrong without the last piece. It was a small thing, the kind of thing most people would ignore until drill started and someone needed it. Then it became everyone's problem.
+"Thank you," Piers said, mortified.
 
-Rowan looked around the room. "So someone came in, took it, and did not write it down."
+"Hold it like it matters," Mira said.
 
-"Yes," Clara said.
+Piers nodded hard and hugged the case to his chest.
 
-"Why would anyone take a strap kit?" Piers asked. "It is not worth much."
+"Return it," Okoru said.
 
-"It is worth time," Clara said. "Without it, the paired tags do not sit right. We lose setup time every drill."
+Piers looked down at the case, then at the card, then at his own hands. He was still holding the case with both arms.
 
-Rowan frowned. "So someone wanted us slow."
+Rowan finally laughed. "You need one of those hands, Piers."
 
-"Or wanted the strap kit," Felix said.
+Piers made a strangled sound, shifted the case to one arm, lifted the card, and said, "Support kit."
 
-Lysette cut in before they could spin it into five bad stories.
+The case vanished. He stood there with both hands empty, breathing like he had survived a cliff.
 
-"It is a problem," she said.
+"Better," Okoru said. "Again."
 
-Felix shut his mouth while Piers shifted his weight. "Maybe it fell behind something."
+The second time, Piers got it right. The third time, he only hesitated a little. Eden watched the whole thing without smiling. Piers was clumsy when people stared at him, but he listened. That mattered more.
 
-"We checked the shelf," Clara said.
+"Rowan, and clara," Okoru said, and "Together. Practice side by side. I want to see you keep your own card and your own word straight."
 
-"The box too," Felix said.
+Rowan took the spear card and spun it once across his knuckles.
 
-Piers ran out of places to suggest and went quiet. The hall outside was getting louder as other squads passed. Morning practice was close.
+"Don't," Clara said immediately.
 
-Lysette picked up her clipboard. "Do not accuse anyone," she said.
+Rowan stopped. "I was just-"
 
-Rowan opened his mouth.
+"Don't," she said again, softer.
 
-"Especially you," she added.
+He held the card properly. Clara took the staff card and stepped to his left. They stood with enough space between them to avoid hitting each other.
 
-Rowan shut his mouth. Eden almost smiled.
+"Rowan first," Okoru said.
 
-"I will ask the storage clerk," Lysette said. "You will drill with what you have."
+"Training spear," Rowan said.
 
-Piers frowned. "The strap kit holds the paired tags. If the tags shift, the count gets messy." "I know," Lysette said. "Tie them by hand."
+The spear flashed into his hand. He rolled his shoulder under the weight and gave the shaft a small turn, testing the balance. It looked natural on him.
 
-Rowan lifted the rope. "With this?"
+"Clara," Okoru said.
 
-"With that," Lysette said.
+"Healer's staff," Clara said.
 
-Rowan looked at the rope like it had insulted him. "This is ugly." "It works," Clara said.
+Her staff appeared in a greenish line of light from the summon. She set the butt against the stone and glanced at Rowan to make sure she had enough room.
 
-Felix grinned and said, "Ugly works. That is Rowan's whole style." Rowan pointed the rope at him. "Keep talking and I tie you to the bench."
+"Return together on my count," Okoru said. "Three, and two. One."
 
-Her voice stayed even. She was worried, or irritated, maybe both. With Lysette it was hard to tell.
+"Training spear," Rowan said.
+"Healer's staff," Clara said.
 
-After she left, Squad Nine stood around the table. The room felt larger with her gone and the missing piece still missing. Piers spoke first. "It was my count yesterday."
+Both items vanished at the same time. Piers clapped once, then stopped when Okoru looked at him.
 
-"It is not your fault," Clara said. Piers did not look convinced. Eden touched the vault card with one finger. The card had worked for every other item. That meant the system was fine.
+They ran it again. Clara's timing stayed steady. Rowan's was a hair early the first time and a hair late the second, which somehow fit him. On the third try, they matched.
 
-The missing piece was the human part. Someone had walked in. Someone had taken the strap kit. Someone had left no name.
+Eden stood back with Mira and Tomas and watched the yard. It was all normal: a table, six cards, and six students saying simple names. The only strange thing was how easy it was to forget that the items were not coming from nowhere. They came from a place far away and close at the same time, a vault dimension tied to a card and a name on a list.
 
-A small thing, but still a choice. He thought about the sign-out board: empty line, no ink, no excuse. Whoever took it had time to write a name and chose not to.
+A Heaven Vault slot was not a box in a room and not a physical storage place with a key. It was a held space outside the yard, outside the building, outside any place a person could walk to. The card reached into that space and pulled the right thing back. Simple, and useful. Normal.
 
-Felix pushed off the bench. "If it was a mistake, someone would have fixed it by now."
+Felix passed by the edge of the yard on his way to the rifle range, school coat open, rifle case on his shoulder. He saw Eden, lifted two fingers in greeting, and kept walking. He did not stop. He knew better than to make Eden look interesting in front of Lysette. Eden returned the greeting with a small nod.
 
-"Maybe," Rowan said, but he did not sound like he believed it.
+Okoru gathered the cards from the table. "That is enough for this morning. You all know how to summon. Now learn to do it without making noise in your heads."
 
-Clara checked the box list again. "Then we watch the rack and the board. No guessing." Rowan lifted his spear and said, "Fine. But if we stand here long enough, Lysette will come back and make us fill forms."
+"Is that a real lesson?" Rowan asked.
 
-Felix groaned. "Not forms." Piers swallowed and asked, "So we train?"
+"Yes," Okoru said. "The ones who panic drop things."
 
-"We train," Eden said. They took the gear out to the yard.
+Piers looked down at his empty hands and nodded with deep personal understanding.
 
-The morning was bright and cold. Other squads were already moving, wood striking wood, boots scraping stone. Normal noise. An instructor shouted for lines. A trainee dropped a shield and swore. Two older boys ran past carrying practice helmets to the next rack.
+Okoru handed each of them a folded schedule slip. "Drill yard at noon, and equipment check after lunch. Keep your cards on you. If you lose a card, report it. Do not go looking for clever fixes."
 
-At the gate, Lysette spoke to the storage clerk, a thin man with ink on his fingers.
+Eden slid the slip into his coat. Boring. Good.
 
-Eden could not hear every word. He heard enough. "No sign-out," the clerk said.
+Mira was asking Tomas where the south stair route was fastest. Clara was reminding Piers to keep his satchel closed. Rowan was trying to balance his practice spear across his shoulders until Okoru took it away with one look. Eden let the noise settle around him. This was the kind of school morning he wanted. Names, schedules, practice, small mistakes that could be fixed by saying a word clearly.
 
-Lysette showed him the board.
+He turned toward the dormitory stairs with the others. The campus bell rang once.
 
-The clerk rubbed his jaw. "Then I did not issue it." Lysette's face did not change. "I know."
+Then it rang again, harder. A third strike hit before the second faded. The sound was wrong for class change. It was too fast, too sharp, and it did not stop. Students across the yard froze.
 
-She came back to them and pointed at the yard. "Drill." Eden fell into line with the practice spear in his hands. He liked the weight of it. It gave his hands something honest to do.
+Okoru's head lifted toward the main hall. The easy training mood left his face at once. An officer's voice carried from the corridor, strained and loud.
 
-Around him the squad settled into place. Rowan rolled his shoulders and tried to look ready. Clara checked Piers's wrist wrap without making a show of it. Felix stood behind them, half awake, watching the rack line like he was counting without meaning to.
+"All cadets, hold position, and instructors to the south office. This is an emergency notice."
 
-"Tags," the instructor called.
+The bell kept ringing. Eden looked at Rowan, then at Clara. Piers had gone pale. Mira's hand had already gone to the empty place where her shield would be. No one moved.
 
-Clara tied the paired tags by hand with the rope. The knot held, but it sat crooked.
-
-Rowan tugged it. "That will slip."
-
-"Then do not pull it like an idiot," Clara said.
-
-Rowan stopped pulling. Eden checked the knot once himself. Clara's work was good. The problem was the missing strap kit, not her hands.
-
-Rowan leaned close as they waited. "You think someone stole it?"
-
-"I think it is missing," Eden said.
-
-"That is not an answer."
-
-"It is the one we have."
-
-Rowan grunted and looked away.
-
-The drill started with the same counted calls as always: step, guard, turn.
-
-The line moved as wood tapped wood and the instructor called the count. On the third turn Rowan's borrowed tag line shifted.
-
-"Hold," Clara said.
-
-Rowan froze. Clara retied the knot fast and tight. The instructor looked over. "Problem?"
-
-"No," Clara said. "Fixed."
-
-The instructor held her look for a moment, then moved on. It was fixed for now.
-
-Eden adjusted his grip on the practice spear. Without the strap kit, every small check took longer: tie, check, pull, check again. It was boring work, and boring work made people careless.
-
-That was how small mistakes turned into bad drills.
-
-Eden moved with the line and kept his eyes open, watching the rack, the hands, and the door.
-
-The missing strap kit was not a monster. It was not a Veil in an alley. It was a small school problem.
-
-But small school problems still had hands behind them.
-
-When the instructor called for a switch, Eden glanced back at the storage building.
-
-The door was shut now. Somewhere behind it, an empty slot waited in a metal box.
-
-He thought of the clean hook. No gray dust. No sign-out. No mistake that looked like a mistake.
-
-Someone had wanted the strap kit badly enough to be careful. That was a small thing to be careful about.
-
-If it was a prank, it was a bad one. If it was not a prank, he did not like what that meant. Either way, the missing strap kit was no longer just missing. It was a choice someone had made.
-
-He turned back to the drill.
-
-Rowan muttered, "Next time I catch the idiot who took it—"
-
-"You will do nothing," Clara said without looking at him.
-
-Rowan grumbled, but he kept his hands on the spear. Eden took his place in line again. For now, the only thing he could do was keep his place and remember what was missing.
+The morning routine had broken in the middle of a sentence.

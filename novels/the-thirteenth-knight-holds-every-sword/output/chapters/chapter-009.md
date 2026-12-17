@@ -1,254 +1,201 @@
-# Chapter 9: Cover
+# Chapter 9: Name on Record
 
-> "A team is just people who stop lying at the same time." - squad saying
+By morning, the case had stopped feeling like fog. The rain from the night before had left a clean smell in the halls, and the quiet made every page sound louder.
 
-They gathered in the storage room after class. Not because they wanted to. Because Lysette told them to. The strap kit sat on the table now. Found behind a box in the old shed.
+Rowan Tallis stood in the campus police office with a folder under his arm and Squad Nine lined up behind him. The room was small, warm, and crowded with paper. A kettle hissed on a back burner. Two officers sat at the desk with tired eyes and ink on their fingers. Lysette Hollen stood to Rowan's right, straight-backed in her Discipline Committee coat, hands folded behind her.
 
-It was wet and dirty, still tagged. Piers looked ready to cry from relief and said, "My enemy." and Clara checked the tag. "It is ours." Felix stood by the wall with his arms crossed. He kept looking at Eden, then looking away.
+No one looked like they wanted speeches. Rowan liked that. He placed the folder on the desk and opened it.
 
-Rowan paced. Lysette closed the door.
+"Rellan Voss," he said, and "Campus contractor. Equipment transport. Service-key access."
 
-"One person moved this," she said. "One person lied."
+The older officer, the sergeant, looked down at the top page. "We know the name."
 
-No one spoke. Eden watched the room. Merrin from another training squad waited near the back with his hands tight together.
+"You know it from the timing lead," Rowan said. "Now you have the rest."
 
-He looked scared. Lysette placed the tag and the strap kit side by side.
+He laid the evidence out in order. First, the copied depot ledger scrap. Clara had sealed it in clear paper so the torn edge stayed intact. The supply numbers matched the school stores that had gone missing over the last two months.
 
-"Facts," she said.
+Second, the boot-mark sketch from the tram depot office. Piers had measured the tread against the prints found near the riverside workshed. Same pattern. Same broken heel mark.
 
-Clara spoke first. "The kit went missing before drill. The wrong tag appeared on our rack. The shed side door was open more than once."
+Third, the maintenance schedule and west-gate patrol log. Lysette had marked the gap in red ink. Voss had signed a corridor check as complete at six forty. The patrol had seen the corridor open at six thirty with no truck and no worker.
 
-She said it like a healer reading symptoms. No drama. Just the order things happened.
+Fourth, the oilcloth bundle from under the workshed floor. Inside were copied key tags, a metal stamp, and a notebook of supply counts with delivery times.
 
-Eden nodded. "And the strap kit we found on our rack belonged to Squad Seven. That means the gear did not just vanish. It moved."
+Rowan tapped the notebook page. "These times match the missing supply dates. They also match three nights when a police officer was assigned to late storage checks."
 
-Rowan frowned. "Moved by who?"
+The sergeant leaned back. "That gives us access and movement."
 
-"That's the point," Eden said.
+"It gives us motive too," Lysette said.
 
-Felix added, "Someone was seen carrying straps in the evening." Merrin swallowed, and rowan turned, and "It was you?" Merrin shook his head fast, and "No. I saw someone. I didn't do it."
+She placed a second sheet beside the notebook. Her voice was calm, but Rowan could hear the strain under it. She had carried suspicion for days and still did her job.
 
-Lysette looked at him, and "Who?" Merrin's voice came out small. "He told me to keep quiet."
+"the officer filed a complaint two weeks ago," she said. "It was small. Missing lock tags, one unsigned transfer, and a service key that came back scratched. He thought someone was making copies. He did not name Voss. But Voss's route covered every location in that complaint."
 
-Eden felt the room tighten, and rowan took a step forward. Clara caught his sleeve. Lysette did not raise her voice.
+Mira spoke from behind Rowan. "The officer was going to keep looking."
 
-"Name," she said.
+Piers nodded. "And if Voss was selling keys and supplies, getting caught would end him." The room stayed quiet for a moment.
 
-Merrin looked at the floor and said, "Joris, from Squad Seven." Rowan's head snapped up and said, "The broken strap squad?"
+It was ugly in a plain way. No cursed system, and no broken Vault machine. No monster from outside the wall. Just a man stealing, a man getting seen, and a man panicking badly enough to kill.
 
-"The same squad," Felix said.
+Rowan hated how ordinary it was. The sergeant rubbed his jaw. "Where was Voss last night-"
 
-Eden looked at the strap kit on the table. Squad Seven had reported missing gear. Squad Nine had found a Squad Seven strap in the wrong place. It had looked like a mess at first. It also looked like a cover.
+Tomas stepped forward and handed over a folded map. "Riverside maintenance path. We found fresh truck marks on the lower track before dawn. The police night watch saw a transport truck near the old bridge, but fog made it hard to follow. The wheel width matches the service trucks Voss signed out."
 
-If you lost your own strap kit before inspection, taking a better one and leaving yours behind would buy time. It would make the problem look like confusion instead of theft.
+Clara added, "And he missed his morning check-in." That mattered. Contractors missed breakfast. They did not miss check-ins when police were already asking questions.
 
-Not smart. But simple. Lysette opened the sign-out board and set it flat on the table. "Board says Squad Seven checked two strap kits yesterday. One returned. One not."
+The sergeant pointed at the map. "Show me the route."
 
-Clara leaned in. "So the missing strap kit was theirs."
+Rowan did. He kept his hand steady as he spoke. This part mattered. If the route was unclear, the case would slide back into guesses.
 
-"Or they made it look that way," Eden said.
+"Voss signs the truck out," Rowan said. "He takes the south delivery cut, not the main road. He reaches the depot yard after dark. The ledger scrap shows he counted supplies there. Then he moves the useful pieces to the riverside workshed before dawn."
 
-Merrin flinched. "Joris said he just needed a better one for inspection. He said he would put it back."
+Lysette added, "The west gate patrol saw the corridor open at six thirty, but the signed check says six forty. That ten-minute gap is where the record stops matching the truth." Piers slid the copied key tags forward and said the spares were recent, with fresh stamp marks. Mira tapped the boot sketch and pointed out the same tread at both places, the depot office and the workshed floor.
 
-Rowan made a sharp sound. "After making us look stupid?"
+Clara, quieter than the rest, said, "the police officer the officer's complaint came from the same route. He noticed the missing lock tags first." Rowan nodded. "He was close, too close."
 
-"Rowan," Clara said.
+The picture was plain now. The dead officer had found signs of copied keys and missing supplies. He followed the trail. Voss met him on that route and chose violence over getting caught. After that, every move Voss made was to hide the theft and buy time.
 
-He shut his mouth, but his face stayed red. Lysette's eyes stayed on Merrin, and "You saw him?" Merrin nodded, and "By the shed. Before evening bell. He had the strap kit under his coat. He told me it was nothing. He said if I talked, people would blame me because I was there."
+He traced it with one finger so there was no confusion. "Service corridor. South delivery road. Old tram depot yard for temporary storage. Then riverside maintenance path for the exchange. The workshed sits below the sight line from the main wall. A truck could reach it before dawn and be gone before the first gate shift changed."
 
-Eden understood that kind of lie. It was small and ugly. It worked best on someone who already felt cornered.
+Mira added, "That fits the copied-key notes. He didn't need the main gate."
 
-Felix tapped the sign-out board with one finger. "The board gives him a time. Merrin gives him a place. The strap kit gives us the thing."
+"And the ledger scrap puts the same supply numbers at the depot," Piers said. "Same hand code, same count pattern."
 
-"That is enough," Lysette said.
+Lysette set down the patrol log beside the map. "The timing gap gives him room, and the complaint gives him reason. The workshed gives him the place."
 
-She stepped to the door and opened it. "Bring him in."
+The sergeant looked at each piece in turn. He was not quick to nod, which Rowan respected.
 
-A staff runner left. The room waited. Piers shifted from foot to foot. Clara stood beside the table with her hands folded, calm in the way that made other people settle down. Rowan planted himself near the door like a wall that had learned to breathe through its nose.
+"You're saying the officer caught him during a route check," the sergeant said.
 
-Eden stayed by the bench and looked at the facts again.
+"Yes," Rowan answered. "the officer sees the scratched key, maybe follows the route, maybe asks the wrong question in the wrong place. Voss shoves him, hits him, or does something he can't take back. Then he hides what he can and tries to keep moving supplies like nothing happened."
 
-A missing strap kit. A wrong tag. A shed door opened at the wrong time. A witness too scared to speak. None of it was big. Together it made a straight line.
+It was not a dramatic story. It was a bad one.
 
-He liked that kind of problem better than the ones with teeth. You could lay the pieces out. You could check them. You could ask who had the time and who had the reason.
+The sergeant stood. "You did this by the book-"
 
-It was still work. It just did not leave blood on the floor or ash in the grass behind you afterward.
+"Yes," Rowan said. "Squad Nine had permission for the depot yard and the riverside check. We did not enter private quarters. We did not confront anyone. We marked evidence and called it in."
 
-The sign-out board gave the time. The strap kit gave the proof. Merrin gave the place. The rest was just people trying not to be blamed.
+Lysette's eyes flicked to him. Rowan knew why. Eden had gone ahead at the workshed. Eden had come back with scratches and a plain report. Rowan still did not like how close that had come to going wrong.
 
-Rowan had done his part by standing where he stood. Clara had kept the room from boiling over. Felix had pulled the lies apart with one lazy line at a time. Even Piers had helped by caring enough to make the missing strap kit matter.
+But the report was true as far as the police needed. The sergeant nodded. "Good."
 
-That was team work, and not fancy. Just useful. Felix leaned close to Eden and spoke under his breath. "You knew it was a swap."
+He took the folder, spoke to the second officer, and left the room with quick steps. The waiting was the hard part.
 
-"I knew it was not random," Eden said.
+Rowan sat on the bench outside the office with his Squad Nine. Mira rested her shield against her knee. Tomas bounced one heel until Clara gave him a look. Piers checked the same slate twice, though there was nothing left to sort. Eden sat at the end of the bench, hands loose, eyes on the floor.
 
-Felix looked at him for a moment, the alley memory still behind his eyes. Then he nodded and looked away.
+He looked tired.
 
-The door opened. Joris came in with the runner behind him. He was older, broad in the shoulders, and trying too hard to look annoyed instead of worried.
+Not scared and not proud, just tired.
 
-"What is this?" he asked.
+Lysette remained standing near the wall, and she did not pace. She did not sit. She held still the way she always did when she refused to give worry a shape.
 
-Lysette pointed at the table. "That." Joris looked at the strap kit. His face changed before he caught it.
+Rowan leaned toward Eden. "You did well yesterday."
 
-"I don't know why that's here," he said.
+Eden looked up. "You found the bundle."
 
-Lysette turned the sign-out board so he could see it. "Your name."
+"You saw the floor gap first," Rowan said.
 
-Joris gave a laugh that sounded wrong. "Everyone signs."
+Eden gave a small shrug. "Lucky." Rowan almost argued, then let it pass. Some people did not know what to do with praise, and Eden was one of them.
 
-"You signed for two," Lysette said. "One came back."
+An hour later, The sergeant returned.
 
-"I returned both."
+His coat was damp from rain that had started outside. Mud marked his boots. He looked more awake now, and angrier.
 
-Merrin made a small noise, and joris looked at him. "Don't." The word was sharp. Clara's voice cut in, quiet but firm. "Let him speak." Rowan moved one step, not blocking the room, just making the door less easy to reach.
+He dropped a small evidence bag on the desk. Inside were two key tags and a scratched service key.
 
-Eden saw Joris notice it.
+"Found in his room," the sergeant said. "The scratch matches the officer's complaint note. Same cut pattern."
 
-"Where were you before evening bell?" Lysette asked.
+Rowan felt the last loose piece settle into place.
 
-"In the yard," Joris said.
+The route, the timing, the stolen supplies, the copied keys, the confrontation. No gaps left for stories.
 
-"With who?"
+"We have him," he said.
 
-Joris hesitated. "People."
+Everyone stood.
 
-"Names," Lysette said.
+"Rellan Voss was at a rental room two streets past the river road," the sergeant continued. "He had a packed bag, two copied key tags, and a box of academy-marked supply seals. He tried to say he was moving stock for a morning delivery. The notebook numbers matched the stolen inventory. We brought him in."
 
-Joris's eyes moved, and "I don't remember every name." Felix tilted his head, and "Bad alibi." Joris glared at him. "Who asked you?"
+Lysette's shoulders lowered by a fraction, and rowan asked the question anyway. "Did he confess?"
 
-"No one," Felix said. "That's why it's useful."
+The sergeant's mouth tightened. "Enough of one. He says the dead officer cornered him near the service corridor two nights ago. The officer had the scratched key and wanted answers. Voss says he pushed him. Says he didn't mean to kill him. Says he panicked."
 
-Lysette turned a page on the sign-out board. "The board says you came back alone. The clerk wrote it down."
+The officer's voice made the word panic sound thin.
 
-Joris's mouth opened, then shut. Eden watched his hands. They had curled into fists and then gone loose again, like he could not decide whether to be angry or afraid.
+Rowan thought of the depot office, the missing officer, the days of suspicion hanging over students who had done nothing. Panic did not clean any of that up.
 
-Eden almost smiled, and he didn't. Lysette waited. The silence did the work. Merrin spoke again, louder this time. "You told me to keep quiet. You said no one would care about a strap kit."
+"Blackmail-" Rowan asked.
 
-Joris's jaw tightened. "You little—"
+"Greed first," the sergeant said. "the officer found the copies. Voss knew he was finished if it reached the office. He chose the worst way out."
 
-"Stop," Lysette said.
+Mira looked down at her hands. Clara closed her eyes for a brief moment.
 
-The word landed flat and hard. Joris stopped. Eden looked at him and kept his voice even. "You took Squad Nine's strap kit because yours was worn. You swapped tags so it looked like a rack mistake. Then you hid ours when people started asking."
+Lysette spoke quietly. "And my Squad Nine-"
 
-Joris stared at him. "You think you're smart?"
+The sergeant nodded. "Your people are clear. The access records and patrol stamps don't put them there. Voss's route does."
 
-"I think the board is clear," Eden said.
+The relief in Lysette's face was small, controlled, and real.
 
-Clara nodded toward the table. "And the strap kit is ours. The tag is ours, and you had the reason. You had the time."
+Rowan let out a breath he had been holding since Friday.
 
-She did not sound angry. That made it worse for Joris.
+The sergeant looked at the folder again. "Your timeline helped. The physical evidence helped more. Squad Nine and Supervisor Hollen did clean work."
 
-Rowan crossed his arms. "And you have a bad face for lying."
+Rowan felt the Squad Nine shift beside him. Tomas grinned. Piers looked like he might cry from tiredness. Mira bumped Clara's shoulder.
 
-"Rowan," Clara said.
+Eden stayed still.
 
-"It's still true," he muttered.
+When the sergeant's eyes passed over him, Eden only nodded once.
 
-"Rowan," Clara said again.
+No story. No extra detail. No mention of how far he had run into the fog, or what he had met there.
 
-"What? It's true."
+Rowan understood then that Eden was not just quiet. He was careful.
 
-Joris looked from face to face. The room had no open corner left in it. Lysette at the door, and rowan near the frame. Clara by the table. Felix by the wall. Eden in front of him with the facts.
+The sergeant gathered the papers, and "Go back to campus. We'll handle the rest from here."
 
-Team work, Eden thought, and not the kind with swords. Joris's shoulders dropped.
+Outside, rain tapped softly against the police office steps. The academy wall was visible through the wet air, gray and familiar.
 
-"I was going to put it back," he said.
+Rowan looked at his Squad Nine.
 
-Merrin sagged where he stood, and lysette did not soften. "When?"
+"Food," he said. "Then sleep."
 
-"After inspection," Joris muttered.
+Tomas groaned. "In that order-"
 
-"And if it stayed missing?" Lysette asked.
+"In that order," Rowan said.
 
-Joris said nothing. That was answer enough. Lysette picked up the returned strap kit and held it out. "You will return it. You will clean it. You will report to equipment duty for two weeks. You will apologize to Squad Nine and to Merrin."
+They walked back together through the gate. The case was still ugly, still sad, still human. But it had a name now, and the name was not one of theirs.
 
-Joris looked like he wanted to argue. Lysette waited. The room waited with her. Even Rowan did not move this time at all.
+At the gate, Lysette paused and looked at Rowan's Squad Nine.
 
-He swallowed. "Yes." It was not a big punishment. It was enough. The point was clear: do the work, own the mess, and do not make someone else carry it.
+"Good work," she said.
 
-Joris nodded once, stiff and unhappy, but he nodded.
+It was simple. From her, it meant a lot.
 
-"Now," she said.
+Rowan nodded. "Your process made it possible."
 
-Joris turned to Squad Nine, and his face was stiff. "Sorry, and for taking it. For the trouble."
+Lysette's eyes moved briefly to Eden, then back to the path. "Then keep using it."
 
-Piers blinked. "You made me hate a hook for three days."
+After she left, Tomas let out a long breath. "I thought she was going to inspect our souls."
 
-Clara elbowed him, and Piers added, "But... thanks for admitting it." Joris looked at Merrin and said, "Sorry for making you lie." Merrin nodded once, quick and miserable.
+"She did," Piers said. "We passed."
 
-He looked like he wanted the floor to open and swallow him. Clara's expression softened.
+Mira shook her head, but she was smiling.
 
-"Next time just tell someone," she said.
+Rowan looked back once at the police office door.
 
-Merrin nodded again. This time it looked like he meant it.
+The case would become paperwork now. Statements, signatures, evidence tags, a report that would sit in a drawer for years. That was fine. Paper was better than suspicion.
 
-Lysette wrote on the sign-out board, clipped her clipboard shut, and closed the book. "Done." She tucked the clipboard under her arm.
+He thought of the police officer the officer and felt the anger settle into something heavier. The man had noticed a small thing, a scratched key, and had done his job. He should have been able to finish that job and go home.
 
-The room loosened all at once. Rowan dropped into a chair. "That was annoying."
+Rowan tightened his grip on the empty folder.
 
-"It was simple," Clara said.
+"Next time," he said quietly.
 
-"Simple is annoying," Rowan said.
+Mira glanced at him. "Next time what-"
 
-Felix pushed off the wall, and "Simple is good. No one died. No one got expelled. We got the strap kit back. I can live with boring."
+"Next time we see a small thing, we don't wave it off," Rowan said. "Small things are how people get hurt."
 
-"That is a low standard," Clara said.
+Eden walked a step behind them, silent as always. Rowan did not know everything Eden carried, but he knew this much: the boy noticed details. Today, that had mattered.
 
-"It is a school standard," Felix said.
+Rowan glanced once at Eden as they crossed the yard.
 
-Piers hugged the strap kit to his chest. "I forgive everyone."
+Eden was watching the path ahead, face plain, as if all he had done was carry a folder and keep up.
 
-"You were not the victim," Clara said.
-
-"I was emotionally involved," Piers said.
-
-Eden picked up the returned strap kit and felt the damp leather. It smelled like old shed and bad decisions. But it was real, and it was back where it belonged.
-
-He thought of how easy it had been for the whole thing to turn into blame. One wrong strap. One scared witness. One loud guess from Rowan and they could have pushed the wrong person into a corner.
-
-That was the part he did not like. Fights were simple, and people were messier. Lysette looked at him, and "Good work." Eden nodded. "It was the board."
-
-"And you," she said.
-
-She left before he could answer. Rowan stared after her. "Did she just praise us?"
-
-"She praised Eden," Clara said.
-
-"Same thing," Rowan said.
-
-"It is not," Clara said.
-
-Outside the storage room, the hall was full of normal evening noise. Students laughing, and boots on stone. Someone complaining about homework. The smell of bread came from the dining hall and made Piers walk faster.
-
-Normal was back. Eden liked normal. He liked it more when it stayed put. After the shed, the cut strap, and the drill-yard scare, a stolen strap kit felt almost small. Almost. It had still been enough to make people suspect each other.
-
-That was why Lysette had taken it seriously. Small lies made room for bigger ones, and school was full of places to hide them if no one bothered to look.
-
-Rowan stretched his arms over his head. "Case closed. I want food."
-
-"You always want food," Felix said.
-
-"Because food is always right," Rowan said.
-
-Clara took the strap kit from Eden and handed it to Piers. "Put it in the right place."
-
-Piers saluted with it. "Yes, captain."
-
-"I'm not your captain," Clara said.
-
-Felix fell into step beside Eden as they walked. For a while he said nothing.
-
-Then, quietly, "I'm not going to ask." Eden kept his eyes ahead. "Good."
-
-"But I saw it," Felix said.
-
-"I know."
-
-Felix kicked a pebble down the hall. "You're weird."
-
-"Yes," Eden said.
-
-Felix grinned a little, and "Fine. Weird is fine." and Eden felt his shoulders drop. The case was closed. The strap kit was back. The squad was still the squad.
-
-For now, that was enough. Tomorrow there would be drills again, and the rack would need checking, but tonight the case was done.
-
+Rowan let him keep that. For now, it was enough. The folder was empty, the name was right, and the Squad Nine could finally walk back without looking over their shoulders.

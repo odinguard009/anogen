@@ -1,246 +1,200 @@
-# Chapter 10: Normal Morning
+# Chapter 10: Normal Return
 
-> "The good days are the ones no one writes down." - Hallowcrest saying
+Morning came with clear skies and the sound of boots on stone. After a week of whispers and checks, the ordinary noise felt earned.
 
-The strap kit was back on its hook. Piers stood in front of it like a man looking at a rescued pet.
+The academy yard looked the same as it always had. Students crossed between classes with books under their arms. Instructors called for lines to straighten. A delivery truck rattled over the path near the east gate. If anyone still spoke about the murdered officer, they did it in lower voices now, with the relief of people who could point to an answer.
 
-"You're home," he said.
+Rellan Voss was in custody. The case was closed.
 
-Clara walked past him. "It's a strap."
+Eden stood with the squad in the equipment hall while Captain the instructor checked the return log. The hall was wide and plain, with practice circles marked on the floor and high windows letting in clean light. No armor waited on hooks or stands. Everything the academy issued came and went through vault cards.
 
-"It's my strap," Piers said.
+That was the rule. Mira held her shield card between two fingers. The face of the card showed a small picture of the shield and its name. She spoke the seal word, touched the card with her free hand, and the shield vanished in an instant.
 
-Rowan dropped his bag on the bench. "Can we stop having drama over equipment?"
+"Returned," she said.
 
-Felix sat down and yawned. "You love drama."
+Piers did the same with the supply kit card. Tomas returned his runner kit. Clara returned her medical pouch. Rowan summoned his spear once to confirm the seal, then sent it back to the heaven vault dimension with a second word.
 
-"I love useful drama," Rowan said. "Missing gear is stupid drama."
+The process was quick. A picture, a name, a holder, a word, a free hand. Eden waited his turn.
 
-Eden put his practice lance on the rack and listened to them argue.
+His own cards sat in his palm: armor plate, field gear, training lance, lamp kit. All school-issued. All plain. He sent each one back in order. The cards warmed for a moment, then went still.
 
-It felt normal. That was strange after the last few days. A missing strap kit, and swapped tags. A bad drill. A cut strap in armor practice. A boy lying in a storage room because he was scared of getting blamed.
+The instructor marked the slate. "The squad assistance logged," he said.
 
-It had all sounded small when Lysette first brought them to the shed. Then each piece had led to another one.
+Rowan straightened. "Routine assistance, sir-"
 
-Now the hall smelled like wood oil and sweat again, and Piers was talking to leather.
+"That is what the record will say," the instructor replied. His face gave nothing away, and "You were assigned. You followed instructions. You brought useful evidence to campus police. No more, no less."
 
-Normal. Eden liked normal. He liked the way it asked less from him. No one needed a fast answer in a normal morning. No one needed him to move before he thought.
+Mira let out a slow breath. Clara smiled, tired but real.
 
-He could just be a Year 5 student with a practice lance and a place in line.
+Tomas leaned toward Piers and whispered, "Routine. We almost got eaten by paperwork."
 
-That was the whole point of Hallowcrest on paper. Learn the work. Learn the rules. Learn how to stand next to other people before someone put real steel in your hands.
+Piers elbowed him. The instructor's eyes moved over them once. When they reached Eden, they paused for the smallest moment.
 
-Some days that felt boring. After this week, boring sounded good. Eden rolled his shoulder once. The place where the falling plate had hit him in drill was still a little sore, but the skin was fine. Clara had been right. Light armor had been easier to move in than heavy plate.
+"Eden," the instructor said.
 
-He took the practice lance down again when the instructor called them to the floor.
+"Yes, Captain."
 
-"Routine," the instructor said, and "Feet, guard, hands. No hero work."
+"Be on time this week."
 
-Rowan looked offended by the last part. They lined up, and step, and guard. Turn. The old rhythm settled into Eden's body. Left foot, and set the shaft. Breathe. Move.
+"Yes, Captain."
 
-It was easier to hide in routine than in a fight. In routine everyone looked the same if they tried hard enough.
+The instructor gave a short nod and dismissed them. Outside the hall, the squad broke into easy pieces. Rowan and Mira went to file the last patrol note. Clara pulled Tomas toward the infirmary to have his scraped knuckles checked. Piers followed, still talking about the key-stamp numbers as if sleep had not happened.
 
-Rowan still tried too hard. He pushed every movement like the dummy had insulted him.
+Eden took the long way across the yard.
 
-"Light," Clara said from behind him.
+He passed the notice board near the hall. A folded paper had been pinned over the old alert. CASE CLOSED, and pOLICE MATTER RESOLVED. The letters were plain and official.
 
-"I'm being light," Rowan said.
+Students still slowed to read it. Two first-years whispered near the board.
 
-"You are being loud," Felix said.
+"So it was a contractor-"
 
-Piers, two places down, lifted his shield a beat late and had to hurry to catch up. Clara tapped the back of his shoulder with two fingers.
+"My brother said the keys were fake."
 
-"Eyes up," she said.
+"Don't say that. Just don't go near the river path."
 
-"My eyes are up," Piers said. "They just don't agree with my feet."
+Eden kept walking. The rumors would shrink in a few days. People wanted a name, then they wanted breakfast. That was another kind of normal.
 
-Rowan laughed and got told to keep moving. Eden watched the line for a moment and felt something ease in his chest. This was the same squad. Loud, uneven, and still moving together.
+He cut behind the training yard and watched a junior class line up for lance drills. Their instructor called for vault cards. Twelve students lifted cards at once, spoke their seal words, and brought training lances into their hands in a row of clean flashes. When the drill ended, the lances vanished just as quickly.
 
-The case had not changed that. If anything, it had made the shape of the group easier to see. Rowan stepped first, and clara watched the gaps. Felix saw too much. Piers complained and still showed up. Eden stayed quiet and tried to keep everything from tipping over.
+Nothing stayed on racks or in loose piles.
 
-Not a perfect squad. A real one. Piers missed a step and bumped into the boy beside him. "Sorry. My feet forgot."
+The morning felt almost too normal. Students laughed near the fountain. A first-year dropped a stack of books and scrambled to pick them up. Someone practiced footwork in an empty corner with no weapon in hand, counting steps under their breath. The academy had returned to its shape.
 
-"Your feet were never invited," Felix said.
+Eden was glad for it. He was also aware of what the shape did not hold.
 
-Clara gave Felix a look, and he raised both hands. "Helpful look. That was a helpful look."
+Three Veil kills, and the alley before enrollment.
+The tram depot. The riverside workshed.
 
-Eden kept his face plain and went through the drill again.
+All off the grounds. All in places where fog, dark, old damage, or distance could hide the truth. All gone to gray dust before anyone else arrived.
 
-Thrust, and pull back. Reset. The practice lance moved where he wanted it to. No aura, and no rush. Just wood, hands, and breath.
+No one at the academy knew, not Rowan, not Lysette, and not the instructor.
 
-He could feel Felix watching him once in a while. Not all the time. Just enough. When Eden turned at the end of the line, Felix looked away first and asked Piers something stupid about lunch.
+The secret sat behind Eden's ribs like a stone he had learned to carry. He climbed the stairs to the rooftop walkway above the east hall. It was a quiet place between classes, high enough to see the yard and far enough from the noise. The wind up there was cool and clean.
 
-Eden was grateful for that. In the afternoon they went back to the hall for simple pair work.
+Lysette Hollen was already there. She stood by the railing with a folder against her chest, looking down at the students below. Her discipline committee badge caught the light. She looked less tired than yesterday, but the tightness around her eyes had not fully gone.
 
-No cut straps. No missing gear. Just wooden weapons and tired arms.
+Eden stopped a few steps away. "Supervisor."
 
-Rowan and Eden took the center again. Clara called the count. Piers tried to look serious and failed every few minutes.
+Lysette turned her head. "Eden."
 
-"Again," the instructor said.
+For a moment neither of them spoke. Below, Rowan crossed the yard with Mira. Felix waved at them from near the stairwell, grinning about something Eden could not hear. Felix was a close friend, but he had not been part of the squad's assignment. He was just there, bright and ordinary in the middle of the morning.
 
-Eden stepped in, tapped Rowan's guard, and stepped back.
+Lysette followed Eden's gaze, then looked back at him.
 
-"Again."
+"The audit is complete," she said. "My squad has been cleared."
 
-Rowan came harder. Eden let him, turned the practice lance, and caught the shaft aside.
+"That's good," Eden said.
 
-"Again."
+"It is." She tapped the folder once against the railing. "Campus police confirmed Voss acted alone, and the keys, the supplies, the officer. Human mess. Human motive."
 
-It went on until sweat ran down Rowan's neck and Piers was sitting on the floor asking if water counted as a weapon.
+Eden nodded. The words should have made everything lighter. They did. Mostly.
 
-"It counts as survival," Clara said.
+Lysette studied him with the same steady attention she gave to broken rules and bad excuses. "You missed first bell."
 
-She handed him a flask. Eden leaned on his practice lance and breathed. His arms ached in a good way. The normal kind.
+Eden looked at the bell tower clock. He had, by two minutes.
 
-Felix passed by and muttered, "Try not to be amazing."
+"I'm here now," he said.
 
-"I'm not," Eden said.
+"That is not the same thing."
 
-Felix gave him a look that said he did not believe that at all.
+Her voice was not angry, which was worse. It was patient.
 
-But he let it go. That mattered more than the look. After drills, they put the gear back. The rack room was cooler than the hall. Fine stone dust motes hung in the light from the high narrow window above. The smell of oil was stronger here, mixed with leather and old wood.
+Eden almost smiled, and "The case is over. You can stop watching me now."
 
-Piers checked the strap kit twice before hanging it on the rack hook.
+"No," Lysette said.
 
-Clara saw him. "If you touch it again, I'm taking it."
+The answer came so quickly that it caught him off guard. She turned back to the yard. "I watch students who make trouble. I also watch students who walk into trouble and come back with quiet answers."
 
-Piers stepped back from the rack hook with both hands up. "I'm just making sure."
+Eden kept his face still. "I gave plain answers."
 
-"It is on the hook," Clara said.
+"Yes," she said. "You did."
 
-"The right hook," Rowan added.
+The wind moved a loose strand of hair across her cheek. She tucked it back behind her ear and rested her hands on the railing.
 
-"That matters now," Felix said.
+"Captain the instructor logged your squad's work as routine," she said. "That is good for everyone. It means the school can breathe again."
 
-They all looked at the rack for a second. It was funny, in a tired way. A week ago nobody had cared which hook held which strap. Now the rack looked like a place where things could go wrong.
+"And you-" Eden asked.
 
-Eden rested the practice lance against his shoulder and looked down the line of hooks. Everything was where it belonged, and the tags matched. The straps hung straight.
+Lysette's eyes stayed on the yard. "I'll breathe when people stop dying near my school." The honesty in it surprised him.
 
-Simple. Good. He set the practice lance into its place and felt the small click as the butt settled on the stone.
+He looked down at the students crossing the stone paths. They were safe right now. They were laughing, complaining, late, hungry, alive. That was the point of all the quiet work. That was the point of keeping secrets.
 
-"See?" and Piers said. "Back to normal."
+If Lysette knew what he had killed in the dark, her watch would change. The whole school would change. So he said nothing.
 
-"Don't say that too loud," Felix said.
+"I'll try to make first bell," he said.
 
-"Why?"
+Lysette gave him a side look. "Try harder."
 
-"Because the world hears you," Felix said.
+"Yes, Supervisor."
 
-Rowan threw a cloth at him. Felix let it hit his face and did not even bother to dodge.
+She picked up her folder. "Go to class, Eden."
 
-Then Rowan snorted. "We are all broken."
+The stairs down from the rooftop were crowded with students changing classes. Someone bumped his shoulder. Someone else complained about the rain from yesterday. Normal sounds. Normal problems.
 
-"Speak for yourself," Clara said.
+Eden let them pass around him.
 
-Eden hung the practice lance in its place and made sure the strap sat flat. The rack looked ordinary again, and wood, tags, hooks, metal rings. No missing piece. No wrong strap hanging where it should not be.
+On the way, he saw Captain the instructor speaking with a campus officer near the admin hall. The instructor's face was calm, his hands behind his back. The officer nodded, wrote something down, and left. No alarm. No hidden panic. Just the last pieces of a closed case being filed where they belonged.
 
-It felt good. He had not known a rack could feel good. But after enough wrong things in a row, even a plain rack could feel like proof that the day was holding together.
+The classroom was warm and crowded. Eden took his seat by the window and listened to the instructor talk about route planning and mana control. He wrote notes when he needed to. He answered once when called. His arm still ached where the workshed fight had torn his field gear, but the pain was small and easy to hide.
 
-Eden stepped back and let the others file out. For once, there was nothing to solve. No missing strap, and no swapped tag. No tracks in the dirt.
+When class ended, he walked with Felix to the dining hall. Felix bumped his shoulder. "You look like you fought a whole war."
 
-Just a rack hook holding the right thing. Lysette passed the open hall door with her clipboard under her arm. She looked in, counted heads, and kept walking.
+"Paperwork," Eden said.
 
-No one got called out. That also felt good. She had not said much after the case closed. Just the work, the rule, and the next thing to do. Eden liked that about her. She did not make a speech when the job was done.
+Felix laughed. "The deadliest enemy."
 
-Felix watched her pass too.
+They ate, and they talked. Felix complained about a drill instructor. Eden listened and let the normal noise fill the space around him.
 
-"Think she slept?" he asked.
+"You're quiet," Felix said.
 
-"No," Clara said.
+"I'm always quiet."
 
-"Fair," Felix said.
+"Yeah, but this is your extra quiet."
 
-At midday they sat on the yard steps with bread and dried fruit. The sun was warm on the stone. Students crossed the yard in loose groups, laughing, complaining, trading bites of food.
+Eden took a bite of bread and shrugged. "Long week."
 
-Rowan lay back on the steps like he had survived a war.
+Felix accepted that answer because he was Felix. He pushed a piece of fruit onto Eden's tray and kept talking.
 
-"It was one strap kit," Clara said.
+The simple kindness made the room feel steadier. After lunch, Eden passed Lysette in the corridor outside the lecture halls. She was speaking with two committee clerks, a stack of folders balanced in one arm. Her posture was the same as always, straight and controlled.
 
-"It was a week," Rowan said.
+She still looked up when he passed. Their eyes met for half a second.
 
-Piers tore his bread in half. "I still don't trust hooks."
+She did not stop him. She did not speak. She just marked his presence the way she marked everything else, then returned to her work.
 
-Felix leaned back on his elbows. "Trust is expensive." Eden ate quietly and watched the yard. The storage shed stood across the grass. Its door was shut. The lock hung where it should hang.
+Eden kept walking.
 
-No panic, and no wrong tag. No one running, and just a school yard. Felix followed his look.
+It was almost funny. The case was closed, the arrest made, the records filed. Lysette had no reason to chase him now except the habit she had chosen.
 
-"The strap mess is really over?" Felix asked.
+He suspected the habit would last.
 
-"For now," Eden said.
+In the last class of the day, rain clouds gathered again over the outer road. The instructor closed the window and went on with the lesson. Eden copied the route symbols, listened to the talk about mana use and field movement, and kept his answers short when called.
 
-Felix had not told anyone. Eden still did not know what to do with that. Then Felix said, "You're still weird." Eden took another bite of bread. "Eat."
+When the final bell rang, students poured into the hallways in a loud wave. Eden waited until the crowd thinned.
 
-Felix grinned. "That's not a no." He tossed a dried plum at Eden. Eden caught it without looking.
+He stepped out last, took the quiet stairwell, and looked once toward the east hall rooftop. He could not see Lysette from here, but he knew she would be somewhere in the school, doing her rounds, keeping her lists.
 
-Felix pointed at him, and "See. Weird."
+The thought was annoying. It was also, in a strange way, reassuring.
 
-"Lucky," Eden said.
+The academy had its watchers, the walls had guards, and the records had names. Eden had his own work, and his own secrets.
 
-"Sure," Felix said, but he was smiling now.
+He touched the vault cards in his pocket one last time, felt their flat edges, and went out into the normal evening. Later, when the halls emptied and the afternoon light slanted through the windows, Eden checked his pocket.
 
-Rowan sat up. "What are you two talking about?"
+He paused by a window and looked out toward the outer road beyond the wall. From here he could not see the depot or the river workshed. He could only see trees, stone, and the line where the school grounds ended.
 
-"Food," Felix said.
+That line mattered. Inside it, he was a rank eighty-eight student with late attendance and average drills. Inside it, people argued about schedules, key logs, and patrol routes.
 
-Rowan accepted that at once. Clara looked at Eden, then at Felix, then back to her bread. Maybe she noticed something, and maybe she didn't. She let it pass.
+Outside it, Veil had come twice in one week.
 
-Eden was glad. He did not want more questions. The strap kit case was over. The squad was back to normal. That was enough trouble solved for one week.
+He flexed his hand once, feeling the faint soreness left from holding aura too hard. Mana fatigue faded faster than bruises, but he remembered the cost. Next time he would need to be cleaner. Faster. Quieter.
 
-If Felix kept quiet, Eden could keep being ordinary. Ordinary was a lot of work. But it was better than the other thing. When the bell rang, they stood and brushed crumbs from their clothes.
+There would be a next time, and he did not know when. He only knew the pattern.
 
-"Class," Clara said.
+The thought did not make him panic. It made him tired in a different way.
 
-Rowan groaned. Piers stuffed the rest of his bread into his mouth. They crossed the yard together. Near the storage shed, a staff worker carried a box inside and shut the door behind him. The lock clicked, and a small sound. An ordinary one.
+He checked the cards again by touch: armor plate, training lance, and lamp. The names and pictures were ordinary.
 
-Eden looked at it anyway. Felix noticed.
+It was all school gear, plain names and plain pictures. The black lance and black armor were somewhere else, far away in the heaven vault dimension, waiting behind a seal word only he would speak.
 
-"Relax," Felix said quietly. "It's just a shed."
+Eden closed his hand around the cards and headed toward his next class.
 
-"I know," Eden said.
-
-And he did know, and the case was closed. The strap kit was back, and joris had cleaned his mess. 
-Still, once you saw how fast ordinary could crack, you did not forget it.
-
-That was not fear, and just a habit now. Look, and check. Keep moving. It was the same thing on a rack and in a fight, only with different stakes and different mistakes to pay for.
-
-Lysette came down the steps from the hall and passed them.
-
-She stopped for half a step.
-
-"Rack check was clean," she said.
-
-Piers beamed. "Because I am responsible."
-
-"Because Clara checked," Lysette said.
-
-Clara nodded once, and lysette looked at Eden. He expected a question. She only said, "Good work this week." Then she walked on. Rowan leaned toward Eden after she was gone. "That was almost nice."
-
-"Don't ruin it," Felix said.
-
-Eden almost smiled. The sun was warm on the stone steps behind them. The yard noise rolled on like nothing had happened. Somewhere in the hall someone dropped a practice shield and swore, and someone else laughed.
-
-Normal morning. Normal noise. Normal trouble, if it had to come at all later.
-
-He could carry that much. And if the next strange thing came, he would deal with it then, one piece at a time.
-
-Felix bumped Eden's shoulder lightly as they walked. "Normal morning."
-
-"Yes," Eden said.
-
-He meant it, and the yard was loud. The rack was full. The strap kit was back on the right hook. Squad Nine was still Squad Nine.
-
-Eden kept his pace with the others and let the noise carry him.
-
-He still had his own habits to break. Lysette was watching him now, and he knew she meant it.
-
-That was almost funny.
-
-Almost.
-
-If Lysette caught him skipping again, she would drag him down the stairs herself. She had said it once, and she did not sound like someone who forgot things like that at all, not even for a day.
-
-But not today. Today was just drills, bread, and a hook in the right place.
-
-For now, that was enough for Eden. He touched the rack hook once as he passed, just to be sure, then followed the others into the noise and light of the hall.
-
-For now, that was enough.
+The case was closed, the yard was calm, and Lysette was still watching. For now, that was enough. Eden kept the secret where it belonged and walked on with the rest of the students.

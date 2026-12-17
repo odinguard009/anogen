@@ -1,10 +1,8 @@
 # Threads
-Kind: LEDGER | Owns: story threads with chapter opened, due arc and status | Not here: single events -> summaries.md
 
-## Arc 0 rebuild status (2026-12-16)
-- Arc 0 (Ch1-10) rebuilt and locked. Active open thread: Lysette watches Eden for skipping/discipline; Eden keeps secret identity hidden. Missing-strap-kit case closed.
-- Older thread entries below may belong to legacy pre-rebuild arc line.
+## Open
+- [A] Eden keeps Thirteenth identity hidden while living as ordinary student (opened ch1; reinforced ch6/8/10). No one learns. Owner: Eden. Pressure: Lysette watches attendance; off-grounds Veil fights leave no public proof.
+- [B-light] Lysette continues watching Eden's attendance/low-profile behavior after case (opened ch2/ch10). Owner: Lysette.
 
-
-## Baseline (2026-12-14)
-No thread is open yet. The planned threads are in input/outline/arc-1.md (rows) and input/outline/series.md. They open when their chapter is written.
+## Closed
+- [B] Campus officer murder case (human crime, procedural pressure on Lysette's squad) opened ch4, solved ch9 with Rellan Voss arrest. Residual admin cleared ch10.

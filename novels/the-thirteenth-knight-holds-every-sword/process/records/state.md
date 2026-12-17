@@ -1,11 +1,22 @@
-# State now
-Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
+# State
 
-## After chapter 10 (Arc 0 rebuilt, locked)
-- Arc 0 (Ch1-10 intro arc) rebuilt and gate-promoted. Chapters 1-103 files still exist in output from prior arc line, but active canon direction is Arc 0 rebuild; Arc 1 must be re-outlined after Arc 0 lock (old arc-1 outline marked legacy/deferred).
-- Eden Wren (Year 5, lancer, rank 88, low-profile) keeps his Thirteenth Knight identity hidden. In Ch1 a stranger saves a girl-acting Veil in Tallow Row alley; Eden's secret stays hidden in Arc 0.
-- Squad Nine (assigned by Okoru; normal mixed squad): Rowan Tallis (Year 5 rank 12, spear/vanguard), Clara Belmont (Year 5 rank 48, healer), Piers Lund (support), Eden (lancer), Mira (shield carrier), Tomas (runner). Lysette Hollen = Discipline Committee supervisor (top-10 student, watches Eden so he does not skip). Felix is Eden's close friend, not fixed Squad Nine member.
-- Arc 0 case closed (Ch3-9): missing Squad Nine strap kit / swapped tags / cut strap sabotage during armor drill leads to Joris (Squad Seven) admitting he took it for inspection; Lysette assigns return/clean/equipment duty/apologies. No terror plot, no missing person, no lantern plot, no Veil inside guarded school grounds.
-- Minor injuries only: Piers scraped hand in drill (Ch5, treated by Clara); Piers bruised shoulder from sabotaged plate (Ch8, treated by Clara); no serious wound.
-- Open threads (quiet): Eden remains low-profile; Lysette keeps watching Eden's attendance; small wrong-gear case resolved but school storage/security remains ordinary concern; Arc 1 re-outline pending.
-- Vault rule update (2026-12-16): registered Vault items stored in vault dimension slot (not physical box in Elsymar); sworn Vault Keepers at neutral vault houses handle registration/transfer; two Zerphinia Vault Cards issued; oath-bound (betrayal = death, soul returns to Aiwa).
+Kind: RECORD | Owns: live snapshot of latest chapter state | Not here: chapter events -> summaries.md
+
+current_chapter: 10
+last_completed: ch 10 (Arc 0 redesign promoted; Ch1-10 gate PASS)
+current_beat: "Arc 0 complete (redesign): Ch1 alley/rooftop + Ch2-3 squad/vault routine + Ch4-5 campus officer murder investigation setup/retrace + Ch6 off-grounds Veil fight #2 + Ch7 timing pressure + Ch8 off-grounds Veil fight #3 + Ch9 human culprit arrested + Ch10 routine reset; Eden secret intact"
+next_beat: "Arc 2 planning/opening: Eden and Lysette already acquainted since Arc 1/rooftop callback; Lysette borrows Eden's mother's handkerchief (owner note). Vault-system mystery reserved for Arc 3."
+active_character: "Eden Wren (Year 5, Ladder 88, low profile; Thirteenth Knight secret). Squad Nine: Rowan (rank 12), Clara (rank 48), Piers, Eden, Mira, Tomas. Lysette top-10 supervisor."
+location: "Hallowcrest Academy / off-grounds depot & riverside path (past incidents). Time: Mon 9 Nov PR 112 morning."
+open_threads: ["Eden keeps Thirteenth identity and low profile (A, hidden)", "Aftermath watch: Lysette still watches Eden's attendance (light)"]
+recent_plant_payoff:
+  - "Ch1: off-grounds Veil fight #1 (secret) + rooftop first acquaintance/watching."
+  - "Ch3: Heaven Vault dimension + Vault Card picture/name + seal-word summon established."
+  - "Ch4-5: campus officer murder case (human crime) + patrol-log/route-kit custody pressure on Lysette's squad; off-grounds lead found."
+  - "Ch6: Veil fight #2 off-grounds (tram depot) + torn ledger scrap/boot marks (human evidence)."
+  - "Ch7: timing/access pressure; Rellan Voss emerges as lead."
+  - "Ch8: Veil fight #3 off-grounds (riverside workshed); smuggling exchange point confirmed."
+  - "Ch9: Rellan Voss arrested by campus police (human motive: stolen service-key copies/smuggling/blackmail panic)."
+  - "Ch10: routine restored; all gear returned via vault cards; Eden secret intact."
+pov_last_5: ["Eden (ch6)", "Lysette (ch7)", "Eden (ch8)", "Rowan (ch9)", "Eden (ch10)"]
+notes: "Arc 0 redesign applied (owner 2026-12-17): no stranger/man wording fixed in Ch1, POV suspense opening, vault dimension not locker, Vault Card shows picture+item name, all storage via Vault tech (no racks/lockers), missing-gear mystery removed (vault mystery reserved Arc 3), campus officer murder case (human), Eden fought Veil 3 times off-grounds only (Ch1/6/8), no public Veil knowledge, no Veil inside guarded school. Arc 2 start note: Eden/Lysette acquainted since Arc 1; Lysette borrows Eden's mother's handkerchief callback."

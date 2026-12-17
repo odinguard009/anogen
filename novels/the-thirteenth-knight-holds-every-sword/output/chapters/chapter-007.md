@@ -1,240 +1,189 @@
-# Chapter 7: One Word
+# Chapter 7: Timing Check
 
-> "A hard voice is not the same as a hard heart." - school note
+The Discipline Committee room smelled of paper, ink, and cold tea. Lysette Hollen stood at the end of the table while two committee clerks sorted patrol logs into neat stacks. Morning light came through the high window and lay across the floor in pale squares. Outside, the academy grounds were back to normal on the surface. Students crossed the yard while instructors called names and the bell rang on time. But the murder of the campus officer still sat under every conversation like a stone under water.
 
-The argument started before Lysette even reached the prep room. Eden heard it from the corridor.
+Lysette felt the weight of it in her own shoulders.
 
-"Just admit it."
+Her squad had been under watch since the first report. Service-key access, route records, missing signatures, old disagreements with the dead officer. Every detail had been turned over and turned over again. The pressure had eased a little this morning when the audit clerk found a stamped gate record that cleared two of her people from the worst window. It was not enough to wash the suspicion away. It was enough to let them breathe.
 
-"I didn't touch your stupid straps."
+A knock came at the door.
 
-"Then where are they?"
+"Enter," Lysette said.
 
-Eden stepped inside and saw Rowan standing too close to a spear student from Squad Six, another training squad,. Clara was between them with both hands raised.
+Rowan Tallis, Squad Nine's captain, stepped in with the others behind him. He looked tired, though his voice was steady when he spoke. "Supervisor Hollen. Okoru assigned us to assist with timeline checks. We brought the depot notes."
 
-Felix leaned against the wall like he was watching a play he did not enjoy.
+Mira followed with her shield strapped to her back. Clara carried a folded folder. Piers had a slate tucked under his arm. Tomas stayed near the door, ready to run messages if needed. Eden came last, quiet as usual, his academy jacket buttoned and his Ward-Plate V training card clipped inside his pocket.
 
-Piers stood behind Clara, holding a practice pad like a shield. The room felt too small. Lysette Hollen entered behind Eden with a clipboard and the missing kit list tucked under her thumb. The missing kit list was longer than it should have been for one week.
+Lysette's eyes rested on him for one beat longer than the others. Eden. Rank eighty-eight. The student who missed class often enough to make her pen stop over attendance sheets. The student who still turned up in the middle of trouble and did useful work without asking for credit.
 
-The room changed at once, the way a noisy class changed when a teacher stepped in and nobody wanted to be the next one spoken to by name.
+"Put the notes on the table," she said.
 
-"Enough," she said.
+Rowan spread the torn ledger scrap copy, the boot-mark sketch, and the depot report. "Campus police confirmed the scrap points to copied service keys and missing supplies. They think the officer found out."
 
-Not loud. Enough. It was her Tenet, a rare inner power that made her words settle where she put them. She had used it often enough over school disputes that it came easier now, stronger with use, and it asked no price from her. Eden had heard older students talk about rare powers like that taking something back, but Lysette's was not that kind.
+Lysette nodded. "That matches the audit trail. The question is who had the access and the time."
 
-Rowan stepped back. The other boy did too. Lysette looked from one face to the other. "Explain." and Rowan pointed. "Squad Six had our strap kit." and The boy's face went red. "We did not."
+She looked at the clerks. "Bring the service-key list."
 
-Clara spoke before Rowan could add fire. "A strap from Squad Six was found on our rack. That is all we know." Her voice stayed level, which helped more than shouting would have.
+One clerk placed a sheet on the table. Names filled the page: maintenance staff, two contractors, three senior students assigned to equipment delivery, and one records aide. Lysette read each name once, then again.
 
-Lysette looked at the boy. "Name."
+"Too many," Tomas muttered.
 
-"Merrin," he said.
+"Then we cut it down," Lysette said.
 
-"Did you touch Squad Nine's rack?"
+Her Tenet, a rare inner power, stirred at the edge of her thoughts, quiet and familiar. It was no spell and no learned trick. For her, it came as a clean line of order inside noise. It did not drain her mana. It did not take blood or years or pain. It only asked for attention, and attention was something she had trained all her life.
 
-"No."
+She let it settle. The room's cluttered details lined up in her mind: names, doors, shifts, signatures. When she focused, the noise fell into order and the next useful question came clear.
 
-"Did you see anyone near it?"
+"Start with access that fits the depot," she said. "Not everyone on this list could move supplies off the grounds without being seen. Cross it with patrol logs and class schedules."
 
-Merrin hesitated and eden watched his eyes. Not guilt. Fear of being blamed for something he had not done.
+Piers opened his slate. "I can sort by shift."
 
-"I saw someone," Merrin said. "Yesterday evening."
+Clara took the class schedule sheets. "I have second-year and third-year attendance copies."
 
-Rowan leaned in and asked, "Who?" Lysette lifted one finger, so Rowan froze before the next word came out. Merrin swallowed, then said, "I don't know his name. Older year. He was near the storage room carrying straps. I thought he was returning them." Lysette wrote it down as a witness note on her clipboard before the detail could slip. She tapped the witness note once to fix the time in place.
+Rowan looked to his squad. "Mira, Tomas, check the west gate logs with the police desk. Piers, Clara, stay on the lists, and eden, take the maintenance schedule." They moved without arguing.
 
-Felix stopped leaning on the wall.
+Lysette watched them work and felt some of the tightness in her chest ease. Squad Nine was not flashy. They were young, uneven, and still rough in places. But they listened. That mattered more than rank in a room like this.
 
-"That is useful," Clara said.
+One of the committee members, a third-year sitting across from her, slammed his hand on the table. "This is a waste of time. We already know it was someone from Lysette's squad. The officer argued with them twice."
 
-Lysette nodded once. The other boy from Squad Six muttered, "This is stupid." Merrin flinched and lysette turned her head. The room got quiet again.
+The words hit the room like a thrown cup. Clara flinched, Tomas stopped at the door, and Rowan's shoulders went stiff.
 
-"You are angry," Lysette said to the boy. "Do not make it someone else's problem."
+Lysette did not raise her voice. She looked at him and let the calm line of her Tenet hold. "No," she said. The single word was enough to stop the next sentence in his mouth.
 
-The boy looked down and "Yes." It was quick. Eden had seen Lysette do this before. She did not talk much. She did not need to.
+Lysette kept her gaze on him, and "We do not know that. An argument is not a killing. Access alone is not a killing. We follow the record."
 
-People expected her to shout and she just cut the noise away. Merrin looked at Lysette. "Am I in trouble?"
+The member's face reddened. "Your squad's name is all over the key logs."
 
-"No," she said.
+"And the logs also show when they signed in and out," Lysette said. Her voice stayed level. "If you want to help, read. If you want to accuse someone, bring proof."
 
-That helped and lysette looked at the squad. "No accusations in halls and no accusations in rooms. If you have facts, bring facts."
+The room went quiet. The committee member sat back, jaw tight.
 
-Rowan nodded hard. "Yes." Felix saluted with two fingers, but Lysette ignored the salute. She turned to go, then paused when another student ran in.
+Lysette turned to the table again. "Continue." The work took the rest of the morning.
 
-"Committee member Hollen," the student said. "Store room side door is open again."
+Piers read names. Clara matched them to class bells. Mira and Tomas came and went with gate copies and patrol notes. Rowan marked each person with a clean line when the times did not fit. The list shrank.
 
-Lysette closed her eyes for half a second.
+A maintenance contractor had been off-site. A records aide was in an exam. One senior student had been on the training field in front of twenty witnesses.
 
-"Again," she said.
+Lysette's own team members came up again and again. Each time, the record gave them something back: a gate stamp, a patrol sign-in, a classroom count.
 
-It was not a question. She left. After she was gone, Rowan let out a breath. "I hate this."
+Not innocence in everyone's eyes. But not guilt either.
 
-"I know," Clara said.
+By noon, only four names remained. Lysette rubbed the bridge of her nose. The pressure behind her eyes had grown dull and heavy. Calm authority did not mean calm feelings. It only meant she did not let the room shake because she was shaking.
 
-Piers sat on a box and "Can we have one normal day?" Felix looked at Eden and "No." Eden agreed. They left the prep room and walked toward the yard. The school was busy with ball prep. Students carried ribbons, stands, and folded cloth. Someone argued about flower colors near the stairs.
+She sent a clerk for water and made herself drink half a cup before speaking again. The room did not need her sharp. It needed her steady.
 
-Normal noise. But Eden kept thinking about Merrin's words. An older year and carrying straps. Near evening and not proof. A direction and clara walked beside him. "You got quiet."
+"Again," she said, and "From the top. No guessing. Read what is there."
 
-"I am always quiet," Eden said.
+Mira returned with another gate sheet and set it beside the others. "West gate confirms Voss signed out a service truck at five fifty-two. No return stamp."
 
-"More quiet."
+Piers looked up. "That fits the corridor window."
 
-Eden looked ahead. Rowan was telling Felix a story with too many hand motions. Piers was laughing. The sword girl was pretending not to listen.
+Tomas frowned. "But if he took a service truck, someone should have seen it on the main road."
 
-For a moment it looked like nothing was wrong. Eden knew better. Now he had missing gear, swapped tags, and a stranger near the storage room, all small enough to explain away and all wrong in the same way. Each piece by itself could be a mistake. Together they felt like a hand moving things on purpose.
+"Not if he used the south delivery cut," Rowan said. "It runs behind the old storage wall. Students don't use it."
 
-Different problems, maybe, and none of them felt random anymore. He did not like how often maybe was showing up in a place that was supposed to be ordinary. Ordinary was easier when it stayed ordinary, and he wanted it back.
+Lysette nodded. "And most staff avoid it before sunrise."
 
-Lysette's voice came from behind them.
+The details were small on their own. Together they made a line she could follow. That was the part of committee work people never saw. Not the sharp words in a hallway. The hours of paper, cross marks, and tired eyes.
 
-"Squad Nine."
+The same committee member shifted in his chair, quieter now. He did not apologize. Lysette did not expect him to. She only cared that he had stopped poisoning the room. She took the four names and split the work again.
 
-They turned. She held her clipboard against her side as if the next answer was already on it.
+"Piers, read their route permissions," she said. "Mira, where were the west gate officers during each window- Tomas, confirm the delivery truck signatures. Clara, check whether any of these names appear in infirmary or class excuse slips."
 
-"Storage room, and after last bell," she said. "All of you. Bring the storage key from the rack office if the clerk is there." Rowan lifted a hand. "The storage key is still with the clerk?" Lysette gave him one look and he lowered it again.
+They answered with quick nods. The room settled into the sound of paper and low voices. It was slow work, and good work usually was. Piers frowned at his slate. "Two of them had route permission. Neither had after-hours storage access."
 
-Rowan frowned. "Are we in trouble?"
+"Then they could move trucks, not open the locked cage," Mira said.
 
-"No," Lysette said.
+Tomas came back from the hall with another page. "Cart signatures for those two are clean. Morning only."
 
-Then she looked at Eden.
+Clara looked up from the excuse slips. "No infirmary visit for Voss. No class excuse either. He wasn't expected in class, but there's no outside appointment listed."
 
-"You saw the rack early," she said. "Walk with me."
+Lysette wrote that down. Little by little, the names lost their cover.
 
-It was not a request, and Eden knew better than to make it one by asking why in front of everyone else right there. Eden handed his practice lance to Felix. Felix gave him a look that said good luck and do not make it worse than it already was right now. Eden followed Lysette down the corridor and she walked fast. He matched her pace.
+A second contractor had been at the north dock with two officers. A senior student had signed out a key for ten minutes and returned it in front of staff. Another staff member's route never went near the south delivery road.
 
-For a while she said nothing. Then, without looking at him, she said, "Do not make guesses in front of the whole room."
+That left one name standing in the middle of too many open lines.
 
-"I didn't," Eden said.
+Rellan Voss, a campus contractor.
 
-"Good."
+Eden stood at the side of the table, looking down at two sheets. He had been quiet for so long that Lysette almost forgot he was there.
 
-That was it and they reached the storage hall. Lysette stopped at the side door and the lock was old. The frame was scratched. She touched the edge lightly.
+He tapped one line with his finger.
 
-"Open again," she said.
+"Captain Tallis," he said.
 
-Her voice was calm and her jaw was tight. Eden looked at the scratches. Someone had been here more than once. Lysette looked at him and "You notice things." Eden said nothing.
+Rowan looked over. "What is it-"
 
-"That can be useful," she said.
+Eden slid the maintenance schedule beside the west-gate patrol log. "This window. The service corridor check is marked complete at six forty. But the west gate patrol passed that corridor at six thirty and saw it open. No truck. No staff."
 
-She turned the handle and pushed the door open. The storage room was dim and quiet. And on the floor, just inside the door, lay a numbered gear tag. Eden looked at it.
+Piers leaned in. "That means the sign-in was written after, or written wrong."
 
-Squad Nine and lysette picked it up. Her face did not change. But the air felt sharper.
+"Or written to cover a gap," Rowan said.
 
-This time it sounded less like a schedule. It sounded like a line. Eden stood in the doorway for a moment after Lysette left. The storage room smelled like old wood and oil. Light from the hall cut across the floor.
+Lysette stepped closer.
 
-The numbered gear tag sat in Lysette's hand. Squad Nine. His squad. That made the case simple in one way. Someone was close. He stepped back into the hall. Lysette locked the side door and tested the handle.
+The name beside the corridor check was Rellan Voss, a campus contractor assigned to equipment transport. His route covered storage rooms, service doors, and riverside delivery access. He had the right keys. He had the right hours. He also had no class schedule to anchor him.
 
-It held.
+Lysette felt the Tenet line in her mind tighten, with clarity, not force.
 
-"Do not tell the others about this tag yet," she said.
+"Good catch," Rowan said to Eden.
 
-Eden looked at her. "Why?"
+Eden shook his head once, and "You had the sheets lined up. I just saw the times."
 
-"Because they will talk," Lysette said.
+It was a small deflection. Lysette noticed it anyway. He gave the credit away before anyone could hand it to him.
 
-Fair and rowan would talk. Felix would talk louder and even Piers would talk by accident. Eden nodded and lysette started walking. He followed. They passed the notice board, the stair corner, and a group of younger students carrying flowers for ball prep.
+She looked at the two sheets again. The gap was real and the times were plain. Anyone could have seen it, but Eden had seen it first.
 
-Normal school life. Lysette spoke without turning. "You were on the roof that morning." Eden kept his face still and "Maybe." She gave him a side look and not angry. Not amused either.
+"Write Voss at the top," Lysette told the clerk.
 
-"Fine," she said.
+The clerk hesitated. "Supervisor, he's not a student."
 
-That was all. She did not ask for his name again. Eden was not sure if that was respect or suspicion. Maybe both. At the hall, the rest of Squad Nine waited.
+"I can read," Lysette said. "Write him at the top."
 
-Rowan jumped up. "What happened?" Lysette looked at him and said, "A door was open. Now it is not." Rowan waited, but Lysette said nothing else. Felix leaned toward Eden when she walked away. "What happened?"
+The committee member opened his mouth, then closed it.
 
-Eden shrugged and "A door was open." Felix stared at him and "You learned that from her." Clara sighed and "Enough, and we have class." They moved with the crowd. Eden kept his hand near his pocket.
+Lysette turned back to Rowan. "Where does this route go after the service corridor-"
 
-The folded paper was still there. The gear tag was with Lysette now. Two small things and two different pockets. He hoped they stayed different. The next day came with gray clouds.
+Rowan traced the line with his finger. "Service corridor, south delivery road, then riverside maintenance path. If someone wanted to move supplies off grounds without passing the main gate, that's the way."
 
-Eden reached the yard early. Not because Lysette told him to. Because he wanted to see the racks before the crowd. The yard was quiet. A few older students were running laps. The storage door was shut.
+Mira frowned. "The riverside path is outside the wall."
 
-He walked past the rack and looked. The hooks were in place and good. He touched one tag and cold metal. Normal.
+"Outside the guarded grounds," Rowan said.
 
-"Eden."
+The words made the room feel colder.
 
-He turned. Lysette stood a few steps away with her clipboard. She looked tired.
+Lysette remembered the depot report, the torn ledger scrap, the copied keys. A staff route. A hidden exchange. A human crime with a human motive.
 
-"You are early," she said.
+"Riverside exchange," she said.
 
-"So are you," he said.
+Rowan nodded. "It fits."
 
-Her eyes narrowed a little and not angry. Just measuring.
+Lysette gathered the papers into one stack. Her movements were careful and exact. "Take this to campus police. Not as an accusation, but as a timing lead."
 
-"The side door stayed locked last night," she said.
+"Yes, Supervisor," Rowan said.
 
-Eden nodded.
+Squad Nine began to pack up, and clara tied the folder shut. Tomas took the copied sheets. Piers folded the slate under his arm. Mira adjusted her shield strap.
 
-"That is good," he said.
+Eden lingered a moment by the table.
 
-"It means the person will move somewhere else."
+Lysette met his eyes. "You were late to first bell on Tuesday."
 
-That was not good and eden looked at the racks again. Lysette was right. A blocked door did not fix a person. It only moved them.
+Eden blinked. "I was."
 
-"What do you want us to do?" he asked.
+"Don't make it a habit," she said.
 
-Lysette looked at him for a moment.
+It was not the thing she meant most. It was the thing she could say in a room full of clerks and committee members.
 
-"Watch," she said. "Do not be stupid."
+Eden nodded once. "I'll try."
 
-Eden almost said that was easy and it was not. The others arrived in pieces and rowan first, loud and hungry. Piers second, still chewing bread. Clara third, already checking her kit. Felix last, with his rifle case and a grin.
+Lysette watched Squad Nine leave. The pressure on her own squad was lighter than yesterday, but it was still there. A timing lead was still only a lead. A narrowed list did not clear her squad.
 
-"Morning," Felix said. "Any crimes?"
+Still, the record had moved.
 
-"No," Lysette said.
+She looked down at Voss's name on the top sheet and tapped the paper once.
 
-Felix looked disappointed and clara elbowed him. They started drills. The day stayed normal through the morning. That made Eden uneasy and normal was good. Normal also made people careless. At midday, a messenger student ran up to Lysette.
+Service-key access, a bad timing gap, and a riverside exchange point.
 
-Lysette read the note and her face changed by a small amount. She looked at Squad Nine.
+The case was no longer staring at the wrong people. It was finally looking in the right direction.
 
-"Field drill moved to the outer ground," she said.
-
-Rowan groaned. "Why?"
-
-"Because I said so," Lysette said.
-
-Rowan shut up and eden looked toward the storage sheds. Outer ground and near the sheds. He did not like that. Felix noticed his look.
-
-"Bad feeling?" Felix asked.
-
-Eden shook his head. He did not have a bad feeling. He had a pattern and patterns were often worse. Eden did not sleep much. He lay in his bed and listened to the dorm breathing around him.
-
-Someone snored. Someone turned over. A window rattled when the wind pushed it. He thought about the tag Lysette had picked up. Squad Nine and why leave it? A mistake. Or a message.
-
-Or just bad luck. He turned on his side. The folded paper in his coat pocket pressed against the chair beside the bed. He got up, took it, and looked at it in the dark.
-
-Still nothing. He put it back. In the morning, Felix threw a pillow at him.
-
-"Wake up," Felix said. "You look dead."
-
-"Good morning," Eden said.
-
-Felix grinned and "He lives." They went to breakfast and rowan was already talking. Clara was already tired. Piers was already eating. Eden sat down with bread and water. Normal. He let it be normal.
-
-The yard could wait. The shed could wait. For one meal, he could sit with his squad and pretend that was all there was.
-
-Felix caught up with Eden after class.
-
-"You and Lysette went somewhere," Felix said.
-
-"Storage hall."
-
-"And?"
-
-"And a door was open."
-
-Felix made a face and "You are impossible." Eden kept walking. Felix stayed beside him anyway.
-
-"Fine," Felix said and "Keep your secrets. I will keep mine."
-
-Eden glanced at him. "You have secrets?"
-
-"Yes," Felix said. "I ate Piers' bread."
-
-"That is not a secret."
-
-"It is from Piers."
-
-Eden almost smiled. The hall was crowded with students heading to dinner. Normal noise. Eden let it wash over him. Tomorrow the field drill would move near the sheds. He would go.
-
-He would watch. And if something came out of the grass again, he would move. He just hoped it would not be in front of everyone.
-
+Lysette sat down at last and rolled her shoulders once. Her squad was not fully clear yet. Even so, the path forward was visible. She could work with that. She gathered the remaining sheets, labeled them in her clean hand, and locked the copies in the committee drawer before anyone could blur the timeline again. Tomorrow would bring more questions, but now they would start from the right name.

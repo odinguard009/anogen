@@ -10,9 +10,9 @@ Title: Dead Patrol
 - Location and time: Hallowcrest admin corridor, Tue 3 Nov PR 112.
 - Map: notice board, office, patrol desk.
 - Present:
-  - Lysette because her squad is exposed, without: case has no personal stake
-  - Okoru because he assigns support, without: Squad Nine has no role
-  - campus police because murder is official, without: no lawful case frame
+  - Lysette because her squad is exposed, without: the murder case has no pressure on Lysette's squad
+  - Okoru because he assigns support, without: Squad Nine has no reason to join the case
+  - campus police because murder is official, without: the death has no official investigation frame
 - Machine: death discovered -> audit/custody issue -> Squad Nine assigned to assist.
 - Chain: officer found dead -> patrol log/route kit custody problem -> Okoru assigns Squad Nine to help Lysette.
 - Dialogue: formal, short.
@@ -20,8 +20,8 @@ Title: Dead Patrol
 - Beats: human murder; patrol-log audit; route kit custody; Squad Nine assists.
 - Teaches: procedure, chain of custody.
 - Props:
-  - patrol log because timeline matters, without: no case trail
-  - route kit record because custody matters, without: no procedural stake
+  - patrol log because timeline matters, without: the timeline cannot be checked
+  - route kit because custody matters, without: custody responsibility is unclear
 - Terms: patrol log (shift record).
 - Risk: Lysette's squad blamed.
 - Close: Squad Nine assigned.

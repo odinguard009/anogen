@@ -1,5 +1,5 @@
 # Chapter 5 logic card (Arc 0 / A0-05)
-Title: Route Retrace
+Title: Broken Route
 
 ## Scene 1 (route retrace)
 - Purpose: investigate through mundane clues.
@@ -8,11 +8,11 @@ Title: Route Retrace
 - Want: retrace officer's route.
 - Why now: assigned legwork.
 - Location and time: Hallowcrest grounds, Wed 4 Nov PR 112.
-- Map: gate log desk, lamp posts, service corridor.
+- Map: gate record desk, lamp posts, service corridor.
 - Present:
-  - Clara because she observes and supports, without: no care/detail balance
-  - Eden because he notices timing gap, without: no quiet deduction
-  - Lysette because procedure matters, without: team breaks rules
+  - Clara because she observes and supports, without: the route retrace misses small human details
+  - Eden because he notices timing gap, without: the timing gap goes unnoticed
+  - Lysette because procedure matters, without: the team mishandles procedure and evidence
 - Machine: retrace route -> find discrepancies -> report.
 - Chain: check logs -> inspect route -> find missing page/oil smudge/broken cuff button.
 - Dialogue: short interview lines.
@@ -20,8 +20,8 @@ Title: Route Retrace
 - Beats: missing log page, oil-smudge trail, broken cuff button, timing gap.
 - Teaches: observation, support roles.
 - Props:
-  - gate log because times matter, without: no timeline
-  - cuff button because it places someone, without: clue is vague
+  - cuff button because it places someone, without: the clue cannot point to a person
+  - cuff button because it places someone, without: the clue cannot point to a person
 - Terms: route retrace (walk last known path).
 - Risk: wrong conclusion.
 - Close: witness tip appears.

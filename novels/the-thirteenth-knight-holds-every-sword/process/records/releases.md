@@ -4,3 +4,4 @@ Kind: RECORD | Owns: published GitHub releases / assets for this novel | Not her
 - 2026-12-16: `opencode-arc0-ch1-10` (Arc 0, Ch1-10 cumulative, starts from Ch1) — https://github.com/odinguard009/anogen/releases/tag/opencode-arc0-ch1-10
   - assets: chapters-1-10.epub, chapters-1-10.docx
   - scope: Arc 0 rebuilt intro arc (Ch1-10), gate-promoted outputs.
+- 2026-12-17: Arc 0 redesign Ch1-10 re-gated/promoted (canon fixes: man/POV Ch1, Heaven Vault dimension + card picture/name, no racks/lockers, human campus officer murder case, 3 Veil fights off-grounds Ch1/6/8, no public Veil). Rebuilt chapters-1-10.epub/docx and updated GitHub release opencode-arc0-ch1-10 assets.

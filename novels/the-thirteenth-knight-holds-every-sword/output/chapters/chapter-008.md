@@ -1,221 +1,215 @@
-# Chapter 8: Light and Plate
+# Chapter 8: River Workshed
 
-> "Good armor does not make you brave. It gives bravery time." - field drill note
+Fog sat low over the river before dawn. The cold damp clung to Eden's sleeves as the squad moved in a low line.
 
-Squad Nine wore mixed kit for field drill. The yard behind the storage shed had been marked with chalk lines and wooden posts. It was still inside the academy grounds, close enough to hear the bell from the main hall.
+It blurred the maintenance path into a pale strip of gravel and wet grass. Beyond it, the campus wall was only a darker line in the gray. This far out, the guarded grounds were behind them. The riverside workshed stood ahead, a squat structure of wood and metal beside the slow-moving water. Its door hung crooked on one hinge. A chain lay in the mud, cut and rusted.
 
-Clara carried the healer kit. Rowan carried his spear and a shield. Eden held the practice lance and wore light practice armor over his shoulders and chest. Piers wore a heavier breastplate with strap fittings that never sat quite right on him. Mira carried the spare packs. Tomas carried the tag board.
+Campus police were already in the area, but spread thin. Two officers searched the lower road. Another waited by the bridge with a lamp. Captain Okoru had approved the early check because the timing lead pointed here, but he had told them to keep it simple: look, mark, report. Eden walked ahead of Squad Nine with a small lamp in one hand.
 
-Lysette stood near the shed with a clipboard and a hard face. She had been watching Eden all morning.
+He wore light field gear instead of full academy armor. The difference mattered in places like this. Ward-Plate V gave better protection over the chest and shoulders, but it was heavier and louder. Field gear was cloth and leather with thin plates at the ribs and arms. It moved easily. It also left more places to get hurt. Eden had chosen it before sunrise, summoned piece by piece from Vault Cards in the dorm hall. Each card had shown the item's picture and name before he spoke the seal word and took the gear in a free hand. Fast and quiet.
 
-Not openly. Not in a way anyone else would make a joke about. Just the same quiet check every time he drifted half a step out of line.
+Rowan's voice came low behind him. "Slow down."
 
-Eden kept his eyes forward. He had made it to first bell. He had made it to second. He was not giving her a reason.
+Eden slowed. Rowan moved up beside him, spear held across his body. Mira kept her shield ready. Clara and Piers stayed a few steps back, close enough to help and far enough to run if Rowan told them to. Tomas watched the path behind them, runner posture tight and alert.
 
-"Stay in line," she said. "No wandering."
+The river made a soft rushing sound under the fog. Somewhere in the workshed, metal tapped once against metal.
 
-Rowan saluted. "Yes, supervisor."
+Mira tightened her grip on the shield. "Rats-"
 
-"Listen the first time," Lysette said.
+"Maybe," Rowan said.
 
-The instructor tapped the armor rack with a stick. "Today you learn the difference between field gear and armor. Field gear is light, so you move fast and carry more. Armor is slower, but it keeps you alive when fast is not enough."
+Eden did not think it was rats.
 
-He lifted a light vest first, then a heavier chest piece.
+The air near the shed had the same wrong cold from the tram depot. It pressed against his skin under the field gear. He let his aura rise just a little, an invisible pressure field around his body. It was a habit now, not a show. The field helped him read movement and keep his balance. It also pulled at his focus. Too much, and his mind would go dull at the wrong time.
 
-"Field gear," he said. "Cloth, leather, quick buckles. You can run in it. You can climb in it. You can wear it all day."
+He kept it thin.
 
-Then he knocked the chest piece with his knuckles. The sound was dull and hard.
+"I'll check the front," Eden said.
 
-"Armor," he said. "Plate, fitted joints, weight. It costs speed. It costs stamina. It gives you time when something hits you."
+Rowan gave him a hard look, and "You check from the doorway. You don't go in alone." Eden nodded and stayed where he was.
 
-He pointed at Eden's chest plate. "Light armor, good for quick turns." Then he pointed at Piers. "Heavy plate means better cover, but worse balance if the straps are wrong."
+He reached the shed and stopped at the crooked door. The lamp light cut a weak circle through the fog. Inside were shelves, old tools, a broken crate, and a workbench pushed against the wall. The floor was damp. Dark marks crossed the boards near the back corner.
 
-Piers swallowed. "Mine feel wrong." "Then fix them," the instructor said. Clara stepped in before Piers could panic. "I checked them this morning." "Check again," Lysette said. They checked together, and Clara tested Piers's side buckle first. It held.
+Boot marks. And something else.
 
-Piers tugged the shoulder strap himself and forced a smile. "See? Fine." Eden watched the strap move and saw the problem at once. The buckle looked fine at a glance and the leather sat flat, but the stitch line near the buckle was too clean, like someone had cut and pressed it back.
+Eden crouched and lowered the lamp. The prints were not old. The edges were still sharp in the damp wood shavings. Someone had been here recently. He shifted his weight and listened.
 
-Eden crouched and said, "Do not pull that." Piers froze. "Why?"
+Water moved under the boards. The river pushed against the posts below the shed. A loose piece of metal ticked in the wind. Normal sounds. But under them was the same pressure he had felt at the depot, a cold wrongness that did not belong to weather.
 
-Eden touched the strap near the buckle. The cut was small. Fresh. The leather around it was clean where old straps should have been darkened by sweat and dirt. "Someone damaged it," he said.
+He kept his aura low. The invisible field around him helped him notice changes in air and movement, but even that small hold took effort. His focus had to stay on the shed, not on the ache behind his eyes.
 
-Rowan leaned in. "What?" Clara's face changed as she said, "Piers, take the plate off, slowly."
+"Tracks go in," he said softly.
 
-Piers tried. His fingers shook on the second buckle. The strap gave way before he got it loose.
+A drag line ran from the corner to the gap beneath the rear wall. Eden's stomach went tight.
 
-The heavy breastplate slid sideways, dragging his shoulder down. Piers stumbled toward the edge of the drill stones where the training posts were set. "Piers!" Clara shouted.
+"Captain," he said quietly.
 
-Eden moved. He dropped the practice lance, caught Piers by the arm, and braced his shoulder under the slipping plate. The weight hit hard. Eden's boots slid on gravel, but he held.
+Rowan stepped in behind him. "What do you see-"
 
-"Don't move," Eden said.
+"Boot marks. And a drag line."
 
-Piers tried to grab the plate and made it worse. "Stop pulling," Eden said. Rowan dropped his shield and came in from the other side. He grabbed the plate with both hands. "I've got it. I've got it."
+Rowan leaned closer. "Police need to see this."
 
-Clara was already there, saying, "Piers, breathe. Don't twist." The plate shifted again. For a bad second it looked like it would take all three of them down. Eden planted his feet and took the weight low.
+He turned his head to call the others forward. The workshed floor cracked.
 
-"Lift on three," Rowan said.
+Wood split under the workbench. A pale shape burst up through the boards in a spray of splinters and gray dust.
 
-"One," Clara said.
+"Back!" Rowan shouted.
 
-"Two."
+The Veil climbed into the shed. It was wider than the one at the depot, with a hunched back and long arms that dragged across the floor. Its mask face snapped toward the lamp light. The fog and river noise swallowed the worst of the sound, but the movement was fast and ugly.
 
-"Three."
+Mira shoved Clara behind her shield. Tomas grabbed Piers by the sleeve and pulled him off the path.
 
-Together Eden and Rowan lifted the plate clear and set it down on the ground. Piers stood there with white face and one red mark across his shoulder. "I'm fine," he said. "You are not fine," Clara said. "Sit."
+Eden moved before he thought. He threw his lamp low toward the shed wall. It hit the boards and rolled, light jumping wildly across the floor. The Veil turned with it.
 
-Piers sat while the instructor came over fast, but Lysette was faster.
+"Go around!" Eden shouted to Rowan. "Get them to the road!"
 
-"Nobody touch that strap," Lysette said.
+Rowan hesitated for one hard second, and in that moment the Veil lunged.
 
-The instructor looked at the broken leather, then at the cut near the buckle.
+Eden stepped in and drove his shoulder into Rowan, pushing him out the doorway. The Veil's claws scraped the frame where Rowan had been standing.
 
-"That was cut," he said.
+"I'll draw it off!" Eden said.
 
-The yard went quiet. Students from the next line looked over. The instructor waved them back. Rowan looked around at the other squads. "Who would do that?" "No guessing," Lysette said.
+"Eden!" Rowan grabbed for him.
 
-But her voice was colder now. Clara checked Piers's shoulder and said, "Bruise. No break." Piers let out a shaky breath. "It just dropped."
+Eden was already moving. He ran around the side of the workshed, boots sliding in wet grass, and slapped his hand against the wooden wall. "Here!"
 
-"It did not just drop," Eden said.
+The Veil answered. It tore through the weak side boards and came after him, fast and low. Eden ran into the fog, away from the path, away from the squad, away from the police lamps on the road.
 
-He picked up the broken strap and turned it so Lysette could see the cut.
+The river noise grew louder. He ducked behind a stack of old pipes and reached for the Vault Card at his wrist. The card showed a black lance and its name. He spoke the seal word. The lance dropped into his free hand in an instant.
 
-"Clean edge," he said. "Recent."
+He did not summon the black armor. There was no time, and field gear would have to do.
 
-Lysette bent closer. She ran her thumb near the cut, not over it.
+The choice came with a clear cost. In full practice armor, the claws might have slid off. In field gear, he could run and turn in the mud. He took the lighter option and accepted the risk.
 
-"Knife," she said.
+The Veil rounded the pipes. Eden thrust the lance.
 
-The instructor frowned. "No one brings blades to armor drill."
+The point took the creature in the shoulder and drove it back, but not far. Claws raked across his ribs. The thin plates in his field gear caught part of the hit. The rest burned across his side.
 
-"Someone did," Lysette said. She looked at Piers. "When did you put this plate on?"
+He hissed through his teeth and pulled back. Field gear let him move. That was the trade. Practice armor would have taken the hit better, but it would have turned slower in the mud. He needed speed now more than weight.
 
-"This morning," Piers said. "In the gear room."
+The Veil came again.
 
-"Who touched it after you?"
+Eden kept his aura tight around his arms and legs. The invisible pressure field helped him plant his feet in the mud and swing the lance without losing balance. Every use cost him. Mana drained from his center in a steady pull. Focus narrowed to the next movement, then the next.
 
-Piers blinked. "I don't know. It was on the bench when I came back from water." Clara looked at Lysette. "The bench is near the shed door." Lysette did not answer. She was already thinking.
+He could not waste either. The Veil rushed low. Eden jumped left and slipped, feeling cold water soak into one boot. He caught himself with the lance butt and spun.
 
-Eden looked at the strap again. A cut that small was easy to miss. It would hold through one check, maybe two. Then weight and movement would finish it. That was not bad luck.
+The creature slammed into the pipe stack. Metal clattered.
 
-That was timing. Lysette took it, eyes narrow. "Like the missing strap kit," Rowan said.
+The sound was bad, and too loud. Eden heard voices through the fog.
 
-"Like someone who knows straps," Clara said. Lysette looked toward the storage shed. "Class continues," she told the instructor. "I need two minutes."
+"Over there!"
+"Check the shed!"
 
-The instructor grunted. "You heard her. Back to drill, light gear only." Squad Nine stayed close around the rack.
+Rowan and the police were close.
 
-Eden picked up his practice lance again. His shoulder ached where the plate had hit, but it was nothing. He rolled it once and kept his face calm.
+The Veil turned toward the voices.
 
-The drill went on in a smaller shape. No heavy plates now. Just light gear, movement, and distance. The instructor made them switch between fast footwork and slow guarded steps.
+Eden stepped in and struck its back hard with the lance shaft. "Stay on me."
 
-"Field gear," he called. "Move."
+The Veil whipped around. Its claws caught his forearm and pain flashed white. Eden's grip almost opened.
 
-Eden moved with the lance, light on his feet. The practice armor on his shoulders barely slowed him. He could turn, step back, and set the point again without fighting his own kit.
+He tore his arm free and swung the lance in a tight arc. The blade cut across the Veil's chest and forced it back a step. Eden followed, boots sliding, and jabbed the point into its shoulder to keep it from turning toward the path.
 
-Rowan moved beside him with the shield up. The shield was heavy, but the straps were good and Rowan knew how to carry weight. "Armor line," the instructor called.
+The Veil caught the shaft with both hands. For a moment they strained against each other in the mud. Eden felt the mana drain deepen as he held aura around his arms. He let the aura spike, just enough, and shoved the lance upward.
 
-The other line stepped in wearing chest plates. Their turns were heavier. Their steps were louder. They had cover, but every mistake cost more balance.
+The Veil lost its grip. Eden drove his knee into its stomach and slammed the shaft across its mask.
 
-One cadet turned too wide and had to catch himself with a hand. "See that?" the instructor said. "Plate saves you from a hit. It does not save you from bad feet."
+He forced his aura up for one breath. The pressure field held his hand closed around the lance.
 
-He pointed at Eden. "Light armor, faster." Then he pointed at the heavier line. "Full plate is safer in front, but slower to recover."
+The mask held. The Veil answered with a claw across his shoulder. Eden felt the blow glance off the thin plate and tear cloth. He stepped in close before it could swing again and struck the same spot with the lance butt.
 
-Eden saw it clearly now. Light gear gave speed, armor gave protection, and bad straps took both away and left you with only weight.
+The Veil reeled back.
 
-Lysette crouched by the shed path while the drill moved. There were marks in the gravel. Not much. A dragged line. A small scuff by the corner post. She followed them to the side of the shed and stopped.
+Eden pressed it. He thrust once at the throat, then at the arm that reached for him. He kicked mud into the Veil's legs and drove the next thrust in hard. The last thrust pinned the arm to a post for a heartbeat. The Veil ripped free, spraying gray dust, but the pause was enough.
 
-Behind a stack of old target boards was a cloth bundle. Rowan saw it first and said, "Hey." Lysette held up a hand. "Don't touch."
+He used that breath to drive the blade through the Veil's neck. The creature twisted, wild and strong. It dragged him two steps toward the river. Eden's boots cut trenches in the mud. His vision blurred at the edges as mana drain bit deeper.
 
-She pulled the bundle out with two fingers. Inside was a spare strap and a tag hook with twine. Not Squad Nine's missing kit, but close.
+Not yet. He planted his heel, lowered his body, and ripped the lance free.
 
-Clara looked at the tag. "Same type." Piers swallowed and said, "Someone hid that there."
 
-Lysette's jaw tightened. Eden looked at the cut strap in her other hand, then at the hidden bundle.
+He dropped his weight low and hooked the lance shaft behind the Veil's arm. The move stopped its pull for a moment. Eden shoved his shoulder into its chest and pushed it away from the river path.
 
-The same kind of work, the same kind of place, the same kind of care. Someone had been near the shed, touched the straps, and thought no one would notice a small cut.
+The Veil hit the wet boards and came up fast. It slashed across his thigh. The cut scraped over leather and bit skin. Eden stepped back, sucked air through his teeth, and kept the lance between them.
 
-Mira hugged the spare pack to her chest. "That's creepy." Tomas shook his head and said, "That's stupid. Piers could've fallen on the post."
+He waited for the next rush.
 
-"Enough," Lysette said.
+When it came, he sidestepped and drove the point into its side. The Veil swung blind. Eden ducked under the claw, planted his foot in the mud, and ripped the lance free.
 
-Her eyes stayed on the bundle. She opened the cloth a little more.
+The Veil staggered. Eden reversed the weapon and stabbed down through the mask.
 
-The spare strap inside had the same kind of buckle as the damaged one. The tag hook was plain metal, no name stamped deep, but the twine was school issue.
+The mask cracked.
 
-Rowan leaned in. "That's from storage."
+Gray dust burst out in a thick cloud, mixing with fog. The body came apart in pieces, then in powder, then in nothing that would last. The gray dust fell onto the wet boards and into the river mud. Rain-soft river water and moving fog began to pull it apart at once.
 
-"Maybe," Lysette said.
+Eden stood over the empty space, chest heaving. The lance tip shook in his hands as he let the aura drop.
 
-Clara shook her head. "No maybe. We saw the same twine yesterday." Lysette gave her a look that meant useful, but stop there. Clara stopped.
+The tiredness came hard. His side hurt. His forearm bled under torn field gear. His head felt light from holding focus too long. The cold from the river water climbed into his boot and up his leg.
 
-Eden said nothing. The pieces were lining up: missing strap kit, wrong strap in the wrong place, cut strap on Piers's plate, and a hidden bundle behind the shed.
+He listened.
 
-It was the same hand. It had to be.
+Boots pounded somewhere behind the workshed. A police whistle blew once, then stopped. Rowan's voice called his name.
 
-"Put Piers on the bench," Lysette told Clara. "Rowan, with me. Eden, stay with the squad."
+Eden pulled the Vault Card from his wrist and spoke the seal word. The black lance vanished in an instant, returned to the Heaven Vault dimension.
 
-Rowan looked disappointed. "I can come." "You are coming," Lysette said, "and that was not praise." Rowan shut his mouth.
+He pressed his bleeding arm against his ribs and walked back around the shed.
 
-Eden stayed back with Clara, Mira, and Tomas while the others reset the drill. Piers sat on the bench holding a cold cloth to his shoulder.
+Rowan met him first, spear up, eyes wide with anger and fear. "Where did it go-"
 
-"Thanks," Piers said quietly.
+Eden kept his voice flat. "It ran into the fog, and I lost it."
 
-Eden nodded. He watched Lysette and Rowan carry the bundle toward the office. The armor drill went on around him. Students lifted shields, turned in heavy plates, and learned how slow a bad strap could make them.
+Mira arrived with Clara behind her, and clara looked Eden over at once. "You're hurt."
 
-Piers sat on the bench with Clara beside him. The bruise on his shoulder was already darkening. "I'm sorry," Piers said.
+"Scratches," Eden said. "From the broken boards."
 
-"For what?" Clara asked.
+It was close enough.
 
-"The strap. I should've checked better."
+A campus officer came up the path, lamp raised. "What happened-"
 
-Clara shook her head. "You checked, but someone else cut it." Eden looked at the practice lance in his hand, then at the place where the plate had fallen, and thought about how fast the weight had shifted. Field gear let you move.
+"The floor gave way," Rowan said, and he pointed to the broken boards. "Something moved under the shed. We got clear."
 
-Armor gave you time. A bad strap took both away.
+The officer cursed and looked at the damage. In the fog, with river noise and old machine parts around them, the broken wall and split floor looked like storm wear and bad wood.
 
-He had moved fast enough this time. That was all. Lysette came back without the bundle. "Office has it," she said. "Drill is over for Squad Nine."
+No one said Veil.
 
-Rowan looked annoyed. "We didn't even finish."
+No one saw gray dust.
 
-"We finished enough," Lysette said.
+Clara wrapped Eden's arm with quick hands. Her healing magic was small and practical, just enough to close the worst of the cut and slow the bleeding. "You should not run off alone," she muttered.
 
-The instructor started to protest, then saw her face and thought better of it. Lysette turned to Squad Nine.
+Eden nodded. "Sorry."
 
-"Piers goes to the infirmary bench," she said. "Clara, go with him. Rowan, carry the plate to storage. Mira, Tomas, return the packs."
+Rowan looked past him toward the foggy river path. He did not look satisfied. But he looked at the shed, the tracks, and the shaken group, and chose the next job.
 
-"And me?" Eden asked.
+"Search the floor," he said. "Carefully."
 
-Lysette looked at him.
+Tomas pointed his lamp through the broken boards. "There's something under there."
 
-"You put your lance away," she said. "Then you stay where I can see you."
+Piers reached in and pulled out a canvas bundle wrapped in oilcloth. Inside were copied key tags, a metal stamp, and a small notebook with supply numbers.
 
-Eden nodded once. Of course. Rowan muttered, "She's in a mood."
+The same kind of numbers from the depot ledger scrap.
 
-"She's doing her job," Clara said.
+Mira exhaled. "This is the exchange point."
 
-Lysette heard that. She did not smile, but her eyes moved to Clara for half a second. Then she looked back at Eden.
+Rowan's face hardened. "Then Voss was here."
 
-"Move," she said.
+Eden stood back while they showed the police. He kept his breathing slow and his face blank.
 
-Eden moved. Her eyes went to him for one more moment as he passed. Not suspicion. Not praise.
+"Clear," he said when Rowan looked at him.
 
-Just the look of someone counting things. Eden kept his face plain. Back at the rack, Rowan slammed the practice shield into place harder than he needed to. "Someone in this school is a real rat," he said.
+It was the only report he could give.
 
-Mira looked around. "Say it quieter." Tomas rubbed his neck and said, "If they cut one strap, they could cut more." "That is why we check gear," Clara said.
+The fog thinned as dawn came up over the river. The workshed sat broken and ordinary in the gray light. The police took the bundle. Squad Nine stepped away from the water.
 
-"And that is why we do not touch evidence," Lysette said.
+Rowan walked beside Eden for a few steps. "Next time you run into fog, I'm tying a rope to you."
 
-Rowan held both hands up. "I touched nothing."
+Eden gave a tired breath that was almost a laugh. "Fair."
 
-"For once," Eden said.
+Mira checked the path ahead. Clara kept one hand near Eden's shoulder in case he swayed. Tomas and Piers carried the lamp and the marked map between them.
 
-"You saw that too, right? The cut?" Rowan asked. Eden said, "I saw it."
+It looked like a normal squad coming back from a bad morning.
 
-Lysette closed her clipboard.
+Eden looked once at the mud where the Veil had fallen.
 
-"We have a damaged strap, a hidden bundle, and a witness line from Piers," she said. "That is enough to take to the office."
+The river had already washed the last gray traces away.
 
-Piers winced as Clara tightened the cold cloth. "Will they find who did it?" he asked. Lysette's answer was simple. "If they keep making mistakes, yes."
-
-The yard bell rang. Students began to break into groups, laughing, complaining, shaking dirt from pads and plates. The normal noise came back.
-
-Eden picked up the practice lance and set it on the rack. The case was not over. But now it had a shape.
-
-Someone close to the drill had wanted a small failure. And they had almost got one.
+Eden flexed his fingers once inside the wrapped bandage. The ache was there, but it was manageable. He had spent mana, taken hits, and kept the fight off the group. That was the job. No one needed to know how close it had come, and no one needed to see the black lance to believe the morning had been dangerous. He kept his breathing even and matched the squad's pace back toward the road.

@@ -1,259 +1,233 @@
-# Chapter 5: Bad Drill
+# Chapter 5: Broken Route
 
-> "A skill is only useful when it comes out on time." - training hall wall
+The morning was cold enough to make Clara pull her sleeves down over her wrists. The squad gathered at the south office gate with Lysette and constable Meret, their breath turning white in the air. The campus looked normal from here. Students crossed the paths with books under their arms. A grounds service truck rolled by. The mana lamps along the walkway had dimmed for daylight, leaving only faint glass and iron posts.
 
-The next drill day was worse. Eden knew it before anyone said a word because Rowan was smiling too much. That usually meant trouble. Squad Nine gathered in the training yard with borrowed gear and bad sleep. The missing strap kit was still missing. The swapped strap from Squad Seven had been handed over, but it had not fixed anything.
+It was hard to believe a man had died on the same grounds.
 
-Lysette had told them to stay normal. Rowan had heard that as a challenge.
+Clara held her staff case in one hand her slate in the other. The slate was for notes. It was not for healing, yet holding it gave her hands something to do.
 
-"Normal practice," Rowan said, lifting his spear. "Fast, clean, good."
+Lysette checked the clock above the office door. "Eight sharp. We stay together unless I split you. We speak to staff and students with respect. We do not crowd anyone. Piers, if you write a time, read it back."
 
-Felix rubbed his face. "Pick one." Clara set her healer kit on the bench and opened it. Bandages, and small salve jar. Clean cloth. She checked each item with the same calm care she used on people.
+Piers nodded, already opening his notebook, and "Read it back. Yes."
 
-Piers rolled his shoulders. "As long as no one hits me in the face."
+Rowan bounced once on his heels. "Do we know where we're starting?"
 
-"No promises," the sword girl said.
+"Gate log," Lysette said, and "Then lamp posts, then service corridors. We follow Bramwell's last known route."
 
-The shield carrier thumped his shield once. "I can block."
+Meret lifted a folder. "Campus police has the original signed times. You get copies. Do not mark the originals."
 
-"Please do," Piers said.
+Mira took position at the back of the group without being told. Tomas tightened his runner bag strap. Eden stood beside Tomas, quiet as usual, his eyes on the path ahead. Clara watched him for a second. Eden always looked as if he was trying to take up less space than he needed. Yesterday, in the office, he had asked about limits before asking about anything else. That had been sensible.
 
-Eden took his place with the practice lance. The instructor gave them a simple drill. Move, strike, recover, and support where needed. No hero moves.
+Lysette led them to the east gatehouse. The gatehouse was a narrow room with a desk, a wall clock, and a board of key tags hanging by the door. The morning gate officer, a tired woman named Sera, looked up when they came in. Her eyes went to Meret first, then to Lysette.
 
-It should have been easy. For the first round, it was. Rowan went in with the spear and hit the target clean. The shield carrier stepped up and took the return swing. The sword girl moved in from the side and tapped the target with control.
+"I already gave my statement," Sera said.
 
-Clara watched their feet and hands.
+"This is route retrace, not a second interrogation," Lysette said. "We need to confirm times."
 
-"Too fast, Rowan," she said.
+Sera's shoulders dropped a little. "Fine."
 
-Rowan was already going again. He pushed harder on the second pass. The spear hit, but his foot slid on a patch of loose sand.
+Meret placed the copy log on the desk. Clara stood close enough to see, but not so close that she blocked the light. The page showed neat columns: gate, officer, time out, time in, signature. Bramwell's name appeared twice.
 
-The shield carrier shifted to cover him. The sword girl came in at the same time with her practice blade, too fast to pull back cleanly.
+"Six forty out," Piers read, and "Seven twenty in. Seven thirty-five out."
 
-There was a tangle of wood and bad timing in the narrow space. Piers yelped and fell back on his hands. Everyone stopped.
+He looked up. "No second return."
 
-"Idiot," the sword girl said, but she looked worried.
+Sera tapped the page with one finger. "He came by at six forty for the route kit check. I remember because he asked if the north lamp report had come in. Then he signed out again at seven thirty-five after tea break."
 
-Clara was already moving. She knelt beside Piers and took his wrist. "Where?"
+Clara listened to the way she said it. Not rehearsed. Just tired.
 
-"My hand," Piers said. "And my pride."
+Lysette asked, "Did he seem upset?"
 
-"Your pride is fine," Clara said.
+"No," Sera said. "Cold. He wanted to finish and go off shift."
 
-Eden lowered his lance. The scrape from the practice blade on Piers' palm was not deep. Just skin and dirt. Still, it could ruin a drill day if it got worse.
+Rowan leaned on the desk, then remembered himself and stood straight. "Did anyone come in with him? Walk behind him?"
 
-Clara cleaned it with water and wrapped it. Her hands were quick and gentle.
+Sera frowned. "Students were still moving around after evening classes. I don't remember one face. He was alone at the desk."
 
-"Hold still," she said.
+Clara wrote *alone at desk* on her slate.
 
-"I am holding still."
+Meret turned the page in the folder. "The north lamp post check should have been logged at seven ten."
 
-"You are talking."
+Sera shook her head. "I never got that slip."
 
-Piers shut his mouth, and Felix watched from the side. "See? Skills." Clara tied the bandage,  "Basic skill. Anyone can learn it."
+Lysette's expression stayed steady, but Clara saw the small change in her posture. A missing slip was not just a missing slip anymore.
 
-"Not me," Felix said.
+"May we see the gate record book itself?" Lysette asked.
 
-"That is because you do not listen," Clara said.
+Sera slid the heavy book over. Lysette did not touch the original page. She looked. Clara looked too. The log page for the evening route was there. The next page should have been the lamp-check receipt.
 
-Rowan rubbed the back of his neck. "My fault."
+The receipt page was gone, and not torn out in a mess. Cut clean, close to the binding.
 
-"Yes," Clara and Felix said together.
+Clara felt a chill that had nothing to do with the weather.
 
-Rowan looked at Eden for help, and eden looked back. "It was your fault." Rowan groaned. The instructor came over, checked Piers' hand, and told them to reset. After the drill, Squad Nine sat on the bench in a tired row.
+Piers whispered, "That wasn't like that in the copy."
 
-Piers flexed his wrapped hand. "I lived."
+"Because the copy was made before this page went missing," Lysette said. Her voice was calm, but it had an edge. "Constable Meret."
 
-"Congratulations," Felix said.
+Meret was already writing, and "Missing receipt page. Clean cut. Observed at east gatehouse, eight eleven."
 
-Clara packed the kit. "You need to watch your footing."
+Lysette looked at Sera. "Who had access to this book after last night?"
 
-"I was watching," Piers said.
+"Gate officers," Sera said. "And anyone who leaned over this desk when I was busy."
 
-"You were watching the sky."
+That was too many people, and clara wrote it down anyway. Facts were better than fear.
 
-"It was a nice sky."
+They left the gatehouse and followed the route toward the lamp posts. The path curved behind the lecture halls and down a service lane lined with iron lamps. In daylight the lamps looked harmless, just dark metal posts with glass heads. At night they would have cast white mana light over the stone.
 
-Eden leaned his lance against the bench. The mistake had been small. But it had happened because the setup was bad. The borrowed gear did not fit right. The spacing was off. Everyone was trying to work around a missing piece.
+Tomas walked ahead to check corners. Mira kept students from drifting too close when they noticed the police. Rowan and Clara took the left side of the lane. Lysette, Eden, and Piers took the right.
 
-Small problems did that. They spread.
+"The lamp-check slip should have been hung here," Meret said, stopping at the third post.
 
-Felix lowered his voice. "Who set up the rack this morning?"
+A small hook hung from the post. Empty.
 
-Piers frowned. "I did, with the clerk."
+Clara touched the iron pole lightly, and cold. The seal looked clean smell. Just an empty hook.
 
-"Was anyone else there?"
+She looked down. There was a dark smear on the stone near the base of the post.
 
-Piers thought for a moment. "Two boys from Squad Five, another training squad, came by. A fencer from Squad Three, another training squad, checked the hook row. Maybe."
+"Constable," she said.
 
-"That is everyone," the Squad Five fencer said from the bench.
+Meret crouched. "Don't touch."
 
-Piers winced. "Sorry."
+"I wasn't going to."
 
-Clara looked at Eden. "You were there early?"
+Clara lowered herself to one knee anyway, close enough to see. The smear was brown-black, thin at one end and thicker at the other. It ran toward the service corridor.
 
-Eden nodded. He had come to the yard before most of the squad. He liked the quiet before noise.
+"Oil?" Rowan asked.
 
-"I saw the rack," he said. "The strap hooks were already wrong."
+Meret rubbed the air above it, not the mark itself, and sniffed. "Machine oil, and could be from a grounds service truck. Could be from maintenance."
 
-Felix sat up. "Already wrong?"
+"Could be from a person," Eden said.
 
-"Yes."
+Everyone looked at him. He kept his eyes on the smear. "A service truck would leave more than one line. This goes one way."
 
-That changed the shape of it. If the hooks were wrong before Piers arrived, then it was not Piers. Rowan frowned,  "So someone came before us." Clara nodded slowly. "Early." The sword girl looked toward the school building. "Storage opens before first bell." Piers nodded toward the schedule board by the rack. "And the schedule board says who gets the early slot."
+Clara looked again, and he was right. There were no wheel marks. No scattered drops. Just one dragged smear, as if something oily had brushed the stone and kept moving.
 
-Felix made a face, and "Of course it does." Eden watched the yard. Students were laughing, drinking water, putting gear away. Normal morning. Someone had still come early enough to move gear and leave before the first drill.
+Lysette nodded, and "Good. Log it."
 
-Not a ghost and not bad luck either. A person with access, enough time, and no reason to rush while everyone else was still waking up.
+Piers wrote with quick scratching sounds. "Oil smear trail, third lamp post, toward service corridor."
 
-Lysette passed the edge of the yard with her clipboard. Rowan raised a hand. Clara pulled it down.
+They followed the trail. It led them past the back of the equipment hall and into a narrow service corridor between two storage buildings. The corridor smelled of damp stone and metal. A delivery service truck had been left near the wall, one wheel chocked with a brick.
 
-"Do not wave at her like that," Clara said.
+Clara stopped. "There's something under the service truck," she said.
 
-"Why?"
+Mira knelt and looked first, and "Small. Metal."
 
-"Because you look guilty."
+Meret pulled a cloth from his pocket and used it to lift the object. A brass cuff button. It was scuffed, the edge bent inward as if it had been pulled hard. The school crest was stamped on the face.
 
-"I am not guilty."
+Piers leaned forward. "Is that Bramwell's?"
 
-"You look guilty," Felix said.
+Meret turned it in the cloth, and "Could be any officer's. Or any uniform with brass buttons."
 
-Lysette saw them anyway and came over.
+Lysette looked at Clara. "Clara?"
 
-"What now?" she asked.
+Clara took in the details, and the bend. The scuff, and the dark oil along one side. "It's recent," she said. "The scratch is bright under the dirt. And there's oil on it, like the smear."
 
-Clara answered, and "Small accident, and piers scraped his hand. But we noticed something." Lysette looked at the bandage, then at Clara. "What?"
+"Recent is not proof," Lysette said.
 
-"The rack hooks were wrong before Piers set up," Clara said.
+"I know," Clara said. "But it's a real detail."
 
-Lysette's eyes sharpened a little.
+Lysette's mouth softened by a fraction, and "Yes. It is."
 
-"Are you sure?" she asked.
+Clara felt warmth rise in her cheeks. Lysette's praise was small and sharp, but it was real.
 
-Eden nodded. "I saw them." Lysette held his gaze for one second. Then she wrote on her clipboard.
+They marked the place and moved on. By midmorning they had three mundane things that did not fit: a missing log page, an oil smear trail, and a broken cuff button. No strange magic marks. No broken vault seals. No sign of a Heaven Vault card being forced or misused. Clara was glad for that. Vault problems would have meant a different kind of fear. This was human. Human mess was still bad, but at least it left marks people could understand.
 
-"Do not guess," she said, and "Do not accuse. Keep your eyes open."
+Near the laundry yard, they found their first useful witness. A kitchen porter named Hal was stacking crates behind the service door. He wiped his hands on his apron when he saw Meret and the line of cadets.
 
-She left, and rowan let out a breath. "She said keep your eyes open. That means we are detectives."
+"I heard you were asking about officer Bramwell," he said.
 
-"It means keep your eyes open," Clara said.
+Lysette nodded, and "We are confirming route times. Did you see him?"
 
-Felix grinned, and "Detectives." Eden picked up his lance. He did not want to be a detective. He wanted the missing kit to show up so everyone could stop thinking about it.
+Hal scratched his neck. "Maybe. I saw an officer near the service corridor last night. I thought it was him. Dark coat, brass buttons, lamp in hand."
 
-But as they walked back to the rack, he looked at the hooks again. Wrong before dawn. Someone had been here early. And in a school full of students, early meant one thing.
+Rowan stepped in gently, his usual grin gone. "What time?"
 
-The person wanted to be unseen. They stayed in the yard after the instructor left. Piers sat on the bench and tested his wrapped hand. Clara watched him do it and made a face every time he moved too fast.
+"Half past seven? Maybe a bit later. I was carrying flour sacks."
 
-"I said slowly," she said.
+Clara watched Hal's hands while he spoke. He kept rubbing his thumb over a finger, the way people did when they were trying to be helpful and were afraid of being wrong.
 
-"This is slowly," Piers said.
+"Did he speak to you?" Clara asked.
 
-"That is not slowly."
+Hal shook his head, and "No. He walked fast. Looked like he didn't want to be seen."
 
-Rowan sat on the ground and drank water. "At least we learned something," he said, while Felix looked over. "We learned Piers falls down."
+Rowan asked, "Which way?"
 
-"I learned that years ago," Piers said.
+Hal pointed toward the north service corridor. "That way. Toward the lamp store."
 
-Eden stood with the lance resting against his shoulder. He was thinking about the hooks. If the rack was wrong before Piers came, then the person had moved early. Early meant before class noise. Before witnesses.
+Lysette wrote it down, and "Did you notice anything else? Limp, hat, voice, anything?"
 
-He looked toward the storage building. A person who knew the schedule could do that. A student could do that, and that was the worst part. It made everyone possible. Clara packed the healer kit. "We should tell Lysette everything we saw."
+"No hat," Hal said. "I remember that because the rain had started."
 
-"We did," Rowan said.
+Clara made a small note. No hat.
 
-"Then we should stop guessing."
+Piers read the time back. "Witness says about seven thirty, possibly later."
 
-Felix raised an eyebrow. "You are no fun."
+"Thank you," Lysette said. "Do not repeat this as a story. If captain Renard needs you, he will send for you."
 
-"I am practical," Clara said.
+Hal nodded quickly and went back to his crates.
 
-Eden nodded. Practical was good. Practical kept people from blaming the wrong person. Rowan stood and stretched, and "Fine, and practical. We watch the rack tomorrow."
+They walked a few steps away before Rowan spoke. "Seven thirty means he was still on route after the gate saw him out," he said.
 
-"From a distance," Clara said.
+"Or someone was," Mira said.
 
-"From a cool distance," Rowan said.
+Clara looked at Eden. He had been quiet through the whole interview, standing a little behind Tomas. Now he was looking at Piers's notebook.
 
-"There is no cool distance," Felix said.
+"What is it?" Clara asked.
 
-Piers stood up too. "Can the cool distance be near breakfast?" They started walking, and the yard was quieter now. Most squads had gone, and eden looked once at the rack. Wrong before dawn.
+Eden hesitated, then pointed at the copied times. "Sera said he signed out at seven thirty-five," he said. "The witness says he saw him near the service corridor around seven thirty, maybe later, walking toward the lamp store."
 
-He remembered the feeling from the alley, the moment before a bad thing moved. This was smaller. Still, the same lesson. Some people liked to act when no one was looking.
+Rowan frowned. "So?"
 
-Eden adjusted his sleeve over the sewn cut. He would look. Quietly. They took the long way around the yard. Eden wanted to see the storage building once more. The side door was shut now. A new lock hung on it, bright against old wood.
+"So the gate is on the other side of the yard," Eden said. "If he signed out at seven thirty-five, he would need time to cross from the gate to that corridor. Not much, but some. If the porter saw him there at seven thirty, the times rub."
 
-Clara noticed his look. "Lysette works fast."
+Piers blinked. "Rub?"
 
-"She looked angry," Piers said.
+"Rub," Eden said. "They don't sit cleanly."
 
-"She looked normal," Felix said.
+Clara looked at the route in her mind: gatehouse, yard, lecture hall path, service lane, lamp store. It was only a little off, but it was still something. "He's right," she said. "It's a small gap."
 
-"That was angry," Piers replied.
+Lysette stopped walking. The wind moved a loose paper on Meret's folder. No one spoke for a moment.
 
-Rowan kicked a pebble. "If I find the person, I am going to ask why."
+"It could be a bad guess," Lysette said. "Witnesses guess times."
 
-"Ask from far away," Clara said.
+"Yes," Eden said at once, and "People are bad at clocks. Maybe he means seven forty. Maybe Sera looked at the clock late. It's common."
 
-"I can ask up close."
+He said it like he was trying to make the point smaller. Clara knew why, and eden did not like attention. She had seen it in drills. He did things cleanly and then stepped back before anyone could praise him. But the point was still there.
 
-"That is how people get hit," she said.
+Lysette looked at the notes, and "Common or not, we log it. Piers, write timing gap. Gate sign-out seven thirty-five. Witness sighting near service corridor about seven thirty."
 
-Eden looked at the lock. A new lock meant someone had noticed the pattern too. That was good. It also meant the easy door was gone. If someone wanted to move gear now, they would need another way.
+Piers wrote fast. "Logged."
 
-People always found another way. He said nothing. They reached the dining hall and got in line. The food was stew and bread. Rowan looked at it with deep suspicion. "This stew is gray."
+Mira looked down the lane toward the north corridor. "If the time is wrong, either the book is wrong or the witness saw something else."
 
-"Do not start," Clara said.
+"Or someone else," Rowan said.
 
-"It is gray."
+The words hung in the cold air.
 
-"Eat the bread."
+Lysette closed her notebook, and "We do not jump. We verify."
 
-Piers took two pieces of bread. "I trust bread." Felix sat down and dropped his tray. "So, and someone came early, and someone knows storage. Someone likes moving straps."
+She turned to Meret. "Can we get the maintenance service truck records for last night?"
 
-"That is not enough," Clara said.
+Meret nodded. "I'll request them."
 
-"It's a start," Felix said.
+Tomas shifted his weight. "Should I run the request now?"
 
-Eden broke his bread in half, and he thought about early morning. The yard before noise, and the hall before crowds. He knew those hours, and he used them. The idea made him uncomfortable.
+"Yes," Lysette said. "Take it to the campus police desk and come back. No detours."
 
-Not because it meant he was guilty. Because it meant he understood the person a little. He ate quietly. Around him, Squad Nine argued about stew and class. The normal sounds helped.
+Tomas was gone before the last word settled.
 
-After lunch, Clara made them go back to the board and check the schedule.
+Clara looked back toward the service corridor. The oil smear had pointed that way. The broken button had been found there. Hal had pointed that way too, and a route was forming. Not an answer, but a line.
 
-"Drill tomorrow," she said, and "Same yard. We come early."
+Meret's radio hissed at his belt. He lifted it, listened, and frowned.
 
-Rowan pointed at her. "Now you sound like a detective."
+Lysette watched his face. "What is it?"
 
-"I sound like a student who does not want another accident," Clara said.
+Meret lowered the radio. "A grounds worker at the west delivery road says he saw officer Bramwell arguing with someone by the old tram stop last night. Off campus grounds."
 
-Felix smiled, and "Detective." Clara ignored him. Eden read the schedule, and early yard. Fine. If someone came early again, he would be there. He did not know if that was good luck or bad.
+The group went still.
 
-That evening, Eden went to the roof. The broken telescope was still there. The herb bed smelled damp after a light rain.
+Rowan's voice was the first to break the silence. "Off grounds?"
 
-He sat with his back to the stone and took out the folded paper. The names meant nothing, and the times meant nothing. He folded it again. Below him, the school lights came on one by one.
+"Off grounds," Meret confirmed. "Outside our wall patrol line."
 
-Students crossed the yard in groups, and someone laughed. Someone called for a friend, and normal. He put the paper away. A missing strap kit was still the main problem. He should be glad.
-
-A small problem was better than a dark alley. But he had learned not to trust better. He stayed on the roof until the bell for evening count. Then he went down.
-
-In the dorm hall, Felix was waiting with two apples.
-
-"Stolen," Felix said.
-
-"Borrowed," Eden said.
-
-"Stolen from the kitchen."
-
-Eden took one, and Felix grinned, and "See? Crime." and Eden bit the apple. It was sour, but he ate it anyway. Some things were simple. Before lights out, Lysette posted a notice on the hall board.
-
-Eden read it on the way back from the roof. STORAGE ACCESS: by schedule only, and report moved gear to Committee. Short, and clear, and Felix read it over his shoulder. "She is really mad."
-
-"She is efficient," Eden said.
-
-"Same thing."
-
-Eden looked at the notice again. A locked door and a posted rule would slow someone down. It would also make the next move more careful. He wondered if the person would stop.
-
-He doubted it. People who did small wrong things usually stopped only when it cost them something. He went to his room, and the dorm was warm and noisy. Someone was arguing about socks. Someone else was laughing into a pillow.
-
-Eden lay down and stared at the ceiling. Tomorrow they would come early, and tomorrow they would watch the rack. A simple plan. He closed his eyes. For a moment he saw the alley again.
-
-The smile that came too late, and he opened his eyes. Different problem. He needed to keep them separate. He turned over and made himself breathe slowly until sleep came.
+Lysette's fingers tightened around her notebook. Clara felt the route stretch past the gate, past the lamps, past the safe stone paths they knew. The case had just stepped outside the school.

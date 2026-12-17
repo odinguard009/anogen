@@ -1,227 +1,159 @@
-# Chapter 6: Line Held
+# Chapter 6: Depot Check
 
-> "A shield you cannot see is still a shield." - sparring master
+The abandoned tram depot sat beyond the academy wall, past the delivery road where the street lamps thinned and the guarded grounds ended. Rusted rails cut through weeds and broken concrete. The depot roof had fallen in on one side, leaving a dark mouth of bent metal and old shadow.
 
-Sparring day made everyone louder. Eden hated sparring day. The hall echoed with wooden weapons, shoes on stone, and students trying to look brave. The air smelled of sweat and stone dust.
+Campus police had given Squad Nine permission to walk the outer yard and look for anything the first search missed. They were not here to fight. They were here to see.
 
-Squad Nine stood near the wall while the instructor marked circles on the floor.
+Eden adjusted the strap of his academy-issued Ward-Plate V at the shoulder. The plate was light enough for training and patrol work, but the edges still pressed when he moved wrong. It was clean, plain, and marked with the school seal. Every piece of it had come from a Vault Card in his pocket, summoned that afternoon in the equipment hall with a spoken seal word and a free hand. The card had shown the armor's picture and name before the plate settled over him in an instant.
 
-"Light spar," the instructor said and "Control. No broken noses."
+Rowan stood at the depot gate with a map on his slate and his spear in hand. Rank twelve showed in the way he held the ground, calm and direct.
 
-Rowan raised his hand. "What about broken pride?"
+"We stay together unless I call a split," he said. "Police want eyes, not heroes. We look for signs tied to the missing keys and the dead officer."
 
-"That is fine," the instructor said.
+Mira lifted her shield and nodded. Tomas checked the runner pouch at his belt, where his own Vault Cards sat flat and ready. Piers kept close to Clara, carrying the supply kit card and a small lamp. Clara watched the dark depot with a tight mouth.
 
-Felix laughed and clara checked Piers' wrapped hand. "If it hurts, stop."
+"Perimeter first," Rowan said. "Eden, take the left side. Stay in sight of the lamp line. If you hear anything, call it out."
 
-"It hurts only when I think," Piers said.
+Eden gave a short nod and moved into the yard. The place smelled of oil, wet dirt, and old iron. His boots crunched over gravel as he passed a row of dead tram cars. Windows were gone. Seats had been ripped out long ago. The place looked empty in the way empty places often did, too quiet and too wide.
 
-"Then this should be easy," the sword girl said.
+He kept his breathing steady and let his awareness spread. Trained knights could hold aura as an invisible pressure field, a thin layer of focus pushed out from the body. It was not a shield by itself. It did not make him stronger than his own limits. It cost mana and concentration, and if he held it too hard for too long, his thoughts would slow before his legs did. Eden kept it low, just enough to feel the air around him.
 
-Eden held the practice lance and stayed quiet. Sparring was bad for him and not because he was weak. Because he was not and he had to look normal. Normal meant mistakes. Normal meant effort. Normal meant not ending a match too cleanly.
+The depot answered with nothing but old boot prints, a crushed can, and rain marks in the dirt. Human traces, old and useless. He marked the positions in his head and kept moving along the rail line.
 
-Rowan bumped his shoulder. "You and me first."
+Behind him, Rowan's voice carried low. "Office door is loose."
 
-"Of course," Eden said.
+"Copy," Mira answered.
 
-Rowan grinned and said, "Do not hold back." Eden said nothing and they stepped into the circle. Students gathered around and Felix whistled. Clara folded her arms, watching the way she always did when someone might get hurt. The instructor nodded. "Begin."
+Eden moved farther down the left row where the lamp line from the gate did not reach. His own shadow stretched long across the rails.
 
-Rowan came in fast. The spear moved in a straight thrust, then a quick pull. Eden stepped aside and let the point pass.
+Then something moved behind the third tram car.
 
-Wood tapped wood. Rowan pressed again. Eden blocked with the lance shaft and felt the hit travel up his arms.
+Eden stopped. The sound had been small, a scrape of weight over metal, but it did not belong to wind. He looked back toward the lamp line. Rowan and Mira were on the far side of the yard, speaking with one of the campus officers through the gate. Clara's lamp glowed near the office door. No one was close enough to see him.
 
-Rowan was strong. He was also obvious.
+The scrape came again, deeper in the depot.
 
-"Too slow," Rowan said, grinning.
+Eden knew he should call Rowan. He also knew what the pressure in the air meant. It was the same wrong cold he had felt before, off the academy grounds where no one watched. If a Veil was here, civilians and police would only get in the way. A Veil left no body behind, only gray dust and damage that people explained away. If it reached the yard, Squad Nine would see too much.
 
-Eden stepped back. He let Rowan push him for three exchanges. Block and step and turn. Block again.
+Eden stepped away from the lamp line and moved between the tram cars.
 
-The crowd made small noises. Rowan liked crowds. On the fourth exchange, Rowan changed angle and drove the spear toward Eden's shoulder.
+The depot swallowed sound. His own footsteps felt too loud. He passed a broken ticket booth and ducked under a hanging beam. The farther he went, the less the outside lamps mattered. Rusted metal closed around him in narrow rows.
 
-Eden raised his aura. It was not visible. It was just a tight layer of mana held close to the body.
+He reached for the Vault Card hidden in his inner sleeve. The card face showed a black lance and its name in plain script. His thumb pressed the edge. He spoke the seal word under his breath.
 
-The spear hit the aura and stopped short. Rowan felt the resistance and frowned. "You braced hard."
+The air opened for an instant, and black armor settled over him in a silent pull, heavier and tighter than the Ward-Plate V. The black lance came to his hand, balanced and real. The change was quick, clean, and hidden by the depot walls. He rolled his shoulder once, feeling the difference. This armor was not school issue. No one on the grounds could know it existed.
 
-"Yes," Eden said.
+The Veil crawled out from beneath a collapsed tram. It was thin and long, with joints that bent the wrong way. Its pale mask face turned toward him, empty and smooth. Claws dug into the concrete as it dragged itself forward, leaving a faint gray smear where its fingers scraped stone.
 
-Aura was the first shield and before armor. Before skin. If the blow did not beat the aura, it did not land clean.
+Eden lowered the lance point and shifted his feet on the gravel. He let aura rise in a thin layer around his body, no more than a held breath of pressure. The air close to his skin felt heavier. The weight in his arms steadied.
 
-Rowan came again. This time Eden parried, turned his wrist, and tapped Rowan's ribs with the blunt lance head.
+The Veil rushed.
 
-Light hit and clean point. The instructor lifted a hand and "Point." Rowan stepped back, laughing. "Lucky."
+It came low, claws wide, moving faster than its broken shape should have allowed. Eden stepped in instead of back and drove the black lance toward its shoulder. The point hit hard. The impact ran up the shaft into his palms, but the aura held his grip firm. Metal rang against bone-like flesh.
 
-"Sure," Eden said.
+The Veil slid off the point and scraped past him. Eden turned with it, boots grinding on stone. He cut across its back before it could climb the tram. The blade tore through dark flesh and gray dust spilled instead of blood.
 
-They reset and the second round went longer. Rowan learned. He feinted high and went low. Eden caught it late and had to jump back.
+The creature did not slow.
 
-His breath warmed and mana use was not free. Even holding aura took something. A long fight would drain anyone.
+It climbed the side of a tram car in three jerks and launched from above. Eden raised the lance shaft across his body and caught the drop. The weight slammed him down. His boots slid, knees bent, and his shoulder struck the tram door behind him. He pushed aura harder for one breath and shoved the Veil aside.
 
-He could feel the small pull in his chest, the kind that came when mana kept moving after the body wanted to stop.
+The pressure helped.
 
-Not much, but enough to notice if he was honest. He kept his breathing even and made his next step look heavier than it was. If he looked tired for a normal reason, no one would look for the real one.
+It also burned.
 
-Rowan rushed. Eden blocked, let the force slide, and tapped Rowan's shoulder.
+Mana drain came first as a hollow pull behind his ribs. Then his focus slipped. The edges of the tram car blurred for a blink. Eden forced the aura down to a thinner layer and sucked in air through his teeth. Holding it was like carrying a bucket that kept filling with sand.
 
-"Point."
+The Veil hit the ground, rolled, and came again before he could reset his feet. Its claws raked toward his throat. Eden dropped his shoulder under the strike and drove the lance butt into its mask. The blow snapped its head back.
 
-Rowan groaned. "Again."
+He did not wait.
 
-"No," Clara called. "Water."
+Eden stepped forward and thrust at the chest. The point went in, but not deep enough. The Veil twisted around the shaft, claws catching on the black armor at his ribs. Pain flashed hot under the plate. Eden yanked the lance free, turned his wrist, and cut low across its leg.
 
-Rowan pointed at her. "Traitor."
+The leg tore. Gray dust poured out.
 
-"Hydration," Clara said.
+The Veil lunged anyway. It drove off its good leg and slammed into him shoulder first. Eden staggered back into a tram door. The metal dented behind him. He brought the lance up across his body and caught the next claw strike on the shaft. The force numbed his fingers.
 
-The instructor waved them out of the circle. Eden stepped from the circle and took the water flask Felix offered. His hand was steady and good. He drank from the water flask and passed it back. Felix leaned close. "You were holding back."
+He kicked the Veil's knee sideways. When it bent, he shoved the shaft forward and pushed it off him. The Veil scraped across the gravel, then sprang again with both claws aimed at his face.
 
-Eden drank. "I was being normal."
+Eden ducked under the swipe. He felt claws pass over his helmet and cut air. He pivoted on his back foot, let the aura tighten around his legs for one short burst, and drove the lance butt into the Veil's side. The hit folded it.
 
-"That is not the same thing."
+He reversed his grip and slashed upward. The blade opened the Veil from hip to shoulder. More gray dust spilled across the rails.
 
-Eden did not answer. Piers went next against the shield carrier. It was messy and loud. The sword girl beat Piers in two passes and looked bored.
+The Veil still crawled, dragging itself by one arm toward the open yard. Eden saw the line of lamp light between two tram cars and moved first. He could not let it reach that gap.
 
-Clara took notes like a tired nurse. After sparring, they returned gear to the rack while the hall noise dropped to tired voices and dragging boots.
+He ran two steps, planted his left foot, and threw his weight into the lance. The point punched through the Veil's back and pinned it to a rusted support beam.
 
-Eden's arms felt light in the wrong way, like he had set something heavy down and his body had not caught up yet. He rolled his shoulder once, slow, and kept his face plain.
+The creature twisted on the steel. Its mouth opened in a silent stretch. Claws scraped along the lance shaft, reaching for his hands.
 
-Eden hung the lance and rolled his shoulder. The strap kit problem came back immediately. Felix was staring at the rack with his head tilted, reading a gear tag that did not belong there.
+Eden tightened his grip. He pushed more mana into the point and narrowed the aura around his arms and chest. The invisible pressure made the next push cleaner. It also made his vision tighten at the edges. Sweat ran down his neck under the armor.
 
-"That tag is wrong," he said.
+Every second of pressure had a cost. If he held too much, his mind would lag. If he held too little, the Veil would tear free.
 
-Rowan came over and "Which one?" Felix pointed. A pair of practice straps hung under Squad Nine's hook. The tag number did not match their list.
+He loosened the field by a fraction and kept only what he needed.
 
-Eden looked at it. The number was close. Close enough that a tired person might miss it.
+"Break," he breathed.
 
-It was not close enough to be right, and Clara checked her note. "That belongs to Squad Three, another training squad." Rowan frowned and said, "Again?" Piers looked around. "Why does our rack keep eating other people's stuff?"
+Eden drove the lance forward and down. The shaft shook in his hands as the point crushed through the beam and the body on it. He pulled back, turned the blade, and cut once more across the neck.
 
-"Because someone is putting it here," Eden said.
+The Veil tore apart around the steel. Its body came undone in a rush of gray dust that fell over the concrete and drifted into the weeds. The mask cracked once, then crumbled. No blood. No body. Only gray dust, a bent beam, and deep marks in old stone.
 
-The words came out flatter than he meant. They all looked at him and eden kept his face plain. Felix nodded slowly and "Yeah. That's what I think too."
+Eden held the lance up for three more breaths, watching the dark between the trams. He kept the aura thin until he was sure nothing else moved. Then he let it go.
 
-Clara touched the tag and "Swapped on purpose." Rowan's jaw tightened. "That's stupid."
+The tiredness hit at once. His arms felt heavy, and his focus came back slowly, like waking from a hard sprint. He bent forward, one hand on his knee, and waited until the shake in his fingers eased. Aura was useful, but it was not free. The aura fatigue sat in his legs and behind his eyes, a clear warning that he had spent too much mana too fast.
 
-"It's annoying," Felix said.
+He listened for voices from the yard. He heard a distant metal clink and Rowan calling Mira's name, but no alarm and no running feet.
 
-"It's both," Clara said.
+He pulled the Vault Card from his inner sleeve, showed its face to no one, and spoke the seal word. The black armor and lance vanished in an instant, returned to the Heaven Vault dimension. The school Ward-Plate V came back over his clothes with the same clean pull when he summoned it.
 
-Eden looked down the row of racks and checked each gear tag in turn.
+Eden checked the ground once more. Gray dust had already thinned into the dirt between weeds. The claw marks on the beam could have been old damage. The depot was full of old damage.
 
-So many hooks and so many tags. So many students coming and going. Easy to move one thing. Easy if you knew when no one was looking. He thought of the early morning yard.
+By the time he walked out of the tram rows, he looked like a student who had gone too far on patrol.
 
-He thought of his own habit of arriving before others. Someone else liked quiet hours too. That was not comforting. Lysette was at the far end of the hall speaking to an instructor.
+"Eden!" Rowan's voice carried from the yard.
 
-Rowan took one step toward her and clara grabbed his sleeve. "Walk and do not charge." Rowan walked and eden followed with the others. The hall noise washed around them.
+"Here," Eden called back.
 
-Sparring was over. The case was not. They left the hall together and stepped into cooler air. Rowan was still annoyed about losing the point.
+Rowan met him near the broken ticket booth, spear lowered but ready. Mira was behind him. Clara's lamp lifted, throwing light over Eden's face.
 
-"It was luck," he said.
+"You went off the line," Rowan said.
 
-"It was your shoulder," Felix said.
+"I heard movement," Eden said. "It was old metal shifting. Nothing alive."
 
-"That too."
+Rowan looked past him into the dark depot. His eyes stayed there for a moment, measuring the shadows.
 
-Clara walked beside Eden and "You were careful." Eden kept his eyes ahead. "It was sparring."
+"Don't do that again without calling it."
 
-"Yes," Clara said.
+Eden nodded. "Understood."
 
-She did not push. That was one reason he liked Clara. She noticed things, but she did not grab them with both hands.
+Clara stepped in and touched his arm. "You're pale."
 
-Piers hurried to catch up. "So are we telling Lysette now?"
+"Just winded," Eden said. It was true enough, and the mana drain sat in him like an empty cup.
 
-"Yes," Rowan said. "Now."
+Piers came around the office corner holding a torn ledger scrap in a cloth. "Captain Rowan. We found this under the desk drawer. It was jammed in the wood."
 
-They found Lysette near the office steps. She listened to Felix's report about the wrong tag and took the note from Clara.
+Rowan took it carefully.
 
-Her face stayed calm.
+Eden leaned in with the others. The torn ledger scrap was part of a page, ripped down one side. Half a supply list remained, marked with numbers and a short note about copied keys. The writing was rough, but the meaning was clear enough.
 
-"Did anyone see who moved it?" she asked.
+Mira read the numbers under her breath. "These are supply counts."
 
-No one had and lysette tapped the clipboard once. "Then we do not guess." Rowan looked like he might explode.
+"And service keys," Rowan added.
 
-"But," Lysette added, "we watch."
+Tomas pointed at the ground near the office step. "Boot marks. Two sets, and one is heavy."
 
-Rowan calmed down immediately. Felix whispered, "She gave him permission." After Lysette left, Squad Nine stood on the steps.
+Clara crouched, lamp low. The prints were clear in the damp dirt. Someone had stood there often. Someone had waited.
 
-"So we watch," Piers said.
+Piers turned the scrap so the lamp hit the ink. "Look at this side. It's not a school inventory code. It's a hand code."
 
-"Quietly," Clara said.
+"Private count," Rowan said. "For someone moving things off record."
 
-Rowan nodded and "Quietly." No one believed him. Eden looked across the yard toward the storage shed. The case was still small and missing gear. Wrong tags. Bad timing.
+Eden looked at the marks and kept his voice plain. "If keys were copied, that gives a reason to threaten the officer."
 
-But small things had a way of touching bigger things. He thought of the folded paper in his pocket. He did not take it out. Not here.
+Rowan nodded once. "Blackmail, maybe, or panic."
 
-"Come on," Felix said. "Food before Rowan starts a war."
+The campus officer at the gate called them back. The light was fading fast, and the depot was no place to stay after dark.
 
-"Not a war," Rowan said.
+Mira took a quick sketch of the boot marks on her slate. Tomas marked the office location. Piers wrapped the scrap again and handed it to the officer.
 
-"A small war," Felix said.
+As Squad Nine walked out, Eden took one last look over his shoulder. The tram rows stood silent. The gray dust was already thinning in the wind, mixing with old dirt where no one would think to look.
 
-They walked on. Eden stayed a step behind. He could still feel the pull in his chest from holding aura during the spar.
-
-A good reminder and power had cost. Even when no one saw it. In the afternoon, they had class work. Not fighting and not drills. Just notes. The room was warm and smelled like ink. The instructor talked about aura in the plain way teachers used when they wanted everyone to stay awake.
-
-"Aura is not armor," he said and "It is pressure. It sits on the body. It can block a weak hit. It can break under a strong one."
-
-Eden wrote nothing. He knew.
-
-"Aura also costs mana," the instructor went on. "If you hold it too long, your body pays."
-
-Piers leaned over to Felix. "My body pays when I stand up." Felix snorted and the instructor glared. Eden looked at his hand. He could still feel the faint tiredness from the spar.
-
-Aura was useful. It was also a bill. That was why most people did not keep it full all day. After class, Rowan caught up with Eden in the hall.
-
-"Good spar," he said.
-
-"You too," Eden said.
-
-Rowan grinned. "Next time I win."
-
-"Maybe."
-
-"That means no."
-
-Eden did not answer. They reached the yard again for cleanup duty. The racks needed sorting and lysette had made that very clear. Clara read tags and felix carried straps. Piers complained. Rowan complained louder.
-
-Eden checked hooks and it was simple work. Hook and tag. Number. His eyes kept finding the wrong places anyway. A missing hook and a bent tag. A strap moved one place over.
-
-Nothing big and still wrong. Felix came up beside him and "You really do notice things." Eden shrugged. "They are right there."
-
-"Not to everyone."
-
-That was true. Felix looked like he wanted to say more. He did not. They worked until the light outside turned orange. When they were done, Clara counted the rack one last time.
-
-"All here," she said.
-
-Piers lifted both arms. "Victory."
-
-"Do not celebrate," Clara said. "Just remember."
-
-Eden put the last tag in place. The rack looked normal. He hoped it stayed that way. On the way out, he touched the folded paper in his pocket.
-
-Different problem. Still waiting. He would deal with one thing at a time. That was the only way. That night, Eden cleaned the practice lance before putting it away.
-
-The cloth came back gray with stone dust from the hall. Dirt from the yard too. He thought about aura again. The instructor had made it sound neat. A pressure and a shield. A cost.
-
-In real fights, it was messier. A hit came fast. You held aura too hard and got tired. You held it too soft and got hurt.
-
-Balance. He hung the practice lance on the rack with care. Rowan came by and slapped the rack frame. "Tomorrow we win."
-
-"You lost today," Felix said.
-
-"Tomorrow."
-
-Clara passed with a stack of folded bandages. "Tomorrow you come on time."
-
-Rowan saluted her. Piers followed behind carrying two buckets and looking betrayed by life. Eden watched them go. The squad was noisy. But when the rack was wrong, they noticed. When Piers got hurt, they moved. When the case got messy, they stayed.
-
-That mattered and he left the hall. Outside, the air was cool. He looked toward the storage shed one more time. The lock was still there, hanging crooked on the same old hook. Good. He went to bed before he could think too much.
-
-Thinking too much was also tiring. Before he slept, Eden checked the seam in his sleeve. The thread held. Good. He set the coat on the chair and lay down.
-
-The dorm ceiling was dark and the room smelled faintly of old wood and cheap wash soap water nearby. He could hear Rowan snoring through the wall. Somehow that was comforting after a day full of small wrong things and close calls. It meant the world was still stupid in normal ways, and that was easier to live with than the other kind.
-
-He thought about the spar and the aura had held. He had held back and no one had noticed. Except Felix, maybe and felix noticed too much. Eden turned on his side.
-
-Tomorrow would be another drill. Another chance for someone to move gear. Another chance to see something and he did not like waiting. Waiting made his mind run ahead.
-
-He forced it to stop before it turned every small clue into a ghost story. One day. One problem. One small case that still had too many loose ends. Sleep took him late, but when it came, it was heavy.
+No one asked about the deeper damage in the depot. No one saw the black lance. Eden kept his hands loose at his sides and walked with Squad Nine into the last of the dusk.

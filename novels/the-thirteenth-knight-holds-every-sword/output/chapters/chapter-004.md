@@ -1,245 +1,181 @@
-# Chapter 4: Long and Short
+# Chapter 4: Sealed Room
 
-> "A long weapon makes a brave man. Distance makes him smarter." - yard instructor
+The south office smelled of paper, wet wool, and old tea. Lysette stood by the wall desk with her slate tucked under her arm and kept her face still. It was easier to look calm than to feel it. The office was too small for this many people and too quiet for what had happened.
 
-The training yard was loud by the time Squad Nine arrived. Wood struck wood. Boots scraped stone. An instructor shouted numbers while students moved in lines.
+Captain Renard of the campus police stood near the window with his coat still buttoned to the throat. His hat was in his hands. Two of his officers waited by the door, one holding a notebook, the other keeping the hall clear. On the desk lay a folded patrol log, a brass key ring in a cloth bag, and a wax-sealed route kit box.
 
-Rowan rolled his shoulders and grinned at the noise. "Good. Real practice." Eden carried the practice lance to the rack line and checked the blunt tip. The lance was longer than Rowan's spear and heavier at the front. It asked for a straight line and a clear choice.
+No one touched the box.
 
-Rowan spun his spear once and nearly hit Piers. Piers jumped back. "Do that again and I will eat your breakfast forever."
+Okoru arrived last. He closed the door behind him with one hand and looked at Lysette first. "Report," he said.
 
-"You do that anyway," Rowan said.
+Lysette kept her voice level. "Officer Bramwell was found dead this morning in the north service corridor, near the lamp store. Campus police secured the area. They say it was murder."
 
-Clara set the healer kit on the bench and looked at them. "Please keep the weapons pointed at the air."
+Renard nodded once. "It was not an accident. I will not give details in this room beyond what your duty requires. My office leads the case."
 
-Felix arrived with his practice rifle and a yawn. "If someone gets stabbed before noon, I am going home."
+Murder. The word made the office feel colder. Lysette had heard it before in reports and family stories. Police work carried ugly words. But this was the academy, inside the walls, under ward lamps and class schedules. Students were supposed to worry about drills and grades.
 
-"We are at home," Piers said.
+She looked at the sealed box on the desk. "Officer Bramwell was our liaison," she said.
 
-"Then I am going somewhere else."
+"Yes," Renard answered. "He brought the route kit from the gate office yesterday evening. He signed for the patrol logs your team was reviewing."
 
-Eden almost smiled and took his place. The instructor called for paired movement drills. Squad Nine formed up in the open yard. Rowan and Eden stood in front because they had the long weapons.
+Lysette's stomach tightened. The patrol-log audit had been a dull punishment duty. A discipline squad task. Check times, check signatures, confirm that night patrols had walked the routes they claimed. She had been assigned to supervise it because she was top ten and because the discipline committee wanted a clean record. Now the officer who had handed them the material was dead.
 
-"Long weapons," the instructor said. "Show me distance."
+Okoru's eyes moved to the desk. "What is your squad's exposure?"
 
-Rowan went first. He planted his feet and moved the spear in quick, clean motions. The spear was good for keeping space. He could thrust, pull back, and turn the shaft to block.
+Renard answered before Lysette could soften it. "Procedural," he said, and "Not criminal. But real."
 
-When he finished, he looked at Eden. "Your turn, lancer." Eden nodded. He set the lance under his arm, took one step, and let the point move forward. The lance reached farther than the spear, but it was less forgiving. If he missed the line, recovery took longer.
+He pointed to the items one by one. "The patrol log is part of an active review. The route kit contains the last-shift map, key list, and route tags for officer Bramwell's rounds. It was signed over to cadet Lysette's audit team for verification. My office sealed it after recovery. Because the liaison officer is dead, the chain of custody is now under scrutiny."
 
-The instructor grunted. "Different tools, different jobs." Rowan leaned on his spear and said, "Mine is better." Eden pulled the lance back and said, "Mine is longer." Felix laughed. "That sounds like a bad argument."
+Lysette felt the pressure settle behind her eyes. Chain of custody meant every hand, every signature, every minute. Who took the item, and who held it. Who locked it. Who opened it. If one link was missing, a defense lawyer could tear the whole record apart. If the wrong person had touched the route kit, the case could lose ground before it started. And because Bramwell was dead, he could not answer for the handover.
 
-Clara hid a smile behind her hand. They switched to role drills because it mattered, and clara stayed back with the kit. Piers practiced short movement with pads. The shield carrier held a line while the sword girl worked around him.
+"Who was the last person to sign?" Okoru asked.
 
-Eden watched the yard and learned the shape of the squad. Rowan liked the front. Clara watched everyone. Felix talked too much but saw more than people thought.
+"I was," Lysette said.
 
-It was a normal squad. That was still good. The instructor made them run the line again.
+She hated how clean the answer sounded. "I signed for receipt at six-ten last evening," she continued. "Officer Bramwell gave me the route kit and the patrol log copy. I logged the seal number. My aide, cadet Nia, carried the box to this office with me. Cadet Joren locked the storage case. I kept the key ring in the custody pouch until this morning."
 
-This time he called out mistakes by weapon.
+Renard's officer with the notebook wrote as she spoke.
 
-"Spears, too wide. Lancers, stop overreaching, and shields, eyes up."
-
-Rowan muttered, "Too wide," under his breath and tightened his grip. Eden reset his feet. The lance wanted space. Too close and the shaft became clumsy. Too far and the point missed everything that mattered.
-
-He stepped in, struck the padded target, and pulled back before the return swing. The target shook.
-
-"Again," the instructor said.
-
-Eden went again. His arms burned a little by the fifth pass. Not bad. Just enough to remind him that a body had limits.
-
-Beside him, Rowan was laughing through his own effort. The spear suited him. He liked the reach and the rhythm.
-
-When they switched places, Rowan tapped Eden's lance with his spear shaft.
-
-"How do you not trip over this thing?"
-
-"Carefully," Eden said.
-
-Rowan grinned. "Bad answer."
-
-"True answer."
-
-Clara called from the bench, "Both of you drink water before you fall over."
-
-"We are not falling over," Rowan said.
-
-Piers sat down hard on the bench. "I am falling over." Felix handed him a flask and said, "Then do it quietly." After drills, the instructor sent them to return gear. Rowan reached the rack and stopped. "Huh."
-
-Eden came up beside him. A wrong strap kit hung on the wrong hook. It was not their missing one. This one had a tag from another squad.
-
-Rowan lifted the wrong strap by its loop and said, "This is Squad Seven's." Felix leaned in. "Then where is Squad Seven's missing strap?" Piers blinked. "How do you know theirs is missing?"
-
-Felix pointed at the board near the rack. "Because I read things when I am bored."
-
-Clara checked the board. "Squad Seven reported a missing strap yesterday afternoon." Eden looked at the tag again. Wrong place, wrong hook, wrong squad. That was not an accident, and Rowan frowned. "So somebody moved gear around."
-
-"Or swapped it," Eden said.
-
-Clara looked at him. "Swapped?" Eden nodded toward the rack and said, "One goes missing. Another appears where it should not be."
-
-Felix whistled softly. "That's messy." Piers rubbed his neck and asked, "Why would anyone do that?" Nobody had a good answer. Rowan held the wrong strap up like evidence in a crime play. "We should tell Lysette."
-
-"Yes," Clara said before he could make it dramatic.
-
-They carried the strap to the bench where Lysette was checking attendance sheets. She listened, looked at the tag, and wrote one line on her clipboard.
-
-"Do not touch anything else," she said.
-
-Rowan opened his mouth.
-
-"Yes, that includes you," she added.
-
-Rowan closed his mouth while Lysette walked away toward storage. Felix looked at Eden and said, "See? Boring mystery."
-
-Eden watched the strap tag swing from Rowan's hand. It did not feel boring. It felt like someone was moving pieces around the school and hoping no one would notice the pattern.
-
-"Come on," Clara said. "We still have class."
-
-Eden picked up his lance and followed. The yard noise went on around them, normal and loud. But now the missing kit was not just missing.
-
-It had company. They still had to finish class. That was the annoying part about school. Even when something strange happened, the schedule kept moving.
-
-The instructor called them back into line and made them run footwork until Piers looked ready to lie down on the stones.
-
-"Again," the instructor said.
-
-Piers made a sound like a dying animal. Clara handed him water. "Breathe."
-
-"I am breathing," Piers said. "Sadly."
-
-Rowan laughed and got told to run another lap while Eden went through the movements again: step, plant, extend, pull.
-
-The lance was honest. It did not care about gossip or missing kits. It only cared about distance and timing.
-
-He liked that. When the drill ended, the class broke into small groups. Felix sat on the bench and cleaned his practice rifle with a cloth. "So. Swapped tags."
-
-Clara nodded. "Looks like it." Rowan dropped beside them and said, "Why swap? Just steal it."
-
-"Stealing is obvious," Felix said.
-
-"Swapping is obvious too," Rowan said.
-
-"Not at first," Eden said.
-
-They looked at him. He kept his eyes on the lance tip. "If something is missing, people search. If something is in the wrong place, people get confused first."
-
-Felix pointed at him and said, "That is it. Confusing is smarter."
-
-"Confusing is cowardly," Rowan said.
-
-Clara folded the cloth in her lap. "It also means they know the storage room."
-
-Piers groaned. "Great. So it is someone who knows shelves."
-
-"That is every student," Felix said.
-
-"Great again," Piers said.
-
-Eden watched a pair of older students carry target dummies across the yard. Merrin's year? Maybe.
-
-He did not know enough. That was the problem with small clues. They looked useful until you tried to hold them.
-
-When the bell rang from the main hall, students began packing up and Rowan stood and stretched, then said, "Fine. We watch. We train, and we catch the idiot."
-
-Clara gave him a look. "We do not chase anyone."
-
-"I can chase a little."
+"Did you open the box?" Renard asked.
 
 "No."
 
-Rowan sighed. "You take all the fun out of crime."
+"Did anyone else request access?"
 
-"It is not our crime," Clara said.
+"No. Officer Bramwell said he would return this morning to collect the checked pages."
 
-Felix slung the rifle case over his shoulder. "Yet." Eden picked up the lance. As they left the yard, he looked once more at the rack. The wrong tag was gone now. Lysette had taken it.
+Lysette looked at the sealed wax. The red seal had the campus police mark pressed into it. It was unbroken. At least that part was still clean.
 
-But the hook still looked empty to him. Not because something was missing. Because someone had touched it and thought they got away with it.
+Okoru leaned closer, not touching the desk. "So your team holds responsibility for the audit trail, but the physical kit remains sealed."
 
-On the way back, they passed the storage shed and saw the side door shut. Piers pointed at it and said, "See? Closed. Normal."
+"Yes," Renard said, and "That protects the evidence. It does not protect the schedule. My officers are already stretched over the murder scene, witness calls, and gate control. I do not have spare people to walk old route times with cadets."
 
-Felix looked at the lock. "It was open yesterday."
+He looked at Lysette. "Your team is also exposed because Bramwell was your liaison. If there is an error in your audit record, it will look like confusion at best and concealment at worst."
 
-"Maybe they fixed it," Rowan said.
+The words were blunt, and lysette respected that. She did not respect the situation.
 
-"Maybe," Felix said.
+Nia and Joren were good aides, but they were second-year discipline cadets. They knew how to carry messages and keep doors locked. They did not know how to hold up under a murder investigation. Lysette could do it. She would do it. But if she made one careless step, it would land on her team and on every cadet tied to the audit.
 
-Clara stopped for a moment and looked at the ground near the step. There were marks in the gray dirt. Too many to read.
+"I understand," she said.
 
-She stepped back. "We should not stand here." Rowan frowned and asked, "Why not?"
+Okoru rubbed his thumb once over the edge of the rail by the wall. It was a small movement, the only sign he was thinking through people instead of paper. "Squad nine is assigned to your support duty this week," he said.
 
-"Because Lysette said do not touch anything else," Clara said.
+Lysette looked at him. "They are first-week mixed drill cadets."
 
-Rowan looked at his own hands like they had betrayed him. "I am not touching."
+"They are available," Okoru said. "And they are mine to assign."
 
-"Your face is touching the crime," Felix said.
+Renard's eyes narrowed. "I am not putting students inside a murder scene."
 
-"That is not a thing."
+"You will not," Okoru said, and "They will do supervised legwork. No scene entry. No evidence handling unless you authorize it. They can walk routes, confirm times, carry messages, and sit with records under cadet Lysette's eye."
 
-"It is now."
+Lysette saw the shape of it at once. It solved one problem and created another.
 
-Eden stood a little behind them because it mattered, and the shed looked ordinary. Wood, lock, gray dust. He had seen ordinary places hide bad things before. The alley had looked ordinary too. He pushed that thought away.
+The squad would give her enough hands to cover the audit trail. Rowan could move fast and ask direct questions. Clara would notice small injuries and details people missed. Tomas could run messages without turning them into stories. Mira could stand watch and keep order. Piers could copy times if he slowed down enough to breathe.
 
-This was a school with missing gear, swapped tags, and a small mess. He could handle a small mess, so when Clara started walking again and said, "Come on. Food," Piers brightened at once.
+And Eden.
 
-Rowan followed because it mattered, and "Food is justice." and Felix groaned. "Do not make it weird." Eden took one last look at the shed and followed the squad. The lance rested on his shoulder. The day stayed bright.
+Eden was the problem she had asked for. He was ladder eighty-eight and hard to read. He had looked at her yesterday with plain eyes and accepted her warning without arguing. That should have been good, and it made her suspicious anyway. Cadets who caused trouble were easy. Cadets who slipped through corners were not.
 
-The question did not go away. At lunch, Squad Nine took a table near the wall. Rowan talked with his mouth full. Clara told him to stop. Felix ignored both and drew a crooked map on a napkin.
+If he was under her supervision, he would be where she could see him. If he was under her supervision during a murder case, he would also be where he could make mistakes.
 
-"Storage. Yard, and rack," Felix said, and "All places with moving gear."
+Okoru watched her face. "You object."
 
-"That is every place," Piers said.
+"I object to dragging unready cadets into a case," Lysette said. "I do not object to having more hands."
 
-"Yes," Felix said. "Annoying."
+Renard gave a tired breath. "My concern is the same. If they contaminate evidence, this office will bury all of you in paperwork."
 
-Eden ate slowly and listened. The good thing about loud friends was that they made cover. No one looked at the quiet one when Rowan was being Rowan.
+"Then we do not contaminate evidence," Lysette said.
 
-He used that cover to think. The swapped tag meant someone wanted confusion. The missing strap kit meant someone wanted a specific thing. Those were different.
+The captain looked at her, and she straightened her shoulders. "We set roles. We set rules. No one touches an item without permission. No one speaks to witnesses alone, and no one guesses. Every movement is logged. If squad nine assists, they assist under my supervision and your procedure."
 
-Maybe. He looked at his hands and saw lance hands, not detective hands. Still, he had seen the rack early. He had seen the wrong hook because it mattered, and clara looked at him. "You are doing the quiet face."
+Okoru's mouth twitched, almost approval.
 
-"This is my face," Eden said.
+Renard considered her for a moment. "Fine," he said. "Supervised legwork only. Cadet Lysette, you are responsible for your aides and for this training squad when they are on my case errands. My officer, constable Meret, will be your point of contact."
 
-Felix grinned because it mattered, and "He means the thinking face." and Eden said nothing. Outside the dining hall, a bell rang for afternoon class. Rowan stood. "Back to suffering."
+The officer by the door nodded.
 
-"Back to learning," Clara corrected.
+Renard continued, "You will begin with the patrol-log audit. Compare Bramwell's route sheet to the gate record and lamp-post check times. Find where the record breaks, and you do not chase suspects. You do not repeat rumors. You bring me facts."
 
-"Same thing," Piers said.
+"Yes, sir," Lysette said.
 
-They carried their trays away. Eden followed, but he looked once toward the committee board on the wall. No new notices.
+The procedure was clear. It should have made her feel better. It did not. A man was dead. The dead man had stood in this office yesterday and handed her a sealed box. She could still picture the tired way he had rubbed his wrist before passing over the key ring. If she had asked one more question then, would anything be different?
 
-No answer. Just a normal school day with one missing piece that refused to stay small for very much longer at all. Back in the classroom, the lesson was weapon care.
+That kind of thinking was useless. It also did not leave.
 
-The instructor made them oil hinges, check wooden shafts, and count practice heads. It was boring work.
+Okoru opened the door. "Bring squad nine in."
 
-Boring was useful. Eden sat with the lance across his knees and ran a cloth down the shaft. He checked for cracks. He checked the wrap.
+Lysette stepped out into the hall. The six cadets were waiting where she had told them to wait, lined up along the wall with uneven degrees of patience. Rowan straightened first. Clara stood with her hands folded around her staff case strap. Mira looked ready to lift a wall. Tomas watched every door. Piers held his slate too tightly. Eden stood at the end, quiet, coat neat, eyes on Lysette's face.
 
-Rowan was beside him doing the same with his spear.
+Of course he was on time. Now.
 
-"Yours is still longer," Rowan said.
+"Inside," Lysette said.
 
-"Yes," Eden said.
+They filed into the office and saw the captain, the sealed box, and the cloth bag with the key ring. The room's mood changed at once, and rowan's grin faded. Clara's fingers tightened. Piers swallowed.
 
-"Annoying."
+Lysette did not make them guess. "Officer Bramwell was found dead this morning," she said. "Campus police have confirmed murder. This office is now part of an active case."
 
-Eden rubbed oil into the wood. "You can stand farther back with a spear too."
+Piers went white, and tomas's eyes widened. Mira's jaw set.
 
-"Not the same," Rowan said.
+Clara asked softly, "Was he found on campus?"
 
-He was right. A spear was good in tight lines. It could jab, pull, and guard. A lance wanted a committed line and a cleaner run.
+"Yes," Lysette said. "That is all you need to know right now."
 
-Different jobs. Felix looked over from the next bench. "Are you two having a weapon romance?"
+Rowan looked at the sealed box. "And you want us to help?"
 
-Rowan threw a cloth at him. Clara caught the cloth in the air without looking. "Do not throw things."
+"I do not want you to help," Lysette said. "Instructor Okoru assigned you. Captain Renard has allowed it. You will assist my audit team with supervised legwork."
 
-Felix pointed. "She has eyes in the back of her head."
+Eden's voice was calm. "What are the limits?"
 
-"That is why she is still alive," Clara said.
+Lysette met his eyes. Good. At least one of them was thinking.
 
-Piers leaned close to Eden. "Do you think the strap kit thing is done?" Eden wiped the lance tip because it mattered, and "No." and Piers sighed. "I was afraid you would say that."
+"No scene entry," she said, and "No touching evidence. No talking over each other. No guesses in front of witnesses. If you hear something, you report it to me. If I am not present, you report it to constable Meret. You write down times and names. Nothing else."
 
-The class ended with the bell. As they filed out, Eden saw Lysette at the hall board pinning a notice. She stepped back, read it once, and walked away.
+She pointed to the desk. "That route kit is sealed. It was in my team's custody for audit when the liaison officer died. That puts my team under procedure review. We will be clean, and we will be careful."
 
-Eden did not go read it because he already knew what kind of notice it would be. Be careful, report missing gear, follow procedure.
+Meret stepped forward and set a blank custody form on the side table. It was a simple sheet with columns for item, time, and holder.
 
-Good advice. It would not stop someone who wanted to move in quiet.
+"Every transfer gets a line," Meret said. "Every line gets a time. If you carry a paper from this office to another office, I want your name on it before your feet move. If you forget, I make you walk back."
 
+Piers looked at the form as if it might bite him.
 
+"It is not hard," Lysette told him. "It is only strict."
+
+She took a practice sheet from the stack and held it up so they could see. "Chain of custody means the record knows where a thing was," she said. "If this log page leaves my hand and goes to Meret, I sign. Meret signs, and the time goes in. No gaps. A gap is where lies grow."
+
+Rowan scratched his jaw. "So if we do it right, it's boring."
+
+"Yes," Lysette said. "Boring is safe."
+
+Clara nodded. "And if we do it wrong, it hurts the wrong person."
+
+Lysette looked at her. "Exactly."
+
+That was why she liked Clara. The girl thought about people, not just rules.
+
+Mira nodded. "Roles?"
+
+Lysette was glad someone asked. "Rowan, with me for route questions," she said. "Clara, observe people and physical details, and tomas, run messages. Mira, keep doors and crowds controlled. Piers, copy logs and times. Eden, you stay with me and Tomas. You do not wander."
+
+Eden nodded once. "Understood."
+
+Lysette held his gaze for one beat longer. "Good," she said.
+
+She opened the audit ledger on the side desk. It was not sealed evidence, only the working copy her team had been checking before the murder. The pages were still in order, but a thin strip of paper stuck out near the middle where a tag had been removed.
+
+Lysette pointed without touching the page edge. "Nia and Joren reviewed gate signatures last night," she said. "I reviewed lamp-post checks. Officer Bramwell's route sheet should be clipped behind this divider."
+
+Piers leaned in, then caught himself and stepped back. "It is not there," he said.
+
+"No," Lysette said. "It is not."
+
+The missing sheet did not prove murder by itself. Missing paper could mean laziness, bad filing, or someone trying to hide a late patrol. But with Bramwell dead, every small gap became sharp.
+
+Meret made a note in his own book. "Time found missing, eight forty-two. Seen by cadet Lysette and squad nine."
+
+Lysette gave him a short nod. That was the right way to do it. Say it, log it, move.
+
+She turned back to the squad. "We start with the patrol-log audit," she said. "We compare Bramwell's known sign-out times to the gate record and lamp-post checks. We confirm who saw him and when. We do not chase suspects. We build the route first."
+
+Rowan rolled his shoulders once, all business now. "Then let's build it."
+
+Lysette closed the ledger carefully. For the first time since entering the office, the case felt like something they could hold. Not solve. Not yet. But hold, one line at a time.

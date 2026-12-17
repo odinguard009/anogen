@@ -1,287 +1,197 @@
-# Chapter 2: Squad Nine
+# Chapter 2: Morning Count
 
-> "A line tells you where to stand. It does not tell you who you are." - Hallowcrest hall notice
+The mana orb hall smelled of warm stone and metal polish. Morning light came through the high windows and lay in pale strips across the floor while students stood in a loose line with their right hands bare and their collars straight. Eden joined the end of the line and kept his eyes on the floor tiles.
 
-Morning at Hallowcrest academy, the knight school above the city, began with lines. Eden, a Year 5 student, stood in the corridor line with his hands in his coat pockets and his collar straight. The cut on his sleeve had been sewn shut before dawn. The folded paper from the alley was still in his inner pocket, flat and silent.
+He had slept on the observatory roof again, and his coat still held the cold from it. The collar was buttoned, the cuffs were buttoned, and if he stood still and did the routine the same way as everyone else, no one would have a reason to look at him twice. The line moved forward one step at a time.
 
-Students filled the hall in uniform coats. Some yawned. Some checked practice straps. Some looked at the mana orb at the front of the line as if it might change their lives before breakfast.
+At the front, a clerk sat beside a waist-high stone pedestal. A clear mana orb rested on top of it, fixed in a brass ring, and when each student placed a palm on the mana orb, the light inside woke and gave off a low hum. The student ahead of Eden, a broad-shouldered boy from another squad, pressed his hand to the glass.
 
-The orb sat on a brass stand near the classroom door. It was clear glass, round and smooth, with a faint blue glow in its center.
+The mana orb rang once, then again, then a third and a fourth time before the clerk nodded and wrote in the ledger. "Tank four, class knight, job lancer, rank forty-two."
 
-"Next," the clerk said.
+The boy lifted his hand and stepped away. Eden watched the next two students take their turns. One rang three tones. One rang five. The clerk read the same things each time: tank size, class, job, rank. No one called the tones power. No one called them skill. The mana orb measured how much mana a person could hold, the way a cup measured water, and what the person did with it came later.
 
-A boy stepped up, put his palm on the orb, and breathed in. The glow rose, then settled. A line of light appeared inside the glass for him alone.
+When it was Eden's turn, he set his palm on the mana orb. The glass was cool under his skin. He breathed in once and let his mana rise the way the instructors taught first-years to do it, not much, just enough for the reading.
 
-He grinned. "Bigger than last month."
+The mana orb rang once, twice, and three times before it stopped.
 
-"Good for you," the clerk said without looking impressed. "Move."
+The clerk glanced at the glow, then at Eden's file card and read it aloud. "Tank three, class knight, job lancer, private rank, rank eighty-eight."
 
-The next student went up, a girl this time. She touched the orb with both hands like she was afraid it would bite. The glow barely moved and her shoulders dropped.
+"Thank you," Eden said.
 
-"It is still early in the year," the clerk said. It was not comfort. It was a schedule.
+He took his hand back and stepped aside before the clerk could ask anything else. Three tones was common. Rank eighty-eight was low enough to be forgettable. Lancer matched the gray training lance he had been issued and the forms he drilled in class. There was nothing in it worth a second look, and that was the point.
 
-Eden watched without changing his face. The mana orb measured a student mana tank, the amount of mana a body could hold. It did not measure courage or fear, only capacity and the reading tied to class and job.
+He moved to the side wall where students waited after their readings. Felix, his friend from another squad, was there already, rifle case strap over one shoulder, still messy from sleep. He looked Eden over once, the quick check he always did.
 
-Around him, students treated it like a score. "Mine went up," one said. "Mine stayed the same," said another. Eden kept his eyes on the back of the line.
+"Eaten today?" Felix asked.
 
-When it was his turn, he put his hand on the glass. The orb was cool.
+"Not yet."
 
-The glow rose under his palm, then held. Inside the glass he saw the reading meant for him alone.
+Felix reached into his coat pocket and held out a wrapped bun without another word. Eden took it. The bread was still warm.
 
-Eden, lancer, rank eighty-eight.
+Across the hall, the instructors began calling names. Okoru, the one-armed training instructor, stood on the low platform at the front, one hand resting on the rail. His empty sleeve was pinned neatly at his side. He did not raise his voice. He did not need to. When Okoru looked at a group of students, they quieted.
 
-No one else could see it unless he said it, so he took his hand away.
+"Fifth-year class," Okoru said. "New mixed training squads for this term. You will drill together, run field routines together, and take assigned duties together. When your name is called, step forward."
 
-"Move," the clerk said.
+He read from a board in his hand. "Squad nine."
 
-Eden moved. Felix, his friend, waited just past the door with a rifle case on his shoulder and hair still wet from a rushed wash. He talked enough for two people.
+Eden swallowed the bite of bread and straightened.
 
-"You look like you slept in a ditch," Felix said.
+"Rowan, vanguard, spear, rank twelve."
 
-"Good morning to you too," Eden said.
+A tall boy with sun-brown skin and messy light-brown hair pushed off the wall and walked forward with an easy grin, as if he had been called to breakfast instead of duty. His worn school coat sat on him like field gear.
 
-"Did you sleep in a ditch?"
+"Clara, mender, field healer, rank forty-eight."
 
-"No."
+A small girl with a dark-brown braid stepped out of the line. She held her staff case close and nodded once, careful and polite.
 
-Felix looked disappointed. "That would have been more interesting."
+"Piers. Support."
 
-They walked into the training hall where the Squad Nine list was posted. The hall smelled of oil and old wood. Practice dummies stood along one wall and weapon racks lined the other.
+Piers came forward too quickly, almost tripping on the heel of the student in front of him. He caught himself, muttered an apology, and found a place beside Clara with red ears.
 
-Okoru, the one-armed training instructor, stood by the board with a chalk stub in his hand.
+"Eden, lancer, rank eighty-eight."
 
-"Squad Nine," he said.
+Eden walked to the front and took his place. He kept his face calm and his shoulders loose.
 
-Names followed.
+"Mira. Shield carrier."
 
-"Rowan Tallis, rank twelve. Clara Belmont, rank forty-eight. Piers. Eden. Mira. Tomas."
+A broad-shouldered girl with short black hair and a shield harness on her back moved into line. She gave Eden a brief nod, the kind that measured weight and distance.
 
-No one cheered. It was a normal mixed training squad, built for balance rather than fame.
+"Tomas. Runner."
 
-Rowan, a loud spear student, stood at the front with a practice spear and badly tied hair. Clara, a healer student, sat on a bench beside a kit and checked bandage rolls with careful fingers. Piers, another squadmate, leaned against the wall eating a bun he was not supposed to have.
+Tomas was thin, quick on his feet, and already looking around as if mapping exits. He slid into place at the end of the squad and adjusted the strap of his message bag.
 
-Two other squadmates were already there, one with shield straps and one with a short sword. Rowan saw Eden and lifted his spear. "You are late."
+Okoru lowered the board. "Squad nine, you are assigned under my training schedule. Mixed squad. You will learn each other's pace before you learn anything fancy."
 
-"I am on time," Eden said.
+Rowan lifted a hand. "Sir, do we get a team breakfast before the fancy part?"
 
-"Late in spirit."
+"No," Okoru said.
 
-Felix snorted, but Clara looked up. "He is on time, Rowan."
+Rowan's grin did not change. "Worth asking."
 
-Rowan pointed the spear at Clara as if she had betrayed him. "You were supposed to be on my side."
+A few students laughed. Okoru's eyes moved over them, and the laughter settled down on its own.
 
-"I am on the side of clocks," Clara said.
+"Discipline committee supervision," Okoru continued.
 
-Piers raised his bun. "I am on the side of breakfast."
+Lysette stepped up beside the platform. She wore the dark academy coat with the white collar. Her eyes moved over the formed squads and stopped on Eden.
 
-One of the others laughed. The other shook her head and kept checking her sword belt.
+Eden felt the stop like a finger tap between his shoulders. Lysette did not look angry, and that was worse. She looked prepared.
 
-It was an ordinary squad on an ordinary morning. Eden liked that. A woman in a clean committee coat stepped into the hall with a clipboard.
+"Cadet Lysette is top ten and discipline committee," Okoru said. "She will supervise assigned squad conduct this term. Squad nine will report to her for attendance and discipline checks when required."
 
-Lysette, the committee student from the roof morning. She looked as neat as she had on the roof, hair tied back and face calm. Only her eyes paused on Eden for half a breath.
+Lysette's gaze stayed on Eden. "Some cadets need more checking than others."
 
-He looked away first.
+Rowan leaned slightly toward Eden and whispered, "Do you know her?"
 
-Lysette Hollen stopped in front of the group. She was the only top-ten student in their year assigned to watch Squad Nine, which made her the supervisor whether Rowan liked it or not.
+"No," Eden said.
 
-"Squad Nine," she said. "Attendance check."
+It was true. He knew her name because everyone knew the top ten. He knew the discipline committee coat and the way people made room for her. He had never spoken to her.
 
-Her voice was short and clear. Rowan straightened. Clara closed her kit. Felix stopped talking, which was rare.
+Lysette stepped down from the platform and stopped in front of him. "Cadet Eden."
 
-Lysette read names from the clipboard.
+"Yes."
 
-"Rowan."
+"You were on the observatory roof yesterday morning."
 
-"Here."
+The students nearest them went quiet in the way students did when trouble was more interesting than breakfast. Eden kept his voice even. "Yes."
 
-"Clara."
+"Roll call was in the south yard."
 
-"Here."
+"Yes."
 
-"Felix."
+"That was not a suggestion."
 
-"Nearby," Felix said.
+Eden looked at her and saw no room to joke his way out. Lysette had the kind of face that remembered times, names, and excuses. The shadowed tiredness under her eyes did not make her softer. It made her look like someone who had already run out of patience before the day began.
 
-Lysette looked up, so Felix coughed. "Here."
+"I fell asleep," he said.
 
-"Eden."
+Behind her, Rowan made a small sound that might have been a laugh turning into a cough. Lysette did not turn around. "You fell asleep during assigned hours, on a roof you are not permitted to use as a bed."
 
-"Here," Eden said.
+"Yes."
 
-Lysette's pen paused. For a moment he thought she might ask something. She did not.
+"Then I will watch you," she said. "If you skip again, I will write you up. If you hide again, I will find you. If you think rank eighty-eight makes you invisible, it does not."
 
-"Piers."
+Eden held still. "Understood."
 
-"Here," Piers said through bread.
+Her eyes narrowed a fraction, as if she had expected an excuse and did not trust the plain answer. "Good," she said, and "Be at roll call. On time. Awake."
 
-"Back row."
+She moved on, stopping in front of the rest of the squad. "Rowan, Clara, Piers, Mira, Tomas. You are now responsible for each other during assigned drills. If one of you is missing, I want to know why before I hear it from someone else."
 
-"Here," said the shield carrier. "Here," said the runner beside him.
+Rowan gave her a salute that was almost proper. "Yes, supervisor."
 
-Lysette checked the last box. "Ball prep starts this week. Training gear will be inspected after class. Do not waste my time."
+Mira nodded. Clara said, "Yes, cadet." Piers said yes too, a beat late. Tomas lifted his message bag strap like a promise.
 
-Rowan raised a hand. "What if we waste Felix's time?"
+Lysette looked back at Eden one last time. Then she walked away to check another squad. Rowan let out a breath. "She seems friendly."
 
-"No," Lysette said.
+"She seems awake," Clara said.
 
-Felix pointed at Rowan. "She answered too fast."
+Mira adjusted her shield harness. "She seems like she means it."
 
-Lysette ignored him and said, "Storage room after drills, all of you." Then she turned and left. Piers watched her go and said, "She is scary."
+Eden said nothing. He took another bite of bread and watched Lysette move through the hall. Being watched was bad for a quiet life. It meant he would have to be on time, in place, and ordinary in ways that took effort.
 
-"She is organized," Clara said.
+Okoru clapped his one hand against the rail. "Squad nine, equipment issue, and west yard. Vault card practice before drill."
 
-"That is scarier," Piers said.
+The squad followed him out of the mana orb hall into the cold morning. The west yard was a wide strip of stone behind the training building. No weapon stands lined the walls, and no personal storage sat out in the open. The academy did not leave gear where anyone could grab it or count it. Everything issued for training came through a Heaven Vault slot, a bound space in a storage dimension.
 
-Rowan clapped his hands once and grinned. "All right, Squad Nine. Easy day. We check gear, we practice, we look good before the ball."
+Okoru stopped beside a metal table. On it lay a row of thin metal cards, each one the size of a palm.
 
-The sword girl looked at him. "You only care about the ball."
+"Vault cards," Okoru said, and "Standard issue. You have seen them before. Today you do it cleanly."
 
-Rowan grinned. "I care about many things."
+He picked up one card and held it so the squad could see. On the face of the card was a small etched picture of a training lance. Under the picture, in plain letters, was the item name: training lance.
 
-Clara tied her kit shut and said, "He cares about the ball." Felix leaned toward Eden. "I give him one hour before he says Clara's name by accident."
+"A vault card is bound to a Heaven Vault slot," Okoru said. "The item is not in your pocket. It is not in a box by your bed. It is kept in a vault dimension. The card calls it."
 
-"I heard that," Rowan said.
+Piers leaned in. "So the lance is inside the card?"
 
-Eden almost smiled. Before storage, they had a short prep drill. Nothing serious. Just warm-up movement and weapon checks.
+"No," Okoru said. "The card is the key and the call. The item stays in its Heaven Vault slot until a listed holder summons it."
 
-Rowan took the front with his spear. The shield carrier set a shield on his arm. The sword girl rolled her shoulders and loosened her hand. Clara stayed back with the kit, eyes moving over everyone like she was counting future injuries.
+He looked down the line, and "A listed holder. The spoken seal word, and a free hand. Those are the rules. You miss one, you get nothing."
 
-Felix tapped Eden's elbow. "You're a lancer, right? Show them the noble pointy thing."
+Eden looked at the row of cards. Each one had a different picture and name: a shield, a healer's staff, a support kit, a runner's kit, a spear. Simple, and practical. Easy to understand. That was the trouble with simple things. People expected you to do them perfectly.
 
-"It's a lance," Eden said.
+Okoru handed the lance card to Eden. The metal was warm from the sun. The etched lance on its face was plain and school-issued, with no mark of his own.
 
-"That's what I said. Pointy thing."
+"seal word is the item name," Okoru said. "Say it clear."
 
-Eden picked up the practice lance from the rack. The wood was worn smooth where many hands had held it. It was longer than Rowan's spear and heavier at the front. A spear could work in many lines. A lance asked for a cleaner line.
+Eden held the card in his free hand. He kept his other hand open. "Training lance," he said.
 
-He set his feet and lowered the point. Rowan watched him. "You always stand like you're trying not to be seen."
+The air above his palm tightened for a beat. Light flashed once, thin and white. A gray practice lance dropped into his hand, solid and balanced, the same lance shown on the card.
 
-"That is because I am," Eden said.
+Piers flinched. Mira did not.
 
-Rowan laughed and went back to his own stance. They ran through simple movement together while the others followed. No one was trying to win anything.
+"Good," Okoru said. "Return it."
 
-After the drill, Rowan wiped sweat from his forehead with his sleeve. "Storage room. If Lysette comes back and we're still here, she will make us clean the floor with our faces."
+Eden spoke the same word and let the lance go. The weapon broke into light and vanished. The card in his hand stayed warm.
 
-"She would not," Clara said.
+"Again," Okoru said, and "Not because you failed. Because routine should be boring."
 
-Rowan looked at her.
+Eden summoned and returned the lance twice more. Each time the weight landed in his hand the same way. Each time it left cleanly. He made his face show the right amount of effort, enough to look normal.
 
-"She would find a form for it," Clara admitted.
+Rowan went next. His spear came to hand with a snap of light, and he caught it grinning. Clara summoned her staff more carefully, both hands steady before she lifted one away. Mira called her shield and rolled her shoulder under the weight. Tomas summoned a runner's kit case and checked the strap at once. Piers fumbled his first try by trying to hold his support kit card and his satchel in the same hand.
 
-The squad moved toward the storage room behind the training hall. The room smelled of oil and old wood. Weapon racks stood along the wall. Practice armor hung on hooks. Numbered boxes sat on shelves.
+"Free hand," Okoru reminded him.
 
-Piers went to the Squad Nine shelf and counted boxes with his finger.
+Piers switched hands, said the seal word too fast, then said it again clearly. The support kit appeared. He looked so relieved that Clara smiled.
 
-"One, two, three..." He stopped.
+Eden watched them and learned the small things. Rowan liked to move. Clara liked to be sure before she acted. Mira planted her feet before every motion. Tomas kept watch on exits, straps, and timing. Piers rushed when he was nervous, and it was a normal squad. A normal morning. If he kept his head down, it could stay that way.
 
-Rowan looked over his shoulder and asked what was wrong. Piers counted again, then said, "That's not right."
+Lysette stood at the edge of the yard with a slate in her hands, watching the drill. Her eyes passed over the whole squad, but they returned to Eden often enough to make the point.
 
-Clara stepped closer and asked what was missing. Piers pointed at the shelf and said, "One kit. The strap kit for practice gear. It was here yesterday."
+Okoru took the cards back and gave each student their assigned training slot for the day. When he reached the squad, he did not dismiss them with the others.
 
-Felix frowned. "Maybe someone moved it."
+"One more thing," he said.
 
-The sword girl checked the lower shelf while the shield carrier checked behind the rack. Nothing. Eden looked at the empty space on the shelf. It was a small gap, clean and obvious.
+The squad waited.
 
-A missing strap kit was not a disaster. But someone had taken it.
+"Discipline committee has a support duty this week," Okoru said. "Cadet Lysette's squad is handling a patrol-log audit and related paperwork. They are short on people. Squad nine will assist."
 
-"Maybe it got borrowed," Rowan said.
+Lysette's expression did not change, but Eden saw the slight tightening in her shoulders.
 
-Clara's eyes stayed on the shelf. "Then they should have signed for it."
+"Assist how?" Rowan asked.
 
-Piers scratched his head. "Nobody signed."
+"Supervised legwork," Okoru said. "You run errands, carry records, confirm times, and keep your mouths shut unless asked. You do not act on your own. You report through cadet Lysette."
 
-Rowan leaned in, as if staring harder would make the strap kit appear. "Maybe it fell behind."
+His eyes moved to Eden. "And you," Okoru added, "will be where you are assigned."
 
-The shield carrier pulled the next box out. She looked under the shelf too.
+Eden nodded. "Yes, sir."
 
-"No," she said. "Only gray dust."
-
-Clara checked the sign-out board by the door. It was a plain board with names, dates, and box numbers. Her finger moved down the list.
-
-"Squad Eight signed for polish," she said. "Squad Four signed for spare buckles. Nothing for our shelf."
-
-Felix looked over her shoulder. "So either someone forgot to write it down, or someone didn't want to."
-
-"That is the same as stealing," Rowan said.
-
-"It is the same as annoying," the girl said.
-
-Piers rubbed the back of his neck. "It was here yesterday. I saw it when I put the practice pads away."
-
-Eden looked at the shelf again. The missing space was between a helmet box and a bundle of dull practice blades. The shelf gray dust around it had been disturbed. Not much. Just enough.
-
-Someone had lifted the strap kit out recently. He did not say that. It would sound like he had been staring at shelves for fun.
-
-Lysette came back to the storage room door with her clipboard. Everyone went quiet in the way people did when a committee member appeared. She looked at the open box, the moved shelf, and Piers standing too close to the evidence.
-
-"What happened?" Lysette asked.
-
-Rowan answered first, too fast because he always did. "Nothing bad. Small thing," he said.
-
-Lysette waited. Clara gave the useful version. "A strap kit is missing from Squad Nine's shelf. No sign-out."
-
-Lysette's eyes went to the board. She checked it herself.
-
-The room stayed still while her pen moved.
-
-"No record," she said.
-
-Piers lifted both hands. "I didn't take it."
-
-"I did not say you did," Lysette said.
-
-Piers lowered his hands slowly. Lysette looked at the shelf gap, then at the squad. "When did you last see it?"
-
-"Yesterday," Piers said. "After class."
-
-Lysette wrote that down.
-
-"Anyone borrow from this shelf?"
-
-They shook their heads. Felix said, "I borrowed Jory's patience once. It was not on the shelf."
-
-Lysette did not look at him. Hanna, the shield carrier, muttered, "Please stop talking." Lysette closed the clipboard. "Do not touch the other boxes. I will ask the storage clerk."
-
-Rowan gave a quick salute. "Thank you, supervisor."
-
-Lysette gave him a flat look. "Then listen like it matters."
-
-Lysette gave him a look that could have ended a war, and Rowan nodded. "Right. No."
-
-She left again. When she was gone, the shield carrier let out a breath. "I thought she was going to write my name down just for standing there."
-
-"She probably did," Felix said.
-
-Clara put the sign-out board back on its hook. "It is just a strap kit. But we need it for the ball prep drills."
-
-Rowan frowned. "Why that one?"
-
-"Because it has the numbered tags," Clara said. "The ones for paired practice."
-
-Piers made a face. "So we look bad."
-
-"So we are missing school gear," Clara said.
-
-Eden leaned against the wall and watched them talk. A missing strap kit was still a small thing with no blood and no alarm bell.
-
-But the shelf had been neat. The board had been clean. The kit was gone.
-
-He thought of the folded paper in his pocket. Different kind of trouble. Probably.
-
-"Maybe the clerk moved it," Felix said.
-
-"Maybe," Eden said.
-
-He did not believe maybe. Rowan picked up his spear anyway and said, "Fine. Missing kit, boring mystery. We still have practice."
-
-Clara looked at him. "You are not curious?"
-
-"I am curious," Rowan said. "I am also hungry."
-
-Piers nodded hard. "Both can be true."
-
-The girl pushed the box back into place. "Then look for it after drills."
-
-That was the sensible answer. Eden followed them out of the storage room. The easy morning stayed easy.
-
-The gap on the shelf did not. That was enough to bother him.
+It should have sounded like a small, boring duty. But Lysette was still watching him, and now his whole squad had been tied to her work.

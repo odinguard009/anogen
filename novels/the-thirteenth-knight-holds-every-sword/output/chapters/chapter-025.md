@@ -98,7 +98,7 @@ Felix straightened. "You can say it again."
 
 "I saw a monster," Corby said. His voice went high and cracked. "It wore a face and then it didn't. And the man in black came and said one word and killed it."
 
-Felix kept his face still. "What word?" he asked.
+Felix kept his face still. "What word did he use there?" he asked her carefully.
 
 Corby swallowed. "Fine," he said.
 
@@ -134,7 +134,7 @@ Corby tried to stand up.
 
 Felix pushed him back down by the shoulder. "Sit."
 
-"I hate stations," Corby said. "Good," Felix said. "Then talk fast."
+"I hate stations," Corby said. "Good," Felix said, "Then talk fast.".
 
 "I have a witness," Felix said. "Tallow row. The alley near the exchange. He says he saw a Veil."
 

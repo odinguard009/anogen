@@ -44,7 +44,7 @@ The king looked past him toward the sealed cistern door. The dark notice was sti
 
 Rowan saw Eden's eyes move, just once, toward the commander and back. The king made a small sound, not quite a laugh.
 
-"And you," the commander said, turning suddenly to Rowan. "Tallis. Step forward. Show the shield line."
+"And you," the commander said, turning suddenly to Rowan. "Tallis, step forward. Show the shield line."
 
 Rowan's mind went empty. It was not a hard order. He had done shield-line drills since he was old enough to hold a strap. He could do it in his sleep. He could do it while hungry, which was most of the time.
 
@@ -144,19 +144,19 @@ Mira leaned in from behind him. "You looked very brave."
 
 "I looked like a chair," Rowan said. "Yes," Mira said. "A brave chair."
 
-Piers nodded. "I believed in you." "That makes one of us."
+Piers nodded. "I believed in you." "That makes one of us," Felix said.
 
 Eden stepped back into place.
 
 Rowan leaned toward him. "Why did he ask if you ate?"
 
-Eden looked straight ahead. "Because he is old." Rowan considered this. "Maybe."
+Eden looked straight ahead. "Because he is old." Rowan considered this for a moment. "Maybe."
 
 Felix made a quiet sound through his nose that might have been a laugh. The inspection broke apart by noon. The royal party rode on to the upper posts, the commander went with them, and the yard returned to its normal mess of boots, orders, and cold food.
 
 The order did not disappear with them. Lysette found Squad Nine by the barracks wall with the clerk's note in her hand.
 
-"The cistern," she said. "Today. Before dusk."
+"The cistern," she said. "Today, before dusk.".
 
 Rowan looked at the sealed door across the yard. "We are really opening it?"
 
@@ -192,7 +192,7 @@ Felix looked back at the page. His ears went a little pink. He read in a plain v
 
 "'Felix. I hope the Wall is still standing and that you are still remembering to eat. The academy is dull without people doing stupid brave things in front of me. Do not let Rowan freeze. Do not let Eden vanish. Do not stand in front of a door if someone can shoot through it. That is all. Seraphine.'"
 
-There was a small pause. Rowan nodded. "That sounded like her."
+There was a small pause, rowan nodded. "That sounded like her."
 
 "She told you not to stand in front of doors," Clara said.
 
@@ -200,7 +200,7 @@ There was a small pause. Rowan nodded. "That sounded like her."
 
 Piers leaned in. "Did she draw a heart?"
 
-Felix put the letter away. "No." Piers looked disappointed at him. "You coward."
+Felix put the letter away and said, "No." Piers looked disappointed at him. "You coward."
 
 Felix's ears went pinker.
 

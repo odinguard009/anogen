@@ -10,7 +10,7 @@ Ysolde Lisle sat in the only comfortable chair. She had arrived with a clerk, tw
 
 A sergeant stood by the door. He was broad, tired, and impatient in the way men got when paper had made them miss breakfast.
 
-"Runaways," he said. Lysette's head turned. "No."
+"Runaways," he said, lysette's head turned. "No."
 
 The man lifted one hand. "Miss Hollen, I know the family names, and I know the age. They were missing, now they are found outside school grounds. It happens."
 
@@ -66,7 +66,7 @@ Ione shook her head. "I don't think so. I remember the coat, and it smelled wet,
 
 "And the voice?" Ysolde asked.
 
-"It was my mother's voice," Ione said. Then she swallowed. "But my mother was home. I found out after. She never called."
+"It was my mother's voice," Ione said. Then she swallowed, "But my mother was home. I found out after. She never called."
 
 Clara's hand tightened on the chair back.
 
@@ -94,17 +94,17 @@ Ysolde did not even glance at him. "What did you hear?"
 
 Oren's fingers picked at the blanket edge. "They said Perrin was ready."
 
-Lysette went very still. "Perrin Lott?" Oren nodded. "When?" Ysolde asked.
+Lysette went very still. "Perrin Lott?" Oren nodded, and Ysolde asked, "When?"
 
 "Before us," Oren said. "Or before me. I don't know the day, and i was in the dark. They said Perrin was ready and the next one had to be clean."
 
 The room got quieter. Clara's hand stopped on the water cup. Eden felt the words line up with the folded paper he had taken from the alley. Names. Times, and marks, and a route.
 
-He kept his face empty. "Ready for what?" Ysolde asked.
+He kept his face empty for a moment. "Ready for what?" Ysolde asked him at once.
 
 Oren's mouth opened. Then he shut it hard. He looked at the sergeant, at the door, at Lysette's folder.
 
-"Faces," he said. The sergeant frowned. "Faces?"
+"Faces," he said, the sergeant frowned. "Faces?"
 
 Oren nodded once, sharp and miserable. "They said keep the faces. They said some were already ready."
 
@@ -112,7 +112,7 @@ Ione made a small sound and pulled the blanket over her mouth.
 
 Rowan took a step forward. "What does that mean?"
 
-"I don't know," Oren said. His voice cracked on it. "I only heard it. They talked like people talk about coats. Keep it clean, keep it ready. Don't mark the face."
+"I don't know," Oren said, his voice cracked on it. "I only heard it. They talked like people talk about coats. Keep it clean, keep it ready. Don't mark the face."
 
 Lysette's fingers had gone white around her folder.
 
@@ -162,7 +162,7 @@ Ysolde closed the form folder. "That is enough for this morning," she said.
 
 The sergeant left first. The clerk followed with the papers. When the door shut, the room felt too small for what had been said. Clara gave Ione the water cup. Rowan stood by Oren's bed like a guard who did not know where to put his shield.
 
-Lysette looked at Ysolde. "Perrin Lott is south." "Yes," Ysolde said.
+Lysette looked at Ysolde. "Perrin Lott is south." "Yes," Ysolde said, very quietly to her.
 
 "To the Wall," Lysette said.
 

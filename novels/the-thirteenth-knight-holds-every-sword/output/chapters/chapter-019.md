@@ -38,7 +38,7 @@ It was a good answer. Eden would have given a worse one and sounded guilty.
 
 Ysolde opened the thin folder on her lap. Eden saw the edge of an exchange log inside it, neat rows in blue ink. There was a crown seal stamp on the corner, red and clean.
 
-"Arlo Fenn," Ysolde said. "Junior switchboard boy. Solmarch exchange."
+"Arlo Fenn," Ysolde said. "Junior switchboard boy, solmarch exchange.".
 
 She said the name as if she had already checked his age, his shift, and where he slept.
 
@@ -118,7 +118,7 @@ Eden kept still. A cracked stone was not a story. It was a bad piece in a machin
 
 "And a sound stone?" Ysolde asked. Lysette said, "It is just a stone."
 
-"Good," Ysolde said. "Remember that. People panic at words. I need people who can read a map."
+"Good," Ysolde said. "Remember that, people panic at words. I need people who can read a map."
 
 She rolled the drain map halfway, then stopped. "Show me the service hall," she said.
 
@@ -126,7 +126,7 @@ Lysette pointed with a pencil. "Kitchen wing here, service hall here. The drain 
 
 Ysolde followed the line with her eyes. "And the guard posts?"
 
-"Two at the atrium doors," Lysette said. "One at the kitchen hall. One on the stair. committee officers inside."
+"Two at the atrium doors," Lysette said. "One at the kitchen hall, one on the stair. committee officers inside."
 
 "Night of the ball?" "Same posts. More people in the hall."
 
@@ -158,7 +158,7 @@ Eden watched Ysolde's face when the name was said. Nothing moved in it. If the n
 
 "Who has access to this route?" she asked.
 
-"Maintenance," Lysette said. "committee officers. The school head's office. the police if there is an order."
+"Maintenance," Lysette said. "committee officers, the school head's office. the police if there is an order."
 
 "That is too many hands," Ysolde said. Lysette did not argue. "Yes."
 
@@ -188,13 +188,13 @@ Lysette's chin lifted. "My students are missing."
 
 "That is why your mouth stays shut," Ysolde said. "If this becomes a story, the people making it will move."
 
-The words were plain. They were also ugly. Lysette swallowed once. "Understood."
+The words were plain, they were also ugly. Lysette swallowed once. "Understood."
 
 Ysolde stood. She tucked the folder under her arm and smoothed her coat.
 
 "There is one more thing," Lysette said. Ysolde waited.
 
-"The original slip," Lysette said. "The one the clerk kept. I want it back."
+"The original slip," Lysette said. "The one the clerk kept, i want it back.".
 
 Ysolde's face did not change. "If it matters, I will find it."
 
@@ -206,7 +206,7 @@ He knew where the copy had gone now. Not into the office tray. Not into a pile w
 
 "She took everything," Lysette said. "She took enough," Eden said.
 
-Lysette looked at him. "That is not comforting." "It wasn't meant to be."
+Lysette looked at him. "That is not comforting, and it wasn't meant to be."
 
 For a moment her tired eyes stayed on him, sharp and searching. Then she rolled the map shut.
 

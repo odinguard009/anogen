@@ -30,7 +30,7 @@ Lysette's eyes narrowed. The old look passed between them, the one from the roof
 
 Felix, coming down the stair with bread in his mouth, made a noise that sounded like a laugh trying to become a cough. Lysette looked at him.
 
-Felix swallowed. "He wanders," he said. Eden looked at him.
+Felix swallowed, "He wanders," he said. Eden looked at him.
 
 "What?" Felix said. "I was asked by your face."
 
@@ -134,9 +134,7 @@ The teacher nodded. "Write it."
 
 "The drain gate," Lysette went on. "It stays barred from inside during events. Two signatures to open it. Two living signatures, checked against the Register hand."
 
-Her pen moved down the page.
-
-"Service shafts are checked before and after every hall event. Guest list copies stay in the locked room. No loose copies in the kitchen. No loose copies in the steward's box."
+Her pen moved down the page. "Service shafts are checked before and after every hall event. Guest list copies stay in the locked room. No loose copies in the kitchen. No loose copies in the steward's box."
 
 A senior officer frowned. "The steward will complain."
 
@@ -156,7 +154,7 @@ The teacher looked at her. "That came from your report?"
 
 It was a small sentence. It carried a lot of tired anger. Eden looked at the map on the table. The drain line under the atrium was marked in red now. The service stair, the north lane, and the old shaft..
 
-He knew that line too well.
+He knew that line too well, and he hated that he did.
 
 Felix shifted his chair with a scrape. "Can we go?" he asked. "Before she finds a rule about bread."
 
@@ -178,7 +176,7 @@ Eden stepped up to the board. His name sat where it should sit.
 
 Eden, year five, and rank 8.. No jump. No drop, and no teacher's note. No line asking him to explain himself. Good.
 
-Felix looked over his shoulder. "Still eight." "Still eight."
+Felix looked over his shoulder. "Still eight." "Still eight," she said back to him.
 
 "One day you'll surprise everyone and be nine." "Don't curse me."
 

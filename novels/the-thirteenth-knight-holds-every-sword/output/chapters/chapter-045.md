@@ -28,7 +28,7 @@ The stores were a low stone room behind the armory, lined with shelves and iron 
 
 The clerk handed Eden a ledger board.
 
-"Read the line," she said. "I open. You count."
+"Read the line," she said. "I open, you count.".
 
 The lock on the first cage was not a key lock. It was a card plate.
 
@@ -62,7 +62,7 @@ He handed the helm back. The soldier nodded, satisfied by sense. Eden looked bac
 
 The clerk opened the next cage. "Salt," she said.
 
-Eden made the count. "Twelve." "Good." The next. "Dry meat."
+Eden made the count, "Twelve." "Good." The next cage was dry meat.
 
 Eden checked the row. "Eight."
 
@@ -70,7 +70,7 @@ The clerk frowned at the board. "Should be ten."
 
 Rowan, passing with a crate, said, "Maybe the meat left because it heard about the soup."
 
-The clerk did not smile. Eden counted again. "Eight."
+The clerk did not smile, eden counted again. "Eight."
 
 She made a mark and muttered something about cooks. They moved on. The next cage held soap bars and cloth. Eden went through them while Piers tried to stack the bars into a tower.
 
@@ -132,7 +132,7 @@ The clerk closed the cage and walked fast to the back table.
 
 The quartermaster was a thin man with ink on his fingers and a tired neck. He patted his coat.
 
-Then he patted it again. His face changed. "It was here," he said.
+Then he patted it again, his face changed. "It was here," he said.
 
 The clerk waited. The quartermaster checked the other pocket. He checked the table. He looked under the ledger board, as if a Vault Card might be hiding from shame.
 

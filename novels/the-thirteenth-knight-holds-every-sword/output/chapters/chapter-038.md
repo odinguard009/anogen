@@ -24,7 +24,7 @@ Felix stood at the rail with his hands wrapped around a tin cup. He had come off
 
 "This is outside." "It's a roof. Roofs are half-inside."
 
-Eden looked at him. Felix lifted the cup. "Also I have tea."
+Eden looked at him, felix lifted the cup. "Also I have tea."
 
 The tea smelled like hot water that had once met a leaf and regretted it.
 
@@ -132,7 +132,7 @@ Felix's breath came out white. "I saw a hood."
 
 The roof seemed to get colder. Eden kept his voice level. "A hood."
 
-"Black plate," Felix said. "A lance. Fast. I saw him cut the fuse."
+"Black plate," Felix said. "A lance, fast. I saw him cut the fuse."
 
 Him. Felix said it like a guess, not a fact.
 
@@ -218,7 +218,7 @@ The message inside was short. *Winter Rotation, southern Wall camp, and report d
 
 He read it twice. The Southern Wall camp. Not a school drill, not a city post, and the Wall.. Eden folded the letter and put it in his pocket with the note from Kettlewick.
 
-Felix looked over. "Bad news?" "Cold news," Eden said.
+Felix looked over. "Bad news?" "Cold news," Eden said back to him.
 
 Felix lifted his package. "My mother sent socks." "That may be the better letter."
 

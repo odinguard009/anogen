@@ -20,7 +20,7 @@ Eden looked ahead. The corridor bend was crowded. People stood in little groups,
 
 Lysette was not with them. Ysolde had taken her to sign papers. That left the squad and two pale students.
 
-"Normal," Eden said. Rowan looked at him. "This is normal?"
+"Normal," Eden said, rowan looked at him. "This is normal?"
 
 "Walk like it is normal," Eden said.
 
@@ -114,7 +114,7 @@ Rowan stopped looking proud. Inside, the main infirmary was brighter than the si
 
 The nurse took one look at Oren and pointed at the nearest bed.
 
-"There," she said. "Shoes off. Sit. No speeches."
+"There," she said. "Shoes off, sit, no speeches.".
 
 She was a thin woman with gray hair pulled back tight and sleeves rolled to the elbow. She moved fast and looked annoyed at everything, which somehow made Eden trust her. Clara helped Oren sit.
 
@@ -128,7 +128,7 @@ She took the boot from him and set it down neatly.
 
 The nurse looked at the muddy print on the floor. "If you break this room, I will make you mop it."
 
-Rowan sat up straighter. "Yes, ma'am." Rowan opened his mouth.
+Rowan sat up straighter. "Yes, ma'am." Then he opened his mouth anyway.
 
 "No speeches," she said again, without looking at him.
 
@@ -162,7 +162,7 @@ Rowan took the bench by the wall and tried to sit quietly. It lasted less than a
 
 "Do you think they will let us put a sign on the bench?" he asked.
 
-Felix looked at him. "What sign?" "'Oren fell here,'" Rowan said. "For history."
+Felix looked at him. "What sign?" "'Oren fell here,'" Rowan said, "for history."
 
 "No," Clara and Eden said together.
 

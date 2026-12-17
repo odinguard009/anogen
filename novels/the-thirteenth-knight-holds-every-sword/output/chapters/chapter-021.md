@@ -52,11 +52,11 @@ Mira Voss stepped forward with a blunt shield and set her feet. Tomas Rellan too
 
 Tomas came in with a careful thrust. Mira caught it on the shield and slid one foot back.
 
-"Better," Okoru said. "You felt that?" Mira nodded. "It pushed first."
+"Better," Okoru said. "You felt that?" Mira nodded, "It pushed first.".
 
-"That is the aura," Okoru said. "Then the wood. Then your bad habits. In that order."
+"That is the aura," Okoru said. "Then the wood, then your bad habits. In that order."
 
-A few students laughed. Okoru did not smile. "You two, up."
+A few students laughed, okoru did not smile. "You two, up."
 
 Eden felt the plan tighten. Crown Prince Valerius Aurenmark stepped out from the first row. He was tall and straight-backed, neat even in the cold, his practice blade held like it belonged in a better room. He looked at Eden with the same calm interest he gave a problem he meant to solve.
 
@@ -122,7 +122,7 @@ Felix leaned in with a grin. "Beautiful fall. Very moving."
 
 Rowan came over during the water break, still grinning. "You almost had him."
 
-"No," Eden said. "You did. I saw it."
+"No," Eden said. "You did, i saw it.".
 
 Clara handed Rowan his cup before he could keep talking. "Drink. And stop moving your shoulder when you lie."
 
@@ -130,7 +130,7 @@ Clara handed Rowan his cup before he could keep talking. "Drink. And stop moving
 
 Rowan drank, then looked at her over the cup. "You stayed up last night fixing the banner cloth."
 
-Clara's face warmed. "That was committee work." "It looked nice," Rowan said.
+Clara's face warmed. "That was committee work." "It looked nice though," Rowan said.
 
 Eden watched the dirt and gave them the mercy of not looking up.
 

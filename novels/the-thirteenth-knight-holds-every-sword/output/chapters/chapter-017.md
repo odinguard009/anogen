@@ -58,7 +58,7 @@ The clerk looked at it before Rowan did. That was another small thing.
 
 There were a few laughs from the older rows. Monday was the first night, the cold one, the one before people had settled into the week.
 
-Felix clapped once. "We get it over with." Clara looked at Rowan. "That means tonight."
+Felix clapped once. "We get it over with." Clara looked at Rowan and said, "That means tonight."
 
 "Tonight is fine," Rowan said. He said it too fast, the way he said things when he had already decided to be useful.
 
@@ -122,7 +122,7 @@ The boy was still bent over, sucking air. He lifted his card, fumbled his grip, 
 
 "Sun-" He coughed, dragged in breath, and tried again. "Sunw-"
 
-Nothing came. The yard stayed empty. The boy's face went red. "I have it."
+Nothing came, the yard stayed empty. The boy's face went red. "I have it."
 
 "I can see that," Okoru said. "Your lungs do not."
 

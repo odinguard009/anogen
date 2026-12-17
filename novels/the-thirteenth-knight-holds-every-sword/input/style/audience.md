@@ -1,6 +1,8 @@
 # Audience setting (owner order, 28 Nov 2026)
 Kind: STYLE | Owns: the target reader and reading level | Not here: story content
 
+> POINTER: Master gaya drafting = `style-pack.md`. Jika ada konflik detail, ikuti `style-pack.md` lalu `rules/world-lock.md` untuk fakta dunia.
+
 This file is a setting, not a chapter edit. It applies to every future chapter unless the owner changes it.
 
 ## Who reads this

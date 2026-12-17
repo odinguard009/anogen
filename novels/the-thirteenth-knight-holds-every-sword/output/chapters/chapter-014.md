@@ -108,7 +108,7 @@ The trouble was that paying attention was how trouble started.
 
 A boy from another class laughed about forgetting his date's name and getting hit with a fan. Two girls argued over which color ribbon counted as silver. The room stayed warm and loud and stupid in the normal way. Eden watched it all and waited for one name to cut through it.
 
-Lysette called the next names. The line moved. Eden kept listening for one.
+Lysette called the next names, the line moved, and eden kept listening for one..
 
 "Pella Dunmore," Lysette said.
 
@@ -118,7 +118,7 @@ Eden's fingers tightened on the slips.
 
 Lysette looked up from the roll book, her pencil still. "Pella Dunmore?" she said again.
 
-The room went on around her. Someone laughed near the door. A chair scraped. No one came forward.
+The room went on around her. Someone laughed near the door, a chair scraped, and no one came forward..
 
 Lysette made a small mark in the book. "Not here," she said, and reached for the next slip in the pile.
 

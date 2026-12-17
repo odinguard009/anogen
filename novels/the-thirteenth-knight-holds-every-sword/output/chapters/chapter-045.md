@@ -1,4 +1,4 @@
-# Chapter 45: The Missing Card
+# Chapter 45: Missing Card
 
 Ration week made the camp meaner in small ways.
 
@@ -34,7 +34,7 @@ That was not a compliment.
 
 "Yes," Eden said.
 
-The stores were a low stone room behind the armory, lined with shelves and iron cages. Crates sat in rows with chalk marks on the sides. Flour. Salt. Dried meat. Lamp oil. Nails. Bandage rolls. Every useful thing in the camp seemed to pass through this room and become smaller.
+The stores were a low stone room behind the armory, lined with shelves and iron cages. Crates sat in rows with chalk marks on the sides. Flour, salt, and dried meat.. Lamp oil, nails, and bandage rolls.. Every useful thing in the camp seemed to pass through this room and become smaller.
 
 The clerk handed Eden a ledger board.
 
@@ -58,7 +58,7 @@ The clerk tapped the board. "Camp storage runs on cards and ledgers," she said. 
 
 That left room for trouble.
 
-They worked down the row. The clerk called the slot. Eden counted boxes. Piers carried sacks and complained about the weight of hunger. Rowan was told to move a crate and asked whether moving it counted as lunch.
+They worked down the row, the clerk called the slot, and eden counted boxes.. Piers carried sacks and complained about the weight of hunger. Rowan was told to move a crate and asked whether moving it counted as lunch.
 
 "It counts as moving a crate," Mira said.
 
@@ -136,7 +136,7 @@ The clerk pointed at the ledger. "If you have energy to talk, you have energy to
 
 Rowan saluted with the wrong hand and picked up the next crate.
 
-Eden counted the cloth rolls. Twelve. He marked the board. The work was dull, but dull work let him watch the room.
+Eden counted the cloth rolls, twelve, and he marked the board.. The work was dull, but dull work let him watch the room.
 
 He watched who came in. Who waited. Who looked at the cages too long.
 
@@ -206,7 +206,7 @@ The quartermaster checked the other pocket. He checked the table. He looked unde
 
 No card.
 
-Eden watched his hands. They were not acting. The worry was real.
+Eden watched his hands, they were not acting, and the worry was real..
 
 "Where did you last use it?" the clerk asked.
 
@@ -238,9 +238,9 @@ It did not help much. A room full of missing food has a way of talking.
 
 "We checked the cages," the clerk said. "The cages are not the problem."
 
-Eden went back down the row with her. He counted the flour sacks by touch, hand to canvas, one by one. The count stayed wrong. He counted the oil tins. Wrong. He checked the rope bin. The rope was there, but a coil of lamp wick was gone.
+Eden went back down the row with her. He counted the flour sacks by touch, hand to canvas, one by one. The count stayed wrong, he counted the oil tins, and wrong.. He checked the rope bin. The rope was there, but a coil of lamp wick was gone.
 
-Small things. Easy to carry. Easy to hide.
+Small things, easy to carry, and easy to hide..
 
 "Could be kitchen," Piers offered.
 
@@ -270,7 +270,7 @@ The quartermaster turned the ledger toward them.
 
 His finger stopped on the last line signed out.
 
-Flour cage. Oil cage. Rope bin.
+Flour cage, oil cage, and rope bin..
 
 All opened that morning.
 
@@ -284,7 +284,7 @@ No return mark.
 
 No card.
 
-He looked at the time mark beside the last entry. Morning bell. Before the yard work. Before the Choir hour.
+He looked at the time mark beside the last entry. Morning bell, before the yard work, and before the Choir hour..
 
 That meant the card had been missing for hours.
 

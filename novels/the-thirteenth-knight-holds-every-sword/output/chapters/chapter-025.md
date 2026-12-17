@@ -1,4 +1,4 @@
-# Chapter 25: the row
+# Chapter 25: Tallow Run
 
 The lower city smelled of wet fish, coal smoke, and old oil by the time Felix got off the tram. It was Tuesday, 24 November, and the rain had left the stone streets shining under the mana lamps. Felix pulled his coat collar up, checked the folded note in his pocket, and wished the rangers would send tips to people who liked errands.
 
@@ -10,7 +10,7 @@ Felix had said he would take it.
 
 He had also said it before breakfast, which meant he had forgotten to eat.
 
-He bought a paper twist of sugared nuts from a stall near the tram stop because Crown Princess Seraphine Aurenmark had pushed them into his hands once and said they were good when people were being annoying. She had been right. That was irritating.
+He bought a paper twist of sugared nuts from a stall near the tram stop because Princess Seraphine of Crown Aurenmark had pushed them into his hands once and said they were good when people were being annoying. She had been right. That was irritating.
 
 The stall beside it sold fried fish. The man behind it looked at Felix's school pin and then at his empty hands.
 
@@ -42,7 +42,7 @@ Two dock boys passed with a crate while a woman argued with a tram conductor. So
 
 Normal lower city noise.
 
-Felix counted the exits anyway. Front door. Alley on the left. A back room too, maybe.
+Felix counted the exits anyway. Front door, and alley on the left. A back room too, maybe.
 
 Old habits. His father's side of the family called it ranger sense. Felix called it not wanting to be surprised.
 
@@ -94,7 +94,7 @@ The man with the card stepped closer. He smelled of smoke and metal. Up close, t
 
 Felix's stomach tightened.
 
-An ashen black card. Not a toy. Not a game piece.
+An ashen black card. Not a toy, and not a game piece.
 
 The second man grabbed Corby by the sleeve.
 
@@ -118,7 +118,7 @@ Corby ran.
 
 That, at least, he was good at.
 
-They went down Tallow row, around a cart of cabbages, and through a narrow cut between two buildings. Felix's lungs burned by the second corner. Corby ran like a man who had been running from things for years.
+They went down Tallow row, around a vegetable truck, and through a narrow cut between two buildings. Felix's lungs burned by the second corner. Corby ran like a man who had been running from things for years.
 
 Behind them, someone shouted.
 
@@ -216,7 +216,7 @@ That got the pen moving.
 
 Corby told the story in pieces.
 
-The woman in the exchange coat. The smile that came late. The face splitting. The hooded man. The black armor. The black lance. The word Fine.
+The woman in the exchange coat. The smile that came late. The face splitting, and the hooded man. The black armor. The black lance, and the word Fine.
 
 The sergeant's face changed when he wrote black lance.
 
@@ -226,7 +226,7 @@ When Corby finished, he sat shaking with both hands around a tin cup of water.
 
 Felix stood by the wall and looked at the floor.
 
-A black lance. A hooded man. The word Fine.
+A black lance. A hooded man, and the word Fine.
 
 He could not make sense of it.
 

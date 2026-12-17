@@ -20,7 +20,7 @@ Felix stared at him, then put a second loaf of bread in his bag.
 
 Now the bread sat between them on the observatory roof garden wall, hard as a brick.
 
-The roof garden was stripped for winter. The planters were bare. The vines along the iron rail had gone brown, and the stone bench held a thin skin of frost. Below them the school grounds lay quiet under gray sky. No drills. No exam bells. No crowd at the board.
+The roof garden was stripped for winter. The planters were bare. The vines along the iron rail had gone brown, and the stone bench held a thin skin of frost. Below them the school grounds lay quiet under gray sky. No drills, no exam bells, and no crowd at the board..
 
 Eden liked it.
 
@@ -60,7 +60,7 @@ That feeling was inconvenient. He put it beside the other inconvenient things an
 
 On Monday the winter shipment came.
 
-Eden was crossing the yard with a box of chalk from the store office when he heard the cart at the armory gate. The armory master was complaining at the driver. The driver was complaining at the cold. A post stood nearby looking bored and official.
+Eden was crossing the yard with a box of chalk from the store office when he heard the truck at the armory gate. The armory master was complaining at the driver. The driver was complaining at the cold. A post stood nearby looking bored and official.
 
 It was normal school noise.
 
@@ -70,7 +70,7 @@ A small hammer mark was burned into the wood. Not the school's crest. Not the Cr
 
 He knew that mark.
 
-The armory master pried the crate open with a crowbar. Inside were practice blades wrapped in oiled cloth, each tagged for Hallowcrest stores. School issue. Boring. Safe.
+The armory master pried the crate open with a crowbar. Inside were practice blades wrapped in oiled cloth, each tagged for Hallowcrest stores. School issue, boring, and safe..
 
 Felix came up beside Eden, rubbing his hands through his gloves.
 
@@ -254,7 +254,7 @@ He rubbed his white fingers together.
 
 "One of my cousins had it," he said. "Burned for two days. Woke up and heard bells in his head when he lied. Scared my whole family."
 
-Eden thought of old pain. Fire under skin. A room too bright. Hands that would not warm.
+Eden thought of old pain, fire under skin, and a room too bright.. Hands that would not warm.
 
 He thought of a black opening in the world and a line of gold light.
 
@@ -266,7 +266,7 @@ Felix watched him.
 
 The lie sat between them, plain and thin.
 
-Felix could have pushed. He could have asked when. He could have asked where. He could have asked why Eden's answer sounded like something memorized.
+Felix could have pushed, he could have asked when, and he could have asked where.. He could have asked why Eden's answer sounded like something memorized.
 
 He did not.
 
@@ -310,13 +310,13 @@ Eden slid the envelope open.
 
 The message inside was short.
 
-*Winter Rotation. Southern Wall camp. Report date to follow. Bring warm kit.*
+*Winter Rotation, southern Wall camp, and report date to follow.. Bring warm kit.*
 
 He read it twice.
 
 The Southern Wall camp.
 
-Not a school drill. Not a city post. The Wall.
+Not a school drill, not a city post, and the Wall..
 
 Eden folded the letter and put it in his pocket with the note from Kettlewick.
 

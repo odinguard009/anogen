@@ -1,6 +1,6 @@
 # Chapter 11: Alley
 
-The alley behind the closed pawnshop on Tallow Row ran long and narrow. It was as wide as three old Earth lanes laid side by side, with wet stone underfoot and a drain down the middle. Corby stood near the crates by the back wall with two other thieves, close enough to smell the river mud in the water. One mana lamp on a bracket at the alley mouth threw a pale circle over the only way out. A woman in an exchange operator's coat lingered under that lamp with her hands folded. The coat looked too clean for a place where men came to steal.
+The alley behind the closed pawnshop on Tallow Row ran long and narrow. It was as wide as three old road lanes laid side by side, with wet stone underfoot and a drain down the middle. Corby stood near the crates by the back wall with two other thieves, close enough to smell the river mud in the water. One mana lamp on a bracket at the alley mouth threw a pale circle over the only way out. A woman in an exchange operator's coat lingered under that lamp with her hands folded. The coat looked too clean for a place where men came to steal.
 
 "Easy," one of them whispered, though his eyes kept moving from the woman to the street beyond the light. Corby wanted the purse on her belt and the quick laugh they would have after, because rent was due and easy money was better than a hard night. He watched the way she stood so still and felt a small itch at the back of his neck. He told himself a tired worker from the phone exchange was no reason to turn around.
 
@@ -34,8 +34,7 @@ Corby could not breathe right. He stared at the empty coat and the gray dust was
 
 The hooded man did not answer the question. He crouched and picked through the coat with one gloved hand. He pulled out a folded paper from the inside pocket. He opened it, read it once under the mana lamp, and said, "Fine."
 
-Corby waited for more. He wanted a warning, a name, anything that would make sense of the dead thing on the stones. The man folded the paper, tucked it away, and looked toward the alley mouth as if the street mattered more than Corby's shaking hands. Corby took the hint and ran this time, not stopping until he reached the noise of Tallow Row and people who were still alive.
-* * *
+Corby waited for more. He wanted a warning, a name, anything that would make sense of the dead thing on the stones. The man folded the paper, tucked it away, and looked toward the alley mouth as if the street mattered more than Corby's shaking hands. Corby took the hint and ran this time, not stopping until he reached the noise of Tallow Row and people who were still alive. * * *
 
 The next morning came gray and cold over the academy, and the observatory roof garden smelled of wet stone and the weak mint that still clung to the boxes by the rail. Eden stood near the low wall with his hands in his coat pockets, looking down at the academy yard where Year 5 students crossed in dark coats like ants on a board. He had come up for air before morning support, and he wanted one quiet minute before the day started asking things from him.
 
@@ -43,7 +42,7 @@ The folded paper sat against his ribs inside his coat. He had not taken it out a
 
 The roof door opened behind him with a metal click.
 
-Eden did not turn at once. He counted the steps, light and even on the stone, and guessed before he looked. Lysette Hollen stopped a few paces from him, her long silver hair loose over the dark academy coat and her hands already holding a folded duty sheet. She looked at him the way she looked at a door someone had left open.
+Eden did not turn at once. He counted the steps, light and even on the stone, and guessed before he looked. Lysette Hollen stopped a few paces from him, coat dark against the morning light, a folded duty sheet already in her hands. She looked at him the way she looked at a door someone had left open.
 
 "Morning support started five minutes ago," she said.
 
@@ -57,7 +56,7 @@ Eden looked back at the yard. A bell rang somewhere below, flat and ordinary, an
 
 It was true, and it was also not the reason. The real reason was that the roof was high, quiet, and easy to watch, and after last night he wanted to see open space before he stood in a room full of people. He kept that part to himself.
 
-Lysette stepped closer to the rail, close enough that he could see the thin braid across the top of her head and the tired line under her eyes. "You look like you did not sleep," she said.
+Lysette stepped closer to the rail, close enough that he could see the tired line under her eyes. "You look like you did not sleep," she said.
 
 Eden gave her the smallest answer he had. "I slept."
 

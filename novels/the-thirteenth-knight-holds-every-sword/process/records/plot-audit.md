@@ -1,6 +1,7 @@
+# Plot audit ledger
+Kind: LEDGER | Owns: one row per chapter line: read, hole, fix, files changed (plot audit) | Not here: the chapter lines -> input/outline/arc-N.md; the security model -> input/rules/world-lock.md section 21
 > NOTE (2026-12-17): Historical audit snapshot. Some items resolved by owner decisions on 2026-12-17; see process/decisions.md for final decisions.
 
-# Plot audit ledger
 Kind: LEDGER | Owns: one row per chapter line: read, hole, fix, files changed (plot logic audit) | Not here: the chapter lines -> input/outline/arc-N.md; the security model -> input/rules/world-lock.md section 21
 
 | ch | read | hole | fix | files |

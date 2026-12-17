@@ -1,6 +1,8 @@
 # Capital letters, small letters and good writing (owner order 2026-11-29)
 Kind: STYLE | Owns: capital letters and bracket marks for names and powers | Not here: story content
 
+> POINTER: Master gaya drafting = `style-pack.md`. Jika ada konflik detail, ikuti `style-pack.md` lalu `rules/world-lock.md` untuk fakta dunia.
+
 Read this with `style-pack.md` before writing or judging a chapter. `style-pack.md` is the voice sample; this file is the rules for letters, names and grammar. If another file disagrees, these two win.
 
 ## 1. Default: sentence case

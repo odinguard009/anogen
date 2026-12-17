@@ -1,6 +1,7 @@
 # Techniques
 Kind: STYLE | Owns: novel-specific writing techniques (first-use description, humor, intrigue) | Not here: story content; fixed rules of the world -> bible/
 
+> POINTER: Master gaya drafting = `style-pack.md`. Jika ada konflik detail, ikuti `style-pack.md` lalu `rules/world-lock.md` untuk fakta dunia.
 
 ## Techniques
 

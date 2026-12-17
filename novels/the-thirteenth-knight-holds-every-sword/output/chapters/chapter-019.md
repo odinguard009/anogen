@@ -94,7 +94,7 @@ Ysolde nodded once, as if the answer had gone into a box in her head.
 
 "Give me this copy," she said.
 
-Lysette hesitated. It was small, but Eden saw it. The paper was hers. Her proof. Her work.
+Lysette hesitated. It was small, but Eden saw it. The paper was hers, her proof, and her work..
 
 Then she handed it over.
 
@@ -126,7 +126,7 @@ Eden saw it before Lysette said it. Pressure in a closed box. Heat where there s
 
 "A local bomb," Lysette said.
 
-Ysolde nodded. "One box. One room. Not a city. Not a wall. Enough to break a hall and kill the people near it."
+Ysolde nodded. "One box. One room, not a city, and not a wall.. Enough to break a hall and kill the people near it."
 
 She tapped the metal box drawn around the stone. "The box is supposed to let the heat out through the line. If the stone is cracked and the line is blocked, the heat stays in the box. The stone keeps pushing mana into a place that cannot take it. Then the box breaks."
 
@@ -204,7 +204,7 @@ Eden looked at the map's little circles and thought of the atrium full of studen
 
 Ysolde looked at Eden for the first time.
 
-He felt the look settle on him and made himself bored under it. Rank eighty-eight. Late. Quiet. Not worth the trouble.
+He felt the look settle on him and made himself bored under it. Rank eighty-eight, late, and quiet.. Not worth the trouble.
 
 "You are Eden," she said.
 

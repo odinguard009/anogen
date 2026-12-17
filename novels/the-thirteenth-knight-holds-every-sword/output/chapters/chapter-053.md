@@ -1,4 +1,4 @@
-# Chapter 53: The Sealed Cell
+# Chapter 53: Sealed Cell
 
 The nest mouth held, but the work under it was not done.
 
@@ -120,7 +120,7 @@ Perrin's fingers tightened on Eden's arm.
 
 Eden kept his voice low. "Why his face?"
 
-Harrow laughed, and the laugh turned into a cough. "Because the camp is stupid," he said. "Students come and go. Transfer slips. New lists. New faces. Put the right face at the gate and nobody looks twice."
+Harrow laughed, and the laugh turned into a cough. "Because the camp is stupid," he said. "Students come and go. Transfer slips. New lists, and new faces. Put the right face at the gate and nobody looks twice."
 
 Perrin shook his head. "The Veil at the gate wore my face," he said. His voice broke on the words. "I heard them use my name through the door. I heard one of them answer in it. The camp passes students on transfer slips. That is why they took me."
 
@@ -156,7 +156,7 @@ Eden stepped forward and cut low. The point tore cloth at Harrow's thigh and mad
 
 Harrow grabbed Eden's leg.
 
-The grip was hard. Eden slammed the lance shaft down on Harrow's wrist. Once. Twice. The grip broke.
+The grip was hard. Eden slammed the lance shaft down on Harrow's wrist. Once. Twice, and the grip broke.
 
 Harrow swung with his other hand. Eden blocked it with his forearm and felt the armor plate ring. He shoved Harrow back by the shoulder and put [Exa]'s point at his throat to stop the next rush. Harrow froze for one breath, then spat blood and tried to rise again.
 

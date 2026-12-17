@@ -1,3 +1,5 @@
+> ARSIP / NOT FOR ACTIVE DRAFT. Jangan dipakai sebagai canon drafting aktif kecuali diminta owner.
+
 # Reference reading: patterns from two web novels (2026-12-10)
 Kind: REFERENCE | Owns: patterns observed in the owner's two reference novels (no text, no names, no scenes copied) | Not here: proposals and decisions -> input/proposals.md; style rules -> input/style/style-pack.md
 

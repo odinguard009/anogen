@@ -1,4 +1,4 @@
-# Chapter 39: The True Hand
+# Chapter 39: True Hand
 
 The police headquarters smelled like ink, wet wool, and old metal.
 
@@ -6,7 +6,7 @@ Lysette had grown up with that smell. It used to mean her mother's coat by the d
 
 The bench was too hard. Lysette Hollen sat with her knees together, her clipboard on her lap, and her gloves still on because taking them off would have felt too much like settling in.
 
-She had come here straight from the academy. Her coat still held the cold from the street, and the stamp ink on her fingers had not fully washed off. She had told herself all morning that this would be simple. Hear the statement. Compare the signatures. Leave with something real.
+She had come here straight from the academy. Her coat still held the cold from the street, and the stamp ink on her fingers had not fully washed off. She had told herself all morning that this would be simple. Hear the statement. Compare the signatures, and leave with something real.
 
 Her mother was behind the numbered door.
 
@@ -28,17 +28,17 @@ He looked relieved to have a smaller word. "Commissioner Hollen will see you."
 
 Lysette stood, smoothed her coat, and went in.
 
-Her mother's office was neat in the way a blade drawer was neat. No loose papers. No dead cups. One lamp. One map board. One desk with three folders laid out in a straight line. The window behind the desk looked over the gray city and made the winter light colder.
+Her mother's office was neat in the way a blade drawer was neat. No loose papers. No dead cups, and one lamp. One map board. One desk with three folders laid out in a straight line. The window behind the desk looked over the gray city and made the winter light colder.
 
 Beatrix Hollen stood with her back to the room.
 
-She wore the dark Crown Police coat with the commissioner's silver at the collar. Her silver hair was pinned up, not loose like Lysette's. Even from behind, she looked like a rule.
+She wore the dark Crown Police coat with the commissioner's silver at the collar. Her hair was pinned up tight. Even from behind, she looked like a rule.
 
 "Sit," Beatrix said.
 
 Lysette sat.
 
-Beatrix turned. Her face was tired in a controlled way. The same blue-violet eyes as Lysette's. The same mouth that did not give much away.
+Beatrix turned. Her face was tired in a controlled way. The same sharp eyes as her daughter's. The same mouth that did not give much away.
 
 For a moment neither of them spoke.
 
@@ -54,7 +54,7 @@ The name made Lysette's fingers tighten on her clipboard.
 
 "You asked to hear it," her mother repeated.
 
-Lysette swallowed the first answer that came up. It would have been sharp. It would have been true. It would not have helped.
+Lysette swallowed the first answer that came up. It would have been sharp. It would have been true, and it would not have helped.
 
 "Yes," she said.
 
@@ -90,7 +90,7 @@ Lysette's pen tip dug into her clipboard paper.
 
 Fine.
 
-She had heard that word in Eden's mouth too many times. Flat. Dry. A door closing.
+She had heard that word in Eden's mouth too many times. Flat. Dry, and a door closing.
 
 She made herself breathe.
 
@@ -114,7 +114,7 @@ Lysette waited for the rest.
 
 No rest came.
 
-The lamp hummed. A cart rolled somewhere outside the window. Her mother's office stayed neat and still, as if neatness could make the answer less ugly.
+The lamp hummed. A truck rolled somewhere outside the window. Her mother's office stayed neat and still, as if neatness could make the answer less ugly.
 
 "Filed."
 
@@ -134,7 +134,7 @@ Lysette sat back.
 
 The correction hurt more because it was fair.
 
-She tried again. "Commissioner Hollen. This matches the other reports. The missing students. The exchange line. The Ball. It is not one drunk story from that alley."
+She tried again. "Commissioner Hollen. This matches the other reports. The missing students, and the exchange line. The Ball. It is not one drunk story from that alley."
 
 "I know what it matches," Beatrix said.
 
@@ -238,7 +238,7 @@ On this page.
 
 Beatrix never gave more than the evidence gave.
 
-Lysette nodded once. She should have been glad. She was glad. It was just a sharp kind of glad, the kind that came with shame.
+Lysette nodded once. She should have been glad, and she was glad. It was just a sharp kind of glad, the kind that came with shame.
 
 She had been ready to hate the wrong man.
 
@@ -254,7 +254,7 @@ Beatrix gathered the papers, tapped them once on the desk to square them, and sl
 
 Lysette looked at her mother.
 
-There were so many other things she wanted. An arrest. A raid. A name. A promise that the next child would not be called out by a dead woman's voice.
+There were so many other things she wanted. An arrest. A raid, and a name. A promise that the next child would not be called out by a dead woman's voice.
 
 Her mother's office gave her paper.
 
@@ -300,7 +300,7 @@ Her mother's face was back in place, commissioner again. But her eyes stayed on 
 
 Lysette closed the envelope.
 
-Outside her mother's office, the hallway sounded the same as before. Boots. Paper. Low voices. The city going on.
+Outside her mother's office, the hallway sounded the same as before. Boots. Paper, and low voices, and the city going on.
 
 She held the order flat against her clipboard and walked back past the waiting bench.
 

@@ -6,7 +6,7 @@ The roof above the glass atrium was a narrow service walk with a low iron rail a
 
 She counted them because counting was easier than thinking.
 
-Four doors. Two posts at each. Sticks on their belts. Shield cards in the armory slots by the frames. She had asked for double posts at the drain and the service stair too. She had asked for the second signature to be read by a real person. Her mother had said she would pass it through the proper desk.
+Four doors, two posts at each, and sticks on their belts.. Shield cards in the armory slots by the frames. She had asked for double posts at the drain and the service stair too. She had asked for the second signature to be read by a real person. Her mother had said she would pass it through the proper desk.
 
 Lysette put both hands on the rail and tried to believe that proper desks were enough.
 
@@ -70,7 +70,7 @@ The posts were gone. The doors were open. The floor was full of people.
 
 The Veils did not rush the crowd like beasts. They moved through the panic with ugly purpose, taking the open space, cutting off the nearest exits, turning the room into a box.
 
-One Veil went left and shoved a serving cart into the side corridor, blocking it. Another grabbed a door bar and dropped it into place with a metal slam. A third climbed onto a table, kicked flowers and glasses aside, and looked over the room as if counting heads.
+One Veil went left and shoved a serving trolley into the side corridor, blocking it. Another grabbed a door bar and dropped it into place with a metal slam. A third climbed onto a table, kicked flowers and glasses aside, and looked over the room as if counting heads.
 
 A Crown Police post from the front hall pushed through the crowd. He had his stick in hand. He swung at the table Veil's leg. The Veil jumped down and took the blow on its arm. Then it drove its elbow into the man's throat. The stick clattered away.
 
@@ -98,9 +98,9 @@ The Veils moved.
 
 One slammed the west door shut and dropped the bar. Another dragged a fallen post away from the south door and took his place. The music died in a strangled squeal as the band dropped their instruments and ran.
 
-Lysette forced herself to breathe. Count. Think.
+Lysette forced herself to breathe, count, and think..
 
-Three Veils visible. Ilsabet. The drain. The east posts gone to the false fire. The south and west doors barred from inside now. The front hall still open, but filling with people who could not get through.
+Three Veils visible, ilsabet, and the drain.. The east posts gone to the false fire. The south and west doors barred from inside now. The front hall still open, but filling with people who could not get through.
 
 A nobleman near the center tried to run. A Veil caught him by the coat and threw him down hard enough to slide across the floor.
 
@@ -120,7 +120,7 @@ Ilsabet lifted the ice axe.
 
 The room heard her.
 
-People stopped. Some dropped. Some held each other. A child cried somewhere near the bandstand, and the sound made Lysette's hands shake.
+People stopped, some dropped, and some held each other.. A child cried somewhere near the bandstand, and the sound made Lysette's hands shake.
 
 A guard near the west wall lowered his stick. Another looked at the blocked door, then at Ilsabet's axe, then at the floor.
 
@@ -132,7 +132,7 @@ Lysette pressed two fingers to the wet wall beside the drain stair and called he
 
 [Witness] came the way it always did: not as a light she could hold, but as a thin change in the world. The noise around her dulled. Ghost-light traced the last minutes in the place, faint and gray, like wet chalk lines redrawn over stone. She saw the drain grate lift. She saw the posts turn toward the fire bell. She saw the Veils climb up through the dark, one by one, following the route from the service shaft.
 
-The route was clear. Drain to service stair. Service stair to atrium floor. The fire order had pulled the posts away exactly when the drain opened.
+The route was clear, drain to service stair, and service stair to atrium floor.. The fire order had pulled the posts away exactly when the drain opened.
 
 Pain stabbed behind Lysette's eyes.
 

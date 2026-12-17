@@ -1,3 +1,5 @@
+> STATUS: FUTURE PLAN / NOT ACTIVE DRAFTING. Jangan dipakai sebagai canon drafting aktif kecuali arc ini sudah masuk planning/produksi. Canon aktif ada di world-lock/bible/decisions.
+
 # Arc 2: The Inheritance Docket (beat sheet, Gate B; rebuild v5, owner order 2026-12-13)
 Status: rows and cards (ch 45-90) drafted; scorecard in section 10; production waits for the owner's writing order. Chapter cards are written before production reaches this arc; numbers are given then. Register: rules/world-lock.md section 24.
 

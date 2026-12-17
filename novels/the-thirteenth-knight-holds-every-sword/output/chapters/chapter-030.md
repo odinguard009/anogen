@@ -212,7 +212,7 @@ The king stood. The meeting ended the way his meetings always ended: not when pe
 
 "Yes," Valerius said.
 
-The ministers gathered their papers. Chairs scraped. The mana lamp hummed on.
+The ministers gathered their papers, chairs scraped, and the mana lamp hummed on..
 
 Merrow stood last.
 
@@ -228,7 +228,7 @@ Merrow bowed to the king and walked out with the others.
 
 Valerius stayed by the map board after the room emptied. The drain line on the drawing looked harmless, a thin mark under a place made for music.
 
-A lock. A second signature. A habit.
+A lock, a second signature, and a habit..
 
 He understood now how a safe thing became weak. The weak point was not the bad man. It was the good one who did the same honest thing every day until no one looked at his hands.
 
@@ -252,7 +252,7 @@ He would.
 
 When his father left, Valerius looked down at the map once more.
 
-He traced the drain line from the service gate to the hall above it. One lock. One guard in sight. Two out of sight. One honest signature that could become a habit.
+He traced the drain line from the service gate to the hall above it. One lock, one guard in sight, and two out of sight.. One honest signature that could become a habit.
 
 It was a good plan.
 

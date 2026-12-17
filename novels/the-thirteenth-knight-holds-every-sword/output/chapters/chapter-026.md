@@ -22,7 +22,7 @@ Rowan swallowed. "Even if we drop a ball?"
 
 "Then the ball learns to swim," Valerius said.
 
-Felix made a small sound through his nose. Lysette shot Rowan a look that could have stopped a cart.
+Felix made a small sound through his nose. Lysette shot Rowan a look that could have stopped a truck.
 
 "Is this because of the boot marks?" Lysette asked.
 
@@ -216,7 +216,7 @@ Valerius watched the paper flap once in the wind. It looked thin for something t
 
 He walked back toward the yard with his hands behind his back. The headache had faded to a dull pressure, but the other thing had not faded at all.
 
-The snow memory came back once more, faint and useless. A lodge. White trees. A red ribbon.
+The snow memory came back once more, faint and useless. A lodge, white trees, and a red ribbon..
 
 He had been twelve. Seraphine had been lost in the snow and brought back safe. Everyone had said it was luck, or guards, or a story that got bigger every year. Valerius had believed that because it was easier than believing he had missed something.
 

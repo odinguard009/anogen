@@ -1,4 +1,4 @@
-# Chapter 42: The Silent Minute
+# Chapter 42: Silent Minute
 
 The south face of the Wall was colder than the yard below it.
 
@@ -20,7 +20,7 @@ The first thing Rowan noticed was the way the horn seemed to cut off halfway thr
 
 Then even that went.
 
-Snow still moved under boots. A cart chain still rattled somewhere below. But the human sounds, the words, the warnings, the swearing, the names, all of it was gone.
+Snow still moved under boots. A truck chain still rattled somewhere below. But the human sounds, the words, the warnings, the swearing, the names, all of it was gone.
 
 The silence was not empty. It pressed on the ears.
 
@@ -80,7 +80,7 @@ Rowan stepped into it.
 
 The shield took the rush with a hard crack that ran up his arm. The Veil's weight slammed into him, claws scraping over the shield face. Rowan's boots slid on snow. He dropped his hips, leaned in, and held.
 
-No voice. No calling for help. No brave line.
+No voice, no calling for help, and no brave line..
 
 Just hold.
 
@@ -248,9 +248,9 @@ The Choir came down again, softer at first, then heavy. The shouts thinned. The 
 
 But the line was still holding.
 
-Rowan lifted his shield again. His arms shook. His breath was too fast. He made himself count.
+Rowan lifted his shield again, his arms shook, and his breath was too fast.. He made himself count.
 
-One Veil down. Two in gray dust. Ramp clear for now.
+One Veil down, two in gray dust, and ramp clear for now..
 
 He looked toward the cistern gate.
 

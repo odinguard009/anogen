@@ -2,6 +2,12 @@
 Kind: FACT | Owns: kinds of beings that are not named characters (monsters, spirits, gods) | Not here: named characters -> characters.md
 
 
+## CORE (read first)
+- **Veil:** makhluk predator penyamar; ghoul-like (sembunyi/stalk/nest/ambil mangsa terisolasi), bukan serangan buta random. Minum bayangan untuk meniru wajah; korban harus hidup sampai proses selesai. Tidak diketahui publik.
+- Detail jenis/perilaku lengkap ada di bawah; patuhi world-lock.
+
+## DETAIL (full reference)
+
 ## Enemies
 
 ### Enemy front: human, monster and general (owner order 2026-11-29)

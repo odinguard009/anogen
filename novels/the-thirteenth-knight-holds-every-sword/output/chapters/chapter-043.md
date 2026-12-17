@@ -22,7 +22,7 @@ Piers stood two places down, breathing through his mouth like a man trying not t
 
 Lysette's eyes cut toward them from the supervisor line. Rowan looked straight ahead at once. Piers became very interested in the sky.
 
-Up and down the yard, Wall men and Year 5 students had been turned into a neat display. Shields aligned. Spears straight. Boots in the snow. The camp commander walked ahead of the royal party with his chin up and his smile fixed too tight.
+Up and down the yard, Wall men and Year 5 students had been turned into a neat display. Shields aligned, spears straight, and boots in the snow.. The camp commander walked ahead of the royal party with his chin up and his smile fixed too tight.
 
 King Theodric IV walked the line in a dark coat trimmed with white fur. He looked older than the stamps on school papers, but not less awake. His guards stayed close. A clerk carried a board. A Crown Police officer kept one hand near his belt and his eyes on everything.
 
@@ -66,7 +66,7 @@ It was not a hard order. He had done shield-line drills since he was old enough 
 
 But the king was looking at him.
 
-Rowan stepped forward. His boot caught on nothing. He still almost tripped.
+Rowan stepped forward, his boot caught on nothing, and he still almost tripped..
 
 He caught himself, lifted [Sunward], and got the shield too high. He corrected it. Too low. He corrected again and felt his face heat.
 
@@ -170,7 +170,7 @@ His voice stayed mild. The yard still went quieter.
 
 The commander tried again. "It may not be safe for students."
 
-"Then they will take a supervisor," the king said. "And they will take care. But sealed doors make me curious. I have found that useful in my old age." 
+"Then they will take a supervisor," the king said. "And they will take care. But sealed doors make me curious. I have found that useful in my old age."
 
 The king looked at the clerk. "Record it. The mixed Year 5 squad will inspect the cistern today with the supervisor present. If there is a leak, they will find it. If there is not, we will know that too."
 
@@ -192,7 +192,7 @@ The king nodded once, as if that settled something, and moved on down the line.
 
 The commander hurried after him.
 
-For a moment no one in the line moved. Then the yard noise came back in pieces. Boots. Low voices. A cart wheel. Someone laughing too late.
+For a moment no one in the line moved. Then the yard noise came back in pieces. Boots, low voices, and a wheel creak.. Someone laughing too late.
 
 Rowan let out the breath he had been holding and lowered [Sunward]. His arm ached.
 

@@ -1,4 +1,4 @@
-# Chapter 44: The Cistern
+# Chapter 44: Sealed Cistern
 
 The sealed cistern door was colder than the stone around it.
 
@@ -236,7 +236,7 @@ The hum broke.
 
 The sound came back like air after being held too long.
 
-Water fell. People gasped. Someone swore. Piers shouted, "I hated that!" from the stair, and no one told him to be quiet.
+Water fell. People gasped, and someone swore. Piers shouted, "I hated that!" from the stair, and no one told him to be quiet.
 
 Rowan pulled [Oris] free.
 
@@ -258,7 +258,7 @@ A Mawgate.
 
 Rowan had heard the word once from a Wall man and not understood it. Now he understood.
 
-A Mawgate was a Hush gate in the ground. It did not just let bad things through. It pulled at the place around it. You did not burn a thing like that. Fire would only leave the hole open.
+A Mawgate was a tunnel gate in the ground, a Hush gate. It did not just let bad things through. It pulled at the place around it. You did not burn a tunnel like that. Fire would only leave the hole open.
 
 You had to close it.
 
@@ -268,7 +268,7 @@ Rowan spun, shield up.
 
 The hooded man did not look at him. His black plate was cracked across one shoulder, and his left arm moved stiffly. [Exa] was in his hand.
 
-He went straight to the Mawgate.
+He went straight to the tunnel gate.
 
 A Veil crawled out of the water behind him.
 
@@ -292,7 +292,7 @@ Rowan wanted to ask what he was doing.
 
 He also wanted the hole gone.
 
-The hooded man set one hand on the stone beside the Mawgate. His other hand held [Exa] low. The air around the crack changed. The pull weakened for a breath.
+The hooded man set one hand on the stone beside the tunnel gate. His other hand held [Exa] low. The air around the crack changed. The pull weakened for a breath.
 
 The man drove the butt of the lance into the stone at the seam's edge, once, then again, in a pattern Rowan could not follow. It was not wild. It was exact.
 
@@ -306,7 +306,7 @@ Rowan grabbed Clara's arm and pulled her away.
 
 The hooded man struck the seam one last time.
 
-The Mawgate snapped shut.
+The tunnel gate snapped shut.
 
 The sound was like a heavy door closing under water. The pull stopped. The black crack became stone again, wet and ordinary, as if it had never opened.
 
@@ -318,7 +318,7 @@ Then Piers said, very quietly, "I would like to leave this room now."
 
 Rowan let out a breath that shook.
 
-The node was broken. The gray seam was closed. The Choir hum was gone.
+The node was broken. The gray seam was closed, and the Choir hum was gone.
 
 They had done it.
 

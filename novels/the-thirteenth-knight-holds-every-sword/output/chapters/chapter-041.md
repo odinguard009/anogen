@@ -1,4 +1,4 @@
-# Chapter 41: The Burnt Coat
+# Chapter 41: Burnt Coat
 
 The Southern Wall camp sat under the Wall like a box of gray wood and iron set against a mountain. Snow lay on the roofs in thin hard sheets, and the wind coming off the stone face carried a smell of wet ash and old metal. Eden walked through the gate with his kit bag on his shoulder, his Vault Card in his coat pocket, and the plain face of a Year 5 student who had been sent where he was told.
 
@@ -18,7 +18,7 @@ It was stupid enough to make the room feel normal for one breath. Eden put his o
 
 Outside, a horn blew once. The squads were called to the yard.
 
-The yard was packed snow and frozen mud, fenced by rope and carts. Men and students from different units stood in lines while a camp officer read names from a board. Behind him, near the weapon line, a man in a dark coat was posting squad slips on a nail.
+The yard was packed snow and frozen mud, fenced by rope and supply trucks. Men and students from different units stood in lines while a camp officer read names from a board. Behind him, near the weapon line, a man in a dark coat was posting squad slips on a nail.
 
 Eden saw the coat first.
 
@@ -26,7 +26,7 @@ It was black wool, burned along the left sleeve and across the back shoulder. Th
 
 Eden knew that coat.
 
-He had seen it at the bake, in the heat and smoke and shouting, when someone in that same burnt sleeve had turned away from the table and vanished into the crowd. Eden had seen only the back and the sleeve then. No face. No name. Just the coat.
+He had seen it at the bake, in the heat and smoke and shouting, when someone in that same burnt sleeve had turned away from the table and vanished into the crowd. Eden had seen only the back and the sleeve then. No face. No name, and just the coat.
 
 Now the coat had a face above it.
 
@@ -34,7 +34,7 @@ The man was broad, tired-looking, with gray at his beard and a red line across o
 
 Eden kept his eyes on the board, not the man.
 
-Lysette stood with the other supervisors near the rope line, her silver braid tucked under her cap. She watched the yard the way she watched everything, as if every loose nail belonged to her personally. When her eyes passed over Eden, they paused for the smallest moment. Then she looked away.
+Lysette stood with the other supervisors near the rope line, her braid tucked under her cap. She watched the yard the way she watched everything, as if every loose nail belonged to her personally. When her eyes passed over Eden, they paused for the smallest moment. Then she looked away.
 
 He was glad. He wanted to be a name on a list.
 
@@ -76,9 +76,9 @@ Harrow slapped the last slip onto the board. "Read the list. Learn your stair. D
 
 The yard began to break up. Eden stayed still for a moment, letting the line move around him. Harrow turned from the board and walked toward the office shed, boots crunching in the snow. The burnt sleeve swung once at his side.
 
-Back. Sleeve. Same burn.
+Back. Sleeve, and same burn.
 
-Eden could not prove it. He had no witness, no drawing, no captured coat. He had only a memory from a smoky yard and a bad feeling that fit too well. Bad feelings were not evidence. Ysolde liked evidence. She also liked leads.
+Eden could not prove it. He had no witness, no drawing, no captured coat. He had only a memory from a smoky yard and a bad feeling that fit too well. Bad feelings were not evidence. Ysolde liked evidence, and she also liked leads.
 
 He stepped behind the barracks where the wind cut between two sheds and the yard noise was thinner. His fingers were cold inside his gloves. He took out the small message card Ysolde had given him before the camp run, the one meant for short reports and nothing else.
 
@@ -110,7 +110,7 @@ Then the sound went wrong.
 
 It did not become loud. It became thin.
 
-The officer's voice at the far end of the yard kept moving, but Eden heard only a piece of it, like a word spoken through cloth. A laugh from the cart line broke off in the middle. Boots still crunched in snow, but even that seemed farther away than it should have been.
+The officer's voice at the far end of the yard kept moving, but Eden heard only a piece of it, like a word spoken through cloth. A laugh from the truck line broke off in the middle. Boots still crunched in snow, but even that seemed farther away than it should have been.
 
 The Choir hour had started.
 
@@ -120,7 +120,7 @@ A squad captain near the racks opened his mouth and gave an order. Eden saw the 
 
 The captain tried again. Nothing useful came out.
 
-He swore, or looked like he did, then lifted both hands and made sharp signs instead. Point. Rack. Draw. Move.
+He swore, or looked like he did, then lifted both hands and made sharp signs instead. Point. Rack, and draw, and move.
 
 The squad moved, slower than before. Hands asked questions. Hands answered. It worked, but it worked like men talking through mud.
 
@@ -186,13 +186,13 @@ Felix checked the strap on his case. "Then speak before the hour."
 
 Clara tied the water flask down. "At least we know now."
 
-Eden nodded. Now they knew. The Choir cut speech. Hand signs still worked. A Vault Card needed the spoken seal word, so under the Choir it failed. Anyone who wanted to fight had to draw from the unit chest before the hour began.
+Eden nodded. Now they knew, and the Choir cut speech. Hand signs still worked. A Vault Card needed the spoken seal word, so under the Choir it failed. Anyone who wanted to fight had to draw from the unit chest before the hour began.
 
 Simple. Easy to remember. Easy to die from if you forgot.
 
 He looked back at the board.
 
-Harrow had posted the south stair squads in a neat line. Eden's name sat there in plain ink, beside Rowan's and the others. Duty times. Stair numbers. Chest draw before horn.
+Harrow had posted the south stair squads in a neat line. Eden's name sat there in plain ink, beside Rowan's and the others. Duty times. Stair numbers, and chest draw before horn.
 
 It all looked ordinary.
 

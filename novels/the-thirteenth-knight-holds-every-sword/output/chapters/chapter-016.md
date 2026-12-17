@@ -180,7 +180,7 @@ He looked down at it. Gray dust lay across the cover like ash from a dead fire. 
 
 The last page was still there.
 
-He had written the night calls in neat rows, the way he had been taught. Time. Line. House. Answer. He ran his finger down the page and found the block from earlier in the evening.
+He had written the night calls in neat rows, the way he had been taught. Time, line, and house.. Answer. He ran his finger down the page and found the block from earlier in the evening.
 
 Eleven calls to Hallowcrest.
 

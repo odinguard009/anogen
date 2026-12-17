@@ -166,7 +166,7 @@ Felix, passing with a box of hooks, said, "He had it in a different way."
 
 Lysette pressed two fingers to the bridge of her nose. "Pick them up."
 
-Rowan knelt and gathered the ribbons into his arms. He dropped one. He picked it up. He dropped two more.
+Rowan knelt and gathered the ribbons into his arms. He dropped one, he picked it up, and he dropped two more..
 
 Clara came over and took the ends before the whole pile could escape again.
 
@@ -174,7 +174,7 @@ Clara came over and took the ends before the whole pile could escape again.
 
 Rowan held still.
 
-Eden watched the room settle back into work. It was strange how easy it was to make a room look safe. A few banners. A few tables. A laugh. People wanted to believe that was all there was.
+Eden watched the room settle back into work. It was strange how easy it was to make a room look safe. A few banners, a few tables, and a laugh.. People wanted to believe that was all there was.
 
 * * *
 
@@ -236,7 +236,7 @@ The guest list lay beside the typewriter, still warm from the room's mana lamp. 
 
 He checked them because Lysette would ask, and because he wanted to know.
 
-Rowan's name. The same names around him. No new line. No missing line.
+Rowan's name. The same names around him, no new line, and no missing line..
 
 He was about to close the folder when he saw the machine's keys.
 
@@ -278,7 +278,7 @@ She held the page still for a long breath. Then she folded it once, careful and 
 
 Eden nodded. That was Lysette. She would not run at a problem in front of everyone. She would put the chairs straight first, then go for the throat.
 
-Eden looked at the folded page in her hand. The same eleven names. The same copied order. The same machine.
+Eden looked at the folded page in her hand. The same eleven names, the same copied order, and the same machine..
 
 "Do you think they will use it again?" he asked.
 
@@ -288,7 +288,7 @@ That was a bad answer because it made sense.
 
 Eden took one more look at the crushed key in his mind. It was a small mark. Small marks were how big things stayed hidden.
 
-The atrium downstairs was ready. The tables were straight. The banners were hung. The floor was open for dancing.
+The atrium downstairs was ready, the tables were straight, and the banners were hung.. The floor was open for dancing.
 
 The list was ready too.
 

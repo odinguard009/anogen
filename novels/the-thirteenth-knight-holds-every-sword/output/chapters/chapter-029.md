@@ -62,7 +62,7 @@ Eden took the count board from the hook by the door because Lysette would ask la
 
 He looked at the sacks lined up by the wall.
 
-One. Two. Three. Four. Five. Six.
+One. Two, and three, and four, and five. Six.
 
 He counted again because counting once was how people got surprised.
 
@@ -92,7 +92,7 @@ Eden pointed at the back row.
 
 The seventh sack was near the back, pushed a little out of line.
 
-It looked the same as the others from far away. Same brown cloth. Same size. Same knot at the top. Up close, the stamp on the side was wrong in a way that made Eden's stomach go tight.
+It looked the same as the others from far away. Same brown cloth. Same size, and same knot at the top. Up close, the stamp on the side was wrong in a way that made Eden's stomach go tight.
 
 He had seen that stamp before.
 
@@ -126,7 +126,7 @@ The sack was full of dull gray chips, broken and sharp, like stones smashed with
 
 Cracked mana-stone chips.
 
-A mana stone was made to hold charge. When it cracked, the charge did not sit still. It could burn, throw heat, and break things around it. The Ashen Crowns used broken stones like that when they wanted a cheap, dirty fire.
+A mana stone was made to hold charge. When it cracked, the charge did not sit still. It could burn, throw heat, and break things around it. Ashen Crown cells used broken stones like that when they wanted a cheap, dirty fire.
 
 "Back," Eden said.
 
@@ -228,11 +228,11 @@ Eden stood up. His wet boots left marks on the stone. He looked at the count boa
 
 That was not bad luck. That was a hand placing something where it would look normal.
 
-He looked at the door to the yard and then at the kitchen windows. If the cart had come in through the front gate, someone had let it in. If the driver had signed the board, someone had watched him sign and still missed the count.
+He looked at the door to the yard and then at the kitchen windows. If the truck had come in through the front gate, someone had let it in. If the driver had signed the board, someone had watched him sign and still missed the count.
 
 "Did you see the driver?" Eden asked Clara.
 
-She shook her head. "I was in the back room. I only heard the cart."
+She shook her head. "I was in the back room. I only heard the truck."
 
 Felix rubbed his wet sleeve. "I saw a coat. Burnt at the edge."
 
@@ -282,7 +282,7 @@ He was already late.
 
 The yard was gray and cold. A handcart stood by the wall. A horse stamped once, bothered by the smell from the kitchen.
 
-The delivery driver was on the cart seat with the reins in his hands.
+The delivery driver was on the truck seat with the reins in his hands.
 
 He was a scarred man in a burnt coat, the burn marks dark around the collar and one sleeve. He had signed the count board and left his mark in a quick, rough hand. Now he looked at Eden for one short moment.
 
@@ -290,7 +290,7 @@ No smile. No hurry. Just a look, like he was checking a face.
 
 Then he snapped the reins.
 
-The cart rolled out through the gate.
+The truck rolled out through the gate.
 
 Eden took one step after it and stopped.
 
@@ -304,7 +304,7 @@ When he came back in, the steward was holding the sack stamp between two fingers
 
 Eden looked at the stamp.
 
-It was the same mark he had seen on the Ashen trail.
+It was the same mark he had seen on that Crown trail.
 
 He did not say the name. He did not say the words that would make this room louder and less safe.
 
@@ -312,4 +312,4 @@ He looked at the steward and said, "The one you should stop using."
 
 The steward stared at him, then at the stamp, then at the burned table.
 
-Outside the open door, the sound of the cart wheels was already gone.
+Outside the open door, the sound of the truck wheels was already gone.

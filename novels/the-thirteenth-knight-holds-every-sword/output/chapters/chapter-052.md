@@ -1,14 +1,14 @@
-# Chapter 52: The Dark Lane
+# Chapter 52: Dark Lane
 
 The north lane at the Wall camp was empty after dark, which was why Eden went there alone.
 
-Snow had filled the cart ruts and turned the lane into a pale strip between two rows of storehouses. The Choir peak was close enough now that the air felt wrong in his teeth, and the camp behind him had gone too quiet in patches, as if sound were being cut out room by room. Eden walked with his school coat buttoned and his hands bare, and he kept his steps slow so no one would hear a hurry and follow it.
+Snow had filled the wheel ruts and turned the lane into a pale strip between two rows of storehouses. The Choir peak was close enough now that the air felt wrong in his teeth, and the camp behind him had gone too quiet in patches, as if sound were being cut out room by room. Eden walked with his school coat buttoned and his hands bare, and he kept his steps slow so no one would hear a hurry and follow it.
 
 He wanted the nest mouth, not a crowd.
 
 Tharn's people had used the camp for days. Harrow had used the stores. The Veils had used every gap the living left behind. If the nest mouth opened under the north lane during the Choir peak, the camp would break from the inside before anyone understood where the teeth were coming from.
 
-Eden had spent the day watching the lane and counting the ways in. There were three. The drain grate. The storehouse door. The gap behind the broken cart. He had put oil in the ditch by the grate and run two lines back to the wall where a flint could catch them. It was not a clever plan. It was a plan that could be done by one person in the dark.
+Eden had spent the day watching the lane and counting the ways in. There were three, the drain grate, and the storehouse door.. The gap behind the broken truck. He had put oil in the ditch by the grate and run two lines back to the wall where a flint could catch them. It was not a clever plan. It was a plan that could be done by one person in the dark.
 
 So Eden went first.
 
@@ -16,7 +16,7 @@ He stopped at the old drain grate where the snow had melted in a wrong circle. B
 
 Eden looked once over his shoulder.
 
-No patrol. No Rowan. No Felix. Good.
+No patrol, no Rowan, and no Felix.. Good.
 
 He stepped into the shadow beside the storehouse wall and called the armor he had kept hidden all year.
 
@@ -48,7 +48,7 @@ A Veil came from the left, low and fast, aiming for the gap under his arm. Eden 
 
 The nest was not sending them one by one. It was pouring them out.
 
-Eden counted the shapes in the dark as they moved. Four on the grate. Two on the wall. One crawling under the broken cart where he had not wanted it to go.
+Eden counted the shapes in the dark as they moved. Four on the grate. Two on the wall. One crawling under the broken truck where he had not wanted it to go.
 
 Too many for one lane.
 
@@ -88,7 +88,7 @@ He was losing count of the bodies.
 
 That was bad. Counting kept him calm. Counting told him where the line was.
 
-He forced himself back to one simple number. One lane. One mouth. Hold it.
+He forced himself back to one simple number. One lane, one mouth, and hold it..
 
 A Veil slipped past the left soldiers and ran for the camp.
 

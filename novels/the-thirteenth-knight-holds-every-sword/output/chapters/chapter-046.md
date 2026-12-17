@@ -1,4 +1,4 @@
-# Chapter 46: The Loved Face
+# Chapter 46: Loved Face
 
 The store room under the camp wall smelled of oil, damp rope, and old grain.
 

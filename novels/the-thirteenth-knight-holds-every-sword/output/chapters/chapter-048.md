@@ -1,4 +1,4 @@
-# Chapter 48: The Ledger
+# Chapter 48: Ledger Trail
 
 The quartermaster's office was colder than the yard because no one in it moved enough to earn heat.
 
@@ -22,9 +22,9 @@ He pulled the card log closer.
 
 Tuesday was for the last month.
 
-He read each line with his finger under the words. Name. Card number. Cage. Time. Duty mark. Return mark.
+He read each line with his finger under the words. Name. Card number, and cage, and time. Duty mark. Return mark.
 
-Most lines were clean. Morning flour. Midday oil. Rope count. Lamp wick.
+Most lines were clean. Morning flour, and midday oil, and rope count. Lamp wick.
 
 Then he found the first wrong one.
 
@@ -32,7 +32,7 @@ A cage opened for salt on a night when no salt had been issued to the kitchen. T
 
 Eden copied the line onto a scrap sheet.
 
-Who signed. When. From where.
+Who signed. When, and from where.
 
 He kept going, line by line, until his eyes burned and the small office felt even smaller around him by very late noon.
 
@@ -64,16 +64,13 @@ Who had been on duty. Who had been near the store. Who had signed in from the ya
 
 He made four columns on a fresh sheet.
 
-Name.
-Time.
-Place.
-Card.
+Name. Time, and place, and card.
 
 The pattern came slowly, the way real patterns did. It never jumped out and waved. It sat there and waited for him to be tired enough to miss it.
 
 Three of the bad lines had one thing in common.
 
-The duty location was written as "yard work" or "south path" or "tool return." Different words. Same kind of place. Outdoor work. Work that moved. Work no one watched closely because it looked harmless.
+The duty location was written as "yard work" or "south path" or "tool return." Different words. Same kind of place. Outdoor work, and work that moved. Work no one watched closely because it looked harmless.
 
 Eden tapped the pen once against the table.
 
@@ -167,7 +164,7 @@ Lysette looked at him.
 
 "Then we ask him a question he should know," she said.
 
-They found Old Bram by the tool shed behind the south wall, where the snow had been beaten flat by boots and cart wheels. He was sorting spades into a tool frame, moving slowly, humming under his breath. His coat was too thin for the weather. His gloves were cut at the fingers so he could work the knots.
+They found Old Bram by the tool shed behind the south wall, where the snow had been beaten flat by boots and wheel tracks. He was sorting spades into a tool frame, moving slowly, humming under his breath. His coat was too thin for the weather. His gloves were cut at the fingers so he could work the knots.
 
 He looked up and smiled.
 
@@ -285,7 +282,7 @@ Lysette's mouth tightened. "Everyone did."
 
 They locked Bram in the iron holding room behind the quartermaster's office. Two guards stayed on the door. A third was sent for the commander.
 
-Eden stood in the hall outside and listened to the camp noise come back in pieces. Boots. Voices. A bucket scraped over stone. Someone laughed too loud and then stopped.
+Eden stood in the hall outside and listened to the camp noise come back in pieces. Boots. Voices, and a bucket scraped over stone. Someone laughed too loud and then stopped.
 
 The groundskeeper had been caught.
 

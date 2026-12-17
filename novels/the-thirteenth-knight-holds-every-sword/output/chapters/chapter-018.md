@@ -86,7 +86,7 @@ The thing yanked the pole toward the water door. Rowan went with it for one step
 
 The thing struck at his face. Rowan ducked under the claw and rammed the pole butt into its chest. It slid back over the wet stone, leaving dark smear marks from the lake water on its shoes.
 
-Rowan's breath came in hard pulls. Air was moving now. Not enough. Enough.
+Rowan's breath came in hard pulls. Air was moving now. Not enough, and enough.
 
 He swung the pole again, low. The wood cracked against its leg. The thing dropped to one knee and came up swinging. Rowan blocked with the pole shaft, felt the impact shake his arms, and shoved it away.
 
@@ -98,7 +98,7 @@ Rowan's boots slid on the wet stone.
 
 The lamp flame dipped.
 
-He counted without meaning to. One breath. Two. The lamp would not last. The oil in it was already low when he took it from the hook. By twenty breaths there would be no light at all, only the water door and the dark.
+He counted without meaning to. One breath, and two, and the lamp would not last. The oil in it was already low when he took it from the hook. By twenty breaths there would be no light at all, only the water door and the dark.
 
 The thing knew it too. It stopped rushing and began to circle, keeping him turned so the lamp stayed behind it.
 
@@ -126,7 +126,7 @@ Rowan hit it across the chest with the pole. The wood cracked. He reversed the p
 
 The lamp flame guttered.
 
-Rowan's arms shook. He put his back to the frame crates so it could not get behind him. The shield was heavy. The pole was heavier. Blood made his grip slick.
+Rowan's arms shook. He put his back to the frame crates so it could not get behind him. The shield was heavy. The pole was heavier, and blood made his grip slick.
 
 The thing rushed him again.
 
@@ -158,7 +158,7 @@ The hooded man pressed the lance down once more.
 
 The thing broke apart.
 
-Gray dust rose from the empty coat and the torn school cloth. It spread over the floor, over the broken crate, over Rowan's boots. No body stayed behind. No blood. No Pella.
+Gray dust rose from the empty coat and the torn school cloth. It spread over the floor, over the broken crate, over Rowan's boots. No body stayed behind. No blood, and no Pella.
 
 Only gray dust.
 
@@ -176,7 +176,7 @@ It was not a question.
 
 "I can stand," Rowan said.
 
-He tried. His legs worked. That felt like luck.
+He tried. His legs worked, and that felt like luck.
 
 The hooded man looked once at the door, once at the water door, once at the dark path outside. Then he stepped back into the shadow by the racks.
 
@@ -230,7 +230,7 @@ The store was dark below him. The dead lamp smoked on the floor. Gray dust lay i
 
 Eden waited one more count.
 
-No voices. No boots. No second breathing.
+No voices. No boots, and no second breathing.
 
 Only water against the outside wall.
 
@@ -242,7 +242,7 @@ It had come when he needed it, one hard beat from shadow to steel, the way it al
 
 He stood still and let the room come back into place.
 
-The fight was over. Rowan was alive. The Veil was gray dust. No one had seen his face.
+The fight was over. Rowan was alive, and the Veil was gray dust. No one had seen his face.
 
 Eden breathed out.
 
@@ -250,7 +250,7 @@ The plate came off the same way it came on. It did not drop piece by piece. One 
 
 The Chill stayed.
 
-It sat in his fingers first, then in his wrists, then deeper, like he had held snow too long and forgotten to let go. He flexed his hand once. The hand moved. It did not feel warm.
+It sat in his fingers first, then in his wrists, then deeper, like he had held snow too long and forgotten to let go. He flexed his hand once. The hand moved, and it did not feel warm.
 
 He hated that part.
 

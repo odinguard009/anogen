@@ -78,9 +78,24 @@
     {
       "path": "output/archive",
       "kind": "REFERENCE"
+    },
+    {
+      "path": "process/plotline",
+      "kind": "PLAN"
+    },
+    {
+      "path": "process/archive",
+      "kind": "WORK"
     }
   ],
   "files": [
+    {
+      "path": "input/index.md",
+      "kind": "CONFIG",
+      "owns": "read-first index for active/optional/archive input files; navigation only, no canon",
+      "not_here": "canon/rules/style/plot content -> their home files",
+      "title": "Input index"
+    },
     {
       "path": "input/novel.md",
       "kind": "RULE",

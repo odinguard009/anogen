@@ -72,7 +72,7 @@ Men poured out into the snow.
 
 Felix counted heads by habit.
 
-Rowan. Clara. Piers. Mira.
+Rowan, clara, and piers.. Mira.
 
 Two were missing from the lower room. Felix had seen them earlier, dice players who slept near the stove because they hated the cold.
 
@@ -210,7 +210,7 @@ Felix let out a breath that was almost a laugh and almost a cough.
 
 The squad was alive.
 
-He looked around the yard again. The count was better now. Soldiers sat in rows. Healers moved. Harrow's men beat at the fire with wet sacks and pulled buckets from the well.
+He looked around the yard again. The count was better now, soldiers sat in rows, and healers moved.. Harrow's men beat at the fire with wet sacks and pulled buckets from the well.
 
 A runner came from the side lane, pale and muddy.
 
@@ -268,7 +268,7 @@ A room.
 
 A sealed room.
 
-He lifted the lamp higher. The gray roots around the frame looked thicker near the bottom, where the heat was strongest. Fire had not burned them. Cracks had not split them. They only held.
+He lifted the lamp higher. The gray roots around the frame looked thicker near the bottom, where the heat was strongest. Fire had not burned them, cracks had not split them, and they only held..
 
 Nothing in the camp could cut that.
 

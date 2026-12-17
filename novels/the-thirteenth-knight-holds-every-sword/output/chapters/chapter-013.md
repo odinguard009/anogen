@@ -18,7 +18,7 @@ Three names he did not know. One he did from a class roll. Another had "Year 5" 
 
 Eden sat back a little. The room was still empty, but he looked at the door anyway. The hall outside was quiet except for someone far off dragging a chair. He listened until the sound faded, then looked down at the paper again.
 
-Student names. Times. Marks.
+Student names. Times, and marks.
 
 He moved his finger under the first line, not touching the ink. The time beside it was late, after classes. The mark was a small circle. The second line had a later time and a tick. The third had a name he knew from morning roll and a line scratched through it so hard the pen had nearly cut the page.
 
@@ -50,13 +50,13 @@ The mana lamp hummed above him. He looked at the scratched-out line again and fe
 
 Eden went still.
 
-He waited for more. No words came. No picture came. The pressure eased after a breath, leaving only the steady beat of his heart and the faint hum of the lamp.
+He waited for more. No words came, and no picture came. The pressure eased after a breath, leaving only the steady beat of his heart and the faint hum of the lamp.
 
 So that was all. A warning with no answer.
 
 He looked down at the paper and felt his tiredness change into something colder. If the bond was pressing him now, then the list was not just trash. It was close to something bad.
 
-He read the lines again, this time not as a thief's note but as a trail. Names. Times. The exchange. Marks that could mean called, answered, missed, taken. He did not know which mark meant which, and guessing too much would make him stupid. But the pattern was there.
+He read the lines again, this time not as a thief's note but as a trail. Names. Times, and the exchange. Marks that could mean called, answered, missed, taken. He did not know which mark meant which, and guessing too much would make him stupid. But the pattern was there.
 
 The winter ball prep had put every Year 5 student on lists all week. Slips, duties, room assignments, names called out in halls. If someone wanted to find students and know where they would be, this was the season for it. Eden had spent the whole afternoon carrying those lists from room to room, and he had not thought twice about it because everyone else was doing the same.
 

@@ -4,7 +4,7 @@ The wall was colder at night than it looked from the yard.
 
 Eden stood on the south walk with his cloak pulled tight and his hands tucked under his arms, watching the dark beyond the camp. Snow had stopped falling an hour ago, but the wind still pushed loose powder along the stone like dry sand. Below him, the gate torches burned in their iron baskets. Above him, the clouds were low and heavy, the kind that made the whole sky feel close.
 
-The camp had gone quiet in the way camps did before bad weather. Fewer voices. Fewer boots. Men moved fast when they moved at all. Even the dogs had gone under the carts.
+The camp had gone quiet in the way camps did before bad weather. Fewer voices. Fewer boots. Men moved fast when they moved at all. Even the dogs had gone under the trucks.
 
 Eden liked night watch because no one asked him to be interesting.
 
@@ -24,7 +24,7 @@ He thought of the ledger in the quartermaster's office, the transfer slips, the 
 
 That meant the next move would come through something ordinary.
 
-A gate. A name. A face.
+A gate, a name, and a face..
 
 He breathed out slowly and watched his breath fade.
 
@@ -64,7 +64,7 @@ Rowan laughed under his breath.
 
 Below, at the gate, two figures stood in the torchlight.
 
-Eden knew Lysette's walk before he knew her face. Straight back. Hands behind her. No wasted movement. The other figure beside her was smaller in the dark until the torchlight caught the braid across her silver hair.
+Eden knew Lysette's walk before he knew her face. Straight back, hands behind her, and no wasted movement.. The other figure beside her was smaller in the dark until the torchlight caught the braid across her head.
 
 Rowan saw her too.
 

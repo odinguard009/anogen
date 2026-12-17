@@ -220,7 +220,7 @@ Clara saw Eden watching and lowered her voice. "Name it or lose it," she said. "
 
 Eden looked at the two cards.
 
-It was a plain custom. A card. A voice. Something simple to hold on to when the world got strange.
+It was a plain custom, a card, and a voice.. Something simple to hold on to when the world got strange.
 
 He was glad it was simple.
 

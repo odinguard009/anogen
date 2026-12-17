@@ -1,4 +1,4 @@
-# Chapter 40: The Scar Lines
+# Chapter 40: Scar Lines
 
 The Belmont clinic smelled like boiled cloth and mint.
 
@@ -92,7 +92,7 @@ Afterward she sat by the kettle and pressed her own burned-feeling wrist to the 
 
 "That's the same thing with you."
 
-Clara looked at the little front room. The empty chair. The clean bandages. The bell over the door.
+Clara looked at the little front room. The empty chair, the clean bandages, and the bell over the door..
 
 "People come here because they need enough," she said.
 
@@ -200,11 +200,11 @@ She kept her hands there.
 
 The man gasped.
 
-Clara breathed through her teeth. In. Out. In.
+Clara breathed through her teeth, in, and out.. In.
 
 "Stay with me," she said, and did not know if she meant him or herself.
 
-The torn place closed. The swelling eased a little. Not all of it. She could not take all of it. If she tried, she would be on the floor and no good to anyone.
+The torn place closed, the swelling eased a little, and not all of it.. She could not take all of it. If she tried, she would be on the floor and no good to anyone.
 
 She pulled her hands back.
 

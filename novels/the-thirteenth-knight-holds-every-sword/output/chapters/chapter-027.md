@@ -54,7 +54,7 @@ Lysette found the file in the third drawer and brought it back. The cover was br
 
 She untied the string.
 
-Inside were the plain pieces of a life. A hiring form. A shift sheet. A pay slip. A copy of a staff card. Nessa Brannick had worked night shifts at the Solmarch telephone exchange. Her address was in the lower city. Her age was thirty-one.
+Inside were the plain pieces of a life. A hiring form, a shift sheet, and a pay slip.. A copy of a staff card. Nessa Brannick had worked night shifts at the Solmarch telephone exchange. Her address was in the lower city. Her age was thirty-one.
 
 Then came the last page.
 
@@ -154,7 +154,7 @@ He gave her the look people gave when they wanted a problem to stay in its drawe
 
 "People do," Lysette said. "But they do not usually vanish first."
 
-Eden watched the clerk's hands. No fear. No hurry. Just annoyance. That was useful to know.
+Eden watched the clerk's hands. No fear, no hurry, and just annoyance.. That was useful to know.
 
 The clerk lifted his chin. "If there was a problem, the exchange would have reported it."
 
@@ -218,7 +218,7 @@ Eden leaned over the page.
 
 The entry had the same copied hand.
 
-Not just the letter. Not just the slip. The ledger too.
+Not just the letter, not just the slip, and the ledger too..
 
 He felt a cold line go down his back.
 

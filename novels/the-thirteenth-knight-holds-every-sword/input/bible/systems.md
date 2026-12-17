@@ -2,6 +2,14 @@
 Kind: FACT | Owns: special rules of the world (magic, technology, law, sport or school rules): limits, costs, levels | Not here: one person's abilities -> characters.md; items -> equipment.md
 
 
+> **CORE (read first):**
+> - **Vault Card / Heaven Vault (master rule):** item disimpan di dimensi Heaven Vault, bukan locker/rack/box fisik. Card menampilkan gambar+nama item. Summon: pemegang terdaftar + ucap seal word + satu tangan bebas. Hanya gear terdaftar.
+> - **Veil (master rule):** Veil ada tapi tidak diketahui publik; laporan Form 13-B sealed. Tidak ada Veil di dalam area sekolah yang dijaga kecuali breach vector yang terdokumentasi di arc/plot. Ghoul-like: sembunyi/stalk/nest/ambil mangsa terisolasi.
+> - **Mana/Aura:** mana = bahan bakar teknik; aura = semua orang punya (kecuali kasus super langka). Kontrol/budget/risiko dipakai sebagai batas aksi.
+> - **Tenet / Unbind:** Tenet = kebenaran yang dipegang dalam (answer to kindled deepest belief). Unbind butuh Tenet yang sama dipegang lagi saat stakes nyata (earning/opening punya cost nyata). Setelah earned, repeatable dengan kondisi terpenuhi; **tanpa harga permanen per-use** (hanya fatigue/drain/risk normal).
+> - **Lineday:** 2x/tahun (spring+autumn) saat Aurel/Nox/Solis sejajar.
+> - Baca section detail di bawah untuk mekanik lengkap.
+
 ## Overview
 
 

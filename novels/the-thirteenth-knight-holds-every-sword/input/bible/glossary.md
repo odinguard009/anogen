@@ -2,6 +2,11 @@
 Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home file; retired names | Not here: long explanations -> the home file
 
 
+> **CORE (read first):**
+> - Gunakan glossary untuk ejaan/nama/istilah kanonik.
+> - Istilah penting (cek sebelum tulis): Heaven Vault / Vault Card, Veil, Form 13-B, Lineday, Tenet, Unbind, [Exa], [Umra], Corvine/Okarune Raven, Winter Ball.
+> - Detail/definisi ada di file home masing-masing (systems/characters/world/equipment).
+
 ## Names
 - Spinewright — a craft of smiths who bond spirits and whose palms show a fine grain from years of work.
 - Tovi — the Spinewright smith's nephew and apprentice, about fifteen (arc 2, the forge card).

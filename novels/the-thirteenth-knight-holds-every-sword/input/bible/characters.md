@@ -2,6 +2,14 @@
 Kind: FACT | Owns: fixed profile of each named individual | Not here: current state -> process/records/state.md; hidden truths -> secrets.md; story beats -> outline/; looks -> bible/appearance.md
 
 
+> **CORE (read first):**
+> - **Eden Auren Wren (MC):** lead; identitas Thirteenth/hooded-man rahasia (reader reveal per reveal-guard / Arc 1 card, karakter tidak tahu). Vault Card sealed; armor/lance Thirteenth dipanggil via shadow-calling (exception). Tenet: "I protect by understanding. I do not need to be seen."
+> - **Corvine (Okarune Raven):** spirit unik Door-bound Eden, terikat usia 17 di luar Stillwater rite normal; satu-orang-satu-spirit tetap terpenuhi; academy Lineday call tidak menjawab (recorded failed). Bukan non-spirit door gear.
+> - **Lysette Hollen:** Inspector / Discipline Committee supervisor (top-10). Sudah kenal Eden dari Arc 0; hubungan berkembang pelan.
+> - **Felix Ashgrove:** teman dekat, ranger/sniper; bukan anggota tetap Squad Nine.
+> - **Squad Nine (Arc 1):** Rowan Tallis (Y5 rank 12, spear+round shield), Clara Belmont (Y5 rank 48 healer), Piers Lund (support/spear second), Eden Wren (Ladder 88 lancer low profile), Mira (shield bearer), Tomas (scout). Lysette supervisor.
+> - Untuk detail penuh (gear/voices/secrets/kit) lihat section per karakter di bawah. Jangan expose secret field ke teks publik.
+
 ## Cast list
 
 ### Hidden allies (Void)
@@ -166,7 +174,7 @@ Nobody. The Dragon suspects (it kept the Covenant's records). The Tutor knows an
 - **Old Bram** (contract groundskeeper at the Wall camp; a Veil; arc 1 card).
 
 
-## Year 6 newcomers (Arc 3, accepted 2026-12-17; apply on use)
+### Year 6 newcomers (Arc 3, accepted 2026-12-17; apply on use)
 - **Hiraga Ren** (Year 6 newcomer, enters 1 Sep PR 113), exchange student from Kesharra/Sakuragawa line; disciplined, quiet, sword-trained. Joins Winter Ball prep crew / student circle in Arc 3. Full kit/awakenings/5-arc ladder to be carded before on-page focus.
 - **Sigrun Vold** (Year 6 newcomer, enters 1 Sep PR 113), Norhaven/Vastmark line; sharp, practical, unromantic about status. Joins Winter Ball prep crew on her own terms (Arc 3). Full kit/awakenings/5-arc ladder to be carded before on-page focus.
 - **Irina Tovar** (Year 6 newcomer, enters 1 Sep PR 113), Okarune refugee (Mansakar diaspora) admitted by special assessment; uses given name + family name in Common/academy record, keeps lineage praise-name and hidden whisper-name at home. Full kit/awakenings/5-arc ladder to be carded before on-page focus.

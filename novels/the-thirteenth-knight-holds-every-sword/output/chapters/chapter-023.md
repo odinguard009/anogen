@@ -122,7 +122,7 @@ The room got quieter.
 
 Clara's hand stopped on the water cup.
 
-Eden felt the words line up with the folded paper he had taken from the alley. Names. Times. Marks. A route.
+Eden felt the words line up with the folded paper he had taken from the alley. Names. Times, and marks, and a route.
 
 He kept his face empty.
 
@@ -186,7 +186,7 @@ The sergeant looked at Oren, then at Ione.
 
 He nodded once.
 
-Ysolde turned back to the table. "Miss Marsh. Mr. Vell. You are not in trouble. You will stay here. You will not give interviews to brave boys from your class."
+Ysolde turned back to the table. "Miss Marsh. Mr. Vell, and you are not in trouble. You will stay here. You will not give interviews to brave boys from your class."
 
 Ione nodded quickly.
 

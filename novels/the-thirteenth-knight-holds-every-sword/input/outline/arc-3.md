@@ -1,3 +1,5 @@
+> STATUS: FUTURE PLAN / NOT ACTIVE DRAFTING. Jangan dipakai sebagai canon drafting aktif kecuali arc ini sudah masuk planning/produksi. Canon aktif ada di world-lock/bible/decisions.
+
 # Arc 3: Thirteen Votes, One Name (beat sheet, Gate B; rebuild v5, owner order 2026-12-13)
 Status: rows drafted (ch 91-142, 52 chapters, Planner 2026-12-16); scene logic cards are written per chapter before drafting; production follows the owner's /goal order of 2026-12-16. Register: rules/world-lock.md section 24.
 

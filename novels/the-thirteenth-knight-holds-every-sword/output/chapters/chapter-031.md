@@ -2,7 +2,7 @@
 
 That afternoon the Committee's west room was narrow as a pantry, with one long table, two mana lamps, and a stack of Winter Ball slips thick enough to stop a door. Eden stood at the end of the table because Lysette had put him there, and because standing at the end meant he could see the door, the window, and the way people held their hands. The room smelled of ink and warm paper, and the sound of the hall outside came through the wall in soft bursts whenever someone laughed too loud.
 
-Felix sat beside the stack with a pencil behind his ear and counted slips the way he counted rifle shots, which meant he counted them twice and still looked unhappy. Rowan leaned over Clara's shoulder to see her name on the list, and Clara pushed him back with one finger and a smile she tried to hide. Lysette stood at the head of the table with the register open, her silver hair catching the lamp light, her face set in the careful look she wore when she wanted the room to behave.
+Felix sat beside the stack with a pencil behind his ear and counted slips the way he counted rifle shots, which meant he counted them twice and still looked unhappy. Rowan leaned over Clara's shoulder to see her name on the list, and Clara pushed him back with one finger and a smile she tried to hide. Lysette stood at the head of the table with the register open, lamplight catching the edge of her hair, her face set in the careful look she wore when she wanted the room to behave.
 
 "Rowan Tallis and Clara Belmont," she said, and wrote the pair down without looking up. "If either of you changes this after I ink it, I will make you carry chairs until your arms fall off."
 
@@ -12,7 +12,7 @@ Rowan grinned. "You heard that, Clara. We're official."
 
 Eden watched the ink dry and kept his own face still. The Ball was still on, even after all the noise from the offices and the ministers, and that meant the glass atrium would be full of people in good coats pretending nothing had gone wrong this term. He wanted the night to pass without his name on anything that could be remembered. A blank space was safer than a story, and he had spent enough years making himself into a blank space.
 
-Lysette turned a page and checked the next line with the tip of her pencil. "Crown Princess Seraphine Aurenmark," she read. "No pair written."
+Lysette turned a page and checked the next line with the tip of her pencil. "Princess Seraphine of Crown Aurenmark," she read. "No pair written."
 
 Felix made a small sound through his nose. "That's going to be trouble."
 

@@ -6,7 +6,7 @@ She should have gone home an hour ago.
 
 The letters were still in the folder because she had not finished with them.
 
-Three leave letters. Three different names. Three reasons that sounded proper when read alone. A sick aunt. A family shop. A night train.
+Three leave letters. Three different names. Three reasons that sounded proper when read alone. A sick aunt, a family shop, and a night train..
 
 Lysette had read each one twice at the desk. Then she had read them again at the window because sometimes paper told the truth when she stopped looking at the words and looked at the marks.
 
@@ -30,13 +30,13 @@ A small flat mark in the black ink, the same dent in the same letter, on all thr
 
 One machine.
 
-Not the same person maybe. Not the same day. But the same machine.
+Not the same person maybe, not the same day, and but the same machine..
 
 Her chest tightened with the clean, angry satisfaction of a thing that finally made sense.
 
 She put the letters back in the folder and looked down at the yard.
 
-Crown Prince Valerius Aurenmark stood by the chalk line near the issue slots. He was still in his school coat, pale-gold hair neat, posture straight even while boys twice his size shifted around him. Two first-years were arguing over a practice blade. One had stepped over the line. The other was red in the face and too proud to move back.
+Crown Prince Valerius Aurenmark stood by the chalk line near the issue slots. He was still in his school coat, posture straight even while boys twice his size shifted around him. Two first-years were arguing over a practice blade. One had stepped over the line. The other was red in the face and too proud to move back.
 
 Lysette opened the window a crack.
 
@@ -94,7 +94,7 @@ The study door was half open.
 
 Her mother was inside.
 
-Commissioner Beatrix Hollen sat at the desk in her uniform jacket, silver hair pinned back, reading a file with a pencil in one hand. She looked up when Lysette came in. Her eyes were the same deep blue-violet as Lysette's, and they missed nothing.
+Commissioner Beatrix Hollen sat at the desk in her uniform jacket, hair pinned back tight, reading a file with a pencil in one hand. She looked up when Lysette came in. Her eyes were as sharp as her daughter's, and they missed nothing.
 
 "You're late," Beatrix said.
 
@@ -212,7 +212,7 @@ Lysette looked down the hall. The study lamp light spilled across the floor. Her
 
 She opened Corentin's door.
 
-The room was tidy in the wrong way. No dirt on the desk. No clothes on the chair. The bed made too tight. It looked like a room waiting for someone who had been late a very long time.
+The room was tidy in the wrong way. No dirt on the desk, no clothes on the chair, and the bed made too tight.. It looked like a room waiting for someone who had been late a very long time.
 
 Lysette went to the desk drawer and pulled it open.
 

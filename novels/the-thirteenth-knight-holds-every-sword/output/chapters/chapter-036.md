@@ -1,4 +1,4 @@
-# Chapter 36: Hood in the Dark
+# Chapter 36: Window Hood
 
 Late on Saturday night, the atrium still smelled of smoke and wet flowers when Felix Ashgrove slipped away from the broken side door.
 
@@ -12,7 +12,7 @@ If the night watch list came out and his bed was empty, someone would ask where 
 
 He took the service stair two steps at a time, rifle case bumping against his back. The case was empty. [Nera] was still in his room, where a sensible student would have left it before a ball. Felix had been late, annoyed, and carrying an empty case because he hated leaving it behind. There had been no free hand in the atrium panic, no clean lane, and no time to summon a rifle without making the crowd worse. It was a stupid habit. Tonight it made him look even more useless.
 
-The stair window on the third landing was narrow and dirty. It looked down over the north service lane behind the atrium, where the kitchen carts came in during the day. At night the lane was only stone, drain covers, and one mana lamp by the corner. The lamp's light was weak and yellow, smeared by smoke.
+The stair window on the third landing was narrow and dirty. It looked down over the north service lane behind the atrium, where the kitchen trolleys came in during the day. At night the lane was only stone, drain covers, and one mana lamp by the corner. The lamp's light was weak and yellow, smeared by smoke.
 
 Felix stopped because something moved below.
 
@@ -34,7 +34,7 @@ The fuse hissed shorter.
 
 A shape dropped from the roofline at the far end of the lane.
 
-It landed in a crouch, one hand touching stone, the other holding a long dark lance. No shout. No stumble. No wasted motion. For a breath Felix thought it was another Veil. Then the lamp light caught it.
+It landed in a crouch, one hand touching stone, the other holding a long dark lance. No shout. No stumble, and no wasted motion. For a breath Felix thought it was another Veil. Then the lamp light caught it.
 
 Black plate. A hood pulled low. A long dark lance in one hand.
 
@@ -100,7 +100,7 @@ Felix leaned closer to the glass.
 
 "Come on," he whispered, though he knew no one below could hear him.
 
-Ilsabet pressed hard, axe rising and falling in tight, heavy arcs. She fought fair. That was the strange, terrible thing. No cheap grab for the back, no call for another Veil, no trick with the fuse. She used her axe like a soldier used a weapon she trusted. Heavy cut. Short pull. Another cut. Her boots stayed planted. Her shoulders stayed square.
+Ilsabet pressed hard, axe rising and falling in tight, heavy arcs. She fought fair. That was the strange, terrible thing. No cheap grab for the back, no call for another Veil, no trick with the fuse. She used her axe like a soldier used a weapon she trusted. Heavy cut. Short pull, and another cut, and her boots stayed planted. Her shoulders stayed square.
 
 The hooded man gave ground once, then twice.
 
@@ -122,7 +122,7 @@ The hooded man kept moving.
 
 He turned the lance and cut across Ilsabet's wrist.
 
-It was quick. Not wild. Not meant to kill.
+It was quick. Not wild, and not meant to kill.
 
 Ilsabet hissed and let go of the axe. The weapon clattered on the stone. She grabbed her wrist, blood dark between her fingers, and looked up at him.
 
@@ -154,13 +154,13 @@ The plate had been loosened. Felix could see it now, the bolts half turned, the 
 
 The hooded man shoved the lance in deeper and pinned the plate down.
 
-He worked fast, shoulders tight, breath hard. He pulled a strip of loose metal from the broken drain bracket and jammed it into the seam. He struck it once with the lance butt. Twice. Three times. The plate sat flat again.
+He worked fast, shoulders tight, breath hard. He pulled a strip of loose metal from the broken drain bracket and jammed it into the seam. He struck it once with the lance butt. Twice. Three times, and the plate sat flat again.
 
 He hit the seam one more time for spite. Then he pressed his boot on the plate and tested it. The metal held firm there.
 
 The lane went quiet.
 
-No hiss. No fire. No running feet.
+No hiss. No fire, and no running feet.
 
 Only the weak mana lamp buzzing by the corner and the smoke drifting over the stones.
 
@@ -174,7 +174,7 @@ Felix should have moved. He should have gone back up the stair before the man lo
 
 He stayed frozen at the glass.
 
-The hooded man turned his head slightly, just enough that the lamp light touched the edge of the hood. Felix saw no face. No hair. No mark he could name.
+The hooded man turned his head slightly, just enough that the lamp light touched the edge of the hood. Felix saw no face. No hair, and no mark he could name.
 
 Only black plate, dark cloth, and the sense of someone listening to the whole lane at once.
 
@@ -182,7 +182,7 @@ Felix pulled back from the glass.
 
 His heart was beating too hard for a boy who was supposed to be back on a roof.
 
-He waited one count. Two. Three.
+He waited one count. Two, and three.
 
 When he looked again, the lane below was empty.
 
@@ -192,7 +192,7 @@ The hooded man was gone.
 
 Felix stood in the stairwell with his hand on the empty rifle case and tried to make the world fit again.
 
-A Veil in the atrium. A fire order. A fuse. A hooded man in black plate who killed with a lance through the core and spared a woman who had tried to kill a hundred people.
+A Veil in the atrium. A fire order, and a fuse. A hooded man in black plate who killed with a lance through the core and spared a woman who had tried to kill a hundred people.
 
 It did not fit.
 

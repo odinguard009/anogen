@@ -1,4 +1,4 @@
-# Chapter 54: The Count
+# Chapter 54: Final Count
 
 ## Resolution
 
@@ -12,7 +12,7 @@ The public report would call it a masked attack and fire. The sealed record held
 
 That was the word the officers used. Closed. Counted. As if a chalk mark could make the dark under the stone stay put.
 
-Eden knew better. The mouth was held. The oil lines had burned. Perrin Lott was alive. Harrow was dead. But Tharn had not been in the lane, and no one had brought back his body. The nest was closed with Tharn unfought and still out there.
+Eden knew better, the mouth was held, and the oil lines had burned.. Perrin Lott was alive. Harrow was dead. But Tharn had not been in the lane, and no one had brought back his body. The nest was closed with Tharn unfought and still out there.
 
 He kept that thought to himself.
 
@@ -128,7 +128,7 @@ It was enough.
 
 Valerius came before they left for Hallowcrest.
 
-He found Eden near the supply wagon, where students were loading packs and trying to look less exhausted than they were. Valerius looked as if he had not slept either, which somehow made him more annoyed.
+He found Eden near the supply truck, where students were loading packs and trying to look less exhausted than they were. Valerius looked as if he had not slept either, which somehow made him more annoyed.
 
 "One question," Valerius said.
 
@@ -160,9 +160,9 @@ Today Valerius had only a feeling, and feelings were easy to carry past.
 
 They left the Wall camp on Monday, the first day of February.
 
-The road back to Hallowcrest was white with old snow and crowded with wagons. The students rode in tired groups, wrapped in coats and blankets, too worn out to make much noise. The camp shrank behind them until it was only stone and smoke.
+The road back to Hallowcrest was white with old snow and crowded with trucks. The students rode in tired groups, wrapped in coats and blankets, too worn out to make much noise. The camp shrank behind them until it was only stone and smoke.
 
-Before the wagons moved, the officers read the final count out loud. The nest under the north lane was closed. The sealed rooms were empty. The missing students were accounted for. No one said Tharn's name as a body on a board.
+Before the trucks moved, the officers read the final count out loud. The nest under the north lane was closed. The sealed rooms were empty. The missing students were accounted for. No one said Tharn's name as a body on a board.
 
 Because there was no body.
 
@@ -188,7 +188,7 @@ A boy complained about every box. The girl told him to lift with his legs. Rowan
 
 For a few minutes, that was all there was.
 
-Rowan and Clara sat together near the front of the wagon. Rowan had his shoulder bandaged and his spear tied down beside him. Clara kept checking the knot on the bandage every few minutes, and Rowan kept pretending not to notice.
+Rowan and Clara sat together near the front of the truck. Rowan had his shoulder bandaged and his spear tied down beside him. Clara kept checking the knot on the bandage every few minutes, and Rowan kept pretending not to notice.
 
 Felix sat across from Seraphine on a supply crate. She was talking with her hands, bright even now. Felix listened with his usual flat face, but he did not look away.
 
@@ -204,7 +204,7 @@ Tharn was still out there too.
 
 The nest was counted closed, and the war under it was not finished.
 
-Eden looked at the people in the wagon.
+Eden looked at the people in the truck.
 
 Rowan laughing when Clara scolded him. Felix handing Seraphine the cup before he took one for himself. Lysette sitting a little apart, looking at the road and not at him.
 
@@ -218,7 +218,7 @@ Their eyes met.
 
 She did not speak. He did not speak. The look held for one breath, then she turned back to the road.
 
-Felix leaned his head against the wagon frame and closed his eyes.
+Felix leaned his head against the truck frame and closed his eyes.
 
 "Next time," he said, "I want a job where the floor stays where it is."
 
@@ -228,7 +228,7 @@ Eden looked at him.
 
 Felix did not open his eyes. "Then I want a better world."
 
-The wagon rolled on through the snow.
+The truck rolled on through the snow.
 
 Eden leaned back against the wooden side and felt the road shake through the boards. His shoulders ached. The cut on his back had gone stiff. The letter sat against his ribs like a stone he could not put down.
 
@@ -238,15 +238,15 @@ Normal was good.
 
 Normal was also thin.
 
-When the wagon passed through the south gate of Hallowcrest, the city sounded the same as before. Bells. Wheels. Voices. A market seller shouting about bread. The world had not changed because a nest had burned under a camp wall.
+When the truck passed through the south gate of Hallowcrest, the city sounded the same as before. Bells, wheels, and voices.. A market seller shouting about bread. The world had not changed because a nest had burned under a camp wall.
 
 Eden was glad for that.
 
 He was also tired in a way sleep would not fix.
 
-He stepped down from the wagon, took his bag, and felt the letter shift against his ribs.
+He stepped down from the truck, took his bag, and felt the letter shift against his ribs.
 
-Lysette was a few steps ahead, giving orders to a clerk. Felix was beside the wagon, helping Seraphine down as if he had not just decided she could manage everything herself. Rowan was already asking where food was.
+Lysette was a few steps ahead, giving orders to a clerk. Felix was beside the truck, helping Seraphine down as if he had not just decided she could manage everything herself. Rowan was already asking where food was.
 
 Eden watched them for one breath.
 

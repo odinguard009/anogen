@@ -60,7 +60,7 @@ Seraphine looked at that lagging shadow and felt sick. It was not a person. It w
 
 Seraphine looked at the girl, then at the Veil's blade, then at the open space between them.
 
-She had one stupid trick. It was not much. It had never been much.
+She had one stupid trick, it was not much, and it had never been much..
 
 [Mischief] was her Tenet, and it worked on one simple lie: she could make light bend around a thing and show people a false copy for a short time. The copy looked real if the light stayed messy. Honest light showed the seams. It also took from her own small tank fast, like running with a stone in each hand. She could do one good swap, maybe two if she wanted to fall on her face after.
 
@@ -146,7 +146,7 @@ Valerius stepped past her and drove his shoulder into the Veil. He sent it back 
 
 "Stop ordering," she said, and pushed the next guest toward the door.
 
-A Veil came in high. Valerius knocked it down. Another came low. He stepped on its wrist and drove the lance butt into its face.
+A Veil came in high, valerius knocked it down, and another came low.. He stepped on its wrist and drove the lance butt into its face.
 
 Seraphine scrambled up behind him, her breath thin and her head light. The swap had taken more out of her than she wanted to admit. Her hands tingled. The room felt a little too far away, the way it did when she spent too much too fast.
 

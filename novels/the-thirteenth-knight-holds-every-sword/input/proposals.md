@@ -1,5 +1,8 @@
 # Proposals
 Kind: ORDER | Owns: proposals waiting for the owner's decision (from audits and reference novels); nothing here is canon | Not here: approved content -> its home file
+
+> ARSIP / NOT FOR ACTIVE DRAFT. Jangan dipakai sebagai canon drafting aktif kecuali diminta owner. Canon aktif ada di bible/rules/decisions.
+
 > NOTE (2026-12-17): Historical proposal log. Many items below were decided/resolved by owner on 2026-12-17 (see process/decisions.md). Where this file conflicts with bible/rules/decisions, the newer canon/decision wins. Do not treat unresolved-looking text here as active canon.
 
 

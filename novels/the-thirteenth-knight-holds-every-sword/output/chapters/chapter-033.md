@@ -8,7 +8,7 @@ The copy was the ice-house plan from the night before. Lysette had already heard
 
 She opened the folder.
 
-The first page showed the service shaft under the old glass hall. The lines were rough, but the labels were clear enough: drain line, service stair, shaft mouth, hall floor, roof frame. The second page showed a packing note. Cracked mana stones. Sealed casing. Timed fuse.
+The first page showed the service shaft under the old glass hall. The lines were rough, but the labels were clear enough: drain line, service stair, shaft mouth, hall floor, roof frame. The second page showed a packing note. Cracked mana stones. Sealed casing, and timed fuse.
 
 Lysette read it twice, then once more with her finger under each line.
 
@@ -62,7 +62,7 @@ Lysette waited.
 
 "It breaks the wells," Hask said. "It tears the vein. It can leave a dead patch or worse. You might knock a hole in a city and lose the grid that runs the hospitals and the wards. Against the Hush, it's even dumber. You hit what you can see, and you leave sick ground behind."
 
-He tapped the packing note with his pencil. "Cracked stones are different. Small. Dirty. Local. One casing, one room, one stupid man with a fuse. It can kill everyone in that hall, and it will not tear the vein under Solmarch."
+He tapped the packing note with his pencil. "Cracked stones are different. Small. Dirty, and local. One casing, one room, one stupid man with a fuse. It can kill everyone in that hall, and it will not tear the vein under Solmarch."
 
 Lysette felt the tea go cold in her stomach.
 
@@ -74,9 +74,9 @@ Hask took his pencil and left, glad to escape.
 
 Lysette looked back at the shaft drawing. The shaft ran from the drain line up through a service stair to the hall floor. A person could not carry a casing through the front doors without being seen. The drain was the quiet way in.
 
-She traced the line with her eyes. Drain line. Service stair. Shaft mouth.
+She traced the line with her eyes. Drain line. Service stair, and shaft mouth.
 
-Lysette went to the window and looked toward the hill where the old glass hall sat above the river road. From here she could not see the hall itself, only the dark line of the district and the wet shine of tram rails. On ball night that road would be full of carriages and motor cars and people in good coats. It would look safe because it looked expensive.
+Lysette went to the window and looked toward the hill where the old glass hall sat above the river road. From here she could not see the hall itself, only the dark line of the district and the wet shine of tram rails. On ball night that road would be full of motor cars and hired cars and people in good coats. It would look safe because it looked expensive.
 
 She hated that.
 
@@ -168,7 +168,7 @@ The old glass hall was the target. She could see the shaft now, the drain, the r
 
 She stood, cleared her cup, and set it in the sink because if she sat still she would start thinking in circles. The file was gone with her mother. The copy was gone. The only thing left was the map in her head.
 
-Drain line. Back stair. Shaft mouth. Floor above.
+Drain line. Back stair, and shaft mouth, and floor above.
 
 If the fire bell rang, the posts would move. If the posts moved, the drain would be alone. If the second signature was routine, the seal would open for anyone who knew how to ask.
 
@@ -184,7 +184,7 @@ Her mother had told her to do nothing.
 
 Lysette went to her room, took out her own notebook, and wrote the words down before she could soften them.
 
-Old glass hall. Service drain. Second signature.
+Old glass hall. Service drain, and second signature.
 
 She looked at the words until they stopped being ink and became a door in her mind.
 

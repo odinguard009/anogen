@@ -36,7 +36,7 @@ The line came.
 
 Faint at first, then clearer.
 
-Pale tracks crossed the passage in layers. Old boot marks. A cart drag. The scuff where someone had turned too fast.
+Pale tracks crossed the passage in layers. Old boot marks. A drag mark. The scuff where someone had turned too fast.
 
 Felix followed the freshest one.
 
@@ -68,7 +68,7 @@ The trail line slipped under it.
 
 Felix stood, pressed his shoulder to the wall, and listened.
 
-No snoring. No movement. No armor being laid down.
+No snoring, no movement, and no armor being laid down..
 
 The room was empty.
 
@@ -142,7 +142,7 @@ Bram's smile did not change.
 
 Felix almost laughed.
 
-It was a bad lie. Too small. Too easy.
+It was a bad lie, too small, and too easy..
 
 "Bad place to drop a glove," Felix said.
 
@@ -308,7 +308,7 @@ He went down the outer ladder fast, too fast, and vanished into the dark below.
 
 Felix crawled to the edge and looked down.
 
-Snow. Rock. No body.
+Snow, rock, and no body..
 
 Only darkness.
 
@@ -318,11 +318,11 @@ The guards hauled him back from the edge.
 
 Felix lay on his back on the cold stone and breathed.
 
-His head ached. His ribs hurt. His lip was bleeding. His leg burned where Bram had kicked him.
+His head ached, his ribs hurt, and his lip was bleeding.. His leg burned where Bram had kicked him.
 
 But the line had been there.
 
-The ladder. The meeting below the wall. The face that slipped.
+The ladder, the meeting below the wall, and the face that slipped..
 
 He looked at the guard.
 

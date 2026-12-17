@@ -62,8 +62,7 @@ The morning felt almost too normal. Students laughed near the fountain. A first-
 
 Eden was glad for it. He was also aware of what the shape did not hold.
 
-Three Veil kills, and the alley before enrollment.
-The tram depot. The riverside workshed.
+Three Veil kills, and the alley before enrollment. The tram depot. The riverside workshed.
 
 All off the grounds. All in places where fog, darkness, old damage, or distance could hide the truth. All gone to gray dust before anyone else arrived.
 

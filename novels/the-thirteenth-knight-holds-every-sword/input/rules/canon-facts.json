@@ -84,8 +84,8 @@
     },
     {
       "file": "input/outline/arc-1.md",
-      "what": "the Ball is Sat 12 Dec (arc 1 ch 24 row)",
-      "pattern": "Ch 24 \\| date: Sat 12 Dec"
+      "what": "the Winter Ball is Sat 12 Dec (Arc 1)",
+      "pattern": "Ch 34 \\| date: Sat 12 Dec"
     },
     {
       "file": "input/bible/secrets.md",
@@ -138,9 +138,9 @@
       "pattern": "It is a first meeting, not a reunion"
     },
     {
-      "file": "input/outline/arc-1.md",
+      "file": "input/outline/arc-0.md",
       "what": "Chapter 1 opens in the back alley with a Veil (owner order 2026-12-13)",
-      "pattern": "Tallow Row, a back alley"
+      "pattern": "Tallow Row backstreet"
     },
     {
       "file": "input/bible/systems.md",

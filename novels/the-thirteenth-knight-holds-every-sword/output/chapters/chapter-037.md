@@ -1,4 +1,4 @@
-# Chapter 37: The Breach Table
+# Chapter 37: Breach Table
 
 By Monday morning the school had found a new way to love rules.
 
@@ -20,7 +20,7 @@ Eden went on.
 
 Inside, the hallways were full of tired students carrying books and rumors. Finals week did not care that the atrium had nearly become a grave. The blackboards had been cleaned. The exam bells had been rehung. A notice board near the stair had three fresh sheets pinned in a row.
 
-New drain rule. Night post order. Winter break sign-out.
+New drain rule, night post order, and winter break sign-out..
 
 Someone had underlined winter break sign-out twice, as if the ink could make students obey.
 
@@ -38,7 +38,7 @@ She saw Eden and pointed her pen at him.
 
 "Then I'm early."
 
-Lysette's eyes narrowed. The old look passed between them, the one from the roof and from a dozen mornings after it. She watched him. He gave her nothing. It was not friendship. It was not war. It was the tired agreement of two people who had learned where the other one stood.
+Lysette's eyes narrowed. The old look passed between them, the one from the roof and from a dozen mornings after it. She watched him, he gave her nothing, and it was not friendship.. It was not war. It was the tired agreement of two people who had learned where the other one stood.
 
 "Exam hall," she said. "Don't wander."
 
@@ -76,7 +76,7 @@ Name three signs used when speech is cut. State the range of a mana-lock rifle i
 
 He wrote the answers in plain letters.
 
-Hand signs. Bell signs. Light signs.
+Hand signs, bell signs, and light signs..
 
 Fifty steps in open ground, if the shooter can breathe.
 
@@ -122,7 +122,7 @@ The yard had been cleared of snow, but the cold stayed in the stone. Students st
 
 "Distance," Okoru said. "Say it before you move. If you do not know where you are, you are already hit."
 
-He pointed at a first line. "Lance."
+He pointed at a first line. "Spear."
 
 "Ten steps," the line answered.
 
@@ -144,7 +144,7 @@ No one liked it.
 
 It was still better than a drain gate left open.
 
-When Eden's turn came, he took the issued practice lance, stepped into the marked circle, and did the drill the way he had done it all term. Clean feet. Plain guard. No extra flourish. He let the point land where it should land and not where it could land.
+When Eden's turn came, he took the issued practice lance, stepped into the marked circle, and did the drill the way he had done it all term. Clean feet, plain guard, and no extra flourish.. He let the point land where it should land and not where it could land.
 
 The instructor across from him was a third-year assistant with good shoulders and too much confidence. He came in hard on the third pass.
 
@@ -226,7 +226,7 @@ The teacher looked at her. "That came from your report?"
 
 It was a small sentence. It carried a lot of tired anger.
 
-Eden looked at the map on the table. The drain line under the atrium was marked in red now. The service stair. The north lane. The old shaft.
+Eden looked at the map on the table. The drain line under the atrium was marked in red now. The service stair, the north lane, and the old shaft..
 
 He knew that line too well.
 
@@ -254,7 +254,7 @@ Eden stepped up to the board.
 
 His name sat where it should sit.
 
-Eden. Year five. Rank 8.
+Eden, year five, and rank 8..
 
 No jump. No drop. No teacher's note. No line asking him to explain himself.
 
@@ -278,7 +278,7 @@ The school had tightened the drain and the posts.
 
 It had written new rules over old blood.
 
-It would help. It would not be enough. Rules were good at paper. They were slower at dark lanes and stolen faces.
+It would help, it would not be enough, and rules were good at paper.. They were slower at dark lanes and stolen faces.
 
 Eden chewed the bread and looked at the board one more time. Rank eight. A plain number in a plain place.
 

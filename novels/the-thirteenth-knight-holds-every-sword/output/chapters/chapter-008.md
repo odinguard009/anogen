@@ -127,7 +127,6 @@ He used that breath to drive the blade through the Veil's neck. The creature twi
 
 Not yet. He planted his heel, lowered his body, and ripped the lance free.
 
-
 He dropped his weight low and hooked the lance shaft behind the Veil's arm. The move stopped its pull for a moment. Eden shoved his shoulder into its chest and pushed it away from the river path.
 
 The Veil hit the wet boards and came up fast. It slashed across his thigh. The cut scraped over leather and bit skin. Eden stepped back, sucked air through his teeth, and kept the lance between them.

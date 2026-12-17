@@ -26,7 +26,7 @@ Rowan came back red in the ears. "I did that well."
 
 Clara looked at him for one second, then looked away. "Yes. You did not."
 
-Eden watched the line move. Crown Princess Seraphine Aurenmark came up from the front row when the committee called her house group. She wore a red ribbon at her wrist and carried her slip between two fingers, smiling as if the whole room had been arranged for her. When she passed Eden's row, her eyes moved once to him and then away.
+Eden watched the line move. Princess Seraphine of Crown Aurenmark came up from the front row when the committee called her house group. She wore a red ribbon at her wrist and carried her slip between two fingers, smiling as if the whole room had been arranged for her. When she passed Eden's row, her eyes moved once to him and then away.
 
 It was quick. Most people would have missed it.
 
@@ -94,7 +94,7 @@ Okoru walked the squad out after the draw.
 
 "Distance," he said. "If you do not know distance, you do not know a fight."
 
-He pointed with his chin at Rowan. "Lance."
+He pointed with his chin at Rowan. "Spear."
 
 Rowan lifted a practice lance. The wooden shaft was scarred from years of hands.
 

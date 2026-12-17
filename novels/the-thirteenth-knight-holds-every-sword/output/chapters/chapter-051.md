@@ -1,4 +1,4 @@
-# Chapter 51: The Shield
+# Chapter 51: Borrowed Shield
 
 The barracks corridor at the Wall camp was long and narrow, with doors on both sides and a stone stair at the far end. On Wednesday the twenty-seventh of January the yard outside was full of noise and moving coats, because the Choir peak was coming and everyone had been told to be ready before it hit. Felix stood by the middle door with [Nera] on his back and counted the people he could still move, because that was the only job that mattered.
 
@@ -10,7 +10,7 @@ The yard was bad ground in a Choir peak, because people froze when they could no
 
 A round iron shield leaned against the corridor door as if someone had left it there on purpose.
 
-It was as wide as a cart wheel, with a plain strap on the back and a small feather mark stamped near the rim. When Felix picked it up, he felt a low hum in the metal, like a lamp that had not been lit yet. A Vault relic could answer a borrower, but only in one way. He tapped the iron ring three times, and before the Choir could take his voice he said his middle name, the one he never used in front of the squad.
+It was as wide as a large wheel, with a plain strap on the back and a small feather mark stamped near the rim. When Felix picked it up, he felt a low hum in the metal, like a lamp that had not been lit yet. A Vault relic could answer a borrower, but only in one way. He tapped the iron ring three times, and before the Choir could take his voice he said his middle name, the one he never used in front of the squad.
 
 The hum changed into a steady hold.
 
@@ -112,7 +112,7 @@ Felix stepped on its wrist with his boot and pinned it to the stone. The thing t
 
 Six became three.
 
-The corridor smelled of stone dust, wet wool, and old iron. Felix's arm shook now. The shield was holding, but every hit took something from him. He counted the last three with his eyes. A runner. A boy from the stores. Mira.
+The corridor smelled of stone dust, wet wool, and old iron. Felix's arm shook now. The shield was holding, but every hit took something from him. He counted the last three with his eyes. A runner, a boy from the stores, and mira..
 
 Mira pushed the boy first.
 
@@ -168,7 +168,7 @@ Piers appeared behind her, counted on his fingers, then held up both hands twice
 
 Twenty. Twenty already down.
 
-No. Felix had counted forty in total. Twenty-six before the silence. Fourteen in the hall. That made forty.
+No. Felix had counted forty in total. Twenty-six before the silence, fourteen in the hall, and that made forty..
 
 Piers was counting the ones he could see below. Good. He was still counting.
 

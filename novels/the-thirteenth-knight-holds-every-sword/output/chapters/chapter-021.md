@@ -44,7 +44,7 @@ Felix whispered, "I like boring."
 
 "For once," Eden said.
 
-Okoru made them repeat it. Feet. Shield. Elbow. Breath. He walked down the line and shoved a shoulder here, kicked a heel there, and told one girl her shield looked like a scared umbrella. By the time he was done, even Rowan was standing the way he was supposed to.
+Okoru made them repeat it, feet, and shield.. Elbow. Breath. He walked down the line and shoved a shoulder here, kicked a heel there, and told one girl her shield looked like a scared umbrella. By the time he was done, even Rowan was standing the way he was supposed to.
 
 "Good," Okoru said, which from him sounded like an insult that had failed.
 
@@ -68,7 +68,7 @@ Okoru did not smile. "You two. Up."
 
 Eden felt the plan tighten.
 
-Crown Prince Valerius Aurenmark stepped out from the first row. He was tall and straight-backed, pale-gold hair neat even in the cold, his practice blade held like it belonged in a better room. He looked at Eden with the same calm interest he gave a problem he meant to solve.
+Crown Prince Valerius Aurenmark stepped out from the first row. He was tall and straight-backed, neat even in the cold, his practice blade held like it belonged in a better room. He looked at Eden with the same calm interest he gave a problem he meant to solve.
 
 Eden picked up the issued practice lance from the slot.
 
@@ -122,7 +122,7 @@ Around them, other pairs clacked wood on wood. Rowan was laughing at something P
 
 Eden kept his eyes on Valerius.
 
-Valerius came in with less speed this time and more care. He was testing him. Eden could feel it in the angle of the strikes, in the way Valerius watched his feet instead of his face. It was good work. Clean. Patient.
+Valerius came in with less speed this time and more care. He was testing him. Eden could feel it in the angle of the strikes, in the way Valerius watched his feet instead of his face. It was good work, clean, and patient..
 
 So Eden gave him what he expected.
 
@@ -166,7 +166,7 @@ Valerius watched him for one more moment, then turned back to his place.
 
 Eden went back to the second row.
 
-His heart was steady. His hands were steady. That was good. The lie had worked.
+His heart was steady, his hands were steady, and that was good.. The lie had worked.
 
 Felix leaned in. "Beautiful fall. Very moving."
 

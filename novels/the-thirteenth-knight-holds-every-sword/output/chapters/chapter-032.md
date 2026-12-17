@@ -30,7 +30,7 @@ The room felt colder after she left.
 
 Tolan was still watching the bar when the first mana lamp on the gallery wall dimmed.
 
-He frowned at it. Mana lamps did not dim like candles. They held their light until the stone in them gave out, and the stones in this house had been charged that morning. The lamp flickered once, twice, and went dead.
+He frowned at it. Mana lamps did not dim like old wick flames. They held their light until the stone in them gave out, and the stones in this house had been charged that morning. The lamp flickered once, twice, and went dead.
 
 The second lamp died. Then the third.
 
@@ -72,7 +72,7 @@ Tolan felt his stomach tighten. A Vault Card was supposed to answer its listed h
 
 Shapes moved at the four doors.
 
-Tolan saw them in the last weak lamp light: black figures standing still in doorways, not rushing, not shouting, just there. One on the gallery stair. One by the salt crates. One at the office corner. One near the loading door where Ilsabet had gone out.
+Tolan saw them in the last weak lamp light: black figures standing still in doorways, not rushing, not shouting, just there. One on the gallery stair, one by the salt crates, and one at the office corner.. One near the loading door where Ilsabet had gone out.
 
 "Ambush!" Tolan shouted.
 
@@ -80,7 +80,7 @@ The figure on the stair came first.
 
 Tolan swung his dead pistol like a club because it was in his hand and because panic makes stupid choices fast. The figure took the blow on a forearm, stepped inside Tolan's reach, and drove a knee into his ribs. Pain broke his breath. The mug he had set down earlier went over the rail and shattered somewhere below.
 
-Close room. Ten steps. No room to miss.
+Close room, ten steps, and no room to miss..
 
 Tolan grabbed for the knife at his belt. The figure caught his wrist and slammed him into the wall hard enough to rattle his teeth. In the dim light Tolan saw black cloth, a hood, and no face he could use.
 

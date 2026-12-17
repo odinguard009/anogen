@@ -204,7 +204,7 @@ Felix took one sugared nut from the paper twist and put it in his mouth. It tast
 
 He ate it anyway. Then he walked on toward the school, keeping to the bright side of the street, and tried to decide what part of Corby's story he was going to tell Lysette first.
 
-The black card. The black lance, and the word Fine. None of them were good choices. Felix pulled his collar up against the rain and kept walking anyway through the wet street toward the upper lights.
+The black card. None of them were good choices. Felix pulled his collar up against the rain and kept walking anyway through the wet street toward the upper lights.
 
 Tomorrow Lysette would ask questions. Tonight he just wanted dry socks and food.
 

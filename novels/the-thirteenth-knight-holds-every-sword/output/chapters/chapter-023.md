@@ -4,9 +4,9 @@ The infirmary side room was small and white, with two narrow beds, a sink, and a
 
 Ione Marsh sat on the first bed with a blanket around her shoulders. Oren Vell lay on the second, pale and awake, his eyes fixed on the ceiling as if the ceiling might move first.
 
-the squad filled the room badly. Rowan stood too close to the foot of Oren's bed. Clara kept checking the water cup. Felix had found a chair and looked unhappy to be in it. Lysette stood by the table with her folder, face tight from lack of sleep.
+The squad filled the room badly. Rowan stood too close to the foot of Oren's bed. Clara kept checking the water cup. Felix had found a chair and looked unhappy to be in it. Lysette stood by the table with her folder, face tight from lack of sleep.
 
-Ysolde Lisle sat in the only comfortable chair. She had arrived with a clerk, two plain folders, and the kind of calm that made other people feel noisy. Her dark hair was pinned back, her coat neat, her pen already in hand.
+Ysolde Lisle sat in the only comfortable chair. She had arrived with a clerk, two plain folders, and the kind of calm that made other people feel noisy. Her coat neat, her pen already in hand.
 
 A sergeant stood by the door. He was broad, tired, and impatient in the way men got when paper had made them miss breakfast.
 

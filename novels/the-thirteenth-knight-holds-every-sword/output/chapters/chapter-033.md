@@ -28,13 +28,13 @@ Lysette kept her finger on the shaft drawing. "The winter ball is in the old gla
 
 "Then you know what this is."
 
-her mother crossed the room, poured herself tea, and did not sit. "I know it is a case. I know the king has chosen to keep the Ball open. I know you are going to make that choice harder if you put your hands where they do not belong."
+Her mother crossed the room, poured herself tea, and did not sit. "I know it is a case. I know the king has chosen to keep the Ball open. I know you are going to make that choice harder if you put your hands where they do not belong."
 
 Lysette looked up. "The king is using it as bait."
 
 The words came out sharper than she meant. She had heard enough in the office, enough in her mother's voice, enough in the way people said "security" when they meant "trap."
 
-her mother's eyes narrowed. "You heard that from where?"
+Her mother's eyes narrowed. "You heard that from where?"
 
 "From listening."
 
@@ -44,7 +44,7 @@ Lysette bit the inside of her cheek. She could argue, and she would lose. Her mo
 
 "The plan says cracked mana stones," she said. "If someone puts enough mana into one place, can they make a bigger blast? Enough to bring down the hall without stones?"
 
-her mother held her eyes, then called over her shoulder. "Hask. Kitchen."
+Her mother held her eyes, then called over her shoulder. "Hask. Kitchen."
 
 A police engineer came in from the front room, boots wet, sleeves rolled up, a pencil stuck behind his ear. He looked like a man who had been awake too long and had decided to be annoyed about it.
 
@@ -84,7 +84,7 @@ Lysette turned from the window. "Someone has to."
 
 "I have eyes."
 
-her mother gave her a look that had ended arguments with grown officers. It did not work as well on her daughter, which was another thing that tired her. "Eyes are not a warrant."
+Her mother gave her a look that had ended arguments with grown officers. It did not work as well on her daughter, which was another thing that tired her. "Eyes are not a warrant."
 
 Lysette came back to the table. "Then use mine and get one."
 
@@ -92,7 +92,7 @@ Then she saw the note at the side. Second signature: routine. Her pencil hand we
 
 "The drain," she said.
 
-her mother's cup stopped halfway to her mouth. "Lysette."
+Her mother's cup stopped halfway to her mouth. "Lysette."
 
 "There is a rule," Lysette said, talking faster now because the shape had become clear. "The drain seal needs two signatures to open. Everyone is watching the front doors and the guest list because that is where people look. The drain only needs one tired officer to sign because the second signature is routine."
 
@@ -100,7 +100,7 @@ her mother's cup stopped halfway to her mouth. "Lysette."
 
 "That is why it is weak," Lysette said. "A routine mark is the one no one reads."
 
-her mother set her cup down. The sound was small and hard.
+Her mother set her cup down. The sound was small and hard.
 
 "You will not touch this plan," she said. "You will not go to the hall. You will not play detective with a bomb under rich people's shoes."
 
@@ -112,11 +112,11 @@ Lysette sat, because she had been raised in this house and because standing up d
 
 "The posts," she said. "Double them at the drain and the service stair. Not just the doors. If there is a fire order or any order that pulls people away from the atrium, make the drain the one place that does not move."
 
-her mother watched her. Rain tapped the window behind her.
+Her mother watched her. Rain tapped the window behind her.
 
 "And the second signature," Lysette said. "Make someone read it. A real person. Not a stamp, not a habit."
 
-her mother's eyes stayed hard. "You want me to rebuild hall security from my kitchen."
+Her mother's eyes stayed hard. "You want me to rebuild hall security from my kitchen."
 
 "I want you to stop one bad habit from opening a drain."
 
@@ -134,7 +134,7 @@ The words landed in Lysette's chest like a stone. She had seen it in drills. She
 
 "Then the drain posts cannot move," Lysette said. "Not for fire. Not for shouting. Not unless you yourself pull them."
 
-her mother held her eyes. "You are very free with my name."
+Her mother held her eyes. "You are very free with my name."
 
 "Because they will listen to it."
 
@@ -144,7 +144,7 @@ For a moment Lysette thought her mother would throw her out of the kitchen. Then
 
 Lysette nodded once. It was the best she was going to get.
 
-her mother tied the folder again and tucked it under her arm. "You think because you found one bad line on paper, you can see the whole room," she said.
+Her mother tied the folder again and tucked it under her arm. "You think because you found one bad line on paper, you can see the whole room," she said.
 
 "No," Lysette said. "I think one bad line is enough to kill people."
 

@@ -72,7 +72,7 @@ Felix's stomach tightened. An ashen black card. Not a toy, and not a game piece.
 
 The second man grabbed Corby by the sleeve.
 
-Corby made a thin sound. "No, no, no. I gave it back. I gave it back."
+Corby made a thin sound. "No, no, no, I gave it back. I gave it back."
 
 Felix moved. He was not Rowan. He did not have a shield and a heroic smile. He had a bad shoulder from rifle practice, quick hands, and a brain that worked better when he was annoyed.
 
@@ -102,7 +102,7 @@ Corby looked at the pin again. "They'll see that. They see everything."
 
 "Then we go to the station," Felix said.
 
-Corby shook his head fast. "No station. I already said too much. The woman at the desk laughed. She said I was drunk."
+Corby shook his head fast. "No station, I already said too much. The woman at the desk laughed and said I was drunk."
 
 Felix straightened. "You can say it again."
 
@@ -124,7 +124,7 @@ Lots of people said fine. It still made Felix's skin crawl.
 
 "Come on," he said.
 
-Corby wiped his face with his sleeve. "They were going to take it. The black card. They said it was theirs. I just found it."
+Corby wiped his face with his sleeve. "They were going to take it, the black card. They said it was theirs, and I just found it."
 
 "Where?" Felix asked.
 
@@ -158,7 +158,7 @@ The desk sergeant looked at the school pin. "Name."
 
 "Felix Ashgrove."
 
-The sergeant's pen paused. "Ashgrove. rangers?"
+The sergeant's pen paused. "Ashgrove, rangers?"
 
 "My father's side," Felix said. "The tip came through them."
 

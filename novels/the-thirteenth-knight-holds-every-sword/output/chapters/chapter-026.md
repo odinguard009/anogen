@@ -28,7 +28,7 @@ Valerius met her eyes. She was not asking to argue. She was asking so she could 
 
 "Yes," he said. "And because I said so."
 
-Lysette gave one short nod. "Good. Then it is clear."
+Lysette gave one short nod. "Good, then it is clear."
 
 He was glad she did not make him say more. She had a way of taking a messy order and turning it into a clean line other people would follow.
 

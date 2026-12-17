@@ -109,7 +109,7 @@ Five relics from the Vault that Eden's friends used on the Long Day (arcs 12-14)
 
 #### Spirit beasts and their modes (see bible/creatures.md)
 
-Spirit beasts are mechanical magical mythic beasts (owner order 2026-12-14). They are called only when needed and are not kept on the armor. Each has a base form plus at most two transform modes (mount, armor layer, vehicle, or weapon). No spirit has a human-shaped mode. Eden's [Corvine] has only its mount form and its armor layer. Each spirit's style is set by its knight.
+Spirit beasts are mechanical magical mythic beasts (owner order 2026-12-14/2026-12-17). They are called only when needed and are not kept on the armor. Each has a base form plus at most two transform modes (mount, armor layer, vehicle, or weapon). Forms are not limited to ordinary animals; humanoid forms are rare and never used for a Year 6 bond. No spirit is a dragon. Eden's [Corvine] is his unique Door-bound spirit (bonded age 17 outside normal Stillwater rite) with only its mount form and armor layer. Each spirit's style is set by its knight.
 
 Plain first-use sentence for the beast: one sentence of what it looks like and what it does when it comes, for example "The black horse came out of the dark, plates cold and quiet, and its eyes lit up." Never a list of its modes in narration.
 

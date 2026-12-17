@@ -106,7 +106,7 @@ The Hush is not omniscient. It is a predatory system with a command model, and e
 
 **Who makes the bodies (owner delegated 2026-12-14).** Spinewright master smiths forge the Zerphinia shells in advance and keep them at Hallowcrest and the great houses (bible/world.md). At a bond contract (the Year 6 contract at Hallowcrest, or the contract an order or a house holds for its own knights) a fragment of the great spirit enters the shell that suits the knight; the knight names the beast and the smith cuts the name inside the chest plate. Afterwards the Spinewrights repair and strengthen the body as the bond grows. A shell without a fragment is only metal, and a fragment is not forced into a shell.
 
-**Human shapes are not used in the story.** No spirit bonded in the story has a humanoid form, and no Year 6 bond has one. No spirit is a dragon: dragons are the gods' own bodies (owner order 2026-12-14).
+**Human shapes are rare.** Spirit forms are not limited to ordinary animals (mythic forms allowed). Humanoid spirit forms are rare and never used for a Year 6 bond. No spirit is a dragon: dragons are the gods' own bodies (owner order 2026-12-14/2026-12-17).
 
 **Look and aura of spirits (owner order 2026-11-29).** Each spirit beast looks cool and carries aura: its eyes light, its plates hum, the air bends a little around it when it comes. Its aura is the knight's will made visible. Show it at its call (one flash, one hum) and keep the sign short after. Every spirit beast is a mythic beast. No spirit has a human-shaped form, a centaur form, or any mode with a human torso (owner order 2026-11-29, centaur mode canceled).
 

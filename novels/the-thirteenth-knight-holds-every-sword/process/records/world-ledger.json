@@ -214,7 +214,7 @@
   {
    "id": "ECO-004",
    "cat": "ekonomi",
-   "text": "Spirit beasts. Every spirit beast is a mechanical magical mythic beast; humanoid forms are rare and no spirit is a dragon (owner order 2026-12-14). Eden's [Corvine] (Door-gear mount, not a spirit) has a mount form and an armor layer only. A knight calls it only when needed; it may come alone, with the armor, or in a combined form. Its uses are mount, armor layer, or transform (vehicle or weapon).",
+   "text": "Spirit beasts. Every spirit beast is a mechanical magical mythic beast; forms are not limited to ordinary animals, humanoid forms are rare and never a Year 6 bond, and no spirit is a dragon (owner order 2026-12-14/2026-12-17). Eden's [Corvine] is his unique Door-bound spirit (bonded at age 17 outside normal Stillwater rite) with a mount form and an armor layer only. A knight calls it only when needed; it may come alone, with the armor, or in a combined form. Its uses are mount, armor layer, or transform (vehicle or weapon).",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/world.md > Battle system: jobs, mana, gauge, spirits and move",
@@ -2031,13 +2031,13 @@
   {
    "id": "ACA-010",
    "cat": "akademi",
-   "text": "Semesters: autumn (mana orb assessment, midterms, the Lantern Ball at semester's end, finals), winter break with Year 5's Winter Rotation, spring (the Silver Lists tourney, finals), summer break.",
+   "text": "Semesters: autumn (mana orb assessment, midterms, the Winter Ball at semester's end, finals), winter break with Year 5's Winter Rotation, spring (the Silver Lists tourney, finals), summer break.",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/world.md > Ranks, exams, life",
    "terms": [
     "Semesters",
-    "Lantern Ball",
+    "Winter Ball",
     "Winter Rotation",
     "Silver Lists"
    ],
@@ -2050,12 +2050,12 @@
   {
    "id": "ACA-011",
    "cat": "akademi",
-   "text": "The Lantern Ball: end-of-autumn dance in the glass atrium; students invite partners. Year 5's is the first where invitations are formal.",
+   "text": "The Winter Ball: end-of-autumn formal dance in the glass atrium; students invite partners with written invitations. Year 5's is the first where invitations are formal.",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/world.md > Ranks, exams, life",
    "terms": [
-    "The Lantern Ball"
+    "The Winter Ball"
    ],
    "links": [
     "ACA-019"
@@ -2509,13 +2509,13 @@
   {
    "id": "ACA-018",
    "cat": "akademi",
-   "text": "The Hallowcrest academy has a lower lake below the observatory hill, reached by the north path. A boathouse stands on its west shore, with a store for the Lantern Ball's paper lanterns and oars.",
+   "text": "The Hallowcrest academy has a lower lake below the observatory hill, reached by the north path. A boathouse stands on its west shore, with a store room for Winter Ball supplies, display frames, and oars.",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/world.md > Academy lake and boathouse (added 2026-12-08, arc ",
    "terms": [
     "The Hallowcrest",
-    "Lantern Ball"
+    "Winter Ball"
    ],
    "links": [
     "ACA-010",
@@ -2526,12 +2526,12 @@
   {
    "id": "ACA-019",
    "cat": "akademi",
-   "text": "The Lantern Ball custom: the invitation is a small hand-made paper lantern the inviter gives (the invitee's yes goes on a slip to the Committee); on the night each pair builds a big lantern from a store frame and paper, floats it on the lake, then goes up to the glass atrium.",
+   "text": "The Winter Ball custom: the invitation is a written card or letter the inviter gives (the invitee's yes goes on a slip to the Committee); on the night pairs attend the formal dance in the glass atrium.",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/world.md > Academy lake and boathouse (added 2026-12-08, arc ",
    "terms": [
-    "The Lantern Ball",
+    "The Winter Ball",
     "Committee"
    ],
    "links": [
@@ -10779,7 +10779,7 @@
   {
    "id": "ECO-078",
    "cat": "ekonomi",
-   "text": "Stillwater (new; where great-spirit beasts rest between calls); Spirit beasts (Corvine is Door gear, not listed here): [Vesper], [Helio], [Murk], [Gallow], [Rusk], [Nocte], [Brann], [Grisk], [Eilen], [Sensu], [Thalin], [Thistlehare]; A bonded knight speaks the bond word or touches the bond mark. A rift of light or shadow opens in a circle, and the beast comes through.;",
+   "text": "Stillwater (new; where great-spirit beasts rest between calls); Spirit beasts: [Vesper], [Helio], [Murk], [Gallow], [Rusk], [Nocte], [Brann], [Grisk], [Eilen], [Sensu], [Thalin], [Thistlehare]. [Corvine] is Eden's unique Door-bound spirit (bonded at 17 outside normal Stillwater rite; not a normal Stillwater-call entry); A bonded knight speaks the bond word or touches the bond mark. A rift of light or shadow opens in a circle, and the beast comes through.;",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/systems.md > The three realms, plus two smaller categories",
@@ -12790,14 +12790,14 @@
   {
    "id": "ACA-045",
    "cat": "akademi",
-   "text": "1; Mana lamps, armor coming on, Veil tells, the first fight; the Lantern Ball in plain words (a small hand-made paper lantern is the invitation, the yes goes on a slip to the Committee, and each pair later builds a big float lantern); the alley: the lamp, the armor, the lance, the Veil's late smile; the roof: Lysette's own story of Rowan's crooked lantern, put out with Clara's tea",
+   "text": "1; Mana lamps, armor coming on, Veil tells, the first fight; the Winter Ball in plain words (a written invitation is given, the yes goes on a slip to the Committee, and pairs attend the formal dance in the glass atrium); the alley: the lamp, the armor, the lance, the Veil's late smile; the roof: Lysette's own plain remark about Rowan's invitation, cut short by Clara's tea",
    "status": "KANON",
    "earliest": 0,
    "source": "ch 31",
    "terms": [
     "Mana",
     "Veil",
-    "Lantern Ball",
+    "Winter Ball",
     "Committee",
     "Rowan",
     "Clara"
@@ -12884,7 +12884,7 @@
   {
    "id": "ACA-047",
    "cat": "akademi",
-   "text": "7; Distance and clock in a school drill; lantern night (each squad's evening to fetch frames); the draw; the yard drill (Okoru)",
+   "text": "7; Distance and clock in a school drill; gear-prep night (each squad's evening to fetch display frames/supplies); the draw; the yard drill (Okoru)",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/systems.md > The schedule (the order in which the primer is tau",
@@ -13080,7 +13080,7 @@
   {
    "id": "MAG-219",
    "cat": "mana",
-   "text": "[Vault Beacon] (taught on Vault floor 4, arc 11, the first arc that opens floors 4-6): Eden stores one charge of Inead's lightning in a Vault item (a lantern or a shield) that a trusted person can call; the charge is returned to Inead after the item is spent.",
+   "text": "[Vault Beacon] (taught on Vault floor 4, arc 11, the first arc that opens floors 4-6): Eden stores one charge of Inead's lightning in a Vault item (a lamp or a shield) that a trusted person can call; the charge is returned to Inead after the item is spent.",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/systems.md > Sepiroth's lessons: Inead beyond Gold Bolt (owner ",
@@ -13128,7 +13128,7 @@
   {
    "id": "MON-062",
    "cat": "monster",
-   "text": "Count Lucan Merrow / the Regent; \"An old man in a dark coat asked which hall the lanterns hung in, and wrote the answer down.\"; Law, money and polite orders. Four hundred people become hostages without a public threat.; He needs a public legal reason; he never shows his face in a hall he has seized; arc 1; truth arc 3",
+   "text": "Count Lucan Merrow / the Regent; \"An old man in a dark coat asked which hall the banners hung in, and wrote the answer down.\"; Law, money and polite orders. Four hundred people become hostages without a public threat.; He needs a public legal reason; he never shows his face in a hall he has seized; arc 1; truth arc 3",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/creatures.md > Layer 1: the human enemy",
@@ -13849,7 +13849,7 @@
   {
    "id": "MON-109",
    "cat": "monster",
-   "text": "Eden Aster Argentine: [Corvine] (not a spirit; Door gear), black mechanical horse that comes up out of his shadow like [Exa] and [Umra]. Two modes only: (1) base form, a rideable mount, black with a faint gold line on the harness, which he calls and rides (Goten-style: it comes when needed, alone or with his armor);",
+   "text": "Eden Aster Argentine: [Corvine] (spirit; unique Door-bound bond), black mechanical horse spirit that comes up out of his shadow like [Exa] and [Umra]. Bonded at age 17 outside the normal Stillwater rite; because of that prior bond, no academy-called spirit answers Eden at the Year 6 ceremony. Two modes only: (1) base form, a rideable mount, black with a faint gold line on the harness, which he calls and rides (Goten-style: it comes when needed, alone or with his armor);",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/creatures.md > Per-character spirit beasts (mechanical; name in b",
@@ -18969,7 +18969,7 @@
   {
    "id": "HIS-005",
    "cat": "sejarah",
-   "text": "Autumn term: 1 Sept to 19 Dec. mana orb assessment first week of Sept; a mid-year re-assessment is held in the third week of February for students the assessor flags. Lantern Ball: Saturday 12 Dec PR 112 (Year 5; later years: the second Saturday of December) (the term's last big night). Finals 14-18 Dec.",
+   "text": "Autumn term: 1 Sept to 19 Dec. mana orb assessment first week of Sept; a mid-year re-assessment is held in the third week of February for students the assessor flags. Winter Ball: Saturday 12 Dec PR 112 (Year 5; later years: the second Saturday of December) (the term's last big night). Finals 14-18 Dec.",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/timeline.md > School year (Hallowcrest)",
@@ -18977,7 +18977,7 @@
     "Autumn",
     "Sept",
     "Dec",
-    "Lantern Ball",
+    "Winter Ball",
     "Finals"
    ],
    "links": [
@@ -19152,7 +19152,7 @@
   {
    "id": "HIS-015",
    "cat": "sejarah",
-   "text": "1 The Rooftop; night of Sun 1 Nov 112 to Mon 1 Feb 113; 18; Year 5 autumn term; Lantern Ball Sat 12 Dec; finals 14-18 Dec; winter break 19 Dec-3 Jan; Winter Rotation 4 Jan-1 Feb. Per-chapter dates: outline/arc-1.md",
+   "text": "1 The Rooftop; night of Tue 10 Nov 112 to Mon 1 Feb 113; 11-54; Year 5 autumn term after Arc 0; Winter Ball Sat 12 Dec; finals 14-18 Dec; winter break 19 Dec-3 Jan; Winter Rotation 4 Jan-1 Feb. Per-chapter dates: outline/arc-1.md",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/timeline.md > Arc calendar and age ledger (rebuild v5, owner ord",
@@ -19162,7 +19162,7 @@
     "Nov",
     "Mon",
     "Feb",
-    "Lantern Ball Sat",
+    "Winter Ball Sat",
     "Dec",
     "Jan",
     "Winter Rotation",
@@ -19520,13 +19520,13 @@
   {
    "id": "HIS-037",
    "cat": "sejarah",
-   "text": "School weeks and sittings are Monday to Friday. The only weekend school events are the Lantern Ball (Saturday 12 Dec, PR 112) and Founders' Day (12 June). The holiday (19 Dec to 3 Jan) may fall on any day. Vigil nights off campus and Wall duty may fall on any day (marked `weekend: ok` in the outline). After graduation (arc 4 on) the cast are posted, so any weekday or weekend is allowed.",
+   "text": "School weeks and sittings are Monday to Friday. The only weekend school events are the Winter Ball (Saturday 12 Dec, PR 112) and Founders' Day (12 June). The holiday (19 Dec to 3 Jan) may fall on any day. Vigil nights off campus and Wall duty may fall on any day (marked `weekend: ok` in the outline). After graduation (arc 4 on) the cast are posted, so any weekday or weekend is allowed.",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/timeline.md > Weekday rule (owner decision 2026-11-30)",
    "terms": [
     "School",
-    "Lantern Ball",
+    "Winter Ball",
     "Dec",
     "Founders",
     "Jan",
@@ -20072,7 +20072,7 @@
   {
    "id": "HIS-065",
    "cat": "sejarah",
-   "text": "PR 112: Year 5 begins 1 Sept. The story opens on the night of Sunday 1 Nov PR 112 (Tallow Row) and the morning of Monday 2 Nov (the roof), six weeks before the Lantern Ball (Sat 12 Dec). Eden is 18 (born 3 March PR 94). Day-by-day anchors: outline/arc-1.md.",
+   "text": "PR 112: Year 5 begins 1 Sept. Arc 0 opens the story (Sun 5 Oct-Thu 15 Oct PR 112). Arc 1 opens on the night of Tue 10 Nov PR 112 (Tallow Row, post-Arc 0) and morning of Wed 11 Nov (school day), about a month before the Winter Ball (Sat 12 Dec). Eden is 18 (born 3 March PR 94). Day-by-day anchors: outline/arc-1.md.",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/timeline.md > Eden's life",
@@ -20080,7 +20080,7 @@
     "Sept",
     "Nov",
     "Tallow Row",
-    "Lantern Ball",
+    "Winter Ball",
     "Sat",
     "Dec"
    ],
@@ -20335,14 +20335,14 @@
   {
    "id": "CHR-103",
    "cat": "tokoh",
-   "text": "Rowan and Clara (steady and kind; the Lantern Ball invitation, arc 1): Ball dance (arc 1); a Veil targets her and fails, and they are apart under the strain (arc 8); Myrrhen speaks through her once and they confess (arc 12); wedding (arc 16). Lysette's first love for Rowan is real and outgrown by arc 2 (owner order 2026-12-13); Rowan is never cruel or foolish about it.",
+   "text": "Rowan and Clara (steady and kind; the Winter Ball invitation, arc 1): Ball dance (arc 1); a Veil targets her and fails, and they are apart under the strain (arc 8); Myrrhen speaks through her once and they confess (arc 12); wedding (arc 16). Lysette's first love for Rowan is real and outgrown by arc 2 (owner order 2026-12-13); Rowan is never cruel or foolish about it.",
    "status": "KANON",
    "earliest": 0,
    "source": "ch 32",
    "terms": [
     "Rowan",
     "Clara",
-    "Lantern Ball",
+    "Winter Ball",
     "Ball",
     "Veil",
     "Myrrhen"
@@ -21695,7 +21695,7 @@
   {
    "id": "ACA-050",
    "cat": "akademi",
-   "text": "Spirit. None bonded: his Lineday call at Hallowcrest (arc 3) gets no answer. [Corvine] is his Door-gear mount, black mechanical horse, not a spirit. Modes: (1) mount, rideable, calm; (2) armor layer of black barding. Mode 3 none (canon). Sense: a path heard in the dark. Aid: a short charge that a crowd cannot stop; with Eden in the saddle [Exa] grows into a jousting lance ([Tilt Charge];",
+   "text": "Spirit. [Corvine] (bonded at age 17, outside normal Stillwater rite; unique Door-bound spirit) is Eden's black mechanical horse spirit. The academy Lineday call at Hallowcrest (arc 3) gives no answer because the one-spirit rule is already fulfilled; the academy records a failed contract. Modes: (1) mount, rideable, calm; (2) armor layer of black barding. Mode 3 none (canon). Sense: a path heard in the dark. Aid: a short charge that a crowd cannot stop; with Eden in the saddle [Exa] grows into a jousting lance ([Tilt Charge];",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/kits.md > Eden Aster Argentine (public: Eden Wren)",
@@ -27992,7 +27992,7 @@
   {
    "id": "FAC-151",
    "cat": "faksi",
-   "text": "The copy-room clerk: a Committee office clerk paid by the Solmarch cell to copy handwriting; she copies every Ball slip quietly and keeps the originals, and tilts the lantern-night draw box with her wrist (arc 1).",
+   "text": "The copy-room clerk: a Committee office clerk paid by the Solmarch cell to copy handwriting; she copies every Ball slip quietly and keeps the originals, and tilts the duty-night draw box with her wrist (arc 1).",
    "status": "RENCANA",
    "earliest": 0,
    "source": "architect 2026-12-15 (gap filled)",
@@ -28022,7 +28022,7 @@
   {
    "id": "MAG-372",
    "cat": "mana",
-   "text": "Lantern night: each Hallowcrest squad is assigned one evening in November when its pairs may fetch their big-lantern frames and paper from the lake boat-store; the Committee draws the nights from a box.",
+   "text": "Gear-prep night: each Hallowcrest squad is assigned one evening in November when its pairs may fetch Winter Ball display frames and supplies from the lake boat-store; the Committee draws the nights from a box.",
    "status": "RENCANA",
    "earliest": 0,
    "source": "architect 2026-12-15 (gap filled)",
@@ -28172,14 +28172,14 @@
   {
    "id": "CHR-205",
    "cat": "tokoh",
-   "text": "Jenna: a Year 5 girl who pairs with Felix for the Lantern Ball slips (ch 21)",
+   "text": "Jenna: a Year 5 girl who pairs with Felix for the Winter Ball slips (ch 21)",
    "status": "KANON",
    "earliest": 0,
    "source": "chapter 21",
    "terms": [
     "Jenna",
     "Felix",
-    "Lantern Ball"
+    "Winter Ball"
    ],
    "links": []
   },

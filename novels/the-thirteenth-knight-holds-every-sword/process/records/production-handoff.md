@@ -19,7 +19,7 @@ Written 2026-12-15 so any AI that can read files, run python3, commit and push c
 
 ## Rules that are easy to break
 - Eden is never named as the Thirteenth before chapter 8 (reveal-guard). The Argentine house smith is "Wystan"/"the Gold Hearth", never "Wystan Wren", before arc 3 (world-lock 5b).
-- One Lantern Ball model: a small hand-made lantern is the invitation, the yes goes on a slip to the Committee, each pair builds a big lantern from a store frame; squads draw a lantern night (chapter 7). Squad Nine = Eden, Felix, Rowan, Clara and Lysette (she takes Piers Lund's empty seat).
+- One Winter Ball model: a written invitation is given, the yes goes on a slip to the Committee, and pairs attend the formal dance in the glass atrium (no lantern custom). Squad Nine = Eden, Rowan, Clara, Piers Lund, Mira, Tomas (Lysette is Discipline Committee supervisor; Felix is close friend, not fixed Squad Nine member).
 - Vault Card: the call is instant but needs the spoken seal word; it fails under the Choir and on Pale ground.
 - Story decisions are yours to make and log in process/decisions.md; do not ask the owner story questions. HOLD, merges and writing orders are the owner's.
 

@@ -26,7 +26,7 @@ Language stays very simple (CEFR A1-A2; the owner finds B1 too hard). Style, rhy
 ## 4. DIALOGUE MODEL (SUBORDINATE TO input/style/style-pack.md section 4 and engine/plain-reading.md: plain meaning wins; keep speaker habits and objects, remove the guessing) (owner order 2026-11-26)
 STYLE SOURCE: input/style/style-pack.md is the only style sample. The old first-person scenes are archived and must not be used.
 1. EACH SPEAKER HAS A HABIT the reader hears without tags. Lysette: numbers, procedure, orders ("Fifty-two minutes." "Walk."). Eden: short, literal, accidentally funny ("The stone is loud."). Felix: a running joke ("Eaten today?" "Technically."). Valerius: full names, few words, each with weight ("Brandmeier. A ward with no subject." ... "Pity."). Every new character gets a habit in the first scene.
-2. THE SCENE CIRCLES AN OBJECT, not a feeling: a handkerchief, a trowel, a burnt paper lantern, a timetable. People talk about the object because they cannot talk about the thing under it.
+2. THE SCENE CIRCLES AN OBJECT, not a feeling: a handkerchief, a trowel, a dented cup, a timetable. People talk about the object because they cannot talk about the thing under it.
 3. THE KIND LINE IS A SMALL ODD QUESTION ("Did it light?") that opens a person more than comfort does.
 4. ECHO AND CALLBACK: a word returns changed ("Most." / "I was awake for the last four."). A short line answers a long one. People interrupt, dodge, answer another question, trail off.
 5. BUILD A STRONG CHARACTER THROUGH OTHERS FIRST: the prince arrives through the empty space people leave around him, officers who leave at a nod, a bow, two people answering one question at once ("No." / "Yes."). Show the effect on the room before his line.

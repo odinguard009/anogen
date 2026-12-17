@@ -110,4 +110,4 @@ Lysette went down to the yard before the afternoon bell, when the light was alre
 
 Clara nodded slowly. Her eyes were on Lysette's face, and her voice was quiet, the way it had been in the infirmary when she had asked a boy what south meant. "Is it the Ball?"
 
-"It is the hall under the Ball," Lysette said. "And the girls in their dresses, and the boys who are scared of their own partners, and the families in the galleries who will cheer at every lantern, and the people who are walking into it."
+"It is the hall under the Ball," Lysette said. "And the girls in their dresses, and the boys who are scared of their own partners, and the families in the galleries who will cheer at every lamp, and the people who are walking into it."

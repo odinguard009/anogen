@@ -47,7 +47,7 @@ A girl in the queue turned round. She was from the Third Year, with a plait unde
 
 Felix felt the cold run down his back.
 
-"I am a witness," said Corby. His voice came out thin, and then steadied. "I was on the lower road on the night of the first of that autumn. I saw a lantern-card called by a man with a clean glove. I will say so to the Crown."
+"I am a witness," said Corby. His voice came out thin, and then steadied. "I was on the lower road on the night of the first of that autumn. I saw a lamp-card called by a man with a clean glove. I will say so to the Crown."
 
 The girl stared at him. The queue behind her had gone quiet. Nineteen faces had turned toward the road, and every one of them was watching the thin, shabby man on the cobbles with his shoulders squared, and nobody said a word.
 
@@ -113,7 +113,7 @@ The chief inspector came down the river road twenty minutes later, on foot, with
 
 Corby's voice shook a little. He looked past the chief inspector at the queue, at the girl with the uneven scarf, at Felix with his notebook, and then back at the grey-haired man's face.
 
-"Because a boy I did not know was walked over a bridge," said Corby, "and somebody ticked his name, and I was the one who saw the lantern on the lower road. I think he deserves a witness who is not afraid of the face in the window."
+"Because a boy I did not know was walked over a bridge," said Corby, "and somebody ticked his name, and I was the one who saw the lamp on the lower road. I think he deserves a witness who is not afraid of the face in the window."
 
 The chief inspector did not answer at once. He looked at Corby for a moment, and then he nodded, slowly, as if a column of figures had come out correctly after all.
 

@@ -90,7 +90,7 @@ The warmth came out of the stove in a slow soft wave. It touched Clara's face an
 
 They sat. The widow in her shawl, and Clara in her school coat, with the kettle on the iron plate beginning to tick. They did not talk about Joram, or the ferry, or the card. 
 
-Mara told her about a hen she had owned when she was a girl, which had laid eggs in a boot, and Clara told her about Rowan's lantern, the one with the wolf on it, and how it had caught fire in the yard. Mara laughed at that, a real laugh. Then she was ashamed of it, and Clara said it was allowed, and Mara said she did not think so, and Clara said that the person who made the rules for grief had never met a hen in a boot.
+Mara told her about a hen she had owned when she was a girl, which had laid eggs in a boot, and Clara told her about Rowan's lamp, the one with the wolf on it, and how it had caught fire in the yard. Mara laughed at that, a real laugh. Then she was ashamed of it, and Clara said it was allowed, and Mara said she did not think so, and Clara said that the person who made the rules for grief had never met a hen in a boot.
 
 The fire burned down, and Clara fed it. The ninth bell passed, and the tenth.
 

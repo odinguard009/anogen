@@ -44,7 +44,7 @@ The entry for the twelfth had a second line, written a minute later, in the same
 
 "He has a limp, and a bad hip, and a cough that wakes the whole lower hut. He has swept the yard for eleven years." The quartermaster's face had gone very pale. "He carries a card for the water tanks and the tool room. I signed it over to him myself. He is a harmless old man."
 
-Eden did not answer. He was thinking, slowly and carefully, about the entry itself, and about the groundskeeper's slow walk across the yard every morning with his broom, and about the card's brass face in the lantern light, and about how little time there had been between the two calls, and the way a clean brass card could be carried through a dark camp and handed on like a glass of water. Crane had taken the card from the hook. Crane had called the store lock with it, and written his own initials, which was careless, or arrogant, or simply what a Veil did when it had grown too sure of its own disguise.
+Eden did not answer. He was thinking, slowly and carefully, about the entry itself, and about the groundskeeper's slow walk across the yard every morning with his broom, and about the card's brass face in the lamp light, and about how little time there had been between the two calls, and the way a clean brass card could be carried through a dark camp and handed on like a glass of water. Crane had taken the card from the hook. Crane had called the store lock with it, and written his own initials, which was careless, or arrogant, or simply what a Veil did when it had grown too sure of its own disguise.
 
 Then Crane had walked the card across the yard to the groundskeeper's shed. He had called the second lock. And Bram had written the letter *B* in the book, because he was the kind of man who wrote things down.
 
@@ -68,7 +68,7 @@ Eden stood in the shadow of the water butts and looked at the brass tag on the d
 
 He did not knock. He had been taught at the Committee that a knock gave a guilty man a moment to hide, and he had no wish to give this one anything, least of all a moment.
 
-He pushed the door open with one hand, and his other hand went to his coat, where the knife lay against his ribs, and he kept his weight low and his feet quiet on the cold boards. The shed smelled of oil and wet sacking. Old Bram sat on a stool beside a workbench, with a lantern at his elbow and a brass card in his lap. He was turning the card over and over in his fingers, the way another man might turn a coin.
+He pushed the door open with one hand, and his other hand went to his coat, where the knife lay against his ribs, and he kept his weight low and his feet quiet on the cold boards. The shed smelled of oil and wet sacking. Old Bram sat on a stool beside a workbench, with a lamp at his elbow and a brass card in his lap. He was turning the card over and over in his fingers, the way another man might turn a coin.
 
 The humming stopped, and Bram looked up. His face was mild and crumpled and kind, a face that looked as though it had spent years smiling at children over the yard wall. Then the smile slipped, very slowly, and the kindness went out of his eyes as if someone had blown out a flame.
 
@@ -76,7 +76,7 @@ The humming stopped, and Bram looked up. His face was mild and crumpled and kind
 
 Eden said nothing. He stepped into the light.
 
-Bram stood up. He moved faster than any old man should have moved. The card flicked out of his fingers and skidded across the workbench, toward the lantern, and the lantern rocked on its hook.
+Bram stood up. He moved faster than any old man should have moved. The card flicked out of his fingers and skidded across the workbench, toward the lamp, and the lamp rocked on its hook.
 
 "Stop," said Eden.
 
@@ -88,13 +88,13 @@ Bram's face changed.
 
 It was the same face, but the mildness was gone. The cheeks sank in. The skin went grey and tight, and the eyes went pale and blank, and the mouth stretched wide in a silent, soundless hiss.
 
-There was no time to call his armor. The card was sliding toward the lantern, and the Veil's claws were already rising. Eden kept his collar shut against the grey breath and his gloves buttoned over his wrists, and he let go of the wrist and stepped back. 
+There was no time to call his armor. The card was sliding toward the lamp, and the Veil's claws were already rising. Eden kept his collar shut against the grey breath and his gloves buttoned over his wrists, and he let go of the wrist and stepped back. 
 
-The Veil came at him from the workbench, claws out, and the lantern swung wildly on its hook. Eden dodged left, under the swing, and the claws slashed the air where his throat had been. He turned, his heel catching on a sack, and the Veil came on again, fast, its grey coat flapping. He ducked. He drove his shoulder into its ribs. The impact jarred his whole arm, and the Veil staggered sideways into the wall, and the wall cracked.
+The Veil came at him from the workbench, claws out, and the lamp swung wildly on its hook. Eden dodged left, under the swing, and the claws slashed the air where his throat had been. He turned, his heel catching on a sack, and the Veil came on again, fast, its grey coat flapping. He ducked. He drove his shoulder into its ribs. The impact jarred his whole arm, and the Veil staggered sideways into the wall, and the wall cracked.
 
 Eden had his knife out now. He did not use it yet. He waited.
 
-The Veil straightened and turned. Its pale eyes found the brass card lying in the lantern light, and it dove for it.
+The Veil straightened and turned. Its pale eyes found the brass card lying in the lamp light, and it dove for it.
 
 Eden moved first. He stepped in across the Veil's path and hooked its ankle with his boot. It went down hard on the boards, and the card slid away into the corner. The Veil scrambled up on all fours, and Eden kicked it square in the face, and the head snapped back against the sacks.
 

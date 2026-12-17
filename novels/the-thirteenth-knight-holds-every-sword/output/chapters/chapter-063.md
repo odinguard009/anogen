@@ -2,7 +2,7 @@
 
 The donor list came to Lysette on a Tuesday, in a plain brown envelope left at the Committee office with no name on it and no stamp. The porter who found it swore he had not seen the boy who left it. Lysette did not ask him twice. She carried the envelope up to the long room on the third floor, shut the door, and sat down at the table with the lamp turned high.
 
-The list was typed. It ran to four pages. Each page held eight names, each name followed by a sum of silver and a date, and at the foot of every page a small red ink mark, the shape of a lantern with a wick. The first name was a merchant from the east. The second was a dead baron's widow who had given nothing to anything for thirty years. The third name made Lysette stop reading and go back to the top.
+The list was typed. It ran to four pages. Each page held eight names, each name followed by a sum of silver and a date, and at the foot of every page a small red ink mark, the shape of a lamp with a wick. The first name was a merchant from the east. The second was a dead baron's widow who had given nothing to anything for thirty years. The third name made Lysette stop reading and go back to the top.
 
 *Hanna Lowe, Registry, the card room. Gift, twelve silver. October.*
 
@@ -12,13 +12,13 @@ The holders page was the list that the Registry's card room kept for every card 
 
 For three entries, the clerk's name was H. L.
 
-Lysette put her finger on the first of the three. It was the first card, the one from the tavern in October. She moved to the second, which was a lantern card for a student who had never come back from the Ball. The third was the card of a boy who had been found alive in the rafters of the boat-store, and whose name Lysette knew very well from the register.
+Lysette put her finger on the first of the three. It was the first card, the one from the tavern in October. She moved to the second, which was a lamp card for a student who had never come back from the Ball. The third was the card of a boy who had been found alive in the rafters of the boat-store, and whose name Lysette knew very well from the register.
 
 Hanna Lowe had logged three of the cards that had gone missing this year. Hanna Lowe had been dead since the twelfth of October.
 
 Lysette sat back and let out a long, slow breath. Her head had begun to ache behind the left eye, and she pressed the heel of her hand against it until the ache dulled.
 
-The donor list did not say anything at all about dead women, which was, Lysette thought, the most deliberate silence in the whole page. It said only that a sum of silver had been given to a clerk, in October, in the card room, by a donor whose name was written in the Lanternhouse's own neat hand at the top of the page. The name was Kell.
+The donor list did not say anything at all about dead women, which was, Lysette thought, the most deliberate silence in the whole page. It said only that a sum of silver had been given to a clerk, in October, in the card room, by a donor whose name was written in the Emberhouse's own neat hand at the top of the page. The name was Kell.
 
 * * *
 
@@ -41,7 +41,7 @@ Her mother came into the room at the sixth bell without knocking. Lysette had kn
 
 Her mother's eyes went very cold. "That is the first sensible thing you have done since the autumn."
 
-Her mother did not sit down. She stood at the window with her back to the room, and she spoke to the glass as if the glass were a witness that could not be cross-examined. She turned round. "The trouble is that the Lanternhouse has learned to buy the conscience as well as the list."
+Her mother did not sit down. She stood at the window with her back to the room, and she spoke to the glass as if the glass were a witness that could not be cross-examined. She turned round. "The trouble is that the Emberhouse has learned to buy the conscience as well as the list."
 
 "Mama, the clerk is dead."
 
@@ -53,7 +53,7 @@ Lysette stared at her. "Why?"
 
 "Then who wrote it?"
 
-"Whoever was paid to. And whoever was paying." Her mother's hand came off the paper. "You will give me both pages. You will not make copies. You will not tell the Committee until I say so, and you will not tell Eden, because he is the only person in this building who would walk straight into the Lanternhouse with the donor list in his hand and ask them for their receipts."
+"Whoever was paid to. And whoever was paying." Her mother's hand came off the paper. "You will give me both pages. You will not make copies. You will not tell the Committee until I say so, and you will not tell Eden, because he is the only person in this building who would walk straight into the Emberhouse with the donor list in his hand and ask them for their receipts."
 
 "He is my friend, Mama."
 
@@ -79,9 +79,9 @@ The line was not signed. It did not need to be. A pencil copy, kept in the third
 
 Lysette closed the book very gently, and her hands were steady now, which surprised her a great deal. She knew what she had to do, and she knew whom she must not do it in front of, and she knew that her mother would be angry with her for doing it at all, and that the anger would last longer than the lesson.
 
-She thought about what a donor was, and how a donor could be a man who was never in the room at all. She thought about the Lanternhouse's neat hand at the top of a page, and about a clerk's sum of twelve silver, paid in October, a week after a river had closed over her. Twelve silver was not much. It was the price of a bad winter's coal, or a pair of boots. It was exactly what a woman who needed money might accept from a kind man who asked nothing in return, and then could never give back.
+She thought about what a donor was, and how a donor could be a man who was never in the room at all. She thought about the Emberhouse's neat hand at the top of a page, and about a clerk's sum of twelve silver, paid in October, a week after a river had closed over her. Twelve silver was not much. It was the price of a bad winter's coal, or a pair of boots. It was exactly what a woman who needed money might accept from a kind man who asked nothing in return, and then could never give back.
 
-Outside the card room the corridor was dark, and the clock above the stair ticked loudly in the silence. Lysette stood at the foot of the stair with the list of names still in her head, and she thought that a holders page was only as honest as the hand that had written it, and that every hand in the building had been paid, in one way or another, to be quiet. She did not know yet who had paid whom. She only knew that she was going to find out before the Commissioner did, and before the Lanternhouse found out that she had looked.
+Outside the card room the corridor was dark, and the clock above the stair ticked loudly in the silence. Lysette stood at the foot of the stair with the list of names still in her head, and she thought that a holders page was only as honest as the hand that had written it, and that every hand in the building had been paid, in one way or another, to be quiet. She did not know yet who had paid whom. She only knew that she was going to find out before the Commissioner did, and before the Emberhouse found out that she had looked.
 
 She put the log back on its shelf, and went out into the cold corridor, and began to walk up the stairs toward the Committee room, one step at a time, counting them the way Eden did.
 

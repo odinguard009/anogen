@@ -1,6 +1,6 @@
 # Chapter 80: Escort
 
-The parade reached square at the third bell, and by then the day had grown hot. The sun came down on the paving stones in heavy white sheets, and the banners hung limp from their poles, and the crowd on the steps of the old courthouse was fanning itself with the programmes and complaining cheerfully about the lanterns.
+The parade reached square at the third bell, and by then the day had grown hot. The sun came down on the paving stones in heavy white sheets, and the banners hung limp from their poles, and the crowd on the steps of the old courthouse was fanning itself with the programmes and complaining cheerfully about the lamps.
 
 Lysette stood at the foot of the courthouse steps with the list in her hands. The satchel had been carried up from the bridge by two clerks, and it sat now on a trestle table under the arch, with its brass clasp open and a Crown guard at each end. The names had been read. Every one of them. It had taken until the fifth bell, and her voice had gone hoarse around the four hundredth, and she had not once stopped to drink.
 

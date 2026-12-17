@@ -46,7 +46,7 @@ The shop was small and dark, lit by one lamp on a shelf. Behind the counter a th
 
 "I do not want to forget," the pawnbroker said. "I want the money and I want you gone."
 
-Felix knew the tall one's voice. He had heard it on the stairs at the school, cursing a broken lamp, and he had heard it again last month shouting at a boy in the yard who had dropped a cup of tea on his boot. He remembered the face too. He had seen it at the back of the Assembly hall during the lantern draw, standing still beside the doors.
+Felix knew the tall one's voice. He had heard it on the stairs at the school, cursing a broken lamp, and he had heard it again last month shouting at a boy in the yard who had dropped a cup of tea on his boot. He remembered the face too. He had seen it at the back of the Assembly hall during the lamp draw, standing still beside the doors.
 
 But the face he was looking at now was not the one he remembered.
 

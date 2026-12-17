@@ -1,5 +1,8 @@
 # Proposals
 Kind: ORDER | Owns: proposals waiting for the owner's decision (from audits and reference novels); nothing here is canon | Not here: approved content -> its home file
+> NOTE (2026-12-17): Historical proposal log. Many items below were decided/resolved by owner on 2026-12-17 (see process/decisions.md). Where this file conflicts with bible/rules/decisions, the newer canon/decision wins. Do not treat unresolved-looking text here as active canon.
+
+
 
 ## Audit 2026-12-01: decisions only the owner can make (each has a recommendation; nothing here is canon)
 Format: number, the clash, the options, the recommendation. Answer with "P1 A" etc.
@@ -76,7 +79,7 @@ P22. PILLAR/GENERAL SCHEDULE (resolved 2026-12-06). All 12 Pillars and Eden's ge
 - Ch 133 "mother in no register": a hint toward S1 by a foreign envoy, allowed. Decided.
 
 ## Readability study and repair plan (2026-12-10, polished after reading 55 reference chapters)
-Owner: "hard to read, I cannot say why"; "scenes are hard to picture (ch 5, wire vs lantern)".
+Owner: "hard to read, I cannot say why"; "scenes are hard to picture (ch 5, wire vs lamp)".
 Evidence: (1) a measuring script over this novel's ch 1-96 and ch 1-50 + ch 101+ of two owner-supplied references, *The Academy's Weapon Replicator* (AWR) and *Holy Emperor's Grandson is a Necromancer* (HEG, the style pack's own pace reference); (2) close reading in full of AWR epub ch 101-130 (30 chapters) and HEG epub ch 101-125 (25 files = the novel's own ch 057-069, each in two parts), patterns in input/research/reference-patterns-2026-12-10.md; (3) close reading of this novel's ch 1, 5, 81, 94. NOT done: the `ingest.py` chunk-by-chunk coverage of both whole novels. The numbers are proxies; the owner's reading of the pilot chapters is the real test.
 
 ### 1. Diagnosis in three sentences
@@ -114,8 +117,8 @@ Important: AWR is almost as choppy as we are (36% tiny paragraphs) and still eas
 10. Side characters with one want and one flaw cause the turns.
 
 ### 4. Ch 5 case study (why the owner could not follow it) and its fix
-Faults: the thing (a lantern line across a lake) is never pictured as one image and its purpose (the Ball's lantern run) is one clause; three places at once with the camera hopping line by line; 13 kinds of parts, and "wire", "line", "rope" name one thing; the cause of the drag is never shown and the fix contradicts physics (jamming the pulley makes the line slack); a new power (Recall Step) saves the day with no setup; the stakes are unclear. The outline line itself asked for a physics puzzle.
-Fix pattern (rules 2.3 below): open on one picture from the boat (a washing line across the lake with paper lamps hung like socks, for the Ball's lantern run in five weeks); keep the camera in the boat; one device with three parts (line, post, lamp); show the cause in one plain image (someone has cut half through the line where it meets the post); a plain danger (the lamp's oil will spill burning onto the boat); Lysette's power is seen in a calm beat first or named by her in one line; one sentence after the action says what happened.
+Faults: the thing (a lamp line across a lake) is never pictured as one image and its purpose (the Ball's lamp run) is one clause; three places at once with the camera hopping line by line; 13 kinds of parts, and "wire", "line", "rope" name one thing; the cause of the drag is never shown and the fix contradicts physics (jamming the pulley makes the line slack); a new power (Recall Step) saves the day with no setup; the stakes are unclear. The outline line itself asked for a physics puzzle.
+Fix pattern (rules 2.3 below): open on one picture from the boat (a washing line across the lake with paper lamps hung like socks, for the Ball's lamp run in five weeks); keep the camera in the boat; one device with three parts (line, post, lamp); show the cause in one plain image (someone has cut half through the line where it meets the post); a plain danger (the lamp's oil will spill burning onto the boat); Lysette's power is seen in a calm beat first or named by her in one line; one sentence after the action says what happened.
 
 ### 5. Targets ("fixed" means)
 - Eden's thought, plan or dry remark at least once every 150 words of narration.
@@ -423,7 +426,7 @@ Columns: arc (title); Hierarch seat on the page; the human face of the arc; the 
 | Arc | Title | Seat on the page | Human face | Circle step | Reveal or hook | World element taught | Flag |
 |---|---|---|---|---|---|---|---|
 | 1 | The Rooftop | I (Tharn, silhouette only) | the Ashen cell; the forger; Veils at the exchange | Omen and Flicker for the circle | reader learns Eden is the Thirteenth (ch 8) | mana, aura, armor, Veils, Vault Card, Crown Register | |
-| 2 | The Inheritance Docket | none yet; a shadow of seat III | Kell's company and the Lanternhouse | Rowan's Flicker; Lysette's Omen to Flicker | Pella's claim and the cards in three cities | kingdom, law of estates, Vault Card claims | THIN: add a seat III sign at the end |
+| 2 | The Inheritance Docket | none yet; a shadow of seat III | Kell's company and the Emberhouse | Rowan's Flicker; Lysette's Omen to Flicker | Pella's claim and the cards in three cities | kingdom, law of estates, Vault Card claims | THIN: add a seat III sign at the end |
 | 3 | Thirteen Votes, One Name | III (Sorrow-of-Tides) | Merrow (Regent), the Assembly | Unbind: Lysette (3); Newcomers arrive | the Tailor enters Solmarch once, under a face | Assembly, knight orders, Kindle contracts begin (Year 6) | |
 | 4 | The Order of Empty Arms | IV (Oss, faceless) | the knight orders at the Wall | Unbind: Rowan, Clara (4); Eden's Flicker | Oss copies a face inside the Wall | the twelve orders | |
 | 5 | The Eight Banners | none new (IV continues) | Krov and the Banners | Valerius's Flicker | the Banners' oath | national forces | THIN: add Oss's second face |

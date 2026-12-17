@@ -112,7 +112,7 @@ Ilsabet's face went very still.
 
 "Then the posts will have to wait," she said quietly. "I have a fuse to guard."
 
-She turned and walked away toward the north lane, without another look at the glass floor. Her Veils followed her, slowly at first, then faster, a grey tide flowing back over the rim of the pool and into the dark of the drain. The frost on the boards began to melt. The lanterns on the black water trembled, and then were still.
+She turned and walked away toward the north lane, without another look at the glass floor. Her Veils followed her, slowly at first, then faster, a grey tide flowing back over the rim of the pool and into the dark of the drain. The frost on the boards began to melt. The lamps on the black water trembled, and then were still.
 
 Valerius watched Ilsabet's back as she walked away. She had fought fair, in her way. She had given a count and kept it, and she had not struck at a child while she was still counting. He did not know whether that made her worse or better, and he suspected she did not care to be either.
 

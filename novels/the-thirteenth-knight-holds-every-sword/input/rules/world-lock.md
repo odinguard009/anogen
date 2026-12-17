@@ -112,7 +112,7 @@ Narration uses the plain word everyone knows. A story label is only a NAME, said
 | members of the terror network | terrorists, terror cell, terror leader | Ashen Crowns (the network); Ember = a soldier; Cinder = a new recruit; Crown = a grafted leader (as in glossary.md) |
 | Eden's twelve Void commanders (the opened ones serve him; twelve Pillars in all; Thirteenth Vigil = Eden + 12 Pillars) | shadow knights | Pillars |
 | the school tournament | the tournament | the Silver Lists |
-| the trading firm behind the plot | the trading company | Lanternhouse Compact |
+| the trading firm behind the plot | the trading company | Emberhouse Compact |
 | Hushborn general | general | Hierarch |
 | living tunnel | tunnel | Mawgate |
 | the dream voice | the voice | the Landlord (Eden's joke name; say "the voice Eden calls the Landlord" first) |

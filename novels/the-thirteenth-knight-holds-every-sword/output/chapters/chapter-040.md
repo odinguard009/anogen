@@ -4,7 +4,7 @@ Felix had a theory about the knights on the Wall, and the theory was that a man 
 
 Knight Ansel Wick never missed his rounds, and the men said so. He walked the north wall every two hours, from the gate tower to the cistern house.
 
-He carried a lantern in one hand and a long pole in the other, tapping the parapet stones as he went. He had been on the Wall for nine winters. He knew every crack in the mortar, and he knew which stones shifted when the frost came hard in the night. He had taught the fifth-years how to tie a line to a chimney so it would not blow away in a gale, and he had laughed when Rowan tied the knot the wrong way and the whole line came down on the cooks.
+He carried a lamp in one hand and a long pole in the other, tapping the parapet stones as he went. He had been on the Wall for nine winters. He knew every crack in the mortar, and he knew which stones shifted when the frost came hard in the night. He had taught the fifth-years how to tie a line to a chimney so it would not blow away in a gale, and he had laughed when Rowan tied the knot the wrong way and the whole line came down on the cooks.
 
 He was the most dependable man on the Wall. That was the first thing that made Felix uneasy.
 
@@ -32,7 +32,7 @@ He took his rifle and his coat, and went out into the snow.
 
 The north wall was lit by lamps every twenty paces along its length, each one a squat iron cage with a flame behind thick glass. The snow had stopped, and the sky was clear and very cold, and the stars were sharp over the ridge. The parapet was a long white ridge of frost.
 
-Wick was on the wall walk, halfway between the gate tower and the cistern house. Felix could see the lantern swinging in his hand. He could see the pole tapping the stones, slow and steady, *tock, tock, tock*.
+Wick was on the wall walk, halfway between the gate tower and the cistern house. Felix could see the lamp swinging in his hand. He could see the pole tapping the stones, slow and steady, *tock, tock, tock*.
 
 Felix climbed the north stair to the battlement opposite, where a stack of old crates made a good place to lie flat. He lay down in the snow with his rifle on the parapet and the stock to his cheek. He breathed out, slowly, until the cloud of his breath was gone.
 
@@ -46,11 +46,11 @@ Then Wick turned round, very slowly, and looked straight up at the battlement wh
 
 The shot was a misdirection. Felix had decided that on the stair, and he did not regret it.
 
-He fired at the cistern house lamp. The glass shattered in a spray of yellow light, and the whole north wall went dark for one breath. Wick flinched and raised his lantern. Felix had already moved. He rolled off the crates and ran, bent double, along the back of the battlement. He dropped down the outer stair with his boots skidding on the ice.
+He fired at the cistern house lamp. The glass shattered in a spray of yellow light, and the whole north wall went dark for one breath. Wick flinched and raised his lamp. Felix had already moved. He rolled off the crates and ran, bent double, along the back of the battlement. He dropped down the outer stair with his boots skidding on the ice.
 
 He came out at the foot of the wall, in the drift beside the cistern house, and he ran. Wick was faster than he looked.
 
-He came off the wall walk in one long leap, his coat flapping. His pole swung round like a club, and it struck the snow with a dull thud. He hit the snow beside the cistern house and rolled and came up on his feet. His face turned toward Felix in the dark, and the lantern light caught it.
+He came off the wall walk in one long leap, his coat flapping. His pole swung round like a club, and it struck the snow with a dull thud. He hit the snow beside the cistern house and rolled and came up on his feet. His face turned toward Felix in the dark, and the lamp light caught it.
 
 It was not Wick's face. It was the same kind face, weathered and steady and quietly sad, but the mouth had split at the corners, very slightly, like a seam pulled too far. The eyes had gone pale and blank. Felix saw the grey skin beneath the cheekbone, thin as paper, and the dark root veins running under it.
 
@@ -84,7 +84,7 @@ Felix stood there, bleeding into the snow, with the rifle heavy in his hands, an
 
 * * *
 
-The lamps of the north wall came back on one by one, as the guards ran along the battlement with their lanterns and their shouts. Felix heard feet on the stone. He heard a sergeant bellow for the duty officer. Somewhere a bell was ringing, sharp and high.
+The lamps of the north wall came back on one by one, as the guards ran along the battlement with their lamps and their shouts. Felix heard feet on the stone. He heard a sergeant bellow for the duty officer. Somewhere a bell was ringing, sharp and high.
 
 Rowan came round the corner of the cistern house first, running hard, and he had forgotten his sling entirely, with his arm in its linen sling and his face white with fear. He saw the Veil lying in the snow. He saw Felix, sitting in a red-stained drift with his leg thrown out at an awkward angle and his rifle across his knees.
 

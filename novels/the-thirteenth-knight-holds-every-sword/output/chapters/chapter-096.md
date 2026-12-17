@@ -56,7 +56,7 @@ By noon, Felix had a plan. The plan was simple.
 
 He would get bread, soup, potatoes, and something sweet. He would put them on the long table behind the gymnasium. He would invite Irina, Ren, Sigrun, Rowan, Clara, and Eden. He would make one warm evening before the term turned heavy.
 
-Simple. He told Rowan first. Rowan was carrying a lantern frame under one arm and a bag of nails under the other.
+Simple. He told Rowan first. Rowan was carrying a lamp frame under one arm and a bag of nails under the other.
 
 "A dinner?" Rowan said. "For the new girl?"
 
@@ -282,7 +282,7 @@ She sat down. Felix tore bread in half and pushed the bigger piece toward her. I
 
 Sigrun said, "If you fight over bread, I am taking it." Both of them stopped. Eden sat at the end of the bench and said nothing. He did not need to. The table was loud in a good way.
 
-Ren told a story about a goat that hated him. Rowan told a story about a lantern that fell into a bucket. Clara made them both stop talking while chewing. Sigrun corrected Rowan's count of screws. Irina listened.
+Ren told a story about a goat that hated him. Rowan told a story about a lamp that fell into a bucket. Clara made them both stop talking while chewing. Sigrun corrected Rowan's count of screws. Irina listened.
 
 For a while she forgot to watch the door. Felix saw it and said nothing. The steward passed behind them once, ledger under his arm. He looked at the table.
 

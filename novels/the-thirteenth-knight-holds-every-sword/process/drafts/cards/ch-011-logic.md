@@ -44,7 +44,7 @@ Age: Eden 18
 
 ## Draft checks
 - No "stranger" label for Eden; keep masked identity wording consistent.
-- No vault-system mystery. No lantern plot.
+- No vault-system mystery. No lamp plot.
 - Keep dates/weekday logic consistent with Arc 0/Arc 1 timeline.
 - One clear scene job; positions/objects/weapons clear before action.
 - If a new term/power appears, first-use description in same scene (2-4 plain sentences via action/result).

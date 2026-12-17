@@ -60,7 +60,7 @@ The far file came last, and it was the thinnest. It was a card for a boy of fift
 
 The copied hand was there, neat and upright. The seal word was spoken correctly. And beside the call, in the margin, someone had drawn a small mark that was not a word at all: a circle with a cross through it, drawn with a steady hand and a pen that had run thin halfway through.
 
-Lysette had seen that mark before. She had seen it on a folded slip in her mother's desk, the one her mother kept locked in the drawer and never mentioned at dinner. It was the seal of the Lanternhouse, the house that bought disputed claims cheap.
+Lysette had seen that mark before. She had seen it on a folded slip in her mother's desk, the one her mother kept locked in the drawer and never mentioned at dinner. It was the seal of the Emberhouse, the house that bought disputed claims cheap.
 
 She did not say anything about the seal. She laid the third file on the table, square with the other two, and turned all three so that their margins faced the lamp.
 
@@ -68,13 +68,13 @@ Eden looked down at them for a long time.
 
 "One hand," he said at last, "in three cities."
 
-"And one Lanternhouse seal, pressed into a margin," said Lysette. "On the third file. Not the first. Not the second. The third is where somebody got careless, or where somebody wanted it found."
+"And one Emberhouse seal, pressed into a margin," said Lysette. "On the third file. Not the first. Not the second. The third is where somebody got careless, or where somebody wanted it found."
 
 She was thinking of the thin pen, and of a clerk named Hanna Lowe, who had been dead for four months and had come back to the annex with a smile.
 
-"I think the hand is not the clerk's, and it is not the watchman's," she said slowly. "It is the hand of whoever taught the others to write it. And I think the Lanternhouse has been buying the files that come out of it."
+"I think the hand is not the clerk's, and it is not the watchman's," she said slowly. "It is the hand of whoever taught the others to write it. And I think the Emberhouse has been buying the files that come out of it."
 
-Her voice had gone flat and cold, and she did not stop it. Eden put one hand on her shoulder, very lightly, and left it there for the length of a breath. Then he took it away. Neither of them looked at the Lanternhouse seal again, though it sat between them on the table like a small, cold coin.
+Her voice had gone flat and cold, and she did not stop it. Eden put one hand on her shoulder, very lightly, and left it there for the length of a breath. Then he took it away. Neither of them looked at the Emberhouse seal again, though it sat between them on the table like a small, cold coin.
 
 The three case files sat together on the long table, square and gray in the lamplight. For the first time since the dance, Lysette could see the whole shape of what they had been looking for.
 
@@ -90,11 +90,11 @@ Her mother's office was on the top floor of the Crown building, at the end of a 
 
 "With the first file, and the second file, and a far file that the Registry should not have sent to a student." Her mother put the pencil down. "Sit. You look like someone who has been counting names all night."
 
-Lysette Hollen sat. She did not take off her coat. On the desk between them lay a folded slip of paper, the same thick cream stock she had seen in the Lanternhouse mark, and her mother's hand rested on it flat, the way one rests a hand on a dog that might bite.
+Lysette Hollen sat. She did not take off her coat. On the desk between them lay a folded slip of paper, the same thick cream stock she had seen in the Emberhouse mark, and her mother's hand rested on it flat, the way one rests a hand on a dog that might bite.
 
-"I want to ask you about the Lanternhouse," said Lysette.
+"I want to ask you about the Emberhouse," said Lysette.
 
-"Everyone wants to ask me about the Lanternhouse. It is a lawful house. It buys claims on the open market, with receipts, and it pays the families a fair price." Her mother's voice did not change. "You have read the Lanternhouse. It is very dull reading."
+"Everyone wants to ask me about the Emberhouse. It is a lawful house. It buys claims on the open market, with receipts, and it pays the families a fair price." Her mother's voice did not change. "You have read the Emberhouse. It is very dull reading."
 
 "It is dull reading that is signed on the same margin as a card that was called after its owner was dead."
 
@@ -102,7 +102,7 @@ Her mother looked up then. For a moment her face was entirely still, the way it 
 
 "Who showed you that?"
 
-"The Registry. A clerk. Several clerks." Lysette took a breath. "Mama, the card for the boy in the east was called in the new year. The clerk who logged it had been dead since the autumn. Someone signed his name. And the mark in the margin is the Lanternhouse seal, drawn in the same pen as the seal rule the Committee was given."
+"The Registry. A clerk. Several clerks." Lysette took a breath. "Mama, the card for the boy in the east was called in the new year. The clerk who logged it had been dead since the autumn. Someone signed his name. And the mark in the margin is the Emberhouse seal, drawn in the same pen as the seal rule the Committee was given."
 
 Her mother said nothing for a while. Then she picked up the slip of cream paper and held it out, and Lysette saw that it was not a receipt at all. It was a list of names, eleven of them, and beside four of them someone had written, in a small upright hand, the word *called*.
 
@@ -116,7 +116,7 @@ Lysette took the list. She did not need to look at it twice. She had read the na
 
 "Who?"
 
-"I do not know." The Commissioner picked up her pencil again, and her hand was not quite steady. "That is the honest answer, Lysette, and I am sorry for it. The Lanternhouse does not come to my desk. It goes to the Registry, and the Registry sends it to a clerk, and the clerk sends it to whoever pays for the paper. I have been trying for a year to find out who pays."
+"I do not know." The Commissioner picked up her pencil again, and her hand was not quite steady. "That is the honest answer, Lysette, and I am sorry for it. The Emberhouse does not come to my desk. It goes to the Registry, and the Registry sends it to a clerk, and the clerk sends it to whoever pays for the paper. I have been trying for a year to find out who pays."
 
 "And the Veil?"
 

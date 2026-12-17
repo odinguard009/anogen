@@ -94,6 +94,6 @@ It was not closed. Not yet, and the cold was still in the lane, and the lamps we
 
 Eden stood at the lip of the mouth, with his lance across his body and his armor cracked from hip to ribs. The Chill was in every joint. His hands were shaking inside the gauntlets, and his breath came out in thin white clouds that the helm did not hide.
 
-Above him, on the wall, the small lantern swung twice. He did not answer it. The second Void Knight had broken under a claw during the last rush, and it had gone back into the dark with a long, low sigh, so Eden stood alone at the lip of the nest with the light at his feet.
+Above him, on the wall, the small lamp swung twice. He did not answer it. The second Void Knight had broken under a claw during the last rush, and it had gone back into the dark with a long, low sigh, so Eden stood alone at the lip of the nest with the light at his feet.
 
 Something stirred in the root below. He did not wait to see what it was. He set the lance across his body, with its wings folded. He stayed at the lip, in the warm, sweet, wrong air that rose from the tunnel, and he held the edge of the light with his own body.

@@ -18,7 +18,7 @@ Reveal arcs, plants and mechanisms: input/outline/reveals.md (wins on placement)
 - SECRET (owner decision 2026-12-17, X3c1; reveal Arc 15-16, planner timing): When Aiwa met Melsche in the void, she saw his human shape as more perfect for will, hands, tools, language, and closeness than the dragon forms of the guardian gods. When she later made humanity from the broken bodies of the guardians, she shaped humans in that human image inspired by Melsche. This does not make Melsche humanity's creator; Aiwa is the maker/mother, and the guardian bodies remain humanity's source. The truth is never stated before the late Aiwa/Melsche-origin reveal.
 - The Hush regards Eden as unrelated to the Black Reaper and the Thirteenth Vigil (owner order 2026-12-14): no Veil connects Eden to the Black Reaper or the Thirteenth Vigil (owner order 2026-12-14) | known by: nobody | reveal: never on the page before arc 11
 - Gray Grafts are Hush flesh from the Tailor | known by: Merrow | reveal: arc 2
-- Volkhovar finances the Lanternhouse Compact | known by: Kell, Belozerov | reveal: arc 2
+- Volkhovar finances the Emberhouse Compact | known by: Kell, Belozerov | reveal: arc 2
 - Rowan is Lirenne's lost heir | known by: Merrow | reveal: arc 3
 - Merrow is the Regent | known by: nobody | reveal: arc 3
 - Ysolde holds Liora's letter | known by: Ysolde, Duke | reveal: arc 3

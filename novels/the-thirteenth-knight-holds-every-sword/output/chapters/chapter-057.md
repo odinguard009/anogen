@@ -42,7 +42,7 @@ The envoy was silent for a moment. Then he took a folded slip from his inside po
 
 "I am not able to say," he said.
 
-"Then I will say it for you. Three." She set her palm flat on her own draft, beside the slip. "Three names from my register, sent to me on the afternoon of the Ball. Three families who did not write to the Registry until the week after the Lanternhouse wrote to them."
+"Then I will say it for you. Three." She set her palm flat on her own draft, beside the slip. "Three names from my register, sent to me on the afternoon of the Ball. Three families who did not write to the Registry until the week after the Emberhouse wrote to them."
 
 Eden saw the envoy's face change, very slightly, the way a man's face changes when a card he has been holding close to his chest is turned over.
 

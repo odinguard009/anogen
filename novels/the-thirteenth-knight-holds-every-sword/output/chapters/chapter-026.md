@@ -88,4 +88,4 @@ He ran past the kitchen door and the cloakroom, where Clara's bag still hung on 
 
 He had seen the posts run the wrong way and a woman with an axe bleed onto the frost. He had not known, until now, that a person could be so afraid and still be glad to be alive. He had not seen a face. In the atrium below, the posts were still calling their sticks. The boy with the staff was still pale against the pillar. Felix could hear Clara's voice rising, sharp and steady, telling someone to hold still.
 
-He thought, too, about the fuse, and about the pool, and about the lanterns that had been floating on the black water while the girls danced. Somewhere in the atrium Lysette was counting heads. He hoped she had not counted his. He thought he would remember the helm for the rest of his life.
+He thought, too, about the fuse, and about the pool, and about the lamps that had been floating on the black water while the girls danced. Somewhere in the atrium Lysette was counting heads. He hoped she had not counted his. He thought he would remember the helm for the rest of his life.

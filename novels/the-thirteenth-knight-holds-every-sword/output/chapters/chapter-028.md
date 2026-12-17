@@ -54,7 +54,7 @@ Tucked under the cord was a small folded note. The paper was thick and cream-col
 
 There was no name. There did not need to be. He read the note again, and then a third time, and the words did not change.
 
-Eden folded the note and put it in his inside pocket with the knife. He thought of the crooked lantern in the yard and the girl who had wanted her wolf kept, and he thought of a letter written in a stiff hand by someone who wanted him to eat, and who did not sign their name. Somebody knew how he fought. Somebody had watched him from a distance and decided he was worth a mended blade. He did not look at Felix, who was watching him with frank curiosity over the top of the crate.
+Eden folded the note and put it in his inside pocket with the knife. He thought of the crooked lamp in the yard and the girl who had wanted her wolf kept, and he thought of a letter written in a stiff hand by someone who wanted him to eat, and who did not sign their name. Somebody knew how he fought. Somebody had watched him from a distance and decided he was worth a mended blade. He did not look at Felix, who was watching him with frank curiosity over the top of the crate.
 
 "What was in it?" Felix asked.
 

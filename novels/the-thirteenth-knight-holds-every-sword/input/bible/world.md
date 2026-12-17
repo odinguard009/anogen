@@ -143,7 +143,7 @@ Count note: 13 seats with Crown Wells = items 1-12 plus Mansakar. Tawanqar holds
 - Volkhovar: spymaster Count Arkady Belozerov (Frost Hand, runs succession hunts).
 - Aurelis: Luminarch Severus; Inquisitor Sister Theodora. Norhaven: Chancellor Grady Owen Corrow; the Isthmus Company.
 - Ezharan: Shah Kaveh. Qianlu: Minister Shen Ruolan. Akizane: duelist Tsukishiro Kaede.
-- Mansakar: Prince Dawit. Tawanqar: condor-rider captain Wayra. Verandel's merchant cartel: the Lanternhouse Compact (Ambrose Kell).
+- Mansakar: Prince Dawit. Tawanqar: condor-rider captain Wayra. Verandel's merchant cartel: the Emberhouse Compact (Ambrose Kell).
 
 
 ### The world in 1980 logic (owner order 2026-12-01, third)
@@ -184,7 +184,7 @@ Owner order: culture and politics of the nations follow the 1980 Earth world as 
 #### Human antagonists (beyond the Hush)
 - **Ashen Crowns** (bible/groups.md): terror network of the eleven conquered kingdoms. Regent: Count Lucan Merrow. Sponsored secretly by the Tailor, who sits on its high council in Norhaven.
 - **The Iron Faction**: court nobles nostalgic for the Iron King's conquest. Leader: Archduke Konrad Halberg, the king's cousin, charming, patriotic, ruthless. Want: a war king, the Void Host as a weapon, and Valerius replaced by a pliable heir. Ally of convenience with Merrow (the sealed hall, arc 3). Survives disgraced; returns in arc 7 as the tribunal's star witness.
-- **The Lanternhouse Compact**: cartel of Verandel and Norhaven merchant houses that controls processed mana-stone (lanterns, wards, weapons). Front man: Ambrose Kell, smiling arms dealer who sells unstable mana stones to anyone. Secret financier: Volkhovar (reveal arc 2). Want: monopoly on the Crown Wells' output; war is profitable. Kell secretly hosts Kaurveth's will (reveal arc 13).
+- **The Emberhouse Compact**: cartel of Verandel and Norhaven merchant houses that controls processed mana-stone (lamps, wards, weapons). Front man: Ambrose Kell, smiling arms dealer who sells unstable mana stones to anyone. Secret financier: Volkhovar (reveal arc 2). Want: monopoly on the Crown Wells' output; war is profitable. Kell secretly hosts Kaurveth's will (reveal arc 13).
 - **Volkhovar Empire**: Empress Dragomira (cold, brilliant, devout to "the Weaver of Fate"); spymaster Count Arkady Belozerov (Frost Hand). Want: Verandel weakened, the Void Host's secret, the relics, and a world ledger of souls. Dragomira hosts Vehra (reveal arc 12); dies refusing Vehra's last order (arc 13).
 - **Aurelis See**: Luminarch Severus (vow name), sincere zealot; Inquisitor Sister Theodora, kinder and smarter. Want: relics returned to the faith; the "Void's Son" judged. Becomes Ashkar's crusade (arc 12), then an ally.
 - **Norhaven Confederation**: Chancellor Grady Owen Corrow, populist, wants Assembly leadership; the Isthmus Company (corporate faction) grabs liberated Crown Wells (arc 11).
@@ -193,10 +193,10 @@ Owner order: culture and politics of the nations follow the 1980 Earth world as 
 - **Akizane, Jayavara, Mansakar, Tawanqar**: allies with prices (arc 6, 8, 11).
 
 #### Why nations won't unite (the reason every political arc happens)
-Limited Crown Wells; northern nations gain from southern losses; fear of Verandel's Void Host; Volkhovar's ledger ambition; the Aurelis claim on relics; Lanternhouse profit from war; Veils and later Vehra sabotaging treaties.
+Limited Crown Wells; northern nations gain from southern losses; fear of Verandel's Void Host; Volkhovar's ledger ambition; the Aurelis claim on relics; Emberhouse profit from war; Veils and later Vehra sabotaging treaties.
 
 #### Enemy type per arc (rebuild v5; detail in outline/arc-N.md)
-The Hushborn are the enemy of every arc; the human face of each arc changes. 1 a Veil network and its Ashen cell. 2 identity fraud and the Lanternhouse claim market. 3 the Assembly, the Regent and the Tailor. 4 a frozen regiment and the Iron Faction's officers. 5 a false order inside Volkhovar. 6 fire and pressure on the Aster branches. 7 small failures of new rules. 8 Veils against witnesses. 9 attacks on roads, wells and voices. 10 the Ashen Choir front (seat V) and the Stonehollow Maw (seat IX). 11 the deep Vault's tests. 12 the Wound's history and the god-hosts. 13 Kaurveth's host and Vehra. 14 the Long Siege. 15 Kaurveth at the Door. 16 the danger of a new central power.
+The Hushborn are the enemy of every arc; the human face of each arc changes. 1 a Veil network and its Ashen cell. 2 identity fraud and the Emberhouse claim market. 3 the Assembly, the Regent and the Tailor. 4 a frozen regiment and the Iron Faction's officers. 5 a false order inside Volkhovar. 6 fire and pressure on the Aster branches. 7 small failures of new rules. 8 Veils against witnesses. 9 attacks on roads, wells and voices. 10 the Ashen Choir front (seat V) and the Stonehollow Maw (seat IX). 11 the deep Vault's tests. 12 the Wound's history and the god-hosts. 13 Kaurveth's host and Vehra. 14 the Long Siege. 15 Kaurveth at the Door. 16 the danger of a new central power.
 
 #### Victory rule (every arc)
 Eden is far stronger than his age but every power has limits (bible/systems.md 15k); the reader should trust he will act well, not that he will win alone. Tension comes from the path and the price: what he must reveal, whom he must shield, which rule he must keep, what it costs (power, memory, trust, standing, injury, bonds, principles). He prepares, plans and strains; no fake last-second rescues. Battle mix per arc: outline/series.md, Rules.
@@ -288,4 +288,4 @@ Rebuild v5 (owner order 2026-12-13): the old list here named regions as if they 
 
 ### Academy lake and boathouse (added 2026-12-08, arc 1 replan)
 - The Hallowcrest academy has a lower lake below the observatory hill, reached by the north path. A boathouse stands on its west shore, with a store room for Winter Ball supplies, display frames, and oars.
-- The Winter Ball custom: the invitation is a written card or letter the inviter gives (the invitee's yes goes on a slip to the Committee); on the night pairs attend the formal dance in the glass atrium. No lantern custom.
+- The Winter Ball custom: the invitation is a written card or letter the inviter gives (the invitee's yes goes on a slip to the Committee); on the night pairs attend the formal dance in the glass atrium. No lamp custom.

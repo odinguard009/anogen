@@ -16,7 +16,7 @@ In the other bed, Ione sat with a blanket round her shoulders and a cup of water
 
 Tomas swallowed. He looked at Lysette first, then at Ysolde, and then at the wall above the door, as if the words were written there.
 
-"The night after the lantern draw," he said. His voice was hoarse. "It was dark. I was on the path by the water. Somebody called my name from the lake side, in my mother's voice. I went down to the water. I did not see anybody. Then there was a cloth over my face, and it smelled of sugar and smoke."
+"The night after the lamp draw," he said. His voice was hoarse. "It was dark. I was on the path by the water. Somebody called my name from the lake side, in my mother's voice. I went down to the water. I did not see anybody. Then there was a cloth over my face, and it smelled of sugar and smoke."
 
 "Did you see the person who held the cloth?"
 

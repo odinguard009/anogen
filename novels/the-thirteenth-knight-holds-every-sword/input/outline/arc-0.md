@@ -9,7 +9,7 @@ Main: Eden keeps his hidden strength and past buried while starting normal schoo
 Sub: Squad Nine and Lysette help campus police investigate a campus officer murder (human crime).
 
 ## Arc 0 Contract (owner 2026-12-16/17, rebuild)
-- Intro arc. No lantern plot. No vault-system mystery (save for Arc 3). Murder case is a human crime (not Veil-public, not terror conspiracy).
+- Intro arc. No lamp plot. No vault-system mystery (save for Arc 3). Murder case is a human crime (not Veil-public, not terror conspiracy).
 - Teach world basics through action: mana + class/job, gear + normal Vault Card (Heaven Vault dimension, card shows item picture + item name), weapon types, skills, aura, Tenet, armor + field gear, team coordination.
 - Veil existence is not public knowledge. No Veil inside guarded school grounds. Eden fights Veil at least 3 times in Arc 0, only off-grounds; no public learns.
 - Squad Nine (assigned by Okoru; normal mixed training squad, not elite): Rowan Tallis (Year 5 rank 12, spear and round shield/vanguard), Clara Belmont (Year 5 rank 48, healer), Piers Lund (support, spear second), Eden (Ladder 88, lancer, low profile), Mira (shield bearer), Tomas (scout).

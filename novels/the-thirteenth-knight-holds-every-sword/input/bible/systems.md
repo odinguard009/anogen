@@ -390,7 +390,7 @@ At age 10 Liora's Valkyrie art Keeping sealed his Gate, his Door and his memory 
 - Later moves (placed by the arc outlines): Shadow Step (shadow-to-shadow step in sight), Shadow Swallow (close a door on an attack and swallow it; the Chill rises with what it holds), Dusk Throne (the Emperor's true form, late story).
 
 ##### 15e. The Twelve Pillars (owner order 2026-12-01: 12 Pillars, the strongest and most loyal of the Emperor; the full table is in bible/kits.md, section Pillars)
-- X Vesk, the Lantern-Eyed: scout, shadow-disguises, sarcastic. Unlocked.
+- X Vesk, the Ember-Eyed: scout, shadow-disguises, sarcastic. Unlocked.
 - IX Gorrath, the Bastion: giant shield-knight, gentle, bad liar, does all the Thirteenth Vigil "voices". Unlocked.
 - VIII Mirelle, the Quiet Blade: duelist, nearly silent. Unlocked.
 - Planned openings (arc map in outline/series.md; each arc's cards set the chapter): VII Hald, the Last Archer: arc 2. VI Sefa, Cartographer of Doors: arc 4. V Lysandre, the Mender: arc 5. IV Kaedros, the Siegebreaker: arc 6. III Ombrevar, Warden of the Deep Ranks: arc 8. I Nihl, the First: calls Eden a usurper in arc 9; his betrayal is a test, resolved in arc 12. II Oriane, the Herald: arc 10. XI Oreth and XII Idrun: arc 13 and arc 14. All twelve are open before the final campaign (arc 15).
@@ -550,7 +550,7 @@ Before the Arc 1 reader reveal, the moves 1-6 appear only as the hooded stranger
 - Stage VI, Garden (arc 16): the last fights are small; one lance, one light, nothing wasted.
 
 ##### The opened Pillars (all twelve open before the final campaign; planned arcs in section 15e): how they fight
-- X Vesk, the Lantern-Eyed (start): scout; wears shadows as disguises; knives; sarcastic gossip.
+- X Vesk, the Ember-Eyed (start): scout; wears shadows as disguises; knives; sarcastic gossip.
 - IX Gorrath, the Bastion (start): giant with a tower shield; gentle; terrible liar; does the Thirteenth's voices.
 - VIII Mirelle, the Quiet Blade (start): one long thin blade; almost never speaks; strikes in silence.
 - VII Hald, the Last Archer: a long mana-lock rifle he calls his bow; shots into one shadow, out of another; grumpy, counts every shot.
@@ -564,7 +564,7 @@ Before the Arc 1 reader reveal, the moves 1-6 appear only as the hooded stranger
 
 ##### Signature team combos (first use placed by the arc outlines)
 - Name Answer: Eden taps the ring, Gorrath's shield answers from another shadow (decoy wall).
-- Lantern and Lamp: Vesk marks a Veil, Inead reveals it.
+- Ember and Lamp: Vesk marks a Veil, Inead reveals it.
 - Two Silences: Eden and Mirelle strike together inside a Choir's silence.
 - Long Door: Hald's shot enters a shadow beside Eden and leaves behind the enemy.
 - Map and Step: Sefa links a city's shadows; Eden Shadow Steps across it.

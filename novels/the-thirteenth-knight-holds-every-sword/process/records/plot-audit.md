@@ -1,3 +1,5 @@
+> NOTE (2026-12-17): Historical audit snapshot. Some items resolved by owner decisions on 2026-12-17; see process/decisions.md for final decisions.
+
 # Plot audit ledger
 Kind: LEDGER | Owns: one row per chapter line: read, hole, fix, files changed (plot logic audit) | Not here: the chapter lines -> input/outline/arc-N.md; the security model -> input/rules/world-lock.md section 21
 
@@ -37,7 +39,7 @@ Severity: BLOCKER, HIGH, MEDIUM, LOW. Status: FIXED (in the files), OPEN (needs 
 | 26 | Plugin folder | tools/novel_checks.py read checks/, layout allows process/checks/ | novel plugins could not be both legal and loaded | factory bug | loader reads process/checks (and old checks/) | tools/novel_checks.py | test_tools rebuild_canon_tests | MEDIUM | FIXED |
 | 27 | Calendar plugin archived by the reset | process/checks/canon_dates.py | factory tests import it | factory | restored; PR years to 128 | process/checks/ | test_tools canon_tests | HIGH | FIXED |
 | 28 | Interim chapter numbers in guards | reveal-guard.json, romance-pairs.json (past arc 1) | from the retired plan | assistant | kept as safe interim guards; re-pin per arc | proposals R6 | reveal guard tool | LOW | OPEN (WATCH) |
-| 29 | Chapter length band | AGENTS.md E4 (2000-2500, locked) | package: no word quota | factory lock E4/E7 | kept; owner may order a novel band | proposals R1 | check_chapter.py | MEDIUM | OPEN (owner) |
+| 29 | Chapter length band | AGENTS.md E4 (2000-3000, owner 2026-12-17) | package: no word quota | updated | resolved | proposals R1 | check_chapter.py/common.py | MEDIUM | RESOLVED (owner 2026-12-17) |
 | 30 | Arc 1 chapter count | arc-1.md (44) | provisional | N8 | locks at the arc gate | arc-1.md | engine arc plan | LOW | WATCH |
 | 31 | Pella Dunmore's loss | arc-1.md ch 3-8 | deaths policy asks for long foreshadowing | reveals.md policy | accepted: her meaning lands in arc 2; listed in planned deaths | reveals.md | read-through | LOW | WATCH |
 | 32 | Hald on the old dock roof | archived old ch 74-75 | Hald is Pillar VII | stable canon | old prose retired | migration map | n/a | LOW | FIXED |
@@ -86,7 +88,7 @@ This is one pass by one reader. It is findings, not proof that nothing else is w
 | R11 | MED | ch 22 (mana-lock guns die in turn, a gun hangs in the air and drops at a man's feet, an iron lock opens at a touch, "graft marks... old metal lines") | Powers with no mechanism on the page; none of them is Door or Gate as canon defines them. "Graft marks" as metal lines conflicts with grafts being Hush flesh (groups.md, Gray Grafts) | owner (which powers are canon) then rewrite order |
 | R12 | MED | ch 22 line 14 ("the shaft plan under the ball hall... where the gas would go") | "Gas" is not in systems.md or the arc-1 card (grep: arc-1 has only the row 22 "the ice house where the cell keeps its plan"). Check against the no-mana-bomb rule and the breach table | owner |
 | R13 | MED | ch 22 (the hooded man "already knew another way in") | The knowledge source for the second route is not shown | owner (with R7) |
-| R14 | MED | ch 12 (Lysette touches the lantern wire and sees the guard's hand; Witness shown as a private picture) | Canon (systems.md, Lysette's Tenet): Witness replays a place as ghost-light in the air, visible. The chapter shows a private memory with touch | rewrite order or canon note |
+| R14 | MED | ch 12 (Lysette touches the lamp wire and sees the guard's hand; Witness shown as a private picture) | Canon (systems.md, Lysette's Tenet): Witness replays a place as ghost-light in the air, visible. The chapter shows a private memory with touch | rewrite order or canon note |
 | R15 | MED | ch 16 (Valerius calls [Injunction] "his command tenet") | Kits (Verdict, around kits.md line 81-82) give Valerius the Tenet Verdict. Injunction is a Verdict skill | owner or rewrite order |
 | R16 | MED | Paragraphs glued in ch 4, 7, 9, 11, 13, 14, 16, 17, 18, 19, 21, e.g. ch 7 line 27: "You again," she said. "Good morning," Eden said. "It is not a good morning." The same lines appear in commit a40ec75 (promotion of ch 1-20). Commit 2cad87d and d20aeb7 changed other lines in the same chapters | Two or more speakers share one paragraph; lines appear joined, which looks like a script or an automated join. Not yet known which commit did it. Do NOT repair with a script (E7). Owner decides when chapters are rewritten | owner, and check of a40ec75 |
 | R17 | LOW | ch 20 line 73 ("Ysolde nodded. Ysolde nodded.") | Duplicated words | rewrite order |

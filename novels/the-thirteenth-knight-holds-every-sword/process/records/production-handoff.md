@@ -19,7 +19,7 @@ Written 2026-12-15 so any AI that can read files, run python3, commit and push c
 
 ## Rules that are easy to break
 - Eden is never named as the Thirteenth before chapter 8 (reveal-guard). The Argentine house smith is "Wystan"/"the Gold Hearth", never "Wystan Wren", before arc 3 (world-lock 5b).
-- One Winter Ball model: a written invitation is given, the yes goes on a slip to the Committee, and pairs attend the formal dance in the glass atrium (no lantern custom). Squad Nine = Eden, Rowan, Clara, Piers Lund, Mira, Tomas (Lysette is Discipline Committee supervisor; Felix is close friend, not fixed Squad Nine member).
+- One Winter Ball model: a written invitation is given, the yes goes on a slip to the Committee, and pairs attend the formal dance in the glass atrium (no lamp custom). Squad Nine = Eden, Rowan, Clara, Piers Lund, Mira, Tomas (Lysette is Discipline Committee supervisor; Felix is close friend, not fixed Squad Nine member).
 - Vault Card: the call is instant but needs the spoken seal word; it fails under the Choir and on Pale ground.
 - Story decisions are yours to make and log in process/decisions.md; do not ask the owner story questions. HOLD, merges and writing orders are the owner's.
 
@@ -45,7 +45,7 @@ State at handoff:
 
 Arc 3 rules learned (all enforced by gate.py):
 - Calendar: PR 113 Sep-Dec = 2027, PR 114 Jan-Jun = 2028 (input/bible/timeline.md wins). Write dates as `Wkd D Mon PR 113|114`. `python3 tools/calendar_check.py 91-142 --novel the-thirteenth-knight-holds-every-sword`.
-- Forbidden world words: cart, carriage(s), coach, wagon, horse-drawn, candle, "the Ash". Use motor car, lantern, lamp. "dust" alone needs "gray dust". "very" at most 8 times, "nobody" at most 5.
+- Forbidden world words: cart, carriage(s), coach, wagon, horse-drawn, candle, "the Ash". Use motor car, lamp, lamp. "dust" alone needs "gray dust". "very" at most 8 times, "nobody" at most 5.
 - Rule-of-three lists (`a, b, and c`) at most 6 per chapter; one-sentence paragraphs at most 25%; no run of more than 5 short sentences; paragraphs at most 120 words; at most 16 distinct capitalized names.
 - Names: every new name goes into input/bible/glossary.md (Names) before drafting. Introduce a surname link once ("Lysette Hollen", "Rowan Tallis"). "Wystan Wren" is not printed before arc 3's reveal (use "Wystan"). "Lirenne" never pairs with "Rowan" before ch 100 (reveal id rowan_lirenne; planned for ch 112). "Argentine" is blocked by input/rules/appearance-guard.json until the reveal (ch 138 allowed, used ch 140): at that point change the guard by hand, log it, and rehash if the tool says so.
 - Hook types must rotate (no more than 3 of one type in a row). The first chapter of an arc needs its planned epigraph under the title (input/outline/epigraphs.md).

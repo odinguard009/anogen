@@ -93,7 +93,7 @@ Valerius looked at Felix for a moment, the way he had looked at him in the pract
 
 "Why would he care about a hatbox?"
 
-"Because a card in a hatbox is a card nobody checks." Valerius turned his head toward the lower city, where the lamps were coming on one by one along the river. "And because the Lanternhouse likes things that are easy to carry."
+"Because a card in a hatbox is a card nobody checks." Valerius turned his head toward the lower city, where the lamps were coming on one by one along the river. "And because the Emberhouse likes things that are easy to carry."
 
 Clara felt Felix go still beside her. Seraphine's hand closed on the silver locket at her throat.
 

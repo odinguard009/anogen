@@ -1,16 +1,16 @@
-# Chapter 93: Lantern Club
+# Chapter 93: Lamp Club
 
-The Hallowcrest lantern club met in the old carpentry shed behind the gymnasium, a long low room with a tin roof and a stove that smoked whenever the wind came from the west. Rowan Tallis had joined it in his first year because Clara had joined it, and he had stayed for three years because nobody had ever told him to leave. He loved the smell of wet paper and hot glue, and the quiet hum of a room full of people making something with their hands. He loved the way the frames came together under a good pair of hands, one stick at a time, like a bird that was being built around its own bones.
+The Hallowcrest lamp club met in the old carpentry shed behind the gymnasium, a long low room with a tin roof and a stove that smoked whenever the wind came from the west. Rowan Tallis had joined it in his first year because Clara had joined it, and he had stayed for three years because nobody had ever told him to leave. He loved the smell of wet paper and hot glue, and the quiet hum of a room full of people making something with their hands. He loved the way the frames came together under a good pair of hands, one stick at a time, like a bird that was being built around its own bones.
 
 Today the shed was full of newcomers, and Rowan had decided to be useful, which was a casual rivalry in the making, though he did not yet know it.
 
-"You hold the lantern frame wire like that," he said to Sigrun, leaning over her bench with his most reassuring grin. "No, the other way. Lightly. A stick is a friend, not a sword."
+"You hold the lamp frame wire like that," he said to Sigrun, leaning over her bench with his most reassuring grin. "No, the other way. Lightly. A stick is a friend, not a sword."
 
-Sigrun did not look up from her frame, where the lantern frame wire lay coiled beside the glue. She had three sticks laid out in a neat row, and a pot of glue beside them, and a pencil behind her ear. "I hold it the way it fits," she said.
+Sigrun did not look up from her frame, where the lamp frame wire lay coiled beside the glue. She had three sticks laid out in a neat row, and a pot of glue beside them, and a pencil behind her ear. "I hold it the way it fits," she said.
 
 "That is what I said."
 
-"You said it differently. You said it as though I had asked you a question." She fitted the first stick into the corner joint and pressed it down with her thumb. "I did not ask you a question. I am making a lantern."
+"You said it differently. You said it as though I had asked you a question." She fitted the first stick into the corner joint and pressed it down with her thumb. "I did not ask you a question. I am making a lamp."
 
 "You are making it crooked," said Rowan cheerfully.
 
@@ -50,7 +50,7 @@ They worked together for an hour, and Rowan learned several things. He learned t
 
 "Clara tells everybody everything." He grinned at her. "It is her great gift." It was, he thought, also the start of a casual rivalry he had no intention of losing.
 
-Sigrun did not grin back, but one corner of her mouth moved, and she turned away quickly to tighten a clip. Rowan saw the movement and felt something warm move in his chest, and he decided that it was the stove. Then Irina came in through the shed door, because the Hallowcrest lantern club was the only club in the school that met on a Tuesday evening with her satchel under her arm and a damp mark on the front of her dress, and the warmth went out of the room like a lamp turned down.
+Sigrun did not grin back, but one corner of her mouth moved, and she turned away quickly to tighten a clip. Rowan saw the movement and felt something warm move in his chest, and he decided that it was the stove. Then Irina came in through the shed door, because the Hallowcrest lamp club was the only club in the school that met on a Tuesday evening with her satchel under her arm and a damp mark on the front of her dress, and the warmth went out of the room like a lamp turned down.
 
 "Is it cold in here?" Irina asked. Her voice was steady, but she did not come near the stove. She went straight to the far bench, where Clara's frame had come down for a repair, and she sat with her back to the wall.
 
@@ -68,7 +68,7 @@ Felix came over at the end of the hour, carrying the biscuit tin and a face of e
 
 "You have made a crumb on your collar."
 
-"I have made a discovery about Sigrun's frame." Felix set the tin down on the bench, very carefully, between the glue pot and Rowan's wolf. "It is not crooked. It was never crooked. She has hung it on the left side on purpose, so that the lantern will tip forward when it is lit, and float with its face toward the lake, and the paper will not catch from the lamp. She has calculated the angle. It is the most devious and brilliant thing I have seen this year."
+"I have made a discovery about Sigrun's frame." Felix set the tin down on the bench, very carefully, between the glue pot and Rowan's wolf. "It is not crooked. It was never crooked. She has hung it on the left side on purpose, so that the lamp will tip forward when it is lit, and float with its face toward the lake, and the paper will not catch from the lamp. She has calculated the angle. It is the most devious and brilliant thing I have seen this year."
 
 Rowan stared at the frame. Sigrun, at the next bench, was pretending not to listen.
 

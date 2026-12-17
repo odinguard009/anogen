@@ -40,7 +40,7 @@ He was glad of it. He did not say so, because there was no one to say it to, and
 
 * * *
 
-The figure came up the north road at the second bell. Eden saw it first as a dark shape moving against the white snow, slow and steady, walking the way a tired man walks home. It carried a lantern in one hand and a satchel over its shoulder. It was thin, and it stooped a little, and it wore the grey coat and the cap of a Wall cadet.
+The figure came up the north road at the second bell. Eden saw it first as a dark shape moving against the white snow, slow and steady, walking the way a tired man walks home. It carried a lamp in one hand and a satchel over its shoulder. It was thin, and it stooped a little, and it wore the grey coat and the cap of a Wall cadet.
 
 Eden watched it come without moving or calling out, because the cold had settled into his bones and his mind was clear and very still, the way it went before a fight.
 
@@ -56,13 +56,13 @@ The figure reached the camp gate and stopped in the lamplight. Eden could see it
 
 The face was not Piers Lund's. It was a loan. Eden could see the seam at the jaw where the skin did not quite meet the bone.
 
-The gate guard came out of his hut with a lantern. He was a big, grey-haired man called Gorse, with a heavy coat, a bored expression and a voice that had called the same names for thirty winters. He held up his hand.
+The gate guard came out of his hut with a lamp. He was a big, grey-haired man called Gorse, with a heavy coat, a bored expression and a voice that had called the same names for thirty winters. He held up his hand.
 
 "Who goes?" he said.
 
 "Lund," said the figure in a soft, tired voice. "Piers Lund. Back from family leave." It held out a folded slip of paper. "I have my transfer, sergeant."
 
-The guard took the slip and read it under his lantern, frowning, and his mouth went thin. "Family leave, back before the storm, right." He looked up. "What is your middle name, lad? I have to ask every man through the gate."
+The guard took the slip and read it under his lamp, frowning, and his mouth went thin. "Family leave, back before the storm, right." He looked up. "What is your middle name, lad? I have to ask every man through the gate."
 
 The figure's face did not change. But Eden saw its mouth open a fraction, and then close, and then open again, as if the word were lodged somewhere in its throat and would not come out.
 
@@ -78,7 +78,7 @@ The guard shook his head slowly. "Come back at the morning bell, lad. Sit in the
 
 The figure hesitated. Then it turned, very quickly, and walked back down the north road into the dark. It did not look up at the wall. It did not look back.
 
-Eden stood at the parapet and watched the lantern shrink along the white road. It grew smaller and smaller, until it was only a point of light, and then it was nothing at all, and the road was empty again under the falling snow.
+Eden stood at the parapet and watched the lamp shrink along the white road. It grew smaller and smaller, until it was only a point of light, and then it was nothing at all, and the road was empty again under the falling snow.
 
 The guard swore quietly and went back into his hut.
 

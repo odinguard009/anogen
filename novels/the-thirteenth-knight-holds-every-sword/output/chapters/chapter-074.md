@@ -113,7 +113,7 @@ He went on up the stair without looking back. Eden stood on the step with his ha
 
 Eden took his hand out of his coat. He did not say anything else. He went out of the room and down the stair, and he did not look back, and he did not need to. He could feel her eyes on his back all the way to the turn, the way he had once felt the cold on the roof when a girl with silver hair had sat down beside him and not known yet who he was.
 
-The Year Five would form up at the gymnasium steps at the eighth bell on the day of the parade. The squads would march down the river road in pairs, each pair with its blue pin on the Committee's plan and its lantern in its hands.
+The Year Five would form up at the gymnasium steps at the eighth bell on the day of the parade. The squads would march down the river road in pairs, each pair with its blue pin on the Committee's plan and its lamp in its hands.
 
 The Crown's guard would stand at the crossroads with their hats off. And somewhere at the back, among the donors and the clerks and the Registry's careful men in grey, a boy with a brass card in his coat would walk where nobody looked, and count the steps, and wait for the word that would tell him whether he had kept his promise to the only person in the school who had ever asked him for the truth.
 

@@ -13,7 +13,7 @@ There are three enemy layers. They work together, but the reader must never mix 
 | Figure | Plain sentence at first use | What they put in the way | Limit the heroes use | On page |
 |---|---|---|---|---|
 | The Tailor | "A thin man in a gray coat apologised to everyone and kept his hands in the dark." | He lives far north in Norhaven and sits on the Ashen Crowns high council (owner order 2026-12-14). He sends orders by letter and by Veils; he does not walk Solmarch's halls. | He avoids full lamps; his voice is a tell; he cannot say a victim's middle name | arc 1 (by letter and by Veils only); on the page in arc 3 |
-| Count Lucan Merrow / the Regent | "An old man in a dark coat asked which hall the lanterns hung in, and wrote the answer down." | Law, money and polite orders. Four hundred people become hostages without a public threat. | He needs a public legal reason; he never shows his face in a hall he has seized | arc 1; truth arc 3 |
+| Count Lucan Merrow / the Regent | "An old man in a dark coat asked which hall the banners hung in, and wrote the answer down." | Law, money and polite orders. Four hundred people become hostages without a public threat. | He needs a public legal reason; he never shows his face in a hall he has seized | arc 1; truth arc 3 |
 | Ilsabet Rorke, Crown of Kaldmark | "A tall woman with a gray arm raised an ice axe; white lines ran under her skin." | A graft that hits harder than a student can block; forty throats at the Ball. | Each use spreads gray up her neck; the Thirteenth cuts the wrist and spares her | arc 1|
 | Desmond Harrow, Crown of Gallowmarch | "A man in a burnt coat swelled his right arm until the seam split." | A crushing grab in the middle of a fire; a knife at a boy's throat. | Each use grays him more; a Door can trap the arm; no seam, no Seam Cut cut | arc 1|
 | The Embers and Cinders | "A black card with a broken crown lay on the lunch tray." | Cells in the lower city, safehouses, grafted soldiers, hostages who must not be hurt. | They need secrecy and a supply of grafts; Vesk wears their shadows and gives false orders | arc 1|
@@ -149,7 +149,7 @@ A bond is a promise between a knight and one fragment of the great spirit. It is
 - **Clara Belmont: [Thistlehare]**, a mechanical mythic hare of green moss-plate (Year 6 contract, arc 3). Mode 1: base form, a small hare that carries the healing kit and a green lamp. Mode 2: a light mossy shell over her shoulders that widens her healing reach. Sense: a wound felt through the ground (the green line). Aid: a short green hop that carries her out of a collapsing route.
 - **Hiraga Ren: [Kiyosuru]**, a mechanical crane of white-lacquer plate (Year 6 contract, arc 3). Mode 1: rides on his shoulder and carries a signal flag. Mode 2: two long plate wings on his back for a short glide. Mode 3: a long beak-blade beside [Hollow Edge]. Sense: a still point in a noisy room. Aid: marks the one clean line for his cut.
 - **Sigrun Vold: [Rimebear]**, a mechanical bear of gray-white plate with frost-rimed seams (Year 6 contract, arc 3). Mode 1: mount, slow and strong, carries the wounded and her pack. Mode 2: shoulder plates and a shield-skirt. Mode 3: a second plate wall beside [Winter Wall]. Sense: the weak place in a line. Aid: braces the wall against a charge.
-- **Irina Tovar: [Wickhound]**, a mechanical gray hound with a small lamp sealed in its chest (Year 6 contract, arc 3). Mode 1: walks at her heel and carries the lamp. Mode 2: a lamp-hood and collar. Mode 3: a long lantern-staff form beside her hook-staff. Sense: warmth of the living in dead ground. Aid: marks the safe step with lamplight.
+- **Irina Tovar: [Wickhound]**, a mechanical gray hound with a small lamp sealed in its chest (Year 6 contract, arc 3). Mode 1: walks at her heel and carries the lamp. Mode 2: a lamp-hood and collar. Mode 3: a long ember-staff form beside her hook-staff. Sense: warmth of the living in dead ground. Aid: marks the safe step with lamplight.
 
 #### Where spirits rest: the Stillwater
 Spirit beasts rest in the Stillwater between calls (bible/systems.md). A bonded knight calls one by speaking the bond word or touching the bond mark; a rift of light or shadow opens in a circle, and the beast steps through. The memory was paid once, at bonding. The beast stays while the bond holds mana, and goes back when the knight stops the call.
@@ -274,7 +274,7 @@ Colossus skirmishes also in the war arcs (arcs 9-14).
 #### Politics of titans
 - Command: the Titan Accord (Assembly, arc 9) fights over who commands joint forces when a titan crosses borders; Volkhovar refuses to put the Ice Legions under anyone.
 - Cost-sharing: who pays for veinspears and flight-spirit/air support; Ezharan bargains its Sandneck for shared costs (arc 6).
-- Titan-bone trade: Hush flesh from dead giants is worth fortunes (grafts, research). The Lanternhouse and Volkhovar race to buy corpses; Eden burns them, which makes enemies (war arcs).
+- Titan-bone trade: Hush flesh from dead giants is worth fortunes (grafts, research). The Emberhouse and Volkhovar race to buy corpses; Eden burns them, which makes enemies (war arcs).
 - Blame: nations accuse each other of letting titans pass their coasts toward rivals.
 
 
@@ -416,3 +416,9 @@ The Void Knights (the Pillars and the soldiers of the Sleeping Legions) do four 
 3. **Veil hunting.** A Veil's shadow lags and does not lie flat (creatures, Veil tells). Void Knights track the lag; a Pillar takes the Veil once it is found. A Veil cannot hide in a shadow a Void Knight is already in.
 4. **Eden's own fights.** Eden takes the main threat in front while his Void Knights take the rest (owner order 2026-12-14; combat.md, 'When Eden fights with his army').
 Rules: a Void Knight that is seen is a scout, not a secret; a shadow occupied by a knight can be left only when the knight is called back; no Void Knight serves a living person's will without Eden's order.
+
+
+## Dragon armor modes (Z5, accepted 2026-12-17)
+- **[Solacryn]**: Sepiroth's gilt dragon armor/mode (sun side).
+- **[Umbraxis]**: Melsche's void/black dragon armor/mode.
+- **[Eclipse Sovereign]**: combined armor when [Solacryn] and [Umbraxis] fold together around Eden (arc 15; see systems.md). Aster Keeper fusion (arcs 14-15) is Raiment change, not awakening.

@@ -90,7 +90,7 @@ Felix watched him go. Something cold and hard was crawling in his chest, and he 
 
 He stood up on shaking legs and followed.
 
-The north lane ran behind the barracks, between the back wall of the camp and a row of low stores. It was muddy and narrow and it smelled of wet earth. Felix found the fire marshal there, standing in front of a plain grey door set into the foot of the back wall. It was not a door he had seen before. It was half hidden under a tangle of pale roots that had crept over its frame and climbed the stones. The roots were grey and thick and slick with damp, and they pulsed very faintly in the lantern light, as if something under the ground were breathing.
+The north lane ran behind the barracks, between the back wall of the camp and a row of low stores. It was muddy and narrow and it smelled of wet earth. Felix found the fire marshal there, standing in front of a plain grey door set into the foot of the back wall. It was not a door he had seen before. It was half hidden under a tangle of pale roots that had crept over its frame and climbed the stones. The roots were grey and thick and slick with damp, and they pulsed very faintly in the lamp light, as if something under the ground were breathing.
 
 The fire marshal rapped his knuckles on the door, and it rang hollow.
 

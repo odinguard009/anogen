@@ -6,7 +6,7 @@ Campus police had given Squad Nine permission to walk the outer yard and look fo
 
 Eden adjusted the strap of his academy-issued Ward-Plate V at the shoulder. The plate was light enough for training and patrol work, but the edges still pressed when he moved wrong. It was clean, plain, and marked with the school seal. Every piece of it had come from a Vault Card in his pocket, summoned that afternoon in the equipment hall with a spoken seal word and a free hand. The card had shown the armor's picture and name before the plate settled over him in an instant.
 
-Rowan stood at the depot gate with a map on his record slate, a round shield on his left arm, and his spear summoned in his right hand. Rank twelve showed in the way he held the ground, calm and direct.
+Rowan stood at the depot gate with a map on his record slate, [Sunward] settled on his left arm, and [Oris] summoned in his right hand. Rank twelve showed in the way he held the ground, calm and direct.
 
 "We stay together unless I call a split," he said. "Police want eyes, not heroes. We look for signs tied to the missing keys and the dead officer."
 
@@ -124,7 +124,7 @@ By the time he walked out of the tram rows, he looked like a student who had gon
 
 "Here," Eden called back.
 
-Rowan met him near the broken ticket booth, shield up and spear lowered but ready. Mira was behind him. Clara's lamp lifted, throwing light over Eden's face.
+Rowan met him near the broken ticket booth, [Sunward] up and [Oris] lowered but ready. Mira was behind him. Clara's lamp lifted, throwing light over Eden's face.
 
 "You went off the line," Rowan said.
 

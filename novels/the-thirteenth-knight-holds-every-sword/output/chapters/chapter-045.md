@@ -1,12 +1,12 @@
 # Chapter 45: Three Files
 
-> "Count the lanterns in a city and you will know who is afraid of the dark, and who sells the oil." - Lanternhouse ledger, flyleaf
+> "Count the lamps in a city and you will know who is afraid of the dark, and who sells the oil." - Emberhouse ledger, flyleaf
 
 The Registry hall in Solmarch smelled of wax, damp paper and the coal that the clerks burned in the iron stove by the door. It was the first week of the spring term, and the hall was almost empty. Eden had been given a table in the far corner, under a window that looked down on the square, and a stack of three cardboard folders that had been tied with red string.
 
 He untied the first one. A dead man's house, a dead man's gear, a dead man's three heirs, each of them with a letter and a claim. The Dunning estate, a house in Solmarch with a garden gone to weeds. Eden read the will twice, then read the inventory, then set the folder to the left.
 
-The second folder held a man who was simply gone. Frane had walked out of a Solmarch tavern in October and had not come back. His cards were still in the Registry's safe: a standard card for his tools, a household card for his house, a lantern card that had never been used. Under the Missing Custody rule, the cards were supposed to stay sealed until someone proved that Aldo was dead. Nobody had proved anything. Eden set the folder in the middle, beside the safe's key, which the Registry had left on his table by mistake.
+The second folder held a man who was simply gone. Frane had walked out of a Solmarch tavern in October and had not come back. His cards were still in the Registry's safe: a standard card for his tools, a household card for his house, a lamp card that had never been used. Under the Missing Custody rule, the cards were supposed to stay sealed until someone proved that Aldo was dead. Nobody had proved anything. Eden set the folder in the middle, beside the safe's key, which the Registry had left on his table by mistake.
 
 The third folder was thin. It held one card, a letter of complaint, and a clerk's notes. The notes were in a neat, slanting hand, and at the bottom of each page the clerk had signed her initials, H.L., in the same small loop.
 
@@ -126,6 +126,6 @@ Rowan came back from the far end of the hall with his boxes gone and a stack of 
 
 Eden did not answer. He looked at the three folders instead, and at the Registry clock above the door, which had stopped at ten and never been fixed, at the blank space at the bottom of the Frane cover where a seal would go if anyone ever broke the rule.
 
-Frane had a lantern card that had never been used. It had no owner who could sign for it and no stranger who had tried to open it. It sat in the safe with the other cards, waiting for a proof that nobody had gone to find.
+Frane had a lamp card that had never been used. It had no owner who could sign for it and no stranger who had tried to open it. It sat in the safe with the other cards, waiting for a proof that nobody had gone to find.
 
 It was the first time in his life he had put a dead woman's name on a list of cases, and he noticed that his hand did not shake when he did it.

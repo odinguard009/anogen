@@ -78,11 +78,11 @@ The old woman spoke then, from her stool, without getting up. "He will not chang
 
 "It said the claim was signed."
 
-"It was signed," said the old woman, "by a man from the Lanternhouse who came to the door three weeks ago and asked for the family's signature on the helm, and offered forty silver for the gear and the name. He said the name would be useful to the Committee's book. He said it would be kept safe."
+"It was signed," said the old woman, "by a man from the Emberhouse who came to the door three weeks ago and asked for the family's signature on the helm, and offered forty silver for the gear and the name. He said the name would be useful to the Committee's book. He said it would be kept safe."
 
 Rowan felt Clara go still beside him. "Did you sign?" Clara asked.
 
-"No. My grandson did not sign either. He would not let me." The old woman's mouth thinned. "But the claim is in the Registry's book now, under his name, because a clerk wrote it there. The man from the Lanternhouse said the clerk would sort out the rest."
+"No. My grandson did not sign either. He would not let me." The old woman's mouth thinned. "But the claim is in the Registry's book now, under his name, because a clerk wrote it there. The man from the Emberhouse said the clerk would sort out the rest."
 
 Rowan looked at the case in the back of the motor car, and then at the green door, and then at the boy with his hand flat against it.
 
@@ -90,7 +90,7 @@ Rowan looked at the case in the back of the motor car, and then at the green doo
 
 Aldin did not turn round. He stood with his back to them, and his shoulders moved once, as if he were trying to breathe through a stone. "Why does it matter to you?"
 
-"Because the man from the Lanternhouse is still asking for names," said Rowan. "And I am tired of seeing people's names written where they cannot read them."
+"Because the man from the Emberhouse is still asking for names," said Rowan. "And I am tired of seeing people's names written where they cannot read them."
 
 * * *
 
@@ -106,7 +106,7 @@ They drove back toward the city in the late afternoon with the empty motor car a
 
 "You promised him you would stop the claim."
 
-"I cannot stop a claim, Clara. I can only write what happened." Rowan looked at the road ahead, where the frost was going to melt in the thin sun. "But you heard the old woman. The Lanternhouse came to a door in the village, and offered forty silver for a name. Somebody sent them. Somebody gave them the list."
+"I cannot stop a claim, Clara. I can only write what happened." Rowan looked at the road ahead, where the frost was going to melt in the thin sun. "But you heard the old woman. The Emberhouse came to a door in the village, and offered forty silver for a name. Somebody sent them. Somebody gave them the list."
 
 Clara was quiet for a long time. The engine ran on. The tyres hissed against the frozen ruts, and somewhere behind a stone wall a dog barked twice and stopped.
 
@@ -118,4 +118,4 @@ She looked at him sideways, and her face softened, and for the first time since 
 
 "Good," she said. "Then keep walking beside the motor car, you fool. I am not stitching you."
 
-In the Committee book, in the entry for the Aldin claim, Rowan wrote the boy's refusal in his own hand that evening, under the Committee lamp, with Clara reading over his shoulder. The sentence was short and plain, and it did not say a single thing about the Lanternhouse, because the book was not the place for it.
+In the Committee book, in the entry for the Aldin claim, Rowan wrote the boy's refusal in his own hand that evening, under the Committee lamp, with Clara reading over his shoulder. The sentence was short and plain, and it did not say a single thing about the Emberhouse, because the book was not the place for it.

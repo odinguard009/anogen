@@ -7,7 +7,7 @@ Rebuild v5 (owner order 2026-12-13): an epigraph is keyed to a chapter only when
 Ch 1 | "Nobody looks up at a roof. That is why the wise sleep there." - Saying of the academy groundskeepers
 Ch 91 | "Thirteen chairs, one table, and every knife beneath it polished." - Old Assembly jest
 Ch 143 | "The narrowest water holds the widest grief." - Wall Army watch-song
-Ch 45 | "Count the lanterns in a city and you will know who is afraid of the dark, and who sells the oil." - Lanternhouse ledger, flyleaf
+Ch 45 | "Count the lamps in a city and you will know who is afraid of the dark, and who sells the oil." - Emberhouse ledger, flyleaf
 
 ## Unplaced epigraphs (assign to the first chapter of an arc when its cards are written; then move the line above as 'Ch N | ...')
 - "A name kept hidden is still a name. It only waits." - Verandel naming rite (suggested: arc 3 opening)
@@ -39,8 +39,8 @@ Ch 45 | "Count the lanterns in a city and you will know who is afraid of the dar
 - "A war is no place for a kitten. The kitten disagrees." - Gorrath, the Bastion (suggested: arc ? opening)
 - "The household does not invade. The household helps, loudly." - Greta Vos (suggested: arc ? opening)
 - "A roof garden holds forty guests. Forty-one if one of them sleeps standing." - Wedding planning ledger (suggested: arc ? opening)
-- "Pack light. The Void has no laundry." - Vesk, the Lantern-Eyed (suggested: arc ? opening)
-- "Even nothing gossips, if you listen." - Vesk, the Lantern-Eyed (suggested: arc ? opening)
+- "Pack light. The Void has no laundry." - Vesk, the Ember-Eyed (suggested: arc ? opening)
+- "Even nothing gossips, if you listen." - Vesk, the Ember-Eyed (suggested: arc ? opening)
 - "Lectures begin when the lecturer wakes." - Hallowcrest timetable footnote (suggested: arc ? opening)
 - "I have retired. I will be back after lunch." - Duke Aldous Argentine (suggested: arc ? opening)
 - "Three nations, one kitchen, no survivors among the pans." - Contest judges' report (suggested: arc ? opening)

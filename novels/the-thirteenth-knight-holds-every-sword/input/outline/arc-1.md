@@ -9,11 +9,11 @@ Status: ACTIVE PLANNING (locked for production sequencing after Arc 0). Arc 0 (C
 - Continuity carry-over from Arc 0: Squad Nine is Rowan Tallis (Y5 rank 12, spear+round shield/vanguard), Clara Belmont (Y5 rank 48, healer), Piers Lund (support/spear second), Eden Wren (Ladder 88, lancer, low profile), Mira (shield bearer), Tomas (scout). Lysette Hollen is Discipline Committee supervisor (top-10). Eden and Lysette are already acquainted from Arc 0 rooftop; NO first-meeting and NO handkerchief beat in Arc 1 (handkerchief callback is Arc 2 opening).
 - Veil/Vault rules: Veil existence not public; no Veil inside guarded school grounds; Veils hide/stalk/nest and take isolated prey (ghoul-like behavior), not random blind attacks. All gear storage via Vault Card / Heaven Vault dimension (no racks/lockers/physical box carry). Vault Card shows item picture + item name; summon by listed holder + spoken seal word + free hand.
 - Reveal rule: reader learns Eden is the Thirteenth at A1-18 (reveal-guard eden_thirteenth / exa_first_use first_allowed 8). Characters do not learn.
-- Case scope: missing-person case + Winter Ball terror plot + Wall-camp nest. No lantern plot. No vault-system mystery (reserved for Arc 3).
+- Case scope: missing-person case + Winter Ball terror plot + Wall-camp nest. No lamp plot. No vault-system mystery (reserved for Arc 3).
 - Victim names (Arc 1 only, not Squad Nine): Ione Marsh, Oren Vell, Perrin Lott, Pella Dunmore (stolen identity/dead as consequence per B1). Nessa Brannick (exchange operator). Squad Nine members Piers Lund and Tomas are NOT victims.
 
 ## Legacy reference (v8 story spine, reconciled)
-# Arc 1: The Rooftop (rebuild v8, owner direction 2026-12-16: Arc 1 = missing-person case, Winter Ball remains, no lantern, terrorism kept). Tue 10 Nov PR 112 to Mon 1 Feb PR 113. 44 chapters (provisional). Eden 18. Dates: bible/timeline.md (wins). Canon register: rules/world-lock.md section 24. Teaching schedule: bible/systems.md, "Reader primer".
+# Arc 1: The Rooftop (rebuild v8, owner direction 2026-12-16: Arc 1 = missing-person case, Winter Ball remains, no lamp, terrorism kept). Tue 10 Nov PR 112 to Mon 1 Feb PR 113. 44 chapters (provisional). Eden 18. Dates: bible/timeline.md (wins). Canon register: rules/world-lock.md section 24. Teaching schedule: bible/systems.md, "Reader primer".
 
 Central theme: a boy who must stay unseen learns that hiding costs the people who notice him.
 Central question: who is taking Year 5 students, and why does the trail lead toward the Winter Ball?
@@ -21,7 +21,7 @@ Enemy: the Hushborn. The Tailor sits on the Ashen Crowns high council in Norhave
 The Hush regards Eden as unrelated to the Black Reaper and the Thirteenth Vigil. The Hush hunts the Thirteenth, who has killed over two hundred Veils, but does not know the Thirteenth is Eden. Eden's danger is his own secret, and his advantage is that the enemy does not expect him.
 RESOLUTION (ch 54): the Mawgate nest under the Wall camp is closed (its keeper Tharn only a gray shape, never fought) and the camp saved; all three missing students are alive (Perrin Lott is found in a sealed cell); the Solmarch cell is broken, Desmond Harrow dead, Ilsabet Rorke spared and gone; Eden is still rank 8 and unseen by the academy; the reader knows he is the Thirteenth (from ch 8); Lysette holds a Witness replay of white light where he stood; Felix holds the relic Thessa and has seen a hood and a black plate, without knowing whose.
 HOOK (into arc 2): dying, Harrow says "The council is watching the Solmarch cell." And Ysolde's file shows the same trick (a stolen face and a copied trail) in three other cities.
-Status (2026-12-16): v8 prep legacy. Lantern plot removed. Winter Ball remains. Rows below are legacy reference only.
+Status (2026-12-16): v8 prep legacy. Lamp plot removed. Winter Ball remains. Rows below are legacy reference only.
 
 ## 1. Arc design (Gate B)
 - **Antagonist goal.** The Tailor (through the council and the Solmarch cell) wants: (1) faces: students whose faces a Veil can wear inside the Winter Rotation camp on the Southern Wall, to open a Mawgate nest for Tharn when the Choir season peaks; (2) the Thirteenth, who has killed over two hundred Veils and is hunted as an unknown hooded figure, not as Eden; (3) money, copied hands, and quiet access to move people and gear in cities.
@@ -35,7 +35,7 @@ Status (2026-12-16): v8 prep legacy. Lantern plot removed. Winter Ball remains. 
 - **Cost.** Pella Dunmore, a Year 4 girl, is taken by a Veil and never found (the Veil's process takes her body); the Veil wearing her face is destroyed; a Wall soldier is wounded; Rowan's shoulder is cut (ch 8) and his arm burned (ch 37); Clara pays for every wound she heals (ch 29, 40); Lysette's trust in the school drops further.
 - **Lasting consequence.** The school and the Wall change their checks (breach table); Lysette treats identity as evidence, not fact; Felix saw a hood at the north lane and does not know whose.
 - **Quiet scenes.** Ch 2, 7, 14, 18, 19, 21, 27, 28, 30, 35, 37, 39.
-- **Terrorism (kept, owner 2026-12-16):** the Solmarch cell plans a violent attack at the Winter Ball (fire-order diversion, atrium seizure, hostage threat, and a cracked-mana-stone charge in the service shaft). No lantern mechanism.
+- **Terrorism (kept, owner 2026-12-16):** the Solmarch cell plans a violent attack at the Winter Ball (fire-order diversion, atrium seizure, hostage threat, and a cracked-mana-stone charge in the service shaft). No lamp mechanism.
 - **Canon note (2026-12-16):** Vault Card is an instant summon card from a Heaven Vault box (world-lock). Vault Card/Heaven Vault may appear only as normal world mechanics in Arc 1, not as the case to investigate. Sepiroth Vault is separate and never uses a Vault Card.
 
 ## 2. The reader secret (world-lock 24b, novel.md N6)

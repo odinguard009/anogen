@@ -6,7 +6,7 @@ Lysette Hollen found the error on the second page, at a little after the eighth 
 
 The name on line fourteen was *Halden*, and it sat there in the neat black type as if it had always belonged to the list.
 
-Lysette put her finger on it and did not move it. The badge was marked as a guest's badge, issued to a holder of the second lantern rank, with a gate pass for the river road. The holder's address was a house in the lower city that she did not recognise. The date of the pass was the first of the month, a day of the week five days before the procession.
+Lysette put her finger on it and did not move it. The badge was marked as a guest's badge, issued to a holder of the second lamp rank, with a gate pass for the river road. The holder's address was a house in the lower city that she did not recognise. The date of the pass was the first of the month, a day of the week five days before the procession.
 
 The dead sergeant had served in the garrison. He had died on the north road in the autumn with his men round him. His helm was in a canvas case at the Wall, and his son had refused it in a village with a green door.
 
@@ -34,7 +34,7 @@ Hesk came to the Committee room at the ninth bell, in his shirt sleeves, with a 
 
 Hesk did not answer at once. He picked up the list and held it under the lamp and read the line she had marked, and his mouth tightened into the same thin line it had made in the hall.
 
-"That is a guest's badge," he said at last. "It is for a holder of the second lantern rank, with a pass for the river road. There is a Halden in the lower city. There are twenty Haldens in the lower city. Dead men's names are not unusual in a list of guests."
+"That is a guest's badge," he said at last. "It is for a holder of the second lamp rank, with a pass for the river road. There is a Halden in the lower city. There are twenty Haldens in the lower city. Dead men's names are not unusual in a list of guests."
 
 "That name is not a common one, sir, and the man is not in the lower city. He is in a grave on the north road, and his son refused his gear in the spring."
 

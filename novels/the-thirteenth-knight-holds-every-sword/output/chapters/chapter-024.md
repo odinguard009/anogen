@@ -1,6 +1,6 @@
 # Chapter 24: Glass Floor
 
-The Ball was at its height by ten bells. The glass atrium glowed under its roof of tall panes, lit by a hundred paper lanterns hung from the iron rails and by the pale gold of the mana lamps along the galleries. Music drifted up from the orchestra at the north end. The glass pool in the middle of the floor was full of floating lanterns, each one carrying a small glow of light, and the dancers moved round it in long slow circles, their reflections turning in the black water beneath them.
+The Ball was at its height by ten bells. The glass atrium glowed under its roof of tall panes, lit by a hundred paper lamps hung from the iron rails and by the pale gold of the mana lamps along the galleries. Music drifted up from the orchestra at the north end. The glass pool in the middle of the floor was full of floating lamps, each one carrying a small glow of light, and the dancers moved round it in long slow circles, their reflections turning in the black water beneath them.
 
 Lysette had been on duty since noon. Her feet hurt, her collar was too tight, and her head had begun to ache with the dull steady pressure that always came after a long day with the Witness held back. She stood at the foot of the north stairs with her clipboard under her arm and counted the posts along the doors. Eight at the main doors. Four at the gallery stairs. Two at the drain hatch in the cellar corridor. Clara was at the hatch, with the Committee's man beside her. Felix stood at the north gate, complaining to nobody about his shoes.
 
@@ -8,7 +8,7 @@ Lysette had been on duty since noon. Her feet hurt, her collar was too tight, an
 
 "Yes, Supervisor."
 
-She climbed the narrow iron stair to the gallery and went out through the small door at the top. The roof garden was dark and cold. The lanterns below made a soft golden glow on the glass, and beyond the glass the lamps of the school were scattered across the hill like spilled sugar. Lysette leaned on the rail and breathed in, deep and slow. For a moment the ache in her head eased.
+She climbed the narrow iron stair to the gallery and went out through the small door at the top. The roof garden was dark and cold. The lamps below made a soft golden glow on the glass, and beyond the glass the lamps of the school were scattered across the hill like spilled sugar. Lysette leaned on the rail and breathed in, deep and slow. For a moment the ache in her head eased.
 
 Then the bell began to ring.
 
@@ -28,7 +28,7 @@ Lysette ran to the drain hatch corridor, and she was too late.
 
 The glass pool had begun to churn.
 
-It was a slow movement at first, a shiver across the black water. Then the surface split apart in a dozen places, and things came up through the gaps. Grey shapes, wet and glistening, with long thin arms and faces like broken plates. They climbed out of the pool onto the stone rim, one after another, dripping lanterns and silver ribbons from their shoulders. Their eyes were pale and flat, and where their feet touched the floor, the boards began to frost over.
+It was a slow movement at first, a shiver across the black water. Then the surface split apart in a dozen places, and things came up through the gaps. Grey shapes, wet and glistening, with long thin arms and faces like broken plates. They climbed out of the pool onto the stone rim, one after another, dripping lamps and silver ribbons from their shoulders. Their eyes were pale and flat, and where their feet touched the floor, the boards began to frost over.
 
 There were Veils, the grey things that wore stolen faces. Lysette counted seven, then nine, and then she stopped counting.
 
@@ -54,7 +54,7 @@ Ilsabet Rorke smiled.
 
 "Nobody moves," she said, in a clear, carrying voice. "Not one of you. The doors stay closed, and the floor stays quiet, or I will cut forty throats before the bell stops ringing."
 
-The dancers froze. The Veils stood still along the rim, watching her with their flat pale eyes. Lysette saw the axe catch the lantern light, and the frost creeping out from the blade of the axe along the boards.
+The dancers froze. The Veils stood still along the rim, watching her with their flat pale eyes. Lysette saw the axe catch the lamp light, and the frost creeping out from the blade of the axe along the boards.
 
 "The Crown has sent its posts to the wrong wing," Ilsabet said pleasantly. "Did you not know? Someone has been very helpful."
 
@@ -92,7 +92,7 @@ Rowan planted his feet on the stone and raised **[Sunward]** high. The glass cau
 
 Felix raised the rifle to his shoulder. His hands were shaking. He looked along the barrel toward the second Veil at the rim, and he said, very softly, "I like my hands. I really do like them," and he pulled the trigger.
 
-The shot went wide. The bullet shattered a lantern on the iron rail above, and a shower of burning paper rained down onto the dancers. A girl screamed. Felix cursed and ducked. He worked the bolt with a clatter, and the second shot took the Veil in the shoulder. The thing spun round with a hiss.
+The shot went wide. The bullet shattered a lamp on the iron rail above, and a shower of burning paper rained down onto the dancers. A girl screamed. Felix cursed and ducked. He worked the bolt with a clatter, and the second shot took the Veil in the shoulder. The thing spun round with a hiss.
 
 Lysette was on her feet again. She did not know how. Her clipboard was gone, her nose was still bleeding, and the ache in her head had become a white roar. She stumbled toward the north stair and found the boy from the fourth year, dragging himself up with his staff. She grabbed his collar.
 
@@ -102,7 +102,7 @@ Lysette was on her feet again. She did not know how. Her clipboard was gone, her
 
 "Go!"
 
-He went. Lysette turned back toward the pool, and she saw Ilsabet Rorke raise the axe. The frost ran from its blade in a thin white line across the floor, straight toward the lantern-lit doors.
+He went. Lysette turned back toward the pool, and she saw Ilsabet Rorke raise the axe. The frost ran from its blade in a thin white line across the floor, straight toward the lamp-lit doors.
 
 "Stop her!" Lysette shouted.
 
@@ -114,7 +114,7 @@ Clara was already moving. She dropped her staff, pulled a small green stone from
 
 "Hold it!" Clara said through her teeth. "Hold it, Rowan!"
 
-The fuse. Lysette could hear it now beneath the floor, a faint, steady hiss, like sand running through a glass. It was coming up the drain toward the glass pool. And somewhere in the north wall, a clock she had not noticed before began to tick very quietly, counting the last of the minutes before the lanterns on the water caught fire.
+The fuse. Lysette could hear it now beneath the floor, a faint, steady hiss, like sand running through a glass. It was coming up the drain toward the glass pool. And somewhere in the north wall, a clock she had not noticed before began to tick very quietly, counting the last of the minutes before the lamps on the water caught fire.
 
 Ilsabet Rorke turned her back on the doors and looked at Lysette once more.
 

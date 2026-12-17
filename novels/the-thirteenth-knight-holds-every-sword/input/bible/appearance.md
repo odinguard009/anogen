@@ -39,7 +39,7 @@ Use these cues ONCE, at the character's first mention in the novel (N13, owner o
 27. **Pellan** (Year Six, M) — Hair: sandy brown. Eyes: light brown. Face: competitive. Build: taller, long reach. Posture: spear-ready. Distinct: practice spear.
 
 ## Pillars / divine / secret
-28. **Vesk, the Lantern-Eyed** (Pillar X) — Hair: none visible. Eyes: lantern-ember. Face: shadowed inhuman. Build: tall, lean, shifting. Posture: low silent. Distinct: void/shadow form.
+28. **Vesk, the Ember-Eyed** (Pillar X) — Hair: none visible. Eyes: ember-lit. Face: shadowed inhuman. Build: tall, lean, shifting. Posture: low silent. Distinct: void/shadow form.
 29. **Mirelle, the Quiet Blade** (Pillar VIII, F) — Hair: long black, low tie. Eyes: dark. Face: pale, still. Build: slim lethal. Posture: silent balanced. Distinct: dark coat.
 30. **Gorrath, the Bastion** (Pillar IX, M) — Hair: dark cropped. Eyes: iron gray. Face: heavy blunt. Build: huge broad. Posture: immovable. Distinct: shield armor.
 31. **Corentin Hollen** (deceased, M, Lysette's brother) — Hair: silver (Hollen trait). Eyes: blue-violet family eyes. Face: young, once-kind. Build: medium. Posture: remembered upright. Distinct: Hollen family look.
@@ -52,17 +52,17 @@ Use these cues ONCE, at the character's first mention in the novel (N13, owner o
 ## Academy / city recurring
 37. **Academy assessor (city office)** (adult, M) — Hair: gray at temples. Eyes: sharp gray. Face: thin, ink-stained fingers. Build: thin. Posture: precise. Distinct: clean office coat, record book.
 38. **Dock clerk (lamp-house district)** (adult, M) — Hair: combed flat. Eyes: dull brown. Face: pale, tired. Build: narrow. Posture: desk-hunched. Distinct: ink fingers, sleeves too short (Veil disguise in arc 2).
-39. **Lanternhouse show clerk** (adult, F) — Hair: brown, pinned. Eyes: sales-bright. Face: fixed smile. Build: medium. Posture: polished. Distinct: white coat.
+39. **Emberhouse show clerk** (adult, F) — Hair: brown, pinned. Eyes: sales-bright. Face: fixed smile. Build: medium. Posture: polished. Distinct: white coat.
 40. **Dock worker (grafted)** (adult, M) — Hair: dark under cap. Eyes: wary. Face: wind-worn. Build: thick. Posture: labor-stooped. Distinct: metal graft lines under wrist skin.
 41. **Gate/yard captain (Harrow-era guard)** (adult, M) — Hair: gray stubble. Eyes: hard. Face: scarred. Build: broad. Posture: soldier. Distinct: guard cloak/whistle.
 42. **Rowan's dorm/barracks medic** (adult, F) — Hair: brown tied back. Eyes: tired. Face: practical. Build: sturdy. Posture: brisk. Distinct: rolled sleeves.
 43. **Senior clerk at records room** (adult, F) — Hair: dark bun. Eyes: narrow. Face: stern. Build: thin. Posture: upright. Distinct: ledger keys.
-44. **Lamp-house night watchman** (adult, M) — Hair: thinning. Eyes: sleepy. Face: lined. Build: stocky. Posture: slouched. Distinct: lantern hook.
+44. **Lamp-house night watchman** (adult, M) — Hair: thinning. Eyes: sleepy. Face: lined. Build: stocky. Posture: slouched. Distinct: lamp hook.
 45. **Arena judge (Silver Lists)** (adult, M) — Hair: short gray. Eyes: sharp. Face: sun-lined. Build: sturdy. Posture: formal. Distinct: judge flag.
 46. **Hallowcrest healer (infirmary)** (adult, F) — Hair: light brown bun. Eyes: kind. Face: round tired. Build: medium. Posture: brisk. Distinct: clean apron.
 47. **City police officer (Hollen unit)** (adult, M) — Hair: silver-flecked (some Hollen kin may share silver trait; not all). Eyes: gray. Face: hard. Build: fit. Posture: police-straight. Distinct: Crown Police coat.
 48. **Lysette's mother (Hollen, police line)** (adult, F) — Hair: silver (Hollen trait). Eyes: blue-violet. Face: stern, tired. Build: slim upright. Posture: formal. Distinct: police coat.
-49. **Lanternhouse guard** (adult, M) — Hair: dark. Eyes: flat. Face: hard. Build: broad. Posture: planted. Distinct: company badge.
+49. **Emberhouse guard** (adult, M) — Hair: dark. Eyes: flat. Face: hard. Build: broad. Posture: planted. Distinct: company badge.
 50. **Ember terrorist (dock cell)** (adult, M) — Hair: dark, rough cut. Eyes: restless. Face: hard, weathered. Build: wiry. Posture: tense. Distinct: dark coat, knife.
 
 ## Notes

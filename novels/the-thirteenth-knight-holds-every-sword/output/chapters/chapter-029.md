@@ -62,7 +62,7 @@ Her mother did not answer at once. She turned the umbrella in her hands, slowly,
 
 "And the Ball?"
 
-"The Ball was a fire in the east wing, and a small drain fault, and a broken lantern. That is what the newspapers printed, and that is what the king has decided will be remembered." Her mother's mouth thinned. "There is a file on the drain now, Lysette. It is sealed. Your name is on the request."
+"The Ball was a fire in the east wing, and a small drain fault, and a broken lamp. That is what the newspapers printed, and that is what the king has decided will be remembered." Her mother's mouth thinned. "There is a file on the drain now, Lysette. It is sealed. Your name is on the request."
 
 "I did not ask to be on it."
 

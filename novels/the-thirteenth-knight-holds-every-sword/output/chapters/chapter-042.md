@@ -26,7 +26,7 @@ Eden stopped at the mouth of the lane. He looked up at the wall.
 
 "Lamps are laid, and the lines hold until you drop your hand," Dace called down from the battlement, his voice rough and ordinary in the cold. "Do not step past the edge, whoever you are."
 
-On the high battlement a single lantern showed, very small in the dark. Someone was standing beside it. Eden could not see who. The figure lifted an arm, slow and deliberate, and held it there.
+On the high battlement a single lamp showed, very small in the dark. Someone was standing beside it. Eden could not see who. The figure lifted an arm, slow and deliberate, and held it there.
 
 *Wait for the lines.*
 
@@ -84,7 +84,7 @@ Then he laughed. No sound came out of him, but Eden saw the shoulders shake.
 
 The lamps went up along the lane in a rush of yellow.
 
-It came from the wall. Eden saw the small lantern on the battlement swing twice, then three times. The sergeant's voice on the high stone must have roared an order that the silence swallowed whole. The wall crew came down the ladders with their torches. They ran along the double line of iron cages. Each one caught and held, and the lamps flared up one after another, a thick glowing edge on both sides of the lane.
+It came from the wall. Eden saw the small lamp on the battlement swing twice, then three times. The sergeant's voice on the high stone must have roared an order that the silence swallowed whole. The wall crew came down the ladders with their torches. They ran along the double line of iron cages. Each one caught and held, and the lamps flared up one after another, a thick glowing edge on both sides of the lane.
 
 Light lay down across the snow in two hard straight lines, and the lines were the edges the old things could not cross.
 
@@ -102,6 +102,6 @@ The Void Knights stood at his back. Two were left. They stood very still, and th
 
 Eden set the lance across his body and braced his feet against the frost, and the Void Knights behind him did the same.
 
-On the high battlement, very small in the lamplight, a figure stood beside the lantern and looked down into the lane. It was too far to see clearly. But Eden thought the figure was watching the black armored shape at the lip of the nest, and that it had been watching for a long while, and that it did not know what it was looking at.
+On the high battlement, very small in the lamplight, a figure stood beside the lamp and looked down into the lane. It was too far to see clearly. But Eden thought the figure was watching the black armored shape at the lip of the nest, and that it had been watching for a long while, and that it did not know what it was looking at.
 
 He did not wave. He held the edge, and he waited for the next blow.

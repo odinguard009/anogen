@@ -40,7 +40,7 @@ Twelve public state bodies, each holding one knight order of about 2,000-6,000 k
 - Paperwork: Ysolde requires Form 13-B for every death. Running joke.
 
 #### Ward-plate by order (common armor; titled Raiments are all in the Vault)
-Royal Guard: silver Zerphinia plate, lake-blue enamel, lion-less plain breast (modesty is the house style). Wall Army: heavy red-lacquered Zerphinia plate, tower pauldrons, tall shields. Navy: light blue Zerphinia scale over leather, salt-proof wards. Rangers: green-brown leather and mail, leaf-cut cloaks. Crown Police: gold-trimmed black half-plate, seal-shaped buckles. Mage Corps: violet robes over mail, lantern-staves. Medical Corps: ivory surcoats over light mail, red stitch-crosses. Air Cavalry: storm-gray riding plate, winged helms, griffon harness. Supply Corps: amber-dyed padded coats, tool belts. Training Command: bronze-rimmed breastplates with a small bell at the gorget. Intelligence Service: no armor in public; indigo-lined coats. Engineer Corps: soot-brown heavy plate, rivet patterns, sapper masks. Thirteenth Vigil: Umra (Door-drawn, never issued).
+Royal Guard: silver Zerphinia plate, lake-blue enamel, lion-less plain breast (modesty is the house style). Wall Army: heavy red-lacquered Zerphinia plate, tower pauldrons, tall shields. Navy: light blue Zerphinia scale over leather, salt-proof wards. Rangers: green-brown leather and mail, leaf-cut cloaks. Crown Police: gold-trimmed black half-plate, seal-shaped buckles. Mage Corps: violet robes over mail, lamp-staves. Medical Corps: ivory surcoats over light mail, red stitch-crosses. Air Cavalry: storm-gray riding plate, winged helms, griffon harness. Supply Corps: amber-dyed padded coats, tool belts. Training Command: bronze-rimmed breastplates with a small bell at the gorget. Intelligence Service: no armor in public; indigo-lined coats. Engineer Corps: soot-brown heavy plate, rivet patterns, sapper masks. Thirteenth Vigil: Umra (Door-drawn, never issued).
 
 #### Order identities (name | emblem | motto | livery)
 Written in addition to the catalog above. The name is what people say; the color is only the cloth.
@@ -56,7 +56,7 @@ Written in addition to the catalog above. The name is what people say; the color
 10. Order of the Bell (posted in the Training Command) | a small bell | "Ring when the child is safe" | bronze
 11. Order of the Key (posted in the Intelligence Service) | a key within a ring | "Hear all, say one thing" | indigo
 12. Order of the Anvil (posted in the Engineer Corps) | an anvil crossed with a pick | "Under every wall, a way" | umber
-13. Thirteenth Vigil (official name, rumor only; folk names "the Black Thirteen", "the Thirteenth") | an unlit lantern | no motto | black armor only for the legend
+13. Thirteenth Vigil (official name, rumor only; folk names "the Black Thirteen", "the Thirteenth") | an unlit lamp | no motto | black armor only for the legend
 NOTE 2026-12-01 (owner order): fantasy names retired. Crownguard -> Royal Guard, Rampart Host -> Wall Army, Tidewatch -> Navy, Thornwardens -> Rangers, Justiciar Seal -> Crown Police, Wellspire -> Mage Corps, Mercyhold -> Medical Corps, Galewing -> Air Cavalry, Hearthwrights -> Supply Corps, Bellwardens -> Training Command, Cipher Court -> Intelligence Service, Sapper Forge -> Engineer Corps, Concord -> Assembly of Nations. The Thirteenth Vigil keeps its name (secret unit, title of the story). The restart (2026-12-01) writes from the opening onward under the plain names, so no rename pass is needed.
 
 
@@ -91,7 +91,7 @@ His mother's cover name Wren belongs to an extinct Thornmere house. In arc 1 an 
 - Crown of Thornmere: empty seat; they hope to fill it (with Eden, ironically).
 - Crown of Lirenne: empty; reserved for Rowan.
 - Crown of Gallowmarch: Desmond Harrow, grafted fanatic; dies in arc 1 delivering the Tailor's message.
-- Allies of convenience: the Iron Faction and the Lanternhouse Compact (bible/world.md).
+- Allies of convenience: the Iron Faction and the Emberhouse Compact (bible/world.md).
 
 #### Reveal ladder
 Arc 1: the black card, the Ball attack, Harrow's message. Arc 2: grafts are Hush flesh. Arc 3: Rowan's lineage; the Regent is Merrow; the sealed hall; Merrow killed by the Tailor's trap. After the Regent falls in arc 3 the Crowns have no new single Regent: the high council in Norhaven (the Tailor sits on it) rules by committee, and the Kaldmark remnant follows Ilsabet Rorke (Planner's decision 2026-12-14). Arc 6: the summoning truth (their accusation is partly right). War arcs: the remnant under Ilsabet Rorke joins the war against the Hush and holds Eden's flank. Their grievance stays real (the Iron King's conquest and the eleven crowns).

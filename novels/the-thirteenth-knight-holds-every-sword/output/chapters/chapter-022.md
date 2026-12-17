@@ -2,7 +2,7 @@
 
 The ice house stood at the bottom of the lower city, where the river bent under the old bridge and the wind came off the water like a knife. It was a squat stone building with a thick iron door and a loading ramp on the far side. In winter no one went near it, because the stone sweated frost and the ground around it was always wet.
 
-Tolan Cask stood in the doorway of the loading ramp with a lantern in one hand and a short iron bar in the other. He was an Ember, paid to watch doors, and he was good at it. His feet were frozen. Hob, a second guard with a crossbow, stood behind him and had been complaining about his feet since sunset.
+Tolan Cask stood in the doorway of the loading ramp with a lamp in one hand and a short iron bar in the other. He was an Ember, paid to watch doors, and he was good at it. His feet were frozen. Hob, a second guard with a crossbow, stood behind him and had been complaining about his feet since sunset.
 
 "They are dead," Hob said. "I cannot feel my toes. I cannot feel the end of my leg. If I lose the foot, I am going to make you carry me home."
 
@@ -40,9 +40,9 @@ A man stood at the far end of the bridge, in the mist. He was tall and dressed i
 
 "Tolan, I do not like him."
 
-Tolan did not like him either. He raised his lantern high and shouted, in the voice he used for the drunks outside the chandler's shop, "Move on! This is private ground!"
+Tolan did not like him either. He raised his lamp high and shouted, in the voice he used for the drunks outside the chandler's shop, "Move on! This is private ground!"
 
-The man did not move on. He lifted one hand, very slowly, and said a single low word. The lantern flame in Tolan's fist shrank to a bead and leaned toward the bridge. White frost ran out across the wet stone from the man's boots, and the cold reached Tolan's face a breath later. Then plates ran over the man from his boots to his hood in one hard sound. Where the hood had been there was a black helm with two horns swept back from it. A thin gold line shone in every seam of the plate. A long cloak hung from his shoulders, and its torn edge frayed into the mist.
+The man did not move on. He lifted one hand, very slowly, and said a single low word. The lamp flame in Tolan's fist shrank to a bead and leaned toward the bridge. White frost ran out across the wet stone from the man's boots, and the cold reached Tolan's face a breath later. Then plates ran over the man from his boots to his hood in one hard sound. Where the hood had been there was a black helm with two horns swept back from it. A thin gold line shone in every seam of the plate. A long cloak hung from his shoulders, and its torn edge frayed into the mist.
 
 Then he walked onto the bridge. Each step was quiet and exact. A long black lance hung from his right hand, its point trailing a hand's breadth above the stones.
 

@@ -69,7 +69,7 @@ He turned over the sheet and started to read the names again, from the beginning
 
 About halfway down, between two lower-city names, he found a line that made him stop, and he did not breathe for a while after.
 
-It was a student's badge. It was blue, and the number was a Fourth Year number, and the name beside it was a name Felix had heard shouted across the yard every morning since the first week of the autumn. It had been called out in the queue at the mana orb. It had been called out at the lantern draw. It had been called out in the Committee hall, in a tired, careful voice, by a girl with a clipboard who had never once in her life been able to say it without a pause.
+It was a student's badge. It was blue, and the number was a Fourth Year number, and the name beside it was a name Felix had heard shouted across the yard every morning since the first week of the autumn. It had been called out in the queue at the mana orb. It had been called out at the lamp draw. It had been called out in the Committee hall, in a tired, careful voice, by a girl with a clipboard who had never once in her life been able to say it without a pause.
 
 *Corin.*
 

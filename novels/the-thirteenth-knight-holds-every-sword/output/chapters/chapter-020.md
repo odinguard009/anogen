@@ -10,11 +10,11 @@ Ministers filled the chairs on either side of him. There were five of them, old 
 
 "Three hundred students in one hall," said the first minister, tapping the table. "Their families in the galleries. The Solmarch clerks, the Crown's guests, a dozen ambassadors' wives. And somewhere in the city a thing that opens gates and wears faces. I say we postpone the dance until spring, when the frost is out of the river."
 
-"And the lanterns?" asked the minister of the purse, with a shudder. "The paper lanterns, floating on the lake in the dark? Have you seen the lake lately? There is a notice on the gate."
+"And the lamps?" asked the minister of the purse, with a shudder. "The paper lamps, floating on the lake in the dark? Have you seen the lake lately? There is a notice on the gate."
 
-"The lake is closed," said Ysolde Lisle, from the chair by the window. "By the Crown's order, and by mine. The lanterns will not float there this year."
+"The lake is closed," said Ysolde Lisle, from the chair by the window. "By the Crown's order, and by mine. The lamps will not float there this year."
 
-"Then what will the children do with their lanterns?" asked the purse minister, who clearly had strong feelings about the cost of paper.
+"Then what will the children do with their lamps?" asked the purse minister, who clearly had strong feelings about the cost of paper.
 
 "They will carry them up the stairs, and burn nothing," said Ysolde, "and they will like it better."
 

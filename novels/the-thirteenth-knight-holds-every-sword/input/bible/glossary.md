@@ -23,7 +23,7 @@ Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home
 - Osric — a Wall Army spearman who fights Felix in the first bout of the Silver Lists (arc 2).
 - Dorran Penn — a Crown clerk at the Registry who asks for statements to be sealed (arc 2).
 - Tam Orrin — the second duelist of Squad Nine; breaks his wrist on the first morning of practice (arc 2).
-- Ruth Bannick — a fish-stall woman on the lower market steps whose father's claim the Lanternhouse offered to buy for forty silver (arc 2).
+- Ruth Bannick — a fish-stall woman on the lower market steps whose father's claim the Emberhouse offered to buy for forty silver (arc 2).
 - Mara Ostrer — the widow of a ferryman, a lower-city woman on Cinder Lane (arc 2).
 - Joram Ostrer — Mara's late husband, a ferryman whose card the Registry holds (arc 2).
 - Pip — Mara's eight-year-old son (arc 2).
@@ -34,7 +34,7 @@ Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home
 - Aldo Frane — a Solmarch man who walked out of a tavern in October; his cards are under Missing Custody .
 - Hanna Lowe — a Registry clerk on the October night roster; her initials are on the Frane and Lowe forms .
 - Registry — the Crown's record office for cards, claims and the Missing Custody rule.
-- Ambrose Kell — head of the Lanternhouse Compact, which buys disputed claims cheap (arc 2 plan).
+- Ambrose Kell — head of the Emberhouse Compact, which buys disputed claims cheap (arc 2 plan).
 - Bede — a larger dark-haired boy of the Year Five squad, Corin's friend; rescued from the barracks loft fire.
 - Corin — a small fair boy of the Year Five squad; rescued from the barracks loft fire.
 - Gorse — big grey-haired gate guard of the Wall camp.
@@ -268,7 +268,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Form 13-B
 - Founders
 - Founders' Day
-- Founding Lantern Night
+- Founding Ember Night
 - Frenna
 - Friday
 - Chill
@@ -418,14 +418,14 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - squads
 - Landlord
 - Winter Ball
-- Lantern Night
-- Lantern Rig
-- Lantern Ward
-- Lantern rigs
-- Lantern-Eyed
-- Lanternhouse
-- Lanternhouse Compact
-- Lanterns and Ledgers
+- Ember Night
+- Ember Rig
+- Ember Ward
+- Ember rigs
+- Ember-Eyed
+- Emberhouse
+- Emberhouse Compact
+- Embers and Ledgers
 - Last Archer
 - Last Light
 - Wing Catch

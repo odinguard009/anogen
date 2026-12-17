@@ -2,7 +2,7 @@
 
 The offer came in a plain envelope, and it was the kindest letter Eden had ever read.
 
-It was addressed to a woman named Ruth Bannick, who kept a fish stall on the lower steps of the market, and it was signed by a man called Ambrose Kell. It said that the Lanternhouse Compact understood the difficulty of a family whose father had died without a clear will. It offered forty silver for the father's claim, paid in full on the day of signing, with no questions asked about the father's heirs. It said she could take a week to think. It said she was welcome to bring a friend.
+It was addressed to a woman named Ruth Bannick, who kept a fish stall on the lower steps of the market, and it was signed by a man called Ambrose Kell. It said that the Emberhouse Compact understood the difficulty of a family whose father had died without a clear will. It offered forty silver for the father's claim, paid in full on the day of signing, with no questions asked about the father's heirs. It said she could take a week to think. It said she was welcome to bring a friend.
 
 Eden read it twice at the fish stall, with the cold morning coming off the river. Then he folded it and gave it back to the woman who had handed it to him.
 
@@ -30,7 +30,7 @@ She laughed, short and hard. "And you are going to stop him? A boy with a Regist
 
 * * *
 
-The Lanternhouse had its office across the river, in an old wool warehouse with the windows painted over. It had no sign. It had a brass bell on a spring, a clerk in a gray coat who asked Eden's business without looking up from his ledger, and a waiting room with four wooden chairs.
+The Emberhouse had its office across the river, in an old wool warehouse with the windows painted over. It had no sign. It had a brass bell on a spring, a clerk in a gray coat who asked Eden's business without looking up from his ledger, and a waiting room with four wooden chairs.
 
 Eden sat in one of them for half an hour. He did not open the book he had brought. He watched the inner door, and the men who went through it and came out again with their hats in their hands. Their faces were not quite grief and not quite relief.
 
@@ -118,7 +118,7 @@ He read it. Eleven names. Four of them had the word *called* beside them, in an 
 
 "Then why are you showing me?"
 
-"Because you have already been to the Lanternhouse," said Lysette, "and you came back looking like you had been told something you could not repeat. I can always tell." She took the list back and put it away. "What did he say?"
+"Because you have already been to the Emberhouse," said Lysette, "and you came back looking like you had been told something you could not repeat. I can always tell." She took the list back and put it away. "What did he say?"
 
 Eden told her about the forty silver, and Ruth Bannick's father, and the stove that had gone out. He told her about the first page of the list, and the donor who paid promptly and never asked whether the heir was alive. He did not tell her about the second page, because he did not know what it held, and he did not tell her about the girl with the letters, because he did not want to see her face when he said it.
 
@@ -134,7 +134,7 @@ Lysette listened without interrupting. When he had finished, she looked out acro
 
 She turned, slowly, and looked at him, and for the first time since the annex he saw her face do something unguarded. It was not fear. It was the look she wore when a column of figures finally added up to a number she did not like.
 
-"Then somebody at the Registry wrote the receipt," she said quietly, "and somebody at the Lanternhouse brought it in, and the first page of that man's list is the only thing in this city that knows the difference."
+"Then somebody at the Registry wrote the receipt," she said quietly, "and somebody at the Emberhouse brought it in, and the first page of that man's list is the only thing in this city that knows the difference."
 
 "Yes."
 

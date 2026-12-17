@@ -91,7 +91,7 @@ Plain first-use sentences to use on the page:
 #### Relics and loaned shields
 
 - **[Thessa]**: round iron-faced shield, worn strap, lighter than it looks, covers chin to knee, small feather mark under the strap. It comes back to the arm that holds it. Three taps on its ring and the borrower answers with a middle name. One borrower at a time. Loaned to Felix in arc 1-2.
-- **[Selu]**: a brass lantern-staff, one arm long, a plain iron ring at the top where the light sits; it burns gold at dusk and answers the borrower's middle name with a low hum. Relic from the Vault, lent to Rowan at a war arc (4-8) (spotlight: set by the arc card); first full noon light in arc 14. Same loan law as [Thessa].
+- **[Selu]**: a brass ember-staff, one arm long, a plain iron ring at the top where the light sits; it burns gold at dusk and answers the borrower's middle name with a low hum. Relic from the Vault, lent to Rowan at a war arc (4-8) (spotlight: set by the arc card); first full noon light in arc 14. Same loan law as [Thessa].
 - **[Lume]**: a stringless bow of pale light, one arm long; drawing it makes an arrow of light that finds the target the borrower names aloud. Relic from the Vault, lent to Seraphine at arcs 9-11. Same loan law as [Thessa].
 - **[Ennu]**: a small silver thimble Liora sewed into Aster's seam, a keepsake (not a weapon): spent at arcs 9-11 to open Aster's Threshold stage; merges with Aster at arcs 14-15.
 - **[Nihra]**: Nihl's black Void armor; covers the whole body and never comes off; first seen arcs 9-11, worn by Nihl as an ally from arcs 14-15.

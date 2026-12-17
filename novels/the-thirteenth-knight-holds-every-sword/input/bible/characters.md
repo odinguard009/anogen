@@ -5,7 +5,7 @@ Kind: FACT | Owns: fixed profile of each named individual | Not here: current st
 ## Cast list
 
 ### Hidden allies (Void)
-- **Vesk, the Lantern-Eyed** (Pillar X): Void shadow commander/scout, a bound soul, no longer a living human. Opened from start. Wears shadows as disguises ([Mott]), uses knives, detects/smells Veils, sarcastic. Commands 1,200 Lantern Watch scouts (canon roster). Obeys Eden only; takes orders from Eden and reports to Eden. May work near Ysolde only when Eden orders or allows it; never reports over Eden or keeps an independent chain to Ysolde.
+- **Vesk, the Ember-Eyed** (Pillar X): Void shadow commander/scout, a bound soul, no longer a living human. Opened from start. Wears shadows as disguises ([Mott]), uses knives, detects/smells Veils, sarcastic. Commands 1,200 Ember Watch scouts (canon roster). Obeys Eden only; takes orders from Eden and reports to Eden. May work near Ysolde only when Eden orders or allows it; never reports over Eden or keeps an independent chain to Ysolde.
 - **Gorrath, the Bastion** (Pillar IX): opened from start, shield/bulwark, 3,000 bastion guards.
 - **Mirelle, the Quiet Blade** (Pillar VIII): opened from start, silent blade/duelist, 800 silent blades.
 - Other Pillars per world-lock section 13 / bible/kits.md roster.
@@ -164,3 +164,9 @@ Nobody. The Dragon suspects (it kept the Covenant's records). The Tutor knows an
 - **Corby** (a lower-city thug, 30s). Survives the alley; hunted by Embers; taken to the Crown Police by Felix; his statement is the arc's first witness record.
 - **Arlo Fenn** (junior switchboard boy at the exchange; first seen in the arc card).
 - **Old Bram** (contract groundskeeper at the Wall camp; a Veil; arc 1 card).
+
+
+## Year 6 newcomers (Arc 3, accepted 2026-12-17; apply on use)
+- **Hiraga Ren** (Year 6 newcomer, enters 1 Sep PR 113), exchange student from Kesharra/Sakuragawa line; disciplined, quiet, sword-trained. Joins Winter Ball prep crew / student circle in Arc 3. Full kit/awakenings/5-arc ladder to be carded before on-page focus.
+- **Sigrun Vold** (Year 6 newcomer, enters 1 Sep PR 113), Norhaven/Vastmark line; sharp, practical, unromantic about status. Joins Winter Ball prep crew on her own terms (Arc 3). Full kit/awakenings/5-arc ladder to be carded before on-page focus.
+- **Irina Tovar** (Year 6 newcomer, enters 1 Sep PR 113), Okarune refugee (Mansakar diaspora) admitted by special assessment; uses given name + family name in Common/academy record, keeps lineage praise-name and hidden whisper-name at home. Full kit/awakenings/5-arc ladder to be carded before on-page focus.

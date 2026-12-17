@@ -1,6 +1,6 @@
 # Chapter 77: Founders' Day
 
-The school's holiday of Founders' Day, the day the school was founded, came in on a warm, grey Saturday in June, the kind of morning that could not make up its mind whether to rain. The old gate stood open at the first bell, and the school's Year Five formed up in the gravel courtyard with their blue cords tied and their brass badges pinned to their coats, and their lanterns held in front of them like small lamps in a church.
+The school's holiday of Founders' Day, the day the school was founded, came in on a warm, grey Saturday in June, the kind of morning that could not make up its mind whether to rain. The old gate stood open at the first bell, and the school's Year Five formed up in the gravel courtyard with their blue cords tied and their brass badges pinned to their coats, and their lamps held in front of them like small lamps in a church.
 
 Eden stood at the back of the line, where he always stood. The badge at his collar was new, and it had his number on the back, and his name was printed on the front in the Committee's neat type. He had checked it four times in the mirror of the squad's house before he came out. He did not like the sound of his name on brass. It made him feel as if somebody had put a label on a parcel, and was waiting for the post.
 
@@ -14,7 +14,7 @@ Eden stood at the back of the line, where he always stood. The badge at his coll
 
 "The town is the most dangerous thing in the world," said Felix solemnly. "It has pies."
 
-Eden did not smile. He looked past the courtyard wall, toward the river road, where the first of the crowd was already gathering under the chestnut trees. The street was full of banners and flags and paper lanterns hung between the lamp-posts, and children were running up and down the pavement with ribbons in their hair. Somewhere a brass band was tuning. It sounded, at this distance, like a flock of geese that had been taught the scales.
+Eden did not smile. He looked past the courtyard wall, toward the river road, where the first of the crowd was already gathering under the chestnut trees. The street was full of banners and flags and paper lamps hung between the lamp-posts, and children were running up and down the pavement with ribbons in their hair. Somewhere a brass band was tuning. It sounded, at this distance, like a flock of geese that had been taught the scales.
 
 * * *
 
@@ -58,7 +58,7 @@ Lysette took the satchel from the table herself and lifted it. She did not stagg
 
 * * *
 
-The Year Five went out through the old gate at the first bell, in pairs, with their lanterns in front of them and their faces very serious, and the crowd on the river road cheered as they passed. Eden walked near the back, with Felix at his shoulder and Rowan a pace behind them, and the sun came out through the grey sky for a moment and lit the banners on the lamp-posts, red and gold and blue, so that the whole street seemed to be on fire without being burnt.
+The Year Five went out through the old gate at the first bell, in pairs, with their lamps in front of them and their faces very serious, and the crowd on the river road cheered as they passed. Eden walked near the back, with Felix at his shoulder and Rowan a pace behind them, and the sun came out through the grey sky for a moment and lit the banners on the lamp-posts, red and gold and blue, so that the whole street seemed to be on fire without being burnt.
 
 At the corner of the square, the Year Five halted to let a line of Crown lorries pass. They were not the old vans, Eden reminded himself, but the Crown's own motor lorries, painted the same blue as the barriers, with a small gold crown on each door. Felix counted them under his breath.
 
@@ -70,7 +70,7 @@ Eden thought, as the Year Five waited at the corner, about the boy with the croo
 
 The river road was wider than Eden had remembered it, and longer. The Crown had closed the far lane with wooden barriers painted in the blue of the palace, and the crowd had pressed itself against them in a long, bright, restless line, children on their fathers' shoulders, women fanning themselves with their programmes, boys selling paper flags from baskets on their arms. The air smelled of roasting nuts and horse dung and the sweet gray dust of the chestnut trees. Somewhere a bell was ringing for the second hour, and every few paces a man in a dark blue coat called out the time from a ledger held against his chest.
 
-Nobody in the crowd looked at the Year Five with any particular interest, except to point at the lanterns and say how pretty they were. Eden found that he was grateful for it. Eden let the noise carry him along, and he did not try to find a face in it. He had spent the whole of the spring being looked at, in corridors and queues and hot, quiet rooms, and it was a relief, for once, to be one boy among four hundred walking down a street with a brass disc at his collar and nothing in his hands but a lantern.
+Nobody in the crowd looked at the Year Five with any particular interest, except to point at the lamps and say how pretty they were. Eden found that he was grateful for it. Eden let the noise carry him along, and he did not try to find a face in it. He had spent the whole of the spring being looked at, in corridors and queues and hot, quiet rooms, and it was a relief, for once, to be one boy among four hundred walking down a street with a brass disc at his collar and nothing in his hands but a lamp.
 
 
 Felix was humming. He had been humming since the gate, under his breath, a tuneless little song about a kettle that Eden had heard once in the first-years' dormitory and had not been able to forget.

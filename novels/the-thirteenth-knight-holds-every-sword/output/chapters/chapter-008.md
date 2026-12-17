@@ -10,7 +10,7 @@ He wore light field gear instead of full academy armor. The difference mattered 
 
 Rowan's voice came low behind him. "Slow down."
 
-Eden slowed. Rowan moved up beside him, round shield raised and spear held across his body. Mira kept her shield ready. Clara and Piers stayed a few steps back, close enough to help and far enough to run if Rowan told them to. Tomas watched the path behind them, watching the rear with a scout's alertness.
+Eden slowed. Rowan moved up beside him, [Sunward] raised and [Oris] held across his body. Mira kept her shield ready. Clara and Piers stayed a few steps back, close enough to help and far enough to run if Rowan told them to. Tomas watched the path behind them, watching the rear with a scout's alertness.
 
 The river made a soft rushing sound under the fog. Somewhere in the workshed, metal tapped once against metal.
 
@@ -154,7 +154,7 @@ Eden pulled the Vault Card from his wrist and spoke the seal word. The black lan
 
 He pressed his bleeding arm against his ribs and walked back around the shed.
 
-Rowan met him first, shield forward and spear up, eyes wide with anger and fear. "Where did it go-"
+Rowan met him first, [Sunward] forward and [Oris] up, eyes wide with anger and fear. "Where did it go-"
 
 Eden kept his voice flat. "It ran into the fog, and I lost it."
 

@@ -22,7 +22,7 @@ He ticked it.
 
 There was a knock at the door. It was a light knock, two quick taps and a pause. Lysette looked up and said, "Come in," and the door opened on a girl with dark braids pinned under a grey wool cap and a book held against her chest.
 
-Seraphine stood in the doorway and looked at the two of them, and then she smiled. It was the small, private smile Eden had seen on the lantern draw day, and it was not meant for Lysette.
+Seraphine stood in the doorway and looked at the two of them, and then she smiled. It was the small, private smile Eden had seen on the lamp draw day, and it was not meant for Lysette.
 
 "Morning, Supervisor," Seraphine said. "I am here for the Squad One slips. The boy from the chalk line said I might check my own pair before the list goes to the doormen."
 

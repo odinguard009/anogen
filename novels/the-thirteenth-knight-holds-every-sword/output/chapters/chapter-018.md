@@ -8,9 +8,9 @@ The Ball would be held there. In the middle of the floor lay the glass pool, a s
 
 Eden had not expected to find it beautiful, and he had not told anyone that he did.
 
-The squad's duty was to hang the frames. Each pair of students would build a lantern on the night, from a wooden frame and paper, and the frames had to be fixed to the rafters in rows.
+The squad's duty was to hang the frames. Each pair of students would build a lamp on the night, from a wooden frame and paper, and the frames had to be fixed to the rafters in rows.
 
-That way the lanterns could be carried in and set afloat in the glass pool at the centre of the room. Felix called it the most dangerous job in the school, and he said so every time he came down the ladder, which was often. The frames were light but awkward, and each one had to be hung at exactly the same height as its neighbours, or the lanterns would tip when the pairs carried them in. He had climbed the library ladder twice that week and fallen off once.
+That way the lamps could be carried in and set afloat in the glass pool at the centre of the room. Felix called it the most dangerous job in the school, and he said so every time he came down the ladder, which was often. The frames were light but awkward, and each one had to be hung at exactly the same height as its neighbours, or the lamps would tip when the pairs carried them in. He had climbed the library ladder twice that week and fallen off once.
 
 "You are standing on the wrong beam," Felix said, from the top of a stepladder. He was holding a coil of wire in one hand and a frame in the other. "Eden, you are a most unhelpful person. Move one step to the left and then one step back."
 
@@ -30,7 +30,7 @@ The duty sheet had given Rowan's name twice in a ring. Eden had not forgotten it
 
 Later, when the light was going, Eden heard them talking by the glass pool, and he stayed on the gallery with the last of the wire in his hands and did not call down.
 
-"I want to dance the first one with you," Rowan said. His voice was lower than usual. "Before the lanterns. Before anybody else gets to tell you what to do."
+"I want to dance the first one with you," Rowan said. His voice was lower than usual. "Before the lamps. Before anybody else gets to tell you what to do."
 
 "Dance with me first," said Clara, "and then you may talk about it."
 
@@ -104,7 +104,7 @@ Eden came round the table to look. The letter e in the word typed on the card ha
 
 "One machine," Lysette said, very quietly. "Not three. One. And it is here, in this room, on the Committee's own table."
 
-Eden looked at the typewriter. It was black and old, and its moving bar was polished bright by years of careful hands. He thought of the copy-room clerk, with her ink-stained fingers, and of the wrist that turned the lantern box a fraction of a degree. He thought of the seal stamped over the Committee's name on a guest list that had listed a dead girl.
+Eden looked at the typewriter. It was black and old, and its moving bar was polished bright by years of careful hands. He thought of the copy-room clerk, with her ink-stained fingers, and of the wrist that turned the lamp box a fraction of a degree. He thought of the seal stamped over the Committee's name on a guest list that had listed a dead girl.
 
 "Who uses this machine?" he asked.
 

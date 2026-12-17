@@ -1,6 +1,6 @@
 # Chapter 66: Yield
 
-The final was fought at the sixth bell, when the pencil line on the bracket had been inked over and the officials had stopped looking at the Committee's table. The sun was low over the lake. Long shadows lay across the south ground, and the grass was wet with the afternoon dew, and the crowd had come back from the pies and the lanterns to see the end of the tournament.
+The final was fought at the sixth bell, when the pencil line on the bracket had been inked over and the officials had stopped looking at the Committee's table. The sun was low over the lake. Long shadows lay across the south ground, and the grass was wet with the afternoon dew, and the crowd had come back from the pies and the lamps to see the end of the tournament.
 
 Rowan stood at the rope with his spear and his shield. He had been given the honour of being the last man to speak to Eden before the bout, and he had not yet decided what to say.
 

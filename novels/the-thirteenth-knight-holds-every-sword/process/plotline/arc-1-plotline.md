@@ -5,7 +5,7 @@ Kind: PLOTLINE | Owns: chapter-by-chapter plotline for Arc 1 (A1-11..A1-54 / nov
 - Arc 0 ends Mon 9 Nov PR 112. Arc 1 starts Tue 10 Nov PR 112 night / Wed 11 Nov morning; ends Mon 1 Feb PR 113.
 - Question: Who is taking Year 5 students, and why does the trail lead toward the Winter Ball?
 - Answer (Ch54): Solmarch cell broken; Mawgate nest under Wall camp closed; all missing students alive (Perrin Lott found in sealed cell); reader knows Eden is Thirteenth (from Ch18), academy does not.
-- No lantern plot. No vault-system mystery (Arc 3). Winter Ball remains. Veils off-grounds/secret; ghoul-like hide/stalk/nest behavior.
+- No lamp plot. No vault-system mystery (Arc 3). Winter Ball remains. Veils off-grounds/secret; ghoul-like hide/stalk/nest behavior.
 - Carry-over: Squad Nine (Rowan spear+round shield, Clara healer, Piers Lund support, Eden lancer low profile, Mira shield bearer, Tomas scout). Lysette supervisor. Eden/Lysette already acquainted (Arc 0). No first-meeting/handkerchief in Arc 1 (handkerchief callback Arc 2).
 - Victims (not Squad Nine): Ione Marsh, Oren Vell, Perrin Lott, Pella Dunmore, Nessa Brannick.
 

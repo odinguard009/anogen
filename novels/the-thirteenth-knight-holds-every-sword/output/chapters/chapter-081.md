@@ -104,7 +104,7 @@ Felix looked at her, and then at Eden, and then at the notebook under his arm, w
 
 "I am going to need a bigger notebook," he said.
 
-The flags on the courthouse poles began to come down. The Crown men took them one by one, folding the blue and the white cloth into squares, and the wind lifted the corners and let them fall again. A boy in a cap ran across the paving stones after a dropped pennant and caught it on his foot, laughing. Somebody shouted from the gate that the motor cars were waiting. Somebody else asked for the lanterns to be taken down before the sun went.
+The flags on the courthouse poles began to come down. The Crown men took them one by one, folding the blue and the white cloth into squares, and the wind lifted the corners and let them fall again. A boy in a cap ran across the paving stones after a dropped pennant and caught it on his foot, laughing. Somebody shouted from the gate that the motor cars were waiting. Somebody else asked for the lamps to be taken down before the sun went.
 
 Eden stood on the courthouse step with his hand still bandaged where the hook had torn it. He watched the last flag come down.
 

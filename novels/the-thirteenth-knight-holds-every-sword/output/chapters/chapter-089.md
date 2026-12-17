@@ -10,9 +10,9 @@ It was a sensible rule. Lysette had written half of it herself. She had not expe
 
 She ran her finger down the column for the week. Crossings from the coast. A merchant's wife from over the river, with a card issued in the spring, who had crossed into Verandel for her sister's wedding and been checked in good order at the river gate. Two Crown officers returning from the north, checked at the north post, marked clean. A card from the fish market on the lower steps, going east, entered in a clerk's careful hand and then, beside it, in a different ink, a second line. Lysette stopped.
 
-*Transferred on the twelfth of August, in the afternoon, at the Lanternhouse counter, Verandel lower market. Consideration paid: forty silver.*
+*Transferred on the twelfth of August, in the afternoon, at the Emberhouse counter, Verandel lower market. Consideration paid: forty silver.*
 
-The signature beside the line was a Lanternhouse seal: a small lamp in a circle, pressed hard into the paper. Below it, in the margin, somebody had written in pencil, very small and neat: *Bannick. Father's claim. Forty silver, paid in full.*
+The signature beside the line was a Emberhouse seal: a small lamp in a circle, pressed hard into the paper. Below it, in the margin, somebody had written in pencil, very small and neat: *Bannick. Father's claim. Forty silver, paid in full.*
 
 She read the line three times. Then she turned the page, and went back, and read the entries on either side of it, and found what she had half expected to find, and had been trying not to look for.
 
@@ -24,7 +24,7 @@ It did not say anything at all. That was the loophole. It was in the text, in th
 
 Ambrose Kell came in at the ninth bell, out of the wet, shaking water from a long dark coat.
 
-He was a lean, careful man of perhaps forty, with a narrow face and very clean hands. He wore a silver watch-chain across his waistcoat and carried his hat in his left hand, turning it slowly by the brim, the way a merchant holds a sample he has no intention of selling. Lysette knew him by sight. Everybody in Verandel knew the Lanternhouse, and the men who ran it, and the way they bought things that other people were forced to sell. He stopped at the end of the table, a polite distance away from her, and looked at the open ledger upside down.
+He was a lean, careful man of perhaps forty, with a narrow face and very clean hands. He wore a silver watch-chain across his waistcoat and carried his hat in his left hand, turning it slowly by the brim, the way a merchant holds a sample he has no intention of selling. Lysette knew him by sight. Everybody in Verandel knew the Emberhouse, and the men who ran it, and the way they bought things that other people were forced to sell. He stopped at the end of the table, a polite distance away from her, and looked at the open ledger upside down.
 
 "Miss Hollen," said Kell. "I was told you would be here."
 
@@ -36,7 +36,7 @@ He was a lean, careful man of perhaps forty, with a narrow face and very clean h
 
 Kell's smile did not change. He turned his hat once more, slowly, by the brim.
 
-"The lower market is a poor place," he said. "The Lanternhouse is a poor house, and we pay poor men for things they would otherwise throw in the river. Ruth came to my counter in July with a card her father had carried since before the old war, and a debt, and a child to feed. I bought the claim. I paid her fairly. The card was never struck. It was never refused. It simply changed hands, which is what cards do, in every kingdom in the world, every day."
+"The lower market is a poor place," he said. "The Emberhouse is a poor house, and we pay poor men for things they would otherwise throw in the river. Ruth came to my counter in July with a card her father had carried since before the old war, and a debt, and a child to feed. I bought the claim. I paid her fairly. The card was never struck. It was never refused. It simply changed hands, which is what cards do, in every kingdom in the world, every day."
 
 "Not across the border," said Lysette. "Not on the afternoon of a vote."
 
@@ -44,7 +44,7 @@ Kell's smile did not change. He turned his hat once more, slowly, by the brim.
 
 He set his hat down on the corner of the table, very precisely, and looked at her for the first time directly.
 
-"You will want to know what I intend to do with the card," said Kell. "Everyone does, in the end. I intend to hold it. I intend to hold it until somebody with a better reason than yours asks me to sell it back. The Crown is not going to strike it. The Assembly is not going to refuse it. The courts of three kingdoms are going to write letters about it until the winter. And meanwhile the Lanternhouse will have made forty silver, and Ruth will have paid her debt, and the card will be doing exactly what the protocol says it may do, which is nothing at all."
+"You will want to know what I intend to do with the card," said Kell. "Everyone does, in the end. I intend to hold it. I intend to hold it until somebody with a better reason than yours asks me to sell it back. The Crown is not going to strike it. The Assembly is not going to refuse it. The courts of three kingdoms are going to write letters about it until the winter. And meanwhile the Emberhouse will have made forty silver, and Ruth will have paid her debt, and the card will be doing exactly what the protocol says it may do, which is nothing at all."
 
 "Then why did you come here?"
 
@@ -72,7 +72,7 @@ Lysette stopped at the edge of the awning. The woman looked up.
 
 "I know who you are. You read the names. My neighbour's boy was on the list at the arch, the one with the badge. He came home and told us you did not stop once." She put the last cockle into its tin and wiped her hands on her apron. "I thought you would come. I did not think it would be so wet."
 
-"The lantern man came to see me this morning."
+"The lamp man came to see me this morning."
 
 "Did he?" The woman's face did not change, but her hands stopped moving. "He said he would."
 
@@ -88,7 +88,7 @@ Lysette stopped at the edge of the awning. The woman looked up.
 
 Lysette did not answer at once. She looked at the child, who had begun to sing under her breath, a thin tuneless little song about eels, and at the cockle tin, and at the wet green awning over both of them.
 
-"You are not a thief," said Lysette at last. "The man who bought it is the one who should be ashamed. The Lanternhouse wrote your father's claim in the margin in pencil, as if it were a debt that had been settled. It was not settled. It was sold. And it was sold on the day the Assembly was too busy arguing about its own rules to look at what was happening at the counter."
+"You are not a thief," said Lysette at last. "The man who bought it is the one who should be ashamed. The Emberhouse wrote your father's claim in the margin in pencil, as if it were a debt that had been settled. It was not settled. It was sold. And it was sold on the day the Assembly was too busy arguing about its own rules to look at what was happening at the counter."
 
 Ruth let out a long, slow breath.
 
@@ -116,7 +116,7 @@ Lysette looked at the bundle. It was tied with the Assembly's green cord and sea
 
 "What does it mean?" asked the Registry clerk.
 
-"It means the Assembly has taken the count," said Lysette. "All of it. And it wants the ledger. The ledger with the Lanternhouse line in it."
+"It means the Assembly has taken the count," said Lysette. "All of it. And it wants the ledger. The ledger with the Emberhouse line in it."
 
 "Is that a good thing?"
 
@@ -126,4 +126,4 @@ She looked at the seal, and at the wet grey light coming through the high window
 
 She put her hand flat on the cover of the ledger, feeling the damp leather and the cool brass of its clasps. Then she pulled the bundle toward her and began to untie the green cord, very carefully, with the same steady hands she had used to read the names at the arch.
 
-Outside, the drizzle thickened. Somewhere below the windows a bell was ringing for the end of the business day, and across the square the lamps of the Lanternhouse came on, one after another, warm and gold behind the wet glass.
+Outside, the drizzle thickened. Somewhere below the windows a bell was ringing for the end of the business day, and across the square the lamps of the Emberhouse came on, one after another, warm and gold behind the wet glass.

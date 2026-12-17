@@ -30,7 +30,7 @@ She was selling cockles, and the little girl was sitting on the crate at her fee
 
 Eden looked at the box. He had not seen it before. Nobody had said anything about a box.
 
-"It is my father's," said Ruth Bannick quietly. "He kept his papers in it. The card was in the bottom, under the lining, and I did not know it was there. Nobody did, except him. And the Lanternhouse, I suppose, because they must have had it searched before they bought the claim." She set it down on the table between the cockle tins, and undid the hasp with a small, careful click. "I have not opened it. I thought I should wait for someone who would understand what they were seeing."
+"It is my father's," said Ruth Bannick quietly. "He kept his papers in it. The card was in the bottom, under the lining, and I did not know it was there. Nobody did, except him. And the Emberhouse, I suppose, because they must have had it searched before they bought the claim." She set it down on the table between the cockle tins, and undid the hasp with a small, careful click. "I have not opened it. I thought I should wait for someone who would understand what they were seeing."
 
 The lid came up.
 
@@ -100,7 +100,7 @@ She let out a breath. It was almost a laugh.
 
 She reached out then, and took his hand, the bandaged one, very carefully, so as not to hurt it. Her fingers were cold from the cup, and steady, and she did not let go.
 
-"The Assembly takes the docket on the first Tuesday," she said. "And the Lanternhouse will be asked about its line. And the card will sit in its box with Ruth Bannick, and nobody will be able to strike it, and nobody will be able to take it cheaply. And the loophole will still be in the protocol, Eden. The sunset is in. The border is out. The note is in the record, and everybody who reads it will see the hole, and that is all we got."
+"The Assembly takes the docket on the first Tuesday," she said. "And the Emberhouse will be asked about its line. And the card will sit in its box with Ruth Bannick, and nobody will be able to strike it, and nobody will be able to take it cheaply. And the loophole will still be in the protocol, Eden. The sunset is in. The border is out. The note is in the record, and everybody who reads it will see the hole, and that is all we got."
 
 "It is not nothing."
 

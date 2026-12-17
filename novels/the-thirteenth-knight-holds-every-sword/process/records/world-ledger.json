@@ -1053,7 +1053,7 @@
   {
    "id": "POL-022",
    "cat": "politik",
-   "text": "Mansakar: Prince Dawit. Tawanqar: condor-rider captain Wayra. Verandel's merchant cartel: the Lanternhouse Compact (Ambrose Kell).",
+   "text": "Mansakar: Prince Dawit. Tawanqar: condor-rider captain Wayra. Verandel's merchant cartel: the Emberhouse Compact (Ambrose Kell).",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/world.md > Key figures (schemes in bible/world.md)",
@@ -1063,7 +1063,7 @@
     "Tawanqar",
     "Wayra",
     "Verandel",
-    "Lanternhouse Compact",
+    "Emberhouse Compact",
     "Ambrose Kell"
    ],
    "links": [
@@ -1535,12 +1535,12 @@
   {
    "id": "POL-041",
    "cat": "politik",
-   "text": "The Lanternhouse Compact: cartel of Verandel and Norhaven merchant houses that controls processed mana-stone (lanterns, wards, weapons). Front man: Ambrose Kell, smiling arms dealer who sells unstable mana stones to anyone. Secret financier: Volkhovar (reveal arc 2). Want: monopoly on the Crown Wells' output; war is profitable. Kell secretly hosts Kaurveth's will (reveal arc 13).",
+   "text": "The Emberhouse Compact: cartel of Verandel and Norhaven merchant houses that controls processed mana-stone (lamps, wards, weapons). Front man: Ambrose Kell, smiling arms dealer who sells unstable mana stones to anyone. Secret financier: Volkhovar (reveal arc 2). Want: monopoly on the Crown Wells' output; war is profitable. Kell secretly hosts Kaurveth's will (reveal arc 13).",
    "status": "RAHASIA",
    "earliest": 2,
    "source": "bible/world.md > Human antagonists (beyond the Hush)",
    "terms": [
-    "The Lanternhouse Compact",
+    "The Emberhouse Compact",
     "Verandel",
     "Norhaven",
     "Front",
@@ -3247,7 +3247,7 @@
   {
    "id": "FAC-037",
    "cat": "faksi",
-   "text": "Thirteenth Vigil (official name, rumor only; folk names \"the Black Thirteen\", \"the Thirteenth\") | an unlit lantern | no motto | black armor only for the legend",
+   "text": "Thirteenth Vigil (official name, rumor only; folk names \"the Black Thirteen\", \"the Thirteenth\") | an unlit lamp | no motto | black armor only for the legend",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/groups.md > Order identities (name | emblem | motto | livery)",
@@ -3516,14 +3516,14 @@
   {
    "id": "FAC-052",
    "cat": "faksi",
-   "text": "Allies of convenience: the Iron Faction and the Lanternhouse Compact (bible/world.md).",
+   "text": "Allies of convenience: the Iron Faction and the Emberhouse Compact (bible/world.md).",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/groups.md > Known Crowns (more can be added)",
    "terms": [
     "Allies",
     "Iron Faction",
-    "Lanternhouse Compact"
+    "Emberhouse Compact"
    ],
    "links": [
     "FAC-097",
@@ -8644,13 +8644,13 @@
   {
    "id": "MAG-124",
    "cat": "mana",
-   "text": "X Vesk, the Lantern-Eyed: scout, shadow-disguises, sarcastic. Unlocked.",
+   "text": "X Vesk, the Ember-Eyed: scout, shadow-disguises, sarcastic. Unlocked.",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/systems.md > 15e. The Twelve Pillars (owner order 2026-12-01: 1",
    "terms": [
     "Vesk",
-    "Lantern",
+    "Lamp",
     "Eyed",
     "Unlocked"
    ],
@@ -10017,13 +10017,13 @@
   {
    "id": "MAG-148",
    "cat": "mana",
-   "text": "X Vesk, the Lantern-Eyed (start): scout; wears shadows as disguises; knives; sarcastic gossip.",
+   "text": "X Vesk, the Ember-Eyed (start): scout; wears shadows as disguises; knives; sarcastic gossip.",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/systems.md > The opened Pillars (all twelve open before the fin",
    "terms": [
     "Vesk",
-    "Lantern",
+    "Lamp",
     "Eyed"
    ],
    "links": [
@@ -10201,12 +10201,12 @@
   {
    "id": "MON-038",
    "cat": "monster",
-   "text": "Lantern and Lamp: Vesk marks a Veil, Inead reveals it.",
+   "text": "Ember and Lamp: Vesk marks a Veil, Inead reveals it.",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/systems.md > Signature team combos (first use placed by the arc",
    "terms": [
-    "Lantern",
+    "Lamp",
     "Lamp",
     "Vesk",
     "Veil",
@@ -14172,7 +14172,7 @@
   {
    "id": "MON-124",
    "cat": "monster",
-   "text": "Irina Tovar: [Wickhound], a mechanical gray hound with a small lamp sealed in its chest (Year 6 contract, arc 3). Mode 1: walks at her heel and carries the lamp. Mode 2: a lamp-hood and collar. Mode 3: a long lantern-staff form beside her hook-staff. Sense: warmth of the living in dead ground. Aid: marks the safe step with lamplight.",
+   "text": "Irina Tovar: [Wickhound], a mechanical gray hound with a small lamp sealed in its chest (Year 6 contract, arc 3). Mode 1: walks at her heel and carries the lamp. Mode 2: a lamp-hood and collar. Mode 3: a long ember-staff form beside her hook-staff. Sense: warmth of the living in dead ground. Aid: marks the safe step with lamplight.",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/creatures.md > Per-character spirit beasts (mechanical; name in b",
@@ -15191,14 +15191,14 @@
   {
    "id": "MON-164",
    "cat": "monster",
-   "text": "Titan-bone trade: Hush flesh from dead giants is worth fortunes (grafts, research). The Lanternhouse and Volkhovar race to buy corpses; Eden burns them, which makes enemies (war arcs).",
+   "text": "Titan-bone trade: Hush flesh from dead giants is worth fortunes (grafts, research). The Emberhouse and Volkhovar race to buy corpses; Eden burns them, which makes enemies (war arcs).",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/creatures.md > Politics of titans",
    "terms": [
     "Titan",
     "Hush",
-    "The Lanternhouse",
+    "The Emberhouse",
     "Volkhovar"
    ],
    "links": [
@@ -16445,13 +16445,13 @@
   {
    "id": "CHR-001",
    "cat": "tokoh",
-   "text": "Vesk, the Lantern-Eyed (Pillar X): Void shadow commander/scout, a bound soul, no longer a living human. Opened from start. Wears shadows as disguises ([Mott]), uses knives, detects/smells Veils, sarcastic. Commands 1,200 Lantern Watch scouts (canon roster). Obeys Eden only; takes orders from Eden and reports to Eden. May work near Ysolde only when Eden orders or allows it;",
+   "text": "Vesk, the Ember-Eyed (Pillar X): Void shadow commander/scout, a bound soul, no longer a living human. Opened from start. Wears shadows as disguises ([Mott]), uses knives, detects/smells Veils, sarcastic. Commands 1,200 Ember Watch scouts (canon roster). Obeys Eden only; takes orders from Eden and reports to Eden. May work near Ysolde only when Eden orders or allows it;",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/characters.md > Hidden allies (Void)",
    "terms": [
     "Vesk",
-    "Lantern",
+    "Lamp",
     "Eyed",
     "Pillar",
     "Void",
@@ -16460,7 +16460,7 @@
     "[Mott]",
     "Veils",
     "Commands",
-    "Lantern Watch",
+    "Ember Watch",
     "Obeys Eden",
     "Ysolde"
    ],
@@ -18699,7 +18699,7 @@
   {
    "id": "POL-119",
    "cat": "politik",
-   "text": "[Selu]: a brass lantern-staff, one arm long, a plain iron ring at the top where the light sits; it burns gold at dusk and answers the borrower's middle name with a low hum. Relic from the Vault, lent to Rowan at a war arc (4-8) (spotlight: set by the arc card); first full noon light in arc 14. Same loan law as [Thessa].",
+   "text": "[Selu]: a brass ember-staff, one arm long, a plain iron ring at the top where the light sits; it burns gold at dusk and answers the borrower's middle name with a low hum. Relic from the Vault, lent to Rowan at a war arc (4-8) (spotlight: set by the arc card); first full noon light in arc 14. Same loan law as [Thessa].",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/equipment.md > Relics and loaned shields",
@@ -20638,13 +20638,13 @@
   {
    "id": "CHR-120",
    "cat": "tokoh",
-   "text": "Volkhovar finances the Lanternhouse Compact | known by: Kell, Belozerov | reveal: arc 2",
+   "text": "Volkhovar finances the Emberhouse Compact | known by: Kell, Belozerov | reveal: arc 2",
    "status": "RAHASIA",
    "earliest": 2,
    "source": "bible/secrets.md > Hidden truths",
    "terms": [
     "Volkhovar",
-    "Lanternhouse Compact",
+    "Emberhouse Compact",
     "Kell",
     "Belozerov"
    ],
@@ -25052,18 +25052,18 @@
   {
    "id": "MAG-321",
    "cat": "mana",
-   "text": "X; Vesk, the Lantern-Eyed; Scout, Infiltrator; [Nightcloak Shade]; knife; start; 1,200 scouts (Lantern Watch)",
+   "text": "X; Vesk, the Ember-Eyed; Scout, Infiltrator; [Nightcloak Shade]; knife; start; 1,200 scouts (Ember Watch)",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/kits.md > Pillar table: the Twelve Pillars of Void (owner or",
    "terms": [
     "Vesk",
-    "Lantern",
+    "Lamp",
     "Eyed",
     "Scout",
     "Infiltrator",
     "[Nightcloak Shade]",
-    "Lantern Watch"
+    "Ember Watch"
    ],
    "links": [
     "MAG-124",
@@ -26035,7 +26035,7 @@
    "text": "Class and job. None (a merchant). Kit: none; Kaurveth's host (creatures.md).",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/kits.md > Ambrose Kell (Lanternhouse Compact)",
+   "source": "bible/kits.md > Ambrose Kell (Emberhouse Compact)",
    "terms": [
     "Class",
     "Kit",
@@ -26052,7 +26052,7 @@
    "text": "Tenet. Mana-stone trade (not a combat Tenet).",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/kits.md > Ambrose Kell (Lanternhouse Compact)",
+   "source": "bible/kits.md > Ambrose Kell (Emberhouse Compact)",
    "terms": [
     "Tenet",
     "Mana"
@@ -27353,13 +27353,13 @@
   {
    "id": "CHR-175",
    "cat": "tokoh",
-   "text": "Vesk, the Lantern-Eyed (Pillar X) — Hair: none visible. Eyes: lantern-ember. Face: shadowed inhuman. Build: tall, lean, shifting. Posture: low silent. Distinct: void/shadow form.",
+   "text": "Vesk, the Ember-Eyed (Pillar X) — Hair: none visible. Eyes: ember-lit. Face: shadowed inhuman. Build: tall, lean, shifting. Posture: low silent. Distinct: void/shadow form.",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/appearance.md > Pillars / divine / secret",
    "terms": [
     "Vesk",
-    "Lantern",
+    "Lamp",
     "Eyed",
     "Pillar",
     "Hair",
@@ -27582,12 +27582,12 @@
   {
    "id": "CHR-186",
    "cat": "tokoh",
-   "text": "Lanternhouse show clerk (adult, F) — Hair: brown, pinned. Eyes: sales-bright. Face: fixed smile. Build: medium. Posture: polished. Distinct: white coat.",
+   "text": "Emberhouse show clerk (adult, F) — Hair: brown, pinned. Eyes: sales-bright. Face: fixed smile. Build: medium. Posture: polished. Distinct: white coat.",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/appearance.md > Academy / city recurring",
    "terms": [
-    "Lanternhouse",
+    "Emberhouse",
     "Hair",
     "Eyes",
     "Face",
@@ -27679,7 +27679,7 @@
   {
    "id": "CHR-191",
    "cat": "tokoh",
-   "text": "Lamp-house night watchman (adult, M) — Hair: thinning. Eyes: sleepy. Face: lined. Build: stocky. Posture: slouched. Distinct: lantern hook.",
+   "text": "Lamp-house night watchman (adult, M) — Hair: thinning. Eyes: sleepy. Face: lined. Build: stocky. Posture: slouched. Distinct: lamp hook.",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/appearance.md > Academy / city recurring",
@@ -27784,12 +27784,12 @@
   {
    "id": "CHR-196",
    "cat": "tokoh",
-   "text": "Lanternhouse guard (adult, M) — Hair: dark. Eyes: flat. Face: hard. Build: broad. Posture: planted. Distinct: company badge.",
+   "text": "Emberhouse guard (adult, M) — Hair: dark. Eyes: flat. Face: hard. Build: broad. Posture: planted. Distinct: company badge.",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/appearance.md > Academy / city recurring",
    "terms": [
-    "Lanternhouse",
+    "Emberhouse",
     "Hair",
     "Eyes",
     "Face",
@@ -27890,7 +27890,7 @@
   {
    "id": "ACA-057",
    "cat": "akademi",
-   "text": "Founders' Day (12 June): the school parades from the Old Observatory gate down Bellfounder Street to the Crown Square in Solmarch, the oldest students in front, Year 5 carrying the founder's lantern; the Crown Police close the route at dawn and check every parade badge at the three bridges.",
+   "text": "Founders' Day (12 June): the school parades from the Old Observatory gate down Bellfounder Street to the Crown Square in Solmarch, the oldest students in front, Year 5 carrying the founder's lamp; the Crown Police close the route at dawn and check every parade badge at the three bridges.",
    "status": "RENCANA",
    "earliest": 0,
    "source": "architect 2026-12-15 (gap filled)",
@@ -28027,7 +28027,7 @@
    "earliest": 0,
    "source": "architect 2026-12-15 (gap filled)",
    "terms": [
-    "Lantern",
+    "Lamp",
     "Hallowcrest",
     "Committee"
    ],
@@ -28501,13 +28501,13 @@
   {
    "id": "CHR-225",
    "cat": "tokoh",
-   "text": "Ruth Bannick, a fish-stall seller whose father's house claim the Lanternhouse offered to buy (arc 2)",
+   "text": "Ruth Bannick, a fish-stall seller whose father's house claim the Emberhouse offered to buy (arc 2)",
    "status": "KANON",
    "earliest": 0,
    "source": "chapter 62",
    "terms": [
     "Ruth Bannick",
-    "Lanternhouse"
+    "Emberhouse"
    ],
    "links": []
   },
@@ -28642,13 +28642,13 @@
   {
    "id": "CHR-235",
    "cat": "tokoh",
-   "text": "Ambrose Kell, head of the Lanternhouse Compact, bought Ruth Bannick's father's card for forty silver on the afternoon of the vote (arc 2, ch 89)",
+   "text": "Ambrose Kell, head of the Emberhouse Compact, bought Ruth Bannick's father's card for forty silver on the afternoon of the vote (arc 2, ch 89)",
    "status": "KANON",
    "earliest": 0,
    "source": "chapter 89",
    "terms": [
     "Ambrose Kell",
-    "Lanternhouse Compact",
+    "Emberhouse Compact",
     "Ruth Bannick"
    ],
    "links": []

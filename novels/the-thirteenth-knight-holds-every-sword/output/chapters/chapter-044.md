@@ -4,7 +4,7 @@ The mouth of the nest closed at dawn, and it did not close because anyone fought
 
 Eden stood at the lip of the north lane until the first grey light came over the ridge. The lamps had burned all night.
 
-Their oil had gone down to the bottom of the iron cages, and the wall crew had come down the ladders twice to fill them with the last of the camp's stores, and the sergeant had walked the double line himself with a lantern in each hand, saying nothing. The light lay along the snow in two hard lines. The root at the mouth had shrunk and browned at the edges, one thread after another, until the heart of the nest was only a black slit the width of a finger, and then a seam, and then a thin dark crack in the frost.
+Their oil had gone down to the bottom of the iron cages, and the wall crew had come down the ladders twice to fill them with the last of the camp's stores, and the sergeant had walked the double line himself with a lamp in each hand, saying nothing. The light lay along the snow in two hard lines. The root at the mouth had shrunk and browned at the edges, one thread after another, until the heart of the nest was only a black slit the width of a finger, and then a seam, and then a thin dark crack in the frost.
 
 At the last, the crack was simply not there. The frost lay over it, smooth and white, as if nothing had ever been beneath it.
 
@@ -46,7 +46,7 @@ She had not come to the yard. She had come to the stair at the north corner of t
 
 Eden was standing at the foot of the stair. He had come to see the lane, and he had not expected to find anyone there. They looked at each other across six steps of wet stone.
 
-Lysette's face was pale and tired, and her eyes were clear. She had been up on the battlement at the peak with the lantern in her hand, and she had seen a black armored shape standing at the lip of the nest in the lamplight, and she had watched it for hours. Eden knew that. He had felt her watching him. He had not known until this moment that she had seen his face, or tried to see it, through the slit in the helm.
+Lysette's face was pale and tired, and her eyes were clear. She had been up on the battlement at the peak with the lamp in her hand, and she had seen a black armored shape standing at the lip of the nest in the lamplight, and she had watched it for hours. Eden knew that. He had felt her watching him. He had not known until this moment that she had seen his face, or tried to see it, through the slit in the helm.
 
 "You were there," she said quietly.
 

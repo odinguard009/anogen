@@ -1259,3 +1259,17 @@ unused (retired names are listed with reasons in input/rules/world-lock.json)
 - **forge-grain**: the brass-like grain in a Spinewright's palms and forearms; warms near Zerphinia.
 - **Forge hall**: the academy class track taught by Spinewright masters (world.md).
 
+- Mira — Squad Nine shield-bearer (Year 5), quiet and steady.
+- Piers Lund — Squad Nine support/spear second (Year 5).
+- Tomas — Squad Nine scout (Year 5).
+- Captain Renard — Hallowcrest campus police captain (Arc 0).
+- Officer Bramwell — campus police officer killed in Arc 0 murder case.
+- Officer Hal — campus police officer (Arc 0).
+- Joren — campus police officer (Arc 0).
+- Meret — grounds clerk (Arc 0).
+- Sera — grounds clerk (Arc 0).
+- Nia — first-year student found at riverside (Arc 0).
+- Pella Dunmore — missing Year 5 student (Arc 1 case file context).
+- Ione Marsh — missing Year 5 student (Arc 1 case file context).
+- Dorin Voss — lamp contractor questioned in Arc 0 case.
+- Phone Exchange — Solmarch telephone exchange (Tallow Row nearby).

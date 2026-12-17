@@ -2,7 +2,7 @@
 
 > "Nobody looks up at a roof. That is why the wise sleep there." - Saying of the academy groundskeepers
 
-The rain had stopped, but Tallow Row, a narrow lane near the Phone Exchange in Solmarch, the capital city, still smelled like wet stone and old oil.
+Late that night, the rain had stopped, but Tallow Row, a narrow lane near the Phone Exchange in Solmarch, the capital city, still smelled like wet stone and old oil.
 
 The girl pressed her back to the pawnshop door and held a small bag to her chest like it was the only thing keeping her standing. Her gray exchange coat was too big for her shoulders. Rainwater dripped from the hem and left a dark line down the door behind her.
 
@@ -90,7 +90,7 @@ He lowered the lance point and waited. The Veil rushed him.
 
 He met it head-on. The first hit drove the point into the Veil's chest. Gray flesh split. Black fluid burst out and smoked where it hit the stone.
 
-The Veil did not stop. It climbed the lance shaft with both claws, mouth opening wider, rows of teeth snapping for his throat. Its breath came cold and wet. The human skin on its face hung loose, flapping as it moved, while the gray jaw beneath it kept biting.
+The Veil kept coming. It climbed the lance shaft with both claws, mouth opening wider, rows of teeth snapping for his throat. Its breath came cold and wet. The human skin on its face hung loose, flapping as it moved, while the gray jaw beneath it kept biting.
 
 The man pushed. The lance tore through its shoulder and pinned it to the wall.
 
@@ -102,7 +102,7 @@ The man stepped aside.
 
 Claws scraped sparks off the cobbles where his legs had been. He turned the lance and struck the Veil across the back. The impact cracked bone. The Veil rolled, hit a crate, and came up again too fast.
 
-He did not give it room. He drove the point down before it could stand. The Veil twisted away and the lance punched into wood instead. The crate split.
+He gave it no room. He drove the point down before it could stand. The Veil twisted away and the lance punched into wood instead. The crate split.
 
 The Veil kicked off the broken crate and slashed at his chest. He caught the claws on the lance shaft and shoved back. The impact rang through his arms.
 
@@ -142,7 +142,7 @@ No city bells. No running boots. Only rainwater dripping from a broken gutter ne
 
 The black armor fell away into shadow. The lance went with it. The hooded figure in the dark coat stood there again, breath steady, hands empty, face still hidden under the hood.
 
-The thug on the ground groaned once and did not move again.
+The thug on the ground groaned once and lay still.
 
 The alley was quiet except for the drip of water and the soft settle of gray dust on stone. The smell of rot was already fading into the wet dark.
 

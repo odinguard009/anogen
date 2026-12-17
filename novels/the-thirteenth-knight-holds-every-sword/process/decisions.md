@@ -1329,4 +1329,6 @@ Kind: RECORD | Owns: findings of the full read of chapters 1-57 against the bibl
 - Argentine reveal ladder (owner direction): not too strict for reader. Small clues allowed early. Ch65 includes winter-holiday Silverfell flashback fragment (clue). Ch92 Silverfell/Argentine-territory visit allows explicit reader-facing confirmation/clues (guard relaxed to Ch92); public Argentine-name declaration remains Arc 3 graduation beat (Ch150 provisional). No forbidden explicit pattern before allowed chapter.
 - Rooftop Eden-Lysette flashback (owner direction): Ch1 is not first meeting; first truly noticed moment was ~1 month before Ch1 (early Oct PR 112). Lyss cried because Rowan said he likes Clara and will ask her to Winter Ball when time comes; Eden asleep dreaming war; Eden offered mother's handkerchief (silver feather); Lyss startled; after this Lyss started checking rooftop repeatedly (matches Ch1).
 - Future cards/plotlines must include: `power_progress`, `battle_matchup`, `romance_beat`, `family_presence`, `reveal_guard`, `carry_payoff`.
+## 2026-12-18 Owner instruction - plan quality
+- Sebelum memberi saran/rencana ke owner, agent harus cek 2-3 kali dan memastikan saran/rencana itu sudah yang paling optimal, terbaik, dan terbagus (jelas, aman, logis, sesuai canon, bisa dieksekusi).
 

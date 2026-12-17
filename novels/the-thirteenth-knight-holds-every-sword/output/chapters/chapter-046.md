@@ -16,7 +16,7 @@ A Veil could wear a face and a voice. It could not say the middle name that belo
 
 "Sergeant Halden," she said.
 
-He looked up at once. "Lieutenant Hollen. Here to count rope again? I can save you the pain. It is still rope."
+He looked up at once. "Lieutenant Hollen, here to count rope again? I can save you the pain. It is still rope."
 
 The clerk gave a tired laugh. Lysette kept her face still.
 
@@ -26,7 +26,7 @@ Halden's smile stayed in place. "Did I?"
 
 "You did."
 
-He rubbed his chin, thinking. The gesture was right. The timing was almost right.
+He rubbed his chin, thinking. The gesture was right, the timing almost right.
 
 "Renn," he said. "Small fellow. Red ears. Always drops things."
 
@@ -92,7 +92,7 @@ The soldiers at the back had stopped moving. One of them, a young man with flour
 
 "Sergeant?" he asked.
 
-Halden turned his head toward the boy. The smile came back. It came one beat late. Lysette saw it. The clerk saw something too, because she took a step back before she seemed to know why.
+Halden turned his head toward the boy. The smile came back one beat late. Lysette saw it. The clerk saw something too, because she took a step back before she seemed to know why.
 
 "Get behind me," Lysette told the clerk.
 
@@ -150,7 +150,7 @@ Halden's face was close now. Up close the wrongness was worse. The skin looked r
 
 He smiled again. Lysette drove her knee into his leg. The smile twitched, but he held on. She let go of his wrist with one hand and slammed the heel of her palm into the lamp shelf beside her.
 
-The mana lamp rocked. Halden's eyes flicked to it. Lysette used that flick. She shoved the shelf hard.
+The mana lamp rocked, Halden's eyes flicked to it, and Lysette used that. She shoved the shelf hard.
 
 The lamp fell and smashed on the stone. Oil spread in a bright line. The light jumped and broke into smaller shadows across the room.
 

@@ -72,7 +72,7 @@ The armory master lifted the wrapped bundles out one by one. Under the last laye
 
 The tag on it said KETTLEWICK. GOLd HEARTH. The hammer stamp on the wood matched the little mark pressed into the twine seal.
 
-Felix leaned in. "Gold Hearth," he read. "That one again. Half the school's steel comes from them."
+Felix leaned in to read it. "Gold Hearth. That one again, half the school's steel comes from them."
 
 Eden kept his face still. Kettlewick smith work came through Hallowcrest every winter. Practice blades, fittings, replacement parts. The hammer stamp was on racks and crates all over the armory. Felix had seen it a hundred times and never thought twice.
 
@@ -92,7 +92,7 @@ The grip had been mended so neatly that only he would know where the old crack h
 
 A folded note lay under it. The paper was rough. The writing was stiff and hard, pressed deep into the page.
 
-*Your guard is low. Eat.* No name, and no greeting. Eden read it once. The words hit him in a place he kept locked.
+*Your guard is low, eat.* No name, and no greeting. Eden read it once. The words hit him in a place he kept locked.
 
 He folded the note before Felix could lean close enough.
 
@@ -104,7 +104,7 @@ Felix squinted at the stamp on the crate. "Gold Hearth. Kettlewick. Same maker a
 
 "A what?"
 
-Felix shrugged. "A story. The Golden Hammer. People say the sparks at that forge burn gold. Probably just miners talking."
+Felix shrugged. "A story, the Golden Hammer. People say the sparks at that forge burn gold. Probably just miners talking."
 
 He said it the way people said stories they liked and did not need to believe. Eden looked at the little hammer mark on the twine.
 
@@ -144,7 +144,7 @@ Felix rubbed his hands together. The fingers were still pale at the tips.
 
 "Does it?"
 
-Felix considered. "No. But it fixes me."
+Felix considered it for a moment. "No, but it fixes me."
 
 He tore the hard bread in half and held one piece out. Eden took it.
 

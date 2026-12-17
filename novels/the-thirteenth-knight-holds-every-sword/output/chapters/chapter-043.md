@@ -206,9 +206,7 @@ Felix broke the seal and read.
 
 Rowan grinned. "Read it."
 
-Felix gave him a flat look.
-
-"Read it," Clara said, softer.
+Felix gave him a flat look, but Clara said, softer, "Read it."
 
 Felix looked back at the page. His ears went a little pink. He read in a plain voice, as if making it boring would save him.
 
@@ -224,9 +222,7 @@ Rowan nodded. "That sounded like her."
 
 Piers leaned in. "Did she draw a heart?"
 
-Felix put the letter away. "No."
-
-Piers looked disappointed. "Coward."
+Felix put the letter away. "No." Piers looked disappointed. "Coward."
 
 Felix's ears went pinker.
 

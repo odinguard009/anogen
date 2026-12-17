@@ -6,7 +6,7 @@ Felix sat beside the stack with a pencil behind his ear and counted slips the wa
 
 "Rowan Tallis and Clara Belmont," she said, and wrote the pair down without looking up. "If either of you changes this after I ink it, I will make you carry chairs until your arms fall off."
 
-Rowan grinned. "You heard that, Clara. We're official."
+Rowan grinned. "You heard that, Clara? We're official."
 
 "It is a slip, not a wedding," Clara said, but her ears went pink and she did not take her hand off the table when Rowan's sleeve brushed it.
 
@@ -98,7 +98,7 @@ She came to the rail and stood a little to his left, close enough to talk, far e
 
 "No," she said, after a pause. "It would have changed how it sounded."
 
-Eden looked at the lamps below. "She'll be fine. She likes loud people. I'm not loud."
+Eden looked at the lamps below. "She'll be fine, she likes loud people. I'm not loud."
 
 "That is not what I asked."
 

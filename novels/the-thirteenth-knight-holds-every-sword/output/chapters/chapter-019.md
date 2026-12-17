@@ -140,7 +140,7 @@ She rolled the drain map halfway, then stopped.
 
 "Show me the service hall," she said.
 
-Lysette pointed with a pencil. "Kitchen wing here. Service hall here. The drain line runs under both and comes up behind the atrium screen."
+Lysette pointed with a pencil. "Kitchen wing here, service hall here. The drain line runs under both and comes up behind the atrium screen."
 
 Ysolde followed the line with her eyes. "And the guard posts?"
 

@@ -38,7 +38,7 @@ Age:
 ## Canon guards (must hold)
 - Arc 0 canon: Eden/Lysette already acquainted (rooftop Arc 0). No first-meeting/handkerchief in Arc 1.
 - Vault rule: all gear via Vault Card/Heaven Vault dimension (card shows picture+name; summon by listed holder + spoken seal word + free hand). No locker/rack/physical carry.
-- Veil rule: Veils hide/stalk/nest and take isolated prey (ghoul-like), not random blind attack. No Veil inside guarded school grounds. Veil existence not public.
+- Veil rule: Veils hide/stalk/nest and take isolated prey (ghoul-like), not random blind attack. No Veil inside guarded school grounds except documented breach vector (Winter Ball drain/service route after posts pulled by fire order). Veil nature is not public; public record uses mundane cover.
 - Naming: use hooded man/man/black-armored man for Eden when masked; do not use "stranger".
 
 ## Draft checks

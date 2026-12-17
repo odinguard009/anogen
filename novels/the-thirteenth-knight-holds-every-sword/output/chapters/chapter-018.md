@@ -262,7 +262,7 @@ The black lance leaned against the oar frame beside him. It was long and dark, w
 
 He touched the shaft.
 
-"Exa," he said under his breath.
+He touched the shaft and let [Exa] break into shadow.
 
 The lance broke into shadow and went back where it belonged.
 

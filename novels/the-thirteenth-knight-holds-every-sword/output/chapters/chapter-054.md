@@ -8,6 +8,8 @@ Eden stood at the edge of the Wall camp yard on Friday and watched names become 
 
 The nest under the north lane was counted closed.
 
+The public report would call it a masked attack and fire. The sealed record held the rest.
+
 That was the word the officers used. Closed. Counted. As if a chalk mark could make the dark under the stone stay put.
 
 Eden knew better. The mouth was held. The oil lines had burned. Perrin Lott was alive. Harrow was dead. But Tharn had not been in the lane, and no one had brought back his body. The nest was closed with Tharn unfought and still out there.
@@ -18,13 +20,13 @@ Perrin sat on a crate near the infirmary tent with a blanket around his shoulder
 
 A girl read names from a list. A boy checked them off beside her. He kept looking at Perrin as if the missing boy might vanish again if someone blinked.
 
-"All five," she said at last.
+"Ione. Oren. Perrin Lott. Recovered alive."
 
-Eden looked up.
+She paused, then set the other two names down where they belonged.
 
-"Ione. Oren. Perrin. Pella. Nessa." Her voice did not change on the names, but her grip on the paper did. "All accounted for."
+"Pella. Nessa. Accounted for in the record. Not brought back."
 
-Perrin was alive. The others were not names anyone could bring back the same way, but they were no longer missing into nothing. The camp had an answer for each one now. It was a hard answer, and it was still better than silence.
+Eden looked up. Five names, three alive, two only on paper. It was a hard answer, and it was still better than silence.
 
 Rowan let out a breath and sat down hard on the crate beside Clara. "Good," he said. "I hate counting."
 

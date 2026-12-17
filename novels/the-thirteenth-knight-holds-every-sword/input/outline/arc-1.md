@@ -130,7 +130,7 @@ Ch 54 | date: Fri 29 Jan to Mon 1 Feb | id: A1-54 | pov: eden | type: calm | hty
 - Eden is the Thirteenth: known to Eden, the king, Ysolde, the Duke; the reader from ch 18. Nobody at school.
 - Eden is an Argentine: known to the king, Ysolde, the Duke and the household only. Not the reader in arc 1.
 - The Hush does not know Eden: no Veil connects Eden to the Black Reaper or the Thirteenth Vigil (owner order 2026-12-14).
-- Veils exist: Corby, Arlo, Rowan, Ione, Oren Vell, Lysette (from ch 23 by Form 13-B), the Wall squad (ch 36). The public: no.
+- Veils exist: Corby, Arlo, Rowan, Ione, Oren Vell, Lysette (from ch 23 by Form 13-B), the Wall squad (ch 36). The public does not know Veil nature; public incidents are covered as mundane attack/fire and sealed under Form 13-B.
 - Strent: an honest vice-headmaster. The false papers carry an Ashen clerk's copy of his hand; Lysette sees his true signature differ from the log in ch 29 and he is cleared on the page; the clerk's name is an arc 2 plant. Nobody on the page thinks he is the Tailor.
 - Corby's statement: Felix, the Crown Police, Lysette (ch 29).
 

@@ -122,7 +122,7 @@ Eden kept his voice low. "Why his face?"
 
 Harrow laughed, and the laugh turned into a cough. "Because the camp is stupid," he said. "Students come and go. Transfer slips. New lists. New faces. Put the right face at the gate and nobody looks twice."
 
-Perrin shook his head. "The Veil at the gate wore my face," he said. His voice broke on the words. "It wore my face because the camp passes students on transfer slips. That is why they took me."
+Perrin shook his head. "The Veil at the gate wore my face," he said. His voice broke on the words. "I heard them use my name through the door. I heard one of them answer in it. The camp passes students on transfer slips. That is why they took me."
 
 The answer landed hard and plain.
 

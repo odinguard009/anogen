@@ -188,7 +188,7 @@ Eden lowered his head and gave her no more.
 
 He stayed only long enough to see the black soldiers pull back into shadow and the oil lines burn low. Then he turned from the lane and walked into the dark between storehouses, one hand pressed to the cracked plate at his shoulder.
 
-The camp would find the burned grate. They would find Harrow's men. They would count the dead Veils and call it luck.
+The camp would find the burned grate. They would find Harrow's trail. They would count the dead Veils and call it luck.
 
 Let them.
 

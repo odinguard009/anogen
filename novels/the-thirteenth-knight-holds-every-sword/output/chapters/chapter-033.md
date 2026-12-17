@@ -60,7 +60,7 @@ Lysette waited.
 
 "It breaks the wells," Hask said. "It tears the vein. It can leave a dead patch or worse. You might knock a hole in a city and lose the grid that runs the hospitals and the wards. Against the Hush, it's even dumber. You hit what you can see, and you leave sick ground behind."
 
-He tapped the packing note with his pencil. "Cracked stones are different. Small. Dirty, and local. One casing, one room, one stupid man with a fuse. It can kill everyone in that hall, and it will not tear the vein under Solmarch."
+He tapped the packing note with his pencil. "Cracked stones are different, small, dirty, and local. One casing, one room, one stupid man with a fuse. It can kill everyone in that hall, and it will not tear the vein under Solmarch."
 
 Lysette felt the tea go cold in her stomach. So the plan was not grand. It was practical. That made it worse.
 

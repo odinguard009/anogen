@@ -172,7 +172,7 @@ Clara's mouth opened, then shut. The banner cloth mattered to her. Eden could se
 
 "You have the list," Rowan said, smiling. "I'll be quick."
 
-Okoru shrugged. "One squad, one key. Just don't lose it."
+Okoru shrugged. "One squad, one key, so just don't lose it."
 
 Rowan patted the key in his pocket like it was a prize.
 
@@ -188,9 +188,9 @@ Felix leaned close, voice low. "You think too much."
 
 "Someone should," Eden said.
 
-Felix grinned. "Not me. My hands are bad."
+Felix grinned. "Not me, my hands are bad."
 
-"Your hands are bad," Eden agreed.
+Eden nodded. "Your hands are bad," he agreed.
 
 Felix looked pleased to be right.
 

@@ -14,7 +14,7 @@ A sergeant stood by the door. He was broad, tired, and impatient in the way men 
 
 Lysette's head turned. "No."
 
-The man lifted one hand. "Miss Hollen. I know the family names. I know the age. They were missing, now they are found outside school grounds. It happens."
+The man lifted one hand. "Miss Hollen, I know the family names, and I know the age. They were missing, now they are found outside school grounds. It happens."
 
 Ione flinched at the word missing. Eden watched Ysolde instead of the sergeant.
 
@@ -22,7 +22,7 @@ Ysolde did not look up from her folder. "If they are runaways, Sergeant, you may
 
 The sergeant's mouth tightened.
 
-Ysolde turned a page. "Sit. Or stand quietly. Those are also good choices."
+Ysolde turned a page. "Sit, or stand quietly. Those are also good choices."
 
 Felix looked down at his own hands to hide a smile.
 
@@ -36,7 +36,7 @@ Ione shook her head. "The box rang when I passed it. I picked up because I thoug
 
 Eden kept still. He had heard that shape before. The exchange. A voice borrowed from somewhere it should not have been.
 
-Ione's fingers dug into the blanket. "I knew it was wrong. I still went. That is the stupid part."
+Ione's fingers dug into the blanket. "I knew it was wrong, but I still went. That is the stupid part."
 
 "It is not stupid," Clara said at once.
 
@@ -68,7 +68,7 @@ Ysolde nodded once. "Thank you."
 
 She wrote for a moment, then looked up again. "Did the woman at the lamp touch you?"
 
-Ione shook her head. "I don't think so. I remember the coat. It smelled wet. Like river water."
+Ione shook her head. "I don't think so. I remember the coat, and it smelled wet, like river water."
 
 "And the voice?" Ysolde asked.
 

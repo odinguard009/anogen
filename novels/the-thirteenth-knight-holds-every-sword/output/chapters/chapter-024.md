@@ -86,9 +86,9 @@ The woman reached for Oren's forehead.
 
 Clara shifted her body between them without making it rude. "He needs air."
 
-The woman pulled her hand back. "Of course. Poor boy. Poor boys. This school works them too hard."
+The woman pulled her hand back. "Of course. Poor boy, poor boys. This school works them too hard."
 
-Rowan nodded seriously. "Very hard. Terrible. We are heroes."
+Rowan nodded seriously. "Very hard, terrible, we are heroes."
 
 Felix made a sound that might have been a cough.
 

@@ -48,7 +48,7 @@ One of the committee members, a third-year sitting across from her, slammed his 
 
 The words hit the room like a thrown cup. Clara flinched, Tomas stopped at the door, and Rowan's shoulders went stiff.
 
-Lysette did not raise her voice. She looked at him and let the calm line of her Tenet hold. "No," she said. The single word was enough to stop the next sentence in his mouth.
+Lysette kept her voice level. She looked at him and let the calm line of her Tenet hold. "No," she said. The single word was enough to stop the next sentence in his mouth.
 
 Lysette kept her gaze on him, and "We do not know that. An argument is not a killing. Access alone is not a killing. We follow the record."
 
@@ -68,7 +68,7 @@ Lysette's own team members came up again and again. Each time, the record gave t
 
 Not innocence in everyone's eyes. But not guilt either.
 
-By noon, only four names remained. Lysette rubbed the bridge of her nose. The pressure behind her eyes had grown dull and heavy. Calm authority did not mean calm feelings. It only meant she did not let the room shake because she was shaking.
+By noon, only four names remained. Lysette rubbed the bridge of her nose. The pressure behind her eyes had grown dull and heavy. Calm authority was not calm feeling. It meant holding the room still even while she shook inside.
 
 She sent a clerk for water and made herself drink half a cup before speaking again. The room did not need her sharp. It needed her steady.
 
@@ -86,7 +86,7 @@ Lysette nodded. "And most staff avoid it before sunrise."
 
 The details were small on their own. Together they made a line she could follow. That was the part of committee work people never saw. Not the sharp words in a hallway. The hours of paper, cross marks, and tired eyes.
 
-The same committee member shifted in his chair, quieter now. He did not apologize. Lysette did not expect him to. She only cared that he had stopped poisoning the room. She took the four names and split the work again.
+The same committee member shifted in his chair, quieter now. He did not apologize. Lysette did not expect him to. She cared only that he had stopped poisoning the room. She took the four names and split the work again.
 
 "Piers, read their route permissions," she said. "Mira, where were the west gate officers during each window- Tomas, confirm the delivery truck signatures. Clara, check whether any of these names appear in infirmary or class excuse slips."
 
@@ -176,7 +176,7 @@ It was not the thing she meant most. It was the thing she could say in a room fu
 
 Eden nodded once. "I'll try."
 
-Lysette watched Squad Nine leave. The pressure on her own squad was lighter than yesterday, but it was still there. A timing lead was still only a lead. A narrowed list did not clear her squad.
+Lysette watched Squad Nine leave. The pressure on her own squad was lighter than yesterday, but it was still there. A timing lead was still only a lead. A narrowed list still left her squad under suspicion.
 
 Still, the record had moved.
 

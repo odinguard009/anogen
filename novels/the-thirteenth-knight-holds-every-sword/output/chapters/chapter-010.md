@@ -65,7 +65,7 @@ Eden was glad for it. He was also aware of what the shape did not hold.
 Three Veil kills, and the alley before enrollment.
 The tram depot. The riverside workshed.
 
-All off the grounds. All in places where fog, dark, old damage, or distance could hide the truth. All gone to gray dust before anyone else arrived.
+All off the grounds. All in places where fog, darkness, old damage, or distance could hide the truth. All gone to gray dust before anyone else arrived.
 
 No one at the academy knew, not Rowan, not Lysette, and not the instructor.
 

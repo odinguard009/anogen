@@ -40,7 +40,7 @@ Rowan hated how ordinary it was. The sergeant rubbed his jaw. "Where was Voss la
 
 Tomas stepped forward and handed over a folded map. "Riverside maintenance path. We found fresh truck marks on the lower track before dawn. The police night watch saw a transport truck near the old bridge, but fog made it hard to follow. The wheel width matches the service trucks Voss signed out."
 
-Clara added, "And he missed his morning check-in." That mattered. Contractors missed breakfast. They did not miss check-ins when police were already asking questions.
+Clara added, "And he missed his morning check-in." That mattered. Contractors missed breakfast. Missing a check-in while police asked questions was different.
 
 The sergeant pointed at the map. "Show me the route."
 
@@ -72,7 +72,7 @@ It was not a dramatic story. It was a bad one.
 
 The sergeant stood. "You did this by the book-"
 
-"Yes," Rowan said. "Squad Nine had permission for the depot yard and the riverside check. We did not enter private quarters. We did not confront anyone. We marked evidence and called it in."
+"Yes," Rowan said. "Squad Nine had permission for the depot yard and the riverside check. We stayed out of private quarters. We confronted no one. We marked evidence and called it in."
 
 Lysette's eyes flicked to him. Rowan knew why. Eden had gone ahead at the workshed. Eden had come back with scratches and a plain report. Rowan still did not like how close that had come to going wrong.
 
@@ -86,7 +86,7 @@ He looked tired.
 
 Not scared and not proud, just tired.
 
-Lysette remained standing near the wall, and she did not pace. She did not sit. She held still the way she always did when she refused to give worry a shape.
+Lysette remained standing near the wall. She paced nowhere and took no seat. She held still the way she always did when she refused to give worry a shape.
 
 Rowan leaned toward Eden. "You did well yesterday."
 
@@ -120,7 +120,7 @@ The sergeant's mouth tightened. "Enough of one. He says the dead officer cornere
 
 The officer's voice made the word panic sound thin.
 
-Rowan thought of the depot office, the missing officer, the days of suspicion hanging over students who had done nothing. Panic did not clean any of that up.
+Rowan thought of the depot office, the missing officer, the days of suspicion hanging over students who had done nothing. Panic would clean none of that up.
 
 "Blackmail-" Rowan asked.
 

@@ -28,7 +28,7 @@ He moved to the side wall where students waited after their readings. Felix, his
 
 Felix reached into his coat pocket and held out a wrapped bun without another word. Eden took it. The bread was still warm.
 
-Across the hall, the instructors began calling names. Okoru, the one-armed training instructor, stood on the low platform at the front, one hand resting on the rail. His empty sleeve was pinned neatly at his side. He did not raise his voice. When Okoru looked at a group of students, they quieted.
+Across the hall, the instructors began calling names. Okoru, the one-armed training instructor, stood on the low platform at the front, one hand resting on the rail. His empty sleeve was pinned neatly at his side. His voice stayed low. When Okoru looked at a group of students, they quieted.
 
 "Fifth-year class," Okoru said. "Year-end mana checks come first. The board needs your current tank and class record before posting season. After that, you will hear your new squad assignments."
 
@@ -74,7 +74,7 @@ Rowan lifted a hand. "Sir, do we get a team breakfast before the fancy part?"
 
 "No," Okoru said.
 
-Rowan's grin did not change. "Worth asking."
+Rowan kept his grin. "Worth asking."
 
 A few students laughed. Okoru's eyes moved over them, and the laughter settled down on its own.
 
@@ -134,7 +134,7 @@ Lysette looked back at Eden one last time. Then she walked away to check another
 
 Mira adjusted her shield harness. "She seems like she means it."
 
-Eden said nothing. He took another bite of bread and watched Lysette move through the hall. Being watched was bad for a quiet life. It meant he would have to be on time, in place, and ordinary in ways that took effort.
+Eden took another bite of bread and watched Lysette move through the hall. Being watched was bad for a quiet life. It meant he would have to be on time, in place, and ordinary in ways that took effort.
 
 Okoru clapped his one hand against the rail. "Squad nine, equipment issue, and west yard. Vault card practice before drill."
 
@@ -164,7 +164,7 @@ Eden held the card in his free hand. He kept his other hand open. "Training lanc
 
 The air above his palm tightened for a beat. Light flashed once, thin and white. A gray practice lance dropped into his hand, solid and balanced, the same lance shown on the card.
 
-Piers flinched. Mira did not.
+Piers flinched. Mira held still.
 
 "Good," Okoru said. "Return it."
 
@@ -192,7 +192,7 @@ The squad waited.
 
 "Discipline committee has a support duty this week," Okoru said. "Cadet Lysette's squad is handling a patrol-log audit and related paperwork. They are short on people. Squad nine will assist."
 
-Lysette's expression did not change, but Eden saw the slight tightening in her shoulders.
+Lysette kept her face level, but Eden saw the slight tightening in her shoulders.
 
 "Assist how?" Rowan asked.
 

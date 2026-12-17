@@ -1,6 +1,6 @@
 # Chapter 4: Sealed Room
 
-The south office smelled of paper, wet wool, and old tea. Lysette stood by the wall desk with her record slate in hand and kept her face still. It was easier to look calm than to feel it. The office was too small for this many people and too quiet for what had happened.
+The south office smelled of paper, wet wool, and old tea that morning. Lysette stood by the wall desk with her record slate in hand and kept her face still. It was easier to look calm than to feel it. The office was too small for this many people and too quiet for what had happened.
 
 Captain Renard of the campus police stood near the window with his coat still buttoned to the throat. His hat was in his hands. Two of his officers waited by the door, one holding a record slate, the other keeping the hall clear. On the desk lay a folded patrol log, a brass key ring in a cloth bag, and a wax-sealed route kit box.
 

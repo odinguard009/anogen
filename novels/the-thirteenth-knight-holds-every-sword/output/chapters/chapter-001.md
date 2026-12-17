@@ -164,7 +164,7 @@ It was quiet up here. That was the point.
 
 Eden moved his arm just enough to see.
 
-Lysette Hollen, a Discipline Committee student, stood by the stair door in her academy uniform. Long silver hair fell loose to the middle of her back, with one thin braid across the crown of her head from her left temple to the other side. A loose strand rested against her forehead. Her skin was very pale in the morning light. Her deep blue-violet eyes looked shadowed underneath, and they were fixed on him with the kind of patience that meant trouble.
+Lysette Hollen, a Discipline Committee student, stood by the stair door in her academy uniform. Silver hair fell loose to the middle of her back, with one thin braid across the crown of her head from her left temple to the other side. A loose strand rested against her forehead. Her skin was very pale in the morning light. Her blue-violet eyes looked shadowed underneath, and they were fixed on him with the kind of patience that meant trouble.
 
 The dark academy coat with its white collar sat neat on her shoulders. A small gold hoop glinted in her left ear. A committee band was wrapped around her sleeve, and a thin record slate rested against her arm. She tapped the record slate once with her thumb.
 

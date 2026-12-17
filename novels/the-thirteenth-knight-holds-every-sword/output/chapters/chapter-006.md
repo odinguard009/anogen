@@ -50,9 +50,9 @@ Eden stepped away from the lamp line and moved between the tram cars.
 
 The depot swallowed sound. His own footsteps felt too loud. He passed a broken ticket booth and ducked under a hanging beam. The farther he went, the less the outside lamps mattered. Rusted metal closed around him in narrow rows.
 
-He reached for the Vault Card hidden in his inner sleeve. The card face showed a black lance and its name in plain script. His thumb pressed the edge. He spoke the seal word under his breath.
+He reached for the Vault Card hidden in his inner sleeve. The card face showed [Exa], his black lance, in plain script. His thumb pressed the edge. He spoke the seal word under his breath.
 
-The air opened for an instant, and black armor settled over him in a silent pull, heavier and tighter than the Ward-Plate V. The black lance came to his hand, balanced and real. The change was quick, clean, and hidden by the depot walls. He rolled his shoulder once, feeling the difference. This armor was not school issue. No one on the grounds could know it existed.
+The air opened for an instant, and black armor settled over him in a silent pull, heavier and tighter than the Ward-Plate V. [Exa] came to his hand, balanced and real. The change was quick, clean, and hidden by the depot walls. He rolled his shoulder once, feeling the difference. This armor was not school issue. No one on the grounds could know it existed.
 
 The Veil crawled out from beneath a collapsed tram. It was thin and long, with joints that bent the wrong way. Its pale mask face turned toward him, empty and smooth. Claws dug into the concrete as it dragged itself forward, leaving a faint gray smear where its fingers scraped stone.
 
@@ -168,4 +168,4 @@ Mira took a quick sketch of the boot marks on her record slate. Tomas marked the
 
 As Squad Nine walked out, Eden took one last look over his shoulder. The tram rows stood silent. The gray dust was already thinning in the wind, mixing with old dirt where no one would think to look.
 
-No one asked about the deeper damage in the depot. No one saw the black lance. Eden kept his hands loose at his sides and walked with Squad Nine into the last of the dusk.
+No one asked about the deeper damage in the depot. No one saw [Exa]. Eden kept his hands loose at his sides and walked with Squad Nine into the last of the dusk.

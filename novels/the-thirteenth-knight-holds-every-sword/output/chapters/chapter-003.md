@@ -88,7 +88,7 @@ He could feel Lysette watching from the walkway above the yard. She was not part
 
 "Training lance," he said.
 
-The light flashed, and the lance dropped into his hand. The weight was familiar. School iron, plain balance, no surprises. He let it settle, checked the shaft once like any careful cadet would, and nodded.
+The light flashed, and the lance dropped into his hand. The weight was familiar. School iron, balanced and plain, with no surprises. He let it settle, checked the shaft once like any careful cadet would, and nodded.
 
 "Return," Okoru said.
 

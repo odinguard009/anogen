@@ -76,7 +76,7 @@ Eden was already moving. He ran around the side of the workshed, boots sliding i
 
 The Veil answered. It tore through the weak side boards and came after him, fast and low. Eden ran into the fog, away from the path, away from the squad, away from the police lamps on the road.
 
-The river noise grew louder. He ducked behind a stack of old pipes and reached for the Vault Card at his wrist. The card showed a black lance and its name. He spoke the seal word. The lance dropped into his free hand in an instant.
+The river noise grew louder. He ducked behind a stack of old pipes and reached for the Vault Card at his wrist. The card showed [Exa]. He spoke the seal word. The lance dropped into his free hand in an instant.
 
 He did not summon the black armor. There was no time, and field gear would have to do.
 
@@ -150,7 +150,7 @@ He listened.
 
 Boots pounded somewhere behind the workshed. A police whistle blew once, then stopped. Rowan's voice called his name.
 
-Eden pulled the Vault Card from his wrist and spoke the seal word. The black lance vanished in an instant, returned to the Heaven Vault dimension.
+Eden pulled the Vault Card from his wrist and spoke the seal word. [Exa] vanished in an instant, returned to the Heaven Vault dimension.
 
 He pressed his bleeding arm against his ribs and walked back around the shed.
 
@@ -212,4 +212,4 @@ Eden looked once at the mud where the Veil had fallen.
 
 The river had already washed the last gray traces away.
 
-Eden flexed his fingers once inside the wrapped bandage. The ache was there, but it was manageable. He had spent mana, taken hits, and kept the fight off the group. That was the job. No one needed to know how close it had come, and no one needed to see the black lance to believe the morning had been dangerous. He kept his breathing even and matched the squad's pace back toward the road.
+Eden flexed his fingers once inside the wrapped bandage. The ache was there, but it was manageable. He had spent mana, taken hits, and kept the fight off the group. That was the job. No one needed to know how close it had come, and no one needed to see [Exa] to believe the morning had been dangerous. He kept his breathing even and matched the squad's pace back toward the road.

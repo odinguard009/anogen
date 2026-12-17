@@ -100,12 +100,12 @@ def main():
         if st != "complete" and not args.force:
             sys.exit(f"arc {args.arc} is '{st}' (need complete). Use --force for a partial build.")
         numbers = chapters_for_arc(args.arc)
-        out = Path(args.out) if args.out else OUT / "books" / f"arc-{args.arc}.docx"
+        out = Path(args.out) if args.out else OUT / f"arc-{args.arc}.docx"
         label = f"arc {args.arc}"
     elif args.range:
         a, b = (int(x) for x in args.range.split("-", 1))
         numbers = list(range(a, b + 1))
-        out = Path(args.out) if args.out else OUT / "books" / f"chapters-{a}-{b}.docx"
+        out = Path(args.out) if args.out else OUT / f"chapters-{a}-{b}.docx"
         label = f"chapters {a}-{b}"
     else:
         # all complete arcs
@@ -115,7 +115,7 @@ def main():
             if a.get("status") == "complete":
                 arc = int(a["arc"])
                 nums = chapters_for_arc(arc)
-                outp = OUT / "books" / f"arc-{arc}.docx"
+                outp = OUT / f"arc-{arc}.docx"
                 build(nums, outp, book, author)
                 print(f"Published {outp}")
                 built += 1

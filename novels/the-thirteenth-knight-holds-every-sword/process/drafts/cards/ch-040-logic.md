@@ -1,23 +1,46 @@
-# Chapter 40 logic card (A1-40; battle card in the arc 1 row)
+# Chapter 40 logic card (A1-40 / novel ch40)
+Date: Mon 28 Dec to Sun 3 Jan
+POV: clara
+Type: emotional | Htype: reveal
+Thread: A hold
+Age: 
 
-## Scene 1
-- Purpose: plot (Bram unmasked by Trail)
-- Want: Felix wants to prove Bram is a Veil before the Choir peak
-- Why now: Tue 26 Jan, one day before the peak
-- Location and time: the camp walls and Bram's quarters, Tue 26 Jan night
-- Map: lamps along the wall, snow, a door
-- Camera: Felix
-- Present:
-  - Felix, because he trails; without: Bram is never proven and the Choir peak catches the camp unprepared
-  - Ansel Wick because he is a Veil in a dead man's face; without: Bram has no face to drop and the camp has no target
-- Props:
-  - The rifle because it is a misdirection; without: the rifle gives Bram no reason to move and the Trail has no moment to work
-  - The Trail because it shows steps; without: Bram's steps are never shown and the proof is only Felix's word
-- Machine: Trail (a thin light line; needs quiet; price)
-- Chain: Felix sets the rifle as bait -> lays a Trail -> Bram's shadow lags behind his steps -> his face drops -> the Choir peak comes
-- Dialogue: Felix's bad aim joke
-- Close: Bram's face shown
-- Terms: Trail
-- Risk: the real Bram's death must be implied
+## Purpose
+- Goal: Clara's family clinic in the lower city over the holiday
+- Stakes: Clara's body, which feels every wound she heals, and the patient
 
-Note (Planner, 2026-12-15): the name "Bram" in this card is the knight Ansel Wick, a different man from Old Bram of chapter 38.
+## Setup / Why now
+- Date/time: Mon 28 Dec to Sun 3 Jan
+- Location/world: lower-city clinic
+- Weekend/school note: n/a
+
+## Conflict / Turn
+- Conflict: a graft patient, a Veil's victim; Clara's healing costs her the wound she feels
+- Turn: a quiet family clinic -> a graft patient shows that graft marks are scar lines and says south
+- Payoff: graft marks are scar lines, not metal
+
+## Teaching / Plants
+- Teaches: Clara's Tenet healing and its price (she feels every wound she heals)
+- Plants: Clara's healing price
+- New: terms: graft
+
+## Character beats
+- Romance: none
+- Comedy: none
+
+## End / Hook
+- Hook: a graft patient says "south".
+- Reveal: none
+
+## Canon guards (must hold)
+- Arc 0 canon: Eden/Lysette already acquainted (rooftop Arc 0). No first-meeting/handkerchief in Arc 1.
+- Vault rule: all gear via Vault Card/Heaven Vault dimension (card shows picture+name; summon by listed holder + spoken seal word + free hand). No locker/rack/physical carry.
+- Veil rule: Veils hide/stalk/nest and take isolated prey (ghoul-like), not random blind attack. No Veil inside guarded school grounds. Veil existence not public.
+- Naming: use hooded man/man/black-armored man for Eden when masked; do not use "stranger".
+
+## Draft checks
+- No "stranger" label for Eden; keep masked identity wording consistent.
+- No vault-system mystery. No lantern plot.
+- Keep dates/weekday logic consistent with Arc 0/Arc 1 timeline.
+- One clear scene job; positions/objects/weapons clear before action.
+- If a new term/power appears, first-use description in same scene (2-4 plain sentences via action/result).

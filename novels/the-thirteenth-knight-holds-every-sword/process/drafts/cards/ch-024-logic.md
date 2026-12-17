@@ -1,25 +1,47 @@
-# Chapter 24 logic card (A1-24; battle card in the arc 1 row)
+# Chapter 24 logic card (A1-24 / novel ch24)
+Date: Sun 22 Nov
+POV: eden
+Type: comic | Htype: reveal
+Thread: B hold, A hold
+Age: 
 
-## Scene 1
-- Purpose: plot (the atrium falls to the cell)
-- Want: Lysette wants air and a minute alone on the roof above the atrium
-- Why now: Sat 12 Dec, the Ball is at its height and she has been on duty since noon
-- Location and time: the roof above the glass atrium, Sat 12 Dec evening
-- Map: a flat roof with a parapet above the atrium's glass dome, the doors and stairs below seen through the glass, the drain grate at one corner
-- Camera: Lysette
-- Present:
-  - Lysette on the parapet, because she took five minutes alone; without: she sees the posts leave from above and has no witness view
-  - The atrium posts at the doors, because they hold the doors; without: nothing for the fire order to pull
-  - The cell's Veils coming through the drain, because they enter where the lock is routine; without: the Veils have no way in and the breach table has no vector
-  - Ilsabet Rorke walking in by the main doors with an ice axe, because she takes the floor and threatens forty throats; without: the hostages have no threat and the posts have no reason to obey
-- Props:
-  - The order because it pulls the posts from the doors; without: the posts never leave the doors and the atrium never falls
-  - The grate because the Veils come through it; without: the breach table has no vector
-  - The axe because it is her weapon and her fair-fight sign; without: she is a generic raider
-  - The armory cards because they call sticks and shields at once at the doors; without: the posts are unarmed and the card rule is not shown
-- Machine: the posts' doors (card calls, one each; fail when a post leaves a door)
-- Chain: a kitchen fire order sounds -> the posts leave the doors -> the drain seal opens on its routine signature -> Veils come up -> Ilsabet walks in -> she says forty throats if the doors open -> the atrium falls to the cell -> Lysette's Witness shows the route they took
-- Dialogue: Ilsabet speaks calmly; Lysette says nothing from the roof
-- Close: the doors shut; the cell holds the atrium
-- Terms: none
-- Risk: the fire order must look right, so the reader sees why the posts obey it
+## Purpose
+- Goal: get Ione and Oren Vell to the infirmary past the visiting families
+- Stakes: Oren Vell's silence and Clara's question
+
+## Setup / Why now
+- Date/time: Sun 22 Nov
+- Location/world: infirmary path and corridor
+- Weekend/school note: n/a
+
+## Conflict / Turn
+- Conflict: one comic procession (Oren Vell faints, Rowan calls it a rescue, once only); in the corridor Strent, kind and busy, asks about the boy and says the students must rest
+- Turn: a comic walk to the infirmary -> Strent shows kindness and Oren Vell will not explain south
+- Payoff: Oren Vell repeats "south"
+
+## Teaching / Plants
+- Teaches: only the Name custom, once: a nurse writes each patient's name on the bed and Clara has the patient say it aloud ("Name it or lose it": the Hush eats memory and names, so what is spoken and written holds); this chapter otherwise holds the reader's breath between the heavy chapters
+- Plants: the bench
+- New: terms: Name custom
+
+## Character beats
+- Romance: Clara and Eden (none)
+- Comedy: Oren Vell faints on Clara's shoes, once
+
+## End / Hook
+- Hook: Clara asks Oren Vell what "south" means, and Oren Vell will not say.
+- Reveal: none
+
+## Canon guards (must hold)
+- Arc 0 canon: Eden/Lysette already acquainted (rooftop Arc 0). No first-meeting/handkerchief in Arc 1.
+- Vault rule: all gear via Vault Card/Heaven Vault dimension (card shows picture+name; summon by listed holder + spoken seal word + free hand). No locker/rack/physical carry.
+- Veil rule: Veils hide/stalk/nest and take isolated prey (ghoul-like), not random blind attack. No Veil inside guarded school grounds. Veil existence not public.
+- Naming: use hooded man/man/black-armored man for Eden when masked; do not use "stranger".
+- Rowan gear: spear + round shield [Sunward]/[Oris]; no sword/baton default.
+
+## Draft checks
+- No "stranger" label for Eden; keep masked identity wording consistent.
+- No vault-system mystery. No lantern plot.
+- Keep dates/weekday logic consistent with Arc 0/Arc 1 timeline.
+- One clear scene job; positions/objects/weapons clear before action.
+- If a new term/power appears, first-use description in same scene (2-4 plain sentences via action/result).

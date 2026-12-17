@@ -1,25 +1,47 @@
-# Chapter 14 logic card (A1-14)
+# Chapter 14 logic card (A1-14 / novel ch14)
+Date: Fri 13 Nov
+POV: eden
+Type: calm | Htype: threat
+Thread: B open, main hold
+Age: 
 
-## Scene 1
-- Purpose: relief and world (a comic walk and the Name custom)
-- Want: Eden wants Ione and Tomas in the infirmary quietly; Clara wants the patients' names on the beds
-- Why now: Fri 20 Nov; the visiting families fill the path
-- Location and time: the infirmary path and corridor, Fri 20 Nov
-- Map: the path, the doors, the visiting families, the corridor, the infirmary ward
-- Camera: Eden
-- Present:
-  - Eden steering, because he moves them past the families; without: the walk has no hand
-  - Ione and Tomas, because they are carried; without: the infirmary walk has no weight and Tomas's faint has no one to land on
-  - Rowan, because he calls Tomas's faint a rescue once; without: the single comic beat is lost and the chapter reads as another heavy one
-  - Clara and a nurse, because the Name custom is shown; without: the Name custom is never shown and the reader never learns why names are written down
-  - Strent in the corridor, because he asks kindly about the boy; without: the honest face is not planted
-- Props:
-  - Clara's shoes because it is the single comic beat; without: the chapter is only a march
-  - The board because it shows "Name it or lose it"; without: the custom has no visible act and stays an idea
-  - The bench because Eden sits on it and plants a later watch; without: Eden has no reason to sit and watch the corridor, so the later watch has no plant
-- Machine: none
-- Chain: they walk -> Tomas faints -> Rowan calls it a rescue -> the nurse writes the names -> Clara has Tomas say his name -> Strent asks about the boy -> Tomas repeats "south" -> Clara asks what south means -> Tomas will not say
-- Dialogue: Rowan jokes; Clara asks gently; Strent says the students must rest
-- Close: Tomas silent
-- Terms: Name custom
-- Risk: the custom is told once and moves on; Strent must be kind
+## Purpose
+- Goal: Squad Nine handles Winter Ball acceptance slips and prep while Eden watches for the missing name
+- Stakes: a copied signature can hide a wrong person in plain sight
+
+## Setup / Why now
+- Date/time: Fri 13 Nov
+- Location/world: committee room; Winter Ball slips
+- Weekend/school note: n/a
+
+## Conflict / Turn
+- Conflict: Lysette brings a roll book and checks slips with stiff routine; Pella's signature is too neat; Felix uses his Vault Card for a normal summon in front of everyone, showing ordinary school life around them
+- Turn: ball prep looks routine -> one signature looks copied
+- Payoff: Eden sees the missing-name thread touch ball prep; Pella's neat stiff signature stands out beside Rowan's messy line
+
+## Teaching / Plants
+- Teaches: Winter Ball routine (invitation, acceptance slip, prep duty); paper/signature trails matter
+- Plants: forged-looking hand; Pella's slip
+- New: names: Pella; terms: Ball slip
+
+## Character beats
+- Romance: Rowan and Clara's slip
+- Comedy: Felix counts and miscounts on purpose
+
+## End / Hook
+- Hook: Pella's signature is too neat, like a copy.
+- Reveal: none
+
+## Canon guards (must hold)
+- Arc 0 canon: Eden/Lysette already acquainted (rooftop Arc 0). No first-meeting/handkerchief in Arc 1.
+- Vault rule: all gear via Vault Card/Heaven Vault dimension (card shows picture+name; summon by listed holder + spoken seal word + free hand). No locker/rack/physical carry.
+- Veil rule: Veils hide/stalk/nest and take isolated prey (ghoul-like), not random blind attack. No Veil inside guarded school grounds. Veil existence not public.
+- Naming: use hooded man/man/black-armored man for Eden when masked; do not use "stranger".
+- Eden secret: do not expose Thirteenth identity to characters; reader reveal only at Ch18/A1-18 per reveal-guard.
+
+## Draft checks
+- No "stranger" label for Eden; keep masked identity wording consistent.
+- No vault-system mystery. No lantern plot.
+- Keep dates/weekday logic consistent with Arc 0/Arc 1 timeline.
+- One clear scene job; positions/objects/weapons clear before action.
+- If a new term/power appears, first-use description in same scene (2-4 plain sentences via action/result).

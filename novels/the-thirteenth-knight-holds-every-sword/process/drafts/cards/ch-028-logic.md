@@ -1,22 +1,48 @@
-# Chapter 28 logic card (A1-28)
+# Chapter 28 logic card (A1-28 / novel ch28)
+Date: Fri 27 Nov to Thu 3 Dec
+POV: eden
+Type: calm | Htype: reveal
+Thread: B turn, C hold
+Age: 
 
-## Scene 1
-- Purpose: friendship and cover (Felix asks about the fever night)
-- Want: Felix wants to know if Eden ever had the fever night; Eden wants to keep his Door hidden
-- Why now: Sat 19 to Tue 22 Dec, the empty school
-- Location and time: the empty school and the roof, that week
-- Map: dark halls, the roof garden, a night-watch post
-- Camera: Eden
-- Present:
-  - Eden, because he is asked; without: Felix's question has no answer and the cover line has no use later
-  - Felix on night watch, his hands white with cold, because he stays and asks; without: the fever night is never asked and the Kindling has no second scene
-- Props:
-  - The crate because it plants the Golden Hammer and shows someone at home loves him gruffly, while the stamp on every Hallowcrest blade keeps his cover; without: the hammer stamp has no first sighting and Eden's family has no voice before arc 2
-  - The note because it names the Southern Wall camp; without: the hook has no name for the camp and chapter 31 has no reason to open
-  - The cocoa because they are the fair clue about white fingers; without: the fair clue about cold fingers is lost and the misdirection has no object
-- Machine: none
-- Chain: Felix keeps watch -> asks about the fever night -> Eden says "I had a bad fever once; nothing came of it" -> Felix says he tells no one what he saw at the north lane -> the letter names the camp
-- Dialogue: Felix asks lightly; Eden answers simply
-- Close: the letter
-- Terms: Golden Hammer (only the stamp; no explanation), none
-- Risk: Eden's answer must be true enough to pass
+## Purpose
+- Goal: Ball preparation is Squad Nine's duty (setting banners and tables in the glass atrium); Eden watches Rowan, who is circled twice on the folded paper
+- Stakes: the Ball guests whose names are on the list
+
+## Setup / Why now
+- Date/time: Fri 27 Nov to Thu 3 Dec
+- Location/world: Hallowcrest halls, Committee room
+- Weekend/school note: n/a
+
+## Conflict / Turn
+- Conflict: Rowan's dance and courtship (kept short: two scenes); the guest list reprints the eleven names from the drop-box sheet
+- Turn: Ball prep is dull -> the guest list reprints the eleven drop-box names and the crushed e is on the Committee machine
+- Payoff: Lysette's copy of the guest list is typed on the Committee machine
+
+## Teaching / Plants
+- Teaches: none new (the Ball's guards and lamps)
+- Plants: guest list typewriter
+- New: none
+
+## Character beats
+- Romance: Rowan and Clara (two scenes, short)
+- Comedy: Rowan's broom and ribbons (kept to two)
+
+## End / Hook
+- Hook: the crushed e on the Committee typewriter.
+- Reveal: none
+
+## Canon guards (must hold)
+- Arc 0 canon: Eden/Lysette already acquainted (rooftop Arc 0). No first-meeting/handkerchief in Arc 1.
+- Vault rule: all gear via Vault Card/Heaven Vault dimension (card shows picture+name; summon by listed holder + spoken seal word + free hand). No locker/rack/physical carry.
+- Veil rule: Veils hide/stalk/nest and take isolated prey (ghoul-like), not random blind attack. No Veil inside guarded school grounds. Veil existence not public.
+- Naming: use hooded man/man/black-armored man for Eden when masked; do not use "stranger".
+- Eden secret: do not expose Thirteenth identity to characters; reader reveal only at Ch18/A1-18 per reveal-guard.
+- Rowan gear: spear + round shield [Sunward]/[Oris]; no sword/baton default.
+
+## Draft checks
+- No "stranger" label for Eden; keep masked identity wording consistent.
+- No vault-system mystery. No lantern plot.
+- Keep dates/weekday logic consistent with Arc 0/Arc 1 timeline.
+- One clear scene job; positions/objects/weapons clear before action.
+- If a new term/power appears, first-use description in same scene (2-4 plain sentences via action/result).

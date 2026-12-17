@@ -1,22 +1,52 @@
-# Chapter 44 logic card (A1-44)
+# Chapter 44 logic card (A1-44 / novel ch44)
+Date: Sat 9 Jan
+POV: rowan
+Type: battle | Htype: reveal
+Thread: main turn
+Age: 
 
-## Scene 1
-- Purpose: resolution (the morning after)
-- Want: Eden wants to count who lived and go home
-- Why now: Fri 29 Jan to Mon 1 Feb
-- Location and time: Hallowcrest and the Wall, that week
-- Map: the camp yard in morning light, the road home
-- Camera: Eden
-- Present:
-  - Eden because he counts; without: no one counts the lived and the arc ends without a resolution
-  - Lysette because she knows something; without: Lysette's knowledge has no scene and chapter 45 has no link
-  - Felix because he asks nothing; without: Felix's silence has no listener and the choice is not seen
-  - Valerius because he asks one question; without: Valerius's question has no voice and Eden's cover is not tested at the end
-- Props:
-  - The list because it counts the lived; without: the count has no object and the resolution has no names
-- Machine: none
-- Chain: Eden counts -> Lysette knows something -> Felix says nothing -> Valerius asks one question -> the road home
-- Dialogue: Felix's last joke
-- Close: the nest mouth closed with Tharn unfought and still out there; Piers Lund alive; the Solmarch cell broken and Harrow dead; Ilsabet Rorke spared and gone; Eden still rank 8 and unseen by the academy; Lysette holds a Witness replay of white light where he stood; Felix holds [Thessa] and has seen a hood and a black plate without knowing whose; Valerius's one question is about where Eden was on the night of the nest (Eden answers with the cover story and Valerius lets it pass)
-- Terms: none
-- Risk: the resolution must answer the central question (who called the students out and why they needed faces: spare faces for a Wall camp nest) without a lecture; the hook into arc 2 (the council is watching; the stolen-face trick seen in three other cities) must land
+## Purpose
+- Goal: end the Choir node in the camp cistern before the next silence
+- Stakes: the camp's water and the nest beneath it
+
+## Setup / Why now
+- Date/time: Sat 9 Jan
+- Location/world: camp cistern
+- Weekend/school note: n/a
+
+## Conflict / Turn
+- Conflict: Veil knights in camp coats guard the sealed cistern; the squad (Rowan's shield line, Clara's water, Felix's rifle) breaks the singing node stone in the water; the black-armored man closes the gray Mawgate sprout beside it
+- Turn: a sealed cistern -> the squad breaks the Choir node and the hooded man closes the sprout, but the water runs deeper
+- Payoff: the node is broken and sound returns; the sprout is closed, but the water runs deeper
+
+## Teaching / Plants
+- Teaches: what a Mawgate is (a Hush gate in the ground; it must be closed, not burned)
+- Plants: Mawgate sprout
+- New: terms: Mawgate
+
+## Character beats
+- Romance: none
+- Comedy: none
+
+## End / Hook
+- Hook: a deeper nest.
+- Reveal: eden_thirteenth, exa_first_use
+
+## Battle/Action card
+- battle: objective break the node in the cistern; terrain cistern, water, stairs, Veil knights; clock the next silence; phases=water, knights, node (the squad), sprout (the hooded man), close; cost=armor cracked
+
+## Canon guards (must hold)
+- Arc 0 canon: Eden/Lysette already acquainted (rooftop Arc 0). No first-meeting/handkerchief in Arc 1.
+- Vault rule: all gear via Vault Card/Heaven Vault dimension (card shows picture+name; summon by listed holder + spoken seal word + free hand). No locker/rack/physical carry.
+- Veil rule: Veils hide/stalk/nest and take isolated prey (ghoul-like), not random blind attack. No Veil inside guarded school grounds. Veil existence not public.
+- Naming: use hooded man/man/black-armored man for Eden when masked; do not use "stranger".
+- Eden secret: do not expose Thirteenth identity to characters; reader reveal only at Ch18/A1-18 per reveal-guard.
+- Rowan gear: spear + round shield [Sunward]/[Oris]; no sword/baton default.
+- Reveal guard: eden_thirteenth, exa_first_use (explicit only at allowed chapter; do not leak early).
+
+## Draft checks
+- No "stranger" label for Eden; keep masked identity wording consistent.
+- No vault-system mystery. No lantern plot.
+- Keep dates/weekday logic consistent with Arc 0/Arc 1 timeline.
+- One clear scene job; positions/objects/weapons clear before action.
+- If a new term/power appears, first-use description in same scene (2-4 plain sentences via action/result).

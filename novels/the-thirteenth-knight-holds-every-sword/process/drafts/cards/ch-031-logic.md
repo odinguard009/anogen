@@ -1,24 +1,47 @@
-# Chapter 31 logic card (A1-31)
+# Chapter 31 logic card (A1-31 / novel ch31)
+Date: Tue 8 Dec
+POV: eden
+Type: romance | Htype: question
+Thread: C turn
+Age: 
 
-## Scene 1
-- Purpose: setup-payoff (the Wall camp, the Choir, the burnt coat)
-- Want: Eden wants to arrive and stay boring; Rowan wants a good first day
-- Why now: Mon 4 Jan, the Winter Rotation posting begins
-- Location and time: the Southern Wall camp, Mon 4 Jan
-- Map: a camp of low barracks behind a high wall of black stone, a gate, a yard, a sealed cistern at the north side, the unit chests lined by the barracks door
-- Camera: Eden
-- Present:
-  - Eden in the arrival line, because he is posted with the Year 5 squad; without: the camp has no eyes on arrival and the Choir lesson has no listener
-  - Rowan with a joke, because the comedy is his; without: the chapter has no light beat
-  - The camp commander, because he explains the Choir hour and the unit chests; without: the Choir rule is not taught
-  - The new fire marshal in a burnt coat, because he posts the squads by a transfer slip; without: the fire marshal never enters the camp and Harrow has no way to the Wall
-- Props:
-  - The chest because the squads draw kit before the Choir hour; without: the rule has no object
-  - The coat because Eden knows it from the bake; without: Eden has no recognition to act on and Ysolde has nothing to answer
-  - The cistern because it is the hook; without: the camp has no cistern problem and chapter 33 has no order to give
-- Machine: the Choir hour (spoken chants are cut; hand signs work slowly; a card call needs the spoken seal word and fails)
-- Chain: the squads arrive -> the commander explains the Choir hour and the chests -> the fire marshal posts the squads -> Eden knows the coat -> he sends one line to Ysolde -> she answers to watch the man because he is the only lead to the nest -> the cistern is sealed
-- Dialogue: the commander speaks plainly; Rowan jokes; Ysolde's answer is one line
-- Close: the squad list; the order
-- Terms: Choir
-- Risk: the Choir must be taught by a drill and not by a lecture
+## Purpose
+- Goal: the Ball slips close today; Seraphine asks Eden to take her slip and he refuses; Lysette, the Committee's keeper of the slips, has one blank line she cannot fill
+- Stakes: Eden's cover and Lysette's feelings
+
+## Setup / Why now
+- Date/time: Tue 8 Dec
+- Location/world: Committee west room; roof
+- Weekend/school note: n/a
+
+## Conflict / Turn
+- Conflict: Lysette writes a name and erases it; Eden goes to the roof
+- Turn: Eden wants to stay unseen -> he refuses Seraphine, Lysette erases a name and says she will know where to find him
+- Payoff: the blank line
+
+## Teaching / Plants
+- Teaches: none (romance)
+- Plants: blank slip line
+- New: none
+
+## Character beats
+- Romance: Seraphine's ask (refused); Lysette's erased name. Rowan and Clara's Ball pair is on the same list
+- Comedy: Felix's oh
+
+## End / Hook
+- Hook: Lysette: "Then I will know where to find you."
+- Reveal: none
+
+## Canon guards (must hold)
+- Arc 0 canon: Eden/Lysette already acquainted (rooftop Arc 0). No first-meeting/handkerchief in Arc 1.
+- Vault rule: all gear via Vault Card/Heaven Vault dimension (card shows picture+name; summon by listed holder + spoken seal word + free hand). No locker/rack/physical carry.
+- Veil rule: Veils hide/stalk/nest and take isolated prey (ghoul-like), not random blind attack. No Veil inside guarded school grounds. Veil existence not public.
+- Naming: use hooded man/man/black-armored man for Eden when masked; do not use "stranger".
+- Eden secret: do not expose Thirteenth identity to characters; reader reveal only at Ch18/A1-18 per reveal-guard.
+
+## Draft checks
+- No "stranger" label for Eden; keep masked identity wording consistent.
+- No vault-system mystery. No lantern plot.
+- Keep dates/weekday logic consistent with Arc 0/Arc 1 timeline.
+- One clear scene job; positions/objects/weapons clear before action.
+- If a new term/power appears, first-use description in same scene (2-4 plain sentences via action/result).

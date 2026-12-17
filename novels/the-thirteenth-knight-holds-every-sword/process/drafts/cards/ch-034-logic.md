@@ -1,24 +1,50 @@
-# Chapter 34 logic card (A1-34; battle card in the arc 1 row)
+# Chapter 34 logic card (A1-34 / novel ch34)
+Date: Sat 12 Dec
+POV: lysette
+Type: battle | Htype: threat
+Thread: main hold
+Age: 
 
-## Scene 1
-- Purpose: plot (the cistern node broken; the sprout closed)
-- Want: the squad wants to break the Choir node in the cistern before the next silence
-- Why now: Sat 9 Jan, two days after the king's order
-- Location and time: the camp cistern, Sat 9 Jan
-- Map: a stone cistern under the north side, stairs down, a dark pool, Veil knights in camp coats at the water, a singing stone in the water, a gray sprout beside it
-- Camera: Rowan
-- Present:
-  - Rowan with his shield line on the stairs, because he holds the Veil knights; without: the Veil knights overrun the stairs and the squad cannot reach the water
-  - Clara with her water, because she clears the pool; without: the pool stays dark and the squad cannot see the node
-  - Felix with his rifle, because he shoots the stone's mount; without: the node mount stays whole and the silence continues
-  - The black-armored stranger, because he closes the sprout; without: the sprout stays open and the nest below keeps growing
-  - Veil knights in camp coats, because they guard the node; without: there are no Veil knights, so the node is broken by no effort
-- Props:
-  - The stone because breaking it ends the silence; without: the silence continues and the squad has no win
-  - The fronds because it must be closed, not burned; without: the Mawgate is never shown and its rule (closed, not burned) is never taught
-- Machine: the node stone (it sings in the water and feeds the Choir; fails when struck)
-- Chain: the squad descends -> Veil knights hold the water -> Rowan holds the stairs -> Clara clears the water -> Felix shoots the mount -> the stone breaks -> sound returns -> the stranger closes the sprout -> the water runs deeper
-- Dialogue: hand signs and shouts
-- Close: the node broken; the sprout closed
-- Terms: Mawgate
-- Risk: the squad must break the node itself
+## Purpose
+- Goal: Lysette goes up to the roof above the glass atrium for air
+- Stakes: the hostages in the glass atrium
+
+## Setup / Why now
+- Date/time: Sat 12 Dec
+- Location/world: glass atrium, roof above
+- Weekend/school note: n/a
+
+## Conflict / Turn
+- Conflict: a fire order pulls the atrium posts; the cell's Veils come through the drain; Ilsabet Rorke takes the atrium floor with an ice axe and says she will cut forty throats if the doors open; Lysette's Witness shows the route they took
+- Turn: Lysette goes up for air -> a fire order pulls the posts, the Veils come through the drain and the atrium falls
+- Payoff: the posts leave the doors
+
+## Teaching / Plants
+- Teaches: battle clock (the fuse of the shaft) and the cost of a fight in a crowd; the posts call their sticks and shields from the armory cards at the doors (standard tier, one call each, at once)
+- Plants: fire order
+- New: none
+
+## Character beats
+- Romance: none
+- Comedy: none
+
+## End / Hook
+- Hook: the atrium falls to the cell.
+- Reveal: none
+
+## Battle/Action card
+- battle: objective keep the posts at the doors; terrain atrium, glass roof, stairs; clock the fuse; phases=alarm, doors, drain, Veils, Ilsabet, fall; cost=posts lost
+
+## Canon guards (must hold)
+- Arc 0 canon: Eden/Lysette already acquainted (rooftop Arc 0). No first-meeting/handkerchief in Arc 1.
+- Vault rule: all gear via Vault Card/Heaven Vault dimension (card shows picture+name; summon by listed holder + spoken seal word + free hand). No locker/rack/physical carry.
+- Veil rule: Veils hide/stalk/nest and take isolated prey (ghoul-like), not random blind attack. No Veil inside guarded school grounds. Veil existence not public.
+- Naming: use hooded man/man/black-armored man for Eden when masked; do not use "stranger".
+- Lysette Tenet Witness: use logically (place/time/limit), no plothole-eraser.
+
+## Draft checks
+- No "stranger" label for Eden; keep masked identity wording consistent.
+- No vault-system mystery. No lantern plot.
+- Keep dates/weekday logic consistent with Arc 0/Arc 1 timeline.
+- One clear scene job; positions/objects/weapons clear before action.
+- If a new term/power appears, first-use description in same scene (2-4 plain sentences via action/result).

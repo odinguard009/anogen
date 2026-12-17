@@ -1,23 +1,47 @@
-# Chapter 13 logic card (A1-13)
+# Chapter 13 logic card (A1-13 / novel ch13)
+Date: Thu 12 Nov (night)
+POV: eden
+Type: mystery | Htype: reversal
+Thread: main open
+Age: 
 
-## Scene 1
-- Purpose: evidence (the two statements; why Veils are secret)
-- Want: Eden wants the statements taken without revealing what Veils are; Ysolde wants the facts under Form 13-B
-- Why now: Thu 19 Nov; Ione and Tomas can speak
-- Location and time: the infirmary side room, Thu 19 Nov
-- Map: a small side room with two beds, a table, a window, Ysolde in the chair
-- Camera: Eden, close third
-- Present:
-  - Eden at the table taking notes, because Squad Nine found the students and Ysolde takes statements from the squad that found them, and Lysette gives him the note-taker's pen; without: nobody records and Ysolde has no cover reason to keep Eden in the room the statements and Ysolde's seal has nothing to seal
-  - Ysolde, because she presides under Form 13-B; without: the secrecy rule is not shown
-  - Ione and Tomas, because they are the witnesses; without: the testimony about faces and the mother's voice never reaches the page
-  - A school sergeant at the door, because he wants runaways; without: the public story has no voice
-- Props:
-  - Form 13-B because it seals the facts; without: the public order rule is not taught
-  - The public box because it shows the voice trick again; without: the trick is one case
-- Machine: none
-- Chain: Ione says her mother's voice called her from a public box -> Tomas says the captors want "faces" -> the sergeant says runaways -> Ysolde seals the room under Form 13-B -> Tomas names Piers Lund (Year 5, R6)
-- Dialogue: Ysolde asks dry questions; Tomas whispers
-- Close: the statements signed
-- Terms: Form 13-B
-- Risk: the secrecy rule must be shown as the Crown's reason, not a conspiracy
+## Purpose
+- Goal: after a day of ball-prep errands, Eden finally reads the folded paper he took from the Veil
+- Stakes: if Eden ignores it, a student stays missing; if he moves, he risks notice
+
+## Setup / Why now
+- Date/time: Thu 12 Nov (night)
+- Location/world: empty prep room / stair shadow after ball errands
+- Weekend/school note: n/a
+
+## Conflict / Turn
+- Conflict: Eden expects nothing important, but the sheet carries student names, exchange times, and marks that do not feel random; a private moment with the Sepiroth bond gives him a sharp uneasy pressure when he thinks of the Veil's route, but no answer
+- Turn: Eden thinks the sheet is only odd loot -> it points to a missing student
+- Payoff: Eden realizes the sheet touches Hallowcrest students and the coming Winter Ball period; the oddity becomes a real question
+
+## Teaching / Plants
+- Teaches: evidence reading (names, times, marks) shown through action; Eden's Sepiroth bond can press him with danger sense, but it does not explain things
+- Plants: student name link; Sepiroth pressure as danger sense
+- New: terms: none
+
+## Character beats
+- Romance: none
+- Comedy: none
+
+## End / Hook
+- Hook: one name on the sheet is a Year 5 student who did not show up today.
+- Reveal: none
+
+## Canon guards (must hold)
+- Arc 0 canon: Eden/Lysette already acquainted (rooftop Arc 0). No first-meeting/handkerchief in Arc 1.
+- Vault rule: all gear via Vault Card/Heaven Vault dimension (card shows picture+name; summon by listed holder + spoken seal word + free hand). No locker/rack/physical carry.
+- Veil rule: Veils hide/stalk/nest and take isolated prey (ghoul-like), not random blind attack. No Veil inside guarded school grounds. Veil existence not public.
+- Naming: use hooded man/man/black-armored man for Eden when masked; do not use "stranger".
+- Eden secret: do not expose Thirteenth identity to characters; reader reveal only at Ch18/A1-18 per reveal-guard.
+
+## Draft checks
+- No "stranger" label for Eden; keep masked identity wording consistent.
+- No vault-system mystery. No lantern plot.
+- Keep dates/weekday logic consistent with Arc 0/Arc 1 timeline.
+- One clear scene job; positions/objects/weapons clear before action.
+- If a new term/power appears, first-use description in same scene (2-4 plain sentences via action/result).

@@ -1,23 +1,52 @@
-# Chapter 18 logic card (A1-18)
+# Chapter 18 logic card (A1-18 / novel ch18)
+Date: Mon 16 Nov (night)
+POV: rowan (scene 1), eden (scene 2: the reader-reveal scene, alone in the store room rafters, the plate comes off, the Chill sits in his fingers)
+Type: battle | Htype: threat
+Thread: C turn, main hold
+Age: 
 
-## Scene 1
-- Purpose: relationship and clue (Ball week; the guest list)
-- Want: Eden wants to watch Rowan without Rowan noticing; Rowan wants a perfect Ball for Clara
-- Why now: Fri 27 Nov to Thu 3 Dec, Ball preparation week; hanging frames and lanterns in the glass atrium is Squad Nine's duty
-- Location and time: Hallowcrest halls and the Committee room, that week
-- Map: a decorated hall with ribbons, the Committee room with the typewriter, the corridor
-- Camera: Eden
-- Present:
-  - Eden, because he follows Rowan; without: no one watches Rowan, so the fair clues and the comedy have no eyes
-  - Rowan with ribbons and a broom, because he is rehearsing; without: the Ball's comic beats are lost and the chapter is only lists
-  - Clara, because the courtship is two short scenes; without: the Ball pair has no scene and the romance beat is missing
-  - Lysette because she types the guest list; without: the crushed e is not found
-- Props:
-  - The list because it reprints the eleven names from the drop-box sheet; without: the eleven names never reach the Ball and the link from chapter 2 breaks
-  - The typewriter because its crushed e matches; without: the thread has no machine
-- Machine: the typewriter (keys, a crushed e)
-- Chain: Rowan rehearses -> Lysette types the guest list -> it lists the eleven names -> the e prints crushed -> it matches the letters
-- Dialogue: Rowan fumbles; Clara smiles
-- Close: the list on the table
-- Terms: none
-- Risk: the courtship stays to two scenes
+## Purpose
+- Goal: Rowan fetches the display frames from the lake store (Squad Nine's gear-prep night)
+- Stakes: Rowan's life and Eden's secret, which only the reader may hold
+
+## Setup / Why now
+- Date/time: Mon 16 Nov (night)
+- Location/world: lake store room; chapel study room
+- Weekend/school note: n/a
+
+## Conflict / Turn
+- Conflict: a Veil in Pella Dunmore's face hides in the store and waits for someone alone; Rowan fights with a carrying pole and loses blood; the armored hooded man finishes it
+- Turn: Rowan fights a Veil with a carrying pole -> he calls [Sunward] once he can breathe and the hooded man finishes it, and the reader learns who the hooded man is
+- Payoff: Rowan tells Clara only (he carries a few frames back); Pella's body is never found (the Veil's process takes it, creatures.md)
+
+## Teaching / Plants
+- Teaches: battle clock (his hand lamp burns down) and cost (a torn shoulder); FIRST CARD CALL IN A FIGHT: the Veil's first blow drives the air out of Rowan, so he cannot say the seal word and fights with the carrying pole until he can breathe; then he says it and [Sunward], his own shield from the drill list bound to his Vault Card, is in his hand at once (he is off duty, so no plate), as Okoru taught (the reader sees the failed breath, the clean call and the arrival)
+- Plants: Veil in Pella's face; gray dust
+- New: terms: battle clock, Exa
+
+## Character beats
+- Romance: Rowan and Clara after the store
+- Comedy: none
+
+## End / Hook
+- Hook: a new brass lock on the store door, fitted from outside.
+- Reveal: eden_thirteenth, exa_first_use
+
+## Battle/Action card
+- battle: objective get the frames and get out alive; terrain boat racks, oars, water door, frame crates; clock his hand lamp (burns down in twenty breaths); phases=carrying pole, throw, lunge, hold, pin, dust; cost=Rowan's shoulder cut
+
+## Canon guards (must hold)
+- Arc 0 canon: Eden/Lysette already acquainted (rooftop Arc 0). No first-meeting/handkerchief in Arc 1.
+- Vault rule: all gear via Vault Card/Heaven Vault dimension (card shows picture+name; summon by listed holder + spoken seal word + free hand). No locker/rack/physical carry.
+- Veil rule: Veils hide/stalk/nest and take isolated prey (ghoul-like), not random blind attack. No Veil inside guarded school grounds. Veil existence not public.
+- Naming: use hooded man/man/black-armored man for Eden when masked; do not use "stranger".
+- Eden secret: do not expose Thirteenth identity to characters; reader reveal only at Ch18/A1-18 per reveal-guard.
+- Rowan gear: spear + round shield [Sunward]/[Oris]; no sword/baton default.
+- Reveal guard: eden_thirteenth, exa_first_use (explicit only at allowed chapter; do not leak early).
+
+## Draft checks
+- No "stranger" label for Eden; keep masked identity wording consistent.
+- No vault-system mystery. No lantern plot.
+- Keep dates/weekday logic consistent with Arc 0/Arc 1 timeline.
+- One clear scene job; positions/objects/weapons clear before action.
+- If a new term/power appears, first-use description in same scene (2-4 plain sentences via action/result).

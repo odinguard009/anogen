@@ -1,25 +1,51 @@
-# Chapter 22 logic card (A1-22; battle card in the arc 1 row)
+# Chapter 22 logic card (A1-22 / novel ch22)
+Date: Fri 20 Nov
+POV: lysette
+Type: mystery | Htype: threat
+Thread: A open, C hold
+Age: 
 
-## Scene 1
-- Purpose: plot (the ice house; the Pale; the plan)
-- Want: Tolan Cask wants to hold the ice house until dawn
-- Why now: Wed 9 Dec night; the cell keeps the plan here
-- Location and time: the lower-city ice house, Wed 9 Dec night
-- Map: stone racks, salt crates, a gallery above, an office, a loading door, a cold store with a Pale patch
-- Camera: Tolan Cask, an Ember of the Ashen cell
-- Present:
-  - Tolan Cask at the gallery rail, because he guards; without: Tolan has no eyes in the ice house and the reader sees only the hooded man
-  - Hob with freezing feet, because he is the comedy; without: the Ember's night has no light beat
-  - A tall woman with a gray arm, because she leaves by the loading door before the lamps go out; without: Ilsabet has no entry before the Ball, so her appearance in chapter 24 is a surprise with no setup
-  - The hooded man, because he reads the plan; without: the hooded man has no one to read the plan and the plan never reaches the police
-- Props:
-  - The Pale because it drains mana from guns and charge stones; without: the guns work and the fight is only about who shoots first
-  - The mana-lock guns because they click and die; without: the Pale's effect is only told, never shown
-  - The charge stone because his call for a spare blade fails; without: the Pale's card effect is not shown
-  - The plan because it is the payoff; without: the hooded man's note has nothing to point at and the cell's plan never reaches the Ball
-- Machine: the Pale patch (a cracked stone that drains mana; fails nothing but works on guns and cards)
-- Chain: the lamps go out -> black figures stand in doorways -> guns die -> Tolan's card call fails -> the hooded man reads the plan -> crosses out a route -> pins the plan for the police
-- Dialogue: Tolan shouts; Hob complains
-- Close: the plan pinned
-- Terms: Pale
-- Risk: the hooded man must not be named
+## Purpose
+- Goal: open the store room under the attendance warrant
+- Stakes: Oren Vell's life and Rowan's shield against a fake guard
+
+## Setup / Why now
+- Date/time: Fri 20 Nov
+- Location/world: store room, lake back path
+- Weekend/school note: n/a
+
+## Conflict / Turn
+- Conflict: the warrant, countersigned by Commissioner Hollen after Ysolde's Form 13-B left her no choice; a fake guard in a copied Royal Guard coat; Rowan blocks the door with his round shield [Sunward], which he calls on the lake path before the door with his spear [Oris] already in hand, breath steady, as ch 18 taught him; the fake guard's own card works too, because a Veil can use a stolen listed face (the plain warning for ch 17); Clara opens the brass lock; Ione and Oren Vell are found drugged in the rafters
+- Turn: the store room looks empty -> Oren Vell is found and says the captives went south
+- Payoff: Oren Vell: "South. To the Wall."
+
+## Teaching / Plants
+- Teaches: Witness visible: Lysette touches the banner wire and the guard's hand replays in the air as ghost-light; headache
+- Plants: banner wire Witness
+- New: none
+
+## Character beats
+- Romance: Rowan's shield and Clara's care
+- Comedy: Felix 'I like my hands'
+
+## End / Hook
+- Hook: Perrin Lott was taken south.
+- Reveal: none
+
+## Battle/Action card
+- battle: objective open the store and bring out the students; terrain store room, rafters, water door, lock; clock the guard's signal; phases=door, lock, rafter, carry, guard; cost=Lysette's headache
+
+## Canon guards (must hold)
+- Arc 0 canon: Eden/Lysette already acquainted (rooftop Arc 0). No first-meeting/handkerchief in Arc 1.
+- Vault rule: all gear via Vault Card/Heaven Vault dimension (card shows picture+name; summon by listed holder + spoken seal word + free hand). No locker/rack/physical carry.
+- Veil rule: Veils hide/stalk/nest and take isolated prey (ghoul-like), not random blind attack. No Veil inside guarded school grounds. Veil existence not public.
+- Naming: use hooded man/man/black-armored man for Eden when masked; do not use "stranger".
+- Rowan gear: spear + round shield [Sunward]/[Oris]; no sword/baton default.
+- Lysette Tenet Witness: use logically (place/time/limit), no plothole-eraser.
+
+## Draft checks
+- No "stranger" label for Eden; keep masked identity wording consistent.
+- No vault-system mystery. No lantern plot.
+- Keep dates/weekday logic consistent with Arc 0/Arc 1 timeline.
+- One clear scene job; positions/objects/weapons clear before action.
+- If a new term/power appears, first-use description in same scene (2-4 plain sentences via action/result).

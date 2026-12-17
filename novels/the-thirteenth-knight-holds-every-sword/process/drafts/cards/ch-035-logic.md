@@ -1,23 +1,49 @@
-# Chapter 35 logic card (A1-35)
+# Chapter 35 logic card (A1-35 / novel ch35)
+Date: Sat 12 Dec
+POV: seraphine
+Type: battle | Htype: question
+Thread: main hold
+Age: 
 
-## Scene 1
-- Purpose: world and clue (ration week; the Spinewright armorer; the missing card)
-- Want: Eden wants to get through ration week; the quartermaster wants his boxes counted
-- Why now: Mon 11 Jan, ration week
-- Location and time: the camp stores, Mon 11 Jan
-- Map: a long store with ration boxes, a counter, the armorer's bench in a corner
-- Camera: Eden
-- Present:
-  - Eden counting boxes, because he is on store duty; without: no one finds the missing card and the store clue never starts
-  - The quartermaster, because his card is missing; without: the missing card has no owner and no reason to matter
-  - The camp armorer, a Spinewright with brass-grained palms, because he cuts a name inside a helm; without: the Name Thread is not shown
-- Props:
-  - The boxes because they are storage keys in armory cards; without: the card rule has no camp use
-  - The card because it is missing; without: the clue has nothing physical to follow
-  - The helm because the name goes where the head goes; without: the custom is not shown
-- Machine: the armory card (a card, a seal word, listed holders)
-- Chain: Eden counts the boxes -> the quartermaster looks for his card -> it is missing -> the armorer cuts a name in a helm -> Eden thinks whose card
-- Dialogue: ration jokes
-- Close: the missing card
-- Terms: Spinewright
-- Risk: the armorer's palms must be seen, not explained
+## Purpose
+- Goal: Valerius and Seraphine keep the hostages alive inside the atrium
+- Stakes: the lives of the hostages inside the atrium
+
+## Setup / Why now
+- Date/time: Sat 12 Dec
+- Location/world: glass atrium
+- Weekend/school note: n/a
+
+## Conflict / Turn
+- Conflict: Seraphine's swap (Mischief) puts a false Seraphine at a Veil's blade and saves a hostage; Valerius's Injunction holds a door; Ilsabet, who fights fair, gives the hall a count of one hundred before the first throat, then leaves the hostages to her Veils when a runner tells her the fuse is lit and goes to guard it
+- Turn: hostages at a Veil's blade -> Seraphine's swap saves one and the Veils fall back to the north lane
+- Payoff: the hostages live
+
+## Teaching / Plants
+- Teaches: Mischief's price (a small tank; honest light shows the swap); Valerius calls his lance from his Vault Card at the atrium door
+- Plants: Mischief swap
+- New: terms: Mischief
+
+## Character beats
+- Romance: Valerius and Seraphine's rivalry
+- Comedy: Seraphine's swap joke
+
+## End / Hook
+- Hook: Ilsabet and her Veils fall back to the north lane to guard the fuse.
+- Reveal: none
+
+## Battle/Action card
+- battle: objective save the hostages; terrain atrium, hall doors, stairs; clock the Veils' push; phases=swap, door hold, carry, fall back; cost=Seraphine's small tank
+
+## Canon guards (must hold)
+- Arc 0 canon: Eden/Lysette already acquainted (rooftop Arc 0). No first-meeting/handkerchief in Arc 1.
+- Vault rule: all gear via Vault Card/Heaven Vault dimension (card shows picture+name; summon by listed holder + spoken seal word + free hand). No locker/rack/physical carry.
+- Veil rule: Veils hide/stalk/nest and take isolated prey (ghoul-like), not random blind attack. No Veil inside guarded school grounds. Veil existence not public.
+- Naming: use hooded man/man/black-armored man for Eden when masked; do not use "stranger".
+
+## Draft checks
+- No "stranger" label for Eden; keep masked identity wording consistent.
+- No vault-system mystery. No lantern plot.
+- Keep dates/weekday logic consistent with Arc 0/Arc 1 timeline.
+- One clear scene job; positions/objects/weapons clear before action.
+- If a new term/power appears, first-use description in same scene (2-4 plain sentences via action/result).

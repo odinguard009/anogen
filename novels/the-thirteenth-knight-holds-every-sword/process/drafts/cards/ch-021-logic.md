@@ -1,23 +1,46 @@
-# Chapter 21 logic card (A1-21)
+# Chapter 21 logic card (A1-21 / novel ch21)
+Date: Thu 19 Nov
+POV: eden
+Type: calm | Htype: reversal
+Thread: C hold
+Age: 
 
-## Scene 1
-- Purpose: relationship (Seraphine's ask; Lysette's erased name)
-- Want: Seraphine wants Eden as her Ball escort; Lysette wants to write a name
-- Why now: Tue 8 Dec, the day the Ball slips close
-- Location and time: the Committee west room and the roof, Tue 8 Dec
-- Map: a small west room with the Committee's slip book on a desk, then the roof garden
-- Camera: Eden
-- Present:
-  - Eden, because he is asked; without: Eden's refusal has nothing to refuse and Seraphine's ask never lands
-  - Seraphine because she asks; without: Eden has no one to refuse and the roof scene has no cause
-  - Lysette at the list, because she writes and erases; without: Lysette's crush has no visible tell
-  - Felix because his "oh" is the comedy; without: Felix's single light beat is lost
-- Props:
-  - The slip book because it holds every yes and one blank line; without: the Ball pairs are never fixed on the page
-  - The line because it is the payoff; without: the erased name has no object and Lysette's feeling stays unspoken
-- Machine: none
-- Chain: Seraphine asks -> Eden refuses -> Lysette writes a name -> she erases it -> Eden goes to the roof -> Lysette says "Then I will know where to find you."
-- Dialogue: Seraphine asks lightly; Eden refuses gently
-- Close: the blank line
-- Terms: none
-- Risk: Eden's refusal must not be cruel
+## Purpose
+- Goal: arms class with Okoru; be good and unremarkable
+- Stakes: Eden's cover: a real fight would show he is trained
+
+## Setup / Why now
+- Date/time: Thu 19 Nov
+- Location/world: arms yard; lake path
+- Weekend/school note: n/a
+
+## Conflict / Turn
+- Conflict: Valerius pairs with Eden; Eden loses on purpose; "Fine."
+- Turn: Eden keeps his cover in class -> he loses to Valerius on purpose and boot marks appear on the lake path
+- Payoff: Okoru's "Fine." (said to several students; it means nothing alone)
+
+## Teaching / Plants
+- Teaches: aura in a block (the blow must beat the aura first); the first-use of a shield stance
+- Plants: Okoru's aura reading
+- New: terms: aura block, shield stance
+
+## Character beats
+- Romance: Rowan and Clara (Rowan too eager)
+- Comedy: Felix's broom remark
+
+## End / Hook
+- Hook: new boot marks on the lake path.
+- Reveal: none
+
+## Canon guards (must hold)
+- Arc 0 canon: Eden/Lysette already acquainted (rooftop Arc 0). No first-meeting/handkerchief in Arc 1.
+- Vault rule: all gear via Vault Card/Heaven Vault dimension (card shows picture+name; summon by listed holder + spoken seal word + free hand). No locker/rack/physical carry.
+- Veil rule: Veils hide/stalk/nest and take isolated prey (ghoul-like), not random blind attack. No Veil inside guarded school grounds. Veil existence not public.
+- Naming: use hooded man/man/black-armored man for Eden when masked; do not use "stranger".
+
+## Draft checks
+- No "stranger" label for Eden; keep masked identity wording consistent.
+- No vault-system mystery. No lantern plot.
+- Keep dates/weekday logic consistent with Arc 0/Arc 1 timeline.
+- One clear scene job; positions/objects/weapons clear before action.
+- If a new term/power appears, first-use description in same scene (2-4 plain sentences via action/result).

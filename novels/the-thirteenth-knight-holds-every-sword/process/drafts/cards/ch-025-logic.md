@@ -1,25 +1,46 @@
-# Chapter 25 logic card (A1-25; battle card in the arc 1 row)
+# Chapter 25 logic card (A1-25 / novel ch25)
+Date: Tue 24 Nov
+POV: felix
+Type: mystery | Htype: reversal
+Thread: main hold
+Age: 
 
-## Scene 1
-- Purpose: plot (the hostages kept alive; Mischief and Injunction in use)
-- Want: Seraphine and Valerius want the hostages alive until the cell moves
-- Why now: Sat 12 Dec, the same night, the doors have just closed
-- Location and time: the glass atrium floor, Sat 12 Dec night
-- Map: a high glass atrium with a dance floor, two tall doors, a stair gallery, forty guests on the floor in a ring of Veils, Ilsabet at the center
-- Camera: Seraphine Aurenmark, close third, quick and funny
-- Present:
-  - Seraphine among the hostages, because her swap saves one; without: no Mischief and no cost
-  - Valerius at a side door, because his Injunction holds it; without: the hall door falls and the hostages are lost
-  - Ilsabet Rorke, because she gives the count and then leaves; without: no clock and no link to chapter 26
-  - Veils in the ring, because they are the blades; without: no blade threatens anyone and the swap has nothing to dodge
-  - A hostage, because Seraphine puts a false self at a Veil's blade to save them; without: the swap has no one to save and no price
-- Props:
-  - The frost blade because it comes down on the false Seraphine; without: the false Seraphine has nothing to take and the swap is only a trick
-  - [Kest] because it arrives at once; without: the card rule is not shown in a set piece
-  - The count because it is Ilsabet's fairness and the clock; without: Ilsabet's fairness has no clock and her leaving has no cause
-- Machine: Mischief (a swap of places; small tank; honest light shows the swap)
-- Chain: Ilsabet starts the count -> Seraphine swaps a false self into the blade's path -> the hostage is pulled clear -> Valerius's Injunction holds a door -> a runner says the fuse is lit -> Ilsabet leaves for the north lane -> the Veils fall back
-- Dialogue: Seraphine's swap joke; Ilsabet's count; the runner's one line
-- Close: the hostages alive; Seraphine's tank low
-- Terms: Mischief
-- Risk: the swap must be visible, not a trick of the narrator
+## Purpose
+- Goal: Felix, whose father's Rangers (scouts) liaison knows the lower city, carries a tip to the Crown Police: a Ranger saw a black card pawned on Tallow Row; Lysette has asked Squad Nine for any link
+- Stakes: Corby's safety and Felix's pin, which an Ember has seen
+
+## Setup / Why now
+- Date/time: Tue 24 Nov
+- Location/world: lower city; Tallow Row; station
+- Weekend/school note: n/a
+
+## Conflict / Turn
+- Conflict: Corby in a pawnshop with two men holding a black card; Felix takes him to the Crown Police station
+- Turn: Felix runs a family errand -> Corby is found with a black card and gives a statement that includes Fine
+- Payoff: Corby's statement at the station (Veil, black lance, "Fine.")
+
+## Teaching / Plants
+- Teaches: the Rangers are forest and frontier scouts (world-lock section 4); the Ashen black card
+- Plants: Ember black card
+- New: terms: Rangers, Ashen black card
+
+## Character beats
+- Romance: Felix and Seraphine's sugared nuts
+- Comedy: Felix's coin for the fish stall
+
+## End / Hook
+- Hook: an Ember sees Felix's school pin.
+- Reveal: none
+
+## Canon guards (must hold)
+- Arc 0 canon: Eden/Lysette already acquainted (rooftop Arc 0). No first-meeting/handkerchief in Arc 1.
+- Vault rule: all gear via Vault Card/Heaven Vault dimension (card shows picture+name; summon by listed holder + spoken seal word + free hand). No locker/rack/physical carry.
+- Veil rule: Veils hide/stalk/nest and take isolated prey (ghoul-like), not random blind attack. No Veil inside guarded school grounds. Veil existence not public.
+- Naming: use hooded man/man/black-armored man for Eden when masked; do not use "stranger".
+
+## Draft checks
+- No "stranger" label for Eden; keep masked identity wording consistent.
+- No vault-system mystery. No lantern plot.
+- Keep dates/weekday logic consistent with Arc 0/Arc 1 timeline.
+- One clear scene job; positions/objects/weapons clear before action.
+- If a new term/power appears, first-use description in same scene (2-4 plain sentences via action/result).

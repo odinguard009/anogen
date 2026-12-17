@@ -1,42 +1,48 @@
-# Chapter 12 logic card (A1-12; battle card in the arc 1 row)
+# Chapter 12 logic card (A1-12 / novel ch12)
+Date: Wed 11 Nov
+POV: eden
+Type: calm | Htype: reveal
+Thread: main hold
+Age: 
 
-## Scene 1
-- Purpose: plot (the boat-store opened under the warrant; the second card call)
-- Want: Lysette wants to open the store under the attendance warrant and bring out whoever is inside
-- Why now: Tue 17 Nov; the warrant came through the Committee and the brass lock is still on the door
-- Location and time: the lake path and the boat-store, Tue 17 Nov
-- Map: the lake path, the store door with a brass lock fitted from outside, the water door at the lake end, rafters inside
-- Camera: Lysette
-- Present:
-  - Lysette with the warrant, countersigned by Commissioner Hollen after Ysolde's Form 13-B left her no choice, because she opens the store; without: the store cannot be opened under the law, so the search is only trespass and the Committee's case dies
-  - Rowan with his shield, because he blocks the door; without: the guard cannot be held
-  - Clara with her bag, because she opens the brass lock; without: the brass lock stays shut and Ione and Tomas are never reached
-  - A fake guard in a copied Royal Guard coat, because he stands for the Veil's side; without: no obstacle and no card warning
-- Props:
-  - The padlock because it is the hook from ch 8 and Clara opens it; without: the lock from chapter 8 is never opened and its hook pays nothing
-  - [Sunward] because Rowan calls it on the lake path with a steady breath; without: the lesson of ch 8 has no echo
-  - The card because it works too (a Veil can use a stolen listed face); without: the ch 17 warning has no plant
-- Machine: the card call (spoken, listed holder; works for a Veil with a stolen face)
-- Chain: Rowan calls his shield before the door -> the guard challenges -> his card works too -> Clara opens the lock -> the doors open -> Ione and Tomas are found drugged in the rafters -> Lysette touches the wire -> the guard's hand replays as ghost-light
-- Dialogue: Lysette cites the warrant; the guard bluffs; Tomas whispers
-- Close: the students carried out; the guard gone
-- Terms: none (Witness known from ch 5)
-- Risk: the guard's card must be seen to work without a lecture
+## Purpose
+- Goal: Eden gets through a normal school morning with Squad Nine as Winter Ball prep begins
+- Stakes: Eden's cover in plain sight
 
-## Scene 2
-- Purpose: hook
-- Want: Lysette wants to know where Piers is
-- Why now: Tomas is awake
-- Location and time: the lake path, minutes later
-- Map: the path, a stretcher
-- Camera: Lysette
-- Present:
-  - Tomas because he says the word; without: the story loses the word south and Piers's trail ends
-- Props:
-  - The stretcher because it carries him; without: the rescued students must be carried by hand and Tomas cannot whisper to Lysette on the way
-- Machine: none
-- Chain: Tomas says "South. To the Wall." -> Piers was taken south
-- Dialogue: Tomas's whisper
-- Close: the line
-- Terms: none
-- Risk: the line must be heard by few
+## Setup / Why now
+- Date/time: Wed 11 Nov
+- Location/world: Hallowcrest Spell Grammar; orb queue; practice room
+- Weekend/school note: n/a
+
+## Conflict / Turn
+- Conflict: Squad Nine knows Eden as the quiet one who sleeps through things; Lysette handles morning duty and checks his paper; Felix summons a small practice board by Vault Card (normal world use) while Rowan and Clara bicker about the ball
+- Turn: a normal school day stays normal on the surface -> Eden stays invisible while the ball season starts
+- Payoff: Squad Nine's ordinary rhythm is established; Eden keeps the folded paper hidden; Lysette and Eden remain awkwardly aware of each other after the Arc 0 rooftop routine
+
+## Teaching / Plants
+- Teaches: class and job (Clara's orb reading shows Mender, one job) and the mana tank the orb measures; normal Vault Card use shown once as ordinary tool (listed holder, seal word, free hand) with no lecture dump
+- Plants: normal Vault Card use as world detail
+- New: names: Felix; terms: class and job, mana tank
+
+## Character beats
+- Romance: Lysette's crush tell (she is sharp with Rowan)
+- Comedy: Rowan and the gray stew; Felix on being watched
+
+## End / Hook
+- Hook: none (end on normal routine).
+- Reveal: none
+
+## Canon guards (must hold)
+- Arc 0 canon: Eden/Lysette already acquainted (rooftop Arc 0). No first-meeting/handkerchief in Arc 1.
+- Vault rule: all gear via Vault Card/Heaven Vault dimension (card shows picture+name; summon by listed holder + spoken seal word + free hand). No locker/rack/physical carry.
+- Veil rule: Veils hide/stalk/nest and take isolated prey (ghoul-like), not random blind attack. No Veil inside guarded school grounds. Veil existence not public.
+- Naming: use hooded man/man/black-armored man for Eden when masked; do not use "stranger".
+- Eden secret: do not expose Thirteenth identity to characters; reader reveal only at Ch18/A1-18 per reveal-guard.
+- Rowan gear: spear + round shield [Sunward]/[Oris]; no sword/baton default.
+
+## Draft checks
+- No "stranger" label for Eden; keep masked identity wording consistent.
+- No vault-system mystery. No lantern plot.
+- Keep dates/weekday logic consistent with Arc 0/Arc 1 timeline.
+- One clear scene job; positions/objects/weapons clear before action.
+- If a new term/power appears, first-use description in same scene (2-4 plain sentences via action/result).

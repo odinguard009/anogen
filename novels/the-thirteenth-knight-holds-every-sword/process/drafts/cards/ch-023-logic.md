@@ -1,22 +1,46 @@
-# Chapter 23 logic card (A1-23)
+# Chapter 23 logic card (A1-23 / novel ch23)
+Date: Sat 21 Nov
+POV: eden
+Type: mystery | Htype: question
+Thread: main turn, A hold
+Age: 
 
-## Scene 1
-- Purpose: evidence (the plan read; why a bomb fails and a cracked stone works)
-- Want: Lysette wants to read the police copy and protect the Ball
-- Why now: Thu 10 Dec, the day after the ice house
-- Location and time: the Hollen house, Thu 10 Dec
-- Map: the study, the police copy on the desk, her mother at the door
-- Camera: Lysette
-- Present:
-  - Lysette, because she reads; without: the plan stays unread and the target stays unknown
-  - Commissioner Beatrix Hollen, because she forbids it; without: the chapter has no obstacle and Lysette's choice to double the posts costs nothing
-  - A Crown Police engineer, because he explains the Vein Recoil; without: the Vein Recoil is never taught and chapter 24 has no reason to fear the drain
-- Props:
-  - The copy because it shows the shaft; without: the shaft stays an abstraction and the reader never sees what it holds
-  - The stone because it shows what burns; without: the bomb is only a word and the lesson has no object
-- Machine: the Vein Recoil (a sound stone is not a bomb; a cracked stone is)
-- Chain: Lysette reads the shaft plan -> the engineer says a cracked stone is a local bomb -> her mother forbids her -> Lysette doubles the posts and asks the drain be watched -> the old glass hall is the target
-- Dialogue: the engineer explains in a few plain lines
-- Close: the plan filed
-- Terms: Vein Recoil
-- Risk: the explanation must stay short
+## Purpose
+- Goal: Squad Nine takes the two students' statements in Ysolde's presence, because it is the squad that found them
+- Stakes: two witnesses' safety and Ysolde's seal on the facts
+
+## Setup / Why now
+- Date/time: Sat 21 Nov
+- Location/world: infirmary side room
+- Weekend/school note: n/a
+
+## Conflict / Turn
+- Conflict: Ione heard her mother's voice from the public box; Oren Vell says the captors want "faces"; the sergeant wants runaways
+- Turn: the sergeant sees runaways -> Oren Vell names Perrin Lott and the captors want faces
+- Payoff: Oren Vell names Perrin Lott (Year 5, R6)
+
+## Teaching / Plants
+- Teaches: why Veils are secret: Form 13-B and the public order rule
+- Plants: Form 13-B
+- New: terms: Form 13-B
+
+## Character beats
+- Romance: none
+- Comedy: Ysolde's dry lines
+
+## End / Hook
+- Hook: "Some faces are already ready."
+- Reveal: none
+
+## Canon guards (must hold)
+- Arc 0 canon: Eden/Lysette already acquainted (rooftop Arc 0). No first-meeting/handkerchief in Arc 1.
+- Vault rule: all gear via Vault Card/Heaven Vault dimension (card shows picture+name; summon by listed holder + spoken seal word + free hand). No locker/rack/physical carry.
+- Veil rule: Veils hide/stalk/nest and take isolated prey (ghoul-like), not random blind attack. No Veil inside guarded school grounds. Veil existence not public.
+- Naming: use hooded man/man/black-armored man for Eden when masked; do not use "stranger".
+
+## Draft checks
+- No "stranger" label for Eden; keep masked identity wording consistent.
+- No vault-system mystery. No lantern plot.
+- Keep dates/weekday logic consistent with Arc 0/Arc 1 timeline.
+- One clear scene job; positions/objects/weapons clear before action.
+- If a new term/power appears, first-use description in same scene (2-4 plain sentences via action/result).

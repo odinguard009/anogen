@@ -1,24 +1,46 @@
-# Chapter 20 logic card (A1-20)
+# Chapter 20 logic card (A1-20 / novel ch20)
+Date: Wed 18 Nov
+POV: lysette
+Type: emotional | Htype: reveal
+Thread: B hold
+Age: 
 
-## Scene 1
-- Purpose: plot (the Ball kept as bait; the drain lock)
-- Want: the ministers want the Ball cancelled; the king wants it open with traps
-- Why now: Mon 7 Dec, the Ball security meeting
-- Location and time: the palace council room, Mon 7 Dec
-- Map: a long table, windows over the city, the drain plan at the center
-- Camera: Valerius
-- Present:
-  - Valerius because he is the student guard present; without: the meeting has no student on the page and the reader hears only ministers
-  - The ministers, because they want the Ball cancelled; without: the king's choice to keep the Ball open meets no opposition and so has no weight
-  - The king, because he keeps it open; without: the Ball is cancelled and the cell never moves to the atrium
-  - Strent, because he signs the drain's routine second signature; without: the drain's weak point has no honest signer, so the breach has no routine to exploit
-  - Count Merrow, because he asks which hall holds the lamps; without: the cell never learns which hall holds the lamps and its plan cannot move
-- Props:
-  - The drain because it shows the circuit and the lock; without: the drain's circuit is never seen and the later breach looks like luck
-  - The card because he writes the answer on it; without: Merrow's answer leaves no trace and the hook does not land
-- Machine: the drain (stones, a lock, a routine second signature; fails because the signature is routine)
-- Chain: ministers argue -> the king overrules -> the drain gets a lock -> Strent signs the second signature -> Merrow asks which hall -> the old glass hall is named -> Merrow writes on a card
-- Dialogue: the king speaks plainly; Merrow asks politely
-- Close: the card
-- Terms: none
-- Risk: Merrow is courteous and must not read as a villain
+## Purpose
+- Goal: take the three letters home and prove one machine wrote them
+- Stakes: Lysette's evidence and her place at home
+
+## Setup / Why now
+- Date/time: Wed 18 Nov
+- Location/world: Hollen house study; yard from window
+- Weekend/school note: n/a
+
+## Conflict / Turn
+- Conflict: at dusk Lysette watches Valerius from the Committee window hold a boy at the yard line with a word; at home her mother (Commissioner Beatrix Hollen, Crown Police) forbids her to touch the letters
+- Turn: Lysette thinks the letters are a school matter -> a crushed e ties them to one machine but her mother forbids her
+- Payoff: the typewriter's crushed e matches
+
+## Teaching / Plants
+- Teaches: Tenet law and price in a second character: Valerius's Verdict (a spoken ruling; the price is breath and a stiff neck)
+- Plants: Verdict at the yard line
+- New: names: Valerius, Beatrix Hollen; terms: Tenet, Verdict
+
+## Character beats
+- Romance: Lysette's brother's room (a folded note and an old ribbon kept by habit)
+- Comedy: none
+
+## End / Hook
+- Hook: the warrant needs a Crown Police countersignature.
+- Reveal: none
+
+## Canon guards (must hold)
+- Arc 0 canon: Eden/Lysette already acquainted (rooftop Arc 0). No first-meeting/handkerchief in Arc 1.
+- Vault rule: all gear via Vault Card/Heaven Vault dimension (card shows picture+name; summon by listed holder + spoken seal word + free hand). No locker/rack/physical carry.
+- Veil rule: Veils hide/stalk/nest and take isolated prey (ghoul-like), not random blind attack. No Veil inside guarded school grounds. Veil existence not public.
+- Naming: use hooded man/man/black-armored man for Eden when masked; do not use "stranger".
+
+## Draft checks
+- No "stranger" label for Eden; keep masked identity wording consistent.
+- No vault-system mystery. No lantern plot.
+- Keep dates/weekday logic consistent with Arc 0/Arc 1 timeline.
+- One clear scene job; positions/objects/weapons clear before action.
+- If a new term/power appears, first-use description in same scene (2-4 plain sentences via action/result).

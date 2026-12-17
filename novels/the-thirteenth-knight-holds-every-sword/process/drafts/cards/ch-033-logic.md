@@ -1,24 +1,46 @@
-# Chapter 33 logic card (A1-33)
+# Chapter 33 logic card (A1-33 / novel ch33)
+Date: Thu 10 Dec
+POV: lysette
+Type: mystery | Htype: reversal
+Thread: B hold
+Age: 
 
-## Scene 1
-- Purpose: plot and comedy (the royal inspection; the cistern ordered open)
-- Want: Rowan wants to survive the inspection; the commander wants the cistern left shut
-- Why now: Thu 7 Jan, the king's party arrives
-- Location and time: the camp yard and the armory, Thu 7 Jan
-- Map: the camp yard in formation, the armory door, the cistern gate beyond
-- Camera: Rowan
-- Present:
-  - Rowan in the shield-line, because he is picked to show it; without: the inspection has no comic beat and Rowan has no way to be seen by the king
-  - The king, because he orders the cistern opened; without: the cistern is never ordered open and chapter 34 has no cause
-  - The commander, because he says the cistern is only under repair; without: no lie to see through
-  - Eden in the line, because the king speaks one kind thing to him; without: the king's kindness has no object and Eden's cover is never tested before him
-  - The king's side, because she knows; without: Ysolde is absent and the link between her watch order and the king is lost
-- Props:
-  - The shield because Rowan shows it; without: the order has no stage
-  - The cistern door because the king orders it opened; without: the cistern stays sealed and the node is never reached
-- Machine: none
-- Chain: the king walks the line -> the commander says the cistern is under repair -> Rowan freezes -> the king asks one dull question -> orders the cistern opened for the Year 5 squad because young eyes miss nothing -> says "Take care of the camp." to Eden
-- Dialogue: the king speaks quietly
-- Close: the order given
-- Terms: none
-- Risk: the king must not hint what he knows
+## Purpose
+- Goal: read the police copy of the ice-house plan; protect the Ball
+- Stakes: the Ball hall and Lysette's standing with her mother
+
+## Setup / Why now
+- Date/time: Thu 10 Dec
+- Location/world: Hollen house; police copy
+- Weekend/school note: n/a
+
+## Conflict / Turn
+- Conflict: the shaft holds cracked stones, a local bomb; her mother forbids her to touch the plan; Lysette doubles the posts and asks the drain to be watched
+- Turn: the police copy looks like a plan -> Lysette sees the shaft is a local bomb and the drain's routine second signature is a weak point
+- Payoff: the drain's routine second signature is a weak point, not a clue
+
+## Teaching / Plants
+- Teaches: why a mana bomb fails and a cracked stone works: the Vein Recoil talk, short, from an engineer
+- Plants: powder vs mana
+- New: terms: Vein Recoil
+
+## Character beats
+- Romance: Lysette and her mother
+- Comedy: none
+
+## End / Hook
+- Hook: the old glass hall is the target.
+- Reveal: none
+
+## Canon guards (must hold)
+- Arc 0 canon: Eden/Lysette already acquainted (rooftop Arc 0). No first-meeting/handkerchief in Arc 1.
+- Vault rule: all gear via Vault Card/Heaven Vault dimension (card shows picture+name; summon by listed holder + spoken seal word + free hand). No locker/rack/physical carry.
+- Veil rule: Veils hide/stalk/nest and take isolated prey (ghoul-like), not random blind attack. No Veil inside guarded school grounds. Veil existence not public.
+- Naming: use hooded man/man/black-armored man for Eden when masked; do not use "stranger".
+
+## Draft checks
+- No "stranger" label for Eden; keep masked identity wording consistent.
+- No vault-system mystery. No lantern plot.
+- Keep dates/weekday logic consistent with Arc 0/Arc 1 timeline.
+- One clear scene job; positions/objects/weapons clear before action.
+- If a new term/power appears, first-use description in same scene (2-4 plain sentences via action/result).

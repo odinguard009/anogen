@@ -1,23 +1,46 @@
-# Chapter 48 logic card (A2-48)
+# Chapter 48 logic card (A1-48 / novel ch48)
+Date: Tue 19 to Fri 22 Jan
+POV: eden
+Type: mystery | Htype: reveal
+Thread: main hold
+Age: 
 
-## Scene 1
-- Purpose: comic ruling: a name on gear is a record
-- Want: Rowan wants the heirs to stop shouting over one helm
-- Why now: Tue 16 Feb, the heirs' quarrel is due this week
-- Location and time: Registry annex, Tue 16 Feb
-- Map: Registry annex; the doors, the table and the route a witness can use
-- Camera: Rowan
-- Present:
-  - Rowan because the Registry sent him to ease it; without: the Registry has no ruling
-  - Cassius Dunning because the name is his father's; without: the argument has no owner
-  - Edda Dunning because the Registry needs a second witness; without: the name is unchecked
-- Props:
-  - The helm because the quarrel is about it; without: the argument is empty
-  - The name because it is the claim; without: nothing binds the helm
-  - The ruling because the ruling is written there; without: the ruling does not stand
-- Machine: a name on gear is a record, not ownership
-- Chain: the heirs shout -> Rowan asks for the name -> Edda reads the name -> the eldest heir claims it -> Rowan rules the name a record
-- Dialogue: the heirs' quarrel in three voices
-- Close: the Registry rules a name is a record
-- Terms: gear names
-- Risk: the name is read aloud once, on the page
+## Purpose
+- Goal: find who used the store card
+- Stakes: the camp's stores and the seal on the store
+
+## Setup / Why now
+- Date/time: Tue 19 to Fri 22 Jan
+- Location/world: camp quartermaster's office
+- Weekend/school note: n/a
+
+## Conflict / Turn
+- Conflict: the quartermaster's ledger; the groundskeeper is a Veil
+- Turn: a missing card -> the quartermaster's ledger shows the groundskeeper is a Veil
+- Payoff: groundskeeper caught
+
+## Teaching / Plants
+- Teaches: ledger logic (who signed, when, from where)
+- Plants: store card
+- New: none
+
+## Character beats
+- Romance: none
+- Comedy: none
+
+## End / Hook
+- Hook: the store seal is broken from inside.
+- Reveal: none
+
+## Canon guards (must hold)
+- Arc 0 canon: Eden/Lysette already acquainted (rooftop Arc 0). No first-meeting/handkerchief in Arc 1.
+- Vault rule: all gear via Vault Card/Heaven Vault dimension (card shows picture+name; summon by listed holder + spoken seal word + free hand). No locker/rack/physical carry.
+- Veil rule: Veils hide/stalk/nest and take isolated prey (ghoul-like), not random blind attack. No Veil inside guarded school grounds. Veil existence not public.
+- Naming: use hooded man/man/black-armored man for Eden when masked; do not use "stranger".
+
+## Draft checks
+- No "stranger" label for Eden; keep masked identity wording consistent.
+- No vault-system mystery. No lantern plot.
+- Keep dates/weekday logic consistent with Arc 0/Arc 1 timeline.
+- One clear scene job; positions/objects/weapons clear before action.
+- If a new term/power appears, first-use description in same scene (2-4 plain sentences via action/result).

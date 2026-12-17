@@ -1,23 +1,49 @@
-# Chapter 53 logic card (A2-53)
+# Chapter 53 logic card (A1-53 / novel ch53)
+Date: Thu 28 Jan (night)
+POV: eden
+Type: battle | Htype: reversal
+Thread: A pay
+Age: 
 
-## Scene 1
-- Purpose: political: the market buys claims cheap
-- Want: Eden wants to see Kell's first buyer
-- Why now: Mon 2 Mar, Kell's office opens the first week of March
-- Location and time: Lanternhouse, Verandel, Mon 2 Mar
-- Map: Lanternhouse, Verandel; the doors, the table and the route a witness can use
-- Camera: Eden
-- Present:
-  - Eden because he needs the buyer; without: nobody sees the market
-  - Ambrose Kell because the Lanternhouse is his; without: the market has no head
-  - a widow from the border because her husband is missing; without: the cost is invisible
-- Props:
-  - The letter because it is the bait; without: the market is a rumour
-  - The first page because it shows who pays; without: the payers are hidden
-  - The receipt because the claim is signed with it; without: the Compact has no proof of the sale
-- Machine: a false-heir market: claims sold before proof
-- Chain: Eden waits -> Kell makes the offer -> the widow signs -> the buyer's pen moves -> Eden copies the donor list
-- Dialogue: Kell's offer
-- Close: Kell's first buyer is named
-- Terms: Ambrose Kell
-- Risk: the donor list is copied in Eden's hand
+## Purpose
+- Goal: free Perrin Lott without being seen and end Harrow
+- Stakes: Perrin Lott's life and the end of the Solmarch cell
+
+## Setup / Why now
+- Date/time: Thu 28 Jan (night)
+- Location/world: sealed cell; Harrow
+- Weekend/school note: n/a
+
+## Conflict / Turn
+- Conflict: the sealed cell, whose gray root dies when the nest mouth is held, so the door opens at last; Harrow's graft swells; Harrow dies saying "The council is watching the Solmarch cell."
+- Turn: a sealed cell -> Perrin Lott is alive and Harrow dies saying the council is watching
+- Payoff: Perrin Lott alive; he says the Veil at the gate wore his face because the camp passes students on transfer slips (the answer to "why faces")
+
+## Teaching / Plants
+- Teaches: graft price (a graft swells and its host pays; the graft's source is not named)
+- Plants: graft price
+- New: none
+
+## Character beats
+- Romance: none
+- Comedy: none
+
+## End / Hook
+- Hook: the council's letter.
+- Reveal: none
+
+## Battle/Action card
+- battle: objective free Perrin Lott and stop Harrow; terrain sealed cell, corridor, snow; clock Harrow's swelling; phases=lock, cell, Harrow, last word; cost=Eden's back plate
+
+## Canon guards (must hold)
+- Arc 0 canon: Eden/Lysette already acquainted (rooftop Arc 0). No first-meeting/handkerchief in Arc 1.
+- Vault rule: all gear via Vault Card/Heaven Vault dimension (card shows picture+name; summon by listed holder + spoken seal word + free hand). No locker/rack/physical carry.
+- Veil rule: Veils hide/stalk/nest and take isolated prey (ghoul-like), not random blind attack. No Veil inside guarded school grounds. Veil existence not public.
+- Naming: use hooded man/man/black-armored man for Eden when masked; do not use "stranger".
+
+## Draft checks
+- No "stranger" label for Eden; keep masked identity wording consistent.
+- No vault-system mystery. No lantern plot.
+- Keep dates/weekday logic consistent with Arc 0/Arc 1 timeline.
+- One clear scene job; positions/objects/weapons clear before action.
+- If a new term/power appears, first-use description in same scene (2-4 plain sentences via action/result).

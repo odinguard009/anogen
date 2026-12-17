@@ -1,22 +1,46 @@
-# Chapter 30 logic card (A1-30)
+# Chapter 30 logic card (A1-30 / novel ch30)
+Date: Mon 7 Dec
+POV: valerius
+Type: political | Htype: threat
+Thread: B hold
+Age: 
 
-## Scene 1
-- Purpose: character and world (Clara's Tenet healing and its price)
-- Want: Clara wants to help every patient and hide what it costs her
-- Why now: Mon 28 Dec to Sun 3 Jan, her family clinic over the holiday
-- Location and time: the lower-city clinic, that week
-- Map: a narrow clinic, a front room, a back bed
-- Camera: Clara
-- Present:
-  - Clara because she heals; without: the price of healing is never paid on the page
-  - A graft patient, because he is a Veil's victim; without: no graft marks and no word "south"
-  - Her mother, because she gives the family clinic its life; without: the clinic is a bare room and Clara has no home to protect
-- Props:
-  - The graft because they are scar lines, not metal; without: the myth of metal grafts stands and the graft is never shown as flesh
-  - The wound because she feels every wound she heals; without: the cost is told and not shown
-- Machine: Clara's Tenet (heals; she feels every wound she heals)
-- Chain: Clara heals -> she feels the wound -> the patient says "south"
-- Dialogue: the patient speaks half-delirious
-- Close: the word "south"
-- Terms: graft
-- Risk: the healing must be hard to watch, not magical
+## Purpose
+- Goal: the Ball security meeting (keep the Ball and keep it safe)
+- Stakes: the Ball's safety and the king's trap
+
+## Setup / Why now
+- Date/time: Mon 7 Dec
+- Location/world: palace council room
+- Weekend/school note: n/a
+
+## Conflict / Turn
+- Conflict: ministers want the Ball cancelled; the king keeps it open and sets traps; the drain gets a lock and a routine second signature from Strent (real, honest, routine); Count Merrow asks which hall the lamps hang in
+- Turn: ministers want the Ball cancelled -> the king keeps it as bait and Merrow learns which hall holds the lamps
+- Payoff: the old glass hall is named to Merrow
+
+## Teaching / Plants
+- Teaches: mana engineering: the drain's circuit and routine as a weak point
+- Plants: drain circuit
+- New: names: Merrow
+
+## Character beats
+- Romance: none
+- Comedy: Valerius's ministers
+
+## End / Hook
+- Hook: Merrow writes the answer on a card.
+- Reveal: none
+
+## Canon guards (must hold)
+- Arc 0 canon: Eden/Lysette already acquainted (rooftop Arc 0). No first-meeting/handkerchief in Arc 1.
+- Vault rule: all gear via Vault Card/Heaven Vault dimension (card shows picture+name; summon by listed holder + spoken seal word + free hand). No locker/rack/physical carry.
+- Veil rule: Veils hide/stalk/nest and take isolated prey (ghoul-like), not random blind attack. No Veil inside guarded school grounds. Veil existence not public.
+- Naming: use hooded man/man/black-armored man for Eden when masked; do not use "stranger".
+
+## Draft checks
+- No "stranger" label for Eden; keep masked identity wording consistent.
+- No vault-system mystery. No lantern plot.
+- Keep dates/weekday logic consistent with Arc 0/Arc 1 timeline.
+- One clear scene job; positions/objects/weapons clear before action.
+- If a new term/power appears, first-use description in same scene (2-4 plain sentences via action/result).

@@ -1,23 +1,50 @@
-# Chapter 26 logic card (A1-26; battle card in the arc 1 row)
+# Chapter 26 logic card (A1-26 / novel ch26)
+Date: Wed 25 Nov
+POV: valerius
+Type: emotional | Htype: threat
+Thread: main hold
+Age: 
 
-## Scene 1
-- Purpose: plot and secret (the Thirteenth seen from outside)
-- Want: Felix wants to be back on the roof before anyone counts heads
-- Why now: Sat 12 Dec late; he slipped away to see where the fuse leads
-- Location and time: a window above the north lane, Sat 12 Dec late
-- Map: a dark lane, a drain, the shaft plate at its end, a window above on the school wall
-- Camera: Felix, from a window
-- Present:
-  - Felix at the window, because he is the one who sees the hood; without: the secret has no witness
-  - The armored stranger in the lane, because he cuts the fuse; without: the fuse reaches the shaft and the Ball hall falls
-  - Ilsabet Rorke, because she guards the fuse and is spared; without: Eden has no opponent worth sparing and chapter 44's resolution has no Ilsabet
-- Props:
-  - The fuse because it burns down in one minute; without: the fight has no clock and the cut has no urgency
-  - The shaft because Eden pins it; without: the bomb is only cut and not sealed
-  - The axe because it meets the lance; without: the fair fight has no weapon and the spared Crown has no reason to live
-- Machine: the shaft's fuse (a burning line to a sealed charge; fails when cut)
-- Chain: Ilsabet swings -> the lance turns the axe -> the stranger cuts her wrist and spares her -> she goes -> he cuts the fuse -> he pins the plate -> Felix sees the hood
-- Dialogue: Ilsabet says one line to the stranger
-- Close: the fuse cut; Felix on the roof
-- Terms: none
-- Risk: Felix sees a hood and a black plate only
+## Purpose
+- Goal: close the lake by royal order; test Eden
+- Stakes: Eden's cover with Valerius and Valerius's own memory
+
+## Setup / Why now
+- Date/time: Wed 25 Nov
+- Location/world: Hallowcrest yard; lake notice
+- Weekend/school note: n/a
+
+## Conflict / Turn
+- Conflict: a sparring drill; Valerius holds a chalk line with Injunction (a Verdict skill); he has the headache after
+- Turn: Valerius closes the lake and tests Eden -> he notes trained footwork and a snow memory he cannot place
+- Payoff: Valerius notes that Eden's footwork is trained
+
+## Teaching / Plants
+- Teaches: Verdict's price again (headache), and how a ruling's law holds; Valerius's own Kindling night in one plain paragraph (a fever, a held conviction, and the answer that came: kindled few, not every student)
+- Plants: Injunction, skill of Verdict
+- New: terms: Injunction
+
+## Character beats
+- Romance: Valerius and Seraphine's teasing
+- Comedy: Seraphine's apple
+
+## End / Hook
+- Hook: the snow memory of a lodge he cannot place.
+- Reveal: none
+
+## Battle/Action card
+- battle: objective hold the chalk line; terrain chalked yard; clock the breath; phases=strike, hold, release; cost=headache
+
+## Canon guards (must hold)
+- Arc 0 canon: Eden/Lysette already acquainted (rooftop Arc 0). No first-meeting/handkerchief in Arc 1.
+- Vault rule: all gear via Vault Card/Heaven Vault dimension (card shows picture+name; summon by listed holder + spoken seal word + free hand). No locker/rack/physical carry.
+- Veil rule: Veils hide/stalk/nest and take isolated prey (ghoul-like), not random blind attack. No Veil inside guarded school grounds. Veil existence not public.
+- Naming: use hooded man/man/black-armored man for Eden when masked; do not use "stranger".
+- Eden secret: do not expose Thirteenth identity to characters; reader reveal only at Ch18/A1-18 per reveal-guard.
+
+## Draft checks
+- No "stranger" label for Eden; keep masked identity wording consistent.
+- No vault-system mystery. No lantern plot.
+- Keep dates/weekday logic consistent with Arc 0/Arc 1 timeline.
+- One clear scene job; positions/objects/weapons clear before action.
+- If a new term/power appears, first-use description in same scene (2-4 plain sentences via action/result).

@@ -6,7 +6,7 @@ Campus police had given Squad Nine permission to walk the outer yard and look fo
 
 Eden adjusted the strap of his academy-issued Ward-Plate V at the shoulder. The plate was light enough for training and patrol work, but the edges still pressed when he moved wrong. It was clean, plain, and marked with the school seal. Every piece of it had come from a Vault Card in his pocket, summoned that afternoon in the equipment hall with a spoken seal word and a free hand. The card had shown the armor's picture and name before the plate settled over him in an instant.
 
-Rowan stood at the depot gate with a map on his record slate and his spear summoned in hand. Rank twelve showed in the way he held the ground, calm and direct.
+Rowan stood at the depot gate with a map on his record slate, a round shield on his left arm, and his spear summoned in his right hand. Rank twelve showed in the way he held the ground, calm and direct.
 
 "We stay together unless I call a split," he said. "Police want eyes, not heroes. We look for signs tied to the missing keys and the dead officer."
 
@@ -26,13 +26,25 @@ Behind him, Rowan's voice carried low. "Office door is loose."
 
 Eden moved farther down the left row where the lamp line from the gate did not reach. His own shadow stretched long across the rails.
 
-Then something moved behind the third tram car.
+He almost missed it.
 
-Eden stopped. The sound had been small, a scrape of weight over metal, but it did not belong to wind. He looked back toward the lamp line. Rowan and Mira were on the far side of the yard, speaking with one of the campus officers through the gate. Clara's lamp glowed near the office door. No one was close enough to see him.
+Behind the third tram car, the gravel had been dragged smooth in a narrow line, as if something heavy had pulled itself under the frame and stopped. The smell there was wrong for an old depot. Not oil. Not rust. A faint rot, buried under damp metal.
 
-The scrape came again, deeper in the depot.
+Eden crouched and held his breath.
 
-Eden knew he should call Rowan. He also knew what the pressure in the air meant. It was the same wrong cold he had felt before, off the academy grounds where no one watched. If a Veil was here, civilians and police would only get in the way. A Veil left no body behind, only gray dust and damage that people explained away. If it reached the yard, Squad Nine would see too much.
+A smear of gray film clung to the underside of the tram car. Old, thin, almost cleaned away by rain. Veil traces did not last long in open weather, but this one had stayed where the roof kept the rain off.
+
+This was not a random attack. It was a hiding place.
+
+Veils, the human-faced monsters, did not rush lit yards or groups of armed people. They hid, watched, and took the lone one when no one would ask the right questions. If Rowan's group kept searching, someone would end up alone near this row.
+
+Eden looked back toward the lamp line. Rowan and Mira were on the far side of the yard, speaking with one of the campus officers through the gate. Clara's lamp glowed near the office door. No one was close enough to see him.
+
+He could call it in and explain nothing. Or he could pull the thing deeper into the depot and end it before it chose its prey.
+
+Eden tapped the tram frame once with his knuckle, soft and deliberate.
+
+The scrape came from under the car, slow and careful. It was not a blind charge. Something was listening.
 
 Eden stepped away from the lamp line and moved between the tram cars.
 
@@ -112,7 +124,7 @@ By the time he walked out of the tram rows, he looked like a student who had gon
 
 "Here," Eden called back.
 
-Rowan met him near the broken ticket booth, spear lowered but ready. Mira was behind him. Clara's lamp lifted, throwing light over Eden's face.
+Rowan met him near the broken ticket booth, shield up and spear lowered but ready. Mira was behind him. Clara's lamp lifted, throwing light over Eden's face.
 
 "You went off the line," Rowan said.
 

@@ -32,13 +32,13 @@ A boot scraped in the dark beyond the lamp.
 
 The thugs turned.
 
-A man stepped out where the light thinned into shadow. He was tall and looked slim in a dark coat, collar up against the cold. His dark black-brown hair was damp at the ends. His face was calm and hard to read, with plain features and dark eyes that gave nothing away. His hands stayed in his pockets as if he had taken the wrong lane on the way home and wanted nothing to do with this.
+A hooded figure stepped out where the light thinned into shadow. A dark coat hung loose over his frame, the hood pulled low enough to hide his face. Only the line of his jaw showed when the lamp light touched him. His hands stayed in his pockets, as if he had taken the wrong lane on the way home and wanted nothing to do with this.
 
 The girl saw him too. Hope rushed into her face so fast it looked real.
 
 The closest thug frowned. "Mind your own business."
 
-The man's eyes stayed on the girl. "The dangerous one here isn't you."
+The hooded man's eyes stayed on the girl. "The dangerous one here isn't you."
 
 The thug blinked. "What?"
 
@@ -66,9 +66,9 @@ The girl's jaw unhinged. Teeth crowded out in uneven rows, long and thin, made f
 
 It was a Veil, not a girl at all. Under the torn coat the body was thin and wrong. Ribs pressed out under gray skin. The belly hung low and wet, as if something inside it had never stopped moving. Its shadow on the wall twitched late, out of step with the body.
 
-The Veil lunged at the nearest thug, claws aimed for his throat. The man moved before the claws reached him.
+The Veil lunged at the nearest thug, claws aimed for his throat. The hooded man moved before the claws reached him.
 
-A thin seam of darkness opened behind the man's shoulder, cold and soundless. Black metal came out of it piece by piece and locked over him with quick, heavy clicks.
+A thin seam of darkness opened behind the hooded man's shoulder, cold and soundless. Black metal came out of it piece by piece and locked over him with quick, heavy clicks.
 
 First the gauntlets, fitted close over his hands and wrists. Then vambraces and shoulder plates, dark and plain, edged with thin lines that caught no light. A black breastplate closed over his chest, scarred from old use but solid. Plates wrapped his ribs and hips. Greaves locked over his legs. A dark cloak fell from his shoulders and hung down his back, heavy enough to sway when he stepped.
 
@@ -78,7 +78,7 @@ A long black lance followed into his hand.
 
 He crossed the lane in one step and drove the lance shaft between the Veil and the thug. The claws hit black metal instead of flesh. Sparks jumped. The impact rang through the alley.
 
-The thug fell backward, staring. The man planted his boots and shoved. The Veil slid off the lance shaft and hit the wall with a wet crack.
+The thug fell backward, staring. The hooded man planted his boots and shoved. The Veil slid off the lance shaft and hit the wall with a wet crack.
 
 It hissed. The sound rattled in the narrow alley like broken glass in a throat. Up close, the smell was worse. Rot, wet iron, and something sour under it, like old blood left in a closed room.
 
@@ -86,7 +86,7 @@ The other two thugs ran, but the Veil let them go because it had easier prey.
 
 Its head turned toward the man, moving too far, too smooth. The torn face smiled again, hanging half off the gray skull beneath it.
 
-The man lowered the lance point and waited. The Veil rushed him.
+He lowered the lance point and waited. The Veil rushed him.
 
 He met it head-on. The first hit drove the point into the Veil's chest. Gray flesh split. Black fluid burst out and smoked where it hit the stone.
 
@@ -100,11 +100,11 @@ Gray flesh ripped. More black fluid spilled down the stone. The thing dropped to
 
 The man stepped aside.
 
-Claws scraped sparks off the cobbles where his legs had been. He turned the lance and struck the Veil across the back. The impact cracked bone. The monster rolled, hit a crate, and came up again too fast.
+Claws scraped sparks off the cobbles where his legs had been. He turned the lance and struck the Veil across the back. The impact cracked bone. The Veil rolled, hit a crate, and came up again too fast.
 
 He did not give it room. He drove the point down before it could stand. The Veil twisted away and the lance punched into wood instead. The crate split.
 
-The monster kicked off the broken crate and slashed at his chest. He caught the claws on the lance shaft and shoved back. The impact rang through his arms.
+The Veil kicked off the broken crate and slashed at his chest. He caught the claws on the lance shaft and shoved back. The impact rang through his arms.
 
 He cut left, then right, forcing it away from the open street. The Veil snapped at the steel and left black spit on the blade.
 
@@ -112,15 +112,15 @@ It swung again. He blocked, turned the shaft, and drove the point hard into its 
 
 The Veil snapped its broken jaw and rushed in close. The man met it with the lance butt to the face, then cut across its arm. Gray skin opened. Black fluid sprayed the wall.
 
-The monster lunged from the side. The man yanked the lance free and caught the Veil in the ribs. The shaft bent under the weight. He shoved hard, boots sliding on wet stone, and threw it back into the wall.
+The Veil lunged from the side. The man yanked the lance free and caught the Veil in the ribs. The shaft bent under the weight. He shoved hard, boots sliding on wet stone, and threw it back into the wall.
 
 The Veil bounced off the stone and came again. He met it with a short thrust to the throat, then a second to the chest. Both hits landed. Neither stopped it.
 
 It came on anyway, claws wide. He stepped in under the swing, drove his knee into its chest, and stabbed the lance through its belly. The Veil screamed and raked its claws across his shoulder plate.
 
-He ripped the lance free and spun the shaft. The Veil grabbed for him again. He struck its wrist, broke the grip, and slammed the point into its thigh to pin it for a breath. Then he yanked the blade out, cut across its chest, and drove the monster back with two fast hard thrusts.
+He ripped the lance free and spun the shaft. The Veil grabbed for him again. He struck its wrist, broke the grip, and slammed the point into its thigh to pin it for a breath. Then he yanked the blade out, cut across its chest, and drove the Veil back with two fast hard thrusts.
 
-It clawed at his helmet. He ducked, drove his shoulder into the monster, and pushed it off him. It hit hard and slid down, leaving a black smear.
+It clawed at his helmet. He ducked, drove his shoulder into the Veil, and pushed it off him. It hit hard and slid down, leaving a black smear.
 
 For a moment it only twitched. Then its arms snapped out and pulled it forward again, dragging its broken chest across the ground. The hanging girl-face smiled through the blood and gray dust.
 
@@ -136,11 +136,11 @@ He pulled the lance free, stepped in, and drove it through the Veil's neck. The 
 
 No bones. No blood left behind. Just gray dust and the smell of rot fading in the rain.
 
-The man stood still, listening.
+The hooded man stood still, listening.
 
 No city bells. No running boots. Only rainwater dripping from a broken gutter near the dark windows of the Phone Exchange.
 
-The black armor fell away into shadow. The lance went with it. The man in the dark coat stood there again, breath steady, hands empty.
+The black armor fell away into shadow. The lance went with it. The hooded figure in the dark coat stood there again, breath steady, hands empty, face still hidden under the hood.
 
 The thug on the ground groaned once and did not move again.
 

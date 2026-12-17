@@ -17,8 +17,8 @@ Title: Broken Route
 - Chain: check logs -> inspect route -> find missing page/oil smudge/broken cuff button.
 - Dialogue: short interview lines.
 - Conflict: clues don't line up.
-- Beats: missing log page, oil-smudge trail, broken cuff button, timing gap.
-- Teaches: observation, support roles.
+- Beats: missing log page, oil-smudge trail, broken cuff button, timing gap, Lysette uses Tenet Witness for partial replay.
+- Teaches: observation, support roles, Witness limits.
 - Props:
   - cuff button because it places someone, without: the clue cannot point to a person
   - cuff button because it places someone, without: the clue cannot point to a person

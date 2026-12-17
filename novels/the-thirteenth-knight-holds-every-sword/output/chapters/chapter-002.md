@@ -8,7 +8,7 @@ At the front, a clerk sat beside a waist-high stone pedestal. A clear mana orb r
 
 The mana orb rang once, then again, then a third and a fourth time before the clerk nodded and wrote in the ledger. "Tank four, class knight, job lancer, rank forty-two."
 
-The boy lifted his hand and stepped away. Eden watched the next two students take their turns. One rang three tones. One rang five. The clerk read the same things each time: tank size, class, job, rank. No one called the tones power. No one called them skill. The mana orb measured how much mana a person could hold, the way a cup measured water, and what the person did with it came later.
+The boy lifted his hand and stepped away. Eden watched the next two students take their turns. One rang three tones. One rang five. The clerk read the same things each time: tank size, class, job, rank. No one called the tones power. No one called them skill. The mana orb measured how much mana a person could hold, the way a cup measured water. Mana was the fuel. Aura came later, when a trained knight learned to push that mana out through breath and body. What the person did with either came down to training.
 
 When it was Eden's turn, he set his palm on the mana orb. The glass was cool under his skin. He breathed in once and let his mana rise the way the instructors taught first-years to do it, not much, just enough for the reading.
 
@@ -44,7 +44,7 @@ He read from the slate in his hand. "Squad nine."
 
 Eden swallowed the bite of bread and straightened.
 
-"Rowan, vanguard spear. Rank twelve."
+"Rowan, vanguard. Spear and round shield. Rank twelve."
 
 A tall boy with sun-brown skin and messy light-brown hair pushed off the wall and walked forward with an easy grin, as if he had been called to breakfast instead of duty. His worn school coat sat on him like field gear.
 
@@ -148,7 +148,7 @@ He picked up one card and held it so the squad could see. On the face of the car
 
 "You know the rule," Okoru said. "A vault card is bound to a Heaven Vault slot. The item stays in that vault dimension until a listed holder calls it."
 
-Piers leaned in. "So the lance is inside the card?"
+Piers leaned in. "Still feels strange every time. The lance is back in the vault slot, then it's just there."
 
 "No," Okoru said. "The card is the key and the call. The item stays in its Heaven Vault slot until a listed holder summons it."
 
@@ -174,7 +174,7 @@ Eden spoke the same word and let the lance go. The weapon broke into light and v
 
 Eden summoned and returned the lance twice more. Each time the weight landed in his hand the same way. Each time it left cleanly, and he made his face show just enough effort to look normal.
 
-Rowan went next. His spear came to hand with a snap of light, and he caught it grinning. Clara summoned her staff more carefully, both hands steady before she lifted one away. Mira called her shield and rolled her shoulder under the weight. Tomas summoned a scout kit case, then checked the strap at once. Piers fumbled his first try by trying to hold his support kit card and a second vault card in the same hand.
+Rowan went next. His round shield came to hand first, then his spear, both settling into place with a snap of light. He grinned and rolled his shoulder under the shield strap. Clara summoned her staff more carefully, both hands steady before she lifted one away. Mira called her shield and rolled her shoulder under the weight. Tomas summoned a scout kit case, then checked the strap at once. Piers fumbled his first try by trying to hold his support kit card and a second vault card in the same hand.
 
 "Free hand," Okoru reminded him.
 

@@ -130,7 +130,23 @@ Lysette's mouth softened by a fraction, and "Yes. It is."
 
 Clara felt warmth rise in her cheeks. Lysette's praise was small and sharp, but it was real.
 
-They marked the place and moved on. By midmorning they had three mundane things that did not fit: a missing log page, an oil smear trail, and a broken cuff button. No strange magic marks. No broken vault seals. No sign of a Heaven Vault card being forced or misused. Clara was glad for that. Vault problems would have meant a different kind of fear. This was human. Human mess was still bad, but at least it left marks people could understand.
+They marked the place and moved on.
+
+Lysette stopped at the mouth of the service corridor and lifted a hand for silence. "Stay back," she said. "I need one still minute."
+
+Clara knew what that meant. Lysette's Tenet, Witness, could replay the last moments of a place as ghost-light. It needed time and a still point, and it gave no answers when the trail had passed out of range.
+
+Lysette pressed two fingers to the wall beside the oil smear and closed her eyes. The air seemed to tighten. A faint pale replay flickered over the stone: officer Bramwell's shape passing with a lamp in hand, then a second figure behind him. The second shape was blurred by distance and bad angle. No face. No clear crest. Only the timing and the fact that he had not been alone.
+
+Lysette opened her eyes and lowered her hand. The strain showed in the set of her shoulders.
+
+"He passed here," she said. "Someone followed him. Witness won't give me a face from this angle."
+
+Rowan frowned. "But it rules out an accident."
+
+"It rules out him being alone," Lysette said. "The rest we prove by hand."
+
+By midmorning they had three mundane things that did not fit, plus one Witness fragment: a missing log page, an oil smear trail, a broken cuff button, and a blurred second figure in the corridor. No strange magic marks. No broken vault seals. No sign of a Heaven Vault card being forced or misused. Clara was glad for that. Vault problems would have meant a different kind of fear. This was human. Human mess was still bad, but at least it left marks people could understand.
 
 Near the laundry yard, they found their first useful witness. A kitchen porter named Hal was stacking crates behind the service door. He wiped his hands on his apron when he saw Meret and the line of cadets.
 

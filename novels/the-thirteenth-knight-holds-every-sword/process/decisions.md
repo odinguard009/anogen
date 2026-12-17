@@ -1285,3 +1285,27 @@ Kind: RECORD | Owns: findings of the full read of chapters 1-57 against the bibl
 - Reconciled conflicts with Arc 0: removed stranger label (use hooded man/man), fixed Tallow Row location to near Phone Exchange in Solmarch, removed first-meeting/handkerchief from A1-01 (Eden/Lysette already acquainted since Arc 0), shifted Arc 1 dates to post-Arc 0, renamed missing-student victims to Perrin Lott / Oren Vell (not Squad Nine Piers Lund/Tomas), removed locker/rack storage wording (Vault Card/Heaven Vault dimension only), aligned Rowan spear+round shield, reinforced ghoul-like Veil hiding/stalking behavior, removed lantern plot naming (Winter Ball remains).
 - Arc 1 case remains: missing-person case + Winter Ball terror plot + Wall-camp nest. No vault-system mystery (Arc 3). Reader reveal Eden=Thirteenth stays A1-08.
 - Timeline/characters/world-pack updated for renamed victims and post-Arc 0 dates.
+
+## 2026-12-17 Owner decisions (open-items pass)
+- R1: Chapter length target 2000-3000 words (keep no filler; quality/logic over padding). D4 previous "keep 2000-2500" superseded by owner.
+- R2-R5: Confirmed settled as previously decided/planner-set (reader-secret timing, Eden declared job, Sanctuary Wardens, Vault Card instant-call). Follow existing decisions.
+- R6: Chapter-number pinning rule clarified by planner: before drafting each arc, audit reveal-guard/romance-pairs/canon-facts/outline refs against actual novel chapter numbers (Arc 0 = Ch1-10, Arc 1 = Ch11-54/A1-11..A1-54 etc.) and re-pin first_allowed/refs. Applied now for Arc 1 (eden_thirteenth/exa_first_use -> Ch18).
+- R4 (world-lock proposals label) / Well Accord & Sable Basin Recoil: keep PROPOSED (not on-page history) until a chapter needs them; if used, show as failed/costly precedent (Vein Recoil) with plain cause-consequence. Planner default.
+- R5 national/Hushborn detail names: keep PROPOSED until needed; do not invent on page before card/registry. Planner default.
+- X2: Origin Hushborn name set to Ulmereth (accepted).
+- X3a: Abyss/void where Melsche was exiled = personal void tied to Melsche's exile (a1), compatible with Aiwa finding that void and making covenant.
+- X3b: "Nexus" remains multiverse/hub name (separate from Abyss/void).
+- X3c1: Melsche was human-shaped before exile (true form remains human; dragon mode is guise). Lore added: Aiwa saw Melsche's human shape as more perfect than guardian dragon forms and designed humanity in human shape inspired by Melsche's form. Reveal timing: planner-set (secret; surface as late Aiwa/Melsche-origin reveal, Arc 15-16 window), no early info dump.
+- X4: Ten keep number 10; Melsche stays #1 among them. Origin remains secret.
+- X5 (migration pause): planner decision = no mass migration of Ten/Pillar entries until needed by active arc drafting; record changes in proposals/decisions first, apply targeted canon edits only when used.
+- Y0: spelling Evrin.
+- Y1-Y4: accepted (Unbind names/monikers scheme, 5-arc evolution ladder, 12 Hierarch seats, elders coverage rule as drafted direction). Apply details when touched; keep canon-safe.
+- Z0: Year 6 spirit contract ceremony scene/plot logic accepted: ~500+ Year 6 students attempt, only 91 succeed in making spirit contracts; academy holds ceremony twice per year (spring/autumn Lineday, when Aurel+Nox+Solis line up); one person one spirit. Eden cannot make an academy Stillwater-contract spirit at ceremony because he already bonded [Corvine] at age 17 outside the normal Stillwater rite. [Corvine] IS a spirit (Eden's unique Door-bound spirit, shadow-called), so the one-spirit rule is fulfilled and no other spirit answers him. Academy records failed contract; real reason hidden. (Owner ruling 2026-12-17: Corvine is a spirit.)
+- Z2: accepted (Hiraga Ren, Sigrun Vold, Irina Tovar from Okarune). Okarune refugee naming rule set: Common/academy records may use given name + family name; home custom keeps lineage praise-name + hidden whisper-name; family-name placement in Common follows record context.
+- Z3-Z6: accepted (contract timing Year 6/arc3, tier Kindle/Keel/Crest concept, spirits not animals-only, no dragon spirits, dragon armor modes Solacryn/Umbraxis; Eden armor ladder direction). Apply with canon-line cleanup when arc 3 drafting/cards are prepared.
+- Z7: accepted per plot (confirm host reconciliation status when used).
+- Z8: arc-by-arc plot table accepted as planning direction; widen thin arcs (2/5/15/16) with concrete beats when carded. Planner to add beats at card time.
+- Z9: workflow/process accepted as planner default (checkpoint merges, collapse R-Z later when stable, evidence rule, migration steps in AGENTS/process; do not block drafting).
+- AD1: ADOPTED (owner confirmed planner decision): middle name is a separate gift/link from Aiwa; Tenet is Aiwa's answer to a kindled person's deepest held belief (Kindling). Unbind is that belief spoken/held again at real cost and named. Keep consistent with existing canon.
+- AE1/AE2: accepted (Kaelthos/forge-people lineage concept adopted; Zerphinia spelling; open detail: forge new spirit shells vs repair/strengthen only -> planner default: repair/strengthen existing shells and cut/name/bind fittings; forging wholly new shells rare/specialized). Academy tracks as drafted.
+- 29: confirm number-pinning audit for Arc 1 done (reveal-guard fixed); continue per R6 rule.

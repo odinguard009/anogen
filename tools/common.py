@@ -49,7 +49,7 @@ DEFAULTS = {
     "title": "Untitled Serial",
     "author": "Anogen",
     "chapter_words_min": "2000",
-    "chapter_words_max": "2500",
+    "chapter_words_max": "3000",
     "context_pack_max_chars": "40000",
     "repeat_window": "5",
     "arc_default_max": "50",

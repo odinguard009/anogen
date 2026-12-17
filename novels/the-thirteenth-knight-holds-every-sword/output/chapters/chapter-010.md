@@ -56,7 +56,7 @@ Eden kept walking. The rumors would shrink in a few days. People wanted a name, 
 
 He cut behind the training yard and watched a junior class line up for lance drills. Their instructor called for vault cards. Twelve students lifted cards at once, spoke their seal words, and brought training lances into their hands in a row of clean flashes. When the drill ended, the lances vanished just as quickly.
 
-Nothing stayed on racks or in loose piles.
+Nothing stayed out in loose piles.
 
 The morning felt almost too normal. Students laughed near the fountain. A first-year dropped a stack of books and scrambled to pick them up. Someone practiced footwork in an empty corner with no weapon in hand, counting steps under their breath. The academy had returned to its shape.
 

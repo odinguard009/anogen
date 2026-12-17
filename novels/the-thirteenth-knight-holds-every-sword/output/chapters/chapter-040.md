@@ -164,7 +164,7 @@ Scar lines. Not metal, and that mattered.
 
 "Can you take them off?" the woman asked.
 
-Clara shook her head. "No. Not like this. I can close what is torn. I can ease some pain. I can't pull this out of him."
+Clara shook her head. "No, not like this. I can close what is torn. I can ease some pain, but I can't pull this out of him."
 
 The woman bit her lip. "He said it came from the dark place. He said they took people."
 

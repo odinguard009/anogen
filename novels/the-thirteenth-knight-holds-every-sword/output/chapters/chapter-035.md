@@ -152,7 +152,7 @@ Valerius drove the butt of [Kest] into its face. He kicked its knee. "Move!" he 
 
 People moved. Not all at once, not neatly, but they moved. A pair of older students carried a fallen waiter. A Crown Police post with blood on his brow crawled toward the door and pulled someone after him.
 
-Seraphine caught a boy by the collar and stopped him before he ran into the open floor. "Not that way," she said. "Low, behind the prince. Keep your head down."
+Seraphine caught a boy by the collar and stopped him before he ran into the open floor. "Not that way," she said. "Low, behind the prince, keep your head down."
 
 The boy nodded so hard his hair fell into his eyes.
 

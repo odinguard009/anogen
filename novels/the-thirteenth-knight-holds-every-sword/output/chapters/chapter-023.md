@@ -22,7 +22,7 @@ Ysolde did not look up from her folder. "If they are runaways, Sergeant, you may
 
 The sergeant's mouth tightened.
 
-Ysolde turned a page. "Sit or stand quietly. Those are also good choices."
+Ysolde turned a page and looked at them. "Sit or stand quietly, those are also good choices."
 
 Felix looked down at his own hands to hide a smile.
 

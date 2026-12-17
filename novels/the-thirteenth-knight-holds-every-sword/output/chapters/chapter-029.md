@@ -196,7 +196,7 @@ He looked at the door to the yard and then at the kitchen windows. If the truck 
 
 She shook her head. "I was in the back room. I only heard the truck."
 
-Felix rubbed his wet sleeve. "I saw a coat. Burnt at the edge."
+Felix rubbed his wet sleeve. "I saw a coat, burnt at the edge."
 
 "Burnt," Eden said.
 

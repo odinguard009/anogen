@@ -140,7 +140,7 @@ The guard grunted. "You've been gone long enough. Cold night to come walking in.
 
 The boy smiled. It was a little late, and eden's stomach went cold.
 
-The guard looked back down at the paper. "Family leave approved, south road office stamp." He sounded annoyed, not suspicious. "All right. Middle name."
+The guard looked back down at the paper. "Family leave approved, south road office stamp." He sounded annoyed, not suspicious. "All right, middle name."
 
 The boy blinked. The wind moved the torch flame.
 

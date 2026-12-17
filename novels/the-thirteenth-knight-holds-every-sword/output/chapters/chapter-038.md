@@ -88,7 +88,7 @@ The grip had been mended so neatly that only he would know where the old crack h
 
 A folded note lay under it. The paper was rough. The writing was stiff and hard, pressed deep into the page.
 
-*Your guard is low, eat.* No name, no greeting. Eden read it once. The words hit him in a place he kept locked. He folded the note before Felix could lean close enough.
+*Your guard is low, eat.* No name, no greeting, and he read it once. The words hit him in a place he kept locked. He folded the note before Felix could lean close enough.
 
 "What is it?" Felix asked.
 

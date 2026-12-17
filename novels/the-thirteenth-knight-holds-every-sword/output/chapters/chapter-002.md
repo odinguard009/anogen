@@ -154,7 +154,7 @@ Piers leaned in. "So the lance is inside the card?"
 
 He looked down the line, and "A listed holder. The spoken seal word, and a free hand. Those are the rules. You miss one, you get nothing."
 
-Eden looked at the row of cards. Each one had a different picture and name. The cards were easy to tell apart. Simple, and practical. Easy to understand. That was the trouble with simple things. People expected you to do them perfectly.
+Eden looked at the row of cards. Each one had a different picture and name. The cards were easy to tell apart. Simple and practical. That was the trouble. People expected simple things to be done perfectly.
 
 Okoru handed the lance card to Eden. The metal was warm from the sun. The etched lance on its face was plain and school-issued, with no mark of his own.
 
@@ -180,7 +180,7 @@ Rowan went next. His spear came to hand with a snap of light, and he caught it g
 
 Piers switched hands, said the seal word too fast, then said it again clearly. The support kit appeared. He looked so relieved that Clara smiled.
 
-Eden watched them and learned the small things. Rowan liked to move. Clara liked to be sure before she acted. Mira planted her feet before every motion. Tomas kept watch on exits and timing. Piers rushed when he was nervous, and it was a normal squad. A normal morning. If he kept his head down, it could stay that way.
+Eden watched them and learned their habits. Rowan moved first. Clara checked before she acted. Mira planted her feet before every motion. Tomas watched exits and timing. Piers rushed when he was nervous. It was an ordinary squad on an ordinary morning, and that was exactly what Eden needed.
 
 Lysette stood at the edge of the yard with a thin record slate, summoned from its vault card, watching the drill. Her eyes passed over the whole squad, but they returned to Eden often enough to make the point.
 

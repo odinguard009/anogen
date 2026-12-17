@@ -32,7 +32,7 @@ A boot scraped in the dark beyond the lamp.
 
 The thugs turned.
 
-A man stepped out where the light thinned into shadow. He was tall and looked slim in a dark coat, collar up against the cold. His dark black-brown hair was damp at the ends. His face was calm, hard to read, the kind of face people forgot after one glance. His hands stayed in his pockets as if he had taken the wrong lane on the way home and wanted nothing to do with this.
+A man stepped out where the light thinned into shadow. He was tall and looked slim in a dark coat, collar up against the cold. His dark black-brown hair was damp at the ends. His face was calm and hard to read, with plain features and dark eyes that gave nothing away. His hands stayed in his pockets as if he had taken the wrong lane on the way home and wanted nothing to do with this.
 
 The girl saw him too. Hope rushed into her face so fast it looked real.
 

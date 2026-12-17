@@ -92,7 +92,7 @@ Felix leaned on the bench with his rifle case at his feet, watching the room the
 
 Eden took the empty place at the end of the bench. He sat, leaned back, and let his eyes half close while the noise of the squad moved around him. It was easier to look sleepy than to look awake and thinking. If he looked sleepy, people expected less.
 
-Lysette stood in front of them with the duty sheet. "Morning support," she said. "No one leaves before the count is done. Rowan, stop eating and listen. Felix, eyes up. Eden."
+Lysette stood in front of them with the duty sheet. "Morning support," she said. "No one leaves before the count is done. Rowan, stop eating and listen, Felix, eyes up." Her gaze found him last. "Eden."
 
 He opened one eye.
 

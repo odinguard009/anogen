@@ -36,7 +36,7 @@ Felix, standing beside the wall hooks, made a quiet sound through his nose. Clar
 
 Rowan nodded seriously. "Right. I knew that."
 
-"You did not know that," Clara said.
+Clara looked at him. "You did not know that," she said.
 
 "I knew it a little."
 
@@ -78,7 +78,7 @@ Mira reached for it. "Got it?"
 
 He opened the lid and counted the paper signs inside, moving his lips. "Twelve. Thirteen. Twelve. Fourteen."
 
-"That's not how numbers work," Tomas said.
+Tomas watched him with flat patience. "That's not how numbers work," he said.
 
 "It is how they work when I count them," Felix said.
 

@@ -24,7 +24,7 @@ Arlo looked at the board. Line three was dark.
 
 Mr. Hesta smiled again. "Check it."
 
-Arlo reached for the cord. His fingers stopped above the plug.
+Arlo reached for the cord, but his fingers stopped above the plug.
 
 The smile had come after the words, not with them. Arlo had seen that twice tonight, and once last week when Mr. Hesta had asked him about his family. Arlo had laughed then and told a joke about his grandmother. He had said she could hear gossip through a dead line. His grandmother had been dead for three years, but jokes were easier than silence, and bad jokes were easier than good ones because nobody asked you to explain them.
 

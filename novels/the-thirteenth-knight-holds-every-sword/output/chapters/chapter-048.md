@@ -88,7 +88,7 @@ On Thursday morning he checked one more thing. He called in the two guards who h
 
 The first guard frowned at the ledger sheet. "I was at the west stairs then," he said. "I never touched the salt cage."
 
-The second rubbed his jaw. "Drain clearing? No. I was sick that night. Brenner took my place."
+The second rubbed his jaw. "Drain clearing? No, and i was sick that night. Brenner took my place."
 
 Eden wrote both answers down. The ledger had lied for them. That made the real hand behind the lines easier to see. He took the sheet to Lysette on Thursday afternoon.
 

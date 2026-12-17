@@ -76,7 +76,7 @@ Mira reached for it. "Got it?"
 
 "No," Felix said, holding it tighter. "I'm going to count it first."
 
-He opened the lid and counted the paper signs inside, moving his lips. "Twelve. Thirteen. Twelve. Fourteen."
+He opened the lid and counted the paper signs inside, moving his lips. "Twelve. Thirteen, and twelve. Fourteen."
 
 Tomas watched him with flat patience. "That's not how numbers work," he said.
 

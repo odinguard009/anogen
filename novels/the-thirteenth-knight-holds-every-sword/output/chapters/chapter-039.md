@@ -56,7 +56,7 @@ Lysette kept her eyes on the edge of the desk. The woman had turned too late whe
 
 Corby's words, not the clerk's: *It wasn't a person after that.* He had fallen. The thing had reached for him. Then a hooded man had come out of the dark.
 
-A black lance. A hard crack. A voice saying, "Run."
+A black lance, a hard crack. A voice saying, "Run."
 
 Corby had run. He had looked back once.
 

@@ -112,7 +112,7 @@ The soldier got the helm off and sucked in cold snow air. The beam fell.
 
 It hit the floor where they had been three steps before. The whole hall shook.
 
-Felix's ears rang. He kept moving. Cold air hit his face. Hands grabbed the men from them. Someone pulled Felix out into the snow.
+Felix's ears rang. He kept moving, and cold air hit his face. Hands grabbed the men from them. Someone pulled Felix out into the snow.
 
 He bent over, hands on his knees, and coughed until his throat burned.
 
@@ -138,7 +138,7 @@ Not surprised. Just busy.
 
 Felix wiped soot from his eyes and watched him. A man could be good in a fire. A man could be calm because calm saved lives.
 
-But Harrow's calm felt old. Prepared. Felix filed it away. Clara tied a wet cloth around Rowan's arm. Her hands moved fast, but her touch stayed gentle.
+But Harrow's calm felt old. Prepared, and felix filed it away. Clara tied a wet cloth around Rowan's arm. Her hands moved fast, but her touch stayed gentle.
 
 "It is burned," she said. "Not deep. You were lucky."
 

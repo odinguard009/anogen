@@ -32,9 +32,7 @@ Eden did not miss it. He also did not give it anything back. A look could turn i
 
 Lysette Hollen stood by the side wall with a folder against her coat, doing committee rounds. She was not smiling. She watched the table, the line, and the students who thought nobody was watching them. When her eyes passed over Eden, he looked at the stage like a man with no thoughts at all.
 
-The second table was the one that mattered.
-
-Sergeant Okoru came in from the yard door with his sleeves rolled up and his one arm bare. He set a stack of keys on the table beside the wooden box and looked over the hall until the noise dropped.
+The second table was the one that mattered. Sergeant Okoru came in from the yard door with his sleeves rolled up and his one arm bare. He set a stack of keys on the table beside the wooden box and looked over the hall until the noise dropped.
 
 "Gear prep nights," he said.
 
@@ -56,9 +54,7 @@ When Squad Nine was called, Rowan went up first because Rowan always went first.
 
 "Draw," Okoru said.
 
-Rowan reached into the box.
-
-The clerk's hand moved at the same time. It was a small movement, the kind a person made when they were adjusting a box that did not need adjusting. He tilted the wooden side toward Rowan by a finger's width.
+Rowan reached into the box. The clerk's hand moved at the same time. It was a small movement, the kind a person made when they were adjusting a box that did not need adjusting. He tilted the wooden side toward Rowan by a finger's width.
 
 Rowan's hand went in at the angle the tilt made. He pulled out a slip.
 

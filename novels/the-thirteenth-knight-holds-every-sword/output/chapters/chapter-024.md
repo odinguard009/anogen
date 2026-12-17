@@ -282,6 +282,4 @@ In the corridor, the benches were empty now. The wet coats and flowers were gone
 
 Eden knew better. He walked beside Rowan in silence and kept the one word in his head.
 
-South. He kept walking, and he kept his eyes forward and away from the infirmary windows behind him.
-
-It sat there with the seal and the empty place where Perrin Lott should have been.
+South. He kept walking, and he kept his eyes forward and away from the infirmary windows behind him. It sat there with the seal and the empty place where Perrin Lott should have been.

@@ -38,9 +38,7 @@ The lock on the first cage was not a key lock. It was a card plate.
 
 Eden had seen this before in school stores, but the camp version was heavier. A Vault Card sat in the clerk's hand, bound to the store slot. She held the card to the plate, said the seal word, and kept her other hand clear.
 
-The plate clicked.
-
-Inside the cage, a stack of ration boxes sat in their slots, each marked with a number. The card did not make food from nothing. It only gave access to the things already listed and stored for the camp.
+The plate clicked. Inside the cage, a stack of ration boxes sat in their slots, each marked with a number. The card did not make food from nothing. It only gave access to the things already listed and stored for the camp.
 
 Simple. Counted. Hard to steal from if the ledger was honest.
 
@@ -50,9 +48,7 @@ The clerk tapped the board. "Camp storage runs on cards and ledgers," she said. 
 
 "It is when people are not stupid."
 
-That left room for trouble.
-
-They worked down the row, the clerk called the slot, and eden counted boxes.. Piers carried sacks and complained about the weight of hunger. Rowan was told to move a crate and asked whether moving it counted as lunch.
+That left room for trouble. They worked down the row, the clerk called the slot, and eden counted boxes.. Piers carried sacks and complained about the weight of hunger. Rowan was told to move a crate and asked whether moving it counted as lunch.
 
 "It counts as moving a crate," Mira said.
 
@@ -140,9 +136,7 @@ Rowan, passing behind them, heard that and made a face. "Can we not lose heads b
 
 "Then eat fast," the armorer said.
 
-Piers laughed. The clerk did not.
-
-By the third row, the line outside had grown. Cold made people hungry and hunger made people rude. A soldier argued about flour. Another argued about oil. Someone asked why the bean count was always wrong.
+Piers laughed. The clerk did not. By the third row, the line outside had grown. Cold made people hungry and hunger made people rude. A soldier argued about flour. Another argued about oil. Someone asked why the bean count was always wrong.
 
 Piers came back from the yard with an empty sack. "Bad news," he said.
 

@@ -90,7 +90,7 @@ Felix almost laughed. It was a bad lie, too small, and too easy..
 
 "I am bad at many things," Bram said. "Ask anyone."
 
-The smile stayed. The wind cut between them. Felix's head throbbed. He held [Nera] tighter.
+The smile stayed. The wind cut between them, and felix's head throbbed. He held [Nera] tighter.
 
 "Say your middle name," he said.
 

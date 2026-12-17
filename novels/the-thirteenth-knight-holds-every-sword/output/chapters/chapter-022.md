@@ -200,7 +200,7 @@ Clara checked his pulse once more. "He's out."
 
 Lysette stood slowly. Her headache pulsed behind her eyes, but she kept her back straight.
 
-"Felix," she said. "Run to the infirmary. Tell them two students. Alive. Drugged."
+"Felix," she said. "Run to the infirmary. Tell them two students, and alive. Drugged."
 
 Felix looked at the trees once, then nodded and ran.
 

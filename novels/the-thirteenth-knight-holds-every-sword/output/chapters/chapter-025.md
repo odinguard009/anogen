@@ -82,9 +82,7 @@ The man swore and stumbled. Felix grabbed Corby's coat and pulled.
 
 "Run," Felix said.
 
-Corby ran. That, at least, he was good at.
-
-They went down Tallow row, around a vegetable truck, and through a narrow cut between two buildings. Felix's lungs burned by the second corner. Corby ran like a man who had been running from things for years.
+Corby ran. That, at least, he was good at. They went down Tallow row, around a vegetable truck, and through a narrow cut between two buildings. Felix's lungs burned by the second corner. Corby ran like a man who had been running from things for years.
 
 Behind them, someone shouted. Felix kept his eyes ahead. He shoved Corby toward the wider street where a mana tram line ran and people could see. The two dark-coated men came to the cut and stopped.
 

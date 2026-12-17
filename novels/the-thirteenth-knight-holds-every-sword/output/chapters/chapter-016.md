@@ -22,7 +22,7 @@ Arlo looked at the board. Line three was dark.
 
 "No light on three, sir," he said.
 
-Mr. Hesta smiled again. "Check it."
+Mr, hesta smiled again. "Check it."
 
 Arlo reached for the cord, but his fingers stopped above the plug.
 

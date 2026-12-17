@@ -6,7 +6,7 @@ Rowan stood in the line with [Oris] grounded beside his boot and [Sunward] on hi
 
 It was hard work.
 
-He had spent the last ten minutes standing still, which was enough time for his brain to offer him every bad thing he could do. Drop the spear. Sneeze. Say "Your Highness" by mistake. Say nothing at all when someone asked him a question. Answer a question no one had asked.
+He had spent the last ten minutes standing still, which was enough time for his brain to offer him every bad thing he could do. Drop the spear, sneeze. Say "Your Highness" by mistake. Say nothing at all when someone asked him a question. Answer a question no one had asked.
 
 Piers stood two places down, breathing through his mouth like a man trying not to exist.
 
@@ -50,9 +50,7 @@ Rowan saw Eden's eyes move, just once, toward the commander and back. The king m
 
 "And you," the commander said, turning suddenly to Rowan. "Tallis. Step forward. Show the shield line."
 
-Rowan's mind went empty.
-
-It was not a hard order. He had done shield-line drills since he was old enough to hold a strap. He could do it in his sleep. He could do it while hungry, which was most of the time.
+Rowan's mind went empty. It was not a hard order. He had done shield-line drills since he was old enough to hold a strap. He could do it in his sleep. He could do it while hungry, which was most of the time.
 
 But the king was looking at him. Rowan stepped forward, his boot caught on nothing, and he still almost tripped..
 
@@ -170,9 +168,7 @@ Eden looked straight ahead. "Because he is old."
 
 Rowan considered this. "Maybe."
 
-Felix made a quiet sound through his nose that might have been a laugh.
-
-The inspection broke apart by noon. The royal party rode on to the upper posts, the commander went with them, and the yard returned to its normal mess of boots, orders, and cold food.
+Felix made a quiet sound through his nose that might have been a laugh. The inspection broke apart by noon. The royal party rode on to the upper posts, the commander went with them, and the yard returned to its normal mess of boots, orders, and cold food.
 
 The order did not disappear with them. Lysette found Squad Nine by the barracks wall with the clerk's note in her hand.
 
@@ -234,7 +230,7 @@ Piers looked disappointed. "Coward."
 
 Felix's ears went pinker.
 
-Lysette tapped the clerk's note against her glove. "Enough. Bring lamps. Bring tools. The king gave an order."
+Lysette tapped the clerk's note against her glove. "Enough. Bring lamps, and bring tools. The king gave an order."
 
 Rowan looked across the yard again. Harrow was by the cistern now, speaking to two guards. He pointed at the seal, then at the notice, then at the squad.
 

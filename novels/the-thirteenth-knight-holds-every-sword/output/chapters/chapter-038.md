@@ -56,7 +56,7 @@ Eden was crossing the yard with a box of chalk from the store office when he hea
 
 It was normal school noise. Eden would have walked past if he had not seen the stamp on the nearest crate.
 
-A small hammer mark was burned into the wood. Not the school's crest. Not the Crown Police seal. A plain hammer, stamped deep.
+A small hammer mark was burned into the wood. Not the school's crest. Not the Crown Police seal, and a plain hammer, stamped deep.
 
 He knew that mark. The armory master pried the crate open with a crowbar. Inside were practice blades wrapped in oiled cloth, each tagged for Hallowcrest stores. School issue, boring, and safe..
 
@@ -74,9 +74,7 @@ The tag on it said KETTLEWICK. GOLd HEARTH. The hammer stamp on the wood matched
 
 Felix leaned in. "Gold Hearth," he read. "That one again. Half the school's steel comes from them."
 
-Eden kept his face still.
-
-Kettlewick smith work came through Hallowcrest every winter. Practice blades, fittings, replacement parts. The hammer stamp was on racks and crates all over the armory. Felix had seen it a hundred times and never thought twice.
+Eden kept his face still. Kettlewick smith work came through Hallowcrest every winter. Practice blades, fittings, replacement parts. The hammer stamp was on racks and crates all over the armory. Felix had seen it a hundred times and never thought twice.
 
 That was the point.
 
@@ -128,9 +126,7 @@ That night the roof was too cold for comfort and too quiet for lies.
 
 Eden went up after lights-out because sleep would not come. The halls below were dark. The empty dorms made the building feel larger than it was. His footsteps sounded wrong when there was no one else to drown them out.
 
-Felix was already there.
-
-He sat on the stone bench near the rail, wrapped in his coat, with a blanket over his shoulders and his tin cup beside him. His watch shift was over, but he had not gone down.
+Felix was already there. He sat on the stone bench near the rail, wrapped in his coat, with a blanket over his shoulders and his tin cup beside him. His watch shift was over, but he had not gone down.
 
 "You're supposed to be asleep," Eden said.
 

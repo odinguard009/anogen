@@ -114,7 +114,7 @@ Eden knew the face. Perrin Lott. For one bad second his mind tried to accept it.
 
 Then the second thought came, harder. Perrin Lott was in the sealed cell at the north lane.
 
-The boy at the gate lifted his face. It was Perrin's face. The same round cheeks. The same small mouth. The same nervous look that made older students talk over him.
+The boy at the gate lifted his face. It was Perrin's face. The same round cheeks, and the same small mouth. The same nervous look that made older students talk over him.
 
 The gate guard took the paper.
 
@@ -138,7 +138,7 @@ Lysette had turned toward the gate now. Eden saw her go still.
 
 The guard grunted. "You've been gone long enough. Cold night to come walking in."
 
-The boy smiled. It was a little late. Eden's stomach went cold.
+The boy smiled. It was a little late, and eden's stomach went cold.
 
 The guard looked back down at the paper. "Family leave approved. South road office stamp." He sounded annoyed, not suspicious. "All right. Middle name."
 
@@ -146,7 +146,7 @@ The boy blinked. The wind moved the torch flame.
 
 "Just the middle name," the guard said. "For the line."
 
-The boy's mouth opened. No sound came. He tried again. His lips moved, but the name was not there.
+The boy's mouth opened. No sound came, and he tried again. His lips moved, but the name was not there.
 
 The guard frowned. "Come on, lad. You know your own name."
 
@@ -224,7 +224,7 @@ She held the moment without speaking. The wind moved her hair across her cheek. 
 
 Eden lifted his cup a little, because he had no better answer in his hands. It was a stupid thing to do.
 
-Lysette's mouth moved. Not a smile. Something smaller. The kind of look a person gives when they see you where you said you would be.
+Lysette's mouth moved. Not a smile, and something smaller. The kind of look a person gives when they see you where you said you would be.
 
 Then she turned back to the gate and spoke to the guard again. Eden breathed out slowly.
 

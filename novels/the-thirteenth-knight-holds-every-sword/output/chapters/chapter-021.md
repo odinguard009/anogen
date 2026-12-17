@@ -70,9 +70,7 @@ Eden felt the plan tighten.
 
 Crown Prince Valerius Aurenmark stepped out from the first row. He was tall and straight-backed, neat even in the cold, his practice blade held like it belonged in a better room. He looked at Eden with the same calm interest he gave a problem he meant to solve.
 
-Eden picked up the issued practice lance from the slot.
-
-It was plain school metal, heavier than it looked, with a blunt tip wrapped in cloth. He had used it all term. In his hands it still felt too light, like a tool made for someone else's war.
+Eden picked up the issued practice lance from the slot. It was plain school metal, heavier than it looked, with a blunt tip wrapped in cloth. He had used it all term. In his hands it still felt too light, like a tool made for someone else's war.
 
 Valerius took the other lane.
 
@@ -202,9 +200,7 @@ The lake path lay below the wall, past the last stone post and the bare brush. H
 
 The rain from earlier in the week had dried in most places, but the path near the trees was still soft. New boot marks cut across it. They came in from the side, not from the school steps, and went down toward the old lake store.
 
-Eden crouched.
-
-The marks were deep at the heel and clean at the edge. Not students in school shoes. Not Rowan's wide steps. Someone heavier. Someone who had walked there recently enough that the mud had not broken down.
+Eden crouched. The marks were deep at the heel and clean at the edge. Not students in school shoes. Not Rowan's wide steps, and someone heavier. Someone who had walked there recently enough that the mud had not broken down.
 
 He put his own boot beside one print without pressing down. Bigger. He looked toward the store roof through the trees. He could not see anyone. He could not hear anyone.
 

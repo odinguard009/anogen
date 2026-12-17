@@ -66,9 +66,7 @@ He wrote the answers in plain letters. Hand signs, bell signs, and light signs..
 
 Fifty steps in open ground, if the shooter can breathe. A copied signature can look right and still come from the wrong hand. A second record shows who touched the paper, and when.
 
-He paused over the last line.
-
-Lysette's report was in that answer, whether the teachers knew it or not. The drain route. The copied hands. The routine second signature that should never have been routine. The ball had been bad because people trusted paper too much.
+He paused over the last line. Lysette's report was in that answer, whether the teachers knew it or not. The drain route. The copied hands. The routine second signature that should never have been routine. The ball had been bad because people trusted paper too much.
 
 He made his handwriting a little messier and moved on. A middle answer was its own kind of cover. When the papers were collected, Felix leaned over from the next row.
 
@@ -98,9 +96,7 @@ Eden took the bread anyway.
 
 * * *
 
-The practical exam came on Wednesday.
-
-The yard had been cleared of snow, but the cold stayed in the stone. Students stood in lines with practice weapons and numb fingers. Okoru walked the rows like a man looking for a reason to shout.
+The practical exam came on Wednesday. The yard had been cleared of snow, but the cold stayed in the stone. Students stood in lines with practice weapons and numb fingers. Okoru walked the rows like a man looking for a reason to shout.
 
 "Distance," Okoru said. "Say it before you move. If you do not know where you are, you are already hit."
 
@@ -152,9 +148,7 @@ He put the lance down and walked away before she could find a better question.
 
 * * *
 
-The breach table came on Thursday.
-
-It was not called that on any notice board. On the board it was called Post and drain review, which sounded harmless. In the small committee room it became a table with four columns and too many names.
+The breach table came on Thursday. It was not called that on any notice board. On the board it was called Post and drain review, which sounded harmless. In the small committee room it became a table with four columns and too many names.
 
 Eden was not supposed to be there. He was there because Squad nine had been assigned to carry chairs, and because Felix had volunteered them in a voice loud enough to make refusal impossible.
 
@@ -166,7 +160,7 @@ They set the chairs along the wall while Lysette and two senior officers laid pa
 
 Lysette spoke without looking at the boys.
 
-"Night post rule," she said. "No post leaves a door on a fire order without a second officer. Not a runner. Not a written slip. A second officer."
+"Night post rule," she said. "No post leaves a door on a fire order without a second officer. Not a runner, not a written slip. A second officer."
 
 The teacher nodded. "Write it."
 
@@ -218,7 +212,7 @@ Felix came back first.
 
 Eden stepped up to the board. His name sat where it should sit.
 
-Eden, year five, and rank 8.. No jump. No drop. No teacher's note. No line asking him to explain himself.
+Eden, year five, and rank 8.. No jump. No drop, and no teacher's note. No line asking him to explain himself.
 
 Good.
 
@@ -252,6 +246,4 @@ Eden looked at him.
 
 "You eat like one."
 
-Eden put the last of the bread in his mouth and let the insult pass.
-
-Winter break had come, and Felix was staying.
+Eden put the last of the bread in his mouth and let the insult pass. Winter break had come, and Felix was staying.

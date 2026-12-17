@@ -126,7 +126,7 @@ Nothing happened. He tried again, harder, his mouth moving clearly. The card sta
 
 Eden tapped Rowan's wrist and pointed at the chest. Then he pointed at his own mouth and made a cut sign across his throat.
 
-No voice. No summon. Rowan's shoulders dropped. He mouthed something that looked very much like a bad word.
+No voice. No summon, and rowan's shoulders dropped. He mouthed something that looked very much like a bad word.
 
 Eden almost smiled.
 

@@ -10,9 +10,7 @@ Eden had seen that name on the list too many times for it to stay a line on pape
 
 The passage down was narrow and wet. Water ran along one wall and dripped from the ceiling in slow drops that made no echo. Eden kept [Exa] low and his shoulders turned so the cracked back plate would not scrape stone.
 
-Every step hurt. He kept going anyway.
-
-At the first turn he stopped and listened. Nothing moved. He went on, set his boot down soft on the wet stone, and checked the next corner with the lance point before he stepped around it.
+Every step hurt. He kept going anyway. At the first turn he stopped and listened. Nothing moved. He went on, set his boot down soft on the wet stone, and checked the next corner with the lance point before he stepped around it.
 
 Something scraped in the dark ahead.
 
@@ -24,9 +22,7 @@ A second Veil dropped from a crack in the ceiling. Eden threw himself left, hit 
 
 The sealed cell was at the end of the passage, behind a door with no keyhole and no handle. Eden had seen it on the camp plans two days ago and marked it as bad then. A door with no handle was not a door for people. It was a door for keeping.
 
-A gray root had grown through the frame.
-
-It was thick as a wrist, pale as ash, and wrapped around the iron bands like a living lock. When Eden touched it with the butt of [Exa], the root twitched once and then went still.
+A gray root had grown through the frame. It was thick as a wrist, pale as ash, and wrapped around the iron bands like a living lock. When Eden touched it with the butt of [Exa], the root twitched once and then went still.
 
 He listened. No sound came from inside. That was worse than a cry. A cry would have meant strength.
 
@@ -56,7 +52,7 @@ Eden pulled him up. Perrin's legs shook, but he stayed on his feet. His lips wer
 
 "How long?" Eden asked.
 
-Perrin swallowed. He looked at the stone floor as if the answer might be there. "I don't know. They brought food. Sometimes water. No light."
+Perrin swallowed. He looked at the stone floor as if the answer might be there. "I don't know. They brought food, and sometimes water. No light."
 
 That was enough. The camp had been searching while this room stayed shut under their feet.
 
@@ -92,7 +88,7 @@ Perrin's fingers tightened on Eden's arm.
 
 Eden kept his voice low. "Why his face?"
 
-Harrow laughed, and the laugh turned into a cough. "Because the camp is stupid," he said. "Students come and go. Transfer slips. New lists, and new faces. Put the right face at the gate and nobody looks twice."
+Harrow laughed, and the laugh turned into a cough. "Because the camp is stupid," he said. "Students come and go. Transfer slips, and new lists, and new faces. Put the right face at the gate and nobody looks twice."
 
 Perrin shook his head. "The Veil at the gate wore my face," he said. His voice broke on the words. "I heard them use my name through the door. I heard one of them answer in it. The camp passes students on transfer slips. That is why they took me."
 
@@ -174,15 +170,13 @@ The council is watching the Solmarch cell. That meant Harrow had not been the to
 
 Eden pulled [Exa] close and let the dark take him before anyone could look down the stairs and see the black armor. A dead man had left him one more thing.
 
-Eden went back down the passage after the voices above had moved away. He kept to the wall and listened first. Boots on stone. A soldier calling Perrin's name. Good. The boy had been found by the right people.
+Eden went back down the passage after the voices above had moved away. He kept to the wall and listened first. Boots on stone. A soldier calling Perrin's name, and good. The boy had been found by the right people.
 
 He knelt by Harrow's body. The graft had gone slack now, a ruined lump under torn cloth. Eden did not touch it more than he had to. He searched the coat and the belt by feel, then the inner pocket.
 
 His fingers found paper. He pulled out a folded letter sealed with plain wax. No crest. No name on the outside. Someone had pressed the wax flat so it would be easy to hide.
 
-Eden held it in the weak light.
-
-He did not open it there. The corridor was too exposed, and the cold in his hands was making his grip clumsy. But he did not need to open it to know what kind of thing it was.
+Eden held it in the weak light. He did not open it there. The corridor was too exposed, and the cold in his hands was making his grip clumsy. But he did not need to open it to know what kind of thing it was.
 
 Harrow had said the council was watching the Solmarch cell. A council's letter would not be a small thing.
 

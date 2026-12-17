@@ -52,7 +52,7 @@ Ysolde lifted her pen a little. The room quieted again.
 
 "Did she say her name?" Ysolde asked.
 
-"She said mine," Ione whispered. "She said, 'Ione, come out, I am waiting.' She sounded wrong. Too close. Too fast. But it was her voice."
+"She said mine," Ione whispered. "She said, 'Ione, come out, I am waiting.' She sounded wrong. Too close, too fast. But it was her voice."
 
 The sergeant shifted. "Public boxes make bad lines."
 
@@ -106,7 +106,7 @@ Oren nodded.
 
 "When?" Ysolde asked.
 
-"Before us," Oren said. "Or before me. I don't know the day. I was in the dark. They said Perrin was ready and the next one had to be clean."
+"Before us," Oren said. "Or before me. I don't know the day, and i was in the dark. They said Perrin was ready and the next one had to be clean."
 
 The room got quieter. Clara's hand stopped on the water cup. Eden felt the words line up with the folded paper he had taken from the alley. Names. Times, and marks, and a route.
 
@@ -126,7 +126,7 @@ Ione made a small sound and pulled the blanket over her mouth.
 
 Rowan took a step forward. "What does that mean?"
 
-"I don't know," Oren said. His voice cracked on it. "I only heard it. They talked like people talk about coats. Keep it clean. Keep it ready. Don't mark the face."
+"I don't know," Oren said. His voice cracked on it. "I only heard it. They talked like people talk about coats. Keep it clean, keep it ready. Don't mark the face."
 
 Lysette's fingers had gone white around her folder.
 
@@ -178,9 +178,7 @@ Ysolde closed the form folder.
 
 "That is enough for this morning," she said.
 
-The sergeant left first. The clerk followed with the papers.
-
-When the door shut, the room felt too small for what had been said. Clara gave Ione the water cup. Rowan stood by Oren's bed like a guard who did not know where to put his shield.
+The sergeant left first. The clerk followed with the papers. When the door shut, the room felt too small for what had been said. Clara gave Ione the water cup. Rowan stood by Oren's bed like a guard who did not know where to put his shield.
 
 Lysette looked at Ysolde. "Perrin Lott is south."
 
@@ -218,9 +216,7 @@ Rowan's mouth opened, then closed. Eden was glad Felix had said it. It saved him
 
 Ysolde stood and tucked form 13-B into her folder. "Miss Hollen. A word."
 
-Lysette followed her into the corridor.
-
-Eden stayed by the sink with the others. Through the half-open door he could hear the low shape of Ysolde's voice and Lysette's sharper one. He could not hear the words, and he let them stay that way.
+Lysette followed her into the corridor. Eden stayed by the sink with the others. Through the half-open door he could hear the low shape of Ysolde's voice and Lysette's sharper one. He could not hear the words, and he let them stay that way.
 
 Clara checked Oren's cup and set it closer to his hand. Ione had lain back on the pillow, eyes open, watching the ceiling.
 
@@ -254,6 +250,4 @@ The two of them were alive. That mattered. Perrin Lott was still somewhere south
 
 Eden pushed off the sink and followed the others out when Ysolde opened the door. He kept his face blank, his steps normal, his hands in his pockets.
 
-There was work to do. He would start with the names on the paper and the road south.
-
-And no one could see him do it, not even the people he was trying to keep alive.
+There was work to do. He would start with the names on the paper and the road south. And no one could see him do it, not even the people he was trying to keep alive.

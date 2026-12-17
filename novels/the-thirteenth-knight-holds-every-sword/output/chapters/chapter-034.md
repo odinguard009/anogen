@@ -26,7 +26,7 @@ Lysette leaned over the rail. "No," she said, but the music and the bell ate the
 
 The east-door posts ran. The south-door posts hesitated, looked at each other, then followed when another shout came. A captain waved them on, pointing hard toward the smoke that was beginning to curl from the service hall.
 
-The drain. The service stair. Lysette's stomach went cold.
+The drain. The service stair, and lysette's stomach went cold.
 
 She turned from the rail and ran for the stair down. Her shoe slipped on a metal step and she caught herself with her palm. The bell kept ringing. Below, the crowd moved the wrong way. Everyone asked questions at once, and no one listened.
 

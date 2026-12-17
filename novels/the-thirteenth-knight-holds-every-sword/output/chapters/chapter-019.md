@@ -96,9 +96,7 @@ Then she handed it over. Ysolde slid the copy into her folder with the exchange 
 
 "Security for the ball," she said.
 
-Lysette unrolled the drain map.
-
-The map showed the atrium, the kitchen wing, the service hall, and a line of old drains under the floor. Small circles marked mana stones set into the line. Someone had written numbers beside them in pencil.
+Lysette unrolled the drain map. The map showed the atrium, the kitchen wing, the service hall, and a line of old drains under the floor. Small circles marked mana stones set into the line. Someone had written numbers beside them in pencil.
 
 Ysolde tapped one circle with her nail. "This is the drain circuit."
 
@@ -260,6 +258,4 @@ Ysolde would not post what she knew. She would not warn the school. She would ma
 
 That was the kind of answer the palace liked. Clean paper. Quiet halls. No panic in the atrium before the ball.
 
-It also meant the danger would stay where it was, moving under the paper. By the time Eden reached the stairs, he understood the shape of it.
-
-Ysolde files a sealed form for things the public is not told.
+It also meant the danger would stay where it was, moving under the paper. By the time Eden reached the stairs, he understood the shape of it. Ysolde files a sealed form for things the public is not told.

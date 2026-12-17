@@ -1,55 +1,54 @@
 # Chapter 1 logic card (Arc 0 / A0-01)
 Title: The Rooftop
 
-## Scene 1 (alley)
-- Purpose: open with danger and show man's hidden combat ability without naming him.
+## Scene 1 (alley, off-grounds Solmarch)
+- Purpose: hook + action tone + Eden hidden combat competence (unnamed) + first Veil fight.
 - POV: girl/thugs then man (close third).
-- Camera: close, alley.
-- Want: girl acts as bait to lure prey; man wants to pass unnoticed.
-- Why now: he is returning late from lower city market.
-- Location and time: Tallow Row alley, Sat 31 Oct PR 112, night.
-- Map: alley mouth lamp, crates, pawnshop door, wet stone.
+- Camera: close, wet alley.
+- Want: thugs want the bag; girl (Veil bait) wants prey; man wants to pass unnoticed.
+- Why now: alley ambush/bait happens at night.
+- Location and time: Tallow Row near Phone Exchange, Solmarch, Sat 31 Oct PR 112, late night.
+- Map: alley mouth lamp, pawnshop door, crates, wet stone.
 - Present:
+  - Veil because it hunts through bait, without: the alley is only a normal robbery
+  - Three thugs because they corner the bait, without: the bait has no cover and no tension
   - Man because he passes by, without: the thugs and girl are left alone with the Veil
-  - Three thugs because they corner the bait, without: the Veil has no prey cover and no reason to lure the man
-  - Veil disguised as girl because it hunts, without: the alley encounter has no hidden danger to reveal
-- Machine: plea -> man warns -> Veil reveals -> fight -> Veil killed -> man leaves.
-- Chain: man sees thugs -> girl begs for help -> man says dangerous one is her -> girl laughs and transforms -> fight -> man kills Veil and leaves.
-- Dialogue: short pleas/threats; man gives one warning line.
-- Conflict: Veil attacks; man must survive without exposing identity.
-- Beats: bait plea; reveal; monster description; armor/lance appear; close fight; Veil turns to gray dust.
+- Machine: girl pleads -> man warns from dark and names danger -> girl drops act/laughs ("you ruined my dinner party") -> Veil reveals and lunges at thug -> man summons black armor/lance and blocks -> fight -> Veil turns to gray dust.
+- Chain: plea -> warning from dark -> "dangerous one..." reveal -> bait laugh/Veil reveal -> Veil attacks thug -> man blocks and kills Veil.
+- Dialogue: short, raw.
+- Conflict: Veil attacks; man must stop it without exposing identity.
+- Beats: bait plea, warning from darkness, girl laughs and ruins act, Veil reveal, armor summon (detailed), block before thug is hurt, lance fight, gray dust, escape before city wakes.
 - Teaches: basic battle flow, lance handling, armor protection.
 - Props:
-  - lance because it is the man's weapon, without: the man cannot kill the Veil at reach
-  - black armor because it protects him, without: the Veil's claws would tear him open
-- Terms: Veil (monster that mimics people).
-- Risk: man dies or is exposed.
-- Close: Veil turns to gray dust.
-- End: man leaves before guard notices.
-- Hook: morning aftermath at school.
+  - lance because the man kills the Veil with it, without: the Veil kills the thug and the man
+  - black armor because claws hit it, without: the man is wounded and exposed
+- Terms: Veil (human-looking monster that turns to gray dust).
+- Risk: man dies or exposes hidden power.
+- Close: Veil turns to gray dust; man leaves before city wakes.
+- End: alley quiet.
+- Hook: next morning Lysette catches Eden skipping on the roof.
 
-## Scene 2 (observatory roof)
-- Purpose: establish Eden's school cover and Lysette's watchful supervisor role.
+## Scene 2 (rooftop morning)
+- Purpose: establish Eden normal cover and Lysette watching him.
 - POV: Eden close third.
-- Camera: close, roof.
-- Want: Eden wants to keep skipping/resting unnoticed.
-- Why now: morning after alley night, before class bell.
-- Location and time: Hallowcrest observatory roof, Sun 1 Nov PR 112, morning.
-- Map: stone roof, herb boxes, stair door, yard below.
+- Camera: close, rooftop.
+- Want: Eden wants to keep sleeping/skipping.
+- Why now: morning after alley.
+- Location and time: Hallowcrest observatory roof, Sun 1 Nov PR 112 morning.
+- Map: herb boxes, stone roof, stair door.
 - Present:
-  - Eden because he sleeps on roof, without: the school morning has no hidden rule-breaker to pressure
-  - Lysette because Discipline Committee catches him, without: Eden keeps skipping with no one forcing him back
-- Machine: Lysette finds Eden -> scolds him -> orders him to class -> warns she will keep checking.
-- Chain: Lysette catches Eden skipping -> argument in short lines -> Lysette says she will watch him -> Eden goes to class.
-- Dialogue: short, dry, natural.
-- Conflict: Eden wants to hide; Lysette enforces rules.
-- Beats: roof routine; skipping/scolding; Lysette promises to watch him; Eden returns to normal.
-- Teaches: school rules/discipline pressure.
+  - Eden because he hides in routine, without: no cover-life scene
+  - Lysette because she enforces attendance, without: Eden keeps skipping with no consequence
+- Machine: Lysette catches Eden -> scolds -> makes him go to class.
+- Chain: found on roof -> argument -> Lysette says she will keep checking.
+- Dialogue: short, dry.
+- Conflict: skipping vs discipline.
+- Beats: rooftop sleeping, Lysette catches him, detailed appearances, she warns she will watch him.
+- Teaches: Eden cover life, Lysette discipline role.
 - Props:
-  - herb boxes because they show Eden's roof habit, without: the roof loses its lived-in hiding place
-  - stair door because it frames Lysette's arrival, without: Lysette has no clear way to catch Eden
-- Terms: Discipline Committee (school rule enforcers).
-- Risk: Eden gets reported and loses low profile.
-- Close: Eden agrees to go to class.
-- End: Eden goes down to class.
-- Hook: Lysette will keep watching him.
+  - record slate because Lysette is on duty, without: her warning has no official weight
+- Terms: none.
+- Risk: Eden loses low profile.
+- Close: Eden goes to class.
+- End: normal morning.
+- Hook: class/mana check.

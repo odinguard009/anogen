@@ -12,7 +12,7 @@ A knock came at the door.
 
 Rowan Tallis, Squad Nine's captain, stepped in with the others behind him. He looked tired, though his voice was steady when he spoke. "Supervisor Hollen. Okoru assigned us to assist with timeline checks. We brought the depot notes."
 
-Mira followed with her shield strapped to her back. Clara carried a folded folder. Piers had a slate tucked under his arm. Tomas stayed near the door, ready to run messages if needed. Eden came last, quiet as usual, his academy jacket buttoned and his Ward-Plate V training card clipped inside his pocket.
+Mira followed with her shield card clipped at her belt. Clara carried a folded folder. Piers had a record slate tucked under his arm. Tomas stayed near the door, ready to run messages if needed. Eden came last, quiet as usual, his academy jacket buttoned and his armor training card clipped inside his pocket.
 
 Lysette's eyes rested on him for one beat longer than the others. Eden. Rank eighty-eight. The student who missed class often enough to make her pen stop over attendance sheets. The student who still turned up in the middle of trouble and did useful work without asking for credit.
 
@@ -36,7 +36,7 @@ She let it settle. The room's cluttered details lined up in her mind: names, doo
 
 "Start with access that fits the depot," she said. "Not everyone on this list could move supplies off the grounds without being seen. Cross it with patrol logs and class schedules."
 
-Piers opened his slate. "I can sort by shift."
+Piers opened his record slate. "I can sort by shift."
 
 Clara took the class schedule sheets. "I have second-year and third-year attendance copies."
 
@@ -90,7 +90,7 @@ The same committee member shifted in his chair, quieter now. He did not apologiz
 
 "Piers, read their route permissions," she said. "Mira, where were the west gate officers during each window- Tomas, confirm the delivery truck signatures. Clara, check whether any of these names appear in infirmary or class excuse slips."
 
-They answered with quick nods. The room settled into the sound of paper and low voices. It was slow work, and good work usually was. Piers frowned at his slate. "Two of them had route permission. Neither had after-hours storage access."
+They answered with quick nods. The room settled into the sound of paper and low voices. It was slow work, and good work usually was. Piers frowned at his record slate. "Two of them had route permission. Neither had after-hours storage access."
 
 "Then they could move trucks, not open the locked cage," Mira said.
 
@@ -162,7 +162,7 @@ Lysette gathered the papers into one stack. Her movements were careful and exact
 
 "Yes, Supervisor," Rowan said.
 
-Squad Nine began to pack up, and clara tied the folder shut. Tomas took the copied sheets. Piers folded the slate under his arm. Mira adjusted her shield strap.
+Squad Nine began to pack up, and clara tied the folder shut. Tomas took the copied sheets. Piers tucked the record slate under his arm. Mira checked her shield card at her belt.
 
 Eden lingered a moment by the table.
 

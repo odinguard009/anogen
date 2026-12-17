@@ -2,22 +2,22 @@
 Title: Squad Nine
 
 ## Scene 1 (morning line / orb)
-- Purpose: show mana/class/job routine and low-profile Eden.
+- Purpose: show end-of-year mana/class/job check and low-profile Eden.
 - POV: Eden close third.
 - Camera: close, corridor/yard.
 - Want: Eden wants to pass morning unnoticed.
-- Why now: morning after rooftop warning.
+- Why now: end-of-year check before posting season / Year 6 Wall internship prep.
 - Location and time: Hallowcrest training hall, Sun 1 Nov PR 112.
 - Map: orb line, hall board, squad group.
 - Present:
   - Eden because he must be measured, without: Eden's public ability has no measured baseline
   - Okoru because he assigns squads, without: Squad Nine has no official assignment or leader
   - Lysette because she supervises attendance, without: Eden skips class with no one forcing him back
-- Machine: orb reading -> Okoru assigns Squad Nine -> Lysette supervises.
+- Machine: year-end orb reading -> Okoru assigns Squad Nine for Wall-internship prep -> Lysette supervises.
 - Chain: Eden reads private rank -> Okoru calls Squad Nine names -> Lysette takes attendance.
 - Dialogue: short, practical.
 - Conflict: routine can expose Eden.
-- Beats: mana orb; class/job/rank shown privately; Squad Nine assigned by Okoru; Lysette watches Eden.
+- Beats: year-end mana orb check; class/job/rank shown privately; Squad Nine assigned by Okoru for Year 6 Wall internship prep; Lysette watches Eden.
 - Teaches: mana tank, class/job.
 - Props:
   - mana orb because it shows reading, without: the mana reading and rank stay abstract

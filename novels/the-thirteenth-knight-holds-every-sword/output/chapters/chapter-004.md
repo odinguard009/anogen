@@ -1,8 +1,8 @@
 # Chapter 4: Sealed Room
 
-The south office smelled of paper, wet wool, and old tea. Lysette stood by the wall desk with her slate tucked under her arm and kept her face still. It was easier to look calm than to feel it. The office was too small for this many people and too quiet for what had happened.
+The south office smelled of paper, wet wool, and old tea. Lysette stood by the wall desk with her record slate in hand and kept her face still. It was easier to look calm than to feel it. The office was too small for this many people and too quiet for what had happened.
 
-Captain Renard of the campus police stood near the window with his coat still buttoned to the throat. His hat was in his hands. Two of his officers waited by the door, one holding a notebook, the other keeping the hall clear. On the desk lay a folded patrol log, a brass key ring in a cloth bag, and a wax-sealed route kit box.
+Captain Renard of the campus police stood near the window with his coat still buttoned to the throat. His hat was in his hands. Two of his officers waited by the door, one holding a record slate, the other keeping the hall clear. On the desk lay a folded patrol log, a brass key ring in a cloth bag, and a wax-sealed route kit box.
 
 No one touched the box.
 
@@ -104,7 +104,7 @@ That kind of thinking was useless. It also did not leave.
 
 Okoru opened the door. "Bring squad nine in."
 
-Lysette stepped out into the hall. The six cadets were waiting where she had told them to wait, lined up along the wall with uneven degrees of patience. Rowan straightened first. Clara stood with her hands folded around her staff case strap. Mira looked ready to lift a wall. Tomas watched every door. Piers held his slate too tightly. Eden stood at the end, quiet, coat neat, eyes on Lysette's face.
+Lysette stepped out into the hall. The six cadets were waiting where she had told them to wait, lined up along the wall with uneven degrees of patience. Rowan straightened first. Clara stood with her healer-staff card in both hands. Mira looked ready to lift a wall. Tomas watched every door. Piers held his record slate too tightly. Eden stood at the end, quiet, coat neat, eyes on Lysette's face.
 
 Of course he was on time. Now.
 

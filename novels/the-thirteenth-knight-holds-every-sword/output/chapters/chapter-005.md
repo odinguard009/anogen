@@ -4,7 +4,7 @@ The morning was cold enough to make Clara pull her sleeves down over her wrists.
 
 It was hard to believe a man had died on the same grounds.
 
-Clara held her staff case in one hand her slate in the other. The slate was for notes. It was not for healing, yet holding it gave her hands something to do.
+Clara held her healer-staff vault card in one hand and a record slate in the other. The slate was for notes. It was not for healing, yet holding it gave her hands something to do.
 
 Lysette checked the clock above the office door. "Eight sharp. We stay together unless I split you. We speak to staff and students with respect. We do not crowd anyone. Piers, if you write a time, read it back."
 
@@ -16,7 +16,7 @@ Rowan bounced once on his heels. "Do we know where we're starting?"
 
 Meret lifted a folder. "Campus police has the original signed times. You get copies. Do not mark the originals."
 
-Mira took position at the back of the group without being told. Tomas tightened his runner bag strap. Eden stood beside Tomas, quiet as usual, his eyes on the path ahead. Clara watched him for a second. Eden always looked as if he was trying to take up less space than he needed. Yesterday, in the office, he had asked about limits before asking about anything else. That had been sensible.
+Mira took position at the back of the group without being told. Tomas tightened his scout pack strap. Eden stood beside Tomas, quiet as usual, his eyes on the path ahead. Clara watched him for a second. Eden always looked as if he was trying to take up less space than he needed. Yesterday, in the office, he had asked about limits before asking about anything else. That had been sensible.
 
 Lysette led them to the east gatehouse. The gatehouse was a narrow room with a desk, a wall clock, and a board of key tags hanging by the door. The morning gate officer, a tired woman named Sera, looked up when they came in. Her eyes went to Meret first, then to Lysette.
 
@@ -44,7 +44,7 @@ Rowan leaned on the desk, then remembered himself and stood straight. "Did anyon
 
 Sera frowned. "Students were still moving around after evening classes. I don't remember one face. He was alone at the desk."
 
-Clara wrote *alone at desk* on her slate.
+Clara wrote *alone at desk* on her record slate.
 
 Meret turned the page in the folder. "The north lamp post check should have been logged at seven ten."
 

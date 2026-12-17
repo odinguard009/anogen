@@ -1,6 +1,5 @@
 # Summaries
-
-Kind: RECORD | Owns: chapter/arc summaries | Not here: beat snapshot -> state.md
+Kind: RECORD | Owns: one block per written chapter with tags (written by bk.py) | Not here: plans -> input/outline/
 
 ## Arc 0 (Ch1-10, redesign 2026-12-17) - active canon
 Arc question: Can Eden keep a low profile in normal school life when a real case pulls his squad in?

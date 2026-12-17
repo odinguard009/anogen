@@ -10,7 +10,7 @@ He wore light field gear instead of full academy armor. The difference mattered 
 
 Rowan's voice came low behind him. "Slow down."
 
-Eden slowed. Rowan moved up beside him, spear held across his body. Mira kept her shield ready. Clara and Piers stayed a few steps back, close enough to help and far enough to run if Rowan told them to. Tomas watched the path behind them, runner posture tight and alert.
+Eden slowed. Rowan moved up beside him, spear held across his body. Mira kept her shield ready. Clara and Piers stayed a few steps back, close enough to help and far enough to run if Rowan told them to. Tomas watched the path behind them, watching the rear with a scout's alertness.
 
 The river made a soft rushing sound under the fog. Somewhere in the workshed, metal tapped once against metal.
 
@@ -204,7 +204,7 @@ Rowan walked beside Eden for a few steps. "Next time you run into fog, I'm tying
 
 Eden gave a tired breath that was almost a laugh. "Fair."
 
-Mira checked the path ahead. Clara kept one hand near Eden's shoulder in case he swayed. Tomas and Piers carried the lamp and the marked map between them.
+Mira checked the path ahead. Clara kept one hand near Eden's shoulder in case he swayed. Tomas and Piers carried the lamp and the marked map card between them.
 
 It looked like a normal squad coming back from a bad morning.
 

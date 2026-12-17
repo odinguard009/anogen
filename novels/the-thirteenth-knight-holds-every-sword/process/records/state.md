@@ -1,6 +1,5 @@
 # State
-
-Kind: RECORD | Owns: live snapshot of latest chapter state | Not here: chapter events -> summaries.md
+Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
 current_chapter: 10
 last_completed: ch 10 (Arc 0 redesign promoted; Ch1-10 gate PASS)

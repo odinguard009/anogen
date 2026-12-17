@@ -2,7 +2,7 @@
 
 The next morning, the squad was back in the west yard before the first bell finished ringing. The stone was still damp from night rain. A thin line of mist hung over the training field, and the mana lamps along the wall had not fully dimmed. Okoru stood by the same metal table as the day before, one hand behind his back, his pinned sleeve still in the cold air.
 
-Six metal cards lay on the table. Eden stopped with the others and looked at them. Yesterday had been quick: summon, return, move on. Today the cards were laid out in a neat row, as if Okoru wanted everyone to understand exactly what they were holding.
+Six metal cards lay on the table. Eden stopped with the others and looked at them. As fifth-years, none of them were new to vault cards. They had been summoning school gear since their first year. But today was the end-of-year inspection before Wall-internship prep, and Okoru wanted every card checked before anyone carried bad habits into Year 6.
 
 "Vault card drill," Okoru said, and "No running. No shouting. You learn this until it is boring."
 
@@ -22,7 +22,7 @@ Mira leaned in. "So we don't have to guess."
 
 "You should never guess," Okoru said.
 
-He set the shield card down and picked up another. It showed a folded runner's kit and the name runner kit. Another showed a healer's staff. Another showed a spear. The last two showed a support kit and a training lance. Eden's eyes rested on the lance card for a moment. The etched picture was plain and clean. No special mark. No hidden edge. Just a school weapon in a school slot.
+He set the shield card down and picked up another. It showed a folded scout kit and the name scout kit. Another showed a healer's staff. Another showed a spear. The last two showed a support kit and a training lance. Eden's eyes rested on the lance card for a moment. The etched picture was plain and clean. No special mark. No hidden edge. Just a school weapon in a school slot.
 
 Okoru tapped the table with one knuckle. "The item is not inside the card," he said. "I said this yesterday. I will say it until it stays in your heads. The item is in a Heaven Vault slot, in a vault dimension. The card calls it to your hand."
 
@@ -78,13 +78,13 @@ The staff appeared in a soft line of light. She caught it with both hands, then 
 
 Clara adjusted her grip, and the next summon was cleaner while the return was cleaner still. On the third try, she made it look easy.
 
-Tomas went after her. He called the runner kit, checked the buckles by habit, then sent it back. He was quick, but he did not rush the words. That was good. Runners who rushed words caused trouble.
+Tomas went after her. He called the scout kit, checked the buckles by habit, then sent it back. He was quick, but he did not rush the words. That was good. Scouts who rushed checks caused trouble.
 
 Then Okoru looked at Eden. "Eden."
 
 Eden stepped forward and took the lance card. The metal was cool from the table. The etched lance on its face was the same one he had called yesterday. He wrapped his fingers around the edge and kept his other hand open at his side.
 
-He could feel Lysette watching from the walkway above the yard. She was not part of the drill, but she was there anyway, slate under her arm, eyes on the squad. On him. He made his breathing normal.
+He could feel Lysette watching from the walkway above the yard. She was not part of the drill, but she was there anyway, record slate in hand, eyes on the squad. On him. He made his breathing normal.
 
 "Training lance," he said.
 
@@ -106,7 +106,7 @@ It was the best kind of praise.
 
 "Piers," Okoru said.
 
-Piers wiped his hands on his trousers before taking the support kit card. That was his first mistake. The second was trying to hold the card while still digging through his satchel for a pencil.
+Piers wiped his hands on his trousers before taking the support kit card. That was his first mistake. The second was trying to hold the card while still fishing a second vault card from his pocket.
 
 "Piers," Okoru said.
 
@@ -114,7 +114,7 @@ Piers wiped his hands on his trousers before taking the support kit card. That w
 
 "Free hand."
 
-Piers froze, looked at his full hands, and gave the satchel to Tomas. "Right. Free hand."
+Piers froze, looked at his full hands, and gave the extra vault card to Tomas. "Right. Free hand."
 
 He held up the card, and his voice came out too fast. "Supportkit."
 
@@ -183,7 +183,7 @@ Eden stood back with Mira and Tomas and watched the yard. It was all normal: a t
 
 A Heaven Vault slot was not a box in a room and not a physical storage place with a key. It was a held space outside the yard, outside the building, outside any place a person could walk to. The card reached into that space and pulled the right thing back. Simple, and useful. Normal.
 
-Felix passed by the edge of the yard on his way to the rifle range, school coat open, rifle case on his shoulder. He saw Eden, lifted two fingers in greeting, and kept walking. He did not stop. He knew better than to make Eden look interesting in front of Lysette. Eden returned the greeting with a small nod.
+Felix passed by the edge of the yard on his way to the rifle range, school coat open, a rifle vault card clipped at his collar. He saw Eden, lifted two fingers in greeting, and kept walking. He did not stop. He knew better than to make Eden look interesting in front of Lysette. Eden returned the greeting with a small nod.
 
 Okoru gathered the cards from the table. "That is enough for this morning. You all know how to summon. Now learn to do it without making noise in your heads."
 
@@ -197,7 +197,7 @@ Okoru handed each of them a folded schedule slip. "Drill yard at noon, and equip
 
 Eden slid the slip into his coat. Boring. Good.
 
-Mira was asking Tomas where the south stair route was fastest. Clara was reminding Piers to keep his satchel closed. Rowan was trying to balance his practice spear across his shoulders until Okoru took it away with one look. Eden let the noise settle around him. This was the kind of school morning he wanted. Names, schedules, practice, small mistakes that could be fixed by saying a word clearly.
+Mira was asking Tomas where the south stair route was fastest. Clara was reminding Piers to keep his card pocket closed. Rowan was trying to balance his summoned practice spear across his shoulders until Okoru took it away with one look. Eden let the noise settle around him. This was the kind of school morning he wanted. Names, schedules, practice, small mistakes that could be fixed by saying a word clearly.
 
 He turned toward the dormitory stairs with the others. The campus bell rang once.
 

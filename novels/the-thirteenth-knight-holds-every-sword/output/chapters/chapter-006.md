@@ -6,11 +6,11 @@ Campus police had given Squad Nine permission to walk the outer yard and look fo
 
 Eden adjusted the strap of his academy-issued Ward-Plate V at the shoulder. The plate was light enough for training and patrol work, but the edges still pressed when he moved wrong. It was clean, plain, and marked with the school seal. Every piece of it had come from a Vault Card in his pocket, summoned that afternoon in the equipment hall with a spoken seal word and a free hand. The card had shown the armor's picture and name before the plate settled over him in an instant.
 
-Rowan stood at the depot gate with a map on his slate and his spear in hand. Rank twelve showed in the way he held the ground, calm and direct.
+Rowan stood at the depot gate with a map on his record slate and his spear summoned in hand. Rank twelve showed in the way he held the ground, calm and direct.
 
 "We stay together unless I call a split," he said. "Police want eyes, not heroes. We look for signs tied to the missing keys and the dead officer."
 
-Mira lifted her shield and nodded. Tomas checked the runner pouch at his belt, where his own Vault Cards sat flat and ready. Piers kept close to Clara, carrying the supply kit card and a small lamp. Clara watched the dark depot with a tight mouth.
+Mira lifted her shield and nodded. Tomas checked the scout kit card at his belt, where his other Vault Cards sat flat and ready. Piers kept close to Clara, carrying the supply kit card and a lamp card. Clara watched the dark depot with a tight mouth.
 
 "Perimeter first," Rowan said. "Eden, take the left side. Stay in sight of the lamp line. If you hear anything, call it out."
 
@@ -152,7 +152,7 @@ Rowan nodded once. "Blackmail, maybe, or panic."
 
 The campus officer at the gate called them back. The light was fading fast, and the depot was no place to stay after dark.
 
-Mira took a quick sketch of the boot marks on her slate. Tomas marked the office location. Piers wrapped the scrap again and handed it to the officer.
+Mira took a quick sketch of the boot marks on her record slate. Tomas marked the office location. Piers wrapped the scrap again and handed it to the officer.
 
 As Squad Nine walked out, Eden took one last look over his shoulder. The tram rows stood silent. The gray dust was already thinning in the wind, mixing with old dirt where no one would think to look.
 

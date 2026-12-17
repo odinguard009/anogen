@@ -12,7 +12,7 @@ That was the rule. Mira held her shield card between two fingers. The face of th
 
 "Returned," she said.
 
-Piers did the same with the supply kit card. Tomas returned his runner kit. Clara returned her medical pouch. Rowan summoned his spear once to confirm the seal, then sent it back to the heaven vault dimension with a second word.
+Piers did the same with the supply kit card. Tomas returned his scout kit. Clara returned her medical pouch. Rowan summoned his spear once to confirm the seal, then sent it back to the heaven vault dimension with a second word.
 
 The process was quick. A picture, a name, a holder, a word, a free hand. Eden waited his turn.
 

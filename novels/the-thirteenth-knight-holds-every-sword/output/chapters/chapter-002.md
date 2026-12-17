@@ -12,7 +12,7 @@ The boy lifted his hand and stepped away. Eden watched the next two students tak
 
 When it was Eden's turn, he set his palm on the mana orb. The glass was cool under his skin. He breathed in once and let his mana rise the way the instructors taught first-years to do it, not much, just enough for the reading.
 
-The mana orb rang once, twice, and three times before it stopped.
+The mana orb rang once, twice, then three times before it stopped.
 
 The clerk glanced at the glow, then at Eden's file card and read it aloud. "Tank three, class knight, job lancer, private rank, rank eighty-eight."
 
@@ -20,7 +20,7 @@ The clerk glanced at the glow, then at Eden's file card and read it aloud. "Tank
 
 He took his hand back and stepped aside before the clerk could ask anything else. Three tones was common. Rank eighty-eight was low enough to be forgettable. Lancer matched the gray training lance he had been issued and the forms he drilled in class. There was nothing in it worth a second look, and that was the point.
 
-He moved to the side wall where students waited after their readings. Felix, his friend from another squad, was there already, rifle case strap over one shoulder, still messy from sleep. He looked Eden over once, the quick check he always did.
+He moved to the side wall where students waited after their readings. Felix, his friend from another squad, was there already, a rifle vault card clipped at his belt. He still looked half asleep. He looked Eden over once, the quick check he always did.
 
 "Eaten today?" Felix asked.
 
@@ -28,19 +28,27 @@ He moved to the side wall where students waited after their readings. Felix, his
 
 Felix reached into his coat pocket and held out a wrapped bun without another word. Eden took it. The bread was still warm.
 
-Across the hall, the instructors began calling names. Okoru, the one-armed training instructor, stood on the low platform at the front, one hand resting on the rail. His empty sleeve was pinned neatly at his side. He did not raise his voice. He did not need to. When Okoru looked at a group of students, they quieted.
+Across the hall, the instructors began calling names. Okoru, the one-armed training instructor, stood on the low platform at the front, one hand resting on the rail. His empty sleeve was pinned neatly at his side. He did not raise his voice. When Okoru looked at a group of students, they quieted.
 
-"Fifth-year class," Okoru said. "New mixed training squads for this term. You will drill together, run field routines together, and take assigned duties together. When your name is called, step forward."
+"Fifth-year class," Okoru said. "Year-end mana checks come first. The board needs your current tank and class record before posting season. After that, you will hear your new squad assignments."
 
-He read from a board in his hand. "Squad nine."
+A boy near the front muttered, "Again?" 
+
+"Again," Okoru said. "Because next year is not classroom play. Year six puts you on Wall internship rotation. You need a squad that can move together before you go near that place."
+
+He let that sit for a breath.
+
+"New mixed training squads, for Wall-internship preparation. You will drill together and run field routines together. Assigned duties come after that. When your name is called, step forward."
+
+He read from the slate in his hand. "Squad nine."
 
 Eden swallowed the bite of bread and straightened.
 
-"Rowan, vanguard, spear, rank twelve."
+"Rowan, vanguard spear. Rank twelve."
 
 A tall boy with sun-brown skin and messy light-brown hair pushed off the wall and walked forward with an easy grin, as if he had been called to breakfast instead of duty. His worn school coat sat on him like field gear.
 
-"Clara, mender, field healer, rank forty-eight."
+"Clara, mender and field healer. Rank forty-eight."
 
 A small girl with a dark-brown braid stepped out of the line. She held her staff case close and nodded once, careful and polite.
 
@@ -100,7 +108,7 @@ The students nearest them went quiet in the way students did when trouble was mo
 
 "That was not a suggestion."
 
-Eden looked at her and saw no room to joke his way out. Lysette had the kind of face that remembered times, names, and excuses. The shadowed tiredness under her eyes did not make her softer. It made her look like someone who had already run out of patience before the day began.
+Eden looked at her and saw no room to joke his way out. Lysette had the kind of face that remembered names and excuses. The shadowed tiredness under her eyes did not make her softer. It made her look like someone who had already run out of patience before the day began.
 
 "I fell asleep," he said.
 
@@ -130,7 +138,7 @@ Eden said nothing. He took another bite of bread and watched Lysette move throug
 
 Okoru clapped his one hand against the rail. "Squad nine, equipment issue, and west yard. Vault card practice before drill."
 
-The squad followed him out of the mana orb hall into the cold morning. The west yard was a wide strip of stone behind the training building. No weapon stands lined the walls, and no personal storage sat out in the open. The academy did not leave gear where anyone could grab it or count it. Everything issued for training came through a Heaven Vault slot, a bound space in a storage dimension.
+The squad followed him out of the mana orb hall into the cold morning. The west yard was a wide strip of stone behind the training building. No weapon stands lined the walls, and no personal storage sat out in the open. The academy did not leave gear where anyone could grab it or count it. Everything issued for training came through a Heaven Vault slot, a bound space in a storage dimension. Fifth-years had used vault cards for years, but end-of-year checks still had to be done by the book.
 
 Okoru stopped beside a metal table. On it lay a row of thin metal cards, each one the size of a palm.
 
@@ -138,7 +146,7 @@ Okoru stopped beside a metal table. On it lay a row of thin metal cards, each on
 
 He picked up one card and held it so the squad could see. On the face of the card was a small etched picture of a training lance. Under the picture, in plain letters, was the item name: training lance.
 
-"A vault card is bound to a Heaven Vault slot," Okoru said. "The item is not in your pocket. It is not in a box by your bed. It is kept in a vault dimension. The card calls it."
+"You know the rule," Okoru said. "A vault card is bound to a Heaven Vault slot. The item stays in that vault dimension until a listed holder calls it."
 
 Piers leaned in. "So the lance is inside the card?"
 
@@ -146,7 +154,7 @@ Piers leaned in. "So the lance is inside the card?"
 
 He looked down the line, and "A listed holder. The spoken seal word, and a free hand. Those are the rules. You miss one, you get nothing."
 
-Eden looked at the row of cards. Each one had a different picture and name: a shield, a healer's staff, a support kit, a runner's kit, a spear. Simple, and practical. Easy to understand. That was the trouble with simple things. People expected you to do them perfectly.
+Eden looked at the row of cards. Each one had a different picture and name. The cards were easy to tell apart. Simple, and practical. Easy to understand. That was the trouble with simple things. People expected you to do them perfectly.
 
 Okoru handed the lance card to Eden. The metal was warm from the sun. The etched lance on its face was plain and school-issued, with no mark of his own.
 
@@ -164,17 +172,17 @@ Eden spoke the same word and let the lance go. The weapon broke into light and v
 
 "Again," Okoru said, and "Not because you failed. Because routine should be boring."
 
-Eden summoned and returned the lance twice more. Each time the weight landed in his hand the same way. Each time it left cleanly. He made his face show the right amount of effort, enough to look normal.
+Eden summoned and returned the lance twice more. Each time the weight landed in his hand the same way. Each time it left cleanly, and he made his face show just enough effort to look normal.
 
-Rowan went next. His spear came to hand with a snap of light, and he caught it grinning. Clara summoned her staff more carefully, both hands steady before she lifted one away. Mira called her shield and rolled her shoulder under the weight. Tomas summoned a runner's kit case and checked the strap at once. Piers fumbled his first try by trying to hold his support kit card and his satchel in the same hand.
+Rowan went next. His spear came to hand with a snap of light, and he caught it grinning. Clara summoned her staff more carefully, both hands steady before she lifted one away. Mira called her shield and rolled her shoulder under the weight. Tomas summoned a scout kit case, then checked the strap at once. Piers fumbled his first try by trying to hold his support kit card and a second vault card in the same hand.
 
 "Free hand," Okoru reminded him.
 
 Piers switched hands, said the seal word too fast, then said it again clearly. The support kit appeared. He looked so relieved that Clara smiled.
 
-Eden watched them and learned the small things. Rowan liked to move. Clara liked to be sure before she acted. Mira planted her feet before every motion. Tomas kept watch on exits, straps, and timing. Piers rushed when he was nervous, and it was a normal squad. A normal morning. If he kept his head down, it could stay that way.
+Eden watched them and learned the small things. Rowan liked to move. Clara liked to be sure before she acted. Mira planted her feet before every motion. Tomas kept watch on exits and timing. Piers rushed when he was nervous, and it was a normal squad. A normal morning. If he kept his head down, it could stay that way.
 
-Lysette stood at the edge of the yard with a slate in her hands, watching the drill. Her eyes passed over the whole squad, but they returned to Eden often enough to make the point.
+Lysette stood at the edge of the yard with a thin record slate, summoned from its vault card, watching the drill. Her eyes passed over the whole squad, but they returned to Eden often enough to make the point.
 
 Okoru took the cards back and gave each student their assigned training slot for the day. When he reached the squad, he did not dismiss them with the others.
 

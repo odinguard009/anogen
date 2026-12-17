@@ -80,7 +80,7 @@ But the report was true as far as the police needed. The sergeant nodded. "Good.
 
 He took the folder, spoke to the second officer, and left the room with quick steps. The waiting was the hard part.
 
-Rowan sat on the bench outside the office with his Squad Nine. Mira rested her shield against her knee. Tomas bounced one heel until Clara gave him a look. Piers checked the same slate twice, though there was nothing left to sort. Eden sat at the end of the bench, hands loose, eyes on the floor.
+Rowan sat on the bench outside the office with his Squad Nine. Mira rested one hand on her shield card at her knee. Tomas bounced one heel until Clara gave him a look. Piers checked the same record slate twice, though there was nothing left to sort. Eden sat at the end of the bench, hands loose, eyes on the floor.
 
 He looked tired.
 

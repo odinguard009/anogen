@@ -32,6 +32,7 @@ READER FIRST (owner order 2026-12-10, decisions D1-D7 in input/proposals.md): ea
 - Monsters, places and gear: 2-3 concrete traits, a size, one everyday comparison.
 
 ## 3. Feelings and tells
+- Awakening scenes (core characters): Persona 4 / Metaphor:ReFantazio-style inner confrontation. The character meets/speaks with their own ego/shadow-self, faces the avoided truth, accepts and speaks their deepest belief honestly; only then awakening begins. Use a unique chant per character, then name/label release. Keep concrete, emotional, and canon-consistent (no exposition dump).
 - Show a feeling with one clear body tell or action: mouth shut, eyes wide, a hand on a sword, a step back, a laugh that stopped. The reader should never have to guess who feels what.
 - A short narrator note may name a feeling for other people: "Lysette was angry. Her pencil snapped." For Eden, name the fact he notices in himself instead ("His hand was cold. He did not like that.").
 

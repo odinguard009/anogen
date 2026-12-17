@@ -1309,3 +1309,8 @@ Kind: RECORD | Owns: findings of the full read of chapters 1-57 against the bibl
 - AD1: ADOPTED (owner confirmed planner decision): middle name is a separate gift/link from Aiwa; Tenet is Aiwa's answer to a kindled person's deepest held belief (Kindling). Unbind is that belief spoken/held again at real cost and named. Keep consistent with existing canon.
 - AE1/AE2: accepted (Kaelthos/forge-people lineage concept adopted; Zerphinia spelling; open detail: forge new spirit shells vs repair/strengthen only -> planner default: repair/strengthen existing shells and cut/name/bind fittings; forging wholly new shells rare/specialized). Academy tracks as drafted.
 - 29: confirm number-pinning audit for Arc 1 done (reveal-guard fixed); continue per R6 rule.
+
+## 2026-12-17 Owner direction - awakening scene style
+- For core-character awakenings (Tenet/Unbind/major awakening moments), scene style is Persona 4 / Metaphor:ReFantazio-like: the character confronts/talks with their own ego/shadow-self, accepts and is honest about their deepest belief, then awakening begins.
+- Each core character has a unique awakening chant (specific to that character) that releases the new power. Chant wording must be designed per character/awakening and kept consistent after first use.
+- Must stay canon-consistent with AD1: Tenet is Aiwa's answer to a kindled person's deepest held belief; Unbind is that belief spoken/held again at real cost and named.

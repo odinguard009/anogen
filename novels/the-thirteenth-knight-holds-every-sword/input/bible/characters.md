@@ -155,12 +155,12 @@ Nobody. The Dragon suspects (it kept the Covenant's records). The Tutor knows an
 - EVIDENCE (arc 12): Myrrhen through Clara: "I am not the oldest. I am her eldest."
 - CONFIRM (arc 15): Aiwa speaks to Eden inside the Wound. She reads the shape of what she could not read and answers his own Tenet, [Hearth] (kits.md; owner order 2026-12-14).
 
-### Arc 1 students from the exchange call list (added 2026-12-08; placed by the rebuild 2026-12-13)
-- **Piers Lund** (Year 5, Hallowcrest; the third name on the call list). Moved south the night of 16 Nov; kept alive by the Ashen as a "spare face"; found alive at the Wall (arc 1). He is never a fighter.
+### Arc 1 students from the exchange call list (added 2026-12-08; placed by the rebuild 2026-12-13; reconciled 2026-12-17)
+- **Perrin Lott** (Year 5, Hallowcrest; the third name on the call list). Moved south the night of 19 Nov PR 112; kept alive by the Ashen as a "spare face"; found alive at the Wall (arc 1). He is never a fighter. Not Squad Nine's Piers Lund.
 - **Ione Marsh** (Year 5). Found in the boat-store. Statement in the arc card: "a voice like my mother's on the exchange line".
-- **Tomas Vell** (Year 5). Found with Ione; faints on Clara's shoes.
-- **Pella Dunmore** (Year 4). Called out by a Veil on Tue 3 Nov; a Veil steals her identity and Pella dies as a consequence (B1). The Veil wearing her identity is destroyed in the lake store (reveals.md, deaths).
-- **Nessa Brannick** (night operator, Solmarch telephone exchange). A Veil steals her identity the night of 30 Oct and Nessa dies as a consequence (B1); the Veil using her identity dies in Tallow Row; her staff card is the arc's first card evidence.
+- **Oren Vell** (Year 5). Found with Ione; faints on Clara's shoes. Not Squad Nine's Tomas.
+- **Pella Dunmore** (Year 4). Called out by a Veil on Thu 13 Nov PR 112; a Veil steals her identity and Pella dies as a consequence (B1). The Veil wearing her identity is destroyed in the lake store (reveals.md, deaths).
+- **Nessa Brannick** (night operator, Solmarch telephone exchange). A Veil steals her identity before Tue 10 Nov PR 112 and Nessa dies as a consequence (B1); the Veil using her identity dies on Tallow Row near the Phone Exchange; her staff card is the arc's first card evidence.
 - **Corby** (a lower-city thug, 30s). Survives the alley; hunted by Embers; taken to the Crown Police by Felix; his statement is the arc's first witness record.
 - **Arlo Fenn** (junior switchboard boy at the exchange; first seen in the arc card).
 - **Old Bram** (contract groundskeeper at the Wall camp; a Veil; arc 1 card).

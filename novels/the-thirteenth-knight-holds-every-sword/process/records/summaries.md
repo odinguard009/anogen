@@ -19,3 +19,6 @@ Arc answer: He can for now, but only by staying careful and keeping his secret.
 ## Notes
 - Veil fights in Arc 0: #1 Ch1 backstreet (off-grounds), #2 Ch6 tram depot (off-grounds), #3 Ch8 riverside workshed (off-grounds). No Veil inside guarded school grounds. No public Veil knowledge.
 - Arc 2 continuity note (owner): Eden and Lysette are already acquainted since Arc 1/rooftop; Lysette borrows Eden's mother's handkerchief in Arc 2 (callback).
+
+## Arc 1 Planning (locked 2026-12-17)
+- Arc 1 plan reconciled to Arc 0 canon: active post-Arc 0 timeline (starts Tue 10 Nov PR 112), Winter Ball retained (no lantern plot), missing-person case + Wall camp nest, reader reveal at A1-08, victims renamed (Perrin Lott/Oren Vell) to avoid Squad Nine collision, no first-meeting/handkerchief, Vault/Veil/Witness rules aligned.

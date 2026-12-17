@@ -9,7 +9,7 @@ Rule: world facts enter through scenes, dialogue and action; none is explained i
 - Solmarch: the Crown Register, the telephone exchange, the Saltmill bridge, the ice house (arc 1 rows 17, 6, 22).
 - Southern Wall camp: the vault house, the relays, the Choir, the cistern (rows 31-43).
 ## Customs and institutions
-- The Lantern Ball (ledger, budaya): invitation lantern, slip, big lantern from a store frame, lantern night draw.
+- The Winter Ball (ledger, culture): written invitation, slip, hall display frame from a store frame, gear-prep night draw.
 - The Discipline Committee: a tip box, a slip book, a squad supervisor for each Year 5 squad.
 - Name-saying in the infirmary; the middle-name tell.
 ## Factions and people for the arc

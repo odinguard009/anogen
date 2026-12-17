@@ -18,7 +18,7 @@ Canon note (2026-12-06): Eden is reincarnation of Emperor Melsche and leader of 
 PR = Pale Reckoning year (years since the Reckoning, PR 0). BR = years before it (the Breach is BR 1050, more than 1000 years ago). Months are the ordinary twelve (the story may say "the second week of November"). Seven-day week. Hours are "bells" (first bell = 6 in the morning). Dates below are fixed anchors; chapters fit between them.
 
 #### School year (Hallowcrest)
-- Autumn term: 1 Sept to 19 Dec. mana orb assessment first week of Sept; a mid-year re-assessment is held in the third week of February for students the assessor flags. Lantern Ball: Saturday 12 Dec PR 112 (Year 5; later years: the second Saturday of December) (the term's last big night). Finals 14-18 Dec.
+- Autumn term: 1 Sept to 19 Dec. mana orb assessment first week of Sept; a mid-year re-assessment is held in the third week of February for students the assessor flags. Winter Ball: Saturday 12 Dec PR 112 (Year 5; later years: the second Saturday of December) (the term's last big night). Finals 14-18 Dec.
 - Winter break: 19 Dec to 3 Jan. Year 5 only: the Winter Rotation on the Southern Wall, 4 Jan to 1 Feb (four weeks, live Hushborn, supervised).
 - Spring term: 8 Feb to 25 June. Silver Lists tourney in March. Founders' Day (the school's founding, BR 288, about 400 years ago): 12 June (a Saturday in PR 113), parade through Solmarch. Finals 21-25 June.
 - Summer: July and August. Every student serves a three-week Summer Posting on the Wall or an escort route in the summers before Years 3, 4 and 5 (PR 110, 111, 112), so each Year 5 student has three Postings behind them when arc 1 opens. They are where the circle got real combat experience (bible/systems.md section 17). A fourth Posting follows Year 5 (summer PR 113, told in passing).
@@ -34,7 +34,8 @@ PR = Pale Reckoning year (years since the Reckoning, PR 0). BR = years before it
 Chapter numbers are given only inside carded arcs (arc 1: outline/arc-1.md). Ages are from the exact birthday (3 March PR 94); the main circle (Lysette, Rowan, Felix, Clara, Valerius, Seraphine) are Eden's year (all 18 at the start); Ishani is two years older.
 | Arc | Dates (PR) | Eden | Life phase and anchors |
 |---|---|---|---|
-| 1 The Rooftop | night of Sun 1 Nov 112 to Mon 1 Feb 113 | 18 | Year 5 autumn term; Lantern Ball Sat 12 Dec; finals 14-18 Dec; winter break 19 Dec-3 Jan; Winter Rotation 4 Jan-1 Feb. Per-chapter dates: outline/arc-1.md |
+| 0 Intro (Arc 0) | Sat 31 Oct 112 to Mon 9 Nov 112 | 18 | Intro arc. Squad Nine formed; campus officer murder case (human) solved; Eden 3 off-grounds Veil fights (secret). |
+| 1 The Rooftop | Tue 10 Nov 112 to Mon 1 Feb 113 | 18 | Year 5 autumn term; Winter Ball Sat 12 Dec; finals 14-18 Dec; winter break 19 Dec-3 Jan; Winter Rotation 4 Jan-1 Feb. Per-chapter dates: outline/arc-1.md |
 | 2 The Inheritance Docket | 8 Feb to Aug 113 | 18-19 | Year 5 spring term; turns 19 on 3 Mar; Silver Lists in March; Founders' Day Sat 12 June; finals 21-25 June; a summer posting |
 | 3 Thirteen Votes, One Name | 1 Sep 113 to 30 Jun 114 | 19-20 | Year 6; Assembly 27 Oct-16 Dec and 4 Jan-7 Feb; turns 20 on 3 Mar; graduation 26 June PR 114 |
 | 4 The Order of Empty Arms | 1 Jul 114 to Jun 115 | 20-21 | first posting (1 July); first pay; turns 21 |
@@ -63,7 +64,7 @@ Chapter numbers are given only inside carded arcs (arc 1: outline/arc-1.md). Age
 Academy opening and graduation; remembrance day; the first winter ration at the Southern Wall; the Registry's yearly audit; a family meal at Silverfell; the rooftop garden in different seasons.
 
 #### Weekday rule (owner decision 2026-11-30)
-- School weeks and sittings are Monday to Friday. The only weekend school events are the Lantern Ball (Saturday 12 Dec, PR 112) and Founders' Day (12 June). The holiday (19 Dec to 3 Jan) may fall on any day. Vigil nights off campus and Wall duty may fall on any day (marked `weekend: ok` in the outline). After graduation (arc 4 on) the cast are posted, so any weekday or weekend is allowed.
+- School weeks and sittings are Monday to Friday. The only weekend school events are the Winter Ball (Saturday 12 Dec, PR 112) and Founders' Day (12 June). The holiday (19 Dec to 3 Jan) may fall on any day. Vigil nights off campus and Wall duty may fall on any day (marked `weekend: ok` in the outline). After graduation (arc 4 on) the cast are posted, so any weekday or weekend is allowed.
 - process/checks/canon_dates.py checks every outline date's weekday against the calendar (ERROR) and flags a weekend date that is not exempt and not marked `weekend: ok` (WARNING).
 
 #### Graduation rule (owner order 2026-11-26; placed by arc 2026-12-13)
@@ -111,12 +112,12 @@ Liora goes out to the bridge to hold the injured people. Vennaq kills her there 
 - Why Wren is safe (owner audit 2026-12-14, corrected): Wendell is the Argentine house physician until PR 104, when he warns the Duke and is killed by his own cell as a traitor, so his reports are void after that. Before he turned he reported household routines, never faces. The public heir has been raised in the north since PR 107, and Eden Wren enters Hallowcrest at PR 108 under the forged Thornmere cover, which the council can find only as a dead house.
 - PR 108 (14): enters Hallowcrest as Eden Wren, scholarship ward. Headmistress Ostwald is told his name and power.
 - PR 110: the Thirteenth Vigil executes "traitor" Corentin Hollen (a Veil).
-- PR 112: Year 5 begins 1 Sept. The story opens on the night of Sunday 1 Nov PR 112 (Tallow Row) and the morning of Monday 2 Nov (the roof), six weeks before the Lantern Ball (Sat 12 Dec). Eden is 18 (born 3 March PR 94). Day-by-day anchors: outline/arc-1.md.
+- PR 112: Year 5 begins 1 Sept. Arc 0 opens Sat 31 Oct PR 112 (Tallow Row off-grounds Veil fight) and Mon 2 Nov rooftop scene. Arc 1 opens Tue 10 Nov PR 112 (off-grounds Veil fight near Phone Exchange on Tallow Row) and Wed 11 Nov rooftop callback, before the Winter Ball (Sat 12 Dec). Eden is 18 (born 3 March PR 94). Day-by-day anchors: outline/arc-1.md.
 - PR 114, 26 June: graduation (end of arc 3). Eden is 20.
 
 ### Arc 1 missing students (decided 2026-12-08; placed by the rebuild 2026-12-13)
-- Fri 30 Oct, Sat 31 Oct, Sun 1 Nov PR 112: Ione Marsh, Tomas Vell and Piers Lund are called out one a night through the exchange line (a Veil using a mother's voice) and handed to the Ashen cell, which keeps them alive as "spare faces". Family-leave letters dated Mon 2 Nov.
-- Night of Sun 1 Nov: the exchange operator's Veil is killed in Tallow Row (arc 1 opening).
-- Tue 3 Nov: the night supervisor's Veil calls Pella Dunmore, a Year 4 girl; by dawn a Veil wearing Pella Dunmore's stolen identity is back at the gate (B1: Pella dies when her identity is taken) (arc 1 card).
-- Tue 17 Nov: Ione and Tomas are found alive in the lake boat-store (arc 1 card). Piers was moved south the night of 16 Nov.
-- Thu 28 Jan PR 113: Piers is found alive at the Wall (arc 1 card).
+- Mon 10 Nov, Tue 11 Nov, Wed 12 Nov PR 112: Ione Marsh, Oren Vell and Perrin Lott are called out one a night through the exchange line (a Veil using a mother's voice) and handed to the Ashen cell, which keeps them alive as "spare faces". Family-leave letters dated Thu 13 Nov.
+- Night of Tue 10 Nov: an exchange-coat Veil is killed near the Phone Exchange on Tallow Row (Arc 1 opening).
+- Thu 13 Nov: the night supervisor's Veil calls Pella Dunmore, a Year 4 girl; by dawn a Veil wearing Pella Dunmore's stolen identity is back at the gate (B1: Pella dies when her identity is taken) (arc 1 card).
+- Fri 20 Nov: Ione Marsh and Oren Vell are found alive in the lake boat-store (arc 1 card). Perrin Lott was moved south the night of 19 Nov.
+- Thu 28 Jan PR 113: Perrin Lott is found alive at the Wall (arc 1 card).

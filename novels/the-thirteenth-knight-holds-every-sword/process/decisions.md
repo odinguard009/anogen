@@ -1331,4 +1331,5 @@ Kind: RECORD | Owns: findings of the full read of chapters 1-57 against the bibl
 - Future cards/plotlines must include: `power_progress`, `battle_matchup`, `romance_beat`, `family_presence`, `reveal_guard`, `carry_payoff`.
 ## 2026-12-18 Owner instruction - plan quality
 - Sebelum memberi saran/rencana ke owner, agent harus cek 2-3 kali dan memastikan saran/rencana itu sudah yang paling optimal, terbaik, dan terbagus (jelas, aman, logis, sesuai canon, bisa dieksekusi).
+- 2026-12-18 owner direction: glossary/canon terms must use consistent capitalization (contoh: `Vault Card`, bukan `vault card`). Tidak ada batasan jumlah penggunaan istilah/glossary dalam satu bab; gunakan seperlunya. profile.md diperbarui.
 

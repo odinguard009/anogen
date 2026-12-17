@@ -22,7 +22,7 @@ Ilsabet Rorke stepped out, tall enough to duck the frame, her gray arm bare to t
 
 Hob shut his mouth.
 
-Ilsabet did not smile. She looked at the racks, the loading door, the office lock, and then at the dark mouth of the cold store at the back. "Keep it quiet," she said. "The truck comes at dawn. Nobody opens that office."
+Ilsabet looked over the racks, the loading door, the office lock, and then the dark mouth of the cold store at the back without smiling. "Keep it quiet," she said. "The truck comes at dawn. Nobody opens that office."
 
 She went down the steps, crossed the loading floor, and spoke one low word to Mera. Mera nodded and slid her card case shut. Then Ilsabet lifted the bar on the loading door, slipped out into the alley, and pulled the door shut behind her.
 

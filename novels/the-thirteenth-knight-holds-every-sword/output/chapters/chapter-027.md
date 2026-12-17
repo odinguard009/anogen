@@ -208,7 +208,7 @@ Lysette nodded.
 
 Eden looked at the brown file under her fingers. Nessa Brannick had been a real person with a shift and an address and an age. Now her name was being used like a spare key.
 
-He thought of Corby's words from the station report. An operator's coat. A late smile. A thing wearing a face.
+He thought of Corby's words from the station report: an operator's coat, a late smile, a thing wearing a face.
 
 If the coat had come from a dead woman, then the file had helped hide the theft. Lysette tied the string on the file with a sharp pull. Her face was calm, but Eden saw the anger in the way she tied the knot too tight.
 

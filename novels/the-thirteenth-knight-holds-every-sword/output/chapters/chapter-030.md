@@ -84,7 +84,7 @@ Harte leaned in. "What rule?"
 
 "Two signatures before the gate is opened," the engineer said. "One from the palace. One from the school. If one person can open it alone, one person can open it for the wrong reason."
 
-Pellin nodded fast, happy to have a rule to love. "Good. Two signatures. Safe."
+Pellin nodded fast, happy to have a rule to love. "Good, two signatures. Safe."
 
 Valerius watched the engineer's face. She did not look happy.
 
@@ -98,7 +98,7 @@ Valerius knew Strent. Everyone knew Strent. He was the sort of man who carried e
 
 That was the weak point. Not a lie, and a habit.
 
-Pellin looked relieved anyway. "Then it is fine. Strent is clean."
+Pellin looked relieved anyway. "Then it is fine, Strent is clean."
 
 "Strent is clean," the engineer said. "The routine is not."
 
@@ -178,7 +178,7 @@ Maybe it was a note about seating. Maybe it was a note about wine. Maybe it was 
 
 Valerius did not believe in nothing.
 
-Pellin was still talking. "We should at least reduce the guest count. No common students. No outside families. No-"
+Pellin was still talking. "We should at least reduce the guest count, no common students, no outside families, no-"
 
 "No," the king said.
 

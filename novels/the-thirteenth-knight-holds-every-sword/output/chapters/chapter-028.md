@@ -76,7 +76,7 @@ Clara handed him a cup. Their fingers touched, and Rowan held the cup like it ha
 
 Lysette called from across the atrium, "Rowan, the table."
 
-Rowan jumped. "Table. Yes. I know tables."
+Rowan jumped. "Table, yes, I know tables."
 
 He carried the cup to the wrong table. Eden looked back at the banner hook before anyone could catch him smiling.
 
@@ -178,7 +178,7 @@ She tried not to smile. She failed a little.
 
 "There is no music," she said.
 
-Rowan counted under his breath. "One, two, three. One, two, three."
+Rowan counted under his breath. "One, two, three... one, two, three."
 
 He stepped left when he should have stepped right. Clara stepped back before he could crush her foot.
 
@@ -190,7 +190,7 @@ He stepped left when he should have stepped right. Clara stepped back before he 
 
 "Close is bad."
 
-Rowan nodded seriously. "Right. Bad. I can do bad better."
+Rowan nodded seriously. "Right, bad. I can do bad better."
 
 Eden tightened the hook and looked at the wall. Rowan tried again. This time he missed her foot by a whole hand's width. He looked so proud that Clara laughed.
 

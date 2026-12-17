@@ -1,23 +1,53 @@
-# Chapter 68 logic card (A2-68)
+# Logic Card: A2-68 (ch-068)
+> Planner hands this card to the Writer. Chapter = 68 (Arc 2).
 
-## Scene 1
-- Purpose: political: the school's rule is tested
-- Want: Eden wants the rule applied to the school's own students
-- Why now: Tue 30 Mar, the school asks for an exception on Monday
-- Location and time: Hallowcrest, Tue 30 Mar
-- Map: Hallowcrest; the doors, the table and the route a witness can use
-- Camera: Eden
-- Present:
-  - Eden because the Registry gave it to the school; without: the rule stays on paper
-  - the headmaster's deputy Oswin Crane because the school protects its own; without: the rule has no opposition
-  - Lysette because the rule covers them; without: the exception is never tested
-- Props:
-  - The Year Five box because the cards sit in it; without: the rule has no cards to hold
-  - The rule because it binds the school; without: the exception has no limit
-  - The hand because the forger copies it; without: the threat has no hand
-- Machine: school custody: a rule applies to the school too
-- Chain: Eden reads the rule -> Oswin asks for an exception -> Lysette checks the list -> the copied hand is found -> the exception is refused
-- Dialogue: the exception request
-- Close: the rule is applied at school
-- Terms: school custody
-- Risk: the copied hand is compared on the page
+## Meta
+- chapter: 68
+- arc: 2
+- arc_id: A2-68
+- date: Thu 11 Mar PR 113
+- pov: clara
+- type: calm
+- htype: question
+
+## Plot (Reader Visible)
+- Goal: Return stolen hatbox card to owner
+- Conflict: Wrong bearer in shop; Seraphine/Felix awkwardness
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Card returned
+- Hook: Felix-Seraphine first laugh
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: small-case payoff
+
+## Power Progress
+- Clara practical field resolution
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- Felix-Seraphine first laugh; Rowan-Clara care
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: none.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

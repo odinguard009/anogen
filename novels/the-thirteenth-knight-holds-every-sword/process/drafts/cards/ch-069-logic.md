@@ -1,21 +1,53 @@
-# Chapter 69 logic card (A2-69)
+# Logic Card: A2-69 (ch-069)
+> Planner hands this card to the Writer. Chapter = 69 (Arc 2).
 
-## Scene 1
-- Purpose: emotional: Valerius learns the yield
-- Want: Valerius wants Eden to say why he yielded
-- Why now: Wed 1 Apr, the Lists are over and the case work begins
-- Location and time: Hallowcrest, Wed 1 Apr
-- Map: Hallowcrest; the doors, the table and the route a witness can use
-- Camera: Eden
-- Present:
-  - Valerius because the yield was a gift; without: the debt is never named
-  - Eden because the truth is owed; without: the debt stays hidden
-  - Rowan because the walls are thin; without: the squad never hears the debt
-- Props:
-  - The window because the light falls on them; without: the scene is dark
-- Machine: a duel won by a gift becomes a debt named aloud
-- Chain: Valerius finds Eden -> the score sheet is shown -> Eden answers once -> Valerius says he knows -> Rowan hears
-- Dialogue: Valerius's single answer
-- Close: Valerius says once that he knows
-- Terms: honour and debt
-- Risk: Eden's single answer is quoted exactly
+## Meta
+- chapter: 69
+- arc: 2
+- arc_id: A2-69
+- date: Sat 13 Mar PR 113
+- pov: eden
+- type: mystery
+- htype: threat
+
+## Plot (Reader Visible)
+- Goal: Test cross-border limit and brass-card risk
+- Conflict: No kingdom reads another card; brass card trail risky
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Escalation question to Committee
+- Hook: Border seal slip
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: brass card tension
+
+## Power Progress
+- Eden learns limit of local procedure; risk management
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- none
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: brass card secret.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

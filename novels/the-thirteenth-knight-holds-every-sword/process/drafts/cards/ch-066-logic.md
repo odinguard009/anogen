@@ -1,23 +1,53 @@
-# Chapter 66 logic card (A2-66)
+# Logic Card: A2-66 (ch-066)
+> Planner hands this card to the Writer. Chapter = 66 (Arc 2).
 
-## Scene 1
-- Purpose: battle: Eden yields the final
-- Want: Eden wants to yield the final on the last touch
-- Why now: Fri 26 Mar, the final is the Lists' last bout
-- Location and time: Silver Lists final ground, Fri 26 Mar
-- Map: Silver Lists final ground; the doors, the table and the route a witness can use
-- Camera: Rowan
-- Present:
-  - Eden because Valerius asked for a fair result; without: the final has no choice
-  - Valerius because the yield is counted; without: the Lists have no winner
-  - Rowan because he sees Eden's guard drop; without: the yield has no witness
-- Props:
-  - The rule card because the yield is counted there; without: the result has no proof
-  - The lance because Eden lets it fall; without: the yield looks like a loss
-  - The sword because Valerius drops it; without: the win is unseen
-- Machine: yielding is legal and counted
-- Chain: Valerius presses -> Eden drops his guard -> the touch is counted -> Valerius's sword rises -> Rowan asks who let him win
-- Dialogue: Rowan's question
-- Close: Valerius wins the Lists
-- Terms: yielding
-- Risk: the dropped guard is seen by Rowan
+## Meta
+- chapter: 66
+- arc: 2
+- arc_id: A2-66
+- date: Fri 5 Mar PR 113
+- pov: lysette
+- type: emotional
+- htype: threat
+
+## Plot (Reader Visible)
+- Goal: Confront Eden over secrecy; handkerchief callback
+- Conflict: Memory triggered by mother handkerchief
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Costly mercy: she delays reporting but demands one truth later
+- Hook: Demand for one truth later
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: handkerchief paid/callback deepened
+
+## Power Progress
+- Lysette chooses costly mercy (social leverage shift)
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- Eden-Lysette major beat (fracture+warmth)
+
+## Family / Argentine Presence
+- Rooftop pre-Ch1 memory (~1 month before Ch1, early Oct PR 112); no first-meet retcon
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: eden_thirteenth guard; no Argentine reveal needed.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

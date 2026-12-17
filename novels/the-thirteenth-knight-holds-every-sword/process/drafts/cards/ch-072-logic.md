@@ -1,23 +1,53 @@
-# Chapter 72 logic card (A2-72)
+# Logic Card: A2-72 (ch-072)
+> Planner hands this card to the Writer. Chapter = 72 (Arc 2).
 
-## Scene 1
-- Purpose: political: the rule meets the Crown Police
-- Want: Eden wants the rule applied to the parade's badges
-- Why now: Mon 13 Apr, the Crown Police must reply before the parade
-- Location and time: Crown Police office, Mon 13 Apr
-- Map: Crown Police office; the doors, the table and the route a witness can use
-- Camera: Eden
-- Present:
-  - Eden because it is the only test; without: the badges are unchecked
-  - Inspector Maud Ferrow because her office is blamed for delay; without: the refusal has no weight
-  - Lysette because it is hers; without: the rule has no advocate
-- Props:
-  - The letter because it is the refusal; without: the Committee has no answer to act on
-  - The clerk because he closes the queue; without: the queue closes unseen
-  - The rule because it binds the queue; without: the checks have no law
-- Machine: the rule in the badge queue
-- Chain: Eden presents the rule -> Maud refuses speed -> Lysette backs it -> the queue plan is changed -> the reply comes back as a refusal
-- Dialogue: Maud's refusal
-- Close: the badges are checked
-- Terms: rule use
-- Risk: the refusal is quoted exactly
+## Meta
+- chapter: 72
+- arc: 2
+- arc_id: A2-72
+- date: Sat 20 Mar PR 113
+- pov: eden
+- type: political
+- htype: reversal
+
+## Plot (Reader Visible)
+- Goal: Expose delay weapon in false-heir market
+- Conflict: Every delay pays Kell
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Delay-proof clause proposed
+- Hook: Kell clerk asks for rule text
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: market mechanism
+
+## Power Progress
+- Eden strategic framing (delay as enemy)
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- none
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: none.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

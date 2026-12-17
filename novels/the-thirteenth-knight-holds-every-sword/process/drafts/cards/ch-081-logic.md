@@ -1,23 +1,53 @@
-# Chapter 81 logic card (A2-81)
+# Logic Card: A2-81 (ch-081)
+> Planner hands this card to the Writer. Chapter = 81 (Arc 2).
 
-## Scene 1
-- Purpose: calm: the Crown wants the credit
-- Want: Eden wants no one to claim the two stops in the paper
-- Why now: Sat 12 Jun, the Crown Police want the stops credited to them
-- Location and time: Crown Square, Sat 12 Jun
-- Map: Crown Square; the doors, the table and the route a witness can use
-- Camera: Eden
-- Present:
-  - Eden because the stops were unseen; without: the Crown takes the stops
-  - the Crown captain because the Crown needs it; without: the credit has no fight
-  - Lysette because the rule is hers; without: the credit has no truth
-- Props:
-  - The cap because it marks the captain's rank; without: the captain has no exit
-  - The list because the catch is on it; without: the proof is missing
-  - The flags because the parade ends under them; without: the scene has no close
-- Machine: credit: the stop is unclaimed
-- Chain: the captain asks for the credit -> Lysette names the rule -> Eden refuses -> the report is filed without a name -> the flags fall
-- Dialogue: the captain's request
-- Close: credit is refused
-- Terms: credit
-- Risk: the refusal is the scene's last line
+## Meta
+- chapter: 81
+- arc: 2
+- arc_id: A2-81
+- date: Thu 8 Apr PR 113
+- pov: felix
+- type: calm
+- htype: threat
+
+## Plot (Reader Visible)
+- Goal: Search flagged name
+- Conflict: Name ties to school context
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Name recorded
+- Hook: Veil face in queue
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: trail narrows
+
+## Power Progress
+- Felix investigation persistence
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- none
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: none.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

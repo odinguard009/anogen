@@ -1,22 +1,53 @@
-# Chapter 70 logic card (A2-70)
+# Logic Card: A2-70 (ch-070)
+> Planner hands this card to the Writer. Chapter = 70 (Arc 2).
 
-## Scene 1
-- Purpose: mystery: the badge audit finds a stolen face
-- Want: Lysette wants the badge lists audited before Founders' Day
-- Why now: Mon 6 Apr, the parade's badge lists are due in June
-- Location and time: Registry, Mon 6 Apr
-- Map: Registry; the doors, the table and the route a witness can use
-- Camera: Lysette
-- Present:
-  - Lysette because it is hers; without: the audit never happens
-  - the Registry clerk Iris Vond because she keeps them; without: the lists have no reader
-- Props:
-  - The list because it has the flagged name; without: the audit finds nothing
-  - The sheet because the sentry ticks it; without: the name is isolated
-  - The badge because it is the forgery; without: the face is only a rumour
-- Machine: badge checks: a list flags a stolen face
-- Chain: Lysette starts the audit -> Iris reads the list -> the name is flagged -> the gate register shows the name -> the badge is a copy
-- Dialogue: Iris's report
-- Close: the list is flagged
-- Terms: badge checks
-- Risk: the flagged name is read from the list on the page
+## Meta
+- chapter: 70
+- arc: 2
+- arc_id: A2-70
+- date: Tue 16 Mar PR 113
+- pov: valerius
+- type: comic
+- htype: question
+
+## Plot (Reader Visible)
+- Goal: Spar before Lists; ask Eden not to yield
+- Conflict: Eden refuses promise
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Tension set
+- Hook: Valerius senses yield plan
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: yield setup
+
+## Power Progress
+- Valerius reads opponent intent; Eden keeps tactical opacity
+
+## Battle / Matchup
+- duel spar (non-lethal)
+
+## Romance / Relationship Beat
+- Valerius-Eden rivalry-respect
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: none.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

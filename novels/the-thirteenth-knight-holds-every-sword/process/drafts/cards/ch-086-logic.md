@@ -1,23 +1,53 @@
-# Chapter 86 logic card (A2-86)
+# Logic Card: A2-86 (ch-086)
+> Planner hands this card to the Writer. Chapter = 86 (Arc 2).
 
-## Scene 1
-- Purpose: mystery: shared ledgers and a Ranger report
-- Want: Eden and Lysette want one shared ledger across two cities
-- Why now: Tue 3 Aug, the Ranger report arrives this week
-- Location and time: Registry, Tue 3 Aug
-- Map: Registry; the doors, the table and the route a witness can use
-- Camera: Eden
-- Present:
-  - Eden because the work needs both halves; without: the two ledgers stay apart
-  - Lysette because she trusts the first; without: the shared ledger has one reader
-  - a Ranger courier because the north posts send it; without: the north has no voice
-- Props:
-  - The report because it names Hald; without: the name has no source
-  - The book because it joins two halves; without: the work is split
-  - The book because the cloth seam joins it; without: the seam has no page
-- Machine: shared ledgers: two cities in one book
-- Chain: Eden opens the ledger -> Lysette checks the second half -> the courier brings the report -> the report names Hald -> the shot is described
-- Dialogue: the courier's report
-- Close: the first shared work
-- Terms: Hald
-- Risk: Hald's shot is described by the courier, not explained
+## Meta
+- chapter: 86
+- arc: 2
+- arc_id: A2-86
+- date: Thu 22 Apr PR 113
+- pov: rowan
+- type: political
+- htype: threat
+
+## Plot (Reader Visible)
+- Goal: Answer press blame for Lists loss
+- Conflict: Papers call him over-cautious
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Dignified public reply
+- Hook: Rival note pinned
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: reputation
+
+## Power Progress
+- Rowan public composure
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- Rowan-Clara support
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: none.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

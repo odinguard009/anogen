@@ -1,23 +1,53 @@
-# Chapter 96 logic card (A3-96)
+# Logic Card: A2-96 (ch-096)
+> Planner hands this card to the Writer. Chapter = 96 (Arc 2).
 
-## Scene 1
-- Purpose: comic: Felix tries to host Irina's welcome dinner and the steward declares war
-- Want: Felix wants this: Felix tries to host Irina's welcome dinner and the steward declares war
-- Why now: Fri 17 Sep PR 113, the arc schedule (reversal hook)
-- Location and time: Hallowcrest kitchen, Fri 17 Sep PR 113
-- Map: Hallowcrest kitchen; the doors, the table and the route a witness can use
-- Camera: Felix
-- Present:
-  - Felix because the scene is Felix's to carry; without: the scene has no point of view
-  - the side that blocks Felix (Irina is on a Crown refugee grant and cannot pay the dinner fees) because the block needs a face; without: the conflict stays abstract
-  - the thread partner for Thread C (the newcomers) because the thread is paid in this scene; without: the thread has no scene to pay it
-- Props:
-  - Hallowcrest kitchen because the scene happens there; without: the scene has no place to stand
-  - Irina's grant because it is a plant or a payoff of this arc; without: the plant goes unpaid
-  - a fee problem because the turn changes the room; without: nothing in the room moves
-- Machine: no reveal in this chapter
-- Chain: Felix tries to host Irina's welcome dinner and the steward declares war -> Irina is on a Crown refugee grant and cannot pay the dinner fees -> a fee problem -> a shared table -> the steward's ledger shows a second dinner
-- Dialogue: Irina is on a Crown refugee grant and cannot pay the dinner fees
-- Close: Felix pays the dinner with bread and Eden's silence
-- Terms: Irina's grant terms
-- Risk: the steward's ledger shows a second dinner
+## Meta
+- chapter: 96
+- arc: 2
+- arc_id: A2-96
+- date: Tue 10 Aug PR 113
+- pov: lysette
+- type: political
+- htype: threat
+
+## Plot (Reader Visible)
+- Goal: Draft provisional protocol in Verandel Assembly
+- Conflict: Cross-border cards uncheckable
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Protocol draft circulated
+- Hook: Loophole visible
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: protocol draft
+
+## Power Progress
+- Lysette policy power scales up
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- none
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: none.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

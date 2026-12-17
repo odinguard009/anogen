@@ -1,23 +1,53 @@
-# Chapter 71 logic card (A2-71)
+# Logic Card: A2-71 (ch-071)
+> Planner hands this card to the Writer. Chapter = 71 (Arc 2).
 
-## Scene 1
-- Purpose: calm: Felix finds a name he knows
-- Want: Felix wants to search the badge sheets himself
-- Why now: Wed 8 Apr, the search is his first on his own
-- Location and time: Crown Square, Wed 8 Apr
-- Map: Crown Square; the doors, the table and the route a witness can use
-- Camera: Felix
-- Present:
-  - Felix because he wants to prove himself; without: the search is empty
-  - the clerk Iris Vond because the rule allows it; without: the sheets stay closed
-  - Seraphine because she came to see him; without: the square has no friend
-- Props:
-  - The sheets because they hold the names; without: the search has no list
-  - The name because it is a school friend's name; without: the search has no shock
-  - The window because Felix sees her from it; without: the square has no sign of her
-- Machine: search rules: a name is recorded when found
-- Chain: Felix reads the sheets -> Iris allows it -> the name is found -> Felix records it -> Seraphine waits
-- Dialogue: the name read aloud
-- Close: the name is recorded
-- Terms: search
-- Risk: the school friend's name is read on the page
+## Meta
+- chapter: 71
+- arc: 2
+- arc_id: A2-71
+- date: Thu 18 Mar PR 113
+- pov: rowan
+- type: emotional
+- htype: threat
+
+## Plot (Reader Visible)
+- Goal: Handle refused inheritance
+- Conflict: Family wants dangerous/shameful gear
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Refusal stands; case closed at family door
+- Hook: Gear name cut in helm
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: case 1 closure
+
+## Power Progress
+- Rowan moral judgment under pressure
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- Rowan-Clara undertone support
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: none.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

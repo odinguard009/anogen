@@ -1,23 +1,53 @@
-# Chapter 67 logic card (A2-67)
+# Logic Card: A2-67 (ch-067)
+> Planner hands this card to the Writer. Chapter = 67 (Arc 2).
 
-## Scene 1
-- Purpose: calm: the circle's rest in the garden
-- Want: Clara wants the circle to rest after the Lists
-- Why now: Sat 27 Mar, the Lists are over
-- Location and time: Hallowcrest roof, Sat 27 Mar
-- Map: Hallowcrest roof; the doors, the table and the route a witness can use
-- Camera: Clara
-- Present:
-  - Clara because she reads the pulse of each friend; without: the circle never stops to breathe
-  - Felix because he jokes about it; without: the garden is empty
-  - Rowan because he lost; without: the loss has no quiet
-- Props:
-  - The envelope because it arrives with one line; without: the garden has no news
-  - The trowel because Felix uses it badly; without: the joke has no object
-  - The kettle because the circle shares it; without: the rest has no sign
-- Machine: the circle's ease is shown, not argued
-- Chain: Clara gathers the circle -> Felix tends the garden -> the letter arrives -> Rowan sits with Clara -> the letter stays unread
-- Dialogue: Felix's gardening joke
-- Close: a rested circle with one unread letter
-- Terms: none
-- Risk: the letter stays unread on the page
+## Meta
+- chapter: 67
+- arc: 2
+- arc_id: A2-67
+- date: Tue 9 Mar PR 113
+- pov: lysette
+- type: political
+- htype: threat
+
+## Plot (Reader Visible)
+- Goal: Amend Missing Custody rule for missing owners
+- Conflict: School wants narrow rule for proven dead only
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Rule amended to missing; working truce
+- Hook: Rowan case enters text
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: rule amended
+
+## Power Progress
+- Lysette procedural power +1
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- Eden-Lysette working truce
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: none.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

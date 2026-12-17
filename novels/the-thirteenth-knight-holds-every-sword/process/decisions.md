@@ -1321,3 +1321,12 @@ Kind: RECORD | Owns: findings of the full read of chapters 1-57 against the bibl
 - Releases published (cumulative from Ch1, by opencode): opencode-ch1-20, opencode-ch1-30, opencode-ch1-40, opencode-ch1-50, opencode-ch1-54-arc1-complete.
 - Audit pass found and fixed canon wording issues: removed physical weapon rack/rack-room/locker phrasing in Arc 1 chapters (replaced with Vault/issue-slot/bench/bin/frame wording as appropriate) and removed a non-plot handkerchief prop in Ch24. Releases rebuilt/reuploaded after fixes.
 - Advisor review pass (hard chapters Ch18/34-36/52-54): fixed Ch18 Exa dismiss phrasing, Ch36 Nera-summon constraint line, Ch52 Harrow trail wording, Ch53 Perrin face-knowledge cue, Ch54 missing-student count/cover wording; clarified Arc 1 Veil-publicity/ball-breach guard in outline+logic cards. All touched chapters strict-checked SUMMARY OK; cumulative releases rebuilt/reuploaded.
+
+## 2026-12-17 Arc 2 reconcile + outline repair (build mode)
+- Arc 0-1 chapter text untouched (no rewrite). Fixes applied to planning/canon records/outlines.
+- Series renumbered to match produced canon: Arc 0=Ch1-10, Arc 1=Ch11-54, Arc 2=Ch55-100, Arc 3=101-152, Arc 4=153-200, Arc 5=201-250, Arc 6=251-300, Arc 7=301-344, Arc 8=345-394, Arc 9=395-448, Arc 10=449-500, Arc 11=501-548, Arc 12=549-600, Arc 13=601-650, Arc 14=651-708, Arc 15=709-768, Arc 16=769-810 (provisional).
+- Arc 2 outline rewritten (active planning) with romance/family/power/battle/carry-in fields; arc-2 plotline and logic cards ch-055..ch-100 created.
+- Argentine reveal ladder (owner direction): not too strict for reader. Small clues allowed early. Ch65 includes winter-holiday Silverfell flashback fragment (clue). Ch92 Silverfell/Argentine-territory visit allows explicit reader-facing confirmation/clues (guard relaxed to Ch92); public Argentine-name declaration remains Arc 3 graduation beat (Ch150 provisional). No forbidden explicit pattern before allowed chapter.
+- Rooftop Eden-Lysette flashback (owner direction): Ch1 is not first meeting; first truly noticed moment was ~1 month before Ch1 (early Oct PR 112). Lyss cried because Rowan said he likes Clara and will ask her to Winter Ball when time comes; Eden asleep dreaming war; Eden offered mother's handkerchief (silver feather); Lyss startled; after this Lyss started checking rooftop repeatedly (matches Ch1).
+- Future cards/plotlines must include: `power_progress`, `battle_matchup`, `romance_beat`, `family_presence`, `reveal_guard`, `carry_payoff`.
+

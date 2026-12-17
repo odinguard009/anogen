@@ -1,23 +1,53 @@
-# Chapter 78 logic card (A2-78)
+# Logic Card: A2-78 (ch-078)
+> Planner hands this card to the Writer. Chapter = 78 (Arc 2).
 
-## Scene 1
-- Purpose: battle: a Veil with a seam at its jaw passes the first badge check
-- Want: Lysette wants the Veil stopped at the first bridge
-- Why now: Sat 12 Jun, the parade's first check
-- Location and time: first bridge badge check, Sat 12 Jun
-- Map: first bridge badge check; the doors, the table and the route a witness can use
-- Camera: Lysette
-- Present:
-  - Lysette because she read the badge aloud; without: the Veil crosses the causeway unseen
-  - the clerk because he ticks the badge; without: the check has no failure
-  - the parade crowd because the square is full; without: the stakes have no bodies
-- Props:
-  - The tray because the brass discs wait in it; without: the check has no failure
-  - The jaw because the seam shows the face is borrowed; without: the Veil passes as a citizen
-  - The table because it holds the queue; without: the stakes have no room
-- Machine: Vesk is named to the reader in the parade crowd
-- Chain: Lysette sees the badge -> the seam at the jaw shows -> the guard waves the Veil -> Lysette calls out -> the Veil is spotted
-- Dialogue: Lysette's call
-- Close: the Veil is spotted
-- Terms: Vesk named
-- Risk: Vesk is named by the crowd, not by the narrator
+## Meta
+- chapter: 78
+- arc: 2
+- arc_id: A2-78
+- date: Tue 30 Mar PR 113
+- pov: eden
+- type: political
+- htype: threat
+
+## Plot (Reader Visible)
+- Goal: Apply rule at school
+- Conflict: School wants exception for own students
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Rule applied; Ashen copy-hand clue returns
+- Hook: Forger clue returns
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: copy-hand payoff
+
+## Power Progress
+- Eden supports rule enforcement over shortcut
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- none
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: none.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

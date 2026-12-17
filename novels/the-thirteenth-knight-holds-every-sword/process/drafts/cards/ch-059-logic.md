@@ -1,23 +1,53 @@
-# Chapter 59 logic card (A2-59)
+# Logic Card: A2-59 (ch-059)
+> Planner hands this card to the Writer. Chapter = 59 (Arc 2).
 
-## Scene 1
-- Purpose: mystery: no answer at the border
-- Want: Eden wants to know how a Volkhovar seal can be checked
-- Why now: Sat 13 Mar, the border office works on Saturdays for transit
-- Location and time: Verandel border office, Sat 13 Mar
-- Map: Verandel border office; the doors, the table and the route a witness can use
-- Camera: Eden
-- Present:
-  - Eden because the Committee sent him; without: the question is never put
-  - the border clerk because it is his job; without: the seal is unread
-  - a Volkhovar courier because the seal is his; without: the slip has no origin
-- Props:
-  - The slip because it carries the seal; without: no seal is seen
-  - The seal because it marks the card's origin; without: no origin is shown
-  - The ledger because it records the crossing; without: the crossing is unrecorded
-- Machine: cross-border cards: no kingdom checks another's card
-- Chain: Eden asks -> the clerk reads the seal -> the courier's slip is checked -> the ledger shows the crossing -> no answer is given
-- Dialogue: the question, asked twice
-- Close: a question the Committee must carry
-- Terms: borders and cards
-- Risk: the clerk reads the seal, not Eden
+## Meta
+- chapter: 59
+- arc: 2
+- arc_id: A2-59
+- date: Thu 18 Feb PR 113
+- pov: clara
+- type: emotional
+- htype: threat
+
+## Plot (Reader Visible)
+- Goal: Sit with family after death she cannot heal
+- Conflict: Family wants card back now
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Clara stays through night; grief treated
+- Hook: Card first use since death
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: Case 1 human cost
+
+## Power Progress
+- Clara boundary: treat grief not wound
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- Rowan-Clara steady support
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: none.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

@@ -1,23 +1,53 @@
-# Chapter 93 logic card (A3-93)
+# Logic Card: A2-93 (ch-093)
+> Planner hands this card to the Writer. Chapter = 93 (Arc 2).
 
-## Scene 1
-- Purpose: comic: Rowan tries to win Sigrun over at the lamp-work club and loses his spear to her
-- Want: Rowan wants this: Rowan tries to win Sigrun over at the lamp-work club and loses his spear to her
-- Why now: Tue 7 Sep PR 113, the arc schedule (reversal hook)
-- Location and time: Hallowcrest lamp club, Tue 7 Sep PR 113
-- Map: Hallowcrest lamp club; the doors, the table and the route a witness can use
-- Camera: Rowan
-- Present:
-  - Rowan because the scene is Rowan's to carry; without: the scene has no point of view
-  - the side that blocks Rowan (Sigrun will not join a circle she did not choose) because the block needs a face; without: the conflict stays abstract
-  - the thread partner for Thread C (the newcomers) because the thread is paid in this scene; without: the thread has no scene to pay it
-- Props:
-  - Hallowcrest lamp club because the scene happens there; without: the scene has no place to stand
-  - lamp frame wire because it is a plant or a payoff of this arc; without: the plant goes unpaid
-  - a casual rivalry because the turn changes the room; without: nothing in the room moves
-- Machine: no reveal in this chapter
-- Chain: Rowan tries to win Sigrun over at the lamp-work club and loses his spear to her -> Sigrun will not join a circle she did not choose -> a casual rivalry -> a first nod -> Sigrun hangs a lamp frame crooked on purpose
-- Dialogue: Sigrun will not join a circle she did not choose
-- Close: Sigrun joins the lamp club on her own terms
-- Terms: none
-- Risk: Sigrun hangs a lamp frame crooked on purpose
+## Meta
+- chapter: 93
+- arc: 2
+- arc_id: A2-93
+- date: Wed 7 Jul PR 113
+- pov: eden
+- type: emotional
+- htype: reveal
+
+## Plot (Reader Visible)
+- Goal: Gold Hearth: Wystan and Duke toast to Liora
+- Conflict: Axe/gear mended; memory reveals unknown habit of Liora
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Bond deepened; gear mended
+- Hook: Return posting / gear mended
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: family emotional payoff
+
+## Power Progress
+- Eden emotional resilience +1; equipment readiness
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- none
+
+## Family / Argentine Presence
+- Wystan + Duke + Liora memory at Gold Hearth
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: wystan surname still guarded (no Wren).
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

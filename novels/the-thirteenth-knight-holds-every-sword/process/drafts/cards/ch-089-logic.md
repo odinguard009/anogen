@@ -1,23 +1,53 @@
-# Chapter 89 logic card (A2-89)
+# Logic Card: A2-89 (ch-089)
+> Planner hands this card to the Writer. Chapter = 89 (Arc 2).
 
-## Scene 1
-- Purpose: twist: the protocol passes with a visible loophole
-- Want: Lysette wants the cross-border cards named before the hour closes
-- Why now: Fri 13 Aug, the vote closes at the hour
-- Location and time: Verandel Assembly, Fri 13 Aug
-- Map: Verandel Assembly; the doors, the table and the route a witness can use
-- Camera: Lysette
-- Present:
-  - Lysette because she reads the border ledger; without: the purchase is hidden
-  - Ambrose Kell because the loophole is open; without: the market has no move
-  - the Assembly's clerk because the protocol passes; without: the result has no record
-- Props:
-  - The ledger because it holds the sale; without: the vote is unfinished
-  - The card because Kell paid for it; without: the loophole is an idea
-  - The seal because it marks the docket; without: the purchase has no proof
-- Machine: a passed protocol with a bought card
-- Chain: the vote closes -> Kell buys the card -> Lysette reads the ledger -> the clerk records the passage -> the docket must go to the Assembly
-- Dialogue: Lysette's reading of the ledger
-- Close: the protocol passes
-- Terms: provisional protocol
-- Risk: the bought card is shown in the ledger
+## Meta
+- chapter: 89
+- arc: 2
+- arc_id: A2-89
+- date: Sat 12 Jun PR 113
+- pov: lysette
+- type: mystery
+- htype: reversal
+
+## Plot (Reader Visible)
+- Goal: Rule catches stop #2
+- Conflict: Second false face in escort
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Second Veil stopped by rule (Act III payoff)
+- Hook: Crown Police late
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: rule payoff
+
+## Power Progress
+- Lysette procedural victory
+
+## Battle / Matchup
+- Lysette/procedure vs second false face (identity battle; escort confusion; caught; cost political friction)
+
+## Romance / Relationship Beat
+- Eden-Lysette repair opens
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: veil non-public.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

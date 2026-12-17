@@ -1,23 +1,53 @@
-# Chapter 76 logic card (A2-76)
+# Logic Card: A2-76 (ch-076)
+> Planner hands this card to the Writer. Chapter = 76 (Arc 2).
 
-## Scene 1
-- Purpose: political: Rowan answers the press
-- Want: Rowan wants to answer the papers without blaming his squad
-- Why now: Thu 23 Apr, the paper prints on Thursday
-- Location and time: Verandel press office, Thu 23 Apr
-- Map: Verandel press office; the doors, the table and the route a witness can use
-- Camera: Rowan
-- Present:
-  - Rowan because the papers named him; without: the boy in the photograph is nobody
-  - the editor Holm because the byline is his; without: the press has no villain
-  - Clara because she trusts his words; without: the answer has no check
-- Props:
-  - The paper because it names Rowan; without: the press has no target
-  - The answer because it is his reply; without: the school has no word in print
-  - The photograph because it was taken from the north stand; without: the rival is unseen
-- Machine: public blame: a loss kept private goes into print
-- Chain: Rowan reads the blame -> he writes the answer -> Clara reads the draft -> the editor prints the reply -> the rival's note is pinned
-- Dialogue: Rowan's printed answer
-- Close: Rowan answers in print
-- Terms: press
-- Risk: the printed reply is quoted exactly
+## Meta
+- chapter: 76
+- arc: 2
+- arc_id: A2-76
+- date: Fri 26 Mar PR 113
+- pov: rowan
+- type: battle
+- htype: threat
+
+## Plot (Reader Visible)
+- Goal: Watch Eden yield final to Valerius
+- Conflict: Eden yields last touch; Rowan sees it
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Valerius wins Lists; debt created
+- Hook: Rowan asks who let him win
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: yield payoff
+
+## Power Progress
+- Eden tactical surrender; Valerius wins but debt forms
+
+## Battle / Matchup
+- Eden vs Valerius (final; objective choose outcome; 3-touch clock; outcome Eden yields; cost trust/debt)
+
+## Romance / Relationship Beat
+- Valerius-Eden/Roan trust strain
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: none.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

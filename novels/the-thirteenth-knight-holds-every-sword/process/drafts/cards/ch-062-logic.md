@@ -1,23 +1,53 @@
-# Chapter 62 logic card (A2-62)
+# Logic Card: A2-62 (ch-062)
+> Planner hands this card to the Writer. Chapter = 62 (Arc 2).
 
-## Scene 1
-- Purpose: political: delay as a weapon
-- Want: Eden wants a rule that stops the delay market
-- Why now: Fri 20 Mar, the claims wait a week at each office
-- Location and time: Registry, Emberhouse office, Fri 20 Mar
-- Map: Registry, Emberhouse office; the doors, the table and the route a witness can use
-- Camera: Eden
-- Present:
-  - Eden because the delay pays Kell; without: the market has no answer
-  - Kell's clerk Corvin Hale because Kell wants it first; without: the leak has no hand
-  - the Registry clerk Dorrin Vance because the drawer is the delay; without: the delay has no keeper
-- Props:
-  - The file because it holds the waiting claims; without: the delay is invisible
-  - The rule because the Emberhouse changed one word in it; without: the proposal has no evidence
-  - The copied sheet because the clerk's copy shows the change; without: the market stays unseen
-- Machine: delay as a weapon: a week's wait pays the buyer
-- Chain: Eden proposes the rule -> the clerk asks for the text -> the drawer is opened -> the note shows the leak -> the proposal is kept
-- Dialogue: the proposal, quoted
-- Close: a delay-proof rule is proposed
-- Terms: delay
-- Risk: the note's leak is seen in Kell's handwriting
+## Meta
+- chapter: 62
+- arc: 2
+- arc_id: A2-62
+- date: Sat 27 Feb PR 113
+- pov: lysette
+- type: mystery
+- htype: reveal
+
+## Plot (Reader Visible)
+- Goal: Match stolen-face call in three cities
+- Conflict: Three cities, one hand, one Emberhouse seal
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Three case files on one table (Act I turn)
+- Hook: Emberhouse seal
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: network reveal
+
+## Power Progress
+- Lysette cross-ledger synthesis
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- none
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: none.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

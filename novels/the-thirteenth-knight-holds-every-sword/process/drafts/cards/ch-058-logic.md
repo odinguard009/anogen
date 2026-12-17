@@ -1,23 +1,53 @@
-# Chapter 58 logic card (A2-58)
+# Logic Card: A2-58 (ch-058)
+> Planner hands this card to the Writer. Chapter = 58 (Arc 2).
 
-## Scene 1
-- Purpose: calm: a card returned
-- Want: Clara wants the hatbox card back with its owner
-- Why now: Wed 11 Mar, the shop's owner called on Wednesday
-- Location and time: lower-city shop, Wed 11 Mar
-- Map: lower-city shop; the doors, the table and the route a witness can use
-- Camera: Clara
-- Present:
-  - Clara because the owner asked; without: the card stays wrong
-  - Seraphine because it is hers; without: the owner is unnamed
-  - Felix because he is there; without: the first laugh is lost
-- Props:
-  - The hatbox because the card lives in it; without: the card has no home to return to
-  - The box because the woman keeps it in the back; without: the stranger has nothing to answer for
-  - The hat because it is Seraphine's joke; without: the laugh has no target
-- Machine: hatbox custody: the card answers its owner
-- Chain: the card is found -> Clara carries it -> the shop owner speaks -> Seraphine claims the hatbox -> Seraphine's joke falls flat
-- Dialogue: Seraphine's joke
-- Close: the card is returned
-- Terms: none
-- Risk: the joke fails on the page, not explained
+## Meta
+- chapter: 58
+- arc: 2
+- arc_id: A2-58
+- date: Tue 16 Feb PR 113
+- pov: rowan
+- type: comic
+- htype: reversal
+
+## Plot (Reader Visible)
+- Goal: Settle heirs argument over helm with cut name
+- Conflict: Heirs claim name binds ownership
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Ruling: name is record, not ownership
+- Hook: Helm missing from annex
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: Case 1 thread
+
+## Power Progress
+- Rowan practices principled judgment
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- Rowan-Clara light banter
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: none.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

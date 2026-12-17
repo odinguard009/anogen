@@ -1,23 +1,53 @@
-# Chapter 99 logic card (A3-99)
+# Logic Card: A2-99 (ch-099)
+> Planner hands this card to the Writer. Chapter = 99 (Arc 2).
 
-## Scene 1
-- Purpose: mystery: Rowan finds an old armory key that opens a locked cage
-- Want: Rowan wants this: Rowan finds an old armory key that opens a locked cage
-- Why now: Tue 28 Sep PR 113, the arc schedule (question hook)
-- Location and time: Hallowcrest armory, Tue 28 Sep PR 113
-- Map: Hallowcrest armory; the doors, the table and the route a witness can use
-- Camera: Rowan
-- Present:
-  - Rowan because the scene is Rowan's to carry; without: the scene has no point of view
-  - the side that blocks Rowan (Clara refuses to open a cage that is marked as the old armory stock) because the block needs a face; without: the conflict stays abstract
-  - the thread partner for Thread C (the newcomers) because the thread is paid in this scene; without: the thread has no scene to pay it
-- Props:
-  - Hallowcrest armory because the scene happens there; without: the scene has no place to stand
-  - armory cage because it is a plant or a payoff of this arc; without: the plant goes unpaid
-  - a crest because the turn changes the room; without: nothing in the room moves
-- Machine: no reveal in this chapter
-- Chain: Rowan finds an old armory key that opens a locked cage -> Clara refuses to open a cage that is marked as the old armory stock -> a crest -> a name that is not his -> the cage key is missing from the board
-- Dialogue: Clara refuses to open a cage that is marked as the old armory stock
-- Close: the armory cage holds unmarked gear
-- Terms: Rowan's lineage (Lirenne) surfaces
-- Risk: the cage key is missing from the board
+## Meta
+- chapter: 99
+- arc: 2
+- arc_id: A2-99
+- date: Sat 14 Aug PR 113
+- pov: eden
+- type: calm
+- htype: question
+
+## Plot (Reader Visible)
+- Goal: Close human cases
+- Conflict: Family vs absent-owner instruction resolved
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Justice partial but real
+- Hook: Loose ends remain
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: human closure
+
+## Power Progress
+- Eden accepts partial outcomes
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- Eden-Lysette quiet repair
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: none.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

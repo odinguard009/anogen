@@ -1,23 +1,53 @@
-# Chapter 63 logic card (A2-63)
+# Logic Card: A2-63 (ch-063)
+> Planner hands this card to the Writer. Chapter = 63 (Arc 2).
 
-## Scene 1
-- Purpose: mystery: the holders page matches the donor lists
-- Want: Lysette wants the donor lists matched to her holders page
-- Why now: Mon 23 Mar, the page holds eight names
-- Location and time: Registry, Mon 23 Mar
-- Map: Registry; the doors, the table and the route a witness can use
-- Camera: Lysette
-- Present:
-  - Lysette because it is her proof; without: the match is never made
-  - the Registry clerk Hanna Lowe because she signed both; without: the clerk is unnamed
-  - the archivist Pell because they are archived; without: the lists are missing
-- Props:
-  - The holders page because it has eight names; without: the match has no base
-  - The donor list because they name the payers; without: the payers are hidden
-  - The card room because it matches the page; without: the name is only a guess
-- Machine: donor ledgers name the holder
-- Chain: Lysette opens the page -> Pell brings the lists -> the name matches -> the clerk's signature is seen -> the clerk is identified
-- Dialogue: the archivist's question
-- Close: the clerk is identified from her page
-- Terms: donor ledgers
-- Risk: the signature is compared line by line on the page
+## Meta
+- chapter: 63
+- arc: 2
+- arc_id: A2-63
+- date: Tue 2 Mar PR 113
+- pov: eden
+- type: political
+- htype: question
+
+## Plot (Reader Visible)
+- Goal: Learn how Emberhouse buys disputed claims cheap
+- Conflict: Kell offers before checks; council watch limits open action
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Kell named; delay market exposed
+- Hook: Donor/buyer list
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: Kell introduced
+
+## Power Progress
+- Eden maps social power of delay
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- none
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: council watch.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

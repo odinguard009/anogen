@@ -1,23 +1,53 @@
-# Chapter 75 logic card (A2-75)
+# Logic Card: A2-75 (ch-075)
+> Planner hands this card to the Writer. Chapter = 75 (Arc 2).
 
-## Scene 1
-- Purpose: emotional: the clerk's family is told
-- Want: Clara wants the clerk's family to hear the truth from her
-- Why now: Mon 20 Apr, the estate's claim is waiting
-- Location and time: lower city, Mon 20 Apr
-- Map: lower city; the doors, the table and the route a witness can use
-- Camera: Clara
-- Present:
-  - Clara because the truth is owed; without: the family hears it from a stranger
-  - the clerk's mother Agnes Lowe because she needs the money; without: the grief has no edge
-  - the clerk's brother Ned Lowe because the clerk gave it to him; without: the card has no keeper
-- Props:
-  - The card because the Registry still holds it; without: the claim has no object
-  - The claim because the family must sign or refuse; without: the claim has no choice
-  - The stair because the girl sits on it; without: the room has no seat
-- Machine: grief and law: a family told the truth
-- Chain: Clara arrives -> the mother asks for the estate -> the brother holds the card -> Clara tells them the clerk died in October -> the card's last use is seen
-- Dialogue: Clara's truth
-- Close: the family is told
-- Terms: none
-- Risk: the October date is spoken plainly
+## Meta
+- chapter: 75
+- arc: 2
+- arc_id: A2-75
+- date: Thu 25 Mar PR 113
+- pov: rowan
+- type: battle
+- htype: reversal
+
+## Plot (Reader Visible)
+- Goal: Lose semifinal to Mage honorably (midpoint)
+- Conflict: Bracket delay benefits buyers; clean touch loss
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Honorable loss; midpoint shift to delay/market
+- Hook: Lysette sees delay is weapon
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: midpoint
+
+## Power Progress
+- Rowan accepts honorable loss; tactical humility
+
+## Battle / Matchup
+- Rowan vs Mage (semifinal; objective advance; clean touch clock; outcome loss; cost wrist/esteem pressure)
+
+## Romance / Relationship Beat
+- Rowan-Clara support after loss
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: none.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

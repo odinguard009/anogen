@@ -1,23 +1,53 @@
-# Chapter 56 logic card (A2-56)
+# Logic Card: A2-56 (ch-056)
+> Planner hands this card to the Writer. Chapter = 56 (Arc 2).
 
-## Scene 1
-- Purpose: emotional: secrecy costs
-- Want: Lysette wants Eden to show the gift to the Committee
-- Why now: Fri 5 Mar, the Committee sits on Friday for the rule
-- Location and time: Committee corridor, Fri 5 Mar
-- Map: Committee corridor; the doors, the table and the route a witness can use
-- Camera: Lysette
-- Present:
-  - Lysette because the rule needs every gift logged; without: the quarrel has no reason
-  - Eden because the gift is his; without: no secret is kept
-  - a Committee clerk because the Committee is listening; without: the corridor is empty
-- Props:
-  - The wolf box because it is the cause; without: the quarrel is abstract
-  - The brass plate because it is where she goes next; without: the threat has no path
-  - The wolf because the box names its sender; without: the threat is vague
-- Machine: secrecy: a gift not logged is a gift hidden
-- Chain: Lysette asks for the box -> Eden refuses -> the clerk waits -> Lysette says she will tell the Committee -> Eden walks out
-- Dialogue: Lysette's ultimatum
-- Close: the quarrel opens
-- Terms: none
-- Risk: the walk-out is seen, not explained
+## Meta
+- chapter: 56
+- arc: 2
+- arc_id: A2-56
+- date: Thu 11 Feb PR 113
+- pov: lysette
+- type: political
+- htype: threat
+
+## Plot (Reader Visible)
+- Goal: Draft Missing Custody rule
+- Conflict: Committee vs Crown Police over signer; quiet-process pressure
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: First draft with two signers
+- Hook: Signature not hers
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: Missing Custody plant
+
+## Power Progress
+- Lysette gains rulecraft leverage
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- none
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: eden_thirteenth.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

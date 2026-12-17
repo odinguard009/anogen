@@ -1,22 +1,53 @@
-# Chapter 80 logic card (A2-80)
+# Logic Card: A2-80 (ch-080)
+> Planner hands this card to the Writer. Chapter = 80 (Arc 2).
 
-## Scene 1
-- Purpose: mystery: Lysette's rule catches a second Veil
-- Want: Lysette wants the second face found before the child is taken
-- Why now: Sat 12 Jun, the second face is in the escort
-- Location and time: parade, Sat 12 Jun
-- Map: parade; the doors, the table and the route a witness can use
-- Camera: Lysette
-- Present:
-  - Lysette because the rule names its badge; without: the second face stays free
-  - the child's escort Mirelle Farn because she is paid to; without: the child has no guard
-  - the Crown Police captain because the square blocks him; without: the rule has no witness from the Crown
-- Props:
-  - The badge because it is the second face's pass; without: the catch has no proof
-  - The list because the rule names the badge; without: the catch is a guess
-- Machine: rule catch: a badge on the list is refused
-- Chain: Lysette reads the second badge -> the rule's entry matches -> the escort is held -> the captain arrives late -> the second Veil is stopped
-- Dialogue: the rule's call
-- Close: the second Veil is stopped
-- Terms: rule catch
-- Risk: the list entry is read on the page
+## Meta
+- chapter: 80
+- arc: 2
+- arc_id: A2-80
+- date: Tue 6 Apr PR 113
+- pov: lysette
+- type: mystery
+- htype: question
+
+## Plot (Reader Visible)
+- Goal: Audit Founders Day badge lists
+- Conflict: Stolen face found on list
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: List flagged
+- Hook: Same name on bridge gate list
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: parade setup
+
+## Power Progress
+- Lysette preemptive detection
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- Felix-Seraphine practical help setup
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: veil non-public.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

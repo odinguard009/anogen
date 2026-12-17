@@ -1,23 +1,53 @@
-# Chapter 55 logic card (A2-55)
+# Logic Card: A2-55 (ch-055)
+> Planner hands this card to the Writer. Chapter = 55 (Arc 2).
 
-## Scene 1
-- Purpose: emotional: a gift from home he cannot explain
-- Want: Eden wants to open the gift alone
-- Why now: Wed 3 Mar, his nineteenth birthday is today
-- Location and time: Hallowcrest dormitory, Wed 3 Mar
-- Map: Hallowcrest dormitory; the doors, the table and the route a witness can use
-- Camera: Eden
-- Present:
-  - Eden because it is his birthday; without: the gift has no owner
-  - Felix because he shares the dormitory; without: no one sees the mark
-  - Lysette because she comes to the door; without: the box has no second owner
-- Props:
-  - The parcel because it comes from home; without: the gift is nothing
-  - The Kettlewick mark because it names the sender; without: the sender is unknown
-  - The key because it binds the friends; without: the quarrel has no cause
-- Machine: home gifts are not logged at school
-- Chain: the box arrives -> Eden opens it -> the Kettlewick mark is seen -> Felix finds the second gift -> Lysette's name is on it
-- Dialogue: Felix's teasing
-- Close: a gift from home that he cannot explain
-- Terms: none
-- Risk: the Kettlewick mark is read by Eden and by Felix
+## Meta
+- chapter: 55
+- arc: 2
+- arc_id: A2-55
+- date: Tue 9 Feb PR 113
+- pov: eden
+- type: mystery
+- htype: question
+
+## Plot (Reader Visible)
+- Goal: Sort three Registry files after Arc 1 aftermath
+- Conflict: Dead/missing/vanished-clerk files share pattern; Perrin survival/council-watch limits force
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Three cases named and dated
+- Hook: Same initials in two files
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: Perrin aftermath; council watch carry
+
+## Power Progress
+- Eden uses procedure over force
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- none
+
+## Family / Argentine Presence
+- Perrin aftermath + council watch pressure on-page
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: eden_thirteenth (guard).
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

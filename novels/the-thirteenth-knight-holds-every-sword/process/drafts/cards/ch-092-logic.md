@@ -1,23 +1,53 @@
-# Chapter 92 logic card (A3-92)
+# Logic Card: A2-92 (ch-092)
+> Planner hands this card to the Writer. Chapter = 92 (Arc 2).
 
-## Scene 1
-- Purpose: emotional: Clara shows the Year 6 spirit contract: the knight names the beast with the bond memory
-- Want: Clara wants this: Clara shows the Year 6 spirit contract: the knight names the beast with the bond memory
-- Why now: Fri 3 Sep PR 113, the arc schedule (question hook)
-- Location and time: spirit contract room, Fri 3 Sep PR 113
-- Map: spirit contract room; the doors, the table and the route a witness can use
-- Camera: Clara
-- Present:
-  - Clara because the scene is Clara's to carry; without: the scene has no point of view
-  - the side that blocks Clara (the newcomers' beasts refuse to name themselves in the contract room) because the block needs a face; without: the conflict stays abstract
-  - Ren, Sigrun and Irina because Thread C is paid in this scene; without: the newcomers have no bond scene to show their place in the circle
-- Props:
-  - spirit contract room because the scene happens there; without: the scene has no place to stand
-  - the smith's iron plate because the name is cut into it; without: the bond has no record to show
-  - the bond because it answers the memory; without: the bond stays silent
-- Machine: no reveal in this chapter
-- Chain: Clara shows the Year 6 spirit contract: the knight names the beast with the bond memory -> the newcomers' beasts refuse to name themselves in the contract room -> a refused name -> a name given by the bearer -> the contract room door shut from inside
-- Dialogue: the newcomers' beasts refuse to name themselves in the contract room
-- Close: Ren's beast names itself with a whistle
-- Terms: spirit contract rule shown on the page
-- Risk: the contract room door shut from inside
+## Meta
+- chapter: 92
+- arc: 2
+- arc_id: A2-92
+- date: Tue 6 Jul PR 113
+- pov: eden
+- type: calm
+- htype: question
+
+## Plot (Reader Visible)
+- Goal: Visit Silverfell (Argentine home) before Kettlewick
+- Conflict: Household presence and keepsake traces; no explicit public heir declaration
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Reader gets clear family clues; warmth/tension
+- Hook: Road to Gold Hearth
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: family presence payoff
+
+## Power Progress
+- Eden reconnects to origin (emotional power/anchor)
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- none
+
+## Family / Argentine Presence
+- Silverfell/Argentine household (Duke presence clue-safe), home space, Liora traces
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: argentine reader confirmation allowed here (guard) but keep subtle/controlled.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

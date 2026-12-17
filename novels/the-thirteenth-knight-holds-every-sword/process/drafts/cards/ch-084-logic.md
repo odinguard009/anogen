@@ -1,23 +1,53 @@
-# Chapter 84 logic card (A2-84)
+# Logic Card: A2-84 (ch-084)
+> Planner hands this card to the Writer. Chapter = 84 (Arc 2).
 
-## Scene 1
-- Purpose: emotional: a toast to Liora
-- Want: Eden wants to drink to Liora without breaking down
-- Why now: Tue 7 Jul, the mended axe is done
-- Location and time: the Gold Hearth, Tue 7 Jul
-- Map: the Gold Hearth; the doors, the table and the route a witness can use
-- Camera: Eden
-- Present:
-  - Eden because Liora is in the room; without: the memory has no witness
-  - Wystan Wren because he knew her well; without: the memory has no detail
-  - the Duke because the forge's custom asks it; without: the toast has no third voice
-- Props:
-  - The cup because it holds the toast; without: the toast has no sign
-  - The first cup because Liora poured it for the forge; without: the memory is generic
-  - The knife because Eden's gear is mended too; without: the scene has no work left
-- Machine: Liora's memory, shared
-- Chain: Wystan lifts the cup -> Eden drinks -> Wystan names Liora's habit -> the Duke raises his cup -> the mended gear is handed back
-- Dialogue: Wystan's toast
-- Close: the toast is drunk
-- Terms: Liora's memory
-- Risk: the habit is named once and not explained
+## Meta
+- chapter: 84
+- arc: 2
+- arc_id: A2-84
+- date: Sat 17 Apr PR 113
+- pov: eden
+- type: emotional
+- htype: threat
+
+## Plot (Reader Visible)
+- Goal: Argue over brass-card risk before parade
+- Conflict: Lysette asks disclosure; Eden refuses
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: No reveal; trust strained
+- Hook: I will not carry your secret into parade
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: brass-card tension carry
+
+## Power Progress
+- Eden secrecy cost increases
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- Eden-Lysette quarrel (boundary)
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: brass card secret.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

@@ -1,23 +1,53 @@
-# Chapter 91 logic card (A3-91)
+# Logic Card: A2-91 (ch-091)
+> Planner hands this card to the Writer. Chapter = 91 (Arc 2).
 
-## Scene 1
-- Purpose: calm: the newcomers arrive in Year 6
-- Want: Eden wants to keep his seat by the window and his face quiet
-- Why now: Tue 1 Sep PR 113, the first day of Year 6
-- Location and time: Hallowcrest Year 6 hall, Tue 1 Sep, morning
-- Map: the classroom door; the window seat; the register table by the door
-- Camera: Eden
-- Present:
-  - Eden because the seat is his; without: the newcomers have no one to sit near
-  - Felix because he talks to everyone; without: the room has no one to introduce the newcomers
-  - Irina Vesh because her grant letter comes with her; without: the Crown's refugee grant has no face
-- Props:
-  - The register table because the teacher checks every name at it; without: the names are not read
-  - The seal because the grant needs it; without: the grant has no proof
-  - The window seat because Eden has kept it two years; without: the seating has no cost
-- Machine: the first day: seats are given, not taken
-- Chain: the register is read -> Irina shows her grant letter -> Eden gives up the window seat -> Felix introduces the room -> the lesson begins
-- Dialogue: the register and the grant letter
-- Close: Eden sits in the back row for the first time in two years
-- Terms: Year 6 begins
-- Risk: the newcomers feel like a list, not people
+## Meta
+- chapter: 91
+- arc: 2
+- arc_id: A2-91
+- date: Thu 1 Jul PR 113
+- pov: eden
+- type: calm
+- htype: question
+
+## Plot (Reader Visible)
+- Goal: Begin summer posting toward Argentine lands
+- Conflict: Road orders; winter-holiday memory echoes
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Transition to Silverfell road
+- Hook: Silverfell gate/road
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: travel
+
+## Power Progress
+- Eden reset/travel state
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- none
+
+## Family / Argentine Presence
+- Argentine territory approach; winter-holiday callback echo
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: argentine clues allowed.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

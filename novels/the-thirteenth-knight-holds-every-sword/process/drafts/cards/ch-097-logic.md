@@ -1,23 +1,53 @@
-# Chapter 97 logic card (A3-97)
+# Logic Card: A2-97 (ch-097)
+> Planner hands this card to the Writer. Chapter = 97 (Arc 2).
 
-## Scene 1
-- Purpose: political: Eden is asked to draw the Assembly's seating plan and keep every delegate alive
-- Want: Eden wants this: Eden is asked to draw the Assembly's seating plan and keep every delegate alive
-- Why now: Tue 21 Sep PR 113, the arc schedule (question hook)
-- Location and time: Verandel Assembly hall, Tue 21 Sep PR 113
-- Map: Verandel Assembly hall; the doors, the table and the route a witness can use
-- Camera: Eden
-- Present:
-  - Eden because the scene is Eden's to carry; without: the scene has no point of view
-  - the side that blocks Eden (the plan puts two rival delegates in the same row) because the block needs a face; without: the conflict stays abstract
-  - the thread partner for Thread A (Lysette and Eden) because the thread is paid in this scene; without: the thread has no scene to pay it
-- Props:
-  - Verandel Assembly hall because the scene happens there; without: the scene has no place to stand
-  - the seating list because it is a plant or a payoff of this arc; without: the plant goes unpaid
-  - a plan because the turn changes the room; without: nothing in the room moves
-- Machine: no reveal in this chapter
-- Chain: Eden is asked to draw the Assembly's seating plan and keep every delegate alive -> the plan puts two rival delegates in the same row -> a plan -> a moved seat -> the seating list has an unknown name
-- Dialogue: the plan puts two rival delegates in the same row
-- Close: Eden moves one delegate to the gallery
-- Terms: the unknown name on the list
-- Risk: the seating list has an unknown name
+## Meta
+- chapter: 97
+- arc: 2
+- arc_id: A2-97
+- date: Thu 12 Aug PR 113
+- pov: eden
+- type: political
+- htype: question
+
+## Plot (Reader Visible)
+- Goal: Hold vote on protocol
+- Conflict: Sunset clause fight
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Vote held
+- Hook: Loophole seen by delegates
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: vote
+
+## Power Progress
+- Eden learns political limits of technical truth
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- none
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: none.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

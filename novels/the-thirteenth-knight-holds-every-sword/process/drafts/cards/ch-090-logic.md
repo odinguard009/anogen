@@ -1,23 +1,53 @@
-# Chapter 90 logic card (A2-90)
+# Logic Card: A2-90 (ch-090)
+> Planner hands this card to the Writer. Chapter = 90 (Arc 2).
 
-## Scene 1
-- Purpose: calm: the exit line and the docket
-- Want: Eden wants the docket to go to the Assembly and the cases to close
-- Why now: Fri 14 Aug, the arc closes with the docket's transfer
-- Location and time: Crown Square, Fri 14 Aug
-- Map: Crown Square; the doors, the table and the route a witness can use
-- Camera: Eden
-- Present:
-  - Eden because the arc's law is done; without: the docket stays unclosed
-  - Lysette because the letter is in it; without: the second case stays open
-  - Ruth and her family because the first case closes; without: the first case has no close
-- Props:
-  - The box because the family keeps it; without: the first case has no proof
-  - The lining because the box keeps it; without: the second case has no close
-  - The box because it holds the card; without: the first case has no close
-- Machine: the docket is taken by the Assembly
-- Chain: Eden hands the docket over -> Lysette closes the second file -> the family receives the house key -> the flags fall
-- Dialogue: the hand-over
-- Close: the Assembly takes the docket
-- Terms: arc 3 docket
-- Risk: the house key is handed over on the page
+## Meta
+- chapter: 90
+- arc: 2
+- arc_id: A2-90
+- date: Sat 12 Jun PR 113
+- pov: eden
+- type: calm
+- htype: reveal
+
+## Plot (Reader Visible)
+- Goal: Refuse credit after parade
+- Conflict: Crown wants to claim stops
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Eden stays hidden
+- Hook: Parade aftermath
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: aftermath
+
+## Power Progress
+- Eden chooses anonymity over status
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- Eden-Lysette repair beat; Felix-Seraphine respect beat
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: secret kept.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

@@ -1,23 +1,53 @@
-# Chapter 87 logic card (A2-87)
+# Logic Card: A2-87 (ch-087)
+> Planner hands this card to the Writer. Chapter = 87 (Arc 2).
 
-## Scene 1
-- Purpose: political: the provisional protocol is drafted
-- Want: Lysette wants a border clause in the Verandel draft
-- Why now: Tue 10 Aug, the vote is set for next week
-- Location and time: Verandel Assembly, Tue 10 Aug
-- Map: Verandel Assembly; the doors, the table and the route a witness can use
-- Camera: Lysette
-- Present:
-  - Lysette because cross-border cards are her problem; without: the draft has no border
-  - Ambassador Halvard Brisk because Verandel fears the cost; without: the clause has no opponent
-  - the clerk of the Assembly because the vote needs it; without: the draft is unfiled
-- Props:
-  - The draft because it is the law in progress; without: the vote has nothing to seal
-  - The clause because it is the loophole; without: the loophole is hidden
-  - The seal because it validates the draft; without: the draft has no authority
-- Machine: provisional rules: a draft with a border clause
-- Chain: Lysette drafts the clause -> Brisk refuses -> the clerk files the draft -> the seal is pressed -> the loophole is in the text
-- Dialogue: the Ambassador's refusal
-- Close: the draft is circulated
-- Terms: provisional rules
-- Risk: the loophole is seen in the draft's text
+## Meta
+- chapter: 87
+- arc: 2
+- arc_id: A2-87
+- date: Sat 12 Jun PR 113
+- pov: lysette
+- type: battle
+- htype: threat
+
+## Plot (Reader Visible)
+- Goal: Bridge check stop #1 at Founders Day
+- Conflict: Stolen badge passes speed lane
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: First threat found by rule
+- Hook: Crowd pressure rises; second face moving
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: setpiece start
+
+## Power Progress
+- Lysette rule enforcement under pressure
+
+## Battle / Matchup
+- Lysette/procedure vs stolen-face entrant (identity battle; gate clock; caught by rule; cost headache/crowd risk)
+
+## Romance / Relationship Beat
+- none
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: veil non-public.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

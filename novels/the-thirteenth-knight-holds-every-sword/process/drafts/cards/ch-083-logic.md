@@ -1,22 +1,53 @@
-# Chapter 83 logic card (A2-83)
+# Logic Card: A2-83 (ch-083)
+> Planner hands this card to the Writer. Chapter = 83 (Arc 2).
 
-## Scene 1
-- Purpose: comic: Wystan presses the Duke
-- Want: Wystan wants the Duke's axe mended before the Duke leaves
-- Why now: Tue 6 Jul, the Duke visits the forge this week
-- Location and time: the Gold Hearth, Tue 6 Jul
-- Map: the Gold Hearth; the doors, the table and the route a witness can use
-- Camera: Eden
-- Present:
-  - Wystan because Liora was his foster child; without: the forge has no master
-  - the Duke because Wystan talks about Liora; without: the comic beat has no target
-  - Eden because it is his home; without: the comedy has no witness
-- Props:
-  - The axe because it is the job; without: the forge has no work
-  - The flux pot because the mend needs it; without: the repair has no method
-- Machine: the Gold Hearth: the axe is mended in front of the Duke
-- Chain: Wystan presses the Duke -> the axe is shown -> the Duke is flustered -> Wystan asks about Liora -> the axe is mended
-- Dialogue: Wystan's pressing
-- Close: the Duke's axe is mended
-- Terms: Wystan
-- Risk: Wystan's surname appears only on the forge stamp, as planned
+## Meta
+- chapter: 83
+- arc: 2
+- arc_id: A2-83
+- date: Thu 15 Apr PR 113
+- pov: felix
+- type: calm
+- htype: question
+
+## Plot (Reader Visible)
+- Goal: Keep Corby as witness at bridge badge office
+- Conflict: Corby afraid to be seen in queue
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Corby stays
+- Hook: Face in queue watches Corby
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: witness courage
+
+## Power Progress
+- Felix leadership/courage
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- none
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: none.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

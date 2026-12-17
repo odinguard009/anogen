@@ -1,22 +1,53 @@
-# Chapter 60 logic card (A2-60)
+# Logic Card: A2-60 (ch-060)
+> Planner hands this card to the Writer. Chapter = 60 (Arc 2).
 
-## Scene 1
-- Purpose: comic: an honest duel asked for
-- Want: Valerius wants Eden to fight him fairly in the final
-- Why now: Mon 16 Mar, the final is ten days away
-- Location and time: practice ring, Mon 16 Mar
-- Map: practice ring; the doors, the table and the route a witness can use
-- Camera: Eden
-- Present:
-  - Valerius because his pride needs it; without: the yield has no test
-  - Eden because he has a plan; without: the reply is empty
-- Props:
-  - The practice greatsword because it is how the duel is taught; without: the cut has no form to test
-  - The porter because he carries the reply down the hill; without: the reply never leaves the palace without: the answer has no words
-  - The bracket because the final is set on it; without: the duel has no stage
-- Machine: the duel rule: a yield is legal and counted
-- Chain: Valerius asks for a fair duel -> Eden refuses to promise -> the letter is written -> Rowan sees the plan -> the final is planned
-- Dialogue: Valerius's pride
-- Close: Eden's reply: I cannot say
-- Terms: duel form
-- Risk: the letter's words are quoted exactly
+## Meta
+- chapter: 60
+- arc: 2
+- arc_id: A2-60
+- date: Tue 23 Feb PR 113
+- pov: felix
+- type: political
+- htype: question
+
+## Plot (Reader Visible)
+- Goal: Back Corby testimony at Registry hearing
+- Conflict: Clerk tries to seal statement
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Statement read into record
+- Hook: Clerk knows Felix name
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: Corby thread
+
+## Power Progress
+- Felix gains witness courage
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- none
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: felix middle name sensitivity.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

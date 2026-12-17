@@ -590,11 +590,64 @@
       "title": "Arc 1 Plotline (locked, post-Arc 0)"
     },
     {
+      "path": "process/plotline/arc-2-plotline.md",
+      "kind": "PLOTLINE",
+      "about": "Arc 2 plotline (act/beat skeleton, escalation, payoff map).",
+      "contains": [
+        "Arc contract",
+        "Act turns",
+        "Romance/family beats",
+        "Power progress",
+        "Battle/matchup matrix",
+        "Carry-in/payoff"
+      ],
+      "not_here": {
+        "chapter text": "output/chapters/",
+        "logic cards": "process/drafts/cards/"
+      }
+    },
+    {
       "path": "process/records/arc-close-checklist.md",
       "kind": "RECORD",
       "owns": "end-of-arc verification checklist",
       "not_here": "chapter records -> summaries/state/debts/knowledge",
       "title": "Arc Close Checklist"
+    },
+    {
+      "path": "process/records/power-progress.md",
+      "kind": "RECORD",
+      "about": "Per-character power/skill/rule progression evidence by arc/chapter.",
+      "contains": [
+        "Arc/chapter rows",
+        "Baseline/trigger/new capability/limit/proof"
+      ],
+      "not_here": {
+        "chapter text": "output/chapters/"
+      }
+    },
+    {
+      "path": "process/records/battle-matrix.md",
+      "kind": "RECORD",
+      "about": "Battle/conflict matchup matrix (who vs who, objective, cost, outcome).",
+      "contains": [
+        "Arc/chapter rows",
+        "Sides/objective/terrain-clock/outcome/power delta"
+      ],
+      "not_here": {
+        "chapter text": "output/chapters/"
+      }
+    },
+    {
+      "path": "process/records/romance-family-ledger.md",
+      "kind": "RECORD",
+      "about": "Romance and family beats by arc/chapter (cause-action-change).",
+      "contains": [
+        "Arc/chapter rows",
+        "Pair/bond/beat/cause/change/must-not-reveal"
+      ],
+      "not_here": {
+        "chapter text": "output/chapters/"
+      }
     }
   ]
 }

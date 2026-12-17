@@ -1,23 +1,53 @@
-# Chapter 77 logic card (A2-77)
+# Logic Card: A2-77 (ch-077)
+> Planner hands this card to the Writer. Chapter = 77 (Arc 2).
 
-## Scene 1
-- Purpose: calm: the morning of the parade
-- Want: Eden wants the parade route set before the crowd arrives
-- Why now: Sat 12 Jun, Founders' Day is today
-- Location and time: Old Observatory gate, Crown Square, Sat 12 Jun
-- Map: Old Observatory gate, Crown Square; the doors, the table and the route a witness can use
-- Camera: Eden
-- Present:
-  - Eden because the rule covers it; without: the route is unset
-  - Lysette because the rule is hers; without: the badges are unchecked
-  - Felix because he walks at the back; without: the watch has no friend
-- Props:
-  - The satchel because it is heavy with names; without: the checks have no list
-  - The line because it marks the way; without: the crowd has no lane
-  - The gate because the parade starts there; without: the square has no start
-- Machine: the route and the crowd
-- Chain: Eden sets the route -> Lysette checks the satchel -> the crowd gathers -> the gate opens
-- Dialogue: Eden's instructions
-- Close: the route is set
-- Terms: parade route
-- Risk: the chalk line is drawn on the page
+## Meta
+- chapter: 77
+- arc: 2
+- arc_id: A2-77
+- date: Sat 27 Mar PR 113
+- pov: clara
+- type: calm
+- htype: question
+
+## Plot (Reader Visible)
+- Goal: Recover with circle after Lists
+- Conflict: Post-Lists fatigue and bruises
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Circle breathes; care shown
+- Hook: Letter from Valerius
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: decompression
+
+## Power Progress
+- Clara stabilizes group stamina
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- Rowan-Clara care beat
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: none.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

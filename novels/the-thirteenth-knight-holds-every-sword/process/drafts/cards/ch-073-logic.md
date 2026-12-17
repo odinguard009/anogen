@@ -1,23 +1,53 @@
-# Chapter 73 logic card (A2-73)
+# Logic Card: A2-73 (ch-073)
+> Planner hands this card to the Writer. Chapter = 73 (Arc 2).
 
-## Scene 1
-- Purpose: calm: Corby stands at the badge office
-- Want: Felix wants Corby to stand beside him in the badge queue
-- Why now: Wed 15 Apr, the queue opens the next morning
-- Location and time: bridge badge office, Wed 15 Apr
-- Map: bridge badge office; the doors, the table and the route a witness can use
-- Camera: Felix
-- Present:
-  - Felix because he promised to stand there; without: Corby stands on the cobbles with no one beside him
-  - Corby because he has chosen to be seen; without: the witness hides in the crowd
-  - a queue woman because her face is new; without: the courage has no test
-- Props:
-  - The window because the badge box sits behind it; without: the queue has no end
-  - The shed because the queue watches it; without: the fear has no place
-  - The window because the light falls through it; without: the scene is dark
-- Machine: witness courage: a witness who stands is seen
-- Chain: Corby joins the queue -> Felix stands beside her -> the queue woman looks -> Corby stays -> the box is checked
-- Dialogue: the queue woman's look
-- Close: Corby stays
-- Terms: none
-- Risk: the queue woman's look is seen on the page
+## Meta
+- chapter: 73
+- arc: 2
+- arc_id: A2-73
+- date: Tue 23 Mar PR 113
+- pov: lysette
+- type: mystery
+- htype: question
+
+## Plot (Reader Visible)
+- Goal: Match donor lists to holders page
+- Conflict: Donor list names Registry clerk on her page
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Clerk identified; died in October
+- Hook: Clerk died in October
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: holders page payoff
+
+## Power Progress
+- Lysette evidence-chain mastery
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- none
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: none.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

@@ -1,23 +1,53 @@
-# Chapter 85 logic card (A2-85)
+# Logic Card: A2-85 (ch-085)
+> Planner hands this card to the Writer. Chapter = 85 (Arc 2).
 
-## Scene 1
-- Purpose: calm: a letter with a worry
-- Want: Lysette wants to read the letters from home without a worry showing
-- Why now: Tue 20 Jul, the post arrives between postings
-- Location and time: Verandel, Tue 20 Jul
-- Map: Verandel; the doors, the table and the route a witness can use
-- Camera: Lysette
-- Present:
-  - Lysette because they are her post; without: the worry is unread
-  - Rowan because he misses the circle; without: the worry has no sender
-  - her mother because she writes from home; without: the second worry has no sender
-- Props:
-  - The letter because it carries the worry; without: the worry is unnamed
-  - The pen because the worry is written with it; without: the worry has no hand
-  - The letters because the post carries them; without: the post has no place
-- Machine: letters between postings: a worry shows in the hand
-- Chain: Lysette opens Rowan's letter -> the worry shows -> her aunt's letter arrives -> Lysette reads the second worry -> she does not answer yet
-- Dialogue: the letters, quoted
-- Close: the worry is named
-- Terms: letters
-- Risk: the worry is named in the letter, not by Lysette
+## Meta
+- chapter: 85
+- arc: 2
+- arc_id: A2-85
+- date: Tue 20 Apr PR 113
+- pov: clara
+- type: emotional
+- htype: reversal
+
+## Plot (Reader Visible)
+- Goal: Tell clerk family truth (died October)
+- Conflict: Family wants estate now
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Truth delivered; grief/legal closure
+- Hook: Last card use in family hands
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: clerk case closure
+
+## Power Progress
+- Clara ethical closure skill
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- Rowan-Clara support; Lysette-Rowan fade context
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: none.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

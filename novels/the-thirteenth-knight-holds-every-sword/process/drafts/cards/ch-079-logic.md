@@ -1,22 +1,53 @@
-# Chapter 79 logic card (A2-79)
+# Logic Card: A2-79 (ch-079)
+> Planner hands this card to the Writer. Chapter = 79 (Arc 2).
 
-## Scene 1
-- Purpose: battle: Eden stops the Veil unseen
-- Want: Eden wants the Veil stopped without a name spread through the crowd
-- Why now: Sat 12 Jun, the Veil runs into the crowd
-- Location and time: bridge crowd, Sat 12 Jun
-- Map: bridge crowd; the doors, the table and the route a witness can use
-- Camera: Eden
-- Present:
-  - Eden because the crowd cannot see him; without: the stop has no hand
-  - the Veil because it wants the child; without: the threat has no path
-  - a child on the bridge because the escort holds her; without: the stakes have no face
-- Props:
-  - The barrier because it holds the crowd back; without: the crowd has no exit
-  - The hat because it marks the second face; without: the stop ends too soon
-- Machine: unseen stop: a shadow the Veil cannot use
-- Chain: the Veil runs -> Eden moves through the crowd -> the escort holds the child -> the second face appears -> the Veil is stopped unseen
-- Dialogue: the crowd's shouts
-- Close: the Veil is stopped unseen
-- Terms: unseen stop
-- Risk: Eden's stop is shown by its effect, not explained
+## Meta
+- chapter: 79
+- arc: 2
+- arc_id: A2-79
+- date: Thu 1 Apr PR 113
+- pov: valerius
+- type: emotional
+- htype: question
+
+## Plot (Reader Visible)
+- Goal: Confront Eden about yielded final
+- Conflict: Valerius knows Eden yielded on purpose
+- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Outcome: Debt named aloud
+- Hook: Casework resumes
+
+## Arc / Continuity
+- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
+- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Carry-in / payoff: debt payoff
+
+## Power Progress
+- Valerius emotional maturity test; Eden accepts consequence
+
+## Battle / Matchup
+- none
+
+## Romance / Relationship Beat
+- Valerius-Eden debt confrontation
+
+## Family / Argentine Presence
+- none
+
+## Canon Guards
+- No lantern plot. No vault-system mystery. Veil non-public.
+- Eden=Thirteenth reader-known only; characters do not know.
+- No Veil inside guarded school grounds.
+- Reveal guard: none.
+
+## Must-show facts
+- At least one concrete clue/evidence/rule consequence on-page.
+- One clear cost/consequence.
+
+## Must-not-show
+- No secret identity leak.
+- No unsupported name/location/rule.
+
+## Writer Handoff
+- Beats: setup -> pressure -> turn -> consequence -> hook.
+- Keep chronology and continuity with Arc 1 end state.

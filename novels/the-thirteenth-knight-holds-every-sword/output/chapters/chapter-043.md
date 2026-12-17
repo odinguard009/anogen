@@ -222,7 +222,7 @@ Rowan nodded. "That sounded like her."
 
 Piers leaned in. "Did she draw a heart?"
 
-Felix put the letter away. "No." Piers looked disappointed. "Coward."
+Felix put the letter away. "No." Piers looked disappointed at him. "Coward."
 
 Felix's ears went pinker.
 

@@ -96,7 +96,7 @@ Beatrix's eyes sharpened a little. "Commissioner."
 
 Lysette sat back. The correction hurt more because it was fair.
 
-She tried again. "Commissioner Hollen. This matches the other reports. The missing students, and the exchange line. The Ball. It is not one drunk story from that alley."
+She tried again. "Commissioner Hollen, this matches the other reports. The missing students and the exchange line, the Ball. It is not one drunk story from that alley."
 
 "I know what it matches," Beatrix said.
 

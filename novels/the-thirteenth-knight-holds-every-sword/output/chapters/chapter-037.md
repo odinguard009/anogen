@@ -12,7 +12,7 @@ Eden kept his hands in his coat pockets and his face in its usual shape.
 
 "Eden."
 
-The man looked down the list, found the line, and made a small mark. "Year five. Squad nine. Go on."
+The man looked down the list, found the line, and made a small mark. "Year five, Squad Nine. Go on."
 
 Eden went on. Inside, the hallways were full of tired students carrying books and rumors. Finals week did not care that the atrium had nearly become a grave. The blackboards had been cleaned. The exam bells had been rehung. A notice board near the stair had three fresh sheets pinned in a row.
 

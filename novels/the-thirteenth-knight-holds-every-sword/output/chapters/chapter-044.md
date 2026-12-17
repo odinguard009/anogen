@@ -146,7 +146,7 @@ The crack widened. Felix fired one more shot into the upper line of the stone.
 
 The carved face split. The hum broke. The sound came back like air after being held too long.
 
-Water fell. People gasped, and someone swore. Piers shouted, "I hated that!" from the stair, and no one told him to be quiet.
+Water fell as people gasped and someone swore. Piers shouted, "I hated that!" from the stair, and no one told him to be quiet.
 
 Rowan pulled [Oris] free. The node stone was dead. But the water beside the platform was still moving. Not in circles now.
 

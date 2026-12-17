@@ -192,7 +192,7 @@ The store room door was shut. The seal cord was still tied through the iron ring
 
 Eden looked at it for a long time.
 
-The clerk frowned. "That's the commander's seal. No one touched it."
+The clerk frowned. "That's the commander's seal, so no one touched it."
 
 Eden touched the cord anyway. The knot was still tight, and the wax was still whole. He looked at the door.
 

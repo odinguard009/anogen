@@ -34,7 +34,7 @@ Felix, standing beside the wall hooks, made a quiet sound through his nose. Clar
 
 "This one is the acceptance slip," Clara said, pointing. "You sign it and hand it in. The other one is for hall duty."
 
-Rowan nodded seriously. "Right. I knew that."
+Rowan nodded seriously. "Right, I knew that."
 
 Clara looked at him. "You did not know that," she said.
 
@@ -76,7 +76,7 @@ Mira reached for it. "Got it?"
 
 "No," Felix said, holding it tighter. "I'm going to count it first."
 
-He opened the lid and counted the paper signs inside, moving his lips. "Twelve. Thirteen, and twelve. Fourteen."
+He opened the lid and counted the paper signs inside, moving his lips. "Twelve, thirteen, and twelve... fourteen."
 
 Tomas watched him with flat patience. "That's not how numbers work," he said.
 

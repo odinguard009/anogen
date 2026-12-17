@@ -166,7 +166,7 @@ Lysette twisted, broke one button free, and slammed her elbow into his mouth. Hi
 
 He pulled her close and lifted the knife. Lysette trapped his arm against her shoulder and drove her forehead into his nose.
 
-The hit made her own head ring. Halden reeled back one step. Lysette kicked his knee. He dropped half a pace.
+The hit made her own head ring. Halden reeled back one step, and Lysette kicked his knee. He dropped half a pace.
 
 He swung at her with his empty hand. She caught his arm, turned, and threw him against the table.
 
@@ -230,7 +230,7 @@ When he looked up with the wrong smile, she put [Rill] under his jaw and fired t
 
 The body hit the stone floor and broke apart in a dry rush. The coat fell flat. The knife clattered away. A thin heap of gray dust spread where Sergeant Halden had been standing a moment before.
 
-The store room went still. Lysette lowered [Rill]. Her hands were steady. Her head was not.
+The store room went still. Lysette lowered [Rill], her hands steady. Her head was not.
 
 The headache sat behind her eyes like a nail. The young soldier crept back to the door and stared at the empty coat.
 

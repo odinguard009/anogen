@@ -581,6 +581,13 @@
       "owns": "conflicts the World Architect found that touch an approved decision, written as proposals; work continues without waiting",
       "not_here": "the decisions themselves -> input/proposals.md; world facts -> process/records/world-ledger.json",
       "title": "Proposals audit"
+    },
+    {
+      "path": "process/plotline/arc-1-plotline.md",
+      "kind": "PLAN",
+      "owns": "chapter-by-chapter plotline for Arc 1",
+      "not_here": "detailed row fields -> input/outline/arc-1.md; scene logic cards -> process/drafts/cards/",
+      "title": "Arc 1 Plotline (locked, post-Arc 0)"
     }
   ]
 }

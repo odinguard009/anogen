@@ -10,9 +10,7 @@ Felix leaned toward Eden. "If he drops it, do I catch him or the paper?"
 
 "The paper," Eden said. "He can stand up by himself."
 
-Felix nodded as if this was wise.
-
-Rowan reached the table, put his slip down, and knocked Clara's with his knuckle by accident. Clara caught both before they slid off. The clerk at the table gave them a tired look.
+Felix nodded as if this was wise. Rowan reached the table, put his slip down, and knocked Clara's with his knuckle by accident. Clara caught both before they slid off. The clerk at the table gave them a tired look.
 
 "Names are already on them," Clara said.
 
@@ -62,9 +60,7 @@ Rowan reached into the box.
 
 The clerk's hand moved at the same time. It was a small movement, the kind a person made when they were adjusting a box that did not need adjusting. He tilted the wooden side toward Rowan by a finger's width.
 
-Rowan's hand went in at the angle the tilt made.
-
-He pulled out a slip.
+Rowan's hand went in at the angle the tilt made. He pulled out a slip.
 
 The clerk looked at it before Rowan did. That was another small thing.
 
@@ -82,9 +78,7 @@ Eden looked at the clerk.
 
 The clerk had his face down now, sorting the next slips. His hands were steady. His collar still did not fit. There was nothing on him that said guilty. There was only the tilt of the box, the quick look at the slip, and the fact that Squad Nine now had the lake store on the emptiest night.
 
-Eden kept his face flat.
-
-He wanted to know who had made that hand move. He wanted to know why Monday mattered. He did not have enough to say either out loud.
+Eden kept his face flat. He wanted to know who had made that hand move. He wanted to know why Monday mattered. He did not have enough to say either out loud.
 
 * * *
 
@@ -112,9 +106,7 @@ The cadet paced thirty steps. The yard suddenly felt wider.
 
 "About thirty," Okoru said. "If the shooter is calm and the lane is clean. Thirty steps is far enough to feel safe and close enough to be dead."
 
-Then he looked at Felix.
-
-Felix raised the practice rifle from the issue slot with both hands, careful as if it might insult him.
+Then he looked at Felix. Felix raised the practice rifle from the issue slot with both hands, careful as if it might insult him.
 
 "Gun," Okoru said. "Fifty steps, if you know what you are doing. More, if you are lucky. Lucky does not count in drills."
 
@@ -126,17 +118,13 @@ Felix nodded. "I never count on lucky."
 
 "Good," Okoru said. "Your hands are bad enough without it."
 
-A few students laughed. Felix smiled and took the laugh like he had paid for it.
-
-Okoru made them run the yard.
+A few students laughed. Felix smiled and took the laugh like he had paid for it. Okoru made them run the yard.
 
 It was not a long run, but it was fast, and the cold air bit Eden's throat. Boots hit dirt. Someone cursed. Someone else slipped and caught himself. By the time Okoru raised his hand, half the line was breathing hard.
 
 "Cards," Okoru said.
 
-The students reached for their vault cards.
-
-Eden kept his hand easy. His own card sat in his pocket, warm from his body. The picture and name on it were plain: a school lance, nothing more.
+The students reached for their vault cards. Eden kept his hand easy. His own card sat in his pocket, warm from his body. The picture and name on it were plain: a school lance, nothing more.
 
 Okoru looked down the line. "A vault card answers fast. It is instant when it works. But it needs a clear spoken word, and it needs a free hand. If you cannot say the seal word, you get nothing."
 
@@ -146,9 +134,7 @@ The boy was still bent over, sucking air. He lifted his card, fumbled his grip, 
 
 "Sun-" He coughed, dragged in breath, and tried again. "Sunw-"
 
-Nothing came.
-
-The yard stayed empty.
+Nothing came. The yard stayed empty.
 
 The boy's face went red. "I have it."
 
@@ -160,9 +146,7 @@ He waited until the boy stood straighter.
 
 The boy swallowed, lifted the card again, and said, "Sunward."
 
-A round shield dropped into his hand at once, solid and real, the metal rim catching the gray light.
-
-The line made a small sound of surprise even though they had all seen summons before.
+A round shield dropped into his hand at once, solid and real, the metal rim catching the gray light. The line made a small sound of surprise even though they had all seen summons before.
 
 Okoru nodded. "Instant. Not magic words in the air. You say it. It comes. You choke on it, it does not."
 
@@ -216,9 +200,7 @@ Clara pointed a finger at him. "Do not drop them in the mud."
 
 "I would never drop school property in mud," Rowan said.
 
-Eden watched him take the path key from the hook by the wall and close his fingers around it.
-
-The clerk from the box was gone. The draw was done. The night was set.
+Eden watched him take the path key from the hook by the wall and close his fingers around it. The clerk from the box was gone. The draw was done. The night was set.
 
 Rowan would go to the lake store alone tonight.
 

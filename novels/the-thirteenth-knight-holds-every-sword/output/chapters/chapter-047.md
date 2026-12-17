@@ -16,11 +16,7 @@ Rowan was already moving from the opposite row, still pulling on his coat. Piers
 
 "Stairs," Felix said.
 
-Smoke came under the door in a thin gray line.
-
-Felix pulled the door open.
-
-The stairwell was black with it.
+Smoke came under the door in a thin gray line. Felix pulled the door open. The stairwell was black with it.
 
 Heat rolled up from below, dry and mean. Somewhere downstairs, wood cracked. Men coughed in the dark. Someone banged on a door and yelled a name that Felix did not know.
 
@@ -42,11 +38,7 @@ Halfway down, a beam above the landing gave a loud crack.
 
 Felix shoved Piers forward. The beam dropped behind them and hit the stairs in a burst of sparks. The heat jumped.
 
-Rowan swore.
-
-He was too close.
-
-Felix saw it happen in one bad moment. The sparks caught the sleeve of Rowan's coat as he turned to pull Clara past the broken beam. Fire climbed the cloth fast.
+Rowan swore. He was too close. Felix saw it happen in one bad moment. The sparks caught the sleeve of Rowan's coat as he turned to pull Clara past the broken beam. Fire climbed the cloth fast.
 
 "Rowan," Clara said.
 
@@ -68,13 +60,7 @@ Clara reached for him.
 
 They came out into the lower hall through smoke so thick Felix had to keep one hand on Rowan's shoulder to know he was still there. The yard door was open ahead. Cold night air came through it like a mercy.
 
-Men poured out into the snow.
-
-Felix counted heads by habit.
-
-Rowan, clara, and piers.. Mira.
-
-Two were missing from the lower room. Felix had seen them earlier, dice players who slept near the stove because they hated the cold.
+Men poured out into the snow. Felix counted heads by habit. Rowan, clara, and piers, and mira. Two were missing from the lower room. Felix had seen them earlier, dice players who slept near the stove because they hated the cold.
 
 He turned back.
 
@@ -86,9 +72,7 @@ Rowan stepped beside him, burned arm tucked against his chest. "Then we go."
 
 "You go to Clara," Felix said.
 
-Rowan gave him a look that said no.
-
-There was no time to argue with a person built like a stubborn wall.
+Rowan gave him a look that said no. There was no time to argue with a person built like a stubborn wall.
 
 "Fine," he said. "Low. Don't breathe deep."
 
@@ -104,23 +88,15 @@ They found the first man on his hands and knees near the dice table, blind from 
 
 "The door," Felix said into his ear. "Walk."
 
-The man coughed and tried.
-
-Rowan found the second one by tripping over him.
+The man coughed and tried. Rowan found the second one by tripping over him.
 
 For a moment Felix thought Rowan had gone down for good. Then Rowan's voice came out of the smoke, rough and angry.
 
 "I found him," he said. "He found my bad leg. We are even."
 
-The second man was heavier. He was half awake and not helping.
+The second man was heavier. He was half awake and not helping. Felix took one side. Rowan took the other with his good arm.
 
-Felix took one side. Rowan took the other with his good arm.
-
-The roof beam above the hall made a long, ugly sound.
-
-Felix looked up.
-
-The crack ran through the dark wood like a split in ice.
+The roof beam above the hall made a long, ugly sound. Felix looked up. The crack ran through the dark wood like a split in ice.
 
 "Move," he said.
 
@@ -132,17 +108,11 @@ A Wall soldier in full plate ran past them into the smoke, then stumbled back ou
 
 Felix knew why. Fire cared nothing for armor. Plate turned heat into an oven if a man stayed in it too long. The trick was to keep moving and breathe through it until the air was gone.
 
-The soldier got the helm off and sucked in cold snow air.
-
-The beam fell.
+The soldier got the helm off and sucked in cold snow air. The beam fell.
 
 It hit the floor where they had been three steps before. The whole hall shook.
 
-Felix's ears rang.
-
-He kept moving.
-
-Cold air hit his face. Hands grabbed the men from them. Someone pulled Felix out into the snow.
+Felix's ears rang. He kept moving. Cold air hit his face. Hands grabbed the men from them. Someone pulled Felix out into the snow.
 
 He bent over, hands on his knees, and coughed until his throat burned.
 
@@ -154,35 +124,21 @@ Rowan winced.
 
 "My arm is making the face," Rowan said. "I am innocent."
 
-Felix straightened and looked back at the barracks.
-
-The lower hall was burning hard now. Orange light filled the windows. Smoke climbed into the black sky.
+Felix straightened and looked back at the barracks. The lower hall was burning hard now. Orange light filled the windows. Smoke climbed into the black sky.
 
 And Harrow stood in front of it all.
 
 The fire marshal had arrived before the bucket line was even properly formed. He was already shouting orders, pointing men to the water barrels, sending runners to the north wall, moving through the heat like he had been awake for hours.
 
-His burnt coat hung dark around him. Ash marked one shoulder.
+His burnt coat hung dark around him. Ash marked one shoulder. He looked at the fire the way Felix looked at a rifle range. Not afraid.
 
-He looked at the fire the way Felix looked at a rifle range.
-
-Not afraid.
-
-Not surprised.
-
-Just busy.
+Not surprised. Just busy.
 
 "Back!" Harrow called. "Keep the line! No one goes in!"
 
-Felix wiped soot from his eyes and watched him.
+Felix wiped soot from his eyes and watched him. A man could be good in a fire. A man could be calm because calm saved lives.
 
-A man could be good in a fire. A man could be calm because calm saved lives.
-
-But Harrow's calm felt old. Prepared.
-
-Felix filed it away.
-
-Clara tied a wet cloth around Rowan's arm. Her hands moved fast, but her touch stayed gentle.
+But Harrow's calm felt old. Prepared. Felix filed it away. Clara tied a wet cloth around Rowan's arm. Her hands moved fast, but her touch stayed gentle.
 
 "It is burned," she said. "Not deep. You were lucky."
 
@@ -206,9 +162,7 @@ Mira leaned over him. "Still there."
 
 Piers touched his eyebrows with both hands, as if checking a miracle. Rowan gave a short laugh and winced when it pulled at his burned left arm.
 
-Felix let out a breath that was almost a laugh and almost a cough.
-
-The squad was alive.
+Felix let out a breath that was almost a laugh and almost a cough. The squad was alive.
 
 He looked around the yard again. The count was better now, soldiers sat in rows, and healers moved.. Harrow's men beat at the fire with wet sacks and pulled buckets from the well.
 
@@ -220,71 +174,39 @@ Harrow turned. "Empty passage?"
 
 "It should be," the runner said. "But there's a door hot on one side."
 
-Felix was already moving.
-
-He could not have explained why. Maybe because Harrow moved too fast. Maybe because a hot door in an empty passage meant trouble.
+Felix was already moving. He could not have explained why. Maybe because Harrow moved too fast. Maybe because a hot door in an empty passage meant trouble.
 
 The north lane ran behind the barracks, narrow and cold, with old store walls on both sides. Snow had drifted into the corners. The firelight did not reach this far, so Felix took a mana lamp from a hook by the wall and held it up.
 
-The lamp showed an iron door set low in the stone.
+The lamp showed an iron door set low in the stone. At first it looked like every other old door in camp.
 
-At first it looked like every other old door in camp.
-
-Then Felix saw the marks around it.
-
-The stone frame was webbed with gray root.
+Then Felix saw the marks around it. The stone frame was webbed with gray root.
 
 This was no normal root. It was pale and dry, like old bone, and it clung to the wall as if it had grown there from inside. The lines ran into the cracks around the door and vanished under the iron.
 
-Felix put his hand near the metal.
-
-Heat came through.
-
-He stepped back and looked at Harrow, who had come up behind him with two soldiers.
+Felix put his hand near the metal. Heat came through. He stepped back and looked at Harrow, who had come up behind him with two soldiers.
 
 "Open it," Harrow said.
 
-One soldier swung a hook into the handle and pulled.
+One soldier swung a hook into the handle and pulled. The door did not move.
 
-The door did not move.
+Another hit the hinges with a hammer. The hammer rang. The hinges held.
 
-Another hit the hinges with a hammer.
-
-The hammer rang. The hinges held.
-
-A third soldier tried to cut at the gray root with a hatchet.
-
-The blade bounced off and jarred his arms.
+A third soldier tried to cut at the gray root with a hatchet. The blade bounced off and jarred his arms.
 
 He swore. "It's like stone."
 
-Felix stepped closer and knocked once on the iron with his knuckles.
+Felix stepped closer and knocked once on the iron with his knuckles. The sound came back hollow.
 
-The sound came back hollow.
+Not a wall. A room, and a sealed room. He lifted the lamp higher. The gray roots around the frame looked thicker near the bottom, where the heat was strongest. Fire had not burned them, cracks had not split them, and they only held..
 
-Not a wall.
-
-A room.
-
-A sealed room.
-
-He lifted the lamp higher. The gray roots around the frame looked thicker near the bottom, where the heat was strongest. Fire had not burned them, cracks had not split them, and they only held..
-
-Nothing in the camp could cut that.
-
-Felix knocked again, harder.
+Nothing in the camp could cut that. Felix knocked again, harder.
 
 "Is someone in there?" he called.
 
-For a moment there was only the fire behind them and the wind moving snow along the lane.
+For a moment there was only the fire behind them and the wind moving snow along the lane. Then something hit the iron from inside.
 
-Then something hit the iron from inside.
-
-Once.
-
-Weak.
-
-Felix went still.
+Once. Weak, and felix went still.
 
 "Again," he said, and hit the door with his palm.
 
@@ -294,24 +216,14 @@ One of Harrow's soldiers swore under his breath. The runner crossed himself and 
 
 "That's the old holding room," the runner said. "It was sealed after the transfer papers came through. The name on the tag was..." He swallowed and looked at the slate hanging by the frame. "Perrin Lott."
 
-Felix felt the cold settle in his chest.
+Felix felt the cold settle in his chest. Perrin Lott. The Year 5 student the camp had marked as back on family leave.
 
-Perrin Lott. The Year 5 student the camp had marked as back on family leave.
-
-Harrow stood beside him, face lit by lamp and fire-glow. He looked at the sealed door and stayed quiet.
-
-His face gave nothing away.
+Harrow stood beside him, face lit by lamp and fire-glow. He looked at the sealed door and stayed quiet. His face gave nothing away.
 
 "Mark it," Harrow said. "Keep people back."
 
-That was all.
+That was all. Felix looked at the door again. The hollow sound was gone now. In its place was the weak tap of someone still alive behind iron and gray root.
 
-Felix looked at the door again.
-
-The hollow sound was gone now. In its place was the weak tap of someone still alive behind iron and gray root.
-
-Perrin Lott's sealed cell had been found at the north lane.
-
-And for the first time that night, the fire was not the worst thing in the camp.
+Perrin Lott's sealed cell had been found at the north lane. And for the first time that night, the fire was not the worst thing in the camp.
 
 

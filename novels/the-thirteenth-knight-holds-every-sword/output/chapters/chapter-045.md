@@ -1,8 +1,6 @@
 # Chapter 45: Missing Card
 
-Ration week made the camp meaner in small ways.
-
-Eden noticed it at breakfast, when the bread was cut thinner and the stew had more water than meat. No one said the word *less*. They just looked at their bowls and became worse people.
+Ration week made the camp meaner in small ways. Eden noticed it at breakfast, when the bread was cut thinner and the stew had more water than meat. No one said the word *less*. They just looked at their bowls and became worse people.
 
 Rowan stared into his cup as if he could make more food appear by sadness.
 
@@ -18,11 +16,7 @@ Felix ate without comment, which somehow made it worse.
 
 Eden took his bread and sat on the bench by the wall. The camp stores were open across the yard, and a line of soldiers waited with empty sacks and bad moods. Ration week happened at the start of every long cold stretch, or so the quartermaster had said. Boxes came out, counts went in, and everyone pretended the numbers were fair.
 
-It was the kind of work that made Eden look useful without making him seen.
-
-He could do useful.
-
-He could do unseen.
+It was the kind of work that made Eden look useful without making him seen. He could do useful. He could do unseen.
 
 He stood, brushed crumbs from his coat, and crossed the yard at an easy pace. The wind pushed snow along the ground. Two Wall men were arguing by the wood pile about whose turn it was to carry water. A runner passed with a box on his shoulder and a face full of regret. Normal camp noise. Normal camp trouble.
 
@@ -66,9 +60,7 @@ Rowan lifted it anyway.
 
 At the armory table near the side wall, the camp armorer was fitting a helm for a Wall soldier. He was a short man with thick arms and old burn marks up to his wrists. When he turned the helm in his hands, the light caught the grain in his palms.
 
-Not dirt. Not scars.
-
-Brass-colored lines ran through the skin of his palms and fingers, like metal threads under the surface. A Spinewright.
+Not dirt. Not scars. Brass-colored lines ran through the skin of his palms and fingers, like metal threads under the surface. A Spinewright.
 
 Eden had heard the name in passing. Seeing it was clearer.
 
@@ -78,13 +70,7 @@ The soldier leaned in. "Why inside?"
 
 The armorer did not look up. "Because if you drop it, the name stays with the helm. If you wear it, the name stays where your head goes."
 
-He handed the helm back.
-
-The soldier nodded, satisfied by sense.
-
-Eden looked back to the ledger.
-
-Cards and ledgers. Names in the right place. It all worked when people did the boring parts.
+He handed the helm back. The soldier nodded, satisfied by sense. Eden looked back to the ledger. Cards and ledgers. Names in the right place. It all worked when people did the boring parts.
 
 The clerk opened the next cage.
 
@@ -108,11 +94,7 @@ The clerk did not smile.
 
 Eden counted again. "Eight."
 
-She made a mark and muttered something about cooks.
-
-They moved on.
-
-The next cage held soap bars and cloth. Eden counted them while Piers tried to stack the bars into a tower.
+She made a mark and muttered something about cooks. They moved on. The next cage held soap bars and cloth. Eden counted them while Piers tried to stack the bars into a tower.
 
 The tower fell.
 
@@ -134,9 +116,7 @@ Rowan came back from the yard with another crate and set it down too hard. The c
 
 The clerk pointed at the ledger. "If you have energy to talk, you have energy to carry."
 
-Rowan saluted with the wrong hand and picked up the next crate.
-
-Eden counted the cloth rolls, twelve, and he marked the board.. The work was dull, but dull work let him watch the room.
+Rowan saluted with the wrong hand and picked up the next crate. Eden counted the cloth rolls, twelve, and he marked the board.. The work was dull, but dull work let him watch the room.
 
 He watched who came in. Who waited. Who looked at the cages too long.
 
@@ -144,9 +124,7 @@ A runner from the office brought a folded note and handed it to the quartermaste
 
 The armorer called from his table, "Boy with the quiet face. Hold this."
 
-Eden looked up.
-
-The armorer meant him.
+Eden looked up. The armorer meant him.
 
 He went to the table and held the helm while the Spinewright turned it. The brass lines in the man's palms caught the light again. When he pressed his thumb to a dent, the metal gave under it like stiff clay and then held its new shape.
 
@@ -174,17 +152,11 @@ Mira did not look up. "You dropped the beans."
 
 Eden checked the next line. Lamp oil. The cage should have held six tins.
 
-It held four.
-
-The clerk's frown deepened.
+It held four. The clerk's frown deepened.
 
 "That is wrong too," she said.
 
-She checked her own board, then the wall ledger, then the board again.
-
-Eden waited.
-
-He did not like the shape this was making.
+She checked her own board, then the wall ledger, then the board again. Eden waited. He did not like the shape this was making.
 
 One wrong count could be a bad cook. Two wrong counts could be bad counting. Wrong counts in a room that ran on cards and ledgers meant something else.
 
@@ -194,29 +166,19 @@ The clerk closed the cage and walked fast to the back table.
 
 The quartermaster was a thin man with ink on his fingers and a tired neck. He patted his coat.
 
-Then he patted it again.
-
-His face changed.
+Then he patted it again. His face changed.
 
 "It was here," he said.
 
-The clerk waited.
+The clerk waited. The quartermaster checked the other pocket. He checked the table. He looked under the ledger board, as if a Vault Card might be hiding from shame.
 
-The quartermaster checked the other pocket. He checked the table. He looked under the ledger board, as if a Vault Card might be hiding from shame.
-
-No card.
-
-Eden watched his hands, they were not acting, and the worry was real..
+No card. Eden watched his hands, they were not acting, and the worry was real..
 
 "Where did you last use it?" the clerk asked.
 
 "Morning," the quartermaster said. "I opened the flour cage. I counted the oil with Harrow's runner. Then I came back here."
 
-Harrow.
-
-The name sat in Eden's mind like a stone in a boot.
-
-He kept his face still.
+Harrow. The name sat in Eden's mind like a stone in a boot. He kept his face still.
 
 The clerk swore under her breath. "You lost a store card in ration week?"
 
@@ -224,15 +186,11 @@ The clerk swore under her breath. "You lost a store card in ration week?"
 
 "You do not have it."
 
-The quartermaster looked at the cages, then at the line outside, then at the ledger.
-
-Eden looked too.
+The quartermaster looked at the cages, then at the line outside, then at the ledger. Eden looked too.
 
 A missing card was not just a missing thing. It could open what it was listed for. It could move goods without a key. It could make every wrong count look like weather.
 
-The clerk shut the store room door halfway to keep the line from hearing.
-
-It did not help much. A room full of missing food has a way of talking.
+The clerk shut the store room door halfway to keep the line from hearing. It did not help much. A room full of missing food has a way of talking.
 
 "Check the cages again," the quartermaster said.
 
@@ -266,50 +224,26 @@ Eden watched the quartermaster's hands. They were still searching, still hoping 
 
 "Bad," Eden said.
 
-The quartermaster turned the ledger toward them.
+The quartermaster turned the ledger toward them. His finger stopped on the last line signed out.
 
-His finger stopped on the last line signed out.
+Flour cage, oil cage, and rope bin.. All opened that morning. All signed with his mark. Eden read the line below it.
 
-Flour cage, oil cage, and rope bin..
+The next space was blank. No return mark, and no card. He looked at the time mark beside the last entry. Morning bell, before the yard work, and before the Choir hour..
 
-All opened that morning.
-
-All signed with his mark.
-
-Eden read the line below it.
-
-The next space was blank.
-
-No return mark.
-
-No card.
-
-He looked at the time mark beside the last entry. Morning bell, before the yard work, and before the Choir hour..
-
-That meant the card had been missing for hours.
-
-Enough time to open one cage. Enough time to open five.
+That meant the card had been missing for hours. Enough time to open one cage. Enough time to open five.
 
 The clerk saw it too. Her mouth tightened. "We lock the room now," she said.
 
 "And tell who?" the quartermaster asked.
 
-The clerk looked through the half-open door toward the yard.
-
-Harrow was crossing the snow with two runners behind him, his burnt coat dark against the white.
+The clerk looked through the half-open door toward the yard. Harrow was crossing the snow with two runners behind him, his burnt coat dark against the white.
 
 The clerk's voice went flatter. "We tell the fire marshal."
 
-Eden kept his face empty.
-
-That was the worst person to tell.
+Eden kept his face empty. That was the worst person to tell.
 
 Piers leaned close to Eden. "So," he whispered, "when food goes missing, is that a crime or a tragedy?"
 
-Eden kept his eyes on the ledger.
-
-The quartermaster was still searching his pockets, as if hope might turn cloth into metal.
-
-Eden looked at the blank line in the ledger and thought one plain question.
+Eden kept his eyes on the ledger. The quartermaster was still searching his pockets, as if hope might turn cloth into metal. Eden looked at the blank line in the ledger and thought one plain question.
 
 Whose card was it now?

@@ -24,9 +24,7 @@ Behind him, Rowan's voice carried low. "Office door is loose."
 
 "Copy," Mira answered.
 
-Eden moved farther down the left row where the lamp line from the gate did not reach. His own shadow stretched long across the rails.
-
-He almost missed it.
+Eden moved farther down the left row where the lamp line from the gate did not reach. His own shadow stretched long across the rails. He almost missed it.
 
 Behind the third tram car, the gravel had been dragged smooth in a narrow line, as if something heavy had pulled itself under the frame and stopped. The smell there was wrong for an old depot. Not oil. Not rust. A faint rot, buried under damp metal.
 
@@ -42,9 +40,7 @@ Eden looked back toward the lamp line. Rowan and Mira were on the far side of th
 
 He could call it in and explain nothing. Or he could pull the thing deeper into the depot and end it before it chose its prey.
 
-Eden tapped the tram frame once with his knuckle, soft and deliberate.
-
-The scrape came from under the car, slow and careful. It was not a blind charge. Something was listening.
+Eden tapped the tram frame once with his knuckle, soft and deliberate. The scrape came from under the car, slow and careful. It was not a blind charge. Something was listening.
 
 Eden stepped away from the lamp line and moved between the tram cars.
 
@@ -68,9 +64,7 @@ The creature did not slow.
 
 It climbed the side of a tram car in three jerks and launched from above. Eden raised the lance shaft across his body and caught the drop. The weight slammed him down. His boots slid, knees bent, and his shoulder struck the tram door behind him. He pushed aura harder for one breath and shoved the Veil aside.
 
-The pressure helped.
-
-It also burned.
+The pressure helped. It also burned.
 
 Mana drain came first as a hollow pull behind his ribs. Then his focus slipped. The edges of the tram car blurred for a blink. Eden forced the aura down to a thinner layer and sucked in air through his teeth. Holding it was like carrying a bucket that kept filling with sand.
 

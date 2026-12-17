@@ -30,9 +30,7 @@ The exchange coat from Tallow Row came back to him at once. The dead Veil had wo
 
 Eden folded the paper halfway, then stopped. He wanted this to be random. Random was safe. Random meant he had picked up trash in a dark alley and could throw it away before it pulled him into something he could not control.
 
-He looked at the Year 5 name again.
-
-Pella Dunmore.
+He looked at the Year 5 name again. Pella Dunmore.
 
 He knew that name. He had heard it two days ago in passing, when a teacher asked if Pella Dunmore's seat was empty and someone else said she had gone to the office. Maybe she had come back. Maybe there was a normal reason. Eden tried to make the thought stay ordinary.
 
@@ -48,13 +46,9 @@ He hated both choices.
 
 The mana lamp hummed above him. He looked at the scratched-out line again and felt a pressure behind his breastbone, sudden and sharp, like a hand pressing once from the inside. It was not pain. It was not a voice. It was the kind of warning he had learned not to ignore, the bond in him tightening when he thought too long about the Veil's route through the city.
 
-Eden went still.
+Eden went still. He waited for more. No words came, and no picture came. The pressure eased after a breath, leaving only the steady beat of his heart and the faint hum of the lamp.
 
-He waited for more. No words came, and no picture came. The pressure eased after a breath, leaving only the steady beat of his heart and the faint hum of the lamp.
-
-So that was all. A warning with no answer.
-
-He looked down at the paper and felt his tiredness change into something colder. If the bond was pressing him now, then the list was not just trash. It was close to something bad.
+So that was all. A warning with no answer. He looked down at the paper and felt his tiredness change into something colder. If the bond was pressing him now, then the list was not just trash. It was close to something bad.
 
 He read the lines again, this time not as a thief's note but as a trail. Names. Times, and the exchange. Marks that could mean called, answered, missed, taken. He did not know which mark meant which, and guessing too much would make him stupid. But the pattern was there.
 
@@ -98,13 +92,9 @@ The Year 5 notice board hung outside the committee anteroom, behind a glass pane
 
 Duty rosters. Ball-prep shifts. A list of students who still needed to turn in acceptance slips.
 
-He found Pella Dunmore's name on the third sheet.
+He found Pella Dunmore's name on the third sheet. A line had been drawn beside it in fresh ink: absent from afternoon duty. Another note under it said she had not answered the matron's call.
 
-A line had been drawn beside it in fresh ink: absent from afternoon duty. Another note under it said she had not answered the matron's call.
-
-Eden stood very still.
-
-He read the line again to make sure he was not seeing what he expected to see. The words did not change. Pella Dunmore had not shown up.
+Eden stood very still. He read the line again to make sure he was not seeing what he expected to see. The words did not change. Pella Dunmore had not shown up.
 
 For a moment he just looked at her name through the glass. He had wanted the paper to be old trash, or the kind of strange thing that meant nothing once morning came. The board made that harder to believe. A missing duty was small on its own, but small things were how bad trails started.
 

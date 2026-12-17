@@ -102,13 +102,9 @@ Lysette wrote that down. Little by little, the names lost their cover.
 
 A second contractor had been at the north dock with two officers. A senior student had signed out a key for ten minutes and returned it in front of staff. Another staff member's route never went near the south delivery road.
 
-That left one name standing in the middle of too many open lines.
+That left one name standing in the middle of too many open lines. Rellan Voss, a campus contractor.
 
-Rellan Voss, a campus contractor.
-
-Eden stood at the side of the table, looking down at two sheets. He had been quiet for so long that Lysette almost forgot he was there.
-
-He tapped one line with his finger.
+Eden stood at the side of the table, looking down at two sheets. He had been quiet for so long that Lysette almost forgot he was there. He tapped one line with his finger.
 
 "Captain Tallis," he said.
 
@@ -150,9 +146,7 @@ Mira frowned. "The riverside path is outside the wall."
 
 "Outside the guarded grounds," Rowan said.
 
-The words made the room feel colder.
-
-Lysette remembered the depot report, the torn ledger scrap, the copied keys. A staff route. A hidden exchange. A human crime with a human motive.
+The words made the room feel colder. Lysette remembered the depot report, the torn ledger scrap, the copied keys. A staff route. A hidden exchange. A human crime with a human motive.
 
 "Riverside exchange," she said.
 
@@ -178,12 +172,8 @@ Eden nodded once. "I'll try."
 
 Lysette watched Squad Nine leave. The pressure on her own squad was lighter than yesterday, but it was still there. A timing lead was still only a lead. A narrowed list still left her squad under suspicion.
 
-Still, the record had moved.
+Still, the record had moved. She looked down at Voss's name on the top sheet and tapped the paper once.
 
-She looked down at Voss's name on the top sheet and tapped the paper once.
-
-Service-key access, a bad timing gap, and a riverside exchange point.
-
-The case was no longer staring at the wrong people. It was finally looking in the right direction.
+Service-key access, a bad timing gap, and a riverside exchange point. The case was no longer staring at the wrong people. It was finally looking in the right direction.
 
 Lysette sat down at last and rolled her shoulders once. Her squad was not fully clear yet. Even so, the path forward was visible. She could work with that. She gathered the remaining sheets, labeled them in her clean hand, and locked the copies in the committee drawer before anyone could blur the timeline again. Tomorrow would bring more questions, but now they would start from the right name.

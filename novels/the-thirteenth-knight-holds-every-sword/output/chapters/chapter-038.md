@@ -4,9 +4,7 @@ Winter break emptied Hallowcrest in one noisy day.
 
 Trunks rolled over the stone floors. Students shouted for coats, gloves, and missing shoes. The veinline buses outside the gate coughed warm air and took them away in groups, leaving the courtyards wide and pale. By Saturday afternoon the school belonged to the wind, the posts, and the few unlucky people with nowhere better to be.
 
-Eden stayed because the roof was his.
-
-Felix stayed because Felix had looked at the sign-out sheet, looked at Eden, and written his own name under it as if that settled the matter.
+Eden stayed because the roof was his. Felix stayed because Felix had looked at the sign-out sheet, looked at Eden, and written his own name under it as if that settled the matter.
 
 "It settles the matter," Felix had said.
 
@@ -16,15 +14,11 @@ Felix stayed because Felix had looked at the sign-out sheet, looked at Eden, and
 
 "Snow is clean."
 
-Felix stared at him, then put a second loaf of bread in his bag.
-
-Now the bread sat between them on the observatory roof garden wall, hard as a brick.
+Felix stared at him, then put a second loaf of bread in his bag. Now the bread sat between them on the observatory roof garden wall, hard as a brick.
 
 The roof garden was stripped for winter. The planters were bare. The vines along the iron rail had gone brown, and the stone bench held a thin skin of frost. Below them the school grounds lay quiet under gray sky. No drills, no exam bells, and no crowd at the board..
 
-Eden liked it.
-
-He did not say that. Saying it would make Felix stay on purpose, and Felix was already staying on purpose.
+Eden liked it. He did not say that. Saying it would make Felix stay on purpose, and Felix was already staying on purpose.
 
 Felix stood at the rail with his hands wrapped around a tin cup. He had come off night watch an hour ago and still looked cold. The skin around his fingers was white where the cold had bitten in, and he kept opening and closing them slowly, as if he did not trust them.
 
@@ -50,9 +44,7 @@ That, unfortunately, was true.
 
 Felix's night watch was part of the new rules. Two posts at the doors. A patrol on the service walk. One student Ranger on the roof line because the staff did not have enough people and Felix had volunteered before anyone asked him. He made jokes about it. He still went.
 
-Eden had watched him come back at dawn with frost on his lashes and his hands white from the rail.
-
-He had not liked watching it.
+Eden had watched him come back at dawn with frost on his lashes and his hands white from the rail. He had not liked watching it.
 
 That feeling was inconvenient. He put it beside the other inconvenient things and said nothing.
 
@@ -62,15 +54,11 @@ On Monday the winter shipment came.
 
 Eden was crossing the yard with a box of chalk from the store office when he heard the truck at the armory gate. The armory master was complaining at the driver. The driver was complaining at the cold. A post stood nearby looking bored and official.
 
-It was normal school noise.
-
-Eden would have walked past if he had not seen the stamp on the nearest crate.
+It was normal school noise. Eden would have walked past if he had not seen the stamp on the nearest crate.
 
 A small hammer mark was burned into the wood. Not the school's crest. Not the Crown Police seal. A plain hammer, stamped deep.
 
-He knew that mark.
-
-The armory master pried the crate open with a crowbar. Inside were practice blades wrapped in oiled cloth, each tagged for Hallowcrest stores. School issue, boring, and safe..
+He knew that mark. The armory master pried the crate open with a crowbar. Inside were practice blades wrapped in oiled cloth, each tagged for Hallowcrest stores. School issue, boring, and safe..
 
 Felix came up beside Eden, rubbing his hands through his gloves.
 
@@ -82,9 +70,7 @@ Felix came up beside Eden, rubbing his hands through his gloves.
 
 The armory master lifted the wrapped bundles out one by one. Under the last layer there was a smaller package, tied with plain cord and tucked against the side as if it belonged there.
 
-The tag on it said KETTLEWICK. GOLd HEARTH.
-
-The hammer stamp on the wood matched the little mark pressed into the twine seal.
+The tag on it said KETTLEWICK. GOLd HEARTH. The hammer stamp on the wood matched the little mark pressed into the twine seal.
 
 Felix leaned in. "Gold Hearth," he read. "That one again. Half the school's steel comes from them."
 
@@ -100,27 +86,15 @@ Eden's shoulders went tight before he could stop them.
 
 "Supply note has your name on it," the master said, already losing interest. "Must be a repair return."
 
-He held the package out.
-
-Eden took it.
-
-The cloth was oiled and warm from the storeroom. Inside was a knife.
+He held the package out. Eden took it. The cloth was oiled and warm from the storeroom. Inside was a knife.
 
 His knife.
 
 The grip had been mended so neatly that only he would know where the old crack had been. The edge was clean. The balance was right. It felt like a thing that had come home and was annoyed about the journey.
 
-A folded note lay under it.
+A folded note lay under it. The paper was rough. The writing was stiff and hard, pressed deep into the page.
 
-The paper was rough. The writing was stiff and hard, pressed deep into the page.
-
-*Your guard is low. Eat.*
-
-No name. No greeting.
-
-Eden read it once.
-
-The words hit him in a place he kept locked.
+*Your guard is low. Eat.* No name, and no greeting. Eden read it once. The words hit him in a place he kept locked.
 
 He folded the note before Felix could lean close enough.
 
@@ -134,9 +108,7 @@ Felix squinted at the stamp on the crate. "Gold Hearth. Kettlewick. Same maker a
 
 Felix shrugged. "A story. The Golden Hammer. People say the sparks at that forge burn gold. Probably just miners talking."
 
-He said it the way people said stories they liked and did not need to believe.
-
-Eden looked at the little hammer mark on the twine.
+He said it the way people said stories they liked and did not need to believe. Eden looked at the little hammer mark on the twine.
 
 Gold Hearth. A golden hammer. A stiff hand that told him to eat.
 
@@ -178,9 +150,7 @@ Felix rubbed his hands together. The fingers were still pale at the tips.
 
 Felix considered. "No. But it fixes me."
 
-He tore the hard bread in half and held one piece out.
-
-Eden took it.
+He tore the hard bread in half and held one piece out. Eden took it.
 
 They sat with the bread between them and the cold around them. For a while Felix did not talk. That was unusual enough to feel like a sound.
 
@@ -192,9 +162,7 @@ Eden's hand stopped on the bread.
 
 "The north lane," Felix said. "The window on the stair."
 
-The words were careful. He was choosing them the way he chose his shots.
-
-Eden waited.
+The words were careful. He was choosing them the way he chose his shots. Eden waited.
 
 Felix's breath came out white. "I saw a hood."
 
@@ -204,9 +172,7 @@ Eden kept his voice level. "A hood."
 
 "Black plate," Felix said. "A lance. Fast. I saw him cut the fuse."
 
-Him.
-
-Felix said it like a guess, not a fact.
+Him. Felix said it like a guess, not a fact.
 
 Eden looked at the dark school grounds so he would not look at Felix's face. "Lots of people wear hoods."
 
@@ -256,17 +222,11 @@ He rubbed his white fingers together.
 
 Eden thought of old pain, fire under skin, and a room too bright.. Hands that would not warm.
 
-He thought of a black opening in the world and a line of gold light.
-
-He thought of Felix sitting on a roof in winter, asking because he was trying to make sense of something dangerous.
+He thought of a black opening in the world and a line of gold light. He thought of Felix sitting on a roof in winter, asking because he was trying to make sense of something dangerous.
 
 "I had a bad fever once," Eden said. "Nothing came of it."
 
-Felix watched him.
-
-The lie sat between them, plain and thin.
-
-Felix could have pushed, he could have asked when, and he could have asked where.. He could have asked why Eden's answer sounded like something memorized.
+Felix watched him. The lie sat between them, plain and thin. Felix could have pushed, he could have asked when, and he could have asked where.. He could have asked why Eden's answer sounded like something memorized.
 
 He did not.
 
@@ -280,9 +240,7 @@ Eden looked down at his own hands. In the weak roof light they looked normal. Co
 
 "Maybe," he said.
 
-They ate in silence for a while.
-
-Below them the school slept. Above them the clouds moved slowly, heavy with more snow.
+They ate in silence for a while. Below them the school slept. Above them the clouds moved slowly, heavy with more snow.
 
 Felix pulled the blanket tighter around his shoulders. "I still didn't tell anyone," he said again, softer this time.
 
@@ -304,19 +262,11 @@ The letter came on Tuesday.
 
 It was waiting in the morning mail tray by the empty staff office, a plain envelope with Eden's name written in a neat hand he did not know. No crest. No seal he recognized. Just paper and a line of dark ink.
 
-Felix was beside him, reading the label on a package from his mother.
+Felix was beside him, reading the label on a package from his mother. Eden slid the envelope open.
 
-Eden slid the envelope open.
+The message inside was short. *Winter Rotation, southern Wall camp, and report date to follow.. Bring warm kit.*
 
-The message inside was short.
-
-*Winter Rotation, southern Wall camp, and report date to follow.. Bring warm kit.*
-
-He read it twice.
-
-The Southern Wall camp.
-
-Not a school drill, not a city post, and the Wall..
+He read it twice. The Southern Wall camp. Not a school drill, not a city post, and the Wall..
 
 Eden folded the letter and put it in his pocket with the note from Kettlewick.
 
@@ -328,10 +278,6 @@ Felix lifted his package. "My mother sent socks."
 
 "That may be the better letter."
 
-Felix smiled, but his eyes went to Eden's pocket and stayed there for a beat too long.
-
-Eden looked out through the office window at the empty yard.
-
-Winter break had made the school quiet.
+Felix smiled, but his eyes went to Eden's pocket and stayed there for a beat too long. Eden looked out through the office window at the empty yard. Winter break had made the school quiet.
 
 The quiet was over.

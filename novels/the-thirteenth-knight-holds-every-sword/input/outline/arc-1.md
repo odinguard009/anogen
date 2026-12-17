@@ -1,5 +1,6 @@
 ﻿# Arc 1: The Rooftop (ACTIVE planning, post-Arc 0; reconciled 2026-12-17)
 Status: ACTIVE PLANNING (locked for production sequencing after Arc 0). Arc 0 (Ch1-10) is complete and canon. Arc 1 starts after Arc 0 ends (Mon 9 Nov PR 112). Do not use pre-reconciliation v8 timing/opening beats.
+Central theme: a boy who must stay unseen learns that hiding costs the people who notice him.
 
 ## Arc 1 Contract (locked 2026-12-17)
 - Starts after Arc 0: first beat Tue 10 Nov PR 112 night / Wed 11 Nov PR 112 morning; ends Mon 1 Feb PR 113. Arc 0 remains canon (no retcon).

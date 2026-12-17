@@ -82,33 +82,21 @@ Eden could not prove it. He had no witness, no drawing, no captured coat. He had
 
 He stepped behind the barracks where the wind cut between two sheds and the yard noise was thinner. His fingers were cold inside his gloves. He took out the small message card Ysolde had given him before the camp run, the one meant for short reports and nothing else.
 
-He wrote one line.
-
-*Fire marshal Harrow wears burnt coat from bake. Back and sleeve match. No proof.*
+He wrote one line. *Fire marshal Harrow wears burnt coat from bake. Back and sleeve match. No proof.*
 
 He fed the card into the little relay box by the post line and closed it. The box clicked once. The message was gone.
 
-Eden stood there and waited.
+Eden stood there and waited. He did not expect an answer fast. Ysolde answered when she wanted to, and she wanted to when the answer would make him do something.
 
-He did not expect an answer fast. Ysolde answered when she wanted to, and she wanted to when the answer would make him do something.
-
-The relay box clicked again.
-
-He opened it.
-
-One line came back in her neat hand.
+The relay box clicked again. He opened it. One line came back in her neat hand.
 
 *Watch him. He is the only lead to the nest. Do not be seen.*
 
-Eden read it twice.
-
-So that was it. He had come to the Wall camp to be boring, and now he had an order to watch the camp's fire marshal.
+Eden read it twice. So that was it. He had come to the Wall camp to be boring, and now he had an order to watch the camp's fire marshal.
 
 He put the card away and looked at the gray sky above the Wall. The stone face rose so high it made the clouds look low. From somewhere up on the walk came a long horn note, then another. Men moved. A bell rang. The yard shifted before he understood why.
 
-Then the sound went wrong.
-
-It did not become loud. It became thin.
+Then the sound went wrong. It did not become loud, and it became thin.
 
 The officer's voice at the far end of the yard kept moving, but Eden heard only a piece of it, like a word spoken through cloth. A laugh from the truck line broke off in the middle. Boots still crunched in snow, but even that seemed farther away than it should have been.
 
@@ -118,9 +106,7 @@ Eden had heard the name before, but hearing a name was not the same as standing 
 
 A squad captain near the racks opened his mouth and gave an order. Eden saw the shape of the words. He heard almost nothing.
 
-The captain tried again. Nothing useful came out.
-
-He swore, or looked like he did, then lifted both hands and made sharp signs instead. Point. Rack, and draw, and move.
+The captain tried again. Nothing useful came out. He swore, or looked like he did, then lifted both hands and made sharp signs instead. Point. Rack, and draw, and move.
 
 The squad moved, slower than before. Hands asked questions. Hands answered. It worked, but it worked like men talking through mud.
 
@@ -130,53 +116,33 @@ Rowan came up beside Eden and said something. Eden saw his mouth move.
 
 He felt his own throat make the effort. He heard only a dull scrap of sound.
 
-Rowan frowned, pointed at his own ear, and shook his head.
+Rowan frowned, pointed at his own ear, and shook his head. Felix touched Eden's sleeve and made a short sign toward the racks. He had already understood. Of course he had.
 
-Felix touched Eden's sleeve and made a short sign toward the racks. He had already understood. Of course he had.
-
-Eden nodded.
-
-They crossed to the unit chest where Harrow's posted squad was supposed to draw. The chest was open. Inside lay straps, shields, spare spear heads, and a row of bound cards in wooden slots.
+Eden nodded. They crossed to the unit chest where Harrow's posted squad was supposed to draw. The chest was open. Inside lay straps, shields, spare spear heads, and a row of bound cards in wooden slots.
 
 Rowan reached for his own Vault Card by habit. He tapped the card, took a breath, and shaped the seal word.
 
-Nothing happened.
-
-He tried again, harder, his mouth moving clearly.
-
-The card stayed a card.
-
-Rowan looked at it, offended.
+Nothing happened. He tried again, harder, his mouth moving clearly. The card stayed a card. Rowan looked at it, offended.
 
 Eden tapped Rowan's wrist and pointed at the chest. Then he pointed at his own mouth and made a cut sign across his throat.
 
-No voice. No summon.
-
-Rowan's shoulders dropped. He mouthed something that looked very much like a bad word.
+No voice. No summon. Rowan's shoulders dropped. He mouthed something that looked very much like a bad word.
 
 Eden almost smiled.
 
 He took a spear from the chest and put it in Rowan's hand. Rowan took [Sunward] too, the broad round shield with its dull metal face, and slid his arm through the straps. Felix lifted a plain kit blade from the issue line, since his rifle was already with him. Clara took a water flask and a strap bag. Piers grabbed a shield and looked proud until he realized he was holding it upside down.
 
-Eden handed him the shield the right way.
-
-Piers made a small bow.
+Eden handed him the shield the right way. Piers made a small bow.
 
 The Choir hummed over all of it. The yard moved in gestures and nods and pointed fingers. It was strange how fast a place could become quiet without becoming calm.
 
 Harrow stood by the office shed, watching the squads with both hands behind his back. He did not shout now. He did not need to. He just watched who had drawn early and who had been foolish.
 
-His eyes passed over Eden's squad.
+His eyes passed over Eden's squad. For a moment they rested on Eden.
 
-For a moment they rested on Eden.
+Eden looked down at the spear in his hand and made his face empty. Just a student with borrowed kit. Just another name on a bad list.
 
-Eden looked down at the spear in his hand and made his face empty.
-
-Just a student with borrowed kit. Just another name on a bad list.
-
-Harrow's gaze moved on.
-
-The horn blew again after a long minute. The thin pressure in the air eased. Sound came back like water returning to a dry channel.
+Harrow's gaze moved on. The horn blew again after a long minute. The thin pressure in the air eased. Sound came back like water returning to a dry channel.
 
 Rowan sucked in a breath. "I hate that," he said. "My mouth was doing all the work and getting no pay."
 
@@ -188,17 +154,11 @@ Clara tied the water flask down. "At least we know now."
 
 Eden nodded. Now they knew, and the Choir cut speech. Hand signs still worked. A Vault Card needed the spoken seal word, so under the Choir it failed. Anyone who wanted to fight had to draw from the unit chest before the hour began.
 
-Simple. Easy to remember. Easy to die from if you forgot.
-
-He looked back at the board.
+Simple. Easy to remember. Easy to die from if you forgot. He looked back at the board.
 
 Harrow had posted the south stair squads in a neat line. Eden's name sat there in plain ink, beside Rowan's and the others. Duty times. Stair numbers, and chest draw before horn.
 
-It all looked ordinary.
-
-That was the problem.
-
-A man with a burnt coat from a bad night had walked into this camp, taken a marshal's post, and started telling trained squads where to stand.
+It all looked ordinary. That was the problem. A man with a burnt coat from a bad night had walked into this camp, taken a marshal's post, and started telling trained squads where to stand.
 
 Eden picked up his bag when the yard was dismissed. He kept his pace even. He kept his face dull. He went with the others back toward the barracks and listened to Rowan complain about silent breakfasts and silent orders and silent heroic speeches.
 
@@ -206,18 +166,12 @@ Eden picked up his bag when the yard was dismissed. He kept his pace even. He ke
 
 "Good," Felix said.
 
-Piers laughed too loud, then looked around to see if Harrow had heard him.
-
-Eden said nothing.
+Piers laughed too loud, then looked around to see if Harrow had heard him. Eden said nothing.
 
 He had Ysolde's order in his pocket and Harrow's burnt sleeve in his mind. Watch him. The only lead to the nest.
 
-The camp bell rang once more as they reached the barracks.
+The camp bell rang once more as they reached the barracks. A runner came down the line from the office shed, posting another notice with quick hard taps. Men leaned in to read it.
 
-A runner came down the line from the office shed, posting another notice with quick hard taps. Men leaned in to read it.
-
-Eden did too.
-
-The notice was short.
+Eden did too. The notice was short.
 
 *Cistern access sealed by order of Fire Marshal Harrow until inspection.*

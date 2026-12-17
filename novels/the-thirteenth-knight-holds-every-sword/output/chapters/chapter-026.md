@@ -12,9 +12,7 @@ He chose routine.
 
 Lysette stopped at the chalk line with her squad behind her. Felix had his hands in his coat pockets. Rowan was still chewing something. Clara looked like she had run from the infirmary stairs. Eden stood at the back, with his issued academy lance on his shoulder and the same calm face he always wore.
 
-Valerius looked at Eden for one moment longer than he needed to.
-
-It was not suspicion. It was the kind of annoyance that came back every time he watched Eden move through a place as if nobody could touch him.
+Valerius looked at Eden for one moment longer than he needed to. It was not suspicion. It was the kind of annoyance that came back every time he watched Eden move through a place as if nobody could touch him.
 
 "Lake is closed," Valerius said, holding up the paper. "Royal order. No walks, no errands, no brave ideas. If I find anyone near the lower path, I will write your name myself."
 
@@ -54,11 +52,7 @@ Now the answer had a name.
 
 The words were not loud, but the air in front of the chalk seemed to tighten. The fourth-year boy ran, hit the invisible weight of the ruling, and had to drag his boots as if the yard had turned thick. For three breaths he pushed and got nowhere. On the fourth breath Valerius let the skill go.
 
-The pressure vanished.
-
-The boy stumbled over the chalk and nearly fell.
-
-Valerius's head throbbed once behind his right eye. The headache always came after [Injunction], sharp and mean, as if the ruling had used a nail inside his skull. He kept his face still.
+The pressure vanished. The boy stumbled over the chalk and nearly fell. Valerius's head throbbed once behind his right eye. The headache always came after [Injunction], sharp and mean, as if the ruling had used a nail inside his skull. He kept his face still.
 
 "Again," he said. "You watched my mouth. Watch my feet."
 
@@ -74,9 +68,7 @@ A few students laughed. The sound eased the yard, which was what he wanted.
 
 He called the next pair. Then the next. He watched shoulders, hips, and habits. Most students were easy to read. The loud ones leaned too early. The scared ones looked at their own feet. The good ones watched the other person's chest.
 
-He made Rowan defend once, just to see him.
-
-Rowan lasted two breaths by standing square and smiling like a wall. On the third breath he got excited, stepped forward, and forgot the line behind him.
+He made Rowan defend once, just to see him. Rowan lasted two breaths by standing square and smiling like a wall. On the third breath he got excited, stepped forward, and forgot the line behind him.
 
 "Out," Valerius said.
 
@@ -88,19 +80,13 @@ Rowan looked down at his own boot. "The line moved."
 
 Eden, behind her, said nothing. He just looked at the chalk as if the answer was written there.
 
-When Valerius called Eden, the yard got a little quieter.
-
-Not silent. Just quieter, the way people got when they expected something odd and did not know what.
+When Valerius called Eden, the yard got a little quieter. Not silent. Just quieter, the way people got when they expected something odd and did not know what.
 
 Eden handed his lance to Felix and took the practice blade. He rolled his shoulder once, not like a show, just like a person checking if a joint still moved.
 
 "Defend," Valerius said.
 
-Eden nodded and stood behind the chalk.
-
-Valerius came in fast.
-
-He did not use [Injunction]. He wanted to know what Eden did without a ruling pressing on him. He wanted the plain answer.
+Eden nodded and stood behind the chalk. Valerius came in fast. He did not use [Injunction]. He wanted to know what Eden did without a ruling pressing on him. He wanted the plain answer.
 
 The first strike went for Eden's shoulder. Eden stepped off the line by half a foot, let the blade pass, and came back to the same spot before Valerius could turn. The second strike came low. Eden's feet moved again, light and exact, and his weight never fell where it should have.
 
@@ -108,17 +94,13 @@ Valerius pressed harder.
 
 Eden gave ground in inches, not steps. He did not waste breath. He did not look at Valerius's face. He watched the shoulder and the hip, the places where a strike was born before it became a strike.
 
-It was good footwork.
-
-Too good for a boy who slept through class and carried his lance like a broom.
+It was good footwork. Too good for a boy who slept through class and carried his lance like a broom.
 
 Valerius changed the angle and drove him toward the rail. For a moment he thought he had him. Eden's back foot touched the chalk edge.
 
 Then Eden turned his wrist, tapped the practice blade aside, and slid left. His boot made no scrape. He was back behind the line as if the yard had made room for him.
 
-Valerius stopped.
-
-The headache from before was still there, a dull nail behind his eye. The cold air touched the sweat on his neck.
+Valerius stopped. The headache from before was still there, a dull nail behind his eye. The cold air touched the sweat on his neck.
 
 "Where did you learn that?" he asked.
 
@@ -146,17 +128,11 @@ This time he used [Injunction].
 
 The air tightened. Eden felt it too; Valerius saw it in the way his shoulders set. But Eden did not shove against it like the fourth-year boy had. He shifted his stance, took the pressure on the side, and let it pass around him by inches. He stayed inside the line.
 
-For three breaths they stood there, close enough to hear each other breathe.
-
-Valerius saw Eden's eyes then, dark and calm in the winter light.
-
-And something old moved in his memory.
+For three breaths they stood there, close enough to hear each other breathe. Valerius saw Eden's eyes then, dark and calm in the winter light. And something old moved in his memory.
 
 Snow. A lodge in the trees. A red ribbon in white frost. A child crying, and someone else standing in the dark with a soldier's stillness. The memory was broken into pieces, and when Valerius tried to hold it, it slipped away.
 
-He let [Injunction] drop.
-
-The pressure vanished. The headache struck harder, sharp enough to make him blink.
+He let [Injunction] drop. The pressure vanished. The headache struck harder, sharp enough to make him blink.
 
 Eden lowered his practice blade.
 
@@ -166,9 +142,7 @@ The word came out rougher than he meant.
 
 * * *
 
-He ended the drill ten minutes later and sent the squads to warm up. The yard emptied by habit, boots thumping on stone, voices coming back now that the prince was no longer watching every step.
-
-Seraphine stayed.
+He ended the drill ten minutes later and sent the squads to warm up. The yard emptied by habit, boots thumping on stone, voices coming back now that the prince was no longer watching every step. Seraphine stayed.
 
 She held out the apple. "You got the angry line again."
 
@@ -194,15 +168,11 @@ He almost smiled. Almost.
 
 "I am the student council," she said. "Bothering people is a service."
 
-She left before he could answer, which was also a service.
-
-Valerius stood alone by the chalk line and looked at the place where Eden had stood.
+She left before he could answer, which was also a service. Valerius stood alone by the chalk line and looked at the place where Eden had stood.
 
 The boy's footwork had been trained. Not school trained. Not the clean yard style the masters taught in rows. It was the kind that knew where to put weight when the ground was bad and the fight was close.
 
-That did not make Eden a criminal. It made him a question.
-
-Valerius picked up the folded order from his belt and walked to the lake path gate. Two school guards stood there in heavy coats, stamping their feet against the cold.
+That did not make Eden a criminal. It made him a question. Valerius picked up the folded order from his belt and walked to the lake path gate. Two school guards stood there in heavy coats, stamping their feet against the cold.
 
 "Post this," Valerius said. "No students past the rope. Not for a ball, not for a dare, not for a love letter."
 
@@ -210,9 +180,7 @@ The older guard took the paper. "Yes, sir. The lower path too?"
 
 "The lower path too," Valerius said. "If anyone argues, send them to me."
 
-The guard nodded and tied the notice to the post.
-
-Valerius watched the paper flap once in the wind. It looked thin for something that was meant to keep people alive.
+The guard nodded and tied the notice to the post. Valerius watched the paper flap once in the wind. It looked thin for something that was meant to keep people alive.
 
 He walked back toward the yard with his hands behind his back. The headache had faded to a dull pressure, but the other thing had not faded at all.
 
@@ -220,10 +188,6 @@ The snow memory came back once more, faint and useless. A lodge, white trees, an
 
 He had been twelve. Seraphine had been lost in the snow and brought back safe. Everyone had said it was luck, or guards, or a story that got bigger every year. Valerius had believed that because it was easier than believing he had missed something.
 
-Now he saw a dark-haired boy in a yard, moving with the same quiet skill he remembered from that night.
-
-He looked toward the hall where Eden had gone.
-
-He could not place the memory.
+Now he saw a dark-haired boy in a yard, moving with the same quiet skill he remembered from that night. He looked toward the hall where Eden had gone. He could not place the memory.
 
 That bothered him more than the headache.

@@ -12,9 +12,7 @@ Two clerks at the counter. One guard by the door, half asleep on his feet. A sid
 
 Lysette had come because of Corby's statement. Felix had dragged the man into the station the day before, soaked and angry, and the part that mattered was simple: the thing in the exchange had worn an operator's coat. Lysette had read that line and gone quiet in the way that meant she was already making a list.
 
-Eden wanted the list to stay on paper. Paper was easier than a missing person.
-
-The clerk at the counter was a thin man with ink on his fingers and the tired eyes of someone who had lost an argument with forms.
+Eden wanted the list to stay on paper. Paper was easier than a missing person. The clerk at the counter was a thin man with ink on his fingers and the tired eyes of someone who had lost an argument with forms.
 
 "Name?" he asked.
 
@@ -48,17 +46,13 @@ He rubbed his fingers once. The box had left red marks on his skin.
 
 "Then I want the proof on the table."
 
-That was a good answer. Eden liked answers that made work smaller.
-
-Lysette found the file in the third drawer and brought it back. The cover was brown, tied with string, and marked in black letters: BRANNICK, NESSA.
+That was a good answer. Eden liked answers that made work smaller. Lysette found the file in the third drawer and brought it back. The cover was brown, tied with string, and marked in black letters: BRANNICK, NESSA.
 
 She untied the string.
 
 Inside were the plain pieces of a life. A hiring form, a shift sheet, and a pay slip.. A copy of a staff card. Nessa Brannick had worked night shifts at the Solmarch telephone exchange. Her address was in the lower city. Her age was thirty-one.
 
-Then came the last page.
-
-Lysette laid it flat.
+Then came the last page. Lysette laid it flat.
 
 "Resigned by letter," she read.
 
@@ -66,9 +60,7 @@ Eden leaned in. The form said Nessa Brannick had resigned on 10 November. There 
 
 *Thank you for the work. I am leaving the city for family reasons.*
 
-A signature sat under the line.
-
-Lysette did not touch the page at first. She just looked at it.
+A signature sat under the line. Lysette did not touch the page at first. She just looked at it.
 
 "That is after she vanished," Eden said.
 
@@ -84,33 +76,21 @@ Lysette looked back at the page. "The exchange supervisor marked her missing on 
 
 "Yes."
 
-He looked at the signature again. It was smooth and even, the kind of hand that wanted to be trusted.
-
-Something about the loops bothered him.
+He looked at the signature again. It was smooth and even, the kind of hand that wanted to be trusted. Something about the loops bothered him.
 
 * * *
 
-Lysette opened the ledger box and took out one of the receipt books from the Committee room. She had brought it because of the copied slips, the guest papers, and every other neat line that had been too neat.
-
-She set the receipt beside Nessa's resignation letter.
+Lysette opened the ledger box and took out one of the receipt books from the Committee room. She had brought it because of the copied slips, the guest papers, and every other neat line that had been too neat. She set the receipt beside Nessa's resignation letter.
 
 "Look," she said.
 
-Eden looked.
-
-The same hand had made both.
+Eden looked. The same hand had made both.
 
 He saw it in the round loops, in the little tail on the letter r, and in the way the line leaned forward like it was in a hurry to be finished. The words were different. The hand was the same.
 
 Lysette pulled another paper from the box. It was the copy of Rowan's ball slip, the one with the clean signature line.
 
-The same loops.
-
-The same tail.
-
-The same hurry.
-
-Eden felt the room become smaller, though nobody had moved.
+The same loops. The same tail, and the same hurry. Eden felt the room become smaller, though nobody had moved.
 
 A file ledger was supposed to be dull proof of dull things. A name, a date, a stamp, a box on a shelf. But if the hand on the file was false, then the box on the shelf could lie as well as a person.
 
@@ -124,9 +104,7 @@ She nodded once. "Copied is worse."
 
 "Because copying means you can do it again."
 
-That was true. Eden did not like how true it was.
-
-He looked at the file, then at the receipt, then at the slip. Three papers. Three different places. One borrowed hand tying them together.
+That was true. Eden did not like how true it was. He looked at the file, then at the receipt, then at the slip. Three papers. Three different places. One borrowed hand tying them together.
 
 Lysette's fingers rested beside the resignation letter, not on it. "If a dead woman's name can be resigned by letter, then a dead woman can be made to look gone on purpose."
 
@@ -134,11 +112,7 @@ Lysette's fingers rested beside the resignation letter, not on it. "If a dead wo
 
 The clerk at the counter coughed into his sleeve. The guard by the door shifted his weight. Somewhere in the back room, a stamp thumped once on paper.
 
-Normal office sounds.
-
-Eden hated how normal they sounded.
-
-Lysette took a blank sheet from the tray and began making her own notes. She wrote the date, the file name, and the words *same hand* in her tight, clean letters.
+Normal office sounds. Eden hated how normal they sounded. Lysette took a blank sheet from the tray and began making her own notes. She wrote the date, the file name, and the words *same hand* in her tight, clean letters.
 
 The clerk came over, drawn by the open papers and the look on Lysette's face.
 
@@ -160,9 +134,7 @@ The clerk lifted his chin. "If there was a problem, the exchange would have repo
 
 "The exchange did report it," Lysette said. "Then this letter came and made it tidy."
 
-The clerk opened his mouth, closed it, and looked at the stamp tray as if the stamps might help him.
-
-Lysette picked up one of the pens from the cup. It was a cheap office pen with a split nib.
+The clerk opened his mouth, closed it, and looked at the stamp tray as if the stamps might help him. Lysette picked up one of the pens from the cup. It was a cheap office pen with a split nib.
 
 She turned it in her fingers. "Do all your clerks write like this?"
 
@@ -186,9 +158,7 @@ The clerk hesitated, then nodded and turned away. Eden watched him go to the bac
 
 He went back to the counter and pulled out a thick book. The file ledger, Eden guessed. A book for names, dates, and hands. Another place where paper pretended to be clean.
 
-Lysette waited with her shoulders straight and her hands flat on the table.
-
-Eden stood beside her and looked at the side door again.
+Lysette waited with her shoulders straight and her hands flat on the table. Eden stood beside her and looked at the side door again.
 
 He did not think anyone was coming through it. He still liked knowing where it was.
 
@@ -214,19 +184,11 @@ Lysette stared at the line.
 
 "It is how it was written," the clerk said.
 
-Eden leaned over the page.
-
-The entry had the same copied hand.
-
-Not just the letter, not just the slip, and the ledger too..
-
-He felt a cold line go down his back.
+Eden leaned over the page. The entry had the same copied hand. Not just the letter, not just the slip, and the ledger too.. He felt a cold line go down his back.
 
 This was not one bad paper. It was a path. A missing woman became a resigned woman. A resigned woman became a closed file. A closed file became a thing nobody asked about.
 
-And the same hand had walked the whole path.
-
-Lysette saw it at the same time. He knew because she went very still.
+And the same hand had walked the whole path. Lysette saw it at the same time. He knew because she went very still.
 
 She closed the receipt book first. Then the slip copy. Then Nessa Brannick's file.
 
@@ -236,9 +198,7 @@ The clerk hesitated. "I need-"
 
 "You need to make a copy," Lysette said.
 
-The clerk went.
-
-When he was gone, Eden spoke low.
+The clerk went. When he was gone, Eden spoke low.
 
 "The operator's file," he said. "The slip. The receipt. The ledger line."
 
@@ -250,11 +210,7 @@ Eden looked at the brown file under her fingers. Nessa Brannick had been a real 
 
 He thought of Corby's words from the station report. An operator's coat. A late smile. A thing wearing a face.
 
-If the coat had come from a dead woman, then the file had helped hide the theft.
-
-Lysette tied the string on the file with a sharp pull.
-
-Her face was calm, but Eden saw the anger in the way she tied the knot too tight.
+If the coat had come from a dead woman, then the file had helped hide the theft. Lysette tied the string on the file with a sharp pull. Her face was calm, but Eden saw the anger in the way she tied the knot too tight.
 
 "We can take this to my mother," she said.
 

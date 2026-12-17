@@ -2,61 +2,39 @@
 
 The Committee room on the third floor looked over the west yard, a square of pale stone below with practice lines chalked across it. Lysette Hollen stood at the window with three letters in her folder and watched the late students cross the yard in their coats. It was Wednesday, 18 November, and the light was already turning gray.
 
-She should have gone home an hour ago.
-
-The letters were still in the folder because she had not finished with them.
+She should have gone home an hour ago. The letters were still in the folder because she had not finished with them.
 
 Three leave letters. Three different names. Three reasons that sounded proper when read alone. A sick aunt, a family shop, and a night train..
 
 Lysette had read each one twice at the desk. Then she had read them again at the window because sometimes paper told the truth when she stopped looking at the words and looked at the marks.
 
-She took the top letter out.
-
-The handwriting was neat. Too neat. The loops were round and careful. The same hand had written Pella Dunmore's slip.
+She took the top letter out. The handwriting was neat. Too neat. The loops were round and careful. The same hand had written Pella Dunmore's slip.
 
 She had seen that neatness before and hated it both times. Real writing got tired. It slipped when the hand hurried. This hand never hurried. It made every line the same, as if the person behind it wanted to disappear into the paper.
 
-She set it beside the second letter.
+She set it beside the second letter. The same loops. The same careful e.
 
-The same loops. The same careful e.
+On the third letter, the e was crushed at the top, as if the type bar had struck too hard in the same place. Lysette held the page closer to the lamp.
 
-On the third letter, the e was crushed at the top, as if the type bar had struck too hard in the same place.
+There it was. A small flat mark in the black ink, the same dent in the same letter, on all three.
 
-Lysette held the page closer to the lamp.
+One machine. Not the same person maybe, not the same day, and but the same machine..
 
-There it was.
-
-A small flat mark in the black ink, the same dent in the same letter, on all three.
-
-One machine.
-
-Not the same person maybe, not the same day, and but the same machine..
-
-Her chest tightened with the clean, angry satisfaction of a thing that finally made sense.
-
-She put the letters back in the folder and looked down at the yard.
+Her chest tightened with the clean, angry satisfaction of a thing that finally made sense. She put the letters back in the folder and looked down at the yard.
 
 Crown Prince Valerius Aurenmark stood by the chalk line near the issue slots. He was still in his school coat, posture straight even while boys twice his size shifted around him. Two first-years were arguing over a practice blade. One had stepped over the line. The other was red in the face and too proud to move back.
 
-Lysette opened the window a crack.
-
-Cold air came in.
-
-Valerius looked at the boy over the line.
+Lysette opened the window a crack. Cold air came in. Valerius looked at the boy over the line.
 
 "Stop," he said.
 
-The boy stopped.
-
-It was not because the word was loud. Valerius did not shout. He said it like a ruling, and the air around the line seemed to tighten.
+The boy stopped. It was not because the word was loud. Valerius did not shout. He said it like a ruling, and the air around the line seemed to tighten.
 
 The boy tried to lift his foot.
 
 Valerius's eyes stayed on him. "Back to the line."
 
-The boy stepped back.
-
-The second boy lowered the practice blade. The argument broke, not because they had settled it, but because neither of them wanted to be the next one Valerius looked at.
+The boy stepped back. The second boy lowered the practice blade. The argument broke, not because they had settled it, but because neither of them wanted to be the next one Valerius looked at.
 
 Valerius gave one short nod and turned away. He did not smile. He did not make a speech. He just picked up his own towel from the bench and walked off the line as if the matter was finished.
 
@@ -64,15 +42,9 @@ Lysette had seen Verdict before, but she still did not like watching it. Valeriu
 
 Valerius closed his eyes for half a breath after the boy moved. His shoulders rose once, then held. When he breathed in, it looked tight, as if his collar had become too small. He rolled his neck slowly, once to the left, and the stiffness stayed.
 
-Price paid.
+Price paid. Lysette watched him cross the yard to the water barrel. Even from the third floor she could see the way he held his head, careful and stiff, as if turning too fast would hurt.
 
-Lysette watched him cross the yard to the water barrel. Even from the third floor she could see the way he held his head, careful and stiff, as if turning too fast would hurt.
-
-Lysette shut the window.
-
-The yard went quiet behind the glass.
-
-She picked up her folder.
+Lysette shut the window. The yard went quiet behind the glass. She picked up her folder.
 
 At home she could prove the rest. The Hollen house had an old typewriter in the study. Her mother hated anyone touching it without reason. Lysette had a reason.
 
@@ -80,19 +52,13 @@ On the tram home she kept the folder on her knees and pressed the edge down with
 
 Lysette looked at the folder and thought of the Committee office copy room. The same kind of machine. The same paper. The same room where clerks came and went all day.
 
-If the crushed e belonged to that machine, then the letters had not come from home at all. They had come from inside the school.
-
-That thought stayed with her all the way to Crown Quarter.
+If the crushed e belonged to that machine, then the letters had not come from home at all. They had come from inside the school. That thought stayed with her all the way to Crown Quarter.
 
 * * *
 
 The Hollen house in Crown Quarter was tall and narrow, with a dark stair, a front hall that always smelled of polish, and a study on the second floor where family papers were kept. By the time Lysette got in, the lamps were already on and the rain had started again.
 
-She hung her coat, wiped her shoes, and went upstairs.
-
-The study door was half open.
-
-Her mother was inside.
+She hung her coat, wiped her shoes, and went upstairs. The study door was half open. Her mother was inside.
 
 Commissioner Beatrix Hollen sat at the desk in her uniform jacket, hair pinned back tight, reading a file with a pencil in one hand. She looked up when Lysette came in. Her eyes were as sharp as her daughter's, and they missed nothing.
 
@@ -144,9 +110,7 @@ Lysette wanted to say that was the same thing. She bit the inside of her cheek a
 
 "That is worse," Beatrix said. "It means you already decided the rules did not matter."
 
-Lysette looked down at the letters.
-
-The crushed e stared back at her.
+Lysette looked down at the letters. The crushed e stared back at her.
 
 "It does matter," she said, quieter. "That's why I did it."
 
@@ -158,9 +122,7 @@ Beatrix stood. She gathered the three letters, squared them into one neat stack,
 
 "Leave them alone."
 
-The words were flat. Final.
-
-Lysette picked up the folder because there was nothing else to do with her hands.
+The words were flat. Final. Lysette picked up the folder because there was nothing else to do with her hands.
 
 "Can I at least ask for a warrant?" she said.
 
@@ -180,11 +142,7 @@ Lysette's fingers tightened on the folder edge. "Why not?"
 
 "Because you are too close to it," Beatrix said. "Because you want an answer so badly you are already seeing the shape you want. And because if I am wrong, I will not hand my daughter's name to the people making this mess."`n`nLysette stood very still.`n`n"You think I'm making a shape," she said.`n`n"I think you are tired," Beatrix said. "And tired people grab the first pattern that makes them feel useful. I have seen officers do it. I have done it."`n`nThe words stung because they were close to something true. Lysette hated that most of all.
 
-The answer was not what Lysette expected.
-
-It made her angry anyway.
-
-Lysette thought of the Committee office, the clerk with ink on his fingers, the tray where originals went and did not come back.
+The answer was not what Lysette expected. It made her angry anyway. Lysette thought of the Committee office, the clerk with ink on his fingers, the tray where originals went and did not come back.
 
 "The office already has my name," she said. "I signed the request."
 
@@ -194,17 +152,13 @@ Lysette thought of the Committee office, the clerk with ink on his fingers, the 
 
 "I know," Beatrix said.
 
-That was somehow worse than doubt.
-
-Beatrix sat down again and picked up her pencil. The conversation was over.
+That was somehow worse than doubt. Beatrix sat down again and picked up her pencil. The conversation was over.
 
 Lysette left the study before she said something she would regret.
 
 * * *
 
-Her room was at the end of the hall. Corentin's room was beside it.
-
-She stopped there without meaning to.
+Her room was at the end of the hall. Corentin's room was beside it. She stopped there without meaning to.
 
 The door was closed. It had been closed for two years. No one had told her to keep it that way. No one had told her to open it either.
 
@@ -218,43 +172,25 @@ Lysette went to the desk drawer and pulled it open.
 
 Inside was a folded note in Corentin's quick hand and an old ribbon she had once tied around his practice sword when they were children. She had kept both. She did not remember deciding to keep them. She had just never thrown them away.
 
-She touched the ribbon with one finger.
+She touched the ribbon with one finger. The note was not evidence. The ribbon was not evidence. They were only pieces of a brother the city had turned into a shame.
 
-The note was not evidence. The ribbon was not evidence. They were only pieces of a brother the city had turned into a shame.
+She read the note once anyway. Bring back bread. Do not tell Mother I took your pen.
 
-She read the note once anyway.
+It was such an ordinary thing to leave behind. Lysette folded it along the old crease and put it back exactly where it had been. Then she closed the drawer.
 
-Bring back bread. Do not tell Mother I took your pen.
+Back in her room, she opened the folder and took out the three letters again. The crushed e was still there.
 
-It was such an ordinary thing to leave behind.
+She did not need the typewriter to know it now. She knew. One machine had made the letters. One machine meant one place. One place meant someone close enough to touch school paper and make it look official.
 
-Lysette folded it along the old crease and put it back exactly where it had been. Then she closed the drawer.
+Lysette put the letters under her book and sat on the edge of the bed. Her mother would not sign.
 
-Back in her room, she opened the folder and took out the three letters again.
-
-The crushed e was still there.
-
-She did not need the typewriter to know it now. She knew.
-
-One machine had made the letters. One machine meant one place. One place meant someone close enough to touch school paper and make it look official.
-
-Lysette put the letters under her book and sat on the edge of the bed.
-
-Her mother would not sign.
-
-So the warrant would have to wait for a Crown Police countersignature from someone else.
-
-Lysette looked at the dark window and let the anger settle into something colder.
+So the warrant would have to wait for a Crown Police countersignature from someone else. Lysette looked at the dark window and let the anger settle into something colder.
 
 She could compare the mark at school. She could watch the copy room. She could ask who had used the machine and when.
 
-All of that would be easier with a warrant.
+All of that would be easier with a warrant. Without one, every step would look like her own mistake.
 
-Without one, every step would look like her own mistake.
-
-Lysette closed the book over the letters.
-
-If the office would not open the door, she would find another way to make it.
+Lysette closed the book over the letters. If the office would not open the door, she would find another way to make it.
 
 
 

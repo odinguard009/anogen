@@ -56,9 +56,7 @@ Lysette's expression stayed steady, but Clara saw the small change in her postur
 
 Sera slid the heavy book over. Lysette did not touch the original page. She looked. Clara looked too. The log page for the evening route was there. The next page should have been the lamp-check receipt.
 
-The receipt page was gone, and not torn out in a mess. Cut clean, close to the binding.
-
-Clara felt a chill that had nothing to do with the weather.
+The receipt page was gone, and not torn out in a mess. Cut clean, close to the binding. Clara felt a chill that had nothing to do with the weather.
 
 Piers whispered, "That wasn't like that in the copy."
 
@@ -78,9 +76,7 @@ Tomas walked ahead to check corners. Mira kept students from drifting too close 
 
 "The lamp-check slip should have been hung here," Meret said, stopping at the third post.
 
-A small hook hung from the post. Empty.
-
-Clara touched the iron pole lightly, and cold. The seal looked clean smell. Just an empty hook.
+A small hook hung from the post. Empty. Clara touched the iron pole lightly, and cold. The seal looked clean smell. Just an empty hook.
 
 She looked down. There was a dark smear on the stone near the base of the post.
 
@@ -128,9 +124,7 @@ Clara took in the details, and the bend. The scuff, and the dark oil along one s
 
 Lysette's mouth softened by a fraction, and "Yes. It is."
 
-Clara felt warmth rise in her cheeks. Lysette's praise was small and sharp, but it was real.
-
-They marked the place and moved on.
+Clara felt warmth rise in her cheeks. Lysette's praise was small and sharp, but it was real. They marked the place and moved on.
 
 Lysette stopped at the mouth of the service corridor and lifted a hand for silence. "Stay back," she said. "I need one still minute."
 

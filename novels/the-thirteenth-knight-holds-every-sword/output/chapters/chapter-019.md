@@ -52,9 +52,7 @@ Lysette's shoulders went still. "I don't know that name."
 
 "You know the school," Ysolde said. She turned the log so Lysette could see the top lines. "Eleven calls to Hallowcrest on Saturday night. One marked answered."
 
-Eden kept his face blank.
-
-He had not told anyone about the exchange. He had not needed to. The paper had done its own work.
+Eden kept his face blank. He had not told anyone about the exchange. He had not needed to. The paper had done its own work.
 
 Lysette leaned in. "Answered by who?"
 
@@ -84,9 +82,7 @@ Ysolde held the paper up to the lamp. "Who took the original?"
 
 "Did he give the original back?"
 
-Lysette paused.
-
-Eden remembered the office, the tray, the too-neat loops on the form. He remembered Lysette asking for the file and being made to wait.
+Lysette paused. Eden remembered the office, the tray, the too-neat loops on the form. He remembered Lysette asking for the file and being made to wait.
 
 "No," Lysette said.
 
@@ -96,9 +92,7 @@ Ysolde nodded once, as if the answer had gone into a box in her head.
 
 Lysette hesitated. It was small, but Eden saw it. The paper was hers, her proof, and her work..
 
-Then she handed it over.
-
-Ysolde slid the copy into her folder with the exchange log. The folder closed over both papers with a soft sound.
+Then she handed it over. Ysolde slid the copy into her folder with the exchange log. The folder closed over both papers with a soft sound.
 
 "Security for the ball," she said.
 
@@ -134,9 +128,7 @@ Eden looked at the little circles on the map. They were only marks on paper. In 
 
 "A sound stone just feeds the line," Ysolde said. "It runs the pumps. It runs the lamps. It does its job until it is empty. A cracked one is the problem."
 
-Eden kept still.
-
-A cracked stone was not a story. It was a bad piece in a machine. That was worse. Machines were everywhere.
+Eden kept still. A cracked stone was not a story. It was a bad piece in a machine. That was worse. Machines were everywhere.
 
 "And a sound stone?" Ysolde asked.
 
@@ -202,9 +194,7 @@ The sentence made the room feel smaller.
 
 Eden looked at the map's little circles and thought of the atrium full of students in dress coats and borrowed shoes. He thought of music covering small sounds. He thought of how easy it was to call a machine problem an accident.
 
-Ysolde looked at Eden for the first time.
-
-He felt the look settle on him and made himself bored under it. Rank eighty-eight, late, and quiet.. Not worth the trouble.
+Ysolde looked at Eden for the first time. He felt the look settle on him and made himself bored under it. Rank eighty-eight, late, and quiet.. Not worth the trouble.
 
 "You are Eden," she said.
 
@@ -220,9 +210,7 @@ Eden thought of the folded paper in his pocket. He thought of the exchange, the 
 
 "No, ma'am," he said.
 
-It was the safest true lie he had.
-
-Ysolde held his gaze for one breath longer than she needed to. Then she looked back at Lysette.
+It was the safest true lie he had. Ysolde held his gaze for one breath longer than she needed to. Then she looked back at Lysette.
 
 "I will take the copy and the attendance sheet," she said. She opened her folder again and wrote a short note on the inside cover, quick and small.
 
@@ -246,15 +234,9 @@ Ysolde waited.
 
 Ysolde's face did not change. "If it matters, I will find it."
 
-That was not yes.
+That was not yes. It was also not no. Ysolde stepped past Eden into the corridor. Her shoes made no extra sound.
 
-It was also not no.
-
-Ysolde stepped past Eden into the corridor. Her shoes made no extra sound.
-
-Lysette stood by the desk after she left, looking down at the drain map.
-
-Eden waited by the door.
+Lysette stood by the desk after she left, looking down at the drain map. Eden waited by the door.
 
 He knew where the copy had gone now. Not into the office tray. Not into a pile where it could be lost by accident.
 
@@ -272,16 +254,12 @@ For a moment her tired eyes stayed on him, sharp and searching. Then she rolled 
 
 "Go," she said. "Both of you. Before I find work for you."
 
-Eden went.
-
-In the corridor, he looked back once through the narrow glass in the door. Lysette was still there, standing over the desk, her hand resting beside the place where the slip had been.
+Eden went. In the corridor, he looked back once through the narrow glass in the door. Lysette was still there, standing over the desk, her hand resting beside the place where the slip had been.
 
 Ysolde would not post what she knew. She would not warn the school. She would make a file and lock it.
 
 That was the kind of answer the palace liked. Clean paper. Quiet halls. No panic in the atrium before the ball.
 
-It also meant the danger would stay where it was, moving under the paper.
-
-By the time Eden reached the stairs, he understood the shape of it.
+It also meant the danger would stay where it was, moving under the paper. By the time Eden reached the stairs, he understood the shape of it.
 
 Ysolde files a sealed form for things the public is not told.

@@ -50,9 +50,7 @@ Her wet eyes dried. Her mouth loosened, then pulled wide. A laugh came out of he
 
 "You ruined my dinner party," she said.
 
-The men's smiles died.
-
-The girl's fingers tightened on the bag. Her shoulders shook once, then again, and the laugh kept going. Her face slipped. Not fell. Slipped, like skin over something that did not fit under it.
+The men's smiles died. The girl's fingers tightened on the bag. Her shoulders shook once, then again, and the laugh kept going. Her face slipped. Not fell. Slipped, like skin over something that did not fit under it.
 
 The mana lamp flickered.
 
@@ -74,21 +72,15 @@ First the gauntlets, fitted close over his hands and wrists. Then vambraces and 
 
 The last piece settled around his neck and jaw, leaving his calm face bare for one breath before the full helm sealed into place. Under the armor his movement changed. The slim shape in the coat was gone. What stood there now was compact and built for fighting, every line of the black armor made to take a hit and keep moving.
 
-A long black lance followed into his hand.
-
-He crossed the lane in one step and drove the lance shaft between the Veil and the thug. The claws hit black metal instead of flesh. Sparks jumped. The impact rang through the alley.
+A long black lance followed into his hand. He crossed the lane in one step and drove the lance shaft between the Veil and the thug. The claws hit black metal instead of flesh. Sparks jumped. The impact rang through the alley.
 
 The thug fell backward, staring. The hooded man planted his boots and shoved. The Veil slid off the lance shaft and hit the wall with a wet crack.
 
 It hissed. The sound rattled in the narrow alley like broken glass in a throat. Up close, the smell was worse. Rot, wet iron, and something sour under it, like old blood left in a closed room.
 
-The other two thugs ran, but the Veil let them go because it had easier prey.
+The other two thugs ran, but the Veil let them go because it had easier prey. Its head turned toward the man, moving too far, too smooth. The torn face smiled again, hanging half off the gray skull beneath it.
 
-Its head turned toward the man, moving too far, too smooth. The torn face smiled again, hanging half off the gray skull beneath it.
-
-He lowered the lance point and waited. The Veil rushed him.
-
-He met it head-on. The first hit drove the point into the Veil's chest. Gray flesh split. Black fluid burst out and smoked where it hit the stone.
+He lowered the lance point and waited. The Veil rushed him. He met it head-on. The first hit drove the point into the Veil's chest. Gray flesh split. Black fluid burst out and smoked where it hit the stone.
 
 The Veil kept coming. It climbed the lance shaft with both claws, mouth opening wider, rows of teeth snapping for his throat. Its breath came cold and wet. The human skin on its face hung loose, flapping as it moved, while the gray jaw beneath it kept biting.
 
@@ -136,15 +128,11 @@ He pulled the lance free, stepped in, and drove it through the Veil's neck. The 
 
 No bones. No blood left behind. Just gray dust and the smell of rot fading in the rain.
 
-The hooded man stood still, listening.
-
-No city bells. No running boots. Only rainwater dripping from a broken gutter near the dark windows of the Phone Exchange.
+The hooded man stood still, listening. No city bells. No running boots. Only rainwater dripping from a broken gutter near the dark windows of the Phone Exchange.
 
 The black armor fell away into shadow. The lance went with it. The hooded figure in the dark coat stood there again, breath steady, hands empty, face still hidden under the hood.
 
-The thug on the ground groaned once and lay still.
-
-The alley was quiet except for the drip of water and the soft settle of gray dust on stone. The smell of rot was already fading into the wet dark.
+The thug on the ground groaned once and lay still. The alley was quiet except for the drip of water and the soft settle of gray dust on stone. The smell of rot was already fading into the wet dark.
 
 He left Tallow Row before the city could wake up around him. The streets were still empty. Shutters closed. Rainwater sat in the cracks between stones. On the main road, a night guard yawned at his post and did not look at him.
 
@@ -244,9 +232,7 @@ Lysette stopped at the stair door and gave him one last look. "Class," she said.
 
 "Class," Eden replied.
 
-She went down first.
-
-Eden paused for one breath, hand in his coat pocket. The morning air was cold. The yard below looked ordinary and safe.
+She went down first. Eden paused for one breath, hand in his coat pocket. The morning air was cold. The yard below looked ordinary and safe.
 
 He pulled his face into its usual calm and went down after her. That part was easy.
 

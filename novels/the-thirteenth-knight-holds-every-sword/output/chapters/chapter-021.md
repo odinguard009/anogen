@@ -78,35 +78,23 @@ Valerius took the other lane.
 
 "Begin," Okoru said.
 
-Valerius came in fast.
-
-The first strike was clean and straight, aimed at Eden's shoulder. Eden lifted the lance shaft, set his feet the way Okoru had shown, and let his aura meet it.
+Valerius came in fast. The first strike was clean and straight, aimed at Eden's shoulder. Eden lifted the lance shaft, set his feet the way Okoru had shown, and let his aura meet it.
 
 He felt the hit before the wood touched him. The pressure came first, a hard push in the air against his chest and arms. Then the practice blade struck the shaft. The block held because he had his body behind it and because he had let his aura take the first hit.
 
-The force still ran up his wrists.
-
-Valerius stepped back and came again.
+The force still ran up his wrists. Valerius stepped back and came again.
 
 Eden blocked the second strike too. He could see the line. He could see Valerius's shoulder turn before the cut. He could see where the third step would land and how much weight Valerius was willing to give away for speed.
 
-That was the problem.
+That was the problem. If he answered the way he wanted to, the class would stop being boring.
 
-If he answered the way he wanted to, the class would stop being boring.
-
-Valerius struck a third time, harder.
-
-Eden let the block come late.
-
-Not late enough to look stupid. Just late enough to be pushed off line. The practice blade slid down his shaft, bumped his ribs, and made him step back.
+Valerius struck a third time, harder. Eden let the block come late. Not late enough to look stupid. Just late enough to be pushed off line. The practice blade slid down his shaft, bumped his ribs, and made him step back.
 
 "Point," Okoru said.
 
 Valerius lowered his blade a little. "Again."
 
-Eden nodded.
-
-They reset.
+Eden nodded. They reset.
 
 Around them, other pairs clacked wood on wood. Rowan was laughing at something Piers said and getting scolded for it. Clara called his name from the side. Mira held a shield in front of Tomas and told him to stop leaning back.
 
@@ -124,29 +112,17 @@ Eden kept his eyes on Valerius.
 
 Valerius came in with less speed this time and more care. He was testing him. Eden could feel it in the angle of the strikes, in the way Valerius watched his feet instead of his face. It was good work, clean, and patient..
 
-So Eden gave him what he expected.
+So Eden gave him what he expected. He made the next block rough. He let his back foot drag. When Valerius pressed, Eden caught the strike, lost the angle, and went down on one knee in the dirt.
 
-He made the next block rough. He let his back foot drag. When Valerius pressed, Eden caught the strike, lost the angle, and went down on one knee in the dirt.
+The yard went quiet for a breath. Eden stayed there. It would have been easy to turn the fall into a sweep. One hook behind Valerius's ankle. One shove. Done.
 
-The yard went quiet for a breath.
-
-Eden stayed there.
-
-It would have been easy to turn the fall into a sweep. One hook behind Valerius's ankle. One shove. Done.
-
-He did not do it.
-
-He let the point stand.
+He did not do it. He let the point stand.
 
 Valerius held his blade still. "You saw that one."
 
 Eden looked up at him. "I saw it late."
 
-It was true enough.
-
-Okoru's shadow fell over them.
-
-He looked at Eden, then at Valerius, then at Eden's hands on the practice lance. His eyes stayed there a moment longer than Eden liked.
+It was true enough. Okoru's shadow fell over them. He looked at Eden, then at Valerius, then at Eden's hands on the practice lance. His eyes stayed there a moment longer than Eden liked.
 
 "Fine," Okoru said.
 
@@ -154,17 +130,13 @@ He said it the same way he had said it to the boy with the bad shield stance and
 
 "Again," Okoru told the yard.
 
-Valerius offered Eden a hand.
-
-Eden took it because refusing would make a different kind of scene. Valerius's grip was firm and dry.
+Valerius offered Eden a hand. Eden took it because refusing would make a different kind of scene. Valerius's grip was firm and dry.
 
 "You move like someone who has drilled more than this," Valerius said.
 
 Eden brushed dirt from his knee. "I move like someone who fell."
 
-Valerius watched him for one more moment, then turned back to his place.
-
-Eden went back to the second row.
+Valerius watched him for one more moment, then turned back to his place. Eden went back to the second row.
 
 His heart was steady, his hands were steady, and that was good.. The lie had worked.
 
@@ -200,17 +172,11 @@ Felix leaned on the broom. "If they get married, I'm leaving the city."
 
 "You are not invited," Clara said.
 
-Felix looked relieved.
+Felix looked relieved. Okoru called the yard back into line before Rowan could make it worse. The last drills were simple blocks and short pushes. Eden took his turns, made the right mistakes, and earned no praise.
 
-Okoru called the yard back into line before Rowan could make it worse. The last drills were simple blocks and short pushes. Eden took his turns, made the right mistakes, and earned no praise.
+That was perfect. Near the end of class, Okoru made them hold the shield stance until arms shook. Sweat cooled fast in the wind. Eden kept his breathing even and his eyes on the line.
 
-That was perfect.
-
-Near the end of class, Okoru made them hold the shield stance until arms shook. Sweat cooled fast in the wind. Eden kept his breathing even and his eyes on the line.
-
-Lysette stood at the yard edge with her folder, watching the rows. She was on committee duty, not in the drill, but she still looked like she could grade every foot out of place.
-
-When Okoru dismissed them, she walked over to Rowan first.
+Lysette stood at the yard edge with her folder, watching the rows. She was on committee duty, not in the drill, but she still looked like she could grade every foot out of place. When Okoru dismissed them, she walked over to Rowan first.
 
 "You are favoring the shoulder," she said.
 
@@ -226,17 +192,13 @@ Rowan looked offended. "Why am I being discussed like furniture?"
 
 "Because furniture does not run into store rooms alone," Lysette said.
 
-Rowan had no answer for that.
-
-Eden picked up the straps before anyone could ask him another question.
+Rowan had no answer for that. Eden picked up the straps before anyone could ask him another question.
 
 * * *
 
 After class, the squads broke into chores. Some carried racks back into the hall. Some swept the chalk lines. Eden took the long way around the yard with a bundle of practice straps because it gave him a reason to walk near the trees.
 
-The lake path lay below the wall, past the last stone post and the bare brush.
-
-He stopped when he saw the ground.
+The lake path lay below the wall, past the last stone post and the bare brush. He stopped when he saw the ground.
 
 The rain from earlier in the week had dried in most places, but the path near the trees was still soft. New boot marks cut across it. They came in from the side, not from the school steps, and went down toward the old lake store.
 
@@ -244,24 +206,14 @@ Eden crouched.
 
 The marks were deep at the heel and clean at the edge. Not students in school shoes. Not Rowan's wide steps. Someone heavier. Someone who had walked there recently enough that the mud had not broken down.
 
-He put his own boot beside one print without pressing down.
-
-Bigger.
-
-He looked toward the store roof through the trees.
-
-He could not see anyone. He could not hear anyone.
+He put his own boot beside one print without pressing down. Bigger. He looked toward the store roof through the trees. He could not see anyone. He could not hear anyone.
 
 That did not mean the path was empty.
 
 A crow called once from the wall and went quiet. The yard noise sounded far away now, softened by stone and trees. Eden stayed crouched one breath longer and listened for anything that did not belong: a branch moving back, cloth on bark, a boot on wet leaves.
 
-Nothing.
+Nothing. He stood, shifted the straps on his shoulder, and walked back toward the hall like he had seen nothing.
 
-He stood, shifted the straps on his shoulder, and walked back toward the hall like he had seen nothing.
-
-He would not go down there now. Daylight, school grounds, too many eyes.
-
-But the marks were there in the mud, plain as a warning in the mud.
+He would not go down there now. Daylight, school grounds, too many eyes. But the marks were there in the mud, plain as a warning in the mud.
 
 And they had not been there before.

@@ -12,9 +12,7 @@ He was standing by the notice board with a stack of duty forms in his hands, loo
 
 It was nothing. Eden avoided work the way cats avoided water.
 
-Still, Lysette remembered the way he had watched the table yesterday when Pella's name was called. He had been too still then, listening too closely for someone who usually tried to sleep through his own duties.
-
-She pushed the thought aside and went into the office.
+Still, Lysette remembered the way he had watched the table yesterday when Pella's name was called. He had been too still then, listening too closely for someone who usually tried to sleep through his own duties. She pushed the thought aside and went into the office.
 
 The slip had bothered her all night. Pella had not answered roll. Pella had not come to duty. Yet the slip had been there, neat as a drawing, and Lysette did not like things that looked right when the person behind them was missing.
 
@@ -102,9 +100,7 @@ The thought came with the old warning she had learned to respect. Her Tenet, [Wi
 
 She had first felt it on her fever night at thirteen, when the world had gone too bright and too loud and then left her with this strange sight. Only a few children ever had that fever night, the Kindling, and that was why the school kept a list of them. Lysette had been on the list since.
 
-She pressed her palm flat to the committee office desk.
-
-The room thinned.
+She pressed her palm flat to the committee office desk. The room thinned.
 
 For a breath she saw the office as it was now and as it had been. Ghost-light figures moved over the real ones: the clerk standing at the counter, the receipt book open, a hand placing a slip down. The shapes had no faces, only the lines of their movement. Lysette held her breath and watched the hand.
 

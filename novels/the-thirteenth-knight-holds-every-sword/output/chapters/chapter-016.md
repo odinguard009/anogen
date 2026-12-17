@@ -28,17 +28,13 @@ Arlo reached for the cord. His fingers stopped above the plug.
 
 The smile had come after the words, not with them. Arlo had seen that twice tonight, and once last week when Mr. Hesta had asked him about his family. Arlo had laughed then and told a joke about his grandmother. He had said she could hear gossip through a dead line. His grandmother had been dead for three years, but jokes were easier than silence, and bad jokes were easier than good ones because nobody asked you to explain them.
 
-Mr. Hesta had laughed too, one beat late.
-
-A lamp above the middle row flickered.
+Mr. Hesta had laughed too, one beat late. A lamp above the middle row flickered.
 
 Arlo pulled his hand back. "The fuse is acting up," he said, because he needed the words to be normal. "I can check the room."
 
 "I can check you," Mr. Hesta said.
 
-The voice changed on the last word.
-
-It was not Mr. Hesta's voice anymore. It was an old woman's voice, thin and warm, the kind that came through a wire and made people sit up straight.
+The voice changed on the last word. It was not Mr. Hesta's voice anymore. It was an old woman's voice, thin and warm, the kind that came through a wire and made people sit up straight.
 
 "Arlo, love," the voice said. "Pick up the line."
 
@@ -50,15 +46,11 @@ Mr. Hesta moved away from the fuse room door. His smile stayed on his face while
 
 Arlo backed into the desk. "Sir?"
 
-The thing wearing Mr. Hesta's face came around the desk.
-
-The front hall lamp went out.
+The thing wearing Mr. Hesta's face came around the desk. The front hall lamp went out.
 
 Arlo grabbed the log book without thinking. It was the only solid thing near his hand. The room fell into half dark, with one back lamp still burning and the cords swaying where his shoulder had hit them.
 
-The thing reached over the desk. Its fingers were too long in the exchange coat's sleeves.
-
-Something black hit the desk from the side and knocked the hand away.
+The thing reached over the desk. Its fingers were too long in the exchange coat's sleeves. Something black hit the desk from the side and knocked the hand away.
 
 Arlo fell off the stool and hit the floor hard. The breath left him in one sharp sound. He rolled under the desk and pulled his knees in, the log book pressed to his chest.
 
@@ -68,9 +60,7 @@ Arlo could not see his face. A hood covered his head, and dark cloth covered the
 
 "Stay down," the man said.
 
-Arlo stayed down.
-
-The thing in the supervisor's coat climbed onto the desk. Cords snapped under its shoes. It swung its arm, and the sleeve tore open. What came out was not a hand.
+Arlo stayed down. The thing in the supervisor's coat climbed onto the desk. Cords snapped under its shoes. It swung its arm, and the sleeve tore open. What came out was not a hand.
 
 The hooded man moved first.
 
@@ -80,43 +70,25 @@ The hooded man did not chase the claw. He shifted his feet and kept the lance be
 
 Arlo had seen city guards fight drunks. He had seen two bus drivers shove each other in the rain. This was not like that. The hooded man moved like he had already decided where the next two steps would happen.
 
-The thing jumped down from the desk.
-
-When it landed, its shadow hit the floor before its feet did.
-
-It rushed him.
+The thing jumped down from the desk. When it landed, its shadow hit the floor before its feet did. It rushed him.
 
 The hooded man met it with the lance point low, then high, then low again. The first hit knocked a cord loose. The second tore the gray coat open at the shoulder. The third drove into the thing's chest and stopped.
 
-Arlo expected blood.
+Arlo expected blood. There was no blood. The thing made a sound like wet paper pulled apart. It looked down at the lance, then up at the hooded man. Its face slipped sideways.
 
-There was no blood.
-
-The thing made a sound like wet paper pulled apart. It looked down at the lance, then up at the hooded man. Its face slipped sideways.
-
-The lamp swung again, and Arlo saw the hooded man's shoulder in the light.
-
-For one moment the dark cloth over it was not cloth.
+The lamp swung again, and Arlo saw the hooded man's shoulder in the light. For one moment the dark cloth over it was not cloth.
 
 Black plate sat over the man's shoulder and arm, fitted close like it had always been there. A thin gold line ran along the edge. Arlo blinked, and the lamp swung back, and the plate was only a dark shape again.
 
-The thing grabbed the lance shaft.
-
-The hooded man let it.
-
-He stepped in, close enough that Arlo thought he had made a mistake. Then the air around him changed.
+The thing grabbed the lance shaft. The hooded man let it. He stepped in, close enough that Arlo thought he had made a mistake. Then the air around him changed.
 
 It was not wind. The cords did not lift. The papers on the desk did not move. But Arlo felt pressure in his ears, the same feeling he got when a crowded lift dropped too fast. The hair on his arms rose under his sleeves.
 
-The hooded man's free hand came up, and the pressure tightened around him like a hard shell.
-
-The thing's claws hit that invisible shell and slid off.
+The hooded man's free hand came up, and the pressure tightened around him like a hard shell. The thing's claws hit that invisible shell and slid off.
 
 Arlo understood, in a simple way that did not need a school lesson. The man had pushed his mana out around his body. It was a shield made from pressure, not metal.
 
-The thing hissed through Mr. Hesta's borrowed mouth.
-
-The hooded man twisted the lance and pulled it free.
+The thing hissed through Mr. Hesta's borrowed mouth. The hooded man twisted the lance and pulled it free.
 
 He did not give the thing room to run. He turned the shaft, caught the thing's arm, and drove it back against the board. Plugs popped out. Lines went dead. A bell rang once under the desk and stopped.
 
@@ -128,31 +100,19 @@ He struck the lance across its shoulder, then drove the point into the thigh. Th
 
 The hooded man knocked one piece aside with the lance shaft and stepped through the other. He moved fast, but not wild. Every step put him between the thing and the front board.
 
-Arlo pressed himself flatter to the floor.
-
-The thing climbed the board like an insect. Its fingers punched through paper labels and old wood. It reached the top shelf, hung there above the cords, and looked down with Mr. Hesta's broken face.
+Arlo pressed himself flatter to the floor. The thing climbed the board like an insect. Its fingers punched through paper labels and old wood. It reached the top shelf, hung there above the cords, and looked down with Mr. Hesta's broken face.
 
 The back lamp flickered.
 
 If it went out, the room would be black except for the little street light coming through the high window. Arlo knew the fuse room was three steps behind the thing's shoulder. He also knew he was not going to reach it. The lamp flickered again, weaker this time, and the board hall shrank to the circle of light around the desk.
 
-The hooded man looked at the lamp once.
+The hooded man looked at the lamp once. Then he moved. He ran two steps up the desk, used the broken edge as a step, and jumped. The lance went up with both hands. He caught the thing before it could drop onto the switchboard.
 
-Then he moved.
+The impact shook the whole frame. Cords rained down around Arlo. The board groaned. The thing clawed at the man's shoulder and hit black plate again. This time Arlo heard it clearly, a hard crack like stone on metal.
 
-He ran two steps up the desk, used the broken edge as a step, and jumped. The lance went up with both hands. He caught the thing before it could drop onto the switchboard.
+The hooded man did not fall. He drove the lance through the thing's chest and pinned it to the wood behind the board.
 
-The impact shook the whole frame.
-
-Cords rained down around Arlo. The board groaned. The thing clawed at the man's shoulder and hit black plate again. This time Arlo heard it clearly, a hard crack like stone on metal.
-
-The hooded man did not fall.
-
-He drove the lance through the thing's chest and pinned it to the wood behind the board.
-
-The thing jerked once.
-
-Then it came apart.
+The thing jerked once. Then it came apart.
 
 It did not bleed. It did not leave a body. The gray coat fell empty. The face broke into dry pieces, and the pieces turned to gray dust before they reached the desk. The gray dust drifted down through the hanging cords and settled on the log book in Arlo's hands.
 
@@ -162,35 +122,23 @@ The hooded man dropped back to the floor. He landed lightly for someone wearing 
 
 "You hurt?" he asked.
 
-Arlo shook his head. He was not sure his voice worked.
-
-The man nodded.
+Arlo shook his head. He was not sure his voice worked. The man nodded.
 
 He crouched by the fallen coat. His movements were quick and plain. He checked the pockets, found nothing in the first, then pulled a folded paper from the inside seam. He looked at it for one breath.
 
-Arlo saw only the edge of it before the man tucked it away.
-
-The hooded man stood and looked at the board.
+Arlo saw only the edge of it before the man tucked it away. The hooded man stood and looked at the board.
 
 The cords were a mess. Three lamps were broken. The fuse room door hung open. It would take the day crew hours to sort the lines.
 
-Arlo thought of the log book.
-
-He looked down at it. Gray dust lay across the cover like ash from a dead fire. His hands were shaking, but he opened the book anyway.
+Arlo thought of the log book. He looked down at it. Gray dust lay across the cover like ash from a dead fire. His hands were shaking, but he opened the book anyway.
 
 The last page was still there.
 
 He had written the night calls in neat rows, the way he had been taught. Time, line, and house.. Answer. He ran his finger down the page and found the block from earlier in the evening.
 
-Eleven calls to Hallowcrest.
+Eleven calls to Hallowcrest. He swallowed, and eleven was bad. Eleven to the same place on one night shift was worse. He turned the page to make sure he had not counted wrong.
 
-He swallowed.
-
-Eleven was bad. Eleven to the same place on one night shift was worse. He turned the page to make sure he had not counted wrong.
-
-He had not.
-
-Most of the rows were marked no answer or refused. One was different.
+He had not. Most of the rows were marked no answer or refused. One was different.
 
 Arlo's finger stopped on the ink.
 
@@ -206,9 +154,7 @@ Arlo looked at the row again because saying it out loud made it feel real.
 
 "One is marked answered," he said.
 
-The hooded man was still for a moment.
-
-Below the window, a bus passed on the wet street. Its lights slid across the ceiling and vanished.
+The hooded man was still for a moment. Below the window, a bus passed on the wet street. Its lights slid across the ceiling and vanished.
 
 "Keep the book," the man said.
 
@@ -216,17 +162,9 @@ Then he went out through the fuse room door, fast and quiet, and the back hall s
 
 Arlo sat on the floor under the broken board with the log book in his lap. The gray dust on the cover smeared under his thumb.
 
-He looked at the line again.
-
-Eleven calls to Hallowcrest.
-
-One marked answered.
+He looked at the line again. Eleven calls to Hallowcrest. One marked answered.
 
 Arlo pulled the desk lamp cord with shaking fingers until the little light came back on. It made the hall look worse, not better. Cords hung everywhere. The supervisor's coat lay empty on the floor.
 
-He picked up his pen.
-
-His grandmother used to say dead people did not make phone calls.
-
-He wrote the time beside the damage, then circled the answered line once, hard enough to dent the page.
+He picked up his pen. His grandmother used to say dead people did not make phone calls. He wrote the time beside the damage, then circled the answered line once, hard enough to dent the page.
 

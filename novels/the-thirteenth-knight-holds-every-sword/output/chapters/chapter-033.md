@@ -10,9 +10,7 @@ She opened the folder.
 
 The first page showed the service shaft under the old glass hall. The lines were rough, but the labels were clear enough: drain line, service stair, shaft mouth, hall floor, roof frame. The second page showed a packing note. Cracked mana stones. Sealed casing, and timed fuse.
 
-Lysette read it twice, then once more with her finger under each line.
-
-A bomb.
+Lysette read it twice, then once more with her finger under each line. A bomb.
 
 Not a fire, not a scare, not a broken window. Someone wanted the old glass hall to come down with people inside it.
 
@@ -64,9 +62,7 @@ Lysette waited.
 
 He tapped the packing note with his pencil. "Cracked stones are different. Small. Dirty, and local. One casing, one room, one stupid man with a fuse. It can kill everyone in that hall, and it will not tear the vein under Solmarch."
 
-Lysette felt the tea go cold in her stomach.
-
-So the plan was not grand. It was practical. That made it worse.
+Lysette felt the tea go cold in her stomach. So the plan was not grand. It was practical. That made it worse.
 
 "Thank you," her mother said.
 
@@ -92,11 +88,7 @@ her mother gave her a look that had ended arguments with grown officers. It did 
 
 Lysette came back to the table. "Then use mine and get one."
 
-Then she saw the note at the side.
-
-Second signature: routine.
-
-Her pencil hand went still.
+Then she saw the note at the side. Second signature: routine. Her pencil hand went still.
 
 "The drain," she said.
 
@@ -146,9 +138,7 @@ her mother held her eyes. "You are very free with my name."
 
 "Because they will listen to it."
 
-For a moment Lysette thought her mother would throw her out of the kitchen. Then her mother took the folder, turned it so she could see the drain note, and read the line herself.
-
-Her mouth tightened.
+For a moment Lysette thought her mother would throw her out of the kitchen. Then her mother took the folder, turned it so she could see the drain note, and read the line herself. Her mouth tightened.
 
 "I will pass the warning," she said. "Through the proper desk. Through me. You will do nothing."
 
@@ -168,9 +158,7 @@ The old glass hall was the target. She could see the shaft now, the drain, the r
 
 She stood, cleared her cup, and set it in the sink because if she sat still she would start thinking in circles. The file was gone with her mother. The copy was gone. The only thing left was the map in her head.
 
-Drain line. Back stair, and shaft mouth, and floor above.
-
-If the fire bell rang, the posts would move. If the posts moved, the drain would be alone. If the second signature was routine, the seal would open for anyone who knew how to ask.
+Drain line. Back stair, and shaft mouth, and floor above. If the fire bell rang, the posts would move. If the posts moved, the drain would be alone. If the second signature was routine, the seal would open for anyone who knew how to ask.
 
 She dried her hands on a cloth and looked at the clock. Thursday. The Ball was on Saturday.
 
@@ -180,20 +168,12 @@ She thought of the atrium as she had seen it in daylight: glass roof, white ston
 
 She thought of Seraphine's red ribbon. Of Rowan's laugh. Of Clara's hand on a sleeve. Of Eden somewhere on the edge of a room, looking for exits and pretending he was bored.
 
-Her mother had told her to do nothing.
+Her mother had told her to do nothing. Lysette went to her room, took out her own notebook, and wrote the words down before she could soften them.
 
-Lysette went to her room, took out her own notebook, and wrote the words down before she could soften them.
+Old glass hall. Service drain, and second signature. She looked at the words until they stopped being ink and became a door in her mind.
 
-Old glass hall. Service drain, and second signature.
+She underlined the last two words until the pencil nearly tore the page. She had warned the right person. She had done the proper thing.
 
-She looked at the words until they stopped being ink and became a door in her mind.
-
-She underlined the last two words until the pencil nearly tore the page.
-
-She had warned the right person. She had done the proper thing.
-
-It still did not feel like enough.
-
-The rain kept tapping the glass as if the house agreed.
+It still did not feel like enough. The rain kept tapping the glass as if the house agreed.
 
 She put on her coat, blew out the lamp, and stood in the dark kitchen for one breath longer. Then she went to find a telephone and make sure her mother had really passed the warning on.

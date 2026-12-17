@@ -4,9 +4,7 @@ By Monday morning the school had found a new way to love rules.
 
 Eden saw it before he reached the front hall. Two Two posts stood at the atrium doors instead of one, and both of them were checking names against a paper list. The drain grates along the service walk had new iron bars bolted over them. A mason's chalk mark still sat on the stone beside the nearest bolt, white against gray.
 
-The winter ball was two days gone, and Hallowcrest smelled like soap.
-
-That was worse than smoke. Smoke meant the trouble was still honest. Soap meant the school had decided the trouble could be washed, filed, and turned into a schedule.
+The winter ball was two days gone, and Hallowcrest smelled like soap. That was worse than smoke. Smoke meant the trouble was still honest. Soap meant the school had decided the trouble could be washed, filed, and turned into a schedule.
 
 Eden kept his hands in his coat pockets and his face in its usual shape.
 
@@ -20,11 +18,7 @@ Eden went on.
 
 Inside, the hallways were full of tired students carrying books and rumors. Finals week did not care that the atrium had nearly become a grave. The blackboards had been cleaned. The exam bells had been rehung. A notice board near the stair had three fresh sheets pinned in a row.
 
-New drain rule, night post order, and winter break sign-out..
-
-Someone had underlined winter break sign-out twice, as if the ink could make students obey.
-
-Lysette stood by the board with a clipboard and a pen.
+New drain rule, night post order, and winter break sign-out.. Someone had underlined winter break sign-out twice, as if the ink could make students obey. Lysette stood by the board with a clipboard and a pen.
 
 She looked like she had not slept much. Her silver hair was pinned back tighter than usual, and the braid across the top of her head had come loose at one side. The dark rings under her blue-violet eyes made her look older and angrier.
 
@@ -44,9 +38,7 @@ Lysette's eyes narrowed. The old look passed between them, the one from the roof
 
 "I never wander."
 
-Felix, coming down the stair with bread in his mouth, made a noise that sounded like a laugh trying to become a cough.
-
-Lysette looked at him.
+Felix, coming down the stair with bread in his mouth, made a noise that sounded like a laugh trying to become a cough. Lysette looked at him.
 
 Felix swallowed. "He wanders," he said.
 
@@ -66,29 +58,19 @@ The written exam was in spell grammar and practical signs.
 
 Eden sat in the middle row, where the middle students sat. Not the front, where the eager ones fought for every point. Not the back, where the hopeless ones gave up before the ink dried. Middle row. Middle chair. Rank eight in a year that only cared about the top ten and the bottom five.
 
-He could live in the middle.
+He could live in the middle. The paper was easy enough to be dangerous. Easy questions made smart students careless. Easy questions also made Eden look suspicious if he answered too well.
 
-The paper was easy enough to be dangerous. Easy questions made smart students careless. Easy questions also made Eden look suspicious if he answered too well.
+He read the first page. Name three signs used when speech is cut. State the range of a mana-lock rifle in open ground. Explain why a copied signature is weak evidence without a second record.
 
-He read the first page.
+He wrote the answers in plain letters. Hand signs, bell signs, and light signs..
 
-Name three signs used when speech is cut. State the range of a mana-lock rifle in open ground. Explain why a copied signature is weak evidence without a second record.
-
-He wrote the answers in plain letters.
-
-Hand signs, bell signs, and light signs..
-
-Fifty steps in open ground, if the shooter can breathe.
-
-A copied signature can look right and still come from the wrong hand. A second record shows who touched the paper, and when.
+Fifty steps in open ground, if the shooter can breathe. A copied signature can look right and still come from the wrong hand. A second record shows who touched the paper, and when.
 
 He paused over the last line.
 
 Lysette's report was in that answer, whether the teachers knew it or not. The drain route. The copied hands. The routine second signature that should never have been routine. The ball had been bad because people trusted paper too much.
 
-He made his handwriting a little messier and moved on. A middle answer was its own kind of cover.
-
-When the papers were collected, Felix leaned over from the next row.
+He made his handwriting a little messier and moved on. A middle answer was its own kind of cover. When the papers were collected, Felix leaned over from the next row.
 
 "I wrote forty steps for the rifle," he whispered.
 
@@ -140,27 +122,19 @@ Eden said nothing. The bread in his pocket felt like a rock.
 
 Lysette was there too, not as a student but as a Committee officer. She stood by the equipment table with two other officers and a list. Every student who took a practice blade had to sign for it. Every blade had to come back before the next line stepped in.
 
-No one liked it.
-
-It was still better than a drain gate left open.
+No one liked it. It was still better than a drain gate left open.
 
 When Eden's turn came, he took the issued practice lance, stepped into the marked circle, and did the drill the way he had done it all term. Clean feet, plain guard, and no extra flourish.. He let the point land where it should land and not where it could land.
 
-The instructor across from him was a third-year assistant with good shoulders and too much confidence. He came in hard on the third pass.
-
-Eden saw the opening.
+The instructor across from him was a third-year assistant with good shoulders and too much confidence. He came in hard on the third pass. Eden saw the opening.
 
 It was wide. A small turn of the wrist would have taken the man's lance off line and put Eden's point at his throat. Easy. Clean. The kind of move that made teachers write notes.
 
-Eden let it pass.
-
-He took the hit on the shaft instead, stepped back one pace, and finished the form with a late counter that looked respectable and forgettable.
+Eden let it pass. He took the hit on the shaft instead, stepped back one pace, and finished the form with a late counter that looked respectable and forgettable.
 
 "Pass," Okoru said.
 
-Eden bowed his head and returned the lance to the table.
-
-Lysette checked the number on the shaft against her list. Her pen paused.
+Eden bowed his head and returned the lance to the table. Lysette checked the number on the shaft against her list. Her pen paused.
 
 "You held back," she said without looking up.
 
@@ -182,9 +156,7 @@ The breach table came on Thursday.
 
 It was not called that on any notice board. On the board it was called Post and drain review, which sounded harmless. In the small committee room it became a table with four columns and too many names.
 
-Eden was not supposed to be there.
-
-He was there because Squad nine had been assigned to carry chairs, and because Felix had volunteered them in a voice loud enough to make refusal impossible.
+Eden was not supposed to be there. He was there because Squad nine had been assigned to carry chairs, and because Felix had volunteered them in a voice loud enough to make refusal impossible.
 
 "Service builds character," Felix said, carrying one chair and dropping it.
 
@@ -210,9 +182,7 @@ A senior officer frowned. "The steward will complain."
 
 Felix leaned toward Eden. "She's scarier with paper than with a sword," he whispered.
 
-Eden believed him.
-
-Lysette turned another page. Her voice stayed level, but her hand slowed over one line.
+Eden believed him. Lysette turned another page. Her voice stayed level, but her hand slowed over one line.
 
 "Names," she said. "Any report that uses a dead person's card, file, or signature goes to police review before this office closes it."
 
@@ -224,9 +194,7 @@ The teacher looked at her. "That came from your report?"
 
 "The Committee accepted the table," Lysette said. "Not the reason."
 
-It was a small sentence. It carried a lot of tired anger.
-
-Eden looked at the map on the table. The drain line under the atrium was marked in red now. The service stair, the north lane, and the old shaft..
+It was a small sentence. It carried a lot of tired anger. Eden looked at the map on the table. The drain line under the atrium was marked in red now. The service stair, the north lane, and the old shaft..
 
 He knew that line too well.
 
@@ -238,9 +206,7 @@ Felix clutched the bread in his pocket like a wounded animal.
 
 * * *
 
-The results went up on Friday afternoon.
-
-Students crowded the board in the east hall, pushing, complaining, pretending they did not care. Eden waited until the crowd thinned. He liked crowds better from the edge.
+The results went up on Friday afternoon. Students crowded the board in the east hall, pushing, complaining, pretending they did not care. Eden waited until the crowd thinned. He liked crowds better from the edge.
 
 Felix came back first.
 
@@ -250,13 +216,9 @@ Felix came back first.
 
 "I guessed three correct signs."
 
-Eden stepped up to the board.
+Eden stepped up to the board. His name sat where it should sit.
 
-His name sat where it should sit.
-
-Eden, year five, and rank 8..
-
-No jump. No drop. No teacher's note. No line asking him to explain himself.
+Eden, year five, and rank 8.. No jump. No drop. No teacher's note. No line asking him to explain himself.
 
 Good.
 
@@ -268,15 +230,11 @@ Felix looked over his shoulder. "Still eight."
 
 "Don't curse me."
 
-Felix grinned and tore off another piece of hard bread. He offered it like a reward.
-
-Eden took it because refusing would have made it a thing.
+Felix grinned and tore off another piece of hard bread. He offered it like a reward. Eden took it because refusing would have made it a thing.
 
 Down the hall, Lysette was taking the review papers to the Committee office. She walked fast, shoulders straight, clipboard held tight against her side. The posts at the door nodded her through. The new bars on the drain glinted when the lamp light hit them.
 
-The school had tightened the drain and the posts.
-
-It had written new rules over old blood.
+The school had tightened the drain and the posts. It had written new rules over old blood.
 
 It would help, it would not be enough, and rules were good at paper.. They were slower at dark lanes and stolen faces.
 

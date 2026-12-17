@@ -12,9 +12,7 @@ Lysette put both hands on the rail and tried to believe that proper desks were e
 
 Down on the floor, Rowan spun Clara once and almost hit a waiter. Clara laughed and pulled him back into place by the sleeve. Seraphine stood near the front with Valerius, bright and restless, her red ribbon moving when she turned her head. Felix was by a pillar, pretending not to watch anyone and watching everyone.
 
-It should have been fine.
-
-The alarm bell rang.
+It should have been fine. The alarm bell rang.
 
 It was not the soft hall bell for speeches. It was the hard fire bell from the service wing, three fast rings, then a pause, then three again. The sound cut through the music and turned every head.
 
@@ -28,9 +26,7 @@ Lysette leaned over the rail. "No," she said, but the music and the bell ate the
 
 The east-door posts ran. The south-door posts hesitated, looked at each other, then followed when another shout came. A captain waved them on, pointing hard toward the smoke that was beginning to curl from the service hall.
 
-The drain. The service stair.
-
-Lysette's stomach went cold.
+The drain. The service stair. Lysette's stomach went cold.
 
 She turned from the rail and ran for the stair down. Her shoe slipped on a metal step and she caught herself with her palm. The bell kept ringing. Below, the crowd moved the wrong way. Everyone asked questions at once, and no one listened.
 
@@ -46,9 +42,7 @@ She pushed past a waiter carrying a tray of glasses he had forgotten to put down
 
 No one heard her. The bell and the music and the fear were louder.
 
-She reached the atrium level as the first scream came from the service side.
-
-It was not a fire scream. It was the sound a person makes when they see a face do something a face should not do.
+She reached the atrium level as the first scream came from the service side. It was not a fire scream. It was the sound a person makes when they see a face do something a face should not do.
 
 The drain grate under the service stair had been pushed up. Water ran around it in a thin black line. Two Crown Police posts lay beside it, one reaching for a card that had slid out of his hand, the other not moving at all.
 
@@ -86,9 +80,7 @@ A shout came from the front hall. "Hollen! Down!"
 
 Lysette dropped. A thrown chair hit the Veil in the side. It knocked the Veil back one step. It was enough for her to crawl behind the stair rail and get her feet under her again.
 
-Her hands shook. She made them stop.
-
-A tall woman climbed out behind them.
+Her hands shook. She made them stop. A tall woman climbed out behind them.
 
 Ilsabet Rorke stepped onto the atrium floor with water on her boots and an ice axe in her human hand. Her gray arm hung bare at her side. She looked at the flowers, the band, the screaming guests, and the broken line of doors with calm interest.
 
@@ -118,43 +110,29 @@ Ilsabet lifted the ice axe.
 
 "Stay where you are," she said. Her voice was not loud, but it carried in the broken room. "Open a door and I cut forty throats before the first one reaches the street."
 
-The room heard her.
-
-People stopped, some dropped, and some held each other.. A child cried somewhere near the bandstand, and the sound made Lysette's hands shake.
+The room heard her. People stopped, some dropped, and some held each other.. A child cried somewhere near the bandstand, and the sound made Lysette's hands shake.
 
 A guard near the west wall lowered his stick. Another looked at the blocked door, then at Ilsabet's axe, then at the floor.
 
 Lysette wanted to scream at them to hold. She also knew what forty throats meant in a room this full.
 
-She needed to know where they had come from. She needed the route.
-
-Lysette pressed two fingers to the wet wall beside the drain stair and called her Tenet.
+She needed to know where they had come from. She needed the route. Lysette pressed two fingers to the wet wall beside the drain stair and called her Tenet.
 
 [Witness] came the way it always did: not as a light she could hold, but as a thin change in the world. The noise around her dulled. Ghost-light traced the last minutes in the place, faint and gray, like wet chalk lines redrawn over stone. She saw the drain grate lift. She saw the posts turn toward the fire bell. She saw the Veils climb up through the dark, one by one, following the route from the service shaft.
 
-The route was clear, drain to service stair, and service stair to atrium floor.. The fire order had pulled the posts away exactly when the drain opened.
-
-Pain stabbed behind Lysette's eyes.
+The route was clear, drain to service stair, and service stair to atrium floor.. The fire order had pulled the posts away exactly when the drain opened. Pain stabbed behind Lysette's eyes.
 
 She pulled her hand back and bit down on a gasp. The ghost-light vanished. The room came back hard and bright, and the headache settled in at once, sharp and mean.
 
-She had what she needed.
-
-It did not help.
-
-A post near the front hall tried to raise his stick. A Veil knocked it from his hand. Another Veil seized a girl by the arm and dragged her toward the center where Ilsabet stood.
+She had what she needed. It did not help. A post near the front hall tried to raise his stick. A Veil knocked it from his hand. Another Veil seized a girl by the arm and dragged her toward the center where Ilsabet stood.
 
 Seraphine's voice cut through the noise. "Let her go!"
 
-Lysette looked across the atrium and saw Seraphine pushing forward, Valerius catching her wrist too late.
-
-Ilsabet turned her head toward the sound, amused.
+Lysette looked across the atrium and saw Seraphine pushing forward, Valerius catching her wrist too late. Ilsabet turned her head toward the sound, amused.
 
 Lysette pressed her back to the wall, her headache pounding, and understood the shape of the whole thing. The fire order had been the hook. The pulled posts had been the opening. The drain had been the door.
 
-The old glass hall was no longer a trap for the cell.
-
-Lysette pressed her sleeve to her nose. She felt warm wetness. Nosebleed. The price for pushing when she was already tired.
+The old glass hall was no longer a trap for the cell. Lysette pressed her sleeve to her nose. She felt warm wetness. Nosebleed. The price for pushing when she was already tired.
 
 She looked once more at the drain grate, at the wet footprints, at the barred doors, at the people on the floor.
 

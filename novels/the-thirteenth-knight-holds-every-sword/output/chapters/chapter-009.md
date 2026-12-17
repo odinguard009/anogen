@@ -82,11 +82,7 @@ He took the folder, spoke to the second officer, and left the room with quick st
 
 Rowan sat on the bench outside the office with his Squad Nine. Mira rested one hand on her shield card at her knee. Tomas bounced one heel until Clara gave him a look. Piers checked the same record slate twice, though there was nothing left to sort. Eden sat at the end of the bench, hands loose, eyes on the floor.
 
-He looked tired.
-
-Not scared and not proud, just tired.
-
-Lysette remained standing near the wall. She paced nowhere and took no seat. She held still the way she always did when she refused to give worry a shape.
+He looked tired. Not scared and not proud, just tired. Lysette remained standing near the wall. She paced nowhere and took no seat. She held still the way she always did when she refused to give worry a shape.
 
 Rowan leaned toward Eden. "You did well yesterday."
 
@@ -96,17 +92,13 @@ Eden looked up. "You found the bundle."
 
 Eden gave a small shrug. "Lucky." Rowan almost argued, then let it pass. Some people did not know what to do with praise, and Eden was one of them.
 
-An hour later, The sergeant returned.
-
-His coat was damp from rain that had started outside. Mud marked his boots. He looked more awake now, and angrier.
+An hour later, The sergeant returned. His coat was damp from rain that had started outside. Mud marked his boots. He looked more awake now, and angrier.
 
 He dropped a small evidence bag on the desk. Inside were two key tags and a scratched service key.
 
 "Found in his room," the sergeant said. "The scratch matches the officer's complaint note. Same cut pattern."
 
-Rowan felt the last loose piece settle into place.
-
-The route, the timing, the stolen supplies, the copied keys, the confrontation. No gaps left for stories.
+Rowan felt the last loose piece settle into place. The route, the timing, the stolen supplies, the copied keys, the confrontation. No gaps left for stories.
 
 "We have him," he said.
 
@@ -118,9 +110,7 @@ Lysette's shoulders lowered by a fraction, and rowan asked the question anyway. 
 
 The sergeant's mouth tightened. "Enough of one. He says the dead officer cornered him near the service corridor two nights ago. The officer had the scratched key and wanted answers. Voss says he pushed him. Says he didn't mean to kill him. Says he panicked."
 
-The officer's voice made the word panic sound thin.
-
-Rowan thought of the depot office, the missing officer, the days of suspicion hanging over students who had done nothing. Panic would clean none of that up.
+The officer's voice made the word panic sound thin. Rowan thought of the depot office, the missing officer, the days of suspicion hanging over students who had done nothing. Panic would clean none of that up.
 
 "Blackmail-" Rowan asked.
 
@@ -132,17 +122,13 @@ Lysette spoke quietly. "And my Squad Nine-"
 
 The sergeant nodded. "Your people are clear. The access records and patrol stamps don't put them there. Voss's route does."
 
-The relief in Lysette's face was small, controlled, and real.
-
-Rowan let out a breath he had been holding since Friday.
+The relief in Lysette's face was small, controlled, and real. Rowan let out a breath he had been holding since Friday.
 
 The sergeant looked at the folder again. "Your timeline helped. The physical evidence helped more. Squad Nine and Supervisor Hollen did clean work."
 
 Rowan felt the Squad Nine shift beside him. Tomas grinned. Piers looked like he might cry from tiredness. Mira bumped Clara's shoulder.
 
-Eden stayed still.
-
-When the sergeant's eyes passed over him, Eden only nodded once.
+Eden stayed still. When the sergeant's eyes passed over him, Eden only nodded once.
 
 No story. No extra detail. No mention of how far he had run into the fog, or what he had met there.
 
@@ -150,9 +136,7 @@ Rowan understood then that Eden was not just quiet. He was careful.
 
 The sergeant gathered the papers, and "Go back to campus. We'll handle the rest from here."
 
-Outside, rain tapped softly against the police office steps. The academy wall was visible through the wet air, gray and familiar.
-
-Rowan looked at his Squad Nine.
+Outside, rain tapped softly against the police office steps. The academy wall was visible through the wet air, gray and familiar. Rowan looked at his Squad Nine.
 
 "Food," he said. "Then sleep."
 
@@ -176,9 +160,7 @@ After she left, Tomas let out a long breath. "I thought she was going to inspect
 
 "She did," Piers said. "We passed."
 
-Mira shook her head, but she was smiling.
-
-Rowan looked back once at the police office door.
+Mira shook her head, but she was smiling. Rowan looked back once at the police office door.
 
 The case would become paperwork now. Statements, signatures, evidence tags, a report that would sit in a drawer for years. That was fine. Paper was better than suspicion.
 
@@ -194,8 +176,6 @@ Mira glanced at him. "Next time what-"
 
 Eden walked a step behind them, silent as always. Rowan did not know everything Eden carried, but he knew this much: the boy noticed details. Today, that had mattered.
 
-Rowan glanced once at Eden as they crossed the yard.
-
-Eden was watching the path ahead, face plain, as if all he had done was carry a folder and keep up.
+Rowan glanced once at Eden as they crossed the yard. Eden was watching the path ahead, face plain, as if all he had done was carry a folder and keep up.
 
 Rowan let him keep that. For now, it was enough. The folder was empty, the name was right, and the Squad Nine could finally walk back without looking over their shoulders.

@@ -20,9 +20,7 @@ Felix looked up from the sack he was trying to lift. "What?"
 
 The flour sack sat on the floor like a dead animal. Felix had both hands under it, his knees bent, and the expression of a man being punished by grain.
 
-Eden watched him try again.
-
-The sack did not move.
+Eden watched him try again. The sack did not move.
 
 "You should eat breakfast," Eden said.
 
@@ -38,9 +36,7 @@ Felix paused. "Part of an apple."
 
 Rowan laughed and came around the table. "Move. I have this."
 
-He grabbed the sack, lifted it in one pull, and set it on the table with a thump.
-
-Flour puffed out around the seam.
+He grabbed the sack, lifted it in one pull, and set it on the table with a thump. Flour puffed out around the seam.
 
 Felix coughed. "Show-off."
 
@@ -60,19 +56,9 @@ Rowan took the spoon like he had been given a sword. "Yes, healer."
 
 Eden took the count board from the hook by the door because Lysette would ask later and because counting things kept him away from the bowl. The board listed the morning delivery: six sacks of flour, two jars of oil, one box of salt, one crate of eggs.
 
-He looked at the sacks lined up by the wall.
+He looked at the sacks lined up by the wall. One. Two, and three, and four, and five. Six.
 
-One. Two, and three, and four, and five. Six.
-
-He counted again because counting once was how people got surprised.
-
-Seven.
-
-He looked at the board.
-
-Six expected.
-
-That was a small wrong thing. Small wrong things were the ones he liked least.
+He counted again because counting once was how people got surprised. Seven. He looked at the board, and six expected. That was a small wrong thing. Small wrong things were the ones he liked least.
 
 "Clara," he said. "How many sacks came?"
 
@@ -94,9 +80,7 @@ The seventh sack was near the back, pushed a little out of line.
 
 It looked the same as the others from far away. Same brown cloth. Same size, and same knot at the top. Up close, the stamp on the side was wrong in a way that made Eden's stomach go tight.
 
-He had seen that stamp before.
-
-Not in this kitchen. On the black card trail Felix had come home with, and on the papers that kept pointing back to the same people.
+He had seen that stamp before. Not in this kitchen. On the black card trail Felix had come home with, and on the papers that kept pointing back to the same people.
 
 "Do not open that one," Eden said.
 
@@ -116,11 +100,7 @@ Felix came over, flour still on his coat. He saw the stamp and his joking face w
 
 Clara looked between them. "Bad how?"
 
-Before Eden could answer, Rowan pulled the knot loose.
-
-The top of the sack fell open.
-
-Inside there was no flour.
+Before Eden could answer, Rowan pulled the knot loose. The top of the sack fell open. Inside there was no flour.
 
 The sack was full of dull gray chips, broken and sharp, like stones smashed with a hammer. The smell hit Eden at once. Ozone, sharp and clean in a bad way, like the air before lightning.
 
@@ -130,27 +110,17 @@ A mana stone was made to hold charge. When it cracked, the charge did not sit st
 
 "Back," Eden said.
 
-He grabbed Rowan's sleeve and pulled.
+He grabbed Rowan's sleeve and pulled. Rowan stepped away, but one chip fell from the edge of the sack and hit the hot metal rim by the oven's ash tray.
 
-Rowan stepped away, but one chip fell from the edge of the sack and hit the hot metal rim by the oven's ash tray.
+The chip snapped with a bright crack. Sparks jumped. The oil on the table caught first. A blue-white line of fire ran across the spilled drops and licked up the side of a cloth.
 
-The chip snapped with a bright crack.
-
-Sparks jumped.
-
-The oil on the table caught first. A blue-white line of fire ran across the spilled drops and licked up the side of a cloth.
-
-Clara moved before anyone shouted.
-
-She snatched the water bucket from the wash bench and threw it over the table. Water hit the cloth and the oil and sent steam up in a hard hiss.
+Clara moved before anyone shouted. She snatched the water bucket from the wash bench and threw it over the table. Water hit the cloth and the oil and sent steam up in a hard hiss.
 
 "Another!" she said.
 
 Rowan grabbed the second bucket. "Got it."
 
-He threw too hard.
-
-The water hit the table, the floor, Eden's boots, and Felix's legs.
+He threw too hard. The water hit the table, the floor, Eden's boots, and Felix's legs.
 
 The fire on the cloth died. The chips in the sack popped again.
 
@@ -168,21 +138,13 @@ Her guard pulled Clara back.
 
 The mage planted her feet, spoke one short line under her breath, and moved the staff in a tight circle. The air above the sack bent and cooled. A thin skin of water and frost spread over the stone chips and smothered the grease fire in one wet breath.
 
-The popping stopped.
-
-Steam rose from the table.
-
-The room smelled of burnt oil, wet flour, and ozone.
+The popping stopped. Steam rose from the table. The room smelled of burnt oil, wet flour, and ozone.
 
 Eden waited until the steam thinned. He wanted to see the chips stay dead before he trusted them.
 
 His boots were soaked. His heart was beating too fast for a kitchen.
 
-Rowan looked at the mop in the corner.
-
-Then he looked at the wet floor.
-
-Then he looked at Eden.
+Rowan looked at the mop in the corner. Then he looked at the wet floor. Then he looked at Eden.
 
 "No," Eden said.
 
@@ -278,9 +240,7 @@ The steward went pale. "There is more?"
 
 Eden left them to the bucket and the swearing. He went to the side door that opened to the delivery yard. He wanted the driver.
 
-He was already late.
-
-The yard was gray and cold. A handcart stood by the wall. A horse stamped once, bothered by the smell from the kitchen.
+He was already late. The yard was gray and cold. A handcart stood by the wall. A horse stamped once, bothered by the smell from the kitchen.
 
 The delivery driver was on the truck seat with the reins in his hands.
 
@@ -288,23 +248,15 @@ He was a scarred man in a burnt coat, the burn marks dark around the collar and 
 
 No smile. No hurry. Just a look, like he was checking a face.
 
-Then he snapped the reins.
-
-The truck rolled out through the gate.
-
-Eden took one step after it and stopped.
+Then he snapped the reins. The truck rolled out through the gate. Eden took one step after it and stopped.
 
 Running into a yard with no plan was a good way to become the next problem. He had no proof, no guard, and no reason the man would stop.
 
-He watched the burnt coat disappear past the wall.
-
-When he came back in, the steward was holding the sack stamp between two fingers.
+He watched the burnt coat disappear past the wall. When he came back in, the steward was holding the sack stamp between two fingers.
 
 "Which supplier?" the steward asked.
 
-Eden looked at the stamp.
-
-It was the same mark he had seen on that Crown trail.
+Eden looked at the stamp. It was the same mark he had seen on that Crown trail.
 
 He did not say the name. He did not say the words that would make this room louder and less safe.
 

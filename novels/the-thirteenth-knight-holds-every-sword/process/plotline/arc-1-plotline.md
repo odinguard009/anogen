@@ -1,5 +1,5 @@
 # Arc 1 Plotline (locked, post-Arc 0)
-Kind: PLOTLINE | Owns: chapter-by-chapter plotline for Arc 1 (A1-11..A1-54 / novel Ch11-54) | Not here: detailed row fields -> input/outline/arc-1.md; scene logic cards -> process/drafts/cards/
+Kind: PLAN | Owns: chapter-by-chapter plotline for Arc 1 (A1-11..A1-54 / novel Ch11-54) | Not here: detailed row fields -> input/outline/arc-1.md; scene logic cards -> process/drafts/cards/
 
 ## Contract
 - Arc 0 ends Mon 9 Nov PR 112. Arc 1 starts Tue 10 Nov PR 112 night / Wed 11 Nov morning; ends Mon 1 Feb PR 113.

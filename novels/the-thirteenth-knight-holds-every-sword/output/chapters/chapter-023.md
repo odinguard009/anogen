@@ -6,9 +6,7 @@ Ione Marsh sat on the first bed with a blanket around her shoulders. Oren Vell l
 
 the squad filled the room badly. Rowan stood too close to the foot of Oren's bed. Clara kept checking the water cup. Felix had found a chair and looked unhappy to be in it. Lysette stood by the table with her folder, face tight from lack of sleep.
 
-Ysolde Lisle sat in the only comfortable chair.
-
-She had arrived with a clerk, two plain folders, and the kind of calm that made other people feel noisy. Her dark hair was pinned back, her coat neat, her pen already in hand.
+Ysolde Lisle sat in the only comfortable chair. She had arrived with a clerk, two plain folders, and the kind of calm that made other people feel noisy. Her dark hair was pinned back, her coat neat, her pen already in hand.
 
 A sergeant stood by the door. He was broad, tired, and impatient in the way men got when paper had made them miss breakfast.
 
@@ -18,9 +16,7 @@ Lysette's head turned. "No."
 
 The man lifted one hand. "Miss Hollen. I know the family names. I know the age. They were missing, now they are found outside school grounds. It happens."
 
-Ione flinched at the word missing.
-
-Eden watched Ysolde instead of the sergeant.
+Ione flinched at the word missing. Eden watched Ysolde instead of the sergeant.
 
 Ysolde did not look up from her folder. "If they are runaways, Sergeant, you may write that after they speak. It is difficult to run away while tied in a rafter."
 
@@ -38,9 +34,7 @@ Clara's voice softened. "You were going to call home?"
 
 Ione shook her head. "The box rang when I passed it. I picked up because I thought... I thought maybe it was the matron. Then it was my mother's voice."
 
-Eden kept still.
-
-He had heard that shape before. The exchange. A voice borrowed from somewhere it should not have been.
+Eden kept still. He had heard that shape before. The exchange. A voice borrowed from somewhere it should not have been.
 
 Ione's fingers dug into the blanket. "I knew it was wrong. I still went. That is the stupid part."
 
@@ -90,15 +84,11 @@ The sergeant shifted his weight. "People make mistakes at night. A tired girl he
 
 "She was tied in a rafters room," Lysette said. Her voice was level, which made it worse. "That is not a mistake."
 
-The sergeant shut his mouth.
-
-Eden watched Ione's hands. They kept twisting the blanket edge, over and over. Fear did that. It gave the body small work when the big thing was too much.
+The sergeant shut his mouth. Eden watched Ione's hands. They kept twisting the blanket edge, over and over. Fear did that. It gave the body small work when the big thing was too much.
 
 He wanted to ask about the coat, the street, the lamp, anything that would make a map. He kept still and let Ysolde lead. Questions from too many mouths only made people shut down.
 
-He looked at Oren.
-
-Oren's eyes moved slowly from the ceiling to her.
+He looked at Oren. Oren's eyes moved slowly from the ceiling to her.
 
 "Mr. Vell," Ysolde said. "Do you know where they took you after the store room?"
 
@@ -118,19 +108,13 @@ Oren nodded.
 
 "Before us," Oren said. "Or before me. I don't know the day. I was in the dark. They said Perrin was ready and the next one had to be clean."
 
-The room got quieter.
-
-Clara's hand stopped on the water cup.
-
-Eden felt the words line up with the folded paper he had taken from the alley. Names. Times, and marks, and a route.
+The room got quieter. Clara's hand stopped on the water cup. Eden felt the words line up with the folded paper he had taken from the alley. Names. Times, and marks, and a route.
 
 He kept his face empty.
 
 "Ready for what?" Ysolde asked.
 
-Oren's mouth opened. Then he shut it hard.
-
-He looked at the sergeant, at the door, at Lysette's folder.
+Oren's mouth opened. Then he shut it hard. He looked at the sergeant, at the door, at Lysette's folder.
 
 "Faces," he said.
 
@@ -148,19 +132,13 @@ Lysette's fingers had gone white around her folder.
 
 The sergeant looked from Oren to Ysolde. "This is nonsense. You can hear all kinds of nonsense in a dark room."
 
-Ysolde capped her pen.
-
-The click was small. It still made the sergeant look at her.
+Ysolde capped her pen. The click was small. It still made the sergeant look at her.
 
 "No," Ysolde said. "This is a statement."
 
 She opened the second folder. Inside was a printed form with a black seal in the corner.
 
-Eden saw the title before she turned it.
-
-FORM 13-B.
-
-Ysolde laid it on the table so Lysette and the sergeant could both see it.
+Eden saw the title before she turned it. FORM 13-B. Ysolde laid it on the table so Lysette and the sergeant could both see it.
 
 "This case is under form 13-B," Ysolde said. "That means the details are sealed. You do not put them in public reports. You do not tell parents there was a monster in the road. You do not repeat words like faces in a hallway."
 
@@ -174,17 +152,13 @@ Ysolde looked at her. The answer came plain, with no drama.
 
 "Because panic makes people easy to move," she said. "Because false stories spread faster than true ones. And because if the thing taking students learns what we know, it changes its route."
 
-Eden watched the sergeant's face as that settled.
-
-The man did not like it. But he understood fear of panic. Everyone in a city understood that.
+Eden watched the sergeant's face as that settled. The man did not like it. But he understood fear of panic. Everyone in a city understood that.
 
 "So we call them runaways?" the sergeant asked.
 
 "We call them missing students recovered under seal," Ysolde said. "And you will keep your mouth shut."
 
-The sergeant looked at Oren, then at Ione.
-
-He nodded once.
+The sergeant looked at Oren, then at Ione. He nodded once.
 
 Ysolde turned back to the table. "Miss Marsh. Mr. Vell, and you are not in trouble. You will stay here. You will not give interviews to brave boys from your class."
 
@@ -196,11 +170,7 @@ Lysette leaned in. "We heard you."
 
 Oren swallowed. "They said some faces are already ready."
 
-Eden looked at the wall so no one would look at his face.
-
-Faces.
-
-Ready.
+Eden looked at the wall so no one would look at his face. Faces. Ready.
 
 He had the paper from the alley in his room. He had seen the Veil in Pella's stolen shape at the lake store. He knew what ready could mean.
 
@@ -210,9 +180,7 @@ Ysolde closed the form folder.
 
 The sergeant left first. The clerk followed with the papers.
 
-When the door shut, the room felt too small for what had been said.
-
-Clara gave Ione the water cup. Rowan stood by Oren's bed like a guard who did not know where to put his shield.
+When the door shut, the room felt too small for what had been said. Clara gave Ione the water cup. Rowan stood by Oren's bed like a guard who did not know where to put his shield.
 
 Lysette looked at Ysolde. "Perrin Lott is south."
 
@@ -222,13 +190,9 @@ Lysette looked at Ysolde. "Perrin Lott is south."
 
 Ysolde's face gave nothing. "That is what he said."
 
-Eden kept his eyes on the table.
+Eden kept his eyes on the table. Outside the room, boots passed in the hall and someone laughed at something far away. Normal school noise.
 
-Outside the room, boots passed in the hall and someone laughed at something far away. Normal school noise.
-
-Inside, the sealed form sat on the table.
-
-It had a number, a stamp, and no comfort in it at all.
+Inside, the sealed form sat on the table. It had a number, a stamp, and no comfort in it at all.
 
 * * *
 
@@ -250,9 +214,7 @@ Rowan rubbed the back of his neck. "So we just sit here while they took Perrin s
 
 Felix looked at him. "It sounds like not getting more people taken."
 
-Rowan's mouth opened, then closed.
-
-Eden was glad Felix had said it. It saved him from speaking.
+Rowan's mouth opened, then closed. Eden was glad Felix had said it. It saved him from speaking.
 
 Ysolde stood and tucked form 13-B into her folder. "Miss Hollen. A word."
 
@@ -270,9 +232,7 @@ Eden answered before the silence got heavy. "The school is full of people. Rest 
 
 It was not an answer to the question. It was the only useful thing to say.
 
-Ione nodded anyway.
-
-When Lysette came back in, her face was controlled and angry.
+Ione nodded anyway. When Lysette came back in, her face was controlled and angry.
 
 "What did she say?" Rowan asked.
 
@@ -288,18 +248,12 @@ Lysette looked at the folder in her hands. "Yes."
 
 Eden thought of the alley, the paper in his pocket, and the gray dust on the lake store floor. The secret had always had a shape. Now it had a file name.
 
-That did not make it smaller.
+That did not make it smaller. He looked at Oren, asleep now, and at Ione's white knuckles on the blanket.
 
-He looked at Oren, asleep now, and at Ione's white knuckles on the blanket.
-
-The two of them were alive. That mattered.
-
-Perrin Lott was still somewhere south.
+The two of them were alive. That mattered. Perrin Lott was still somewhere south.
 
 Eden pushed off the sink and followed the others out when Ysolde opened the door. He kept his face blank, his steps normal, his hands in his pockets.
 
-There was work to do.
-
-He would start with the names on the paper and the road south.
+There was work to do. He would start with the names on the paper and the road south.
 
 And no one could see him do it, not even the people he was trying to keep alive.

@@ -30,9 +30,7 @@ Rowan gave him a hard look, and "You check from the doorway. You don't go in alo
 
 He reached the shed and stopped at the crooked door. The lamp light cut a weak circle through the fog. Inside were shelves, old tools, a broken crate, and a workbench pushed against the wall. The floor was damp. Dark marks crossed the boards near the back corner.
 
-Boot marks. And something else.
-
-Eden crouched and lowered the lamp. The prints were not old. The edges were still sharp in the damp wood shavings. Someone had been here recently. He shifted his weight and listened.
+Boot marks. And something else. Eden crouched and lowered the lamp. The prints were not old. The edges were still sharp in the damp wood shavings. Someone had been here recently. He shifted his weight and listened.
 
 Water moved under the boards. The river pushed against the posts below the shed. A loose piece of metal ticked in the wind. Normal sounds. But under them was the same pressure he had felt at the depot, a cold wrongness that did not belong to weather.
 
@@ -64,9 +62,7 @@ Eden moved before he thought. He threw his lamp low toward the shed wall. It hit
 
 "Go around!" Eden shouted to Rowan. "Get them to the road!"
 
-Rowan hesitated for one hard second, and in that moment the Veil lunged.
-
-Eden stepped in and drove his shoulder into Rowan, pushing him out the doorway. The Veil's claws scraped the frame where Rowan had been standing.
+Rowan hesitated for one hard second, and in that moment the Veil lunged. Eden stepped in and drove his shoulder into Rowan, pushing him out the doorway. The Veil's claws scraped the frame where Rowan had been standing.
 
 "I'll draw it off!" Eden said.
 
@@ -94,16 +90,12 @@ Eden kept his aura tight around his arms and legs. The invisible pressure field 
 
 He could not waste either. The Veil rushed low. Eden jumped left and slipped, feeling cold water soak into one boot. He caught himself with the lance butt and spun.
 
-The creature slammed into the pipe stack. Metal clattered.
-
-The sound was bad, and too loud. Eden heard voices through the fog.
+The creature slammed into the pipe stack. Metal clattered. The sound was bad, and too loud. Eden heard voices through the fog.
 
 "Over there!"
 "Check the shed!"
 
-Rowan and the police were close.
-
-The Veil turned toward the voices.
+Rowan and the police were close. The Veil turned toward the voices.
 
 Eden stepped in and struck its back hard with the lance shaft. "Stay on me."
 
@@ -131,13 +123,9 @@ He dropped his weight low and hooked the lance shaft behind the Veil's arm. The 
 
 The Veil hit the wet boards and came up fast. It slashed across his thigh. The cut scraped over leather and bit skin. Eden stepped back, sucked air through his teeth, and kept the lance between them.
 
-He waited for the next rush.
+He waited for the next rush. When it came, he sidestepped and drove the point into its side. The Veil swung blind. Eden ducked under the claw, planted his foot in the mud, and ripped the lance free.
 
-When it came, he sidestepped and drove the point into its side. The Veil swung blind. Eden ducked under the claw, planted his foot in the mud, and ripped the lance free.
-
-The Veil staggered. Eden reversed the weapon and stabbed down through the mask.
-
-The mask cracked.
+The Veil staggered. Eden reversed the weapon and stabbed down through the mask. The mask cracked.
 
 Gray dust burst out in a thick cloud, mixing with fog. The body came apart in pieces, then in powder, then in nothing that would last. The gray dust fell onto the wet boards and into the river mud. Rain-soft river water and moving fog began to pull it apart at once.
 
@@ -145,13 +133,9 @@ Eden stood over the empty space, chest heaving. The lance tip shook in his hands
 
 The tiredness came hard. His side hurt. His forearm bled under torn field gear. His head felt light from holding focus too long. The cold from the river water climbed into his boot and up his leg.
 
-He listened.
+He listened. Boots pounded somewhere behind the workshed. A police whistle blew once, then stopped. Rowan's voice called his name.
 
-Boots pounded somewhere behind the workshed. A police whistle blew once, then stopped. Rowan's voice called his name.
-
-Eden pulled the Vault Card from his wrist and spoke the seal word. [Exa] vanished in an instant, returned to the Heaven Vault dimension.
-
-He pressed his bleeding arm against his ribs and walked back around the shed.
+Eden pulled the Vault Card from his wrist and spoke the seal word. [Exa] vanished in an instant, returned to the Heaven Vault dimension. He pressed his bleeding arm against his ribs and walked back around the shed.
 
 Rowan met him first, [Sunward] forward and [Oris] up, eyes wide with anger and fear. "Where did it go-"
 
@@ -169,9 +153,7 @@ A campus officer came up the path, lamp raised. "What happened-"
 
 The officer cursed and looked at the damage. In the fog, with river noise and old machine parts around them, the broken wall and split floor looked like storm wear and bad wood.
 
-No one said Veil.
-
-No one saw gray dust.
+No one said Veil. No one saw gray dust.
 
 Clara wrapped Eden's arm with quick hands. Her healing magic was small and practical, just enough to close the worst of the cut and slow the bleeding. "You should not run off alone," she muttered.
 
@@ -183,9 +165,7 @@ Rowan looked past him toward the foggy river path. He did not look satisfied. Bu
 
 Tomas pointed his lamp through the broken boards. "There's something under there."
 
-Piers reached in and pulled out a canvas bundle wrapped in oilcloth. Inside were copied key tags, a metal stamp, and a small notebook with supply numbers.
-
-The same kind of numbers from the depot ledger scrap.
+Piers reached in and pulled out a canvas bundle wrapped in oilcloth. Inside were copied key tags, a metal stamp, and a small notebook with supply numbers. The same kind of numbers from the depot ledger scrap.
 
 Mira exhaled. "This is the exchange point."
 
@@ -195,9 +175,7 @@ Eden stood back while they showed the police. He kept his breathing slow and his
 
 "Clear," he said when Rowan looked at him.
 
-It was the only report he could give.
-
-The fog thinned as dawn came up over the river. The workshed sat broken and ordinary in the gray light. The police took the bundle. Squad Nine stepped away from the water.
+It was the only report he could give. The fog thinned as dawn came up over the river. The workshed sat broken and ordinary in the gray light. The police took the bundle. Squad Nine stepped away from the water.
 
 Rowan walked beside Eden for a few steps. "Next time you run into fog, I'm tying a rope to you."
 
@@ -205,10 +183,6 @@ Eden gave a tired breath that was almost a laugh. "Fair."
 
 Mira checked the path ahead. Clara kept one hand near Eden's shoulder in case he swayed. Tomas and Piers carried the lamp and the marked map card between them.
 
-It looked like a normal squad coming back from a bad morning.
-
-Eden looked once at the mud where the Veil had fallen.
-
-The river had already washed the last gray traces away.
+It looked like a normal squad coming back from a bad morning. Eden looked once at the mud where the Veil had fallen. The river had already washed the last gray traces away.
 
 Eden flexed his fingers once inside the wrapped bandage. The ache was there, but it was manageable. He had spent mana, taken hits, and kept the fight off the group. That was the job. No one needed to know how close it had come, and no one needed to see [Exa] to believe the morning had been dangerous. He kept his breathing even and matched the squad's pace back toward the road.

@@ -4,9 +4,7 @@ The palace council room smelled of old paper, hot tea, and too many men in one p
 
 On Monday morning, 7 December, Valerius sat at the long table beside his father's chair and tried to look like a prince instead of a tired student. The windows were shut against the winter wind. A mana lamp hummed above the map board. Ministers sat along both sides of the table with folders, stamps, and faces that all looked ready to blame someone else.
 
-King Theodric came in last.
-
-He did not hurry. He never did. He took his seat, set one hand on the table, and looked over the room as if he had already heard the whole meeting and found it disappointing.
+King Theodric came in last. He did not hurry, and he never did. He took his seat, set one hand on the table, and looked over the room as if he had already heard the whole meeting and found it disappointing.
 
 "Begin," he said.
 
@@ -18,9 +16,7 @@ Minister Harte nodded so hard his pen jumped. "Foolish and dangerous."
 
 "The old glass atrium is hard to guard," said another minister. "Too many doors. Too much glass. Too many guests who think rules are for other people."
 
-Valerius kept his eyes on the map board.
-
-He agreed with half of that. He hated agreeing with them.
+Valerius kept his eyes on the map board. He agreed with half of that. He hated agreeing with them.
 
 The king looked at him. "Valerius."
 
@@ -60,9 +56,7 @@ Pellin gave him a sharp look. "You are eighteen."
 
 The king let them talk for three breaths. Then he tapped the map board once.
 
-The sound was small. The room still stopped.
-
-A simple drawing of the Ball wing was pinned there: the glass atrium, the service hall, the kitchen yard, and the drain line under the floor.
+The sound was small. The room still stopped. A simple drawing of the Ball wing was pinned there: the glass atrium, the service hall, the kitchen yard, and the drain line under the floor.
 
 "The drain," the king said. "Explain it."
 
@@ -92,9 +86,7 @@ Harte leaned in. "What rule?"
 
 Pellin nodded fast, happy to have a rule to love. "Good. Two signatures. Safe."
 
-Valerius watched the engineer's face.
-
-She did not look happy.
+Valerius watched the engineer's face. She did not look happy.
 
 "Safe is a strong word," she said. "A routine weak point is still weak. If the same second signature is used every time, people stop looking at the name. They see the habit."
 
@@ -104,11 +96,7 @@ The king's eyes stayed on the board. "Who is the school's second signature?"
 
 Valerius knew Strent. Everyone knew Strent. He was the sort of man who carried extra chalk and remembered students' names. If Strent signed something, people trusted it because Strent was Strent.
 
-That was the weak point.
-
-Not a lie.
-
-A habit.
+That was the weak point. Not a lie, and a habit.
 
 Pellin looked relieved anyway. "Then it is fine. Strent is clean."
 
@@ -146,9 +134,7 @@ Valerius looked back at the engineer. "Where do the guards stand if they are not
 
 Valerius pictured it. A normal ball, music, glass, silk shoes. Under it, a locked gate, a signed book, and men waiting in the places guests never looked.
 
-It could work.
-
-It could also fail if one person treated the routine like a ritual and stopped thinking.
+It could work. It could also fail if one person treated the routine like a ritual and stopped thinking.
 
 "Strent will sign because it is his job," Valerius said.
 
@@ -168,13 +154,7 @@ He sat near the end of the table, neat and quiet, with a gray coat and a smile t
 
 "If the drain is the risk," Merrow said softly, "then the hall matters too. Which hall will hold the lamps and the music? The old glass hall, or the stone hall by the court?"
 
-The question sounded harmless.
-
-Valerius felt it catch anyway.
-
-The engineer looked at the king.
-
-The king answered before anyone else could make it into a speech.
+The question sounded harmless. Valerius felt it catch anyway. The engineer looked at the king. The king answered before anyone else could make it into a speech.
 
 "The old glass hall," he said. "The atrium. That is where the Ball has always been."
 
@@ -192,9 +172,7 @@ Merrow looked at him with mild surprise, as if the question had come from a chai
 
 Valerius did not smile back. The words sounded wise. They also sounded like a man measuring a door.
 
-He took a small card from his pocket and wrote something on it with a silver pen.
-
-Valerius watched the pen move.
+He took a small card from his pocket and wrote something on it with a silver pen. Valerius watched the pen move.
 
 Maybe it was a note about seating. Maybe it was a note about wine. Maybe it was nothing.
 
@@ -204,31 +182,19 @@ Pellin was still talking. "We should at least reduce the guest count. No common 
 
 "No," the king said.
 
-Pellin shut his mouth.
-
-The king stood. The meeting ended the way his meetings always ended: not when people were done talking, but when he was done listening.
+Pellin shut his mouth. The king stood. The meeting ended the way his meetings always ended: not when people were done talking, but when he was done listening.
 
 "Lock the drain," he said to the engineer. "Double the unseen guard. Strent signs when needed, with a palace witness beside him. Valerius, you will walk the hall before the doors open."
 
 "Yes," Valerius said.
 
-The ministers gathered their papers, chairs scraped, and the mana lamp hummed on..
+The ministers gathered their papers, chairs scraped, and the mana lamp hummed on.. Merrow stood last.
 
-Merrow stood last.
+He slipped the card into his coat with the same small smile. Valerius saw the edge of the writing as it disappeared.
 
-He slipped the card into his coat with the same small smile.
+Just one line. A place name, and the old glass hall. Merrow bowed to the king and walked out with the others.
 
-Valerius saw the edge of the writing as it disappeared.
-
-Just one line. A place name.
-
-The old glass hall.
-
-Merrow bowed to the king and walked out with the others.
-
-Valerius stayed by the map board after the room emptied. The drain line on the drawing looked harmless, a thin mark under a place made for music.
-
-A lock, a second signature, and a habit..
+Valerius stayed by the map board after the room emptied. The drain line on the drawing looked harmless, a thin mark under a place made for music. A lock, a second signature, and a habit..
 
 He understood now how a safe thing became weak. The weak point was not the bad man. It was the good one who did the same honest thing every day until no one looked at his hands.
 
@@ -244,24 +210,14 @@ The king picked up his gloves. "You saw him."
 
 His father looked at the door where Merrow had gone. "If you stop a man for asking a question, you learn nothing. If you watch him after, you may learn where he runs."
 
-Valerius hated that answer. He also understood it.
+Valerius hated that answer. He also understood it. He looked at the empty chairs around the table. The ministers had gone back to their offices with their clean folders. None of them would stand in the drain corridor when the music started.
 
-He looked at the empty chairs around the table. The ministers had gone back to their offices with their clean folders. None of them would stand in the drain corridor when the music started.
-
-He would.
-
-When his father left, Valerius looked down at the map once more.
+He would. When his father left, Valerius looked down at the map once more.
 
 He traced the drain line from the service gate to the hall above it. One lock, one guard in sight, and two out of sight.. One honest signature that could become a habit.
 
-It was a good plan.
+It was a good plan. It still depended on people doing the small things right when the room was loud and full of music. Valerius picked up his gloves from the table.
 
-It still depended on people doing the small things right when the room was loud and full of music.
-
-Valerius picked up his gloves from the table.
-
-He would walk the hall before the doors opened. He would look at the drain gate, the stairs, and the faces that smiled too late in the crowd.
-
-The trap was set.
+He would walk the hall before the doors opened. He would look at the drain gate, the stairs, and the faces that smiled too late in the crowd. The trap was set.
 
 And someone outside the room now knew exactly which hall to name.

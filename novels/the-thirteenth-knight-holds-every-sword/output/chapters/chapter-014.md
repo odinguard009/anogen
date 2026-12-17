@@ -12,9 +12,7 @@ A first-year boy came up with his slip held in both hands. "Do I give this to yo
 
 "To me," Lysette said. "The box is for prep duty forms. The acceptance slip comes to the table so I can check the name against the roll book."
 
-The boy nodded too fast and gave her the wrong paper.
-
-Lysette looked at it. Then she looked at him.
+The boy nodded too fast and gave her the wrong paper. Lysette looked at it. Then she looked at him.
 
 "The other one," she said.
 
@@ -54,9 +52,7 @@ Lysette checked another slip, then looked at the roll book. "Rowan Tallis," she 
 
 Rowan handed it over with a grin. Clara's slip came right after his, her writing small and careful. Lysette looked at the two slips side by side, and for a moment her face changed in a way most people would have missed.
 
-Eden did not miss it.
-
-Lysette's mouth went tight at one corner. Her eyes stayed on Rowan's name a second too long, then moved to Clara's and softened just a little. She wrote both names down with quick hard strokes.
+Eden did not miss it. Lysette's mouth went tight at one corner. Her eyes stayed on Rowan's name a second too long, then moved to Clara's and softened just a little. She wrote both names down with quick hard strokes.
 
 "Accepted," she said. "Next."
 
@@ -112,9 +108,7 @@ Lysette called the next names, the line moved, and eden kept listening for one..
 
 "Pella Dunmore," Lysette said.
 
-No one answered.
-
-Eden's fingers tightened on the slips.
+No one answered. Eden's fingers tightened on the slips.
 
 Lysette looked up from the roll book, her pencil still. "Pella Dunmore?" she said again.
 
@@ -180,8 +174,6 @@ Eden took the duty forms and moved them one by one. His hands were steady. His t
 
 He did not have enough to say that out loud. He had a note board, a stolen paper, and one too-neat signature.
 
-It was not nothing at all.
-
-Lysette closed the roll book halfway, then opened it again as if she had forgotten something. She looked at the slip one more time.
+It was not nothing at all. Lysette closed the roll book halfway, then opened it again as if she had forgotten something. She looked at the slip one more time.
 
 Pella's signature was too neat, like a copy.

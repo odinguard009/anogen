@@ -40,9 +40,7 @@ Piers elbowed him. The instructor's eyes moved over them once. When they reached
 
 The instructor gave a short nod and dismissed them. Outside the hall, the squad broke into easy pieces. Rowan and Mira went to file the last patrol note. Clara pulled Tomas toward the infirmary to have his scraped knuckles checked. Piers followed, still talking about the key-stamp numbers as if sleep had not happened.
 
-Eden took the long way across the yard.
-
-He passed the notice board near the hall. A folded paper had been pinned over the old alert. CASE CLOSED, and pOLICE MATTER RESOLVED. The letters were plain and official.
+Eden took the long way across the yard. He passed the notice board near the hall. A folded paper had been pinned over the old alert. CASE CLOSED, and pOLICE MATTER RESOLVED. The letters were plain and official.
 
 Students still slowed to read it. Two first-years whispered near the board.
 
@@ -160,9 +158,7 @@ She still looked up when he passed. Their eyes met for half a second.
 
 She did not stop him. She did not speak. She just marked his presence the way she marked everything else, then returned to her work.
 
-Eden kept walking.
-
-It was almost funny. The case was closed, the arrest made, the records filed. Lysette had no reason to chase him now except the habit she had chosen.
+Eden kept walking. It was almost funny. The case was closed, the arrest made, the records filed. Lysette had no reason to chase him now except the habit she had chosen.
 
 He suspected the habit would last.
 
@@ -172,9 +168,7 @@ When the final bell rang, students poured into the hallways in a loud wave. Eden
 
 He stepped out last, took the quiet stairwell, and looked once toward the east hall rooftop. He could not see Lysette from here, but he knew she would be somewhere in the school, doing her rounds, keeping her lists.
 
-The thought was annoying. It was also, in a strange way, reassuring.
-
-The academy had its watchers, the walls had guards, and the records had names. Eden had his own work, and his own secrets.
+The thought was annoying. It was also, in a strange way, reassuring. The academy had its watchers, the walls had guards, and the records had names. Eden had his own work, and his own secrets.
 
 He touched the vault cards in his pocket one last time, felt their flat edges, and went out into the normal evening. Later, when the halls emptied and the afternoon light slanted through the windows, Eden checked his pocket.
 
@@ -192,8 +186,6 @@ The thought did not make him panic. It made him tired in a different way.
 
 He checked the cards again by touch: armor plate, training lance, and lamp. The names and pictures were ordinary.
 
-It was all school gear, plain names and plain pictures. The black lance and black armor were somewhere else, far away in the heaven vault dimension, waiting behind a seal word only he would speak.
-
-Eden closed his hand around the cards and headed toward his next class.
+It was all school gear, plain names and plain pictures. The black lance and black armor were somewhere else, far away in the heaven vault dimension, waiting behind a seal word only he would speak. Eden closed his hand around the cards and headed toward his next class.
 
 The case was closed, the yard was calm, and Lysette was still watching. For now, that was enough. Eden kept the secret where it belonged and walked on with the rest of the students.

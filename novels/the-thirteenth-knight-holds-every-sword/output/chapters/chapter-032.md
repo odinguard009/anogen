@@ -26,9 +26,7 @@ Ilsabet did not smile. She looked at the racks, the loading door, the office loc
 
 She went down the steps, crossed the loading floor, and spoke one low word to Mera. Mera nodded and slid her card case shut. Then Ilsabet lifted the bar on the loading door, slipped out into the alley, and pulled the door shut behind her.
 
-The room felt colder after she left.
-
-Tolan was still watching the bar when the first mana lamp on the gallery wall dimmed.
+The room felt colder after she left. Tolan was still watching the bar when the first mana lamp on the gallery wall dimmed.
 
 He frowned at it. Mana lamps did not dim like old wick flames. They held their light until the stone in them gave out, and the stones in this house had been charged that morning. The lamp flickered once, twice, and went dead.
 
@@ -62,9 +60,7 @@ Hob pulled his own gun and got the same click. "It's the stones," he said, voice
 
 Mera dropped the useless pistol, opened her card case, and pulled out her Vault Card. The thin Zerphinia card showed a short blade on its face, with the name etched under the picture. She held it in her free hand, set her feet, and spoke the seal word clear.
 
-Nothing came.
-
-She said it again, harder. The card stayed a card. No blade, no weight, no steel in her hand.
+Nothing came. She said it again, harder, and the card stayed a card. No blade, no weight, no steel in her hand.
 
 Tolan felt his stomach tighten. A Vault Card was supposed to answer its listed holder at once, as long as the holder had a free hand and a voice to give the seal word. If the Pale could drain the charge stone in the card, then the whole room was naked.
 
@@ -100,9 +96,7 @@ Mera threw her dead card at the figure near the office and came in behind it wit
 
 She rolled and came up on one elbow. "My leg," she said, angry more than scared.
 
-The figure near her kicked the hook away before she could grab it again.
-
-Tolan got his knife free and cut low. The hooded man stepped back just enough for the blade to miss cloth.
+The figure near her kicked the hook away before she could grab it again. Tolan got his knife free and cut low. The hooded man stepped back just enough for the blade to miss cloth.
 
 Hooded man. Tolan had heard that from runners and liars and people who wanted to sound important. Seeing one in his own room was different. The man in front of him did not waste movement. He gave no answer. He came in again, hit Tolan's knife hand against the wall, and took the knife away.
 
@@ -118,9 +112,7 @@ It was not a hard shove. That was worse. It felt like being moved by someone who
 
 Around the room the other black figures had finished their work with the same ugly speed: doors held, mouths shut, weapons taken. Mera lay on the floor with her teeth bared, one hand on her leg. Hob had stopped trying to stand. Nobody fired. Their dead guns left them with hands and fear.
 
-The whole ice house had been turned into a box of cold stone and dead metal.
-
-The hooded man stepped past Tolan and went into the office.
+The whole ice house had been turned into a box of cold stone and dead metal. The hooded man stepped past Tolan and went into the office.
 
 "Don't," Tolan tried to say, but it came out as breath.
 
@@ -128,9 +120,7 @@ He crawled to the office doorway and pulled himself up by the frame. Inside, the
 
 Tolan saw the plan too, because he had helped carry it there. The old ball hall. The service shaft. The sealed charge of cracked mana stones packed where the floor would carry the blast up. It was ugly work. It was also supposed to be safe from heroes.
 
-The hooded man picked up a piece of charcoal from the desk.
-
-Tolan thought he would burn the plan. Or take it.
+The hooded man picked up a piece of charcoal from the desk. Tolan thought he would burn the plan. Or take it.
 
 Instead the man drew one black line through the second route on the paper, the one Ilsabet had marked for the getaway if the drain failed. He crossed it out hard enough to snap the charcoal tip. Then he took a nail from the board by the door, pinned the plan to the office wall, and drove the nail in with the heel of his hand.
 
@@ -138,9 +128,7 @@ For the police.
 
 The thought made Tolan's mouth go dry. This was not a robbery. This was not a rival cell. Someone had come in, broken his room, read the plan, and left it where the Crown Police would have to see it.
 
-The hooded man turned from the wall.
-
-For a moment he looked at Tolan in the doorway. Tolan could not see his eyes under the hood, only the still shape of him and the black cloth at his throat.
+The hooded man turned from the wall. For a moment he looked at Tolan in the doorway. Tolan could not see his eyes under the hood, only the still shape of him and the black cloth at his throat.
 
 Tolan's hand shook on the frame. "Who are you?" he asked.
 

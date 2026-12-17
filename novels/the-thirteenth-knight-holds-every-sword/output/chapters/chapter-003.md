@@ -118,9 +118,7 @@ Piers froze, looked at his full hands, and gave the extra vault card to Tomas. "
 
 He held up the card, and his voice came out too fast. "Supportkit."
 
-Nothing happened.
-
-Rowan bit his lip. Clara gave Piers an encouraging look that somehow made him more nervous.
+Nothing happened. Rowan bit his lip. Clara gave Piers an encouraging look that somehow made him more nervous.
 
 Piers cleared his throat. "Support kit."
 

@@ -56,9 +56,7 @@ He found the last four in the room beside the stair. A runner with a twisted ank
 
 "It is real," Felix said. He took the runner's arm and put it over Piers's shoulder. "Go."
 
-Piers made a face but took the weight.
-
-That left Felix at the door, Mira closest to the stair, Rowan on the steps, and Clara in the middle with her hands ready to pull anyone who froze.
+Piers made a face but took the weight. That left Felix at the door, Mira closest to the stair, Rowan on the steps, and Clara in the middle with her hands ready to pull anyone who froze.
 
 Felix looked at them and had one plain thought. They were tired, underfed, and still here. That was better than brave.
 
@@ -68,9 +66,7 @@ The first sign of the Choir peak was not a sound. It was the loss of one.
 
 The yard bell outside struck, Felix saw the hammer move, and no ring came after it. A shout from the stair opened into nothing. The air still moved, boots still hit stone, but the world had gone flat and dead around every movement.
 
-Felix raised his hand.
-
-Forty. He had counted forty in the yard and the rooms. Twenty-six were already down the stair or through the side door. Fourteen were still behind him.
+Felix raised his hand. Forty. He had counted forty in the yard and the rooms. Twenty-six were already down the stair or through the side door. Fourteen were still behind him.
 
 A Veil came around the far corner.
 
@@ -84,9 +80,7 @@ He looked over the rim and used **[Trail]**.
 
 A thin washed-out line of light showed on the stone, faint but clear, where boots had dragged and where the Veils' feet had scraped the floor. In the dead silence it was easier to trust than his ears. The lines told him where the next body would come from before he saw the body itself. He shifted [Thessa] left, then down, then hard into the door frame as another gray hand reached for the gap.
 
-Rowan's spear flashed past Felix's shoulder and drove one Veil back.
-
-Felix did not hear the hit. He felt the shake through the floor.
+Rowan's spear flashed past Felix's shoulder and drove one Veil back. Felix did not hear the hit. He felt the shake through the floor.
 
 Mira grabbed a cook by the collar and pulled him toward the stair. Piers shoved two younger workers ahead of him, his mouth moving in words Felix could not hear. Clara pointed, counted on her fingers, then pointed again. Her hands were quick and sure in the silence.
 
@@ -98,9 +92,7 @@ A Veil dropped from the stair side.
 
 Felix saw the drag mark a breath before he saw the body. He turned and drove [Thessa] down, hard. The Veil hit the iron and folded under it. Felix felt the cut along his ribs a moment later, warm under his coat, but he stayed on his feet.
 
-Eleven became six.
-
-Rowan leaned in close, his face tight, and made a sharp sign toward the stair. Go.
+Eleven became six. Rowan leaned in close, his face tight, and made a sharp sign toward the stair. Go.
 
 Felix shook his head once and pointed back at the doors. Not yet.
 
@@ -114,33 +106,21 @@ Six became three.
 
 The corridor smelled of stone dust, wet wool, and old iron. Felix's arm shook now. The shield was holding, but every hit took something from him. He counted the last three with his eyes. A runner, a boy from the stores, and mira..
 
-Mira pushed the boy first.
+Mira pushed the boy first. The runner slipped, caught the rail, and went.
 
-The runner slipped, caught the rail, and went.
+Mira looked back at Felix. He made the only sign he had left. He slapped his hand toward the stair.
 
-Mira looked back at Felix.
-
-He made the only sign he had left. He slapped his hand toward the stair.
-
-She went.
-
-Three became none.
-
-Felix should have turned then.
+She went. Three became none, and felix should have turned then.
 
 He did not, because the [Trail] line on the floor shifted under the far door and he saw one more drag mark coming fast. Someone had been left behind, or someone had come back for a bag. It did not matter which. The mark was moving toward the corridor.
 
-Felix stepped forward instead of back.
-
-Rowan grabbed at his coat and missed.
+Felix stepped forward instead of back. Rowan grabbed at his coat and missed.
 
 A camp runner came out of the side room with both hands over his ears, eyes wide, mouth open in a silent shout. He ran the wrong way, straight toward the dark end of the hall.
 
 Felix caught him by the shoulder and spun him around. The runner fought him for half a breath, blind with panic, then saw Felix's face and stopped. Felix pointed once at the stair.
 
-The runner went.
-
-Behind him, a Veil lunged.
+The runner went. Behind him, a Veil lunged.
 
 Felix got [Thessa] up in time, but the angle was bad. The impact knocked him sideways into the wall. Stone scraped his shoulder. A gray claw slid under the shield rim and cut across his ribs, sharp and hot.
 
@@ -148,39 +128,27 @@ He bit down on the pain and shoved back.
 
 Rowan's [Oris] came in over the shield and pinned the Veil to the floorboards at the edge of the hall. The spear shook in Rowan's hands. He was close enough that Felix could see the sweat on his face and the anger in it.
 
-Felix used that anger as a clock. If Rowan was still angry, they were still alive.
-
-He looked down.
+Felix used that anger as a clock. If Rowan was still angry, they were still alive. He looked down.
 
 The [Trail] lines were everywhere now, thin pale marks crossing and fading over the stone. The Veils moved in short rushes, then hugged the wall, then rushed again. They were not blind in the dark. They were listening with their whole bodies, the way hunting things did.
 
-Felix tapped Rowan's wrist twice and pointed left.
+Felix tapped Rowan's wrist twice and pointed left. Rowan understood. He pulled the spear free and swept it low across the left side of the corridor. The point forced a crawling Veil back into the doorway.
 
-Rowan understood. He pulled the spear free and swept it low across the left side of the corridor. The point forced a crawling Veil back into the doorway.
-
-Felix slammed [Thessa] into the right side and held.
-
-For three breaths nothing moved except the shake in his own arms.
+Felix slammed [Thessa] into the right side and held. For three breaths nothing moved except the shake in his own arms.
 
 Then Clara was there at the stair edge, waving both hands hard. Her face was white, but her signs were clear. Out. Out now.
 
-Piers appeared behind her, counted on his fingers, then held up both hands twice.
-
-Twenty. Twenty already down.
+Piers appeared behind her, counted on his fingers, then held up both hands twice. Twenty. Twenty already down.
 
 No. Felix had counted forty in total. Twenty-six before the silence, fourteen in the hall, and that made forty..
 
 Piers was counting the ones he could see below. Good. He was still counting.
 
-Felix gave him one sharp nod.
-
-Another Veil hit the shield.
+Felix gave him one sharp nod. Another Veil hit the shield.
 
 This one came high, jumping off the wall. Felix took the blow on the upper rim and felt his boots slide on the stone. The cut in his side tore wider. Warm blood ran under his belt.
 
-He stayed up.
-
-He had one thought, plain and dry. If he fell here, Rowan would try to carry him, and then Rowan would die too. So he did not fall.
+He stayed up. He had one thought, plain and dry. If he fell here, Rowan would try to carry him, and then Rowan would die too. So he did not fall.
 
 Felix drove his knee into the Veil's body and pushed it back into Rowan's reach. Rowan struck with the butt of [Oris], not the point, because there was no room for a full thrust. The hit was ugly and hard. It worked.
 
@@ -194,26 +162,14 @@ Rowan pulled him by the shoulder, and together they gave ground toward the stair
 
 At the stair head he turned [Thessa] once more and held the opening while Rowan went down first. Then Felix backed after him, one step, then another, keeping the shield between the squad and the dark corridor.
 
-When his boot hit the lower floor, Clara grabbed his coat and pulled him aside.
-
-Rowan slammed the door.
-
-The lock bar fell into place.
+When his boot hit the lower floor, Clara grabbed his coat and pulled him aside. Rowan slammed the door. The lock bar fell into place.
 
 Felix stood with his back to the wall and the shield still up, his breath tearing in and out of him. The yard beyond the doors was moving again in silent panic, but the people were moving away. He counted them by habit, by heads and coats and the gaps between them.
 
-Forty.
+Forty. He had counted them out, and forty. Clara touched his side and looked at the blood on her hand.
 
-He had counted them out. Forty.
+Felix followed her eyes and saw the cut under his torn coat. It was bad enough to hurt and not bad enough to matter. He lifted his head toward the far end of the yard.
 
-Clara touched his side and looked at the blood on her hand.
-
-Felix followed her eyes and saw the cut under his torn coat. It was bad enough to hurt and not bad enough to matter.
-
-He lifted his head toward the far end of the yard.
-
-Harrow stood there by the store wall, one hand pressed to his side, his face tight with pain. The graft under his coat was swelling, pushing against the cloth in a shape that did not belong to a man.
-
-Felix lowered [Thessa] an inch.
+Harrow stood there by the store wall, one hand pressed to his side, his face tight with pain. The graft under his coat was swelling, pushing against the cloth in a shape that did not belong to a man. Felix lowered [Thessa] an inch.
 
 The Choir peak had passed through them, and something worse was coming.

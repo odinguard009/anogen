@@ -40,9 +40,7 @@ The pressure held for one breath, then two. Valerius's jaw locked with the effor
 
 "Go!" he shouted at the post.
 
-The post dragged two guests through the gap.
-
-The pressure broke. The Veil stumbled forward, and Valerius had to catch it with his shoulder and shove it back.
+The post dragged two guests through the gap. The pressure broke. The Veil stumbled forward, and Valerius had to catch it with his shoulder and shove it back.
 
 Seraphine moved before she thought.
 
@@ -58,9 +56,7 @@ The Veil holding the girl tightened its grip. Its smile came late. In the hard m
 
 Seraphine looked at that lagging shadow and felt sick. It was not a person. It was a thing wearing a person badly.
 
-Seraphine looked at the girl, then at the Veil's blade, then at the open space between them.
-
-She had one stupid trick, it was not much, and it had never been much..
+Seraphine looked at the girl, then at the Veil's blade, then at the open space between them. She had one stupid trick, it was not much, and it had never been much..
 
 [Mischief] was her Tenet, and it worked on one simple lie: she could make light bend around a thing and show people a false copy for a short time. The copy looked real if the light stayed messy. Honest light showed the seams. It also took from her own small tank fast, like running with a stone in each hand. She could do one good swap, maybe two if she wanted to fall on her face after.
 
@@ -78,31 +74,21 @@ He looked at her. She gave him the smile she used when she was about to jump off
 
 His eyes widened. "Do not,"
 
-Seraphine called [Mischief].
-
-The world pinched around her shoulders. Light bent, slipped, and settled in the wrong place. To the room, a false Seraphine stepped out from behind Valerius with her red ribbon bright and her hands up.
+Seraphine called [Mischief]. The world pinched around her shoulders. Light bent, slipped, and settled in the wrong place. To the room, a false Seraphine stepped out from behind Valerius with her red ribbon bright and her hands up.
 
 The real Seraphine dropped low and moved sideways through the crouching guests, heart hammering, keeping her head down. The copy walked into the open with her chin up and her mouth sharp.
 
 "Hey," the false Seraphine said. "If you want a princess, take one with better shoes."
 
-The Veil turned.
+The Veil turned. It saw the bright ribbon and the open face and the stupid bravery. It let go of the girl and lunged.
 
-It saw the bright ribbon and the open face and the stupid bravery. It let go of the girl and lunged.
-
-The blade went through the false Seraphine's chest.
-
-The copy broke into a ripple of bent light and vanished.
-
-For one beat the whole room stared at the empty space where a princess had been.
+The blade went through the false Seraphine's chest. The copy broke into a ripple of bent light and vanished. For one beat the whole room stared at the empty space where a princess had been.
 
 Seraphine hit the Veil from the side with both hands and all her weight. She was not a knight in plate. She was a girl in a ball dress with good shoes and bad sense. It was enough to knock the Veil off balance because it had expected meat and found air.
 
 "Run!" Seraphine shouted at the blue-dressed girl.
 
-The girl ran.
-
-The Veil swung back at Seraphine. She threw herself down, felt the blade cut through the air above her hair. And rolled into a table leg hard enough to bruise her shoulder.
+The girl ran. The Veil swung back at Seraphine. She threw herself down, felt the blade cut through the air above her hair. And rolled into a table leg hard enough to bruise her shoulder.
 
 Valerius was already moving.
 
@@ -200,29 +186,21 @@ Seraphine's blood went cold.
 
 "Ninety what?"
 
-Valerius blocked another Veil and did not answer. He did not need to.
-
-Ilsabet watched the line shift and tapped her ice axe once on the floor.
+Valerius blocked another Veil and did not answer. He did not need to. Ilsabet watched the line shift and tapped her ice axe once on the floor.
 
 "Enough," she said.
 
-A Veil near her hissed something in a voice that did not fit its mouth.
-
-Ilsabet turned her head. A runner had come up from the service stair, pale and wet, and whispered in her ear.
+A Veil near her hissed something in a voice that did not fit its mouth. Ilsabet turned her head. A runner had come up from the service stair, pale and wet, and whispered in her ear.
 
 Seraphine could not hear the words. She saw the runner's lips move fast. She saw water drip from his sleeve onto the floor.
 
-Ilsabet's face changed.
-
-The woman smiled.
+Ilsabet's face changed. The woman smiled.
 
 "Lit," Ilsabet said, almost pleased.
 
 "Ninety-eight," she added, looking at the room as if she were sorry to stop a game.
 
-She looked at Valerius holding the door, at Seraphine breathing hard behind him, at the room full of people who were still alive. For a moment Seraphine thought she would order the Veils to rush anyway.
-
-Instead Ilsabet lifted two fingers.
+She looked at Valerius holding the door, at Seraphine breathing hard behind him, at the room full of people who were still alive. For a moment Seraphine thought she would order the Veils to rush anyway. Instead Ilsabet lifted two fingers.
 
 "Leave them," she told the Veils. "The fuse matters more than this floor. North lane. Move."
 
@@ -234,9 +212,7 @@ Valerius did not chase. He held the door until the last one was gone.
 
 Seraphine leaned on a broken chair and tried to get her breath back. The blue-dressed girl was crying behind a pillar, alive.
 
-Alive was good. Alive was enough.
-
-Seraphine slid down the wall until she was sitting on the floor. Her legs had decided they were done.
+Alive was good. Alive was enough. Seraphine slid down the wall until she was sitting on the floor. Her legs had decided they were done.
 
 Valerius stayed standing, lance up, watching the service passage until the last gray shape was gone. Only then did he let the point dip.
 

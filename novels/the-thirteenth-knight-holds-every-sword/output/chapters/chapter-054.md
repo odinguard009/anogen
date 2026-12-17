@@ -4,13 +4,13 @@
 
 The morning after the fire was too bright for what it showed.
 
-Eden stood at the edge of the Wall camp yard on Friday and watched names become people again. Soldiers carried water. Clerks called roll. Someone had dragged the broken boards from the lane into a pile, and the snow around the pile had melted into gray slush.
+By morning he was himself again, tired and ordinary, with nothing to explain. Eden stood at the edge of the Wall camp yard on Friday and watched names become people again. Soldiers carried water. Clerks called roll. Someone had dragged the broken boards from the lane into a pile, and the snow around the pile had melted into gray slush.
 
 The nest under the north lane was counted closed. The public report would call it a masked attack and fire. The sealed record held the rest.
 
 That was the word the officers used. Closed. Counted. As if a chalk mark could make the dark under the stone stay put.
 
-Eden knew better, the mouth was held, and the oil lines had burned.. Perrin Lott was alive. Harrow was dead. But Tharn had not been in the lane, and no one had brought back his body. The nest was closed with Tharn unfought and still out there.
+Eden knew better. The mouth was held, and the oil lines had burned. Perrin Lott was alive. Harrow was dead. But Tharn had not been in the lane, and no one had brought back his body. The nest was closed with Tharn unfought and still out there.
 
 He kept that thought to himself.
 

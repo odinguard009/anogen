@@ -8,7 +8,7 @@ It was hard work.
 
 He had spent the last ten minutes standing still, which was enough time for his brain to offer him every bad thing he could do. Drop the spear, sneeze. Say "Your Highness" by mistake. Say nothing at all when someone asked him a question. Answer a question no one had asked.
 
-Piers stood two places down, breathing through his mouth like a man trying not to exist.
+Piers stood two places down, his mouth open like a man trying not to exist.
 
 "Stop looking guilty," Piers whispered. "I am not guilty," Rowan whispered back.
 

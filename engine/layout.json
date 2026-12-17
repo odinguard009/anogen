@@ -584,10 +584,17 @@
     },
     {
       "path": "process/plotline/arc-1-plotline.md",
-      "kind": "PLAN",
-      "owns": "chapter-by-chapter plotline for Arc 1",
+      "kind": "PLOTLINE",
+      "owns": "chapter-by-chapter plotline for Arc 1 (beat plan; detailed row fields stay in outline)",
       "not_here": "detailed row fields -> input/outline/arc-1.md; scene logic cards -> process/drafts/cards/",
       "title": "Arc 1 Plotline (locked, post-Arc 0)"
+    },
+    {
+      "path": "process/records/arc-close-checklist.md",
+      "kind": "RECORD",
+      "owns": "end-of-arc verification checklist",
+      "not_here": "chapter records -> summaries/state/debts/knowledge",
+      "title": "Arc Close Checklist"
     }
   ]
 }

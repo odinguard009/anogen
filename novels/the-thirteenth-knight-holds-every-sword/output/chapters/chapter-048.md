@@ -6,7 +6,7 @@ Eden sat at the narrow table on Tuesday morning with the ledger open, a cup of w
 
 He held the corners down. Lysette had left him the short version before dawn duty.
 
-The dead sergeant in the store room had worn a loved face. The missing card had been in his coat. The transfer slip under the board had carried the same copied hand they had been chasing since Hallowcrest.
+The sergeant in the store room had worn a loved face even in death. The missing card had been in his coat. The transfer slip under the board had carried the same copied hand they had been chasing since Hallowcrest.
 
 That meant the sergeant had used the card. That left room for one more hand. Eden looked at the ledger.
 
@@ -68,7 +68,7 @@ The grounds rota was simpler than the ledger. It listed who cut ice, who carried
 
 Old Bram. The contract groundskeeper, and eden sat still.
 
-Old Bram was the sort of man people stepped around without thinking. He trimmed the dead brush by the wall. He shoveled snow from the stairs. He nodded at officers and remembered where tools were kept. He had been at the camp longer than half the soldiers.
+Old Bram was the sort of man people stepped around without thinking. He trimmed the dry brush by the wall. He shoveled snow from the stairs. He nodded at officers and remembered where tools were kept. He had been at the camp longer than half the soldiers.
 
 Lysette had said the groundskeeper had smiled at her from the yard. Eden looked at the times.
 

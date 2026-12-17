@@ -32,6 +32,15 @@ The novel's style pack is the one style source and wins over every older file; `
 - The automatic repair replaces only the listed phrases. It never cuts a sentence and never changes another word. Every new wrong name found by hand is added to `canon_fix` with its canon source, in the same batch.
 - A repaired chapter is re-read by hand before the gate; the repair does not replace the reading.
 
+## Rhythm-safe drafting (prevent validate rhythm_check churn)
+- Do not write 3 sentences in a row of 5 words or fewer in the same paragraph; join with because/so/as/while/then or merge the beat.
+- Do not leave runs of 3 short narration paragraphs (<=8 words) in a row; fold into one paragraph.
+- Keep narration paragraphs mostly 3-5 sentences; a one-line paragraph is only for a real turn/hook.
+- Vary sentence length; avoid drip/staccato cadence. After drafting, self-scan the flagged shape before gate.
+
+## Release discipline
+- When fixing batch issues: fix all -> re-run checks/validate until clean -> rebuild EPUB/DOCX once -> upload once. Do not upload after every small fix.
+
 ## Scene logic (owner order 2026-12-09, engine/writing-standard.md section I)
 - Subtraction test (rule 40-42): every person, object and named term must change the chain, a choice, a clue, a cost or a relationship beat, or it is cut. A reason to stand there is not a function. Whatever gets its own sentence or explanation must act in the scene. A patch never adds a new prop or bystander to carry a hint. `python3 tools/decor_scan.py N` lists once-mentioned props as candidates; `python3 tools/new_things.py N` lists what a patch adds (rule 42: run it before saving any patch); the card needs `without:` on every Present and Props line.
 - No detail without a reason: events, who stands where, every object, every line of dialogue. If a reader could ask "why?", the page already answers it, or the mystery is deliberate and marked on the card.

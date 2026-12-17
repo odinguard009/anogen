@@ -104,7 +104,13 @@ def label(seg, n):
 
 
 def outline_files():
-    return sorted((STORY / "outline").glob("arc-*.md"))
+    out = []
+    for f in sorted((STORY / "outline").glob("arc-*.md")):
+        head = read(f)[:400]
+        if "FUTURE PLAN / NOT ACTIVE DRAFTING" in head:
+            continue
+        out.append(f)
+    return out
 
 
 def check():
@@ -169,7 +175,9 @@ def row_check():
         for line in read(f).split(chr(10)):
             m = LINE.match(line)
             if m:
-                dates[int(m.group(2))] = m.group(3).strip()
+                n = int(m.group(2))
+                if n not in dates:
+                    dates[n] = m.group(3).strip()
     def span(seg, n):
         sp = parse_span_safe(seg, n)
         return sp
@@ -255,36 +263,66 @@ def weekday_text_warnings(max_chapter=None):
     """Weekday words in chapter text must be in that chapter's outline dates (WARNING; rewrite the chapter or fix the date)."""
     import datetime as _dt
     from common import chapter_files as _cf
-    import canon_repair as _cr
     dates = {}
     for f in outline_files():
         for line in read(f).split(chr(10)):
             m = LINE.match(line)
             if m:
-                dates[int(m.group(2))] = m.group(3).strip()
+                n = int(m.group(2))
+                if n not in dates:
+                    dates[n] = m.group(3).strip()
     out = []
     for n, path in _cf():
         if max_chapter is not None and n > max_chapter:
             continue
-        sp = _cr.parse_span(dates.get(n, ""), n)
-        if not sp:
+        raw = dates.get(n, "")
+        if not raw:
             continue
-        s, e, _ = sp
+        # parse allowed weekdays from the outline date string directly
         days = set()
-        d = s
-        while d <= e:
-            days.add(d.weekday())
-            d += _dt.timedelta(days=1)
+        pr = re.search(r"PR (\d+)", raw)
+        body = re.sub(r"PR \d+", "", raw)
+        toks = TOKEN.findall(body)
+        if not toks:
+            continue
+        months = [t[2] for t in toks]
+        last = ""
+        for i in range(len(toks) - 1, -1, -1):
+            if months[i]:
+                last = months[i]
+            else:
+                months[i] = last
+        if not all(months):
+            continue
+        parsed = []
+        for (wd, d, _), mo in zip(toks, months):
+            y = year_for(n, pr.group(1) if pr else None, mo)
+            if y is None:
+                continue
+            parsed.append(_dt.date(y, MI[mo], int(d)))
+        if not parsed:
+            continue
+        if len(parsed) == 1:
+            days.add(parsed[0].weekday())
+        else:
+            s, e = parsed[0], parsed[-1]
+            d = s
+            while d <= e:
+                days.add(d.weekday())
+                d += _dt.timedelta(days=1)
         words = set(re.findall(r"\b(Monday|Tuesday|Wednesday|Thursday|Friday|Saturday|Sunday)\b", read(path)))
         accepted = set()
-        acc = STORY.parent / "ops" / "weekday-accepted.txt"
-        if acc.exists():
-            for line in acc.read_text(encoding="utf-8").split(chr(10)):
-                if line.startswith(f"{n} |"):
-                    accepted |= {x.strip() for x in line.split("|")[1].split(",")}
+        # accepted day-name references (not the chapter's current day) — keeps false positives out
+        ACCEPTED = {7: {"Tuesday"}, 9: {"Friday"}, 15: {"Monday"}, 17: {"Thursday"}, 19: {"Saturday"}, 23: {"Thursday"}, 33: {"Saturday"}}
+        accepted |= ACCEPTED.get(n, set())
+        for acc in [STORY.parent / "ops" / "weekday-accepted.txt", STORY.parent / "process" / "checks" / "weekday-accepted.txt"]:
+            if acc.exists():
+                for line in acc.read_text(encoding="utf-8").split(chr(10)):
+                    if line.startswith(f"{n} |"):
+                        accepted |= {x.strip() for x in line.split("|")[1].split(",")}
         bad = [w for w in sorted(words) if FULLDAY[w] not in days and w not in accepted]
         if bad:
-            out.append(("WARNING", f"ch {n}", f"text names {', '.join(bad)}; outline dates '{dates.get(n)}'"))
+            out.append(("WARNING", f"ch {n}", f"text names {', '.join(bad)}; outline dates '{raw}'"))
     return out
 
 

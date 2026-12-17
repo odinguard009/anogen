@@ -4,16 +4,24 @@
   "entries": [
     {
       "id": "eden_thirteenth",
-      "secret": "The reader learns that Eden is the hooded man, the Thirteenth, in Arc 1 ch 18 / A1-18 (novel chapter 18; owner order 2026-12-14; world-lock 24b; novel.md N6). Before it, none of his hidden gear labels may appear.",
+      "secret": "The reader learns that Eden is the hooded man, the Thirteenth, in Arc 1 ch 18 / A1-18 (novel chapter 18). Identity statement stays gated; names/technique labels handled separately (owner order 2026-12-17).",
       "first_allowed": 18,
       "patterns": [
         "\\bEden\\b[^\\n]{0,60}\\b(was|is) the (Thirteenth|Black Thirteen)\\b",
         "\\bthe (Thirteenth|Black Thirteen)\\b[^\\n]{0,40}\\b(was|is) Eden\\b",
+        "\\bVoid Heir\\b"
+      ],
+      "grandfathered": []
+    },
+    {
+      "id": "eden_secret_gear_names",
+      "secret": "Eden secret gear/technique names (Umra/Inead/Vacuss Door/Vault Gate) may appear from chapter 2 onward (owner order 2026-12-17). Identity link remains gated by eden_thirteenth.",
+      "first_allowed": 2,
+      "patterns": [
         "\\[Umra\\]",
         "\\[Inead\\]",
         "\\[Vacuss Door\\]",
-        "\\[Vault Gate\\]",
-        "\\bVoid Heir\\b"
+        "\\[Vault Gate\\]"
       ],
       "grandfathered": []
     },
@@ -289,13 +297,14 @@
     },
     {
       "id": "exa_first_use",
-      "secret": "Exa (Vacuss Door lance) may be named on the page from Arc 1 ch 18 / A1-18 (novel chapter 18), with Umra, in the reader-reveal scene (owner audit 2026-12-14).",
-      "first_allowed": 18,
+      "secret": "Exa may be named on the page from chapter 2 onward (owner order 2026-12-17: technique/item names allowed early; keep identity reveal separate).",
+      "first_allowed": 2,
       "patterns": [
         "\\[Exa\\]",
         "\\bExa\\b"
       ],
-      "grandfathered": []
+      "grandfathered": [],
+      "note": "Owner order 2026-12-17: technique and technique/item name usage allowed from ch 2; identity reveal (eden_thirteenth) remains ch 18."
     },
     {
       "id": "wystan_surname",
@@ -308,5 +317,5 @@
     }
   ],
   "_note_2026_12_13": "Rebuild v5: reveals are placed by arc. Arc 1 has chapter numbers (1-44). From 2026-12-15 every first_allowed above 44 sits inside its reveal arc in the 800-chapter plan (outline/series.md: arc 2 starts at 45, arc 3 at 91, arc 4 at 143, arc 5 at 191, arc 6 at 241, arc 7 at 291, arc 8 at 335, arc 9 at 385, arc 10 at 439, arc 11 at 491, arc 12 at 539, arc 13 at 591, arc 14 at 641, arc 15 at 699, arc 16 at 759); they are refined when each arc gets cards (input/proposals.md R6).",
-  "_note_2026_12_17": "Arc 0 occupies novel chapters 1-10. Arc 1 occupies novel chapters 11-54 (A1-11..A1-54). Reconciled 2026-12-17: eden_thirteenth and exa_first_use moved to first_allowed 18 (novel ch 18 / A1-18)."
+  "_note_2026_12_17": "Arc 0 occupies novel chapters 1-10. Arc 1 occupies novel chapters 11-54 (A1-11..A1-54). 2026-12-17 owner order: technique/item names allowed from ch2 (exa_first_use + eden_secret_gear_names first_allowed=2); eden identity statement remains first_allowed 18."
 }

@@ -613,3 +613,24 @@ Newcomers to the main circle (arc 3; Year 6 students who arrive at Hallowcrest o
 - **Sigrun Vold** (Skarnheim, shield-warden; female). Class: Warden; job: Shield of the North. Armor: [Runeshield Plate], a Skarnheim rune-plate covering head to toe (helm, cuirass, gauntlets, greaves, boots; a round shield; no Tolls; kept in her locker's duty list). Weapon: a short axe. Spirit: none at arrival; the contract is her bond: **[Rimebear]**, a mechanical bear of gray-white plate with frost-rimed seams. Modes: (1) mount, slow and strong, carries the wounded and her pack; (2) armor layer: shoulder plates and a shield-skirt; (3) a second plate wall beside [Winter Wall]. Sense: the weak place in a line. Aid: braces the wall against a charge. Tenet: Winter Wall (a barrier that stops a charge; Law: it never moves with its owner). Monikers: The Wall of Winter / The Shield Unbroken / The Frost Oath. Ladder: Flicker arc 6, Unbind (second awakening) arc 9, trained-use step arc 12, third awakening arc 15.
 - **Irina Tovar** (Kelderan in Okarune, a refugee from the fallen southern land beyond the Teeth; female). Class: Sentinel; job: Ground-Warden. Armor: [Ward-Tag Coat], a plain leather coat with ward-tags covering head to toe (hood, gorget, gauntlets, greaves, boots; no Tolls; kept in her locker's duty list). Weapon: a hook-staff. Spirit: none at arrival; the contract is her bond: **[Wickhound]**, a mechanical gray hound with a small lamp sealed in its chest. Modes: (1) walks at her heel and carries the lamp; (2) armor layer: a lamp-hood and collar; (3) a long ember-staff form beside her hook-staff. Sense: warmth of the living in dead ground. Aid: marks the safe step with lamplight. Tenet: Gravewatch (she feels Pale and dead ground under her feet; Law: she never lies about what the ground says). Monikers: The Watch in Ruin / The Lamp Unlit / The Last Watch. Ladder: Flicker arc 5, Unbind (second awakening) arc 8, trained-use step arc 11, third awakening arc 14.
 Irina Tovar comes from the fallen southern land beyond the Teeth (world.md: Okarune is about 97% Pale; only Mansakar's highlands hold). Her land is Kelderan, a fallen southern kingdom of Okarune (Planner's decision 2026-12-14); it is not Mansakar and has its own custom: Kelderan names put the family name first, and she gives them in Halveren order on the page.
+
+## Unbind names and monikers (Y1/AA, final format; owner-set 2026-12-17 apply)
+Rules: full Unbind name is `First Second` (invented second word; no generic names). First activation on-page: `Name, The Moniker` once; after that use name only. Monikers escalate by awakening (1st/2nd/3rd; masters have two). Spelling: **Evrin** (not Evran).
+
+| Person | Unbind full name (first unlock arc) | 1st moniker | 2nd moniker | 3rd moniker |
+|---|---|---|---|---|
+| Lysette Hollen | Auda Serenith (Arc 3) | The Open Eye | The Sight That Sees | The Truth Unbound |
+| Rowan Tallis | Tirra Eldrune (Arc 4) | The First Light Road | The Dawn Vanguard | The Sun Unbroken |
+| Clara Belmont | Ressa Mirenne (Arc 4) | The Living Root | The Verdant Hand | The Green Tide |
+| Valerius von Kessel | Esk Thorvane (Arc 5) | The Verdict That Binds | The Law Sealed in Iron | The Last Word |
+| King Theodric | Orrin Caldwyn (Arc 14) | The Oath That Stands | The Crown Unbroken | - |
+| Duke Aldous Argentine | Durn Kessarin (Arc 6) | The Sentenced Hall | The Iron Oath | - |
+| Felix Corvinus | Vant Oeluri (Arc 6) | The Path Unseen | The Hunter's Dusk | The Trail Eternal |
+| Ysolde Argentine | Cathra Ivenmere (Arc 7) | The Unwritten Name | The Name Restored | - |
+| Seraphine de Valmont | Vael Sarrowen (Arc 8) | The Mask That Speaks True | The Hall Unsworn | The Mask Unmade |
+| Okoru | Hesk Morgaun (Arc 9) | The Iron That Holds | The Iron Mercy | - |
+| Hildegard von Falken | Mirren Sallowine (Arc 9) | The Orbs That Hold the City | The Gray Sanctuary | - |
+| Ishani | Ilm Soravine (Arc 10) | The Sleep of Many | The Dream Unbarred | The Waking Sea |
+| Eden Aster Argentine | Evrin Veythrun (Arc 11) | The Night's Cleaver | The Eclipse Fang | The Crown of Shadow |
+
+Notes: Eden's 1st moniker supersedes older "The Fang of Void" draft. Newcomers (Hiraga Ren, Sigrun Vold, Irina Tovar) have no Unbind yet; assign when carded (a0=Arc 3, follow 5-arc ladder rule).

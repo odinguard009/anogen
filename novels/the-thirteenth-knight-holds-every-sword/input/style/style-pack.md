@@ -52,7 +52,7 @@ READER FIRST (owner order 2026-12-10, decisions D1-D7 in input/proposals.md): ea
 - Plain word map: group (not lance) for a student team; a black opening (not Door) for Eden's power, "tap" for the trigger; grey dust for enemy remains, ash only for fire; school head, doctor, lamp man.
 
 ## 6. Powers, weapons, armor (canon rules stay)
-- Battle naming rule (owner order 2026-12-17): in action scenes, use canon item/technique names naturally when known/allowed ([Oris], [Sunward], [Rill], [Tesk], [Nera], [Mora], [Witness], [Dawnbreak], [Green Cradle], [Shadow Reach], etc.). Name the technique at the moment of use; do not spam every movement. Never expose reveal-gated names before reveal-guard allows (Arc 0: no Exa/Inead/Umra/Corvine/Golden Lightning names on-page).
+- Battle naming rule (owner order 2026-12-17): in action scenes, use canon item/technique names naturally when known/allowed ([Oris], [Sunward], [Rill], [Tesk], [Nera], [Mora], [Witness], [Dawnbreak], [Green Cradle], [Shadow Reach], etc.). Name the technique at the moment of use; do not spam every movement. Never expose identity reveals before reveal-guard allows. Technique/item names may be used from chapter 2 onward (owner order 2026-12-17), but do not use them in a way that states Eden is the Thirteenth before ch18.
 - Named weapons, powers, jobs, classes: **[Name]** in bold brackets, in narration and in dialogue (input/style/capitalization.md). After first use use the plain phrase from input/bible/glossary.md section 6c.
 - First use of a power or weapon: 2-4 plain sentences: what it looks like, what the body does, what it does to the target, its limit. Say what the reader SEES.
 - Armor-up and fights follow input/bible/equipment.md and engine/battle.md.

@@ -1314,3 +1314,9 @@ Kind: RECORD | Owns: findings of the full read of chapters 1-57 against the bibl
 - For core-character awakenings (Tenet/Unbind/major awakening moments), scene style is Persona 4 / Metaphor:ReFantazio-like: the character confronts/talks with their own ego/shadow-self, accepts and is honest about their deepest belief, then awakening begins.
 - Each core character has a unique awakening chant (specific to that character) that releases the new power. Chant wording must be designed per character/awakening and kept consistent after first use.
 - Must stay canon-consistent with AD1: Tenet is Aiwa's answer to a kindled person's deepest held belief; Unbind is that belief spoken/held again under real stakes when earning/opening it, then named (repeatable after earned; no permanent per-use price).
+
+
+## 2026-12-17 Arc 1 production + audit
+- Arc 1 drafted as Ch11-Ch54 (A1-11..A1-54), strict check SUMMARY OK for all chapters.
+- Releases published (cumulative from Ch1, by opencode): opencode-ch1-20, opencode-ch1-30, opencode-ch1-40, opencode-ch1-50, opencode-ch1-54-arc1-complete.
+- Audit pass found and fixed canon wording issues: removed physical weapon rack/rack-room/locker phrasing in Arc 1 chapters (replaced with Vault/issue-slot/bench/bin/frame wording as appropriate) and removed a non-plot handkerchief prop in Ch24. Releases rebuilt/reuploaded after fixes.

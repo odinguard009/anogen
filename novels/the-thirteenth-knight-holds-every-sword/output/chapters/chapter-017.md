@@ -88,7 +88,7 @@ He wanted to know who had made that hand move. He wanted to know why Monday matt
 
 * * *
 
-The yard behind the Assembly hall was packed dirt edged with stone, marked with white lines for drills. A rack of practice lances and blunt shields stood by the wall. Beyond the yard, the school grounds fell away toward trees and the path that led down past the inner wall to the old lake store.
+The yard behind the Assembly hall was packed dirt edged with stone, marked with white lines for drills. Practice lances and blunt shields stood by the wall in issue slots. Beyond the yard, the school grounds fell away toward trees and the path that led down past the inner wall to the old lake store.
 
 Okoru walked the squad out after the draw.
 
@@ -114,7 +114,7 @@ The cadet paced thirty steps. The yard suddenly felt wider.
 
 Then he looked at Felix.
 
-Felix raised the practice rifle from the rack with both hands, careful as if it might insult him.
+Felix raised the practice rifle from the issue slot with both hands, careful as if it might insult him.
 
 "Gun," Okoru said. "Fifty steps, if you know what you are doing. More, if you are lucky. Lucky does not count in drills."
 
@@ -210,7 +210,7 @@ Felix grinned. "Not me. My hands are bad."
 
 Felix looked pleased to be right.
 
-When the drill broke up, Rowan swung the practice lance onto the rack and turned to Clara. "I'll get the frames before supper. You can fix the cloth. Then tomorrow we don't run around."
+When the drill broke up, Rowan slid the practice lance back into the issue slot and turned to Clara. "I'll get the frames before supper. You can fix the cloth. Then tomorrow we don't run around."
 
 Clara pointed a finger at him. "Do not drop them in the mud."
 

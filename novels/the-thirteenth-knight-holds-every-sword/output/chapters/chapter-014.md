@@ -32,7 +32,7 @@ Rowan turned the papers over. "How did you know?"
 
 "Because you looked hopeful," she said.
 
-Felix, standing beside the wall rack, made a quiet sound through his nose. Clara took the papers from Rowan before he could mix them again.
+Felix, standing beside the wall hooks, made a quiet sound through his nose. Clara took the papers from Rowan before he could mix them again.
 
 "This one is the acceptance slip," Clara said, pointing. "You sign it and hand it in. The other one is for hall duty."
 
@@ -66,7 +66,7 @@ Rowan leaned toward Eden after he stepped away. "She looked angry. Was that angr
 
 It was not normal. It was the look Lysette got when Rowan smiled at the wrong person and did not know he was doing it. Eden kept his face blank and handed another stack of slips to Piers.
 
-Felix came over from the rack with his thin Zerphinia card in hand. "I need the spare sign box," he said.
+Felix came over from the wall hooks with his thin Zerphinia card in hand. "I need the spare sign box," he said.
 
 "It's on the upper shelf," Piers said.
 

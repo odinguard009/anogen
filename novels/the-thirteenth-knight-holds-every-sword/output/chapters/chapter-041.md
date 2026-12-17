@@ -18,7 +18,7 @@ It was stupid enough to make the room feel normal for one breath. Eden put his o
 
 Outside, a horn blew once. The squads were called to the yard.
 
-The yard was packed snow and frozen mud, fenced by rope and carts. Men and students from different units stood in lines while a camp officer read names from a board. Behind him, near the weapon racks, a man in a dark coat was posting squad slips on a nail.
+The yard was packed snow and frozen mud, fenced by rope and carts. Men and students from different units stood in lines while a camp officer read names from a board. Behind him, near the weapon line, a man in a dark coat was posting squad slips on a nail.
 
 Eden saw the coat first.
 
@@ -62,7 +62,7 @@ Eden had heard enough rules in enough places to know when one mattered. This one
 
 The Choir made it useless.
 
-He looked at the weapon racks by the wall. Real steel and wood hung there, already drawn, already dull in the snow light. No one would be calling a shield out of air once the Choir began. If they forgot, they would stand there with a card and no voice.
+He looked at the weapon line by the wall. Real steel and wood hung there, already drawn, already dull in the snow light. No one would be calling a shield out of air once the Choir began. If they forgot, they would stand there with a card and no voice.
 
 Rowan muttered, "So no calling my shield after I forget it. That feels personal."
 
@@ -156,7 +156,7 @@ Rowan's shoulders dropped. He mouthed something that looked very much like a bad
 
 Eden almost smiled.
 
-He took a spear from the chest and put it in Rowan's hand. Rowan took [Sunward] too, the broad round shield with its dull metal face, and slid his arm through the straps. Felix lifted a plain kit blade from the rack, since his rifle was already with him. Clara took a water flask and a strap bag. Piers grabbed a shield and looked proud until he realized he was holding it upside down.
+He took a spear from the chest and put it in Rowan's hand. Rowan took [Sunward] too, the broad round shield with its dull metal face, and slid his arm through the straps. Felix lifted a plain kit blade from the issue line, since his rifle was already with him. Clara took a water flask and a strap bag. Piers grabbed a shield and looked proud until he realized he was holding it upside down.
 
 Eden handed him the shield the right way.
 

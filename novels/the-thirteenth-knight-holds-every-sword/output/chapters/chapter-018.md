@@ -80,7 +80,7 @@ The wood hit hard. It pushed the thing back a step, but it did not stop the way 
 
 Rowan held on.
 
-He shoved forward, boots scraping on stone, and slammed the pole sideways into the boat rack. Oars clattered down. One hit the thing's shoulder and bounced away. Rowan used the noise and drove his knee into the crate for balance.
+He shoved forward, boots scraping on stone, and slammed the pole sideways into the oar frame. Oars clattered down. One hit the thing's shoulder and bounced away. Rowan used the noise and drove his knee into the crate for balance.
 
 The thing yanked the pole toward the water door. Rowan went with it for one step, then planted his feet and pulled back. His shoulder tore hot. He bit down on a shout and kept his grip.
 
@@ -114,9 +114,9 @@ Rowan slammed it into the thing's face.
 
 The impact snapped its head back. The borrowed face twisted, and for a moment Pella's smile hung crooked on something that was no longer trying to look human.
 
-The thing came again at once. Rowan met it with the shield rim and felt the hit run up his arm. He pushed back, slid one foot, and shoved the thing into the boat rack.
+The thing came again at once. Rowan met it with the shield rim and felt the hit run up his arm. He pushed back, slid one foot, and shoved the thing into the oar frame.
 
-The rack shook. An oar fell and hit the floor.
+The frame shook. An oar fell and hit the floor.
 
 The thing lunged under the shield.
 
@@ -150,7 +150,7 @@ The force drove the thing into the stone floor.
 
 Rowan stared.
 
-A hooded man stood on the rack beam above, one hand still on the lance shaft. He dropped down between Rowan and the thing. Black armor covered him from shoulder to boot, close fitted and dark, with a thin gold line along the plates. The lamp light slid over it and did not make it bright.
+A hooded man stood on the beam above the oar frame, one hand still on the lance shaft. He dropped down between Rowan and the thing. Black armor covered him from shoulder to boot, close fitted and dark, with a thin gold line along the plates. The lamp light slid over it and did not make it bright.
 
 The thing on the floor clawed at the lance.
 
@@ -258,7 +258,7 @@ He pulled his glove back on and waited for the feeling to return.
 
 The cold always came after the armor. It was the price of putting that much weight on a body fast and making it move. He could carry it. He just could not make it pleasant.
 
-The black lance leaned against the rack beside him. It was long and dark, with a plain shape, except for the ring near its end where a folded wing mechanism sat shut. In the store's dark it looked like a piece of night someone had forgotten to put away.
+The black lance leaned against the oar frame beside him. It was long and dark, with a plain shape, except for the ring near its end where a folded wing mechanism sat shut. In the store's dark it looked like a piece of night someone had forgotten to put away.
 
 He touched the shaft.
 

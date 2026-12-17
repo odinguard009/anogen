@@ -83,7 +83,7 @@ At the landing she glanced back. "If you disappear again, I will write you down 
 
 He could not argue with that. He had spent years making himself easy to miss, and Lysette Hollen kept looking straight at him anyway. It was annoying. It also meant he had to be careful around her in a different way than he was careful around everyone else.
 
-The practice hall was already loud when they reached it. the squad had taken the near bench by the weapon rack, where the morning light came in through high windows and made bits of dirt float in the air. Rowan sat with his broad shoulders hunched over a bowl, complaining to no one in particular. Clara stood beside him with her braid over one shoulder and a look that said she had heard this complaint before.
+The practice hall was already loud when they reached it. the squad had taken the near bench by the weapon issue slots, where the morning light came in through high windows and made bits of dirt float in the air. Rowan sat with his broad shoulders hunched over a bowl, complaining to no one in particular. Clara stood beside him with her braid over one shoulder and a look that said she had heard this complaint before.
 
 Felix leaned on the bench with his rifle case at his feet, watching the room the way he always did. Piers was counting practice spears against a list. Mira and Tomas sat farther down, Mira with a round shield resting against her knee and Tomas tying his boot lace for the second time.
 

@@ -96,7 +96,7 @@ Below, Hob screamed and ran at the shape by the crates. That was Hob: loyal feet
 
 Hob tried to stand. The black figure put a boot on his shoulder and pressed him back into the sack like a man pinning a rat.
 
-Mera threw her dead card at the figure near the office and came in behind it with a hook from the wall rack. She was brave. It did not help. The figure ducked the hook, caught her arm, and used her own speed to throw her into the rail. Metal rang. Mera hung there for a breath, then dropped to the loading floor on her side.
+Mera threw her dead card at the figure near the office and came in behind it with a hook from the wall peg. She was brave. It did not help. The figure ducked the hook, caught her arm, and used her own speed to throw her into the rail. Metal rang. Mera hung there for a breath, then dropped to the loading floor on her side.
 
 She rolled and came up on one elbow. "My leg," she said, angry more than scared.
 

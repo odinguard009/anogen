@@ -80,9 +80,9 @@ That helped. A little.
 
 They moved again.
 
-Halfway down the corridor, a cluster of visitors blocked the way around a bench. A woman in a green coat was crying into a handkerchief while a boy from year two tried to explain that he had only lost his timetable.
+Halfway down the corridor, a cluster of visitors blocked the way around a bench. A woman in a green coat was crying into a cloth while a boy from year two tried to explain that he had only lost his timetable.
 
-"It was my best handkerchief," the woman said.
+"It was my best cloth," the woman said.
 
 "It was paper," the boy said.
 

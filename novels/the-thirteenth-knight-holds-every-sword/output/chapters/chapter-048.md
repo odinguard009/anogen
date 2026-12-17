@@ -121,7 +121,7 @@ Tuesday, before dawn. Card used for the salt cage. Bram signed in for yard work.
 
 Thursday, second watch. Card used for lamp oil. Bram signed in for drain clearing.
 
-Friday, after supper. Card used for rope locker. Bram signed in for tool return.
+Friday, after supper. Card used for rope bin. Bram signed in for tool return.
 
 The ledger gave him who. The rota gave him when. The place was always somewhere a groundskeeper could be without anyone asking why.
 
@@ -167,7 +167,7 @@ Lysette looked at him.
 
 "Then we ask him a question he should know," she said.
 
-They found Old Bram by the tool shed behind the south wall, where the snow had been beaten flat by boots and cart wheels. He was sorting spades into a rack, moving slowly, humming under his breath. His coat was too thin for the weather. His gloves were cut at the fingers so he could work the knots.
+They found Old Bram by the tool shed behind the south wall, where the snow had been beaten flat by boots and cart wheels. He was sorting spades into a tool frame, moving slowly, humming under his breath. His coat was too thin for the weather. His gloves were cut at the fingers so he could work the knots.
 
 He looked up and smiled.
 
@@ -217,11 +217,11 @@ No name came out.
 
 He swung the shovel instead.
 
-Eden moved before he thought. He caught the wooden handle on the way up and drove his shoulder into Bram's chest. The old man went back into the tool rack. Spades and hooks clattered down around them.
+Eden moved before he thought. He caught the wooden handle on the way up and drove his shoulder into Bram's chest. The old man went back into the tool frame. Spades and hooks clattered down around them.
 
 Bram moved too fast for an old groundskeeper.
 
-He came off the rack with a knife from under his coat.
+He came off the tool frame with a knife from under his coat.
 
 Lysette drew [Rill].
 

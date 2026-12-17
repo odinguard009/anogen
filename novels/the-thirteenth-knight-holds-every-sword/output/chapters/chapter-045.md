@@ -238,7 +238,7 @@ It did not help much. A room full of missing food has a way of talking.
 
 "We checked the cages," the clerk said. "The cages are not the problem."
 
-Eden went back down the row with her. He counted the flour sacks by touch, hand to canvas, one by one. The count stayed wrong. He counted the oil tins. Wrong. He checked the rope locker. The rope was there, but a coil of lamp wick was gone.
+Eden went back down the row with her. He counted the flour sacks by touch, hand to canvas, one by one. The count stayed wrong. He counted the oil tins. Wrong. He checked the rope bin. The rope was there, but a coil of lamp wick was gone.
 
 Small things. Easy to carry. Easy to hide.
 
@@ -270,7 +270,7 @@ The quartermaster turned the ledger toward them.
 
 His finger stopped on the last line signed out.
 
-Flour cage. Oil cage. Rope locker.
+Flour cage. Oil cage. Rope bin.
 
 All opened that morning.
 

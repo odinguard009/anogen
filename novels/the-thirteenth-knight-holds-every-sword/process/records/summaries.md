@@ -22,3 +22,4 @@ Arc answer: He can for now, but only by staying careful and keeping his secret.
 
 ## Arc 1 Planning (locked 2026-12-17)
 - Arc 1 plan reconciled to Arc 0 canon: active post-Arc 0 timeline (starts Tue 10 Nov PR 112), Winter Ball retained (no lamp plot), missing-person case + Wall camp nest, reader reveal at A1-08, victims renamed (Perrin Lott/Oren Vell) to avoid Squad Nine collision, no first-meeting/handkerchief, Vault/Veil/Witness rules aligned.
+- Arc 1 (Ch11-Ch54/A1-11..A1-54) drafted complete: missing-student trail -> Winter Ball terror -> Wall-camp nest. Ch18 reader reveal (Eden is hooded man/Thirteenth) held; characters do not learn. Tharn unfought/still out there, Ilsabet gone, Perrin Lott found alive; Lysette/Felix hold unnamed secrets. All chapters strict-checked; releases Ch1-20/30/40/50/54 published (by opencode).

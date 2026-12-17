@@ -36,7 +36,7 @@ Her chest tightened with the clean, angry satisfaction of a thing that finally m
 
 She put the letters back in the folder and looked down at the yard.
 
-Crown Prince Valerius Aurenmark stood by the chalk line near the weapon rack. He was still in his school coat, pale-gold hair neat, posture straight even while boys twice his size shifted around him. Two first-years were arguing over a practice blade. One had stepped over the line. The other was red in the face and too proud to move back.
+Crown Prince Valerius Aurenmark stood by the chalk line near the issue slots. He was still in his school coat, pale-gold hair neat, posture straight even while boys twice his size shifted around him. Two first-years were arguing over a practice blade. One had stepped over the line. The other was red in the face and too proud to move back.
 
 Lysette opened the window a crack.
 
@@ -58,7 +58,7 @@ The boy stepped back.
 
 The second boy lowered the practice blade. The argument broke, not because they had settled it, but because neither of them wanted to be the next one Valerius looked at.
 
-Valerius gave one short nod and turned away. He did not smile. He did not make a speech. He just picked up his own towel from the rack and walked off the line as if the matter was finished.
+Valerius gave one short nod and turned away. He did not smile. He did not make a speech. He just picked up his own towel from the bench and walked off the line as if the matter was finished.
 
 Lysette had seen Verdict before, but she still did not like watching it. Valerius's Tenet was a spoken ruling. When he gave an order in that hard, clear way, a person felt pressed to obey it. It was not a spell anyone could throw around for fun. It took something from him every time.
 

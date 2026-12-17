@@ -1,6 +1,6 @@
 # Chapter 21: Yard
 
-The arms yard behind the training hall was a wide square of packed dirt, with white lines chalked across it and a rack of practice lances and blunt shields along the stone wall. It was Thursday morning, 19 November, and the cold air made every breath show for a moment before it vanished. Eden stood with Squad Nine in the second row while Sergeant Okoru walked the line with his one sleeve rolled up and his scarred hand resting on the rack.
+The arms yard behind the training hall was a wide square of packed dirt, with white lines chalked across it and practice lances and blunt shields set in issue slots along the stone wall. It was Thursday morning, 19 November, and the cold air made every breath show for a moment before it vanished. Eden stood with Squad Nine in the second row while Sergeant Okoru walked the line with his one sleeve rolled up and his scarred hand resting on the stone rail.
 
 Eden wanted the class to end with no one looking at him twice.
 
@@ -24,7 +24,7 @@ Piers Lund snorted from the row behind them. "You two are awful."
 
 "We are practical," Felix said.
 
-Okoru tapped the rack with his knuckles. The small sound cut through the yard. "Pairs. Shields up first. I want to see a block, not a dance."
+Okoru tapped the stone rail with his knuckles. The small sound cut through the yard. "Pairs. Shields up first. I want to see a block, not a dance."
 
 He looked over them, slow and mean in the way teachers used when they wanted everyone to feel seen. "And listen. A blow does not hit your body first. It hits your aura. Aura is the pressure a trained fighter holds around the body. If your aura is weak, the blow goes through. If your aura holds, the block has a chance. Your shield is not magic. It is the thing you put behind that pressure."
 
@@ -70,7 +70,7 @@ Eden felt the plan tighten.
 
 Crown Prince Valerius Aurenmark stepped out from the first row. He was tall and straight-backed, pale-gold hair neat even in the cold, his practice blade held like it belonged in a better room. He looked at Eden with the same calm interest he gave a problem he meant to solve.
 
-Eden picked up the issued practice lance from the rack.
+Eden picked up the issued practice lance from the slot.
 
 It was plain school metal, heavier than it looked, with a blunt tip wrapped in cloth. He had used it all term. In his hands it still felt too light, like a tool made for someone else's war.
 

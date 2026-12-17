@@ -1,8 +1,8 @@
 # State
 Kind: STATE | Owns: snapshot now: where characters are, wounds, ranks, open situation (overwritten each chapter) | Not here: fixed profiles -> input/bible/characters.md
 
-current_chapter: 10
-last_completed: ch 10 (Arc 0 redesign promoted; Ch1-10 gate PASS) + Arc 1 planning reconciled/locked (2026-12-17)
+current_chapter: 54
+last_completed: Arc 1 complete (Ch11-Ch54/A1-11..A1-54 drafted, strict-checked, audited, released Ch1-54 cumulative by opencode; 2026-12-17)
 current_beat: "Arc 0 complete. Arc 1 planning locked post-Arc 0: missing-person case + Winter Ball + Wall camp (A1-01..A1-44), dates start Tue 10 Nov PR 112, no lamp plot, no vault-system mystery, no Arc 0 retcons."
 next_beat: "Arc 1 pre-draft complete: outline locked (A1-11..A1-54), plotline + 44 logic cards created. Next: draft Ch11 (A1-11) from outline/arc-1.md + process/drafts/cards/ch-011-logic.md with gate checks. Arc 2 opening callback remains: Lysette borrows Eden's mother's handkerchief (after Arc 1). Vault-system mystery reserved for Arc 3."
 active_character: "Eden Wren (Year 5, Ladder 88, low profile; Thirteenth Knight secret). Squad Nine: Rowan (rank 12), Clara (rank 48), Piers, Eden, Mira, Tomas. Lysette top-10 supervisor."

@@ -62,7 +62,7 @@ Rowan dropped onto one of the folded tables. "Why do we have to do ball prep? I 
 
 Clara bit her lip and looked away, pretending to study the list. Eden saw the way Lysette's voice had gone a little too quick on the words, the way her shoulders tightened when Rowan grinned at her. She liked him. She had liked him for a while, and it made her sharp when he was near. Eden looked down at the table edge and gave the thought no place to sit.
 
-Felix came in last, his rifle case nowhere in sight because weapons stayed in the rack room unless a class needed them. He had a thin Zerphinia card in his hand instead, plain and dark, with a small picture and a name on its face. He held it up where the others could see.
+Felix came in last, no rifle on his back because training weapons stayed in Heaven Vault storage unless a class needed them. He had a thin Zerphinia card in his hand instead, plain and dark, with a small picture and a name on its face. He held it up where the others could see.
 
 "I need the practice board," he said.
 

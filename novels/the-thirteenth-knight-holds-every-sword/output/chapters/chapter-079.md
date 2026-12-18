@@ -1,6 +1,6 @@
 ﻿# Chapter 79: Winner
 
-The Lists grounds were almost empty on Thursday morning, and Valerius Brandt still held the winner's paper in his hand.
+The Lists grounds were almost empty on Thursday morning, and Valerius Aurenmark still held the winner's paper in his hand.
 
 The paper had dried ink, the clerk's stamp, and his own name written in a clean line. It said he had won the final bout. It said the score was settled. It said nothing about the half step Eden had taken over the line.
 
@@ -24,7 +24,7 @@ The paper was right. It was also wrong.
 
 He folded it once and put it in his coat.
 
-The worst part was that no one had seen it. Or if they had seen it, they had chosen the easier story. Eden Argent had crossed the line. Valerius Brandt had won. The crowd had wanted an ending, and the ending had been handed to them.
+The worst part was that no one had seen it. Or if they had seen it, they had chosen the easier story. Eden Wren had crossed the line. Valerius Aurenmark had won. The crowd had wanted an ending, and the ending had been handed to them.
 
 Valerius had wanted to win. He had worked for it. He knew his own hours in the yard, the bruises on his ribs, the nights he had gone over footwork until his legs shook. He had wanted to beat Eden clean.
 
@@ -34,7 +34,7 @@ He took the paper out again and looked at his name. The letters did not change.
 
 A pair of yard boys came past with a bucket and a bundle of lane markers. One of them saw Valerius and straightened.
 
-"Morning, Winner Brandt," the boy said.
+"Morning, Winner Aurenmark," the boy said.
 
 Valerius's grip tightened on the paper. "Morning."
 
@@ -236,7 +236,7 @@ He nodded once, to himself, and kept walking.
 
 The two yard boys were near the equipment rack now. The younger one saw him coming and lifted his chin.
 
-"Winner Brandt," the boy said. "My brother saw the final. He said your last touch was clean."
+"Winner Aurenmark," the boy said. "My brother saw the final. He said your last touch was clean."
 
 The words were meant as respect. They landed like a stone in Valerius's coat pocket.
 
@@ -250,7 +250,7 @@ The boy blinked, then nodded hard. "Yes, sir."
 
 He ran back to his friend, pleased with himself.
 
-Valerius watched him go for one step and then looked ahead. The boy would tell the story the easy way. Winner Brandt had given advice. Winner Brandt had looked like a winner.
+Valerius watched him go for one step and then looked ahead. The boy would tell the story the easy way. Winner Aurenmark had given advice. Winner Aurenmark had looked like a winner.
 
 The lie was not the boy's fault. That made it harder.
 

@@ -18,13 +18,13 @@ At first he saw only the drain line. A dark metal channel ran along the lane to 
 
 One minute. Maybe less. Ilsabet Rorke stood over it with her ice axe on her shoulder.
 
-She looked wrong in the plain lane. In the atrium she had looked like a threat in a dress and boots. Here, with smoke behind her and the weak lamp in front of her, she looked like a worker waiting for a job to finish. Two Veils stood near her, one by the drain, one by the wall. Their faces were stolen and still. Their shadows sat wrong under their feet.
+She looked wrong in the plain lane. In the atrium she had looked like a threat in a dress and boots. Here, with smoke behind her and the weak lamp in front of her, she looked like a worker waiting for a job to finish. Two gray figures stood near her, one by the drain, one by the wall. Their faces were stolen and still. Their shadows sat wrong under their feet.
 
 Felix's mouth went dry. He should run for the Crown Police posts. He should shout. He should do the smart thing.
 
 The fuse hissed shorter. A shape dropped from the roofline at the far end of the lane.
 
-It landed in a crouch, one hand touching stone, the other holding a long dark lance. No shout. No stumble, and no wasted motion. For a breath Felix thought it was another Veil. Then the lamp light caught it.
+It landed in a crouch, one hand touching stone, the other holding a long dark lance. No shout. No stumble, and no wasted motion. For a breath Felix thought it was another gray figure. Then the lamp light caught it.
 
 Black plate. A hood pulled low. A long dark lance in one hand.
 
@@ -32,23 +32,23 @@ The figure stood between the lamp and the drain, and the weak yellow light seeme
 
 "You're late," she said.
 
-The hooded man gave her no answer. The nearer Veil moved first. It came fast, low, claws out, mouth opening too wide for the face it wore. Felix had seen enough in the atrium to know that speed. He gripped the window frame and held his breath.
+The hooded man gave her no answer. The nearer gray figure moved first. It came fast, low, claws out, mouth opening too wide for the face it wore. Felix had seen enough in the atrium to know that speed. He gripped the window frame and held his breath.
 
-The hooded man moved to meet it. He shifted his front foot, turned the lance, and drove the point through the Veil's chest.
+The hooded man moved to meet it. He shifted his front foot, turned the lance, and drove the point through the gray figure's chest.
 
-Through the place where the thing held itself together. The Veil jerked once. Its stolen face sagged. Then the body came apart into gray dust that blew across the wet stone and vanished.
+Through the place where the thing held itself together. The gray figure jerked once. Its stolen face sagged. Then the body came apart into gray dust that blew across the wet stone and vanished.
 
 The empty coat hit the ground before the gray dust had even settled. Felix stared.
 
 He had heard stories. Everyone at Hallowcrest had heard stories. A black-armored knight on the roads. A hood at the edge of bad nights. Rumors for first-years and bored guards.
 
-The hood in the lane was no story. The second Veil rushed in from the wall side. It scraped its claws along the stone and leapt for the hooded man's back.
+The hood in the lane was no story. The second gray figure rushed in from the wall side. It scraped its claws along the stone and leapt for the hooded man's back.
 
-The hooded man pulled the lance free, dropped low, and caught the Veil's arm on the shaft. He slammed it into the drain channel. Stone chipped. The Veil clawed for his hood.
+The hooded man pulled the lance free, dropped low, and caught the gray figure's arm on the shaft. He slammed it into the drain channel. Stone chipped. The gray figure clawed for his hood.
 
 He let it get close.
 
-That was the mad part. He let the claw come near his shoulder, then turned inside it, hooked the shaft behind the Veil's neck, and drove the lance through its core from below. Another burst of gray dust. The coat collapsed on the stone. Another empty coat falling flat.
+That was the mad part. He let the claw come near his shoulder, then turned inside it, hooked the shaft behind the gray figure's neck, and drove the lance through its core from below. Another burst of gray dust. The coat collapsed on the stone. Another empty coat falling flat.
 
 Felix's fingers hurt. He loosened his grip on the window frame and forced air into his chest. Ilsabet ran at him while the gray dust was still falling through the lamp light.
 
@@ -70,7 +70,7 @@ Felix leaned closer to the glass.
 
 "Come on," he whispered, though he knew no one below could hear him.
 
-Ilsabet pressed hard, axe rising and falling in tight, heavy arcs. She fought fair. That was the strange, terrible thing. No cheap grab for the back, no call for another Veil, no trick with the fuse. She used her axe like a soldier used a weapon she trusted. Heavy cut. Short pull, and another cut, and her boots stayed planted. Her shoulders stayed square.
+Ilsabet pressed hard, axe rising and falling in tight, heavy arcs. She fought fair. That was the strange, terrible thing. No cheap grab for the back, no call for another gray figure, no trick with the fuse. She used her axe like a soldier used a weapon she trusted. Heavy cut. Short pull, and another cut, and her boots stayed planted. Her shoulders stayed square.
 
 The hooded man gave ground once, then twice.
 
@@ -120,11 +120,11 @@ Only black plate, dark cloth, and the sense of someone listening to the whole la
 
 His heart was beating too hard for a boy who was supposed to be back on a roof. He waited one count. Two, and three.
 
-When he looked again, the lane below was empty. The broken axe lay by the drain. The two gray coats lay flat where the Veils had fallen. The fuse was a dead black line on the stone.
+When he looked again, the lane below was empty. The broken axe lay by the drain. The two gray coats lay flat where the gray figures had fallen. The fuse was a dead black line on the stone.
 
 The hooded man was gone. Felix stood in the stairwell with his hand on the empty rifle case and tried to make the world fit again.
 
-A Veil in the atrium. A fire order, and a fuse. A hooded man in black plate who killed with a lance through the core and spared a woman who had tried to kill a hundred people.
+A gray figure in the atrium. A fire order, and a fuse. A hooded man in black plate who killed with a lance through the core and spared a woman who had tried to kill a hundred people.
 
 It did not fit. He knew that black plate from rumors. He knew the word people used when they wanted to sound brave in taverns. The Thirteenth.
 

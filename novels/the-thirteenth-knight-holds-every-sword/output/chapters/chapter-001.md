@@ -62,7 +62,7 @@ The thugs stumbled back.
 
 The girl's jaw unhinged. Teeth crowded out in uneven rows, long and thin, made for biting through bone. Her neck bent the wrong way. Her arms lengthened with a sick crack, fingers splitting into hard gray claws.
 
-It was a Veil, not a girl at all. Under the torn coat the body was thin and wrong. Ribs pressed out under gray skin. The belly hung low and wet, as if something inside it had never stopped moving. Its shadow on the wall twitched late, out of step with the body.
+It was a Hushborn, the kind called a Veil. A Veil was a Hushborn that stole a living person's face and name. This one was not a girl at all. Under the torn coat the body was thin and wrong. Ribs pressed out under gray skin. The belly hung low and wet, as if something inside it had never stopped moving. Its shadow on the wall twitched late, out of step with the body.
 
 The Veil lunged at the nearest thug, claws aimed for his throat. The hooded man moved before the claws reached him.
 

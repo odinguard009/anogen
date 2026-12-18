@@ -130,7 +130,7 @@ The woman holding him looked at the floor.
 
 The man made a small sound. "It had my foreman's face."
 
-Clara's hands went still. Veils wore faces. She did not say the word. She had no proof, and proof was not the point in a room with blood on the table.
+Clara's hands went still. She did not know what could wear a borrowed face, and this was not the place to guess. Proof was not the point in a room with blood on the table.
 
 "All right," she said softly. "All right. Look at me."
 

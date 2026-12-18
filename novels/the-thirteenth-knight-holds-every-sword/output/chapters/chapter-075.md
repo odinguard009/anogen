@@ -228,7 +228,7 @@ She looked at his wrist. "Sit down."
 
 "In a minute."
 
-The marshal marked the board. "Tarrin to final. Mersenne out. Clean bout."
+The marshal marked the board. "Tarrin to final. Rowan Tallis out. Clean bout."
 
 Clean bout.
 

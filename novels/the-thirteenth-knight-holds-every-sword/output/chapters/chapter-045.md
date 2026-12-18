@@ -32,9 +32,9 @@ The clerk handed Eden a ledger board.
 
 The lock on the first cage was not a key lock. It was a card plate.
 
-Eden had seen this before in school stores, but the camp version was heavier. A Vault Card sat in the clerk's hand, bound to the store slot. She held the card to the plate, said the seal word, and kept her other hand clear.
+Eden had seen this before in school stores, but the camp version was heavier. A Vault Card hung on the clerk's cord, bound to the store slot in the Heaven Vault dimension. She held it up, said the seal word, and kept her other hand clear.
 
-The plate clicked. Inside the cage, a stack of ration boxes sat in their slots, each marked with a number. The card did not make food from nothing. It only gave access to the things already listed and stored for the camp.
+The air above the receiving table shimmered for a breath. A stack of ration boxes appeared in the marked square, each one numbered. The card did not make food from nothing. It only called up the things already listed and stored for the camp.
 
 Simple. Counted. Hard to steal from if the ledger was honest.
 

@@ -14,7 +14,7 @@ A Registry clerk waited by the wall with the case file open. A Crown Police cons
 
 Rowan had read the file twice before they came in. He read the top page once more anyway.
 
-"Sir Rowan," Mera said. "You have the helm. You have his papers. You can give us the rest."
+"Rowan," Mera said. "You have the helm. You have his papers. You can give us the rest."
 
 Rowan kept his voice level. "I can give you what the record allows."
 

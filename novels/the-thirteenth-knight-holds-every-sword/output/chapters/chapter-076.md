@@ -6,7 +6,7 @@ Eden stood at the north mark and rolled his shoulder once. The practice blade in
 
 He checked his boots too. The left one had more sand in the seam than the right. He scraped it out with his thumb and stepped on the line once to feel where it gave. The lane had been raked after the semifinal, but the middle was already soft from warmups.
 
-Across the box, Valerius Aldren waited with his own blade down and his coat tied flat. He looked like he had slept. He probably had.
+Across the box, Valerius Aurenmark waited with his own blade down and his coat tied flat. He looked like he had slept. He probably had.
 
 A clerk called the names. The crowd answered with a louder sound than it had given the morning bouts. Finals made people pick a side.
 
@@ -192,7 +192,7 @@ Valerius stood there for one breath, blade still out, as if he wanted to be sure
 
 Eden lowered his blade.
 
-The marshal took Valerius's wrist and lifted it. "Valerius Aldren. Final."
+The marshal took Valerius's wrist and lifted it. "Valerius Aurenmark. Final."
 
 More noise. More clapping. Someone called Valerius's name from the back row.
 

@@ -110,7 +110,7 @@ A mana stone was made to hold charge. When it cracked, the charge did not sit st
 
 "Back," Eden said.
 
-He grabbed Rowan's sleeve and pulled. Rowan stepped away, but one chip fell from the edge of the sack and hit the hot metal rim by the oven's ash tray.
+He grabbed Rowan's sleeve and pulled. Rowan stepped away, but one chip fell from the edge of the sack and hit the hot metal rim by the oven's soot tray.
 
 The chip snapped with a bright crack. Sparks jumped. The oil on the table caught first. A blue-white line of fire ran across the spilled drops and licked up the side of a cloth.
 

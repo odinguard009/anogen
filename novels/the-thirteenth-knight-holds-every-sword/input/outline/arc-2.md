@@ -43,7 +43,7 @@ Central theme: Nobody owns a name; the law can only keep the place of the missin
 - **Lysette Hollen:** law/procedure protagonist. Arc growth: a form must resist lies.
 - **Rowan Tallis:** honor/duel line. Arc growth: dignity is not the same as winning.
 - **Clara Belmont:** grief/triage line.
-- **Felix Adair:** witness/courage/comic nerve.
+- **Felix Ashgrove:** witness/courage/comic nerve.
 - **Seraphine Aurenmark:** small-case agency/warmth with Felix.
 - **Valerius Aurenmark:** pride/honor mirror to Eden.
 - **Wystan (Golden Hammer, Gold Hearth):** appears in person Ch92-93 (no "Wren" surname on page before Ch101).

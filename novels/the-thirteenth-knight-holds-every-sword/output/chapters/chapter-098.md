@@ -50,7 +50,7 @@ The vote had not even finished settling in the room.
 
 "Who?" she asked.
 
-The runner swallowed. "The broker recorded the proxy name. Joren Pike. Payment came through a Kettlewick counting house. The office says the buyer's instruction matched an Emberhouse seal."
+The runner swallowed. "The broker recorded the proxy name. Merrit Vask. Payment came through a Kettlewick counting house. The office says the buyer's instruction matched an Emberhouse seal."
 
 Ambrose Kell.
 
@@ -76,7 +76,7 @@ Nothing in the room had the power to reach it.
 
 She read the lines again, slower.
 
-Joren Pike. Proxy buyer. One card. One sealed case lot. The lot description was vague on purpose: named goods, cross-border custody, owner absent. The broker had not asked which owner. He had asked which issuer.
+Merrit Vask. Proxy buyer. One card. One sealed case lot. The lot description was vague on purpose: named goods, cross-border custody, owner absent. The broker had not asked which owner. He had asked which issuer.
 
 That told Lysette enough.
 
@@ -266,7 +266,7 @@ Beatrix stepped beside her as the delegates began to scatter.
 
 "Do you have the route names?" Beatrix asked.
 
-"Joren Pike. Kettlewick counting house. Non-signatory issuer. Emberhouse instruction," Lysette said.
+"Merrit Vask. Kettlewick counting house. Non-signatory issuer. Emberhouse instruction," Lysette said.
 
 Beatrix nodded. "Crown Police can follow the proxy."
 

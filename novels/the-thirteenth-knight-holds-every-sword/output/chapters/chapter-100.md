@@ -200,27 +200,9 @@ The record had the docket now. That mattered more than who spoke first.
 
 Eden pushed the door open with his shoulder and held it long enough for her to pass through with the box.
 
-The light outside fell across the steps and the empty square beyond them.
+Outside, the square was bright and ordinary. A bread cart rattled over the stones. Two clerks argued about a late stamp. Somewhere near the fountain, a child dragged a stick through a puddle and made a crooked line.
 
-"Come on," Lysette said.
-
-Eden nodded and followed her into the heat.
-
-The hall bell rang again behind them, once, for the next session.
-
-Neither of them looked back.
-
-The unresolved list was already ahead of them, and both of them knew it.
-
-Eden shifted the empty box to his other hand and kept pace.
-
-The work was not finished. It was at least pointed in the right direction.
-
-He kept the box under his arm and did not slow down.
-
-After the docket was entered, delegates stood in groups again. They spoke in lower voices than after the vote. A failed loophole looked different once it had a victim's name attached to it.
-
-Lysette came back to the table and gathered the empty string from the box.
+Lysette stopped on the steps and gathered the empty string from the box.
 
 "You can breathe now," Eden said.
 
@@ -230,13 +212,7 @@ He almost smiled.
 
 It did not become a smile. It was close enough that she saw it anyway.
 
-They carried the box back down the hall together. It was lighter with the folders gone.
-
-Outside, the square was bright and ordinary. A bread cart rattled over the stones. Two clerks argued about a late stamp. Somewhere near the fountain, a child dragged a stick through a puddle and made a crooked line.
-
-Eden shifted the empty box under one arm.
-
-In his coat pocket, his fingers touched the old cord from the Kettlewick parcel. He had kept it for no good reason. The twine was rough, and the knot still held the shape Wystan had tied.
+Eden shifted the empty box under one arm. In his coat pocket, his fingers touched the old cord from the Kettlewick parcel. The twine was rough, and the knot still held the shape Wystan had tied.
 
 He thought of the road north, the mended gear, and the quiet house where questions had waited without being asked.
 
@@ -279,6 +255,26 @@ Eden nodded.
 The list was the truth.
 
 "Then we keep the list," he said.
+
+They crossed the square with the empty box between them. The bread cart had moved on, leaving a line of crushed grain on the stones. A clerk hurried past with a stack of folders tied too tight, and one corner slipped free before he caught it.
+
+Lysette watched the clerk, then looked at the notice in the box.
+
+"One rule passes, and the next workaround is already on paper," she said.
+
+"Yes," Eden said.
+
+The answer did not make the square cooler. It only made the work plain.
+
+He thought of the docket room, of the family line, of the blank place where an absent owner still had rights. The law had held. It had not finished anything.
+
+At the office steps, Lysette shifted the box to her hip and freed one hand for the rail. The blue stain on her thumb touched the wood and left no mark.
+
+"Write the proxy inquiry first," she said.
+
+"And the north report," Eden said.
+
+Lysette nodded once. The list was growing before they reached the door.
 
 Lysette folded the notice and tucked it into the empty box. She turned toward the office steps with the string wrapped around her fingers, and Eden fell into step beside her.
 

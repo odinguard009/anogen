@@ -130,7 +130,7 @@ Arlo saw only the edge of it before the man tucked it away. The hooded man stood
 
 The cords were a mess. Three lamps were broken. The fuse room door hung open. It would take the day crew hours to sort the lines.
 
-Arlo thought of the log book. He looked down at it. Gray dust lay across the cover like ash from a dead fire. His hands were shaking, but he opened the book anyway.
+Arlo thought of the log book. He looked down at it. Gray dust lay across the cover like soot from a dead fire. His hands were shaking, but he opened the book anyway.
 
 The last page was still there.
 

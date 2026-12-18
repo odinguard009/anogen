@@ -1,335 +1,257 @@
-# Chapter 94: Night Watch
+# Chapter 94: Letters
 
-The camp fire had burned down to a low red mouth by the time Clara took the second watch.
+The posting room at Millcross smelled of dust, old paper, and the sour ink the clerk watered down to make it last.
 
-The posting road lay dark on both sides of the camp. Trees stood close on the left. On the right, a ditch and a strip of open field went silver under the moon. Crickets made a dry sound in the grass. Somewhere far off, a wagon chain clinked and then went quiet.
+Lysette sat at the narrow table by the window with her route book closed and a stack of mail in front of her. The afternoon sun came through the glass in a hot square and made the paper look yellower than it was. Outside, the horses stamped in the yard and a courier argued with someone about a missing saddle strap, but in the room there was only the scratch of the clerk's pen and the dry sound of Lysette turning one envelope, then another.
 
-Clara sat on a flat stone with her cloak around her shoulders and the medicine box at her feet.
+She had asked for her letters before she asked for water.
 
-She liked second watch. First watch was too full of people settling. Third watch was too close to morning and made everyone mean. Second watch had room.
+That was not sensible, and she knew it. Her throat was dry from the road, and the dust on her sleeves still clung to the damp skin at her wrists. But when the clerk had said there was mail for the south route, her hand had gone out before she could think of a better order.
 
-Felix was asleep on his side with his mouth open. Seraphine had rolled herself in a blanket like a parcel and claimed, before sleep, that if anyone stepped on her she would bite them. The posting clerk snored under the wagon.
+Three letters carried her name.
 
-Lysette's blanket was near the fire.
+One was from the Registry office in red stamp ink. One was from Clara, with neat corners and a small pressed leaf stuck under the seal. The third was Eden's.
 
-It was empty.
+She knew his writing before she broke the wax. He pressed too hard with the pen, so the letters cut into the paper as if he did not trust ink to stay where it should.
 
-Clara looked once around the camp, counted heads, and found Eden's place empty too.
+Lysette set the other two aside and opened his first.
 
-Her stomach tightened.
+*Lysette,*
 
-She stood, lifted the medicine box by habit, then put it down again. No need to carry it like a shield. No one was screaming.
+*We reached Kettlewick and left again. The road was long and the wagon board was loose. Wystan fixed it with three nails and bad words. The clasp is mended. I kept it.*
 
-Her knee clicked when she put weight on it. The road had been hard on everyone, but Clara felt it in quiet places: knee, neck, the small of her back. She had spent the day counting bandages, checking Felix's blistered heel, and pretending she was not tired because everyone else was tired too.
+*The Gold Hearth was hot. I forgot how hot. Duke came too. He did not say much, but he sat through the whole mending. That helped more than I thought it would.*
 
-She rolled her shoulder once and walked to the edge of the firelight.
+*The posting work is dull. That is good. Dull means nobody is bleeding.*
 
-The road sloped down toward a stone mile marker. Two figures sat there, far enough from the camp not to wake anyone, close enough that Clara could see them when the moon came out from behind cloud.
+*North road news is not clean. People talk too much and write too little. I do not like it. Keep your route book close. If a clerk tells you to hurry, make him show you the stamp first.*
 
-Lysette and Eden.
+*Eat before the bread goes hard.*
 
-They were not sitting close. A full arm's length of stone lay between them. Both looked out at the road instead of each other.
+*Eden*
 
-Clara should have gone back.
+Lysette read it once quickly, then again more slowly.
 
-It was the polite thing. It was also the tired thing.
+The words were plain, and most of them were small things. A loose board. Three nails. Hard bread. He wrote the way he spoke when he was tired and did not want to waste breath.
 
-She stayed where the wagon shadow kept her.
+But the line in the middle sat wrong in her chest.
 
-Lysette spoke first.
+*North road news is not clean. People talk too much and write too little. I do not like it.*
 
-"I am on first watch," she said.
+Eden did not write that kind of line for no reason. He could ride past a broken bridge and call it a small problem. He could come back with blood on his sleeve and say it was nothing. If he said he did not like something, then he had already looked at it from three sides and found no side he trusted.
 
-Clara almost smiled. Of course Lysette would begin with the schedule.
+Lysette folded the letter and pressed the crease flat with her thumb.
 
-Eden's answer came after a moment. "I know."
+She wanted to call it caution. Caution was useful. Caution kept people alive.
 
-"Then why are you here?"
+It was worry.
 
-"I couldn't sleep."
+The word came to her so clearly that she almost looked around to see if she had said it out loud.
 
-Lysette looked down at her hands. In the moonlight Clara saw the small movement of her thumb rubbing the side of her finger, the same thing she did when she wanted to tear a page in half and knew she could not.
+She was worried.
 
-"That is not an answer," Lysette said.
+Not about the route book, or the stamps, or the clerk's watered ink. She was worried about Eden on a road where news moved wrong, where names could turn up in bad reports, where he would notice danger first and tell her last.
 
-"It's the one I have," Eden said.
+She was worried because his letter sounded careful, and careful, from him, meant he had seen something he could not fix with a hammer or a knife.
 
-The wind moved through the trees. The fire behind Clara popped softly.
+Lysette put the paper down on the table.
 
-Lysette pulled her cloak tighter. "You do this all the time."
+Her hand stayed on it a moment too long.
 
-"Sit on roads?"
+The clerk looked up from his desk. "Bad news?"
 
-"Leave parts out."
+"No," Lysette said.
 
-Eden said nothing.
+It was not a lie. There was no bad news written there. Only a man saying *I do not like it* in the plainest words he had.
 
-Clara felt the old ache behind her ribs. She had heard this kind of silence in sick rooms. Not the peaceful kind. The kind where people were choosing which truth would hurt less.
+That was worse, somehow. Bad news could be answered. A worry with no shape just sat with you.
 
-She had heard it after her own family death, when people said kind things because the true things were too sharp. She had heard it from patients who smiled before asking if they would walk again.
+She opened Clara's letter next because she needed a line that would not tighten her throat.
 
-It made her want to fix something.
+Clara wrote about a child with a fever, a cat that had stolen fish from a kitchen window, and a clerk who had tried to make Seraphine fill out the same form three times. At the bottom she had added, *Felix says he was brave. He was noisy. The noise helped.* Lysette felt her mouth move, just a little.
 
-That was the bad habit. Not every silence was a wound she could clean.
+The small laugh made room in her chest.
 
-Lysette let out a breath.
+It did not remove the worry.
 
-"I am still angry," she said.
+She read the Registry letter last. It was short and dry, a notice about copied transfer numbers and a reminder to keep route seals clean. She marked the date in her route book, wrote *received* beside it, and put the notice in the proper pocket.
 
-Eden nodded once.
+The work helped. Work usually did.
 
-The easy answer would have been I know or I'm sorry. He gave neither. He just took it.
+When the page was neat, she took Eden's letter out again.
 
-That, somehow, made Lysette more angry.
+She should have put it away with the others. Instead she smoothed it open on the table and read the last line.
 
-"Say something," she said.
+*Eat before the bread goes hard.*
 
-Eden looked at the dark road. "If I say the wrong thing, you'll be right to be angry."
+It was such an Eden thing to write. No soft words. No big promise. Just bread, because bread was real and because he had noticed she forgot to eat when she was reading.
 
-"And if you say nothing, I am also right."
+Lysette looked out the window at the yard.
 
-"Yes."
+A wagon stood in the sun with its cover tied back. Two boys carried water buckets toward the horses. Dust rose under their feet and hung in the air. Somewhere beyond the yard was the road north, and somewhere on it was Eden, carrying his mended gear and whatever he had not written down.
 
-Lysette gave a short breath through her nose. "You make it very hard to win an argument."
+She picked up her pen.
 
-"I'm not trying to win," Eden said.
+For a while she only held it over the blank paper. The clerk's pen scratched on. A fly bumped against the window glass and tried again.
 
-"That also makes it hard."
+She did not know how to write around fear without making it sound like blame.
 
-Clara pressed her lips together.
+If she wrote *be careful*, he would read it as an order. If she wrote *I am worried*, he would carry it like weight. If she wrote nothing, she would spend the next posting stop listening for his name in every courier's mouth.
 
-If Felix had been awake, he would have laughed at that. Then Lysette would have thrown something at him, and the moment would have broken.
+In the end she wrote the way he had written.
 
-Maybe that would have been easier.
+Plain.
 
-But the road had stripped their noise away. There was no Felix joke here, no Seraphine complaint, no clerk asking for forms. Just two people and the things they had not said.
+*Eden,*
 
-Clara watched Lysette's shoulders rise and fall.
+*I got your letter at Millcross. The bread here is already hard, so you are late with that advice.*
 
-"That's maddening," Lysette said.
+*I am glad the clasp is mended. I am glad Duke sat with you.*
 
-Eden's voice stayed flat. "I know."
+*Your line about the north road is not nothing. I know you do not write things like that for no reason. It makes me worry. I would rather know the worry than pretend I did not see it.*
 
-A cloud moved off the moon. The light sharpened. Clara could see Eden's face now, tired and plain, the bruise near his jaw faded to yellow. He looked like someone who had spent too many days carrying things without putting them down.
+*Keep your route book close too. Keep your ribs bound if they hurt. Do not make me write that twice.*
 
-Lysette turned toward him at last.
+*Lysette*
 
-"At Silverfell," she said. "At the gate. At the table. In the forge road. You knew things. People knew you."
+She looked at the words *It makes me worry*.
 
-Eden's hands rested on his knees. He did not fidget.
+They were bare on the page. They made her feel exposed, as if she had left a window open in a room where she usually checked every lock.
 
-"Yes," he said.
+She almost scratched them out.
 
-"That is all?"
+Then she left them.
 
-"That is all I can say tonight."
+If he could write *I do not like it*, she could write *I am worried*. That was fair.
 
-Lysette laughed once, but there was no humor in it. "You see? This is what I mean."
+The cost was a small one, only ink and pride. But it still felt like setting something down where another person could pick it up.
 
-The words hung there.
+She sanded the page, folded it, and sealed it before she could change her mind.
 
-Clara should have stepped in. A medic stepped in when a wound was being rubbed raw.
+"South route pouch," she told the clerk.
+
+He held out his hand without looking. "Coin."
+
+Lysette paid, watched him drop the letter into the pouch, and felt the silly urge to ask for it back.
 
 She did not.
 
-Some wounds needed air before cloth.
+She was putting the seal wax away when the room door opened and a mail courier came in with dust on his boots and a leather bag across his chest.
 
-Eden rubbed his thumb over a scratch on his knuckle.
+"Millcross letters," he said. "Late run."
 
-"I am sorry," he said.
+The clerk took the bundle and sorted through it with lazy fingers. "Hollen. Hollen again. You people are busy."
 
-The words were plain. No speech around them.
+Lysette stood.
 
-Lysette went still.
+The courier handed over two envelopes.
 
-"I am sorry for making you carry things you couldn't name," Eden said. "I am sorry for making you guess. I am sorry for the parade day. And for before it."
+The first was another Registry copy sheet. The second made her pause.
 
-Clara held her breath.
+Rowan's handwriting leaned forward, quick and dark, as if he had written it between duties and had not wanted to waste the paper.
 
-Lysette looked at him like she was checking the sentence for hidden clauses.
+For a moment she just looked at her name in his hand.
 
-"That is a lot of sorry," she said.
+There had been a time when that would have changed the whole shape of her day.
 
-"Yes."
+She broke the seal.
 
-"Does sorry come with an answer?"
+*Lysette,*
 
-Eden was quiet for a long time.
+*I hope the road is kind to you. Clara said your posting route has been ugly with rain and bad clerks. That sounds like you are winning and tired at the same time.*
 
-The crickets filled the gap.
+*I heard about the north reports. Nothing clear, only talk. I wanted to write before talk got ahead of me.*
 
-A frog croaked once from the ditch and went silent, as if it also regretted speaking.
+*I also wanted to say this plainly. I was glad for the time we had, and I was not always as clear as I should have been. You mattered to me. You still do. Just not in the same way I once hoped.*
 
-Clara watched Eden's hands. He kept them still on his knees. Most people moved when they lied. Eden got stiller. That made him harder to read.
+*I think you know where my heart sits now. I do not want to make a mess by pretending otherwise. I would like us to be good to each other when our roads cross.*
 
-"No," he said.
+*If that is enough, write back. If not, I will understand.*
 
-Lysette looked away first.
+*Rowan*
 
-Clara felt the disappointment in her own chest, which was strange because the disappointment was not hers to carry.
+Lysette read the letter to the end.
 
-Lysette pressed her fingers to her brow. "Then what am I supposed to do with it?"
+Then she read the last lines again.
 
-Eden's answer came slower.
+The words were honest. That was the thing that made them easy to bear and hard at the same time. Rowan had not hidden behind duty, and he had not made himself cruel to make the distance cleaner.
 
-"Take it," he said. "Or don't. I can still keep watch with you. I can still carry the heavy box. I can still do the work."
+He had just told the truth.
 
-Lysette dropped her hand.
+She let out a breath she had been holding since she saw his name.
 
-"You think work fixes it," she said.
+There was sadness in it. She did not pretend there was not. It was the quiet kind, like finding a pressed flower in a book and remembering the day it was put there.
 
-"No," Eden said. "I think work is what I have."
+But the sharp edge was gone.
 
-That sounded true.
+She thought of the handkerchief she still kept folded in her pack. She thought of the winter evening when she had cried over Rowan and Eden had woken up confused, hair in his eyes, offering her a square of cloth as if that could solve anything.
 
-It sounded sad, too, in the way true things sometimes did.
+It had not solved anything.
 
-Lysette's shoulders lowered a little.
+It had helped.
 
-"I hate that answer," she said.
+Lysette folded Rowan's letter and set it beside Eden's.
 
-"I know."
+Two different hands. Two different kinds of care.
 
-"I hate that it makes sense."
+She knew which one made her worry now.
 
-Eden looked at her then. Just a quick look, as if checking whether the words had cut her.
+That knowledge did not make her feel clever. It made her feel plain and a little tired. Feelings would have been easier if they stayed in the right columns.
 
-"Me too," he said.
+She took another sheet of paper.
 
-The moon slipped behind cloud again. Their faces softened in the dark.
+This one was easier to start.
 
-Lysette picked up a small stone and turned it in her hand.
+*Rowan,*
 
-"My mother's reports were always clean," she said. "When I was little, I thought that meant the world was clean if you wrote it down right."
+*Thank you for writing plainly. I would rather have plain words than kind guesses.*
 
-Eden waited.
+*The road is dusty, the clerks are bad, and I am winning and tired at the same time. Clara described it well.*
 
-"Then I grew up," Lysette said. "Now I know paper can be clean and people can still be hiding things."
+*You do not need to carry old guilt around me. We were young and not always clear. I was not clear either.*
 
-She threw the stone into the ditch. It landed with a soft thump.
+*I am glad for the good we had. I am glad you found where your heart sits. I want us to be good to each other when our roads cross. That is enough for me.*
 
-"I don't like secrets," she said. "Not because I'm nosy. Because secrets make me stupid. They make me stand in the wrong place."
+*Take care of yourself, and make Clara eat when she forgets.*
 
-Clara understood that too well.
+*Lysette*
 
-Medicine had its own kind of secrets. A body hid pain until it could not. A family hid fear behind anger. People smiled while bleeding under bandages.
+She read it over once.
 
-But this was different. This was a choice.
+The words were kind. They were also true.
 
-And choices hurt because you could point at them.
+That was the right kind of ending.
 
-Eden nodded.
+She sanded the ink, folded the page, and sealed it. Her movements were steady now. The sadness was still there, but it had settled into something she could carry without dropping.
 
-"Yes," he said.
+"South route," she said, and handed the letter to the clerk.
 
-"I don't want to stand in the wrong place around you."
+He dropped it into the pouch beside Eden's.
 
-Clara's fingers tightened around the edge of her cloak.
+Lysette watched both letters disappear under the leather flap.
 
-Eden's voice was very quiet.
+It felt strange to send two different answers to two different parts of her life in the same motion. One was a door closing gently. One was a window left open on purpose.
 
-"I don't want that either."
+She gathered the rest of her mail.
 
-It was not enough. Clara knew it. Lysette knew it too.
+Clara's letter went into her coat pocket. The Registry notice went into her route book. Eden's letter she held for one more moment before folding it smaller and tucking it behind the route book's cover, where she kept papers she needed to reach quickly.
 
-But it was something.
+The clerk pushed a cup across the table. "Water. You asked late."
 
-Lysette stood and brushed dust from her coat.
+Lysette took it. The water was warm and tasted of the metal cup, but she drank all of it.
 
-"I am still on watch," she said.
+When she stepped outside, the yard heat hit her face at once. The horses flicked their tails at flies. The courier tightened his saddle strap and swore when it slipped through his fingers.
 
-"I can take half," Eden said.
+Lysette pulled her pack onto her shoulder and looked down the road.
 
-She looked at him.
+Somewhere ahead, another posting room would have another clerk, another stamp, and maybe another letter. Somewhere north, Eden was reading bad news in bad handwriting and pretending it was only work.
 
-For a moment Clara thought she would refuse just to prove she could.
+She touched the edge of the route book through her coat.
 
-"Fine," Lysette said. "Half. Wake me if the clerk wagon moves. Not if Felix talks in his sleep."
+The worry was still there.
 
-"How will I know the difference?" Eden asked.
+Now it had a name, and that made it harder to ignore.
 
-Despite everything, Lysette's breath left her in a short, tired sound.
+"South road," the courier called. "Leaving now."
 
-"Felix complains in his sleep," she said. "The wagon complains louder."
-
-She picked up her cloak from the stone.
-
-For a moment she stood there, looking down the road the way soldiers looked at maps. Not at what was there. At what might come.
-
-"Eden," she said.
-
-"Yes."
-
-"When you decide to tell the truth," she said, "don't make it a speech. Just tell it."
-
-Eden nodded.
-
-"I'll try," he said.
-
-"Try is not a plan," Lysette said.
-
-It was old Lysette, sharp and exact.
-
-It made Clara's chest loosen by a fraction.
-
-Eden's answer was almost dry. "It's what I have tonight."
-
-Lysette looked at him for one more second.
-
-Then she walked back toward the fire.
-
-Clara moved before Lysette reached the camp. She sat down on her stone again and made herself look at the trees, not at Lysette's face.
-
-She heard Lysette's steps on the dirt. Slow. Controlled. The steps of someone who refused to limp in front of other people.
-
-Lysette passed her.
-
-She paused.
-
-"You're awake," Lysette said.
-
-"Second watch," Clara said.
-
-Lysette looked toward the road where Eden still sat.
-
-The moonlight caught the tired line of her mouth.
-
-If she knew Clara had heard, she did not say it.
-
-"Wake me if anything changes," Lysette said.
-
-"Yes."
-
-Lysette lay down by the fire and pulled her blanket up. Her eyes stayed open for a long time.
-
-Clara listened to her breathing change. Not sleep. Not yet. Just the long work of settling.
-
-She knew that sound too. She had heard it from herself on bad nights, when sleep stayed close and still would not come. Tonight the road held all of them in that same thin place, tired, awake, and still waiting for morning to make them move again.
-
-Clara sat with the medicine box at her feet and listened to the camp breathe.
-
-Behind her, Felix muttered something about cheese and turned over. Seraphine's blanket shifted. The clerk snored on.
-
-The camp sounded safe.
-
-Safe was a thin word.
-
-Clara thought of the road ahead, the names in reports, the families that had looked at her and asked for answers she did not have. She thought of Lysette's face when she said *stand in the wrong place*. She thought of Eden sitting alone on the stone because being useful was easier than being known.
-
-She wanted to shake both of them.
-
-She wanted to wrap them in blankets and make them sleep for ten hours.
-
-She did neither.
-
-Down by the mile marker, Eden remained on the stone, alone now, watching the dark road.
-
-The apology had happened.
-
-The trust had not come back with it.
-
-Clara knew enough about healing to understand the difference. You could clean a wound and still have to wait. You could wait well and still wake up sore.
-
-She rubbed her sore knee through the cloak and kept her eyes on the trees.
-
-When her watch ended, the moon had moved behind the hill. Eden was still sitting where Lysette had left him, a dark shape against the road, keeping half a promise because that was the piece he could hold.
+Lysette climbed onto the bench beside the mail bags and kept one hand on the route book as the wagon rolled out of Millcross, Eden's folded letter warm against the cover.

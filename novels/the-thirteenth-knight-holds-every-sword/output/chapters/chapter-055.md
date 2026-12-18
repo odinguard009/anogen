@@ -114,7 +114,7 @@ He spent the next hour making the pattern plain enough that even a tired committ
 
 He wrote down what matched.
 
-A death file with a fast claim. A missing-owner file with a fast claim. A vanished clerk whose last file carried the same smooth hand. Two files marked with the same initials in the margin. All three sitting in Registry custody after the Arc 1 aftermath, when everyone wanted the Wall camp counted and closed.
+A death file with a fast claim. A missing-owner file with a fast claim. A vanished clerk whose last file carried the same smooth hand. Two files marked with the same initials in the margin. All three sitting in Registry custody after the Wall camp aftermath, when everyone wanted the camp counted and closed.
 
 He wrote one more line under the list: FORCE BLOCKED BY COUNCIL WATCH.
 

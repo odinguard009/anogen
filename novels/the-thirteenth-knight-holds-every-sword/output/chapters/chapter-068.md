@@ -4,11 +4,11 @@ The bell over the milliner's door gave a tired ring on Thursday morning, 11 Marc
 
 Seraphine stood by the counter with both hands around a red hatbox. She was not wearing one of her usual bright smiles. A brown-haired shop clerk stood beside her, holding a ledger close to his chest as if it might run away.
 
-"She came in before the bell stopped moving," the clerk said. "I told her to wait for Madam Pellar. She said it could not wait."
+"She came in before the bell stopped moving," the clerk said. "I told her to wait for Madam Pell. She said it could not wait."
 
 "It cannot," Seraphine said. She looked at Clara. "The box is mine. The card inside it is not."
 
-Clara set her satchel on the nearest chair and wiped rain from her sleeve. She had come for a small thing, a note from Madam Pellar about a burned hand from a pressed-iron accident. The note was still in her pocket. The hatbox was the larger problem now.
+Clara set her satchel on the nearest chair and wiped rain from her sleeve. She had come for a small thing, a note from Madam Pell about a burned hand from a pressed-iron accident. The note was still in her pocket. The hatbox was the larger problem now.
 
 "Start from the beginning," Clara said. "Slowly."
 
@@ -24,7 +24,7 @@ Clara knew the name. Marta Pell came to the clinic twice a month for wrist pain 
 
 The clerk swallowed. "It looks like one of her boxes."
 
-"That is the trouble," Seraphine said. "Madam Pellar makes red hatboxes for half the street. This one has Marta's card in it. I found it on the back shelf behind the ribbon rolls. I was looking for my own box."
+"That is the trouble," Seraphine said. "Madam Pell makes red hatboxes for half the street. This one has Marta's card in it. I found it on the back shelf behind the ribbon rolls. I was looking for my own box."
 
 Clara looked at the shelf. It was narrow, dusty, and easy to reach if no one was watching the counter. Easy also to use if someone wanted a place to hide something for five minutes.
 
@@ -132,7 +132,7 @@ The woman opened her mouth.
 
 Clara waited.
 
-Rainwater slid down the window glass beside them. Somewhere in the back room, Madam Pellar's iron hissed against cloth.
+Rainwater slid down the window glass beside them. Somewhere in the back room, Madam Pell's iron hissed against cloth.
 
 "Marta Pell," the woman said again, weaker this time.
 

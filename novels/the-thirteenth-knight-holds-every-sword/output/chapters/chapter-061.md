@@ -54,7 +54,7 @@ Voss held her stare for a breath, then went to the locked cart and came back wit
 
 Inside lay the copied A1 slip.
 
-Eden did not need to read the whole thing. He knew the slip by its shape: the cut edge, the old fold, the way the copy had been made by a hand that trusted itself too much. The physical slip was still there, filed and kept, exactly where it had been left after Arc 1. It had not come back to Squad Nine. It had not been recovered. It was only a pattern now, a piece of proof that one hand kept leaving the same mistake behind.
+Eden did not need to read the whole thing. He knew the slip by its shape: the cut edge, the old fold, the way the copy had been made by a hand that trusted itself too much. The physical slip was still there, filed and kept, exactly where it had been left after the first filing. It had not come back to Squad Nine. It had not been recovered. It was only a pattern now, a piece of proof that one hand kept leaving the same mistake behind.
 
 "Still filed," he said.
 

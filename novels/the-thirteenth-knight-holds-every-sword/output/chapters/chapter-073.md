@@ -6,7 +6,7 @@ She set out three things.
 
 The donor list from the Emberhouse market file.
 The buyer list copied from the same case.
-And the holders-list page she had kept from the Arc 1 aftermath records.
+And the holders-list page she had kept from the aftermath record copies.
 
 She had not stolen the page. That mattered. It had been in the box of aftermath papers Ysolde's office released for the missing-clerk review, and Lysette had signed for it herself. It had stayed in her folder for weeks because the same initials kept appearing where they should not.
 
@@ -14,9 +14,9 @@ Today she wanted the names, not the feeling.
 
 She pulled her notebook open to the page from February. Her own handwriting looked younger than it should have.
 
-Three files. Same office. Same missing clerk note. Same initials in two places.
+Three files. Same office. Same rushed process. Same initials in two places.
 
-R. V.
+A. K.
 
 Back then it had been only a circle in pencil. A question she could not close without jumping ahead of the evidence. Ysolde had told her to keep the copy clean and keep her feet on the floor.
 
@@ -40,19 +40,19 @@ The names were written in neat merchant hand. Donor, date, item, receiving desk.
 
 Then the initials.
 
-R. V.
+A. K.
 
 She found them on the third line.
 
-R. V., donor, brass fittings, Registry Desk Three.
+A. K., donor, brass fittings, Registry Desk Three.
 
 On the seventh line.
 
-R. V., donor, sealed card sleeve, Registry Desk Three.
+A. K., donor, sealed card sleeve, Registry Desk Three.
 
 On the twelfth line.
 
-R. V., donor, copied key blank, Registry Desk Three.
+A. K., donor, copied key blank, Registry Desk Three.
 
 Lysette's pencil stopped.
 
@@ -64,13 +64,13 @@ A copied key blank was not a widow's trinket. It was not a thing you gave away b
 
 She made herself keep reading.
 
-The donor column did not change. R. V. again and again. The receiving desk did not change either. Desk Three. Every time.
+The donor column did not change. A. K. again and again. The receiving desk did not change either. Desk Three. Every time.
 
 She checked the dates.
 
 The entries were spread over February and March. Not one burst. Not a mistake made on a bad day. Someone had used the same initials over and over, calmly, as if the name belonged to a living person who might come back from lunch.
 
-In February, when she and Eden had first sorted the three files after the Arc 1 aftermath, the same initials had sat in two places: the missing-clerk file and the dead smith's claim file. She had circled them and hated that she could not do more with a circle.
+In February, when she and Eden had first sorted the three files after the Wall camp aftermath, the same initials had sat in two places: the missing-clerk file and the dead smith's claim file. She had circled them and hated that she could not do more with a circle.
 
 Now there was a third place.
 
@@ -84,9 +84,9 @@ The buyer names were worse in a different way. No initials. Full names. Company 
 
 Lysette drew a line from each February donor entry to the buyer side.
 
-Brass fittings, donated by R. V., sold through broker two days later.
-Card sleeve, donated by R. V., moved to a holding desk the same week.
-Copied key blank, donated by R. V., no buyer line at all.
+Brass fittings, donated by A. K., sold through broker two days later.
+Card sleeve, donated by A. K., moved to a holding desk the same week.
+Copied key blank, donated by A. K., no buyer line at all.
 
 No buyer line.
 
@@ -108,7 +108,7 @@ Desk Three.
 
 There.
 
-Desk Three. Brass fittings lot. Holder signed: Rella Voss. Clerk mark: Voss.
+Desk Three. Brass fittings lot. Holder signed: Alis Kemm. Clerk mark: Voss.
 
 Lysette looked up.
 
@@ -116,17 +116,17 @@ The room was very quiet. Dust hung in the lamp light above the table. Somewhere 
 
 She looked back down.
 
-Rella Voss.
+Alis Kemm.
 
-R. V.
+A. K.
 
 She checked the next line.
 
-Desk Three. Card sleeve packet. Holder signed: Rella Voss.
+Desk Three. Card sleeve packet. Holder signed: Alis Kemm.
 
 The third line.
 
-Desk Three. Key blanks, returned. Holder signed: Rella Voss.
+Desk Three. Key blanks, returned. Holder signed: Alis Kemm.
 
 Lysette opened the October intake book.
 
@@ -152,7 +152,7 @@ October 19. Different clerk.
 
 She went back one page and checked the hand on the signatures.
 
-Rella Voss wrote her name in a narrow, upright way, with a long tail on the last s. The holders page on the table had the same tail. The same tight letters. The same hard pressure at the end of Voss.
+Alis Kemm wrote her name in a narrow, upright way, with a long tail on the last s. The holders page on the table had the same tail. The same tight letters. The same hard pressure at the end of Voss.
 
 It was the same clerk.
 
@@ -172,9 +172,9 @@ Lysette read it once.
 
 Then she read it again, because reading it again did not change it.
 
-Rella Voss had died in October.
+Alis Kemm had died in October.
 
-The donor list in front of her had R. V. giving items in February.
+The donor list in front of her had A. K. giving items in February.
 
 She sat very still.
 
@@ -182,7 +182,7 @@ The first feeling was anger. It came sharp and clean, the kind she could use. So
 
 The second feeling was colder.
 
-If Rella Voss had died in October, then the missing-clerk story around her desk was not just missing.
+If Alis Kemm had died in October, then the missing-clerk story around her desk was not just missing.
 
 It was useful.
 
@@ -200,9 +200,9 @@ All of them.
 
 She wrote the match in her notebook in plain words.
 
-R. V. on donor list = Rella Voss, Registry Clerk, Desk Three.
-Holders page signed by Rella Voss.
-Rella Voss died 19 October PR 112.
+A. K. on donor list = Alis Kemm, Registry Clerk, Desk Three.
+Holders page signed by Alis Kemm.
+Alis Kemm died 19 October PR 112.
 Donor entries continue after death.
 
 Noma came over when she heard the ruler tap the table.
@@ -217,7 +217,7 @@ Lysette turned the staff notice so Noma could see the line.
 
 Noma read it. Her mouth opened a little.
 
-"That can't be," she said. "Desk Three has R. V. on old forms all the time."
+"That can't be," she said. "Desk Three has A. K. on old forms all the time."
 
 "Yes," Lysette said.
 
@@ -237,13 +237,13 @@ Lysette copied the death notice line into her notebook. Her handwriting stayed n
 
 She wrote the chain below it.
 
-If Desk Three still accepted R. V. after October, then someone had kept the desk alive on paper. If someone had kept the desk alive on paper, then every "missing clerk" note built on that desk was rotten from the start.
+If Desk Three still accepted A. K. after October, then someone had kept the desk alive on paper. If someone had kept the desk alive on paper, then every "missing clerk" note built on that desk was rotten from the start.
 
 The thought made her stomach go tight.
 
 This was not just a bad record. It was a place to hide. A dead name could sign for a key blank. A dead name could receive a card sleeve. A dead name could make a living person look like a mistake in the file.
 
-The holders-list page had been sitting in her folder since the Arc 1 aftermath. She had looked at it before. She had seen the initials and known they mattered. She had not seen this because the death notice had been in another book, in another room, under a different kind of name.
+The holders-list page had been sitting in her folder since the Wall camp aftermath. She had looked at it before. She had seen the initials and known they mattered. She had not seen this because the death notice had been in another book, in another room, under a different kind of name.
 
 That was on her too.
 
@@ -285,7 +285,7 @@ Lysette opened the stamp log.
 
 The Desk Three stamp had been used three times after October. The entries were neat. The initials beside them were the same.
 
-R. V.
+A. K.
 
 She closed the log before she said something sharp.
 

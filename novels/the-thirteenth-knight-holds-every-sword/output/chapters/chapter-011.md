@@ -20,9 +20,11 @@ Corby ran. He got to his feet slipping and cursing, his lungs burning. He made i
 
 The woman hung above them for a breath. Her shadow writhed over the wall in strips. Then she dropped straight down at the hooded man. He stepped aside, not fast and not slow. The lance butt hit the stones where her head had been. She came up again at once and caught the mana lamp bracket with one hand. She tried to tear it down so the alley would go dark.
 
-Corby understood then that the light mattered. The hooded man seemed to understand it too. He kept his feet near the lamp's edge. He drove the lance point into her wrist before the bracket could break. She screamed, a thin sound that did not match any human voice. Black fluid ran over her hand onto the wall.
+Corby understood then that the light mattered. The hooded man seemed to understand it too. He kept his feet near the lamp's edge.
 
 There was one flash and one hard sound. It was like metal locking into place all at once. Black plate covered the hooded man from shoulder to boot, gold lines running through it. A narrow helm slit hid his face before Corby could even blink. The armor made him look larger in the tight alley, but he moved as if the weight was nothing.
+
+He drove the lance point into her wrist before the bracket could break. She screamed, a thin sound that did not match any human voice. Black fluid ran over her hand onto the wall.
 
 The thing in the exchange coat dropped from the wall and rushed him low. It tried to get inside the lance. The hooded man turned the shaft and took the hit on the black plates of his shoulder. He shoved her back with the wings of the lance. They opened wide for a moment like dark metal doors. Corby had no word for what he was seeing. He only knew the wings were there to block, not to cut.
 

@@ -130,7 +130,7 @@ And Harrow stood in front of it all.
 
 The fire marshal had arrived before the bucket line was even properly formed. He was already shouting orders, pointing men to the water barrels, sending runners to the north wall, moving through the heat like he had been awake for hours.
 
-His burnt coat hung dark around him. Ash marked one shoulder. He looked at the fire the way Felix looked at a rifle range. Not afraid.
+His burnt coat hung dark around him. Soot marked one shoulder. He looked at the fire the way Felix looked at a rifle range. Not afraid.
 
 Not surprised. Just busy.
 

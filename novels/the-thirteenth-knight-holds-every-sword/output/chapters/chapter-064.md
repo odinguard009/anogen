@@ -2,7 +2,7 @@
 
 The Lists yard behind the old stone armory smelled of sand, oil, and bruised grass on Tuesday afternoon, 2 March PR 113. Practice banners hung limp over the fence, and the cold air carried the crack of wooden blades from the nearest ring. Felix Ashgrove stood by the weapon rack with his rifle case strapped across his back, because leaving it in a room full of nervous duelists felt like asking to lose it.
 
-Rowan Hale rolled his shoulders beside him, wooden spear in hand, watching Squad Nine's practice ring with the patient look he used when he wanted to shout and had decided not to.
+Rowan Tallis rolled his shoulders beside him, wooden spear in hand, watching Squad Nine's practice ring with the patient look he used when he wanted to shout and had decided not to.
 
 "Where is Tam?" Felix asked.
 
@@ -289,7 +289,7 @@ Felix leaned on the sword. "That's the nicest insult I've had all day."
 Rowan went to the clerk's table by the fence and wrote on the lineup card. Felix followed, still catching his breath.
 
 SQUAD NINE.
-First: Rowan Hale.
+First: Rowan Tallis.
 Second: Felix Ashgrove.
 
 Seeing his own name there made it real in a bad way.

@@ -188,7 +188,7 @@ Up close, the wrongness was clearer. The jaw line did not match the neck. The ha
 
 A false face.
 
-Not a bad disguise. A wrong person wearing a person.
+Not a bad disguise. The face did not sit right on the man wearing it.
 
 "Escort count was thirteen," Lysette said, her voice flat because she did not trust it to do anything else. "The list says twelve. The badge number is not on the roster. He answered with another marshal's number."
 

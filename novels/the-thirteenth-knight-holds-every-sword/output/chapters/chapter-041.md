@@ -1,6 +1,6 @@
 # Chapter 41: Burnt Coat
 
-The Southern Wall camp sat under the Wall like a box of gray wood and iron set against a mountain. Snow lay on the roofs in thin hard sheets, and the wind coming off the stone face carried a smell of wet ash and old metal. Eden walked through the gate with his kit bag on his shoulder, his Vault Card in his coat pocket, and the plain face of a Year 5 student who had been sent where he was told.
+The Southern Wall camp sat under the Wall like a box of gray wood and iron set against a mountain. Snow lay on the roofs in thin hard sheets, and the wind coming off the stone face carried a smell of wet soot and old metal. Eden walked through the gate with his kit bag on his shoulder, his Vault Card in his coat pocket, and the plain face of a Year 5 student who had been sent where he was told.
 
 That was the job today. Arrive, be counted, and stay boring.
 

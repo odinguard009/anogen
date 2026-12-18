@@ -30,7 +30,7 @@ Seraphine held out the cup. "Drink before your turn. If you faint, I will laugh 
 
 "I know."
 
-The official at the gate called, "Adair, Felix. Lane Three."
+The official at the gate called, "Ashgrove, Felix. Lane Three."
 
 Felix's stomach dropped.
 
@@ -44,7 +44,7 @@ The Lists official was a broad woman with a scar on her chin and a board in her 
 
 "Name," the first official said.
 
-"Felix Adair."
+"Felix Ashgrove."
 
 "School year."
 

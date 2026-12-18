@@ -42,7 +42,7 @@ Tolan blinked hard and waited for his eyes to catch up. They did not. The dark w
 
 He put his mug down on the rail. The tea had gone flat and cold in his hand.
 
-Tolan's skin prickled. He had worked near Hush jobs long enough to know bad cold from normal cold. This was worse. It sat in the teeth and made the air feel dead, like the place around a wound after the blood has gone wrong. A cracked Pale stone could do that. The Pale was land the Hush had touched and left sick, and even a small piece of it could eat the strength out of mana things nearby. Tolan had never seen one up close. The thought made his jaw tighten.
+Tolan's skin prickled. He had worked near Hush jobs long enough to know bad cold from normal cold. This was worse. It sat in the teeth and made the air feel dead, like the place around a wound after the blood has gone wrong. A cracked Hush-tainted stone fragment could do that. The Pale was land the Hush had touched and left sick, and a smuggled piece from that land could upset mana things nearby. Tolan had never seen one up close. The thought made his jaw tighten.
 
 "Hob," he said. "Get away from the store."
 
@@ -62,7 +62,7 @@ Mera dropped the useless pistol, opened her card case, and pulled out her Vault 
 
 Nothing came. She said it again, harder, and the card stayed a card. No blade, no weight, no steel in her hand.
 
-Tolan felt his stomach tighten. A Vault Card was supposed to answer its listed holder at once, as long as the holder had a free hand and a voice to give the seal word. If the Pale could drain the charge stone in the card, then the whole room was naked.
+Tolan felt his stomach tighten. A Vault Card was supposed to answer its listed holder at once, as long as the holder had a free hand and a voice to give the seal word. If a Hush-tainted stone could upset the mana around them, then the room had just lost its easy edge.
 
 "It's dead," Mera said. She stared at the card as if it had insulted her.
 

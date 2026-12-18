@@ -900,7 +900,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 
 #### People and ranks
 - Ladder = the school's list of the best students in the year (1 is best).
-- Squad = a team of five students. "Squad Nine" means the 9th squad (designation number), not nine members.
+- Squad = a student team. "Squad Nine" means the 9th squad (designation number), not nine members. Squad Nine has six student members plus Lysette as attached Discipline Committee supervisor (not a member).
 - Committee = the students who check rules, attendance and curfew.
 - Vice-chair = the second in command of the Committee.
 - Prefect = a student who helps the teachers.
@@ -1008,7 +1008,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 
 | Word | Plain meaning / use |
 |---|---|
-| group | a team of students, not a weapon; say "Squad Nine, a group of five students (9th squad)" once, then "the group" |
+| group | a team of students, not a weapon; say "Squad Nine, a group of six students (9th squad)" once, then "the group" |
 | a black opening | Eden's "Door": a black gap in a shadow; he taps the dark edge twice to make it |
 | tap | the movement that triggers a power; "knock" is only for a real door |
 | gray dust | what is left when a Veil, Husk or grafted Ember dies |
@@ -1081,13 +1081,13 @@ Owner order, 28 Nov 2026. These are reference tables (plain-word map, first-use 
 
 #### 1. Why this file exists
 
-An early scan of the first draft found the same thing called by two names, and special words used before they are explained. The most serious case: **Squad Nine** was read as a numbered spear instead of a group of five students.
+An early scan of the first draft found the same thing called by two names, and special words used before they are explained. The most serious case: **Squad Nine** was read as a numbered spear instead of a group of students.
 
 #### 2. Canonical names — use only these
 
 | Thing | Canonical word | Meaning, said plainly at first use | Do not use |
 |---|---|---|---|
-| Student unit | **group** (official name: Squad Nine) | first use only: "Squad Nine, a group of five students"; after that "the group" | numbered spear, "lance" in narration |
+| Student unit | **group** (official name: Squad Nine) | first use only: "Squad Nine, a group of six students"; after that "the group" | numbered spear, "lance" in narration |
 | Other unit | **group** (official name: Squad One) | "the other group" after first use | numbered spear |
 | Job name | **[Black Lancer]** | "a knight with a dark lance" — this is a job, not a group | using it to mean a team |
 | Black knights | **Thirteenth Vigil** | "knights in black armor, nobody knows their names" | "Black Thirteen" except as a rumor, and then explain it |

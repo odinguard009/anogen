@@ -6,7 +6,7 @@ Kind: PLAN | Owns: conflicts the World Architect found that touch an approved de
 Initial run, 2026-12-15 (no chapter is written yet, so nothing here changes canon). None of these touches an approved decision in input/proposals.md; they are listed so a later pass sees how each was settled.
 
 1. Liora's origin vs the "centuries" of her Vault work: settled by a Vault-time rule (the Vault runs far slower than Elysmar; systems.md). Proposal kept as written; if the owner prefers a shorter span, change the bible line only.
-2. Squad Nine had five seats and Lysette is a member: settled by Piers Lund's empty seat (relationships.md). Forward only.
+2. Squad Nine roster clarified (superseded): Squad Nine = Eden Wren, Rowan Tallis, Clara Belmont, Piers Lund, Mira Dosh, Tomas Hine; Lysette is Discipline Committee supervisor attached to Squad Nine (not a regular member). Felix is not a Squad Nine member. Forward only.
 3. The cover name Wren vs a living smith named Wren: settled by the rule that the surname is never printed before arc 3 (world-lock 5b; reveal-guard wystan_surname).
 4. Thornmere Hill (ledger GEO, RAHASIA from arc 3) is a new seat for the extinct House Wren; it must stay unnamed until the ledger-of-Kettlewick clue (foreshadowing F-13). Proposed, not canon.
 5. The ledger's RAHASIA facts seeded from secrets.md carry their reveal arc from the bible text; any fact whose arc looks wrong is fixed in the ledger, never by a chapter.

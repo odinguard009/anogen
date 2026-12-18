@@ -7,7 +7,7 @@ Kind: FACT | Owns: fixed profile of each named individual | Not here: current st
 > - **Corvine (Okarune Raven):** spirit unik Door-bound Eden, terikat usia 17 di luar Stillwater rite normal; satu-orang-satu-spirit tetap terpenuhi; academy Lineday call tidak menjawab (recorded failed). Bukan non-spirit door gear.
 > - **Lysette Hollen:** Inspector / Discipline Committee supervisor (top-10). Sudah kenal Eden dari Arc 0; hubungan berkembang pelan.
 > - **Felix Ashgrove:** teman dekat, ranger/sniper; bukan anggota tetap Squad Nine.
-> - **Squad Nine (Arc 1):** Rowan Tallis (Y5 rank 12, spear+round shield), Clara Belmont (Y5 rank 48 healer), Piers Lund (support/spear second), Eden Wren (Ladder 88 lancer low profile), Mira (shield bearer), Tomas (scout). Lysette supervisor.
+> - **Squad Nine (Arc 1):** Rowan Tallis (Y5 rank 12, spear+round shield), Clara Belmont (Y5 rank 48 healer), Piers Lund (support/spear second), Eden Wren (Ladder 88 lancer low profile), Mira Dosh (shield bearer), Tomas Hine (scout/runner). Lysette supervisor (Discipline Committee, not regular member).
 > - Untuk detail penuh (gear/voices/secrets/kit) lihat section per karakter di bawah. Jangan expose secret field ke teks publik.
 
 ## Cast list

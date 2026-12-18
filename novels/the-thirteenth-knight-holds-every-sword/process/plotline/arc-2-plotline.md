@@ -1,7 +1,7 @@
 # Arc 2 Plotline — The Inheritance Docket
 Kind: PLOTLINE | Owns: act/beat skeleton, escalation, payoff map, matchup/power/romance tracking | Not here: chapter prose -> output/chapters
 
-> STATUS: ACTIVE PLANNING / NOT YET DRAFTED. Arc 0-1 complete canon.
+> STATUS: DRAFTED/COMPLETE (2026-12-18). Arc 0-1 complete canon. Arc 2 Ch55-100 drafted.
 
 ## Contract
 - Chapters: Ch55-Ch100 (A2-55..A2-100), 46 chapters.

@@ -2,7 +2,7 @@
 Kind: RECORD | Owns: Arc 2 drafting readiness checklist/status | Not here: chapter prose
 
 ## Status
-READY FOR DRAFTING (planning/control docs complete; Arc 0-1 continuity pass committed+pushed; Arc 2 hole-audit fixes applied 2026-12-18).
+DRAFTED/COMPLETE (2026-12-18). Arc 2 Ch55-100 drafted, checked, committed, and released as cumulative Ch1-60/70/80/90/100 (By Opencode).
 
 ## Scope
 - Arc: 2 (The Inheritance Docket)

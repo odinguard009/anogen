@@ -4,7 +4,7 @@ The morning was cold enough to make Clara pull her sleeves down over her wrists.
 
 It was hard to believe a man had died on the same grounds.
 
-Clara held her healer-staff Vault Card in one hand and a record slate in the other. The slate was for notes. It was not for healing, yet holding it gave her hands something to do.
+Clara held her healer-staff Vault Card in one hand and a record slate in the other. A folded supply note from her family's clinic sat in her pocket, ordinary and easy to forget until she went home. The slate was for notes. It was not for healing, yet holding it gave her hands something to do.
 
 Lysette checked the clock above the office door. "Eight sharp. We stay together unless I split you. We speak to staff and students with respect. We do not crowd anyone. Piers, if you write a time, read it back."
 

@@ -54,7 +54,7 @@ A student near the front raised a hand. "Sir, can we still call kit from cards?"
 
 Harrow looked at him as if he had asked whether snow was wet.
 
-"You can try," Harrow said. "A Vault Card answers to a listed holder with a free hand and the spoken seal word. The Choir takes the spoken part. No word, no summon. So if your spear is in a slot when the Choir starts, it stays in the slot. Draw before the hour. That is not hard."
+"You can try," Harrow said. "A Vault Card answers to a listed holder with a free hand and the spoken seal word. The Choir takes the spoken part. No word, no summon. So if your spear is in a slot when the Choir starts, it stays in the slot. Draw before the hour. That is not hard. If you need to pass an order after that, use hand signs. Your mouth will be useless."
 
 The student lowered his hand.
 

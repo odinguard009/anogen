@@ -116,7 +116,7 @@ Pain pricked behind Lysette's eyes and settled into a dull headache at the front
 
 She looked down at the real receipt book where he had left it open. Then she looked at the slip in the sleeve.
 
-The same hand had made the same kind of loops. The same neat pressure. The same careful circles.
+The same hand had made the same kind of loops. The same neat pressure, the same careful circles, and the same small drag at the end of each downstroke.
 
 Lysette opened her notebook and copied the receipt line exactly as she saw it. Then she copied the shape of the signature loops beside it, not pretty, just close enough to remember. Her pencil pressed harder than it needed to. The headache made the letters swim if she looked too long.
 

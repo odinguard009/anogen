@@ -8,7 +8,7 @@ He wanted all forty out before the sound died.
 
 The yard was bad ground in a Choir peak, because people froze when they could not hear their own breathing. The corridor was worse, because it was a straight line with no room to miss. His rifle would be useless in it at close range, and he knew that before anyone had to tell him. A shot in a stone hall could hit the wrong body, and once the Choir took the sound there would be no way to call a warning.
 
-A round iron shield leaned against the corridor door as if someone had left it there on purpose.
+A round iron shield leaned against the corridor door among the emergency gear, as if the night watch had left it there in a hurry.
 
 It was as wide as a large wheel, with a plain strap on the back and a small feather mark stamped near the rim. When Felix picked it up, he felt a low hum in the metal, like a lamp that had not been lit yet. A Vault relic could answer a borrower, but only in one way. He tapped the iron ring three times, and before the Choir could take his voice he said his middle name, the one he never used in front of the squad.
 

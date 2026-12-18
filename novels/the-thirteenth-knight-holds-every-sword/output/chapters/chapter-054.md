@@ -40,7 +40,9 @@ Clara looked at him, then shook her head and gave Perrin the cup again. Her hand
 
 Eden watched them and said nothing. The yard was loud with work and orders, but this small piece of it felt steady. He liked that more than he wanted to explain.
 
-Felix came across the yard with a bandage under his coat and a cup of bad camp tea in his hand. He stopped beside Eden and looked at the list.
+Across the yard, Rowan made Clara sit on a crate and put a dry cloak over her shoulders before she could argue. Clara took it with a tired nod and checked the cut on his knuckles in return, quick and practical. Near the wall walk, Seraphine caught Felix by the sleeve, looked once at the bandage under his coat, and tied it tighter without asking permission. Felix complained, which meant he was fine.
+
+Felix came across the yard after that with a cup of bad camp tea in his hand. He stopped beside Eden and looked at the list.
 
 "You're making that face," Felix said.
 

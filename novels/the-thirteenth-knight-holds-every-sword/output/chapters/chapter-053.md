@@ -166,11 +166,11 @@ Eden went back down the passage after the voices above had moved away. He kept t
 
 He knelt by Harrow's body. The graft had gone slack now, a ruined lump under torn cloth. Eden did not touch it more than he had to. He searched the coat and the belt by feel, then the inner pocket.
 
-His fingers found paper. He pulled out a folded letter sealed with plain wax. No crest. No name on the outside. Someone had pressed the wax flat so it would be easy to hide.
+His fingers found paper. He pulled out a folded letter sealed with plain wax. No crest. No name on the outside. The wax had been pressed flat to hide it, but the fold was cut clean and the writing inside bore a heavy, careful hand.
 
 Eden held it in the weak light. He did not open it there. The corridor was too exposed, and the cold in his hands was making his grip clumsy. But he did not need to open it to know what kind of thing it was.
 
-Harrow had said the council was watching the Solmarch cell. A council's letter would not be a small thing.
+Harrow had said the council was watching the Solmarch cell. Whether that was true or only his fear, the letter came from above.
 
 He slid the paper into the inside of his coat and stood. The cold in his hands had climbed to his wrists now, and his back felt stiff under the broken plate. He would pay for the armor later.
 

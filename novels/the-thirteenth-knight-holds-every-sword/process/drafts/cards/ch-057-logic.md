@@ -12,7 +12,7 @@
 
 ## Plot (Reader Visible)
 - Goal: Inspect dead smith workshop for card
-- Conflict: Vault Card refuses wrong bearer at door
+- Conflict: Vault Card summon/claim fails because wrong bearer cannot satisfy listed-holder + spoken seal-word + free-hand condition (no physical vault door mechanic) at door
 - Stakes: protect people/names/cards without breaking canon; keep cost visible.
 - Outcome: Refusal shown; ordinary Vault life only
 - Hook: Second bearer knocks
@@ -41,6 +41,7 @@
 - Reveal guard: vault rules.
 
 ## Must-show facts
+- Demonstrate Vault Card refusal via normal summon rule (listed holder + spoken seal word + free hand); no physical box/door internals/bypass.
 - At least one concrete clue/evidence/rule consequence on-page.
 - One clear cost/consequence.
 

@@ -27,9 +27,9 @@ Central theme: Nobody owns a name; the law can only keep the place of the missin
 ## 2. Carry-ins from Arc 1 (must pay or carry)
 | Carry-in | Use in Arc 2 | Status |
 |---|---|---|
-| Holders-list page (Lysette) | Match donor/registry names, prove clerk misuse | Pay Ch73 |
-| Brass store card taken by hooded Eden | Eden tests card abuse risk; cannot reveal source | Tension Ch69/84, carry to Arc 3 |
-| Copied slip not recovered | Forger/copy-hand thread | Pay Ch78/98 |
+| Holders-list page (Lysette kept copy from Arc 1 aftermath records; provenance must be stated as already-held record, no Arc 1 retcon) | Match donor/registry names, prove clerk misuse | Pay Ch73 |
+| Brass store card from Arc 1 store-card abuse trail (custody/source secret; Eden cannot reveal source; no retcon to Arc 1 text) | Eden tests card abuse risk; cannot reveal source/custody | Tension Ch69/84, carry to Arc 3 |
+| Copied slip (physical) given to Ysolde/Form 13-B in Arc 1 (not recovered by Squad); copied-hand/forger pattern recurs | Forger/copy-hand thread | Pattern pays Ch61/78/98; physical slip remains filed/unrecovered to Squad |
 | Tharn alive, Ilsabet south | Background threat / rumor | Carry (pressure Ch80/95) |
 | Council watch on Solmarch cell | Limits violence; paper trail matters | Visible Ch56/63 |
 | Felix saw hood / Lysette saw figure | Suspicion only, no reveal | Carry |
@@ -70,10 +70,10 @@ Central theme: Nobody owns a name; the law can only keep the place of the missin
 | 60 | Tue 23 Feb | A2-60 | felix | political | question | back Corby testimony at Registry hearing | clerk tries to seal statement -> statement read into record | testimony preserved | clerk knows Felix's name |
 | 61 | Thu 25 Feb | A2-61 | eden | mystery | reveal | trace night card opening after clerk vanished | ledger blames vanished clerk; copied-hand anomaly/Veil seam clue -> anomaly proven | anomaly proven | copied-hand clue |
 | 62 | Sat 27 Feb | A2-62 | lysette | mystery | reveal | match stolen-face call in three cities | same hand across cities -> one table, one network | Act I turn | Emberhouse seal |
-| 63 | Tue 2 Mar | A2-63 | eden | political | question | learn how Emberhouse buys disputed claims cheap | Kell offers before checks; council-watch limits open raid -> delay market exposed | Kell named | donor/buyer list |
-| 64 | Tue 2 Mar | A2-64 | felix | comic | question | prep Squad Nine's second duelist for Lists | Tam Orrin injured -> Felix becomes second duelist | squad lineup set | Lirenne crest on practice sword |
+| 63 | Tue 2 Mar | A2-63 | eden | political | question | learn how Emberhouse buys disputed claims cheap | Kell offers before checks; council-watch limits open raid -> delay market exposed | Kell named | donor/buyer list (same day: Ch63 then Ch64) |
+| 64 | Tue 2 Mar | A2-64 | felix | comic | question | prep Squad Nine's second duelist for Lists | Tam Orrin injured -> Felix becomes second duelist | squad lineup set | Lirenne crest on practice sword (same day: after Ch63) |
 | 65 | Wed 3 Mar | A2-65 | eden | emotional | question | open 19th-birthday gift from home | unsigned Kettlewick-mark parcel; Eden recalls winter holiday at Silverfell (flashback fragment: Duke/Wystan warmth, no explicit heir reveal) -> cannot explain at school | gift hidden; Argentine-home clue planted | Lysette sees seam in excuse |
-| 66 | Fri 5 Mar | A2-66 | lysette | emotional | threat | confront Eden over secrecy; handkerchief callback | Lysette holds/returns mother's handkerchief (lent pre-Ch1, still in her keeping) -> full flashback (~1 month before Ch1, early Oct PR 112): Eden asleep dreaming war, Lysette crying after Rowan says he likes Clara and will ask her to Winter Ball when time comes, Lysette realizes Eden same-year for 5 years but hard to notice, Eden wakes/offers handkerchief, Lysette startled; present: costly mercy | trust crack + hidden warmth | she delays reporting but demands one truth later |
+| 66 | Fri 5 Mar | A2-66 | lysette | emotional | threat | confront Eden over secrecy; handkerchief callback | Lysette holds/returns mother's handkerchief (lent pre-Ch1, still in her keeping) -> full flashback (early Oct PR 112, ~4 weeks before Ch1): Eden asleep dreaming war, Lysette crying after Rowan says he likes Clara and will ask her to Winter Ball when time comes, Lysette realizes Eden same-year for 5 years but hard to notice, Eden wakes/offers handkerchief, Lysette startled; present: costly mercy | trust crack + hidden warmth | she delays reporting but demands one truth later |
 | 67 | Tue 9 Mar | A2-67 | lysette | political | threat | amend Missing Custody rule to cover missing (not only proven dead) | school/Crown want narrow rule -> amended to missing; working truce after Ch66 | missing protected | Rowan's case enters text |
 | 68 | Thu 11 Mar | A2-68 | clara | calm | question | return stolen hatbox card to owner | wrong bearer in shop -> card returned; Seraphine/Felix awkward warmth | small case solved | Felix-Seraphine first laugh |
 | 69 | Sat 13 Mar | A2-69 | eden | mystery | threat | test cross-border limit and brass-card risk | no kingdom reads another's card; Eden probes brass store card trail carefully -> escalation question | Committee question | border seal slip |
@@ -88,26 +88,26 @@ Central theme: Nobody owns a name; the law can only keep the place of the missin
 | 78 | Tue 30 Mar | A2-78 | eden | political | threat | apply rule at school | school wants exception -> rule applied; Ashen copy-hand clue returns | rule gains teeth | forger clue returns |
 | 79 | Thu 1 Apr | A2-79 | valerius | emotional | question | confront Eden about yielded final | Valerius knows Eden yielded -> debt named aloud | relationship shifts | casework resumes |
 | 80 | Tue 6 Apr | A2-80 | lysette | mystery | question | audit Founders' Day badge lists | stolen face on list -> flagged | list flagged | same name on bridge gate list |
-| 81 | Thu 8 Apr | A2-81 | felix | calm | threat | search flagged name | name ties to school context -> recorded | trail narrows | Veil face in queue |
+| 81 | Thu 8 Apr | A2-81 | felix | calm | threat | search flagged name | name ties to school context (off guarded school grounds) -> recorded | trail narrows | flagged false face in queue |
 | 82 | Tue 13 Apr | A2-82 | eden | political | threat | enforce badge checks with Crown Police | Crown Police wants speed/no checks -> checks enforced | rule used in field | refusal reply arrives |
 | 83 | Thu 15 Apr | A2-83 | felix | calm | question | keep Corby as witness at bridge badge office | Corby afraid in queue -> stays as witness | courage beat | face in queue watches Corby |
 | 84 | Sat 17 Apr | A2-84 | eden | emotional | threat | argue over brass-card risk before parade | Lysette asks disclosure; Eden refuses -> quarrel persists (no reveal) | trust strained | "I won't carry your secret into the parade" |
 | 85 | Tue 20 Apr | A2-85 | clara | emotional | reversal | tell clerk's family truth (died October) | family wants estate now -> truth delivered | grief/legal closure | last card use in family hands |
 | 86 | Thu 22 Apr | A2-86 | rowan | political | threat | answer press blame over Lists loss | called over-cautious -> dignified public reply | reputation stabilized | rival note pinned |
 | 87 | Sat 12 Jun | A2-87 | lysette | battle | threat | bridge check stop #1 at Founders' Day | stolen badge passes speed lane; Lysette forces procedure -> seam/contradiction exposed | first threat found by rule | crowd pressure rises; second face moving |
-| 88 | Sat 12 Jun | A2-88 | eden | battle | reversal | stop Veil unseen in crowd | gate closes, child at risk -> Eden intervenes off-grounds/unseen (no public Veil reveal) | crowd safe | second face appears in escort line |
-| 89 | Sat 12 Jun | A2-89 | lysette | mystery | reversal | rule catches stop #2 | second false face in escort -> caught by rule | Act III payoff | Crown Police late |
+| 88 | Sat 12 Jun | A2-88 | eden | battle | reversal | stop masked false-face threat unseen in crowd | gate closes, child at risk -> Eden intervenes off-grounds/unseen (no public Veil reveal; public framing masked identity anomaly) | crowd safe | second face appears in escort line |
+| 89 | Sat 12 Jun | A2-89 | lysette | mystery | reversal | rule catches stop #2 | second false face in escort (off guarded school grounds) -> caught by rule | Act III payoff | Crown Police late |
 | 90 | Sat 12 Jun | A2-90 | eden | calm | reveal | refuse credit after parade | Crown wants to claim stops -> credit refused | Eden stays hidden | parade aftermath / repair possible |
 | 91 | Thu 1 Jul | A2-91 | eden | calm | question | begin summer posting; travel toward Argentine lands | road orders -> leaves city routine; old winter-holiday memory echoes | transition | Silverfell road/gate |
 | 92 | Tue 6 Jul | A2-92 | eden | calm | question | visit Silverfell (Argentine home) before Kettlewick | household presence (Duke/Greta/Bertram/Hammond hints) and old keepsake traces; Argentine clues accumulate without explicit public heir declaration -> warmth and tension | reader gets clear family clues | road to Gold Hearth |
 | 93 | Wed 7 Jul | A2-93 | eden | emotional | reveal | Gold Hearth: Wystan and Duke; toast to Liora | axe/gear mended; memory reveals unknown habit of Liora -> shared grief/warmth | bond deepened | Eden's gear mended / return posting |
 | 94 | Tue 20 Jul | A2-94 | lysette | calm | question | letters between postings | worry appears in letter -> names fear; Rowan letter closes fade kindly | emotional clarity | letter from Rowan |
 | 95 | Tue 3 Aug | A2-95 | eden | mystery | question | share ledgers across postings | Ranger report names Hald (shot shadow/out of another); Tharn/Ilsebet rumor pressure -> shared work | repair through work | Hald in north |
-| 96 | Tue 10 Aug | A2-96 | lysette | political | threat | draft provisional protocol in Verandel Assembly | cross-border cards uncheckable -> draft circulated | protocol draft | loophole visible |
-| 97 | Thu 12 Aug | A2-97 | eden | political | question | hold vote on protocol | sunset clause fight -> vote held | process moves | loophole seen by delegates |
-| 98 | Fri 13 Aug | A2-98 | lysette | twist | reversal | protocol passes with visible loophole | vote passes; Kell buys cross-border card in vote-hour -> consequence immediate | systemic villain wins move | docket must go to Assembly |
+| 96 | Tue 10 Aug | A2-96 | lysette | political | threat | draft provisional protocol in Verandel Assembly | cross-border cards uncheckable (non-signatory issuers; 30-day ratification window) -> draft circulated | protocol draft | loophole visible (named) |
+| 97 | Thu 12 Aug | A2-97 | eden | political | question | hold vote on protocol | sunset clause fight over non-signatory/ratification loophole -> vote held | process moves | loophole seen by delegates |
+| 98 | Fri 13 Aug | A2-98 | lysette | twist | reversal | protocol passes with visible loophole | vote passes; Kell uses non-signatory proxy buyer in ratification window (vote-hour) -> consequence immediate | systemic villain wins move | docket must go to Assembly |
 | 99 | Sat 14 Aug | A2-99 | eden | calm | question | close human cases | family vs absent-owner instruction resolved -> justice partial but real | moral answer | loose ends remain |
-| 100 | Sat 14 Aug | A2-100 | eden | calm | reveal | end arc | Assembly takes docket; one case to family, one to absent owner's instruction; Tharn/Ilsebet/brass-card trail unresolved (carried) -> arc closed | arc answer delivered | Arc 3 hook: cross-border loophole + vault-system mystery pressure |
+| 100 | Sat 14 Aug | A2-100 | eden | calm | reveal | end arc | Assembly takes docket; one case to family, one to absent owner's instruction; Tharn/Ilsebet/brass-card trail unresolved (carried) -> arc closed | arc answer delivered | Arc 3 hook: cross-border loophole remains open; Tharn/Ilsebet and brass-card trail still unresolved |
 
 ## 6. Power progress tracker (arc-level)
 | Character | Start state | Progress in Arc 2 | Cost/limit | End state |

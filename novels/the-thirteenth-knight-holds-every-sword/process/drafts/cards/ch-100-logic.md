@@ -15,7 +15,7 @@
 - Conflict: Tharn/Ilsebet/brass-card trail unresolved
 - Stakes: protect people/names/cards without breaking canon; keep cost visible.
 - Outcome: Arc answer delivered; docket taken to Assembly
-- Hook: Arc 3 hook: cross-border loophole + vault-system mystery pressure
+- Hook: Arc 3 hook: cross-border loophole remains open; Tharn/Ilsebet and brass-card trail still unresolved
 
 ## Arc / Continuity
 - Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
@@ -34,7 +34,10 @@
 ## Family / Argentine Presence
 - Argentine clue thread remains warm/unstated publicly
 
+- Brass store card: Eden must not reveal source/custody chain (Arc 1 trail/secret action); no gear/voice/middle-name identity link; Lysette may suspect concealment, not identity.
+
 ## Canon Guards
+- No vault-system mystery tease. Carry forward unresolved threads only (loophole, Tharn/Ilsebet, brass-card trail).
 - No lantern plot. No vault-system mystery. Veil non-public.
 - Eden=Thirteenth reader-known only; characters do not know.
 - No Veil inside guarded school grounds.

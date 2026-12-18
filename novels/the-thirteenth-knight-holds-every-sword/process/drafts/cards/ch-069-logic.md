@@ -34,6 +34,8 @@
 ## Family / Argentine Presence
 - none
 
+- Brass store card: Eden must not reveal source/custody chain (Arc 1 trail/secret action); no gear/voice/middle-name identity link; Lysette may suspect concealment, not identity.
+
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
 - Eden=Thirteenth reader-known only; characters do not know.

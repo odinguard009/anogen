@@ -41,6 +41,7 @@
 - Reveal guard: none.
 
 ## Must-show facts
+- Delay mechanism: bracket/bout delays create windows where claims/hearings can be pressured before custody checks.
 - At least one concrete clue/evidence/rule consequence on-page.
 - One clear cost/consequence.
 

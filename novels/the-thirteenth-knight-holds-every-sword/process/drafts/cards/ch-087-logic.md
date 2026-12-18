@@ -34,6 +34,9 @@
 ## Family / Argentine Presence
 - none
 
+## Location / Grounds
+- Off guarded school grounds (public bridge/route queue). No Veil inside guarded school grounds; no breach vector.
+
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
 - Eden=Thirteenth reader-known only; characters do not know.

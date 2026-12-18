@@ -11,7 +11,7 @@
 - htype: threat
 
 ## Plot (Reader Visible)
-- Goal: Confront Eden over secrecy; handkerchief return/callback
+- Goal: Confront Eden over secrecy; handkerchief callback (Lysette has kept it since pre-Ch1; this beat may return it)
 - Conflict: Memory triggered by mother handkerchief
 - Stakes: protect people/names/cards without breaking canon; keep cost visible.
 - Outcome: Costly mercy: she delays reporting but demands one truth later
@@ -20,7 +20,7 @@
 ## Arc / Continuity
 - Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
 - Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
-- Carry-in / payoff: handkerchief paid/callback deepened
+- Carry-in / payoff: handkerchief callback deepened (state must respect pre-Ch1 lock: Lysette kept it through Arc 0-1)
 
 ## Power Progress
 - Lysette chooses costly mercy (social leverage shift)
@@ -32,13 +32,16 @@
 - Eden-Lysette major beat (fracture+warmth)
 
 ## Family / Argentine Presence
-- Rooftop pre-Ch1 memory (~1 month before Ch1, early Oct PR 112); no first-meet retcon
+- Rooftop pre-Ch1 memory (early Oct PR 112, ~4 weeks before Ch1 on 31 Oct PR 112); no first-meet retcon
 
 ## Canon Guards
+- Flashback reinforces existing repeated rooftop-check dynamic; NOT first meeting; NOT identity reveal; Lysette's "hard to notice" is social observation only.
 - No lantern plot. No vault-system mystery. Veil non-public.
 - Eden=Thirteenth reader-known only; characters do not know.
 - No Veil inside guarded school grounds.
 - Reveal guard: eden_thirteenth guard; no Argentine reveal needed.
+
+- Eden cannot reclaim or produce the handkerchief in this beat unless Lysette gives it back on-page.
 
 ## Must-show facts
 - At least one concrete clue/evidence/rule consequence on-page.

@@ -34,6 +34,8 @@
 ## Family / Argentine Presence
 - Silverfell/Argentine household (Duke presence clue-safe), home space, Liora traces
 
+- Reveal IDs: argentine_heir/eden_young_master may be used only in controlled private context (no outsider hearing). No public heir declaration. No Wystan Wren before Ch101. Avoid explicit public naming as heir; reader inference may exceed character statements.
+
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
 - Eden=Thirteenth reader-known only; characters do not know.
@@ -41,6 +43,7 @@
 - Reveal guard: argentine reader confirmation allowed here (guard) but keep subtle/controlled.
 
 ## Must-show facts
+- Travel packet: arrive Silverfell Tue 6 Jul on permitted home detour from posting route; household recognition private only; no public heir treatment/declaration.
 - At least one concrete clue/evidence/rule consequence on-page.
 - One clear cost/consequence.
 

@@ -15,7 +15,7 @@
 - Conflict: Name ties to school context
 - Stakes: protect people/names/cards without breaking canon; keep cost visible.
 - Outcome: Name recorded
-- Hook: Veil face in queue
+- Hook: Flagged false face in queue (off guarded school grounds)
 
 ## Arc / Continuity
 - Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
@@ -33,6 +33,9 @@
 
 ## Family / Argentine Presence
 - none
+
+## Location / Grounds
+- Off guarded school grounds (public badge office/queue). No Veil inside guarded school grounds; no breach vector.
 
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.

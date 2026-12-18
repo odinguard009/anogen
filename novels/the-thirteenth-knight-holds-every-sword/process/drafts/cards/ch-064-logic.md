@@ -2,6 +2,7 @@
 > Planner hands this card to the Writer. Chapter = 64 (Arc 2).
 
 ## Meta
+- same_day_order: after Ch63 (same day, Eden then Felix)
 - chapter: 64
 - arc: 2
 - arc_id: A2-64

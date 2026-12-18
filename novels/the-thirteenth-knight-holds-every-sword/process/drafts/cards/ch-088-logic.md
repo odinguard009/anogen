@@ -11,7 +11,7 @@
 - htype: reversal
 
 ## Plot (Reader Visible)
-- Goal: Stop Veil unseen in crowd
+- Goal: Stop masked false-face threat unseen in crowd
 - Conflict: Child at risk as gate closes
 - Stakes: protect people/names/cards without breaking canon; keep cost visible.
 - Outcome: Crowd safe; threat stopped unseen
@@ -26,13 +26,16 @@
 - Eden covert intervention precision
 
 ## Battle / Matchup
-- Eden (secret) vs Veil threat (covert battle; gate clock; unseen stop; cost secrecy/strain)
+- Eden (secret) vs masked false-face threat (covert battle; gate clock; unseen stop; cost secrecy/strain)
 
 ## Romance / Relationship Beat
 - none
 
 ## Family / Argentine Presence
 - none
+
+## Location / Grounds
+- Off guarded school grounds (public bridge/crowd route). No Veil inside guarded school grounds; no breach vector. Public framing remains fraud/masked identity anomaly.
 
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
@@ -41,6 +44,7 @@
 - Reveal guard: eden_thirteenth/no public reveal.
 
 ## Must-show facts
+- Mundane cover/cost: use crowd compression/terrain/object; no named technique/gear signature visible; pay with bruise/strain or lost evidence opportunity.
 - At least one concrete clue/evidence/rule consequence on-page.
 - One clear cost/consequence.
 

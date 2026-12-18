@@ -14,7 +14,7 @@
 - Goal: Rule catches stop #2
 - Conflict: Second false face in escort
 - Stakes: protect people/names/cards without breaking canon; keep cost visible.
-- Outcome: Second Veil stopped by rule (Act III payoff)
+- Outcome: Second false face stopped by rule (Act III payoff)
 - Hook: Crown Police late
 
 ## Arc / Continuity
@@ -33,6 +33,9 @@
 
 ## Family / Argentine Presence
 - none
+
+## Location / Grounds
+- Off guarded school grounds (public escort/route). No Veil inside guarded school grounds; no breach vector. Public framing remains fraud/masked identity anomaly.
 
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.

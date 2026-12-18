@@ -2,7 +2,7 @@
 Kind: RECORD | Owns: Arc 2 drafting readiness checklist/status | Not here: chapter prose
 
 ## Status
-READY FOR DRAFTING (planning/control docs complete; Arc 0-1 continuity pass committed+pushed).
+READY FOR DRAFTING (planning/control docs complete; Arc 0-1 continuity pass committed+pushed; Arc 2 hole-audit fixes applied 2026-12-18).
 
 ## Scope
 - Arc: 2 (The Inheritance Docket)
@@ -31,3 +31,12 @@ READY FOR DRAFTING (planning/control docs complete; Arc 0-1 continuity pass comm
 - Arc 0-1 continuity audit/fixes applied and pushed (`04600052` on `prod/arc-1`).
 - Cumulative releases rebuilt/reuploaded through Ch54.
 - Arc 2 carry-ins present in ledgers (brass store card, holders-list page, Tharn/Ilsabet, council watch, handkerchief, copied-hand thread).
+
+## Hole-audit fixes applied (2026-12-18)
+- Fixed S1: removed Arc 2 Ch100 "vault-system mystery" hook; added off-grounds/no-breach location guards for Ch81/87/88/89; removed reader-visible Veil labels from key hooks/goals.
+- Fixed carry-ins: brass store card wording reconciled (no Arc 1 retcon), holders-list provenance noted as Arc 1 aftermath record, copied-slip vs copied-hand pattern split.
+- Fixed timeline/logic: Ch63/64 same-day order, Ch73/85 Oct PR 112 pin, Ch66 flashback timing clarified, Ch57 Vault Card summon-rule refusal clarified.
+- Fixed reveal/guards: Ch92/93 private-only argentine/young-master constraints explicit; Wystan Wren still blocked pre-Ch101.
+- Fixed mechanism: Ch96-98 non-signatory issuer + ratification-window loophole specified; Ch95 Hald report made evidence-bounded; Ch90 credit-claim causal bridge.
+- Updated continuity/foreshadow ledgers (dedupe + Arc 2 key deltas).
+- Remaining production polish (non-blocking): per-card location/time fields for all 46 cards, Case 1 object mini-ledger, full knowledge-matrix expansion, Ch75/76/88 already given minimal mechanic/cost notes.

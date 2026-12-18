@@ -41,6 +41,7 @@
 - Reveal guard: none.
 
 ## Must-show facts
+- Physical A1 copied slip remains filed with Ysolde/Form 13-B; this is pattern evidence, not the same slip recovered.
 - At least one concrete clue/evidence/rule consequence on-page.
 - One clear cost/consequence.
 

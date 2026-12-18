@@ -12,7 +12,7 @@
 
 ## Plot (Reader Visible)
 - Goal: Draft provisional protocol in Verandel Assembly
-- Conflict: Cross-border cards uncheckable
+- Conflict: Cross-border cards uncheckable because protocol binds signatory registries but cannot compel non-signatory vault/card issuers; 30-day ratification delay leaves a window
 - Stakes: protect people/names/cards without breaking canon; keep cost visible.
 - Outcome: Protocol draft circulated
 - Hook: Loophole visible

@@ -34,6 +34,8 @@
 ## Family / Argentine Presence
 - Wystan + Duke + Liora memory at Gold Hearth
 
+- Reveal IDs: argentine_heir/eden_young_master may be used only in controlled private context (no outsider hearing). No public heir declaration. No Wystan Wren before Ch101. Avoid explicit public naming as heir; reader inference may exceed character statements.
+
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
 - Eden=Thirteenth reader-known only; characters do not know.
@@ -41,6 +43,7 @@
 - Reveal guard: wystan surname still guarded (no Wren).
 
 ## Must-show facts
+- Travel packet: Gold Hearth Wed 7 Jul (private visit), gear mended, then return to posting route; no public heir treatment/declaration.
 - At least one concrete clue/evidence/rule consequence on-page.
 - One clear cost/consequence.
 

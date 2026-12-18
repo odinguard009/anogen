@@ -11,7 +11,7 @@
 - htype: reversal
 
 ## Plot (Reader Visible)
-- Goal: Tell clerk family truth (died October)
+- Goal: Tell clerk family truth (died October PR 112)
 - Conflict: Family wants estate now
 - Stakes: protect people/names/cards without breaking canon; keep cost visible.
 - Outcome: Truth delivered; grief/legal closure

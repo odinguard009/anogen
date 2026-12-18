@@ -12,7 +12,7 @@
 
 ## Plot (Reader Visible)
 - Goal: See protocol pass with visible loophole
-- Conflict: Kell buys cross-border card in vote-hour
+- Conflict: Kell uses a non-signatory proxy buyer to purchase a cross-border card during ratification window (vote-hour)
 - Stakes: protect people/names/cards without breaking canon; keep cost visible.
 - Outcome: Loophole exploited immediately
 - Hook: Docket must go to Assembly
@@ -41,6 +41,7 @@
 - Reveal guard: none.
 
 ## Must-show facts
+- Physical A1 copied slip remains filed with Ysolde/Form 13-B; this is pattern evidence, not the same slip recovered.
 - At least one concrete clue/evidence/rule consequence on-page.
 - One clear cost/consequence.
 

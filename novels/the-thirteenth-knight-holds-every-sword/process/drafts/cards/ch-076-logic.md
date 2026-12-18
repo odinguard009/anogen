@@ -41,6 +41,7 @@
 - Reveal guard: none.
 
 ## Must-show facts
+- Yield must be believable (overcommit/missed line/timing), no supernatural signature; only Rowan may suspect.
 - At least one concrete clue/evidence/rule consequence on-page.
 - One clear cost/consequence.
 

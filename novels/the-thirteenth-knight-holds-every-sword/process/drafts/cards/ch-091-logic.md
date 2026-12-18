@@ -41,6 +41,7 @@
 - Reveal guard: argentine clues allowed.
 
 ## Must-show facts
+- Travel packet: Thu 1 Jul depart Solmarch by summer posting order; route north/west toward Argentine lands before Gold Hearth; companions know only posting route (no heir treatment).
 - At least one concrete clue/evidence/rule consequence on-page.
 - One clear cost/consequence.
 

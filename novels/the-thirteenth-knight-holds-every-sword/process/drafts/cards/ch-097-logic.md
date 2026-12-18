@@ -12,7 +12,7 @@
 
 ## Plot (Reader Visible)
 - Goal: Hold vote on protocol
-- Conflict: Sunset clause fight
+- Conflict: Sunset clause fight over closing the non-signatory/ratification loophole
 - Stakes: protect people/names/cards without breaking canon; keep cost visible.
 - Outcome: Vote held
 - Hook: Loophole seen by delegates

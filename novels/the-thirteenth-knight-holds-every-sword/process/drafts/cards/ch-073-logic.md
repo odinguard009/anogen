@@ -15,7 +15,7 @@
 - Conflict: Donor list names Registry clerk on her page
 - Stakes: protect people/names/cards without breaking canon; keep cost visible.
 - Outcome: Clerk identified; died in October
-- Hook: Clerk died in October
+- Hook: Clerk died in October PR 112
 
 ## Arc / Continuity
 - Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
@@ -41,6 +41,7 @@
 - Reveal guard: none.
 
 ## Must-show facts
+- Lysette already holds the holders-list page from Arc 1 aftermath records (no new Arc 1 theft scene/retcon).
 - At least one concrete clue/evidence/rule consequence on-page.
 - One clear cost/consequence.
 

@@ -140,7 +140,7 @@ Rowan frowned. "But it rules out an accident."
 
 "It rules out him being alone," Lysette said. "The rest we prove by hand."
 
-By midmorning they had three mundane things that did not fit, plus one Witness fragment: a missing log page, an oil smear trail, a broken cuff button, and a blurred second figure in the corridor. No strange magic marks. No broken vault seals. No sign of a Heaven Vault card being forced or misused. Clara was glad for that. Vault problems would have meant a different kind of fear. This was human. Human mess was still bad, but at least it left marks people could understand.
+By midmorning they had three mundane things that did not fit, plus one Witness fragment: a missing log page, an oil smear trail, a broken cuff button, and a blurred second figure in the corridor. No strange magic marks. No broken vault seals. No sign of a Heaven Vault Card being forced or misused. Clara was glad for that. Vault problems would have meant a different kind of fear. This was human. Human mess was still bad, but at least it left marks people could understand.
 
 Near the laundry yard, they found their first useful witness. A kitchen porter named Hal was stacking crates behind the service door. He wiped his hands on his apron when he saw Meret and the line of cadets.
 

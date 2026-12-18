@@ -118,7 +118,7 @@ He put the lance down and walked away before she could find a better question.
 
 The breach table came on Thursday. It was not called that on any notice board. On the board it was called Post and drain review, which sounded harmless. In the small committee room it became a table with four columns and too many names.
 
-Eden was not supposed to be there. He was there because Squad nine had been assigned to carry chairs, and because Felix had volunteered them in a voice loud enough to make refusal impossible.
+Eden was not supposed to be there. He was there because Squad Nine had been assigned to carry chairs, and because Felix had volunteered them in a voice loud enough to make refusal impossible.
 
 "Service builds character," Felix said, carrying one chair and dropping it.
 

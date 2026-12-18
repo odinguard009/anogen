@@ -50,7 +50,7 @@ Voss frowned. "That jacket is not for this room."
 
 "It is for this case," Lysette said. "And the Committee already put it on record."
 
-Voss held her stare for a breath, then went to the locked cart and came back with a thin brown jacket. A red strip across the front read FORM 13-B. Lysette broke the wax tab, opened it, and turned the contents so Eden could see without touching more than the corner.
+Voss held her stare for a breath, then went to the locked cart and came back with a thin brown jacket. A red strip across the front read Form 13-B. Lysette broke the wax tab, opened it, and turned the contents so Eden could see without touching more than the corner.
 
 Inside lay the copied A1 slip.
 

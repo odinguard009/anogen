@@ -124,7 +124,7 @@ Ysolde capped her pen. The click was small. It still made the sergeant look at h
 
 She opened the second folder. Inside was a printed form with a black seal in the corner.
 
-Eden saw the title before she turned it. FORM 13-B. Ysolde laid it on the table so Lysette and the sergeant could both see it.
+Eden saw the title before she turned it. Form 13-B. Ysolde laid it on the table so Lysette and the sergeant could both see it.
 
 "This case is under Form 13-B," Ysolde said. "That means the details are sealed. You do not put them in public reports. You do not tell parents there was a monster in the road. You do not repeat words like faces in a hallway."
 

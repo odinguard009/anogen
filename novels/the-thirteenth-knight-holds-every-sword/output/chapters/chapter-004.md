@@ -58,7 +58,7 @@ Nia and Joren were good aides, but they were second-year discipline cadets. They
 
 "I understand," she said.
 
-Okoru rubbed his thumb once over the edge of the rail by the wall. It was a small movement, the only sign he was thinking through people instead of paper. "Squad nine is assigned to your support duty this week," he said.
+Okoru rubbed his thumb once over the edge of the rail by the wall. It was a small movement, the only sign he was thinking through people instead of paper. "Squad Nine is assigned to your support duty this week," he said.
 
 Lysette looked at him. "They are first-week mixed drill cadets."
 
@@ -86,7 +86,7 @@ Renard gave a tired breath. "My concern is the same. If they contaminate evidenc
 
 "Then we do not contaminate evidence," Lysette said.
 
-The captain looked at her, and she straightened her shoulders. "We set roles. We set rules. No one touches an item without permission. No one speaks to witnesses alone, and no one guesses. Every movement is logged. If squad nine assists, they assist under my supervision and your procedure."
+The captain looked at her, and she straightened her shoulders. "We set roles. We set rules. No one touches an item without permission. No one speaks to witnesses alone, and no one guesses. Every movement is logged. If Squad Nine assists, they assist under my supervision and your procedure."
 
 Okoru's mouth twitched, almost approval.
 
@@ -102,7 +102,7 @@ The procedure was clear. It should have made her feel better. It did not. A man 
 
 That kind of thinking was useless. It also did not leave.
 
-Okoru opened the door. "Bring squad nine in."
+Okoru opened the door. "Bring Squad Nine in."
 
 Lysette stepped out into the hall. The six cadets were waiting where she had told them to wait, lined up along the wall with uneven degrees of patience. Rowan straightened first. Clara stood with her healer-staff card in both hands. Mira looked ready to lift a wall. Tomas watched every door. Piers held his record slate too tightly. Eden stood at the end, quiet, coat neat, eyes on Lysette's face.
 
@@ -170,7 +170,7 @@ Piers leaned in, then caught himself and stepped back. "It is not there," he sai
 
 The missing sheet did not prove murder by itself. Missing paper could mean laziness, bad filing, or someone trying to hide a late patrol. But with Bramwell dead, every small gap became sharp.
 
-Meret made a note in his own book. "Time found missing, eight forty-two. Seen by cadet Lysette and squad nine."
+Meret made a note in his own book. "Time found missing, eight forty-two. Seen by cadet Lysette and Squad Nine."
 
 Lysette gave him a short nod. That was the right way to do it. Say it, log it, move.
 

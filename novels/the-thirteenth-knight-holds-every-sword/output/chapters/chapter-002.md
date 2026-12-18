@@ -40,7 +40,7 @@ He let that sit for a breath.
 
 "New mixed training squads, for Wall-internship preparation. You will drill together and run field routines together. Assigned duties come after that. When your name is called, step forward."
 
-He read from the slate in his hand. "Squad nine."
+He read from the slate in his hand. "Squad Nine."
 
 Eden swallowed the bite of bread and straightened.
 
@@ -68,7 +68,7 @@ A broad-shouldered girl with short black hair and a shield harness on her back m
 
 Tomas was thin, quick on his feet, and already looking around as if mapping exits. He slid into place at the end of the squad and adjusted the strap of his message bag.
 
-Okoru lowered the board. "Squad nine, you are assigned under my training schedule. Mixed squad. You will learn each other's pace before you learn anything fancy."
+Okoru lowered the board. "Squad Nine, you are assigned under my training schedule. Mixed squad. You will learn each other's pace before you learn anything fancy."
 
 Rowan lifted a hand. "Sir, do we get a team breakfast before the fancy part?"
 
@@ -84,7 +84,7 @@ Lysette stepped up beside the platform. She wore the dark academy coat with the 
 
 Eden felt the stop like a finger tap between his shoulders. Lysette did not look angry, and that was worse. She looked prepared.
 
-"Cadet Lysette is top ten and discipline committee," Okoru said. "She will supervise assigned squad conduct this term. Squad nine will report to her for attendance and discipline checks when required."
+"Cadet Lysette is top ten and Discipline Committee," Okoru said. "She will supervise assigned squad conduct this term. Squad Nine will report to her for attendance and discipline checks when required."
 
 Lysette's gaze stayed on Eden. "Some cadets need more checking than others."
 
@@ -92,7 +92,7 @@ Rowan leaned slightly toward Eden and whispered, "Do you know her?"
 
 "Not really," Eden said.
 
-He knew her name because everyone knew the top ten. He knew the discipline committee coat and the way people made room for her. They had spoken on the rooftop more than once, when she came looking for him, but that was not the same thing as knowing her.
+He knew her name because everyone knew the top ten. He knew the Discipline Committee coat and the way people made room for her. They had spoken on the rooftop more than once, when she came looking for him, but that was not the same thing as knowing her.
 
 Lysette stepped down from the platform and stopped in front of him. "Cadet Eden."
 
@@ -136,13 +136,13 @@ Mira adjusted her shield harness. "She seems like she means it."
 
 Eden took another bite of bread and watched Lysette move through the hall. Being watched was bad for a quiet life. It meant he would have to be on time, in place, and ordinary in ways that took effort.
 
-Okoru clapped his one hand against the rail. "Squad nine, equipment issue, and west yard. Vault Card practice before drill."
+Okoru clapped his one hand against the rail. "Squad Nine, equipment issue, and west yard. Vault Card practice before drill."
 
 The squad followed him out of the mana orb hall into the cold morning. The west yard was a wide strip of stone behind the training building. No weapon stands lined the walls, and no personal storage sat out in the open. The academy did not leave gear where anyone could grab it or count it. Everything issued for training came through a Heaven Vault slot, a bound space in a storage dimension. Fifth-years had used Vault Cards for years, but end-of-year checks still had to be done by the book.
 
 Okoru stopped beside a metal table. On it lay a row of thin metal cards, each one the size of a palm.
 
-"Vault cards," Okoru said, and "Standard issue. You have seen them before. Today you do it cleanly."
+"Vault Cards," Okoru said, and "Standard issue. You have seen them before. Today you do it cleanly."
 
 He picked up one card and held it so the squad could see. On the face of the card was a small etched picture of a training lance. Under the picture, in plain letters, was the item name: training lance.
 
@@ -190,7 +190,7 @@ Okoru took the cards back and gave each student their assigned training slot for
 
 The squad waited.
 
-"Discipline committee has a support duty this week," Okoru said. "Cadet Lysette's squad is handling a patrol-log audit and related paperwork. They are short on people. Squad nine will assist."
+"Discipline Committee has a support duty this week," Okoru said. "Cadet Lysette's squad is handling a patrol-log audit and related paperwork. They are short on people. Squad Nine will assist."
 
 Lysette kept her face level, but Eden saw the slight tightening in her shoulders.
 

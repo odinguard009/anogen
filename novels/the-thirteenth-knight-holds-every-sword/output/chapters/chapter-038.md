@@ -54,7 +54,7 @@ Felix came up beside Eden, rubbing his hands through his gloves.
 
 The armory master lifted the wrapped bundles out one by one. Under the last layer there was a smaller package, tied with plain cord and tucked against the side as if it belonged there.
 
-The tag on it said KETTLEWICK. GOLd HEARTH. The hammer stamp on the wood matched the little mark pressed into the twine seal.
+The tag on it said KETTLEWICK. GOLD HEARTH. The hammer stamp on the wood matched the little mark pressed into the twine seal.
 
 Felix leaned in to read it. "Gold Hearth. That one again, half the school's steel comes from them."
 

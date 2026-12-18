@@ -58,7 +58,7 @@ The tag on it said KETTLEWICK. GOLd HEARTH. The hammer stamp on the wood matched
 
 Felix leaned in to read it. "Gold Hearth. That one again, half the school's steel comes from them."
 
-Eden kept his face still. Kettlewick smith work came through Hallowcrest every winter. Practice blades, fittings, replacement parts. The hammer stamp was on racks and crates all over the armory. Felix had seen it a hundred times and never thought twice.
+Eden kept his face still. Kettlewick smith work came through Hallowcrest every winter. Practice blades, fittings, replacement parts. The hammer stamp was on benches and crates all over the armory. Felix had seen it a hundred times and never thought twice.
 
 That was the point.
 
@@ -78,7 +78,7 @@ A folded note lay under it. The paper was rough. The writing was stiff and hard,
 
 "What is it?" Felix asked. "A repair."
 
-Felix squinted at the stamp on the crate. "Gold Hearth. Kettlewick. Same maker as the practice racks. My uncle says their smith is some old monster with a golden hammer."
+Felix squinted at the stamp on the crate. "Gold Hearth. Kettlewick. Same maker as the practice stands. My uncle says their smith is some old monster with a golden hammer."
 
 "A what?"
 

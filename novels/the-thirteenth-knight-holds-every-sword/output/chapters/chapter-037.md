@@ -110,7 +110,7 @@ Eden bowed his head and returned the lance to the table. Lysette checked the num
 
 Lysette's pen tapped once on the paper. Then she made the mark and handed the list to the next officer.
 
-"Rack," she said.
+"Return it," she said.
 
 He put the lance down and walked away before she could find a better question.
 

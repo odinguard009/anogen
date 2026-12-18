@@ -10,11 +10,11 @@ He wore light field gear instead of full academy armor. The difference mattered 
 
 Rowan's voice came low behind him. "Slow down."
 
-Eden slowed. Rowan moved up beside him, **[Sunward]** raised and **[Oris]** held across his body. Mira kept her shield ready. Clara and Piers stayed a few steps back, close enough to help and far enough to run if Rowan told them to. Tomas watched the path behind them, watching the rear with a scout's alertness.
+Eden slowed. Rowan moved up beside him, **[Sunward]** raised and **[Oris]** held across his body. Felix kept his rifle low and ready, glancing back down the path behind them. Clara and Piers stayed a few steps back, close enough to help and far enough to run if Rowan told them to.
 
 The river made a soft rushing sound under the fog. Somewhere in the workshed, metal tapped once against metal.
 
-Mira tightened her grip on the shield. "Rats-"
+Felix tightened his grip on the rifle. "Rats?"
 
 "Maybe," Rowan said.
 
@@ -56,7 +56,7 @@ Wood split under the workbench. A pale shape that had been hiding in the crawl s
 
 The Veil climbed into the shed. It was wider than the one at the depot, with a hunched back and long arms that dragged across the floor. Its mask face snapped toward the lamp light. The fog and river noise swallowed the worst of the sound, but the movement was fast and ugly.
 
-Mira shoved Clara behind her shield. Tomas grabbed Piers by the sleeve and pulled him off the path.
+Felix shoved Clara back from the doorway. Piers scrambled off the path and caught himself on a fence post.
 
 Eden moved before he thought. He threw his lamp low toward the shed wall. It hit the boards and rolled, light jumping wildly across the floor. The Veil turned with it.
 
@@ -72,78 +72,70 @@ Eden was already moving. He ran around the side of the workshed, boots sliding i
 
 The Veil answered. It tore through the weak side boards and came after him, fast and low. Eden ran into the fog, away from the path, away from the squad, away from the police lamps on the road.
 
-The river noise grew louder. He ducked behind a stack of old pipes and reached for the Vault Card at his wrist. The card showed **[Exa]**. He spoke the seal word. The lance dropped into his free hand in an instant.
+The river noise grew louder. He slipped behind a stack of old pipes and dropped low, pressing his shoulder against the cold metal. The fog was thick here, and the pipe stack broke his outline. If the Veil followed the sound, it would pass the stack before it saw him.
 
-He did not summon the black armor. There was no time, and field gear would have to do.
+The Veil rounded the pipes anyway.
 
-The choice came with a clear cost. In full practice armor, the claws might have slid off. In field gear, he could run and turn in the mud. He took the lighter option and accepted the risk.
+Eden stayed still, one hand on the wet ground, ready to move if the claws turned his way. The creature's pale mask swung left and right, searching. Its long arms dragged through mud, leaving dark lines.
 
-The Veil rounded the pipes. Eden thrust the lance.
+A shape moved in the fog behind it.
 
-The point took the creature in the shoulder and drove it back, but not far. Claws raked across his ribs. The thin plates in his field gear caught part of the hit. The rest burned across his side.
+A hooded figure in black armor stepped out from the river side of the workshed, a black lance in hand. No school seal marked the armor. No voice came with the arrival. The figure simply closed the distance and drove the lance into the Veil's shoulder.
 
-He hissed through his teeth and pulled back. Field gear let him move. That was the trade. Practice armor would have taken the hit better, but it would have turned slower in the mud. He needed speed now more than weight.
+The point took the creature hard and drove it back. The Veil shrieked in a dry, breathless way and spun toward the new threat. Claws raked across black armor and scraped off with a harsh sound.
 
-The Veil came again.
+Eden kept behind the pipes, heart steady by force, and watched through the gap between rusted metal.
 
-Eden kept his aura tight around his arms and legs. The invisible pressure field helped him plant his feet in the mud and swing the lance without losing balance. Every use cost him. Mana drained from his center in a steady pull. Focus narrowed to the next movement, then the next.
+The hooded figure moved in field-silent steps, using the lance to keep the Veil turned away from the shed. When the Veil lunged, the lance shaft caught it and shoved it back. When it tried to circle toward the path, the point cut across its arm and forced it around again.
 
-He could not waste either. The Veil rushed low. Eden jumped left and slipped, feeling cold water soak into one boot. He caught himself with the lance butt and spun.
+The Veil rushed low. The hooded figure shifted left and the creature slammed into the pipe stack. Metal clattered. The sound was bad, and too loud.
 
-The creature slammed into the pipe stack. Metal clattered. The sound was bad, and too loud. Eden heard voices through the fog.
+Eden heard voices through the fog.
 
 "Over there!"
 "Check the shed!"
 
 Rowan and the police were close. The Veil turned toward the voices.
 
-Eden stepped in and struck its back hard with the lance shaft. "Stay on me."
+The hooded figure stepped in and struck its back hard with the lance shaft. The blow made the Veil whip around. Its claws caught the armored forearm. For a moment the two shapes strained close together in the mud.
 
-The Veil whipped around. Its claws caught his forearm and pain flashed white. Eden's grip almost opened.
+The hooded figure tore free, swung the lance in a tight arc, and cut across the Veil's chest. A jab to the shoulder kept it from turning toward the path again.
 
-He tore his arm free and swung the lance in a tight arc. The blade cut across the Veil's chest and forced it back a step. Eden followed, boots sliding, and jabbed the point into its shoulder to keep it from turning toward the path.
+The Veil caught the shaft with both hands. Mud splashed around their boots as they pushed against each other. The hooded figure shoved the lance upward and broke the grip, then drove a knee into the creature's stomach and slammed the shaft across its mask.
 
-The Veil caught the shaft with both hands. For a moment they strained against each other in the mud. Eden felt the mana drain deepen as he held aura around his arms. He let the aura spike, just enough, and shoved the lance upward.
-
-The Veil lost its grip. Eden drove his knee into its stomach and slammed the shaft across its mask.
-
-He forced his aura up for one breath. The pressure field held his hand closed around the lance.
-
-The mask held. The Veil answered with a claw across his shoulder. Eden felt the blow glance off the thin plate and tear cloth. He stepped in close before it could swing again and struck the same spot with the lance butt.
+The mask held. The Veil answered with a claw across the shoulder plate. The hooded figure took the glancing hit, stepped in close, and struck the same spot with the lance butt.
 
 The Veil reeled back.
 
-Eden pressed it. He thrust once at the throat, then at the arm that reached for him. He kicked mud into the Veil's legs and drove the next thrust in hard. The last thrust pinned the arm to a post for a heartbeat. The Veil ripped free, spraying gray dust, but the pause was enough.
+The hooded figure pressed it. One thrust at the throat, one at the reaching arm, then a kick of mud into its legs. The next thrust pinned the arm to a post for a heartbeat. The Veil ripped free, spraying gray dust, but the pause was enough.
 
-He used that breath to drive the blade through the Veil's neck. The creature twisted, wild and strong. It dragged him two steps toward the river. Eden's boots cut trenches in the mud. His vision blurred at the edges as mana drain bit deeper.
+The lance drove through the Veil's neck. The creature twisted, wild and strong, and dragged the hooded figure two steps toward the river. Boots cut trenches in the mud. Then the figure planted, lowered, and ripped the lance free.
 
-Not yet. He planted his heel, lowered his body, and ripped the lance free.
+The hooded figure hooked the shaft behind the Veil's arm and shoved it away from the river path. The Veil hit the wet boards and came up fast, slashing blind. The figure stepped back, kept the lance between them, and waited.
 
-He dropped his weight low and hooked the lance shaft behind the Veil's arm. The move stopped its pull for a moment. Eden shoved his shoulder into its chest and pushed it away from the river path.
+When the next rush came, the hooded figure sidestepped and drove the point into the Veil's side. The Veil swung wide. The figure ducked under the claw, planted a foot in the mud, and ripped the lance free.
 
-The Veil hit the wet boards and came up fast. It slashed across his thigh. The cut scraped over leather and bit skin. Eden stepped back, sucked air through his teeth, and kept the lance between them.
+The Veil staggered. The hooded figure reversed the weapon and stabbed down through the mask.
 
-He waited for the next rush. When it came, he sidestepped and drove the point into its side. The Veil swung blind. Eden ducked under the claw, planted his foot in the mud, and ripped the lance free.
-
-The Veil staggered. Eden reversed the weapon and stabbed down through the mask. The mask cracked.
+The mask cracked.
 
 Gray dust burst out in a thick cloud, mixing with fog. The body came apart in pieces, then in powder, then in nothing that would last. The gray dust fell onto the wet boards and into the river mud. Rain-soft river water and moving fog began to pull it apart at once.
 
-Eden stood over the empty space, chest heaving. The lance tip shook in his hands as he let the aura drop.
+Eden stayed behind the pipe stack until the last of the shape was gone. The hooded figure stood over the empty space for one breath, lance lowered. Then the figure turned into the fog along the river and vanished behind the reeds and broken posts.
 
-The tiredness came hard. His side hurt. His forearm bled under torn field gear. His head felt light from holding focus too long. The cold from the river water climbed into his boot and up his leg.
+The tiredness in Eden's legs came from the run and the cold, not from a fight. He looked down at his hands. Mud covered his palms. A scrape burned on his knuckle where he had caught himself on the pipes. His boot was soaked through from the river water.
 
 He listened. Boots pounded somewhere behind the workshed. A police whistle blew once, then stopped. Rowan's voice called his name.
 
-Eden pulled the Vault Card from his wrist and spoke the seal word. **[Exa]** vanished in an instant, returned to the Heaven Vault dimension. He pressed his bleeding arm against his ribs and walked back around the shed.
+Eden pushed himself up, wiped his muddy hand on his field gear, and walked back around the shed.
 
 Rowan met him first, **[Sunward]** forward and **[Oris]** up, eyes wide with anger and fear. "Where did it go-"
 
 Eden kept his voice flat. "It ran into the fog, and I lost it."
 
-Mira arrived with Clara behind her, and clara looked Eden over at once. "You're hurt."
+Felix arrived with Clara close behind him, and Clara looked Eden over at once. "You're hurt."
 
-"Scratches," Eden said. "From the broken boards."
+"Scrapes," Eden said. "The pipes and the boards."
 
 It was close enough.
 
@@ -155,7 +147,7 @@ The officer cursed and looked at the damage. In the fog, with river noise and ol
 
 No one said Veil. No one saw gray dust.
 
-Clara wrapped Eden's arm with quick hands. Her healing magic was small and practical, just enough to close the worst of the cut and slow the bleeding. "You should not run off alone," she muttered.
+Clara took Eden's hand and wiped mud from the scraped knuckle. Her healing magic was small and practical, just enough to close the skin and take the sting out. "You should not run off alone," she muttered.
 
 Eden nodded. "Sorry."
 
@@ -163,11 +155,11 @@ Rowan looked past him toward the foggy river path. He did not look satisfied. Bu
 
 "Search the floor," he said. "Carefully."
 
-Tomas pointed his lamp through the broken boards. "There's something under there."
+Felix pointed his lamp through the broken boards. "There's something under there."
 
 Piers reached in and pulled out a canvas bundle wrapped in oilcloth. Inside were copied key tags, a metal stamp, and a small notebook with supply numbers. The same kind of numbers from the depot ledger scrap.
 
-Mira exhaled. "This is the exchange point."
+Felix exhaled. "This is the exchange point."
 
 Rowan's face hardened. "Then Voss was here."
 
@@ -181,8 +173,10 @@ Rowan walked beside Eden for a few steps. "Next time you run into fog, I'm tying
 
 Eden gave a tired breath that was almost a laugh. "Fair."
 
-Mira checked the path ahead. Clara kept one hand near Eden's shoulder in case he swayed. Tomas and Piers carried the lamp and the marked map card between them.
+Felix checked the path ahead. Clara kept one hand near Eden's shoulder in case he swayed. Piers carried the lamp and the marked map card, gripping them tight in both hands.
 
 It looked like a normal squad coming back from a bad morning. Eden looked once at the mud where the Veil had fallen. The river had already washed the last gray traces away.
 
-Eden flexed his fingers once inside the wrapped bandage. The ache was there, but it was manageable. He had spent mana, taken hits, and kept the fight off the group. That was the job. No one needed to know how close it had come, and no one needed to see **[Exa]** to believe the morning had been dangerous. He kept his breathing even and matched the squad's pace back toward the road.
+Eden flexed his scraped fingers once, then let his hand settle at his side. The ache was there, but it was manageable. He had drawn the thing away from the shed and bought the others room to move. That was enough.
+
+No one needed to know how close it had come in the fog, and no one needed to ask what had finished it. He kept his breathing even and matched the squad's pace back toward the road.

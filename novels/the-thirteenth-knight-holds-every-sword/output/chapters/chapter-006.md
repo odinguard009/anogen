@@ -10,7 +10,7 @@ Rowan stood at the depot gate with a map on his record slate, **[Sunward]** sett
 
 "We stay together unless I call a split," he said. "Police want eyes, not heroes. We look for signs tied to the missing keys and the dead officer."
 
-Mira lifted her shield and nodded. Tomas checked the scout kit card at his belt, where his other Vault Cards sat flat and ready. Piers kept close to Clara, carrying the supply kit card and a lamp card. Clara watched the dark depot with a tight mouth.
+Felix checked the rifle card at his belt, where his other Vault Cards sat flat and ready, and nodded. Piers kept close to Clara, carrying the supply kit card and a lamp card. Clara watched the dark depot with a tight mouth.
 
 "Perimeter first," Rowan said. "Eden, take the left side. Stay in sight of the lamp line. If you hear anything, call it out."
 
@@ -22,7 +22,7 @@ The depot answered with nothing but old boot prints, a crushed can, and rain mar
 
 Behind him, Rowan's voice carried low. "Office door is loose."
 
-"Copy," Mira answered.
+"Copy," Felix answered.
 
 Eden moved farther down the left row where the lamp line from the gate did not reach. His own shadow stretched long across the rails. He almost missed it.
 
@@ -36,9 +36,9 @@ This was not a random attack. It was a hiding place.
 
 Veils, the human-faced monsters, did not rush lit yards or groups of armed people. They hid, watched, and took the lone one when no one would ask the right questions. If Rowan's group kept searching, someone would end up alone near this row.
 
-Eden looked back toward the lamp line. Rowan and Mira were on the far side of the yard, speaking with one of the campus officers through the gate. Clara's lamp glowed near the office door. No one was close enough to see him.
+Eden looked back toward the lamp line. Rowan and Felix were on the far side of the yard, speaking with one of the campus officers through the gate. Clara's lamp glowed near the office door. No one was close enough to see him.
 
-He could call it in and explain nothing. Or he could pull the thing deeper into the depot and end it before it chose its prey.
+He could call it in and bring Rowan's group straight to it. Or he could pull it deeper into the depot, away from the lamp line and the open yard, before it chose its prey.
 
 Eden tapped the tram frame once with his knuckle, soft and deliberate. The scrape came from under the car, slow and careful. It was not a blind charge. Something was listening.
 
@@ -46,69 +46,63 @@ Eden stepped away from the lamp line and moved between the tram cars.
 
 The depot swallowed sound. His own footsteps felt too loud. He passed a broken ticket booth and ducked under a hanging beam. The farther he went, the less the outside lamps mattered. Rusted metal closed around him in narrow rows.
 
-He reached for the Vault Card hidden in his inner sleeve. The card face showed **[Exa]**, his black lance, in plain script. His thumb pressed the edge. He spoke the seal word under his breath.
+Eden slipped back before the sound grew closer. The narrow gap between two tram cars offered a pocket of shadow, low and tight, with a broken wheel housing high enough to block the lamp line. He crouched behind it and kept still. If the thing came out, he needed to see where it went without leading it toward the squad.
 
-The air opened for an instant, and black armor settled over him in a silent pull, heavier and tighter than the Ward-Plate V. **[Exa]** came to his hand, balanced and real. The change was quick, clean, and hidden by the depot walls. He rolled his shoulder once, feeling the difference. This armor was not school issue. No one on the grounds could know it existed.
+The Veil crawled out from beneath a collapsed tram. It was thin and long, with joints that bent the wrong way. Its pale mask face turned toward the open yard, empty and smooth. Claws dug into the concrete as it dragged itself forward, leaving a faint gray smear where its fingers scraped stone.
 
-The Veil crawled out from beneath a collapsed tram. It was thin and long, with joints that bent the wrong way. Its pale mask face turned toward him, empty and smooth. Claws dug into the concrete as it dragged itself forward, leaving a faint gray smear where its fingers scraped stone.
+Eden held his breath and kept his aura low, just enough to feel the movement in the air. The pressure field was thin and invisible, a habit from training rather than a weapon. He stayed down behind the wheel housing and watched through a gap in the rusted metal.
 
-Eden lowered the lance point and shifted his feet on the gravel. He let aura rise in a thin layer around his body, no more than a held breath of pressure. The air close to his skin felt heavier. The weight in his arms steadied.
+The Veil paused, head tilting as if it had heard something deeper in the depot.
+
+Another sound answered it. A soft step on gravel. Controlled. Close.
+
+A hooded figure in black armor moved into the row between the trams. The armor was dark from helm to boots, fitted tight to the body, with no school seal and no visible insignia. A black lance rested in the figure's hands, held low and ready. The hood shadowed the helmet's line, making the shape hard to read in the dark.
+
+Eden did not move. From his cover, he could not see the face, only the black armor and the angle of the lance.
 
 The Veil rushed.
 
-It came low, claws wide, moving faster than its broken shape should have allowed. Eden stepped in instead of back and drove the black lance toward its shoulder. The point hit hard. The impact ran up the shaft into his palms, but the aura held his grip firm. Metal rang against bone-like flesh.
+It came low, claws wide, moving faster than its broken shape should have allowed. The hooded figure stepped in instead of back and drove the black lance toward its shoulder. The point hit hard. Metal rang against bone-like flesh, and the impact carried through the shaft.
 
-The Veil slid off the point and scraped past him. Eden turned with it, boots grinding on stone. He cut across its back before it could climb the tram. The blade tore through dark flesh and gray dust spilled instead of blood.
+The Veil slid off the point and scraped past. The hooded figure turned with it, boots grinding on stone, and cut across its back before it could climb the tram. The blade tore through dark flesh and gray dust spilled instead of blood.
 
 The creature did not slow.
 
-It climbed the side of a tram car in three jerks and launched from above. Eden raised the lance shaft across his body and caught the drop. The weight slammed him down. His boots slid, knees bent, and his shoulder struck the tram door behind him. He pushed aura harder for one breath and shoved the Veil aside.
+It climbed the side of a tram car in three jerks and launched from above. The hooded figure raised the lance shaft across the body and caught the drop. The weight slammed the armored boots across the gravel. For a moment the figure's shoulder struck the tram door behind, then the Veil was shoved aside.
 
-The pressure helped. It also burned.
+The Veil hit the ground, rolled, and came again. Its claws raked toward the hooded helm. The figure dropped a shoulder under the strike and drove the lance butt into the mask. The blow snapped its head back.
 
-Mana drain came first as a hollow pull behind his ribs. Then his focus slipped. The edges of the tram car blurred for a blink. Eden forced the aura down to a thinner layer and sucked in air through his teeth. Holding it was like carrying a bucket that kept filling with sand.
+No pause followed.
 
-The Veil hit the ground, rolled, and came again before he could reset his feet. Its claws raked toward his throat. Eden dropped his shoulder under the strike and drove the lance butt into its mask. The blow snapped its head back.
-
-He did not wait.
-
-Eden stepped forward and thrust at the chest. The point went in, but not deep enough. The Veil twisted around the shaft, claws catching on the black armor at his ribs. Pain flashed hot under the plate. Eden yanked the lance free, turned his wrist, and cut low across its leg.
+The hooded figure stepped forward and thrust at the chest. The point went in, but not deep enough. The Veil twisted around the shaft, claws catching on black armor at the ribs. The figure yanked the lance free, turned the wrist, and cut low across its leg.
 
 The leg tore. Gray dust poured out.
 
-The Veil lunged anyway. It drove off its good leg and slammed into him shoulder first. Eden staggered back into a tram door. The metal dented behind him. He brought the lance up across his body and caught the next claw strike on the shaft. The force numbed his fingers.
+The Veil lunged anyway. It drove off its good leg and slammed in shoulder first. The hooded figure staggered back into a tram door. The metal dented. The lance came up across the body and caught the next claw strike on the shaft.
 
-He kicked the Veil's knee sideways. When it bent, he shoved the shaft forward and pushed it off him. The Veil scraped across the gravel, then sprang again with both claws aimed at his face.
+A kick took the Veil's knee sideways. When it bent, the hooded figure shoved the shaft forward and pushed it off. The Veil scraped across the gravel, then sprang again with both claws aimed at the helm.
 
-Eden ducked under the swipe. He felt claws pass over his helmet and cut air. He pivoted on his back foot, let the aura tighten around his legs for one short burst, and drove the lance butt into the Veil's side. The hit folded it.
+The hooded figure ducked under the swipe. The claws cut air above the dark helmet. A pivot on the back foot, a short burst of movement, and the lance butt drove into the Veil's side. The hit folded it.
 
-He reversed his grip and slashed upward. The blade opened the Veil from hip to shoulder. More gray dust spilled across the rails.
+The figure reversed grip and slashed upward. The blade opened the Veil from hip to shoulder. More gray dust spilled across the rails.
 
-The Veil still crawled, dragging itself by one arm toward the open yard. Eden saw the line of lamp light between two tram cars and moved first. He could not let it reach that gap.
+The Veil still crawled, dragging itself by one arm toward the open yard. Eden saw the line of lamp light between two tram cars and went cold still. If it reached that gap, the squad would see it.
 
-He ran two steps, planted his left foot, and threw his weight into the lance. The point punched through the Veil's back and pinned it to a rusted support beam.
+The hooded figure moved first.
 
-The creature twisted on the steel. Its mouth opened in a silent stretch. Claws scraped along the lance shaft, reaching for his hands.
+Two quick steps, a planted foot, and the lance punched through the Veil's back and pinned it to a rusted support beam.
 
-Eden tightened his grip. He pushed more mana into the point and narrowed the aura around his arms and chest. The invisible pressure made the next push cleaner. It also made his vision tighten at the edges. Sweat ran down his neck under the armor.
+The creature twisted on the steel. Its mouth opened in a silent stretch. Claws scraped along the lance shaft, reaching for the armored hands.
 
-Every second of pressure had a cost. If he held too much, his mind would lag. If he held too little, the Veil would tear free.
-
-He loosened the field by a fraction and kept only what he needed.
-
-"Break," he breathed.
-
-Eden drove the lance forward and down. The shaft shook in his hands as the point crushed through the beam and the body on it. He pulled back, turned the blade, and cut once more across the neck.
+The hooded figure tightened the grip and pushed. The lance shook under the force. Then the figure drove it forward and down. The point crushed through the beam and the body on it. The lance pulled back, turned, and cut once more across the neck.
 
 The Veil tore apart around the steel. Its body came undone in a rush of gray dust that fell over the concrete and drifted into the weeds. The mask cracked once, then crumbled. No blood. No body. Only gray dust, a bent beam, and deep marks in old stone.
 
-Eden held the lance up for three more breaths, watching the dark between the trams. He kept the aura thin until he was sure nothing else moved. Then he let it go.
+The hooded figure held the lance up for three more breaths, watching the dark between the trams. Then the black armor and lance withdrew deeper into the depot rows, moving without hurry and without sound. In a few steps the dark swallowed the shape.
 
-The tiredness hit at once. His arms felt heavy, and his focus came back slowly, like waking from a hard sprint. He bent forward, one hand on his knee, and waited until the shake in his fingers eased. Aura was useful, but it was not free. The aura fatigue sat in his legs and behind his eyes, a clear warning that he had spent too much mana too fast.
+Eden stayed behind the wheel housing until he was sure nothing else moved. His legs ached from crouching and his breath came shallow from holding still too long. He let the thin aura fade and waited one more count.
 
-He listened for voices from the yard. He heard a distant metal clink and Rowan calling Mira's name, but no alarm and no running feet.
-
-He pulled the Vault Card from his inner sleeve, showed its face to no one, and spoke the seal word. The black armor and lance vanished in an instant, returned to the Heaven Vault dimension. The school Ward-Plate V came back over his clothes with the same clean pull when he summoned it.
+He listened for voices from the yard. He heard a distant metal clink and Rowan calling Felix's name, but no alarm and no running feet.
 
 Eden checked the ground once more. Gray dust had already thinned into the dirt between weeds. The claw marks on the beam could have been old damage. The depot was full of old damage.
 
@@ -118,7 +112,7 @@ By the time he walked out of the tram rows, he looked like a student who had gon
 
 "Here," Eden called back.
 
-Rowan met him near the broken ticket booth, **[Sunward]** up and **[Oris]** lowered but ready. Mira was behind him. Clara's lamp lifted, throwing light over Eden's face.
+Rowan met him near the broken ticket booth, **[Sunward]** up and **[Oris]** lowered but ready. Felix was behind him. Clara's lamp lifted, throwing light over Eden's face.
 
 "You went off the line," Rowan said.
 
@@ -132,7 +126,7 @@ Eden nodded. "Understood."
 
 Clara stepped in and touched his arm. "You're pale."
 
-"Just winded," Eden said. It was true enough, and the mana drain sat in him like an empty cup.
+"Just winded," Eden said. It was true enough. The run through the dark rows and the wait in the cold had left his breath short.
 
 Piers came around the office corner holding a torn ledger scrap in a cloth. "Captain Rowan. We found this under the desk drawer. It was jammed in the wood."
 
@@ -140,11 +134,11 @@ Rowan took it carefully.
 
 Eden leaned in with the others. The torn ledger scrap was part of a page, ripped down one side. Half a supply list remained, marked with numbers and a short note about copied keys. The writing was rough, but the meaning was clear enough.
 
-Mira read the numbers under her breath. "These are supply counts."
+Felix read the numbers under his breath. "These are supply counts."
 
 "And service keys," Rowan added.
 
-Tomas pointed at the ground near the office step. "Boot marks. Two sets, and one is heavy."
+Piers pointed at the ground near the office step. "Boot marks. Two sets, and one is heavy."
 
 Clara crouched, lamp low. The prints were clear in the damp dirt. Someone had stood there often. Someone had waited.
 
@@ -158,8 +152,8 @@ Rowan nodded once. "Blackmail, maybe, or panic."
 
 The campus officer at the gate called them back. The light was fading fast, and the depot was no place to stay after dark.
 
-Mira took a quick sketch of the boot marks on her record slate. Tomas marked the office location. Piers wrapped the scrap again and handed it to the officer.
+Felix took a quick sketch of the boot marks on his record slate. Piers marked the office location, wrapped the scrap again, and handed it to the officer.
 
 As Squad Nine walked out, Eden took one last look over his shoulder. The tram rows stood silent. The gray dust was already thinning in the wind, mixing with old dirt where no one would think to look.
 
-No one asked about the deeper damage in the depot. No one saw **[Exa]**. Eden kept his hands loose at his sides and walked with Squad Nine into the last of the dusk.
+No one asked about the deeper damage in the depot. No one had seen what happened in the dark rows. Eden kept his hands loose at his sides and walked with Squad Nine into the last of the dusk.

@@ -42,7 +42,7 @@ The officer finished the roll and nodded at the man by the board. "Fire Marshal 
 
 So the burnt coat had a name.
 
-Harrow lifted another slip. "Year five mixed squad. Eden, Tallis, Belmont, Ashgrove, Lund, and two more. South stair, second watch. You draw from the unit chest before Choir hour. Not after."
+Harrow lifted another slip. "Year five mixed squad. Eden, Tallis, Belmont, Ashgrove, Lund, and two more. South stair, second watch. You draw gear before Choir hour. Not after."
 
 Rowan leaned toward Eden. "I like him," he whispered. "He sounds angry in a useful way."
 
@@ -104,9 +104,9 @@ The Choir hour had started.
 
 Eden had heard the name before, but hearing a name was not the same as standing inside it. The Choir was not singing he could follow. It was a pressure in the air, a set of low notes that did not belong to any throat. The notes ate other sounds. They did not stop a hand from moving or a blade from cutting. They took speech.
 
-A squad captain near the racks opened his mouth and gave an order. Eden saw the shape of the words. He heard almost nothing.
+A squad captain near the gear benches opened his mouth and gave an order. Eden saw the shape of the words. He heard almost nothing.
 
-The captain tried again. Nothing useful came out. He swore, or looked like he did, then lifted both hands and made sharp signs instead. Point. Rack, and draw, and move.
+The captain tried again. Nothing useful came out. He swore, or looked like he did, then lifted both hands and made sharp signs instead. Point. Stow, and draw, and move.
 
 The squad moved, slower than before. Hands asked questions. Hands answered. It worked, but it worked like men talking through mud.
 
@@ -116,21 +116,21 @@ Rowan came up beside Eden and said something. Eden saw his mouth move.
 
 He felt his own throat make the effort. He heard only a dull scrap of sound.
 
-Rowan frowned, pointed at his own ear, and shook his head. Felix touched Eden's sleeve and made a short sign toward the racks. He had already understood. Of course he had.
+Rowan frowned, pointed at his own ear, and shook his head. Felix touched Eden's sleeve and made a short sign toward the gear benches. He had already understood. Of course he had.
 
-Eden nodded. They crossed to the unit chest where Harrow's posted squad was supposed to draw. The chest was open. Inside lay straps, shields, spare spear heads, and a row of bound cards in wooden slots.
+Eden nodded. They crossed to the issue table where Harrow's posted squad was supposed to draw. On the table lay straps, shields, spare spear heads, and a row of bound cards in wooden slots.
 
 Rowan reached for his own Vault Card by habit. He tapped the card, took a breath, and shaped the seal word.
 
 Nothing happened. He tried again, harder, his mouth moving clearly. The card stayed a card. Rowan looked at it, offended.
 
-Eden tapped Rowan's wrist and pointed at the chest. Then he pointed at his own mouth and made a cut sign across his throat.
+Eden tapped Rowan's wrist and pointed at the table. Then he pointed at his own mouth and made a cut sign across his throat.
 
 No voice. No summon, and rowan's shoulders dropped. He mouthed something that looked very much like a bad word.
 
 Eden almost smiled.
 
-He took a spear from the chest and put it in Rowan's hand. Rowan took **[Sunward]** too, the broad round shield with its dull metal face, and slid his arm through the straps. Felix lifted a plain kit blade from the issue line, since his rifle was already with him. Clara took a water flask and a strap bag. Piers grabbed a shield and looked proud until he realized he was holding it upside down.
+He took a spear from the table and put it in Rowan's hand. Rowan took **[Sunward]** too, the broad round shield with its dull metal face, and slid his arm through the straps. Felix lifted a plain kit blade from the issue line, since his rifle was already with him. Clara took a water flask and a strap bag. Piers grabbed a shield and looked proud until he realized he was holding it upside down.
 
 Eden handed him the shield the right way. Piers made a small bow.
 
@@ -152,11 +152,11 @@ Felix checked the strap on his case. "Then speak before the hour."
 
 Clara tied the water flask down. "At least we know now."
 
-Eden nodded. Now they knew, and the Choir cut speech. Hand signs still worked. A Vault Card needed the spoken seal word, so under the Choir it failed. Anyone who wanted to fight had to draw from the unit chest before the hour began.
+Eden nodded. Now they knew, and the Choir cut speech. Hand signs still worked. A Vault Card needed the spoken seal word, so under the Choir it failed. Anyone who wanted to fight had to draw from the issue table before the hour began.
 
 Simple. Easy to remember. Easy to die from if you forgot. He looked back at the board.
 
-Harrow had posted the south stair squads in a neat line. Eden's name sat there in plain ink, beside Rowan's and the others. Duty times. Stair numbers, and chest draw before horn.
+Harrow had posted the south stair squads in a neat line. Eden's name sat there in plain ink, beside Rowan's and the others. Duty times. Stair numbers, and gear draw before horn.
 
 It all looked ordinary. That was the problem. A man with a burnt coat from a bad night had walked into this camp, taken a marshal's post, and started telling trained squads where to stand.
 

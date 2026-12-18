@@ -144,7 +144,7 @@ Ione looked confused, but she answered. "Ione Marsh." The nurse nodded and turne
 
 Clara saw Eden watching and lowered her voice. "Name it or lose it," she said. "That's what the old nurses say. The Hush eats memory and names. If a name is written and spoken, it holds better."
 
-Eden looked at the two cards. It was a plain custom, a card, and a voice.. Something simple to hold on to when the world got strange.
+Eden looked at the two cards. It was a plain custom, a card, and a voice. Something simple to hold on to when the world got strange.
 
 He was glad it was simple. The nurse came back with broth and two spoons. She set them down with the firm care of someone who had fed stubborn boys for years.
 

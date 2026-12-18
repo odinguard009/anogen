@@ -14,7 +14,7 @@ The man looked down the list, found the line, and made a small mark. "Year five,
 
 Eden went on. Inside, the hallways were full of tired students carrying books and rumors. Finals week did not care that the atrium had nearly become a grave. The blackboards had been cleaned. The exam bells had been rehung. A notice board near the stair had three fresh sheets pinned in a row.
 
-New drain rule, night post order, and winter break sign-out.. Someone had underlined winter break sign-out twice, as if the ink could make students obey. Lysette stood by the board with a clipboard and a pen.
+New drain rule, night post order, and winter break sign-out. Someone had underlined winter break sign-out twice, as if the ink could make students obey. Lysette stood by the board with a clipboard and a pen.
 
 She looked like she had not slept much. Her silver hair was pinned back tighter than usual, and the braid across the top of her head had come loose at one side. The dark rings under her blue-violet eyes made her look older and angrier.
 
@@ -24,7 +24,7 @@ She saw Eden and pointed her pen at him.
 
 "Then I'm early."
 
-Lysette's eyes narrowed. The old look passed between them, the one from the roof and from a dozen mornings after it. She watched him, he gave her nothing, and it was not friendship.. It was not war. It was the tired agreement of two people who had learned where the other one stood.
+Lysette's eyes narrowed. The old look passed between them, the one from the roof and from a dozen mornings after it. She watched him, he gave her nothing, and it was not friendship. It was not war. It was the tired agreement of two people who had learned where the other one stood.
 
 "Exam hall," she said. "Don't wander." "I never wander."
 
@@ -48,7 +48,7 @@ He could live in the middle. The paper was easy enough to be dangerous. Easy que
 
 He read the first page. Name three signs used when speech is cut. State the range of a mana-lock rifle in open ground. Explain why a copied signature is weak evidence without a second record.
 
-He wrote the answers in plain letters. Hand signs, bell signs, and light signs..
+He wrote the answers in plain letters. Hand signs, bell signs, and light signs.
 
 Fifty steps in open ground, if the shooter can breathe. A copied signature can look right and still come from the wrong hand. A second record shows who touched the paper, and when.
 
@@ -92,7 +92,7 @@ Lysette was there too, not as a student but as a Committee officer. She stood by
 
 No one liked it. It was still better than a drain gate left open.
 
-When Eden's turn came, he took the issued practice lance, stepped into the marked circle, and did the drill the way he had done it all term. Clean feet, plain guard, and no extra flourish.. He let the point land where it should land and not where it could land.
+When Eden's turn came, he took the issued practice lance, stepped into the marked circle, and did the drill the way he had done it all term. Clean feet, plain guard, and no extra flourish. He let the point land where it should land and not where it could land.
 
 The instructor across from him was a third-year assistant with good shoulders and too much confidence. He came in hard on the third pass. Eden saw the opening.
 
@@ -152,7 +152,7 @@ The teacher looked at her. "That came from your report?"
 
 "The Committee accepted the table," Lysette said. "Not the reason."
 
-It was a small sentence. It carried a lot of tired anger. Eden looked at the map on the table. The drain line under the atrium was marked in red now. The service stair, the north lane, and the old shaft..
+It was a small sentence. It carried a lot of tired anger. Eden looked at the map on the table. The drain line under the atrium was marked in red now. The service stair, the north lane, and the old shaft.
 
 He knew that line too well, and he hated that he did.
 
@@ -174,7 +174,7 @@ Felix came back first.
 
 Eden stepped up to the board. His name sat where it should sit.
 
-Eden, year five, and rank 8.. No jump. No drop, and no teacher's note. No line asking him to explain himself. Good.
+Eden, year five, and rank 8. No jump. No drop, and no teacher's note. No line asking him to explain himself. Good.
 
 Felix looked over his shoulder. "Still eight." "Still eight," she said back to him.
 
@@ -186,7 +186,7 @@ Down the hall, Lysette was taking the review papers to the Committee office. She
 
 The school had tightened the drain and the posts. It had written new rules over old blood.
 
-It would help, it would not be enough, and rules were good at paper.. They were slower at dark lanes and stolen faces.
+It would help, it would not be enough, and rules were good at paper. They were slower at dark lanes and stolen faces.
 
 Eden chewed the bread and looked at the board one more time. Rank eight. A plain number in a plain place.
 

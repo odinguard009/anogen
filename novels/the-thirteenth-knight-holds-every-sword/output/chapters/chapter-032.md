@@ -68,7 +68,7 @@ Tolan felt his stomach tighten. A Vault Card was supposed to answer its listed h
 
 Shapes moved at the four doors.
 
-Tolan saw them in the last weak lamp light: black figures standing still in doorways, not rushing, not shouting, just there. One on the gallery stair, one by the salt crates, and one at the office corner.. One near the loading door where Ilsabet had gone out.
+Tolan saw them in the last weak lamp light: black figures standing still in doorways, not rushing, not shouting, just there. One on the gallery stair, one by the salt crates, and one at the office corner. One near the loading door where Ilsabet had gone out.
 
 "Ambush!" Tolan shouted.
 
@@ -76,7 +76,7 @@ The figure on the stair came first.
 
 Tolan swung his dead pistol like a club because it was in his hand and because panic makes stupid choices fast. The figure took the blow on a forearm, stepped inside Tolan's reach, and drove a knee into his ribs. Pain broke his breath. The mug he had set down earlier went over the rail and shattered somewhere below.
 
-Close room, ten steps, and no room to miss..
+Close room, ten steps, and no room to miss.
 
 Tolan grabbed for the knife at his belt. The figure caught his wrist and slammed him into the wall hard enough to rattle his teeth. In the dim light Tolan saw black cloth, a hood, and no face he could use.
 

@@ -50,7 +50,7 @@ That was a good answer. Eden liked answers that made work smaller. Lysette found
 
 She untied the string.
 
-Inside were the plain pieces of a life. A hiring form, a shift sheet, and a pay slip.. A copy of a staff card. Nessa Brannick had worked night shifts at the Solmarch telephone exchange. Her address was in the lower city. Her age was thirty-one.
+Inside were the plain pieces of a life. A hiring form, a shift sheet, and a pay slip. A copy of a staff card. Nessa Brannick had worked night shifts at the Solmarch telephone exchange. Her address was in the lower city. Her age was thirty-one.
 
 Then came the last page. Lysette laid it flat.
 
@@ -128,7 +128,7 @@ He gave her the look people gave when they wanted a problem to stay in its drawe
 
 "People do," Lysette said. "But they do not usually vanish first."
 
-Eden watched the clerk's hands. No fear, no hurry, and just annoyance.. That was useful to know.
+Eden watched the clerk's hands. No fear, no hurry, and just annoyance. That was useful to know.
 
 The clerk lifted his chin. "If there was a problem, the exchange would have reported it."
 
@@ -184,7 +184,7 @@ Lysette stared at the line.
 
 "It is how it was written," the clerk said.
 
-Eden leaned over the page. The entry had the same copied hand. Not just the letter, not just the slip, and the ledger too.. He felt a cold line go down his back.
+Eden leaned over the page. The entry had the same copied hand. Not just the letter, not just the slip, and the ledger too. He felt a cold line go down his back.
 
 This was not one bad paper. It was a path. A missing woman became a resigned woman. A resigned woman became a closed file. A closed file became a thing nobody asked about.
 

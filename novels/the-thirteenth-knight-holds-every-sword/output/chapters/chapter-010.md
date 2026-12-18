@@ -68,7 +68,7 @@ No one at the academy knew, not Rowan, not Lysette, and not the instructor.
 
 The secret sat behind Eden's ribs like a stone he had learned to carry. He climbed the stairs to the rooftop walkway above the east hall. It was a quiet place between classes, high enough to see the yard and far enough from the noise. The wind up there was cool and clean.
 
-Lysette Hollen was already there. She stood by the railing with a folder against her chest, looking down at the students below. Her discipline committee badge caught the light. She looked less tired than yesterday, but the tightness around her eyes had not fully gone.
+Lysette Hollen was already there. She stood by the railing with a folder against her chest, looking down at the students below. Her Discipline Committee badge caught the light. She looked less tired than yesterday, but the tightness around her eyes had not fully gone.
 
 Eden stopped a few steps away. "Supervisor."
 

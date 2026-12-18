@@ -46,7 +46,7 @@ It was normal school noise. Eden would have walked past if he had not seen the s
 
 A small hammer mark was burned into the wood. Not the school's crest. Not the Crown Police seal, and a plain hammer, stamped deep.
 
-He knew that mark. The armory master pried the crate open with a crowbar. Inside were practice blades wrapped in oiled cloth, each tagged for Hallowcrest stores. School issue, boring, and safe..
+He knew that mark. The armory master pried the crate open with a crowbar. Inside were practice blades wrapped in oiled cloth, each tagged for Hallowcrest stores. School issue, boring, and safe.
 
 Felix came up beside Eden, rubbing his hands through his gloves.
 
@@ -174,13 +174,13 @@ He rubbed his white fingers together.
 
 "One of my cousins had it," he said. "Burned for two days. Woke up and heard bells in his head when he lied. Scared my whole family."
 
-Eden thought of old pain, fire under skin, and a room too bright.. Hands that would not warm.
+Eden thought of old pain, fire under skin, and a room too bright. Hands that would not warm.
 
 He thought of a black opening in the world and a line of gold light. He thought of Felix sitting on a roof in winter, asking because he was trying to make sense of something dangerous.
 
 "I had a bad fever once," Eden said. "Nothing came of it."
 
-Felix watched him. The lie sat between them, plain and thin. Felix could have pushed, he could have asked when, and he could have asked where.. He could have asked why Eden's answer sounded like something memorized.
+Felix watched him. The lie sat between them, plain and thin. Felix could have pushed, he could have asked when, and he could have asked where. He could have asked why Eden's answer sounded like something memorized.
 
 He did not.
 
@@ -214,9 +214,9 @@ The letter came on Tuesday. It was waiting in the morning mail tray by the empty
 
 Felix was beside him, reading the label on a package from his mother. Eden slid the envelope open.
 
-The message inside was short. *Winter Rotation, southern Wall camp, and report date to follow.. Bring warm kit.*
+The message inside was short. *Winter Rotation, southern Wall camp, and report date to follow. Bring warm kit.*
 
-He read it twice. The Southern Wall camp. Not a school drill, not a city post, and the Wall.. Eden folded the letter and put it in his pocket with the note from Kettlewick.
+He read it twice. The Southern Wall camp. Not a school drill, not a city post, and the Wall. Eden folded the letter and put it in his pocket with the note from Kettlewick.
 
 Felix looked over. "Bad news?" "Cold news," Eden said back to him.
 

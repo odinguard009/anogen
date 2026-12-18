@@ -78,7 +78,7 @@ Ysolde nodded once, as if the answer had gone into a box in her head.
 
 "Give me this copy," she said.
 
-Lysette hesitated. It was small, but Eden saw it. The paper was hers, her proof, and her work..
+Lysette hesitated. It was small, but Eden saw it. The paper was hers, her proof, and her work.
 
 Then she handed it over. Ysolde slid the copy into her folder with the exchange log. The folder closed over both papers with a soft sound.
 
@@ -106,7 +106,7 @@ Eden saw it before Lysette said it. Pressure in a closed box. Heat where there s
 
 "A local bomb," Lysette said.
 
-Ysolde nodded. "One box. One room, not a city, and not a wall.. Enough to break a hall and kill the people near it."
+Ysolde nodded. "One box. One room, not a city, and not a wall. Enough to break a hall and kill the people near it."
 
 She tapped the metal box drawn around the stone. "The box is supposed to let the heat out through the line. If the stone is cracked and the line is blocked, the heat stays in the box. The stone keeps pushing mana into a place that cannot take it. Then the box breaks."
 
@@ -158,7 +158,7 @@ Eden watched Ysolde's face when the name was said. Nothing moved in it. If the n
 
 "Who has access to this route?" she asked.
 
-"Maintenance," Lysette said. "Committee officers, the school head's office. the police if there is an order."
+"Maintenance," Lysette said. "Committee officers, the school head's office. the Crown Police if there is an order."
 
 "That is too many hands," Ysolde said. Lysette did not argue. "Yes."
 
@@ -166,7 +166,7 @@ Ysolde tapped the map once more. "A cracked stone does not need a speech. It nee
 
 The sentence made the room feel smaller. Eden looked at the map's little circles and thought of the atrium full of students in dress coats and borrowed shoes. He thought of music covering small sounds. He thought of how easy it was to call a machine problem an accident.
 
-Ysolde looked at Eden for the first time. He felt the look settle on him and made himself bored under it. Rank eighty-eight, late, and quiet.. Not worth the trouble.
+Ysolde looked at Eden for the first time. He felt the look settle on him and made himself bored under it. Rank eighty-eight, late, and quiet. Not worth the trouble.
 
 "You are Eden," she said. "Yes, ma'am." "Squad Nine."
 

@@ -112,7 +112,7 @@ No one answered. Eden's fingers tightened on the slips.
 
 Lysette looked up from the roll book, her pencil still. "Pella Dunmore?" she said again.
 
-The room went on around her. Someone laughed near the door, a chair scraped, and no one came forward..
+The room went on around her. Someone laughed near the door, a chair scraped, and no one came forward.
 
 Lysette made a small mark in the book. "Not here," she said, and reached for the next slip in the pile.
 

@@ -188,13 +188,13 @@ Pellin shut his mouth. The king stood. The meeting ended the way his meetings al
 
 "Yes," Valerius said.
 
-The ministers gathered their papers, chairs scraped, and the mana lamp hummed on.. Merrow stood last.
+The ministers gathered their papers, chairs scraped, and the mana lamp hummed on. Merrow stood last.
 
 He slipped the card into his coat with the same small smile. Valerius saw the edge of the writing as it disappeared.
 
 Just one line. A place name, and the old glass hall. Merrow bowed to the king and walked out with the others.
 
-Valerius stayed by the map board after the room emptied. The drain line on the drawing looked harmless, a thin mark under a place made for music. A lock, a second signature, and a habit..
+Valerius stayed by the map board after the room emptied. The drain line on the drawing looked harmless, a thin mark under a place made for music. A lock, a second signature, and a habit.
 
 He understood now how a safe thing became weak. The weak point was not the bad man. It was the good one who did the same honest thing every day until no one looked at his hands.
 
@@ -214,7 +214,7 @@ Valerius hated that answer. He also understood it. He looked at the empty chairs
 
 He would. When his father left, Valerius looked down at the map once more.
 
-He traced the drain line from the service gate to the hall above it. One lock, one guard in sight, and two out of sight.. One honest signature that could become a habit.
+He traced the drain line from the service gate to the hall above it. One lock, one guard in sight, and two out of sight. One honest signature that could become a habit.
 
 It was a good plan. It still depended on people doing the small things right when the room was loud and full of music. Valerius picked up his gloves from the table.
 

@@ -138,7 +138,7 @@ He looked over the rest of them. "The drill list bound to your Vault Card can be
 
 Eden filed the rule away. It was simple. Simple rules were the ones that got people hurt when they forgot them.
 
-Lysette came out of the hall doorway while Okoru was talking. She stopped at the edge of the yard with her folder, watching the drill with the same look she gave broken locks and bad forms. committee round. Of course.
+Lysette came out of the hall doorway while Okoru was talking. She stopped at the edge of the yard with her folder, watching the drill with the same look she gave broken locks and bad forms. Discipline Committee round. Of course.
 
 Rowan lifted his hand. "Sergeant. Squad Nine has lake store tonight."
 

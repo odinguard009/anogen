@@ -106,7 +106,7 @@ The sack was full of dull gray chips, broken and sharp, like stones smashed with
 
 Cracked mana-stone chips.
 
-A mana stone was made to hold charge. When it cracked, the charge did not sit still. It could burn, throw heat, and break things around it. Ashen Crown cells used broken stones like that when they wanted a cheap, dirty fire.
+A mana stone was made to hold charge. When it cracked, the charge did not sit still. It could burn, throw heat, and break things around it. Ashen Crowns cells used broken stones like that when they wanted a cheap, dirty fire.
 
 "Back," Eden said.
 

@@ -40,7 +40,7 @@ The boy fixed it.
 
 Felix whispered, "I like boring." "For once," Eden said.
 
-Okoru made them repeat it, feet, and shield.. Elbow. Breath. He walked down the line and shoved a shoulder here, kicked a heel there, and told one girl her shield looked like a scared umbrella. By the time he was done, even Rowan was standing the way he was supposed to.
+Okoru made them repeat it, feet, and shield. Elbow. Breath. He walked down the line and shoved a shoulder here, kicked a heel there, and told one girl her shield looked like a scared umbrella. By the time he was done, even Rowan was standing the way he was supposed to.
 
 "Good," Okoru said, which from him sounded like an insult that had failed.
 
@@ -52,11 +52,11 @@ Mira Voss stepped forward with a blunt shield and set her feet. Tomas Rellan too
 
 Tomas came in with a careful thrust. Mira caught it on the shield and slid one foot back.
 
-"Better," Okoru said. "You felt that?" Mira nodded, "It pushed first.".
+"Better," Okoru said. "You felt that?" Mira nodded. "It pushed first."
 
 "That is the aura," Okoru said. "Then the wood, then your bad habits. In that order."
 
-A few students laughed, okoru did not smile. "You two, up."
+A few students laughed. Okoru did not smile. "You two, up."
 
 Eden felt the plan tighten. Crown Prince Valerius Aurenmark stepped out from the first row. He was tall and straight-backed, neat even in the cold, his practice blade held like it belonged in a better room. He looked at Eden with the same calm interest he gave a problem he meant to solve.
 
@@ -86,7 +86,7 @@ Eden nodded. They reset. Around them, other pairs clacked wood on wood. Rowan wa
 
 "Then stop planning it," Mira said.
 
-Eden kept his eyes on Valerius. Valerius came in with less speed this time and more care. He was testing him. Eden could feel it in the angle of the strikes, in the way Valerius watched his feet instead of his face. It was good work, clean, and patient..
+Eden kept his eyes on Valerius. Valerius came in with less speed this time and more care. He was testing him. Eden could feel it in the angle of the strikes, in the way Valerius watched his feet instead of his face. It was good work, clean, and patient.
 
 So Eden gave him what he expected. He made the next block rough. He let his back foot drag. When Valerius pressed, Eden caught the strike, lost the angle, and went down on one knee in the dirt.
 
@@ -114,7 +114,7 @@ Eden brushed dirt from his knee. "I move like someone who fell."
 
 Valerius watched him for one more moment, then turned back to his place. Eden went back to the second row.
 
-His heart was steady, his hands were steady, and that was good.. The lie had worked.
+His heart was steady, his hands were steady, and that was good. The lie had worked.
 
 Felix leaned in with a grin. "Beautiful fall. Very moving."
 
@@ -122,7 +122,7 @@ Felix leaned in with a grin. "Beautiful fall. Very moving."
 
 Rowan came over during the water break, still grinning. "You almost had him."
 
-"No," Eden said. "You did, I saw it.".
+"No," Eden said. "You did, I saw it."
 
 Clara handed Rowan his cup before he could keep talking. "Drink. And stop moving your shoulder when you lie."
 

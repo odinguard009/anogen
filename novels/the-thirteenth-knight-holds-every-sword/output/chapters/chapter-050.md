@@ -40,7 +40,7 @@ A younger soldier laughed. "You make it sound nice."
 
 Footsteps moved away. Felix waited until the yard went quiet again. The pain behind his eyes had started. He blinked hard and kept going.
 
-Bram's door was shut. The trail line slipped under it. Felix stood, pressed his shoulder to the wall, and listened. No snoring, no movement, and no armor being laid down..
+Bram's door was shut. The trail line slipped under it. Felix stood, pressed his shoulder to the wall, and listened. No snoring, no movement, and no armor being laid down.
 
 The room was empty. He looked back along the line. It did not stop at the door. It came out again.
 
@@ -84,7 +84,7 @@ Bram's smile did not change.
 
 "I dropped a glove," he said.
 
-Felix almost laughed. It was a bad lie, too small, and too easy..
+Felix almost laughed. It was a bad lie, too small, and too easy.
 
 "Bad place to drop a glove," Felix said.
 
@@ -180,21 +180,21 @@ Bram flinched at the sound. Felix used the moment to drive his knee up and roll 
 
 Bram shoved him off and ran for the ladder. Felix threw himself after him and caught his coat.
 
-The cloth tore. Bram hit the ladder anyway, and felix grabbed his shoulder. Bram's boot came back hard and smashed into Felix's leg. Pain shot up through his thigh and hip. Felix's grip broke.
+The cloth tore. Bram hit the ladder anyway, and Felix grabbed his shoulder. Bram's boot came back hard and smashed into Felix's leg. Pain shot up through his thigh and hip. Felix's grip broke.
 
 For one second, Bram looked back. The stolen face sagged. Under it, in the thin lamp light, something gray showed through the skin like a crack in plaster. Then the guards reached the top of the wall.
 
 Bram dropped. He went down the outer ladder fast, too fast, and vanished into the dark below.
 
-Felix crawled to the edge and looked down. Snow, rock, and no body..
+Felix crawled to the edge and looked down. Snow, rock, and no body.
 
 Only darkness. The guards hauled him back from the edge.
 
 "Are you mad?" one of them shouted. "What happened?"
 
-Felix lay on his back on the cold stone and breathed. His head ached, his ribs hurt, and his lip was bleeding.. His leg burned where Bram had kicked him.
+Felix lay on his back on the cold stone and breathed. His head ached, his ribs hurt, and his lip was bleeding. His leg burned where Bram had kicked him.
 
-But the line had been there. The ladder, the meeting below the wall, and the face that slipped.. He looked at the guard.
+But the line had been there. The ladder, the meeting below the wall, and the face that slipped. He looked at the guard.
 
 "That wasn't Bram," he said.
 

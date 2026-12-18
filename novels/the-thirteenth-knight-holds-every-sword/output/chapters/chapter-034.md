@@ -110,7 +110,7 @@ Ilsabet lifted the ice axe.
 
 "Stay where you are," she said. Her voice was not loud, but it carried in the broken room. "Open a door and I cut forty throats before the first one reaches the street."
 
-The room heard her. People stopped, some dropped, and some held each other.. A child cried somewhere near the bandstand, and the sound made Lysette's hands shake.
+The room heard her. People stopped, some dropped, and some held each other. A child cried somewhere near the bandstand, and the sound made Lysette's hands shake.
 
 A guard near the west wall lowered his stick. Another looked at the blocked door, then at Ilsabet's axe, then at the floor.
 
@@ -120,7 +120,7 @@ She needed to know where they had come from. She needed the route. Lysette press
 
 **[Witness]** came the way it always did: not as a light she could hold, but as a thin change in the world. The noise around her dulled. Ghost-light traced the last minutes in the place, faint and gray, like wet chalk lines redrawn over stone. She saw the drain grate lift. She saw the posts turn toward the fire bell. She saw the Veils climb up through the dark, one by one, following the route from the service shaft.
 
-The route was clear, drain to service stair, and service stair to atrium floor.. The fire order had pulled the posts away exactly when the drain opened. Pain stabbed behind Lysette's eyes.
+The route was clear, drain to service stair, and service stair to atrium floor. The fire order had pulled the posts away exactly when the drain opened. Pain stabbed behind Lysette's eyes.
 
 She pulled her hand back and bit down on a gasp. The ghost-light vanished. The room came back hard and bright, and the headache settled in at once, sharp and mean.
 

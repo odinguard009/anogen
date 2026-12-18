@@ -104,7 +104,7 @@ Felix stepped on its wrist with his boot and pinned it to the stone. The thing t
 
 Six became three.
 
-The corridor smelled of stone dust, wet wool, and old iron. Felix's arm shook now. The shield was holding, but every hit took something from him. He marked the last three with his eyes. A runner, a boy from the stores, and mira..
+The corridor smelled of stone dust, wet wool, and old iron. Felix's arm shook now. The shield was holding, but every hit took something from him. He marked the last three with his eyes. A runner, a boy from the stores, and mira.
 
 Mira pushed the boy first. The runner slipped, caught the rail, and went.
 
@@ -140,7 +140,7 @@ Then Clara was there at the stair edge, waving both hands hard. Her face was whi
 
 Piers appeared behind her, counted on his fingers, then held up both hands twice. Twenty. Twenty already down.
 
-No. Felix had tallied forty in total. Twenty-six before the silence, fourteen in the hall, and that made forty..
+Felix had tallied forty in total: twenty-six before the silence and fourteen in the hall.
 
 Piers was counting the ones he could see below. Good. He was still counting.
 

@@ -172,9 +172,9 @@ The cold always came after the armor. It was the price of putting that much weig
 
 The black lance leaned against the oar frame beside him. It was long and dark, with a plain shape, except for the ring near its end where a folded wing mechanism sat shut. In the store's dark it looked like a piece of night someone had forgotten to put away.
 
-He touched the shaft. He touched the shaft and let **[Exa]** break into shadow.
+He touched the shaft and let **[Exa]** break into shadow.
 
-The lance broke into shadow and went back where it belonged. Eden crouched by the gray dust heap.
+The lance broke into shadow and returned to its Heaven Vault slot. Eden crouched by the gray dust heap.
 
 There was no body. There never was when a Veil wore someone too long. Pella Dunmore's face had been on that thing, but Pella had not been in the room.
 

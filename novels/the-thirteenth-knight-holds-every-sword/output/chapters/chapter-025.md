@@ -46,7 +46,7 @@ Felix crossed the street. Running made people stupid, so he kept his pace.
 
 He walked up behind the two dark-coated men and said, "Police business."
 
-It was not true. Both men turned. Up close, the card in the one's hand was black with a stamped ash mark. An Ashen Crowns black card. Felix had seen one once on his father's desk, in a drawer he was not supposed to open. The Ashen Crowns used them as signs and payments inside their own lines.
+It was not true. Both men turned. Up close, the card in the one's hand was black with a stamped ash mark. An ash-marked black card. Felix had seen one once on his father's desk, in a drawer he was not supposed to open. The Ashen Crowns used them as signs and payments inside their own lines.
 
 The man with the card smiled without warmth. "Schoolboy."
 
@@ -62,7 +62,7 @@ He should have kept his coat closed. Too late now.
 
 The man with the card stepped closer. He smelled of smoke and metal. Up close, the ash mark on the card was clear: a black crown pressed into black paper.
 
-Felix's stomach tightened. An Ashen Crowns black card. Not a toy, and not a game piece. The second man grabbed Corby by the sleeve.
+Felix's stomach tightened. An ash-marked black card. Not a toy, and not a game piece. The second man grabbed Corby by the sleeve.
 
 Corby made a thin sound. "No, no, no, I gave it back. I gave it back."
 
@@ -116,7 +116,7 @@ Corby wiped his face with his sleeve. "They were going to take it, the black car
 
 "By the drain," Corby said. "After that night. I thought I could sell it."
 
-Felix looked at him. "You thought selling an Ashen Crowns black card on Tallow row was a good idea."
+Felix looked at him. "You thought selling an ash-marked black card on Tallow row was a good idea."
 
 Corby stared at the ground. "I needed money."
 

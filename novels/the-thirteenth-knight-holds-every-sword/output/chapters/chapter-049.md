@@ -18,7 +18,7 @@ Eden counted them again. Counting helped. It gave his mind a job that stayed hon
 
 He thought of the ledger in the quartermaster's office, the transfer slips, the copied hand. The cell had been close enough to touch the camp's paper for days. Maybe longer.
 
-That meant the next move would come through something ordinary. A gate, a name, and a face.. He breathed out slowly and watched his breath fade.
+That meant the next move would come through something ordinary. A gate, a name, and a face. He breathed out slowly and watched his breath fade.
 
 "You're going to freeze into the wall," Rowan said.
 
@@ -50,7 +50,7 @@ Rowan lifted his burned forearm a little. The bandage was clean. "Clara says I a
 
 Rowan laughed under his breath. Below, at the gate, two figures stood in the torchlight.
 
-Eden knew Lysette's walk before he knew her face. Straight back, hands behind her, and no wasted movement.. The other figure beside her was smaller in the dark until the torchlight caught the braid across her head.
+Eden knew Lysette's walk before he knew her face. Straight back, hands behind her, and no wasted movement. The other figure beside her was smaller in the dark until the torchlight caught the braid across her head.
 
 Rowan saw her too. His smile changed, and not gone. Just quieter.
 
@@ -96,7 +96,7 @@ Eden missed the words. But he saw Rowan's shoulders lift and drop, like a person
 
 Lysette's shoulders dropped too. It was a small thing. Most people would have missed it.
 
-Eden saw it. She nodded once, and rowan nodded too. Then he said one more thing, touched two fingers to his brow in a silly salute, and walked away toward the barracks. Lysette stayed by the gate.
+Eden saw it. She nodded once, and Rowan nodded too. Then he said one more thing, touched two fingers to his brow in a silly salute, and walked away toward the barracks. Lysette stayed by the gate.
 
 She watched the yard for a moment, then looked back at her ledger. She looked tired, but not hurt.
 

@@ -22,7 +22,7 @@ Arlo looked at the board. Line three was dark.
 
 "No light on three, sir," he said.
 
-Mr, hesta smiled again. "Check it."
+Mr. Hesta smiled again. "Check it."
 
 Arlo reached for the cord, but his fingers stopped above the plug.
 
@@ -134,7 +134,7 @@ Arlo thought of the log book. He looked down at it. Gray dust lay across the cov
 
 The last page was still there.
 
-He had written the night calls in neat rows, the way he had been taught. Time, line, and house.. Answer. He ran his finger down the page and found the block from earlier in the evening.
+He had written the night calls in neat rows, the way he had been taught. Time, line, and house. Answer. He ran his finger down the page and found the block from earlier in the evening.
 
 Eleven calls to Hallowcrest. He swallowed, and eleven was bad. Eleven to the same place on one night shift was worse. He turned the page to make sure he had not counted wrong.
 

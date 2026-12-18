@@ -184,7 +184,7 @@ The guard nodded and tied the notice to the post. Valerius watched the paper fla
 
 He walked back toward the yard with his hands behind his back. The headache had faded to a dull pressure, but the other thing had not faded at all.
 
-The snow memory came back once more, faint and useless. A lodge, white trees, and a red ribbon..
+The snow memory came back once more, faint and useless. A lodge, white trees, and a red ribbon.
 
 He had been twelve. Seraphine had been lost in the snow and brought back safe. Everyone had said it was luck, or guards, or a story that got bigger every year. Valerius had believed that because it was easier than believing he had missed something.
 

@@ -8,13 +8,13 @@ He wanted the nest mouth, not a crowd.
 
 Tharn's people had used the camp for days. Harrow had used the stores. The Veils had used every gap the living left behind. If the nest mouth opened under the north lane during the Choir peak, the camp would break from the inside before anyone understood where the teeth were coming from.
 
-Eden had spent the day watching the lane and counting the ways in. There were three, the drain grate, and the storehouse door.. The gap behind the broken truck. He had put oil in the ditch by the grate and run two lines back to the wall where a flint could catch them. It was not a clever plan. It was a plan that could be done by one person in the dark.
+Eden had spent the day watching the lane and counting the ways in. There were three ways in: the drain grate, the storehouse door, and the gap behind the broken truck. The gap behind the broken truck. He had put oil in the ditch by the grate and run two lines back to the wall where a flint could catch them. It was not a clever plan. It was a plan that could be done by one person in the dark.
 
 So Eden went first.
 
 He stopped at the old drain grate where the snow had melted in a wrong circle. Black water moved below the iron bars. The smell coming up from it was sweet and rotten, the smell of a nest that had been fed.
 
-Eden looked once over his shoulder. No patrol, no Rowan, and no Felix.. Good.
+Eden looked once over his shoulder. No patrol, no Rowan, and no Felix. Good.
 
 He stepped into the shadow beside the storehouse wall and called the armor he had kept hidden all year.
 
@@ -68,7 +68,7 @@ The nest mouth kept opening. Eden stepped in again and drove **[Exa]** through a
 
 He was losing count of the bodies. That was bad. Counting kept him calm. Counting told him where the line was.
 
-He forced himself back to one simple number. One lane, one mouth, and hold it..
+He forced himself back to one simple number. One lane, one mouth, and hold it.
 
 A Veil slipped past the left soldiers and ran for the camp. Eden threw **[Exa]** low.
 

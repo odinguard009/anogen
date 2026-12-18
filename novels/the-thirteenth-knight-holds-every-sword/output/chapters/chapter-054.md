@@ -186,7 +186,7 @@ Around him the others were already finding their own way back to normal. Rowan w
 
 Normal was good. Normal was also thin.
 
-When the truck passed through the south gate of Hallowcrest, the city sounded the same as before. Bells, wheels, and voices.. A market seller shouting about bread. The world had not changed because a nest had burned under a camp wall.
+When the truck passed through the south gate of Hallowcrest, the city sounded the same as before. Bells, wheels, and voices. A market seller shouting about bread. The world had not changed because a nest had burned under a camp wall.
 
 Eden was glad for that. He was also tired in a way sleep would not fix. He stepped down from the truck, took his bag, and felt the letter shift against his ribs.
 

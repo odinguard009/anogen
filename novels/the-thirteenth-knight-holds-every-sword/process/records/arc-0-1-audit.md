@@ -146,3 +146,10 @@ Status: IN PROGRESS (Phase A)
 | 52 | patch | Harrow release/escape seam (S2) + reveal watch | B2 logic |
 | 53 | patch | pair with ch52 seam + wording tension | B2 logic |
 | 54 | keep/optional | boundary repetition trim | B3 optional |
+
+## Re-audit pass 2 (2026-12-18)
+- Mechanical case-sensitive canon-cap scan: BAD_COUNT 0 (vault card/heaven vault/mawgate/ashen crowns/crown police/winter ball lowercase).
+- Forbidden continuity scan: no handkerchief/silver feather/never met/never spoken/Arc 0/Arc 1 meta labels in chapters.
+- Thirteenth mentions: only Ch36 (Felix rumor) and Ch52 (Harrow to persona) — watch, no Eden-identity leak.
+- Fixed in pass 2: accidental double-period artifacts across 26 files (71 replacements, ellipses preserved); stale/broken typos (Ch16 Mr. Hesta, Ch21 Okoru/quotes, Ch23 "I"); Ch2-5/10/17/19 capitalization drift; Ch3 Felix rifle card location aligned to belt; Ch18 duplicate sentence + Heaven Vault return phrasing; Ch29 Ashen Crowns cells; Ch44 Mawgate noun drift; Ch49 name casing; Ch51 count clarity; Ch52 list clarity; Ch53 dialogue split + "letter from above" wording; Ch25 ash-marked card phrasing; Ch48/50 name/casing.
+- Remaining (non-blocking S3/watch): Ch6/18 Vault-mechanic phrasing can be made more explicit without exposing secret (optional), Ch13/15 evidence anchoring small, Ch26 Tenet-clarity clause optional, Ch51 **[Thessa]** provenance seed optional, Ch53 Harrow claim vs unsigned letter kept as inference (fixed wording), Ch36/49/52 watchpoints remain.

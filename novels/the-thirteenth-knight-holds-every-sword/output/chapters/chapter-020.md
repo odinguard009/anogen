@@ -4,7 +4,7 @@ The Committee room on the third floor looked over the west yard, a square of pal
 
 She should have gone home an hour ago. The letters were still in the folder because she had not finished with them.
 
-Three leave letters. Three different names. Three reasons that sounded proper when read alone. A sick aunt, a family shop, and a night train..
+Three leave letters. Three different names. Three reasons that sounded proper when read alone. A sick aunt, a family shop, and a night train.
 
 Lysette had read each one twice at the desk. Then she had read them again at the window because sometimes paper told the truth when she stopped looking at the words and looked at the marks.
 
@@ -18,7 +18,7 @@ On the third letter, the e was crushed at the top, as if the type bar had struck
 
 There it was. A small flat mark in the black ink, the same dent in the same letter, on all three.
 
-One machine. Not the same person maybe, not the same day, and but the same machine..
+One machine. Not the same person maybe, not the same day, and but the same machine.
 
 Her chest tightened with the clean, angry satisfaction of a thing that finally made sense. She put the letters back in the folder and looked down at the yard.
 
@@ -166,7 +166,7 @@ Lysette looked down the hall. The study lamp light spilled across the floor. Her
 
 She opened Corentin's door.
 
-The room was tidy in the wrong way. No dirt on the desk, no clothes on the chair, and the bed made too tight.. It looked like a room waiting for someone who had been late a very long time.
+The room was tidy in the wrong way. No dirt on the desk, no clothes on the chair, and the bed made too tight. It looked like a room waiting for someone who had been late a very long time.
 
 Lysette went to the desk drawer and pulled it open.
 

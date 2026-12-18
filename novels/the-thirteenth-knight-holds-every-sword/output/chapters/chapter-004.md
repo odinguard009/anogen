@@ -18,7 +18,7 @@ She looked at the sealed box on the desk. "Officer Bramwell was our liaison," sh
 
 "Yes," Renard answered. "He brought the route kit from the gate office yesterday evening. He signed for the patrol logs your team was reviewing."
 
-Lysette's stomach tightened. The patrol-log audit had been a dull punishment duty. A discipline squad task. Check times, check signatures, confirm that night patrols had walked the routes they claimed. She had been assigned to supervise it because she was top ten and because the discipline committee wanted a clean record. Now the officer who had handed them the material was dead.
+Lysette's stomach tightened. The patrol-log audit had been a dull punishment duty. A Discipline Committee squad task. Check times, check signatures, confirm that night patrols had walked the routes they claimed. She had been assigned to supervise it because she was top ten and because the Discipline Committee wanted a clean record. Now the officer who had handed them the material was dead.
 
 Okoru's eyes moved to the desk. "What is your squad's exposure?"
 

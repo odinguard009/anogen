@@ -4,7 +4,7 @@ The next morning, the squad was back in the west yard before the first bell fini
 
 Six metal cards lay on the table. Eden stopped with the others and looked at them. As fifth-years, none of them were new to Vault Cards. They had been summoning school gear since their first year. But today was the end-of-year inspection before Wall-internship prep, and Okoru wanted every card checked before anyone carried bad habits into Year 6.
 
-"Vault card drill," Okoru said, and "No running. No shouting. You learn this until it is boring."
+"Vault Card drill," Okoru said, and "No running. No shouting. You learn this until it is boring."
 
 Rowan yawned into his fist. "Sir, some of us were born boring."
 

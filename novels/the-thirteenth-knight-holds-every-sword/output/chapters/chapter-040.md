@@ -70,7 +70,7 @@ Afterward she sat by the kettle and pressed her own burned-feeling wrist to the 
 
 "That's the same thing with you."
 
-Clara looked at the little front room. The empty chair, the clean bandages, and the bell over the door..
+Clara looked at the little front room. The empty chair, the clean bandages, and the bell over the door.
 
 "People come here because they need enough," she said.
 
@@ -146,11 +146,11 @@ It came. The split skin began to close. The pain hit Clara's shoulder like a hoo
 
 She saw white at the edge of her sight. Her own shoulder burned and pulled, as if the scar lines were being drawn into her. She felt the deep wrong ache under it too, a sick twist that made her stomach turn.
 
-She kept her hands there. The man gasped. Clara breathed through her teeth, in, and out.. In.
+She kept her hands there. The man gasped. Clara breathed through her teeth, in, and out. In.
 
 "Stay with me," she said, and did not know if she meant him or herself.
 
-The torn place closed, the swelling eased a little, and not all of it.. She could not take all of it. If she tried, she would be on the floor and no good to anyone.
+The torn place closed, the swelling eased a little, and not all of it. She could not take all of it. If she tried, she would be on the floor and no good to anyone.
 
 She pulled her hands back. The pain stayed in her shoulder, hot and mean. Clara sat down hard on the stool.
 

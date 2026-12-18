@@ -24,7 +24,7 @@ A quartermaster clerk waved him over. "You there, Eden. You can count."
 
 That was not a compliment. "Yes," Eden said.
 
-The stores were a low stone room behind the armory, lined with shelves and iron cages. Crates sat in rows with chalk marks on the sides. Flour, salt, and dried meat.. Lamp oil, nails, and bandage rolls.. Every useful thing in the camp seemed to pass through this room and become smaller.
+The stores were a low stone room behind the armory, lined with shelves and iron cages. Crates sat in rows with chalk marks on the sides. Flour, salt, and dried meat. Lamp oil, nails, and bandage rolls. Every useful thing in the camp seemed to pass through this room and become smaller.
 
 The clerk handed Eden a ledger board.
 
@@ -136,7 +136,7 @@ Then he patted it again, his face changed. "It was here," he said.
 
 The clerk waited. The quartermaster checked the other pocket. He checked the table. He looked under the ledger board, as if a Vault Card might be hiding from shame.
 
-No card. Eden watched his hands, they were not acting, and the worry was real..
+No card. Eden watched his hands, they were not acting, and the worry was real.
 
 "Where did you last use it?" the clerk asked.
 
@@ -160,7 +160,7 @@ The clerk shut the store room door halfway to keep the line from hearing. It did
 
 Eden went back down the row with her. He counted the flour sacks by touch, hand to canvas, one by one. The count stayed wrong, he checked the oil tins, and wrong. He looked over the rope bin. The rope was there, but a coil of lamp wick was gone.
 
-Small things, easy to carry, and easy to hide..
+Small things, easy to carry, and easy to hide.
 
 "Could be kitchen," Piers offered. "Kitchen does not take lamp wick," Mira said.
 
@@ -184,9 +184,9 @@ Eden watched the quartermaster's hands. They were still searching, still hoping 
 
 The quartermaster turned the ledger toward them. His finger stopped on the last line signed out.
 
-Flour cage, oil cage, and rope bin.. All opened that morning. All signed with his mark. Eden read the line below it.
+Flour cage, oil cage, and rope bin. All opened that morning. All signed with his mark. Eden read the line below it.
 
-The next space was blank. No return mark, and no card. He looked at the time mark beside the last entry. Morning bell, before the yard work, and before the Choir hour..
+The next space was blank. No return mark, and no card. He looked at the time mark beside the last entry. Morning bell, before the yard work, and before the Choir hour.
 
 That meant the card had been missing for hours. Enough time to open one cage. Enough time to open five.
 

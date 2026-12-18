@@ -152,13 +152,13 @@ Felix, passing with a box of hooks, said, "He had it in a different way."
 
 Lysette pressed two fingers to the bridge of her nose. "Pick them up."
 
-Rowan knelt and gathered the ribbons into his arms. He dropped one, he picked it up, and he dropped two more.. Clara came over and took the ends before the whole pile could escape again.
+Rowan knelt and gathered the ribbons into his arms. He dropped one, he picked it up, and he dropped two more. Clara came over and took the ends before the whole pile could escape again.
 
 "Hold still," she said.
 
 Rowan held still.
 
-Eden watched the room settle back into work. It was strange how easy it was to make a room look safe. A few banners, a few tables, and a laugh.. People wanted to believe that was all there was.
+Eden watched the room settle back into work. It was strange how easy it was to make a room look safe. A few banners, a few tables, and a laugh. People wanted to believe that was all there was.
 
 * * *
 
@@ -206,7 +206,7 @@ The room was on the second floor, behind a narrow hall that always smelled of ch
 
 Eden put Lysette's folder on the desk and looked for the copy. The guest list lay beside the typewriter, still warm from the room's mana lamp. Someone had typed it cleanly. The eleven names were there again, in the same order.
 
-He checked them because Lysette would ask, and because he wanted to know. Rowan's name. The same names around him, no new line, and no missing line..
+He checked them because Lysette would ask, and because he wanted to know. Rowan's name. The same names around him, no new line, and no missing line.
 
 He was about to close the folder when he saw the machine's keys.
 
@@ -250,6 +250,6 @@ Eden looked at the folded page in her hand. The same eleven names, the same copi
 
 That was a bad answer because it made sense. Eden took one more look at the crushed key in his mind. It was a small mark. Small marks were how big things stayed hidden.
 
-The atrium downstairs was ready, the tables were straight, and the banners were hung.. The floor was open for dancing. The list was ready too.
+The atrium downstairs was ready, the tables were straight, and the banners were hung. The floor was open for dancing. The list was ready too.
 
 That was what worried him.

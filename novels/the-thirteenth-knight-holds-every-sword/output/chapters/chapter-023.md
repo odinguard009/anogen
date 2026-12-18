@@ -96,7 +96,7 @@ Oren's fingers picked at the blanket edge. "They said Perrin was ready."
 
 Lysette went very still. "Perrin Lott?" Oren nodded, and Ysolde asked, "When?"
 
-"Before us," Oren said. "Or before me. I don't know the day, and i was in the dark. They said Perrin was ready and the next one had to be clean."
+"Before us," Oren said. "Or before me. I don't know the day, and I was in the dark. They said Perrin was ready and the next one had to be clean."
 
 The room got quieter. Clara's hand stopped on the water cup. Eden felt the words line up with the folded paper he had taken from the alley. Names. Times, and marks, and a route.
 

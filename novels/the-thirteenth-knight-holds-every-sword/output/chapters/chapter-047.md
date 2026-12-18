@@ -164,7 +164,7 @@ Piers touched his eyebrows with both hands, as if checking a miracle. Rowan gave
 
 Felix let out a breath that was almost a laugh and almost a cough. The squad was alive.
 
-He looked around the yard again. The count was better now, soldiers sat in rows, and healers moved.. Harrow's men beat at the fire with wet sacks and pulled buckets from the well.
+He looked around the yard again. The count was better now, soldiers sat in rows, and healers moved. Harrow's men beat at the fire with wet sacks and pulled buckets from the well.
 
 A runner came from the side lane, pale and muddy.
 
@@ -198,7 +198,7 @@ He swore. "It's like stone."
 
 Felix stepped closer and knocked once on the iron with his knuckles. The sound came back hollow.
 
-Not a wall. A room, and a sealed room. He lifted the lamp higher. The gray roots around the frame looked thicker near the bottom, where the heat was strongest. Fire had not burned them, cracks had not split them, and they only held..
+Not a wall. A room, and a sealed room. He lifted the lamp higher. The gray roots around the frame looked thicker near the bottom, where the heat was strongest. Fire had not burned them, cracks had not split them, and they only held.
 
 Nothing in the camp could cut that. Felix knocked again, harder.
 

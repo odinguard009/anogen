@@ -48,7 +48,7 @@ Rowan stepped into it.
 
 The shield took the rush with a hard crack that ran up his arm. The Veil's weight slammed into him, claws scraping over the shield face. Rowan's boots slid on snow. He dropped his hips, leaned in, and held.
 
-No voice, no calling for help, and no brave line.. Just hold. The Veil shoved again. Rowan shoved back and drove the butt of **[Oris]** into its knee. The knee bent the wrong way. The Veil did not care.
+No voice, no calling for help, and no brave line. Just hold. The Veil shoved again. Rowan shoved back and drove the butt of **[Oris]** into its knee. The knee bent the wrong way. The Veil did not care.
 
 It climbed the shield. Rowan saw its teeth too close. He twisted and let the weight slide left, then slammed the shield edge into the Veil's head. The thing fell sideways into the stone wall.
 
@@ -140,9 +140,9 @@ He had been hit. He still ran.
 
 The minute ended. The Choir came down again, softer at first, then heavy. The shouts thinned. The words broke apart. The wall walk fell back into that strange, pressed quiet.
 
-But the line was still holding. Rowan lifted his shield again, his arms shook, and his breath was too fast.. He made himself count.
+But the line was still holding. Rowan lifted his shield again, his arms shook, and his breath was too fast. He made himself count.
 
-One Veil down, two in gray dust, and ramp clear for now.. He looked toward the cistern gate.
+One Veil down, two in gray dust, and ramp clear for now. He looked toward the cistern gate.
 
 The hooded man was gone from the walk. Only the cut relay stone remained, its frame bent and humming wrong, and a thin line of blood on the snow where the black-armored man had stood. Rowan swallowed and tightened his grip on **[Oris]**.
 

@@ -132,7 +132,9 @@ The words were clear. Then his breath went out and did not come back.
 
 Eden stood over him for one long moment, lance ready, until he was sure. Harrow did not move again.
 
-Perrin stared from the wall. "Is he dead?" "Yes," Eden said to him plainly.
+Perrin stared from the wall. "Is he dead?"
+
+"Yes," Eden said to him plainly.
 
 The word was plain. There was no gentler one that was also true.
 

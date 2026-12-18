@@ -18,7 +18,7 @@ Piers stood two places down, his mouth open like a man trying not to exist.
 
 Lysette's eyes cut toward them from the supervisor line. Rowan looked straight ahead at once. Piers became very interested in the sky.
 
-Up and down the yard, Wall men and Year 5 students had been turned into a neat display. Shields aligned, spears straight, and boots in the snow.. The camp commander walked ahead of the royal party with his chin up and his smile fixed too tight.
+Up and down the yard, Wall men and Year 5 students had been turned into a neat display. Shields aligned, spears straight, and boots in the snow. The camp commander walked ahead of the royal party with his chin up and his smile fixed too tight.
 
 King Theodric IV walked the line in a dark coat trimmed with white fur. He looked older than the stamps on school papers, but not less awake. His guards stayed close. A clerk carried a board. A Crown Police officer kept one hand near his belt and his eyes on everything.
 
@@ -48,7 +48,7 @@ Rowan saw Eden's eyes move, just once, toward the commander and back. The king m
 
 Rowan's mind went empty. It was not a hard order. He had done shield-line drills since he was old enough to hold a strap. He could do it in his sleep. He could do it while hungry, which was most of the time.
 
-But the king was looking at him. Rowan stepped forward, his boot caught on nothing, and he still almost tripped..
+But the king was looking at him. Rowan stepped forward, his boot caught on nothing, and he still almost tripped.
 
 He caught himself, lifted **[Sunward]**, and got the shield too high. He corrected it. Too low. He corrected again and felt his face heat.
 
@@ -136,7 +136,7 @@ Eden bowed his head. "Yes, Your Majesty."
 
 The king nodded once, as if that settled something, and moved on down the line. The commander hurried after him.
 
-For a moment no one in the line moved. Then the yard noise came back in pieces. Boots, low voices, and a wheel creak.. Someone laughing too late.
+For a moment no one in the line moved. Then the yard noise came back in pieces. Boots, low voices, and a wheel creak. Someone laughing too late.
 
 Rowan let out the breath he had been holding and lowered **[Sunward]**. His arm ached.
 

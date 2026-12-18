@@ -104,7 +104,7 @@ She pressed her palm flat to the committee office desk. The room thinned.
 
 For a breath she saw the office as it was now and as it had been. Ghost-light figures moved over the real ones: the clerk standing at the counter, the receipt book open, a hand placing a slip down. The shapes had no faces, only the lines of their movement. Lysette held her breath and watched the hand.
 
-It moved with quick confidence, it set the paper down, and it turned the receipt book.. It wrote. There was no hurry in it, no pause to check a name, as if the person had done this before and knew exactly where each line should go.
+It moved with quick confidence, it set the paper down, and it turned the receipt book. It wrote. There was no hurry in it, no pause to check a name, as if the person had done this before and knew exactly where each line should go.
 
 The ghost-light faded.
 

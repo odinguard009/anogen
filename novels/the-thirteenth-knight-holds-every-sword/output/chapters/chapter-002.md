@@ -78,7 +78,7 @@ Rowan kept his grin. "Worth asking."
 
 A few students laughed. Okoru's eyes moved over them, and the laughter settled down on its own.
 
-"Discipline committee supervision," Okoru continued.
+"Discipline Committee supervision," Okoru continued.
 
 Lysette stepped up beside the platform. She wore the dark academy coat with the white collar. Her eyes moved over the formed squads and stopped on Eden.
 
@@ -136,7 +136,7 @@ Mira adjusted her shield harness. "She seems like she means it."
 
 Eden took another bite of bread and watched Lysette move through the hall. Being watched was bad for a quiet life. It meant he would have to be on time, in place, and ordinary in ways that took effort.
 
-Okoru clapped his one hand against the rail. "Squad nine, equipment issue, and west yard. Vault card practice before drill."
+Okoru clapped his one hand against the rail. "Squad nine, equipment issue, and west yard. Vault Card practice before drill."
 
 The squad followed him out of the mana orb hall into the cold morning. The west yard was a wide strip of stone behind the training building. No weapon stands lined the walls, and no personal storage sat out in the open. The academy did not leave gear where anyone could grab it or count it. Everything issued for training came through a Heaven Vault slot, a bound space in a storage dimension. Fifth-years had used Vault Cards for years, but end-of-year checks still had to be done by the book.
 

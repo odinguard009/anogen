@@ -66,7 +66,7 @@ One name had four. Eden sat back and looked at the page. Four was not bad luck. 
 
 The grounds rota was simpler than the ledger. It listed who cut ice, who carried gravel, who cleared drains, who mended the wall path. One name came back again and again on the same days as the bad lines.
 
-Old Bram. The contract groundskeeper, and eden sat still.
+Old Bram. The contract groundskeeper. Eden sat still.
 
 Old Bram was the sort of man people stepped around without thinking. He trimmed the dry brush by the wall. He shoveled snow from the stairs. He nodded at officers and remembered where tools were kept. He had been at the camp longer than half the soldiers.
 

@@ -1,0 +1,33 @@
+# Arc 2 Readiness (prepared 2026-12-18)
+Kind: RECORD | Owns: Arc 2 drafting readiness checklist/status | Not here: chapter prose
+
+## Status
+READY FOR DRAFTING (planning/control docs complete; Arc 0-1 continuity pass committed+pushed).
+
+## Scope
+- Arc: 2 (The Inheritance Docket)
+- Chapters: Ch55-Ch100 (A2-55..A2-100), 46 chapters
+- Outline: `input/outline/arc-2.md` (active planning, renumbered)
+- Plotline: `process/plotline/arc-2-plotline.md`
+- Cards: `process/drafts/cards/ch-055..ch-100-logic.md` (46/46 present)
+
+## Canon/continuity locks (must hold during drafting)
+- No lantern plot. No vault-system mystery. Vault Card/Heaven Vault rules only.
+- Veil existence not public; no Veil inside guarded school grounds.
+- Eden is Thirteenth reader-known (Ch18); characters do NOT know/infer identity.
+- Handkerchief lock: Eden lent mother’s handkerchief (silver feather) to Lysette pre-Ch1 (early Oct PR 112); Lysette kept it (not returned). Eden cannot naturally produce/show it in Arc 0-1; Arc 2 callback/return is Ch66 (handle carefully, no retcon).
+- Rooftop: not first meeting; repeated checks since before Ch1.
+- Argentine: reader-facing clues allowed gradually; explicit confirmation allowed from Ch92 window (per reveal-guard); public declaration remains Arc 3 graduation beat (Ch150 provisional). No Wystan surname leak before Ch101.
+- Spell names use **[Spell Name]** when magic is used.
+- Canon caps: Vault Card, Heaven Vault, Mawgate, Ashen Crowns, Crown Police. No glossary-term limit.
+
+## Pre-draft gates
+- Read matching `ch-0XX-logic.md` + arc-2 plotline row before drafting each chapter.
+- Update `process/records/knowledge-matrix.md`, `continuity-ledger.md`, `foreshadow-payoff-ledger.md` when beats land.
+- Keep chapter <= 3000 words (aim 2100-2600).
+- Run lint/gates available in environment; rebuild/reupload cumulative releases in one batch at arc milestones.
+
+## Dependencies satisfied
+- Arc 0-1 continuity audit/fixes applied and pushed (`04600052` on `prod/arc-1`).
+- Cumulative releases rebuilt/reuploaded through Ch54.
+- Arc 2 carry-ins present in ledgers (brass store card, holders-list page, Tharn/Ilsabet, council watch, handkerchief, copied-hand thread).

@@ -34,7 +34,7 @@ Central theme: Nobody owns a name; the law can only keep the place of the missin
 | Council watch on Solmarch cell | Limits violence; paper trail matters | Visible Ch56/63 |
 | Felix saw hood / Lysette saw figure | Suspicion only, no reveal | Carry |
 | Thessa feather-mark shield | Lists identity/middle-name rule | Pay Ch74 |
-| Lysette borrowed mother's handkerchief (callback) | Full flashback chapter + present trust/fear | Pay Ch65/66 |
+| Lysette still has Eden's mother's handkerchief (lent pre-Ch1, not returned yet); Arc 2 return/callback | Full flashback chapter + present trust/fear | Pay Ch65/66 |
 | Perrin Lott alive, nest closed | Public relief vs loose ends | Ch55 |
 | Wystan parcel/Gear | Home link / birthday / mending | Ch65/92-93 |
 
@@ -73,7 +73,7 @@ Central theme: Nobody owns a name; the law can only keep the place of the missin
 | 63 | Tue 2 Mar | A2-63 | eden | political | question | learn how Emberhouse buys disputed claims cheap | Kell offers before checks; council-watch limits open raid -> delay market exposed | Kell named | donor/buyer list |
 | 64 | Tue 2 Mar | A2-64 | felix | comic | question | prep Squad Nine's second duelist for Lists | Tam Orrin injured -> Felix becomes second duelist | squad lineup set | Lirenne crest on practice sword |
 | 65 | Wed 3 Mar | A2-65 | eden | emotional | question | open 19th-birthday gift from home | unsigned Kettlewick-mark parcel; Eden recalls winter holiday at Silverfell (flashback fragment: Duke/Wystan warmth, no explicit heir reveal) -> cannot explain at school | gift hidden; Argentine-home clue planted | Lysette sees seam in excuse |
-| 66 | Fri 5 Mar | A2-66 | lysette | emotional | threat | confront Eden over secrecy; handkerchief callback | Lysette touches mother's handkerchief -> full flashback (~1 month before Ch1, early Oct PR 112): Eden asleep dreaming war, Lysette crying after Rowan says he likes Clara and will ask her to Winter Ball when time comes, Lysette realizes Eden same-year for 5 years but hard to notice, Eden wakes/offers handkerchief, Lysette startled; present: costly mercy | trust crack + hidden warmth | she delays reporting but demands one truth later |
+| 66 | Fri 5 Mar | A2-66 | lysette | emotional | threat | confront Eden over secrecy; handkerchief callback | Lysette holds/returns mother's handkerchief (lent pre-Ch1, still in her keeping) -> full flashback (~1 month before Ch1, early Oct PR 112): Eden asleep dreaming war, Lysette crying after Rowan says he likes Clara and will ask her to Winter Ball when time comes, Lysette realizes Eden same-year for 5 years but hard to notice, Eden wakes/offers handkerchief, Lysette startled; present: costly mercy | trust crack + hidden warmth | she delays reporting but demands one truth later |
 | 67 | Tue 9 Mar | A2-67 | lysette | political | threat | amend Missing Custody rule to cover missing (not only proven dead) | school/Crown want narrow rule -> amended to missing; working truce after Ch66 | missing protected | Rowan's case enters text |
 | 68 | Thu 11 Mar | A2-68 | clara | calm | question | return stolen hatbox card to owner | wrong bearer in shop -> card returned; Seraphine/Felix awkward warmth | small case solved | Felix-Seraphine first laugh |
 | 69 | Sat 13 Mar | A2-69 | eden | mystery | threat | test cross-border limit and brass-card risk | no kingdom reads another's card; Eden probes brass store card trail carefully -> escalation question | Committee question | border seal slip |

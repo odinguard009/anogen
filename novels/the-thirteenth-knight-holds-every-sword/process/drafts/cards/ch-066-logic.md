@@ -11,7 +11,7 @@
 - htype: threat
 
 ## Plot (Reader Visible)
-- Goal: Confront Eden over secrecy; handkerchief callback
+- Goal: Confront Eden over secrecy; handkerchief return/callback
 - Conflict: Memory triggered by mother handkerchief
 - Stakes: protect people/names/cards without breaking canon; keep cost visible.
 - Outcome: Costly mercy: she delays reporting but demands one truth later

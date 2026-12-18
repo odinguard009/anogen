@@ -1332,4 +1332,5 @@ Kind: RECORD | Owns: findings of the full read of chapters 1-57 against the bibl
 ## 2026-12-18 Owner instruction - plan quality
 - Sebelum memberi saran/rencana ke owner, agent harus cek 2-3 kali dan memastikan saran/rencana itu sudah yang paling optimal, terbaik, dan terbagus (jelas, aman, logis, sesuai canon, bisa dieksekusi).
 - 2026-12-18 owner direction: glossary/canon terms must use consistent capitalization (contoh: `Vault Card`, bukan `vault card`). Tidak ada batasan jumlah penggunaan istilah/glossary dalam satu bab; gunakan seperlunya. profile.md diperbarui.
+- 2026-12-18 owner direction: setiap penggunaan sihir, nama sihir ditulis dengan aturan yang sama seperti nama jurus/teknik (bold-bracket **[Name]** sesuai style-pack/capitalization). Tambahkan ke audit/revisi Arc 0-1 sebagai magic visibility + naming pass.
 

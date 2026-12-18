@@ -6,7 +6,7 @@ Kind: FACT | Owns: bonds that exist at the start: family, history, rivalries | N
 - Eden and Felix: met at Hallowcrest in Year 1 and stayed close (Felix is one of the few who treated him normally early).
 - Eden and Lysette: both at Hallowcrest since Year 1, in a year of about 550 students, and they never once spoke. Their first meeting is on the observatory roof on Monday 2 Nov PR 112 (the handkerchief; outline/arc-1.md). It is a first meeting, not a reunion (owner order 2026-12-13).
 - Eden and Wystan Wren (the Golden Hammer, Liora's foster father at Kettlewick): grandfather and grandson in all but blood; he presses the Duke like a father-in-law, and the two drink together to remember Liora and talk about Eden. Eden is Argentine and hides it at Hallowcrest, so they meet only in the holidays.
-- Squad Nine: 5 students (designation 9th squad) - Eden, Lysette, Rowan, Clara, Felix. It began the term with Piers Lund (one of the three missing students) as its fifth member; on Mon 2 Nov Lysette takes his empty seat as the Committee's supervisor. Squad One includes Valerius and Seraphine.
+- Squad Nine (Year 5, 6 students): Eden Wren, Rowan Tallis, Clara Belmont, Piers Lund, Mira Dosh, Tomas Hine. Lysette Maren Hollen is Discipline Committee supervisor attached to Squad Nine (not a regular member). Felix Ashgrove is Eden's close friend, not a Squad Nine member. Squad One includes Valerius and Seraphine.
 - Vesk: Pillar X (Void shadow commander), covert ally to Eden/Ysolde, not a human classmate. Never tied to Eden on the page before the arc 1 reader reveal.
 
 

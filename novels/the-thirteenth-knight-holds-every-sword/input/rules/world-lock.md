@@ -1,6 +1,7 @@
 # WORLD LOCK: The Thirteenth Knight Holds Every Sword
 Kind: RULE | Owns: the world lock in words, derived from world-lock.json | Not here: new rules (write them in the json first)
 Owner orders 2026-12-01 (Odin). This file WINS over every other story file. If another file disagrees, that file is wrong: fix it or archive it. Machine copy: `input/rules/world-lock.json` (read by `tools/world_check.py`).
+Single source of truth for world rules: this file + `input/rules/world-lock.json` only. Do not create duplicate rule files (e.g. world-laws). If a conflict is found, align to the latest owner-approved canon and this lock, then remove the stale source.
 Marked [owner] = Odin said it. Marked [design] = the AI proposed it to fit an owner order; Odin may change it by saying so. The institution names in section 4 were approved by Odin on 2026-12-01 ("setuju").
 
 ## 1. What the world is [owner]

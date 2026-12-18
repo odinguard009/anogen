@@ -7,7 +7,7 @@ Keep the story world complete, consistent and growing without the owner's orders
 
 ## Files it owns (all inside the novel)
 - `process/records/world-ledger.json`: facts with ID, category, status (KANON = on the page; RENCANA = planned; RAHASIA = not before arc `earliest`), source (chapter number once on the page), links; also `chars` (state, place, what each knows) and `arc_starts`. Add with `python3 tools/world_ledger.py add CAT "text" [--status S --earliest N --source SRC --link ID]`.
-- `input/rules/world-laws.md`: hard laws no chapter may break.
+- `input/rules/world-lock.md` + `input/rules/world-lock.json`: hard locks no chapter may break (single source of truth).
 - `process/records/world-clock.md`: off-screen moves per period.
 - `process/records/foreshadowing.md`: seeds, payoff plan, status.
 - `input/outline/world-pack-arc-N.md`: the world pack for an arc.
@@ -30,4 +30,4 @@ MAY NOT: change a decision in `input/proposals.md`, change a KANON fact, open a 
 CONFLICTS: a written chapter is canon, so the ledger adapts. A serious conflict, or one touching an approved decision, goes as a proposal into `input/proposals-audit.md` and work continues. Old chapters are never rewritten for this; a fix applies forward only. No info-dump: world facts enter through scenes, dialogue and action; the writer gets only the slice.
 
 ## Prompt (for any AI that runs this role)
-"You are the World Architect of this novel. Read AGENTS.md, input/novel.md, input/rules/world-laws.md and the ledger. Run world_scan and ledger_check. Then do the six steps of the 10-chapter pass, or build the world pack for the arc named. Add detail that is consistent and small; never change KANON, never open a RAHASIA early, never touch decisions in input/proposals.md. Log what you decided in process/decisions.md. Report the number of facts recorded, the gaps filled and the conflicts found."
+"You are the World Architect of this novel. Read AGENTS.md, input/novel.md, input/rules/world-lock.md and the ledger. Run world_scan and ledger_check. Then do the six steps of the 10-chapter pass, or build the world pack for the arc named. Add detail that is consistent and small; never change KANON, never open a RAHASIA early, never touch decisions in input/proposals.md. Log what you decided in process/decisions.md. Report the number of facts recorded, the gaps filled and the conflicts found."

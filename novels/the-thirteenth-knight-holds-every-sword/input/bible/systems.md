@@ -806,7 +806,7 @@ Owner order 2026-12-14: the battle system and mana must be explained to the read
 | 1 | Mana lamps, armor coming on, Veil tells, the first fight; the Winter Ball in plain words (a written invitation is given, the yes goes on a slip to the Committee, and pairs attend the formal dance in the glass atrium) | the alley: the lamp, the armor, the lance, the Veil's late smile; the roof: Lysette's own plain remark about Rowan's invitation, cut short by Clara's tea |
 | 2 | School life and the mana orb reading (a student's CLASS and job) | the Spell Grammar class; the orb queue at assessment |
 | 3 | Veil tells again (late smile, late shadow); the Hush's voice trick | the night roll; the exchange call |
-| 4 | The Committee's rules, the slips and the lake float; the locker card | Squad Nine counts the slips for its supervisor; Felix calls a board from his locker |
+| 4 | The Committee's rules, the slips and the lake float; the locker card | Squad Nine counts the slips for its supervisor; Felix (close friend, not Squad Nine member) calls a board from his locker |
 | 5 | Tenet: Lysette's Witness (look, body, cost) | a short Witness use with a headache |
 | 6 | A Veil fight in full: aura, lance reach, a Veil's gray dust | the exchange board fight |
 | 7 | Distance and clock in a school drill; gear-prep night (each squad's evening to fetch display frames/supplies) | the draw; the yard drill (Okoru) |

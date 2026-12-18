@@ -552,10 +552,10 @@
       "path": "process/records/world-ledger.json",
       "kind": "LEDGER",
       "owns": "world facts with ID, category, status (KANON, RENCANA, RAHASIA), source and links; character states; arc starts",
-      "not_here": "prose canon -> input/bible/; hard laws -> input/rules/world-laws.md; chapter outcomes -> summaries.md"
+      "not_here": "prose canon -> input/bible/; hard laws -> input/rules/world-lock.md; chapter outcomes -> summaries.md"
     },
     {
-      "path": "input/rules/world-laws.md",
+      "path": "input/rules/world-lock.md",
       "kind": "RULE",
       "owns": "the hard laws of the world that no chapter may break",
       "not_here": "how they are explained -> input/bible/systems.md; word lists -> input/rules/world-lock.md",

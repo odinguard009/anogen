@@ -246,7 +246,7 @@ The Old Observatory's roof garden: grass, a dwarf apple tree, herb beds, a broke
 - Halvard Strent: History of the Breach; a careful, kind teacher with no secret. His hand is copied on the false papers.
 
 #### Year 5 squads
-- Squad Nine (normal mixed training squad, role-balanced, not elite): Eden Wren (lancer, Ladder 88), Rowan Tallis (spear/vanguard), Clara Belmont (healer), Piers Lund (missing; ordinary member), plus two ordinary Year 5 students. Lysette Hollen is not a regular member but is assigned by the Discipline Committee as supervisor for attendance/ball-prep duty and often works with this squad. Felix Ashgrove is Eden's close friend from the same year and often trains nearby, but not a fixed Squad Nine member.
+- Squad Nine (normal mixed training squad, role-balanced, not elite): Eden Wren (lancer, Ladder 88), Rowan Tallis (spear/vanguard), Clara Belmont (healer), Piers Lund (support/spear second), Mira Dosh (shield bearer), Tomas Hine (scout/runner). Lysette Hollen is not a regular member but is assigned by the Discipline Committee as supervisor for attendance/ball-prep duty and often works with this squad. Felix Ashgrove is Eden's close friend from the same year and often trains nearby, but not a fixed Squad Nine member.
 - Squad One: Valerius, Seraphine and three others.
 
 

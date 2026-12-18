@@ -19,3 +19,6 @@ Kind: RECORD | Owns: published GitHub releases / assets for this novel | Not her
 - 2026-12-18: `opencode-ch1-70` (Ch1-70 cumulative, Arc 2 in progress, By Opencode) — https://github.com/odinguard009/anogen/releases/tag/opencode-ch1-70
   - assets: chapters-1-70.epub, chapters-1-70.docx
   - scope: includes Arc 2 Ch61-70.
+- 2026-12-18: `opencode-ch1-80` (Ch1-80 cumulative, Arc 2 in progress, By Opencode) — https://github.com/odinguard009/anogen/releases/tag/opencode-ch1-80
+  - assets: chapters-1-80.epub, chapters-1-80.docx
+  - scope: includes Arc 2 Ch71-80.

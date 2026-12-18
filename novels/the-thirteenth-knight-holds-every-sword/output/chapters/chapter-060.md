@@ -122,7 +122,7 @@ Pike's jaw moved. He gave Felix the look teachers gave students who asked one qu
 
 He began to read.
 
-The first lines were plain. Corby's name. The date. The place: a storage lane behind a closed tailor shop near the river stairs. The hour: after midnight. Corby had seen two men carry a sealed box from a back door to a handcart. One man had complained about the weight. The other had told him to shut up and keep his face down.
+The first lines were plain. Corby's name. The date. The place: a storage lane behind a closed mending shop near the river stairs. The hour: after midnight. Corby had seen two men carry a sealed box from a back door to a handcart. One man had complained about the weight. The other had told him to shut up and keep his face down.
 
 Pike read in a flat voice, as if the words were weather.
 

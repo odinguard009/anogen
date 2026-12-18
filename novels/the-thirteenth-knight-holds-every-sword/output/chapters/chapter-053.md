@@ -22,7 +22,7 @@ A second Veil dropped from a crack in the ceiling. Eden threw himself left, hit 
 
 The sealed cell was at the end of the passage, behind a door with no keyhole and no handle. Eden had seen it on the camp plans two days ago and marked it as bad then. A door with no handle was not a door for people. It was a door for keeping.
 
-A gray root had grown through the frame. It was thick as a wrist, pale as ash, and wrapped around the iron bands like a living lock. When Eden touched it with the butt of **[Exa]**, the root twitched once and then went still.
+A gray root had grown through the frame. It was thick as a wrist, pale as bone, and wrapped around the iron bands like a living lock. When Eden touched it with the butt of **[Exa]**, the root twitched once and then went still.
 
 He listened. No sound came from inside. That was worse than a cry. A cry would have meant strength.
 

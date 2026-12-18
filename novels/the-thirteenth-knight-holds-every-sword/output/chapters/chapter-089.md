@@ -278,7 +278,7 @@ Pell watched the clerk go and muttered, "This is going to be a mess."
 
 A shout came from the far end of the bridge.
 
-Two Crown Police wagons were pushing through the parade traffic, late, bells ringing hard. People moved aside for them in annoyed bursts. A banner pole scraped against one wagon's side and fell into the road.
+Two Crown Police trucks were pushing through the parade traffic, late, bells ringing hard. People moved aside for them in annoyed bursts. A banner pole scraped against one truck's side and fell into the road.
 
 Lysette looked at the man on the table, at the false badge, at the ruined list black with ink.
 
@@ -298,4 +298,4 @@ She held onto that thought and stayed on her feet.
 
 The rule had caught him.
 
-Lysette wiped ink from her thumb, looked at the late wagons, and said, "You're late."
+Lysette wiped ink from her thumb, looked at the late trucks, and said, "You're late."

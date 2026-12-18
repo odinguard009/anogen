@@ -2,7 +2,7 @@
 
 The public badge office sat two streets off the school gate, under a cloth awning that had faded to the color of weak tea.
 
-Felix reached it on Thursday morning with the flagged list folded inside his coat and his breakfast bread still in his hand. The line outside the office door was already long. Porters stood with crate papers. Two coach drivers leaned on the rail. A woman with a flower box kept shifting it from one arm to the other. Farther back, a school runner in a gray jacket bounced on his heels and looked at the street as if the street might leave without him.
+Felix reached it on Thursday morning with the flagged list folded inside his coat and his breakfast bread still in his hand. The line outside the office door was already long. Porters stood with crate papers. Two truck drivers leaned on the rail. A woman with a flower box kept shifting it from one arm to the other. Farther back, a school runner in a gray jacket bounced on his heels and looked at the street as if the street might leave without him.
 
 Felix got in line and ate the bread while he waited.
 

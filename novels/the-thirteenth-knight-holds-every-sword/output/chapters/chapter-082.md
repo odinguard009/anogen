@@ -56,7 +56,7 @@ The paper was already on the stool. Clara had written it in big letters because 
 
 When she stood, the man asking for her was in the doorway.
 
-He wore a dark blue coat with silver buttons and mud on the hem, as if he had stepped out of a good carriage into a bad street and blamed the street for it. A younger attendant waited behind him, holding a flat box against his chest.
+He wore a dark blue coat with silver buttons and mud on the hem, as if he had stepped out of a good motor-car into a bad street and blamed the street for it. A younger attendant waited behind him, holding a flat box against his chest.
 
 The nobleman smiled.
 

@@ -190,7 +190,7 @@ Lysette turned the pencil in her fingers.
 
 Eden looked at her.
 
-"A trader said he saw Ilsebet's name on a ferry list," Lysette said. "Another said Tharn was moving grain wagons in the south. No proof. No stamp. Just talk."
+"A trader said he saw Ilsebet's name on a ferry list," Lysette said. "Another said Tharn was moving grain trucks in the south. No proof. No stamp. Just talk."
 
 "Did you write it down?"
 

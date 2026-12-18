@@ -22,7 +22,7 @@ He could hear it in the pieces people carried past him.
 
 "Crown Police were right there."
 
-They had not been right there. They had come late, bells loud, after Lysette's rule and a bored constable's arm had already put the second false face on a table. But stories liked clean lines. Late wagons could still roll into the middle of a story and look like the ending.
+They had not been right there. They had come late, bells loud, after Lysette's rule and a bored constable's arm had already put the second false face on a table. But stories liked clean lines. Late trucks could still roll into the middle of a story and look like the ending.
 
 Eden kept his hands in his coat pockets and stayed where he was.
 
@@ -120,13 +120,13 @@ Everyone looked at him.
 
 The captain looked relieved. "Yes."
 
-"Write the times," Eden said. "When the first badge was stopped. When the second was caught. When your wagons arrived."
+"Write the times," Eden said. "When the first badge was stopped. When the second was caught. When your trucks arrived."
 
 The captain's relief thinned.
 
 "Times can be difficult in crowd conditions," he said.
 
-"Then write that too," Eden said. "But don't move the wagons."
+"Then write that too," Eden said. "But don't move the trucks."
 
 Lysette looked at him.
 
@@ -162,7 +162,7 @@ The captain's mouth twitched. He closed the clipboard.
 
 "Very well," he said. "Crown Police will handle the rest."
 
-He walked off toward the wagons, already calling for a constable.
+He walked off toward the trucks, already calling for a constable.
 
 He did not write Eden.
 
@@ -276,7 +276,7 @@ He stared at her. "From you?"
 
 Eden lifted the other side of the table. The strain pulled at his ribs, sharp and clean. He kept his face flat.
 
-Across the road, Crown Police wagons rolled away with the prisoners inside, bells silent now.
+Across the road, Crown Police trucks rolled away with the prisoners inside, bells silent now.
 
 The parade was over. The mess was still there.
 

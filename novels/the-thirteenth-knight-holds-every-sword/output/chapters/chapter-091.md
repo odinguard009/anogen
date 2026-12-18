@@ -4,7 +4,7 @@ The posting board outside the Registry yard had been scrubbed clean, but the old
 
 Eden stood in front of it with his travel pack on one shoulder and read the new paper twice. The first read was for the route. The second was for the parts someone had tried to make sound ordinary.
 
-**Summer posting order. Depart Solmarch, Thu 1 Jul. Escort clerk wagons to the west road. Continue by posting stations toward Argentine lands before Gold Hearth.**
+**Summer posting order. Depart Solmarch, Thu 1 Jul. Escort clerk trucks to the west road. Continue by posting stations toward Argentine lands before Gold Hearth.**
 
 The ink was fresh. The clerk's stamp sat crooked at the bottom, as if even the stamp had wanted to leave the city.
 
@@ -60,7 +60,7 @@ Their fingers did not touch. She had been careful about that since the parade, c
 
 She looked at him for one more moment, then nodded.
 
-The wagon yard smelled of wet straw, horse sweat, and hot iron from the smithy next door. Two posting wagons waited by the gate. One carried paper boxes and sealed clerk crates. The other had bench seats, a water barrel, and a canvas roof that had been mended in three different colors.
+The truck yard smelled of wet straw, horse sweat, and hot iron from the smithy next door. Two posting trucks waited by the gate. One carried paper boxes and sealed clerk crates. The other had bench seats, a water barrel, and a canvas roof that had been mended in three different colors.
 
 A Crown Police clerk checked their names against a list.
 
@@ -76,7 +76,7 @@ The clerk stamped their route slips. "Road's dry now. Won't stay dry. River wind
 
 Eden took his slip back and put it in the inner pocket where it would not bend.
 
-When he climbed onto the wagon bench, the wood was still cool from the night. Clara sat opposite him with the medicine box between her boots. Felix dropped beside her and immediately began trying to find a place for his legs. Seraphine took the corner seat and pulled the basket close. Lysette sat last, near the edge, where she could see both the road and the clerk wagon ahead.
+When he climbed onto the truck bench, the wood was still cool from the night. Clara sat opposite him with the medicine box between her boots. Felix dropped beside her and immediately began trying to find a place for his legs. Seraphine took the corner seat and pulled the basket close. Lysette sat last, near the edge, where she could see both the road and the clerk truck ahead.
 
 The wheels started with a jerk.
 
@@ -92,29 +92,29 @@ Felix followed his look. "They cleaned it fast."
 
 Felix waited, then nodded. He did not make a joke.
 
-The wagon rolled out through the west gate. The road opened into fields and low hills. Summer grass stood high on both sides, pale at the tips and green near the roots. The air smelled of dust and cut hay. Insects clicked in the ditch.
+The truck rolled out through the west gate. The road opened into fields and low hills. Summer grass stood high on both sides, pale at the tips and green near the roots. The air smelled of dust and cut hay. Insects clicked in the ditch.
 
 For a while no one spoke.
 
-The wheels made their own dull rhythm over the stones. Clara checked the medicine box straps each time the wagon bounced. Seraphine mended a loose thread on her glove with small, angry stitches. Felix fell asleep sitting up, woke when his head dropped, and pretended he had been thinking.
+The wheels made their own dull rhythm over the stones. Clara checked the medicine box straps each time the truck bounced. Seraphine mended a loose thread on her glove with small, angry stitches. Felix fell asleep sitting up, woke when his head dropped, and pretended he had been thinking.
 
 Lysette read the route packet again.
 
 Eden watched the road.
 
-He had left Solmarch before on missions, in dark clothes, with no route slip and no one to ask where he was going. This was different. A clerk had stamped his name. A wagon wheel squeaked under him. Seraphine's foot cheese was making the whole bench smell.
+He had left Solmarch before on missions, in dark clothes, with no route slip and no one to ask where he was going. This was different. A clerk had stamped his name. A truck wheel squeaked under him. Seraphine's foot cheese was making the whole bench smell.
 
 It was almost funny.
 
-It was also heavier, somehow. When no one knew where you were, you could disappear. When four people knew your seat on a wagon, disappearing became a kind of lie.
+It was also heavier, somehow. When no one knew where you were, you could disappear. When four people knew your seat on a truck, disappearing became a kind of lie.
 
 He looked at his own hands on his knees. The knuckles were healed. The thin scar across the left one had gone white. He turned the hand over and saw road dust already in the lines of his palm.
 
-The wagon hit another rut. Pain jumped through his ribs.
+The truck hit another rut. Pain jumped through his ribs.
 
 He kept his breathing even.
 
-It would have been easy to blame the road. The road was honest, like the driver said. The real problem was that he had slammed into a tea stall post during the parade and then told everyone he was fine. Fine was useful. Fine also made every wagon rut feel personal.
+It would have been easy to blame the road. The road was honest, like the driver said. The real problem was that he had slammed into a tea stall post during the parade and then told everyone he was fine. Fine was useful. Fine also made every truck rut feel personal.
 
 A mile marker passed. Then another.
 
@@ -130,11 +130,11 @@ Clara retied the medicine box strap again. "When we stop, drink water before you
 
 "You were thinking it loudly," Clara said.
 
-Eden watched the fields roll by. Farm workers were cutting hay in long rows. A boy on a fence waved at the wagon. Felix waved back with too much energy and almost hit Seraphine in the face.
+Eden watched the fields roll by. Farm workers were cutting hay in long rows. A boy on a fence waved at the truck. Felix waved back with too much energy and almost hit Seraphine in the face.
 
 Seraphine grabbed his wrist.
 
-"Arms inside the wagon," she said.
+"Arms inside the truck," she said.
 
 "I was being friendly."
 
@@ -152,11 +152,11 @@ Clara's eyes moved to his fingers. They were tapping once against his knee.
 
 He stopped them.
 
-Felix, half awake, said, "He counts when he's nervous. Or hungry. Or planning to jump off a moving wagon."
+Felix, half awake, said, "He counts when he's nervous. Or hungry. Or planning to jump off a moving truck."
 
-"I am not jumping off the wagon," Eden said.
+"I am not jumping off the truck," Eden said.
 
-"That is exactly what someone planning to jump off a wagon would say," Felix said.
+"That is exactly what someone planning to jump off a truck would say," Felix said.
 
 Seraphine did not look up from her stitching. "If he jumps, I'm taking his bread."
 
@@ -196,7 +196,7 @@ Eden kept his face plain. "The posting route goes where it goes."
 
 She let the answer sit there. Then she looked down at the packet again.
 
-The wagon hit a rut. The medicine box slid, and Clara caught it with her foot.
+The truck hit a rut. The medicine box slid, and Clara caught it with her foot.
 
 "Careful," she said.
 
@@ -216,7 +216,7 @@ Seraphine handed him a cloth without looking. "You are a disaster."
 
 "Thank you," Felix said.
 
-Lysette took their slips to the clerk desk. Eden stood near the wagon and drank water from the station ladle. It tasted of iron and sun-warmed stone.
+Lysette took their slips to the clerk desk. Eden stood near the truck and drank water from the station ladle. It tasted of iron and sun-warmed stone.
 
 The clerk looked over Lysette's packet, then over the group.
 
@@ -250,11 +250,11 @@ Eden drank slowly. The water sat cold in his stomach and made the road dust easi
 
 Lysette saw the stop.
 
-She did not say anything. She just looked at the strap, then at his face, then at the wagon.
+She did not say anything. She just looked at the strap, then at his face, then at the truck.
 
 It was almost worse than a question.
 
-When they returned to the wagon, the heat had settled in. The canvas roof trapped it. The cheese smell had matured into something personal.
+When they returned to the truck, the heat had settled in. The canvas roof trapped it. The cheese smell had matured into something personal.
 
 Felix fanned himself with his own packet. "If I die on this road, tell people it was the weather. Not the cheese."
 
@@ -268,9 +268,9 @@ He could do that.
 
 He had done harder things than not explaining himself.
 
-The wagon rolled on.
+The truck rolled on.
 
-By late afternoon the fields gave way to pine trees and darker earth. The air cooled under the branches. Birds moved in the high needles. The wagon wheels sounded softer on the packed dirt.
+By late afternoon the fields gave way to pine trees and darker earth. The air cooled under the branches. Birds moved in the high needles. The truck wheels sounded softer on the packed dirt.
 
 Clara leaned her head back and closed her eyes for a moment. Seraphine counted coins under her breath. Felix had given up on sitting properly and was now folded into the corner like a badly stored coat.
 
@@ -284,7 +284,7 @@ She looked at him.
 
 He held her gaze and kept his face easy. It was not a lie. The route did go west. It would just pass close enough to old stone walls and a lake gate to make his chest feel tight.
 
-The wagon came over the last hill before the station road.
+The truck came over the last hill before the station road.
 
 Through the trees, far down the slope, a pale line cut across the land. A wall. Not Solmarch stone. Older, grayer, set into the hill like it had grown there.
 
@@ -316,12 +316,12 @@ Lysette heard it. Of course she did.
 
 "Close enough," Eden said.
 
-The wagon rolled down the hill toward the station road. The pale wall disappeared behind trees and came back again, nearer each time.
+The truck rolled down the hill toward the station road. The pale wall disappeared behind trees and came back again, nearer each time.
 
 Eden kept his hands on his knees and watched it grow.
 
 He had left this road in winter with snow in his hair and no one from school beside him. Now he was coming back with a stamped route slip, a sore rib, and three people who thought this was just another name on a map.
 
-The wheel struck a stone. The wagon jolted.
+The wheel struck a stone. The truck jolted.
 
 Eden held the rail, looked ahead, and said nothing as Silverfell's gate came into view.

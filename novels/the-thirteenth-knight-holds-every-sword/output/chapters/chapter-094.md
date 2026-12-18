@@ -18,7 +18,7 @@ Lysette set the other two aside and opened his first.
 
 *Lysette,*
 
-*We reached Kettlewick and left again. The road was long and the wagon board was loose. Wystan fixed it with three nails and bad words. The clasp is mended. I kept it.*
+*We reached Kettlewick and left again. The road was long and the truck board was loose. Wystan fixed it with three nails and bad words. The clasp is mended. I kept it.*
 
 *The Gold Hearth was hot. I forgot how hot. Duke came too. He did not say much, but he sat through the whole mending. That helped more than I thought it would.*
 
@@ -88,7 +88,7 @@ It was such an Eden thing to write. No soft words. No big promise. Just bread, b
 
 Lysette looked out the window at the yard.
 
-A wagon stood in the sun with its cover tied back. Two boys carried water buckets toward the horses. Dust rose under their feet and hung in the air. Somewhere beyond the yard was the road north, and somewhere on it was Eden, carrying his mended gear and whatever he had not written down.
+A truck stood in the sun with its cover tied back. Two boys carried water buckets toward the horses. Dust rose under their feet and hung in the air. Somewhere beyond the yard was the road north, and somewhere on it was Eden, carrying his mended gear and whatever he had not written down.
 
 She picked up her pen.
 
@@ -254,4 +254,4 @@ Now it had a name, and that made it harder to ignore.
 
 "South road," the courier called. "Leaving now."
 
-Lysette climbed onto the bench beside the mail bags and kept one hand on the route book as the wagon rolled out of Millcross, Eden's folded letter warm against the cover.
+Lysette climbed onto the bench beside the mail bags and kept one hand on the route book as the truck rolled out of Millcross, Eden's folded letter warm against the cover.

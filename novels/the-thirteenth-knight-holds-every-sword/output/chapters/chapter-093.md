@@ -284,9 +284,9 @@ No one bowed. No one made room in a special way. The Duke walked like any other 
 
 That was good.
 
-At the posting edge, the escort wagon waited under a tree. The clerk checked the route slip, looked at the Duke once, and looked away again.
+At the posting edge, the escort truck waited under a tree. The clerk checked the route slip, looked at the Duke once, and looked away again.
 
-Lysette stood by the wagon with the packet in her hands. Clara was counting something in the medicine box. Felix had found a stick and was using it to poke a stone for no reason Seraphine approved of.
+Lysette stood by the truck with the packet in her hands. Clara was counting something in the medicine box. Felix had found a stick and was using it to poke a stone for no reason Seraphine approved of.
 
 Lysette's eyes went to Eden's belt.
 
@@ -300,7 +300,7 @@ Eden touched his pocket. "Yes."
 
 She nodded. That was all.
 
-The Duke stopped beside the wagon.
+The Duke stopped beside the truck.
 
 For a moment he looked like he might say something larger. A lesson. A warning. A name.
 
@@ -316,23 +316,23 @@ The Duke's eyes stayed on Eden. "Bind them."
 
 Eden gave in. "Yes."
 
-Wystan tossed him the sack. "Nails. For the escort wagon. Their rear board is loose. I heard it from the street."
+Wystan tossed him the sack. "Nails. For the escort truck. Their rear board is loose. I heard it from the street."
 
 Eden caught the sack.
 
 Of course he had heard it.
 
-The Duke looked at the wagon, then at the road west.
+The Duke looked at the truck, then at the road west.
 
 "Go," he said.
 
 Eden climbed onto the bench.
 
-The wagon rolled.
+The truck rolled.
 
 He looked back once.
 
-Wystan was already arguing with the fish seller about the price of hooks. The Duke stood under the tree with his hands behind his back, watching the road until the wagon turned.
+Wystan was already arguing with the fish seller about the price of hooks. The Duke stood under the tree with his hands behind his back, watching the road until the truck turned.
 
 Eden faced forward.
 

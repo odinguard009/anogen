@@ -1,6 +1,6 @@
 ﻿# Chapter 86: Gate Duty
 
-The west gate of Solmarch was already loud when Felix Adair climbed the stone steps to the watch platform on Tuesday morning, the eleventh day of May. Carts, handbells, and voices pressed together below him in a slow crowd that wanted to pass before the heat grew. The river road had brought in farmers, cloth sellers, and two wagons of school grain, and every one of them seemed to think his own business was the one that mattered. From the platform Felix could see the whole choke point: the gate arch, the rope line, the guard table, and the narrow strip of shade where people waited when the line stopped.
+The west gate of Solmarch was already loud when Felix Adair climbed the stone steps to the watch platform on Tuesday morning, the eleventh day of May. Carts, handbells, and voices pressed together below him in a slow crowd that wanted to pass before the heat grew. The river road had brought in farmers, cloth sellers, and two trucks of school grain, and every one of them seemed to think his own business was the one that mattered. From the platform Felix could see the whole choke point: the gate arch, the rope line, the guard table, and the narrow strip of shade where people waited when the line stopped.
 
 He set his helmet on the table and read the order again.
 
@@ -46,7 +46,7 @@ Bren looked at the pass. "Where is the cart?"
 
 "Behind," the man said. He pointed back into the crowd.
 
-Felix looked where he pointed. There was no cloth cart behind him. There was a bread cart and a wagon full of turnips.
+Felix looked where he pointed. There was no cloth cart behind him. There was a bread cart and a truck full of turnips.
 
 Bren saw it too. His pencil stopped moving.
 
@@ -110,7 +110,7 @@ He drank from the jar after Bren and wiped his mouth with his sleeve. The water 
 
 When he looked back at the shade strip, the brown-coat man was gone.
 
-Felix scanned the crowd. Bread cart. Turnip wagon. A woman arguing about a fee. Two boys selling pears. No brown coat.
+Felix scanned the crowd. Bread cart. Turnip truck. A woman arguing about a fee. Two boys selling pears. No brown coat.
 
 "Shade strip," Felix said.
 
@@ -190,7 +190,7 @@ Bren broke the seal, read the slip, and frowned.
 
 "What does it say?" Felix asked.
 
-Bren looked out at the crowd first. He looked at the bread cart, the turnip wagon, the boys with pears, the shade strip where the brown-coat man had stood. Then he turned the slip so Felix could see.
+Bren looked out at the crowd first. He looked at the bread cart, the turnip truck, the boys with pears, the shade strip where the brown-coat man had stood. Then he turned the slip so Felix could see.
 
 It had no order. No warning. No name.
 
@@ -218,7 +218,7 @@ Hands. Bags. Faces.
 
 An hour passed. Then another.
 
-The crowd changed shape but not size. The pear boys sold out and left. The turnip wagon got through. A city messenger came in at a trot and made everyone angry by cutting the line. Bren checked his pass and let him through anyway.
+The crowd changed shape but not size. The pear boys sold out and left. The turnip truck got through. A city messenger came in at a trot and made everyone angry by cutting the line. Bren checked his pass and let him through anyway.
 
 Felix's legs ached. He wanted to climb down, walk the yard, do anything but stand and look.
 

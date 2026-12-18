@@ -20,7 +20,7 @@ Clara stood by the shelf with a mug of tea in both hands, watching the argument 
 
 "If you can stand listening to this," Rowan said.
 
-"I have listened to you snore in a camp wagon," Clara said. "This is easier."
+"I have listened to you snore in a camp truck," Clara said. "This is easier."
 
 The brother blinked at her. The sister's mouth twitched, then tightened again when she remembered she was angry. Rowan felt the corner of his own mouth move and made it stop. A laugh would not help the file.
 
@@ -34,7 +34,7 @@ The sister leaned in. "It binds him to us. Not to a shelf in this room."
 
 Rowan looked at the annex clerk, a thin man named Pell who had the unhappy eyes of someone who had already heard this story twice before breakfast. Pell pushed the file across the counter.
 
-"Dead knight's property," Pell said. "No will in the pouch. No transfer note. The helm came in with two other pieces from the garrison wagon. The heirs arrived before the ink dried."
+"Dead knight's property," Pell said. "No will in the pouch. No transfer note. The helm came in with two other pieces from the garrison truck. The heirs arrived before the ink dried."
 
 Rowan opened the file. The top page listed the helm, one pair of gauntlets, and a belt buckle with the same garrison mark. Under HOLDER the line was blank. Under NAME CUT/FOUND it read: TAREN HOLT, inside helm.
 

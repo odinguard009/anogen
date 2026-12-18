@@ -26,7 +26,7 @@ The claimant's man stood up first. He was thin, well dressed, and tired in a car
 
 Murmurs moved through the benches.
 
-The courier's daughter stood before Pell could answer. "You asked for three days last week. And two before that. My father's wagon is still parked. The yard charges by the day. The license is still locked. What witness needs three more days to walk into a room?"
+The courier's daughter stood before Pell could answer. "You asked for three days last week. And two before that. My father's truck is still parked. The yard charges by the day. The license is still locked. What witness needs three more days to walk into a room?"
 
 The claimant's man gave her a patient look. "Madam, grief makes time feel sharp."
 
@@ -58,11 +58,11 @@ The claimant's man frowned. "Fees are public. That proves nothing."
 
 "It proves the delays happened," Eden said.
 
-He put down the yard notice next. "This is the wagon yard charge. The daughter's side pays it every day the license stays locked."
+He put down the yard notice next. "This is the truck yard charge. The daughter's side pays it every day the license stays locked."
 
 He let the room see the numbers.
 
-"Two coppers a day for the wagon. One for lock storage. One for the yard desk because the route is under dispute." He tapped the bottom line. "Four coppers every day, before food."
+"Two coppers a day for the truck. One for lock storage. One for the yard desk because the route is under dispute." He tapped the bottom line. "Four coppers every day, before food."
 
 The daughter's fingers tightened on the scarf.
 
@@ -102,7 +102,7 @@ The claimant's man stood up straighter. "You are making a market complaint into 
 
 He pointed to the board behind Pell.
 
-"Route license. Locked during dispute. Wagon cannot run. Driver cannot be paid. Yard charges keep counting. Every day the paper sits still, the price drops."
+"Route license. Locked during dispute. Truck cannot run. Driver cannot be paid. Yard charges keep counting. Every day the paper sits still, the price drops."
 
 Kell's clerk kept writing.
 

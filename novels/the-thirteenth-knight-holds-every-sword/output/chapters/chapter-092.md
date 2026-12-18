@@ -1,8 +1,8 @@
 # Chapter 92: Gate
 
-The rain reached Silverfell before the wagon did.
+The rain reached Silverfell before the truck did.
 
-It came in thin lines across the lake road, light enough to look harmless and steady enough to soak everything. By the time the posting wagon rolled up to the side gate, Lysette's coat cuffs were wet through and the route packet under her arm had gone soft at the corners.
+It came in thin lines across the lake road, light enough to look harmless and steady enough to soak everything. By the time the posting truck rolled up to the side gate, Lysette's coat cuffs were wet through and the route packet under her arm had gone soft at the corners.
 
 She hated soft paper.
 
@@ -10,9 +10,9 @@ The gate was smaller than the main one, set into gray stone with moss in the cra
 
 The posting clerk ahead of them showed the order stamp.
 
-"Escort detour," he said. "One night, by route permission. Wagon continues to Kettlewick after."
+"Escort detour," he said. "One night, by route permission. Truck continues to Kettlewick after."
 
-The guard read the stamp, then looked past him at the wagon.
+The guard read the stamp, then looked past him at the truck.
 
 His eyes went over Lysette, Clara, Seraphine, and Felix.
 
@@ -24,7 +24,7 @@ The change was small. Anyone else might have missed it. The guard's shoulders dr
 
 It was not loud. It was not for the road. It was the kind of words a person said before remembering there were other people around.
 
-Eden climbed down from the wagon.
+Eden climbed down from the truck.
 
 "Just passing through," he said.
 
@@ -34,7 +34,7 @@ The guard looked like he wanted to say more. He glanced at the clerk, then at Ly
 
 "Thank you," Eden said.
 
-Lysette stepped down after him. Her boot slid on the slick stone and she caught the wagon rail. The bruise on her palm from parade week flared. She kept her face still.
+Lysette stepped down after him. Her boot slid on the slick stone and she caught the truck rail. The bruise on her palm from parade week flared. She kept her face still.
 
 The guard opened the gate.
 
@@ -88,7 +88,7 @@ Felix looked down at his own boots, which were worse. "Mine are more of a crime.
 
 "Then leave them by the door and pray," Greta said.
 
-Lysette pulled her own boots off and set them beside the others. The stone floor was cold through her damp socks. The chill climbed her legs and settled in her knees. She had been sitting in the wagon too long. Her back knew it. Her pride would not mention it.
+Lysette pulled her own boots off and set them beside the others. The stone floor was cold through her damp socks. The chill climbed her legs and settled in her knees. She had been sitting in the truck too long. Her back knew it. Her pride would not mention it.
 
 She followed them into a side hall where the air smelled of bread, lamp oil, and wet wool. A rack by the door held cloaks in dark colors. Boots stood in a neat row. Someone had placed a bowl of polished stones by the wall for no reason Lysette could see.
 

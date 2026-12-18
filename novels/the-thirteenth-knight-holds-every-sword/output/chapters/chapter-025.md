@@ -40,7 +40,7 @@ Two men came out first. They were not city guards. Their coats were too dark and
 
 A card. The third man came out behind them. He was thin and pale, with his cap pulled low and his shoulders hunched like he expected the sky to hit him. Felix knew the face from Lysette's description and from the alley report that had gone around the school in whispers.
 
-Corby. The man from Tallow row. The one who had seen the hooded man kill a Veil.
+Corby. The man from Tallow row. The one who had seen the hooded man kill that wrong-faced thing in the alley.
 
 Felix crossed the street. Running made people stupid, so he kept his pace.
 
@@ -136,7 +136,7 @@ Felix pushed him back down by the shoulder. "Sit."
 
 "I hate stations," Corby said. "Good," Felix said, "Then talk fast.".
 
-"I have a witness," Felix said. "Tallow row. The alley near the exchange. He says he saw a Veil."
+"I have a witness," Felix said. "Tallow row. The alley near the exchange. He says he saw a wrong-faced thing there."
 
 The desk sergeant looked at the school pin. "Name."
 

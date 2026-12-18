@@ -1,4 +1,4 @@
-# Chapter 72: Delay Price
+# Chapter 72: Waiting Fee
 
 The Registry hearing room on Mill Street was too warm for a cold Saturday morning, 20 Mar PR 113. The stove in the corner hissed and clicked, and the bench near the window was packed with people who had come to watch a name get argued over.
 

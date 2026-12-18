@@ -1,4 +1,4 @@
-﻿# Chapter 78: Same Hand
+﻿# Chapter 78: Paint Mark
 
 The records office on Ropewalk Lane smelled of wet paper and the iron stove in the corner, and the school clerk wanted the file before the ink on his request was dry.
 

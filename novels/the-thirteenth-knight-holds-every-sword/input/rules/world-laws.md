@@ -32,7 +32,7 @@ Written by the World Architect on 2026-12-15 from the bible. A law changes only 
 20. The Argentine family name is never a place; Silverfell is the palace. Write "Duke Argentine" or "the Duke" (world-lock 5).
 21. The Argentine house smith appears as "Wystan", "Master Wystan", "the Gold Hearth" or "the Golden Hammer"; his surname is not printed before arc 3 and never near Hallowcrest (world-lock 5b).
 22. The Winter Ball: a written invitation is given, the yes goes on a slip to the Committee, pairs attend the formal dance in the glass atrium; squads draw gear-prep/store duty nights as needed (arc 1 file, systems.md primer). No lamp custom.
-23. Squad Nine is Eden, Felix, Rowan, Clara and Lysette (she took Piers Lund's seat); Squad One is Valerius, Seraphine and three others (world.md).
+23. Squad Nine is Eden Wren, Rowan Tallis, Clara Belmont, Piers Lund, Mira, and Tomas (Lysette supervises as discipline committee, not a squad member). Felix Ashgrove is a close friend, not a Squad Nine member. Squad One is Valerius, Seraphine and three others (world.md).
 
 ## Secrets and reveals
 24. No narration, thought or label names Eden as the Thirteenth before the reveal chapter (reveal-guard, eden_thirteenth). The reader learns it in arc 1; the cast does not.

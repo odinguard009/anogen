@@ -13,13 +13,13 @@
 ## Plot (Reader Visible)
 - Goal: Argue over brass-card risk before parade
 - Conflict: Lysette asks disclosure; Eden refuses
-- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Stakes: Lysette asks disclosure; Eden refuses -> quarrel persists (no reveal). Cost/consequence must be visible (trust strained).
 - Outcome: No reveal; trust strained
 - Hook: I will not carry your secret into parade
 
 ## Arc / Continuity
 - Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
-- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Thread: A (Missing Custody/rule) / C (secrecy-trust/identity pressure).
 - Carry-in / payoff: brass-card tension carry
 
 ## Power Progress
@@ -40,8 +40,8 @@
 - location: Public bridge/parade route off guarded school grounds
 - time_of_day: set in draft (consistent with date Sat 17 Apr)
 - grounds_status: off guarded school grounds
-- on_page_must_show: concrete evidence/rule consequence + one cost/consequence
-- on_page_must_not: identity leak, public Veil confirmation, vault-system mystery/lantern plot
+- on_page_must_show: argue over brass-card risk before parade (concrete evidence/rule consequence) + visible cost.
+- on_page_must_not: identity leak; public Veil confirmation; vault-system mystery/lantern plot; off-grounds/grounds contradiction.
 
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
@@ -50,12 +50,14 @@
 - Reveal guard: brass card secret.
 
 ## Must-show facts
-- At least one concrete clue/evidence/rule consequence on-page.
-- One clear cost/consequence.
+- On-page: argue over brass-card risk before parade.
+- Turn/cost: Lysette asks disclosure; Eden refuses -> quarrel persists (no reveal).
+- Outcome/payoff: trust strained; hook to "I won't carry your secret into the parade".
 
 ## Must-not-show
-- No secret identity leak.
-- No unsupported name/location/rule.
+- No secret identity leak (Eden=Thirteenth/Argentine public confirmation/Void/gear-name linkage).
+- No Veil confirmed publicly; no Veil inside guarded school grounds.
+- No unsupported name/location/rule; no vault-system mystery/lantern plot.
 
 ## Writer Handoff
 - Beats: setup -> pressure -> turn -> consequence -> hook.

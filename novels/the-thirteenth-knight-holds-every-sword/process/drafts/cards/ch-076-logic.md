@@ -13,13 +13,13 @@
 ## Plot (Reader Visible)
 - Goal: Watch Eden yield final to Valerius
 - Conflict: Eden yields last touch; Rowan sees it
-- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Stakes: Eden yields last touch -> Valerius wins; Rowan sees it. Cost/consequence must be visible (debt created).
 - Outcome: Valerius wins Lists; debt created
 - Hook: Rowan asks who let him win
 
 ## Arc / Continuity
 - Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
-- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Thread: B (delay-market/duel-honor).
 - Carry-in / payoff: yield payoff
 
 ## Power Progress
@@ -38,8 +38,8 @@
 - location: Lists grounds / duel venue (controlled event, off guarded school grounds)
 - time_of_day: set in draft (consistent with date Fri 26 Mar)
 - grounds_status: off guarded school grounds
-- on_page_must_show: concrete evidence/rule consequence + one cost/consequence
-- on_page_must_not: identity leak, public Veil confirmation, vault-system mystery/lantern plot
+- on_page_must_show: watch Eden yield final to Valerius (concrete evidence/rule consequence) + visible cost.
+- on_page_must_not: identity leak; public Veil confirmation; vault-system mystery/lantern plot; off-grounds/grounds contradiction.
 
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
@@ -49,12 +49,14 @@
 
 ## Must-show facts
 - Yield must be believable (overcommit/missed line/timing), no supernatural signature; only Rowan may suspect.
-- At least one concrete clue/evidence/rule consequence on-page.
-- One clear cost/consequence.
+- On-page: watch Eden yield final to Valerius.
+- Turn/cost: Eden yields last touch -> Valerius wins; Rowan sees it.
+- Outcome/payoff: debt created; hook to Rowan asks who let him win.
 
 ## Must-not-show
-- No secret identity leak.
-- No unsupported name/location/rule.
+- No secret identity leak (Eden=Thirteenth/Argentine public confirmation/Void/gear-name linkage).
+- No Veil confirmed publicly; no Veil inside guarded school grounds.
+- No unsupported name/location/rule; no vault-system mystery/lantern plot.
 
 ## Writer Handoff
 - Beats: setup -> pressure -> turn -> consequence -> hook.

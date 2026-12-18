@@ -13,13 +13,13 @@
 ## Plot (Reader Visible)
 - Goal: Trace night card opening after clerk vanished
 - Conflict: Ledger blames vanished clerk; copied-hand/Veil seam anomaly
-- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Stakes: ledger blames vanished clerk; copied-hand anomaly/Veil seam clue -> anomaly proven. Cost/consequence must be visible (anomaly proven).
 - Outcome: Anomaly proven
 - Hook: Copied-hand clue
 
 ## Arc / Continuity
 - Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
-- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Thread: A (Missing Custody/rule).
 - Carry-in / payoff: copied-hand plant
 
 ## Power Progress
@@ -38,8 +38,8 @@
 - location: Solmarch/civic setting (off guarded school grounds unless stated)
 - time_of_day: set in draft (consistent with date Thu 25 Feb)
 - grounds_status: off guarded school grounds
-- on_page_must_show: concrete evidence/rule consequence + one cost/consequence
-- on_page_must_not: identity leak, public Veil confirmation, vault-system mystery/lantern plot
+- on_page_must_show: trace night card opening after clerk vanished (concrete evidence/rule consequence) + visible cost.
+- on_page_must_not: identity leak; public Veil confirmation; vault-system mystery/lantern plot; off-grounds/grounds contradiction.
 
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
@@ -49,12 +49,14 @@
 
 ## Must-show facts
 - Physical A1 copied slip remains filed with Ysolde/Form 13-B; this is pattern evidence, not the same slip recovered.
-- At least one concrete clue/evidence/rule consequence on-page.
-- One clear cost/consequence.
+- On-page: trace night card opening after clerk vanished.
+- Turn/cost: ledger blames vanished clerk; copied-hand anomaly/Veil seam clue -> anomaly proven.
+- Outcome/payoff: anomaly proven; hook to copied-hand clue.
 
 ## Must-not-show
-- No secret identity leak.
-- No unsupported name/location/rule.
+- No secret identity leak (Eden=Thirteenth/Argentine public confirmation/Void/gear-name linkage).
+- No Veil confirmed publicly; no Veil inside guarded school grounds.
+- No unsupported name/location/rule; no vault-system mystery/lantern plot.
 
 ## Writer Handoff
 - Beats: setup -> pressure -> turn -> consequence -> hook.

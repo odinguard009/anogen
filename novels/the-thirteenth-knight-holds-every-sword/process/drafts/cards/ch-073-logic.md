@@ -13,13 +13,13 @@
 ## Plot (Reader Visible)
 - Goal: Match donor lists to holders page
 - Conflict: Donor list names Registry clerk on her page
-- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Stakes: donor list names Registry clerk on her page -> identified; clerk died in October. Cost/consequence must be visible (holders page paid).
 - Outcome: Clerk identified; died in October
 - Hook: Clerk died in October PR 112
 
 ## Arc / Continuity
 - Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
-- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Thread: A (Missing Custody/rule) / B (delay-market/duel-honor).
 - Carry-in / payoff: holders page payoff
 
 ## Power Progress
@@ -38,8 +38,8 @@
 - location: Lists grounds / duel venue (controlled event, off guarded school grounds)
 - time_of_day: set in draft (consistent with date Tue 23 Mar)
 - grounds_status: off guarded school grounds
-- on_page_must_show: concrete evidence/rule consequence + one cost/consequence
-- on_page_must_not: identity leak, public Veil confirmation, vault-system mystery/lantern plot
+- on_page_must_show: match donor lists to holders page (concrete evidence/rule consequence) + visible cost.
+- on_page_must_not: identity leak; public Veil confirmation; vault-system mystery/lantern plot; off-grounds/grounds contradiction.
 
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
@@ -49,12 +49,14 @@
 
 ## Must-show facts
 - Lysette already holds the holders-list page from Arc 1 aftermath records (no new Arc 1 theft scene/retcon).
-- At least one concrete clue/evidence/rule consequence on-page.
-- One clear cost/consequence.
+- On-page: match donor lists to holders page.
+- Turn/cost: donor list names Registry clerk on her page -> identified; clerk died in October.
+- Outcome/payoff: holders page paid; hook to clerk died in October.
 
 ## Must-not-show
-- No secret identity leak.
-- No unsupported name/location/rule.
+- No secret identity leak (Eden=Thirteenth/Argentine public confirmation/Void/gear-name linkage).
+- No Veil confirmed publicly; no Veil inside guarded school grounds.
+- No unsupported name/location/rule; no vault-system mystery/lantern plot.
 
 ## Writer Handoff
 - Beats: setup -> pressure -> turn -> consequence -> hook.

@@ -13,13 +13,13 @@
 ## Plot (Reader Visible)
 - Goal: Test cross-border limit and brass-card risk
 - Conflict: No kingdom reads another card; brass card trail risky
-- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Stakes: no kingdom reads another's card; Eden probes brass store card trail carefully -> escalation question. Cost/consequence must be visible (Committee question).
 - Outcome: Escalation question to Committee
 - Hook: Border seal slip
 
 ## Arc / Continuity
 - Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
-- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Thread: A (Missing Custody/rule) / C (secrecy-trust/identity pressure).
 - Carry-in / payoff: brass card tension
 
 ## Power Progress
@@ -40,8 +40,8 @@
 - location: Solmarch/civic setting (off guarded school grounds unless stated)
 - time_of_day: set in draft (consistent with date Sat 13 Mar)
 - grounds_status: off guarded school grounds
-- on_page_must_show: concrete evidence/rule consequence + one cost/consequence
-- on_page_must_not: identity leak, public Veil confirmation, vault-system mystery/lantern plot
+- on_page_must_show: test cross-border limit and brass-card risk (concrete evidence/rule consequence) + visible cost.
+- on_page_must_not: identity leak; public Veil confirmation; vault-system mystery/lantern plot; off-grounds/grounds contradiction.
 
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
@@ -50,12 +50,14 @@
 - Reveal guard: brass card secret.
 
 ## Must-show facts
-- At least one concrete clue/evidence/rule consequence on-page.
-- One clear cost/consequence.
+- On-page: test cross-border limit and brass-card risk.
+- Turn/cost: no kingdom reads another's card; Eden probes brass store card trail carefully -> escalation question.
+- Outcome/payoff: Committee question; hook to border seal slip.
 
 ## Must-not-show
-- No secret identity leak.
-- No unsupported name/location/rule.
+- No secret identity leak (Eden=Thirteenth/Argentine public confirmation/Void/gear-name linkage).
+- No Veil confirmed publicly; no Veil inside guarded school grounds.
+- No unsupported name/location/rule; no vault-system mystery/lantern plot.
 
 ## Writer Handoff
 - Beats: setup -> pressure -> turn -> consequence -> hook.

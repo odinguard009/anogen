@@ -13,13 +13,13 @@
 ## Plot (Reader Visible)
 - Goal: Draft Missing Custody rule
 - Conflict: Committee vs Crown Police over signer; quiet-process pressure
-- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Stakes: committee vs Crown Police signer; Ysolde/Committee pressure for quiet process -> two-signer draft. Cost/consequence must be visible (rule draft exists).
 - Outcome: First draft with two signers
 - Hook: Signature not hers
 
 ## Arc / Continuity
 - Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
-- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Thread: A (Missing Custody/rule).
 - Carry-in / payoff: Missing Custody plant
 
 ## Power Progress
@@ -38,8 +38,8 @@
 - location: Registry/committee office (civic)
 - time_of_day: set in draft (consistent with date Thu 11 Feb)
 - grounds_status: off guarded school grounds
-- on_page_must_show: concrete evidence/rule consequence + one cost/consequence
-- on_page_must_not: identity leak, public Veil confirmation, vault-system mystery/lantern plot
+- on_page_must_show: draft Missing Custody rule (concrete evidence/rule consequence) + visible cost.
+- on_page_must_not: identity leak; public Veil confirmation; vault-system mystery/lantern plot; off-grounds/grounds contradiction.
 
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
@@ -48,12 +48,14 @@
 - Reveal guard: eden_thirteenth.
 
 ## Must-show facts
-- At least one concrete clue/evidence/rule consequence on-page.
-- One clear cost/consequence.
+- On-page: draft Missing Custody rule.
+- Turn/cost: committee vs Crown Police signer; Ysolde/Committee pressure for quiet process -> two-signer draft.
+- Outcome/payoff: rule draft exists; hook to signature not hers.
 
 ## Must-not-show
-- No secret identity leak.
-- No unsupported name/location/rule.
+- No secret identity leak (Eden=Thirteenth/Argentine public confirmation/Void/gear-name linkage).
+- No Veil confirmed publicly; no Veil inside guarded school grounds.
+- No unsupported name/location/rule; no vault-system mystery/lantern plot.
 
 ## Writer Handoff
 - Beats: setup -> pressure -> turn -> consequence -> hook.

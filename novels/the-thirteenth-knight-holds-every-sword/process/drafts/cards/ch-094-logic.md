@@ -13,13 +13,13 @@
 ## Plot (Reader Visible)
 - Goal: Read letters between postings
 - Conflict: Worry appears in letter; Rowan letter arrives
-- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Stakes: worry appears in letter -> names fear; Rowan letter closes fade kindly. Cost/consequence must be visible (emotional clarity).
 - Outcome: Worry named; fade kindly closes
 - Hook: Letter from Rowan
 
 ## Arc / Continuity
 - Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
-- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Thread: A (Missing Custody/rule).
 - Carry-in / payoff: relationship maintenance
 
 ## Power Progress
@@ -38,8 +38,8 @@
 - location: Travel route / posting road
 - time_of_day: set in draft (consistent with date Tue 20 Jul)
 - grounds_status: travel/posting route (not guarded school grounds)
-- on_page_must_show: concrete evidence/rule consequence + one cost/consequence
-- on_page_must_not: identity leak, public Veil confirmation, vault-system mystery/lantern plot
+- on_page_must_show: letters between postings (concrete evidence/rule consequence) + visible cost.
+- on_page_must_not: identity leak; public Veil confirmation; vault-system mystery/lantern plot; off-grounds/grounds contradiction.
 
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
@@ -48,12 +48,14 @@
 - Reveal guard: none.
 
 ## Must-show facts
-- At least one concrete clue/evidence/rule consequence on-page.
-- One clear cost/consequence.
+- On-page: letters between postings.
+- Turn/cost: worry appears in letter -> names fear; Rowan letter closes fade kindly.
+- Outcome/payoff: emotional clarity; hook to letter from Rowan.
 
 ## Must-not-show
-- No secret identity leak.
-- No unsupported name/location/rule.
+- No secret identity leak (Eden=Thirteenth/Argentine public confirmation/Void/gear-name linkage).
+- No Veil confirmed publicly; no Veil inside guarded school grounds.
+- No unsupported name/location/rule; no vault-system mystery/lantern plot.
 
 ## Writer Handoff
 - Beats: setup -> pressure -> turn -> consequence -> hook.

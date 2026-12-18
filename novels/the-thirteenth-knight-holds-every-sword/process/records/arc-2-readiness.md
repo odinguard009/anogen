@@ -40,4 +40,4 @@ READY FOR DRAFTING (planning/control docs complete; Arc 0-1 continuity pass comm
 - Fixed mechanism: Ch96-98 non-signatory issuer + ratification-window loophole specified; Ch95 Hald report made evidence-bounded; Ch90 credit-claim causal bridge.
 - Updated continuity/foreshadow ledgers (dedupe + Arc 2 key deltas).
 - Remaining production polish (resolved 2026-12-18): per-card `Scene Block` (location/time/grounds/on-page must show/must not) added to all 46 cards; Case 1 object mini-ledger added (`process/records/case-1-object-ledger.md`); knowledge-matrix expanded for key Arc 2 beats/carry-ins; Ch75/76/88 mechanic/cost notes added.
-- Drafting note: cards still use compact templates; writers must follow card + outline + reveal guards and keep facts concrete (evidence object, cost, custody/state delta) per chapter.
+- Drafting note: cards were tightened (chapter-specific thread/stakes/must-show/must-not/scene-block). Writers must still follow card + outline + reveal guards and keep facts concrete (named evidence object, explicit cost/custody/state delta) on-page.

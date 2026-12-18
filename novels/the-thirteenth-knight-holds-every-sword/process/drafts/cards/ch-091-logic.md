@@ -13,13 +13,13 @@
 ## Plot (Reader Visible)
 - Goal: Begin summer posting toward Argentine lands
 - Conflict: Road orders; winter-holiday memory echoes
-- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Stakes: road orders -> leaves city routine; old winter-holiday memory echoes. Cost/consequence must be visible (transition).
 - Outcome: Transition to Silverfell road
 - Hook: Silverfell gate/road
 
 ## Arc / Continuity
 - Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
-- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Thread: C (secrecy-trust/identity pressure).
 - Carry-in / payoff: travel
 
 ## Power Progress
@@ -38,8 +38,8 @@
 - location: Silverfell (Argentine territory, private/home context)
 - time_of_day: set in draft (consistent with date Thu 1 Jul)
 - grounds_status: travel/posting route (not guarded school grounds)
-- on_page_must_show: concrete evidence/rule consequence + one cost/consequence
-- on_page_must_not: identity leak, public Veil confirmation, vault-system mystery/lantern plot
+- on_page_must_show: begin summer posting; travel toward Argentine lands (concrete evidence/rule consequence) + visible cost.
+- on_page_must_not: identity leak; public Veil confirmation; vault-system mystery/lantern plot; off-grounds/grounds contradiction.
 
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
@@ -49,12 +49,14 @@
 
 ## Must-show facts
 - Travel packet: Thu 1 Jul depart Solmarch by summer posting order; route north/west toward Argentine lands before Gold Hearth; companions know only posting route (no heir treatment).
-- At least one concrete clue/evidence/rule consequence on-page.
-- One clear cost/consequence.
+- On-page: begin summer posting; travel toward Argentine lands.
+- Turn/cost: road orders -> leaves city routine; old winter-holiday memory echoes.
+- Outcome/payoff: transition; hook to Silverfell road/gate.
 
 ## Must-not-show
-- No secret identity leak.
-- No unsupported name/location/rule.
+- No secret identity leak (Eden=Thirteenth/Argentine public confirmation/Void/gear-name linkage).
+- No Veil confirmed publicly; no Veil inside guarded school grounds.
+- No unsupported name/location/rule; no vault-system mystery/lantern plot.
 
 ## Writer Handoff
 - Beats: setup -> pressure -> turn -> consequence -> hook.

@@ -13,13 +13,13 @@
 ## Plot (Reader Visible)
 - Goal: End arc / hand docket to Assembly
 - Conflict: Tharn/Ilsebet/brass-card trail unresolved
-- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Stakes: Assembly takes docket; one case to family, one to absent owner's instruction; Tharn/Ilsebet/brass-card trail unresolved (carried) -> arc closed. Cost/consequence must be visible (arc answer delivered).
 - Outcome: Arc answer delivered; docket taken to Assembly
 - Hook: Arc 3 hook: cross-border loophole remains open; Tharn/Ilsebet and brass-card trail still unresolved
 
 ## Arc / Continuity
 - Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
-- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Thread: A (Missing Custody/rule).
 - Carry-in / payoff: arc close
 
 ## Power Progress
@@ -40,8 +40,8 @@
 - location: Verandel Assembly / civic hall
 - time_of_day: set in draft (consistent with date Sat 14 Aug)
 - grounds_status: off guarded school grounds
-- on_page_must_show: concrete evidence/rule consequence + one cost/consequence
-- on_page_must_not: identity leak, public Veil confirmation, vault-system mystery/lantern plot
+- on_page_must_show: end arc (concrete evidence/rule consequence) + visible cost.
+- on_page_must_not: identity leak; public Veil confirmation; vault-system mystery/lantern plot; off-grounds/grounds contradiction.
 
 ## Canon Guards
 - No vault-system mystery tease. Carry forward unresolved threads only (loophole, Tharn/Ilsebet, brass-card trail).
@@ -51,12 +51,14 @@
 - Reveal guard: argentine public declaration still deferred to Arc 3.
 
 ## Must-show facts
-- At least one concrete clue/evidence/rule consequence on-page.
-- One clear cost/consequence.
+- On-page: end arc.
+- Turn/cost: Assembly takes docket; one case to family, one to absent owner's instruction; Tharn/Ilsebet/brass-card trail unresolved (carried) -> arc closed.
+- Outcome/payoff: arc answer delivered; hook to Arc 3 hook: cross-border loophole remains open; Tharn/Ilsebet and brass-card trail still unresolved.
 
 ## Must-not-show
-- No secret identity leak.
-- No unsupported name/location/rule.
+- No secret identity leak (Eden=Thirteenth/Argentine public confirmation/Void/gear-name linkage).
+- No Veil confirmed publicly; no Veil inside guarded school grounds.
+- No unsupported name/location/rule; no vault-system mystery/lantern plot.
 
 ## Writer Handoff
 - Beats: setup -> pressure -> turn -> consequence -> hook.

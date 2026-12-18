@@ -13,13 +13,13 @@
 ## Plot (Reader Visible)
 - Goal: Hold vote on protocol
 - Conflict: Sunset clause fight over closing the non-signatory/ratification loophole
-- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Stakes: sunset clause fight over non-signatory/ratification loophole -> vote held. Cost/consequence must be visible (process moves).
 - Outcome: Vote held
 - Hook: Loophole seen by delegates
 
 ## Arc / Continuity
 - Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
-- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Thread: A (Missing Custody/rule).
 - Carry-in / payoff: vote
 
 ## Power Progress
@@ -38,8 +38,8 @@
 - location: Verandel Assembly / civic hall
 - time_of_day: set in draft (consistent with date Thu 12 Aug)
 - grounds_status: off guarded school grounds
-- on_page_must_show: concrete evidence/rule consequence + one cost/consequence
-- on_page_must_not: identity leak, public Veil confirmation, vault-system mystery/lantern plot
+- on_page_must_show: hold vote on protocol (concrete evidence/rule consequence) + visible cost.
+- on_page_must_not: identity leak; public Veil confirmation; vault-system mystery/lantern plot; off-grounds/grounds contradiction.
 
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
@@ -48,12 +48,14 @@
 - Reveal guard: none.
 
 ## Must-show facts
-- At least one concrete clue/evidence/rule consequence on-page.
-- One clear cost/consequence.
+- On-page: hold vote on protocol.
+- Turn/cost: sunset clause fight over non-signatory/ratification loophole -> vote held.
+- Outcome/payoff: process moves; hook to loophole seen by delegates.
 
 ## Must-not-show
-- No secret identity leak.
-- No unsupported name/location/rule.
+- No secret identity leak (Eden=Thirteenth/Argentine public confirmation/Void/gear-name linkage).
+- No Veil confirmed publicly; no Veil inside guarded school grounds.
+- No unsupported name/location/rule; no vault-system mystery/lantern plot.
 
 ## Writer Handoff
 - Beats: setup -> pressure -> turn -> consequence -> hook.

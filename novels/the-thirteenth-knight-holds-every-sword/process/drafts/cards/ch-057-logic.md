@@ -13,13 +13,13 @@
 ## Plot (Reader Visible)
 - Goal: Inspect dead smith workshop for card
 - Conflict: Vault Card summon/claim fails because wrong bearer cannot satisfy listed-holder + spoken seal-word + free-hand condition (no physical vault door mechanic) at door
-- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Stakes: wrong bearer cannot satisfy listed-holder + spoken seal-word + free-hand rule -> contract/refusal shown (ordinary Vault life, no vault-system mystery). Cost/consequence must be visible (ordinary Vault life shown).
 - Outcome: Refusal shown; ordinary Vault life only
 - Hook: Second bearer knocks
 
 ## Arc / Continuity
 - Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
-- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Thread: A (Missing Custody/rule).
 - Carry-in / payoff: Docket case 1
 
 ## Power Progress
@@ -38,8 +38,8 @@
 - location: Dead smith workshop (off-grounds)
 - time_of_day: set in draft (consistent with date Sat 13 Feb)
 - grounds_status: off guarded school grounds
-- on_page_must_show: concrete evidence/rule consequence + one cost/consequence
-- on_page_must_not: identity leak, public Veil confirmation, vault-system mystery/lantern plot
+- on_page_must_show: inspect dead smith workshop for disputed card claim (concrete evidence/rule consequence) + visible cost.
+- on_page_must_not: identity leak; public Veil confirmation; vault-system mystery/lantern plot; off-grounds/grounds contradiction.
 
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
@@ -49,12 +49,14 @@
 
 ## Must-show facts
 - Demonstrate Vault Card refusal via normal summon rule (listed holder + spoken seal word + free hand); no physical box/door internals/bypass.
-- At least one concrete clue/evidence/rule consequence on-page.
-- One clear cost/consequence.
+- On-page: inspect dead smith workshop for disputed card claim.
+- Turn/cost: wrong bearer cannot satisfy listed-holder + spoken seal-word + free-hand rule -> contract/refusal shown (ordinary Vault life, no vault-system mystery).
+- Outcome/payoff: ordinary Vault life shown; hook to second bearer knocks.
 
 ## Must-not-show
-- No secret identity leak.
-- No unsupported name/location/rule.
+- No secret identity leak (Eden=Thirteenth/Argentine public confirmation/Void/gear-name linkage).
+- No Veil confirmed publicly; no Veil inside guarded school grounds.
+- No unsupported name/location/rule; no vault-system mystery/lantern plot.
 
 ## Writer Handoff
 - Beats: setup -> pressure -> turn -> consequence -> hook.

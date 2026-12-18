@@ -13,13 +13,13 @@
 ## Plot (Reader Visible)
 - Goal: Fight Lists day 1 bout with Thessa
 - Conflict: Officials ask borrower middle name; bout is clumsy
-- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Stakes: officials ask borrower's middle name before bout -> Felix wins clumsy bout (Thessa rule shown). Cost/consequence must be visible (rule shown on-page).
 - Outcome: Felix wins first bout; Thessa rule shown
 - Hook: Mage bracket next
 
 ## Arc / Continuity
 - Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
-- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Thread: B (delay-market/duel-honor).
 - Carry-in / payoff: Thessa rule payoff
 
 ## Power Progress
@@ -38,8 +38,8 @@
 - location: Lists grounds / duel venue (controlled event, off guarded school grounds)
 - time_of_day: set in draft (consistent with date Wed 24 Mar)
 - grounds_status: off guarded school grounds
-- on_page_must_show: concrete evidence/rule consequence + one cost/consequence
-- on_page_must_not: identity leak, public Veil confirmation, vault-system mystery/lantern plot
+- on_page_must_show: fight Lists day 1 bout with Thessa (concrete evidence/rule consequence) + visible cost.
+- on_page_must_not: identity leak; public Veil confirmation; vault-system mystery/lantern plot; off-grounds/grounds contradiction.
 
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
@@ -48,12 +48,14 @@
 - Reveal guard: middle name rule public-safe.
 
 ## Must-show facts
-- At least one concrete clue/evidence/rule consequence on-page.
-- One clear cost/consequence.
+- On-page: fight Lists day 1 bout with Thessa.
+- Turn/cost: officials ask borrower's middle name before bout -> Felix wins clumsy bout (Thessa rule shown).
+- Outcome/payoff: rule shown on-page; hook to Mage bracket next.
 
 ## Must-not-show
-- No secret identity leak.
-- No unsupported name/location/rule.
+- No secret identity leak (Eden=Thirteenth/Argentine public confirmation/Void/gear-name linkage).
+- No Veil confirmed publicly; no Veil inside guarded school grounds.
+- No unsupported name/location/rule; no vault-system mystery/lantern plot.
 
 ## Writer Handoff
 - Beats: setup -> pressure -> turn -> consequence -> hook.

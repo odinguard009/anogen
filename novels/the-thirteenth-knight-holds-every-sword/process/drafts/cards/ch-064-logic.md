@@ -14,13 +14,13 @@
 ## Plot (Reader Visible)
 - Goal: Prep Squad Nine second duelist for Lists
 - Conflict: Tam Orrin injured; Felix must step in
-- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Stakes: Tam Orrin injured -> Felix becomes second duelist. Cost/consequence must be visible (squad lineup set).
 - Outcome: Felix becomes second duelist
 - Hook: Lirenne crest on practice sword
 
 ## Arc / Continuity
 - Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
-- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Thread: B (delay-market/duel-honor).
 - Carry-in / payoff: Lists setup
 
 ## Power Progress
@@ -39,8 +39,8 @@
 - location: Lists grounds / duel venue (controlled event, off guarded school grounds)
 - time_of_day: set in draft (consistent with date Tue 2 Mar)
 - grounds_status: off guarded school grounds
-- on_page_must_show: concrete evidence/rule consequence + one cost/consequence
-- on_page_must_not: identity leak, public Veil confirmation, vault-system mystery/lantern plot
+- on_page_must_show: prep Squad Nine's second duelist for Lists (concrete evidence/rule consequence) + visible cost.
+- on_page_must_not: identity leak; public Veil confirmation; vault-system mystery/lantern plot; off-grounds/grounds contradiction.
 
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
@@ -49,12 +49,14 @@
 - Reveal guard: none.
 
 ## Must-show facts
-- At least one concrete clue/evidence/rule consequence on-page.
-- One clear cost/consequence.
+- On-page: prep Squad Nine's second duelist for Lists.
+- Turn/cost: Tam Orrin injured -> Felix becomes second duelist.
+- Outcome/payoff: squad lineup set; hook to Lirenne crest on practice sword (same day: after Ch63).
 
 ## Must-not-show
-- No secret identity leak.
-- No unsupported name/location/rule.
+- No secret identity leak (Eden=Thirteenth/Argentine public confirmation/Void/gear-name linkage).
+- No Veil confirmed publicly; no Veil inside guarded school grounds.
+- No unsupported name/location/rule; no vault-system mystery/lantern plot.
 
 ## Writer Handoff
 - Beats: setup -> pressure -> turn -> consequence -> hook.

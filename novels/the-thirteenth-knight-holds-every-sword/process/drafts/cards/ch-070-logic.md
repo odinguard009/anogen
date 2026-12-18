@@ -13,13 +13,13 @@
 ## Plot (Reader Visible)
 - Goal: Spar before Lists; ask Eden not to yield
 - Conflict: Eden refuses promise
-- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Stakes: Valerius asks no-yield promise -> Eden won't promise. Cost/consequence must be visible (tension set).
 - Outcome: Tension set
 - Hook: Valerius senses yield plan
 
 ## Arc / Continuity
 - Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
-- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Thread: B (delay-market/duel-honor).
 - Carry-in / payoff: yield setup
 
 ## Power Progress
@@ -38,8 +38,8 @@
 - location: Lists grounds / duel venue (controlled event, off guarded school grounds)
 - time_of_day: set in draft (consistent with date Tue 16 Mar)
 - grounds_status: off guarded school grounds
-- on_page_must_show: concrete evidence/rule consequence + one cost/consequence
-- on_page_must_not: identity leak, public Veil confirmation, vault-system mystery/lantern plot
+- on_page_must_show: spar before Lists (concrete evidence/rule consequence) + visible cost.
+- on_page_must_not: identity leak; public Veil confirmation; vault-system mystery/lantern plot; off-grounds/grounds contradiction.
 
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
@@ -48,12 +48,14 @@
 - Reveal guard: none.
 
 ## Must-show facts
-- At least one concrete clue/evidence/rule consequence on-page.
-- One clear cost/consequence.
+- On-page: spar before Lists.
+- Turn/cost: Valerius asks no-yield promise -> Eden won't promise.
+- Outcome/payoff: tension set; hook to Valerius senses yield plan.
 
 ## Must-not-show
-- No secret identity leak.
-- No unsupported name/location/rule.
+- No secret identity leak (Eden=Thirteenth/Argentine public confirmation/Void/gear-name linkage).
+- No Veil confirmed publicly; no Veil inside guarded school grounds.
+- No unsupported name/location/rule; no vault-system mystery/lantern plot.
 
 ## Writer Handoff
 - Beats: setup -> pressure -> turn -> consequence -> hook.

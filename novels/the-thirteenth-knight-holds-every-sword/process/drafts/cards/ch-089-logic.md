@@ -13,13 +13,13 @@
 ## Plot (Reader Visible)
 - Goal: Rule catches stop #2
 - Conflict: Second false face in escort
-- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Stakes: second false face in escort (off guarded school grounds) -> caught by rule. Cost/consequence must be visible (Act III payoff).
 - Outcome: Second false face stopped by rule (Act III payoff)
 - Hook: Crown Police late
 
 ## Arc / Continuity
 - Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
-- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Thread: A (Missing Custody/rule).
 - Carry-in / payoff: rule payoff
 
 ## Power Progress
@@ -41,8 +41,8 @@
 - location: Solmarch/civic setting (off guarded school grounds unless stated)
 - time_of_day: set in draft (consistent with date Sat 12 Jun)
 - grounds_status: off guarded school grounds
-- on_page_must_show: concrete evidence/rule consequence + one cost/consequence
-- on_page_must_not: identity leak, public Veil confirmation, vault-system mystery/lantern plot
+- on_page_must_show: rule catches stop #2 (concrete evidence/rule consequence) + visible cost.
+- on_page_must_not: identity leak; public Veil confirmation; vault-system mystery/lantern plot; off-grounds/grounds contradiction.
 
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
@@ -51,12 +51,14 @@
 - Reveal guard: veil non-public.
 
 ## Must-show facts
-- At least one concrete clue/evidence/rule consequence on-page.
-- One clear cost/consequence.
+- On-page: rule catches stop #2.
+- Turn/cost: second false face in escort (off guarded school grounds) -> caught by rule.
+- Outcome/payoff: Act III payoff; hook to Crown Police late.
 
 ## Must-not-show
-- No secret identity leak.
-- No unsupported name/location/rule.
+- No secret identity leak (Eden=Thirteenth/Argentine public confirmation/Void/gear-name linkage).
+- No Veil confirmed publicly; no Veil inside guarded school grounds.
+- No unsupported name/location/rule; no vault-system mystery/lantern plot.
 
 ## Writer Handoff
 - Beats: setup -> pressure -> turn -> consequence -> hook.

@@ -13,13 +13,13 @@
 ## Plot (Reader Visible)
 - Goal: Gold Hearth: Wystan and Duke toast to Liora
 - Conflict: Axe/gear mended; memory reveals unknown habit of Liora
-- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Stakes: axe/gear mended; memory reveals unknown habit of Liora -> shared grief/warmth. Cost/consequence must be visible (bond deepened).
 - Outcome: Bond deepened; gear mended
 - Hook: Return posting / gear mended
 
 ## Arc / Continuity
 - Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
-- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Thread: C (secrecy-trust/identity pressure).
 - Carry-in / payoff: family emotional payoff
 
 ## Power Progress
@@ -40,8 +40,8 @@
 - location: Gold Hearth / Kettlewick area (private)
 - time_of_day: set in draft (consistent with date Wed 7 Jul)
 - grounds_status: private Argentine/Gold Hearth context (not guarded school grounds)
-- on_page_must_show: concrete evidence/rule consequence + one cost/consequence
-- on_page_must_not: identity leak, public Veil confirmation, vault-system mystery/lantern plot
+- on_page_must_show: Gold Hearth: Wystan and Duke; toast to Liora (concrete evidence/rule consequence) + visible cost.
+- on_page_must_not: identity leak; public Veil confirmation; vault-system mystery/lantern plot; off-grounds/grounds contradiction.
 
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
@@ -51,12 +51,14 @@
 
 ## Must-show facts
 - Travel packet: Gold Hearth Wed 7 Jul (private visit), gear mended, then return to posting route; no public heir treatment/declaration.
-- At least one concrete clue/evidence/rule consequence on-page.
-- One clear cost/consequence.
+- On-page: Gold Hearth: Wystan and Duke; toast to Liora.
+- Turn/cost: axe/gear mended; memory reveals unknown habit of Liora -> shared grief/warmth.
+- Outcome/payoff: bond deepened; hook to Eden's gear mended / return posting.
 
 ## Must-not-show
-- No secret identity leak.
-- No unsupported name/location/rule.
+- No secret identity leak (Eden=Thirteenth/Argentine public confirmation/Void/gear-name linkage).
+- No Veil confirmed publicly; no Veil inside guarded school grounds.
+- No unsupported name/location/rule; no vault-system mystery/lantern plot.
 
 ## Writer Handoff
 - Beats: setup -> pressure -> turn -> consequence -> hook.

@@ -13,13 +13,13 @@
 ## Plot (Reader Visible)
 - Goal: Lose semifinal to Mage honorably (midpoint)
 - Conflict: Bracket delay benefits buyers; clean touch loss
-- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Stakes: clean touch loss; bracket delay benefits buyers watching claims -> enemy is delay/market. Cost/consequence must be visible (honorable loss).
 - Outcome: Honorable loss; midpoint shift to delay/market
 - Hook: Lysette sees delay is weapon
 
 ## Arc / Continuity
 - Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
-- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Thread: B (delay-market/duel-honor).
 - Carry-in / payoff: midpoint
 
 ## Power Progress
@@ -38,8 +38,8 @@
 - location: Lists grounds / duel venue (controlled event, off guarded school grounds)
 - time_of_day: set in draft (consistent with date Thu 25 Mar)
 - grounds_status: off guarded school grounds
-- on_page_must_show: concrete evidence/rule consequence + one cost/consequence
-- on_page_must_not: identity leak, public Veil confirmation, vault-system mystery/lantern plot
+- on_page_must_show: lose semifinal to Mage honorably (midpoint) (concrete evidence/rule consequence) + visible cost.
+- on_page_must_not: identity leak; public Veil confirmation; vault-system mystery/lantern plot; off-grounds/grounds contradiction.
 
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
@@ -49,12 +49,14 @@
 
 ## Must-show facts
 - Delay mechanism: bracket/bout delays create windows where claims/hearings can be pressured before custody checks.
-- At least one concrete clue/evidence/rule consequence on-page.
-- One clear cost/consequence.
+- On-page: lose semifinal to Mage honorably (midpoint).
+- Turn/cost: clean touch loss; bracket delay benefits buyers watching claims -> enemy is delay/market.
+- Outcome/payoff: honorable loss; hook to Lysette sees delay is weapon.
 
 ## Must-not-show
-- No secret identity leak.
-- No unsupported name/location/rule.
+- No secret identity leak (Eden=Thirteenth/Argentine public confirmation/Void/gear-name linkage).
+- No Veil confirmed publicly; no Veil inside guarded school grounds.
+- No unsupported name/location/rule; no vault-system mystery/lantern plot.
 
 ## Writer Handoff
 - Beats: setup -> pressure -> turn -> consequence -> hook.

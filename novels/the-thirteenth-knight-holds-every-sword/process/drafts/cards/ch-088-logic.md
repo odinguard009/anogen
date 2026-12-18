@@ -13,13 +13,13 @@
 ## Plot (Reader Visible)
 - Goal: Stop masked false-face threat unseen in crowd
 - Conflict: Child at risk as gate closes
-- Stakes: protect people/names/cards without breaking canon; keep cost visible.
+- Stakes: gate closes, child at risk -> Eden intervenes off-grounds/unseen (no public Veil reveal; public framing masked identity anomaly). Cost/consequence must be visible (crowd safe).
 - Outcome: Crowd safe; threat stopped unseen
 - Hook: Second face appears in escort line
 
 ## Arc / Continuity
 - Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
-- Thread: A (Missing Custody/rule) / B (duel-honor) / C (secrecy-trust) as applicable.
+- Thread: C (secrecy-trust/identity pressure).
 - Carry-in / payoff: secret save
 
 ## Power Progress
@@ -41,8 +41,8 @@
 - location: Public bridge/parade route off guarded school grounds
 - time_of_day: set in draft (consistent with date Sat 12 Jun)
 - grounds_status: off guarded school grounds
-- on_page_must_show: concrete evidence/rule consequence + one cost/consequence
-- on_page_must_not: identity leak, public Veil confirmation, vault-system mystery/lantern plot
+- on_page_must_show: stop masked false-face threat unseen in crowd (concrete evidence/rule consequence) + visible cost.
+- on_page_must_not: identity leak; public Veil confirmation; vault-system mystery/lantern plot; off-grounds/grounds contradiction.
 
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
@@ -52,12 +52,14 @@
 
 ## Must-show facts
 - Mundane cover/cost: use crowd compression/terrain/object; no named technique/gear signature visible; pay with bruise/strain or lost evidence opportunity.
-- At least one concrete clue/evidence/rule consequence on-page.
-- One clear cost/consequence.
+- On-page: stop masked false-face threat unseen in crowd.
+- Turn/cost: gate closes, child at risk -> Eden intervenes off-grounds/unseen (no public Veil reveal; public framing masked identity anomaly).
+- Outcome/payoff: crowd safe; hook to second face appears in escort line.
 
 ## Must-not-show
-- No secret identity leak.
-- No unsupported name/location/rule.
+- No secret identity leak (Eden=Thirteenth/Argentine public confirmation/Void/gear-name linkage).
+- No Veil confirmed publicly; no Veil inside guarded school grounds.
+- No unsupported name/location/rule; no vault-system mystery/lantern plot.
 
 ## Writer Handoff
 - Beats: setup -> pressure -> turn -> consequence -> hook.

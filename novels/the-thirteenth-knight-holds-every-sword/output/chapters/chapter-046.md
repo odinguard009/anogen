@@ -1,6 +1,6 @@
 # Chapter 46: Loved Face
 
-The store room under the camp wall smelled of oil, damp rope, and old grain.
+The store room under the camp wall smelled of oil, damp rope, and old grain. On the way in, Lysette had passed the north-lane drain and caught a faint smell of wet iron and root-rot; a maintenance note hung beside it, marked for later.
 
 Lysette Hollen stood inside the store room on Wednesday morning with a ledger board in her hands. Light came through one narrow slit high in the stone, and a mana lamp showed stone dust on the floor. Everyone worked as if the room was safe because the people in it were known.
 

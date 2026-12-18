@@ -34,7 +34,7 @@ Something huge stood far out in the white.
 
 It was taller than the low clouds, a gray shape with shoulders like broken hills. It did not charge. It did not roar. It only moved once, slow and heavy, as if turning its head to look at the Wall.
 
-Rowan's stomach went cold. He tapped the soldier beside him and pointed. The soldier looked. His face changed. He made a sign Rowan did not know, then a second one that was clear enough.
+Rowan's stomach went cold. He tapped the soldier beside him and pointed. The soldier looked. His face changed. He made a sign Rowan did not know, then a second one that was clear enough. Rowan copied the clear one and passed it down his side.
 
 Do not stare. Easy for him to say. The gray shape moved once more and was gone behind the mist.
 

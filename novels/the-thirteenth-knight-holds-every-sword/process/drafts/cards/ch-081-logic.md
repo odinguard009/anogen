@@ -37,6 +37,13 @@
 ## Location / Grounds
 - Off guarded school grounds (public badge office/queue). No Veil inside guarded school grounds; no breach vector.
 
+## Scene Block
+- location: Public badge office/queue off guarded school grounds
+- time_of_day: set in draft (consistent with date Thu 8 Apr)
+- grounds_status: off guarded school grounds
+- on_page_must_show: concrete evidence/rule consequence + one cost/consequence
+- on_page_must_not: identity leak, public Veil confirmation, vault-system mystery/lantern plot
+
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
 - Eden=Thirteenth reader-known only; characters do not know.

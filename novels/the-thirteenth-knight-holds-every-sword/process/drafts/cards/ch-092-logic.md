@@ -36,6 +36,13 @@
 
 - Reveal IDs: argentine_heir/eden_young_master may be used only in controlled private context (no outsider hearing). No public heir declaration. No Wystan Wren before Ch101. Avoid explicit public naming as heir; reader inference may exceed character statements.
 
+## Scene Block
+- location: Silverfell (Argentine territory, private/home context)
+- time_of_day: set in draft (consistent with date Tue 6 Jul)
+- grounds_status: private Argentine/Gold Hearth context (not guarded school grounds)
+- on_page_must_show: concrete evidence/rule consequence + one cost/consequence
+- on_page_must_not: identity leak, public Veil confirmation, vault-system mystery/lantern plot
+
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
 - Eden=Thirteenth reader-known only; characters do not know.

@@ -39,4 +39,5 @@ READY FOR DRAFTING (planning/control docs complete; Arc 0-1 continuity pass comm
 - Fixed reveal/guards: Ch92/93 private-only argentine/young-master constraints explicit; Wystan Wren still blocked pre-Ch101.
 - Fixed mechanism: Ch96-98 non-signatory issuer + ratification-window loophole specified; Ch95 Hald report made evidence-bounded; Ch90 credit-claim causal bridge.
 - Updated continuity/foreshadow ledgers (dedupe + Arc 2 key deltas).
-- Remaining production polish (non-blocking): per-card location/time fields for all 46 cards, Case 1 object mini-ledger, full knowledge-matrix expansion, Ch75/76/88 already given minimal mechanic/cost notes.
+- Remaining production polish (resolved 2026-12-18): per-card `Scene Block` (location/time/grounds/on-page must show/must not) added to all 46 cards; Case 1 object mini-ledger added (`process/records/case-1-object-ledger.md`); knowledge-matrix expanded for key Arc 2 beats/carry-ins; Ch75/76/88 mechanic/cost notes added.
+- Drafting note: cards still use compact templates; writers must follow card + outline + reveal guards and keep facts concrete (evidence object, cost, custody/state delta) per chapter.

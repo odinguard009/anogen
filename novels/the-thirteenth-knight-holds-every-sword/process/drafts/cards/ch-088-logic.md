@@ -37,6 +37,13 @@
 ## Location / Grounds
 - Off guarded school grounds (public bridge/crowd route). No Veil inside guarded school grounds; no breach vector. Public framing remains fraud/masked identity anomaly.
 
+## Scene Block
+- location: Public bridge/parade route off guarded school grounds
+- time_of_day: set in draft (consistent with date Sat 12 Jun)
+- grounds_status: off guarded school grounds
+- on_page_must_show: concrete evidence/rule consequence + one cost/consequence
+- on_page_must_not: identity leak, public Veil confirmation, vault-system mystery/lantern plot
+
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
 - Eden=Thirteenth reader-known only; characters do not know.

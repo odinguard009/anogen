@@ -34,6 +34,13 @@
 ## Family / Argentine Presence
 - none
 
+## Scene Block
+- location: Solmarch/civic setting (off guarded school grounds unless stated)
+- time_of_day: set in draft (consistent with date Tue 20 Apr)
+- grounds_status: off guarded school grounds
+- on_page_must_show: concrete evidence/rule consequence + one cost/consequence
+- on_page_must_not: identity leak, public Veil confirmation, vault-system mystery/lantern plot
+
 ## Canon Guards
 - No lantern plot. No vault-system mystery. Veil non-public.
 - Eden=Thirteenth reader-known only; characters do not know.

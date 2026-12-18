@@ -34,6 +34,13 @@
 ## Family / Argentine Presence
 - Rooftop pre-Ch1 memory (early Oct PR 112, ~4 weeks before Ch1 on 31 Oct PR 112); no first-meet retcon
 
+## Scene Block
+- location: Solmarch/civic setting (off guarded school grounds unless stated)
+- time_of_day: set in draft (consistent with date Fri 5 Mar)
+- grounds_status: off guarded school grounds
+- on_page_must_show: concrete evidence/rule consequence + one cost/consequence
+- on_page_must_not: identity leak, public Veil confirmation, vault-system mystery/lantern plot
+
 ## Canon Guards
 - Flashback reinforces existing repeated rooftop-check dynamic; NOT first meeting; NOT identity reveal; Lysette's "hard to notice" is social observation only.
 - No lantern plot. No vault-system mystery. Veil non-public.

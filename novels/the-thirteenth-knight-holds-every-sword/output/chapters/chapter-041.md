@@ -4,7 +4,7 @@ The Southern Wall camp sat under the Wall like a box of gray wood and iron set a
 
 That was the job today. Arrive, be counted, and stay boring.
 
-A clerk at the gate took his name, checked a list, and pointed him toward the long barracks on the east side. Rowan Tallis was already there, dropping his bag onto a bunk and looking around as if the room might offer him food out of pity. Clara Belmont stood by the stove with her hands near the heat. Felix Ashgrove set his rifle case down with care and scanned the corners before he sat.
+A clerk at the gate took his name, checked a list, and pointed him toward the long barracks on the east side. Rowan Tallis was already there, dropping his bag onto a bunk and looking around as if the room might offer him food out of pity. Clara Belmont stood by the stove with her hands near the heat. Felix Ashgrove set his rifle case down with care and scanned the corners before he sat. When Eden passed him a cup, Felix glanced at Eden's cold fingers, remembered the fever night he still did not understand, and chose not to ask.
 
 Two more from the squad came in behind Eden, both red from the cold. Piers arrived last, carrying two bags because he had picked up the wrong one and then refused to admit it until the owner complained.
 

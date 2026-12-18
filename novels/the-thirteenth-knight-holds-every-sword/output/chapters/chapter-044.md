@@ -74,7 +74,7 @@ The hum in the air came from there. Not singing. Not words. A wrong sound that m
 
 The node.
 
-"That one!" Rowan pointed with **[Oris]**.
+Rowan made the target sign and pointed with **[Oris]**.
 
 Lysette was already moving. She came down the last steps fast, boots splashing, and threw a knife. It struck the Veil's arm and did nothing useful. The Veil kept running.
 

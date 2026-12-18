@@ -86,7 +86,7 @@ He set the slips down on the bench and put a stone on top so the wind would not 
 
 He heard the door behind him and did not turn. He knew the step.
 
-"You missed a spot on the list," Lysette said.
+"Same roof," Lysette said, as if she had checked it before and found him the same way. "You missed a spot on the list."
 
 "No, I didn't."
 

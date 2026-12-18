@@ -1,6 +1,6 @@
 # Chapter 12: Ordinary
 
-Spell Grammar was held in a long room on the second floor of Hallowcrest, with tall windows on one side and a row of mana lamps on the other that hummed softly above the desks. Eden sat in the second-to-last row with the squad, close enough to hear the teacher and far enough back to look like part of the furniture. A chalk board stood at the front, the wood scarred by years of old lessons, and a tray of mana stones waited beside it for the practice work.
+Spell Grammar was held in a long room on the second floor of Hallowcrest, with tall windows on one side and a row of mana lamps on the other that hummed softly above the desks. Eden sat in the second-to-last row with Squad Nine, close enough to hear the teacher and far enough back to look like part of the furniture. A chalk board stood at the front, the wood scarred by years of old lessons, and a tray of mana stones waited beside it for the practice work.
 
 He had slept badly and woken worse. The folded paper was still inside his coat, pressed flat against the lining where no one would feel it unless they grabbed him, and that meant he had to sit through class like a boy with nothing on his mind. He wanted the morning to pass without anyone looking at him too hard.
 
@@ -30,7 +30,7 @@ Eden picked up his pen before Lysette could turn that sharp look back on him. He
 
 Lysette watched him for one more breath, then tapped the edge of his desk with her pencil. "Keep up," she said.
 
-She moved down the row to Piers, who was already writing and looked relieved to be boring. Eden let out a breath through his nose. Lysette had been like this since Arc 0, when the roof had stopped being only his and become a place where she caught him, and she still acted as if his attendance was a personal insult.
+She moved down the row to Piers, who was already writing and looked relieved to be boring. Eden let out a breath through his nose. Lysette had been like this since the rooftop nights before term, when the roof had stopped being only his and become a place where she caught him, and she still acted as if his attendance was a personal insult.
 
 The teacher called them to the front in groups for the orb check. The mana orb sat on a stand by the chalk board, a clear ball as big as a grapefruit, set in a brass ring that had been polished so often the metal had gone pale. When a student put a hand on it, the orb measured the size of the mana tank inside them and rang one tone for each step.
 
@@ -48,7 +48,7 @@ Eden wrote that down too. It was old news to him, but hearing it said out loud m
 
 When the check ended, the teacher sent them to the practice room down the hall for Winter Ball prep support. The practice room was wider than the classroom, with racks along the wall, a scuffed wood floor, and folded tables stacked in the corner for the coming ball. The Winter Ball was still weeks away, but the school had already started turning every free hour into work for it.
 
-Lysette stood by the tables with a list. "the squad," she said. "We are hanging signs and moving frames. No one vanishes."
+Lysette stood by the tables with a list. "Squad Nine," she said. "We are hanging signs and moving frames. No one vanishes."
 
 Her eyes went to Eden on the last word.
 
@@ -68,7 +68,7 @@ Felix came in last, no rifle on his back because training weapons stayed in Heav
 
 Piers looked over. "Use the one in the corner."
 
-"That one has a crack," Felix said. "The one from the vault slot is better."
+"That one has a crack," Felix said. "The one from the Heaven Vault is better."
 
 He turned the card so the picture showed: a flat wooden board with iron corners. The name under it was written in neat black letters. Felix held the card in his free hand, spoke the seal word in a clear voice, and the board dropped into his other hand with a dull wooden thump.
 
@@ -162,7 +162,7 @@ He took that as praise, from her. She walked on before he could answer, which wa
 
 By the time the bell rang, the frames were stacked, the signs were sorted, and Rowan had found a second bowl of gray stew from somewhere Eden did not want to know about. Lysette checked the list one last time and marked them done.
 
-"the squad, clear," she said.
+"Squad Nine, clear," she said.
 
 Eden picked up his pen case and followed the others into the hall. Lysette fell into step beside him for three paces, close enough to speak without making it a thing.
 

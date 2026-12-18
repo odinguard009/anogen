@@ -2,7 +2,7 @@
 
 The fire began after dark, when the barracks were full of tired men and wet boots.
 
-Felix was at the end of the lower bunk row, cleaning [Nera] by the light of one mana lamp, when the first shout came from the stairs. He had the rifle in pieces across a cloth, the way he liked it: bolt, barrel, stock, each part where his hand expected it. The lamp made a small warm circle on the floorboards. Outside the circle, the room smelled of smoke from the stove, wool, and old snow.
+Felix was at the end of the lower bunk row, cleaning **[Nera]** by the light of one mana lamp, when the first shout came from the stairs. He had the rifle in pieces across a cloth, the way he liked it: bolt, barrel, stock, each part where his hand expected it. The lamp made a small warm circle on the floorboards. Outside the circle, the room smelled of smoke from the stove, wool, and old snow.
 
 Then someone shouted "Fire!" and the smell changed.
 

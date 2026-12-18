@@ -2,7 +2,7 @@
 
 The royal inspection came on a gray morning that made everyone stand straighter than they needed to.
 
-Rowan stood in the line with [Oris] grounded beside his boot and [Sunward] on his left arm. His gloves were clean. His coat was brushed. His face was trying to look like the face of a person who had never done anything wrong in his life.
+Rowan stood in the line with **[Oris]** grounded beside his boot and **[Sunward]** on his left arm. His gloves were clean. His coat was brushed. His face was trying to look like the face of a person who had never done anything wrong in his life.
 
 It was hard work.
 
@@ -50,13 +50,13 @@ Rowan's mind went empty. It was not a hard order. He had done shield-line drills
 
 But the king was looking at him. Rowan stepped forward, his boot caught on nothing, and he still almost tripped..
 
-He caught himself, lifted [Sunward], and got the shield too high. He corrected it. Too low. He corrected again and felt his face heat.
+He caught himself, lifted **[Sunward]**, and got the shield too high. He corrected it. Too low. He corrected again and felt his face heat.
 
 "Shield line," he said, because his mouth needed to do something.
 
 No one had asked him to speak. Felix closed his eyes for half a second.
 
-Rowan set his feet. He brought [Sunward] up to the proper angle, spear back, shoulder behind the rim. The drill came back into his body before his brain could ruin it more.
+Rowan set his feet. He brought **[Sunward]** up to the proper angle, spear back, shoulder behind the rim. The drill came back into his body before his brain could ruin it more.
 
 He held. The king watched him, and rowan held harder. The commander looked ready to jump in with helpful words, which would have made it worse. The king raised one hand. The commander stopped.
 
@@ -64,7 +64,7 @@ He held. The king watched him, and rowan held harder. The commander looked ready
 
 "The shield is heavy?"
 
-Rowan looked at [Sunward]. "Only when I think about it."
+Rowan looked at **[Sunward]**. "Only when I think about it."
 
 It came out before he could stop it. A guard coughed. It might have been a cough.
 
@@ -138,7 +138,7 @@ The king nodded once, as if that settled something, and moved on down the line. 
 
 For a moment no one in the line moved. Then the yard noise came back in pieces. Boots, low voices, and a wheel creak.. Someone laughing too late.
 
-Rowan let out the breath he had been holding and lowered [Sunward]. His arm ached.
+Rowan let out the breath he had been holding and lowered **[Sunward]**. His arm ached.
 
 Mira leaned in from behind him. "You looked very brave."
 
@@ -218,9 +218,9 @@ Felix shouldered his case. Clara checked the rope knot at her belt. Eden picked 
 
 The squad moved across the yard together. Harrow looked up as they passed. For a moment his eyes met Rowan's, then slid past him to Eden.
 
-Rowan felt that look in his teeth, cold and very sharp, and did not like it at all. He tightened his grip on [Sunward] and kept walking.
+Rowan felt that look in his teeth, cold and very sharp, and did not like it at all. He tightened his grip on **[Sunward]** and kept walking.
 
-The king had called it a leak. Rowan had the bad feeling that leaks were not supposed to need guards. He picked up [Sunward] and rolled his shoulder.
+The king had called it a leak. Rowan had the bad feeling that leaks were not supposed to need guards. He picked up **[Sunward]** and rolled his shoulder.
 
 "Young eyes," he said. "I hate when old people say that."
 

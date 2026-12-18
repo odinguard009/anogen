@@ -1,6 +1,14 @@
 # Arc 1 Plotline (locked, post-Arc 0)
 Kind: PLOTLINE | Owns: chapter-by-chapter plotline for Arc 1 (A1-11..A1-54 / novel Ch11-54) | Not here: detailed row fields -> input/outline/arc-1.md; scene logic cards -> process/drafts/cards/
 
+## Revision anchors (Arc 0-1 continuity pass, 2026-12-18)
+- Pre-Ch1 handkerchief lock applies: Eden cannot produce mother's handkerchief in Arc 0-1; Lysette keeps it (not shown unless subtle/natural).
+- Rooftop continuity: Eden/Lysette already had repeated rooftop encounters before Ch1; no "never met/spoken/first met" lines.
+- Reveal lock: reader knows Eden is Thirteenth from Ch18; characters do not know/infer. Veils not public.
+- Capitalization pass pending: Vault Card, Heaven Vault, Mawgate, Ashen Crowns, Crown Police.
+- Magic visibility pass pending: named magic/tenet use should use **[Spell Name]** / **[Tenet]** consistently when used; add cost/limit when natural.
+- Earned setup only; max <=3000 words/chapter.
+
 ## Contract
 - Arc 0 ends Mon 9 Nov PR 112. Arc 1 starts Tue 10 Nov PR 112 night / Wed 11 Nov morning; ends Mon 1 Feb PR 113.
 - Question: Who is taking Year 5 students, and why does the trail lead toward the Winter Ball?

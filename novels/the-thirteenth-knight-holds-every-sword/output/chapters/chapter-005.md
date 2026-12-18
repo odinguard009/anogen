@@ -4,7 +4,7 @@ The morning was cold enough to make Clara pull her sleeves down over her wrists.
 
 It was hard to believe a man had died on the same grounds.
 
-Clara held her healer-staff vault card in one hand and a record slate in the other. The slate was for notes. It was not for healing, yet holding it gave her hands something to do.
+Clara held her healer-staff Vault Card in one hand and a record slate in the other. The slate was for notes. It was not for healing, yet holding it gave her hands something to do.
 
 Lysette checked the clock above the office door. "Eight sharp. We stay together unless I split you. We speak to staff and students with respect. We do not crowd anyone. Piers, if you write a time, read it back."
 
@@ -76,7 +76,7 @@ Tomas walked ahead to check corners. Mira kept students from drifting too close 
 
 "The lamp-check slip should have been hung here," Meret said, stopping at the third post.
 
-A small hook hung from the post. Empty. Clara touched the iron pole lightly, and cold. The seal looked clean smell. Just an empty hook.
+A small hook hung from the post. Empty. Clara touched the iron pole lightly. It was cold. The seal looked clean. There was no smell. Just an empty hook.
 
 She looked down. There was a dark smear on the stone near the base of the post.
 

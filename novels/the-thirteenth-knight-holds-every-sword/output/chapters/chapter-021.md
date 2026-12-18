@@ -122,7 +122,7 @@ Felix leaned in with a grin. "Beautiful fall. Very moving."
 
 Rowan came over during the water break, still grinning. "You almost had him."
 
-"No," Eden said. "You did, i saw it.".
+"No," Eden said. "You did, I saw it.".
 
 Clara handed Rowan his cup before he could keep talking. "Drink. And stop moving your shoulder when you lie."
 

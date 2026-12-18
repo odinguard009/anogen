@@ -50,7 +50,7 @@ Rowan did. He kept his hand steady as he spoke. This part mattered. If the route
 
 Lysette added, "The west gate patrol saw the corridor open at six thirty, but the signed check says six forty. That ten-minute gap is where the record stops matching the truth." Piers slid the copied key tags forward and said the spares were recent, with fresh stamp marks. Mira tapped the boot sketch and pointed out the same tread at both places, the depot office and the workshed floor.
 
-Clara, quieter than the rest, said, "the police officer the officer's complaint came from the same route. He noticed the missing lock tags first." Rowan nodded. "He was close, too close."
+Clara, quieter than the rest, said, "the dead officer's complaint came from the same route. He noticed the missing lock tags first." Rowan nodded. "He was close, too close."
 
 The picture was plain now. The dead officer had found signs of copied keys and missing supplies. He followed the trail. Voss met him on that route and chose violence over getting caught. After that, every move Voss made was to hide the theft and buy time.
 
@@ -106,7 +106,7 @@ Everyone stood.
 
 "Rellan Voss was at a rental room two streets past the river road," the sergeant continued. "He had a packed bag, two copied key tags, and a box of academy-marked supply seals. He tried to say he was moving stock for a morning delivery. The notebook numbers matched the stolen inventory. We brought him in."
 
-Lysette's shoulders lowered by a fraction, and rowan asked the question anyway. "Did he confess?"
+Lysette's shoulders lowered by a fraction, and Rowan asked the question anyway. "Did he confess?"
 
 The sergeant's mouth tightened. "Enough of one. He says the dead officer cornered him near the service corridor two nights ago. The officer had the scratched key and wanted answers. Voss says he pushed him. Says he didn't mean to kill him. Says he panicked."
 
@@ -164,7 +164,7 @@ Mira shook her head, but she was smiling. Rowan looked back once at the police o
 
 The case would become paperwork now. Statements, signatures, evidence tags, a report that would sit in a drawer for years. That was fine. Paper was better than suspicion.
 
-He thought of the police officer the officer and felt the anger settle into something heavier. The man had noticed a small thing, a scratched key, and had done his job. He should have been able to finish that job and go home.
+He thought of the dead officer and felt the anger settle into something heavier. The man had noticed a small thing, a scratched key, and had done his job. He should have been able to finish that job and go home.
 
 Rowan tightened his grip on the empty folder.
 

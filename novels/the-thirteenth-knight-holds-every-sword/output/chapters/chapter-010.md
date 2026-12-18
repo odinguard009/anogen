@@ -6,13 +6,13 @@ The academy yard looked the same as it always had. Students crossed between clas
 
 Rellan Voss was in custody. The case was closed.
 
-Eden stood with the squad in the equipment hall while Captain the instructor checked the return log. The hall was wide and plain, with practice circles marked on the floor and high windows letting in clean light. No armor waited on hooks or stands. Everything the academy issued came and went through vault cards.
+Eden stood with the squad in the equipment hall while Captain Okoru checked the return log. The hall was wide and plain, with practice circles marked on the floor and high windows letting in clean light. No armor waited on hooks or stands. Everything the academy issued came and went through Vault Cards.
 
 That was the rule. Mira held her shield card between two fingers. The face of the card showed a small picture of the shield and its name. She spoke the seal word, touched the card with her free hand, and the shield vanished in an instant.
 
 "Returned," she said.
 
-Piers did the same with the supply kit card. Tomas returned his scout kit. Clara returned her medical pouch. Rowan summoned his round shield and spear once to confirm the seals, then sent both back to the heaven vault dimension with a second word.
+Piers did the same with the supply kit card. Tomas returned his scout kit. Clara returned her medical pouch. Rowan summoned his round shield and spear once to confirm the seals, then sent both back to the Heaven Vault dimension with a second word.
 
 The process was quick. A picture, a name, a holder, a word, a free hand. Eden waited his turn.
 
@@ -40,7 +40,7 @@ Piers elbowed him. The instructor's eyes moved over them once. When they reached
 
 The instructor gave a short nod and dismissed them. Outside the hall, the squad broke into easy pieces. Rowan and Mira went to file the last patrol note. Clara pulled Tomas toward the infirmary to have his scraped knuckles checked. Piers followed, still talking about the key-stamp numbers as if sleep had not happened.
 
-Eden took the long way across the yard. He passed the notice board near the hall. A folded paper had been pinned over the old alert. CASE CLOSED, and pOLICE MATTER RESOLVED. The letters were plain and official.
+Eden took the long way across the yard. He passed the notice board near the hall. A folded paper had been pinned over the old alert. CASE CLOSED, and POLICE MATTER RESOLVED. The letters were plain and official.
 
 Students still slowed to read it. Two first-years whispered near the board.
 
@@ -52,7 +52,7 @@ Students still slowed to read it. Two first-years whispered near the board.
 
 Eden kept walking. The rumors would shrink in a few days. People wanted a name, then they wanted breakfast. That was another kind of normal.
 
-He cut behind the training yard and watched a junior class line up for lance drills. Their instructor called for vault cards. Twelve students lifted cards at once, spoke their seal words, and brought training lances into their hands in a row of clean flashes. When the drill ended, the lances vanished just as quickly.
+He cut behind the training yard and watched a junior class line up for lance drills. Their instructor called for Vault Cards. Twelve students lifted cards at once, spoke their seal words, and brought training lances into their hands in a row of clean flashes. When the drill ended, the lances vanished just as quickly.
 
 Nothing stayed out in loose piles.
 
@@ -108,7 +108,7 @@ Eden kept his face still. "I gave plain answers."
 
 The wind moved a loose strand of hair across her cheek. She tucked it back behind her ear and rested her hands on the railing.
 
-"Captain the instructor logged your squad's work as routine," she said. "That is good for everyone. It means the school can breathe again."
+"Captain Okoru logged your squad's work as routine," she said. "That is good for everyone. It means the school can breathe again."
 
 "And you-" Eden asked.
 
@@ -130,7 +130,7 @@ The stairs down from the rooftop were crowded with students changing classes. So
 
 Eden let them pass around him.
 
-On the way, he saw Captain the instructor speaking with a campus officer near the admin hall. The instructor's face was calm, his hands behind his back. The officer nodded, wrote something down, and left. No alarm. No hidden panic. Just the last pieces of a closed case being filed where they belonged.
+On the way, he saw Captain Okoru speaking with a campus officer near the admin hall. The instructor's face was calm, his hands behind his back. The officer nodded, wrote something down, and left. No alarm. No hidden panic. Just the last pieces of a closed case being filed where they belonged.
 
 The classroom was warm and crowded. Eden took his seat by the window and listened to the instructor talk about route planning and mana control. He wrote notes when he needed to. He answered once when called. His arm still ached where the workshed fight had torn his field gear, but the pain was small and easy to hide.
 
@@ -170,7 +170,7 @@ He stepped out last, took the quiet stairwell, and looked once toward the east h
 
 The thought was annoying. It was also, in a strange way, reassuring. The academy had its watchers, the walls had guards, and the records had names. Eden had his own work, and his own secrets.
 
-He touched the vault cards in his pocket one last time, felt their flat edges, and went out into the normal evening. Later, when the halls emptied and the afternoon light slanted through the windows, Eden checked his pocket.
+He touched the Vault Cards in his pocket one last time, felt their flat edges, and went out into the normal afternoon. When the halls emptied and the light slanted through the windows, Eden checked his pocket.
 
 He paused by a window and looked out toward the outer road beyond the wall. From here he could not see the depot or the river workshed. He could only see trees, stone, and the line where the school grounds ended.
 
@@ -186,6 +186,6 @@ The thought did not make him panic. It made him tired in a different way.
 
 He checked the cards again by touch: armor plate, training lance, and lamp. The names and pictures were ordinary.
 
-It was all school gear, plain names and plain pictures. The black lance and black armor were somewhere else, far away in the heaven vault dimension, waiting behind a seal word only he would speak. Eden closed his hand around the cards and headed toward his next class.
+It was all school gear, plain names and plain pictures. The black lance and black armor were somewhere else, far away in the Heaven Vault dimension, waiting behind a seal word only he would speak. Eden closed his hand around the cards and headed toward his next class.
 
 The case was closed, the yard was calm, and Lysette was still watching. For now, that was enough. Eden kept the secret where it belonged and walked on with the rest of the students.

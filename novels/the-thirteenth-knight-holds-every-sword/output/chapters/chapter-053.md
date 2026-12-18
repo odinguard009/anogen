@@ -2,27 +2,27 @@
 
 The nest mouth held, but the work under it was not done.
 
-Eden moved through the dark corridor below the north lane with [Umra] still on and [Exa] in his hand. The fire above had driven the Veils back, and the black soldiers had gone into the walls where his shadow could keep them. The cold from the armor sat deep in his fingers now. It made every grip feel late.
+Eden moved through the dark corridor below the north lane with **[Umra]** still on and **[Exa]** in his hand. The fire above had driven the Veils back, and the black soldiers had gone into the walls where his shadow could keep them. The cold from the armor sat deep in his fingers now. It made every grip feel late.
 
 He had one thing left to do before the camp found this place. Perrin was still missing.
 
 Eden had seen that name on the list too many times for it to stay a line on paper. The store room had said hidden. The camp had said nothing. Somewhere under that nothing there had to be a room the ledgers did not show.
 
-The passage down was narrow and wet. Water ran along one wall and dripped from the ceiling in slow drops that made no echo. Eden kept [Exa] low and his shoulders turned so the cracked back plate would not scrape stone.
+The passage down was narrow and wet. Water ran along one wall and dripped from the ceiling in slow drops that made no echo. Eden kept **[Exa]** low and his shoulders turned so the cracked back plate would not scrape stone.
 
 Every step hurt. He kept going anyway. At the first turn he stopped and listened. Nothing moved. He went on, set his boot down soft on the wet stone, and checked the next corner with the lance point before he stepped around it.
 
 Something scraped in the dark ahead.
 
-Eden froze, then shifted his grip on [Exa]. He pushed off the wall, moved fast around the corner, and drove the lance butt into a gray shape crawling along the floor. The Veil snapped at his leg. Eden stomped its shoulder down. He pulled back and cut through its neck. Gray dust puffed against the wet stone.
+Eden froze, then shifted his grip on **[Exa]**. He pushed off the wall, moved fast around the corner, and drove the lance butt into a gray shape crawling along the floor. The Veil snapped at his leg. Eden stomped its shoulder down. He pulled back and cut through its neck. Gray dust puffed against the wet stone.
 
 He listened again. No more movement, and he went on.
 
-A second Veil dropped from a crack in the ceiling. Eden threw himself left, hit the wall, and swung [Exa] up as it landed. The lance caught it in the ribs. He drove it back, slammed it into the stone, and held it there until it broke apart into gray dust.
+A second Veil dropped from a crack in the ceiling. Eden threw himself left, hit the wall, and swung **[Exa]** up as it landed. The lance caught it in the ribs. He drove it back, slammed it into the stone, and held it there until it broke apart into gray dust.
 
 The sealed cell was at the end of the passage, behind a door with no keyhole and no handle. Eden had seen it on the camp plans two days ago and marked it as bad then. A door with no handle was not a door for people. It was a door for keeping.
 
-A gray root had grown through the frame. It was thick as a wrist, pale as ash, and wrapped around the iron bands like a living lock. When Eden touched it with the butt of [Exa], the root twitched once and then went still.
+A gray root had grown through the frame. It was thick as a wrist, pale as ash, and wrapped around the iron bands like a living lock. When Eden touched it with the butt of **[Exa]**, the root twitched once and then went still.
 
 He listened. No sound came from inside. That was worse than a cry. A cry would have meant strength.
 
@@ -30,15 +30,15 @@ The nest mouth above was held. The fire had cut the line that fed this place. Ed
 
 A crack opened in it. Then another. The gray flesh dried, split, and fell away from the iron in thin flakes. The root had been alive on the nest's strength. With the mouth held, that strength was gone.
 
-The door loosened. Eden put his shoulder to it and pushed. The cracked back plate of [Umra] bit into him as he drove forward. Pain spread across his back in a hot line. He pushed again anyway. The door moved, scraped stone, and opened inward.
+The door loosened. Eden put his shoulder to it and pushed. The cracked back plate of **[Umra]** bit into him as he drove forward. Pain spread across his back in a hot line. He pushed again anyway. The door moved, scraped stone, and opened inward.
 
-He went in with [Exa] up. The cell was small and bare. One bucket. One blanket. Scratch marks on the wall where someone had counted days and then stopped.
+He went in with **[Exa]** up. The cell was small and bare. One bucket. One blanket. Scratch marks on the wall where someone had counted days and then stopped.
 
 Eden swept the room once with the lance point before he knelt. No second body. No hidden Veil in the corner. Only the boy. Cold air came out.
 
 A boy lay on the floor inside, curled on his side with his hands tied in front of him. He was thin, dirty, and still breathing. When the light from the burning lane reached his face, Eden knew him from the missing list.
 
-Perrin. Eden went to one knee beside him and cut the rope with the edge of [Exa]'s point. Perrin flinched away from the black armor.
+Perrin. Eden went to one knee beside him and cut the rope with the edge of **[Exa]**'s point. Perrin flinched away from the black armor.
 
 "Can you stand?" Eden asked.
 
@@ -92,7 +92,7 @@ That was why the faces mattered. Not just to hide. To pass. A face with the righ
 
 Perrin had been kept alive because his name still had use. Harrow lunged. Eden shoved Perrin toward the cell wall and met Harrow head on.
 
-The hit drove Eden back into the door frame. His cracked back plate slammed into stone. Pain flashed white behind his eyes. He held [Exa] across his body and kept Harrow from getting past.
+The hit drove Eden back into the door frame. His cracked back plate slammed into stone. Pain flashed white behind his eyes. He held **[Exa]** across his body and kept Harrow from getting past.
 
 Harrow's strength was wrong now. It came in bursts, too much and then too little. The graft under his coat swelled again as he pushed, and Harrow screamed through his teeth.
 
@@ -110,7 +110,7 @@ Eden stepped forward and cut low. The point tore cloth at Harrow's thigh and mad
 
 Harrow grabbed Eden's leg. The grip was hard. Eden slammed the lance shaft down on Harrow's wrist. Once. Twice, and the grip broke.
 
-Harrow swung with his other hand. Eden blocked it with his forearm and felt the armor plate ring. He shoved Harrow back by the shoulder and put [Exa]'s point at his throat to stop the next rush. Harrow froze for one breath, then spat blood and tried to rise again.
+Harrow swung with his other hand. Eden blocked it with his forearm and felt the armor plate ring. He shoved Harrow back by the shoulder and put **[Exa]**'s point at his throat to stop the next rush. Harrow froze for one breath, then spat blood and tried to rise again.
 
 Eden drove him back into the wall. Harrow's head hit stone. Eden kept the lance shaft across his chest and pressed until Harrow's legs gave out.
 
@@ -158,7 +158,7 @@ Only then did he step back into the shadow. His back burned under the cracked pl
 
 The council is watching the Solmarch cell. That meant Harrow had not been the top of it.
 
-Eden pulled [Exa] close and let the dark take him before anyone could look down the stairs and see the black armor. A dead man had left him one more thing.
+Eden pulled **[Exa]** close and let the dark take him before anyone could look down the stairs and see the black armor. A dead man had left him one more thing.
 
 Eden went back down the passage after the voices above had moved away. He kept to the wall and listened first. Boots on stone. A soldier calling Perrin's name, and good. The boy had been found by the right people.
 

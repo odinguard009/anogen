@@ -112,9 +112,9 @@ It was not a long run, but it was fast, and the cold air bit Eden's throat. Boot
 
 "Cards," Okoru said.
 
-The students reached for their vault cards. Eden kept his hand easy. His own card sat in his pocket, warm from his body. The picture and name on it were plain: a school lance, nothing more.
+The students reached for their Vault Cards. Eden kept his hand easy. His own card sat in his pocket, warm from his body. The picture and name on it were plain: a school lance, nothing more.
 
-Okoru looked down the line. "A vault card answers fast. It is instant when it works. But it needs a clear spoken word, and it needs a free hand. If you cannot say the seal word, you get nothing."
+Okoru looked down the line. "A Vault Card answers fast. It is instant when it works. But it needs a clear spoken word, and it needs a free hand. If you cannot say the seal word, you get nothing."
 
 He pointed at a broad-shouldered boy near the end. "You. Call your practice shield."
 
@@ -134,7 +134,7 @@ A round shield dropped into his hand at once, solid and real, the metal rim catc
 
 Okoru nodded. "Instant. Not magic words in the air. You say it. It comes. You choke on it, it does not."
 
-He looked over the rest of them. "The drill list bound to your vault card can be called any time. Your duty plate comes only on a signed duty. Do not mix those up."
+He looked over the rest of them. "The drill list bound to your Vault Card can be called any time. Your duty plate comes only on a signed duty. Do not mix those up."
 
 Eden filed the rule away. It was simple. Simple rules were the ones that got people hurt when they forgot them.
 

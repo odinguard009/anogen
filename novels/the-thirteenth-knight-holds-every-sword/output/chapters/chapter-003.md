@@ -2,7 +2,7 @@
 
 The next morning, the squad was back in the west yard before the first bell finished ringing. The stone was still damp from night rain. A thin line of mist hung over the training field, and the mana lamps along the wall had not fully dimmed. Okoru stood by the same metal table as the day before, one hand behind his back, his pinned sleeve still in the cold air.
 
-Six metal cards lay on the table. Eden stopped with the others and looked at them. As fifth-years, none of them were new to vault cards. They had been summoning school gear since their first year. But today was the end-of-year inspection before Wall-internship prep, and Okoru wanted every card checked before anyone carried bad habits into Year 6.
+Six metal cards lay on the table. Eden stopped with the others and looked at them. As fifth-years, none of them were new to Vault Cards. They had been summoning school gear since their first year. But today was the end-of-year inspection before Wall-internship prep, and Okoru wanted every card checked before anyone carried bad habits into Year 6.
 
 "Vault card drill," Okoru said, and "No running. No shouting. You learn this until it is boring."
 
@@ -12,7 +12,7 @@ Clara elbowed him lightly. "You were not."
 
 "That hurts," Rowan said, grinning.
 
-Okoru ignored them. He picked up the first card. "This is a normal vault card," he said. "Metal. Bound to one Heaven Vault slot. The slot belongs to a school armory issue line, and your names are on the holder list for this drill."
+Okoru ignored them. He picked up the first card. "This is a normal Vault Card," he said. "Metal. Bound to one Heaven Vault slot. The slot belongs to a school armory issue line, and your names are on the holder list for this drill."
 
 He turned the card so they could all see its face. A picture of a round practice shield was etched into the metal. Below it, in plain stamped letters, was the name: practice shield.
 
@@ -106,7 +106,7 @@ It was the best kind of praise.
 
 "Piers," Okoru said.
 
-Piers wiped his hands on his trousers before taking the support kit card. That was his first mistake. The second was trying to hold the card while still fishing a second vault card from his pocket.
+Piers wiped his hands on his trousers before taking the support kit card. That was his first mistake. The second was trying to hold the card while still fishing a second Vault Card from his pocket.
 
 "Piers," Okoru said.
 
@@ -114,7 +114,7 @@ Piers wiped his hands on his trousers before taking the support kit card. That w
 
 "Free hand."
 
-Piers froze, looked at his full hands, and gave the extra vault card to Tomas. "Right. Free hand."
+Piers froze, looked at his full hands, and gave the extra Vault Card to Tomas. "Right. Free hand."
 
 He held up the card, and his voice came out too fast. "Supportkit."
 
@@ -181,7 +181,7 @@ Eden stood back with Mira and Tomas and watched the yard. It was all normal: a t
 
 A Heaven Vault slot was not a box in a room and not a physical storage place with a key. It was a held space outside the yard, outside the building, outside any place a person could walk to. The card reached into that space and pulled the right thing back. Simple, and useful. Normal.
 
-Felix passed by the edge of the yard on his way to the rifle range, school coat open, a rifle vault card clipped at his collar. He saw Eden, lifted two fingers in greeting, and kept walking. He did not stop. He knew better than to make Eden look interesting in front of Lysette. Eden returned the greeting with a small nod.
+Felix passed by the edge of the yard on his way to the rifle range, school coat open, a rifle Vault Card clipped at his collar. He saw Eden, lifted two fingers in greeting, and kept walking. He did not stop. He knew better than to make Eden look interesting in front of Lysette. Eden returned the greeting with a small nod.
 
 Okoru gathered the cards from the table. "That is enough for this morning. You all know how to summon. Now learn to do it without making noise in your heads."
 

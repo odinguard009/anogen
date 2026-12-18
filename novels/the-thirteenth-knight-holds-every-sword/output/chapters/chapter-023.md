@@ -10,7 +10,7 @@ Ysolde Lisle sat in the only comfortable chair. She had arrived with a clerk, tw
 
 A sergeant stood by the door. He was broad, tired, and impatient in the way men got when paper had made them miss breakfast.
 
-"Runaways," he said, lysette's head turned. "No."
+"Runaways," he said. Lysette's head turned. "No."
 
 The man lifted one hand. "Miss Hollen, I know the family names, and I know the age. They were missing, now they are found outside school grounds. It happens."
 
@@ -126,7 +126,7 @@ She opened the second folder. Inside was a printed form with a black seal in the
 
 Eden saw the title before she turned it. FORM 13-B. Ysolde laid it on the table so Lysette and the sergeant could both see it.
 
-"This case is under form 13-B," Ysolde said. "That means the details are sealed. You do not put them in public reports. You do not tell parents there was a monster in the road. You do not repeat words like faces in a hallway."
+"This case is under Form 13-B," Ysolde said. "That means the details are sealed. You do not put them in public reports. You do not tell parents there was a monster in the road. You do not repeat words like faces in a hallway."
 
 The sergeant stared at her. "I have never filed a 13-B."
 
@@ -194,7 +194,7 @@ Felix looked at him. "It sounds like not getting more people taken."
 
 Rowan's mouth opened, then closed. Eden was glad Felix had said it. It saved him from speaking.
 
-Ysolde stood and tucked form 13-B into her folder. "Miss Hollen. A word."
+Ysolde stood and tucked Form 13-B into her folder. "Miss Hollen. A word."
 
 Lysette followed her into the corridor. Eden stayed by the sink with the others. Through the half-open door he could hear the low shape of Ysolde's voice and Lysette's sharper one. He could not hear the words, and he let them stay that way.
 

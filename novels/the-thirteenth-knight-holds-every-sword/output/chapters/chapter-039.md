@@ -110,7 +110,7 @@ Lysette stared at her. Form 13-B, and she knew the form. Ysolde had filed it aft
 
 "Say it plainly," Lysette said.
 
-Beatrix held her gaze. "A sealed form 13-B file is sealed. It can be read by Crown Police command, by the king's office, and by officers named on its chain. It does not go to street posts. It does not go to open court. It does not become a city hunt because a cadet wants it to."
+Beatrix held her gaze. "A sealed Form 13-B file is sealed. It can be read by Crown Police command, by the king's office, and by officers named on its chain. It does not go to street posts. It does not go to open court. It does not become a city hunt because a cadet wants it to."
 
 "I'm not a cadet asking for noise," Lysette said. "I'm asking for action."
 

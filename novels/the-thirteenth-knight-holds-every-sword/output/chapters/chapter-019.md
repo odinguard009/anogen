@@ -38,7 +38,7 @@ It was a good answer. Eden would have given a worse one and sounded guilty.
 
 Ysolde opened the thin folder on her lap. Eden saw the edge of an exchange log inside it, neat rows in blue ink. There was a crown seal stamp on the corner, red and clean.
 
-"Arlo Fenn," Ysolde said. "Junior switchboard boy, solmarch exchange.".
+"Arlo Fenn," Ysolde said. "Junior switchboard boy, Solmarch Exchange.".
 
 She said the name as if she had already checked his age, his shift, and where he slept.
 
@@ -126,11 +126,11 @@ Lysette pointed with a pencil. "Kitchen wing here, service hall here. The drain 
 
 Ysolde followed the line with her eyes. "And the guard posts?"
 
-"Two at the atrium doors," Lysette said. "One at the kitchen hall, one on the stair. committee officers inside."
+"Two at the atrium doors," Lysette said. "One at the kitchen hall, one on the stair. Committee officers inside."
 
 "Night of the ball?" "Same posts. More people in the hall."
 
-"royal guard?" Ysolde asked.
+"Royal Guard?" Ysolde asked.
 
 "At the outer doors," Lysette said. "Not in the service hall."
 
@@ -158,7 +158,7 @@ Eden watched Ysolde's face when the name was said. Nothing moved in it. If the n
 
 "Who has access to this route?" she asked.
 
-"Maintenance," Lysette said. "committee officers, the school head's office. the police if there is an order."
+"Maintenance," Lysette said. "Committee officers, the school head's office. the police if there is an order."
 
 "That is too many hands," Ysolde said. Lysette did not argue. "Yes."
 

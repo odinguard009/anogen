@@ -40,7 +40,7 @@ Piers opened his record slate. "I can sort by shift."
 
 Clara took the class schedule sheets. "I have second-year and third-year attendance copies."
 
-Rowan looked to his squad. "Mira, Tomas, check the west gate logs with the police desk. Piers, Clara, stay on the lists, and eden, take the maintenance schedule." They moved without arguing.
+Rowan looked to his squad. "Mira, Tomas, check the west gate logs with the police desk. Piers, Clara, stay on the lists, and Eden, take the maintenance schedule." They moved without arguing.
 
 Lysette watched them work and felt some of the tightness in her chest ease. Squad Nine was not flashy. They were young, uneven, and still rough in places. But they listened. That mattered more than rank in a room like this.
 
@@ -50,7 +50,7 @@ The words hit the room like a thrown cup. Clara flinched, Tomas stopped at the d
 
 Lysette kept her voice level. She looked at him and let the calm line of her Tenet hold. "No," she said. The single word was enough to stop the next sentence in his mouth.
 
-Lysette kept her gaze on him, and "We do not know that. An argument is not a killing. Access alone is not a killing. We follow the record."
+Lysette kept her gaze on him. "We do not know that. An argument is not a killing. Access alone is not a killing. We follow the record."
 
 The member's face reddened. "Your squad's name is all over the key logs."
 
@@ -72,7 +72,7 @@ By noon, only four names remained. Lysette rubbed the bridge of her nose. The pr
 
 She sent a clerk for water and made herself drink half a cup before speaking again. The room did not need her sharp. It needed her steady.
 
-"Again," she said, and "From the top. No guessing. Read what is there."
+"Again," she said. "From the top. No guessing. Read what is there."
 
 Mira returned with another gate sheet and set it beside the others. "West gate confirms Voss signed out a service truck at five fifty-two. No return stamp."
 
@@ -124,7 +124,7 @@ Lysette felt the Tenet line in her mind tighten, with clarity, not force.
 
 "Good catch," Rowan said to Eden.
 
-Eden shook his head once, and "You had the sheets lined up. I just saw the times."
+Eden shook his head once. "You had the sheets lined up. I just saw the times."
 
 It was a small deflection. Lysette noticed it anyway. He gave the credit away before anyone could hand it to him.
 

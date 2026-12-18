@@ -2,9 +2,9 @@
 
 By Monday morning the school had found a new way to love rules.
 
-Eden saw it before he reached the front hall. Two Two posts stood at the atrium doors instead of one, and both of them were checking names against a paper list. The drain grates along the service walk had new iron bars bolted over them. A mason's chalk mark still sat on the stone beside the nearest bolt, white against gray.
+Eden saw it before he reached the front hall. Two posts stood at the atrium doors instead of one, and both of them were checking names against a paper list. The drain grates along the service walk had new iron bars bolted over them. A mason's chalk mark still sat on the stone beside the nearest bolt, white against gray.
 
-The winter ball was two days gone, and Hallowcrest smelled like soap. That was worse than smoke. Smoke meant the trouble was still honest. Soap meant the school had decided the trouble could be washed, filed, and turned into a schedule.
+The Winter Ball was two days gone, and Hallowcrest smelled like soap. That was worse than smoke. Smoke meant the trouble was still honest. Soap meant the school had decided the trouble could be washed, filed, and turned into a schedule.
 
 Eden kept his hands in his coat pockets and his face in its usual shape.
 

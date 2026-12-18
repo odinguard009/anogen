@@ -48,7 +48,7 @@ Eden did not turn at once. He counted the steps, light and even on the stone, an
 
 "I know," Eden said.
 
-That was not the answer she wanted. He saw it in the small pause she made, the one she used when she was deciding whether to scold him or drag him by the ear. He had known her since the Arc 0 roof nights, and by now he knew which silence meant which.
+That was not the answer she wanted. He saw it in the small pause she made, the one she used when she was deciding whether to scold him or drag him by the ear. He had known her since the rooftop nights before the case, and by now he knew which silence meant which.
 
 "Then why are you on the roof?" Lysette asked.
 
@@ -62,11 +62,11 @@ Eden gave her the smallest answer he had. "I slept."
 
 "You are bad at lying before breakfast," she said.
 
-He almost smiled at that, and did not. Lysette had been watching him since the roof routine in Arc 0, when she had found him skipping and made it her problem, and she had not stopped since. It would have been easier if she had forgotten him. It would also have been less useful, in a way he did not like to examine too closely.
+He almost smiled at that, and did not. Lysette had been watching him since the roof routine before term, when she had found him skipping and made it her problem, and she had not stopped since. It would have been easier if she had forgotten him. It would also have been less useful, in a way he did not like to examine too closely.
 
 "I'm going," he said, pushing off the wall.
 
-Lysette held the duty sheet out, not handing it over so much as blocking his path with it. "the squad. Morning support. You are on the list, and I am the one signing it."
+Lysette held the duty sheet out, not handing it over so much as blocking his path with it. "Squad Nine. Morning support. You are on the list, and I am the one signing it."
 
 "I said I'm going."
 
@@ -82,7 +82,7 @@ At the landing she glanced back. "If you disappear again, I will write you down 
 
 He could not argue with that. He had spent years making himself easy to miss, and Lysette Hollen kept looking straight at him anyway. It was annoying. It also meant he had to be careful around her in a different way than he was careful around everyone else.
 
-The practice hall was already loud when they reached it. the squad had taken the near bench by the weapon issue slots, where the morning light came in through high windows and made bits of dirt float in the air. Rowan sat with his broad shoulders hunched over a bowl, complaining to no one in particular. Clara stood beside him with her braid over one shoulder and a look that said she had heard this complaint before.
+The practice hall was already loud when they reached it. Squad Nine had taken the near bench by the weapon issue slots, where the morning light came in through high windows and made bits of dirt float in the air. Rowan sat with his broad shoulders hunched over a bowl, complaining to no one in particular. Clara stood beside him with her braid over one shoulder and a look that said she had heard this complaint before.
 
 Felix leaned on the bench with his rifle case at his feet, watching the room the way he always did. Piers was counting practice spears against a list. Mira and Tomas sat farther down, Mira with a round shield resting against her knee and Tomas tying his boot lace for the second time.
 
@@ -98,7 +98,7 @@ He opened one eye.
 
 "Stay," she said.
 
-It was one word, said like an order to a dog. Eden held her look for a moment and saw the same watchful pressure she had carried since Arc 0, the same refusal to let him slip away just because he wanted to. He thought about the folded paper in his coat and the name he had not read closely enough yet.
+It was one word, said like an order to a dog. Eden held her look for a moment and saw the same watchful pressure she had carried since those rooftop nights, the same refusal to let him slip away just because he wanted to. He thought about the folded paper in his coat and the name he had not read closely enough yet.
 
 "Fine," he said.
 

@@ -66,7 +66,7 @@ Felix nodded once. He looked toward the lane, then back at Eden. "Good."
 
 That was all. It was enough.
 
-Eden looked down at his own hands. The cold from [Umra] was gone now, but his fingers still felt slow when he closed them. He flexed them once and put them back in his coat pockets.
+Eden looked down at his own hands. The cold from **[Umra]** was gone now, but his fingers still felt slow when he closed them. He flexed them once and put them back in his coat pockets.
 
 Felix saw the movement. He did not comment on it. He just stood there, drinking bad tea, as if standing beside Eden was a normal thing to do after a night like that.
 

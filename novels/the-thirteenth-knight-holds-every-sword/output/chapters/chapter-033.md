@@ -22,7 +22,7 @@ Her mother stood in the hall doorway with her coat still on and rain on her shou
 
 "It is police work," her mother said. "Not school work. Not yours."
 
-Lysette kept her finger on the shaft drawing. "The winter ball is in the old glass hall."
+Lysette kept her finger on the shaft drawing. "The Winter Ball is in the old glass hall."
 
 "I know where the Winter Ball is."
 

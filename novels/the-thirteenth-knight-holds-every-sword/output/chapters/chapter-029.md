@@ -256,7 +256,7 @@ He watched the burnt coat disappear past the wall. When he came back in, the ste
 
 "Which supplier?" the steward asked.
 
-Eden looked at the stamp. It was the same mark he had seen on that Crown trail.
+Eden looked at the stamp. It was the same stamp mark he had seen on the copied receipt trail.
 
 He did not say the name. He did not say the words that would make this room louder and less safe.
 

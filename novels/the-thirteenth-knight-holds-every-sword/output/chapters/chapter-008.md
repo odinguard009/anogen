@@ -10,7 +10,7 @@ He wore light field gear instead of full academy armor. The difference mattered 
 
 Rowan's voice came low behind him. "Slow down."
 
-Eden slowed. Rowan moved up beside him, [Sunward] raised and [Oris] held across his body. Mira kept her shield ready. Clara and Piers stayed a few steps back, close enough to help and far enough to run if Rowan told them to. Tomas watched the path behind them, watching the rear with a scout's alertness.
+Eden slowed. Rowan moved up beside him, **[Sunward]** raised and **[Oris]** held across his body. Mira kept her shield ready. Clara and Piers stayed a few steps back, close enough to help and far enough to run if Rowan told them to. Tomas watched the path behind them, watching the rear with a scout's alertness.
 
 The river made a soft rushing sound under the fog. Somewhere in the workshed, metal tapped once against metal.
 
@@ -72,7 +72,7 @@ Eden was already moving. He ran around the side of the workshed, boots sliding i
 
 The Veil answered. It tore through the weak side boards and came after him, fast and low. Eden ran into the fog, away from the path, away from the squad, away from the police lamps on the road.
 
-The river noise grew louder. He ducked behind a stack of old pipes and reached for the Vault Card at his wrist. The card showed [Exa]. He spoke the seal word. The lance dropped into his free hand in an instant.
+The river noise grew louder. He ducked behind a stack of old pipes and reached for the Vault Card at his wrist. The card showed **[Exa]**. He spoke the seal word. The lance dropped into his free hand in an instant.
 
 He did not summon the black armor. There was no time, and field gear would have to do.
 
@@ -135,9 +135,9 @@ The tiredness came hard. His side hurt. His forearm bled under torn field gear. 
 
 He listened. Boots pounded somewhere behind the workshed. A police whistle blew once, then stopped. Rowan's voice called his name.
 
-Eden pulled the Vault Card from his wrist and spoke the seal word. [Exa] vanished in an instant, returned to the Heaven Vault dimension. He pressed his bleeding arm against his ribs and walked back around the shed.
+Eden pulled the Vault Card from his wrist and spoke the seal word. **[Exa]** vanished in an instant, returned to the Heaven Vault dimension. He pressed his bleeding arm against his ribs and walked back around the shed.
 
-Rowan met him first, [Sunward] forward and [Oris] up, eyes wide with anger and fear. "Where did it go-"
+Rowan met him first, **[Sunward]** forward and **[Oris]** up, eyes wide with anger and fear. "Where did it go-"
 
 Eden kept his voice flat. "It ran into the fog, and I lost it."
 
@@ -185,4 +185,4 @@ Mira checked the path ahead. Clara kept one hand near Eden's shoulder in case he
 
 It looked like a normal squad coming back from a bad morning. Eden looked once at the mud where the Veil had fallen. The river had already washed the last gray traces away.
 
-Eden flexed his fingers once inside the wrapped bandage. The ache was there, but it was manageable. He had spent mana, taken hits, and kept the fight off the group. That was the job. No one needed to know how close it had come, and no one needed to see [Exa] to believe the morning had been dangerous. He kept his breathing even and matched the squad's pace back toward the road.
+Eden flexed his fingers once inside the wrapped bandage. The ache was there, but it was manageable. He had spent mana, taken hits, and kept the fight off the group. That was the job. No one needed to know how close it had come, and no one needed to see **[Exa]** to believe the morning had been dangerous. He kept his breathing even and matched the squad's pace back toward the road.

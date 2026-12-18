@@ -146,7 +146,7 @@ No name came out. He swung the shovel instead.
 
 Eden moved before he thought. He caught the wooden handle on the way up and drove his shoulder into Bram's chest. The old man went back into the tool frame. Spades and hooks clattered down around them.
 
-Bram moved too fast for an old groundskeeper. He came off the tool frame with a knife from under his coat. Lysette drew [Rill].
+Bram moved too fast for an old groundskeeper. He came off the tool frame with a knife from under his coat. Lysette drew **[Rill]**.
 
 "Don't," she said.
 
@@ -184,7 +184,7 @@ Eden stood in the hall outside and listened to the camp noise come back in piece
 
 The groundskeeper had been caught. The ledger had been right, and it should have felt finished. It refused to.
 
-On Friday morning, before the commander came to hear the full report, Eden went back to the store room with the clerk and the key ring. He wanted one thing. He wanted to know what the groundskeeper had taken.
+On Friday morning, before the commander came to hear the full report, Eden went back to the store room with the clerk and the key ring. The room had been sealed after Bram was taken to lock-up on Thursday. Eden wanted one thing. He wanted to know what the groundskeeper had taken.
 
 If Bram had used the card, he had used it for a reason. Food and oil were one thing. A way into a sealed room was another.
 

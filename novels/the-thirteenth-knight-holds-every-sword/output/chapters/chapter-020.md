@@ -38,7 +38,7 @@ The boy stepped back. The second boy lowered the practice blade. The argument br
 
 Valerius gave one short nod and turned away. He did not smile. He did not make a speech. He just picked up his own towel from the bench and walked off the line as if the matter was finished.
 
-Lysette had seen Verdict before, but she still did not like watching it. Valerius's Tenet was a spoken ruling. When he gave an order in that hard, clear way, a person felt pressed to obey it. It was not a spell anyone could throw around for fun. It took something from him every time.
+Lysette had seen **[Verdict]** before, but she still did not like watching it. Valerius's Tenet was a spoken ruling. When he gave an order in that hard, clear way, a person felt pressed to obey it. It was not a spell anyone could throw around for fun. It took something from him every time.
 
 Valerius closed his eyes for half a breath after the boy moved. His shoulders rose once, then held. When he breathed in, it looked tight, as if his collar had become too small. He rolled his neck slowly, once to the left, and the stiffness stayed.
 

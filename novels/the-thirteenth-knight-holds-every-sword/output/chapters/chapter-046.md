@@ -102,7 +102,7 @@ He rushed, but not like a man in panic. He moved fast and clean, like someone wh
 
 Lysette shoved the clerk hard toward the shelves. The knife came across the space where the clerk's throat had been.
 
-Lysette drew [Rill] from inside her coat. The short pistol was heavy in her hand, its glass tube dull in the lamp light. She kept the barrel low. There were too many people, too much oil, too little room.
+Lysette drew **[Rill]** from inside her coat. The short pistol was heavy in her hand, its glass tube dull in the lamp light. She kept the barrel low. There were too many people, too much oil, too little room.
 
 "Out!" she shouted. "Both of you, out now!"
 
@@ -120,7 +120,7 @@ Halden's face twisted. The pleasant lines broke into something flat and hungry.
 
 He cut at her. Lysette dropped under the blade and kicked the cage door shut between them. The iron bars rang. His knife bit into the metal and stuck for one breath.
 
-One breath was enough. Lysette raised [Rill] and fired. The shot was loud in the stone room. The heavy slug took Halden in the shoulder and spun him back into the shelves. Sacks burst. Grain poured down around his boots.
+One breath was enough. Lysette raised **[Rill]** and fired. The shot was loud in the stone room. The heavy slug took Halden in the shoulder and spun him back into the shelves. Sacks burst. Grain poured down around his boots.
 
 He came up again. A Veil would not stop for one shoulder. Lysette backed toward the door and kept the pistol on his chest. Her headache throbbed with each heartbeat.
 
@@ -210,7 +210,7 @@ Lysette lunged, caught his coat, and slammed him into the shelf. He shoved her o
 
 Lysette ducked under the swing and punched his ribs with her free hand. He grabbed her wrist and twisted.
 
-Lysette turned with the twist, pulled free, and kicked his thigh. He stumbled back into the table. Lysette raised [Rill] and fired again.
+Lysette turned with the twist, pulled free, and kicked his thigh. He stumbled back into the table. Lysette raised **[Rill]** and fired again.
 
 The second shot hit lower, through the side of his chest. He staggered, caught himself on the shelf, and looked down at the wound with mild surprise.
 
@@ -226,11 +226,11 @@ He fought to rise and grabbed her coat. Lysette tore free and struck his shoulde
 
 "Enough," she said.
 
-When he looked up with the wrong smile, she put [Rill] under his jaw and fired the third shot. The recoil snapped her wrist up. Halden stopped.
+When he looked up with the wrong smile, she put **[Rill]** under his jaw and fired the third shot. The recoil snapped her wrist up. Halden stopped.
 
 The body hit the stone floor and broke apart in a dry rush. The coat fell flat. The knife clattered away. A thin heap of gray dust spread where Sergeant Halden had been standing a moment before.
 
-The store room went still. Lysette lowered [Rill], her hands steady. Her head was not.
+The store room went still. Lysette lowered **[Rill]**, her hands steady. Her head was not.
 
 The headache sat behind her eyes like a nail. The young soldier crept back to the door and stared at the empty coat.
 
@@ -240,7 +240,7 @@ The headache sat behind her eyes like a nail. The young soldier crept back to th
 
 The clerk pressed a hand to her mouth. "He brought me tea yesterday."
 
-Lysette looked at the gray dust, the fallen grain, and the open cage. A loved face was the cruelest place for a monster to hide. She holstered [Rill] and made herself breathe slowly.
+Lysette looked at the gray dust, the fallen grain, and the open cage. A loved face was the cruelest place for a monster to hide. She holstered **[Rill]** and made herself breathe slowly.
 
 "Get the quartermaster," she said. "No one touches that transfer slip under the board."
 

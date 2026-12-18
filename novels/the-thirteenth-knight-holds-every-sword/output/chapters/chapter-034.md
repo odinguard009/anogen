@@ -6,7 +6,7 @@ The roof above the glass atrium was a narrow service walk with a low iron rail a
 
 She counted them because counting was easier than thinking.
 
-Four doors, two posts at each, and sticks on their belts.. Shield cards in the armory slots by the frames. She had asked for double posts at the drain and the service stair too. She had asked for the second signature to be read by a real person. Her mother had said she would pass it through the proper desk.
+Four doors, two posts at each, and sticks on their belts. Shield cards in the armory slots by the frames. She had asked for double posts at the drain and the service stair too. She had asked for the second signature to be read by a real person. Her mother had said she would pass it through the proper desk.
 
 Lysette put both hands on the rail and tried to believe that proper desks were enough.
 
@@ -26,7 +26,7 @@ Lysette leaned over the rail. "No," she said, but the music and the bell ate the
 
 The east-door posts ran. The south-door posts hesitated, looked at each other, then followed when another shout came. A captain waved them on, pointing hard toward the smoke that was beginning to curl from the service hall.
 
-The drain. The service stair, and lysette's stomach went cold.
+The drain. The service stair. Lysette's stomach went cold.
 
 She turned from the rail and ran for the stair down. Her shoe slipped on a metal step and she caught herself with her palm. The bell kept ringing. Below, the crowd moved the wrong way. Everyone asked questions at once, and no one listened.
 
@@ -90,9 +90,9 @@ The Veils moved.
 
 One slammed the west door shut and dropped the bar. Another dragged a fallen post away from the south door and took his place. The music died in a strangled squeal as the band dropped their instruments and ran.
 
-Lysette forced herself to breathe, count, and think..
+Lysette forced herself to breathe, count, and think.
 
-Three Veils visible, ilsabet, and the drain.. The east posts gone to the false fire. The south and west doors barred from inside now. The front hall still open, but filling with people who could not get through.
+Three Veils visible, Ilsabet, and the drain. The east posts gone to the false fire. The south and west doors barred from inside now. The front hall still open, but filling with people who could not get through.
 
 A nobleman near the center tried to run. A Veil caught him by the coat and threw him down hard enough to slide across the floor.
 
@@ -118,7 +118,7 @@ Lysette wanted to scream at them to hold. She also knew what forty throats meant
 
 She needed to know where they had come from. She needed the route. Lysette pressed two fingers to the wet wall beside the drain stair and called her Tenet.
 
-[Witness] came the way it always did: not as a light she could hold, but as a thin change in the world. The noise around her dulled. Ghost-light traced the last minutes in the place, faint and gray, like wet chalk lines redrawn over stone. She saw the drain grate lift. She saw the posts turn toward the fire bell. She saw the Veils climb up through the dark, one by one, following the route from the service shaft.
+**[Witness]** came the way it always did: not as a light she could hold, but as a thin change in the world. The noise around her dulled. Ghost-light traced the last minutes in the place, faint and gray, like wet chalk lines redrawn over stone. She saw the drain grate lift. She saw the posts turn toward the fire bell. She saw the Veils climb up through the dark, one by one, following the route from the service shaft.
 
 The route was clear, drain to service stair, and service stair to atrium floor.. The fire order had pulled the posts away exactly when the drain opened. Pain stabbed behind Lysette's eyes.
 

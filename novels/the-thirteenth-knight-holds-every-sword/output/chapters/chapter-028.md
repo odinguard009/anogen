@@ -242,7 +242,7 @@ Lysette's eyes sharpened. She held the page still for a long breath. Then she fo
 
 Eden nodded. That was Lysette. She would not run at a problem in front of everyone. She would put the chairs straight first, then go for the throat.
 
-Eden looked at the folded page in her hand. The same eleven names, the same copied order, and the same machine..
+Eden looked at the folded page in her hand. The same eleven names, the same copied order, and the same machine.
 
 "Do you think they will use it again?" he asked.
 

@@ -20,7 +20,7 @@ The clerk glanced at the glow, then at Eden's file card and read it aloud. "Tank
 
 He took his hand back and stepped aside before the clerk could ask anything else. Three tones was common. Rank eighty-eight was low enough to be forgettable. Lancer matched the gray training lance he had been issued and the forms he drilled in class. There was nothing in it worth a second look, and that was the point.
 
-He moved to the side wall where students waited after their readings. Felix, his friend from another squad, was there already, a rifle vault card clipped at his belt. He still looked half asleep. He looked Eden over once, the quick check he always did.
+He moved to the side wall where students waited after their readings. Felix, his friend from another squad, was there already, a rifle Vault Card clipped at his belt. He still looked half asleep. He looked Eden over once, the quick check he always did.
 
 "Eaten today?" Felix asked.
 
@@ -138,7 +138,7 @@ Eden took another bite of bread and watched Lysette move through the hall. Being
 
 Okoru clapped his one hand against the rail. "Squad nine, equipment issue, and west yard. Vault card practice before drill."
 
-The squad followed him out of the mana orb hall into the cold morning. The west yard was a wide strip of stone behind the training building. No weapon stands lined the walls, and no personal storage sat out in the open. The academy did not leave gear where anyone could grab it or count it. Everything issued for training came through a Heaven Vault slot, a bound space in a storage dimension. Fifth-years had used vault cards for years, but end-of-year checks still had to be done by the book.
+The squad followed him out of the mana orb hall into the cold morning. The west yard was a wide strip of stone behind the training building. No weapon stands lined the walls, and no personal storage sat out in the open. The academy did not leave gear where anyone could grab it or count it. Everything issued for training came through a Heaven Vault slot, a bound space in a storage dimension. Fifth-years had used Vault Cards for years, but end-of-year checks still had to be done by the book.
 
 Okoru stopped beside a metal table. On it lay a row of thin metal cards, each one the size of a palm.
 
@@ -146,7 +146,7 @@ Okoru stopped beside a metal table. On it lay a row of thin metal cards, each on
 
 He picked up one card and held it so the squad could see. On the face of the card was a small etched picture of a training lance. Under the picture, in plain letters, was the item name: training lance.
 
-"You know the rule," Okoru said. "A vault card is bound to a Heaven Vault slot. The item stays in that vault dimension until a listed holder calls it."
+"You know the rule," Okoru said. "A Vault Card is bound to a Heaven Vault slot. The item stays in that vault dimension until a listed holder calls it."
 
 Piers leaned in. "Still feels strange every time. The lance is back in the vault slot, then it's just there."
 
@@ -174,7 +174,7 @@ Eden spoke the same word and let the lance go. The weapon broke into light and v
 
 Eden summoned and returned the lance twice more. Each time the weight landed in his hand the same way. Each time it left cleanly, and he made his face show just enough effort to look normal.
 
-Rowan went next. His round shield came to hand first, then his spear, both settling into place with a snap of light. He grinned and rolled his shoulder under the shield strap. Clara summoned her staff more carefully, both hands steady before she lifted one away. Mira called her shield and rolled her shoulder under the weight. Tomas summoned a scout kit case, then checked the strap at once. Piers fumbled his first try by trying to hold his support kit card and a second vault card in the same hand.
+Rowan went next. His round shield came to hand first, then his spear, both settling into place with a snap of light. He grinned and rolled his shoulder under the shield strap. Clara summoned her staff more carefully, both hands steady before she lifted one away. Mira called her shield and rolled her shoulder under the weight. Tomas summoned a scout kit case, then checked the strap at once. Piers fumbled his first try by trying to hold his support kit card and a second Vault Card in the same hand.
 
 "Free hand," Okoru reminded him.
 
@@ -182,7 +182,7 @@ Piers switched hands, said the seal word too fast, then said it again clearly. T
 
 Eden watched them and learned their habits. Rowan moved first. Clara checked before she acted. Mira planted her feet before every motion. Tomas watched exits and timing. Piers rushed when he was nervous. It was an ordinary squad on an ordinary morning, and that was exactly what Eden needed.
 
-Lysette stood at the edge of the yard with a thin record slate, summoned from its vault card, watching the drill. Her eyes passed over the whole squad, but they returned to Eden often enough to make the point.
+Lysette stood at the edge of the yard with a thin record slate, summoned from its Vault Card, watching the drill. Her eyes passed over the whole squad, but they returned to Eden often enough to make the point.
 
 Okoru took the cards back and gave each student their assigned training slot for the day. When he reached the squad, he did not dismiss them with the others.
 

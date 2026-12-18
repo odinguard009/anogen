@@ -2,9 +2,9 @@
 
 The south face of the Wall was colder than the yard below it.
 
-Rowan felt it through the seams of his gloves as he stood on the wall walk with [Oris] in one hand and [Sunward] strapped to his left arm. The spear was long and plain in the gray light, with a gold band just under the head. The shield was heavy, broad, and scratched from old drills. Both were real in his hands. That mattered today.
+Rowan felt it through the seams of his gloves as he stood on the wall walk with **[Oris]** in one hand and **[Sunward]** strapped to his left arm. The spear was long and plain in the gray light, with a gold band just under the head. The shield was heavy, broad, and scratched from old drills. Both were real in his hands. That mattered today.
 
-He had once told Felix that [Sunward] was the smart half of him because it knew when to shut up. Felix had said that explained a lot.
+He had once told Felix that **[Sunward]** was the smart half of him because it knew when to shut up. Felix had said that explained a lot.
 
 Below the Wall, the land fell away into snow and broken rock. Beyond that was white mist, and beyond the mist was the south, where the bad things came from.
 
@@ -42,13 +42,13 @@ The ramp bell clanged below. Rowan snapped his eyes down. A Veil knight was clim
 
 It wore camp plate and a Wall cloak, but the cloak hung wrong on its shoulders, and its feet hit the stone in a bad rhythm. Its face was too still. Its eyes were fixed on the wall walk as if it had already chosen where to bite.
 
-Behind it came two more. Rowan lifted [Sunward]. The first Veil hit the top of the ramp at a run.
+Behind it came two more. Rowan lifted **[Sunward]**. The first Veil hit the top of the ramp at a run.
 
 Rowan stepped into it.
 
 The shield took the rush with a hard crack that ran up his arm. The Veil's weight slammed into him, claws scraping over the shield face. Rowan's boots slid on snow. He dropped his hips, leaned in, and held.
 
-No voice, no calling for help, and no brave line.. Just hold. The Veil shoved again. Rowan shoved back and drove the butt of [Oris] into its knee. The knee bent the wrong way. The Veil did not care.
+No voice, no calling for help, and no brave line.. Just hold. The Veil shoved again. Rowan shoved back and drove the butt of **[Oris]** into its knee. The knee bent the wrong way. The Veil did not care.
 
 It climbed the shield. Rowan saw its teeth too close. He twisted and let the weight slide left, then slammed the shield edge into the Veil's head. The thing fell sideways into the stone wall.
 
@@ -56,31 +56,31 @@ The second Veil came over it. A Wall soldier beside Rowan thrust his spear. The 
 
 The soldier pulled back. The Veil pulled with him.
 
-Rowan moved on instinct. He stepped in, set his boot behind the soldier's heel so the man would not slide off the walk, and drove [Oris] into the gap under the Veil's arm. He felt the point go in. He ripped it free.
+Rowan moved on instinct. He stepped in, set his boot behind the soldier's heel so the man would not slide off the walk, and drove **[Oris]** into the gap under the Veil's arm. He felt the point go in. He ripped it free.
 
 Gray dust puffed from the wound. The Veil still came. It should have dropped, and anything human would have dropped.
 
-Rowan slammed [Sunward] into its face. The rim hit bone with a dull crack. The Veil's head snapped back, then came forward again with the same empty hunger.
+Rowan slammed **[Sunward]** into its face. The rim hit bone with a dull crack. The Veil's head snapped back, then came forward again with the same empty hunger.
 
 To the left, another Wall man went down under a Veil's weight. Rowan heard boots scrape stone. He could not hear the man shout.
 
-He had no room to help. He kept his own. The Veil in front of him clawed at the top of [Sunward]. Its fingers scraped metal. Rowan shoved up hard, lifted the claws away from his eyes, and kicked at its knee.
+He had no room to help. He kept his own. The Veil in front of him clawed at the top of **[Sunward]**. Its fingers scraped metal. Rowan shoved up hard, lifted the claws away from his eyes, and kicked at its knee.
 
 The knee bent. The Veil dropped one hand to the stone to catch itself. That was enough.
 
-Rowan drove [Oris] down through the back of its neck. The point hit stone under it. Gray dust burst across the wall walk and blew into the snow.
+Rowan drove **[Oris]** down through the back of its neck. The point hit stone under it. Gray dust burst across the wall walk and blew into the snow.
 
 He pulled the spear free and sucked in a breath. The fallen Wall man on the left was back up, bleeding from the brow, swinging his spear with both hands. Tomas had reached him and was dragging him by the collar away from the edge.
 
-Rowan turned back to the ramp. Another Veil was already coming. This one carried a broken spear. It came up fast, low, using the ramp wall for cover. Rowan saw the point first and dropped [Sunward] just in time.
+Rowan turned back to the ramp. Another Veil was already coming. This one carried a broken spear. It came up fast, low, using the ramp wall for cover. Rowan saw the point first and dropped **[Sunward]** just in time.
 
 The point hit the shield and scraped down with a scream of metal. Rowan shoved forward. The Veil shoved back. They locked there on the narrow top of the ramp, boots sliding in snow, shoulders burning.
 
-He could not hear his own breathing. He could only feel it. He angled [Sunward] left and let the broken spear slide past the rim. The Veil stumbled forward with its own push. Rowan stepped aside and drove [Oris] into its side.
+He could not hear his own breathing. He could only feel it. He angled **[Sunward]** left and let the broken spear slide past the rim. The Veil stumbled forward with its own push. Rowan stepped aside and drove **[Oris]** into its side.
 
 The point went in deep. The Veil swung at him anyway. Its arm caught Rowan across the helmet. His head rang. He saw white for a blink and held on to the spear by force.
 
-He pulled [Oris] free, fell back one step, and raised [Sunward] again. The Veil came on.
+He pulled **[Oris]** free, fell back one step, and raised **[Sunward]** again. The Veil came on.
 
 Felix fired from the stair. The shot hit the Veil in the chest and threw it back a half step. Rowan used that half step. He rushed in behind the shield and rammed the Veil off the ramp edge.
 
@@ -88,7 +88,7 @@ It fell hard on the stones below. Gray dust rose up from the drop.
 
 Rowan stood at the ramp top with his shield up, chest heaving, waiting for the next one. The next one climbed over its own dead and came at his throat.
 
-Rowan put [Sunward] between himself and the claws and thought, very clearly, that he would have liked one loud warning from someone. That was when the black-armored man landed on the wall walk.
+Rowan put **[Sunward]** between himself and the claws and thought, very clearly, that he would have liked one loud warning from someone. That was when the black-armored man landed on the wall walk.
 
 He came from above, from the higher line of stone near the relay post. One moment the walk was snow, steel, and gray bodies. The next there was a man in black plate with gold lines at the seams, standing between Rowan and the third Veil.
 
@@ -96,7 +96,7 @@ He did not shout. He did not need to. The armor made no ceremony of appearing. I
 
 The Veil knight lunged. The black-armored man moved first.
 
-He stepped in, not back. His lance came out of the dark at his side and opened in his hands. [Exa] was long and black, and as it moved two black wings snapped wide from it, hard as iron. The wings caught the Veil's rush and stopped it dead.
+He stepped in, not back. His lance came out of the dark at his side and opened in his hands. **[Exa]** was long and black, and as it moved two black wings snapped wide from it, hard as iron. The wings caught the Veil's rush and stopped it dead.
 
 Rowan had seen shields break under less. The Veil struck the black wings and bounced back. It came again at once, claws up, faster than before.
 
@@ -108,7 +108,7 @@ The man folded the wings in and drove the lance through the Veil's chest in one 
 
 Gray dust burst over the snow. Rowan stared. The hooded man did not look at him. He pulled the lance free, turned, and ran along the wall walk toward the relay stone.
 
-A relay stone sat in a metal frame near the cistern gate, humming under the Choir's pressure. Rowan had passed it a hundred times without caring. Now he saw the black-armored man hit it once with the butt of [Exa], then cut the frame's side latch with a short, sharp strike.
+A relay stone sat in a metal frame near the cistern gate, humming under the Choir's pressure. Rowan had passed it a hundred times without caring. Now he saw the black-armored man hit it once with the butt of **[Exa]**, then cut the frame's side latch with a short, sharp strike.
 
 The stone jumped in its frame. The hum broke. Sound rushed back in. It was only a minute, but it felt like a door opening.
 
@@ -122,7 +122,7 @@ Rowan's own breath came back loud in his ears. He heard Clara's voice from below
 
 The Veil on the stone in front of Rowan twitched and tried to rise. Rowan did not give it the chance.
 
-He planted [Sunward] on its shoulder and drove [Oris] through its neck. The Veil clawed at his leg. Rowan kicked it off, ripped the spear free, and struck its head with the shield rim.
+He planted **[Sunward]** on its shoulder and drove **[Oris]** through its neck. The Veil clawed at his leg. Rowan kicked it off, ripped the spear free, and struck its head with the shield rim.
 
 The body came apart into gray dust that blew across his boots.
 
@@ -130,7 +130,7 @@ The soldier beside him looked at Rowan, then at the broken relay. "What did he d
 
 Rowan looked too.
 
-Another Veil tried to climb the ramp through the gap. Rowan lunged, caught its collar on [Sunward]'s rim, and shoved it back. The soldier beside him stabbed low and drove it down the stones. Rowan finished it with one hard thrust and kicked the body back over the edge.
+Another Veil tried to climb the ramp through the gap. Rowan lunged, caught its collar on **[Sunward]**'s rim, and shoved it back. The soldier beside him stabbed low and drove it down the stones. Rowan finished it with one hard thrust and kicked the body back over the edge.
 
 The black-armored man was already moving away from the stone, one hand pressed to his left arm. Dark blood ran between the plates at his upper arm where a claw had caught him.
 
@@ -144,7 +144,7 @@ But the line was still holding. Rowan lifted his shield again, his arms shook, a
 
 One Veil down, two in gray dust, and ramp clear for now.. He looked toward the cistern gate.
 
-The hooded man was gone from the walk. Only the cut relay stone remained, its frame bent and humming wrong, and a thin line of blood on the snow where the black-armored man had stood. Rowan swallowed and tightened his grip on [Oris].
+The hooded man was gone from the walk. Only the cut relay stone remained, its frame bent and humming wrong, and a thin line of blood on the snow where the black-armored man had stood. Rowan swallowed and tightened his grip on **[Oris]**.
 
 He had seen the gray shape on the horizon. He had seen the hooded man cut through a Veil knight like it was practice. He had heard sound come back for one minute because of a broken relay.
 

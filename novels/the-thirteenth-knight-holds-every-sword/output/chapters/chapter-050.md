@@ -1,6 +1,6 @@
 # Chapter 50: Thin Light
 
-Felix lay on the camp wall on Tuesday night with [Nera] against his shoulder and snow melting into his sleeves. From below, it looked like his usual bad habit.
+Felix lay on the camp wall on Tuesday night with **[Nera]** against his shoulder and snow melting into his sleeves. From below, it looked like his usual bad habit.
 
 The night watch had learned to leave him alone when he did this. Felix Ashgrove, the quiet one with the rifle, staring into the dark and missing shots he never took. It was a useful story. It kept people from asking better questions.
 
@@ -12,7 +12,7 @@ Felix needed him before that.
 
 Knight Bram stood in the yard below, laughing with two younger soldiers by the brazier. He was not Old Bram the groundskeeper. He was a Wall knight, trusted and known by name. He was broad through the shoulders, bald at the top of his head, and easy with everyone. He gave away sweets from home. He checked boots. He knew names.
 
-Trusted men were the best masks. Felix lowered his eye from [Nera]'s sight and let the rifle rest.
+Trusted men were the best masks. Felix lowered his eye from **[Nera]**'s sight and let the rifle rest.
 
 He had no need for the shot. He needed the line.
 
@@ -50,7 +50,7 @@ Bram had left his room after sending the soldier to bed. Felix took the stair.
 
 The wind hit harder at the top. The wall lamps shook in their cages. Snow blew sideways across the stone.
 
-Bram stood near the signal bell with his back to Felix, looking out over the dark land beyond the camp. He looked like any tired knight on watch. Felix lifted [Nera].
+Bram stood near the signal bell with his back to Felix, looking out over the dark land beyond the camp. He looked like any tired knight on watch. Felix lifted **[Nera]**.
 
 "Knight Bram," he said.
 
@@ -90,7 +90,7 @@ Felix almost laughed. It was a bad lie, too small, and too easy..
 
 "I am bad at many things," Bram said. "Ask anyone."
 
-The smile stayed. The wind cut between them, and felix's head throbbed. He held [Nera] tighter.
+The smile stayed. The wind cut between them, and felix's head throbbed. He held **[Nera]** tighter.
 
 "Say your middle name," he said.
 
@@ -122,7 +122,7 @@ Felix stared as Bram smiled through blood. The smile came one beat late.
 
 "Should have stayed in bed," Bram said.
 
-The voice was Bram's voice. The thing wearing it was not. Felix dropped [Nera], drew his belt knife, and cut at Bram's throat. Bram caught his wrist and held it. The grip was crushing.
+The voice was Bram's voice. The thing wearing it was not. Felix dropped **[Nera]**, drew his belt knife, and cut at Bram's throat. Bram caught his wrist and held it. The grip was crushing.
 
 Felix drove his boot into Bram's bad knee and kicked again. Bram hissed, but the grip held. He shoved Felix back into the wall hard enough to knock the air from his chest.
 

@@ -8,7 +8,7 @@ Felix had already done the useful part. He had pulled a younger boy out from beh
 
 The roof would. If the night watch list came out and his bed was empty, someone would ask where Ranger Ashgrove had gone. Then they would ask why. Then there would be questions he wanted no part of.
 
-He took the service stair two steps at a time, rifle case bumping against his back. The case was empty. [Nera] was still in his room, where a sensible student would have left it before a ball. Felix had been late, annoyed, and carrying an empty case because he hated leaving it behind. There had been no free hand in the atrium panic, no clean lane, and no time to summon a rifle without making the crowd worse. It was a stupid habit. Tonight it made him look even more useless.
+He took the service stair two steps at a time, rifle case bumping against his back. The case was empty. **[Nera]** was still in his room, where a sensible student would have left it before a ball. Felix had been late, annoyed, and carrying an empty case because he hated leaving it behind. There had been no free hand in the atrium panic, no clean lane, and no time to summon a rifle without making the crowd worse. It was a stupid habit. Tonight it made him look even more useless.
 
 The stair window on the third landing was narrow and dirty. It looked down over the north service lane behind the atrium, where the kitchen trolleys came in during the day. At night the lane was only stone, drain covers, and one mana lamp by the corner. The lamp's light was weak and yellow, smeared by smoke.
 

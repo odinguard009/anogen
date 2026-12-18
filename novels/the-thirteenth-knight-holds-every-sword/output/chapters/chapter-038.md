@@ -14,7 +14,7 @@ Eden stayed because the roof was his. Felix stayed because Felix had looked at t
 
 Felix stared at him, then put a second loaf of bread in his bag. Now the bread sat between them on the observatory roof garden wall, hard as a brick.
 
-The roof garden was stripped for winter. The planters were bare. The vines along the iron rail had gone brown, and the stone bench held a thin skin of frost. Below them the school grounds lay quiet under gray sky. No drills, no exam bells, and no crowd at the board..
+The roof garden was stripped for winter. The planters were bare. The vines along the iron rail had gone brown, and the stone bench held a thin skin of frost. Below them the school grounds lay quiet under gray sky. No drills, no exam bells, and no crowd at the board.
 
 Eden liked it. He did not say that. Saying it would make Felix stay on purpose, and Felix was already staying on purpose.
 

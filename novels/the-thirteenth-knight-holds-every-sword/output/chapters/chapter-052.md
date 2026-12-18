@@ -48,29 +48,29 @@ Too many for one lane. He stepped right, cut the crawler first, and let the wing
 
 He could fight like this for a while. Not long.
 
-The Chill was already doing its work. His fingers were numb around the lance ring, and his chest felt far away, as if the cold had pushed his own body back behind glass. That was the price of [Umra]. It gave him the armor in one beat, no straps, no waiting, no pieces to lose. It also took warmth and left him paying in silence.
+The Chill was already doing its work. His fingers were numb around the lance ring, and his chest felt far away, as if the cold had pushed his own body back behind glass. That was the price of **[Umra]**. It gave him the armor in one beat, no straps, no waiting, no pieces to lose. It also took warmth and left him paying in silence.
 
 He had known that when he called it. He would pay it again if the lane held.
 
 The black soldiers did not tire. That was the one good thing about them. They held where he put them and moved when he told them, and no one in the camp would ever know they had been here.
 
-Eden needed more than one pair of hands. He lowered [Exa] and reached into the shadow at his feet. The shadow opened.
+Eden needed more than one pair of hands. He lowered **[Exa]** and reached into the shadow at his feet. The shadow opened.
 
 Black soldiers came out of it in a short line, silent and ready, their armor dark as the lane around them. They were not men from the camp. They were his to command, and they took the narrow places beside him without a word. Three went left. Three went right. Two stayed at the grate with spear points down.
 
 The lane became a wall. A Veil leaped for the gap between two soldiers.
 
-Eden stepped in and took it on [Exa]'s point. The weight drove him back half a step. He held the line anyway.
+Eden stepped in and took it on **[Exa]**'s point. The weight drove him back half a step. He held the line anyway.
 
 From the camp side, someone shouted. The sound came through the broken Choir air and then vanished again. A horn tried to answer it and failed.
 
-The nest mouth kept opening. Eden stepped in again and drove [Exa] through another gray chest. He pulled free, turned, and caught a claw on the wing. The impact made his cracked shoulder burn.
+The nest mouth kept opening. Eden stepped in again and drove **[Exa]** through another gray chest. He pulled free, turned, and caught a claw on the wing. The impact made his cracked shoulder burn.
 
 He was losing count of the bodies. That was bad. Counting kept him calm. Counting told him where the line was.
 
 He forced himself back to one simple number. One lane, one mouth, and hold it..
 
-A Veil slipped past the left soldiers and ran for the camp. Eden threw [Exa] low.
+A Veil slipped past the left soldiers and ran for the camp. Eden threw **[Exa]** low.
 
 The lance took the Veil in the back and pinned it to the snow. Eden crossed the distance in three steps. He put his boot on the body and pulled the lance free. Gray dust rose around his knee.
 
@@ -98,7 +98,7 @@ Harrow laughed and got up again. The graft was making him strong. It was also ki
 
 "You should be at the camp," Harrow said. He spat red into the snow. "Little school boy."
 
-Eden said nothing. Harrow's eyes moved over the black armor, over [Exa], over the soldiers holding the grate. He was trying to fit the pieces together and failing. Good. Let him fail.
+Eden said nothing. Harrow's eyes moved over the black armor, over **[Exa]**, over the soldiers holding the grate. He was trying to fit the pieces together and failing. Good. Let him fail.
 
 Harrow came again, lower this time.
 
@@ -114,7 +114,7 @@ Two of them moved at once. They took Harrow by the arms and drove him back from 
 
 Eden turned back to the nest mouth. A Veil larger than the others climbed halfway out of the broken drain, gray shoulders scraping stone. Behind it more hands moved in the dark.
 
-Eden planted his feet and opened [Exa]'s wings again. The Veil hit. The impact drove him to one knee.
+Eden planted his feet and opened **[Exa]**'s wings again. The Veil hit. The impact drove him to one knee.
 
 The cold in his fingers was deep now. His breath came white inside the helm. He could feel the Chill crawling up his arms and into his chest, flattening everything it touched. It did not make him afraid. It made him far away from his own hands, which was worse in a fight. He kept his grip anyway.
 
@@ -124,19 +124,21 @@ A soldier at the far side of the lane struck flint to oil. The first oil line ca
 
 Fire ran along the ditch in a low blue rush, then jumped to the second line by the grate. The flames lit the snow, the black water, and the gray faces in the hole. The Veils shrank back from the heat.
 
-Eden pushed up. He drove [Exa] into the mouth of the drain and held it there while the fire took the edges. The black soldiers tightened the line. Harrow screamed something behind him and then choked on it.
+Eden pushed up. He drove **[Exa]** into the mouth of the drain and held it there while the fire took the edges. The black soldiers tightened the line. Harrow screamed something behind him and then choked on it.
 
 The nest mouth shook. The Veils fell back into the dark below. Eden held the lance in place until the second oil line burned all the way to the iron grate and the opening sagged inward under heat and stone. The mouth was held.
 
 The lane was still his.
 
-He pulled [Exa] free and stood in the snow, breathing hard inside [Umra]. The cracked shoulder plate bit into him when he moved. The Chill had settled deep in his hands. He could barely feel the lance ring.
+He pulled **[Exa]** free and stood in the snow, breathing hard inside **[Umra]**. The cracked shoulder plate bit into him when he moved. The Chill had settled deep in his hands. He could barely feel the lance ring.
 
 On the camp wall above, Lysette stood in the snow and watched the lane.
 
 The fire made the black armor easy to see and the man inside it hard to know. The helm, the dark, and the distance turned him into a figure with no name. Eden lowered his head and gave her no more.
 
-He stayed only long enough to see the black soldiers pull back into shadow and the oil lines burn low. Then he turned from the lane and walked into the dark between storehouses, one hand pressed to the cracked plate at his shoulder.
+He stayed only long enough to see the black soldiers pull back into shadow and the oil lines burn low. When the shadow loosened, Harrow dragged himself from the wall and crawled into the dark passage, clutching his swollen side. Eden let him go; the nest mouth mattered more than one fleeing man.
+
+Then he turned from the lane and walked into the dark between storehouses, one hand pressed to the cracked plate at his shoulder.
 
 The camp would find the burned grate. They would find Harrow's trail. They would count the dead Veils and call it luck.
 

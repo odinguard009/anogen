@@ -1,10 +1,10 @@
 # Chapter 14: Neat Line
 
-The committee room smelled of paper, ink, and the hot metal of a mana lamp that had been on since breakfast. On Friday afternoon it was crowded with Year 5 students dropping off winter ball slips, and the long table in the middle had turned into a pile of forms, envelopes, and ribbon-tied lists. Eden stood near the end of that table with Squad Nine, a stack of blank slips in his hands, and watched the room instead of the paper.
+The committee room smelled of paper, ink, and the hot metal of a mana lamp that had been on since breakfast. On Friday afternoon it was crowded with Year 5 students dropping off Winter Ball slips, and the long table in the middle had turned into a pile of forms, envelopes, and ribbon-tied lists. Eden stood near the end of that table with Squad Nine, a stack of blank slips in his hands, and watched the room instead of the paper.
 
 He had a reason to watch. Pella Dunmore's name was still sitting in his head from the notice board.
 
-The winter ball was the one school night everyone talked about, even people who pretended they did not care. First came the written invitation, then the acceptance slip that went back to the committee, then the prep duties that kept half the year busy carrying chairs and hanging cloth. It was all paper before it was music. Eden had never liked events with that many eyes, but paper was useful. Paper left marks.
+The Winter Ball was the one school night everyone talked about, even people who pretended they did not care. First came the written invitation, then the acceptance slip that went back to the committee, then the prep duties that kept half the year busy carrying chairs and hanging cloth. It was all paper before it was music. Eden had never liked events with that many eyes, but paper was useful. Paper left marks.
 
 Lysette stood at the head of the table with the roll book open beside her elbow. She worked through the slips with stiff, clean movements, checking each name, each class mark, and each line where a student had signed. When she found a mistake, her pencil tapped once. When she found no mistake, she still looked as if she might.
 
@@ -40,7 +40,7 @@ Clara looked at him. "You did not know that," she said.
 
 "I knew it a little."
 
-Eden passed a stack of blank slips down the table. The work was simple, and simple work let him listen. Students came in, said their names, laughed about dresses and coats, and complained about the ball like it was both a bother and the best thing in the term. It all sounded normal. The winter ball always made people noisy.
+Eden passed a stack of blank slips down the table. The work was simple, and simple work let him listen. Students came in, said their names, laughed about dresses and coats, and complained about the ball like it was both a bother and the best thing in the term. It all sounded normal. The Winter Ball always made people noisy.
 
 Pella Dunmore did not come in.
 
@@ -104,7 +104,7 @@ The trouble was that paying attention was how trouble started.
 
 A boy from another class laughed about forgetting his date's name and getting hit with a fan. Two girls argued over which color ribbon counted as silver. The room stayed warm and loud and stupid in the normal way. Eden watched it all and waited for one name to cut through it.
 
-Lysette called the next names, the line moved, and eden kept listening for one..
+Lysette called the next names, the line moved, and Eden kept listening for one.
 
 "Pella Dunmore," Lysette said.
 
@@ -116,7 +116,7 @@ The room went on around her. Someone laughed near the door, a chair scraped, and
 
 Lysette made a small mark in the book. "Not here," she said, and reached for the next slip in the pile.
 
-"She turned one in," a girl from another squad said from the side table. "I saw it this morning."
+"There was one in the pile," a girl from another squad said from the side table. "I saw it there this morning."
 
 Lysette paused. She went through the stack again, slower. Eden watched her hands. He could see the moment she found it because her shoulders changed, just a little.
 

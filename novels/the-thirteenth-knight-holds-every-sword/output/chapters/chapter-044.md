@@ -2,7 +2,7 @@
 
 The sealed cistern door was colder than the stone around it.
 
-Rowan stood on the stair with [Sunward] up and [Oris] ready, watching Lysette test the seal. The notice Harrow had posted was gone. The chain was still there, new metal on old iron, and the lock looked too clean for a place that had been "under repair."
+Rowan stood on the stair with **[Sunward]** up and **[Oris]** ready, watching Lysette test the seal. The notice Harrow had posted was gone. The chain was still there, new metal on old iron, and the lock looked too clean for a place that had been "under repair."
 
 Felix held the lamp. Clara stood one step below with her water kit and a coil of rope over her shoulder. Piers carried the hammer. Mira and Tomas waited behind them with drawn blades. Eden was at the back of the group, close to the wall, quiet as usual.
 
@@ -40,17 +40,17 @@ Men in camp coats stood on the platform. Three of them. They turned when the lam
 
 Veil knights. One of them wore a Wall badge on his coat.
 
-Rowan lifted [Sunward]. "Back!"
+Rowan lifted **[Sunward]**. "Back!"
 
 The first Veil jumped from the platform into the shallow water. The splash was loud. The thing came through it faster than it should have.
 
 Rowan met it at the bottom step.
 
-The Veil's blade hit [Sunward] with a hard clang. The force ran through Rowan's arm and into his shoulder. He held the shield, slid one foot back on the wet stone, and drove [Oris] over the rim.
+The Veil's blade hit **[Sunward]** with a hard clang. The force ran through Rowan's arm and into his shoulder. He held the shield, slid one foot back on the wet stone, and drove **[Oris]** over the rim.
 
 The spear point took the Veil in the throat. Gray dust burst over the water. The second Veil came right behind it.
 
-Rowan had no room to swing wide. The stair was too tight. He slammed [Sunward] into the Veil's chest and shoved it back into the black water.
+Rowan had no room to swing wide. The stair was too tight. He slammed **[Sunward]** into the Veil's chest and shoved it back into the black water.
 
 It fell, rose, and came again. Felix fired from the stair above. The shot cracked through the cistern, sharp and close. The Veil jerked back as the slug tore through its shoulder.
 
@@ -62,7 +62,7 @@ He heard his own voice, thin and strange. The Choir was getting stronger.
 
 Felix fired again. The second shot hit the Veil's head. The body broke into gray dust and splashed into the water.
 
-Another Veil climbed up behind it. Rowan met it with [Sunward], shoved it back, and stabbed over the shield rim. The point punched through its chest. He tore [Oris] free and drove the butt into its jaw.
+Another Veil climbed up behind it. Rowan met it with **[Sunward]**, shoved it back, and stabbed over the shield rim. The point punched through its chest. He tore **[Oris]** free and drove the butt into its jaw.
 
 The third Veil did not rush them. It ran along the platform toward the center of the room.
 
@@ -74,7 +74,7 @@ The hum in the air came from there. Not singing. Not words. A wrong sound that m
 
 The node.
 
-"That one!" Rowan pointed with [Oris].
+"That one!" Rowan pointed with **[Oris]**.
 
 Lysette was already moving. She came down the last steps fast, boots splashing, and threw a knife. It struck the Veil's arm and did nothing useful. The Veil kept running.
 
@@ -112,11 +112,11 @@ Teeth broke on the metal. Clara swung the rope coil and hit the Veil across the 
 
 It was not much. It was enough.
 
-Rowan ripped [Sunward] free, slammed the shield boss into the Veil's face, and stepped wide so Felix had a line. Felix fired from the stair. The shot took the Veil through the side of the head.
+Rowan ripped **[Sunward]** free, slammed the shield boss into the Veil's face, and stepped wide so Felix had a line. Felix fired from the stair. The shot took the Veil through the side of the head.
 
 Gray dust washed over the black water.
 
-Rowan staggered, caught his balance, and pushed toward the platform. He swung [Sunward] at another hand reaching from the water and smashed the fingers away. Then he lunged, planted his spear, and hauled himself up onto the stone.
+Rowan staggered, caught his balance, and pushed toward the platform. He swung **[Sunward]** at another hand reaching from the water and smashed the fingers away. Then he lunged, planted his spear, and hauled himself up onto the stone.
 
 The Choir pressed harder.
 
@@ -126,11 +126,11 @@ Break it now. Rowan climbed onto the platform. The Veil at the node turned.
 
 Up close, its camp coat was soaked and stiff. Its eyes were pale. Its mouth moved, maybe trying to speak, maybe trying to pray to the stone under its hands.
 
-Rowan did not care. He drove [Oris] into its chest. The Veil staggered back, still holding the stone. Rowan yanked the spear free and hit it with [Sunward]. The shield blow broke its grip. The Veil fell into the water.
+Rowan did not care. He drove **[Oris]** into its chest. The Veil staggered back, still holding the stone. Rowan yanked the spear free and hit it with **[Sunward]**. The shield blow broke its grip. The Veil fell into the water.
 
 Tomas jumped in and finished it with a blade through the neck. He shoved the body under, then climbed back onto the stone with water pouring off his coat. He grabbed Rowan's shoulder and pulled him toward the node before the water could drag them apart. Rowan nodded once and pushed himself back to his feet.
 
-The node stone kept humming. Rowan raised [Oris] and stabbed the carved lines.
+The node stone kept humming. Rowan raised **[Oris]** and stabbed the carved lines.
 
 The spear point sparked and slid off. He tried again. The stone was harder than it looked. Clara climbed onto the platform beside him, soaked to the knees. She pointed at the water around the base, then made a lifting sign.
 
@@ -140,7 +140,7 @@ Clara took the water flask from her belt, held it with both hands, and breathed 
 
 It did not splash. It lifted in a thick ring, turning as if a hand had caught it from below.
 
-The glow under the stone showed clearer. A crack. A seam, and rowan understood. He reversed [Oris], set the butt against the seam, and drove the spear in with all his weight.
+The glow under the stone showed clearer. A crack. A seam, and rowan understood. He reversed **[Oris]**, set the butt against the seam, and drove the spear in with all his weight.
 
 The crack widened. Felix fired one more shot into the upper line of the stone.
 
@@ -148,7 +148,7 @@ The carved face split. The hum broke. The sound came back like air after being h
 
 Water fell as people gasped and someone swore. Piers shouted, "I hated that!" from the stair, and no one told him to be quiet.
 
-Rowan pulled [Oris] free. The node stone was dead. But the water beside the platform was still moving. Not in circles now.
+Rowan pulled **[Oris]** free. The node stone was dead. But the water beside the platform was still moving. Not in circles now.
 
 It was being pulled down. Rowan turned.
 
@@ -160,7 +160,7 @@ A Mawgate was a tunnel gate in the ground, a Hush gate. It did not just let bad 
 
 You had to close it. The black-armored man dropped onto the platform from the upper stair. Rowan spun, shield up.
 
-The hooded man did not look at him. His black plate was cracked across one shoulder, and his left arm moved stiffly. [Exa] was in his hand.
+The hooded man did not look at him. His black plate was cracked across one shoulder, and his left arm moved stiffly. **[Exa]** was in his hand.
 
 He went straight to the tunnel gate. A Veil crawled out of the water behind him.
 
@@ -168,7 +168,7 @@ He went straight to the tunnel gate. A Veil crawled out of the water behind him.
 
 The black-armored man turned as if he had heard the words before they were spoken. The Veil leaped.
 
-[Exa] snapped open. The two black wings flared wide and caught the Veil in the chest. The force threw it back into the water. The Veil thrashed and grabbed for the platform edge.
+**[Exa]** snapped open. The two black wings flared wide and caught the Veil in the chest. The force threw it back into the water. The Veil thrashed and grabbed for the platform edge.
 
 The man folded the wings, stepped in, and drove the lance down through the Veil before it could rise. He twisted the lance free and kicked the breaking body back into the black water.
 
@@ -176,7 +176,7 @@ Gray dust spread across the surface. Then he knelt by the gray seam.
 
 Rowan wanted to ask what he was doing. He also wanted the hole gone.
 
-The hooded man set one hand on the stone beside the tunnel gate. His other hand held [Exa] low. The air around the crack changed. The pull weakened for a breath.
+The hooded man set one hand on the stone beside the tunnel gate. His other hand held **[Exa]** low. The air around the crack changed. The pull weakened for a breath.
 
 The man drove the butt of the lance into the stone at the seam's edge, once, then again, in a pattern Rowan could not follow. It was not wild. It was exact.
 

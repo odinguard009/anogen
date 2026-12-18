@@ -130,7 +130,7 @@ No voice. No summon, and rowan's shoulders dropped. He mouthed something that lo
 
 Eden almost smiled.
 
-He took a spear from the chest and put it in Rowan's hand. Rowan took [Sunward] too, the broad round shield with its dull metal face, and slid his arm through the straps. Felix lifted a plain kit blade from the issue line, since his rifle was already with him. Clara took a water flask and a strap bag. Piers grabbed a shield and looked proud until he realized he was holding it upside down.
+He took a spear from the chest and put it in Rowan's hand. Rowan took **[Sunward]** too, the broad round shield with its dull metal face, and slid his arm through the straps. Felix lifted a plain kit blade from the issue line, since his rifle was already with him. Clara took a water flask and a strap bag. Piers grabbed a shield and looked proud until he realized he was holding it upside down.
 
 Eden handed him the shield the right way. Piers made a small bow.
 

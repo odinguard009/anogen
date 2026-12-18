@@ -96,7 +96,7 @@ Lysette sat down with the paper sleeve and her own notebook. The desk was bare e
 
 She could use her Tenet here.
 
-The thought came with the old warning she had learned to respect. Her Tenet, [Witness], let her touch a place and see what had happened there a little while ago. It showed her the room's last minutes as ghost-light, like people moving through water, but it did not show her thoughts and it did not answer every question. It also hurt.
+The thought came with the old warning she had learned to respect. Her Tenet, **[Witness]**, let her touch a place and see what had happened there a little while ago. It showed her the room's last minutes as ghost-light, like people moving through water, but it did not show her thoughts and it did not answer every question. It also hurt.
 
 She had first felt it on her fever night at thirteen, when the world had gone too bright and too loud and then left her with this strange sight. Only a few children ever had that fever night, the Kindling, and that was why the school kept a list of them. Lysette had been on the list since.
 

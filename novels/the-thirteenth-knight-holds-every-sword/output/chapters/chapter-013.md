@@ -1,6 +1,6 @@
 # Chapter 13: Folded Paper
 
-The prep room on the third floor had been busy all afternoon, full of chairs, ribbon rolls, and students carrying boxes for the winter ball, but after supper it went quiet. Eden slipped in when the last pair of Year 4 students left with a crate between them, then sat alone on the edge of a table near the window. One mana lamp burned low on the wall, and the rest of the room lay in soft shadow.
+The prep room on the third floor had been busy all afternoon, full of chairs, ribbon rolls, and students carrying boxes for the Winter Ball, but after supper it went quiet. Eden slipped in when the last pair of Year 4 students left with a crate between them, then sat alone on the edge of a table near the window. One mana lamp burned low on the wall, and the rest of the room lay in soft shadow.
 
 He had spent the day doing errands that were easy to forget. He had carried frames, sorted lists, and stood in the right places when Lysette looked over. It had been a good day for staying invisible, which was what he wanted. The folded paper in his coat had pressed against him through every one of those normal jobs.
 
@@ -52,7 +52,7 @@ So that was all. A warning with no answer. He looked down at the paper and felt 
 
 He read the lines again, this time not as a thief's note but as a trail. Names. Times, and the exchange. Marks that could mean called, answered, missed, taken. He did not know which mark meant which, and guessing too much would make him stupid. But the pattern was there.
 
-The winter ball prep had put every Year 5 student on lists all week. Slips, duties, room assignments, names called out in halls. If someone wanted to find students and know where they would be, this was the season for it. Eden had spent the whole afternoon carrying those lists from room to room, and he had not thought twice about it because everyone else was doing the same.
+The Winter Ball prep had put every Year 5 student on lists all week. Slips, duties, room assignments, names called out in halls. If someone wanted to find students and know where they would be, this was the season for it. Eden had spent the whole afternoon carrying those lists from room to room, and he had not thought twice about it because everyone else was doing the same.
 
 That was the annoying part. Bad things liked places where everyone was busy.
 

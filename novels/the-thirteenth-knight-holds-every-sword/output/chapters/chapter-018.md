@@ -66,7 +66,7 @@ The thing knew it too. It stopped rushing and began to circle, keeping him turne
 
 The word came out clear. A round shield dropped into his left hand at once.
 
-It was his own [Sunward], the broad shield from the drill list bound to his Vault Card, solid metal with a plain rim and a worn grip. No armor came with it. He was off duty. But the shield was real, and it was in his hand the moment he said the word.
+It was his own **[Sunward]**, the broad shield from the drill list bound to his Vault Card, solid metal with a plain rim and a worn grip. No armor came with it. He was off duty. But the shield was real, and it was in his hand the moment he said the word.
 
 Rowan slammed it into the thing's face. The impact snapped its head back. The borrowed face twisted, and for a moment Pella's smile hung crooked on something that was no longer trying to look human.
 
@@ -118,7 +118,7 @@ Rowan's mouth opened. "Wait-"
 
 The shadow moved. The man was gone. The lamp gave one last weak flutter and went out.
 
-Rowan stood in the dark with [Sunward] on his arm, the carrying pole in his hand, and gray dust on his boots. He waited until his breathing slowed enough to move. Then he lit the spare match from his pocket, found the nearest frame crate, and took three frames because he had come for frames and because he needed something normal to hold.
+Rowan stood in the dark with **[Sunward]** on his arm, the carrying pole in his hand, and gray dust on his boots. He waited until his breathing slowed enough to move. Then he lit the spare match from his pocket, found the nearest frame crate, and took three frames because he had come for frames and because he needed something normal to hold.
 
 He left the empty coat where it lay. Outside, the path up to the wall was still quiet.
 
@@ -172,7 +172,7 @@ The cold always came after the armor. It was the price of putting that much weig
 
 The black lance leaned against the oar frame beside him. It was long and dark, with a plain shape, except for the ring near its end where a folded wing mechanism sat shut. In the store's dark it looked like a piece of night someone had forgotten to put away.
 
-He touched the shaft. He touched the shaft and let [Exa] break into shadow.
+He touched the shaft. He touched the shaft and let **[Exa]** break into shadow.
 
 The lance broke into shadow and went back where it belonged. Eden crouched by the gray dust heap.
 

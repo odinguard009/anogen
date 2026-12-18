@@ -4,17 +4,17 @@ The store room by the lake sat under the trees below the school's inner wall, a 
 
 She had the countersignature.
 
-Her mother had signed it after Ysolde's form 13-B came through the proper channel and left no room to pretend this was only school business. Lysette had not thanked her mother. Her mother had not offered the signature like a gift.
+Her mother had signed it after Ysolde's Form 13-B came through the proper channel and left no room to pretend this was only school business. Lysette had not thanked her mother. Her mother had not offered the signature like a gift.
 
 The paper was in Lysette's pocket now. That was what mattered.
 
-Rowan walked beside her with [Oris] in hand, the long spear held easy and upright. The gold band below the spearhead caught a little light when he moved. Clara stayed close to his injured shoulder. Felix carried a lamp. Eden came behind them with the same blank face he wore in every hallway.
+Rowan walked beside her with **[Oris]** in hand, the long spear held easy and upright. The gold band below the spearhead caught a little light when he moved. Clara stayed close to his injured shoulder. Felix carried a lamp. Eden came behind them with the same blank face he wore in every hallway.
 
 They looked like a squad on an errand. Lysette wanted it to stay that way.
 
 "Do we know he is still in there?" Felix asked.
 
-"We know the room was used," Lysette said. "We know the lock is new. We know Oren Vell and Ione Marsh did not put themselves in rafters."
+"We know the room was used," Lysette said. "We know the lock is new. We know missing students do not end up in rafters by themselves."
 
 Rowan glanced at the trees. "And the fake guard?"
 
@@ -36,7 +36,7 @@ He tapped two fingers against his chest once, breathed in, and spoke clearly.
 
 "Sunward."
 
-[Sunward] came to his left arm in one quick beat, the round shield solid on his grip. Rowan rolled his shoulder once and set [Oris] forward with his other hand.
+**[Sunward]** came to his left arm in one quick beat, the round shield solid on his grip. Rowan rolled his shoulder once and set **[Oris]** forward with his other hand.
 
 Clara stared at him. "You could have done that at the door."
 
@@ -68,11 +68,11 @@ He looked at the paper without reading it.
 
 The man's eyes moved past her, quick, to the path behind them. To the trees. To the water door side.
 
-Rowan lifted [Sunward] a little. The man saw the shield and the spear and changed his mind. He reached into his coat.
+Rowan lifted **[Sunward]** a little. The man saw the shield and the spear and changed his mind. He reached into his coat.
 
 "Card," Felix said, sharp.
 
-The man pulled out a vault card and spoke a seal word under his breath. A short club snapped into his hand.
+The man pulled out a Vault Card and spoke a seal word under his breath. A short club snapped into his hand.
 
 Lysette went still. The card had worked. It should not have worked if he was not a listed holder. That was the rule. A card answered its listed holders.
 
@@ -86,7 +86,7 @@ She kept her voice steady. Behind her, she heard Rowan shift his weight and Clar
 
 If this went bad, she wanted no one rushing blind. Rowan stepped in before the man could lift it.
 
-The shield hit first. [Sunward] took the man's arm and drove it into the door frame. Rowan's spear came in low, not stabbing, just pinning space so the man could not rush past.
+The shield hit first. **[Sunward]** took the man's arm and drove it into the door frame. Rowan's spear came in low, not stabbing, just pinning space so the man could not rush past.
 
 "Drop it," Rowan said.
 
@@ -158,7 +158,7 @@ Eden lifted Felix's lamp toward the rafters.
 
 Lysette saw the boots first. Two students lay on the boards above the boat racks, tied and still. A blanket had been thrown over them badly, as if someone had left in a hurry.
 
-Rowan set [Oris] down and climbed up before anyone told him to. Clara passed him the lamp.
+Rowan set **[Oris]** down and climbed up before anyone told him to. Clara passed him the lamp.
 
 "It's Ione," Rowan said. His voice changed. "Ione Marsh. And-"
 

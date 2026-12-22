@@ -762,6 +762,36 @@
       "kind": "STATE",
       "owns": "latest progress snapshot",
       "not_here": "chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/canon-register.md",
+      "kind": "RECORD",
+      "owns": "canon register index",
+      "not_here": "canon facts -> input/bible/"
+    },
+    {
+      "path": "process/records/ch-001-known-qa-baseline.md",
+      "kind": "RECORD",
+      "owns": "ch-001 QA baseline notes",
+      "not_here": "chapter prose"
+    },
+    {
+      "path": "process/records/character-progression-ledger.md",
+      "kind": "LEDGER",
+      "owns": "character progression status",
+      "not_here": "chapter prose"
+    },
+    {
+      "path": "process/records/locked-rule-trace.md",
+      "kind": "RECORD",
+      "owns": "locked-rule trace evidence",
+      "not_here": "canon facts"
+    },
+    {
+      "path": "process/records/opencode-production-workflow.md",
+      "kind": "CONFIG",
+      "owns": "opencode production workflow notes",
+      "not_here": "story canon"
     }
   ]
 }

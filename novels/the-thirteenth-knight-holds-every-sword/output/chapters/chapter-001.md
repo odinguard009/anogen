@@ -8,11 +8,11 @@ Corby was thirty-two, with a thin beard, a cracked tooth, and a knife he liked t
 
 The grinning one nudged the big one. "I saw it first," he said. "You saw nothing first," the big one said. "I saw her turn in." The nervous one rolled his eyes. "Can we take the bag before you marry it?" he said.
 
-Corby stepped in. "Give it," he said. The woman looked at him with wet eyes. "Please," she said. "I just finished my shift." The big one laughed. He was bald and smiling like this was a game.
+Corby stepped in and said, "Give it," but the woman only looked at him with wet eyes and said, "Please. I just finished my shift." The big one laughed. He was bald and smiling like this was a game.
 
 "Shift's over," he said. "Bag too." The other two moved in from the sides. One had the grin. One had the nerves. "Easy," the nervous one said. "Just take it and go."
 
-Corby reached for the bag when someone spoke from the edge of the lamp light. "Leave her. Walk away." Corby jumped. A man stood under the bracket where the lamp's light ended. He wore a long dark cloak with the hood up. The light touched the cloak and stopped there. Corby's eyes could not find a face.
+Corby reached for the bag when someone spoke from the edge of the lamp light: "Leave her. Walk away." Corby jumped. A man stood under the bracket where the lamp's light ended. He wore a long dark cloak with the hood up. The light touched the cloak and stopped there. Corby's eyes could not find a face.
 
 The woman turned toward the hooded man and said, "Please." Her voice was soft, and it made Corby's skin itch. The big one pointed his knife at the stranger. "Four of us," the big one said. "One of you. You walk away."
 

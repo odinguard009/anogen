@@ -8,7 +8,7 @@ Clara appeared in the doorway as if summoned by bad decisions. "Sit down," she s
 
 "You're limping in the hall." "It's a walking limp." She pointed at the cot.
 
-Rowan sat. The cot complained. Clara did not.
+Rowan sat and the cot complained, but Clara did not.
 
 She knelt, checked the bandage, and pressed around the bruise. Rowan hissed. "Scale of one to ten," she said.
 

@@ -1,4 +1,5 @@
 # Proposals audit
+Kind: PLAN | Owns: proposals audit | Not here: chapter prose
 
 > V4 align (2026-12-19): istilah lama dipetakan ke Aevum v4 (Aevaseed/Trait; senjata lama Lysette -> [Tollis]). Arc/chapter lama = legacy reference.
 

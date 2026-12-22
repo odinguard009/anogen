@@ -6,7 +6,7 @@ Piers sneezed from somewhere behind a stack of ledger boxes. "The dust started i
 
 Lysette preferred the basement anyway because the basement had records, and records did not pretend. The table in the middle of the room held three things: the missing-person slip for Sera Iven, the map Felix had taken from the saboteur, and the two logbooks that were making Lysette's headache worse. One log came from Hallowcrest's front gate. One came from North Lantern patrol desk. Both were official. Both were clean.
 
-Both said Sera Iven had been in two places at the same time. Lysette read the lines again. **Hallowcrest gate log, 9:12 at night, monday, 10 Nov:** *S. Iven, lamp shop delivery, exit signed.* **North Lantern patrol log, 9:12 at night, monday, 10 Nov:** *S. Iven reported disturbance near tea house, statement taken.* Same name. Same minute.
+Both said Sera Iven had been in two places at the same time. Lysette read the lines again. **Hallowcrest gate log, monday night, 10 Nov, nine-twelve:** *S. Iven, lamp shop delivery, exit signed.* **North Lantern patrol log, 9:12 at night, monday, 10 Nov:** *S. Iven reported disturbance near tea house, statement taken.* Same name. Same minute.
 
 Different places. Mira leaned over the table. "Maybe there are two Sera Iven." "With the same job?" Lysette asked. "Norhaven is disappointing in many ways." Felix sat on the edge of a crate, nose still bruised from yesterday. "The patrol log is written too clean." Lysette looked at him. "Explain." He pointed with a pencil, not touching the ink. "No blot. No correction. Patrol desk is messy. Even when they lie, they lie messily." Piers raised a hand. "I also lie messily." "Not now," Lysette said.
 
@@ -38,7 +38,7 @@ Lysette kept her voice controlled. "Can you confirm in writing?" "Come get it," 
 
 They lasted until the bell. North Lantern patrol desk sat inside a brick box of a building beside the tram office. The front counter was scarred by keys, wet stamps, and years of elbows. A radio behind it hissed under a constable's hand. A board on the wall listed open calls in chalk. Bram was younger than his voice sounded, with dark circles and a uniform collar that had given up. He read the copied log once. His face hardened.
 
-"That's not mine," he said. Lysette placed the staff index signature sample beside it. "We checked." Bram pulled his own ledger and flipped back to monday, 10 Nov night. His finger stopped on a line. "South call. Truck hit a post. 8:40 to 9:50. I signed in and out." He tapped the page. "I wasn't even here." Felix leaned in. "Can someone insert a page?" "No." Bram lifted the binding. "Stitched. You'd see it."
+"That's not mine," he said. Lysette placed the staff index signature sample beside it. "We checked." Bram pulled his own ledger and flipped back to that monday night. His finger stopped on a line. "South call. Truck hit a post. 8:40 to 9:50. I signed in and out." He tapped the page. "I wasn't even here." Felix leaned in. "Can someone insert a page?" "No." Bram lifted the binding. "Stitched. You'd see it."
 
 Mira pointed at the copy. "So someone made a fake and dropped it where it would be found." Bram's jaw worked. "Someone used my name." He took a stamp, pressed it hard into a blank confirmation slip, and wrote beneath it in block letters: *I DID NOT TAKE OR AUTHORIZE THIS STATEMENT. K. BRAM.* The stamp left a red mark. Real ink. Real pressure. Lysette took the slip.
 

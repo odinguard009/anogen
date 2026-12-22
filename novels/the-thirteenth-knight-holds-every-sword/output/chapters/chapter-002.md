@@ -100,7 +100,7 @@ Rowan Tallis stood beside her with a round shield strapped to his arm and a prac
 
 Piers Lund and Mira Dosh were arguing over a bundle of practice markers Mira had pulled from her Item Vault Card. Only students with an Aiwa-spark could use one, and every card answered to its own category. Tomas Hine sat on the bench tying and retying the strap on his guard, missing the same loop twice.
 
-Felix Ashford leaned on the fence just outside the line, close enough to be part of the noise and far enough to pretend he was not. He had a wooden training rifle and the expression of someone who had counted every mistake in the yard before anyone else noticed it.
+Felix Ashgrove leaned on the fence just outside the line, close enough to be part of the noise and far enough to pretend he was not. He had a wooden training rifle and the expression of someone who had counted every mistake in the yard before anyone else noticed it.
 
 Eden stopped at the edge of the line.
 

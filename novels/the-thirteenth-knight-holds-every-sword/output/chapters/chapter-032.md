@@ -1,6 +1,6 @@
 # Chapter 32: Old Signals
 
-Felix Ashford spent the morning with a maintenance bell and a headache.
+Felix Ashgrove spent the morning with a maintenance bell and a headache.
 
 Eden's warning about a hand signing the dark still sat in the room, and Felix wanted something solid to close around it.
 

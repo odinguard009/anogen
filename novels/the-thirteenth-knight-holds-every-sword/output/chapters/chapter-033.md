@@ -1,6 +1,6 @@
 # Chapter 33: Felix Alone
 
-Felix Ashford took the roof because no one else would.
+Felix Ashgrove took the roof because no one else would.
 
 He had hoped the dark would stay quiet. It never did.
 

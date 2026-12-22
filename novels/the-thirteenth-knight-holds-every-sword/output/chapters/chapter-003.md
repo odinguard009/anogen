@@ -120,7 +120,7 @@ Lysette closed her notebook. "Everyone lies. Some people leave paper."
 
 The tea warehouse behind the market road smelled of wet leaves and old smoke. Rain dripped from the sign and darkened the crates stacked along the wall. The lane beside it was narrow enough that two people could pass only by turning their shoulders.
 
-Felix Ashford was already there, standing under the warehouse eave as if rain had personally offended him.
+Felix Ashgrove was already there, standing under the warehouse eave as if rain had personally offended him.
 
 "You said office errand," he told Lysette.
 

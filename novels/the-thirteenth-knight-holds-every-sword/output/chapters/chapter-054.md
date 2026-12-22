@@ -72,23 +72,7 @@ Lila crossed out hers.
 
 The room was quiet.
 
-Clara came.
-
-Rowan.
-
-Felix.
-
-Tomas.
-
-Piers.
-
-Eden.
-
-Lysette.
-
-The squad.
-
-Mira looked at them.
+Then the squad came in, Clara with Rowan, Felix, Tomas, Piers, Eden, and Lysette. Mira looked at them.
 
 "One hundred and five left."
 
@@ -339,13 +323,11 @@ She took it.
 
 Mira closed the notebook.
 
-Arc 1.
+Arc 1 was over, but Golden Sword was still together.
 
-The Thirteenth Knight Holds Every Sword.
+The Thirteenth Knight holds every sword.
 
-Not done.
-
-But started.
+Not done, but started.
 
 The squad went to breakfast.
 
@@ -1133,7 +1115,7 @@ Mira wrote.
 
 *Arc 1: names kept, gate sealed, squad intact.*
 
-She drew a small sword.
+She drew a small blade.
 
 Badly.
 

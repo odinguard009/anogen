@@ -6,7 +6,7 @@ Names, Sera's statement, the relay device.
 
 The map. She put it on the captain's desk. He was not there.
 
-She waited. An hour. Two.
+She waited. An hour, then two.
 
 He came. He read. His face changed.
 

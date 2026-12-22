@@ -4,7 +4,7 @@ Tomas heard the voice in the stairwell. His own. "Come down."
 
 He stopped. The squad was ahead, and Clara's bandage roll was there.
 
-Rowan's laugh. Mira's pen scratching. Piers humming.
+Rowan's laugh, Mira's pen scratching, Piers humming.
 
 Felix silent. Lysette talking. Eden...
 

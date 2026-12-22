@@ -2,19 +2,19 @@
 
 Clara did not want to go back down. She went anyway. Sera was safe in the clinic with two patrol guards Lysette had finally forced out of the office. Real guards, bored but present. Mira stayed with Sera.
 
-The rest of the squad went to the drain. Not to breach the gate. To map it. To confirm.
+The rest of the squad went to the drain. Not to breach the gate, but to map it and confirm.
 
 To make a report no one could ignore. Clara carried the med case. Her hands were steady.
 
 Her stomach was not. The drain smelled worse in daylight. Like old coins and wet cloth. Rowan went first.
 
-Eden second. Lysette third. Clara fourth.
+Eden second, Lysette third, Clara fourth.
 
 Felix and Tomas above. Piers held the rope and looked like he regretted every choice in his life. "Deep breaths," Clara told him.
 
 "I'm breathing all of them." "Slowly." "No." She almost smiled.
 
-The side room was ruined. The wall was broken. Stone scattered.
+The side room was ruined. The wall was broken and stone scattered.
 
 The circle mark on the floor was cracked. But still warm. Clara felt it through her boots.
 

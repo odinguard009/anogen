@@ -6,7 +6,7 @@ Each time she asked for the code. Each time Eden or Lysette pulled her back when
 
 Mira sat in the committee room and stared at the number. One hundred and twelve. Sera's name was there, crossed out now.
 
-Mira had crossed it out herself. One. Hanna Wess was there. Alive.
+Mira had crossed it out herself. One. Hanna Wess was there, alive.
 
 Still in the clinic. Mira circled her. Kellan. The clerk.
 

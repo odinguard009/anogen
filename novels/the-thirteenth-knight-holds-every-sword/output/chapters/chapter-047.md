@@ -4,7 +4,7 @@ Lysette counted the damage. Not the stone, but the people.
 
 Sera: leg wound, infection risk, malnutrition, shock. Rowan: split knuckles, shoulder strain. Eden: cut arm, bruised ribs, exhaustion.
 
-Clara: hand cut, smoke strain. Felix: burned palm, spent coils. Mira: no sleep.
+Clara had a hand cut and smoke strain. Felix had a burned palm and spent coils. Mira had no sleep.
 
 Tomas: bruised shoulder. Piers: bruised everything. Lysette: a headache that felt like a nail.
 

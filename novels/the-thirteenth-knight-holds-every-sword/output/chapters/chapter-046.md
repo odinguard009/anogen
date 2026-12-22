@@ -8,13 +8,13 @@ The blue thread was still around Sera's wrist. The yard was bright. Normal.
 
 Students crossing and bells ringing. Sera flinched at every bell, and Rowan felt it.
 
-He didn't say anything. He just held her steadier. "Sorry," Sera said.
+He didn't say anything, just held her steadier. "Sorry," Sera said.
 
 "Don't." "I'm heavy." "You're not."
 
 "You're lying." "Yes." Sera laughed.
 
-Mira sat on the bench. "Read," Mira said. Sera blinked.
+Mira sat on the bench. "Read," Mira said, and Sera blinked.
 
 "The book?" "You owe me." Sera took it.
 

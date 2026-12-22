@@ -22,11 +22,11 @@ Behind the dusty glass, above the counter, hung a cheap wall clock with a brass 
 
 Felix shook his head. "Mana clocks don't stop at a clean minute when the spring breaks. They drag." Lysette took out her notebook and wrote *9:17*. Eden looked at the clock and felt the small wrongness settle in.
 
-Not blood. Not a body. A time. A place cleaned too well.
+Not blood, not a body, but a time and a place cleaned too well.
 
 A missing name. The city could call that nothing. He had seen enough nothings become graves.
 
-"Lysette," he said. She heard the change in his voice. Her eyes sharpened. "What?" "Let us ask the neighbors. Just questions. Public street. No entry."
+"Lysette," he said. She heard the change in his voice and her eyes sharpened. "What?" "Let us ask the neighbors. Just questions. Public street. No entry."
 
 It fit procedure. Barely. Lysette held his gaze for a moment, then nodded. "Pairs," she said. "Clara and Rowan, tea house side. Felix and Mira, tram stop. Piers and Tomas, watch repair stall. Eden with me."
 
@@ -38,13 +38,13 @@ Lysette and Eden took the alley side, where a narrow service door led to the bac
 
 Eden crouched. The ground here was stone, hard to read. But stone still kept stories if someone had been careless. A thin line of black dust lay in the crack near the threshold.
 
-He touched the air above it, not the dust itself. "Oil ash," he said. Lysette crouched beside him. "From a lamp?"
+He touched the air above it, not the dust itself. "Oil ash," he said. Lysette crouched beside him and asked, "From a lamp?"
 
 "From a mana lamp when the coil burns wrong." He had seen it in field kits, in bad workshops, in places where someone used too much mana and not enough patience. Lysette leaned closer. "Could be maintenance."
 
 "Could be," Eden said. Then he saw the second thing. A child's wooden toy trolley, no bigger than his palm, wedged under the drain grate.
 
-He pulled it free carefully. The wheel was broken. Lysette looked at it. "From the street?"
+He pulled it free carefully. The wheel was broken. Lysette looked at it and asked, "From the street?"
 
 "Maybe." Eden stood and looked toward the road. A little boy stood near the tram stop with his mother, crying in the angry, heartbroken way children cried when the world had committed a serious injustice. The mother was rummaging through a bag.
 
@@ -54,7 +54,7 @@ He stopped a polite distance from the mother and held up the toy. "Is this yours
 
 The mother exhaled. "Oh, thank the saints. Where did you find it?" "By the drain," Eden said. He handed it over. The boy grabbed it like treasure.
 
-The mother smiled. "Thank you, student." Eden nodded. He should have walked back.
+The mother smiled. "Thank you, student." Eden nodded, though he should have walked back.
 
 Instead he asked, "Did you come by this street monday night, 10 Nov?" The mother frowned. "Monday night, 10 Nov? Yes. We passed late. The lamp shop was still open. My boy wanted to look at the blue glass."
 

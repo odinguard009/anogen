@@ -22,7 +22,7 @@ North Lantern watch did not use morning drops. They used the radio room or sent 
 
 A person brought a slip to a public desk in daylight and left no face behind in memory. She thanked the clerk, took a copy, and stepped into the corridor.
 
-Hallowcrest was already awake. year five students passed in uniform coats, books under arms, vault cards clipped to belts or collars depending on habit. The item vault cards were the common ones, matte little plates that looked harmless until someone tapped one with Aiwa-spark and pulled out a pen case or med kit. Weapon and Armor cards were rarer in the halls, and spirit vault cards rarer still. At this hour most of them were just part of getting dressed.
+Hallowcrest was already awake. year five students passed in uniform coats, books under arms, vault cards clipped to belts or collars depending on habit. The item vault cards were the common ones, matte little plates that looked harmless until someone tapped one with Aiwa-spark and pulled out a pen case or med kit. Weapon and armor cards were rarer in the halls, and spirit vault cards rarer still. At this hour most of them were just part of getting dressed.
 
 Normal school life. Lysette had learned to trust normal school life the way she trusted bridge rails. Useful, until the one day it broke. Piers came around the corner carrying a stack of forms high enough to hide his bad decisions.
 
@@ -38,7 +38,7 @@ Mira stepped over a form without looking down. "You found gravity." Tomas crouch
 
 Tomas whispered, "Please don't salute paperwork." Lysette looked past them.
 
-Rowan and Clara were coming from the infirmary corridor. Rowan had a training shield case on his back, the strap too small for his shoulders, and Clara carried a little box of wrapped wrist tape. Behind them, Felix walked with his hands in his coat pockets and a folded newspaper under one arm. Eden Wren was last, as usual, half a step behind everyone else.
+Rowan and Clara were coming from the infirmary corridor. Rowan had a training shield case on his back, the strap too small for his shoulders, and Clara carried a little box of wrapped wrist tape. Behind them, Felix walked with his hands in his coat pockets and a folded newspaper under one arm. Eden was last, as usual, half a step behind everyone else.
 
 He looked normal. That was also becoming a problem.
 
@@ -90,7 +90,7 @@ Clara's voice softened. "People who work late." "People who close up," Felix sai
 
 Tomas swallowed. "That's awful." It was. Lysette wrote it down anyway.
 
-*Targets: late workers / low attention / easy to forget.* The words looked uglier on paper. She opened the school case ledger and filled in the header. Date. District. Cross-reference. Assigned observer unit: Year 5 the squad under discipline committee supervision. Her pen paused over the signature line.
+*Targets: late workers / low attention / easy to forget.* The words looked uglier on paper. She opened the school case ledger and filled in the header. Date. District. Cross-reference. Assigned observer unit: year five the squad under discipline committee supervision. Her pen paused over the signature line.
 
 If she wrote Eden's name into too many reports, she made a pattern. If she left it out, she made a blind spot. She wrote his name.
 

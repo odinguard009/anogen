@@ -2,19 +2,19 @@
 
 Eden left Hallowcrest after lights-out through the laundry stair and hated himself for how easy it had become.
 
-The route was muscle now. Loose window latch. Ivy wall. Service lane. Keep to the dark where the mana lamps flickered. Do not look like a student. Do not look like a thief. Look like someone with nowhere better to be.
+The route was muscle now. Loose window latch, ivy wall, service lane. Keep to the dark where the mana lamps flickered. Do not look like a student and do not look like a thief. Look like someone with nowhere better to be.
 
 He told himself he was only checking the garden drain and the embankment road. He told himself he would not engage. The lie was thin.
 
 North Lantern at night was quieter than day but never still. A tram clattered far off. A radio played behind a closed window. Somewhere near the canal a dog barked once and gave up. The river smell came up through the streets, wet stone and rust.
 
-Eden kept his coat collar up and his mana low. He had no armor tonight. No hooded shape. No Vesk. No soldiers. Just Eden Wren, Year 5 student, off grounds without permission.
+Eden kept his coat collar up and his mana low. He had no armor tonight. No hooded shape, no Vesk, no soldiers. Just Eden Wren, Year 5 student, off grounds without permission.
 
 If patrol caught him, Lysette would kill him. If he did nothing, the thing that had worn her voice might come back. He reached the embankment road.
 
 The old flood wall rose on one side, black stone slick with moisture. The service lane ran below it, narrow and uneven. A mana lamp at the corner buzzed and dimmed, buzzed and dimmed. By day this road carried maintenance trolleys and bored inspectors. By night it became a throat. The wall kept sound in. The river kept people away. Even the tram line above felt distant.
 
-Eden walked it once like a student cutting home late. Then he walked it again like someone hunting. He checked corners. Door seams. Drain mouths. Loose stone. The places where a person could hide and where a thing that was not a person could hide better.
+Eden walked it once like a student cutting home late. Then he walked it again like someone hunting. He checked corners, door seams, drain mouths, loose stone. The places where a person could hide and where a thing that was not a person could hide better.
 
 His shoulder still ached from the last fight. His mana was full enough, but full did not mean careless. He kept aura tight around his ribs and ankles, enough to move quietly, not enough to burn.
 

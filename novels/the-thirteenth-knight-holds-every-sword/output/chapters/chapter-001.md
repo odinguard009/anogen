@@ -1,6 +1,6 @@
 # Chapter 1: The Rooftop
 
-> "A closed door keeps out the rain, not the trouble." — Old Norhaven saying
+> "A closed door keeps out the rain, not the trouble." — Norhaven saying
 
 Tallow Row was a back alley behind a closed pawnshop in the lower city of Norhaven.
 
@@ -112,15 +112,11 @@ The rain started again, light and cold.
 
 It washed the gray dust into the cracks between the stones.
 
-Corby did not know what that meant, but he knew he wanted to be far away.
-
-He ran past the pawnshop and into the main street.
+Corby did not know what that meant, but he knew he wanted to be far away. He ran past the pawnshop and into the main street.
 
 He did not stop. He did not look behind him. He ran until his chest burned.
 
-The stranger stood over the empty coat and bent to pick up two things from the gray dust by the empty operator coat.
-
-A folded exchange duty sheet and a Registry staff card.
+The stranger stood over the empty coat and bent to pick up two things from the gray dust by the empty operator coat: a folded exchange duty sheet and a Registry staff card.
 
 He held the exchange duty sheet under the lamp and read it.
 
@@ -139,7 +135,7 @@ He ran and he did not look back again.
 
 The roof of the old observatory tower was a small garden five floors up, the size of a classroom.
 
-It had a dwarf apple tree as tall as a door, four herb beds, a low stone wall around the edge, and a broken brass telescope as long as a rowboat lying on its side. The grass was green, which made no sense this late in the autumn, when every other roof in Norhaven had gone brown a month ago. A black sign on the roof door said that the roof was closed to students, by order of the Discipline Committee.
+It had a dwarf apple tree as tall as a door, four herb beds, a low stone wall around the edge, and a broken brass telescope as long as a rowboat lying on its side. The grass was green, which made no sense this late in the autumn, when every other roof in Norhaven had gone brown a month ago. A black sign on the roof door said that the roof was closed to students, by order of the discipline committee.
 
 Eden Wren, a student in his fifth year, lay in the grass behind the telescope with his coat over his face.
 
@@ -167,7 +163,7 @@ The crying was real.
 
 It came from the other side of the telescope, one step away. Someone sat on the low wall of the herb bed with her back to him, trying not to make a sound. He lifted the edge of the coat one finger wide.
 
-He knew the hair before he saw the face, and so did everyone at Hallowcrest. Long silver hair to the middle of her back, with one thin braid across the top like a crown. It belonged to Lysette Hollen, vice-chair of the Discipline Committee, in his own year. In four years she had written up half the school. He had never spoken to her.
+He knew the hair before he saw the face, and so did everyone at Hallowcrest. Long silver hair to the middle of her back, with one thin braid across the top like a crown. It belonged to Lysette Hollen, vice-chair of the discipline committee, in his own year. In four years she had written up half the school. He had never spoken to her.
 
 Her shoulders shook. She held the back of her hand against her mouth.
 

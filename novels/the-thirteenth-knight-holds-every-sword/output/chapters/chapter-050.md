@@ -24,9 +24,9 @@ Piers cheered. Mira kicked him. "Not a victory."
 
 She made a choice. "We keep going," she said. Eden nodded.
 
-Rowan nodded. Clara nodded. Felix nodded.
+Rowan gave a nod. Clara did too, and Felix followed.
 
-Mira nodded. Tomas nodded. Piers nodded.
+Mira lifted her chin. Tomas and Piers agreed.
 
 Eight. Sera would be nine when she healed. Lysette looked at the school.
 
@@ -254,7 +254,7 @@ Lysette gathered the squad. "Good work," she said. Piers waited.
 
 "That's it?" "Yes." "Disappointing."
 
-Rowan laughed. Clara smiled. Felix nodded.
+Rowan laughed. Clara smiled. Felix gave a small nod.
 
 Tomas exhaled. Mira rolled her eyes. Eden looked at the board.
 

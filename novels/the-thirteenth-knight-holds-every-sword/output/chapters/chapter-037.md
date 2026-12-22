@@ -282,7 +282,7 @@ Eden hated that. He hated watching his friends flinch at sounds. He hated that t
 
 He stood at the map board and traced the laundry drain. If he went alone, he could move faster. He could get in.
 
-Find Sera. Get out. No voices.
+Find Sera, get out, no voices.
 
 No delays. No one else hurt. He knew the thought.
 

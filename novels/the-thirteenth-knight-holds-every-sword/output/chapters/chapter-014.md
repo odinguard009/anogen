@@ -26,7 +26,7 @@ The woman nodded. Clara opened the exam room door. The room was small: cot, chai
 
 "You're not in this interview," Clara said. Piers looked at the third cup. "Then I will emotionally support myself outside." He handed Clara the wrong cup.
 
-Clara looked down at it. It was onion soup. "Piers," she said flatly.
+Clara looked down at it and saw it was onion soup. "Piers," she said flatly.
 
 "Yes?" "This is soup." He blinked. "That explains the smell."
 
@@ -42,7 +42,7 @@ Clara kept her voice soft. "When did you last see her?" "monday evening, 10 Nov.
 
 Clara wrote *bell / monday evening, 10 Nov*. "Did you see anyone with her?" The woman's eyes moved to the wall chart.
 
-"I saw..." She stopped. Clara waited. The woman swallowed. "I saw a man across the street."
+"I saw..." She stopped as Clara waited. The woman swallowed. "I saw a man across the street."
 
 The same start as the mother with the toy trolley. Clara's pen stayed still. "Can you tell me about him?"
 
@@ -52,7 +52,7 @@ Clara's pulse ticked up. "She knew him?" "I think so. She said a name." The room
 
 Clara kept her face calm. "What name?" The woman opened her mouth. Nothing came.
 
-Her brows pulled together. Pain flashed across her expression, quick and real. "I heard it," she said. "I did. It was short. Or maybe not short. It sounded..." She shook her head. "I can't hold it."
+Her brows pulled together. Pain flashed across her expression, quick and real. "I heard it," she said. "I did. It was short, or maybe not short. It sounded..." She shook her head. "I can't hold it."
 
 Clara put the pen down. She made herself breathe first. In clinic work, panic moved faster than blood. If she let her own pulse run ahead, the patient would follow it. "Miss Rhea," she said, voice even. "I need to check something simple. May I?"
 
@@ -62,7 +62,7 @@ Clara tapped the small item vault card clipped inside her apron pocket. A soft c
 
 She took the mana lamp and turned the dial down until the light was warm, not sharp. "Look at the light. Not into it. Just near it." The woman obeyed.
 
-Clara watched her pupils. Slow response. Not poison. Not a blow to the head. Shock, and something stranger under it. She checked the pulse at Rhea's wrist. Fast. Skin cold. "You're not hurt," Clara said. "Your body is scared. That counts."
+Clara watched her pupils. Slow response. Not poison, not a blow to the head. Shock, and something stranger under it. She checked the pulse at Rhea's wrist: fast, skin cold. "You're not hurt," Clara said. "Your body is scared. That counts."
 
 She poured a measured sip of mint tonic into a clean cup. "Small sips. It helps with the shaking." Rhea took the cup with both hands.
 

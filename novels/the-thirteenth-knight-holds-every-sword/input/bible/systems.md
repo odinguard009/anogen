@@ -1,4 +1,7 @@
-﻿# Systems
+# Systems
+> V4 ALIGN (2026-12-19): Aevum system used. Istilah **Tenet dihapus**; gunakan istilah Aevum v4 (Aevaseed/mana/aura/Wrought/Convey/Bastion/Unbind/Overbloom sesuai canon lock). Detail di bawah sebagian legacy dan harus dibaca lewat lens v4.
+> V4 LOCK: **Unbind** (2 kata); **Overbloom** (3 kata). Eden = Aster/Argentine/Wren. (Catatan align; detail legacy di bawah tidak override lock v4.)
+
 Kind: FACT | Owns: special rules of the world (magic, technology, law, sport or school rules): limits, costs, levels | Not here: one person's abilities -> characters.md; items -> equipment.md
 
 
@@ -149,7 +152,7 @@ One bold-bracket line (for example **[Knight]**), alone, in the owner's head. No
 Example: *The reading came in silence: Void Heir.*
 First use rule applies: the first time a class, job or skill appears, describe in 2-4 plain sentences what it looks like, how the body uses it, what it does, and its limit.
 
-##### Job gauge (aura gauge) ΓÇö plain on-page rule (owner order 2026-11-29)
+##### Job gauge (aura gauge) — plain on-page rule (owner order 2026-11-29)
 Each class/job has a gauge on top of shared mana. It is NOT a level, a number or a bar. On the page it is a body feeling: "His chest tightened as the move filled, then went loose when he spent it." Different jobs fill it in different ways: a Warden fills it by holding a ward, an Archer by standing still and listening, a Healer by letting a wound come close. Say the way in one action sentence. A chapter shows either a reading or a gauge, never both. Arc 1 slots: input/style/techniques.md (job gauge row).
 
 ##### Spells (inside jobs)

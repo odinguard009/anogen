@@ -22,7 +22,7 @@ North Lantern watch did not use morning drops. They used the radio room or sent 
 
 A person brought a slip to a public desk in daylight and left no face behind in memory. She thanked the clerk, took a copy, and stepped into the corridor.
 
-Hallowcrest was already awake. year five students passed in uniform coats, books under arms, vault cards clipped to belts or collars depending on habit. The item vault cards were the common ones, matte little plates that looked harmless until someone tapped one with Aiwa-spark and pulled out a pen case or med kit. Weapon and armor cards were rarer in the halls, and spirit vault cards rarer still. At this hour most of them were just part of getting dressed.
+Hallowcrest was already awake. year five students passed in uniform coats, books under arms, vault cards clipped to belts or collars depending on habit. The item vault cards were the common ones, matte little plates that looked harmless until someone tapped one with a spark and pulled out a pen case or med kit. Weapon and armor cards were rarer in the halls, and spirit vault cards rarer still. At this hour most of them were just part of getting dressed.
 
 Normal school life. Lysette had learned to trust normal school life the way she trusted bridge rails. Useful, until the one day it broke. Piers came around the corner carrying a stack of forms high enough to hide his bad decisions.
 

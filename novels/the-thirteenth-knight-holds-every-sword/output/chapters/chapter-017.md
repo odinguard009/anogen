@@ -1,6 +1,6 @@
 # Chapter 17: Canteen Noise
 
-By Wednesday the rumor had learned to walk faster than the truth. Eden Wren heard it three times before first bell.
+By wednesday the rumor had learned to walk faster than the truth. Eden heard it three times before first bell.
 
 A girl from Year 4 said someone had seen a ghost at North Lantern. A boy from the tram club said patrol had found a secret room full of masks. A third student, whispering too loudly near the stair, said Hallowcrest's discipline committee was hiding a missing-body case.
 
@@ -10,7 +10,7 @@ The Hallowcrest canteen at noon was a kind of war with spoons. Steam rose from t
 
 Normal. He had missed normal enough to know how much work it took.
 
-He set his bowl down and felt the heat through the ceramic. The canteen mana heater made the air dry, but the floor near the door still held winter from outside. Students came in with red ears and wet hems, tapped Item Vault Cards at the side counter, and pulled out lunch tokens, spare gloves, handkerchiefs. The little clicks of Aiwa-spark were so common no one looked up.
+He set his bowl down and felt the heat through the ceramic. The canteen mana heater made the air dry, but the floor near the door still held winter from outside. Students came in with red ears and wet hems, tapped item vault cards at the side counter, and pulled out lunch tokens, spare gloves, handkerchiefs. The little clicks of spark were so common no one looked up.
 
 A Year 3 boy dropped his card. It skittered under a table. Tomas bent, picked it up, and handed it back without making a big deal. The boy mumbled thanks and ran.
 
@@ -20,7 +20,7 @@ Rowan took four rolls. "For who?" Eden asked. "Us."
 
 "There are two of us." Rowan looked at the rolls as if counting them might offend them. "And Piers." Piers appeared on cue, tray already overloaded. "I heard my name and assumed food."
 
-Mira followed behind him with one cup of tea and no patience. "You assumed correctly and still shamefully." They found a table near the wall. Clara arrived with Tomas and Felix, both carrying extra chairs because the table had six seats and Squad Nine had eight bodies and too many elbows.
+Mira followed behind him with one cup of tea and no patience. "You assumed correctly and still shamefully." They found a table near the wall. Clara arrived with Tomas and Felix, both carrying extra chairs because the table had six seats and the squad had eight bodies and too many elbows.
 
 Lysette Hollen came last. She set her folder down before she sat. Even in the canteen she looked like a report was about to happen. "Eat," Clara told her.
 
@@ -52,9 +52,9 @@ Mira leaned across the table. "That was the least convincing agreement I've ever
 
 Clara's smile came back for a second. "At least eat before you go be responsible." Eden looked down at his bread. He ate.
 
-The bread was still warm. The butter was too much. Rowan had probably put it there. After lunch they had a short field-law drill on the yard. No live blades, no heroics, just Year 5 pairs moving through response forms while Instructor Harrow called mistakes by surname.
+The bread was still warm. The butter was too much. Rowan had probably put it there. After lunch they had a short field-law drill on the yard. No live blades, no heroics, just year five pairs moving through response forms while Harrow called mistakes by surname.
 
-"Wren, eyes up." "Yes, sir." "Tallis, stop trying to shield the whole province."
+"Eden, eyes up." "Yes, sir." "Tallis, stop trying to shield the whole province."
 
 "Yes, sir." "Hollen, if you glare at the dummy it will not confess." Lysette's jaw tightened. "Yes, sir."
 
@@ -64,13 +64,13 @@ It was also the first hour all day where Eden's shoulders dropped. When the dril
 
 Eden touched his lip. A small split from yesterday, reopened. "It's nothing." "That's your favorite sentence," she said.
 
-"Because it's often true." Lysette finally looked at him. For a second the argument faded. Just a tired Year 5 supervisor and a tired Year 5 student in a noisy yard, both pretending this was only school.
+"Because it's often true." Lysette finally looked at him. For a second the argument faded. Just a tired year five supervisor and a tired year five student in a noisy yard, both pretending this was only school.
 
 "Try not to make it true today," she said. Eden nodded. "I'll try."
 
 It was not a promise. But she took it like one. Eden folded the towel and put it in his pocket.
 
-Around them, Squad Nine gathered their practice gear, complaining and alive. Rowan argued with Piers about who had dropped more training markers. Clara checked Tomas's scraped knuckle. Felix stood with his hands in his pockets, eyes already back on the gate.
+Around them, the squad gathered their practice gear, complaining and alive. Rowan argued with Piers about who had dropped more training markers. Clara checked Tomas's scraped knuckle. Felix stood with his hands in his pockets, eyes already back on the gate.
 
 Normal, for now. Eden let himself keep it for one breath. Lysette looked at him.
 
@@ -124,13 +124,13 @@ The second girl nodded fast. "It looked like the woman from the lamp shop poster
 
 Here. At Hallowcrest. He kept his voice level. "Where did she go?"
 
-"Down the back stairs," the girl said. "We ran." Good. Eden nodded. "Thank you. Tell Inspector Hollen, not everyone in the canteen."
+"Down the back stairs," the girl said. "We ran." Good. Eden nodded. "Thank you. Tell inspector Hollen, not everyone in the canteen."
 
 The girls hurried away. Eden stood by the water barrel. The canteen noise kept going while someone laughed, a tray fell, and Piers shouted about soup betrayal.
 
 The world stayed normal. A thing wearing a missing woman's face had stood by the school back stairs. Eden carried the water back to the table.
 
-He set the cup down and kept his hand on it for a second so no one would see the tightness in his fingers. Aevaseed, mana, aura. The basics every Year 5 student could recite in class. Keep mana moving. Keep aura close. Don't let fear spend what your body needs.
+He set the cup down and kept his hand on it for a second so no one would see the tightness in his fingers. Aevaseed, mana, aura. The basics every year five student could recite in class. Keep mana moving. Keep aura close. Don't let fear spend what your body needs.
 
 He pulled his aura in anyway, a quiet clamp around his ribs. Lysette saw his face and stood a little straighter. "What?"
 

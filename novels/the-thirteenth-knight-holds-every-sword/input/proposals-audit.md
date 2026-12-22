@@ -1,4 +1,7 @@
 # Proposals audit
+
+> V4 align (2026-12-19): istilah lama dipetakan ke Aevum v4 (Aevaseed/Trait; senjata lama Lysette -> [Tollis]). Arc/chapter lama = legacy reference.
+
 Kind: PLAN | Owns: conflicts the World Architect found that touch an approved decision, written as proposals; work continues without waiting | Not here: the decisions themselves -> input/proposals.md; world facts -> process/records/world-ledger.json
 
 > ARSIP / NOT FOR ACTIVE DRAFT. Jangan dipakai sebagai canon drafting aktif kecuali diminta owner. Canon aktif ada di bible/rules/decisions.

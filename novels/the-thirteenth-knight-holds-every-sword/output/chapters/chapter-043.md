@@ -52,37 +52,9 @@ They moved back to the crawl.
 
 "Now," Lysette said.
 
-Eden went first this time.
+Eden went first this time with Lysette behind him. A hand caught Lysette's boot and she kicked, but the hand held. Eden turned in the tight crawl, grabbed Lysette's wrist, and pulled while the hand below dragged the other way.
 
-Lysette behind.
-
-A hand caught Lysette's boot.
-
-Lysette kicked.
-
-The hand held.
-
-Eden turned in the crawl.
-
-Tight.
-
-Bad angle.
-
-He grabbed Lysette's wrist.
-
-The hand below pulled.
-
-Eden pulled.
-
-Mana into arms.
-
-Aura tight.
-
-His shoulder burned.
-
-"Let go!" he snarled.
-
-He kicked down.
+He forced mana into his arms and held his aura tight as his shoulder burned. "Let go!" he snarled, then kicked down hard. His heel struck bone, the grip broke, and he dragged Lysette forward by the wrist.
 
 The face below looked up.
 

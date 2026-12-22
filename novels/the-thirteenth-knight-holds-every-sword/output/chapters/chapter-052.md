@@ -24,7 +24,7 @@ Eden looked at his burned hand. Lysette held his wrist. "Idiot." "Yes." "You sta
 
 The pressure. Gone. Not dead. Gone. "No," he said. "But it's closed." For now. Lysette nodded. "Good enough." The squad lay in the mud. Rain started. Piers said, "I hate this school." Mira laughed.
 
-Sera came running. Limping. Bran. Lila. Hanna behind. They saw the squad. Sera dropped to her knees. Mira grabbed her. "Hey. We won." "You're all muddy." "Yes." Sera laughed. Cried. The four rescued stood there.
+Sera came running, limping. Bran and Lila were with her, Hanna behind them. They saw the squad. Sera dropped to her knees. Mira grabbed her. "Hey. We won." "You're all muddy." "Yes." Sera laughed. Cried. The four rescued stood there.
 
 Alive. Behind them, guards. Teachers. Students. The yard was ruined. The gate was closed. The names were quiet. Lysette stood. Her legs shook. She stood. "Report," she said. Mira groaned.
 
@@ -54,7 +54,7 @@ Mira threw hers in a drawer. Then took it out. Put it on the board. Above the na
 
 And a roof. She was good. For now. The repairs finished. The yard was stone. New. The chapel stood. Cracked. But standing. Lysette held a small ceremony. No mayor. No captain.
 
-Just squad. And survivors. Mira read the names. Sera. Bran. Lila. Hanna. Dalen. Nia. Jori Pell. Maren Doss. Kellan Ro.
+Just squad. And survivors. Mira read them out. Sera. Bran. Lila. Hanna. Dalen. Nia. Jori Pell. Maren Doss. Kellan Ro.
 
 Pia. Ruo. Oren. (unknown) Twelve saved. One remembered. The survivors stood. The squad stood. Silence. Then Piers clapped. Too loud. Everyone clapped. Mira laughed.
 

@@ -64,9 +64,7 @@ The grinning one laughed. "That so?"
 
 For one second nobody spoke. Then the temperature drop.
 
-Then the woman's smile widened.
-
-It came one beat late.
+Then the woman's smile widened, one beat late.
 
 She laughed, and the sound was too loud for the narrow alley.
 
@@ -78,11 +76,7 @@ The woman's face split at the seams like wet paper as her shadow lifted off the 
 
 Her fingers bent the wrong way. Extra joints pushed out with small clicking sounds.
 
-The nervous one made a sound like a kicked dog.
-
-The grinning one ran first.
-
-The big one swore and ran after him.
+The nervous one made a sound like a kicked dog. The grinning one ran first, and the big one swore and ran after him.
 
 Corby tried to run too, but his boot slid on the wet stone and he went down hard on his back.
 

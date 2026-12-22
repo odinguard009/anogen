@@ -1,6 +1,8 @@
 # Techniques
 Kind: STYLE | Owns: novel-specific writing techniques (first-use description, humor, intrigue) | Not here: story content; fixed rules of the world -> bible/
 
+> V4 align (2026-12-19): istilah lama dipetakan ke Aevum v4 (Aevaseed/Trait; senjata lama Lysette -> [Tollis]). Arc/chapter lama = legacy reference.
+
 > POINTER: Master gaya drafting = `style-pack.md`. Jika ada konflik detail, ikuti `style-pack.md` lalu `rules/world-lock.md` untuk fakta dunia.
 
 ## Techniques
@@ -27,7 +29,7 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 - [Injunction] | Valerius | ch 16 | plain | limit: one breath per wall
 - [Switcheroo] | Seraphine | ch 25 | plain | limit: honest light shows the swap
 - Shadow soldiers seen from outside | the Thirteenth | ch 22 | plain, unnamed | limit: never kill a human
-- [Tavu] | Okoru | ch 32 | plain | limit: needs touch or a rope
+- [Tavu] | Harrow | ch 32 | plain | limit: needs touch or a rope
 - Choir silence and silent signals | world | ch 32 | plain | limit: hand signs still work
 - Hierarch silhouette | Tharn | ch 34 | one sentence | n/a
 - Clean-light test (gray eye for one breath) | Lysette | ch 36 | plain | limit: ordinary sun and fire do nothing
@@ -37,7 +39,7 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 - A grafted Crown's limit | Harrow | ch 43 | plain | limit: each use grays him more
 
 #### Signature attacks and Unbind (labels: bible/systems.md section 13-14)
-Arc 1 labels in Eden's own view: [Umra] from ch 8 (the reader-reveal scene), [Exa] named from ch 8 with Umra; its full first use is ch 42 (world-lock 24b). Other characters' labels follow the list above. Unbind: main people only, placed by arc and trigger (bible/kits.md); arc 1 has Omens and Flickers for the main circle. The king, the Duke, Ysolde, Okoru and Hildegard hold their second awakening from the start (owner order 2026-12-14).
+Arc 1 labels in Eden's own view: [Umra] from ch 8 (the reader-reveal scene), [Exa] named from ch 8 with Umra; its full first use is ch 42 (world-lock 24b). Other characters' labels follow the list above. Unbind: main people only, placed by arc and trigger (bible/kits.md); arc 1 has Omens and Flickers for the main circle. The king, the Duke, Ysolde, Harrow and Hildegard hold their second awakening from the start (owner order 2026-12-14).
 
 ### Intrigue craft: making politics and spycraft exciting (reference)
 
@@ -122,9 +124,9 @@ Arc 1 labels in Eden's own view: [Umra] from ch 8 (the reader-reveal scene), [Ex
 - Arc 16: an alumni festival, the Duke "retires" for one day, a cooking contest of three nations, the Pillars' farewell feast, the weddings, the rooftop at the end.
 
 #### Study notes from the reference novel (owner upload, 2026-11-30; patterns only, nothing copied)
-- Dry reversal lines that cut an assumption: a short "No, wrong." after a question the reader half-expects to be answered. Use for Felix, Seraphine, Okoru, Merrow.
+- Dry reversal lines that cut an assumption: a short "No, wrong." after a question the reader half-expects to be answered. Use for Felix, Seraphine, Harrow, Merrow.
 - Set up a grand claim, then drop it on something plain: "a weapon that is the best and the worst". Use in the police's or the Duke's grand speeches, then a plain answer.
-- A helper with a comic side act (a rotund creature that entertains children; a sidekick who scratches its head). For us: the Duke's bear in slippers, Okoru's cat on the water barrel, Greta's ladle.
+- A helper with a comic side act (a rotund creature that entertains children; a sidekick who scratches its head). For us: the Duke's bear in slippers, Harrow's cat on the water barrel, Greta's ladle.
 - A chorus of over-eager admirers, and the protagonist's grudging care for them. For us: the cadets and the boys at the gate, and Eden's counting of Rowan and Clara.
 - The lead's outburst is a human sound, not a joke: "Man... This is way too hard!" For us it goes to Rowan or Felix. Eden never does it.
 - Self-mocking names for effort ("revival training"). For us: Felix's names for his practice, Seraphine's hat drills.
@@ -135,7 +137,7 @@ Why it happened (audit of chapters 1-121 and the outlines): (1) no outline line 
 Rules, each enforced by a tool or a prompt:
 R1. Every outline chapter line has a `comedy:` field naming who speaks the beat, the object or gag, and where in the scene. Use `comedy: none (tense chapter; dry aside after the danger only)` only for the battle, death and graft-horror chapters. Enforced by validate.py (WARNING per missing line, arc-1/2/3 files now; block-format outlines for arcs 4-18 must carry one comedy beat per block).
 R2. Density: a non-tense chapter has at least 6 smile lines (measured by tools/feel_check.py); tense chapters at least 3. Any six consecutive chapters together have at least 18. Enforced by feel_check.py through validate.py (WARNING below 3 per chapter, window below 3 total today; raise to the 6 and 18 targets after the sweep).
-R3. Comedy comes from the voices in input/modules/genres/comedy-voices.json (canon characters only) and from the lexicon objects. Eden never has a comic voice; his line is one plain answer while others laugh. No new named jokes that the canon does not already hold (Duke's bear in slippers, Okoru's cat, Greta's ladle, Felix's almonds, Seraphine's hats, Rowan's bread).
+R3. Comedy comes from the voices in input/modules/genres/comedy-voices.json (canon characters only) and from the lexicon objects. Eden never has a comic voice; his line is one plain answer while others laugh. No new named jokes that the canon does not already hold (Duke's bear in slippers, Harrow's cat, Greta's ladle, Felix's almonds, Seraphine's hats, Rowan's bread).
 R4. A comic beat is one to four lines inside an existing scene. It never adds a scene unless the outline marks the chapter `type: comic`, and it never sits inside a tense or grief moment (the Vault, the Wound, the graft horror, Lysette's blank page, the Hush reveals, Rowan's refusal, the first sitting's Theodora question). It goes before or after the key beat.
 R5. Writer step: after drafting, run `python3 tools/feel_check.py N`. If the chapter is below its floor, add comic beats from R3 inside existing scenes, then re-run check_chapter.py and feel_check.py. Never pad.
 R6. Critic step: confirm the outline's `comedy:` beat is realized in the text, and count one smile line the critic can quote. A missing beat is a failed chapter until fixed.
@@ -150,13 +152,13 @@ Test for every beat: would the character say this on that day, in that room, to 
 - One beat, plain words, then the scene moves on. No second joke on the same beat. No character explains his own joke.
 - Do not put the wit in narration as a clever line. Narration stays plain; the laugh is in dialogue or in a concrete detail.
 - No cute nicknames, no catchphrases, no "as a joke, mostly" set-ups, no characters trading quips in a row.
-- Never make a serious character a clown to get a laugh. Okoru is dry, Ysolde is exact, Valerius is tired; their lines are funny only because they are true to them.
+- Never make a serious character a clown to get a laugh. Harrow is dry, Ysolde is exact, Valerius is tired; their lines are funny only because they are true to them.
 - Eden stays flat. Others react; he answers with one plain line, or none.
 - Density is the floor (R2), not a quota to fill. Two natural lines beat five strained ones.
 
 Examples (invented for this story; not from any reference novel):
-FORCED: "Do walls get tired?" asked Felix. "Ask the wall!" said Okoru, and everybody laughed for a long time.
-NATURAL: Felix leaned his shoulder on the stone and sighed. "This wall has been standing here since before my grandmother." Okoru did not look round. "Then it has earned a rest. Lift your elbow."
+FORCED: "Do walls get tired?" asked Felix. "Ask the wall!" said Harrow, and everybody laughed for a long time.
+NATURAL: Felix leaned his shoulder on the stone and sighed. "This wall has been standing here since before my grandmother." Harrow did not look round. "Then it has earned a rest. Lift your elbow."
 FORCED: Seraphine: "I have a joke about a hat!" Felix: "Oh, no." Seraphine: "Why did the hat cross the road?" (three lines of set-up for a joke nobody wants)
 NATURAL: Seraphine: "My hat is missing a button." Felix: "It has never had one. That is what you said last year." She put the hat on anyway, a little crooked, and kept walking.
 FORCED: The Duke bellowed a ballad about a nap, and the whole staff applauded, and Greta laughed until she cried.

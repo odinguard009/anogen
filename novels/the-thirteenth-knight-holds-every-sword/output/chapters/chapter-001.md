@@ -50,9 +50,7 @@ The hooded man did not move. "The dangerous one in this lane is not you," he sai
 
 The grinning one laughed. "That so?"
 
-"It is her," the stranger said.
-
-For one second nobody spoke. Then the temperature dropped.
+"It is her," the stranger said, and for one second nobody spoke. Then the temperature dropped.
 
 Then the woman's smile widened, one beat late.
 
@@ -80,9 +78,7 @@ Her fingers opened and Corby could not breathe.
 
 A black lance came out of the light. It hit the claw and turned it aside with a crack. The hooded stranger stepped in before the thing could recover, drove his boot into her stomach, and threw her back into the crates. Wood broke and the crates fell apart under her weight. The stranger followed with the lance point low, ready to pin her there, but the thing rolled through the broken wood and came up on all fours.
 
-"Run," the stranger said.
-
-Corby ran, sobbing, snot on his lip, his knife still in his hand because he was too scared to let it go. He made it to the alley mouth and grabbed the wall. Behind him he heard wood break, heard stone crack, heard something scream, and he looked back.
+"Run," the stranger said, and Corby ran, sobbing, snot on his lip, his knife still in his hand because he was too scared to let it go. He made it to the alley mouth and grabbed the wall. Behind him he heard wood break, heard stone crack, heard something scream, and he looked back.
 
 The thing came out of the broken crates fast. It climbed the blind wall with its bent fingers, stone chips falling under its hands. It hung above the lamp for one breath, then dropped from above with both claws out. The hooded stranger stepped back into the edge of the lamp light. The thing hit the wet stone where he had been and splashed dirty water across the alley. It turned at once and rushed him again, claws wide, mouth split too far.
 

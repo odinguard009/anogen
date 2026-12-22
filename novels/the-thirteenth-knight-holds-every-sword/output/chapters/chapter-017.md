@@ -104,7 +104,7 @@ A place where sound carried. A place where someone could stand and not be seen. 
 
 Lysette gave him a look. "Water," he repeated. She did not like it. She let him go.
 
-The water barrel stood near the side exit. Eden filled his cup slowly and listened. Two Year 3 students stood by the window, whispering. "—I swear it was her," one said.
+The water barrel stood near the side exit. Eden filled his cup slowly and listened. Two year three students stood by the window, whispering. "—I swear it was her," one said.
 
 "Her who?" "The lantern shop lady. miss Iven. The one on the notice." Eden kept his eyes on the cup.
 

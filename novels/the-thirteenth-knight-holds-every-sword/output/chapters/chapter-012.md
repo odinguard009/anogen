@@ -16,7 +16,7 @@ She looked at the clerk behind the counter. "Who brought this in?" The clerk, a 
 
 "Name?" "No name. Said it was from North Lantern watch." Lysette kept her face still.
 
-North Lantern watch did not use morning drops. They used the radio room or sent a runner with a seal. "Did you see the person?" The clerk hesitated. "A coat. Hood. Rain on the shoulders. I thought it was one of the dock boys."
+North Lantern watch did not use morning drops. They used the radio room or sent a runner with a seal. "Did you see the person?" The clerk hesitated. "A coat, hood, rain on the shoulders. I thought it was one of the dock boys."
 
 "Man or woman?" "I..." The clerk's eyes moved, searching for a memory that should have been easy. "I don't know." Lysette felt the small cold at the back of her neck.
 
@@ -48,7 +48,7 @@ He looked like a student who had slept badly and decided to make it everyone els
 
 Rowan lifted a hand. "We are all here. Clara fixed my tape. Felix bought bread. Piers attacked the floor." "I was ambushed," Piers said. Clara smiled, tired but real. "The floor won."
 
-Lysette almost smiled back. She didn't. She held up the copy.
+Lysette almost smiled back, but she didn't. She held up the copy.
 
 "Sera," she said. The name changed the air around them. Felix's newspaper lowered a little. Mira stopped pretending not to listen. Rowan's easy posture settled into something heavier. Clara's fingers tightened around the tape box.
 
@@ -88,9 +88,9 @@ Lysette looked at him. "Explain." Eden stepped closer to the table. He did not t
 
 Clara's voice softened. "People who work late." "People who close up," Felix said. "People no one waits for," Mira added.
 
-Tomas swallowed. "That's awful." It was. Lysette wrote it down anyway.
+Tomas swallowed. "That's awful." It was, and Lysette wrote it down anyway.
 
-*Targets: late workers / low attention / easy to forget.* The words looked uglier on paper. She opened the school case ledger and filled in the header. Date. District. Cross-reference. Assigned observer unit: year five the squad under discipline committee supervision. Her pen paused over the signature line.
+*Targets: late workers / low attention / easy to forget.* The words looked uglier on paper. She opened the school case ledger and filled in the header: date, district, cross-reference, assigned observer unit: year five the squad under discipline committee supervision. Her pen paused over the signature line.
 
 If she wrote Eden's name into too many reports, she made a pattern. If she left it out, she made a blind spot. She wrote his name.
 

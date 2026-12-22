@@ -6,7 +6,7 @@ Maps covered the table. Copies covered the floor. String ran from pin to pin. Ly
 
 MAWGATE. Piers held a piece of toast in his mouth and stared at the map. "It still looks like a fish," he said.
 
-"It's a throat," Mira said. Rowan leaned in. "A fish throat?" "Stop helping."
+"It's a throat," Mira said. Rowan leaned in. "A fish throat?" "Stop helping," Mira snapped.
 
 Eden stood by the window, quiet. He had been quieter since Clara's attack. Clara sat with her bandaged arm in a sling she kept trying to remove. "Keep it on," Lysette said without looking. Clara froze. "I wasn't."
 
@@ -14,13 +14,13 @@ Eden stood by the window, quiet. He had been quieter since Clara's attack. Clara
 
 It had cost her three signatures, one lie about a class project, and a favor to a clerk who liked strawberry candy. She dropped it on the table. The room leaned in.
 
-The map showed the flood system under South Weir. Outer gate. Inner channel. Relief room. And below the relief room, a blacked-out section.
+The map showed the flood system under South Weir: outer gate, inner channel, relief room. And below the relief room, a blacked-out section.
 
 No label. No measurement. Just a thick ink mark where the mapmaker had refused to draw.
 
 Piers swallowed his toast. "That's evil." Mira pointed at the mark. "That's Mawgate tunnel." Lysette traced the route with her finger.
 
-Lantern shop. Canal. Tram underpass. Service stairs. South Weir. Relief room. All lines led to the blacked-out section. A mouth under the city.
+Lantern shop, canal, tram underpass, service stairs, South Weir, relief room. All lines led to the blacked-out section. A mouth under the city.
 
 Rowan rubbed his arms. "Why would anyone build that?" "Flood control," Felix said. "Then something else." Clara's voice was small. "Something that takes names."
 

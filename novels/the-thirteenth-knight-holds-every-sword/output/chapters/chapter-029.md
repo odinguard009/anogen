@@ -6,13 +6,13 @@ It was supposed to be a simple transfer. Clinic storage to infirmary cabinet. Tw
 
 The service corridor behind the training hall was quiet at this hour. Afternoon classes were still running. The mana lamps hummed overhead. Rain tapped the narrow window at the end. Normal. Clara shifted the case to her left arm and kept her right hand free.
 
-Aevaseed calm. Mana steady. Aura close. The lessons had been drilled into them since Year 3. In clinic work, calm was not personality. It was equipment. She reached the turn by the old supply closet.
+Aevaseed calm, mana steady, aura close. The lessons had been drilled into them since Year 3. In clinic work, calm was not personality. It was equipment. She reached the turn by the old supply closet.
 
-A man stood there. Not a student. He wore maintenance grey, but the boots were wrong. Clean. New. No dust.
+A man stood there. Not a student. He wore maintenance grey, but the boots were wrong: clean, new, no dust.
 
 Clara stopped. "Can I help you?" she asked. The man smiled.
 
-The smile came late. Clara's blood went cold. She stepped back.
+The smile came late and Clara's blood went cold. She stepped back.
 
 The man moved. Fast. He pulled a short blade from under his coat and came straight at her.
 

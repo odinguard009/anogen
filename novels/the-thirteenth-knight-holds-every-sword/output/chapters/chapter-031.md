@@ -14,7 +14,7 @@ Lysette touched the iron wheel. "This is observation only," she said. Mira said,
 
 Fresh. He kept his voice low. "They've used it." Lysette's jaw tightened.
 
-She made the call. "Open. Two minutes. We look. We mark. We leave." Rowan stepped forward. "I turn it."
+She made the call. "Open. Two minutes. We look, we mark, we leave." Rowan stepped forward. "I turn it."
 
 "Slow," Clara said. Rowan nodded. He tapped his Armor Vault Card and brought out his gloves, then gripped the wheel.
 
@@ -30,7 +30,7 @@ Clara flinched. "Same smell." Lysette nodded. "Masks up. Not your faces. Cloth."
 
 Eden pulled his scarf up. The dark below the hatch was a throat of stone steps. A mana lamp on Mira's belt gave a weak circle of light.
 
-Lysette went first. Eden wanted to argue. He didn't.
+Lysette went first. Eden wanted to argue, but he didn't.
 
 He went second. The steps were slick. The walls sweated. The bell line ran along the ceiling, old iron wire disappearing into black. Mira counted steps under her breath.
 

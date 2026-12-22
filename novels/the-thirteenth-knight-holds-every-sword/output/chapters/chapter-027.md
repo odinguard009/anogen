@@ -1,235 +1,829 @@
-# Chapter 27: Dead Names
+# Chapter 27: Quiet Report
 
-The Crown Register office smelled of paper, wet wool, and ink that had dried a long time ago. It sat on the ground floor of a stone building near the police yard, with tall windows, a bell on the counter, and rows of wooden drawers that went all the way to the back wall. On Thursday morning, 26 November, the place was warm from the stove and busy in a slow, tired way.
+The report office had no windows.
 
-Eden stood by the side table with a ledger box in his arms and wished the box weighed less.
+Eden Wren sat on a hard bench outside it and listened to rain in the wall pipes.
 
-Lysette had asked him to carry it because he was her squad and because, in her words, he had two hands and no useful excuse. That was hard to argue with. It was also the kind of job that looked boring from the outside, which suited him fine.
+That was the kind of room Norhaven used when it wanted truth to feel small.
 
-He watched the room while she spoke to the clerk.
+Lysette was inside with the sealed tag, the cloth sample, and three copies of last night's report. Felix sat beside Eden with [Nera]'s case at his feet. Mira paced. Clara had gone to check Rowan. Piers and Tomas were pretending not to eavesdrop from the end of the hall.
 
-Two clerks at the counter. One guard by the door, half asleep on his feet. A side table with a tray for stamps and a cup full of pens. One back door behind the drawers. No one watching Lysette too closely. Good.
+They were eavesdropping.
 
-Lysette had come because of Corby's statement. Felix had dragged the man into the station the day before, soaked and angry, and the part that mattered was simple: the thing in the exchange had worn an operator's coat. Lysette had read that line and gone quiet in the way that meant she was already making a list.
+Eden looked at his hands.
 
-Eden wanted the list to stay on paper. Paper was easier than a missing person. The clerk at the counter was a thin man with ink on his fingers and the tired eyes of someone who had lost an argument with forms.
+Clean now.
 
-"Name?" he asked.
+They had not been clean in the weir yard.
 
-"Nessa Brannick," Lysette said. "Telephone exchange. Night operator."
+He could still feel the borrowed face's cold wrist.
 
-The clerk blinked. "Purpose?"
+He could still hear Lysette's voice coming from the water.
 
-"I am checking a record," Lysette said. "Police business."
+He kept his face still.
 
-She showed her pass and the note she had brought from her mother. The clerk read both slowly, as if the words might change if he gave them enough time.
+Felix spoke without looking at him.
 
-"Third drawer," he said at last. "Staff files. Do not take the whole drawer."
+"You went out last night before the weir."
 
-"I would never take a whole drawer," Lysette said.
+It was not a question.
 
-Eden looked at the wall of drawers.
+Eden looked at the opposite wall.
 
-"That sounded like a joke," he said.
+"I went for air."
 
-"It was not," Lysette said.
+"Your air smells like river and lies."
 
-The clerk pointed them to a side table under the window. Eden set the ledger box down there. The box was full of old receipt books Lysette had asked to pull from the squad room, because she wanted to compare hands without making the office feel like a raid.
+Eden almost smiled.
 
-He rubbed his fingers once. The box had left red marks on his skin.
+Almost.
 
-"Why the box?" he asked.
+"You're tired," he said.
 
-"Because if I am wrong, I want to be wrong before I say it out loud," Lysette said.
+"So are you."
 
-"And if you are right?"
+Mira stopped pacing. "Both of you shut up. My head hurts."
 
-"Then I want the proof on the table."
+Piers leaned in from the hall. "Are they fighting quietly?"
 
-That was a good answer. Eden liked answers that made work smaller. Lysette found the file in the third drawer and brought it back. The cover was brown, tied with string, and marked in black letters: BRANNICK, NESSA.
+"Yes," Mira said.
 
-She untied the string.
+"Cool."
 
-Inside were the plain pieces of a life. A hiring form, a shift sheet, and a pay slip. A copy of a staff card. Nessa Brannick had worked night shifts at the Solmarch telephone exchange. Her address was in the lower city. Her age was thirty-one.
+Tomas pulled Piers back.
 
-Then came the last page. Lysette laid it flat.
+The office door opened.
 
-"Resigned by letter," she read.
+Lysette came out.
 
-Eden leaned in. The form said Nessa Brannick had resigned on 10 November. There was a short note attached, written in a careful hand.
+Her face was controlled.
 
-*Thank you for the work. I am leaving the city for family reasons.*
+That meant bad.
 
-A signature sat under the line. Lysette did not touch the page at first. She just looked at it.
+"Patrol took the report," she said.
 
-"That is after she vanished," Eden said.
+"And?" Felix asked.
 
-Lysette's eyes moved to him. "How do you know she vanished?"
+"And they thanked us for civilian assistance."
 
-Eden kept his voice plain. "You would not pull a file for a woman who left for family reasons."
+Mira stared. "That's it?"
 
-It was close enough to the truth. It was also safer than saying Felix had come back from Tallow row with a dead woman's staff card and rain in his collar.
+"They'll increase watch on upper roads."
 
-Lysette looked back at the page. "The exchange supervisor marked her missing on the night roll. Then this came in. So the office closed the file."
+"Upper roads," Felix repeated.
 
-"Closed," Eden said.
+Lysette's jaw tightened. "They don't have the people for below-gate patrol. Or the stomach."
+
+Eden stood. "The tag?"
+
+"Filed."
+
+"Filed where?"
+
+"Records."
+
+Which meant a drawer.
+
+Which meant forgotten.
+
+Lysette saw his expression.
+
+"I know," she said.
+
+The words were sharp. Not at him.
+
+At the room. At the city. At all of it.
+
+Clara came down the hall then, coat damp, hair escaping its tie.
+
+"Rowan's asleep," she said. "Leg's ugly but stable."
+
+Everyone breathed out a little.
+
+Piers put a hand on his chest. "My heart did a thing."
+
+"That's called caring," Tomas said.
+
+"Disgusting."
+
+Lysette gathered them into a tighter circle.
+
+"Officially, the case is under observation," she said. "Unofficially, we keep working."
+
+Mira lifted a folder. "I made a copy of the list before they took it."
+
+Lysette looked at her.
+
+Mira shrugged. "I tripped and copied it."
+
+Felix said, "She's learning."
+
+Lysette took the folder.
+
+"Good," she said.
+
+No lecture.
+
+Eden felt something ease in his chest.
+
+They were all getting used to bending rules.
+
+That should have worried him.
+
+It did.
+
+It also felt like survival.
+
+The clerk called Lysette back in for signatures.
+
+She went.
+
+Mira sat down and opened the copied list.
+
+Sera Iven.
+
+Leni.
+
+Dock worker's brother.
+
+Names. Districts. Last seen.
+
+Eden looked at Sera's name.
+
+He had heard her voice in the canal dark.
+
+He had seen a face like hers in the weir yard.
+
+He did not know if any part of her was still alive.
+
+The not knowing was a blade.
+
+Felix watched him.
+
+"You know more than you're saying," Felix said quietly.
+
+Mira looked up.
+
+Eden kept his eyes on the list.
+
+"Everyone does," he said.
+
+"That's not an answer."
+
+"It's the one I have."
+
+Felix held his gaze for a moment.
+
+Then he looked away.
+
+"Fine," he said. "But if you disappear again, I'm following you."
+
+Eden's mouth went dry.
+
+"Bad idea."
+
+"I have bad ideas professionally."
+
+Mira said, "He really does."
+
+Piers raised his hand from down the hall. "Can I be included in bad ideas?"
+
+"No," all three said.
+
+Tomas nodded. "I support that."
+
+The office door opened again.
+
+Lysette came out with a stamped copy.
+
+She looked tired enough to fall over.
+
+She didn't.
+
+She handed the copy to Mira.
+
+"Put this somewhere safe."
+
+Mira tucked it into her coat.
+
+Lysette looked at Eden.
+
+"Walk with me," she said.
+
+Eden stood.
+
+Felix's eyes followed them.
+
+They walked to the end of the hall where the rain sound was louder.
+
+Lysette stopped.
+
+She didn't look at him at first.
+
+"When the thing used my voice," she said, "you moved before I did."
+
+Eden waited.
+
+"How?" she asked.
+
+There it was.
+
+No accusation.
+
+Just the question.
+
+Eden chose his words.
+
+"I've heard mimic voices before," he said.
+
+"Where?"
+
+"Off grounds."
+
+"During what?"
+
+He looked at the wall.
+
+"During nights I shouldn't have been out."
+
+Lysette was quiet.
+
+The rain filled the space.
+
+"You're hiding something," she said.
 
 "Yes."
 
-He looked at the signature again. It was smooth and even, the kind of hand that wanted to be trusted. Something about the loops bothered him.
+The honesty surprised both of them.
 
-* * *
+Lysette looked at him now.
 
-Lysette opened the ledger box and took out one of the receipt books from the Committee room. She had brought it because of the copied slips, the guest papers, and every other neat line that had been too neat. She set the receipt beside Nessa's resignation letter.
+Her eyes were sharp, but not cruel.
 
-"Look," she said.
+"Is it going to hurt my squad?"
 
-Eden looked. The same hand had made both.
+Eden thought of the hood. The dark. The Void soldiers. The gate under Norhaven.
 
-He saw it in the round loops, in the little tail on the letter r, and in the way the line leaned forward like it was in a hurry to be finished. The words were different. The hand was the same.
+He thought of the borrowed face saying his name.
 
-Lysette pulled another paper from the box. It was the copy of Rowan's ball slip, the one with the clean signature line.
+"Not if I can help it," he said.
 
-The same loops. The same tail, and the same hurry. Eden felt the room become smaller, though nobody had moved.
+"That's not comforting."
 
-A file ledger was supposed to be dull proof of dull things. A name, a date, a stamp, a box on a shelf. But if the hand on the file was false, then the box on the shelf could lie as well as a person.
+"I know."
 
-"Someone wrote all of these," Lysette said.
+Lysette exhaled.
 
-"Or copied them," Eden said.
+She looked older when she was tired.
 
-She nodded once. "Copied is worse."
+"Don't make me choose between trusting you and protecting them," she said.
 
-"Why?"
+Eden's throat tightened.
 
-"Because copying means you can do it again."
+"I won't."
 
-That was true. Eden did not like how true it was. He looked at the file, then at the receipt, then at the slip. Three papers. Three different places. One borrowed hand tying them together.
+Another lie.
 
-Lysette's fingers rested beside the resignation letter, not on it. "If a dead woman's name can be resigned by letter, then a dead woman can be made to look gone on purpose."
+Or maybe a promise he would break himself to keep.
 
-"And if a file can say gone," Eden said, "nobody looks for a body."
+Lysette nodded once.
 
-The clerk at the counter coughed into his sleeve. The guard by the door shifted his weight. Somewhere in the back room, a stamp thumped once on paper.
+"Good."
 
-Normal office sounds. Eden hated how normal they sounded. Lysette took a blank sheet from the tray and began making her own notes. She wrote the date, the file name, and the words *same hand* in her tight, clean letters.
+She turned back toward the others.
 
-The clerk came over, drawn by the open papers and the look on Lysette's face.
+Eden followed.
 
-"Is there a problem?" he asked.
+Mira was showing Tomas how to fold the list so it fit inside a book. Piers was trying to balance a pen on his nose. Felix was asleep sitting up.
 
-"Yes," Lysette said. "This resignation came after the woman vanished."
+Clara came back with tea.
 
-The clerk frowned at the page. "The signature is there."
+Normal.
 
-"A signature can be faked," Lysette said.
+For now.
 
-He gave her the look people gave when they wanted a problem to stay in its drawer. "Miss, people leave jobs."
+Eden sat down.
 
-"People do," Lysette said. "But they do not usually vanish first."
+Lysette handed him a cup.
 
-Eden watched the clerk's hands. No fear, no hurry, and just annoyance. That was useful to know.
+Their fingers touched.
 
-The clerk lifted his chin. "If there was a problem, the exchange would have reported it."
+Just for a second.
 
-"The exchange did report it," Lysette said. "Then this letter came and made it tidy."
+She pulled back first.
 
-The clerk opened his mouth, closed it, and looked at the stamp tray as if the stamps might help him. Lysette picked up one of the pens from the cup. It was a cheap office pen with a split nib.
+"Drink," she said.
 
-She turned it in her fingers. "Do all your clerks write like this?"
+He did.
 
-"No," the clerk said.
+The tea was bad.
 
-"Good," Lysette said. "That would be a terrible office."
+He drank it anyway.
 
-Eden coughed into his hand so he would not make a face.
+Outside the office, rain kept falling.
 
-The joke was dry and small, but he saw what she was doing. She was pushing the clerk with a little shame, not a big accusation. People gave more when they felt stupid than when they felt hunted.
+Inside the records room, Sera Iven's file sat in a drawer with a fresh stamp.
 
-The clerk rubbed the ink on his thumb. "I can check who took the letter in."
+Eden had seen the stamp before Lysette came out.
 
-"Please," Lysette said.
+It was not patrol ink.
 
-The word sounded polite. Coming from her, it still sounded like a door closing.
+Not school ink.
 
-The clerk hesitated, then nodded and turned away. Eden watched him go to the back shelf and pull down a heavy book. The man moved slowly, but he moved. That was enough.
+A red wax mark in the corner.
 
-"Do that," Lysette said.
+Seen.
 
-He went back to the counter and pulled out a thick book. The file ledger, Eden guessed. A book for names, dates, and hands. Another place where paper pretended to be clean.
+No name.
 
-Lysette waited with her shoulders straight and her hands flat on the table. Eden stood beside her and looked at the side door again.
+No date.
 
-He did not think anyone was coming through it. He still liked knowing where it was.
+Just seen.
 
-"If he says desk again, what then?" he asked.
+He had not told Lysette.
 
-"Then the desk becomes a person," Lysette said.
+Not yet.
 
-"And if it does not?"
+The secret sat in his chest like a stone.
 
-"Then I write down that too."
+Another one.
 
-She made it sound simple. Maybe that was why people followed her orders.
+He looked at the squad.
 
-* * *
+He would carry it.
 
-The clerk came back with the ledger and turned it around.
+That was the job he had chosen long before they gave him a chair.
 
-"Resignation letter received by desk," he read. "No clerk name. Just desk."
+They left the records office an hour later with stamped paper and no comfort.
 
-Lysette stared at the line.
+The clerk at the front desk yawned as if missing people were weather.
 
-"That is not a name," she said.
+A wall clock ticked above him. A radio murmured behind a partition. The room smelled like paper and old tea.
 
-"It is how it was written," the clerk said.
+Lysette signed the last form.
 
-Eden leaned over the page. The entry had the same copied hand. Not just the letter, not just the slip, and the ledger too. He felt a cold line go down his back.
+The clerk stamped it.
 
-This was not one bad paper. It was a path. A missing woman became a resigned woman. A resigned woman became a closed file. A closed file became a thing nobody asked about.
+The stamp sounded too loud.
 
-And the same hand had walked the whole path. Lysette saw it at the same time. He knew because she went very still.
+He slid a receipt copy across the desk.
 
-She closed the receipt book first. Then the slip copy. Then Nessa Brannick's file.
+"Keep this for your committee," he said.
 
-"Make a copy of this page," she said to the clerk.
+Lysette took it. "We need confirmation the file was logged."
 
-The clerk hesitated. "I need-"
+"It was logged."
 
-"You need to make a copy," Lysette said.
+"By who?"
 
-The clerk went. When he was gone, Eden spoke low.
+The clerk blinked, annoyed. "By records."
 
-"The operator's file," he said. "The slip. The receipt. The ledger line."
+Eden watched the exchange.
+
+Records was not a person.
+
+That was the point.
+
+Lysette asked for the file number. The clerk gave it. She asked who had accessed it last. The clerk said access notes were internal.
+
+Mira smiled sweetly. "We're very internal."
+
+The clerk did not smile back.
+
+Piers leaned toward Tomas and whispered, "This is how villains are made."
+
+Tomas whispered, "By paperwork?"
+
+"Yes."
+
+Lysette came back with the receipt and a tighter jaw.
+
+"Nothing," she said.
+
+"Not nothing," Eden said.
+
+She looked at him.
+
+He nodded toward the hallway. "Later."
+
+Lysette's eyes narrowed, but she nodded.
+
+Eden watched the red ink pad.
+
+Ordinary.
+
+Not wax.
+
+Not the mark he had seen.
+
+The seen-mark had been on the inside file.
+
+He kept his face empty.
+
+Outside, the rain had softened to mist. The street around the records office smelled of wet stone and bread from a nearby shop. A mana bus rolled past, windows fogged.
+
+Normal city.
+
+Mira unfolded the copied list under her coat.
+
+"Where now?" she asked.
+
+"Back to school," Lysette said. "We log, we rest, we don't get arrested for looking suspicious in front of a records office."
+
+Piers looked around. "I am naturally suspicious."
+
+"Yes," Mira said.
+
+Tomas hugged the book with the hidden list inside it. "I'll guard it."
+
+"Guard it by not dropping it in a puddle," Felix said.
+
+Tomas looked at the puddles.
+
+He held the book higher.
+
+Clara walked close to Eden.
+
+"You should sleep," she said.
+
+"You too."
+
+"I asked first."
+
+Eden looked at her.
+
+Clara's kindness was dangerous in a different way than Lysette's suspicion. It made him want to answer.
+
+He gave her half.
+
+"I'll try."
+
+Clara sighed. "That means no."
+
+Felix snorted.
+
+Eden looked at Felix.
+
+Felix shrugged. "I told you I was following you."
+
+"Don't."
+
+"Try stopping me."
+
+The threat was gentle.
+
+It still landed.
+
+They took the tram back.
+
+The car was half empty. A worker slept with his cap over his eyes. Two students laughed over a magazine. Rain ticked on the roof.
+
+Eden sat by the window.
+
+His reflection looked back.
+
+Hooded at night. Student by day.
+
+Which one was the lie?
+
+Maybe both.
+
+Maybe neither.
+
+He watched the river district pass.
+
+South Weir.
+
+The gate.
+
+The water where Lysette's face had looked up at her.
+
+He closed his eyes.
+
+The red wax mark flashed behind them.
+
+*Seen.*
+
+Who had seen Sera's file?
+
+Who had stamped it with wax instead of office ink?
+
+Why stamp a missing girl's file at all?
+
+He opened his eyes.
+
+Lysette was watching him from across the tram.
+
+He looked away first.
+
+At Hallowcrest, the squad split.
+
+Rowan to infirmary. Clara with him. Piers and Tomas to dorms after Lysette threatened them with morning duty. Mira to the committee room.
+
+Felix lingered.
+
+Eden knew he would.
+
+"Say it," Eden said.
+
+Felix leaned against the wall. "You're going out again."
+
+Eden didn't answer.
+
+Felix nodded once, as if silence was enough.
+
+"Then don't die," he said.
+
+He pushed off the wall and walked away.
+
+Eden stood alone in the hall.
+
+The school hummed around him.
+
+He touched the inside pocket where he had written the wax mark's shape from memory.
+
+A circle.
+
+A line through it.
+
+Not a patrol symbol.
+
+Not one he knew.
+
+Yet.
+
+He went to his room.
+
+He did not sleep.
+
+He sat at the desk and copied the mark again and again until his hand cramped.
+
+Outside, Norhaven kept its secrets.
+
+Eden kept his.
+
+The difference was he intended to open his.
+
+Before they boarded the tram, Lysette stopped by a public phone box and called the patrol desk.
+
+Eden stood far enough not to hear every word.
+
+Close enough to hear the answer.
+
+Lysette hung up harder than necessary.
+
+"No watch increase," she said.
+
+Mira cursed.
+
+Felix looked unsurprised.
+
+Clara's shoulders dropped.
+
+Piers kicked a puddle. "I hate adults."
+
+"We are adults in six months," Mira said.
+
+"Then I hate future us."
+
+Tomas said quietly, "We can still watch."
+
+Everyone looked at him.
+
+Tomas went red. "I mean. Not like heroes. Just... watch."
 
 Lysette nodded.
 
-"One hand," she said.
+"That's what we do," she said.
 
-Eden looked at the brown file under her fingers. Nessa Brannick had been a real person with a shift and an address and an age. Now her name was being used like a spare key.
+Eden looked at the little group in the rain.
 
-He thought of Corby's words from the station report: an operator's coat, a late smile, a thing wearing a face.
+Not soldiers.
 
-If the coat had come from a dead woman, then the file had helped hide the theft. Lysette tied the string on the file with a sharp pull. Her face was calm, but Eden saw the anger in the way she tied the knot too tight.
+Not knights.
 
-"We can take this to my mother," she said.
+Just tired students refusing to look away.
 
-"Good," Eden said.
+That made them dangerous.
 
-He picked up the ledger box again. It felt heavier now, though it was the same box.
+It also made them breakable.
 
-Lysette took the copied page from the clerk when he came back. She thanked him with a voice that made it sound like an order.
+He would keep the breakable part to himself.
 
-Outside, the street was cold and bright. A tram passed with a screech of metal. People walked by with bread, newspapers, and ordinary lives.
+Back in the dorm, Eden lay on his bed and listened to the building settle.
 
-Lysette stood on the steps and looked down at the copy in her hand.
+He should have told Lysette about the wax mark.
 
-"She was gone," she said. "And someone kept using her name."
+He knew that.
 
-Eden shifted the box in his arms.
+He also knew what happened when he gave people half a truth too early. They ran toward it.
 
-He thought about the clean papers in the warm office, and about how easy it had been to make a missing woman look tidy. One copied hand, one quiet desk, and a living person could be turned into a closed file.
+Lysette would run toward it.
 
-He did not know how many names had been taken that way. He knew he did not want to find the next one by accident.
+Felix would follow.
 
-"Someone is using dead people's names," he said.
+Rowan would try to stand in front of it.
+
+Clara would try to patch what came back.
+
+Piers and Tomas would come because they were loyal and bad at staying behind.
+
+Mira would make a map and walk straight into danger with it.
+
+A good squad.
+
+A bad thing to bring into a dark gate.
+
+He rolled onto his side.
+
+The mark on his paper looked back from the desk.
+
+Circle. Line.
+
+He had seen marks like it in old places.
+
+Not often.
+
+Enough.
+
+He sat up and pulled the desk drawer open.
+
+No.
+
+He was not doing that tonight.
+
+Tonight he had promised himself one thing: keep them alive.
+
+If secrets helped, he would keep them.
+
+If secrets killed, he would pay.
+
+He put the paper back.
+
+Outside, the rain stopped.
+
+The silence after rain was worse.
+
+It made room for listening.
+
+Morning came grey.
+
+Eden washed his face, hid the paper under the floorboard with the tin, and went to class.
+
+Aevum Doctrine and Field Law. Same room. Same chalk.
+
+Lysette sat one row ahead.
+
+She turned once.
+
+Her eyes asked the question again.
+
+Eden looked at his notebook.
+
+He wrote the date.
+
+He wrote nothing else.
+
+After class, Felix fell into step beside him.
+
+"Sleep?" Felix asked.
+
+"No."
+
+"Figures."
+
+They walked in silence.
+
+Sometimes silence was a kind of mercy.
+
+Eden took it.
+
+He would need all the mercy he could get.
+
+At lunch Lysette cornered him in the committee room.
+
+Not alone. Mira was there. Felix too. That made it worse.
+
+Lysette put the stamped receipt on the table.
+
+"Tell me what you meant by 'not nothing,'" she said.
+
+Eden looked at the receipt.
+
+He had to give something.
+
+"The access was internal," he said. "Someone inside records touched Sera's file."
+
+Mira frowned. "That's obvious."
+
+"Yes," Eden said. "But obvious means easy to hide. Nobody looks for obvious."
+
+Lysette watched him.
+
+"That's all?"
+
+Eden held her gaze.
+
+"That's all I can prove."
+
+Mira threw a pencil down. "I hate this case."
+
+Felix picked the pencil up. "Get in line."
+
+Lysette took the receipt back.
+
+"Then we prove more," she said.
+
+She said it like an order.
+
+Eden nodded.
+
+He would prove more.
+
+He would just not prove everything.
+
+That afternoon the copied list proved useful.
+
+A messenger from the clinic brought a note: a woman matching one of Mira's missing names had been found near the chapel yard, confused and soaked.
+
+Lysette read it and stood.
+
+"Felix. Mira. With me."
+
+Eden rose too.
+
+Lysette hesitated.
+
+Then nodded.
+
+At the chapel yard the woman sat wrapped in a blanket, staring at her hands.
+
+Clara was already there.
+
+"She says she heard bells," Clara said quietly.
+
+Mira opened the map.
+
+Chapel yard.
+
+Relief room.
+
+Mawgate tunnel line.
+
+The pieces clicked.
+
+Eden looked at the old stone drain at the edge of the yard.
+
+Scratches.
+
+Three lines and a hook.
+
+Lysette saw them too.
+
+Her face went hard.
+
+The route was not hiding anymore.
+
+It was breathing right under the city.
+
+The woman looked up.
+
+"I know this place," she whispered.
+
+"How?" Clara asked.
+
+The woman touched her own throat.
+
+"I used to sing here."
+
+No one spoke.
+
+The chapel bell above them did not move.
+
+But somewhere below, Eden was sure, something had listened.
+
+He felt it in his teeth.
+
+A cold pressure.
+
+A warning.
+
+He stepped back from the drain.
+
+Lysette saw the movement.
+
+Her eyes asked.
+
+Eden gave no answer.
+
+Not here.
+
+Not with a shaking survivor and too many ears.
+
+But the map in his head changed.
+
+Mawgate tunnel was close.
+
+Closer than he wanted.
+
+And it knew the city's songs.

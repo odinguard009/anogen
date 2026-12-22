@@ -1,181 +1,307 @@
-# Chapter 4: Sealed Room
+# Chapter 4: Market Route
 
-The south office smelled of paper, wet wool, and old tea that morning. Lysette stood by the wall desk with her record slate in hand and kept her face still. It was easier to look calm than to feel it. The office was too small for this many people and too quiet for what had happened.
+Thursday brought the kind of cold that made Norhaven people walk faster and complain slower.
 
-Captain Renard of the campus police stood near the window with his coat still buttoned to the throat. His hat was in his hands. Two of his officers waited by the door, one holding a record slate, the other keeping the hall clear. On the desk lay a folded patrol log, a brass key ring in a cloth bag, and a wax-sealed route kit box.
+Lysette's notebook had dried overnight, the ink safe where the rain could not touch it now, but the wrong names in it had not become any safer: Corby, registry stamp, no-face witness. The next route mark pointed to the winter market road.
 
-No one touched the box.
+The winter market on the lower road had not opened fully yet. Stalls were still being lifted into place. Canvas roofs snapped in the wind. Vendors rubbed their hands over metal braziers and argued about crate space. A tram bell rang from the main street, and somewhere behind the market a radio played music through static.
 
-Okoru arrived last. He closed the door behind him with one hand and looked at Lysette first. "Report," he said.
+The market smelled of bread, fish, coal smoke, and wet wool. Delivery trucks idled at the curb while workers dragged crates down by hand. A public telephone booth stood near the crossing, its glass fogged from the cold, and a paper sign beside it listed emergency numbers in black ink. Everything here moved by habit. People knew where to stand, where to push, where to leave room for trolleys.
 
-Lysette kept her voice level. "Officer Bramwell was found dead this morning in the north service corridor, near the lamp store. Campus police secured the area. They say it was murder."
+Eden Wren kept to the edge of the crowd with the route slip in his pocket.
 
-Renard nodded once. "It was not an accident. I will not give details in this room beyond what your duty requires. My office leads the case."
+Lysette had marked the route in her notebook: exchange office, tea warehouse lane, winter market, North Lantern road. On paper it looked clean. In the street it looked like too many places for a man to disappear.
 
-Murder. The word made the office feel colder. Lysette had heard it before in reports and family stories. Police work carried ugly words. But this was the academy, inside the walls, under ward lamps and class schedules. Students were supposed to worry about drills and grades.
+"Eyes on the stall line," Lysette said through the noise.
 
-She looked at the sealed box on the desk. "Officer Bramwell was our liaison," she said.
+"I have eyes," Eden said.
 
-"Yes," Renard answered. "He brought the route kit from the gate office yesterday evening. He signed for the patrol logs your team was reviewing."
+"Use both."
 
-Lysette's stomach tightened. The patrol-log audit had been a dull punishment duty. A Discipline Committee squad task. Check times, check signatures, confirm that night patrols had walked the routes they claimed. She had been assigned to supervise it because she was top ten and because the Discipline Committee wanted a clean record. Now the officer who had handed them the material was dead.
+Rowan Tallis walked ahead of them with a round shield on his back and a folded spear in his hand, both pulled from his Armor Vault Card before they left campus. He looked like he belonged in a field, not between bread stalls and fish crates. Clara Belmont kept close to the side, medical bag under her coat. Tomas Hine checked the route map once, then again, then frowned at it as if the paper had moved.
 
-Okoru's eyes moved to the desk. "What is your squad's exposure?"
+Piers Lund carried a crate hook he was not supposed to be carrying.
 
-Renard answered before Lysette could soften it. "Procedural," he said, and "Not criminal. But real."
+"Put that down," Mira Dosh said.
 
-He pointed to the items one by one. "The patrol log is part of an active review. The route kit contains the last-shift map, key list, and route tags for officer Bramwell's rounds. It was signed over to cadet Lysette's audit team for verification. My office sealed it after recovery. Because the liaison officer is dead, the chain of custody is now under scrutiny."
+"It is useful," Piers said.
 
-Lysette felt the pressure settle behind her eyes. Chain of custody meant every hand, every signature, every minute. Who took the item, and who held it. Who locked it. Who opened it. If one link was missing, a defense lawyer could tear the whole record apart. If the wrong person had touched the route kit, the case could lose ground before it started. And because Bramwell was dead, he could not answer for the handover.
+"It is stolen from a fish stall."
 
-"Who was the last person to sign?" Okoru asked.
+"I'm borrowing it from the economy."
 
-"I was," Lysette said.
+Mira took the hook from him and handed it back to the vendor without breaking stride. The vendor stared. Mira nodded as if this happened every day.
 
-She hated how clean the answer sounded. "I signed for receipt at six-ten last evening," she continued. "Officer Bramwell gave me the route kit and the patrol log copy. I logged the seal number. My aide, cadet Nia, carried the box to this office with me. Cadet Joren locked the storage case. I kept the key ring in the custody pouch until this morning."
+Felix was not with them, but his warning from the lane was: *watch the shadow before the face.* Eden found himself doing it anyway.
 
-Renard's officer with the notebook wrote as she spoke.
+The witness they were looking for was a market porter named Nerrin. The exchange clerk had given Lysette the name after patrol left, quietly, with the face of someone who wanted to be brave only once.
 
-"Did you open the box?" Renard asked.
+Nerrin was by the fruit crates, counting sacks with a pencil stub.
 
-"No."
+Lysette showed her badge. "We are asking about Sunday night. The exchange runner."
 
-"Did anyone else request access?"
+Nerrin looked around before answering. "I already told patrol."
 
-"No. Officer Bramwell said he would return this morning to collect the checked pages."
+"Tell us badly," Eden said.
 
-Lysette looked at the sealed wax. The red seal had the campus police mark pressed into it. It was unbroken. At least that part was still clean.
+Lysette gave him a look.
 
-Okoru leaned closer, not touching the desk. "So your team holds responsibility for the audit trail, but the physical kit remains sealed."
+Nerrin swallowed. "There was a man by the lamp post. Corby. He was waiting for someone. I thought it was a delivery. Then the lamp went out."
 
-"Yes," Renard said, and "That protects the evidence. It does not protect the schedule. My officers are already stretched over the murder scene, witness calls, and gate control. I do not have spare people to walk old route times with cadets."
+"A mana lamp?" Lysette asked.
 
-He looked at Lysette. "Your team is also exposed because Bramwell was your liaison. If there is an error in your audit record, it will look like confusion at best and concealment at worst."
+Nerrin nodded. "It flickered. Went dark. Came back. When it came back, the person with Corby looked wrong."
 
-The words were blunt, and lysette respected that. She did not respect the situation.
+Eden's hand tightened around the route slip.
 
-Nia and Joren were good aides, but they were second-year discipline cadets. They knew how to carry messages and keep doors locked. They did not know how to hold up under a murder investigation. Lysette could do it. She would do it. But if she made one careless step, it would land on her team and on every cadet tied to the audit.
+"Wrong how?" Lysette asked.
 
-"I understand," she said.
+Nerrin's eyes moved to the market lane. "Like the face changed after the light came back. I thought I was tired. I told myself I was tired."
 
-Okoru rubbed his thumb once over the edge of the rail by the wall. It was a small movement, the only sign he was thinking through people instead of paper. "Squad Nine is assigned to your support duty this week," he said.
+The cold under Eden's ribs deepened.
 
-Lysette looked at him. "They are first-week mixed drill cadets."
+Tomas leaned in. "Did you see where they went?"
 
-"They are available," Okoru said. "And they are mine to assign."
+"North road," Nerrin said. "Toward the lanterns. Then there was shouting and I ran."
 
-Renard's eyes narrowed. "I am not putting students inside a murder scene."
+Lysette wrote it down. "Shouting from who?"
 
-"You will not," Okoru said, and "They will do supervised legwork. No scene entry. No evidence handling unless you authorize it. They can walk routes, confirm times, carry messages, and sit with records under cadet Lysette's eye."
+Before Nerrin could answer, the shouting came from the market itself.
 
-Lysette saw the shape of it at once. It solved one problem and created another.
+Not one voice. Many.
 
-The squad would give her enough hands to cover the audit trail. Rowan could move fast and ask direct questions. Clara would notice small injuries and details people missed. Tomas could run messages without turning them into stories. Mira could stand watch and keep order. Piers could copy times if he slowed down enough to breathe.
+A crate fell. Someone screamed. The crowd at the far end of the winter market broke apart as three men shoved through the stalls. They wore dark coats and red cloth tied around their arms. One had a chain. Another had a short blade. The third dragged a sack that left a line through the spilled grain.
 
-And Eden.
+Behind them came city patrol, two officers in dark coats with batons and one with a mana-rifle slung tight to his chest.
 
-Eden was the problem she had asked for. He was ladder eighty-eight and hard to read. He had looked at her yesterday with plain eyes and accepted her warning without arguing. That should have been good, and it made her suspicious anyway. Cadets who caused trouble were easy. Cadets who slipped through corners were not.
+The red-arm gang turned into the market instead of away from it.
 
-If he was under her supervision, he would be where she could see him. If he was under her supervision during a murder case, he would also be where he could make mistakes.
+"Ember terrorist," Rowan said.
 
-Okoru watched her face. "You object."
+Lysette's voice cut clean. "Squad, move. Civilians first. No hero charges."
 
-"I object to dragging unready cadets into a case," Lysette said. "I do not object to having more hands."
+The market became noise.
 
-Renard gave a tired breath. "My concern is the same. If they contaminate evidence, this office will bury all of you in paperwork."
+People ran into each other. A stall collapsed. Apples rolled under boots. A child fell near the bread table and vanished under the moving crowd.
 
-"Then we do not contaminate evidence," Lysette said.
+Rowan moved before anyone else.
 
-The captain looked at her, and she straightened her shoulders. "We set roles. We set rules. No one touches an item without permission. No one speaks to witnesses alone, and no one guesses. Every movement is logged. If Squad Nine assists, they assist under my supervision and your procedure."
+He ran into the flow and dropped his shield low, not to hit but to block. The crowd hit the shield and split around it. Rowan planted his feet and held, turning his shoulder so the child had a space behind him.
 
-Okoru's mouth twitched, almost approval.
+"Here!" he shouted.
 
-Renard considered her for a moment. "Fine," he said. "Supervised legwork only. Cadet Lysette, you are responsible for your aides and for this training squad when they are on my case errands. My officer, constable Meret, will be your point of contact."
+Clara slid in behind the shield, grabbed the child by the coat, and pulled the small body into her arms. The child cried once, hard and alive.
 
-The officer by the door nodded.
+"Got you," Clara said. "Look at me. Breathe."
 
-Renard continued, "You will begin with the patrol-log audit. Compare Bramwell's route sheet to the gate record and lamp-post check times. Find where the record breaks, and you do not chase suspects. You do not repeat rumors. You bring me facts."
+A gang man came through the broken stall with the chain.
 
-"Yes, sir," Lysette said.
+Rowan met him.
 
-The procedure was clear. It should have made her feel better. It did not. A man was dead. The dead man had stood in this office yesterday and handed her a sealed box. She could still picture the tired way he had rubbed his wrist before passing over the key ring. If she had asked one more question then, would anything be different?
+The chain came down hard. Rowan raised the shield and took the blow. He let aura tighten through his shoulders and legs and drew just enough mana to keep his feet under him. The impact rattled through the wood and metal rim. He slid back one step in the spilled grain, then held, breath burning.
 
-That kind of thinking was useless. It also did not leave.
+The gang man swung again. Rowan shoved forward, shield first, and drove the man into a crate stack. Apples burst under their boots.
 
-Okoru opened the door. "Bring Squad Nine in."
+Eden moved to the left.
 
-Lysette stepped out into the hall. The six cadets were waiting where she had told them to wait, lined up along the wall with uneven degrees of patience. Rowan straightened first. Clara stood with her healer-staff card in both hands. Mira looked ready to lift a wall. Tomas watched every door. Piers held his record slate too tightly. Eden stood at the end, quiet, coat neat, eyes on Lysette's face.
+Nerrin was still by the fruit stall, frozen with the pencil in his hand.
 
-Of course he was on time. Now.
+Eden grabbed his coat and pulled him down behind an overturned table as a baton skidded across the stones where Nerrin's head had been.
 
-"Inside," Lysette said.
+"Run when I say," Eden said.
 
-They filed into the office and saw the captain, the sealed box, and the cloth bag with the key ring. The room's mood changed at once, and rowan's grin faded. Clara's fingers tightened. Piers swallowed.
+Nerrin nodded, eyes wide.
 
-Lysette did not make them guess. "Officer Bramwell was found dead this morning," she said. "Campus police have confirmed murder. This office is now part of an active case."
+The third gang man cut toward them, blade low, sack dragging behind him. He was not aiming for Nerrin. He was aiming through Nerrin.
 
-Piers went white, and tomas's eyes widened. Mira's jaw set.
+Eden stepped in.
 
-Clara asked softly, "Was he found on campus?"
+He had no lance, only the short practice baton from his belt and the route slip in his pocket. He caught the blade on the baton, felt the shock run up his arm, and turned the strike aside. The man was heavier. The force pushed Eden back into the table.
 
-"Yes," Lysette said. "That is all you need to know right now."
+The man swung again.
 
-Rowan looked at the sealed box. "And you want us to help?"
+Eden dropped under it, swept the man's leg with his own, and hit his wrist before he could recover. The blade clattered to stone. Eden kicked it under the table.
 
-"I do not want you to help," Lysette said. "Instructor Okoru assigned you. Captain Renard has allowed it. You will assist my audit team with supervised legwork."
+The man lunged with bare hands.
 
-Eden's voice was calm. "What are the limits?"
+Eden caught the first grab, felt cloth tear at his shoulder, and used the man's weight against him. He turned his hip, drove his elbow into the man's shoulder, and shoved him into the stall post. Wood cracked.
 
-Lysette met his eyes. Good. At least one of them was thinking.
+The man came back with a wild punch. Eden blocked with his forearm, took the pain, and answered with a short strike to the ribs that made the man fold. He did not follow with more. He needed Nerrin moving, not a body on the stones.
 
-"No scene entry," she said, and "No touching evidence. No talking over each other. No guesses in front of witnesses. If you hear something, you report it to me. If I am not present, you report it to constable Meret. You write down times and names. Nothing else."
+"Now," Eden told Nerrin.
 
-She pointed to the desk. "That route kit is sealed. It was in my team's custody for audit when the liaison officer died. That puts my team under procedure review. We will be clean, and we will be careful."
+Nerrin ran, stumbling once over a cabbage crate before disappearing behind a bread stall.
 
-Meret stepped forward and set a blank custody form on the side table. It was a simple sheet with columns for item, time, and holder.
+Lysette's voice came from the right. "Piers, get that trolley out of the lane. Tomas, stop counting and move people."
 
-"Every transfer gets a line," Meret said. "Every line gets a time. If you carry a paper from this office to another office, I want your name on it before your feet move. If you forget, I make you walk back."
+"I am counting exits!" Tomas said.
 
-Piers looked at the form as if it might bite him.
+"Count faster!"
 
-"It is not hard," Lysette told him. "It is only strict."
+Piers and Tomas shoved a market trolley sideways, opening a path for two women and an old man to run. Mira grabbed a fallen crate and threw it into the path of a fleeing gang runner, sending him stumbling.
 
-She took a practice sheet from the stack and held it up so they could see. "Chain of custody means the record knows where a thing was," she said. "If this log page leaves my hand and goes to Meret, I sign. Meret signs, and the time goes in. No gaps. A gap is where lies grow."
+A patrol whistle blew twice. Somewhere farther up the road a truck horn answered. The city system was waking up late, as it always did, and until then the lane belonged to whoever kept their head.
 
-Rowan scratched his jaw. "So if we do it right, it's boring."
+The patrol officer with the mana-rifle fired a warning shot into the air. The sound cracked across the market and made everything worse.
 
-"Yes," Lysette said. "Boring is safe."
+The crowd panicked harder.
 
-Clara nodded. "And if we do it wrong, it hurts the wrong person."
+Lysette swore under her breath, sharp and clean.
 
-Lysette looked at her. "Exactly."
+"Rowan, hold the line!" she called. "Do not let them push into the bread side. Clara, keep the children moving. Eden, with me."
 
-That was why she liked Clara. The girl thought about people, not just rules.
+Rowan took another chain hit on the shield. The rim bent. He grunted and stayed up.
 
-Mira nodded. "Roles?"
+"I can hold!" he said.
 
-Lysette was glad someone asked. "Rowan, with me for route questions," she said. "Clara, observe people and physical details, and tomas, run messages. Mira, keep doors and crowds controlled. Piers, copy logs and times. Eden, you stay with me and Tomas. You do not wander."
+A second gang man slammed into him from the side. Rowan's boots slid. For a moment the line bowed.
 
-Eden nodded once. "Understood."
+Eden ran in.
 
-Lysette held his gaze for one beat longer. "Good," she said.
+He hit the side attacker low, shoulder first, and drove him away from Rowan's flank. The man swung wild. Eden caught the arm, turned with the momentum, and put him down on the stones. Pain flared in Eden's back where the old wound pulled.
 
-She opened the audit ledger on the side desk. It was not sealed evidence, only the working copy her team had been checking before the murder. The pages were still in order, but a thin strip of paper stuck out near the middle where a tag had been removed.
+He kept his grip.
 
-Lysette pointed without touching the page edge. "Nia and Joren reviewed gate signatures last night," she said. "I reviewed lamp-post checks. Officer Bramwell's route sheet should be clipped behind this divider."
+Rowan shoved the chain man back with one hard shield strike. The man fell over a crate and did not get up quickly.
 
-Piers leaned in, then caught himself and stepped back. "It is not there," he said.
+The first battle ended in breaths and broken stalls.
 
-"No," Lysette said. "It is not."
+But the market did not settle.
 
-The missing sheet did not prove murder by itself. Missing paper could mean laziness, bad filing, or someone trying to hide a late patrol. But with Bramwell dead, every small gap became sharp.
+More shouting came from the north road. Not gang voices. Patrol whistles. A truck horn. The sound of running boots too many to count.
 
-Meret made a note in his own book. "Time found missing, eight forty-two. Seen by cadet Lysette and Squad Nine."
+Lysette looked past the stalls.
 
-Lysette gave him a short nod. That was the right way to do it. Say it, log it, move.
+A second group of Ember terrorist men was coming down the road, six at least, pushing through civilians as city patrol tried to form a line. This was not a chase anymore. It was a street break.
 
-She turned back to the squad. "We start with the patrol-log audit," she said. "We compare Bramwell's known sign-out times to the gate record and lamp-post checks. We confirm who saw him and when. We do not chase suspects. We build the route first."
+"War-scale," Mira said, pale.
 
-Rowan rolled his shoulders once, all business now. "Then let's build it."
+"Small," Lysette snapped. "Small but real. Rowan, shield wall. Tomas, get the side street clear. Piers, with him. Clara, pull the wounded behind the bread stall."
 
-Lysette closed the ledger carefully. For the first time since entering the office, the case felt like something they could hold. Not solve. Not yet. But hold, one line at a time.
+Eden saw the shape of it at once. Not a duel. A moving crush.
+
+"Evac first," he said.
+
+Lysette nodded. "Evac first."
+
+Rowan planted himself at the mouth of the bread lane with Mira beside him. The shield took the first impact as fleeing civilians poured through behind them. Rowan braced, boots grinding against stone.
+
+A woman dropped a bag of flour. A man tried to pull a trolley back into the crush. Tomas shoved the trolley forward instead and nearly lost his own footing.
+
+"Leave it!" Lysette shouted. "People first!"
+
+The trolley wheel snapped against the curb. The man swore, then saw the children behind him and ran.
+
+"Go, go, go!" Rowan shouted.
+
+Clara dragged a woman with a cut arm behind the stall. Tomas waved people into the side street, counting badly and loudly.
+
+"Three, five, no, seven, keep moving!" he yelled.
+
+"That was four," Piers said.
+
+"Then be four!"
+
+A gang runner tried to cut through the evac line with a knife. Rowan hit him with the shield edge, not enough to kill, enough to stop. The runner fell. Mira kicked the knife away.
+
+Another man threw a crate. It shattered near Clara.
+
+Eden stepped in front of her without thinking.
+
+The crate edge scraped his shoulder and ripped cloth. He felt skin tear. He stayed on his feet.
+
+Clara looked up. "You're bleeding."
+
+"Later," Eden said.
+
+Lysette fired no shot because she had no gun in her hand, only command. She used it like one.
+
+"Patrol left!" she shouted to the officers. "Push them to the trolleys, not into the crowd!"
+
+The patrol officer heard her, hesitated, then moved.
+
+For a few hard minutes the street became a narrow battle of bodies, shields, batons, and panic. No magic lights. No clean lines. Just people trying not to be crushed.
+
+An Ember terrorist man with a chain rushed the bread lane. Rowan took the hit on the shield and felt his knees dip. Mira braced behind him, shoulder to his back, boots scraping. The second hit came harder. Rowan's arm went numb.
+
+"Still here," Rowan said through his teeth.
+
+The third hit cracked the shield rim.
+
+Rowan stepped forward instead of back.
+
+He slammed the shield into the chain man's chest, drove him off balance, and hooked the man's ankle with his own boot. The man fell into a crate of onions. Before he could rise, Rowan put the shield edge down beside his throat, close enough to stop him without crushing.
+
+"Stay down," Rowan said.
+
+Another runner came from the side. Eden caught him by the coat and threw him into a stack of empty baskets. Piers swung a broom handle he had grabbed from somewhere and missed by a full arm's length.
+
+"That was useful," Tomas said, ducking.
+
+"It was moral support!" Piers shouted.
+
+Mira kicked the runner's knife away and pointed at the side street. "Less support, more moving!"
+
+Clara pulled a limping vendor behind the bread stall and tied a cloth around his hand. "Press here," she told him. "Do not be brave."
+
+The vendor nodded, shaking.
+
+Lysette moved through the edge of the chaos with her notebook still in her coat and her voice doing the work her hands could not. She pointed patrol to gaps, called out runners, and kept the evac lane from closing.
+
+"Left side. Two children. Cart now."
+
+The patrol officer finally understood. He shoved his baton line left and opened the lane.
+
+Rowan held the bread lane until the last child ran through.
+
+When the evac flow thinned, the Ember terrorist line broke under patrol pressure and scattered into side alleys.
+
+The noise fell away in pieces.
+
+The winter market was wrecked. Grain on stone. Broken crates. A lost shoe. A mana lamp flickering above a stall, trying to steady itself.
+
+Rowan lowered his shield and breathed hard. His knuckles were raw.
+
+Clara checked the child, then the woman with the cut arm, then Eden's shoulder. Her hands were gentle and fast.
+
+"Idiot," she said to Eden.
+
+"He was in front of you," Eden said.
+
+"That is still idiot."
+
+Rowan looked at the crying child now held by a vendor and gave a tired smile. "You did good, little man. You ran when it mattered."
+
+The child hiccupped and nodded.
+
+Lysette stood in the middle of the ruined lane, writing. Her face was controlled, but Eden saw the strain in her jaw.
+
+Tomas came over, pale. "I counted wrong."
+
+"You got them out," Mira said.
+
+"I counted five as seven."
+
+"Then seven got out," Piers said. "Math helped."
+
+Tomas stared at him. "That is not how math works."
+
+Eden looked down the north road where the Ember terrorist men had vanished. The rain had not started yet, but the stones already looked dark anyway, and Eden knew the city would remember this corner by its bruise.
+
+Nerrin stood by a broken fruit stall, shaking.
+
+"The face," he said again. "When the lamp went out. It changed."
+
+Lysette closed her notebook.
+
+"Tomorrow," she said quietly, "we stop treating this like missing paper."
+
+Eden touched the cut on his shoulder and felt blood warm under his fingers. The pain was small, but it was useful. It meant he was still here, still ordinary enough to bleed in a market like everyone else.
+
+Rowan lifted the crying child back toward the vendor when the street calmed. The child held his shield strap for one second before letting go. Rowan pretended not to notice and failed.
+
+Clara saw it and said nothing. She only tightened the strap on her medical bag and looked back at the lane, already counting who might come back hurt.
+
+Lysette wrote the last line in her notebook and looked at the road north.
+
+The route was no longer just a route. It was a line through the city, and something was using it.

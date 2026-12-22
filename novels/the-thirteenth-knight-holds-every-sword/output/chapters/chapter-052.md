@@ -1,146 +1,2107 @@
-# Chapter 52: Dark Lane
+# Chapter 52: Gate Wakes
 
-The north lane at the Wall camp was empty after dark, which was why Eden went there alone.
+The gate woke at noon.
 
-Snow had filled the wheel ruts and turned the lane into a pale strip between two rows of storehouses. The Choir peak was close enough now that the air felt wrong in his teeth, and the camp behind him had gone too quiet in patches, as if sound were being cut out room by room. Eden walked with his school coat buttoned and his hands bare, and he kept his steps slow so no one would hear a hurry and follow it.
+Not a sound.
 
-He wanted the nest mouth, not a crowd.
+A shake.
 
-Tharn's people had used the camp for days. Harrow had used the stores. The Veils had used every gap the living left behind. If the nest mouth opened under the north lane during the Choir peak, the camp would break from the inside before anyone understood where the teeth were coming from.
+The ground under the chapel yard moved.
 
-Eden had spent the day watching the lane and counting the ways in. There were three ways in: the drain grate, the storehouse door, and the gap behind the broken truck. The gap behind the broken truck. He had put oil in the ditch by the grate and run two lines back to the wall where a flint could catch them. It was not a clever plan. It was a plan that could be done by one person in the dark.
+Mira felt it in her teeth.
 
-So Eden went first.
+Eden felt it in his bones.
 
-He stopped at the old drain grate where the snow had melted in a wrong circle. Black water moved below the iron bars. The smell coming up from it was sweet and rotten, the smell of a nest that had been fed.
+The hatch chain rattled.
 
-Eden looked once over his shoulder. No patrol, no Rowan, and no Felix. Good.
+The guards ran.
 
-He stepped into the shadow beside the storehouse wall and called the armor he had kept hidden all year.
+Lysette came out of the committee room.
 
-**[Umra]** came up out of his shadow in one hard pull, black plates closing over his boots, legs, chest, and arms in a single beat. The helm locked last, and thin gold seams flashed once across the dark metal before going still. It made no sound when it moved, and it turned claws and blades the way a wall did, but a heavy blow could still crack it and drive the pain into the body under it. The cost came at once too. Cold bit into his fingers and spread up his wrists, the kind of cold that took feeling first and gave nothing back.
+"Down!"
 
-He let the cold sit. He had work to do.
+The yard cracked.
 
-* * *
+Stone split.
 
-The drain grate broke from below.
+The hatch blew up.
 
-Stone split. Iron bent. Gray hands pushed up through black water and slush, and the first Veil dragged itself into the lane with its mouth open and its eyes fixed on the warm camp behind Eden. Two more came after it. Then four.
+Mud. Iron. Dark.
 
-Eden drew **[Exa]** from the dark at his side.
+A shape rose.
 
-The lance was matte black and cold in his grip, with an iron ring near the end that answered his hand. He tapped the ring once. The two black wings snapped open, tall and curved like dark leaves, and met in front of him in a hard point. The first Veil hit the wings and stopped dead. Eden folded them back with one more tap. He drove the lance point through the Veil's throat and pulled it free before the body fell.
+Not a body.
 
-Gray dust hit the snow. More Veils came.
+A mass.
 
-Eden moved back one step to keep the nest mouth in front of him. He did not chase. He did not swing wide. Every step was meant to hold the same narrow piece of ground. If he lost this lane, the camp lost the night.
+Faces.
 
-He used the lance shaft to turn a claw aside, opened the wings again when two Veils rushed together, and let the impact ring through his arms. The armor held. The cold in his hands got worse.
+Names.
 
-A Veil came from the left, low and fast, aiming for the gap under his arm. Eden dropped the lance point and caught it in the shoulder. Another came over the first body before it turned to gray dust. He met it with the wings and took the hit. The impact shoved him back through the snow.
+Voices.
 
-The nest was not sending them one by one. It was pouring them out.
+The mouth.
 
-Eden counted the shapes in the dark as they moved. Four on the grate. Two on the wall. One crawling under the broken truck where he had not wanted it to go.
+It came out.
 
-Too many for one lane. He stepped right, cut the crawler first, and let the wings take the next hit. The black plates rang. The sound was dull and hard, and it went up his arms into his cracked shoulder.
+Mira screamed.
 
-He could fight like this for a while. Not long.
+Lysette shouted.
 
-The Chill was already doing its work. His fingers were numb around the lance ring, and his chest felt far away, as if the cold had pushed his own body back behind glass. That was the price of **[Umra]**. It gave him the armor in one beat, no straps, no waiting, no pieces to lose. It also took warmth and left him paying in silence.
+"EVACUATE!"
 
-He had known that when he called it. He would pay it again if the lane held.
+Students ran.
 
-The black soldiers did not tire. That was the one good thing about them. They held where he put them and moved when he told them, and no one in the camp would ever know they had been here.
+Teachers shouted.
 
-Eden needed more than one pair of hands. He lowered **[Exa]** and reached into the shadow at his feet. The shadow opened.
+Bells rang.
 
-Black soldiers came out of it in a short line, silent and ready, their armor dark as the lane around them. They were not men from the camp. They were his to command, and they took the narrow places beside him without a word. Three went left. Three went right. Two stayed at the grate with spear points down.
+The thing rose.
 
-The lane became a wall. A Veil leaped for the gap between two soldiers.
+Tall.
 
-Eden stepped in and took it on **[Exa]**'s point. The weight drove him back half a step. He held the line anyway.
+Dark.
 
-From the camp side, someone shouted. The sound came through the broken Choir air and then vanished again. A horn tried to answer it and failed.
+Too many whispers.
 
-The nest mouth kept opening. Eden stepped in again and drove **[Exa]** through another gray chest. He pulled free, turned, and caught a claw on the wing. The impact made his cracked shoulder burn.
+*Names. Names. Names.*
 
-He was losing count of the bodies. That was bad. Counting kept him calm. Counting told him where the line was.
+Eden ran toward it.
 
-He forced himself back to one simple number. One lane, one mouth, and hold it.
+"Eden!" Lysette screamed.
 
-A Veil slipped past the left soldiers and ran for the camp. Eden threw **[Exa]** low.
+He didn't stop.
 
-The lance took the Veil in the back and pinned it to the snow. Eden crossed the distance in three steps. He put his boot on the body and pulled the lance free. Gray dust rose around his knee.
+Not to fight.
 
-When he looked up, two more were climbing out of the grate.
+To draw.
 
-He went back to the mouth. He cut the first one across the neck and kicked the second back into the iron bars. The soldiers on the grate drove their spear points down and held the gap. Eden slammed his shoulder into another Veil and shoved it hard back into the fire line before it could rise again.
+The mouth turned.
 
-* * *
+It saw him.
 
-Harrow came out of the dark by the storehouse corner, one hand pressed to his side.
+*Eden.*
 
-His coat was open. The graft beneath it had swollen badly, pushing against skin and cloth in a thick wrong shape. His face was wet with sweat even in the snow, and his eyes had gone bright in a way Eden did not like.
+It knew.
 
-He looked at Eden in black armor and smiled like a man who had found the right enemy.
+Of course.
 
-"Thirteenth," Harrow said.
+Rowan hit the thing from the side.
 
-Eden did not answer. The name did not matter in Harrow's mouth. The lane mattered. The grate mattered. The oil lines behind him mattered.
+Shield.
 
-Harrow rushed him.
+It was like hitting water.
 
-Eden met him with the lance shaft, not the point. He needed the man down, not dead in the wrong place. Harrow hit hard, heavier than before, and the force cracked one plate at Eden's shoulder. Pain flashed down Eden's arm. He turned with it, drove his boot into Harrow's knee, and sent him into the snow.
+He bounced.
 
-Harrow laughed and got up again. The graft was making him strong. It was also killing him. Eden could see it in the way Harrow's breath tore and the way his hand kept going back to the swollen side.
+Clara dragged students.
 
-"You should be at the camp," Harrow said. He spat red into the snow. "Little school boy."
+Tomas carried a first-year.
 
-Eden said nothing. Harrow's eyes moved over the black armor, over **[Exa]**, over the soldiers holding the grate. He was trying to fit the pieces together and failing. Good. Let him fail.
+Piers threw sand.
 
-Harrow came again, lower this time.
+It did nothing.
 
-Eden stepped aside and hit him across the back with the lance shaft. Harrow stumbled, caught himself on one hand, and swung wild. The blow glanced off Eden's helm and snapped his head to the side.
+Felix fired.
 
-For a moment the lane tilted. Eden planted his feet and waited for it to settle. The cold in his chest made the waiting strange. He knew he should be angry or afraid. He felt only the next move.
+The shot went in.
 
-He took it.
+No effect.
 
-"Hold him," Eden told the black soldiers.
+Mira saw the circle mark.
 
-Two of them moved at once. They took Harrow by the arms and drove him back from the grate. He fought them, wild and strong, but they held.
+On the stone.
 
-Eden turned back to the nest mouth. A Veil larger than the others climbed halfway out of the broken drain, gray shoulders scraping stone. Behind it more hands moved in the dark.
+Glowing.
 
-Eden planted his feet and opened **[Exa]**'s wings again. The Veil hit. The impact drove him to one knee.
+"The mark!" she shouted.
 
-The cold in his fingers was deep now. His breath came white inside the helm. He could feel the Chill crawling up his arms and into his chest, flattening everything it touched. It did not make him afraid. It made him far away from his own hands, which was worse in a fight. He kept his grip anyway.
+Lysette saw it.
 
-"Now," he said.
+"Eden! The mark!"
 
-A soldier at the far side of the lane struck flint to oil. The first oil line caught.
+Eden ran.
 
-Fire ran along the ditch in a low blue rush, then jumped to the second line by the grate. The flames lit the snow, the black water, and the gray faces in the hole. The Veils shrank back from the heat.
+The mark was on the broken stone.
 
-Eden pushed up. He drove **[Exa]** into the mouth of the drain and held it there while the fire took the edges. The black soldiers tightened the line. Harrow screamed something behind him and then choked on it.
+Glowing white.
 
-The nest mouth shook. The Veils fell back into the dark below. Eden held the lance in place until the second oil line burned all the way to the iron grate and the opening sagged inward under heat and stone. The mouth was held.
+He dropped to his knees.
 
-The lane was still his.
+Knife.
 
-He pulled **[Exa]** free and stood in the snow, breathing hard inside **[Umra]**. The cracked shoulder plate bit into him when he moved. The Chill had settled deep in his hands. He could barely feel the lance ring.
+No.
 
-On the camp wall above, Lysette stood in the snow and watched the lane.
+Not enough.
 
-The fire made the black armor easy to see and the man inside it hard to know. The helm, the dark, and the distance turned him into a figure with no name. Eden lowered his head and gave her no more.
+He pressed his hand to it.
 
-He stayed only long enough to see the black soldiers pull back into shadow and the oil lines burn low. When the shadow loosened, Harrow dragged himself from the wall and crawled into the dark passage, clutching his swollen side. Eden let him go; the nest mouth mattered more than one fleeing man.
+Mana.
 
-Then he turned from the lane and walked into the dark between storehouses, one hand pressed to the cracked plate at his shoulder.
+Aura.
 
-The camp would find the burned grate. They would find Harrow's trail. They would count the dead Veils and call it luck.
+Push.
 
-Let them. The mouth was held, and that was the part that mattered.
+The mark burned.
 
+His hand burned.
+
+He held.
+
+The mouth screamed.
+
+Voices.
+
+Hundreds.
+
+Eden screamed too.
+
+Lysette ran.
+
+She grabbed him.
+
+"Together!"
+
+Rowan grabbed.
+
+Mira grabbed.
+
+Clara.
+
+Felix.
+
+Tomas.
+
+Piers.
+
+All hands on.
+
+Mana.
+
+Aura.
+
+Push.
+
+The mark cracked.
+
+The mouth shuddered.
+
+The voices broke.
+
+A sound like a door slamming.
+
+The mass fell.
+
+Collapsed.
+
+Mud.
+
+Stone.
+
+Silence.
+
+The yard was broken.
+
+The squad lay in mud.
+
+Eden's hand was burned.
+
+Lysette's arms shook.
+
+Rowan couldn't stand.
+
+Mira cried.
+
+Clara bled.
+
+Felix's coil was dead.
+
+Tomas shook.
+
+Piers laughed.
+
+Hysterical.
+
+Alive.
+
+The captain came.
+
+Guards.
+
+Too late.
+
+As always.
+
+The mouth was gone.
+
+The mark was cracked.
+
+The hatch was a hole.
+
+Silent.
+
+Eden looked at his burned hand.
+
+Lysette held his wrist.
+
+"Idiot."
+
+"Yes."
+
+"You stayed."
+
+"Yes."
+
+She cried.
+
+Once.
+
+Then stopped.
+
+Mira sat up.
+
+"Is it dead?"
+
+Eden felt.
+
+The pressure.
+
+Gone.
+
+Not dead.
+
+Gone.
+
+"No," he said. "But it's closed."
+
+For now.
+
+Lysette nodded.
+
+"Good enough."
+
+The squad lay in the mud.
+
+Rain started.
+
+Piers said, "I hate this school."
+
+Mira laughed.
+
+Sera came running.
+
+Limping.
+
+Bran. Lila. Hanna behind.
+
+They saw the squad.
+
+Sera dropped to her knees.
+
+Mira grabbed her.
+
+"Hey. We won."
+
+"You're all muddy."
+
+"Yes."
+
+Sera laughed.
+
+Cried.
+
+The four rescued stood there.
+
+Alive.
+
+Behind them, guards.
+
+Teachers.
+
+Students.
+
+The yard was ruined.
+
+The gate was closed.
+
+The names were quiet.
+
+Lysette stood.
+
+Her legs shook.
+
+She stood.
+
+"Report," she said.
+
+Mira groaned.
+
+"Now?"
+
+"Now."
+
+Lysette looked at the hole.
+
+The cracked mark.
+
+The cost.
+
+She looked at her squad.
+
+Alive.
+
+All alive.
+
+She breathed.
+
+"Now."
+
+The cleanup took days.
+
+Stone.
+
+Mud.
+
+Blood.
+
+The yard looked like a battlefield.
+
+It had been.
+
+Mira found Sera's blue thread in the mud.
+
+She washed it.
+
+Gave it back.
+
+Sera cried.
+
+Mira pretended not to.
+
+Rowan helped the workers.
+
+He was bad at it.
+
+Too strong.
+
+He broke two shovels.
+
+The workers loved him.
+
+Piers told the story of the breach to anyone who listened.
+
+It got bigger every time.
+
+By day three he had punched the gate.
+
+He had not.
+
+Tomas corrected him.
+
+Piers ignored him.
+
+Felix fixed the roof.
+
+Clara treated everyone.
+
+Eden carried stone.
+
+Quiet.
+
+All day.
+
+Lysette filed.
+
+Stamped.
+
+Argued.
+
+The captain came.
+
+The captain left.
+
+The mayor came.
+
+The mayor left.
+
+The seal held.
+
+Mira sat by the board.
+
+Twelve.
+
+She wanted more.
+
+She also wanted sleep.
+
+Clara made her sleep.
+
+"Now."
+
+"Bossy."
+
+"Yes."
+
+Mira slept.
+
+Eight hours.
+
+Record.
+
+She woke.
+
+The board was the same.
+
+The sun was out.
+
+The squad was in the yard.
+
+Alive.
+
+Eden's hand was bandaged.
+
+Lysette was beside him.
+
+Talking.
+
+Low.
+
+Mira watched.
+
+Something shifted.
+
+Good.
+
+She went down.
+
+Piers threw sand.
+
+At a wall.
+
+"Training," he said.
+
+"For what?"
+
+"Next time."
+
+Mira looked at him.
+
+Next time.
+
+Yes.
+
+There would be.
+
+She picked up chalk.
+
+"Come on," she said. "If you're going to be stupid, be organized."
+
+Piers saluted.
+
+The squad gathered.
+
+Not for war.
+
+For lunch.
+
+Bread.
+
+Cheese.
+
+Bad soup.
+
+Sun.
+
+Mira sat.
+
+Twelve names.
+
+All here.
+
+The rest...
+
+Later.
+
+She ate.
+
+The captain closed the case.
+
+Officially.
+
+Gas collapse.
+
+Unauthorized excavation.
+
+Missing persons found.
+
+Varin Corvine wanted.
+
+Mira hated it.
+
+But it worked.
+
+The city moved.
+
+People came home.
+
+The school opened.
+
+The squad got medals.
+
+Piers wore his.
+
+To sleep.
+
+Mira threw hers in a drawer.
+
+Then took it out.
+
+Put it on the board.
+
+Above the names.
+
+"For them," she said.
+
+Sera nodded.
+
+Lysette approved.
+
+Eden didn't come to the ceremony.
+
+Of course.
+
+Mira found him on the roof.
+
+"Medal."
+
+"No."
+
+"Yes."
+
+She pinned it to his coat.
+
+He sighed.
+
+"Happy?"
+
+"Very."
+
+He looked at the yard.
+
+The kids.
+
+The squad.
+
+"Okay," he said.
+
+Mira grinned.
+
+Victory.
+
+She sat.
+
+"Next arc?"
+
+"What?"
+
+"Nothing."
+
+She kicked her feet.
+
+The wind blew.
+
+The medal glinted.
+
+Eden touched it.
+
+Then left it.
+
+Mira watched the yard.
+
+Twelve names.
+
+A sealed gate.
+
+A wanted man.
+
+And a roof.
+
+She was good.
+
+For now.
+
+The repairs finished.
+
+The yard was stone.
+
+New.
+
+The chapel stood.
+
+Cracked.
+
+But standing.
+
+Lysette held a small ceremony.
+
+No mayor.
+
+No captain.
+
+Just squad.
+
+And survivors.
+
+Mira read the names.
+
+Sera.
+
+Bran.
+
+Lila.
+
+Hanna.
+
+Dalen.
+
+Nia.
+
+Jori Pell.
+
+Maren Doss.
+
+Kellan Ro.
+
+Pia.
+
+Ruo.
+
+Oren. (unknown)
+
+Twelve saved.
+
+One remembered.
+
+The survivors stood.
+
+The squad stood.
+
+Silence.
+
+Then Piers clapped.
+
+Too loud.
+
+Everyone clapped.
+
+Mira laughed.
+
+Cried.
+
+Both.
+
+Eden clapped once.
+
+Enough.
+
+Lysette nodded.
+
+"Done."
+
+The fire crackled.
+
+The names stood.
+
+The yard held.
+
+Arc 1 closed.
+
+Mira felt the weight lift.
+
+Not gone.
+
+Lighter.
+
+She could carry lighter.
+
+The squad could carry.
+
+Together.
+
+Always.
+
+She sat by Sera.
+
+Sera bumped her.
+
+"Not bad."
+
+"Shut up."
+
+Sera smiled.
+
+The fire burned.
+
+The night was warm.
+
+The next day was clear.
+
+Mira went to the wall.
+
+She touched the names.
+
+Counted.
+
+Twelve.
+
+Plus Oren.
+
+Thirteen.
+
+Still unknown.
+
+She added a small mark.
+
+*Find him.*
+
+Lysette came.
+
+"Ready for debrief?"
+
+"No."
+
+"Too bad."
+
+They went.
+
+The debrief was long.
+
+But done.
+
+The case was open.
+
+Varin wanted.
+
+Gates sealed.
+
+Survivors home.
+
+The mayor nodded.
+
+The captain nodded.
+
+Lysette nodded.
+
+Mira yawned.
+
+Piers snored.
+
+Woke.
+
+Snored.
+
+Rowan poked him.
+
+Clara apologized.
+
+Felix stared.
+
+Tomas took notes.
+
+Eden stood.
+
+Still.
+
+After, they got food.
+
+Real food.
+
+Not Piers soup.
+
+Mira ate.
+
+A lot.
+
+Rowan ate more.
+
+Sera stole his bread.
+
+He let her.
+
+Clara smiled.
+
+The table was loud.
+
+The sun was bright.
+
+The city moved.
+
+Norhaven.
+
+Alive.
+
+Mira looked at the squad.
+
+Arc 1.
+
+Done.
+
+She felt it.
+
+A chapter closed.
+
+A breath.
+
+Then.
+
+"Arc 2," she said.
+
+Piers cheered.
+
+Lysette glared.
+
+Mira grinned.
+
+Soon.
+
+But not today.
+
+Today was food.
+
+The evening meeting was simple.
+
+Lysette.
+
+"Gate sealed."
+
+Mira.
+
+"Twelve saved."
+
+Felix.
+
+"Seven sites closed."
+
+Clara.
+
+"Survivors stable."
+
+Tomas.
+
+"Records done."
+
+Rowan.
+
+"Wall fixed. Sort of."
+
+Piers.
+
+"Sand ready."
+
+Eden.
+
+"Quiet."
+
+Lysette nodded.
+
+"Good."
+
+They sat.
+
+The work was done.
+
+For now.
+
+Sera raised her cup.
+
+"To stupid kids."
+
+Rowan raised his.
+
+"To stupid walls."
+
+Piers raised sand.
+
+"No," Clara said.
+
+He put it down.
+
+Mira raised chalk.
+
+"To names."
+
+They all raised.
+
+"To names."
+
+They drank.
+
+Bad tea.
+
+Piers's pot.
+
+Still bad.
+
+Still good.
+
+Mira laughed.
+
+The arc was ending.
+
+She felt it.
+
+Warm.
+
+Heavy.
+
+Good.
+
+She looked at the wall.
+
+The carved names.
+
+Sun had set.
+
+But they were there.
+
+She knew.
+
+Tomorrow.
+
+Last chapter.
+
+She was ready.
+
+They all were.
+
+The report was signed.
+
+The mayor left.
+
+The captain saluted.
+
+Lysette nodded.
+
+It was done.
+
+The squad gathered in the yard.
+
+Piers made a speech.
+
+Bad.
+
+Long.
+
+Wrong.
+
+They clapped anyway.
+
+Rowan lifted Sera.
+
+She yelled.
+
+He put her down.
+
+Clara fixed her hair.
+
+Mira laughed.
+
+Felix took a photo.
+
+Tomas waved.
+
+Eden stood.
+
+Lysette watched.
+
+The sun was warm.
+
+The wall was full.
+
+Twelve names.
+
+Oren.
+
+Thirteen.
+
+The yard was alive.
+
+Kids ran.
+
+Guards watched.
+
+The chapel stood.
+
+Broken.
+
+But there.
+
+Mira sat.
+
+Looked.
+
+Felt.
+
+Done.
+
+Not finished.
+
+Done.
+
+Arc 1.
+
+A breath.
+
+She took it.
+
+The squad ate.
+
+Piers burned bread.
+
+Normal.
+
+The fire went low.
+
+Stars came.
+
+The names stayed.
+
+Mira slept.
+
+Good sleep.
+
+No hall.
+
+No gate.
+
+Just stars.
+
+Morning came.
+
+Clear.
+
+Bright.
+
+Ready.
+
+Lysette did final rounds.
+
+Chapel.
+
+Sealed.
+
+Weir.
+
+Sealed.
+
+Laundry.
+
+Sealed.
+
+Mill.
+
+Sealed.
+
+Bridge.
+
+Sealed.
+
+Stair.
+
+Sealed.
+
+Basement.
+
+Sealed.
+
+Seven.
+
+All.
+
+She wrote.
+
+*All sealed.*
+
+Signed.
+
+Stamped.
+
+Filed.
+
+Done.
+
+She walked back.
+
+The city was evening.
+
+Lights.
+
+Smoke.
+
+People.
+
+Normal.
+
+She passed the bakery.
+
+Red sign.
+
+Nia inside.
+
+Waving.
+
+Lysette waved.
+
+Passed the clinic.
+
+Hanna.
+
+Dalen.
+
+Safe.
+
+Passed the yard.
+
+Squad.
+
+Noise.
+
+She stopped.
+
+Watched.
+
+Mira.
+
+Eden.
+
+Rowan.
+
+Clara.
+
+Felix.
+
+Tomas.
+
+Piers.
+
+Sera.
+
+All.
+
+She breathed.
+
+Went in.
+
+"Tea?"
+
+Piers offered.
+
+"Real?"
+
+"Maybe."
+
+She took it.
+
+Bad.
+
+Of course.
+
+She drank.
+
+Smiled.
+
+Arc 1.
+
+Sealed.
+
+Signed.
+
+Alive.
+
+The last fire burned low.
+
+Sera leaned on Mira.
+
+"Asleep?"
+
+"No."
+
+"Liar."
+
+Mira was.
+
+Almost.
+
+The stars moved.
+
+The city slept.
+
+The gate was stone.
+
+The names were stone.
+
+The squad was warm.
+
+Eden threw a stick in fire.
+
+Sparks.
+
+Lysette watched.
+
+Clara slept.
+
+Rowan snored.
+
+Tomas curled.
+
+Piers drooled.
+
+Felix sat.
+
+Sera breathed.
+
+Mira breathed.
+
+Alive.
+
+All.
+
+Arc 1.
+
+A long road.
+
+A dark hall.
+
+A gate.
+
+A wall.
+
+Twelve names.
+
+Twelve.
+
+A squad.
+
+Mira closed her eyes.
+
+The fire popped.
+
+She slept.
+
+Warm.
+
+Safe.
+
+No dreams.
+
+Just rest.
+
+Morning would come.
+
+Arc 2 would come.
+
+But now.
+
+Fire.
+
+Stars.
+
+Squad.
+
+Sleep.
+
+She took it.
+
+All of it.
+
+The next morning the squad cleaned the room.
+
+Piers broke a broom.
+
+Rowan broke a bucket.
+
+Tomas fixed.
+
+Clara swept.
+
+Mira sorted.
+
+Lysette filed.
+
+Felix moved things.
+
+Eden carried.
+
+Sera supervised.
+
+Badly.
+
+Bran helped.
+
+Lila sang.
+
+Twins played.
+
+By noon the room was clean.
+
+Piers ruined it.
+
+Sand.
+
+Mira yelled.
+
+He laughed.
+
+Normal.
+
+The room was theirs.
+
+The board was theirs.
+
+The names were theirs.
+
+Lysette looked.
+
+"Good."
+
+Mira nodded.
+
+Arc 1.
+
+Packed.
+
+Closed.
+
+Kept.
+
+She touched the board.
+
+Twelve.
+
+Oren.
+
+The wall outside.
+
+The stone.
+
+The squad.
+
+All here.
+
+She smiled.
+
+"Food?"
+
+Rowan ran.
+
+Yes.
+
+They ate.
+
+Together.
+
+Last meal of arc.
+
+Piers stole bread.
+
+Mira stole back.
+
+Full circle.
+
+Good.
+
+The mayor sent a letter.
+
+Thanks.
+
+Lysette filed.
+
+The captain sent guards.
+
+Permanent.
+
+Lysette approved.
+
+The school sent rules.
+
+No more drains.
+
+Lysette laughed.
+
+Then approved.
+
+The world moved.
+
+Slow.
+
+But it moved.
+
+Mira watched.
+
+Wrote.
+
+*System changed. A little.*
+
+Good.
+
+A little was a start.
+
+She looked at the wall.
+
+Twelve names.
+
+More to come.
+
+She would be there.
+
+The squad would.
+
+Together.
+
+She put the pen down.
+
+Went to the yard.
+
+Piers was stuck in a bucket.
+
+How.
+
+Rowan was pulling.
+
+Tomas was laughing.
+
+Clara was done.
+
+Felix filmed with his eyes.
+
+Eden watched.
+
+Lysette sighed.
+
+Mira laughed.
+
+Normal.
+
+Perfect.
+
+She helped.
+
+Piers came out.
+
+Wet.
+
+Proud.
+
+"Victory."
+
+Sure.
+
+Mira shook her head.
+
+Home.
+
+The fire went out.
+
+Smoke.
+
+Stars.
+
+Cold.
+
+Mira woke.
+
+Blanket.
+
+Sera.
+
+Squad.
+
+All there.
+
+She smiled.
+
+Stood.
+
+Stretched.
+
+"Morning."
+
+Piers groaned.
+
+Rowan snored.
+
+Clara woke.
+
+Lysette woke.
+
+Eden awake.
+
+Always.
+
+Felix awake.
+
+Tomas woke.
+
+The yard.
+
+Cold.
+
+Bright.
+
+The wall.
+
+Names.
+
+Stone.
+
+Real.
+
+Mira breathed.
+
+"Arc 1," she said.
+
+"Done," Sera said.
+
+"Done," Lysette said.
+
+Eden nodded.
+
+The squad stood.
+
+Messy.
+
+Tired.
+
+Alive.
+
+Mira laughed.
+
+"Breakfast."
+
+Rowan ran.
+
+Broke nothing.
+
+Miracle.
+
+They went.
+
+Food.
+
+Warmth.
+
+Noise.
+
+Normal.
+
+Arc 1.
+
+Closed.
+
+The next.
+
+Waiting.
+
+But breakfast first.
+
+Always breakfast.
+
+Lysette watched them eat.
+
+Her squad.
+
+Broken.
+
+Mended.
+
+Still here.
+
+She held her cup.
+
+Bad tea.
+
+Good moment.
+
+Eden sat.
+
+Quiet.
+
+But he ate.
+
+Progress.
+
+Mira laughed.
+
+Sera stole bread.
+
+Rowan told stories.
+
+Clara fixed.
+
+Felix watched.
+
+Tomas wrote.
+
+Piers performed.
+
+All.
+
+Lysette breathed.
+
+Arc 1.
+
+A war.
+
+A gate.
+
+A wall.
+
+A name.
+
+Twelve.
+
+Twelve.
+
+Oren.
+
+Kept.
+
+She looked at the board.
+
+Later.
+
+Now.
+
+Breakfast.
+
+She drank.
+
+Bad.
+
+Perfect.
+
+The squad yelled.
+
+Piers fell.
+
+Rowan laughed.
+
+Mira threw.
+
+Sera ducked.
+
+Clara sighed.
+
+Tomas caught.
+
+Felix smiled.
+
+Eden ate.
+
+Lysette sat.
+
+Here.
+
+Alive.
+
+Done.
+
+The arc.
+
+Closed.
+
+Soft.
+
+Good.
+
+Morning.
+
+Lysette went to the board.
+
+One last time.
+
+Tonight.
+
+She looked.
+
+Twelve names.
+
+Crossed.
+
+Seven seals.
+
+Done.
+
+Varin.
+
+Open.
+
+Mira's note.
+
+Open.
+
+She picked up chalk.
+
+Wrote.
+
+*Arc 1: sealed.*
+
+She put it down.
+
+Eden came.
+
+Read.
+
+Nodded.
+
+"Good."
+
+"Yeah."
+
+They stood.
+
+The room.
+
+Quiet.
+
+The board.
+
+Full.
+
+The work.
+
+Paused.
+
+A breath.
+
+Lysette took it.
+
+Eden took it.
+
+Tomorrow.
+
+More.
+
+Tonight.
+
+Done.
+
+She turned off lamp.
+
+The board glowed.
+
+Faint.
+
+Then dark.
+
+They left.
+
+The hall.
+
+Quiet.
+
+The dorm.
+
+Warm.
+
+Sleep.
+
+Real.
+
+Deep.
+
+Morning.
+
+Sun.
+
+Arc 1.
+
+Memory.
+
+Good.
+
+Hard.
+
+Theirs.
+
+They kept it.
+
+Sera stayed by the fire.
+
+Mira stayed.
+
+Eden stayed.
+
+Lysette stayed.
+
+The others slept.
+
+The fire was small.
+
+Warm.
+
+Sera spoke.
+
+"When I was down there, I thought no one would come."
+
+Mira looked.
+
+"We came."
+
+"I know. But I didn't know then."
+
+Eden said, "You held."
+
+Sera nodded.
+
+"I said my name. I said your names. I said the book title."
+
+Mira laughed.
+
+Wet.
+
+"The book."
+
+"Stupid book."
+
+"Best book."
+
+Sera smiled.
+
+Lysette poked fire.
+
+"You held."
+
+Sera nodded.
+
+The fire popped.
+
+Stars.
+
+Dark.
+
+But warm.
+
+Mira took Sera's hand.
+
+"Next time we come faster."
+
+"Next time don't let there be next time."
+
+Mira nodded.
+
+"Try."
+
+Sera laughed.
+
+Eden looked at the stars.
+
+Lysette looked at the fire.
+
+Mira looked at Sera.
+
+Alive.
+
+The wall had her name carved.
+
+Not scratched.
+
+Carved.
+
+Kept.
+
+Mira breathed.
+
+"Sleep."
+
+Sera leaned.
+
+Slept.
+
+Mira stayed.
+
+Watched.
+
+The fire.
+
+The stars.
+
+The squad.
+
+Arc 1.
+
+Almost closed.
+
+She held it.
+
+Then slept.
+
+Lysette said from the dark.
+
+"Sleep."
+
+Mira said.
+
+"Yes."
+
+Eden said.
+
+"Yes."
+
+Sera mumbled.
+
+No one moved.
+
+The fire died.
+
+The stars stayed.
+
+Eventually they moved.
+
+Slow.
+
+Tired.
+
+Good tired.
+
+Mira carried Sera's blanket.
+
+Lysette carried the file.
+
+Eden carried nothing.
+
+Still watching.
+
+Still here.
+
+The dorm door.
+
+Warm.
+
+Beds.
+
+Sleep.
+
+Mira lay.
+
+Thought.
+
+Arc 1.
+
+Gate.
+
+Mouth.
+
+Names.
+
+Wall.
+
+Squad.
+
+She smiled.
+
+Closed eyes.
+
+Slept.
+
+Morning.
+
+Birds.
+
+Piers yelling.
+
+Normal.
+
+Perfect.
+
+She woke.
+
+Arc 1.
+
+Done.
+
+She got up.
+
+Ready.
+
+The dorm was dark.
+
+Mira lay in bed.
+
+Sera across.
+
+Breathing.
+
+Mira thought.
+
+Gate.
+
+Mouth.
+
+Wall.
+
+Names.
+
+Sera.
+
+Bran.
+
+Lila.
+
+Hanna.
+
+Dalen.
+
+Nia.
+
+Jori.
+
+Maren.
+
+Kellan.
+
+Pia.
+
+Ruo.
+
+Oren.
+
+Twelve.
+
+Counted.
+
+Kept.
+
+She smiled.
+
+Sleep came.
+
+Soft.
+
+Deep.
+
+No voices.
+
+No hall.
+
+Just breath.
+
+Sera's.
+
+Hers.
+
+Safe.
+
+Morning.
+
+Light.
+
+Sera was up first, already asking for breakfast. Mira followed, dressed, and went down to the yard with her.
+
+The squad was there in the usual mess. Rowan waved with a loaf in his hand. Piers yelled about something no one asked for. Clara smiled, Tomas nodded, Felix watched the gate, Lysette read her notes, and Eden sat on the bench with his back to the wall.
+
+Mira took a seat and tore the bread. It was warm. The sun was bright on the stone.
+
+It was the last quiet morning of Arc 1, and it felt good. She ate, watched her people, and let the ordinary noise settle in her chest.
+
+Later, in bed, she turned and listened to Sera breathe. Safe. Real. The wall outside held the names. The gate was sealed. The squad slept. Arc 1 was ending in peace, and she would hold that peace with both hands. Tomorrow would come. They would meet it together, with chalk and bread and bad jokes and stubborn hope. That was enough. That was everything.

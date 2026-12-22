@@ -1,170 +1,509 @@
-# Chapter 16: Answered Line
+# Chapter 16: Two Logs
 
-The Solmarch telephone exchange board hall was a long room on the second floor of a brick building, narrow as a school corridor but three times as long. One mana lamp burned at each end, and smaller lamps sat above rows of plugs and cords that hung down like washing lines. Arlo Fenn stood on a stool behind the front desk because the desk had been built for an adult. He was sixteen, thin, and his sleeves were rolled twice so the cloth would not catch the cords.
+The archive room under Hallowcrest's east stair smelled like dust, glue, and decisions nobody wanted to own.
 
-It was a little after the eleventh bell on Saturday night, and the hall should have been quiet. The day crew had gone home. The street below was wet from rain, and the only sounds were the soft hum of the board and the click of a switch when a line asked for a connection. Arlo liked the night shift when it was like this. The cords stayed where he put them, the lamps behaved, and nobody asked him why he was too young to look tired.
+Lysette Hollen stood between two shelves with a city logbook open in her hands and felt the familiar urge to reorganize the entire building.
 
-He checked the log book, then checked the clock, then checked the board again because the supervisor had told him to. The day crew had left him a sandwich wrapped in paper and a note that said DO NOT SLEEP ON THE STOOL. Arlo had eaten the sandwich and kept the note by the clock. He had not slept. He had answered four lines, written down seven, and once plugged a baker into the wrong butcher by mistake.
+"Stop looking at the shelves like that," Mira said.
 
-The baker had shouted. Arlo had apologized. It had still been a normal night.
+"I'm not looking at them like anything," Lysette said.
 
-The supervisor's name on the duty sheet was Mr. Hesta. He had come in late, smiled at Arlo with his whole mouth, and told him to keep his hands moving.
+"You're looking at them like you want to fight them."
 
-Arlo had kept his hands moving.
+Piers sneezed from somewhere behind a stack of ledger boxes. "The dust started it."
 
-Now Mr. Hesta stood by the back fuse room door, one hand on the frame, watching the board. He wore the gray exchange coat and the plain collar all supervisors wore. In the lamp light his face looked the same as it had looked an hour ago, which should have been normal. It made Arlo uneasy anyway.
+Tomas handed him a handkerchief. "Please don't lose to dust."
 
-The back fuse room was no bigger than a broom closet. It held the mana fuse box, a row of spare stone caps, and a narrow window to the alley. If the lamps went, Arlo was supposed to go in there, lift the cap, and reset the line. He had done it twice before. Both times Mr. Hesta had stood behind him and watched.
+It was Tuesday morning, second period, and the discipline committee office had been given "temporary archive access" to reconcile patrol paperwork with school incident records. Temporary meant the clerk did not want them upstairs.
 
-"Line three," Mr. Hesta said.
+Lysette preferred the basement anyway. The basement had records. Records did not pretend.
 
-Arlo looked at the board. Line three was dark.
+The table in the middle of the room held three things: the missing-person slip for Sera Iven, the map Felix had taken from the saboteur, and the two logbooks that were making Lysette's headache worse.
 
-"No light on three, sir," he said.
+One log came from Hallowcrest's front gate. One came from North Lantern patrol desk.
 
-Mr. Hesta smiled again. "Check it."
+Both were official.
 
-Arlo reached for the cord, but his fingers stopped above the plug.
+Both were clean.
 
-The smile had come after the words, not with them. Arlo had seen that twice tonight, and once last week when Mr. Hesta had asked him about his family. Arlo had laughed then and told a joke about his grandmother. He had said she could hear gossip through a dead line. His grandmother had been dead for three years, but jokes were easier than silence, and bad jokes were easier than good ones because nobody asked you to explain them.
+Both said Sera Iven had been in two places at the same time.
 
-Mr. Hesta had laughed too, one beat late. A lamp above the middle row flickered.
+Lysette read the lines again.
 
-Arlo pulled his hand back. "The fuse is acting up," he said, because he needed the words to be normal. "I can check the room."
+**Hallowcrest gate log, 9:12 p.m., Mon 10 Nov:** *S. Iven, lamp shop delivery, exit signed.* 
 
-"I can check you," Mr. Hesta said.
+**North Lantern patrol log, 9:12 p.m., Mon 10 Nov:** *S. Iven reported disturbance near tea house, statement taken.*
 
-The voice changed on the last word. It was not Mr. Hesta's voice anymore. It was an old woman's voice, thin and warm, the kind that came through a wire and made people sit up straight.
+Same name.
 
-"Arlo, love," the voice said. "Pick up the line."
+Same minute.
 
-Arlo's stomach went cold. His grandmother had sounded like that when she called him in for supper. She had also been dead for three years.
+Different places.
 
-He stepped off the stool.
+Mira leaned over the table. "Maybe there are two Sera Ivens."
 
-Mr. Hesta moved away from the fuse room door. His smile stayed on his face while the rest of him changed. The skin at his cheek pulled too tight, as if it had been put there by hand. His shadow fell across the board, then slipped to the side a moment after he did.
+"With the same job?" Lysette asked.
 
-Arlo backed into the desk. "Sir?"
+"Norhaven is disappointing in many ways."
 
-The thing wearing Mr. Hesta's face came around the desk. The front hall lamp went out.
+Felix sat on the edge of a crate, nose still bruised from yesterday. "The patrol log is written too clean."
 
-Arlo grabbed the log book without thinking. It was the only solid thing near his hand. The room fell into half dark, with one back lamp still burning and the cords swaying where his shoulder had hit them.
+Lysette looked at him. "Explain."
 
-The thing reached over the desk. Its fingers were too long in the exchange coat's sleeves. Something black hit the desk from the side and knocked the hand away.
+He pointed with a pencil, not touching the ink. "No blot. No correction. Patrol desk is messy. Even when they lie, they lie messily."
 
-Arlo fell off the stool and hit the floor hard. The breath left him in one sharp sound. He rolled under the desk and pulled his knees in, the log book pressed to his chest.
+Piers raised a hand. "I also lie messily."
 
-A man stood between the desk and the thing in the gray coat.
+"Not now," Lysette said.
 
-Arlo could not see his face. A hood covered his head, and dark cloth covered the rest of him. He held a long black lance across his body. The lance had no shine from the lamp. It looked like a bar of night that had been cut into a weapon.
+Eden stood by the wall map, quiet. He had been quiet since they came down. He looked at the logs, then at the route map, then at the dates on the archive boxes like he was listening to something under the paper.
 
-"Stay down," the man said.
+Lysette hated that she had started relying on that silence.
 
-Arlo stayed down. The thing in the supervisor's coat climbed onto the desk. Cords snapped under its shoes. It swung its arm, and the sleeve tore open. What came out was not a hand.
+"Gate log is ours," she said. "I can verify handwriting. Patrol log came by copy."
 
-The hooded man moved first.
+Mira flipped the patrol copy over. "No receiving stamp from our office. Someone walked this in."
 
-He stepped in close and drove the butt of the lance into the desk edge. The wood cracked. The thing's reach went wide, and the claw scraped the lamp bracket above the board instead of Arlo's head. Glass rang. The back lamp swung.
+"Like the missing slip," Tomas said.
 
-The hooded man did not chase the claw. He shifted his feet and kept the lance between the thing and the desk.
+The room got colder.
 
-Arlo had seen city guards fight drunks. He had seen two bus drivers shove each other in the rain. This was not like that. The hooded man moved like he had already decided where the next two steps would happen.
+Lysette pulled the gate log closer. The signature beside Sera Iven's name was small, quick, practiced. She had seen Sera's signature on maintenance requests before. It looked right.
 
-The thing jumped down from the desk. When it landed, its shadow hit the floor before its feet did. It rushed him.
+Too right.
 
-The hooded man met it with the lance point low, then high, then low again. The first hit knocked a cord loose. The second tore the gray coat open at the shoulder. The third drove into the thing's chest and stopped.
+She took a magnifier from the drawer.
 
-Arlo expected blood. There was no blood. The thing made a sound like wet paper pulled apart. It looked down at the lance, then up at the hooded man. Its face slipped sideways.
+The magnifier's handle was cracked, so she tapped her Item Vault Card and pulled out her own from the small case she kept for inspections. The card clicked, the case opened, and Piers flinched.
 
-The lamp swung again, and Arlo saw the hooded man's shoulder in the light. For one moment the dark cloth over it was not cloth.
+"Every time that happens I think a weapon is coming out," he said.
 
-Black plate sat over the man's shoulder and arm, fitted close like it had always been there. A thin gold line ran along the edge. Arlo blinked, and the lamp swung back, and the plate was only a dark shape again.
+"It's glass," Lysette said.
 
-The thing grabbed the lance shaft. The hooded man let it. He stepped in, close enough that Arlo thought he had made a mistake. Then the air around him changed.
+"Glass can be emotional."
 
-It was not wind. The cords did not lift. The papers on the desk did not move. But Arlo felt pressure in his ears, the same feeling he got when a crowded lift dropped too fast. The hair on his arms rose under his sleeves.
+She ignored him and bent over the signature.
 
-The hooded man's free hand came up, and the pressure tightened around him like a hard shell. The thing's claws hit that invisible shell and slid off.
+The lines were smooth. No hesitation. No pressure change where Sera usually lifted her pen.
 
-Arlo understood, in a simple way that did not need a school lesson. The man had pushed his mana out around his body. It was a shield made from pressure, not metal.
+A copy.
 
-The thing hissed through Mr. Hesta's borrowed mouth. The hooded man twisted the lance and pulled it free.
+Lysette's stomach tightened.
 
-He did not give the thing room to run. He turned the shaft, caught the thing's arm, and drove it back against the board. Plugs popped out. Lines went dead. A bell rang once under the desk and stopped.
+"Gate log was forged," she said.
 
-The thing tore its arm free and came in low. Arlo saw the gray coat sweep over him and pulled his legs in. The claw caught the edge of the desk and split the wood.
+Mira's eyebrows rose. "Our gate log?"
 
-The hooded man kicked the desk hard. The whole board frame shifted. The thing lost its grip for a breath, and that was enough.
+"Someone signed in her name."
 
-He struck the lance across its shoulder, then drove the point into the thigh. The thing stumbled, hit the stool, and broke it under its weight. It did not fall. It used the broken stool to push itself up and throw the pieces at him.
+Felix leaned forward. "To make it look like she left normally."
 
-The hooded man knocked one piece aside with the lance shaft and stepped through the other. He moved fast, but not wild. Every step put him between the thing and the front board.
+"Or to make it look like she was somewhere else," Eden said.
 
-Arlo pressed himself flatter to the floor. The thing climbed the board like an insect. Its fingers punched through paper labels and old wood. It reached the top shelf, hung there above the cords, and looked down with Mr. Hesta's broken face.
+Lysette looked at him.
 
-The back lamp flickered.
+He pointed at the patrol copy. "If patrol log says she gave a statement near tea house at 9:12, and gate log says she exited Hallowcrest at 9:12, then no one can place her at the lantern shop."
 
-If it went out, the room would be black except for the little street light coming through the high window. Arlo knew the fuse room was three steps behind the thing's shoulder. He also knew he was not going to reach it. The lamp flickered again, weaker this time, and the board hall shrank to the circle of light around the desk.
+No place.
 
-The hooded man looked at the lamp once. Then he moved. He ran two steps up the desk, used the broken edge as a step, and jumped. The lance went up with both hands. He caught the thing before it could drop onto the switchboard.
+No time.
 
-The impact shook the whole frame. Cords rained down around Arlo. The board groaned. The thing clawed at the man's shoulder and hit black plate again. This time Arlo heard it clearly, a hard crack like stone on metal.
+No person.
 
-The hooded man did not fall. He drove the lance through the thing's chest and pinned it to the wood behind the board.
+A missing girl turned into paperwork fog.
 
-The thing jerked once. Then it came apart.
+Mira let out a low breath. "That's disgusting."
 
-It did not bleed. It did not leave a body. The gray coat fell empty. The face broke into dry pieces, and the pieces turned to gray dust before they reached the desk. The gray dust drifted down through the hanging cords and settled on the log book in Arlo's hands.
+Piers frowned, for once not joking. "So somebody made her harder to look for."
 
-Arlo coughed and covered his mouth.
+"Yes," Lysette said.
 
-The hooded man dropped back to the floor. He landed lightly for someone wearing armor under a coat. He pulled the lance free from the board and looked once at the fuse room, once at the front door, once at Arlo.
+The word tasted bad.
 
-"You hurt?" he asked.
+She pulled a blank form and started a cross-reference sheet.
 
-Arlo shook his head. He was not sure his voice worked. The man nodded.
+Sera Iven. Missing slip. Gate log. Patrol copy. Saboteur map. Witness memory loss.
 
-He crouched by the fallen coat. His movements were quick and plain. He checked the pockets, found nothing in the first, then pulled a folded paper from the inside seam. He looked at it for one breath.
+The lines connected like wet thread.
 
-Arlo saw only the edge of it before the man tucked it away. The hooded man stood and looked at the board.
+Tomas peered at the sheet. "Why would they fake a patrol statement too?"
 
-The cords were a mess. Three lamps were broken. The fuse room door hung open. It would take the day crew hours to sort the lines.
+"Because people trust patrol logs," Felix said.
 
-Arlo thought of the log book. He looked down at it. Gray dust lay across the cover like soot from a dead fire. His hands were shaking, but he opened the book anyway.
+"And because people don't read them," Mira added.
 
-The last page was still there.
+Lysette wrote *duplicate identity / false presence*.
 
-He had written the night calls in neat rows, the way he had been taught. Time, line, and house. Answer. He ran his finger down the page and found the block from earlier in the evening.
+Her pen paused.
 
-Eleven calls to Hallowcrest. He swallowed, and eleven was bad. Eleven to the same place on one night shift was worse. He turned the page to make sure he had not counted wrong.
+"Who signed the patrol copy?" she asked.
 
-He had not. Most of the rows were marked no answer or refused. One was different.
+Mira checked the corner. "Desk Officer Old Bram."
 
-Arlo's finger stopped on the ink.
+Lysette knew that name. North Lantern desk. The tired voice on the radio.
 
-"Sir," he said.
+She pulled the city staff index from the shelf. The index was a thick binder with frayed cloth corners and tabs cut by year. Archive work was half memory, half refusing to trust memory.
 
-The hooded man was already at the window. He looked back.
+She found Bram's entry.
 
-Arlo held up the log book with both hands. "The calls. There were eleven calls to Hallowcrest tonight."
+Bram, Kessel. Desk officer. North Lantern. Night rotation.
 
-The man's head tilted a little. "And?"
+There was a signature sample.
 
-Arlo looked at the row again because saying it out loud made it feel real.
+Lysette set the patrol copy beside it.
 
-"One is marked answered," he said.
+"Different," she said.
 
-The hooded man was still for a moment. Below the window, a bus passed on the wet street. Its lights slid across the ceiling and vanished.
+Mira leaned in. "How different?"
 
-"Keep the book," the man said.
+"The B. Bram makes his B like a boot. This one makes it like a bell."
 
-Then he went out through the fuse room door, fast and quiet, and the back hall swallowed him.
+Piers squinted. "That's very specific."
 
-Arlo sat on the floor under the broken board with the log book in his lap. The gray dust on the cover smeared under his thumb.
+"That's handwriting," Lysette said.
 
-He looked at the line again. Eleven calls to Hallowcrest. One marked answered.
+She checked the paper too. Patrol copies used a blue carbon sheet from city supply. This one was blacker, the lines sharper. Private carbon. Easy to buy. Easy to hide.
 
-Arlo pulled the desk lamp cord with shaking fingers until the little light came back on. It made the hall look worse, not better. Cords hung everywhere. The supervisor's coat lay empty on the floor.
+The archive lamp above the table flickered once. Lysette tapped it with her knuckle and fed a thread of mana into the coil. The light steadied.
 
-He picked up his pen. His grandmother used to say dead people did not make phone calls. He wrote the time beside the damage, then circled the answered line once, hard enough to dent the page.
+Mira watched. "You hate that lamp."
 
+"I hate bad light," Lysette said. "Bad light makes bad reading."
+
+"And bad reading makes bad reports," Felix said.
+
+"And bad reports make missing girls disappear," Lysette finished.
+
+Nobody joked after that.
+
+She reached for the radio on the archive table and stopped.
+
+No. Not from here. Basement walls ate signal.
+
+"Upstairs," she said.
+
+They climbed the stair with the files in a neat stack. Piers carried the box and still managed to look like the box was carrying him.
+
+In the discipline committee office, Lysette switched the radio on and waited for the coil to warm.
+
+The hum filled the room.
+
+"North Lantern desk," she said when the line clicked. "This is Lysette Hollen, Hallowcrest discipline committee. Confirming a statement log. Sera Iven, Mon 10 Nov, 9:12 p.m. Signed by Desk Officer Bram."
+
+Static.
+
+Then a woman's voice. "Desk's busy. Hold."
+
+Lysette held.
+
+Piers whispered to Tomas, "What if the radio eats us?"
+
+Tomas whispered back, "Why would it do that?"
+
+"It sounds hungry."
+
+Mira kicked Piers's shoe lightly.
+
+The radio crackled.
+
+"Bram here," said a male voice. "What statement?"
+
+Lysette looked down at the copy.
+
+"Statement by Sera Iven, North Lantern, 9:12 p.m. Mon 10 Nov. Disturbance near tea house."
+
+A pause.
+
+Paper shuffled on the other end.
+
+"I didn't take that," Bram said.
+
+Lysette's fingers tightened around the receiver.
+
+"Your name is on it."
+
+"Then someone used my name," Bram said. His tired boredom was gone now. "I was on south call at nine. Truck hit a post. I wasn't at the desk."
+
+Mira and Felix exchanged a look.
+
+Lysette kept her voice controlled. "Can you confirm in writing?"
+
+"Come get it," Bram said. "And bring that copy. Because if my name is walking around without me, I want to know where it's going."
+
+The line clicked off.
+
+Lysette set the receiver down.
+
+"After class," she said.
+
+Felix nodded. Mira was already reaching for her coat.
+
+Piers looked between them. "We're going now, aren't we?"
+
+"After class means after class," Lysette said.
+
+They lasted until the bell.
+
+North Lantern patrol desk sat inside a brick box of a building beside the tram office. The front counter was scarred by keys, wet stamps, and years of elbows. A radio behind it hissed under a constable's hand. A board on the wall listed open calls in chalk.
+
+Bram was younger than his voice sounded, with dark circles and a uniform collar that had given up.
+
+He read the copied log once.
+
+His face hardened.
+
+"That's not mine," he said.
+
+Lysette placed the staff index signature sample beside it. "We checked."
+
+Bram pulled his own ledger and flipped back to Mon 10 Nov night. His finger stopped on a line.
+
+"South call. Truck hit a post. 8:40 to 9:50. I signed in and out." He tapped the page. "I wasn't even here."
+
+Felix leaned in. "Can someone insert a page?"
+
+"No." Bram lifted the binding. "Stitched. You'd see it."
+
+Mira pointed at the copy. "So someone made a fake and dropped it where it would be found."
+
+Bram's jaw worked. "Someone used my name."
+
+He took a stamp, pressed it hard into a blank confirmation slip, and wrote beneath it in block letters: *I DID NOT TAKE OR AUTHORIZE THIS STATEMENT. K. BRAM.*
+
+The stamp left a red mark.
+
+Real ink. Real pressure.
+
+Lysette took the slip.
+
+"Thank you," she said.
+
+Bram looked tired and angry now, which was an improvement over tired and bored.
+
+"Find who did it," he said. "People already think desk work is lazy. I don't need a ghost signing my shift."
+
+Piers muttered, "Ghost paperwork is the worst kind of ghost."
+
+For once, nobody argued.
+
+Outside, the tram wires hummed above the street. A bus rolled past with a poster for winter market week peeling off its side.
+
+Lysette tucked Bram's confirmation into the folder.
+
+Another paper.
+
+At least this one was true.
+
+The room was quiet when they got back to Hallowcrest.
+
+Piers broke it. "So the fake log is fake."
+
+Mira stared at him. "Profound."
+
+"I help."
+
+Lysette looked at the two logs.
+
+Two official records.
+
+One forged signature.
+
+One borrowed officer name.
+
+No Sera.
+
+A person could vanish in the gap between papers.
+
+Lysette made herself list the mechanics, not the fear.
+
+A false entry needed three things: access, timing, and confidence. Access to the gate book or a copied page. Timing close enough to the real disappearance. Confidence that no one would compare logs across offices.
+
+That meant the liar knew how offices worked.
+
+Not a street thug.
+
+Someone patient.
+
+The thought made the basement feel smaller.
+
+She rubbed the bridge of her nose. The dull pressure behind her eyes had become a full headache. She had slept badly since Corby, since Tallow Row, since the moment Eden came back with blood and a story that was too neat.
+
+She could hold the line. That was the job.
+
+But holding the line cost something every time.
+
+Eden spoke from the window.
+
+"That's why they use forms," he said.
+
+Lysette turned. "What?"
+
+He looked at the file in her hand, then at the radio.
+
+"Knives make noise. Forms make people tired."
+
+It was not a dramatic sentence.
+
+It was worse.
+
+It was true.
+
+Lysette gathered the copies.
+
+"We file this as evidence tampering," she said. "Not just missing person. Tampering."
+
+Felix nodded. "That gets attention."
+
+"Maybe," Lysette said.
+
+Maybe was the best the city ever gave.
+
+She sat to write the report.
+
+The others found reasons to stay.
+
+Mira reorganized the archive labels by district while pretending she was not doing it. Tomas made tea and forgot where he put the cups. Piers tried to help and put a missing-person form in the drawer marked *stapler complaints*.
+
+"Piers," Lysette said.
+
+"Yes?"
+
+"Why is Sera Iven filed under staplers?"
+
+Piers looked stricken. "I panicked."
+
+Mira took the form from the drawer. "How do you panic into staplers?"
+
+"It was the nearest emotion."
+
+Felix snorted.
+
+Even Eden's mouth moved, just slightly.
+
+Lysette looked back at the page.
+
+For a moment the room felt like a normal committee office. Tired students. Bad tea. Paperwork.
+
+Then she saw the forged signature again.
+
+Normal was thin.
+
+She wrote until her hand cramped.
+
+When she finished, she signed her name.
+
+Lysette Hollen.
+
+Clear. Real. Hers.
+
+She slid the carbon copies apart and tapped the stack straight.
+
+"Felix, Mira," she said. "Take this to patrol with me after class. Piers, Tomas, return the archive boxes. Eden—"
+
+"I'll put the logs back," Eden said.
+
+Lysette paused.
+
+He had said it too quickly.
+
+He also looked like the person least likely to drop them.
+
+"Fine," she said.
+
+Eden lifted the gate log carefully.
+
+As he passed the table, Lysette saw him glance once at Sera Iven's name.
+
+Not the way a classmate looked at a stranger.
+
+The way someone looked at a person they had failed to catch.
+
+She said nothing.
+
+Not yet.
+
+When the office emptied, Lysette stood alone with the radio hum and the smell of ink.
+
+Two logs.
+
+Two lies.
+
+One missing girl.
+
+She picked up her pen and wrote one more line at the bottom of the report.
+
+*If identity can be forged on paper, it can be forged in person.*
+
+The ink dried.
+
+Before leaving, she made one more check.
+
+She found the original delivery ledger for North Lantern lamp shops. It was heavier than it looked, full of oil-stained pages and thumbprints. Real work left marks.
+
+Sera Iven's name appeared three times in the last month. All lamp-coil deliveries. All signed with the same quick hand. All with a little dot over the I that drifted left.
+
+The forged gate signature had no drifting dot.
+
+A small thing.
+
+A human thing.
+
+Lysette touched the dot with the tip of her finger.
+
+People thought evidence was blood and knives. Sometimes it was a dot over a letter, the one habit a liar forgot to steal.
+
+She closed the ledger.
+
+Her shoulders ached from leaning over tables. The mana she had spent on the lamp and the focus she had kept on every line had left a dull pressure behind her eyes. She rolled her wrist once, then again.
+
+Eden noticed from the door.
+
+"You should rest," he said.
+
+Lysette gave him a look. "You should stop appearing in doorways."
+
+"Hallways have doors."
+
+"That's not an answer."
+
+He almost smiled.
+
+It made him look younger. It also made the question in Lysette's chest worse.
+
+How could someone look that tired and that ordinary and still be in every wrong place at the right time?
+
+She picked up the files.
+
+"Come on," she said. "We have lies to deliver."
+
+Piers groaned. "Can we deliver something else? Like bread?"
+
+"No," Lysette said.
+
+Rowan would have said yes. That was why Rowan was not in charge of forms.
+
+When they returned the ledger to the shelf, the room was darker. The archive lamp had faded again.
+
+Lysette fed it one more touch of mana. The coil caught, glowed, and held.
+
+She hated this place. She also trusted it.
+
+Paper remembered what people tried to smooth over.
+
+"Lock the box," she told Piers.
+
+Piers locked it. Then checked it. Then checked it again.
+
+"For once," Mira said, "your anxiety is useful."
+
+Piers looked proud and insulted.
+
+Lysette took the folder to her chest and climbed the stairs.
+
+The day outside the basement looked normal. Students crossed the yard. A tram bell rang in the distance. Someone laughed near the canteen.
+
+Lysette kept walking.
+
+She hoped she was wrong.
+
+She did not believe it.

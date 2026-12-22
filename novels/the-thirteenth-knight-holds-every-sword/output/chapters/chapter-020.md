@@ -1,207 +1,678 @@
-# Chapter 20: Crushed E
+# Chapter 20: Night Watch
 
-The Committee room on the third floor looked over the west yard, a square of pale stone below with practice lines chalked across it. Lysette Hollen stood at the window with three letters in her folder and watched the late students cross the yard in their coats. It was Wednesday, 18 November, and the light was already turning gray.
+Eden left Hallowcrest after lights-out through the laundry stair and hated himself for how easy it had become.
 
-She should have gone home an hour ago. The letters were still in the folder because she had not finished with them.
+The route was muscle now. Loose window latch. Ivy wall. Service lane. Keep to the dark where the mana lamps flickered. Do not look like a student. Do not look like a thief. Look like someone with nowhere better to be.
 
-Three leave letters. Three different names. Three reasons that sounded proper when read alone. A sick aunt, a family shop, and a night train.
+He told himself he was only checking the garden drain and the embankment road.
 
-Lysette had read each one twice at the desk. Then she had read them again at the window because sometimes paper told the truth when she stopped looking at the words and looked at the marks.
+He told himself he would not engage.
 
-She took the top letter out. The handwriting was neat. Too neat. The loops were round and careful. The same hand had written Pella Dunmore's slip.
+The lie was thin.
 
-She had seen that neatness before and hated it both times. Real writing got tired. It slipped when the hand hurried. This hand never hurried. It made every line the same, as if the person behind it wanted to disappear into the paper.
+North Lantern at night was quieter than day but never still. A tram clattered far off. A radio played behind a closed window. Somewhere near the canal a dog barked once and gave up. The river smell came up through the streets, wet stone and rust.
 
-She set it beside the second letter. The same loops. The same careful e.
+Eden kept his coat collar up and his mana low.
 
-On the third letter, the e was crushed at the top, as if the type bar had struck too hard in the same place. Lysette held the page closer to the lamp.
+He had no armor tonight. No hooded shape. No Vesk. No soldiers.
 
-There it was. A small flat mark in the black ink, the same dent in the same letter, on all three.
+Just Eden Wren, Year 5 student, off grounds without permission.
 
-One machine. Not the same person maybe, not the same day, and but the same machine.
+If patrol caught him, Lysette would kill him.
 
-Her chest tightened with the clean, angry satisfaction of a thing that finally made sense. She put the letters back in the folder and looked down at the yard.
+If he did nothing, the thing that had worn her voice might come back.
 
-Crown Prince Valerius Aurenmark stood by the chalk line near the issue slots. He was still in his school coat, posture straight even while boys twice his size shifted around him. Two first-years were arguing over a practice blade. One had stepped over the line. The other was red in the face and too proud to move back.
+He reached the embankment road.
 
-Lysette opened the window a crack. Cold air came in. Valerius looked at the boy over the line.
+The old flood wall rose on one side, black stone slick with moisture. The service lane ran below it, narrow and uneven. A mana lamp at the corner buzzed and dimmed, buzzed and dimmed.
 
-"Stop," he said.
+By day this road carried maintenance trolleys and bored inspectors. By night it became a throat. The wall kept sound in. The river kept people away. Even the tram line above felt distant.
 
-The boy stopped. It was not because the word was loud. Valerius did not shout. He said it like a ruling, and the air around the line seemed to tighten.
+Eden walked it once like a student cutting home late.
 
-The boy tried to lift his foot.
+Then he walked it again like someone hunting.
 
-Valerius's eyes stayed on him. "Back to the line."
+He checked corners. Door seams. Drain mouths. Loose stone. The places where a person could hide and where a thing that was not a person could hide better.
 
-The boy stepped back. The second boy lowered the practice blade. The argument broke, not because they had settled it, but because neither of them wanted to be the next one Valerius looked at.
+His shoulder still ached from the last fight. His mana was full enough, but full did not mean careless. He kept aura tight around his ribs and ankles, enough to move quietly, not enough to burn.
 
-Valerius gave one short nod and turned away. He did not smile. He did not make a speech. He just picked up his own towel from the bench and walked off the line as if the matter was finished.
+If Lysette knew he was here, she would drag him back by the collar.
 
-Lysette had seen **[Verdict]** before, but she still did not like watching it. Valerius's Tenet was a spoken ruling. When he gave an order in that hard, clear way, a person felt pressed to obey it. It was not a spell anyone could throw around for fun. It took something from him every time.
+The thought almost made him turn around.
 
-Valerius closed his eyes for half a breath after the boy moved. His shoulders rose once, then held. When he breathed in, it looked tight, as if his collar had become too small. He rolled his neck slowly, once to the left, and the stiffness stayed.
+Almost.
 
-Price paid. Lysette watched him cross the yard to the water barrel. Even from the third floor she could see the way he held his head, careful and stiff, as if turning too fast would hurt.
+Eden stopped under the broken light.
 
-Lysette shut the window. The yard went quiet behind the glass. She picked up her folder.
+The drain grate from the garden was not here. But the route marks were.
 
-At home she could prove the rest. The Hollen house had an old typewriter in the study. Her mother hated anyone touching it without reason. Lysette had a reason.
+Three lines and a hook, scratched into the stone near a maintenance door.
 
-On the tram home she kept the folder on her knees and pressed the edge down with both hands. People came and went with wet umbrellas and paper bags. A woman laughed into a telephone receiver at the back of the car. Normal city noise.
+Fresh.
 
-Lysette looked at the folder and thought of the Committee office copy room. The same kind of machine. The same paper. The same room where clerks came and went all day.
+He crouched.
 
-If the crushed e belonged to that machine, then the letters had not come from home at all. They had come from inside the school. That thought stayed with her all the way to Crown Quarter.
+The scratches still held pale dust.
 
-* * *
+Tonight.
 
-The Hollen house in Crown Quarter was tall and narrow, with a dark stair, a front hall that always smelled of polish, and a study on the second floor where family papers were kept. By the time Lysette got in, the lamps were already on and the rain had started again.
+His pulse slowed.
 
-She hung her coat, wiped her shoes, and went upstairs. The study door was half open. Her mother was inside.
+He touched the mark lightly and felt cold through his glove.
 
-Commissioner Beatrix Hollen sat at the desk in her uniform jacket, hair pinned back tight, reading a file with a pencil in one hand. She looked up when Lysette came in. Her eyes were as sharp as her daughter's, and they missed nothing.
+Then he heard footsteps.
 
-"You're late," Beatrix said.
+One person.
 
-"Committee work," Lysette said.
+Coming down the service lane.
 
-"That was not a question."
+Eden stood and stepped into the shadow beside the maintenance door.
 
-Lysette stood straighter. "I need the typewriter."
+A figure passed under the failing lamp.
 
-Beatrix's pencil stopped.
+Dark coat. Hood. Small build.
 
-"No," she said.
+The figure moved like someone listening to the street.
 
-Lysette had expected it. She still felt the refusal hit like a door.
+It stopped.
 
-"I have three letters," she said. She opened her folder and laid them on the desk. "Three leave letters for students. Different names. Same hand. The e is crushed in the same place."`n`nShe lined them up so her mother could see. The lamp light made the dent in the ink easier to catch.`n`n"This one came in last week," Lysette said. "This one came after Pella went missing. This one came yesterday. Different students. Same machine."
+Turned.
 
-Beatrix did not touch the papers.
+Looked right at Eden's shadow.
 
-Lysette pointed anyway. "If I type the same letter on our machine, I can show the mark. It's one machine."
+"You're late," the figure said.
 
-"And then?" Beatrix asked.
+The voice was Lysette's.
 
-"Then I know where they came from."
+Eden's blood went cold.
 
-"You know where they came from," Beatrix said. "You brought them from school."
+The figure smiled.
 
-"That's not what I mean."
+The smile came late.
 
-"I know what you mean."
+Not Lysette.
 
-The room was warm from the lamp, but Lysette felt cold under her skin. She kept her voice even.
+The borrowed-face scout tilted its head, Lysette's face sitting wrong on it. In the dim lamp it almost passed. Up close the eyes were too still. The blink came after the smile, not before.
 
-"Students are missing," she said.
+Eden stepped out.
 
-"Yes," Beatrix said. "And Crown Police are handling it."
+"That's not yours," he said.
 
-"By doing nothing."
+The thing wearing Lysette's face laughed.
 
-Beatrix's eyes hardened. "By doing work you do not see."
+"She says your name when she's angry," it said.
 
-Lysette wanted to say that was the same thing. She bit the inside of her cheek and did not.
+Eden's hands tightened.
 
-"You are a student," Beatrix said. "You are not an officer. You do not touch evidence from an open case. You do not bring school papers into this house and turn my study into your own office."
+It had listened.
 
-"They are copies," Lysette said.
+It had been close.
 
-"That is worse," Beatrix said. "It means you already decided the rules did not matter."
+The anger came hot and clean.
 
-Lysette looked down at the letters. The crushed e stared back at her.
+He pushed it down.
 
-"It does matter," she said, quieter. "That's why I did it."
+Anger made noise.
 
-Beatrix stood. She gathered the three letters, squared them into one neat stack, and put them back in Lysette's folder.
+He needed control.
 
-"Leave them alone," she said.
+"Who sent you?" he asked.
 
-"Mother-"
+The scout's smile widened. "The gate is hungry."
 
-"Leave them alone."
+Not an answer.
 
-The words were flat. Final. Lysette picked up the folder because there was nothing else to do with her hands.
+A hook.
 
-"Can I at least ask for a warrant?" she said.
+Eden took one step left, putting his back away from the river drop and the open lane behind the scout. He needed the narrowest line. He needed no witnesses.
 
-Beatrix watched her for a moment.
+The scout moved with him.
 
-"For what?" she asked.
+Its feet made no right sound on stone.
 
-"For the office records," Lysette said. "The originals. The machine. The receipt book. If someone is using one typewriter to make false letters, then the office records will show it."
+Eden breathed in.
 
-Beatrix's face did not soften. "A warrant needs a Crown Police countersignature."
+Mana to legs. Aura to ribs and forearms.
 
-"Then sign it."
+No weapon from the dark. Not here. Not as Eden Wren.
+
+Hands. Terrain. Restraint.
+
+The scout lunged.
+
+It was fast.
+
+Claws flashed from under Lysette's sleeve where fingers should have been.
+
+Eden twisted aside. The claws cut his coat and grazed skin.
+
+He caught the scout's wrist.
+
+Cold.
+
+Wrong.
+
+The scout's other hand snapped toward his throat.
+
+Eden blocked with his forearm, took the impact, and drove his knee into the thing's stomach.
+
+It folded and hissed.
+
+The hiss sounded like steam through teeth.
+
+It slashed again.
+
+Eden ducked under the cut, stepped in close, and slammed his shoulder into its chest.
+
+They hit the maintenance door.
+
+The door boomed.
+
+Too loud.
+
+Eden used the noise as cover.
+
+He hooked the scout's leg and tried to drop it.
+
+The thing jumped the hook.
+
+It landed light, too light, and raked at his eyes.
+
+Eden threw his head back. Claws cut across his eyebrow.
+
+Warm blood ran down.
+
+He blinked through it.
+
+The scout pressed in.
+
+Left claw. Right claw. A snap at his throat.
+
+Eden gave ground one step, two, letting it think he was breaking.
+
+On the third step he planted his boot on the wall seam and shoved himself forward.
+
+His shoulder hit the scout's chest.
+
+They crashed into the opposite wall.
+
+The scout's head snapped back against stone.
+
+It did not stop smiling.
+
+"She'll cry when they find you," it said in Lysette's voice.
+
+Eden's fist hit its jaw.
+
+The jaw shifted under skin.
+
+He hit again.
+
+The scout grabbed his coat and pulled him close.
+
+For a heartbeat they were face to face.
+
+Lysette's eyes. Wrong light behind them.
+
+A trap.
+
+Eden drove his knee up.
+
+The scout loosened.
+
+He tore free and stepped back, breathing hard.
+
+The narrow lane gave him two advantages: no crowd and no room for the thing to circle wide. It also gave him no exits if he fell.
+
+The lamp buzzed overhead.
+
+The scout crouched.
+
+It came in low this time, aiming for his legs.
+
+Eden jumped the sweep and kicked down.
+
+His heel caught its shoulder.
+
+The thing rolled, came up, and slashed his thigh.
+
+Pain flashed hot.
+
+Eden hissed and forced aura to the leg. Not healing. Just holding. Keep the muscle working.
+
+The drain made his fingers tingle.
+
+He had minutes, not hours.
+
+Eden swore under his breath.
+
+The scout clawed at his face.
+
+He caught both wrists this time and pinned them to the door.
+
+Up close, Lysette's borrowed eyes stared at him.
+
+"Help me," it said in Lysette's voice.
+
+The words hit a place he hated.
+
+He tightened his grip.
 
 "No."
 
-Lysette's fingers tightened on the folder edge. "Why not?"
+The scout's mouth tore wider.
 
-"Because you are too close to it," Beatrix said. "Because you want an answer so badly you are already seeing the shape you want. And because if I am wrong, I will not hand my daughter's name to the people making this mess."`n`nLysette stood very still.`n`n"You think I'm making a shape," she said.`n`n"I think you are tired," Beatrix said. "And tired people grab the first pattern that makes them feel useful. I have seen officers do it. I have done it."`n`nThe words stung because they were close to something true. Lysette hated that most of all.
+It headbutted him.
 
-The answer was not what Lysette expected. It made her angry anyway. Lysette thought of the Committee office, the clerk with ink on his fingers, the tray where originals went and did not come back.
+Pain burst across Eden's nose.
 
-"The office already has my name," she said. "I signed the request."
+He lost one wrist.
 
-"Then do not give them more," Beatrix said. "Not your name. Not your temper. Not your sleep."
+The claw raked down his shoulder.
 
-"I can do it properly," she said.
+Fabric tore. Skin opened.
 
-"I know," Beatrix said.
+Eden hissed and drove his forehead into the thing's face.
 
-That was somehow worse than doubt. Beatrix sat down again and picked up her pencil. The conversation was over.
+The face dented.
 
-Lysette left the study before she said something she would regret.
+For a blink it looked like Lysette.
 
-* * *
+Then the shape slipped, nose flattening, cheek sagging like wet wax.
 
-Her room was at the end of the hall. Corentin's room was beside it. She stopped there without meaning to.
+Horror moved through him.
 
-The door was closed. It had been closed for two years. No one had told her to keep it that way. No one had told her to open it either.
+He kept moving.
 
-Lysette looked down the hall. The study lamp light spilled across the floor. Her mother's shadow did not move.
+The scout kicked his knee.
 
-She opened Corentin's door.
+Eden's leg buckled.
 
-The room was tidy in the wrong way. No dirt on the desk, no clothes on the chair, and the bed made too tight. It looked like a room waiting for someone who had been late a very long time.
+He dropped and rolled as claws scraped stone where his neck had been.
 
-Lysette went to the desk drawer and pulled it open.
+The scout came down after him.
 
-Inside was a folded note in Corentin's quick hand and an old ribbon she had once tied around his practice sword when they were children. She had kept both. She did not remember deciding to keep them. She had just never thrown them away.
+Eden caught a loose brick from the lane edge and smashed it into the thing's knee.
 
-She touched the ribbon with one finger. The note was not evidence. The ribbon was not evidence. They were only pieces of a brother the city had turned into a shame.
+The knee bent wrong.
 
-She read the note once anyway. Bring back bread. Do not tell Mother I took your pen.
+The scout shrieked in a voice that was not Lysette's and not human.
 
-It was such an ordinary thing to leave behind. Lysette folded it along the old crease and put it back exactly where it had been. Then she closed the drawer.
+Good.
 
-Back in her room, she opened the folder and took out the three letters again. The crushed e was still there.
+No more borrowed kindness.
 
-She did not need the typewriter to know it now. She knew. One machine had made the letters. One machine meant one place. One place meant someone close enough to touch school paper and make it look official.
+It scrambled up anyway.
 
-Lysette put the letters under her book and sat on the edge of the bed. Her mother would not sign.
+Eden rose with it.
 
-So the warrant would have to wait for a Crown Police countersignature from someone else. Lysette looked at the dark window and let the anger settle into something colder.
+His shoulder burned. His nose bled. His mana was already dropping from the quick bursts. He could not trade blows for long.
 
-She could compare the mark at school. She could watch the copy room. She could ask who had used the machine and when.
+He needed to end it.
 
-All of that would be easier with a warrant. Without one, every step would look like her own mistake.
+The scout feinted left.
 
-Lysette closed the book over the letters. If the office would not open the door, she would find another way to make it.
+Eden didn't buy it.
+
+It went right, toward the open lane.
+
+Toward the road.
+
+Toward lights.
+
+No.
+
+If it reached the road wearing Lysette's face, the damage would be worse than a cut shoulder.
+
+Eden lunged.
+
+He caught the back of its coat and yanked.
+
+The scout spun, claws out.
+
+Eden stepped inside the arc. The claws missed his throat by inches.
+
+He hooked the thing's arm, turned his hip, and threw it into the flood wall.
+
+Stone cracked.
+
+The scout hit hard and slid down.
+
+Eden followed.
+
+The thing lashed out with both hands.
+
+He jumped back. One claw ripped his sleeve.
+
+He kicked the claw hand into the wall.
+
+Kicked again.
+
+Bone broke.
+
+The scout laughed through pain.
+
+"She'll look for you," it said in Eden's own voice now.
+
+Eden froze for half a beat.
+
+His voice.
+
+From its mouth.
+
+The scout used the beat.
+
+It surged up and slammed into him.
+
+They went down together.
+
+Eden hit the stone. Air punched out of his lungs.
+
+The scout straddled him, claws raised.
+
+Its face flickered.
+
+Lysette.
+
+Sera.
+
+Eden.
+
+A dozen almost-faces.
+
+Eden shoved his aura out hard, a short burst from his core through his arms.
+
+Not a spell. Not a named art.
+
+Just force.
+
+The scout flew back.
+
+Eden rolled to his feet, gasping.
+
+The burst cost him.
+
+His vision narrowed at the edges.
+
+His mana dropped like water through a crack.
+
+One more mistake and he would be the one on the ground.
+
+The scout crouched by the maintenance door, breathing in wet rattles.
+
+It looked at him.
+
+It smiled with Sera Iven's mouth.
+
+"Come to the gate," Sera's voice said. "Please."
+
+Eden's chest hurt.
+
+He took one step.
+
+The scout tensed to run.
+
+It was baiting him.
+
+Not to kill.
+
+To pull.
+
+To make him chase.
+
+To make him follow into dark where it wanted him.
+
+Eden stopped.
+
+The hardest move was stillness.
+
+"No," he said.
+
+The scout's smile twitched.
+
+For the first time it looked confused.
+
+Eden picked up the loose brick again.
+
+The scout flinched.
+
+Eden threw it.
+
+Not at the thing.
+
+At the mana lamp above it.
+
+The lamp shattered.
+
+Darkness fell over the service lane.
+
+The scout hissed.
+
+Eden moved through the dark by memory and breath.
+
+He did not chase deep.
+
+He drove his boot into the scout's injured knee, grabbed its collar as it fell, and slammed it face-first into the stone.
+
+Once.
+
+Twice.
+
+Enough.
+
+The scout went limp.
+
+Its body twitched.
+
+Then the borrowed face began to melt.
+
+Eden jumped back.
+
+The shape collapsed into wet cloth, dark residue, and a strip of paper stuck to the stones.
+
+No body to carry.
+
+No prisoner.
+
+Only proof.
+
+Eden stood over it, breathing hard.
+
+His shoulder bled. His nose bled. His mana was thin and shaky. The cut on his ribs stung every breath.
+
+He waited for the urge to chase to fade.
+
+It didn't.
+
+He made himself stay anyway.
+
+He checked the lane mouth. Still empty. A tram light passed far above on the hill line. A cat crossed the far road and vanished.
+
+No witness.
+
+No patrol.
+
+No Lysette.
+
+Good.
+
+He bent and looked at the residue.
+
+It smoked faintly in the cold, then thinned. The smell was ash and river mud and something sweet gone rotten.
+
+He did not touch it bare-handed.
+
+He tore a piece of waxed paper from the old notice board by the door and used it to lift the stamp fragment.
+
+Small evidence. Real evidence.
+
+It would have to be enough.
+
+He listened.
+
+No patrol whistle.
+
+No shout.
+
+No witness.
+
+The lane was still empty.
+
+He crouched and picked up the paper strip with his glove.
+
+A stamp fragment.
+
+The same mark as the runner's note.
+
+Mawgate.
+
+Under it, in smeared ink: *night watch confirmed*.
+
+Eden closed his hand around it.
+
+Confirmed.
+
+It had been watching.
+
+Watching the school.
+
+Watching him.
+
+He looked toward the dark end of the service lane.
+
+The maintenance door behind him was ajar now, cracked by the fight.
+
+Eden pushed it with his foot.
+
+A short stone passage opened inside. Old flood-service steps went down into black water smell. The bell line Mira had found ran along the ceiling, iron wire vanishing into dark.
+
+Mawgate tunnel's breath.
+
+Every instinct in him wanted to go down.
+
+He could end it tonight. Find the route. Find Sera. Tear the mouth off whatever kept stealing faces.
+
+He could also die in a tunnel with no backup and no explanation.
+
+Worse, he could lead the thing back to Hallowcrest.
+
+He could follow the residue trail. He could chase the route now, while it was fresh.
+
+His body wanted to.
+
+His anger wanted to.
+
+He thought of the crowd at the tram line. Of Clara in the clinic. Of Lysette's voice saying *no heroics*.
+
+He thought of Sera's borrowed mouth saying *please*.
+
+A trap.
+
+He stayed.
+
+The choice felt like swallowing glass.
+
+He pulled the maintenance door shut and jammed a loose stone under it.
+
+It would not stop anything serious.
+
+It would make a sound.
+
+Sometimes sound was enough.
+
+He limped back under the broken lamp.
+
+His leg trembled once when he put weight on it. He tightened his aura around the muscle and kept walking.
+
+The mana cost hit late. It always did. The fight gave you heat, then took it back and left you hollow.
+
+By the time he reached the canal road, sweat had cooled under his shirt.
+
+He stopped in a doorway and pressed his forehead to the cold wood.
+
+Lysette's borrowed voice came back in his head.
+
+*She'll cry when they find you.*
+
+He knew it was a trick.
+
+It still found the soft place.
+
+He thought of Lysette in the committee room, ink on her fingers, throwing paper at his tea.
+
+He thought of the real her seeing his blood and getting angry because anger was easier than fear.
+
+He could not give that thing her face again.
+
+That meant he had to be smarter.
+
+It meant he had to be alone.
+
+He hated that too.
+
+But hatred was simple. Useful.
+
+He could carry it without dropping it.
+
+He pushed off the door, checked the street, and went.
+
+One step. Then another.
+
+No witnesses. No heroics. No grave.
+
+That would have to count as a win.
+
+Tonight, anyway.
+
+Tomorrow the gate would still be there, waiting under the city like a held breath in the dark and cold stone.
+
+Eden wiped his face on his sleeve, pressed cloth to his shoulder, and forced his breathing to slow.
+
+When he could stand without swaying, he turned back toward Hallowcrest.
+
+He took the long route.
+
+He washed blood from his hands in a public pump and hid the paper strip inside his boot.
+
+He climbed the ivy wall with his bad shoulder and nearly slipped.
+
+He made it.
+
+In the dorm washroom he looked at himself in the mirror.
+
+Split lip. Bruised nose. Cut shoulder.
+
+Eden Wren, Year 5 student, looking like he had fallen down stairs.
+
+Good enough.
+
+He wrapped the shoulder.
+
+The cloth turned red.
+
+He wrapped it tighter.
+
+His mana would recover by morning if he slept.
+
+If.
+
+He lay down in bed and stared at the ceiling.
+
+The scout had used Lysette's voice.
+
+It had used his.
+
+It had used Sera's.
+
+It knew where to cut.
+
+Eden closed his eyes.
+
+He did not sleep.
+
+Every time he drifted, he heard Lysette say his name from the wrong dark.
+
+He would be ready.
 
 
-
-
-
-
-
-
-
-
-
-
-
-
+The room stayed quiet after that, and the work waited.

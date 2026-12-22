@@ -1,181 +1,467 @@
-# Chapter 9: Name on Record
+# Chapter 9: Rain on Iron
 
-By morning, the case had stopped feeling like fog. The rain from the night before had left a clean smell in the halls, and the quiet made every page sound louder.
+The rain did not let up after North Lantern.
 
-Rowan Tallis stood in the campus police office with a folder under his arm and Squad Nine lined up behind him. The room was small, warm, and crowded with paper. A kettle hissed on a back burner. Two officers sat at the desk with tired eyes and ink on their fingers. Lysette Hollen stood to Rowan's right, straight-backed in her Discipline Committee coat, hands folded behind her.
+The borrowed sound had moved farther down the street, and we went after it before the dark could swallow it whole. It followed us into the lamp depot road in cold sheets, turning the iron grates slick and the mana lamps into blurred halos. The borrowed-face man had left a trail that was not quite blood and not quite water, dark smears on the stone that vanished when the rain hit them hard enough.
 
-No one looked like they wanted speeches. Rowan liked that. He placed the folder on the desk and opened it.
+Lysette Hollen ran at the front.
 
-"Rellan Voss," he said, and "Campus contractor. Equipment transport. Service-key access."
+"Left," she said, voice sharp in the radio. "Mira, block the trolley lane. Tomas, keep the cordon moving. Rowan, with the civilians. Clara, stay on Eden."
 
-The older officer, the sergeant, looked down at the top page. "We know the name."
+I tried to protest that I could run.
 
-"You know it from the timing lead," Rowan said. "Now you have the rest."
+Clara did not even look at me. "You can limp fast. That is different."
 
-He laid the evidence out in order. First, the copied depot ledger scrap. Clara had sealed it in clear paper so the torn edge stayed intact. The supply numbers matched the school stores that had gone missing over the last two months.
+She was right. My leg burned every time my boot hit stone. The wrapped cut on my arm had soaked through again. The only reason I was still moving was that stopping felt worse. I kept my aura tight around the bad leg and spent mana I did not have.
 
-Second, the boot-mark sketch from the tram depot office. Piers had measured the tread against the prints found near the riverside workshed. Same pattern. Same broken heel mark.
+Piers came up beside us with the ruined map clutched under his coat. "Lamp depot road splits ahead. One goes to the canal stairs, one goes to the old iron yard."
 
-Third, the maintenance schedule and west-gate patrol log. Lysette had marked the gap in red ink. Voss had signed a corridor check as complete at six forty. The patrol had seen the corridor open at six thirty with no truck and no worker.
+"Which one has cover?" Lysette asked.
 
-Fourth, the oilcloth bundle from under the workshed floor. Inside were copied key tags, a metal stamp, and a notebook of supply counts with delivery times.
+"Both."
 
-Rowan tapped the notebook page. "These times match the missing supply dates. They also match three nights when a police officer was assigned to late storage checks."
+"Useless answer."
 
-The sergeant leaned back. "That gives us access and movement."
+"Accurate answer!"
 
-"It gives us motive too," Lysette said.
+Felix's voice came over the radio from somewhere behind us. "I lost him on the roof line. Too much rain. But I saw movement near the iron yard gate two minutes ago."
 
-She placed a second sheet beside the notebook. Her voice was calm, but Rowan could hear the strain under it. She had carried suspicion for days and still did her job.
+Lysette did not hesitate. "Iron yard."
 
-"the officer filed a complaint two weeks ago," she said. "It was small. Missing lock tags, one unsigned transfer, and a service key that came back scratched. He thought someone was making copies. He did not name Voss. But Voss's route covered every location in that complaint."
+That was how command looked when it worked. No speech. No panic. Just a decision that gave everyone somewhere to put their fear.
 
-Mira spoke from behind Rowan. "The officer was going to keep looking."
+We reached the iron yard as the rain thickened.
 
-Piers nodded. "And if Voss was selling keys and supplies, getting caught would end him." The room stayed quiet for a moment.
+The place was a graveyard of old tram parts, stacked rails, and rusted sign frames. Mana lamps hung from a wire above the gate, some dead, some flickering. The air smelled of iron, oil, and wet dust.
 
-It was ugly in a plain way. No cursed system, and no broken Vault machine. No monster from outside the wall. Just a man stealing, a man getting seen, and a man panicking badly enough to kill.
+A sign by the gate said NO ENTRY in faded paint. Someone had tied a chain across it and someone else had cut the chain.
 
-Rowan hated how ordinary it was. The sergeant rubbed his jaw. "Where was Voss last night-"
+Lysette raised her hand.
 
-Tomas stepped forward and handed over a folded map. "Riverside maintenance path. We found fresh truck marks on the lower track before dawn. The police night watch saw a transport truck near the old bridge, but fog made it hard to follow. The wheel width matches the service trucks Voss signed out."
+We stopped.
 
-Clara added, "And he missed his morning check-in." That mattered. Contractors missed breakfast. Missing a check-in while police asked questions was different.
+Rain drummed on sheet metal somewhere deeper in the yard. A loose panel banged in the wind. Every sound could have been weather. Every sound could have been a foot.
 
-The sergeant pointed at the map. "Show me the route."
+Mira caught up, breathing hard. "Tomas has the side lane. Rowan's still with the patrol line and the last civilians."
 
-Rowan did. He kept his hand steady as he spoke. This part mattered. If the route was unclear, the case would slide back into guesses.
+"Good," Lysette said.
 
-"Voss signs the truck out," Rowan said. "He takes the south delivery cut, not the main road. He reaches the depot yard after dark. The ledger scrap shows he counted supplies there. Then he moves the useful pieces to the riverside workshed before dawn."
+Piers bent over his knees. "If we survive this, I want a dry job. Like paperwork. I would be beautiful at paperwork."
 
-Lysette added, "The west gate patrol saw the corridor open at six thirty, but the signed check says six forty. That ten-minute gap is where the record stops matching the truth." Piers slid the copied key tags forward and said the spares were recent, with fresh stamp marks. Mira tapped the boot sketch and pointed out the same tread at both places, the depot office and the workshed floor.
+"You're bad at paper," Mira said.
 
-Clara, quieter than the rest, said, "the dead officer's complaint came from the same route. He noticed the missing lock tags first." Rowan nodded. "He was close, too close."
+"I would be emotionally beautiful at it." 
 
-The picture was plain now. The dead officer had found signs of copied keys and missing supplies. He followed the trail. Voss met him on that route and chose violence over getting caught. After that, every move Voss made was to hide the theft and buy time.
+The yard was too quiet.
 
-He traced it with one finger so there was no confusion. "Service corridor. South delivery road. Old tram depot yard for temporary storage. Then riverside maintenance path for the exchange. The workshed sits below the sight line from the main wall. A truck could reach it before dawn and be gone before the first gate shift changed."
+Even the rain sounded different here, softer on rust than on stone.
 
-Mira added, "That fits the copied-key notes. He didn't need the main gate."
+I saw movement first.
 
-"And the ledger scrap puts the same supply numbers at the depot," Piers said. "Same hand code, same count pattern."
+A figure slipped between two rail stacks, hood up, one shoulder lower than the other. The wounded one.
 
-Lysette set down the patrol log beside the map. "The timing gap gives him room, and the complaint gives him reason. The workshed gives him the place."
+Lysette saw it too.
 
-The sergeant looked at each piece in turn. He was not quick to nod, which Rowan respected.
+"Stay behind me," she said.
 
-"You're saying the officer caught him during a route check," the sergeant said.
+Then she went in anyway.
 
-"Yes," Rowan answered. "the officer sees the scratched key, maybe follows the route, maybe asks the wrong question in the wrong place. Voss shoves him, hits him, or does something he can't take back. Then he hides what he can and tries to keep moving supplies like nothing happened."
+The first man came out from behind a sign frame before we reached the rail stacks. Not the borrowed face. A gang runner with a chain and a bad grin.
 
-It was not a dramatic story. It was a bad one.
+He swung at Lysette's head.
 
-The sergeant stood. "You did this by the book-"
+Lysette ducked under the chain, stepped inside his reach, and drove the butt of her pistol into his jaw. He stumbled. She kicked his knee sideways and put him down on the wet iron.
 
-"Yes," Rowan said. "Squad Nine had permission for the depot yard and the riverside check. We stayed out of private quarters. We confronted no one. We marked evidence and called it in."
+A second runner rushed from the left.
 
-Lysette's eyes flicked to him. Rowan knew why. Eden had gone ahead at the workshed. Eden had come back with scratches and a plain report. Rowan still did not like how close that had come to going wrong.
+I moved to intercept, but Lysette was already there.
 
-But the report was true as far as the police needed. The sergeant nodded. "Good."
+She caught the man's wrist, twisted, and slammed him into the rail stack. The chain in his hand clattered away. He tried to punch with the other hand. Lysette blocked, took the hit on her forearm, and answered with a short, controlled shot into the ground beside his foot.
 
-He took the folder, spoke to the second officer, and left the room with quick steps. The waiting was the hard part.
+The mana blast spat mud and rust.
 
-Rowan sat on the bench outside the office with his Squad Nine. Mira rested one hand on her shield card at her knee. Tomas bounced one heel until Clara gave him a look. Piers checked the same record slate twice, though there was nothing left to sort. Eden sat at the end of the bench, hands loose, eyes on the floor.
+"Drop," she said.
 
-He looked tired. Not scared and not proud, just tired. Lysette remained standing near the wall. She paced nowhere and took no seat. She held still the way she always did when she refused to give worry a shape.
+He dropped.
 
-Rowan leaned toward Eden. "You did well yesterday."
+The first runner got up again. Bad idea.
 
-Eden looked up. "You found the bundle."
+He came at Lysette with the chain raised over his shoulder, boots slipping on wet iron. Lysette waited until the chain started down. Then she stepped in, not back.
 
-"You saw the floor gap first," Rowan said.
+The chain hit the rail where her head had been.
 
-Eden gave a small shrug. "Lucky." Rowan almost argued, then let it pass. Some people did not know what to do with praise, and Eden was one of them.
+Lysette drove her elbow into his throat and swept his leg. He went down hard. Before he could roll, she put her boot on his wrist and kicked the chain out of reach.
 
-An hour later, The sergeant returned. His coat was damp from rain that had started outside. Mud marked his boots. He looked more awake now, and angrier.
+"Stay," she said.
 
-He dropped a small evidence bag on the desk. Inside were two key tags and a scratched service key.
+It was the same word Felix had used in the tea lane, but in Lysette's mouth it sounded like a report finding its final line.
 
-"Found in his room," the sergeant said. "The scratch matches the officer's complaint note. Same cut pattern."
+I kept my blade up and watched the shadows between the rails. My breathing was too loud. My leg wanted to fold.
 
-Rowan felt the last loose piece settle into place. The route, the timing, the stolen supplies, the copied keys, the confrontation. No gaps left for stories.
+"Left side clear," Mira called from the crate line.
 
-"We have him," he said.
+"Right side still moving," Felix answered over the radio.
 
-Everyone stood.
+Lysette looked at me. Just one quick look. Checking.
 
-"Rellan Voss was at a rental room two streets past the river road," the sergeant continued. "He had a packed bag, two copied key tags, and a box of academy-marked supply seals. He tried to say he was moving stock for a morning delivery. The notebook numbers matched the stolen inventory. We brought him in."
+I nodded.
 
-Lysette's shoulders lowered by a fraction, and Rowan asked the question anyway. "Did he confess?"
+She nodded back and kept going.
 
-The sergeant's mouth tightened. "Enough of one. He says the dead officer cornered him near the service corridor two nights ago. The officer had the scratched key and wanted answers. Voss says he pushed him. Says he didn't mean to kill him. Says he panicked."
+The whole thing took seconds. Clean. No wasted movement.
 
-The officer's voice made the word panic sound thin. Rowan thought of the depot office, the missing officer, the days of suspicion hanging over students who had done nothing. Panic would clean none of that up.
+I had seen her command. I had seen her shoot. I had not seen her fight this close with anger held so tightly it looked like calm.
 
-"Blackmail-" Rowan asked.
+The third runner was smarter.
 
-"Greed first," the sergeant said. "the officer found the copies. Voss knew he was finished if it reached the office. He chose the worst way out."
+He grabbed Piers.
 
-Mira looked down at her hands. Clara closed her eyes for a brief moment.
+"Back!" he shouted, dragging Piers toward the rail stack with a knife at his throat.
 
-Lysette spoke quietly. "And my Squad Nine-"
+Piers froze, eyes wide. "I would like to register a complaint."
 
-The sergeant nodded. "Your people are clear. The access records and patrol stamps don't put them there. Voss's route does."
+"Shut up," the man hissed.
 
-The relief in Lysette's face was small, controlled, and real. Rowan let out a breath he had been holding since Friday.
+Lysette's pistol came up.
 
-The sergeant looked at the folder again. "Your timeline helped. The physical evidence helped more. Squad Nine and Supervisor Hollen did clean work."
+The yard went still.
 
-Rowan felt the Squad Nine shift beside him. Tomas grinned. Piers looked like he might cry from tiredness. Mira bumped Clara's shoulder.
+Rain tapped iron. The mana lamp above the gate flickered.
 
-Eden stayed still. When the sergeant's eyes passed over him, Eden only nodded once.
+Lysette's voice changed. Not louder. Lower.
 
-No story. No extra detail. No mention of how far he had run into the fog, or what he had met there.
+"Let him go," she said.
 
-Rowan understood then that Eden was not just quiet. He was careful.
+The runner laughed. "Shoot and I cut."
 
-The sergeant gathered the papers, and "Go back to campus. We'll handle the rest from here."
+Piers made a small sound. "Please do not test her math."
 
-Outside, rain tapped softly against the police office steps. The academy wall was visible through the wet air, gray and familiar. Rowan looked at his Squad Nine.
+Mira crept in from the right, low behind a crate.
 
-"Food," he said. "Then sleep."
+I saw her.
 
-Tomas groaned. "In that order-"
+Lysette saw her too. She did not look.
 
-"In that order," Rowan said.
+She kept the runner's eyes on her.
 
-They walked back together through the gate. The case was still ugly, still sad, still human. But it had a name now, and the name was not one of theirs.
+"You ran with the wrong thing," Lysette said. "That thing wears faces. Did it pay you enough for that?"
 
-At the gate, Lysette paused and looked at Rowan's Squad Nine.
+The runner's grip twitched.
 
-"Good work," she said.
+"It said easy money," he spat. "It said no one would remember."
 
-It was simple. From her, it meant a lot.
+There it was again.
 
-Rowan nodded. "Your process made it possible."
+No one would remember.
 
-Lysette's eyes moved briefly to Eden, then back to the path. "Then keep using it."
+Mira lunged.
 
-After she left, Tomas let out a long breath. "I thought she was going to inspect our souls."
+She hit the runner's knife arm with both hands. Piers dropped like a sack, scrambling away on hands and knees.
 
-"She did," Piers said. "We passed."
+Lysette fired.
 
-Mira shook her head, but she was smiling. Rowan looked back once at the police office door.
+The shot took the runner in the shoulder. He spun back into the rail stack and fell.
 
-The case would become paperwork now. Statements, signatures, evidence tags, a report that would sit in a drawer for years. That was fine. Paper was better than suspicion.
+Piers lay on the wet ground, breathing hard.
 
-He thought of the dead officer and felt the anger settle into something heavier. The man had noticed a small thing, a scratched key, and had done his job. He should have been able to finish that job and go home.
+"I am alive," he announced.
 
-Rowan tightened his grip on the empty folder.
+"Unfortunately," Mira said, and hauled him up.
 
-"Next time," he said quietly.
+The borrowed-face man used the noise to run.
 
-Mira glanced at him. "Next time what-"
+I saw the hood vanish behind the far gate.
 
-"Next time we see a small thing, we don't wave it off," Rowan said. "Small things are how people get hurt."
+"Gate!" I shouted.
 
-Eden walked a step behind them, silent as always. Rowan did not know everything Eden carried, but he knew this much: the boy noticed details. Today, that had mattered.
+Lysette was already moving.
 
-Rowan glanced once at Eden as they crossed the yard. Eden was watching the path ahead, face plain, as if all he had done was carry a folder and keep up.
+We ran through rusted frames and hanging chains. The yard opened into a service lane behind the old lamp depot. Puddles reflected broken mana light. The trail of dark smears was clearer here.
 
-Rowan let him keep that. For now, it was enough. The folder was empty, the name was right, and the Squad Nine could finally walk back without looking over their shoulders.
+Lysette slowed at the corner.
+
+"Don't," I said.
+
+She looked at me.
+
+"You're doing the thing where you go first," I said.
+
+"Someone has to."
+
+"That is not an answer."
+
+"It is tonight."
+
+She went around the corner.
+
+The borrowed-face man was there.
+
+He waited beside a stack of iron pipes, one hand on the wall, the other holding the stolen baton. His hood had fallen back. The face he wore now was no one I knew. Plain. Forgettable. Blood ran from the corner of his mouth.
+
+He looked tired.
+
+So did we.
+
+Lysette raised her pistol.
+
+"Stop," she said.
+
+The man tilted his head.
+
+When he spoke, he used Clara's voice.
+
+"Press here," he said gently. "Do not be brave."
+
+My stomach turned.
+
+Lysette's jaw tightened. "Do not use her."
+
+The man smiled with the borrowed kindness still on his face.
+
+Then he threw the baton at her.
+
+Lysette fired and moved at the same time. The shot went wide as she ducked the spinning baton. The man rushed in with a short knife.
+
+Lysette blocked with her forearm guard, took the cut, and drove her knee into his wounded side.
+
+He grunted.
+
+I came in from the right and swung my blade low. He jumped back, but not fast enough. The edge cut across his thigh.
+
+Dark blood spilled.
+
+He stumbled into the iron pipes. The pipes clanged and rolled.
+
+Lysette pressed in.
+
+No hesitation. No clean duel distance. She hit him with the pistol grip, once, twice, then kicked the knife from his hand.
+
+The man caught her coat.
+
+For a second they were too close.
+
+I saw his mouth open.
+
+I saw the cold breath.
+
+"Lysette!" I shouted.
+
+I slammed my shoulder into him and tore him off her. We hit the wet ground together. Pain exploded through my leg and back.
+
+The man clawed at my throat.
+
+I headbutted him.
+
+He reeled.
+
+Lysette aimed.
+
+The mana lamp above us flickered.
+
+The man looked up at it.
+
+And smiled.
+
+He grabbed a hanging chain and yanked.
+
+The chain pulled loose a rack of iron pipes above us.
+
+"Move!" Lysette shouted.
+
+She threw herself into me.
+
+The pipes came down in a deafening crash where we had been standing. Iron struck stone. Sparks jumped. The mana lamp shattered.
+
+Darkness swallowed the lane.
+
+By the time I got my breath back, the man was gone.
+
+Only the broken lamp, the blood trail, and the fading sound of running feet remained.
+
+I pushed up on one elbow. The world tilted.
+
+Lysette grabbed my shoulder. "Slow."
+
+"I can—"
+
+"Slow."
+
+This time I listened.
+
+The pipes had missed us by less than a hand's width. One had crushed the place where my head had been. Dust and rust hung in the rain.
+
+Lysette looked at the pipes, then at me.
+
+Her face did something I had never seen before. The control slipped, just for a breath, and under it there was fear.
+
+Not fear of the thing.
+
+Fear of arriving one second late.
+
+She covered it fast.
+
+"Your shoulder is bleeding again," she said.
+
+"So is your cheek."
+
+She touched the blood on her face as if noticing it from far away. "Mine is annoying. Yours is stupid."
+
+"That seems unfair."
+
+"Life is unfair. Keep pressure on it." 
+
+Lysette was on her knees beside me, rain dripping from her hair.
+
+"Are you hit?" she asked.
+
+"No," I lied.
+
+She looked at my leg.
+
+The lie died.
+
+Her hand went to my arm, then to the torn bandage. Blood had soaked through the cloth and down my wrist.
+
+"You idiot," she said.
+
+The word shook.
+
+I had never heard her voice shake before.
+
+Mira and Piers reached the corner. Felix came behind them, rifle case in hand, breathing hard.
+
+"Gone?" Felix asked.
+
+Lysette nodded once.
+
+No one spoke for a moment.
+
+The rain filled the silence.
+
+Lysette pulled a strip of cloth from her pocket. Her hands were not steady now. She wrapped the cloth around my wrist, over the ruined bandage, and tied it tight.
+
+I hissed.
+
+"Too bad," she said.
+
+But her fingers were careful.
+
+When she finished the knot, she did not let go immediately. Her thumb pressed against the cloth, checking the pressure, making sure it would hold.
+
+It was such a small thing.
+
+After the running, the guns, the wrong voices, and the iron crashing down, that small careful touch hit harder than any of it.
+
+"Thank you," I said.
+
+Lysette looked away first.
+
+"Do not make me do that again," she said.
+
+"I'll try."
+
+"Try harder."
+
+Felix crouched by the blood smear on the stone. He touched the edge with a gloved finger and looked at the way it thinned in the rain.
+
+"Not normal blood," he said.
+
+"Do not write that in the report," Lysette said.
+
+"I was going to write unknown substance," Felix replied.
+
+"Write dirt."
+
+Felix looked at her.
+
+"Sometimes the right report is the one that survives," Lysette said.
+
+He nodded once.
+
+Mira checked the yard gate and came back shaking rain from her sleeves. "No patrol behind us. No civilians. Tomas is still at the corner."
+
+Piers sat down on a crate and immediately stood up again when water soaked through his trousers. "I hate this city."
+
+"You love this city," Mira said.
+
+"I love dry parts of this city."
+
+The exchange was small, but it loosened something tight in my chest.
+
+Lysette heard it too. I saw the corner of her mouth move and then settle.
+
+She turned back to the blood trail. It ended at the drain, broken by rain and iron grit.
+
+"We lost him," Piers said.
+
+"We hurt him," Lysette said.
+
+"Those are both true," Felix said.
+
+Lysette stood.
+
+"Tomorrow we close the human side," she said. "Corby. The route. The office stamp. We give the school something it can understand."
+
+"And the other side?" Mira asked.
+
+Lysette looked at the dark lane where the borrowed-face man had vanished.
+
+Her face was set.
+
+"We keep that to us."
+
+I sat in the rain with my back against the wall, listening to the iron yard settle. Every breath hurt. My head still rang from the lantern street. The cut on my arm throbbed under Lysette's knot.
+
+I had fought hard.
+
+It still had not been enough to finish it.
+
+That was the lesson. Not failure. Not victory. Just the cost of being one step behind something that did not get tired in normal ways.
+
+Clara's voice came over the radio, thin with static. "Status."
+
+Lysette picked up. "Target escaped. Team alive. Eden injured."
+
+A pause.
+
+"Bring him in," Clara said.
+
+Lysette looked at me. "Can you walk?"
+
+"Yes."
+
+She did not believe me.
+
+She still helped me up.
+
+The walk back through the wet lanes was slow. The city had gone quieter. A tram rattled somewhere far away. A patrol whistle sounded once and did not sound again.
+
+Eden kept his pace by stubbornness. I kept mine by refusing to let him fall. We did not speak much. There was nothing useful left to say that would not become a question neither of us could answer safely.
+
+Mira walked ahead, checking corners. Felix watched the roofs. Piers complained softly about his shoes. Tomas met us at the cordon and looked relieved enough to be angry.
+
+"You all look terrible," he said.
+
+"Accurate," Mira said.
+
+At the street where the patrol line had been, the lamps were steady again. Normal light. Normal rain.
+
+I looked at the knot on my wrist.
+
+Lysette had tied it tight enough to hold, neat enough to undo.
+
+It was a soldier's knot. It was also, somehow, a promise to keep me from bleeding out on a dark road.
+
+"Thank you," I said again, quieter.
+
+Lysette did not look at me. "Don't make me do that again," she said.
+
+"I'll try."
+
+"Try harder."
+
+I nodded.
+
+Behind us the iron yard dripped and clicked as cooling metal settled. The city sounded normal again, which somehow made it worse. Normal meant no one else knew how close it had been. I could still hear the wrong voices in my head, trying on people I cared about. I forced myself to remember the real ones instead: Clara's sharp order, Rowan's steady call, Lysette's voice when she said my name and meant it.
+
+The knot on my wrist held, and for now that was enough to keep me moving.

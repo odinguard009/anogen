@@ -1,195 +1,735 @@
-# Chapter 25: Tallow Run
+# Chapter 25: After the Water
 
-The lower city smelled of wet fish, coal smoke, and old oil by the time Felix got off the tram. It was Tuesday, 24 November, and the rain had left the stone streets shining under the mana lamps. Felix pulled his coat collar up, checked the folded note in his pocket, and wished the rangers would send tips to people who liked errands.
+The evidence room smelled like wet wool, rust, and burnt oil.
 
-He hated errands.
+Lysette Hollen stood at the table and tried to make the night fit on paper.
 
-The note had come through his father's office that morning. A ranger on city leave had seen a black card pawned on the row and thought the Crown Police should know. The rangers were forest and frontier scouts, not city police, so they passed things like this along when they saw them. Lysette Hollen had asked Squad Nine for any link, any at all.
+It would not.
 
-Felix had said he would take it. He had also said it before breakfast, which meant he had forgotten to eat.
+Clara's report sat on the left: dock worker, head wound, shock, no lethal injury. Felix's sketch of the yard sat in the middle. Mira's marked map sat on the right, chalk smudges turned into lines and arrows.
 
-He bought a paper twist of sugared nuts from a stall near the tram stop because Princess Seraphine of Crown Aurenmark had pushed them into his hands once and said they were good when people were being annoying. She had been right. That was irritating.
+In the center, inside a sealed tin, lay the strip of dark cloth Eden had brought back.
 
-The stall beside it sold fried fish. The man behind it looked at Felix's school pin and then at his empty hands.
+No blood.
 
-"Coin?" the man asked.
+No body.
 
-Felix reached into his pocket, found one coin, and held it up.
+Just residue and the memory of a face in water.
 
-"For fish?" the man asked.
+Piers sniffed his sleeve. "I smell like river and fear."
 
-Felix looked at the coin. He looked at the fish.
+"You smell like river," Mira said.
 
-"This is for later," he said, and put the coin back.
+"The fear is inside."
 
-The man stared at him. Felix walked away before he had to explain his whole life to a fish stall.
+Tomas wrung out his hair over a bucket. "My socks are dead."
 
-Tallow row was narrower than the main street, with pawnshops, cheap rooms, and a closed tea house with its chairs stacked inside. Felix knew it because his father's men knew every bad corner in Solmarch and talked too much at dinner. The pawnshop was halfway down.
+Rowan sat on a bench with his leg wrapped, eating bread like the bread had insulted him personally.
 
-Its window held a trumpet with a dent. A tray of rings sat beside it. A bell hung over the door, green with age. The glass was dirty enough to blur the room inside.
+Clara checked his bandage. "Don't flex."
 
-Felix stood across the street and watched the door. He took one sugared nut from the paper twist and chewed while he waited. The sugar stuck to his teeth. It made him feel slightly less annoyed.
+"I'm not flexing."
 
-Two dock boys passed with a crate while a woman argued with a tram conductor. Somewhere behind the row of shops, a radio played music through bad speakers.
+"You're flexing at the bread."
 
-Normal lower city noise. Felix counted the exits anyway. Front door, and alley on the left. A back room too, maybe.
+Felix sat by the radio with a towel over his bruised nose. He looked like he wanted to sleep for a year and settle one more thing first.
 
-Old habits. His father's side of the family called it ranger sense. Felix called it not wanting to be surprised.
+Eden stood near the wall.
 
-Two men came out first. They were not city guards. Their coats were too dark and too clean for this street. One of them held something small and black between two fingers as he laughed.
+Dry coat now. Same tired eyes.
 
-A card. The third man came out behind them. He was thin and pale, with his cap pulled low and his shoulders hunched like he expected the sky to hit him. Felix knew the face from Lysette's description and from the alley report that had gone around the school in whispers.
+Lysette watched him.
 
-Corby. The man from Tallow row. The one who had seen the hooded man kill that wrong-faced thing in the alley.
+He had said, *I've heard it do that.*
 
-Felix crossed the street. Running made people stupid, so he kept his pace.
+Not *I heard it tonight*.
 
-He walked up behind the two dark-coated men and said, "Police business."
+Heard it.
 
-It was not true. Both men turned. Up close, the card in the one's hand was black with a stamped Ashen mark. An Ashen-marked black card. Felix had seen one once on his father's desk, in a drawer he was not supposed to open. The Ashen Crowns used them as signs and payments inside their own lines.
+Before.
 
-The man with the card smiled without warmth. "Schoolboy."
+She filed the thought.
 
-Felix hated being right.
+Not now.
 
-"I'm lost," Felix said. "Can you point me to the station?"
+Now was procedure.
 
-The man looked at Felix's pin. Felix saw the look and knew he had made a mistake.
+Procedure was how she kept fear from driving.
 
-He should have kept his coat closed. Too late now.
+She set three lamps on, warmed the evidence lens, and laid out dry tags. The room had one window and she locked it. No drafts. No accidental contamination. No one walking in with a story before the facts were on the table.
 
-"School pin," the man said. "the school." "My mother likes it," Felix said.
+"Boots off the bench," she told Piers.
 
-The man with the card stepped closer. He smelled of smoke and metal. Up close, the Ashen mark on the card was clear: a black crown pressed into black paper.
+Piers looked down at his muddy boots on the bench. "They were resting."
 
-Felix's stomach tightened. An Ashen-marked black card. Not a toy, and not a game piece. The second man grabbed Corby by the sleeve.
+"The bench is not for boots."
 
-Corby made a thin sound. "No, no, no, I gave it back. I gave it back."
+Rowan lifted Piers's feet by the ankles and moved them.
 
-Felix moved. He was not Rowan. He did not have a shield and a heroic smile. He had a bad shoulder from rifle practice, quick hands, and a brain that worked better when he was annoyed.
+"Hey!" Piers said.
 
-He kicked the nearest trash bin hard. It fell into the man's legs with a loud metal crash.
+"Procedure," Rowan said.
 
-The man swore and stumbled. Felix grabbed Corby's coat and pulled.
+Mira snorted.
 
-"Run," Felix said.
+Clara hung wet coats near the heater, far enough not to burn. Felix checked the radio battery and wrote the time. Eden stood where he could see the door and the table at once.
 
-Corby ran. That, at least, he was good at. They went down Tallow row, around a vegetable truck, and through a narrow cut between two buildings. Felix's lungs burned by the second corner. Corby ran like a man who had been running from things for years.
+Lysette noticed that too.
 
-Behind them, someone shouted. Felix kept his eyes ahead. He shoved Corby toward the wider street where a mana tram line ran and people could see. The two dark-coated men came to the cut and stopped.
+Of course he did.
 
-One looked at the road. One looked at the crowd. The man with the black card said something Felix could not hear.
+"Report order," Lysette said.
 
-They turned back into the row. Felix watched the corner for three breaths.
+They all looked at her.
 
-No one came out. The two dark-coated men stayed out of the open road. Felix bent over with his hands on his knees and tried to breathe.
+"Felix, timeline. Mira, map. Clara, injuries. Rowan, civilian account. Piers and Tomas, what you saw. Eden..." She paused. "What you saw."
 
-Corby clutched a wall and stared at him. "You are from the school."
+Eden nodded.
 
-"Unfortunately," Felix said.
+No complaint.
 
-Corby looked at the pin again. "They'll see that. They see everything."
+No extra words.
 
-"Then we go to the station," Felix said.
+They went through it.
 
-Corby shook his head fast. "No station, I already said too much. The woman at the desk laughed and said I was drunk."
+The dock worker's scream.
 
-Felix straightened. "You can say it again."
+Three attackers, then four.
 
-"I saw a monster," Corby said. His voice went high and cracked. "It wore a face and then it didn't. And the man in black came and said one word and killed it."
+Oil fire.
 
-Felix kept his face still. "What word did he use there?" he asked her carefully.
+The thing in water.
 
-Corby swallowed. "Fine," he said.
+Voices.
 
-The street noise went on around them while a tram bell rang somewhere nearby. Felix felt the cold settle in his stomach.
+Faces.
 
-He thought of Eden saying Fine in class when a strap broke. Fine when the tea was bad. Fine when Rowan was being loud.
+Lysette wrote each line.
 
-Lots of people said fine. It still made Felix's skin crawl.
+When she wrote *copy used supervisor's voice*, her hand paused.
 
-"Come on," he said.
+Only for a second.
 
-Corby wiped his face with his sleeve. "They were going to take it, the black card. They said it was theirs, and I just found it."
+She kept writing.
 
-"Where?" Felix asked.
+The discipline committee would want clean facts. The patrol office would want fewer facts. The city would want this to become a drunk story by morning.
 
-"By the drain," Corby said. "After that night. I thought I could sell it."
+Lysette was not giving them that.
 
-Felix looked at him. "You thought selling an Ashen-marked black card on Tallow row was a good idea."
+She opened the evidence locker and set out a tray.
 
-Corby stared at the ground. "I needed money."
+"Cloth first," she said.
 
-That was probably true. It was also one of the worst plans Felix had heard all week.
+Eden brought the tin.
 
-"Walk," Felix said.
+Clara pulled on gloves and tapped her Item Vault Card. A small evidence kit came out: tongs, seal tags, a mana-lamp lens.
 
-* * *
+"Careful," Lysette said.
 
-The police station was a square stone building with a blue lamp over the door and a desk sergeant who looked like he had been tired since birth. Felix put Corby in the chair in front of the desk and kept one hand on the back of it so he would not bolt.
+Clara nodded.
 
-The room smelled of paper and wet coats. A constable carried a box of files past the desk. Another was arguing with a man about a stolen bicycle.
+She opened the tin.
 
-Corby tried to stand up.
+The cloth inside was black, damp, and wrong. The edges looked burned, but the burn did not follow fire. It curled inward like paper touched by cold.
 
-Felix pushed him back down by the shoulder. "Sit."
+The room leaned in.
 
-"I hate stations," Corby said. "Good," Felix said, "Then talk fast.".
+Piers whispered, "I hate it."
 
-"I have a witness," Felix said. "Tallow row. The alley near the exchange. He says he saw a wrong-faced thing there."
+"Useful contribution," Mira said.
 
-The desk sergeant looked at the school pin. "Name."
+Clara lifted the cloth with tongs.
 
-"Felix Ashgrove." The sergeant's pen paused. "Ashgrove, rangers?"
+Something moved under it.
 
-"My father's side," Felix said. "The tip came through them."
+Piers screamed.
 
-That got the pen moving. Corby told the story in pieces. The woman in the exchange coat. The smile that came late. The face splitting, and the hooded man. The black armor. The black lance, and the word Fine.
+Tomas screamed because Piers screamed.
 
-The sergeant's face changed when he wrote black lance. He did not laugh.
+Rowan stood up too fast and hit his bad leg. "Ow."
 
-When Corby finished, he sat shaking with both hands around a tin cup of water. Felix stood by the wall and looked at the floor.
+Mira grabbed a mop.
 
-A black lance. A hooded man, and the word Fine. He could not make sense of it. He also could not shake the picture from his head.
+Lysette reached for her pistol.
 
-The sergeant asked for the place and the time. He asked about the coat too. Corby answered in broken pieces. The sergeant wrote it all down.
+The thing skittered out.
 
-"You brought him in," the sergeant said to Felix. "That was the right move."
+A rat.
 
-Felix looked at Corby, still shaking in the chair. "He ran in the right direction."
+A wet, normal, angry rat.
 
-"That counts too," the sergeant said.
+It ran across the table, over Felix's map, and dove behind the bucket.
 
-The sergeant stamped the statement and told a constable to keep Corby inside. Felix stepped out into the street.
+Silence.
 
-The rain had started again. It was light and cold. Across the road, under the awning of a tea house, a man in a dark coat stood with a newspaper he was not reading. He looked at Felix.
+Piers clutched his chest. "I saw my life."
 
-Then he looked at the school pin on Felix's coat. Felix felt the look like a finger pressed between his shoulders.
+"It was a rat," Felix said.
 
-The man folded the newspaper and walked away into the crowd. Felix stood very still.
+"It was a fast rat."
 
-The rain touched his hair and ran down the back of his collar. He looked left, then right. The man in the dark coat was gone.
+Mira lowered the mop. "I'm still hitting something."
 
-Maybe it was nothing. Maybe it was just a man with a newspaper waiting out the rain.
+"Do not hit the evidence," Lysette said.
 
-Felix knew better than to trust maybe. He turned his school pin inward under his coat and started walking.
+Mira looked at the mop. "This is evidence of my fear."
 
-His hands were cold. He put them in his pockets and felt the paper twist of sugared nuts he had forgotten to eat.
+Lysette almost smiled.
 
-He should have gone back to the dorm. He should have eaten. He should have written the tip down and let someone else carry it.
+Almost.
 
-Instead he had found Corby, heard the word Fine, and been seen by a man who knew what a school pin meant. Felix walked faster.
+Clara exhaled and looked back at the tray.
 
-He had brought Corby in. He had also been seen. At the next corner he stopped under a lamp and looked back down the street. No dark coat. No newspaper. Just rain and people going home.
+"There's something else," she said.
 
-Felix took one sugared nut from the paper twist and put it in his mouth. It tasted too sweet and stuck to his teeth, but he kept chewing.
+Lysette came closer.
 
-He ate it anyway. Then he walked on toward the school, keeping to the bright side of the street, and tried to decide what part of Corby's story he was going to tell Lysette first.
+Under where the rat had been sat a small metal tag.
 
-The black card. None of them were good choices. Felix pulled his collar up against the rain and kept walking anyway through the wet street toward the upper lights.
+Round. Rusted. Stamped.
 
-Tomorrow Lysette would ask questions. Tonight he just wanted dry socks and food.
+Lysette picked it up with tongs.
 
-He could handle questions better after food and a dry chair and maybe an hour of sleep. As the station lamp faded behind him, he touched the place where his pin sat under the coat. Next time, he would keep it hidden.
+A number.
 
-If there was a next time, he would be harder to read from across the road.
+And a symbol.
+
+Not city patrol.
+
+Not school.
+
+An old flood-service mark.
+
+Mawgate tunnel line.
+
+The room went quiet again.
+
+This time no one screamed.
+
+It was worse.
+
+Felix leaned in. "That's a service tag."
+
+Mira nodded. "Inner gate crew. Old system."
+
+Rowan frowned. "Why would a monster have a service tag?"
+
+Eden said, "Because someone gave it one."
+
+Lysette looked at him.
+
+He met her gaze.
+
+Tired. Certain.
+
+She hated how much that certainty helped.
+
+"Tag goes in seal," she said.
+
+Clara sealed it.
+
+Lysette wrote the number down twice.
+
+She held the tag to the lamp.
+
+The flood-service symbol was old, but the cut was not. Someone had used this recently.
+
+"Inner gate crew," Felix said. "That means keys. Or access."
+
+"Or stolen tags," Mira said.
+
+"Or both," Eden said.
+
+Lysette made a box in her notes.
+
+*Access source unknown.*
+
+Unknown was a dangerous word. It meant the route could open from inside the city's own systems.
+
+She looked at the cloth again.
+
+"Clara, any heat?"
+
+Clara held the mana-lamp lens near it. "No. It takes heat. It doesn't give it."
+
+Ash-frost.
+
+The same wrong cold from the route.
+
+Lysette's pen pressed harder.
+
+The city's normal crimes did not leave cold burns and borrowed voices.
+
+She still wrote them down like crimes.
+
+Because if she wrote them like myths, no one would act.
+
+When the reports were done, the squad sagged.
+
+The adrenaline had gone. What was left was bruise and shake.
+
+Clara handed out tea.
+
+Piers took his with both hands. "I would like to thank the rat for exposing the clue."
+
+"No," Mira said.
+
+Rowan drank and winced. "My leg hates stairs."
+
+"Then don't fight three monsters on stairs-adjacent terrain," Clara said.
+
+"I'll try."
+
+Tomas stared into his cup. "It had my voice."
+
+The room stilled.
+
+Lysette looked at him.
+
+"What?"
+
+Tomas swallowed. "When it came up the walk. Before the fire. It said my name. In my voice. It said *help me, Tomas*."
+
+Piers went pale.
+
+Mira's fingers tightened around her cup.
+
+Felix looked at the sealed tag.
+
+Eden's face went very still.
+
+Lysette felt cold spread through her ribs.
+
+Not just her.
+
+Not just the dock worker.
+
+All of them.
+
+It was collecting.
+
+She set her pen down.
+
+"Listen," she said.
+
+They looked at her.
+
+Her team. Wet, bruised, too young for this, still here.
+
+"We report what we can prove," she said. "The attacks. The injuries. The residue. The tag. The voices."
+
+She paused.
+
+"And we do not carry this alone."
+
+Piers blinked. "Is that an emotional speech?"
+
+"It's an order."
+
+Rowan nodded. "Good order."
+
+Clara's eyes softened.
+
+Mira looked away and muttered, "Fine."
+
+Felix gave a small nod.
+
+Tomas wiped his face.
+
+Eden said nothing.
+
+But he stayed.
+
+Lysette gathered the sealed evidence.
+
+"Go sleep," she said. "All of you. That's also an order."
+
+Piers stood. "I will sleep heroically."
+
+"Sleep quietly," Mira said.
+
+They filed out.
+
+At the door, Eden paused.
+
+"Lysette," he said.
+
+She looked up.
+
+He seemed to choose the words carefully.
+
+"You did well tonight."
+
+The simple thing hit harder than it should have.
+
+Lysette kept her voice level.
+
+"So did you."
+
+He nodded and left.
+
+Lysette stood alone in the evidence room.
+
+The sealed tag sat under the mana lamp.
+
+A number.
+
+A line into Mawgate tunnel.
+
+She touched the edge of the table and let herself breathe.
+
+Her arm ached under the dressing. Her coat was still damp at the hem. She had spent mana she didn't have on the cordon shots and the run.
+
+She could feel the cost now.
+
+A dull headache. Slow hands. The urge to sit down and not get up.
+
+She did not sit.
+
+She copied the tag number into the second ledger, then the third. Redundant copies. If one went missing, another would speak.
+
+She wrote the yard layout from memory while it was fresh. Chain post. Crane. Upper walk. Exit two by water.
+
+The pen shook once.
+
+She tightened her grip.
+
+A supervisor was allowed to be tired.
+
+A supervisor was not allowed to be vague.
+
+When the copies were done, she boxed the sealed tin, signed the custody line, and locked the cabinet.
+
+The key went into her pocket.
+
+She looked at the empty table.
+
+Tonight they had all come back.
+
+That should have been enough.
+
+She remembered her own voice coming out of the water.
+
+*Eden, please.*
+
+Her skin crawled.
+
+She picked up the pen and wrote one more line in the report.
+
+*Target can mimic squad voices.*
+
+She underlined it.
+
+Once.
+
+Hard.
+
+Then she turned off the lamp, stood in the dark for one breath, and went to make sure the kids had actually gone to sleep.
+
+The corridor outside the evidence room was quiet.
+
+Hallowcrest after midnight had a different sound. No bells. No boots in drills. Just old pipes and the soft hum of mana lamps.
+
+Lysette walked the dorm wing anyway.
+
+Piers and Tomas were in the common room, both asleep sitting up. Piers had a blanket over his head. Tomas had fallen sideways into Piers's shoulder.
+
+The kettle on the table was cold.
+
+Mira had left a note beside it.
+
+*If you drink this it is poison now. - M*
+
+Lysette moved the kettle.
+
+In the boys' infirmary bay, Rowan was on a cot with his leg elevated. Clara sat in the chair beside him, asleep with her chin in her hand.
+
+Lysette looked at them.
+
+Rowan snored once.
+
+Clara did not wake.
+
+Lysette took another blanket and put it over Clara.
+
+She did not make it a moment.
+
+She made it practical.
+
+People recovered better when warm.
+
+Felix was awake in the study room, rifle case open, cleaning [Nera] with slow careful movements.
+
+"You're supposed to be asleep," Lysette said.
+
+"So are you," he replied.
+
+She almost argued.
+
+He was right.
+
+"Ten minutes," she said.
+
+"Fifteen," he countered.
+
+"Ten."
+
+Felix nodded.
+
+He would probably take twenty.
+
+Lysette let him.
+
+At the end of the hall, Eden's door was closed.
+
+A line of light showed under it.
+
+Lysette stopped.
+
+She could knock.
+
+She could ask what he had heard before tonight.
+
+She could ask why the borrowed thing knew exactly how to use her voice on him.
+
+She raised her hand.
+
+Then lowered it.
+
+Not tonight.
+
+Not with him behind a door and her anger too close to the surface.
+
+She knocked once anyway.
+
+"Sleep," she said.
+
+A pause.
+
+"I am," Eden's voice came.
+
+Liar.
+
+"Try harder," she said.
+
+Another pause.
+
+"Yes, supervisor."
+
+Lysette stood there one second longer.
+
+Then she walked back to her own room.
+
+The evidence was locked.
+
+The squad was alive.
+
+The questions could wait until morning.
+
+She lay down without changing out of her shirt and stared at the ceiling.
+
+The river sound stayed in her ears.
+
+When sleep came, it came thin.
+
+Before dawn she woke to a knock.
+
+For one bad heartbeat she thought of water and her own voice.
+
+Then Clara's voice came through the door.
+
+"Lysette? It's morning meds."
+
+Real voice.
+
+Real Clara.
+
+Lysette sat up. "Come in."
+
+Clara entered with a tray and tired eyes.
+
+"You didn't sleep," Clara said.
+
+"I slept."
+
+"That's your Eden answer."
+
+Lysette almost smiled. "Don't compare me to him."
+
+Clara set the tray down. "Drink. Then eat. Then check the evidence lock before you ask your brain to work."
+
+Lysette obeyed in order.
+
+The tea was bitter.
+
+The bread was dry.
+
+Both helped.
+
+Clara changed her dressing in silence.
+
+"How's Rowan?" Lysette asked.
+
+"Stubborn. Healing. He tried to stand on his bad leg to get water."
+
+"Of course he did."
+
+"I told him if he did it again I'd tie him to the cot."
+
+Lysette nodded. "Good medicine."
+
+Clara smiled faintly.
+
+At the window, Norhaven was grey and wet. The river district would still be there. The gate would still be there.
+
+So would the questions.
+
+Lysette stood, put on her coat, and checked the key in her pocket.
+
+"Back to work," she said.
+
+Clara walked with her.
+
+In the hall, Piers was trying to explain to Tomas that rats could be brave.
+
+Tomas looked unconvinced.
+
+Mira passed them with a mug and said, "If the rat joins Squad Nine I'm leaving."
+
+Normal noise.
+
+Fragile.
+
+Lysette held it for one breath.
+
+Then she went to the evidence room.
+
+The evidence cabinet was still locked.
+
+Good.
+
+Lysette opened it, checked the seals, and wrote the morning status.
+
+Tin intact.
+
+Tag intact.
+
+Cloth residue dry.
+
+No tampering.
+
+The simple words steadied her.
+
+She brought the file to the committee office and laid out the next steps.
+
+Patrol request. Gate watch. Civilian warning through clinic channels. No public panic.
+
+Mira arrived with fresh copies of the map. Felix brought the timeline. Clara brought the injury list.
+
+Eden came last.
+
+He looked like he had slept even less than she had.
+
+Lysette handed him a cup.
+
+He looked at it.
+
+"Drink," she said.
+
+He drank.
+
+For now, that was enough.
+
+The work went on.
+
+The next report was worse.
+
+It came by patrol runner just after breakfast: two dock workers missing from the lower weir, one found wandering with no memory of his own name.
+
+Lysette read it once.
+
+Then again.
+
+The room was too quiet.
+
+Felix set his cup down. "Same pattern."
+
+Clara closed her eyes for a moment. "I need to go to the clinic."
+
+"Go," Lysette said. "Take Piers and Tomas. No one goes alone."
+
+Piers saluted. "Escort duty."
+
+Tomas nodded. "We'll be careful."
+
+Mira tapped the map. "If the lower weir is active, the route is moving in daylight now."
+
+That changed everything.
+
+Night had rules.
+
+Daylight made people careless.
+
+Eden looked at the report.
+
+Two missing.
+
+One empty.
+
+The thing was feeding.
+
+He kept his face still.
+
+Lysette gave orders.
+
+Felix to maintenance office.
+
+Mira to map updates.
+
+Eden with her to patrol liaison.
+
+Rowan would stay in infirmary if Clara tied him down.
+
+Clara said, "I will tie him down."
+
+From the hall, Rowan's voice came: "I heard that!"
+
+"Good!" Clara shouted back.
+
+The normal shout almost broke Lysette.
+
+Almost.
+
+She picked up the file.
+
+The city could pretend this was small.
+
+She had seen the water.
+
+It was not small.
+
+As they left, Mira pressed a folded copy of the list into Lysette's hand.
+
+"Backup," she said.
+
+Lysette nodded.
+
+Backup mattered.
+
+Paper mattered.
+
+People mattered more.
+
+She looked at her squad.
+
+Tired. Bruised. Young.
+
+Still showing up.
+
+"Move," she said.
+
+And they moved.
+
+Lysette took one last look at the cabinet before leaving the office. Locked. Tagged. Real. The city could ignore a story. It was harder to ignore a number. She would give them numbers until someone choked on them. Then she would give them more.
+
+She would not let the dark have the last word.

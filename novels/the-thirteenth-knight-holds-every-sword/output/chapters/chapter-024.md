@@ -1,235 +1,796 @@
-# Chapter 24: Procession
+# Chapter 24: Weir Break
 
-The path from the side room to the main infirmary ran along a covered corridor with tall windows on one side and a line of wooden benches on the other. It was Sunday, 22 November, and the school was full of visiting families in good coats and bad moods. Eden walked at the back of the little group and wished, not for the first time, that trouble would learn to use quieter roads.
+Rain came back on Thursday night, thin and mean.
 
-Ione could walk if Clara kept a hand near her elbow. Oren could walk too, but only in the way a chair could walk if someone argued with it enough.
+Eden Wren stood under the tram overpass with Squad Nine and listened to water hit iron.
 
-"Left foot," Rowan said. Oren moved his right foot.
+South Weir was darker after rain. The mana lamps threw broken light over wet stone. The channel below the gate moved fast and black. Every sound echoed twice.
 
-"Other left," Rowan said.
+Lysette checked the time.
 
-Oren looked down at both feet as if he had never owned them before.
+"Patrol window is twenty minutes," she said. "They watch the upper road. We watch the lower gate. No one goes inside."
 
-Clara held the cup of water in her free hand and did not spill it. "Rowan, stop giving him numbers."
+Mira muttered, "Everyone says that before going inside."
 
-"I'm helping," Rowan said. "You are making him do math."
+"Not tonight," Lysette said.
 
-Felix came from the front with a folded blanket over one arm. "Visiting families at the turn. A lot of them. Two mothers, one baby, and a man with flowers."
+Eden hoped that was true.
 
-Eden looked ahead. The corridor bend was crowded. People stood in little groups, waiting for names to be called, holding parcels and gloves. Sunday visitors always filled the school with perfume, damp wool, and questions.
+He stood one step behind the group, close enough to hear, far enough to move.
 
-Lysette was not with them. Ysolde had taken her to sign papers. That left the squad and two pale students.
+The stamp fragment from the night watch burned in his pocket.
 
-"Normal," Eden said, rowan looked at him. "This is normal?"
+*Night watch confirmed.*
 
-"Walk like it is normal," Eden said.
+This was the place.
 
-Rowan nodded hard and immediately made it worse. He lifted Oren's arm over his own shoulders like he was carrying a wounded hero from a ballad. Oren's head tipped forward.
+Rowan rolled his shoulders and tapped his Armor Vault Card. His shield came out in a clean snap. Clara checked her med kit. Felix held [Nera] low under his coat. Mira had chalk markers and a rope. Piers held a signal whistle like it was a sacred weapon.
 
-"Rescue," Rowan declared. "Do not say rescue," Clara said.
+Tomas clutched the lantern.
 
-One of the visiting mothers turned. Rowan smiled at her. "School drill."
+"Why am I holding the lantern?" he whispered.
 
-The mother pulled her child closer. Eden looked at the floor and kept walking.
+"Because if you hold a weapon you'll apologize to it," Mira said.
 
-They made it three steps past the first bench. Then Oren's knees folded.
+"Fair."
 
-He did not fall in a dramatic way. He just stopped being upright. Clara grabbed his coat, Rowan grabbed his middle, and Oren slid down in a slow heap and landed sitting on Clara's shoes.
+Lysette looked at each of them.
 
-The water cup tipped. Clara saved it by instinct. Water still splashed over her fingers. For a moment no one moved.
+"Pairs. Rowan with Clara. Felix with Mira. Piers with Tomas on the upper walk. Eden with me."
 
-Oren blinked up at her from her shoes. "Sorry."
+Eden nodded.
 
-Clara closed her eyes for one breath. "It is fine."
+Her trust sat badly in his chest.
 
-Rowan looked around at the staring families. "Rescue complete."
+If the borrowed face came wearing someone she knew, if it came wearing her own face again, she would look to him.
 
-"Rowan," Eden said. "Yes?" "Stop talking."
+And he would have to lie.
 
-Rowan shut his mouth. Eden and Felix got Oren up by the arms. Ione pressed her blanket to her own mouth, and Eden realized she was trying not to laugh.
+He pushed the thought down.
 
-That helped. A little, and they moved again. Halfway down the corridor, a cluster of visitors blocked the way around a bench. A woman in a green coat was crying into a cloth while a boy from year two tried to explain that he had only lost his timetable.
+"Move," Lysette said.
 
-"It was my best cloth," the woman said. "It was paper," the boy said.
+They checked gear one last time.
 
-Eden stopped. Rowan tried to steer Oren around the bench. Oren's shoulder hit the wall.
+Rowan lifted his shield and settled his stance. Clara tapped her Item Vault Card and made sure the med kit would answer fast. Felix checked [Nera]'s coil and counted rounds by touch. Mira tied chalk markers to her belt where she could reach them without looking. Piers tested the whistle, winced at the sound, and got glared at by everyone.
 
-"Sorry," Oren murmured.
+"Sorry," he whispered.
 
-The crying woman looked up and saw Oren's pale face. Her tears stopped at once.
+Tomas held the lantern with both hands.
 
-"Oh, dear," she said. "Is he sick?" "Fever," Clara said.
+"Don't drop it," Mira said.
 
-The woman reached for Oren's forehead.
+"I won't."
 
-Clara shifted her body between them without making it rude. "He needs air."
+"Don't throw it unless I say throw it."
 
-The woman pulled her hand back. "Of course. Poor boy, poor boys. This school works them too hard."
+Tomas paused. "Why would you say throw it?"
 
-Rowan nodded seriously. "Very hard, terrible, we are heroes."
+Mira looked at the dark yard.
 
-Felix made a sound that might have been a cough.
+"Bad reasons."
 
-Eden took Oren's other arm. "Excuse us."
+Eden watched the water.
 
-They got past the bench by inches. The year two boy used the chance to escape his mother. On the next stretch, a little girl pointed at Ione's blanket.
+The river had a voice here. Not words. Just movement. It made it easy to hide other sounds.
 
-"Is she cold?" she asked. "Yes," Ione said softly.
+He let his aura sit low in his body. Mana ready, not burning. In a wet yard with civilians, one wild burst could kill the wrong person.
 
-The girl nodded as if this was a good answer and went back to swinging her feet.
+Lysette looked over the group.
 
-Eden looked straight ahead and kept walking. The corridor felt twice as long as it had this morning. Every step took care. Every stare from a visitor made Eden want to move faster.
+"Remember," she said. "We are not heroes tonight. We are eyes. If it turns bad, we protect, we report, we survive."
 
-Near the infirmary turn, Piers came the other way carrying a box of clean cups. He stopped when he saw them.
+Rowan nodded. "Survive is good."
 
-"Do you need-" Piers began. "No," Eden said.
+Piers gave a weak thumbs up.
 
-Piers looked at Oren, at Clara's wet sleeve, at Rowan's heroic face. "Right. I saw nothing."
+Clara's voice was calm. "If anyone gets hurt, call my name. Don't be brave and quiet."
 
-"Good man," Rowan said.
+She looked at Eden when she said it.
 
-Piers kept walking. At the infirmary door, Halvard Strent was coming out with a stack of papers under one arm. He looked tired in the kind way, hair neat, coat buttoned, worry sitting in his face before he even spoke. He saw Oren's pale face and stopped.
+He gave a small nod.
 
-"What happened?" Strent asked. "Fever," Clara said at once.
+The squad moved.
 
-Strent looked at Oren's eyes, then at the blanket, then at Clara's wet hand.
+They went down the service walk.
 
-"Fever that makes boys sit on shoes," he said.
+The gate loomed ahead, wet iron and old teeth. The scratches on the lock looked darker in rain.
 
-No one answered.
+Eden scanned the yard.
 
-Strent's face softened. "Bring them in. The visiting hall is no place for sick students. They need rest."
+Crates. Crane. Channel. Walkway. Door.
 
-He stepped aside and held the door open himself. It was a small thing. Eden noticed small things anyway. Strent could have asked for forms. He could have asked why they were in this corridor. He could have made them wait.
+Too many shadows.
 
-He did not. "Thank you," Clara said.
+"Something's wrong," he said.
 
-Strent nodded. "Thank the nurse. And tell whoever brought them through the crowd that I saw nothing heroic."
+Lysette looked at him. "What?"
 
-Rowan looked proud.
+"No night worker," he said. "No lamp. No maintenance trolley. But the chain is wet above the waterline."
 
-Strent pointed a finger at him. "That was not praise."
+Mira cursed softly. "It moved."
 
-Rowan stopped looking proud. Inside, the main infirmary was brighter than the side room. Six beds stood in a row with white curtains tied back. Each bed had a small board at the foot and a name card slot. The windows looked out on the garden, where bare branches moved in the wind.
+A scream cut through the rain.
 
-The nurse took one look at Oren and pointed at the nearest bed.
+From the lower walkway.
 
-"There," she said. "Shoes off, sit, no speeches.".
+A dock worker stumbled into the yard, slipping on wet stone. Blood ran from his forehead.
 
-She was a thin woman with gray hair pulled back tight and sleeves rolled to the elbow. She moved fast and looked annoyed at everything, which somehow made Eden trust her. Clara helped Oren sit.
+Behind him came three shapes.
 
-"Boots," the nurse said.
+Not smugglers.
 
-Rowan bent to pull them off and nearly tipped over with one.
+Masks.
 
-"I have it," he said. "No, you do not," Clara said.
+Pale borrowed faces over dark coats. Too smooth. Too still.
 
-She took the boot from him and set it down neatly.
+The dock worker fell.
 
-The nurse looked at the muddy print on the floor. "If you break this room, I will make you mop it."
+The first shape lunged.
 
-Rowan sat up straighter. "Yes, ma'am." Then he opened his mouth anyway.
+"Contact!" Lysette shouted.
 
-"No speeches," she said again, without looking at him.
+The yard exploded into movement.
 
-Rowan closed it. Clara helped Ione to the next bed. Felix put the blanket down. Eden stayed near the bench by the wall, out of the way, where he could see the door and the whole room.
+Rowan slammed his shield into the first attacker before the claws reached the dock worker.
 
-The nurse wrote Ione Marsh on a white card and slid it into the slot at the foot of the bed. She wrote Oren Vell on the second card. Then she tapped the card once.
+Metal hit flesh.
 
-"Name," she said to Ione. Ione blinked. "What?" "Say your name," the nurse said. "Out loud."
+The thing shrieked in a voice that sounded like an old man and a child at once.
 
-Ione looked confused, but she answered. "Ione Marsh." The nurse nodded and turned to Oren. "You."
+Clara dropped beside the dock worker and dragged him behind Rowan's shield.
 
-"Oren Vell," he said. The nurse looked satisfied.
+"Stay down!" she told him.
 
-Clara saw Eden watching and lowered her voice. "Name it or lose it," she said. "That's what the old nurses say. The Hush eats memory and names. If a name is written and spoken, it holds better."
+Felix took position by the crane post. "I have line!"
 
-Eden looked at the two cards. It was a plain custom, a card, and a voice. Something simple to hold on to when the world got strange.
+"Only clear shots!" Lysette ordered.
 
-He was glad it was simple. The nurse came back with broth and two spoons. She set them down with the firm care of someone who had fed stubborn boys for years.
+Mira threw a chalk marker across the stones. "Left side wet!"
 
-"Small sips," she told Oren. "If you spill this, I will be annoyed."
+Piers blew the whistle.
 
-"Yes, ma'am," Oren said.
+The wrong signal.
 
-Ione managed a few spoonfuls and then lay back. Her eyes kept moving to the door.
+Three short blasts.
 
-Clara noticed. "I'll sit where you can see me."
+Mira shouted, "That's retreat!"
 
-"Thank you," Ione said.
+Piers panicked and blew it again.
 
-Rowan took the bench by the wall and tried to sit quietly. It lasted less than a minute.
+Worse.
 
-"Do you think they will let us put a sign on the bench?" he asked.
+Eden almost laughed.
 
-Felix looked at him. "What sign?" "'Oren fell here,'" Rowan said, "for history."
+Then the second borrowed face came at Lysette.
 
-"No," Clara and Eden said together.
+He moved.
 
-Rowan looked pleased to have united them. Eden sat on the other end of the bench and let the room settle around him. The infirmary smelled of soap and broth. A clock ticked above the desk. Outside the window, a family crossed the garden path with a wrapped cake.
+The thing slashed.
 
-Normal life kept going around them without a pause, as if none of this had happened. It did not know about sealed forms or missing boys or stolen faces at all.
+Eden caught its arm and drove his elbow into its throat.
 
-That was good. It was also strange.
+The throat bent wrong.
 
-Clara came back to Oren's bed and checked his color. "Better," she said.
+It kept coming.
 
-Oren nodded. His hands were still tight around the cup. Eden watched him from the bench. The boy had been taken, drugged, left in rafters, and carried through a crowd of visitors. He had every reason to stay silent.
+Lysette fired.
 
-But he had said south. That one word had been enough to move the whole morning.
+The mana shot hit the thing's shoulder and spun it.
 
-The nurse pulled the curtain half closed around Oren's bed and went to get warm broth. The room settled.
+"Don't let them near civilians!" she snapped.
 
-Ione lay back against the pillow. Oren sat with both hands around the cup Clara gave him, shoulders hunched.
+The third shape ran for the upper walkway.
 
-Rowan dropped onto the bench beside Eden and let out a long breath. "We made it."
+Toward Piers and Tomas.
 
-"You sat a boy on Clara's shoes," Eden said.
+Tomas froze.
 
-"That was not the plan."
+Piers stepped in front of him with the whistle.
 
-"It never is."
+The whistle.
 
-Rowan grinned, tired and pleased with himself anyway. Clara came over and stood by Oren's bed. Her voice was gentle when she spoke.
+Eden swore.
 
-"Oren," she said. "Can I ask one thing?"
+"Rowan!" he shouted.
 
-Oren looked at the cup.
+Rowan couldn't leave the dock worker.
 
-"When you said south," Clara said, "what did you mean? South where?"
+Felix fired.
 
-The room went still in a small way. Eden watched Oren's fingers tighten around the cup.
+The shot took the third thing in the leg.
 
-Oren stared at the name card at the foot of his bed, as if the answer might be written there. He stayed silent.
+It fell, rolled, and kept crawling.
 
-Clara waited one more breath. Then she nodded and did not push him.
+Tomas screamed and threw the lantern.
 
-"All right," she said. "Drink the broth."
+The lantern shattered.
 
-Oren lifted the cup with both hands. Rowan shifted on the bench beside Eden. For once he looked like he understood that silence could be useful.
+Oil splashed.
 
-Felix stood by the window and watched the garden path. "Visitors are leaving," he said.
+Fire caught on the wet stones.
 
-"Good," Eden said.
+Light burst across the yard.
 
-The room felt easier when the corridor noise faded. Ione turned on her side and faced the wall. Clara pulled the blanket up over her shoulder.
+For one second Eden saw everything.
 
-Eden stayed on the bench until the nurse waved them out.
+Four attackers. Not three.
 
-On the way into the hall, Rowan looked back once. "He'll talk when he's ready."
+The fourth was on the walkway above, watching.
 
-"Maybe," Eden said.
+And in the water below, something pale moved under the surface.
 
-He hoped so. Because south was not an answer. It was only a direction.
+Clara saw it too.
 
-And directions could lead to a place. Or to a wall. Or to another missing name. Eden pushed himself up from the bench.
+"There's more!" she shouted.
 
-"Come on," he said to Rowan. "Let them rest."
+Lysette made the call.
 
-Rowan nodded and stood. He looked back once more at Oren's bed, then followed Felix out.
+"Cordon! No one falls in! Felix, high! Rowan, hold center! Mira, mark exits! Eden, with me!"
 
-In the corridor, the benches were empty now. The wet coats and flowers were gone. The place looked normal again.
+The yard became a drill and a nightmare at once.
 
-Eden knew better. He walked beside Rowan in silence and kept the one word in his head.
+The second borrowed face came back at Eden from the left.
 
-South. He kept walking, and he kept his eyes forward and away from the infirmary windows behind him. It sat there with the seal and the empty place where Perrin Lott should have been.
+He met it with a shoulder check and drove it away from Lysette.
+
+It clawed at his ribs.
+
+Eden twisted. The claws tore cloth and skin.
+
+He hissed and kept hold.
+
+"Left!" Mira shouted.
+
+"I know!"
+
+"Then move left better!"
+
+Mira threw a marker at the thing's face.
+
+It hit the eye.
+
+The thing shrieked.
+
+Eden used the opening and kicked its knee.
+
+The joint bent.
+
+It still came.
+
+They never stopped the way people stopped.
+
+Lysette stepped in and fired point blank.
+
+The mana shot blew the creature back into a crate.
+
+Eden grabbed her sleeve and pulled her away as the crate collapsed.
+
+"Don't waste shots," she snapped.
+
+"Don't get bitten," he snapped back.
+
+For half a second they stared at each other in the rain.
+
+Then another scream cut the yard.
+
+The dock worker.
+
+Clara was trying to drag him up the stones.
+
+One of the borrowed faces had crawled through the fire.
+
+Its coat was burning.
+
+It didn't care.
+
+It reached for Clara.
+
+Rowan slammed into it from the side.
+
+Shield first.
+
+He drove it into the wet ground.
+
+The fire hissed.
+
+The thing clawed at Rowan's legs.
+
+Rowan roared and pinned it with all his weight.
+
+"Clara, move him!"
+
+Clara pulled the dock worker by the collar.
+
+"Come on, sir. Come on."
+
+The man sobbed. "It knew my brother. It knew his name."
+
+Clara's face tightened.
+
+"I know. Look at me. Not at it."
+
+Felix fired over Rowan's shoulder.
+
+The shot hit the burning thing's head.
+
+It went still.
+
+Rowan rolled off, gasping.
+
+Clara was there instantly.
+
+"Burns?"
+
+"Armor took it," Rowan said.
+
+"Your leg?"
+
+"Also armor."
+
+"Rowan."
+
+"...A little leg."
+
+Clara pressed her hand to the hot plate and pushed cooling mana through it.
+
+Rowan hissed.
+
+"Stay," she said.
+
+"Can't."
+
+He got up anyway.
+
+Across the yard, Piers and Tomas were cornered on the upper walk.
+
+The crawler Felix had shot was climbing again.
+
+Tomas swung the empty lantern frame like a club.
+
+He missed.
+
+Piers threw the whistle.
+
+It hit the thing in the face.
+
+The whistle bounced back.
+
+Piers caught it.
+
+"I helped!"
+
+Mira ran up the steps behind them.
+
+"Move!"
+
+She slammed a chalk marker into the thing's hand as it grabbed the rail.
+
+The marker burst white powder.
+
+The thing recoiled.
+
+Mira kicked it in the chest.
+
+It fell off the walk.
+
+Into the water.
+
+The pale hand below grabbed it.
+
+Both vanished.
+
+Mira stood at the rail, breathing hard.
+
+Tomas stared at her.
+
+"You kicked it into the river."
+
+"Yes."
+
+"That was amazing."
+
+"Shut up and move."
+
+Tomas moved.
+
+Piers wiped rain from his face. "I want to go home."
+
+"Later," Mira said.
+
+She grabbed his sleeve and dragged both boys down to the yard.
+
+Felix dropped to one knee and fired at the crawler before it reached the boys. The shot punched through its shoulder. It screeched and tumbled into a crate stack.
+
+Piers grabbed Tomas and hauled him back.
+
+"My lantern!" Tomas cried.
+
+"It tried to eat us!" Piers yelled.
+
+The fire spread along the oil line.
+
+Bad.
+
+Civilians.
+
+Water.
+
+Narrow ground.
+
+Eden pushed mana into his legs and ran for the fourth attacker on the walkway.
+
+The borrowed face looked down at him.
+
+It smiled.
+
+With Sera Iven's face.
+
+Eden's chest locked.
+
+Sera's voice came down.
+
+"Eden, help me."
+
+Lysette heard it.
+
+She looked up.
+
+Her face went white.
+
+Eden forced himself to move.
+
+"It's bait!" he shouted.
+
+The thing jumped.
+
+Eden met it mid-landing.
+
+They hit the wet stone hard.
+
+Claws scraped his coat.
+
+Eden got his forearm up, aura tight, and took the hit.
+
+Pain burned.
+
+He punched the thing in the jaw.
+
+The jaw moved under the skin.
+
+Wrong.
+
+He punched again.
+
+The thing laughed in Sera's voice.
+
+"Come below."
+
+"No."
+
+He slammed its head into the stone.
+
+The face slipped.
+
+Not Sera.
+
+Not anyone.
+
+Just a wet mask of flesh and wrong eyes.
+
+The horror of it made his stomach turn.
+
+He kept his grip.
+
+Above the fire, Rowan was holding the center like a wall.
+
+Two attackers hit his shield.
+
+He grunted and held.
+
+Clara dragged the dock worker farther back, one hand pressed to the man's bleeding head.
+
+"Rowan, left!" she called.
+
+Rowan shifted left.
+
+The hammer-claw hit shield instead of Clara.
+
+"Thank you!" Rowan yelled.
+
+"Stop thanking me and hold!"
+
+Mira ran along the edge, dropping markers, mapping the yard with chalk and breath.
+
+"Exit one blocked! Exit two open! Don't go to exit two!"
+
+"Why not?" Piers shouted.
+
+Mira pointed.
+
+A pale hand reached up from the water by exit two.
+
+Piers screamed.
+
+"Good reason!" he said.
+
+Felix fired again.
+
+The mana shot cracked. The hand vanished under black water.
+
+"Keep them off the edge!" Felix barked.
+
+Lysette moved through the chaos like fury given shape.
+
+She fired, ducked, kicked a crate into one attacker's path, and grabbed Tomas by the collar when he slipped.
+
+"Eyes up!" she told him.
+
+Tomas nodded, crying and furious.
+
+Eden's attacker twisted under him.
+
+It bit.
+
+Teeth scraped his forearm guard.
+
+Eden drove mana into his fist and hit it again.
+
+The thing went limp.
+
+He did not trust it.
+
+He looked up.
+
+The dock worker was safe behind Clara.
+
+Rowan was bleeding but standing.
+
+Felix was reloading, hands fast.
+
+Mira had the exits marked.
+
+Piers and Tomas were alive.
+
+Lysette was—
+
+Lysette was looking at the water.
+
+A borrowed face rose there.
+
+Wearing her face.
+
+Lysette froze.
+
+The copy smiled.
+
+It lifted one hand.
+
+Lysette's own voice came from it.
+
+"Eden, please."
+
+The yard seemed to tilt.
+
+Eden's heart slammed.
+
+Not again.
+
+"Lysette!" he shouted.
+
+She blinked.
+
+The copy reached for the edge.
+
+Lysette raised her pistol.
+
+Her hand shook.
+
+Eden ran.
+
+He did not think.
+
+He hit the waterline and slashed the chain-hook from the crane across the copy's reaching arm.
+
+The hook caught.
+
+The copy screamed in Lysette's voice.
+
+Real Lysette fired.
+
+The shot hit the copy in the chest.
+
+The thing fell back into black water.
+
+Gone.
+
+Only ripples.
+
+Eden stood at the edge, breathing hard.
+
+Lysette stared at the water.
+
+Her pistol was still up.
+
+Her face was pale.
+
+"That was my voice," she said.
+
+Eden swallowed.
+
+"Yes."
+
+The fire crackled behind them.
+
+Rain hissed on it.
+
+Rowan's shield dropped an inch.
+
+Clara caught him.
+
+Felix scanned the yard.
+
+No more movement.
+
+Only smoke, rain, and the smell of oil.
+
+Lysette lowered her pistol.
+
+"Count," she said.
+
+They counted.
+
+"Eden."
+"Here."
+"Rowan."
+"Here."
+"Clara."
+"Here."
+"Felix."
+"Here."
+"Mira."
+"Here."
+"Piers."
+"Present and wet."
+"Tomas."
+"Here."
+
+All there.
+
+Bleeding. Shaking. Alive.
+
+Felix limped over to the dock worker. "Sir, can you stand?"
+
+The man nodded, shaking.
+
+Clara checked his head wound. "Deep cut. Not skull. He needs stitches."
+
+"I can walk," the man said.
+
+"You can lean," Rowan corrected, and put the man's arm over his shoulder.
+
+Piers looked at the burning oil patch. "Should we put that out?"
+
+Mira kicked wet sand over the edge of it. "Help me."
+
+Tomas stomped with both feet. "I'm helping!"
+
+"Don't stomp in oil," Felix said.
+
+Tomas jumped back.
+
+The fire died slowly under rain and sand.
+
+The yard smelled like burnt cloth, river mud, and blood.
+
+The dock worker sobbed.
+
+"My brother," he said. "It called me with my brother's voice."
+
+Clara held his shoulder.
+
+"I know," she said. "You're safe."
+
+It was not true yet.
+
+But she made it sound possible.
+
+Lysette looked at Eden.
+
+Rain ran down her face.
+
+"How did you know it was bait?" she asked.
+
+Eden met her eyes.
+
+Because it had used her voice before.
+
+Because he had heard it in the garden.
+
+Because he had been keeping secrets while people bled.
+
+He gave her the smallest truth.
+
+"I've heard it do that," he said.
+
+Lysette held his gaze.
+
+The question in her eyes was sharp.
+
+She nodded once.
+
+"Later," she said.
+
+Eden nodded.
+
+Later was coming.
+
+Patrol whistles finally reached the lower road.
+
+Lysette wiped rain from her face and put her supervisor voice back on like armor.
+
+"Rowan, get the civilian to the upper path. Clara, with him. Felix, Mira, collect what you can safely. No one touches the water. Piers, Tomas, stay in the light."
+
+Everyone moved.
+
+Even shaken, they moved.
+
+That was Squad Nine.
+
+Not clean. Not pretty.
+
+But moving.
+
+Eden bent and picked up a strip of cloth from where the first attacker had fallen. Burned edge. No blood. Just dark residue.
+
+He wrapped it in a scrap from his pocket.
+
+Evidence.
+
+The water lapped against the stone.
+
+For a moment he thought he saw Lysette's face under it again.
+
+He blinked.
+
+Only rain.
+
+Mira came up beside him. "You saw it too?"
+
+Eden looked at her.
+
+Mira's face was pale. "The one in the water. It looked like me for a second."
+
+Eden's throat tightened.
+
+"Yeah," he said.
+
+Mira hugged her own arms. "Hate that."
+
+"Yeah."
+
+She exhaled hard. "If I panic, slap me."
+
+"I'm not slapping you."
+
+"Good. Bad plan anyway."
+
+She walked away before he could answer.
+
+Eden looked back at the weir gate.
+
+The scratches on the lock were wet now.
+
+In the rain they looked deeper.
+
+Like something had pressed a face to the other side.
+
+The fire burned low.
+
+The river moved.
+
+And under the weir gate, something had learned all their names.
+
+Eden closed his hand around the wrapped cloth and followed his squad into the rain. tonight too.
+
+He kept moving.

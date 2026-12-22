@@ -1,203 +1,1191 @@
-# Chapter 37: Breach Table
+# Chapter 37: Split Routes
 
-By Monday morning the school had found a new way to love rules.
+Lysette Hollen hated split routes.
 
-Eden saw it before he reached the front hall. Two posts stood at the atrium doors instead of one, and both of them were checking names against a paper list. The drain grates along the service walk had new iron bars bolted over them. A mason's chalk mark still sat on the stone beside the nearest bolt, white against gray.
+She hated them because maps made them look clean.
 
-The Winter Ball was two days gone, and Hallowcrest smelled like soap. That was worse than smoke. Smoke meant the trouble was still honest. Soap meant the school had decided the trouble could be washed, filed, and turned into a schedule.
+Two lines. Two teams. Simple.
 
-Eden kept his hands in his coat pockets and his face in its usual shape.
+Real streets were not lines.
 
-"Name," the post at the door said. "Eden."
+They were corners, crowds, bad lights, and people who panicked at the wrong time.
 
-The man looked down the list, found the line, and made a small mark. "Year five, Squad Nine. Go on."
+The committee room was full of bad options.
 
-Eden went on. Inside, the hallways were full of tired students carrying books and rumors. Finals week did not care that the atrium had nearly become a grave. The blackboards had been cleaned. The exam bells had been rehung. A notice board near the stair had three fresh sheets pinned in a row.
+Mira had marked three possible mouths to Mawgate.
 
-New drain rule, night post order, and winter break sign-out. Someone had underlined winter break sign-out twice, as if the ink could make students obey. Lysette stood by the board with a clipboard and a pen.
+Chapel hatch.
 
-She looked like she had not slept much. Her silver hair was pinned back tighter than usual, and the braid across the top of her head had come loose at one side. The dark rings under her blue-violet eyes made her look older and angrier.
+Weir service walk.
 
-She saw Eden and pointed her pen at him.
+Old laundry drain.
 
-"You're late," she said. "The bell hasn't rung." "It will."
+"All active," Mira said. "All too far apart."
 
-"Then I'm early."
+Felix pointed at the chapel hatch. "This one is hot."
 
-Lysette's eyes narrowed. The old look passed between them, the one from the roof and from a dozen mornings after it. She watched him, he gave her nothing, and it was not friendship. It was not war. It was the tired agreement of two people who had learned where the other one stood.
+Rowan pointed at the weir. "Civilians there."
 
-"Exam hall," she said. "Don't wander." "I never wander."
+Clara touched the laundry drain. "And this one is closest to school."
 
-Felix, coming down the stair with bread in his mouth, made a noise that sounded like a laugh trying to become a cough. Lysette looked at him.
+Lysette looked at the map.
 
-Felix swallowed, "He wanders," he said. Eden looked at him.
+No good choice.
 
-"What?" Felix said. "I was asked by your face."
+"Split," she said.
 
-"No one asked." "My mistake."
+Eden looked at her.
 
-Lysette pressed the pen to the clipboard hard enough to click. "Both of you. Hall."
+She expected him to argue.
 
-* * *
+He didn't.
 
-The written exam was in spell grammar and practical signs.
+That worried her.
 
-Eden sat in the middle row, where the middle students sat. Not the front, where the eager ones fought for every point. Not the back, where the hopeless ones gave up before the ink dried. Middle row. Middle chair. Rank eight in a year that only cared about the top ten and the bottom five.
+"Two teams," she said. "Team A: me, Rowan, Clara, Tomas. Weir. Public-facing. Keep civilians clear. Team B: Felix, Mira, Piers, Eden. Chapel and laundry line. Signal watch and route mapping."
 
-He could live in the middle. The paper was easy enough to be dangerous. Easy questions made smart students careless. Easy questions also made Eden look suspicious if he answered too well.
+Piers saluted. "Team B for brilliant."
 
-He read the first page. Name three signs used when speech is cut. State the range of a mana-lock rifle in open ground. Explain why a copied signature is weak evidence without a second record.
+Mira said, "Team B for babysitting."
 
-He wrote the answers in plain letters. Hand signs, bell signs, and light signs.
+Eden said nothing.
 
-Fifty steps in open ground, if the shooter can breathe. A copied signature can look right and still come from the wrong hand. A second record shows who touched the paper, and when.
+Lysette looked at him.
 
-He paused over the last line. Lysette's report was in that answer, whether the teachers knew it or not. The drain route. The copied hands. The routine second signature that should never have been routine. The ball had been bad because people trusted paper too much.
+"Team B stays in contact," she said.
 
-He made his handwriting a little messier and moved on. A middle answer was its own kind of cover. When the papers were collected, Felix leaned over from the next row.
+He nodded.
 
-"I wrote forty steps for the rifle," he whispered.
+"Say it," she said.
 
-"It's fifty."
+"Stay in contact," he said.
 
-Felix stared at him. "You let me be wrong?"
+His voice was calm.
 
-"You were wrong before I let you." "That's not how friendship works."
+Too calm.
 
-"It is how exams work."
+Lysette gave him the spare radio.
 
-Felix sat back, offended in a quiet way. Then he pulled a piece of bread from his coat pocket and tore it in half. He held it out like proof that life went on after bad answers.
+"Use it."
 
-It was the same bread he had been carrying since morning. Maybe since yesterday. With Felix it was hard to tell.
+"Yes."
 
-"Winter bread," he said. "It gets better when it gets old."
+She didn't trust that.
 
-"It gets hard when it gets old." "Hard is a kind of better."
+She trusted the squad.
 
-Eden took the bread anyway.
+That had to be enough.
 
-* * *
+They moved before noon.
 
-The practical exam came on Wednesday. The yard had been cleared of snow, but the cold stayed in the stone. Students stood in lines with practice weapons and numb fingers. Okoru walked the rows like a man looking for a reason to shout.
+Team A took the tram to South Weir.
 
-"Distance," Okoru said. "Say it before you move. If you do not know where you are, you are already hit."
+The district was busy. Too busy. Workers, trolleys, kids, market noise.
 
-He pointed at a first line. "Spear." "Ten steps," the line answered.
+Rowan walked ahead, big and visible.
 
-"Bolt." "Thirty." "Rifle." "Fifty." Felix muttered, "Now he says fifty."
+Good.
 
-Eden said nothing. The bread in his pocket felt like a rock.
+People moved around him.
 
-Lysette was there too, not as a student but as a Committee officer. She stood by the equipment table with two other officers and a list. Every student who took a practice blade had to sign for it. Every blade had to come back before the next line stepped in.
+Clara carried the med case. Tomas carried the list.
 
-No one liked it. It was still better than a drain gate left open.
+Lysette kept her eyes on corners.
 
-When Eden's turn came, he took the issued practice lance, stepped into the marked circle, and did the drill the way he had done it all term. Clean feet, plain guard, and no extra flourish. He let the point land where it should land and not where it could land.
+No borrowed faces.
 
-The instructor across from him was a third-year assistant with good shoulders and too much confidence. He came in hard on the third pass. Eden saw the opening.
+No sudden voices.
 
-It was wide. A small turn of the wrist would have taken the man's lance off line and put Eden's point at his throat. Easy. Clean. The kind of move that made teachers write notes.
+Just normal city.
 
-Eden let it pass. He took the hit on the shaft instead, stepped back one pace, and finished the form with a late counter that looked respectable and forgettable.
+It felt wrong.
 
-"Pass," Okoru said.
+At the weir, Rowan spoke to a dock worker.
 
-Eden bowed his head and returned the lance to the table. Lysette checked the number on the shaft against her list. Her pen paused.
+Clara checked the clinic board.
 
-"You held back," she said without looking up. Eden kept his face flat. "I passed."
+Tomas listened.
 
-"That is not what I said." "The list says pass or fail."
+Lysette walked the upper rail.
 
-Lysette's pen tapped once on the paper. Then she made the mark and handed the list to the next officer.
+The water moved below.
 
-"Return it," she said.
+Dark.
 
-He put the lance down and walked away before she could find a better question.
+Fast.
 
-* * *
+Her radio crackled.
 
-The breach table came on Thursday. It was not called that on any notice board. On the board it was called Post and drain review, which sounded harmless. In the small committee room it became a table with four columns and too many names.
+Felix's voice.
 
-Eden was not supposed to be there. He was there because Squad Nine had been assigned to carry chairs, and because Felix had volunteered them in a voice loud enough to make refusal impossible.
+"Team B. Chapel line quiet. Laundry line has fresh scratches."
 
-"Service builds character," Felix said, carrying one chair and dropping it.
+Lysette pressed the radio.
 
-"It builds back pain," Eden said. "And bad bread crumbs."
+"Copy. No entry."
 
-They set the chairs along the wall while Lysette and two senior officers laid papers across the table. A Committee teacher stood at the head. Halvard Strent's name was on one folder, crossed out and replaced in cleaner ink. Corby's statement copy was in another. A map of the atrium drains lay open under a paperweight.
+A pause.
 
-Lysette spoke without looking at the boys.
+"Copy," Felix said.
 
-"Night post rule," she said. "No post leaves a door on a fire order without a second officer. Not a runner, not a written slip. A second officer."
+Another pause.
 
-The teacher nodded. "Write it."
+Then Eden's voice.
 
-"The drain gate," Lysette went on. "It stays barred from inside during events. Two signatures to open it. Two living signatures, checked against the Register hand."
+"South Weir bell is ringing."
 
-Her pen moved down the page. "Service shafts are checked before and after every hall event. Guest list copies stay in the locked room. No loose copies in the kitchen. No loose copies in the steward's box."
+Lysette froze.
 
-A senior officer frowned. "The steward will complain."
+She looked down the rail.
 
-"Let him complain in a room with doors," Lysette said.
+No bell.
 
-Felix leaned toward Eden. "She's scarier with paper than with a sword," he whispered.
+No sound.
 
-Eden believed him. Lysette turned another page. Her voice stayed level, but her hand slowed over one line.
+Rowan looked at her.
 
-"Names," she said. "Any report that uses a dead person's card, file, or signature goes to police review before this office closes it."
+"What?"
 
-The teacher looked at her. "That came from your report?"
+Her radio crackled again.
 
-"Yes." "And the Committee accepted it?"
+Eden's voice.
 
-"The Committee accepted the table," Lysette said. "Not the reason."
+"Lysette, come below."
 
-It was a small sentence. It carried a lot of tired anger. Eden looked at the map on the table. The drain line under the atrium was marked in red now. The service stair, the north lane, and the old shaft.
+She went cold.
 
-He knew that line too well, and he hated that he did.
+The voice was perfect.
 
-Felix shifted his chair with a scrape. "Can we go?" he asked. "Before she finds a rule about bread."
+Her own voice answered in her head.
 
-Lysette did not look up. "There should be one."
+That's not him.
 
-Felix clutched the bread in his pocket like a wounded animal.
+She pressed the radio.
 
-* * *
+"Team B, report."
 
-The results went up on Friday afternoon. Students crowded the board in the east hall, pushing, complaining, pretending they did not care. Eden waited until the crowd thinned. He liked crowds better from the edge.
+Felix came on.
 
-Felix came back first.
+"Still here. No one moved. Eden is beside me."
 
-"Thirty-second in Spell Grammar," he said. "I am a scholar."
+Lysette's grip tightened.
 
-"You guessed three signs." "I guessed three correct signs."
+The radio had carried Eden's voice.
 
-Eden stepped up to the board. His name sat where it should sit.
+But Eden had not spoken.
 
-Eden, year five, and rank 8. No jump. No drop, and no teacher's note. No line asking him to explain himself. Good.
+She looked at the water.
 
-Felix looked over his shoulder. "Still eight." "Still eight," she said back to him.
+A ripple moved under the gate.
 
-"One day you'll surprise everyone and be nine." "Don't curse me."
+A pale shape.
 
-Felix grinned and tore off another piece of hard bread. He offered it like a reward. Eden took it because refusing would have made it a thing.
+Gone.
 
-Down the hall, Lysette was taking the review papers to the Committee office. She walked fast, shoulders straight, clipboard held tight against her side. The posts at the door nodded her through. The new bars on the drain glinted when the lamp light hit them.
+"Team A," she said. "Pull back from the rail."
 
-The school had tightened the drain and the posts. It had written new rules over old blood.
+Rowan moved instantly.
 
-It would help, it would not be enough, and rules were good at paper. They were slower at dark lanes and stolen faces.
+He grabbed Tomas and Clara.
 
-Eden chewed the bread and looked at the board one more time. Rank eight. A plain number in a plain place.
+They stepped away.
 
-He could keep that. For one more week, that was enough.
+The bell under the weir rang once.
 
-Behind him, students were already talking about winter break, trains, family kitchens, and whether the lake would freeze hard enough to walk on. Felix brushed crumbs off his coat and said, "My room's still warm if the roof gets stupid."
+Real.
 
-Eden looked at him.
+Metal.
 
-"For break," Felix said. "I'm staying. Someone has to make sure you don't turn into a roof ghost."
+Deep.
 
-"I'm not a ghost." "You eat like one."
+The workers looked around.
 
-Eden put the last of the bread in his mouth and let the insult pass. Winter break had come, and Felix was staying.
+"Maintenance?" one asked.
+
+Lysette forced her voice steady.
+
+"Everyone back from the edge," she said.
+
+The dock workers grumbled.
+
+They moved.
+
+Good.
+
+The bell rang again.
+
+Two short.
+
+Three short.
+
+Wrong pattern.
+
+Lysette's radio crackled.
+
+Mira's voice.
+
+"Lysette, it's moving here too."
+
+Then Tomas's voice.
+
+"Help me."
+
+Tomas stood beside her.
+
+Alive.
+
+Pale.
+
+"That's not me," he whispered.
+
+Lysette's blood ran cold.
+
+The thing had learned the line.
+
+Not just voices.
+
+The radios.
+
+"Team B," she said. "Radios off. Use runners. Repeat, radios off."
+
+Static.
+
+Then Felix.
+
+"Copy."
+
+The radio went dead.
+
+Lysette looked at her team.
+
+Rowan's fists were clenched.
+
+Clara held the med case tight.
+
+Tomas looked sick.
+
+"We're done here," Lysette said.
+
+"But the route—" Rowan started.
+
+"We're done before it splits us worse."
+
+They moved back through the market.
+
+Lysette kept looking over her shoulder.
+
+Every face looked normal.
+
+Every voice sounded wrong.
+
+At Hallowcrest, Team B was already in the yard.
+
+Felix looked angry.
+
+Mira looked furious.
+
+Piers looked shaken.
+
+Eden looked...
+
+still.
+
+Lysette walked straight to him.
+
+"Did you touch the radio after the first check?" she asked.
+
+"No."
+
+Mira said, "He didn't. I was beside him."
+
+Lysette believed her.
+
+That made it worse.
+
+The thing could throw voices into wires.
+
+Or into their heads.
+
+Or into the city itself.
+
+She hated not knowing which.
+
+Felix said, "Laundry drain had scratches. Fresh. And the bell line's spliced again."
+
+Clara said, "Weir rang. Workers heard it."
+
+Rowan said, "It said Lysette's voice."
+
+Tomas whispered, "It said mine."
+
+Silence.
+
+Lysette looked at the map.
+
+Split routes had taught them one thing.
+
+The enemy could touch both places at once.
+
+She drew a hard line through the map.
+
+"No more split routes," she said.
+
+Eden nodded.
+
+For once, everyone agreed.
+
+Piers raised a hand.
+
+"Can we also agree radios are haunted?"
+
+"Yes," Mira said.
+
+Lysette sat down.
+
+Her hands were steady.
+
+Her insides were not.
+
+The thing was getting closer.
+
+Not to the map.
+
+To them.
+
+Back at Hallowcrest, Lysette confiscated the radios.
+
+Mira labelled them *HAUNTED* in big letters.
+
+Piers added a skull.
+
+Lysette removed the skull.
+
+Clara checked Tomas's pulse because he still looked pale.
+
+"I'm okay," Tomas said.
+
+"You're not," Clara said gently.
+
+Tomas nodded.
+
+"Okay. I'm not."
+
+Rowan brought him water.
+
+Felix cleaned the bell line tools.
+
+Eden stood by the window.
+
+Lysette watched him.
+
+He had heard his voice on the radio too.
+
+She had seen his face.
+
+No shock.
+
+Just recognition.
+
+As if he had expected it.
+
+That scared her.
+
+She called a meeting.
+
+No radios.
+
+No wires.
+
+Just the room.
+
+"New rule," she said. "No device we don't control. No split routes. No one answers a voice without a check question."
+
+Mira nodded.
+
+"Personal details," she said.
+
+Piers raised a hand. "What's my detail?"
+
+Mira said, "You once cried because a sandwich fell."
+
+Piers gasped. "That was a good sandwich."
+
+Tomas said, "Mine can be that I hate tunnels."
+
+Clara said, "Mine is that I always count vials twice."
+
+Rowan said, "Mine is that I broke the chair."
+
+Felix said, "Mine is that I hate rooftops."
+
+Mira stared. "You love rooftops."
+
+"That's the joke."
+
+Lysette looked at Eden.
+
+"Yours?" she asked.
+
+Eden thought.
+
+"Ask me what I had for breakfast," he said.
+
+Mira frowned. "What did you have?"
+
+"Nothing."
+
+Piers said, "That's depressing."
+
+Lysette nodded.
+
+"Good. Use it."
+
+It was a small thing.
+
+A password.
+
+A thread.
+
+But threads mattered.
+
+She looked at the squad.
+
+They were scared.
+
+They were still here.
+
+"Tomorrow we do not chase," she said. "Tomorrow we plan the descent with full team."
+
+Rowan nodded.
+
+Clara nodded.
+
+Mira nodded.
+
+Felix nodded.
+
+Piers and Tomas nodded.
+
+Eden nodded last.
+
+Lysette held his gaze.
+
+"No disappearing," she said.
+
+He didn't answer.
+
+"Eden."
+
+"Yes," he said.
+
+The word came too easy.
+
+Lysette wrote one line in her notebook.
+
+*Do not trust easy answers.*
+
+Then she closed it.
+
+Outside, the bells of Norhaven rang the hour.
+
+Normal bells.
+
+School bells.
+
+She still listened for the delay.
+
+None came.
+
+She let herself breathe.
+
+Only once.
+
+Lysette could not sleep.
+
+She kept hearing the radio.
+
+Her own voice.
+
+Eden's voice.
+
+Tomas's voice.
+
+All wrong.
+
+She got up and went to the committee room.
+
+The map was still there.
+
+The lines looked like scars.
+
+She sat down.
+
+The door opened.
+
+Eden.
+
+Of course.
+
+"You should be asleep," she said.
+
+"You too."
+
+He sat across from her.
+
+No tea.
+
+No jokes.
+
+Just the map.
+
+"The radios were real," he said.
+
+"Yes."
+
+"That means wires are not safe."
+
+"Yes."
+
+He looked at the weir mark.
+
+"It also means it's wider than the tunnels."
+
+Lysette nodded.
+
+She had feared that.
+
+If the thing could touch wires, it could touch more.
+
+Bells.
+
+Phones.
+
+Maybe people.
+
+She rubbed her face.
+
+"I don't know how to protect them from that," she said.
+
+The admission came out bare.
+
+Eden looked at her.
+
+"Then we do what we can see," he said.
+
+"Count. Map. Cut lines. Stay together."
+
+Simple.
+
+Not enough.
+
+But something.
+
+Lysette looked at him.
+
+"Why did it use your voice?"
+
+Eden was silent.
+
+Then: "Because I was listening."
+
+Lysette waited.
+
+He didn't explain.
+
+She wanted to shake him.
+
+She also wanted to let him keep the one thing he was willing to give.
+
+"Don't listen alone," she said.
+
+Eden nodded.
+
+"I'll try."
+
+She believed him.
+
+A little.
+
+They sat with the map until the lamp burned low.
+
+No plan.
+
+No answer.
+
+Just two people refusing to leave the table.
+
+In the morning, that would have to be enough.
+
+The next day they tested the no-split rule.
+
+It lasted until noon.
+
+A runner came with a report: chapel bell rang once with no one in the tower.
+
+At the same time, Clara got word from the clinic that a confused patient had spoken Sera's name.
+
+Two places.
+
+One squad.
+
+Lysette stood in the yard with the report in one hand and the clinic note in the other.
+
+She hated both.
+
+Mira watched her.
+
+"Don't," Mira said.
+
+"I didn't say anything."
+
+"You're thinking split."
+
+Lysette looked at the squad.
+
+Rowan ready. Clara worried. Felix already checking his coil. Tomas pale. Piers bouncing.
+
+Eden still.
+
+Waiting.
+
+Lysette made the choice.
+
+"We don't split," she said. "Clinic first. Living person first."
+
+No one argued.
+
+That felt like growth.
+
+They moved to the clinic together.
+
+The patient was an old woman with river mud on her shoes.
+
+She sat on the cot holding a cup with both hands.
+
+Clara spoke softly.
+
+"Can you tell me your name?"
+
+"Hanna," the woman said.
+
+Good.
+
+"Do you know where you are?"
+
+"Clinic. It smells like mint."
+
+Good.
+
+Clara glanced at Lysette.
+
+Lysette nodded.
+
+Clara asked, "You said a name. Sera?"
+
+The old woman flinched.
+
+"I heard someone calling it," she said. "In the drain. Under the chapel. She sounded tired."
+
+Eden went very still.
+
+Mira leaned in.
+
+"Did you see her?"
+
+"No. Just heard. And scratching."
+
+Clara's fingers tightened.
+
+Lysette asked, "When?"
+
+"Before dawn. I went to wash clothes. The drain spoke."
+
+Rowan swallowed.
+
+The drain.
+
+Laundry line.
+
+The third mouth.
+
+Mira wrote fast.
+
+Lysette looked at the squad.
+
+Clinic first had been right.
+
+The answer was here.
+
+"Thank you, Hanna," Clara said.
+
+The woman gripped her sleeve.
+
+"Don't go under there," she whispered.
+
+Clara smiled gently.
+
+"We'll be careful."
+
+Another lie.
+
+But a kind one.
+
+Outside, Lysette looked at the map.
+
+Laundry drain.
+
+Scratches.
+
+Voice.
+
+Sera's name.
+
+It all pointed.
+
+Eden said, "Tonight."
+
+Lysette looked at him.
+
+"No," she said.
+
+"She may be alive."
+
+"She may be bait."
+
+Eden's jaw tightened.
+
+Mira stepped between them.
+
+"Both true," she said. "So we plan. Fast. But plan."
+
+Lysette breathed.
+
+"Plan," she said.
+
+Eden nodded once.
+
+It was not agreement.
+
+It was delay.
+
+Lysette took it.
+
+They went back to the committee room.
+
+The map waited.
+
+The drain waited.
+
+Sera's name waited.
+
+Lysette wrote the plan in hard lines.
+
+If they went, they went together.
+
+If it was bait, they would spring it on purpose.
+
+If Sera was there...
+
+Lysette didn't finish the thought.
+
+Hope was dangerous.
+
+She wrote it anyway.
+
+*Objective: confirm survivor.*
+
+The code details saved them twice that afternoon.
+
+Once when a runner came with a fake message.
+
+Once when Piers tried to prank Tomas.
+
+Piers used a borrowed voice from behind a door.
+
+"Tomas, come here."
+
+Tomas froze.
+
+Then said, "What's my code?"
+
+Piers opened the door.
+
+"I hate tunnels!"
+
+Tomas threw a book at him.
+
+Lysette, from the hall, said, "Good. Both of you."
+
+Piers rubbed his arm.
+
+"He threw a book."
+
+"He should have thrown two," Mira said.
+
+But she was smiling.
+
+A little.
+
+The practice made the squad sharper.
+
+It also made the air heavier.
+
+Every voice was a question now.
+
+Eden hated that.
+
+He hated watching his friends flinch at sounds.
+
+He hated that the enemy had turned voices into weapons.
+
+He stood at the map board and traced the laundry drain.
+
+If he went alone, he could move faster.
+
+He could get in.
+
+Find Sera.
+
+Get out.
+
+No voices.
+
+No delays.
+
+No one else hurt.
+
+He knew the thought.
+
+He knew where it led.
+
+Lysette's voice came from behind him.
+
+"No."
+
+He didn't turn.
+
+"I didn't say anything."
+
+"You think loudly."
+
+Mira's phrase.
+
+He almost smiled.
+
+Lysette stepped beside him.
+
+"We go together," she said.
+
+"Sera might not have time."
+
+"Then we move fast together."
+
+Eden looked at the drain mark.
+
+He nodded.
+
+"Okay."
+
+Lysette watched him.
+
+"Okay?"
+
+"Okay."
+
+She didn't trust it.
+
+He didn't blame her.
+
+But he stayed in the room.
+
+That was something.
+
+Mira looked up from her notes.
+
+"Did he just agree?"
+
+"Don't ruin it," Lysette said.
+
+Mira went back to writing.
+
+Eden stayed.
+
+The drain could wait a few hours.
+
+The squad could not afford to break.
+
+That evening the squad ate together.
+
+No one called it a meeting.
+
+It was just everyone at the same table.
+
+Rowan ate too much.
+
+Clara told him to slow down.
+
+Tomas counted bread.
+
+Piers told a story about a haunted radio.
+
+No one laughed.
+
+Piers stopped.
+
+"Too soon?"
+
+"Yes," Mira said.
+
+He nodded.
+
+Lysette pushed the map aside and let them eat.
+
+Felix sat near the wall.
+
+Eden sat near the door.
+
+Mira sat where she could see both.
+
+Clara noticed.
+
+"You always do that," Clara said.
+
+"Do what?"
+
+"Put people where they fit."
+
+Mira shrugged.
+
+"Someone has to."
+
+Clara smiled.
+
+"Thank you."
+
+Mira looked down at her food.
+
+"Eat your soup."
+
+After dinner, Lysette gave the order.
+
+"Sleep. Real sleep. Tomorrow is long."
+
+Piers saluted.
+
+Mira groaned.
+
+Rowan carried chairs.
+
+Tomas collected cups.
+
+Clara packed the med case.
+
+Felix checked the locks.
+
+Eden paused at the door.
+
+Lysette said, "Stay."
+
+He stayed.
+
+The room emptied slowly.
+
+For once, no one left alone.
+
+Mira noticed that too.
+
+She wrote it in her notebook.
+
+*No one alone.*
+
+The best line in the whole case.
+
+Mira cornered Eden after the meeting.
+
+Not physically.
+
+Just with words.
+
+"You were going to go," she said.
+
+Eden looked at the map.
+
+"Maybe."
+
+"Don't maybe me."
+
+He sighed.
+
+"Yes."
+
+Mira nodded.
+
+"Thank you."
+
+"For what?"
+
+"For not lying badly."
+
+She sat on the table.
+
+"You're not the only one who's scared, you know."
+
+"I know."
+
+"Sera was my friend too."
+
+Eden looked at her.
+
+Mira's eyes were angry.
+
+Not at him.
+
+At everything.
+
+"She owed me a book," Mira said.
+
+Eden blinked.
+
+"A book?"
+
+"Yes. A stupid romance novel. She borrowed it and never gave it back."
+
+Mira's voice cracked.
+
+"So she has to come back."
+
+Eden swallowed.
+
+"Yes."
+
+Mira wiped her face fast.
+
+"Tell anyone and I'll kill you."
+
+"Okay."
+
+She jumped off the table.
+
+"Good. Now help me redraw the drain."
+
+He did.
+
+They worked side by side.
+
+Lines. Marks. Arrows.
+
+A map to pull someone back.
+
+Mira's hand stopped shaking.
+
+Eden's did too.
+
+For a while, the work was enough.
+
+The old woman named Hanna stayed in the clinic overnight.
+
+Clara checked on her twice.
+
+On the second check Hanna was asleep.
+
+Her hands still held the cup.
+
+Clara eased it away.
+
+Hanna murmured.
+
+"Sera..."
+
+Clara froze.
+
+Hanna's face stayed peaceful.
+
+Asleep.
+
+Not empty.
+
+Just dreaming.
+
+Clara tucked the blanket around her.
+
+In the hall, Eden waited.
+
+"She said the name," Clara whispered.
+
+Eden nodded.
+
+"I heard."
+
+"Do you think she's alive?"
+
+Eden looked at the floor.
+
+He thought of the door.
+
+The breathing.
+
+The list.
+
+"I think we have to act like she is," he said.
+
+Clara nodded.
+
+"Good."
+
+That was the answer she needed.
+
+Rowan came with tea.
+
+He saw their faces.
+
+"Bad news?"
+
+"Maybe hope," Clara said.
+
+Rowan blinked.
+
+"Is that bad?"
+
+"Sometimes."
+
+Rowan thought about it.
+
+"Still better than no hope."
+
+Clara took the tea.
+
+"Yes."
+
+Eden looked at them.
+
+Hope hurt.
+
+But it moved people.
+
+He would take moving over frozen.
+
+He went back to the map room.
+
+Mira was asleep on a chair.
+
+Lysette was still writing.
+
+Felix was cleaning his coil.
+
+Piers was snoring under a table.
+
+Tomas had covered him with a coat.
+
+Eden stood in the doorway.
+
+The squad.
+
+His problem.
+
+His reason.
+
+He sat down.
+
+Tomorrow would be hard.
+
+He stayed anyway.

@@ -1,179 +1,505 @@
-# Chapter 12: Ordinary
+# Chapter 12: Missing Slip
 
-Spell Grammar was held in a long room on the second floor of Hallowcrest, with tall windows on one side and a row of mana lamps on the other that hummed softly above the desks. Eden sat in the second-to-last row with Squad Nine, close enough to hear the teacher and far enough back to look like part of the furniture. A chalk board stood at the front, the wood scarred by years of old lessons, and a tray of mana stones waited beside it for the practice work.
+The discipline committee office smelled like ink, wet wool, and old paper that had survived too many rainy seasons.
 
-He had slept badly and woken worse. The folded paper was still inside his coat, pressed flat against the lining where no one would feel it unless they grabbed him, and that meant he had to sit through class like a boy with nothing on his mind. He wanted the morning to pass without anyone looking at him too hard.
+Lysette Hollen stood at the front desk with a missing-person slip in her hand and tried to look like this was ordinary work.
 
-"Eyes open, Eden," Lysette said as she passed his desk.
+It was ordinary work. That was the problem.
 
-Eden opened his eyes. He had not realized they were closed.
+People went missing in Norhaven the way bolts went missing from tram seats: often enough to make clerks tired, rarely enough to make anyone important change a schedule. A form came in. A stamp went on. A copy went to patrol. Another copy went into a drawer that smelled like dust and forgetfulness.
 
-Lysette stopped beside him, her duty sheet tucked under one arm and a pencil in her other hand. She looked down at his desk, at the blank page, at the pen he had not picked up. "The lesson started," she said.
+Sera Iven's name should not have felt different.
 
-"I'm listening," Eden said.
+It did.
 
-"To what?"
+Lysette read the slip again.
 
-He listened for a moment. The teacher at the front was talking about spell forms and how a bad line wasted mana. "Bad lines waste mana," Eden said.
+**SERA IVEN.** Lantern shop worker. North Lantern. Nineteen. Last seen closing the shop on Mon 10 Nov night. No family in the district. Report filed by a neighbor who said the lamps had not been lit the next morning.
 
-Clara covered her mouth, but the laugh still got out. Rowan leaned over from the next desk and grinned. "He does that," Rowan said. "He sleeps with his ears on."
+The handwriting on the report was neat. Too neat for a frightened neighbor. The kind of neat that came from someone copying details they had been given.
 
-Lysette gave Rowan a look sharp enough to cut bread. "You should try listening with your eyes open too," she said. "Your last paper had three wrong signs and a stain I do not want to identify."
+Lysette turned the slip over.
 
-"It was stew," Rowan said.
+No witness signature. No patrol seal. Just a receiving mark from the outer desk.
 
-"It was gray," Clara said. "Stew should not be gray."
+She looked at the clerk behind the counter.
 
-"It was good stew," Rowan said, wounded.
+"Who brought this in?"
 
-Eden picked up his pen before Lysette could turn that sharp look back on him. He wrote the first line from the board, slowly and neatly enough to pass, and kept his face empty. If he gave her a clean page, she would move on.
+The clerk, a narrow woman with spectacles and a ribbon tired of holding her hair, squinted at the logbook. "Morning drop. Before first bell."
 
-Lysette watched him for one more breath, then tapped the edge of his desk with her pencil. "Keep up," she said.
+"Name?"
 
-She moved down the row to Piers, who was already writing and looked relieved to be boring. Eden let out a breath through his nose. Lysette had been like this since the rooftop nights before term, when the roof had stopped being only his and become a place where she caught him, and she still acted as if his attendance was a personal insult.
+"No name. Said it was from North Lantern watch."
 
-The teacher called them to the front in groups for the orb check. The mana orb sat on a stand by the chalk board, a clear ball as big as a grapefruit, set in a brass ring that had been polished so often the metal had gone pale. When a student put a hand on it, the orb measured the size of the mana tank inside them and rang one tone for each step.
+Lysette kept her face still.
 
-Eden stayed in his seat and watched the line move. He knew his own number. He also knew the number he let the school see, and keeping those two things apart was easier when he did not stand near the orb more than he had to.
+North Lantern watch did not use morning drops. They used the radio room or sent a runner with a seal.
 
-Clara went up when her name was called. She set her hand on the glass carefully, as if the orb might bruise. The orb rang once, then again, then again, a clean set of tones that filled the room. The clerk beside the stand read from the sheet in his hand.
+"Did you see the person?"
 
-"Clara," he said. "Mender. Mana tank, three."
+The clerk hesitated. "A coat. Hood. Rain on the shoulders. I thought it was one of the dock boys."
 
-Clara stepped back with a small smile. She looked pleased, not proud, the way she looked when a bandage sat right. Rowan gave her a thumbs-up from his desk and nearly knocked over his ink bottle doing it.
+"Man or woman?"
 
-"A Mender means healing work," the teacher said, using the moment like a lesson. "The class is the kind of person the reading gives. The job is the work she can train. The orb does not tell us how strong she is. It tells us how much her tank holds."
+"I..." The clerk's eyes moved, searching for a memory that should have been easy. "I don't know."
 
-Eden wrote that down too. It was old news to him, but hearing it said out loud made the room settle around the idea. People liked numbers because numbers felt simple. A tank size was simple. The things he kept hidden were not.
+Lysette felt the small cold at the back of her neck.
 
-When the check ended, the teacher sent them to the practice room down the hall for Winter Ball prep support. The practice room was wider than the classroom, with racks along the wall, a scuffed wood floor, and folded tables stacked in the corner for the coming ball. The Winter Ball was still weeks away, but the school had already started turning every free hour into work for it.
+A person brought a slip to a public desk in daylight and left no face behind in memory.
 
-Lysette stood by the tables with a list. "Squad Nine," she said. "We are hanging signs and moving frames. No one vanishes."
+She thanked the clerk, took a copy, and stepped into the corridor.
 
-Her eyes went to Eden on the last word.
+Hallowcrest was already awake. Year 5 students passed in uniform coats, books under arms, Vault Cards clipped to belts or collars depending on habit. The Item Vault Cards were the common ones, matte little plates that looked harmless until someone tapped one with Aiwa-spark and pulled out a pen case or med kit. Weapon and Armor cards were rarer in the halls, and Spirit Vault Cards rarer still. At this hour most of them were just part of getting dressed.
 
-"I am right here," Eden said.
+Normal school life.
 
-"For now," she said.
+Lysette had learned to trust normal school life the way she trusted bridge rails. Useful, until the one day it broke.
 
-Rowan dropped onto one of the folded tables. "Why do we have to do ball prep? I am bad at pretty things."
+Piers Lund came around the corner carrying a stack of forms high enough to hide his bad decisions.
 
-"You are bad at quiet things too," Lysette said.
+"Inspector Hollen!" he said brightly. "I found the complaint file."
 
-Clara bit her lip and looked away, pretending to study the list. Eden saw the way Lysette's voice had gone a little too quick on the words, the way her shoulders tightened when Rowan grinned at her. She liked him. She had liked him for a while, and it made her sharp when he was near. Eden looked down at the table edge and gave the thought no place to sit.
+He immediately tripped over nothing.
 
-Felix came in last, no rifle on his back because training weapons stayed in Heaven Vault storage unless a class needed them. He had a thin Zerphinia card in his hand instead, plain and dark, with a small picture and a name on its face. He held it up where the others could see.
+The forms went up.
 
-"I need the practice board," he said.
+Lysette caught the top half before it became weather. The bottom half hit the floor and spread across the corridor like a paper accident.
 
-Piers looked over. "Use the one in the corner."
+Piers looked down at the mess.
 
-"That one has a crack," Felix said. "The one from the Heaven Vault is better."
+"I also found the floor," he said.
 
-He turned the card so the picture showed: a flat wooden board with iron corners. The name under it was written in neat black letters. Felix held the card in his free hand, spoke the seal word in a clear voice, and the board dropped into his other hand with a dull wooden thump.
+Mira Dosh stepped over a form without looking down. "You found gravity."
 
-Rowan jumped. "I hate when you do that without warning."
+Tomas Hine crouched to gather the pages, moving with the careful guilt of someone who knew he might be blamed by proximity. "Which ones are we supposed to keep?"
 
-"It is a board," Felix said. "Not a snake."
+"The ones with writing," Mira said.
 
-"It came out of nowhere."
+Piers pointed at a blank page. "This one has potential."
 
-"It came out of a card," Felix said. He looked at Eden and added, deadpan, "Some people find that hard."
+Lysette handed him the stack she had saved. "Piers."
 
-Eden looked at the card, then at the board. The trick was ordinary school magic, the kind every student with a registered slot used. A listed holder, a spoken word, a free hand, and the thing came. It was still useful to watch people do it when they were not thinking about being watched.
+"Yes?"
 
-Piers clapped his hands once. "Good, Felix has the board. Mira and Tomas, take the left side. Rowan, carry the frames, Clara, check the cloth, and Eden, help me with the signs."
+"If you make me file one more form because of a form, I will assign you to stair duty until graduation."
 
-Eden stood up and took the signs. The work was simple, which was what he wanted. He held paper corners while Piers measured, moved frames when Rowan got distracted, and stayed out of Lysette's line of sight when he could.
+Piers saluted with the papers. "Understood. I will become one with the stairs."
 
-He could not stay out of it for long.
+Tomas whispered, "Please don't salute paperwork."
 
-"Your report," Lysette said behind him.
+Lysette looked past them.
 
-Eden turned. She held out her hand. He had the support report folded in his pocket, short and done before breakfast because he had known she would ask. He gave it to her.
+Rowan Tallis and Clara Belmont were coming from the infirmary corridor. Rowan had a training shield case on his back, the strap too small for his shoulders, and Clara carried a little box of wrapped wrist tape. Behind them, Felix Ashford walked with his hands in his coat pockets and a folded newspaper under one arm. Eden Wren was last, as usual, half a step behind everyone else.
 
-Lysette read it right there, her eyes moving fast down the lines. Eden waited, hands in his pockets again, and watched the way she checked the details. She was good at this. That was the problem.
+He looked normal.
 
-"You wrote this this morning?" she asked.
+That was also becoming a problem.
 
-"Yes."
+He looked like a student who had slept badly and decided to make it everyone else's peace. His collar was crooked. His bandaged wrist was hidden under his sleeve. His eyes went to the slip in Lysette's hand before he looked at her face.
 
-"Before support?"
+"Morning," he said.
 
-"Yes."
+"You're late to not being suspicious," Lysette said.
 
-She looked at him over the top of the page. "You were on the roof before support."
+Eden blinked. "Good morning to you too."
 
-"I can write on the roof," Eden said.
+Rowan lifted a hand. "We are all here. Clara fixed my tape. Felix bought bread. Piers attacked the floor."
 
-It was not a lie. He had not written it on the roof, but he could have. Lysette held his look for another moment, then folded the paper and tucked it into her sheet.
+"I was ambushed," Piers said.
 
-"Next time, write it at a desk like a normal person," she said.
+Clara smiled, tired but real. "The floor won."
 
-"I'll think about it," Eden said.
+Lysette almost smiled back.
 
-"That means no," she said, and walked away.
+She didn't.
 
-Rowan leaned close to Eden with a grin. "She likes you."
+She held up the copy.
 
-Eden gave him a flat look. "She likes writing me up."
+"Sera Iven," she said.
 
-"Same thing, sometimes," Rowan said.
+The name changed the air around them.
 
-Clara made a choking sound and turned it into a cough. Felix stared at the practice board with great interest, which for Felix meant he was laughing inside.
+Felix's newspaper lowered a little. Mira stopped pretending not to listen. Rowan's easy posture settled into something heavier. Clara's fingers tightened around the tape box.
 
-Eden went back to the signs. The room smelled of wood, old chalk, and the faint metal of mana lamps. Students moved tables and called to each other across the hall. Someone dropped a stack of ribbons and swore. It was all normal, loud in a harmless way, and that was the point.
+Eden's face gave away nothing.
 
-He could do normal. He could carry signs, answer when spoken to, and let Lysette think he was just a lazy Year 5 who slept on roofs. The folded paper stayed against his ribs while he worked, and no one in the room looked at his coat once.
+That was his best trick. It was also why Lysette kept watching him.
 
-Piers handed him a stack of sign boards and pointed at the wall by the door. "These go there. Top row straight. If they are crooked, Lysette will see it from the hall."
+"The North Lantern worker," Clara said quietly. "The one from the patrol slip last night?"
 
-"She will see it from another building," Felix said.
+"Yes," Lysette said. "A missing-person report came in this morning. No name on the drop. No clear memory of who brought it."
 
-Mira laughed once and lifted a frame into place, the round shield on her back bumping the edge of the table. Tomas caught the frame before it slid. The two of them worked without much talk, which made them easy to stand near. Eden liked easy people.
+Felix's eyes narrowed. "That sounds like a bad joke."
 
-He set the first sign against the wall and checked the line with his eyes. It was straight enough. He pinned the corner, moved to the next, and let the simple work keep his hands busy while his mind went back to the paper in his coat. A name, some times, and marks. He had seen enough strange things to know that odd did not always mean important. But the exchange coat had been worn by a Veil, and dead Veils did not carry random paper.
+"It's not funny," Mira said.
 
-"Are you going to the ball with anyone?" Clara asked Rowan.
+Piers opened his mouth, saw Lysette's look, and closed it.
 
-The question came light, but Eden saw Clara's hands pause on the cloth she was folding. Rowan blinked, then looked at her as if the idea had just fallen from the ceiling.
+Lysette tapped the slip against her palm. "Officially, this is a city case. Not an academy case. Hallowcrest has no authority to run off-grounds investigations without a patrol lead or committee assignment."
 
-"I don't know," he said. "I guess? Maybe? People go in pairs, right?"
+Tomas frowned. "But we found the route paper."
 
-"That is usually how it works," Clara said.
+"We found a trail," Lysette corrected. "Corby is in custody. The handoff happened off grounds. The school can justify observation, witness follow-up, and written coordination. It cannot justify Squad Nine running around Norhaven like bored heroes."
 
-Lysette's pencil stopped moving over her list. She did not look up, but Eden noticed the pause because he was already watching the room. He looked away before the noticing became obvious.
+Piers looked wounded. "I can be a bored hero very responsibly."
 
-Rowan rubbed the back of his neck. "I haven't thought about it. There is stew and drills and now signs. My head is full."
+"No," Lysette and Mira said together.
 
-"Your head is full of stew," Felix said.
+Rowan rubbed the back of his neck. "So what do we do?"
 
-"That is part of it," Rowan admitted.
+Lysette looked at Eden.
 
-Clara smiled and shook her head, and the moment passed into ordinary noise again. Eden pinned the last sign and stepped back. The row was straight. Piers checked it anyway, nodded, and moved on.
+He looked back.
 
-Lysette came by a minute later and looked at the signs, then at Eden. "Straight," she said.
+For a second she remembered the alley by the lamp depot. The blood on his sleeve. The way he had moved before she could think. The way he always seemed to arrive from the wrong angle.
 
-"Don't sound surprised," Eden said.
+She also remembered him standing in front of a stranger in Tallow Row, taking a bad smile meant for someone else.
 
-"I am always surprised when you do the thing you were asked to do," she said.
+Both things could be true.
 
-He took that as praise, from her. She walked on before he could answer, which was also very her.
+That was the irritating part.
 
-By the time the bell rang, the frames were stacked, the signs were sorted, and Rowan had found a second bowl of gray stew from somewhere Eden did not want to know about. Lysette checked the list one last time and marked them done.
+"We follow procedure," Lysette said. "I file the case linkage with the discipline committee and request patrol coordination. We review what is already known. We visit the shop only if patrol confirms no active scene restriction and only as observers. No heroics. No running off because a shadow looks dramatic."
 
-"Squad Nine, clear," she said.
+Eden's expression did not change.
 
-Eden picked up his pen case and followed the others into the hall. Lysette fell into step beside him for three paces, close enough to speak without making it a thing.
+"Understood," he said.
 
-"Don't disappear after lunch," she said.
+She did not trust how easy he made that word sound.
 
-"I have class after lunch," Eden said.
+"Squad Nine," she said. "Committee room. Now."
 
-"That's never stopped you."
+The committee room was too small for eight people and Piers's personality.
 
-He looked ahead at the crowded hall, at Rowan laughing and Clara shaking her head and Felix walking like he had counted every exit. "I'll be there," he said.
+A long table took most of the space. A radio sat on the sideboard beside a tray of stamps and carbon paper. A wall map of Norhaven showed districts in faded ink: Hallowcrest Hill, Tallow Row, North Lantern, South Weir, Old Tram Line. Someone had pinned string between three points and then given up.
 
-Lysette watched him for a beat, then nodded and went the other way.
+Lysette put Sera Iven's slip beside last night's report.
 
-Eden kept walking with the squad. The morning had passed. His name was on the list, his paper was turned in, and no one had asked what was in his coat. For now, that was enough.
+"Known facts," she said. "Corby admitted taking the duty sheet for coin. He said he met a man by the lamp depot road. He could not remember the face. The exchange logbook has a cutout and a false transfer trail. Clara saw a creature in Tallow Row wearing a borrowed face and voice. The mark on the pavement looked wrong. Last night we captured Corby. This morning this missing slip appears."
+
+Clara nodded. "The creature in Tallow Row copied a face. Not perfectly. The smile was delayed."
+
+Rowan frowned. "Like a mask learning a person."
+
+Felix tapped the newspaper. "Or a person learning to be a mask."
+
+Mira looked at the map. "North Lantern is where Sera worked. Lamp depot road is where Corby handed over the sheet. Tallow Row is where the borrowed face appeared. Three points."
+
+Piers leaned in. "It's a triangle."
+
+"Everything is a triangle if you're bad at maps," Mira said.
+
+"It's a route," Eden said.
+
+The room went quiet for half a beat.
+
+Lysette looked at him. "Explain."
+
+Eden stepped closer to the table. He did not touch the pins. He never touched things first in rooms like this, Lysette had noticed. He looked, measured, then moved.
+
+"Not a triangle," he said. "A line that bends. Shop. Handoff road. Alley. Someone moving through places where people don't keep looking."
+
+Clara's voice softened. "People who work late."
+
+"People who close up," Felix said.
+
+"People no one waits for," Mira added.
+
+Tomas swallowed. "That's awful."
+
+It was.
+
+Lysette wrote it down anyway.
+
+*Targets: late workers / low attention / easy to forget.*
+
+The words looked uglier on paper.
+
+She opened the school case ledger and filled in the header. Date. District. Cross-reference. Assigned observer unit: Year 5 Squad Nine under discipline committee supervision. Her pen paused over the signature line.
+
+If she wrote Eden's name into too many reports, she made a pattern.
+
+If she left it out, she made a blind spot.
+
+She wrote his name.
+
+Eden Wren. Present.
+
+He saw it. She knew he did.
+
+He said nothing.
+
+Piers raised his hand.
+
+"This is not class," Lysette said.
+
+Piers kept the hand up. "What if I have class-related anxiety?"
+
+"What?"
+
+"I forgot which locker has the blank patrol forms and now I'm scared."
+
+Mira stared at him. "How do you forget a locker?"
+
+"It looks like the other lockers."
+
+Lysette pressed her fingers to her brow.
+
+"Rowan," she said.
+
+Rowan stood immediately. "Yes."
+
+"Go with Piers. Find the forms. If he opens the wrong locker and a mop falls on him, leave him there."
+
+Rowan considered this. "For how long?"
+
+"Until he learns."
+
+Piers clutched his chest. "Cruel."
+
+"Efficient," Mira said.
+
+They left, Piers whispering apologies to future mops.
+
+The room felt less crowded and somehow worse.
+
+Lysette turned back to the radio.
+
+"Patrol coordination first," she said.
+
+She switched the radio on. The mana coil hummed, warming. She waited through static, then gave the school call code and asked for North Lantern desk.
+
+A man's voice came back, tired and bored.
+
+"North Lantern. Go ahead."
+
+"Discipline Committee, Hallowcrest. Lysette Hollen. We received a missing-person slip for Sera Iven, lantern shop worker. Requesting status and scene restriction."
+
+Paper rustled on the other end.
+
+"No active restriction," the officer said. "Shop's closed. Patrol looked once. No blood. No forced lock. Family contact none. We'll post a notice."
+
+That was it.
+
+A missing girl reduced to a notice.
+
+Lysette kept her voice level. "Any witness?"
+
+"No witness. Neighbor report only."
+
+"Did the neighbor come in person?"
+
+A pause.
+
+"Desk says drop slip."
+
+Lysette looked at Clara.
+
+Clara looked back, worry plain in her face.
+
+"Understood," Lysette said into the radio. "If Hallowcrest observers visit the exterior, any objection?"
+
+"Keep students out of trouble," the officer said. "And keep them out of my paperwork."
+
+The line clicked dead.
+
+Piers and Rowan returned at that exact moment with the forms. Piers held them triumphantly. A mop handle stuck out behind him like evidence.
+
+Mira pointed. "You fought the locker."
+
+"The locker fought first," Piers said.
+
+Lysette took the forms from him before he could celebrate harder.
+
+"Patrol has no restriction," she said. "No witness. No blood. No forced lock. Which means either there is nothing, or someone cleaned it well."
+
+Eden's gaze went to the map.
+
+"Or no one was meant to see it as a crime," he said.
+
+Lysette hated that he was useful.
+
+"Observation only," she said. "We leave after second period. We stay together. We ask questions. We do not touch evidence unless a life is in danger. If anything looks wrong, we step back and call patrol."
+
+She looked at Eden when she said the last part.
+
+He nodded once.
+
+"Sure," he said.
+
+That was worse than *understood*.
+
+The morning classes dragged.
+
+Aevum Doctrine and Field Law was supposed to settle Lysette's mind. It usually did. Rules were clean when people were not.
+
+Today the instructor's voice sounded far away.
+
+Aevaseed theory. Mana flow. Aura control. Public-safe examples. No old names that made people flinch. No stories that made the city look thinner than it wanted to be.
+
+Lysette took notes anyway.
+
+*Mana external. Aura internal. Aevaseed is the root. Control before force.*
+
+She had written the same words since Year 3.
+
+Across the room, Eden sat by the window with his chin on his hand. He looked half-asleep. His pen moved when no one expected it to.
+
+When the instructor asked what made a bad field decision worse, Eden answered without looking up.
+
+"Acting fast before you know who pays for it."
+
+The instructor paused, then nodded. "Correct."
+
+Lysette stared at the side of his head.
+
+He could have said pride. He could have said fear. He could have said bad mana control.
+
+He said cost.
+
+She looked down at Sera Iven's copied slip inside her notebook.
+
+Cost.
+
+After class, they signed out at the gate.
+
+The guard gave them the tired look reserved for Year 5 students with committee badges and bad timing.
+
+"Observation only," Lysette told him.
+
+The guard looked at the eight of them. "That is a lot of observing."
+
+"Blame the curriculum," Felix said.
+
+The guard snorted and waved them through.
+
+North Lantern was busier by day. Tram wires hummed overhead. A bread trolley argued with a bus. Schoolchildren ran past with satchels bouncing. The mana lamps along the street were dull in daylight, glass bulbs waiting for evening.
+
+The lantern shop sat between a watch repair stall and a closed tea house.
+
+Its front window was dark.
+
+A hand-painted sign hung crooked on the door: **IVEN LAMPS & REPAIR**.
+
+Lysette stopped the group across the street.
+
+"Remember," she said. "Observation."
+
+Piers nodded gravely. "I am observing with all my strength."
+
+"Observe quietly," Mira said.
+
+They crossed.
+
+Up close, the shop looked ordinary.
+
+Too ordinary.
+
+The front step had been swept. The window had no break. The lock was intact. A small chalk price board by the door listed lamp oil, wick wire, and mana-coil cleaning.
+
+Clara leaned in, careful not to touch the glass.
+
+"There's dust," she said. "But not much. Someone wiped the counter."
+
+Rowan frowned. "A lamp shop should be dusty."
+
+Felix crouched near the step. "And this should be messier. If she closed in a hurry, there'd be something dropped. If she left normal, there'd be a sign."
+
+Eden stood slightly apart, looking not at the door but at the street.
+
+Lysette noticed.
+
+"What?" she asked.
+
+He tilted his head toward the tram line. "People look at shops. They don't look at where the shop worker would throw trash."
+
+Piers blinked. "That's because trash is not inspirational."
+
+Eden ignored him and walked to the narrow alley beside the tea house.
+
+Lysette followed. "Eden."
+
+"Observation," he said.
+
+The alley smelled of old tea leaves and damp brick. A drain ran along one wall. At the end sat two bins and a stack of broken crates.
+
+Eden stopped.
+
+Lysette saw it a second later.
+
+A dark smear on the crate edge.
+
+Not much.
+
+Enough.
+
+Clara came in behind them and sucked in a breath. "Is that blood?"
+
+"Maybe rust," Felix said, but he did not sound convinced.
+
+Mira crouched, eyes sharp. "Rust doesn't splash."
+
+Lysette's pulse picked up.
+
+She held up a hand. "Nobody touch."
+
+Eden had already stopped moving. His hands were in his pockets. Still. Controlled.
+
+He looked at the smear, then at the wall above it.
+
+"There's a mark," he said.
+
+Lysette followed his gaze.
+
+On the brick, faint under the grime, someone had scratched three short lines and a hooked curve.
+
+The same pattern language as the route paper.
+
+Not a word.
+
+A direction.
+
+Lysette felt the cold again.
+
+This was not a missing shop girl who forgot to open her door.
+
+This was a route.
+
+Piers bumped into Tomas behind them. "What are we looking at? Is it a code? I love codes. I am bad at codes."
+
+"You're bad at standing," Tomas whispered.
+
+Lysette stepped back into the street and pulled the radio from her belt.
+
+She kept her voice steady.
+
+"North Lantern desk, this is Hallowcrest observer. We have possible sign of struggle at Sera Iven's shop. Exterior only. Requesting patrol."
+
+The radio crackled.
+
+Then the bored officer answered.
+
+"Stay clear. Unit will pass when available."
+
+When available.
+
+Lysette looked at the dark shop window.
+
+Somewhere behind that glass, a girl had closed up her lamps and not come home.
+
+Lysette had followed procedure.
+
+It still felt like arriving late.
+
+She lowered the radio.
+
+"Nobody goes in," she said.
+
+Eden looked at the alley once more.
+
+"She didn't leave," he said quietly.
+
+Lysette heard him.
+
+She wished she hadn't.

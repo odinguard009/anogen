@@ -1,229 +1,1569 @@
-# Chapter 47: Smoke
+# Chapter 47: Gate Cost
 
-The fire began after dark, when the barracks were full of tired men and wet boots.
+Lysette counted the damage.
 
-Felix was at the end of the lower bunk row, cleaning **[Nera]** by the light of one mana lamp, when the first shout came from the stairs. He had the rifle in pieces across a cloth, the way he liked it: bolt, barrel, stock, each part where his hand expected it. The lamp made a small warm circle on the floorboards. Outside the circle, the room smelled of smoke from the stove, wool, and old snow.
+Not the stone.
 
-Then someone shouted "Fire!" and the smell changed.
+The people.
 
-Felix was on his feet before the second shout.
+Sera: leg wound, infection risk, malnutrition, shock.
 
-"Up," he said.
+Rowan: split knuckles, shoulder strain.
 
-Rowan was already moving from the opposite row, still pulling on his coat. Piers fell off a bunk and landed on both feet by luck. Mira grabbed the water bucket by the door. Clara came out of the side room with her healer's bag in one hand and sleep still in her face.
+Eden: cut arm, bruised ribs, exhaustion.
 
-"Where?" Rowan asked.
+Clara: hand cut, smoke strain.
 
-"Stairs," Felix said.
+Felix: burned palm, spent coils.
 
-Smoke came under the door in a thin gray line. Felix pulled the door open. The stairwell was black with it.
+Mira: no sleep.
 
-Heat rolled up from below, dry and mean. Somewhere downstairs, wood cracked. Men coughed in the dark. Someone banged on a door and yelled a name that Felix did not know.
+Tomas: bruised shoulder.
 
-"Cloth," Felix said. "Over your mouth."
+Piers: bruised everything.
 
-Rowan tore a strip from the edge of his own shirt and tied it around his face. Clara wet two cloths from the bucket and passed them to Piers and Mira. Felix took the last dry one, pressed it over his nose, and looked down the stairs.
+Lysette: a headache that felt like a nail.
 
-The fire was in the lower hall, near the store side. He could see the orange light through the smoke now, jumping on the walls.
+She wrote it down.
 
-"Go up?" Piers asked, voice muffled.
+The cost.
 
-"No," Felix said. "Yard door. Move."
+She hated costs.
 
-Rowan went first, one hand on the wall, the other reaching back for Clara. Felix took the rear. The smoke thickened with every step down. It got into his eyes and made them water. It got into his throat and made him want to cough his lungs out.
+The patrol office finally sent someone.
 
-Halfway down, a beam above the landing gave a loud crack.
+A captain.
 
-"Down!" Rowan shouted.
+Two days late.
 
-Felix shoved Piers forward. The beam dropped behind them and hit the stairs in a burst of sparks. The heat jumped.
+He sat in the committee room and looked at the file.
 
-Rowan swore. He was too close. Felix saw it happen in one bad moment. The sparks caught the sleeve of Rowan's coat as he turned to pull Clara past the broken beam. Fire climbed the cloth fast.
+The photos.
 
-"Rowan," Clara said.
+The names.
 
-Rowan looked down at his own arm as if it had insulted him.
+The medical report.
 
-"Ah," he said.
+Sera's statement.
 
-Felix grabbed him, forced him down one step, and slapped the sleeve hard with both hands. The fire went out. The smell of burned wool stayed.
+He frowned.
 
-Rowan hissed through his teeth.
+"This is serious."
 
-"Arm?" Felix asked.
+Lysette stared.
 
-"Still attached," Rowan said. He held his left forearm close to his body. The coat sleeve was black and torn. Under it, the skin looked red and angry.
+Mira made a sound.
 
-Clara reached for him.
+Felix looked at the ceiling.
 
-"Later," Felix said. "Move."
+"Yes," Lysette said. "It is."
 
-They came out into the lower hall through smoke so thick Felix had to keep one hand on Rowan's shoulder to know he was still there. The yard door was open ahead. Cold night air came through it like a mercy.
+"We'll need to verify."
 
-Men poured out into the snow. Felix counted heads by habit. Rowan, clara, and piers, and mira. Two were missing from the lower room. Felix had seen them earlier, dice players who slept near the stove because they hated the cold.
+"The photos are verified."
 
-He turned back.
+"The location is restricted."
 
-"Felix!" Clara grabbed his coat.
+"The location is under the school."
 
-"Two still inside," he said.
+The captain shifted.
 
-Rowan stepped beside him, burned arm tucked against his chest. "Then we go."
+"That complicates things."
 
-"You go to Clara," Felix said.
+Lysette smiled.
 
-Rowan gave him a look that said no. There was no time to argue with a person built like a stubborn wall.
+It was not a nice smile.
 
-"Fine," he said. "Low. Don't breathe deep."
+"Then uncomplicated them."
 
-They went back in.
+The captain left with the file.
 
-The smoke near the floor was worse now, not better. Felix pulled his collar up over his mouth and kept low. The heat pressed against his face and hands. The mana lamp by the inner door had gone dark, or maybe he just could not see it through the smoke.
+He promised a team.
 
-He heard coughing to the left.
+Lysette did not believe him.
 
-"There," Rowan said.
+She went to the clinic.
 
-They found the first man on his hands and knees near the dice table, blind from smoke and turning the wrong way. Felix hooked an arm under his shoulder and hauled him up.
+Sera was eating soup.
 
-"The door," Felix said into his ear. "Walk."
+Mira was reading.
 
-The man coughed and tried. Rowan found the second one by tripping over him.
+Clara was changing bandages.
 
-For a moment Felix thought Rowan had gone down for good. Then Rowan's voice came out of the smoke, rough and angry.
+Rowan was asleep in a chair.
 
-"I found him," he said. "He found my bad leg. We are even."
+Eden was gone.
 
-The second man was heavier. He was half awake and not helping. Felix took one side. Rowan took the other with his good arm.
+Of course.
 
-The roof beam above the hall made a long, ugly sound. Felix looked up. The crack ran through the dark wood like a split in ice.
+Lysette found him at the chapel.
 
-"Move," he said.
+He was looking at the hatch.
 
-They dragged the two men toward the yard door. The heat grew behind them. Sparks fell into Felix's hair and he slapped them out without stopping. Rowan's breath came hard beside him.
+"Don't," she said.
 
-A Wall soldier in full plate ran past them into the smoke, then stumbled back out a moment later with a coughing boy over his shoulder. The soldier dropped to one knee and tore at his helm straps.
+"I wasn't."
 
-"Plate's hot," he rasped.
+"You were."
 
-Felix knew why. Fire cared nothing for armor. Plate turned heat into an oven if a man stayed in it too long. The trick was to keep moving and breathe through it until the air was gone.
+He didn't deny it.
 
-The soldier got the helm off and sucked in cold snow air. The beam fell.
+She sat beside him.
 
-It hit the floor where they had been three steps before. The whole hall shook.
+"The captain came."
 
-Felix's ears rang. He kept moving, and cold air hit his face. Hands grabbed the men from them. Someone pulled Felix out into the snow.
+"And?"
 
-He bent over, hands on his knees, and coughed until his throat burned.
+"He'll do nothing."
 
-Around him, the yard had turned into noise. Men shouted for water. Buckets passed hand to hand. Someone dragged a blanket over a burned shoulder. Clara was already on her knees beside Rowan, cutting away the ruined sleeve with quick, careful fingers.
+Eden nodded.
 
-Rowan winced.
+"Then we do it."
 
-"Do not make that face," Clara said.
+"Yes."
 
-"My arm is making the face," Rowan said. "I am innocent."
+They sat in silence.
 
-Felix straightened and looked back at the barracks. The lower hall was burning hard now. Orange light filled the windows. Smoke climbed into the black sky.
+The hatch was chained.
 
-And Harrow stood in front of it all.
+The stone was quiet.
 
-The fire marshal had arrived before the bucket line was even properly formed. He was already shouting orders, pointing men to the water barrels, sending runners to the north wall, moving through the heat like he had been awake for hours.
+Lysette thought of the names.
 
-His burnt coat hung dark around him. Soot marked one shoulder. He looked at the fire the way Felix looked at a rifle range. Not afraid.
+One hundred and twelve.
 
-Not surprised. Just busy.
+She thought of Sera's voice.
 
-"Back!" Harrow called. "Keep the line! No one goes in!"
+*It eats names.*
 
-Felix wiped soot from his eyes and watched him. A man could be good in a fire. A man could be calm because calm saved lives.
+She thought of her own name on the paper.
 
-But Harrow's calm felt old. Prepared, and felix filed it away. Clara tied a wet cloth around Rowan's arm. Her hands moved fast, but her touch stayed gentle.
+Lysette Hollen.
 
-"It is burned," she said. "Not deep. You were lucky."
+She had always liked her name.
 
-Rowan tried to look at it.
+Now it felt like a target.
 
-Clara pushed his chin away. "Do not look. You will make a face and then I will make a face."
+Eden said, "I'm sorry."
 
-Rowan looked at the cloth. "I was brave."
+She looked at him.
 
-"You were on fire," Clara said.
+"For what?"
 
-"Bravely."
+"For going alone. For not telling you sooner. For making this harder."
 
-Piers sat down in the snow beside them and laughed once, too hard. "I thought my eyebrows were gone."
+Lysette looked at the hatch.
 
-Mira leaned over him. "Still there."
+"Yes," she said. "That was stupid."
 
-"Both?"
+He nodded.
 
-"Unfortunately."
+She sighed.
 
-Piers touched his eyebrows with both hands, as if checking a miracle. Rowan gave a short laugh and winced when it pulled at his burned left arm.
+"Don't do it again."
 
-Felix let out a breath that was almost a laugh and almost a cough. The squad was alive.
+"I'll try."
 
-He looked around the yard again. The count was better now, soldiers sat in rows, and healers moved. Harrow's men beat at the fire with wet sacks and pulled buckets from the well.
+"Better."
 
-A runner came from the side lane, pale and muddy.
+She stood.
 
-"Marshal!" he shouted. "Smoke in the north passage!"
+"Come on. Clara will yell if you skip food."
 
-Harrow turned. "Empty passage?"
+Eden stood.
 
-"It should be," the runner said. "But there's a door hot on one side."
+"She's scary."
 
-Felix was already moving. He could not have explained why. Maybe because Harrow moved too fast. Maybe because a hot door in an empty passage meant trouble.
+"Yes."
 
-The north lane ran behind the barracks, narrow and cold, with old store walls on both sides. Snow had drifted into the corners. The firelight did not reach this far, so Felix took a mana lamp from a hook by the wall and held it up.
+They walked back.
 
-The lamp showed an iron door set low in the stone. At first it looked like every other old door in camp.
+The squad was in the clinic.
 
-Then Felix saw the marks around it. The stone frame was webbed with gray root.
+Piers was feeding Rowan soup while Rowan slept.
 
-This was no normal root. It was pale and dry, like old bone, and it clung to the wall as if it had grown there from inside. The lines ran into the cracks around the door and vanished under the iron.
+It was going badly.
 
-Felix put his hand near the metal. Heat came through. He stepped back and looked at Harrow, who had come up behind him with two soldiers.
+Tomas was trying to help.
 
-"Open it," Harrow said.
+Worse.
 
-One soldier swung a hook into the handle and pulled. The door did not move.
+Mira was laughing.
 
-Another hit the hinges with a hammer. The hammer rang. The hinges held.
+Sera was laughing.
 
-A third soldier tried to cut at the gray root with a hatchet. The blade bounced off and jarred his arms.
+Clara was yelling.
 
-He swore. "It's like stone."
+Felix was filming with his eyes.
 
-Felix stepped closer and knocked once on the iron with his knuckles. The sound came back hollow.
+Lysette stopped in the doorway.
 
-Not a wall. A room, and a sealed room. He lifted the lamp higher. The gray roots around the frame looked thicker near the bottom, where the heat was strongest. Fire had not burned them, cracks had not split them, and they only held.
+This was the cost.
 
-Nothing in the camp could cut that. Felix knocked again, harder.
+And the reason.
 
-"Is someone in there?" he called.
+She stepped in.
 
-For a moment there was only the fire behind them and the wind moving snow along the lane. Then something hit the iron from inside.
+"Eat," she said.
 
-Once. Weak, and felix went still.
+Eden ate.
 
-"Again," he said, and hit the door with his palm.
+The room was loud.
 
-The answer came back, slower this time. A hand, or something like a hand, tapping metal.
+Alive.
 
-One of Harrow's soldiers swore under his breath. The runner crossed himself and looked at Harrow.
+She let it be.
 
-"That's the old holding room," the runner said. "It was sealed after the transfer papers came through. The name on the tag was..." He swallowed and looked at the slate hanging by the frame. "Perrin Lott."
+The captain returned that evening.
 
-Felix felt the cold settle in his chest. Perrin Lott. The Year 5 student the camp had marked as back on family leave.
+He brought two guards.
 
-Harrow stood beside him, face lit by lamp and fire-glow. He looked at the sealed door and stayed quiet. His face gave nothing away.
+Not a team.
 
-"Mark it," Harrow said. "Keep people back."
+Two.
 
-That was all. Felix looked at the door again. The hollow sound was gone now. In its place was the weak tap of someone still alive behind iron and gray root.
+Lysette stared at him.
 
-Perrin Lott's sealed cell had been found at the north lane. And for the first time that night, the fire was not the worst thing in the camp.
+"That's it?"
 
+"That's what I can spare."
 
+Mira laughed.
+
+It was not funny.
+
+Lysette dismissed the guards to the chapel yard.
+
+At least they were bodies.
+
+She went back to the committee room.
+
+The squad was there.
+
+Sera too, on a chair with her leg up.
+
+Mira had given her a bell.
+
+"For emergencies," Mira said.
+
+Piers said, "If you ring it I will cry."
+
+Sera rang it.
+
+Piers cried.
+
+Tomas patted him.
+
+Felix almost smiled.
+
+Clara checked Sera's leg.
+
+Better.
+
+Still bad.
+
+Rowan sat on the floor by Sera's chair.
+
+Guarding.
+
+Eden stood at the window.
+
+Lysette looked at them.
+
+Her squad.
+
+Her mess.
+
+"The captain gave us two guards," she said.
+
+Booing.
+
+From Piers.
+
+Mira threw a paper ball.
+
+Lysette let them.
+
+Then she said, "We go tonight anyway."
+
+Silence.
+
+Sera spoke.
+
+"Take me with you."
+
+"No," everyone said.
+
+Sera glared.
+
+"I know the hall."
+
+Mira knelt in front of her.
+
+"You know the way out. That's what you gave us. That's enough."
+
+Sera's eyes filled.
+
+She hated it.
+
+She nodded.
+
+"Bring them back."
+
+Mira took her hand.
+
+"I will."
+
+Lysette looked at Eden.
+
+He was quiet.
+
+Too quiet.
+
+"Eden."
+
+He looked at her.
+
+"Stay with us."
+
+"Yes."
+
+"Mean it."
+
+He held her gaze.
+
+"Yes."
+
+She believed him.
+
+Mostly.
+
+That would have to do.
+
+The cost was already high.
+
+She would not pay more if she could help it.
+
+She looked at the map.
+
+The mouth.
+
+The names.
+
+The door.
+
+Tomorrow the city might help.
+
+Tonight it was them.
+
+Lysette picked up her pistol.
+
+"Check gear," she said.
+
+The squad moved.
+
+A machine made of tired kids and bad jokes.
+
+She loved them.
+
+She would never say it.
+
+She didn't need to.
+
+Mira looked at her and nodded.
+
+She knew.
+
+The night before the joint operation, Lysette couldn't rest.
+
+She walked the chapel yard.
+
+The guards were smoking.
+
+Bored.
+
+She envied them.
+
+Eden came out.
+
+"You're counting again," he said.
+
+"How do you know?"
+
+"Your lips move."
+
+She stopped.
+
+Annoying.
+
+"Go to bed."
+
+"You first."
+
+They stood.
+
+The chapel loomed.
+
+"Do you think we can close it?" she asked.
+
+Eden thought.
+
+"The gate?"
+
+"Yes."
+
+"I think we can hurt it."
+
+"Not the same."
+
+"No."
+
+Lysette looked at the hatch.
+
+"Then we hurt it."
+
+Eden nodded.
+
+Mira came out with a blanket.
+
+"You two look tragic."
+
+"Thanks," Lysette said.
+
+Mira threw the blanket at them.
+
+"Sleep. Both of you."
+
+She left.
+
+Lysette looked at the blanket.
+
+Eden took it.
+
+Split it.
+
+Gave her half.
+
+They sat on the chapel step.
+
+Not touching.
+
+Close.
+
+The night was cold.
+
+The city slept.
+
+Tomorrow would be bad.
+
+Lysette closed her eyes.
+
+"Don't die," she said.
+
+"You too."
+
+It was not a plan.
+
+It was enough.
+
+Morning came.
+
+The patrol arrived.
+
+Helmets. Guns. Orders.
+
+The captain looked at Lysette.
+
+"Students stay back."
+
+Lysette smiled.
+
+"Of course."
+
+Mira, behind her, had her bag.
+
+Clara had her case.
+
+Rowan had his shield.
+
+Felix had [Nera].
+
+Tomas had rope.
+
+Piers had sand.
+
+Eden had nothing.
+
+Which meant he had everything.
+
+The captain did not notice.
+
+The hatch opened.
+
+The patrol went down.
+
+Lysette waited.
+
+Counted.
+
+Twenty breaths.
+
+Then.
+
+"Go," she said.
+
+The squad moved.
+
+Into the dark.
+
+Again.
+
+The joint operation went wrong at noon.
+
+Not midnight.
+
+Noon.
+
+Because the captain moved early.
+
+Lysette heard the bells.
+
+Not school bells.
+
+Alarm bells.
+
+She ran.
+
+The squad ran.
+
+The chapel yard was chaos.
+
+Patrol guards. Smoke. Screaming.
+
+The captain stumbled out of the drain.
+
+Blood on his face.
+
+"They took Jori."
+
+Lysette grabbed him.
+
+"Who?"
+
+"My man. The hall. It pulled him."
+
+Eden was already at the grate.
+
+Lysette shouted.
+
+"Eden!"
+
+He stopped.
+
+Looked back.
+
+The look on his face.
+
+Not fear.
+
+Guilt.
+
+"With us," Lysette said.
+
+He nodded.
+
+The squad went in.
+
+Not planned.
+
+Not clean.
+
+But now.
+
+Rowan first.
+
+Eden.
+
+Lysette.
+
+Felix.
+
+Mira.
+
+Clara.
+
+Tomas.
+
+Piers last.
+
+The hall was awake.
+
+Voices everywhere.
+
+The patrol man, Jori, was on the ground.
+
+A borrowed face over him.
+
+Rowan hit it.
+
+Shield.
+
+The thing broke.
+
+Jori screamed.
+
+Clara dropped to him.
+
+"Alive!"
+
+"Move him!"
+
+Rowan lifted.
+
+Jori's leg was mangled.
+
+Clara wrapped.
+
+Fast.
+
+"Go!"
+
+More faces.
+
+Six.
+
+Seven.
+
+The hall breathed.
+
+Names.
+
+Lysette fired.
+
+Felix fired.
+
+Eden cut.
+
+Rowan blocked.
+
+Mira dragged Jori's arm.
+
+Clara held the leg.
+
+Piers threw sand.
+
+Tomas held rope.
+
+Chaos.
+
+A face grabbed Mira.
+
+Mira screamed.
+
+Eden turned.
+
+He slammed into it.
+
+They fell.
+
+The face bit his shoulder.
+
+Eden stabbed.
+
+Black blood.
+
+The thing held.
+
+Lysette shot it.
+
+Point blank.
+
+It dropped.
+
+Eden got up.
+
+Bleeding.
+
+"Fine," he said.
+
+"Not fine!"
+
+"Later!"
+
+They ran.
+
+The crawl.
+
+The drain.
+
+The grate.
+
+Light.
+
+They came out.
+
+Jori alive.
+
+Barely.
+
+The captain on his knees.
+
+Clara shouting for medics.
+
+Rowan covered in black blood.
+
+Eden bleeding.
+
+Lysette shaking.
+
+Mira crying.
+
+Piers throwing up.
+
+Tomas holding the rope like a lifeline.
+
+Felix spent.
+
+The yard was a mess.
+
+But Jori was alive.
+
+Lysette looked at the captain.
+
+"Now do you understand?"
+
+He nodded.
+
+Couldn't speak.
+
+Good.
+
+She turned to her squad.
+
+"Clinic. Now."
+
+They moved.
+
+Broken.
+
+Alive.
+
+Again.
+
+The cost kept rising.
+
+So did the count.
+
+Two back.
+
+One patrol saved.
+
+How many left?
+
+Lysette looked at the grate.
+
+Too many.
+
+She would come back.
+
+That was not a choice anymore.
+
+It was a debt.
+
+The debrief room smelled like dust.
+
+The captain sat.
+
+Lysette stood.
+
+Mira put the photos down.
+
+Clara put the medical reports.
+
+Felix put the relay.
+
+Eden put nothing.
+
+He said nothing.
+
+But he was there.
+
+The captain looked at everything.
+
+The gate.
+
+The names.
+
+The ring.
+
+The relay.
+
+"Corvine," he said.
+
+Lysette nodded.
+
+"That's dangerous."
+
+"Yes."
+
+"Politically."
+
+Lysette stared.
+
+"The children under the school are also dangerous. For the children."
+
+The captain winced.
+
+He picked up the photo.
+
+The hall.
+
+The names.
+
+He put it down.
+
+"I'll take it up."
+
+"Today."
+
+"Today."
+
+Lysette left.
+
+Outside, the squad waited.
+
+Mira asked.
+
+"Today?"
+
+"Today."
+
+No one cheered.
+
+They had heard today before.
+
+But the captain had seen the hall.
+
+That changed him.
+
+Maybe.
+
+Eden walked beside Lysette.
+
+"He's scared," Eden said.
+
+"Good."
+
+"Scared people make bad moves."
+
+Lysette looked at him.
+
+"Then we make ours."
+
+Eden nodded.
+
+They went to the yard.
+
+The crater was still there.
+
+Stone and mud.
+
+The hatch gone.
+
+The gate sealed.
+
+Workers were filling it.
+
+Iron. Stone. Salt.
+
+Old methods.
+
+Mira asked a worker.
+
+"Will that hold?"
+
+The worker shrugged.
+
+"It holds what it holds."
+
+Not helpful.
+
+Mira wrote it down anyway.
+
+Piers brought lunch.
+
+Bread.
+
+Cheese.
+
+No sand.
+
+Progress.
+
+They ate in the yard.
+
+Watching workers close a monster hole.
+
+Normal day.
+
+Tomas said, "Do you think it's over?"
+
+No one answered.
+
+Sera looked at the sealed stone.
+
+"It doesn't feel over."
+
+Eden nodded.
+
+The pressure was gone.
+
+But not dead.
+
+He knew the difference.
+
+Lysette knew he knew.
+
+She said, "Then we stay ready."
+
+Rowan nodded.
+
+Clara nodded.
+
+Felix nodded.
+
+Mira nodded.
+
+Tomas nodded.
+
+Piers nodded.
+
+Sera nodded.
+
+Bran and Lila nodded.
+
+Hanna, from the bench, nodded.
+
+A whole room of survivors and tired students.
+
+Lysette looked at them.
+
+Not enough.
+
+Still here.
+
+Eden touched his burned hand.
+
+The mark had cracked.
+
+His mana had answered.
+
+He had used too much.
+
+The cost was in his bones.
+
+He hid it.
+
+Lysette saw.
+
+Of course.
+
+"Rest," she said.
+
+He nodded.
+
+He didn't.
+
+He watched the workers.
+
+The stone.
+
+The closure.
+
+The dark below.
+
+Closed.
+
+For now.
+
+He would be ready when it opened.
+
+Because it would.
+
+Mouths like that didn't forget.
+
+The next day the captain brought ten men.
+
+Real men.
+
+Helmets.
+
+Ropes.
+
+Lanterns.
+
+Lysette briefed them.
+
+No names.
+
+No shouting.
+
+Follow chalk.
+
+If you hear your voice, stop.
+
+The captain nodded.
+
+Pale.
+
+But here.
+
+The squad stood behind.
+
+Not allowed.
+
+Officially.
+
+Lysette looked at the captain.
+
+"We go to the first chamber. You watch the exit."
+
+He opened his mouth.
+
+She looked at him.
+
+He closed it.
+
+The squad went in.
+
+Ten men.
+
+Eight students.
+
+One mission.
+
+The hall was different.
+
+Quieter.
+
+The mark was cracked.
+
+The pressure weak.
+
+Eden felt it.
+
+"Hurt," he said.
+
+"Good," Rowan said.
+
+They moved.
+
+Chalk marks.
+
+Mira's arrows.
+
+Chamber one.
+
+Empty.
+
+Chamber two.
+
+A voice.
+
+"I can hear you."
+
+Lysette stopped.
+
+"Code. Favorite food."
+
+A pause.
+
+"Potatoes. Too many potatoes."
+
+Tomas laughed.
+
+Sobbing.
+
+"I know him. Jori's friend. Dalen."
+
+Dalen.
+
+A name.
+
+Mira wrote.
+
+Rowan broke the wall.
+
+A boy came out.
+
+Sixteen.
+
+Maybe.
+
+Bruised.
+
+Alive.
+
+Dalen.
+
+He collapsed.
+
+Clara caught him.
+
+"Out."
+
+They moved.
+
+Another voice.
+
+"Is someone there?"
+
+Mira's heart.
+
+Another.
+
+"Name?"
+
+"Nia."
+
+"Code. What do you see?"
+
+"Dark. I see dark. But I remember the bakery sign. Red."
+
+Real.
+
+Mira marked.
+
+Rowan broke.
+
+A girl.
+
+Young.
+
+Alive.
+
+Nia.
+
+Two more.
+
+The hall stirred.
+
+Faces woke.
+
+"Go!" Felix shouted.
+
+The patrol held.
+
+Shots.
+
+Noise.
+
+Smoke.
+
+The squad ran.
+
+Dalen.
+
+Nia.
+
+Out.
+
+Grate.
+
+Light.
+
+Air.
+
+Dalen vomited.
+
+Nia cried.
+
+Clara worked.
+
+Lysette counted.
+
+All there.
+
+Two more.
+
+Mira crossed them.
+
+Nine.
+
+The captain looked at the kids.
+
+He looked at Lysette.
+
+"Again tomorrow."
+
+Lysette nodded.
+
+"Again."
+
+The closure was not the end.
+
+The work was.
+
+One at a time.
+
+Mira wrote.
+
+*9 back.*
+
+Her hand shook.
+
+She wrote it anyway.
+
+Dalen and Nia recovered in the clinic.
+
+Dalen asked for potatoes.
+
+Clara gave him potatoes.
+
+He cried.
+
+Nia asked for a window.
+
+Mira opened it.
+
+The bakery sign was red across the street.
+
+Nia stared.
+
+"It's real."
+
+"It's real," Mira said.
+
+Nia cried.
+
+Mira sat with her.
+
+No words.
+
+Just there.
+
+That night the squad met.
+
+Lysette.
+
+"We're not done."
+
+No one thought they were.
+
+"Gate is sealed. Patrol is in. But the man with the ring is out there. Vespera says her cousin Varin is missing."
+
+Varin.
+
+The name.
+
+Ring man.
+
+Mira wrote it.
+
+*Varin Corvine. Ring. Ink smell. Gate mark.*
+
+Felix said, "I'll track the relay purchases."
+
+Clara said, "I'll watch for memory cases."
+
+Rowan said, "I'll hit him."
+
+"No," Lysette said.
+
+"Lightly."
+
+"No."
+
+Eden said, "I'll find him."
+
+Lysette looked at him.
+
+"With us."
+
+Eden held.
+
+"With us."
+
+Mira nodded.
+
+Progress.
+
+Piers said, "I can make a wanted poster."
+
+"Absolutely not."
+
+Tomas said, "I can file reports."
+
+"Yes."
+
+Sera said, "I can identify his voice."
+
+Lysette softened.
+
+"From safety."
+
+"From safety."
+
+Bran and Lila listened.
+
+Lila said, "He hummed."
+
+Everyone looked.
+
+"Hummed what?"
+
+Lila hummed.
+
+Low.
+
+Old.
+
+A chapel tune.
+
+Mira's skin went cold.
+
+The chapel.
+
+Lysette wrote.
+
+*Chapel tune. Access to chapel.*
+
+The circle got smaller.
+
+Eden stood.
+
+"I know the chapel."
+
+"Everyone knows the chapel."
+
+"I know the back rooms."
+
+Lysette looked at him.
+
+He looked away.
+
+Secrets.
+
+Always.
+
+But useful.
+
+"Show us," Lysette said.
+
+"Tomorrow."
+
+"Tomorrow."
+
+The squad broke.
+
+Mira stayed.
+
+She drew Varin's ring.
+
+Circle. Line.
+
+She crossed it.
+
+Not yet.
+
+Soon.
+
+She slept on the table.
+
+Again.
+
+Eden put a coat on her.
+
+Again.
+
+She didn't wake.
+
+The board watched.
+
+Nine names back.
+
+One man to find.
+
+The work went on.
+
+The rescues changed the school.
+
+People saw Dalen.
+
+People saw Nia.
+
+They saw children come out of the drain.
+
+The story broke.
+
+Not the full story.
+
+Enough.
+
+Parents came.
+
+The mayor came.
+
+The captain got more men.
+
+Lysette got a meeting.
+
+She brought the board.
+
+Twelve names.
+
+Crossed.
+
+The mayor looked.
+
+"Children?"
+
+"Yes."
+
+He sat.
+
+"How long?"
+
+"Years."
+
+He closed his eyes.
+
+Lysette waited.
+
+He opened them.
+
+"Whatever you need."
+
+Finally.
+
+Lysette gave him a list.
+
+Men. Lanterns. Medics. Barrier stone.
+
+He nodded.
+
+The patrol grew.
+
+The work got faster.
+
+Mira mapped.
+
+Felix cut relays.
+
+Clara treated.
+
+Rowan carried.
+
+Tomas logged.
+
+Piers... helped.
+
+Eden scouted.
+
+Always there.
+
+Always first.
+
+Lysette watched him.
+
+He was burning.
+
+She could see it.
+
+The way he moved.
+
+The way he didn't sleep.
+
+"Eden."
+
+"Yeah."
+
+"Rest."
+
+"After."
+
+"Now."
+
+He looked at her.
+
+Tired.
+
+Really tired.
+
+"One hour," he said.
+
+"Two."
+
+"One."
+
+She took it.
+
+He slept in the chair.
+
+Lysette covered him.
+
+Mira saw.
+
+Said nothing.
+
+Good girl.
+
+The next rescue was worse.
+
+A chamber collapsed.
+
+Rowan held stone.
+
+Felix shot a face.
+
+Clara dragged a boy.
+
+Eden woke to the alarm and ran.
+
+Of course.
+
+Lysette swore.
+
+They got the boy.
+
+Lost the chamber.
+
+The cost.
+
+Always cost.
+
+But the boy breathed.
+
+Mira crossed another name.
+
+Thirteen.
+
+She wrote it with shaking hands.
+
+The board was changing.
+
+The school was changing.
+
+The city was changing.
+
+Slow.
+
+But moving.
+
+Lysette looked at the sealed gate.
+
+Cracked.
+
+Quiet.
+
+Not dead.
+
+She knew.
+
+Eden knew.
+
+But today.
+
+Thirteen.
+
+She took it.

@@ -1,175 +1,1943 @@
-# Chapter 51: Borrowed Shield
+# Chapter 51: Breach Plan
 
-The barracks corridor at the Wall camp was long and narrow, with doors on both sides and a stone stair at the far end. On Wednesday the twenty-seventh of January the yard outside was full of noise and moving coats, because the Choir peak was coming and everyone had been told to be ready before it hit. Felix stood by the middle door with **[Nera]** on his back and took stock of the people he could still move, because that was the only job that mattered.
+The breach plan covered the table.
 
-Rowan was at the stair with **[Oris]** in both hands, holding the lane clear. Clara stood behind him with **[Mora]** pressed to her chest and her eyes on the nearest door. Mira and Piers were pushing students and camp workers out of the side rooms, one by one, with quick hand signs and hard pulls. Felix had already sent twelve people down the stair, then ten more, then eight, and the count in his head kept changing as new faces came out of the doors.
+Mira had drawn it three times.
 
-He wanted all forty out before the sound died.
+The fourth was cleaner.
 
-The yard was bad ground in a Choir peak, because people froze when they could not hear their own breathing. The corridor was worse, because it was a straight line with no room to miss. His rifle would be useless in it at close range, and he knew that before anyone had to tell him. A shot in a stone hall could hit the wrong body, and once the Choir took the sound there would be no way to call a warning.
+The fifth had Piers's sand drawn as little dots.
 
-A round iron shield leaned against the corridor door among the emergency gear, as if the night watch had left it there in a hurry.
+"Why dots?" Felix asked.
 
-It was as wide as a large wheel, with a plain strap on the back and a small feather mark stamped near the rim. When Felix picked it up, he felt a low hum in the metal, like a lamp that had not been lit yet. A Vault relic could answer a borrower, but only in one way. He tapped the iron ring three times, and before the Choir could take his voice he said his middle name, the one he never used in front of the squad.
+"Texture," Piers said.
 
-The hum changed into a steady hold.
+Lysette removed the dots.
 
-The shield settled against his arm, light enough to lift and heavy enough to trust, and Felix understood the rule in one plain moment. **[Thessa]** would answer him now because he had asked it the right way, and it would hold only while he could keep his feet under it. The feather mark near the rim caught the lamp light for a breath, and then he had no time to think about it.
+Piers added them back.
 
-"Move," he told Clara.
+Tomas sighed.
 
-She read his mouth and nodded.
+The committee room was full.
 
-He turned to Rowan and Piers. "When it goes quiet, no shouting. Hands only. You point, you pull, you count."
+Sera sat on the couch, leg wrapped.
 
-Piers lifted both hands. "I am very good at pointing."
+Bran sat beside her, holding a cup.
 
-"Good," Felix said. "Point people at the stair."
+Hanna was in the clinic, sleeping.
 
-Mira came out of the nearest room with an older cook and a boy carrying a sack of cups. The boy looked back over his shoulder. Mira turned him by the shoulders and pushed him toward Felix.
+Three names back.
 
-"How many still inside?" Felix asked.
+The wall still had more.
 
-"Three rooms on the left," Mira said. "Maybe ten. Maybe more."
+Lysette stood.
 
-Ten was bad. Ten was enough to get stuck.
+"Tomorrow. 0500. Before patrol. We go in, we take Bran's sister if we can find her, and we map the gate room. No heroics. No solo runs."
 
-Felix looked down the corridor. The lamp by the stair threw a weak circle on the stone floor. Beyond it the hall narrowed into shadow, and the doors there were still closed. He could hear boots, the bell rope creaking, and the low wrong hum before a Choir peak.
+She looked at Eden.
 
-"Rowan, hold the stair," Felix said. "Mira, Piers, left rooms. Clara, keep them moving when they come out. I take the door."
+Eden nodded.
 
-Rowan gave him a quick nod. "And if something comes down the hall?"
+Mira looked at the plan.
 
-"Then I stop it."
+"Bran said left chamber. Two voices. One was his. One was a girl."
 
-That was the whole plan. It was not a good one, but it fit the corridor.
+Bran nodded.
 
-Felix went to the first closed door and kicked it once with his heel. It opened on a storage room full of folded blankets and two camp runners who had decided that hiding behind a shelf passed for a plan. He pointed them out with two hard taps of his finger. They ran.
+"She sang. Sometimes. Quiet."
 
-The second room had a clerk and three kitchen hands. The third had no one, only a table and cups still shaking from the far hum.
+Sera squeezed his hand.
 
-Mira's count came back in fingers. Four. Four still missing.
+Lila.
 
-Felix looked toward the yard door at the corridor's end. Through the narrow window he could see people crossing the snow in a hurry, coats dark against white. Forty had been in the yard when the warning started. Forty had to be out of it before the peak took the air.
+A name.
 
-He found the last four in the room beside the stair. A runner with a twisted ankle, a boy from the stores, and two older workers who had stopped to argue about whether the warning was real.
+A target.
 
-"It is real," Felix said. He took the runner's arm and put it over Piers's shoulder. "Go."
+Rowan cracked his knuckles.
 
-Piers made a face but took the weight. That left Felix at the door, Mira closest to the stair, Rowan on the steps, and Clara in the middle with her hands ready to pull anyone who froze.
+"Front."
 
-Felix looked at them and had one plain thought. They were tired, underfed, and still here. That was better than brave.
+Clara checked her case.
 
-* * *
+"Med."
 
-The first sign of the Choir peak was not a sound. It was the loss of one.
+Felix checked [Nera].
 
-The yard bell outside struck, Felix saw the hammer move, and no ring came after it. A shout from the stair opened into nothing. The air still moved, boots still hit stone, but the world had gone flat and dead around every movement.
+"Cover."
 
-Felix raised his hand. Forty. He had tallied forty in the yard and the rooms. Twenty-six were already down the stair or through the side door. Fourteen were still behind him.
+Tomas held rope.
 
-A Veil came around the far corner.
+"Line."
 
-It wore a camp coat and moved too fast for the narrow space, with gray fingers long against the wall. Another came behind it, low to the floor, and a third climbed over the second one's shoulder as if the corridor were a nest mouth. Felix did not wait for them to reach the crowd. He stepped into the middle of the hall and set **[Thessa]** in front of his chest.
+Piers held sand.
 
-The first Veil hit the shield.
+"Sand."
 
-The blow drove Felix back one step, and pain went up his arm into his shoulder. He kept the shield up. That was the whole job. He did not need to win the corridor. He needed to hold it long enough for hands to pull people away behind him.
+Mira held chalk.
 
-He looked over the rim and used **[Trail]**.
+"Map."
 
-A thin washed-out line of light showed on the stone, faint but clear, where boots had dragged and where the Veils' feet had scraped the floor. In the dead silence it was easier to trust than his ears. The lines told him where the next body would come from before he saw the body itself. He shifted **[Thessa]** left, then down, then hard into the door frame as another gray hand reached for the gap.
+Lysette held the key.
 
-Rowan's spear flashed past Felix's shoulder and drove one Veil back. Felix did not hear the hit. He felt the shake through the floor.
+"Lead."
 
-Mira grabbed a cook by the collar and pulled him toward the stair. Piers shoved two younger workers ahead of him, his mouth moving in words Felix could not hear. Clara pointed, counted on her fingers, then pointed again. Her hands were quick and sure in the silence.
+Eden held nothing.
 
-Fourteen became eleven.
+"Point."
 
-Felix caught a claw on the shield's rim and felt it skid across the iron. He slammed the edge forward and pushed the Veil into the wall. His rifle was still on his back, useless at this distance, so he left it there. He had the shield, the narrow hall, and the lines on the floor. That was enough if he kept his head.
+They looked at him.
 
-A Veil dropped from the stair side.
+Eden shrugged.
 
-Felix saw the drag mark a breath before he saw the body. He turned and drove **[Thessa]** down, hard. The Veil hit the iron and folded under it. Felix felt the cut along his ribs a moment later, warm under his coat, but he stayed on his feet.
+"Point."
 
-Eleven became six. Rowan leaned in close, his face tight, and made a sharp sign toward the stair. Go.
+Rowan grinned.
 
-Felix shook his head once and pointed back at the doors. Not yet.
+"Big and quiet."
 
-The look Rowan gave him was angry and afraid at the same time. It was the look of someone who wanted to argue and had no sound to do it with. Felix almost smiled. If they lived through this, Rowan would make the noise for both of them.
+"You're not quiet," Mira said.
 
-Another Veil came low, crawling under the reach of Rowan's spear.
+"I can be."
 
-Felix stepped on its wrist with his boot and pinned it to the stone. The thing turned its gray face up at him, mouth open in a sound he could not hear. He held it there long enough for Clara to pull an older man past the stair rail.
+He knocked a chair over.
 
-Six became three.
+Piers clapped.
 
-The corridor smelled of stone dust, wet wool, and old iron. Felix's arm shook now. The shield was holding, but every hit took something from him. He marked the last three with his eyes. A runner, a boy from the stores, and mira.
+Lysette closed her eyes.
 
-Mira pushed the boy first. The runner slipped, caught the rail, and went.
+"Out. Sleep."
 
-Mira looked back at Felix. He made the only sign he had left. He slapped his hand toward the stair.
+They went.
 
-She went. Three became none, and felix should have turned then.
+Sera caught Mira's sleeve.
 
-He did not, because the **[Trail]** line on the floor shifted under the far door and he saw one more drag mark coming fast. Someone had been left behind, or someone had come back for a bag. It did not matter which. The mark was moving toward the corridor.
+"Bring her."
 
-Felix stepped forward instead of back. Rowan grabbed at his coat and missed.
+Mira nodded.
 
-A camp runner came out of the side room with both hands over his ears, eyes wide, mouth open in a silent shout. He ran the wrong way, straight toward the dark end of the hall.
+"I will."
 
-Felix caught him by the shoulder and spun him around. The runner fought him for half a breath, blind with panic, then saw Felix's face and stopped. Felix pointed once at the stair.
+Bran looked up.
 
-The runner went. Behind him, a Veil lunged.
+"Please."
 
-Felix got **[Thessa]** up in time, but the angle was bad. The impact knocked him sideways into the wall. Stone scraped his shoulder. A gray claw slid under the shield rim and cut across his ribs, sharp and hot.
+Mira touched his shoulder.
 
-He bit down on the pain and shoved back.
+"Promise to try."
 
-Rowan's **[Oris]** came in over the shield and pinned the Veil to the floorboards at the edge of the hall. The spear shook in Rowan's hands. He was close enough that Felix could see the sweat on his face and the anger in it.
+Bran nodded.
 
-Felix used that anger as a clock. If Rowan was still angry, they were still alive. He looked down.
+Mira went.
 
-The **[Trail]** lines were everywhere now, thin pale marks crossing and fading over the stone. The Veils moved in short rushes, then hugged the wall, then rushed again. They were not blind in the dark. They were listening with their whole bodies, the way hunting things did.
+The night was cold.
 
-Felix tapped Rowan's wrist twice and pointed left. Rowan understood. He pulled the spear free and swept it low across the left side of the corridor. The point forced a crawling Veil back into the doorway.
+Eden was on the step.
 
-Felix slammed **[Thessa]** into the right side and held. For three breaths nothing moved except the shake in his own arms.
+"You're always here," Mira said.
 
-Then Clara was there at the stair edge, waving both hands hard. Her face was white, but her signs were clear. Out. Out now.
+"Good spot."
 
-Piers appeared behind her, counted on his fingers, then held up both hands twice. Twenty. Twenty already down.
+She sat.
 
-Felix had tallied forty in total: twenty-six before the silence and fourteen in the hall.
+"Scared?"
 
-Piers was counting the ones he could see below. Good. He was still counting.
+"Yes."
 
-Felix gave him one sharp nod. Another Veil hit the shield.
+"Me too."
 
-This one came high, jumping off the wall. Felix took the blow on the upper rim and felt his boots slide on the stone. The cut in his side tore wider. Warm blood ran under his belt.
+They sat.
 
-He stayed up. He had one thought, plain and dry. If he fell here, Rowan would try to carry him, and then Rowan would die too. So he did not fall.
+The chapel was dark.
 
-Felix drove his knee into the Veil's body and pushed it back into Rowan's reach. Rowan struck with the butt of **[Oris]**, not the point, because there was no room for a full thrust. The hit was ugly and hard. It worked.
+"Tomorrow we go deep," Mira said.
 
-The corridor cleared for one breath.
+"Yes."
 
-* * *
+"You better not run off."
 
-Felix let out a breath he could not hear and took one step back.
+Eden looked at her.
 
-Rowan pulled him by the shoulder, and together they gave ground toward the stair. The Veils came after them, crowding the narrow hall, claws on stone, faces wrong in the dead quiet. Felix watched the lines on the floor and moved where they were thin.
+"I won't."
 
-At the stair head he turned **[Thessa]** once more and held the opening while Rowan went down first. Then Felix backed after him, one step, then another, keeping the shield between the squad and the dark corridor.
+"Promise?"
 
-When his boot hit the lower floor, Clara grabbed his coat and pulled him aside. Rowan slammed the door. The lock bar fell into place.
+He hesitated.
 
-Felix stood with his back to the wall and the shield still up, his breath tearing in and out of him. The yard beyond the doors was moving again in silent panic, but the people were moving away. He tracked them by habit, by heads and coats and the gaps between them.
+Then.
 
-Forty. He had counted them out, and forty. Clara touched his side and looked at the blood on her hand.
+"Yes."
 
-Felix followed her eyes and saw the cut under his torn coat. It was bad enough to hurt and not bad enough to matter. He lifted his head toward the far end of the yard.
+Mira studied him.
 
-Harrow stood there by the store wall, one hand pressed to his side, his face tight with pain. The graft under his coat was swelling, pushing against the cloth in a shape that did not belong to a man. Felix lowered **[Thessa]** an inch.
+"Okay."
 
-The Choir peak had passed through them, and something worse was coming.
+She stood.
+
+"Sleep."
+
+"You too."
+
+She went.
+
+Eden stayed.
+
+The hatch was chained.
+
+The stone was quiet.
+
+He touched the circle mark through the chain.
+
+Cold.
+
+Sleeping.
+
+Not for long.
+
+He went inside.
+
+The squad slept in piles.
+
+Lysette at the table.
+
+Rowan on the floor.
+
+Clara by the wall.
+
+Felix by the window.
+
+Tomas and Piers in chairs.
+
+Mira on the couch.
+
+Eden took the last corner.
+
+He closed his eyes.
+
+Tomorrow.
+
+0500.
+
+He slept.
+
+For a while.
+
+The dream was the hall.
+
+Names.
+
+Voices.
+
+His name.
+
+He woke.
+
+Grey light.
+
+Time.
+
+He stood.
+
+Lysette was awake.
+
+Of course.
+
+"Ready?" she asked.
+
+"No."
+
+"Good. Let's go."
+
+The squad woke.
+
+Gear.
+
+Rope.
+
+Chalk.
+
+Vials.
+
+Coil.
+
+Sand.
+
+They moved.
+
+The yard was dark.
+
+The hatch opened.
+
+The dark breathed.
+
+Eden went first.
+
+"Left," he said.
+
+They followed.
+
+The hall was quiet.
+
+Too quiet.
+
+Mira marked.
+
+The arrows were still there.
+
+Bran's chamber.
+
+Empty.
+
+Next chamber.
+
+Mira listened.
+
+A song.
+
+Soft.
+
+Broken.
+
+A girl's voice.
+
+Lila.
+
+Mira pressed her hand to the wall.
+
+"We're here."
+
+The song stopped.
+
+A whisper.
+
+"Bran?"
+
+Mira smiled.
+
+"Sent us."
+
+A sob.
+
+"Is he alive?"
+
+"Yes."
+
+The sob broke.
+
+Mira looked at Rowan.
+
+Rowan wedged.
+
+Eden pulled.
+
+Stone moved.
+
+A girl came out.
+
+Small.
+
+Dark hair.
+
+Bran's eyes.
+
+Lila.
+
+Clara caught her.
+
+"Can you walk?"
+
+Lila nodded.
+
+Lysette said, "Out."
+
+The hall breathed.
+
+A whisper.
+
+*Mira.*
+
+Mira froze.
+
+Eden grabbed her.
+
+"Go."
+
+They ran.
+
+Faces came.
+
+Three.
+
+Felix shot.
+
+Rowan blocked.
+
+Eden cut.
+
+Clara carried Lila.
+
+Mira marked as she ran.
+
+Arrows.
+
+Exit.
+
+The crawl.
+
+Hands.
+
+Light.
+
+Out.
+
+Lila blinked at rain.
+
+Alive.
+
+Bran came running from the clinic.
+
+"Lila!"
+
+Lila screamed.
+
+"Bran!"
+
+They hit each other.
+
+Held.
+
+Cried.
+
+Mira fell on the grass.
+
+Four.
+
+Sera.
+
+Bran.
+
+Hanna.
+
+Lila.
+
+Four names.
+
+Lysette counted.
+
+All squad here.
+
+All safe.
+
+Eden bleeding.
+
+Again.
+
+Clara glared.
+
+"Sit."
+
+Eden sat.
+
+Mira laughed.
+
+Tired.
+
+Happy.
+
+Four.
+
+The captain arrived at 0600.
+
+He saw them.
+
+Muddy.
+
+Bleeding.
+
+Alive.
+
+Four rescued.
+
+He said nothing.
+
+Lysette handed him the report.
+
+"You're late."
+
+He took it.
+
+The sun rose.
+
+The squad sat in the grass.
+
+Broken.
+
+Together.
+
+Mira wrote.
+
+*4 back.*
+
+She smiled.
+
+The count was changing.
+
+The days after the gate woke were strange.
+
+The school was broken.
+
+Classes moved to the west wing.
+
+The chapel was closed.
+
+Guards stood where students used to eat.
+
+Mira hated it.
+
+But she hated the hole more.
+
+She visited the board every morning.
+
+Twelve names.
+
+Still twelve.
+
+No more rescues.
+
+The seal held.
+
+The captain's men found no more chambers.
+
+Maybe that was true.
+
+Maybe not.
+
+Mira kept the chalk.
+
+Bran and Lila went to class.
+
+Lila jumped at bells.
+
+Bran held her hand.
+
+Mira sat with them.
+
+"Stupid bells," Mira said.
+
+Lila nodded.
+
+"Stupid."
+
+Bran smiled.
+
+Sera came back to committee work.
+
+With a cane.
+
+Lysette tried to forbid it.
+
+Sera ignored her.
+
+Mira loved her.
+
+Felix repaired the relay box for evidence.
+
+Tomas organized files.
+
+Piers made labels.
+
+Bad ones.
+
+Rowan helped rebuild the yard wall.
+
+Clara ran the clinic.
+
+Eden...
+
+Eden was quiet.
+
+More than usual.
+
+Lysette watched him.
+
+Mira watched him.
+
+He stayed.
+
+That was enough.
+
+For now.
+
+The week passed.
+
+Rain.
+
+Sun.
+
+Mud.
+
+The crater became a construction site.
+
+The mouth became a story.
+
+People said gas.
+
+People said collapse.
+
+People moved on.
+
+The squad didn't.
+
+Mira wrote.
+
+The names stayed.
+
+The board stayed.
+
+At night she dreamed of the hall.
+
+She woke.
+
+Counted.
+
+One. Sera.
+Two. Bran.
+Three. Lila.
+
+Alive.
+
+She slept again.
+
+The work was not over.
+
+She knew.
+
+Eden knew.
+
+Lysette knew.
+
+But today the yard had sun.
+
+Piers was trying to teach the twins to throw sand.
+
+It was going badly.
+
+Mira laughed.
+
+Real.
+
+She took it.
+
+Lysette reopened the school yard.
+
+New stone.
+
+New grass.
+
+A patch.
+
+Not the same.
+
+But there.
+
+The students came.
+
+Careful.
+
+Then normal.
+
+Kids ran.
+
+Bells rang.
+
+No cracks.
+
+No whispers.
+
+Mira watched.
+
+Piers played with the twins.
+
+Pia threw sand.
+
+Ruo laughed.
+
+Tomas watched.
+
+Proud.
+
+Rowan fixed a bench.
+
+Broke it.
+
+Fixed it again.
+
+Clara set up a new clinic corner.
+
+Brighter.
+
+Sera helped.
+
+Bran and Lila studied.
+
+Hanna brought bread.
+
+Dalen and Nia visited.
+
+A family made of survival.
+
+Eden watched from the roof.
+
+Felix joined.
+
+"Old habit," Felix said.
+
+"Yeah."
+
+They watched.
+
+The yard.
+
+The kids.
+
+The squad.
+
+"Quiet," Felix said.
+
+"For now."
+
+"For now."
+
+Felix looked at Eden.
+
+"You going to tell me everything?"
+
+Eden was silent.
+
+"Someday."
+
+Felix nodded.
+
+"Good enough."
+
+They sat.
+
+The wind was cold.
+
+The sun was warm.
+
+Below, Mira waved.
+
+Felix waved back.
+
+Eden didn't.
+
+Mira yelled.
+
+"WAVE!"
+
+Eden waved.
+
+Mira laughed.
+
+Felix snorted.
+
+The yard was alive.
+
+The gate was sealed.
+
+The work waited.
+
+But today.
+
+Sun.
+
+Mira opened her notebook.
+
+New page.
+
+*Arc 2?*
+
+She smiled.
+
+Not yet.
+
+Soon.
+
+She closed it.
+
+And went to eat bread.
+
+With everyone.
+
+Later that week Mira went back to the hall.
+
+With guards.
+
+With lanterns.
+
+The place was empty.
+
+Sealed.
+
+No whispers.
+
+No breath.
+
+Just stone.
+
+She found a scratch on the wall.
+
+Small.
+
+A name.
+
+Not on her list.
+
+She wrote it down.
+
+*Oren.*
+
+One more.
+
+She told Lysette.
+
+Lysette added it.
+
+The count went up.
+
+The work went up.
+
+Mira didn't mind.
+
+One more name.
+
+One more chance.
+
+She sealed the chamber.
+
+Came out.
+
+Breathed.
+
+The sun was bright.
+
+Piers was chasing a chicken.
+
+Why.
+
+No one knew.
+
+Tomas was yelling.
+
+The twins were laughing.
+
+Rowan was helping the chicken.
+
+Badly.
+
+Mira laughed.
+
+The hall was behind.
+
+The yard was here.
+
+She chose here.
+
+For now.
+
+The name went on the board.
+
+Oren.
+
+Unknown.
+
+Not forgotten.
+
+Mira capped the chalk.
+
+One at a time.
+
+The afternoon brought rain.
+
+The squad moved inside.
+
+The committee room.
+
+Warm.
+
+Crowded.
+
+Piers started a game.
+
+Guess the smell.
+
+Terrible game.
+
+Rowan guessed bread every time.
+
+Sometimes right.
+
+Clara refused.
+
+Mira played to win.
+
+Felix left.
+
+Came back.
+
+Left again.
+
+Tomas kept score.
+
+Eden watched.
+
+Lysette read.
+
+Sera cheated.
+
+Bran and Lila laughed.
+
+The twins screamed.
+
+A normal mess.
+
+Mira looked around.
+
+This was rare.
+
+No plan.
+
+No gate.
+
+No blood.
+
+Just bad smells.
+
+Piers held up a sock.
+
+"Guess."
+
+"DEATH," Mira said.
+
+"Correct."
+
+Everyone groaned.
+
+Clara opened a window.
+
+Rain came in.
+
+They closed it.
+
+Rowan broke the handle.
+
+Lysette stared.
+
+Rowan fixed it.
+
+Badly.
+
+Lysette sighed.
+
+The room was loud.
+
+Warm.
+
+Alive.
+
+Mira sat back.
+
+The board was behind her.
+
+Twelve names.
+
+Tomorrow.
+
+Tonight.
+
+This.
+
+She took it.
+
+The rain hit the glass.
+
+Soft.
+
+No whispers.
+
+Just rain.
+
+Eden met her eyes.
+
+He nodded.
+
+She nodded.
+
+The game went on.
+
+Piers brought another sock.
+
+They threw him out.
+
+He came back.
+
+Of course.
+
+The squad.
+
+Arc 1 ended in socks and rain.
+
+Mira smiled.
+
+Good ending.
+
+Night came.
+
+The game ended.
+
+The twins slept.
+
+Sera went to bed.
+
+Bran and Lila too.
+
+The squad stayed.
+
+Lysette made tea.
+
+Real tea.
+
+Eden took a cup.
+
+Mira took a cup.
+
+Rowan took three.
+
+Clara took none.
+
+Felix took one.
+
+Tomas held his.
+
+Piers drank from the pot.
+
+Lysette stared.
+
+Piers smiled.
+
+She gave up.
+
+The room was quiet.
+
+Rain.
+
+Tea.
+
+Warmth.
+
+Mira looked at the board.
+
+Twelve.
+
+She whispered.
+
+"Good night."
+
+No one heard.
+
+Everyone did.
+
+Lysette turned the lamp low.
+
+"Sleep."
+
+They did.
+
+Chairs.
+
+Floor.
+
+Table.
+
+Bad positions.
+
+Good sleep.
+
+Eden woke once.
+
+Checked the door.
+
+Locked.
+
+Sat.
+
+Slept.
+
+Morning came.
+
+Sun.
+
+Birds.
+
+No screams.
+
+Mira woke.
+
+Smiled.
+
+Arc 1 was closing.
+
+She could feel it.
+
+A good close.
+
+Not perfect.
+
+Good.
+
+She woke the others.
+
+Piers fell off the chair.
+
+Normal.
+
+The day began.
+
+Last days.
+
+Good days.
+
+They took them.
+
+The next morning Mira walked the yard.
+
+The new stone.
+
+The wall.
+
+The names.
+
+She touched Oren.
+
+Unknown.
+
+Still.
+
+She would find out.
+
+She went to the office.
+
+Asked.
+
+Old files.
+
+Dust.
+
+A clerk helped.
+
+Oren Vale.
+
+Age 9.
+
+Missing two years.
+
+No family came.
+
+Mira's chest hurt.
+
+She wrote it.
+
+*Oren Vale. 9. Two years.*
+
+She went to the wall.
+
+Carved deeper.
+
+Oren Vale.
+
+Not unknown.
+
+Named.
+
+Sera found her.
+
+"You okay?"
+
+"No."
+
+Sera sat.
+
+"Me neither."
+
+They sat by the wall.
+
+The names held.
+
+The sun hit stone.
+
+Mira breathed.
+
+"One at a time."
+
+"One at a time."
+
+Sera held her hand.
+
+Mira let her.
+
+The squad came.
+
+Saw.
+
+Understood.
+
+No jokes.
+
+Piers put a flower.
+
+Small.
+
+Tomas bowed.
+
+Rowan stood.
+
+Clara touched the stone.
+
+Felix nodded.
+
+Eden looked.
+
+Lysette wrote.
+
+The name stayed.
+
+Oren Vale.
+
+Remembered.
+
+Mira stood.
+
+"Okay."
+
+Okay.
+
+They went to work.
+
+The arc was ending.
+
+The names were not.
+
+The rain stopped.
+
+The squad went to the canteen.
+
+Food.
+
+Noise.
+
+Warmth.
+
+Rowan ate six rolls.
+
+Clara stopped him at seven.
+
+Piers told a story.
+
+Lies.
+
+Mira corrected.
+
+Tomas laughed.
+
+Felix watched.
+
+Sera ate.
+
+Lysette sighed.
+
+Eden ate.
+
+Quiet.
+
+Present.
+
+The window showed the yard.
+
+Wet.
+
+Clean.
+
+The wall stood.
+
+Names.
+
+Stone.
+
+The gate was gone.
+
+Sealed.
+
+Buried.
+
+Mira looked.
+
+Felt good.
+
+Not done.
+
+Good.
+
+She ate.
+
+The bread was warm.
+
+Piers stole it.
+
+She stole it back.
+
+Normal.
+
+The arc was closing.
+
+Scene by scene.
+
+Day by day.
+
+She held each.
+
+The squad.
+
+The wall.
+
+The bread.
+
+The rain.
+
+All of it.
+
+Hers.
+
+She smiled.
+
+Ate.
+
+Lived.
+
+The canteen that day was full.
+
+Students.
+
+Noise.
+
+Normal.
+
+Mira sat with the squad.
+
+Sera ate slowly.
+
+Bran and Lila shared bread.
+
+The twins fought over jam.
+
+Pia won.
+
+Ruo cried.
+
+Piers gave him more jam.
+
+Crisis over.
+
+Rowan told a story about the gate.
+
+It was wrong.
+
+Felix corrected.
+
+Rowan ignored.
+
+Clara made him drink water.
+
+Tomas read a list.
+
+Mira drew.
+
+Eden watched.
+
+Lysette came.
+
+Sat.
+
+Ate.
+
+The squad.
+
+Whole.
+
+Mira looked.
+
+Counted.
+
+Twelve.
+
+All.
+
+She smiled.
+
+The gate was sealed.
+
+The wall was carved.
+
+The bread was warm.
+
+She ate.
+
+Piers stole.
+
+She hit.
+
+Normal.
+
+The arc was closing.
+
+She felt it.
+
+Like a book.
+
+Last pages.
+
+She wanted more.
+
+She also wanted rest.
+
+Both true.
+
+She ate.
+
+The sun through window.
+
+Warm.
+
+The squad loud.
+
+Alive.
+
+Enough.
+
+More than enough.
+
+A win.
+
+She took it.
+
+After food Mira went to the board.
+
+She updated.
+
+Twelve saved.
+
+Seven sealed.
+
+Varin wanted.
+
+Oren named.
+
+She looked at the list.
+
+More.
+
+Always.
+
+But today.
+
+She drew a sun.
+
+Piers added sunglasses.
+
+Bad.
+
+Funny.
+
+She left it.
+
+Lysette came.
+
+Saw.
+
+Sighed.
+
+Left it.
+
+Progress.
+
+Eden came.
+
+Looked.
+
+"Tomorrow?"
+
+"Arc 2."
+
+He nodded.
+
+"You ready?"
+
+"No."
+
+He almost smiled.
+
+"Good."
+
+He left.
+
+Mira sat.
+
+The room was quiet.
+
+The board full.
+
+The arc closing.
+
+She wrote.
+
+*Thank you.*
+
+To who.
+
+To all.
+
+She closed the book.
+
+Went to bed.
+
+Slept.
+
+Dreamed of sun.
+
+No gate.
+
+No dark.
+
+Just sun.
+
+And names on stone.
+
+Safe.
+
+Kept.
+
+Home.
+
+Morning.
+
+She woke.
+
+Ready.
+
+Enough.
+
+Sera found Eden in the hall.
+
+"Hey."
+
+"Hey."
+
+"You don't sleep."
+
+"Sometimes."
+
+"Liar."
+
+He almost smiled.
+
+She looked at his hand.
+
+The scar.
+
+"Does it hurt?"
+
+"Not now."
+
+"Good."
+
+She leaned on the wall.
+
+"Thank you. For coming."
+
+"You came up."
+
+"You came down."
+
+He nodded.
+
+They stood.
+
+Quiet.
+
+"You're strange," she said.
+
+"Yes."
+
+"But good."
+
+He didn't know what to do.
+
+"Okay."
+
+She laughed.
+
+"Go to sleep."
+
+"Yes."
+
+He went.
+
+Sera smiled.
+
+Mira was right.
+
+Strange.
+
+Good.
+
+The hall was quiet.
+
+The school slept.
+
+Arc 1.
+
+Almost done.
+
+She went to bed.
+
+Slept.
+
+No dark.
+
+Just rest.
+
+Mira helped Lysette carry files.
+
+Heavy.
+
+Boring.
+
+Needed.
+
+She counted.
+
+Sixteen.
+
+Seventeen.
+
+Eighteen.
+
+Numbers.
+
+Safe.
+
+Lysette watched.
+
+"You like this."
+
+"Don't tell anyone."
+
+"Secret."
+
+Mira smiled.
+
+The office was small.
+
+Dusty.
+
+But theirs.
+
+Squad room.
+
+Home.
+
+She stacked.
+
+Straight.
+
+Done.
+
+Lysette nodded.
+
+"Good."
+
+Mira sat.
+
+"Arc 1."
+
+"Yeah."
+
+"We did it."
+
+"We did."
+
+Mira looked at the board.
+
+Twelve.
+
+Thirteen.
+
+Oren.
+
+She touched.
+
+"More."
+
+"Later."
+
+"Yeah."
+
+She stood.
+
+"Food."
+
+Lysette followed.
+
+The hall.
+
+Bright.
+
+The squad.
+
+Loud.
+
+Eden.
+
+There.
+
+Good.
+
+Arc 1 ended.
+
+Soft.
+
+Real.
+
+Mira walked.
+
+Forward.
+
+Together.
+
+Always.
+
+The end of the beginning.
+
+The plan was set.
+
+Mira checked the rope.
+
+Tomas checked knots.
+
+Clara checked vials.
+
+Felix checked coil.
+
+Rowan checked shield.
+
+Piers checked sand.
+
+Lysette checked exits.
+
+Eden checked the dark.
+
+Sera checked her cane.
+
+Bran held Lila's hand.
+
+The room was full.
+
+The board was full.
+
+The map was marked.
+
+Mira looked at it.
+
+Arrows.
+
+Circles.
+
+Names.
+
+She touched Lila.
+
+Soon.
+
+She touched Bran.
+
+Promise.
+
+She touched her own name.
+
+Crossed.
+
+Still.
+
+She breathed.
+
+The gate was quiet.
+
+For now.
+
+They would go.
+
+Together.
+
+No one alone.
+
+No one left.
+
+Mira picked up chalk.
+
+"Ready."
+
+Lysette nodded.
+
+"Ready."
+
+The squad moved.
+
+One.
+
+By.
+
+One.
+
+Into the dark.
+
+Into the hall.
+
+Into the work.
+
+Arc 1.
+
+Still.
+
+Going.
+
+Mira held the line.
+
+And did not let go.
+
+The hall smelled like stone and old water.
+
+Mira's lamp shook.
+
+She steadied it.
+
+Breathe.
+
+Count.
+
+Mark.
+
+Arrow.
+
+Step.
+
+The squad behind.
+
+Rowan.
+
+Clara.
+
+Eden.
+
+Lysette.
+
+Felix.
+
+Tomas.
+
+Piers.
+
+All.
+
+She heard Lila singing.
+
+Soft.
+
+Close.
+
+She marked.
+
+There.
+
+Stone.
+
+Gap.
+
+"Now," she whispered.
+
+Rowan wedged.
+
+Eden pulled.
+
+The stone moved.
+
+Lila's face.
+
+Alive.
+
+Mira grabbed.
+
+Pulled.
+
+Out.
+
+"Go," Lysette said.
+
+They went.
+
+The hall woke.
+
+Voices.
+
+Mira ran.
+
+Marked.
+
+Exit.
+
+Light.
+
+Up.
+
+Out.
+
+Rain.
+
+Air.
+
+Bran.
+
+Lila.
+
+Alive.
+
+Mira fell.
+
+Laughed.
+
+Four.
+
+Another name.
+
+Another line.
+
+She would draw it.
+
+Tomorrow.
+
+On the board.
+
+In stone.
+
+Kept.
+
+Alive. She held Lila's hand and did not let go.

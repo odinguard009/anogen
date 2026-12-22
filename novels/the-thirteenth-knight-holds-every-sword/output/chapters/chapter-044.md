@@ -1,207 +1,1471 @@
-# Chapter 44: Sealed Cistern
+# Chapter 44: Mouth Below
 
-The sealed cistern door was colder than the stone around it.
+Clara did not want to go back down.
 
-Rowan stood on the stair with **[Sunward]** up and **[Oris]** ready, watching Lysette test the seal. The notice Harrow had posted was gone. The chain was still there, new metal on old iron, and the lock looked too clean for a place that had been "under repair."
+She went anyway.
 
-Felix held the lamp. Clara stood one step below with her water kit and a coil of rope over her shoulder. Piers carried the hammer. Mira and Tomas waited behind them with drawn blades. Eden was at the back of the group, close to the wall, quiet as usual.
+Sera was safe in the clinic with two patrol guards Lysette had finally forced out of the office. Real guards. Bored, but present. Mira stayed with Sera.
 
-Lysette looked at the lock, then at the hinges.
+The rest of the squad went to the drain.
 
-"Inside," she said.
+Not to breach the gate.
 
-Piers lifted the hammer. "Happily."
+To map it.
 
-"Quietly," Lysette said.
+To confirm.
 
-Piers lowered the hammer by one inch. "Less happily."
+To make a report no one could ignore.
 
-The lock broke on the third hit. The sound went down the stair and came back up again, too loud in the stone.
+Clara carried the med case.
 
-Rowan hated that. Lysette pulled the chain free. The door opened with a wet scrape.
+Her hands were steady.
 
-Cold air breathed out from below. It smelled of old water and iron, with something sweet that did not belong in a cistern. Rowan knew that smell now.
+Her stomach was not.
 
-"Veils," Felix said.
+The drain smelled worse in daylight.
 
-Lysette nodded once. "Keep your shields up."
+Like old coins and wet cloth.
 
-Rowan went first. The stair went down in a tight turn. The lamp light slid over wet stone walls. Puddles lay on the steps. Somewhere below, water moved against stone with a slow slap.
+Rowan went first.
 
-Then the next Choir hum touched the air.
+Eden second.
 
-It was faint down here, not a full silence yet, but enough to make Rowan's teeth feel wrong. The sound in the stair thinned. Felix's breathing close behind him seemed farther away than it should have been.
+Lysette third.
 
-The clock had already started. Rowan reached the last step and saw the cistern.
+Clara fourth.
 
-It was a wide round room cut into rock under the camp. Water stood black and still around a central stone platform. Iron chains hung from the ceiling. Old pipes ran along the walls into the dark. On the far side, another stair climbed to a second door.
+Felix and Tomas above.
 
-Men in camp coats stood on the platform. Three of them. They turned when the lamp light hit them. Their faces were wrong in the same way Rowan had learned to hate. Too still. Too late. The smiles came after the eyes moved.
+Piers held the rope and looked like he regretted every choice in his life.
 
-Veil knights. One of them wore a Wall badge on his coat.
+"Deep breaths," Clara told him.
 
-Rowan lifted **[Sunward]**. "Back!"
+"I'm breathing all of them."
 
-The first Veil jumped from the platform into the shallow water. The splash was loud. The thing came through it faster than it should have.
+"Slowly."
 
-Rowan met it at the bottom step.
+"No."
 
-The Veil's blade hit **[Sunward]** with a hard clang. The force ran through Rowan's arm and into his shoulder. He held the shield, slid one foot back on the wet stone, and drove **[Oris]** over the rim.
+She almost smiled.
 
-The spear point took the Veil in the throat. Gray dust burst over the water. The second Veil came right behind it.
+The side room was ruined.
 
-Rowan had no room to swing wide. The stair was too tight. He slammed **[Sunward]** into the Veil's chest and shoved it back into the black water.
+The wall was broken.
 
-It fell, rose, and came again. Felix fired from the stair above. The shot cracked through the cistern, sharp and close. The Veil jerked back as the slug tore through its shoulder.
+Stone scattered.
 
-It still climbed.
+The circle mark on the floor was cracked.
 
-"Again!" Rowan shouted.
+But still warm.
 
-He heard his own voice, thin and strange. The Choir was getting stronger.
+Clara felt it through her boots.
 
-Felix fired again. The second shot hit the Veil's head. The body broke into gray dust and splashed into the water.
+She knelt by the broken wall.
 
-Another Veil climbed up behind it. Rowan met it with **[Sunward]**, shoved it back, and stabbed over the shield rim. The point punched through its chest. He tore **[Oris]** free and drove the butt into its jaw.
+The dark beyond was not a tunnel.
 
-The third Veil did not rush them. It ran along the platform toward the center of the room.
+It was a hall.
 
-Toward the stone. Rowan saw it then.
+Wide.
 
-A dark stone stood in the middle of the platform, waist-high, set in a ring of iron. Lines had been cut into it, and those lines glowed with a dull gray light. The water around the platform rippled in small circles, though no one had touched it.
+Low.
 
-The hum in the air came from there. Not singing. Not words. A wrong sound that made the mouth useless.
+shadow knights Pillars shadow knights (shadow knights) made of fused stone.
 
-The node.
+And on the walls—
 
-Rowan made the target sign and pointed with **[Oris]**.
+Clara lifted the lamp.
 
-Lysette was already moving. She came down the last steps fast, boots splashing, and threw a knife. It struck the Veil's arm and did nothing useful. The Veil kept running.
+Names.
 
-Lysette jumped off the last step into the water and cut at its legs. The blade opened its coat and bit flesh. Gray dust leaked out. The Veil kicked her away. She fell back into the water, rolled, and came up with her knife still in hand.
+Scratched.
 
-Mira and Tomas hit the water from the left, shouting without sound now as the Choir thickened. Piers slipped on the stair, caught himself, and swore in a voice Rowan could barely hear.
+Carved.
 
-Mira reached the platform first. She cut at the Veil's back. It twisted and caught her wrist. Tomas slammed into its side and drove it off balance.
+Painted.
 
-The Veil kicked him in the chest. Tomas fell into the water hard. Mira grabbed the Veil's coat and pulled, boots sliding on wet stone.
+Hundreds.
 
-The Veil tore free and reached the stone. It put both hands on it.
+Some old.
 
-The hum deepened. Rowan felt it in his chest. His tongue went heavy in his mouth. He tried to shout to Felix and heard only a broken breath.
+Some fresh.
 
-No more words. Clara grabbed his sleeve and pointed hard at the stone.
+Sera Iven had been there.
 
-He understood. Break it, and rowan went into the water. It was knee-deep and colder than ice. The bottom was slick with old mud. Every step tried to pull his boots sideways.
+Leni.
 
-A fourth Veil came up from under the black water near the platform. Rowan did not see it until the water broke.
+Maren.
 
-It grabbed his shield rim. The pull almost took him down.
+Kellan.
 
-Rowan drove his boots into the mud and leaned back. The Veil's face came out of the water close to his own, gray lips peeled from gray teeth. Its grip was strong and wet and wrong.
+Names she knew.
 
-"Rowan!" Clara shouted.
+Names she didn't.
 
-He could barely hear her. The Choir ate the edge of her voice.
+Clara's throat closed.
 
-He dug his boots in harder. The water dragged at his legs. The Veil pulled again, trying to bring the shield, and him, under.
+Eden stood beside her.
 
-Rowan gave it his shoulder instead of his balance. He let the shield dip for one heartbeat, then slammed it forward into the Veil's mouth.
+His face was stone.
 
-Teeth broke on the metal. Clara swung the rope coil and hit the Veil across the eyes.
+Lysette came up.
 
-It was not much. It was enough.
+She saw the names.
 
-Rowan ripped **[Sunward]** free, slammed the shield boss into the Veil's face, and stepped wide so Felix had a line. Felix fired from the stair. The shot took the Veil through the side of the head.
+Her breath left her.
 
-Gray dust washed over the black water.
+Rowan said, "Gods."
 
-Rowan staggered, caught his balance, and pushed toward the platform. He swung **[Sunward]** at another hand reaching from the water and smashed the fingers away. Then he lunged, planted his spear, and hauled himself up onto the stone.
+Piers whispered from above, "What? What is it?"
 
-The Choir pressed harder.
+No one answered.
 
-Felix's next shot came late because he had to make sure of his line. Mira and Tomas were fighting another Veil near the pipe wall, hands moving in quick signs Rowan could not read. Lysette pointed two fingers toward the stone and then to Rowan.
+Clara stepped into the hall.
 
-Break it now. Rowan climbed onto the platform. The Veil at the node turned.
+"Clara," Lysette said.
 
-Up close, its camp coat was soaked and stiff. Its eyes were pale. Its mouth moved, maybe trying to speak, maybe trying to pray to the stone under its hands.
+"One step."
 
-Rowan did not care. He drove **[Oris]** into its chest. The Veil staggered back, still holding the stone. Rowan yanked the spear free and hit it with **[Sunward]**. The shield blow broke its grip. The Veil fell into the water.
+She took one step.
 
-Tomas jumped in and finished it with a blade through the neck. He shoved the body under, then climbed back onto the stone with water pouring off his coat. He grabbed Rowan's shoulder and pulled him toward the node before the water could drag them apart. Rowan nodded once and pushed himself back to his feet.
+The hall breathed.
 
-The node stone kept humming. Rowan raised **[Oris]** and stabbed the carved lines.
+Cold air moved over her skin.
 
-The spear point sparked and slid off. He tried again. The stone was harder than it looked. Clara climbed onto the platform beside him, soaked to the knees. She pointed at the water around the base, then made a lifting sign.
+The names on the wall seemed to shift.
 
-Rowan looked down. The glow was strongest where the stone met the water.
+Not moving.
 
-Clara took the water flask from her belt, held it with both hands, and breathed once. Her shoulders tightened. Then the black water around the stone rose.
+Just... watching.
 
-It did not splash. It lifted in a thick ring, turning as if a hand had caught it from below.
+A whisper came.
 
-The glow under the stone showed clearer. A crack. A seam, and rowan understood. He reversed **[Oris]**, set the butt against the seam, and drove the spear in with all his weight.
+Not one voice.
 
-The crack widened. Felix fired one more shot into the upper line of the stone.
+Many.
 
-The carved face split. The hum broke. The sound came back like air after being held too long.
+Mothers. Children. Men. Women.
 
-Water fell as people gasped and someone swore. Piers shouted, "I hated that!" from the stair, and no one told him to be quiet.
+All saying names.
 
-Rowan pulled **[Oris]** free. The node stone was dead. But the water beside the platform was still moving. Not in circles now.
+Clara's name.
 
-It was being pulled down. Rowan turned.
+She froze.
 
-Beside the broken node, at the edge of the platform, the black water spun around a narrow crack in the rock floor. The crack was too dark. It did not look like a hole full of water. It looked like a place where the dark had opened its mouth.
+The whisper grew.
 
-A gray seam ran along its edge. A Mawgate. Rowan had heard the word once from a Wall man and not understood it. Now he understood.
+*Clara. Clara. Clara.*
 
-A Mawgate was a tunnel gate in the ground, a Hush gate. It did not just let bad things through. It pulled at the place around it. You did not burn a tunnel like that. Fire would only leave the hole open.
+A hand touched her shoulder.
 
-You had to close it. The black-armored man dropped onto the platform from the upper stair. Rowan spun, shield up.
+She flinched.
 
-The hooded man did not look at him. His black plate was cracked across one shoulder, and his left arm moved stiffly. **[Exa]** was in his hand.
+Eden.
 
-He went straight to the tunnel gate. A Veil crawled out of the water behind him.
+"Code," he said.
 
-"Behind you!" Rowan shouted.
+Clara swallowed.
 
-The black-armored man turned as if he had heard the words before they were spoken. The Veil leaped.
+"Rowan broke the chair."
 
-**[Exa]** snapped open. The two black wings flared wide and caught the Veil in the chest. The force threw it back into the water. The Veil thrashed and grabbed for the platform edge.
+Eden nodded.
 
-The man folded the wings, stepped in, and drove the lance down through the Veil before it could rise. He twisted the lance free and kicked the breaking body back into the black water.
+"Come back."
 
-Gray dust spread across the surface. Then he knelt by the gray seam.
+She stepped back.
 
-Rowan wanted to ask what he was doing. He also wanted the hole gone.
+The whispers faded.
 
-The hooded man set one hand on the stone beside the tunnel gate. His other hand held **[Exa]** low. The air around the crack changed. The pull weakened for a breath.
+Her heart hammered.
 
-The man drove the butt of the lance into the stone at the seam's edge, once, then again, in a pattern Rowan could not follow. It was not wild. It was exact.
+Lysette grabbed her arm.
 
-The gray seam shuddered. The black water slapped hard against the platform.
+"Don't do that again."
 
-"Back," Lysette said.
+"I had to see."
 
-Rowan grabbed Clara's arm and pulled her away. The hooded man struck the seam one last time. The tunnel gate snapped shut.
+"Now you've seen."
 
-The sound was like a heavy door closing under water. The pull stopped. The black crack became stone again, wet and ordinary, as if it had never opened.
+Clara nodded.
 
-The cistern went still. For a moment no one moved.
+She had.
 
-Then Piers said, very quietly, "I would like to leave this room now."
+The hall was full of names.
 
-Rowan let out a breath that shook. The node was broken. The gray seam was closed, and the Choir hum was gone.
+And the names were still speaking.
 
-They had done it. He looked at the hooded man. The black armor was worse than before. The crack across the shoulder had spread. Dark blood marked the edge of the plate at his arm.
+Tomas lowered a camera box on rope.
 
-The man stood, swayed once, and looked down through the iron grate at the far end of the platform. Rowan followed his gaze.
+Old model. School equipment. No screen.
 
-Below the grate, deeper under the cistern, water moved again. Not from the closed seam.
+It clicked.
 
-From farther down. A tunnel mouth opened in the dark below, half-flooded, going deeper into the rock.
+Flash.
 
-The water flowing out of it carried the same sweet wrong smell. The nest was not in this room.
+The hall lit white.
 
-It was below it.
+For one second Clara saw everything.
+
+Pillars.
+
+Names.
+
+And at the far end.
+
+A door.
+
+Stone.
+
+Circle mark.
+
+Open.
+
+A dark mouth.
+
+Something moved inside it.
+
+Clara grabbed Eden's coat.
+
+"Close your eyes."
+
+The flash died.
+
+Darkness came back.
+
+The afterimage burned.
+
+A shape.
+
+Too many arms.
+
+Or no arms.
+
+Just edges.
+
+Eden had seen it too.
+
+He didn't speak.
+
+Rowan pulled Clara back.
+
+"Out."
+
+They moved.
+
+The hall whispered.
+
+Names.
+
+Softer.
+
+Angrier.
+
+The circle mark on the floor cracked again.
+
+Lysette pushed Rowan.
+
+"Go!"
+
+They climbed.
+
+The crawl.
+
+The drain.
+
+The grate.
+
+Light.
+
+Air.
+
+Rain.
+
+They came out gasping.
+
+Clara fell to her knees.
+
+Rowan vomited in the grass.
+
+Eden stood very still.
+
+Lysette held the camera box.
+
+Tomas pulled it up.
+
+"Did it work?"
+
+Lysette opened it.
+
+The film was inside.
+
+Maybe.
+
+Maybe not.
+
+Piers looked at Clara.
+
+"Are you okay?"
+
+Clara laughed.
+
+It came out wrong.
+
+"No."
+
+Piers nodded.
+
+"Same."
+
+Felix looked at Eden.
+
+"You saw it."
+
+Eden nodded.
+
+"Yes."
+
+"What was it?"
+
+Eden looked at the drain.
+
+"Not a person."
+
+The answer was not enough.
+
+It was all he had.
+
+Clara stood.
+
+Her legs shook.
+
+"I saw names," she said. "All over the walls. Hundreds."
+
+Lysette's face hardened.
+
+"Evidence."
+
+"Yes."
+
+Clara looked at her own hands.
+
+They were dirty.
+
+She scrubbed them on her coat.
+
+The names felt stuck.
+
+She could still hear hers.
+
+*Clara. Clara. Clara.*
+
+She pressed her hands over her ears.
+
+Eden touched her wrist.
+
+"You're here," he said.
+
+She nodded.
+
+"Here."
+
+Rowan wiped his mouth.
+
+"Never again."
+
+Lysette said, "Again. With more proof."
+
+Rowan groaned.
+
+But he nodded.
+
+They always went back.
+
+That was the squad.
+
+Stupid.
+
+Brave.
+
+Together.
+
+Clara picked up the med case.
+
+"I need to check Sera," she said.
+
+It was an excuse.
+
+It was also true.
+
+Lysette nodded.
+
+"Go."
+
+Clara walked fast.
+
+The clinic smelled like mint.
+
+Sera was asleep.
+
+Mira sat beside her reading the romance book aloud.
+
+Badly.
+
+Sera smiled in her sleep.
+
+Clara stood in the doorway.
+
+This.
+
+This was what the names wanted to take.
+
+She would not let them.
+
+She went to the sink and washed her hands.
+
+The water ran clear.
+
+She washed again.
+
+And again.
+
+Mira looked up.
+
+"Hey."
+
+"Hey."
+
+"You okay?"
+
+Clara looked at her.
+
+"No. But I brought proof."
+
+Mira's eyes sharpened.
+
+"Good."
+
+Clara sat down.
+
+The room was warm.
+
+The whispers were far.
+
+For now.
+
+The way out was not clear.
+
+A sound came from the side of the hall.
+
+A scrape.
+
+Clara turned.
+
+A borrowed face pulled itself from behind a pillar.
+
+Then another.
+
+Three.
+
+No.
+
+Four.
+
+Lysette swore.
+
+"Back to the crawl!"
+
+Rowan planted his shield.
+
+"Go first!"
+
+Clara grabbed Tomas's camera line and yanked.
+
+"Pull it!"
+
+The box scraped stone.
+
+The first borrowed face lunged.
+
+Rowan hit it with the shield.
+
+The impact rang through the hall.
+
+Names whispered louder.
+
+Clara stumbled.
+
+The whispers were in her teeth.
+
+*Clara. Clara.*
+
+She pressed her hands to her ears.
+
+Eden grabbed her arm.
+
+"Move!"
+
+A second face came low.
+
+It went for Clara's legs.
+
+Clara saw it.
+
+She dropped the lamp.
+
+The lamp rolled.
+
+Light swung wild.
+
+The face flinched.
+
+Clara kicked it.
+
+Hard.
+
+Her boot hit something soft and wrong.
+
+It hissed.
+
+Lysette fired.
+
+The mana shot cracked.
+
+Stone chips flew.
+
+The third face climbed a pillar.
+
+Too fast.
+
+It dropped toward Rowan.
+
+"Above!" Clara shouted.
+
+Rowan looked up too late.
+
+Eden was already there.
+
+He jumped.
+
+Caught the thing in midair.
+
+They hit the ground.
+
+Eden rolled.
+
+The thing clawed.
+
+Clara ran in.
+
+She didn't think.
+
+She swung the med case.
+
+Metal hit skull.
+
+The case popped open.
+
+Bandages flew.
+
+The thing shrieked.
+
+Eden drove his knee into it.
+
+It went still.
+
+Not dead.
+
+Nothing down here seemed dead.
+
+Clara grabbed the vials.
+
+One. Two. Three.
+
+All there.
+
+She shoved them into her coat.
+
+Rowan was backing up.
+
+Two faces on his shield.
+
+He slid.
+
+"Rowan!" Clara yelled.
+
+Lysette fired again.
+
+One face fell.
+
+The other climbed the shield.
+
+Its mouth opened.
+
+Clara's voice came out.
+
+"Help me."
+
+Clara froze.
+
+Her own voice.
+
+From that thing.
+
+Eden threw the lamp.
+
+The lamp hit the face.
+
+Oil splashed.
+
+Fire caught on the oil.
+
+A small flame.
+
+The face screamed.
+
+It fell back.
+
+Rowan shoved.
+
+The thing tumbled into the dark.
+
+The fire went out.
+
+Smoke rose.
+
+The hall hated smoke.
+
+The whispers turned to shrieks.
+
+Clara covered her ears.
+
+"Go!"
+
+Rowan turned.
+
+He grabbed Clara.
+
+Lifted her.
+
+Ran.
+
+Eden and Lysette covered.
+
+Eden used the knife.
+
+Short. Fast.
+
+He cut a hand reaching from the wall.
+
+Black blood.
+
+Lysette fired twice.
+
+The shots echoed.
+
+The names on the wall shook.
+
+A crack ran through stone.
+
+The door at the far end groaned.
+
+Something pushed from inside.
+
+The pressure hit Clara's chest.
+
+She couldn't breathe.
+
+Rowan ran.
+
+Eden shoved Lysette into the crawl.
+
+"Up!"
+
+Lysette climbed.
+
+Clara climbed.
+
+Rowan pushed.
+
+Eden came last.
+
+A hand grabbed his boot.
+
+Clara turned.
+
+She saw Eden kick.
+
+She saw the dark.
+
+She saw the shape behind the door.
+
+Tall.
+
+Thin.
+
+Mouth.
+
+She reached down.
+
+Eden grabbed her hand.
+
+Clara pulled.
+
+Lysette pulled.
+
+Eden came through.
+
+They crawled.
+
+The hall screamed.
+
+The names screamed.
+
+Clara's own voice screamed back.
+
+She crawled.
+
+Stone tore her knees.
+
+She crawled.
+
+Light.
+
+The grate.
+
+Hands.
+
+Piers and Tomas.
+
+They pulled.
+
+Clara came out into rain.
+
+She rolled onto her back.
+
+Alive.
+
+Eden came out.
+
+Lysette.
+
+Rowan.
+
+All alive.
+
+The grate clanged.
+
+Tomas dropped it.
+
+Piers threw the chain.
+
+Felix locked it.
+
+Boom.
+
+From below.
+
+Boom.
+
+Then silence.
+
+Clara lay in the rain.
+
+Her chest heaved.
+
+Her hands shook.
+
+The med case was gone.
+
+She still had the vials in her coat.
+
+Three.
+
+She laughed.
+
+It hurt.
+
+Rowan sat up.
+
+"Everyone?"
+
+"Here," Lysette said.
+
+"Here," Eden.
+
+"Here," Clara.
+
+"Here," Felix.
+
+"Here," Tomas.
+
+Piers raised a hand.
+
+"Traumatized."
+
+Clara laughed again.
+
+Tears came.
+
+She let them.
+
+The whispers were gone.
+
+The rain was real.
+
+She sat up.
+
+Lysette was holding the camera box.
+
+"It better have worked," Lysette said.
+
+Clara nodded.
+
+She had seen it.
+
+The wall of names.
+
+The door.
+
+The mouth.
+
+It would stay in her.
+
+But now it was in the camera too.
+
+Proof.
+
+She stood.
+
+Her knees bled.
+
+She didn't care.
+
+"Let's go," she said.
+
+They went.
+
+Behind them the grate hummed.
+
+Once.
+
+Then stopped.
+
+That evening Lysette developed the film in the school's old dark room.
+
+Felix helped.
+
+Mira paced.
+
+Eden stood by the door.
+
+The red light made everyone look dead.
+
+Piers said so.
+
+Tomas told him to stop.
+
+The first print came out.
+
+Grey.
+
+Blurry.
+
+Pillars.
+
+Maybe.
+
+The second.
+
+Names on stone.
+
+Clearer.
+
+Mira grabbed it.
+
+"Look."
+
+Scratches.
+
+Dozens.
+
+A name she recognized.
+
+*Hanna Wess.*
+
+The old woman from the clinic.
+
+Alive.
+
+But her name was on the wall.
+
+Mira's stomach turned.
+
+"She's not missing."
+
+"Yet," Felix said.
+
+Lysette shot him a look.
+
+Felix shut up.
+
+The third print.
+
+The door.
+
+Open.
+
+And in the mouth of it.
+
+A blur.
+
+A shape.
+
+The camera had caught something.
+
+Not clear.
+
+Not human.
+
+A vertical smear of dark.
+
+Like a person stretched too tall.
+
+Like a mouth in the shape of a man.
+
+Mira dropped the print.
+
+Lysette picked it up.
+
+Her hand was steady.
+
+Her face was not.
+
+Eden looked at it.
+
+The pressure in his teeth returned.
+
+He knew.
+
+Not what it was.
+
+What it felt like.
+
+Hunger.
+
+A system that ate.
+
+Lysette put the print in the file.
+
+"Evidence," she said.
+
+"Of what?" Piers asked.
+
+No one answered.
+
+How do you report a mouth?
+
+How do you report names on a wall?
+
+Lysette closed the file.
+
+"Of trespass. Of unlawful confinement. Of missing persons."
+
+Human words.
+
+Safe words.
+
+Mira understood.
+
+You couldn't hand a monster to the city.
+
+You could hand them a crime.
+
+Clara came in.
+
+She looked at the prints.
+
+Her face went pale.
+
+"That's what I saw."
+
+Lysette nodded.
+
+"We have it."
+
+Clara sat down.
+
+"Good."
+
+She looked exhausted.
+
+Mira handed her the bad tea.
+
+Clara drank it.
+
+"We're going back," Clara said.
+
+Not a question.
+
+Lysette nodded.
+
+"Yes."
+
+Eden said, "We need to close it."
+
+Everyone looked at him.
+
+"The door," he said.
+
+Lysette's eyes sharpened.
+
+"Can it be closed?"
+
+Eden thought of the circle mark.
+
+The names.
+
+The count.
+
+"I don't know."
+
+Honest.
+
+Lysette nodded.
+
+"Then we learn."
+
+Mira picked up the print of the names.
+
+Hanna Wess.
+
+Still alive.
+
+Still on the wall.
+
+"We learn fast," Mira said.
+
+The red light hummed.
+
+The prints dried.
+
+The mouth in the picture stared at nothing.
+
+Mira turned it face down.
+
+She had seen enough.
+
+Outside, the chapel bell rang.
+
+Normal.
+
+No delay.
+
+Mira flinched anyway.
+
+Eden noticed.
+
+He didn't say anything.
+
+He just stayed by the door.
+
+Watching.
+
+Guarding.
+
+The way he always did.
+
+Mira looked at the blue thread on her wrist.
+
+One name back.
+
+Hundreds still on the wall.
+
+She touched the thread.
+
+"Tomorrow," she said.
+
+Lysette nodded.
+
+"Tomorrow."
+
+The squad left the dark room one by one.
+
+The prints stayed in the file.
+
+The mouth stayed in the dark.
+
+But now they had seen it.
+
+And it had seen them.
+
+Clara couldn't sleep after that.
+
+Every time she closed her eyes she saw the wall.
+
+Names.
+
+Hundreds.
+
+Her own voice coming out of a wrong mouth.
+
+She got up and went to the clinic.
+
+Sera was asleep.
+
+Mira was asleep in the chair.
+
+The room was warm.
+
+Clara checked Sera's pulse.
+
+Steady.
+
+She checked Mira's blanket.
+
+Up.
+
+Then she sat on the floor and pressed her back to the wall.
+
+Solid.
+
+Real.
+
+No names carved in it.
+
+She breathed.
+
+Eden appeared at the door.
+
+No sound.
+
+Of course.
+
+"You should sleep," he said.
+
+"You too."
+
+He sat across from her.
+
+Not close.
+
+Just there.
+
+"Did you see it?" Clara asked.
+
+"The door."
+
+"Yes."
+
+She waited.
+
+Eden looked at his hands.
+
+"It wasn't a monster," he said.
+
+Clara frowned.
+
+"Then what?"
+
+"It was like a place that learned to eat."
+
+Clara shivered.
+
+That was worse.
+
+"A place."
+
+"Yes."
+
+She thought of the whispers.
+
+The names.
+
+The way it said her name.
+
+"It knew me," she said.
+
+Eden nodded.
+
+"It knows names."
+
+Clara pulled her knees up.
+
+"How do we fight a place?"
+
+Eden was quiet.
+
+Then.
+
+"We take what it took."
+
+Clara looked at him.
+
+Sera.
+
+Asleep.
+
+Breathing.
+
+"Yes," she said.
+
+They sat in silence.
+
+The clinic lamp hummed.
+
+Mira muttered in her sleep.
+
+Sera turned.
+
+Clara stood.
+
+She adjusted Sera's blanket.
+
+Sera's fingers were still closed around the blue thread.
+
+Clara's chest ached.
+
+She would go back down.
+
+She knew it.
+
+The thought terrified her.
+
+She would go anyway.
+
+Eden stood.
+
+"Get some sleep," he said.
+
+"Only if you do."
+
+He almost smiled.
+
+"Later."
+
+Liar.
+
+But he left.
+
+Clara lay down on the spare cot.
+
+The ceiling was blank.
+
+No names.
+
+She closed her eyes.
+
+The whispers came.
+
+She opened them.
+
+Mira's voice, sleepy.
+
+"Clara?"
+
+"Yeah."
+
+"Stop thinking."
+
+"I can't."
+
+Mira threw a pillow.
+
+It hit Clara's face.
+
+"Try."
+
+Clara held the pillow.
+
+She laughed.
+
+Small.
+
+Real.
+
+She slept.
+
+In the morning Clara made herself go to the canteen.
+
+Normal.
+
+Bread. Eggs. Tea.
+
+People talking.
+
+No one knew.
+
+She sat with the squad.
+
+Rowan ate like nothing happened.
+
+Piers told a story.
+
+Tomas laughed too loud.
+
+Mira poked her food.
+
+Felix stared at the window.
+
+Lysette read reports.
+
+Eden watched exits.
+
+Normal.
+
+Clara held her cup.
+
+The tea was warm.
+
+Her hands remembered the glass.
+
+The stab.
+
+The black blood.
+
+"You okay?" Rowan asked.
+
+She looked at him.
+
+He had egg on his face.
+
+"Yes," she said.
+
+He nodded.
+
+Went back to eating.
+
+Simple.
+
+It helped.
+
+Mira leaned over.
+
+"We got proof."
+
+"Yes."
+
+"That's good."
+
+"Yes."
+
+Mira's eyes were tired.
+
+"Then why do I feel like throwing up?"
+
+Clara almost smiled.
+
+"Because it was bad."
+
+"Yeah."
+
+Clara pushed her bread over.
+
+"Eat."
+
+Mira ate.
+
+They sat.
+
+The canteen was loud.
+
+Life.
+
+Clara held onto it.
+
+After breakfast she went to Sera.
+
+Sera was reading.
+
+"You're loud in your head," Sera said.
+
+Clara blinked.
+
+"What?"
+
+"I can tell. You get quiet when you're loud inside."
+
+Clara sat.
+
+"How do you do that?"
+
+"Do what?"
+
+"Come back."
+
+Sera looked at the blue thread.
+
+"I held my name. And I heard Mira yelling in my head."
+
+Clara laughed.
+
+"That sounds right."
+
+Sera smiled.
+
+"She owes me a book."
+
+"She brought it."
+
+Sera held the book.
+
+"I know."
+
+Clara looked at her.
+
+Alive.
+
+Hurt.
+
+Alive.
+
+"Rest," Clara said.
+
+"Bossy."
+
+"Yes."
+
+Sera lay back.
+
+Clara stood.
+
+She had work.
+
+Bandages. Lists. Prep.
+
+War.
+
+She went to the supply room.
+
+Eden was there.
+
+Checking ropes.
+
+Of course.
+
+"You should sleep," she said.
+
+"You said that."
+
+"I'll keep saying it."
+
+He nodded.
+
+"Okay."
+
+He didn't leave.
+
+Neither did she.
+
+They worked in silence.
+
+Ropes. Bandages. Knots.
+
+The quiet was good.
+
+Clara tied a knot.
+
+Her hands were steady.
+
+Good.
+
+Steady was enough.

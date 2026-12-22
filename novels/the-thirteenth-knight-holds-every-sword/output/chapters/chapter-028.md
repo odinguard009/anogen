@@ -1,255 +1,837 @@
-# Chapter 28: Crushed Letter
+# Chapter 28: Locker Ash
 
-The glass atrium at the school looked too clean for trouble.
+Mira Dosh found the first ash mark in the boys' locker row.
 
-On Friday morning, 27 November, sunlight came through the high glass roof and lay in pale squares across the stone floor. Long tables stood in rows where the Winter Ball would be held. Banners lay folded on chairs. A box of hooks, ribbons, and rope sat by the wall like a small pile of work nobody wanted.
+That was insulting on several levels.
 
-Eden stood with a coil of rope in his hands and decided this was still better than writing an essay.
+The locker room under Hallowcrest's training hall smelled like metal, sweat, and old soap. Benches lined the middle. Hooks held practice coats. The mana vents above the ceiling grate hummed when the building's heating coils kicked in.
 
-Lysette's squad had been given Ball preparation duty because Lysette was the Committee member tied to them, and the Committee liked to call that "an honor." Eden called it moving chairs in nice clothes. The job was simple: set banners, place tables, hang the school colors, and make the atrium ready for people who would never know who had carried the ladder.
+Mira stood on a bench with a cloth over her nose and stared at the vent.
 
-Lysette read from a list. "Banners on the east wall first. Tables in four rows. Leave the middle open for dancing."
+"You're going to fall," Tomas said.
 
-Rowan saluted with a broom. The salute knocked a ribbon loose from the chair beside him.
+"I'm going to solve something," Mira replied.
 
-"Sorry," he said.
+"Can you solve it from the floor?"
 
-Lysette looked at the ribbon on the floor. "That broom is not a sword."
+"No."
 
-"It can be," Rowan said.
+Piers held the bench with both hands. "I am stabilizing this investigation."
 
-"It cannot," she said.
+"You're shaking it."
 
-Eden tied the rope to the banner rail and let them talk. Rowan was easy to watch when he was happy. He filled space without trying, all big shoulders and quick smiles, the kind of person a room turned toward.
+"I'm stabilizing emotionally."
 
-That was the problem.
+Eden stood by the doorway, watching the hall.
 
-Eden had seen the folded paper once, by accident and not by snooping, when Lysette had closed her folder too slowly in the Committee room. Rowan's name had been circled twice. There were other names on the page, names from the drop-box sheet. Watching Rowan laugh with a broom in his hand made the circles feel heavier.
+Lysette had sent them to check the service side after a Year 2 reported a strange smell near the lockers. Official reason: maintenance concern. Real reason: the canteen stair incident and the smell Clara described.
 
-"Lift," Lysette said.
+Ash-frost.
 
-Eden lifted his end of the banner. Rowan lifted the other. The cloth rose in the morning light. The blue side hung beside the white side.
+Mira had copied the pattern into her notebook three times.
 
-For a moment the work was only work.
+Vent. Cold. Oil. Missing names.
 
-"Left," Lysette said.
+The vent above the locker row had a dark smear on the screws.
 
-"My left or your left?" Rowan asked.
+She rubbed it lightly with cloth.
 
-"East wall left," she said.
+The cloth came away grey-black.
 
-"That is still not an answer."
+Cold.
 
-Lysette gave him a look. "It is the answer you are getting."
+She hissed and pulled her fingers back.
 
-Eden pulled the rope once and tied it. If they kept talking, the banner would hang crooked and Lysette would make them do it again.
+Eden was there immediately.
 
-* * *
+"Don't touch it," he said.
 
-The first time Eden saw Rowan and Clara that day, it happened by the drinks table.
+"I touched it with cloth."
 
-Clara came in with a tray of cups and a cloth over her arm. She had come to help between infirmary shifts because she could not walk past a room full of work without stepping into it. Rowan saw her and forgot the broom.
+"Don't touch it with cloth either."
 
-That was the whole change. One moment he was holding the broom like a hero. The next he was leaning it against a chair and walking over too fast.
+"Do you want to climb up here and do science?"
 
-"Clara," he said. "You got the good cups."
-
-"They are all cups," Clara said.
-
-"But these are the good ones."
-
-She looked down at the tray. "They are the same cups."
-
-Rowan rubbed the back of his neck. "I was trying to say something nice."
-
-Clara's face went pink. "Then say it slower."
-
-Eden, from the ladder, watched Rowan try to find a slower sentence. It took him a while.
-
-"I like when you are here," Rowan said.
-
-Clara looked at the cups as if they needed counting. "I am here every day."
-
-"Yes," Rowan said. He smiled, relieved to have reached the end of the thought. "Good."
-
-Clara handed him a cup. Their fingers touched, and Rowan held the cup like it had become a rare object.
-
-Lysette called from across the atrium, "Rowan, the table."
-
-Rowan jumped. "Table, yes, I know tables."
-
-He carried the cup to the wrong table. Eden looked back at the banner hook before anyone could catch him smiling.
-
-Felix passed under the ladder with a box of hooks. "He is going to carry that cup all day," he said.
-
-"Let him," Eden said.
-
-Felix looked up. "That was almost kind."
-
-"It was practical," Eden said. "If he carries the cup, he is not carrying the ladder."
-
-Felix considered that. "Also practical."
-
-* * *
-
-By Monday, 30 November, the atrium had four rows of tables and a pile of ribbon scraps that kept moving from chair to chair.
-
-The work changed but did not end. One day it was banners. The next day it was table numbers. The next it was carrying chairs from the hall because someone had counted wrong.
-
-Eden counted the chairs too. He counted exits, footsteps, and the way Lysette's eyes kept going back to the guest papers in her folder. He did not like the paper part of this. A chair stayed where you put it. A paper could be changed by anyone with a key and a little time.
-
-On Monday afternoon Lysette stood by the Committee table with a stack of guest pages.
-
-"Read the names," she told Eden.
-
-"All of them?"
+He looked at the vent.
 
 "Yes."
 
-He took the top page. The list was clean, typed in black ink, with the school crest at the top. It held the eleven names from the drop-box sheet. Rowan's name sat in the middle, plain as bread.
+Mira hated that answer.
 
-Eden read them once. Then he read them again, and the names were the same.
+She climbed down.
 
-He wanted that to feel like the end of a problem. It did not. A clean page could mean nothing had changed. It could also mean someone had made sure it looked that way.
+Eden climbed up.
 
-"Any new name?" Lysette asked.
+He moved quietly even on a bench. He smelled the cloth, then the vent edge.
 
-"No," Eden said. "No missing one either."
+His face changed.
 
-"That is what worries me," she said.
+"Ash-frost," he said.
 
-That should have been good news. It did not feel like good news.
+Tomas went pale. "Here?"
 
-"They copied it," he said.
+Piers hugged a mop.
 
-Lysette looked at him. "Of course they copied it."
+No one had asked him to bring a mop.
 
-"No," Eden said. "They copied it again."
+Why was there always a mop?
 
-He handed the page back. Lysette's eyes moved down the lines. She saw it too.
+Mira took her notebook out. "Locker row C. Vent screws. Grey-black residue. Cold."
 
-The same eleven names. The same order. The same neat page that made trouble look like office work.
+Lysette arrived with Clara and Felix.
 
-"Why copy a copy?" he asked.
+"Found?" Lysette asked.
 
-"Because someone wanted a fresh page," Lysette said. "Or because someone wanted to touch it again."
+Mira pointed.
 
-Neither answer was good. Rowan came by with a bundle of ribbons over one arm and a broom under the other.
+Felix frowned. "That's inside the school."
 
-"Do we need more blue?" he asked.
+No one said what everyone thought.
 
-Lysette folded the page. "We need less blue."
+It had already been inside the school.
 
-Rowan looked at the ribbons. "I can put some back."
+Clara touched the air near the vent, not the residue. "It's cold. Like the back stair."
 
-He turned and the ribbons caught on the broom handle. The whole bundle slid down his arm and spilled across the floor. Rowan stood in the middle of blue cloth and white cloth like a man who had lost a battle to decoration.
+Lysette's voice went tight. "Get the roster for this locker row."
 
-"I had it," he said.
+Mira had it.
 
-Eden picked up one ribbon. "You did not."
+Of course she had it.
 
-Felix, passing with a box of hooks, said, "He had it in a different way."
+She opened the folder.
 
-Lysette pressed two fingers to the bridge of her nose. "Pick them up."
+"Row C. Year 4 boys mostly. Two Year 3. One equipment locker."
 
-Rowan knelt and gathered the ribbons into his arms. He dropped one, he picked it up, and he dropped two more. Clara came over and took the ends before the whole pile could escape again.
+"Equipment locker for what?" Lysette asked.
 
-"Hold still," she said.
+Mira read. "Spare practice gear."
 
-Rowan held still.
+Felix looked at the lock.
 
-Eden watched the room settle back into work. It was strange how easy it was to make a room look safe. A few banners, a few tables, and a laugh. People wanted to believe that was all there was.
+It was new.
 
-* * *
+Too new.
 
-The second time he saw Rowan and Clara was on Wednesday, 2 December, when the atrium was almost done. The banners were up. The tables were set. The middle of the floor was open, a clean square of stone waiting for music and shoes.
+"Open it," Lysette said.
 
-Clara stood near the edge of that square with a list of chair numbers. Rowan stood in front of her with his hands open, as if he had forgotten what to do with them.
+Mira tapped her Item Vault Card and pulled out a small lock tool kit. Not illegal. Mostly not illegal. Committee use.
 
-Eden was on the ladder again, fixing a hook that did not need fixing. From up there he could see the whole room and hear enough.
+She knelt.
 
-"You asked me to practice," Rowan said.
+The lock clicked in twenty seconds.
 
-Clara looked at her list. "I said if you step on my feet at the Ball, I will tell everyone."
+Piers whispered, "That was hot."
 
-"That is practice," Rowan said.
+Mira said, "Never speak again."
 
-She tried not to smile. She failed a little.
+She opened the locker.
 
-"There is no music," she said.
+A smell rolled out.
 
-Rowan counted under his breath, "One, two, three... one, two, three."
+Cold ash. Wet cloth.
 
-He stepped left when he should have stepped right. Clara stepped back before he could crush her foot.
+A uniform coat hung inside.
 
-"Sorry," he said.
+Hallowcrest.
 
-"It was close," Clara said.
+Year 5.
 
-"Close is good?"
+Mira's stomach dropped.
 
-"Close is bad."
+Tomas made a small sound.
 
-Rowan nodded seriously. "Right, bad, I can do bad better."
+Clara stepped forward. "Is there blood?"
 
-Eden tightened the hook and looked at the wall. Rowan tried again. This time he missed her foot by a whole hand's width. He looked so proud that Clara laughed.
+"No," Eden said.
 
-The laugh was small and warm, and it changed Rowan's face. Eden had seen Rowan face drills, bad food, and worse mornings. None of them made him look like that.
+He reached in carefully and pulled the coat out by the collar.
 
-He thought of the two circles around Rowan's name. He hoped the circles were only paper.
+The inside lining was marked with dark fingerprints.
 
-* * *
+Too many.
 
-On Thursday, 3 December, Lysette sent him to the Committee room for the final copy of the guest list.
+Like someone had grabbed it again and again, trying to remember how to wear it.
 
-The room was on the second floor, behind a narrow hall that always smelled of chalk and floor polish. It held two desks, a stack of blank forms, and one old typewriter with a black ribbon. The machine sat by the window where the light was best.
+Mira looked at the name stitched inside.
 
-Eden put Lysette's folder on the desk and looked for the copy. The guest list lay beside the typewriter, still warm from the room's mana lamp. Someone had typed it cleanly. The eleven names were there again, in the same order.
+Not a name she knew.
 
-He checked them because Lysette would ask, and because he wanted to know. Rowan's name. The same names around him, no new line, and no missing line.
+A missing name.
 
-He was about to close the folder when he saw the machine's keys.
+Sera Iven's neighbor had said a name once. Not this one.
 
-Most of them were dull from use. The letter e was different. Its metal face was bent in at one corner, crushed just enough to catch the light.
+But the roster tag attached to the hook did.
 
-Eden stared at it. He had seen that crushed e before, on papers that should not have matched.
+*L. Marrow. Year 5 transfer. Temporary.*
 
-He pressed the key once with his finger. It stuck for a moment, then came back up.
+Mira flipped through her folder.
 
-The machine had made this list. The same machine had made other things too.
+"No L. Marrow in Year 5," she said.
 
-He took the page and went back down the stairs. The atrium below was full of voices and chair legs scraping on stone. From the landing he could see the whole room, bright and busy and almost ready.
+Lysette's face hardened. "Fake entry."
 
-Lysette met him at the bottom step. "You have it?"
+A sound came from the vent.
 
-"Yes," Eden said.
+Everyone froze.
 
-He gave her the page. She looked down the names, then at his face.
+A scrape.
 
-"What?" she asked.
+Then a drop.
 
-Eden glanced back toward the upstairs room.
+Something fell behind the locker row.
 
-"The typewriter," he said. "The e is crushed."
+Mira grabbed the mop from Piers.
 
-Lysette's eyes sharpened. She held the page still for a long breath. Then she folded it once, careful and tight.
+"Hey!" Piers said.
 
-"Show me later," she said.
+Mira ran.
 
-"Not now?"
+A shape darted from behind the lockers.
 
-"No," she said. "Now we finish the room. Then we look at the machine."
+Small. Fast. Human-sized but wrong in movement.
 
-Eden nodded. That was Lysette. She would not run at a problem in front of everyone. She would put the chairs straight first, then go for the throat.
+A boy's face.
 
-Eden looked at the folded page in her hand. The same eleven names, the same copied order, and the same machine.
+No.
 
-"Do you think they will use it again?" he asked.
+A borrowed face.
 
-"Yes," Lysette said. "A machine that works is a machine people keep using."
+Its eyes slid to Mira.
 
-That was a bad answer because it made sense. Eden took one more look at the crushed key in his mind. It was a small mark. Small marks were how big things stayed hidden.
+It smiled late.
 
-The atrium downstairs was ready, the tables were straight, and the banners were hung. The floor was open for dancing. The list was ready too.
+Mira swung the mop.
 
-That was what worried him.
+The mop hit its shoulder.
+
+The handle cracked.
+
+The thing hissed and lunged.
+
+Mira fell back over a bench.
+
+The thing came over the bench at her.
+
+Eden slammed into it from the side.
+
+They hit the lockers hard.
+
+Metal boomed.
+
+"Go!" Eden shouted.
+
+Mira scrambled up.
+
+Her heart was trying to leave her body.
+
+No time.
+
+A Year 2 first-year stood at the far end of the locker room, frozen with a towel in his hands.
+
+The borrowed face saw him.
+
+It ran.
+
+Mira ran faster.
+
+She did not think.
+
+She grabbed the first thing on the bench.
+
+A metal water pitcher.
+
+She threw it.
+
+The pitcher hit the thing's knee.
+
+It stumbled.
+
+Mira tackled the first-year.
+
+They hit the floor behind a bench.
+
+The thing's claws scraped the bench top above them.
+
+Wood splinters flew.
+
+Mira covered the boy's head.
+
+"Don't look," she said.
+
+The boy shook under her arm.
+
+The thing climbed over the bench.
+
+Felix's shot cracked.
+
+The mana round hit the locker beside the thing's head.
+
+Sparks.
+
+The thing flinched.
+
+Lysette fired.
+
+The shot took its shoulder.
+
+It spun.
+
+Eden came in low and drove his knee into its stomach.
+
+The thing grabbed Eden's collar.
+
+Mira saw Eden's feet slip.
+
+No.
+
+She got up.
+
+She grabbed the broken mop handle.
+
+She ran in and stabbed the sharp end into the thing's arm.
+
+It screamed.
+
+The voice was a child's.
+
+The wrongness of it made Mira sick.
+
+She held on.
+
+Eden tore free.
+
+Lysette kicked the thing's legs.
+
+It dropped.
+
+Felix came in with the rifle butt and slammed it down.
+
+The thing twitched.
+
+Then melted.
+
+Not fully.
+
+Enough.
+
+Residue. Cloth. A locker key.
+
+The locker room went silent.
+
+Mira stood over it, shaking.
+
+The broken mop handle fell from her hands.
+
+Eden breathed hard.
+
+Lysette lowered her pistol.
+
+Felix kept the rifle up until the residue stopped moving.
+
+Clara crawled out from behind the bench with the first-year.
+
+"Are you hurt?" Clara asked him.
+
+The boy shook his head.
+
+He was crying.
+
+Mira's knees went weak.
+
+She sat down hard on the bench.
+
+The first-year looked at her.
+
+"You hit it," he whispered.
+
+Mira swallowed.
+
+"Yeah."
+
+"With a mop."
+
+Mira looked at the broken handle.
+
+"Yeah."
+
+The boy gave a tiny, terrified laugh.
+
+Mira laughed too.
+
+It came out wrong.
+
+Clara touched her shoulder.
+
+"You okay?"
+
+"No," Mira said.
+
+Honest.
+
+Clara nodded. "Okay."
+
+Lysette picked up the locker key with tongs.
+
+Another tag.
+
+Another line.
+
+Felix looked at the vent.
+
+"This is inside the school," he said again.
+
+Lysette's face was stone.
+
+"Then we tear the route out of the school," she said.
+
+Mira looked at the ash on the vent screws.
+
+She had wanted patterns.
+
+Now the pattern was under their feet.
+
+Eden looked at her.
+
+"You saved him," he said.
+
+Mira wiped her face with her sleeve.
+
+"Don't make it weird."
+
+He nodded.
+
+The first-year was still holding his towel.
+
+Mira took it and folded it once.
+
+"Come on," she said to him. "Let's get out of the stupid locker room."
+
+The boy nodded.
+
+Mira walked him to the door.
+
+Her hands were still shaking.
+
+She kept walking anyway.
+
+The corridor outside filled with noise.
+
+A prefect shouted. Doors opened. Someone asked what the shot was.
+
+Lysette stepped out first.
+
+"Maintenance accident," she said. "Back to class. Now."
+
+Her voice left no room.
+
+The prefect hesitated.
+
+Lysette looked at him.
+
+He went.
+
+Clara stayed with the first-year on a bench. She checked his hands, his breathing, his pupils. No injury. Just shock.
+
+"What's your name?" Clara asked.
+
+"Henri," he whispered.
+
+"Henri. I'm Clara. You're safe."
+
+Henri nodded, but his eyes kept going to the locker room door.
+
+Mira sat across from him.
+
+She still had ash on her sleeve.
+
+"Sorry about your locker room," she said.
+
+It was a stupid thing to say.
+
+Henri gave a tiny laugh.
+
+It helped.
+
+Mira breathed.
+
+Felix and Eden sealed the residue in a tin. Lysette bagged the key and the coat.
+
+Mira made herself write.
+
+Time. Vent location. Residue. Fake name. Locker key. First-year witness.
+
+The act of writing steadied her hands.
+
+It always did.
+
+Numbers did not smile late.
+
+"Fake transfer," she said.
+
+Lysette looked over. "Explain."
+
+Mira opened the roster. "L. Marrow. Temporary transfer. No house record. No class record. Just a locker and a name someone can use."
+
+Felix cursed under his breath.
+
+Clara's face went pale. "A ghost student."
+
+"No," Eden said.
+
+Everyone looked at him.
+
+He stared at the sealed tin.
+
+"A route."
+
+The word sat in the room.
+
+Mira felt cold.
+
+She had mapped lines on paper.
+
+The thing had mapped them through people.
+
+Lysette closed the roster.
+
+"We sweep every vent and every unused locker," she said. "Tonight. Quietly."
+
+Mira nodded.
+
+She stood.
+
+Her legs still shook.
+
+She forced them still.
+
+"I'll make the list," she said.
+
+Lysette looked at her. "You can rest."
+
+Mira shook her head.
+
+Rest meant thinking.
+
+Thinking meant seeing the child's borrowed face again.
+
+"List is better," she said.
+
+Lysette understood.
+
+"Okay," she said.
+
+Mira went back to the committee room and spread the rosters out.
+
+Names. Lockers. Vents. Service keys.
+
+She drew lines.
+
+When her hand shook, she pressed harder.
+
+When the memory of the thing's face came back, she wrote another name.
+
+Henri.
+
+Real name.
+
+Real boy.
+
+Alive.
+
+She underlined it.
+
+Piers came in with tea and no jokes.
+
+He set it down carefully.
+
+"You were cool," he said.
+
+Mira stared at him.
+
+He shrugged. "Scary cool. Mop cool."
+
+She snorted.
+
+"Go away," she said.
+
+Piers went.
+
+Mira drank the tea.
+
+It was bad.
+
+She drank it anyway.
+
+Then she went back to the map.
+
+If the route wanted to hide in her school, she was going to make it run out of corners.
+
+The sweep took the rest of the day.
+
+Mira checked twelve vents, six lockers, and three service panels.
+
+Two had dust.
+
+One had ash.
+
+The ash was under a stair behind the laundry.
+
+She marked it red.
+
+Lysette made the call to seal the stair.
+
+Maintenance complained.
+
+Lysette overruled them.
+
+Mira liked that.
+
+By evening her fingers were black with dust and her head throbbed.
+
+She sat on the committee room floor with rosters spread around her.
+
+Tomas brought her a bun.
+
+Piers brought her a cushion.
+
+Felix brought a lamp.
+
+Clara brought a blanket.
+
+Rowan brought a chair and then realized she was on the floor.
+
+He put the chair down awkwardly.
+
+Eden brought nothing.
+
+He sat across from her and started sorting locker tags by row.
+
+Mira looked at him.
+
+"You're helping."
+
+"Don't tell anyone."
+
+"Too late."
+
+They worked in silence.
+
+It was a good silence.
+
+The kind where nobody asked if you were okay every minute.
+
+The kind where help just happened.
+
+Mira found one more fake transfer name.
+
+K. Morrel.
+
+No class.
+
+No face.
+
+A locker near the vent.
+
+Her stomach turned.
+
+"Another," she said.
+
+Eden looked.
+
+His jaw tightened.
+
+"How many holes?" she asked.
+
+Eden didn't answer.
+
+Mira already knew.
+
+Too many.
+
+She circled the name anyway.
+
+A circle was a small promise.
+
+I see you.
+
+When the room finally emptied, Mira stayed long enough to pin the updated list to the board.
+
+Under it she wrote:
+
+*No more ghost students.*
+
+It sounded impossible.
+
+She wrote it anyway.
+
+Impossible was still a target.
+
+Mira added one more line to the roster sheet: *check laundry stair bolts*. The details mattered. Details were how doors stayed shut. She capped her pen, flexed her sore fingers, and kept the light on a little longer. Somewhere in the walls, the route was still there. She wanted it to know she was too.
+
+Before she left the room, Mira pinned one more note beside the map: *vents, lockers, drains*. Three paths. One route. She tapped the paper once. The school was old and full of forgotten holes. But now she had a list of holes. That was how you turned fear into work. She turned off the lamp and let the dark take the room. Tomorrow she would start at the laundry stair. If the ash came back, she would be there first. No more surprises. No more ghost names. Just corners, one by one, until none were left.
+
+The next morning Mira went to the laundry stair before first bell.
+
+Lysette went with her.
+
+So did Eden.
+
+The ash mark was still there.
+
+Smaller.
+
+Faded by cleaning.
+
+Someone had tried to erase it.
+
+Mira knelt and took a sample with cloth.
+
+"Maintenance cleaned this," she said.
+
+Lysette's eyes narrowed. "Who told them to?"
+
+No answer.
+
+Another missing line.
+
+Mira stood.
+
+"Then we don't rely on walls," she said.
+
+"What do we rely on?" Lysette asked.
+
+Mira looked at Eden.
+
+At Lysette.
+
+At the school waking up around them.
+
+"Us," she said.
+
+Lysette nodded.
+
+Eden said nothing.
+
+But he stayed.
+
+Mira wrote the time in her notebook.
+
+*Laundry stair. Ash faded. Cleaned without order.*
+
+The route was learning.
+
+So was she.
+
+She closed the notebook and went to class.
+
+Normal face.
+
+Sharp eyes.
+
+If a ghost student wanted to walk her halls, it would have to pass her first.
+
+After class Mira checked the locker room again.
+
+No ash.
+
+No smell.
+
+Just lockers.
+
+She still checked every screw.
+
+Henri, the first-year, saw her.
+
+"Are you hunting ghosts?" he asked.
+
+Mira thought about lying.
+
+"No," she said. "Bad routes."
+
+Henri nodded like that made sense.
+
+"Did you tell anyone?" he asked.
+
+"Tell them what?"
+
+"That I froze."
+
+Mira closed the locker.
+
+"Everyone freezes."
+
+"Did you?"
+
+"Yes."
+
+He looked relieved.
+
+Mira tossed him a wrapped candy from her pocket.
+
+"Go to class," she said.
+
+Henri ran off.
+
+Mira stood alone in the row.
+
+The vents hummed.
+
+She listened.
+
+No scrape.
+
+No drop.
+
+She wrote *clear* in her notebook.
+
+The word felt thin.
+
+She underlined it anyway.
+
+Clear for now was still clear.
+
+That was enough for one day.
+
+That evening Lysette filed the sweep report.
+
+Mira attached the vent photos they didn't have by drawing them.
+
+Crude. Clear.
+
+Felix added times.
+
+Clara added the first-year's witness note.
+
+Rowan signed as present.
+
+Piers signed and drew a skull by accident.
+
+Mira crossed out the skull.
+
+Tomas asked if fake names could be used as evidence.
+
+Mira said yes.
+
+Evidence was anything the city couldn't laugh away.
+
+She hoped.
+
+When the file was done, her neck ached.
+
+She rolled her shoulders and looked at the board.
+
+Ghost students. Ash vents. Missing names.
+
+It looked like madness.
+
+It also looked like a pattern.
+
+Patterns were what she did.
+
+She packed her pencil.
+
+Tomorrow she would find the next line.
+
+The route could hide.
+
+It could not stop being a route. She looked once more at the vent screws and imagined the thing behind them hearing chalk on paper. Good. Let it hear. Let it know the map was changing. Mira shut her notebook, slid it under her pillow, and finally let herself lie down. The ceiling looked ordinary. She did not trust ordinary anymore. But she trusted her notes, her pencil, and the people who had run into that locker room with her. That would have to be enough for tonight.

@@ -1,195 +1,655 @@
-# Chapter 18: Lake Store
+# Chapter 18: Backstairs
 
-The old lake store sat below the academy's inner wall, a low stone building by the water where the school kept spare frames, boat hooks, and folded banners. It was outside the patrol line, close enough to see the lamps of Hallowcrest through the trees and far enough that no one on the yard would hear a shout. Rowan came down the path alone with a hand lamp, a key in his pocket, and the easy feeling that this would be quick.
+The lead came from a laundry receipt.
 
-The rain had stopped, but the path was still wet. His lamp threw a small circle of light over mud, dead leaves, and the stone posts by the water. He unlocked the store door and went in.
+Lysette Hollen stared at it in the discipline committee office and wondered when her life had become a fight against paper.
 
-The room smelled of rope, old wood, and lake water. Boat racks stood along one wall. Oars leaned in a bundle near the back. Flat frame crates were stacked beside a narrow water door that looked out onto the black lake. Rowan lifted his lamp and counted crates by habit.
+The receipt was from a service shop two streets behind Hallowcrest. One dark coat. One hood. Rush cleaning. Paid in cash. Dropped off after curfew and picked up before dawn.
 
-"Frames," he said to himself. "Take frames. Leave."
+The clerk remembered the coat.
 
-His voice sounded too loud in the empty room. He set the lamp on a crate and pulled the nearest frame stack toward him. The wood scraped on stone. He had just got his hands under it when something moved behind the boat racks.
+He did not remember the face.
 
-Rowan turned. A girl stood in the dark between the racks and the water door.
+"Of course he doesn't," Mira said.
 
-For one second his mind tried to make her into something normal. A student who had come the wrong way. A first-year hiding from chores. Someone cold and lost.
+Felix tapped the receipt. "But he remembers the route. Service stairs behind the print row. He said the customer came from there."
 
-Then he saw her face. Pella Dunmore. Rowan knew the name from the missing roll. He knew the face from the hall.
+Lysette folded the receipt into her notebook.
 
-"Pella?" he said.
+"Then we watch the stairs," she said.
 
-She smiled. The smile came late. It sat on her face after her eyes had already moved to his throat. Her school coat was buttoned wrong, and lake water dripped from the hem though she was standing on dry stone.
+Eden looked up from the map. "We?"
 
-Rowan's hand went to his Vault Card. The girl rushed him. The first hit caught him before the word left his mouth.
+"Committee observation," Lysette said. "Public street. No trespass."
 
-It was not a fist. It was too hard and too fast, and it slammed into his chest and drove the air out of him. Rowan flew back into the crate stack. Pain shot through his shoulder. His lamp fell, rolled, and stayed lit by luck.
+Rowan, sitting with a bowl of nuts he was not supposed to be eating in the office, raised his hand. "Can I come?"
 
-He tried to speak. Nothing came, and his lungs would not open. The thing wearing Pella's face came over the crate. Rowan grabbed the first thing his hand found.
+"No. You're too visible."
 
-A carrying pole. It was a plain wooden pole used for hanging frames and hauling nets, long as a spear and heavier. Rowan swung it with both hands.
+Rowan looked down at himself. "Fair."
 
-The pole hit the thing's side and knocked it off the crate. He sucked in a breath that felt too small.
+Piers pointed at himself. "I can be invisible."
 
-"Sun-" he tried.
+Mira deadpanned, "You were banned from the library for whispering too loud."
 
-The word broke. The thing climbed back up at once. Its shadow lifted off the floor a moment after it did, stretching wrong across the boat racks.
+Lysette stood. "Eden, Felix, Mira. With me. Clara stays with Rowan and Tomas at campus in case the clinic gets another confusion case."
 
-Rowan did not wait for his voice. He threw the lamp.
+Clara nodded. "Be careful."
 
-It was a bad throw, but it was bright and moving. The thing flinched from the light. The lamp hit the floor and kept burning, its flame low and shaking. In that light Rowan saw the thing's fingers split at the ends.
+Piers saluted. "Bring back evidence and no new trauma."
 
-Not Pella. Not a person. Rowan stepped in and drove the pole into its middle like a spear.
+"No promises," Lysette said.
 
-The wood hit hard. It pushed the thing back a step, but it did not stop the way a body should stop. The thing grabbed the pole.
+They left Hallowcrest through the front gate and signed out properly. The guard looked at the four of them and sighed.
 
-Rowan held on.
+"Observation," Lysette said.
 
-He shoved forward, boots scraping on stone, and slammed the pole sideways into the oar frame. Oars clattered down. One hit the thing's shoulder and bounced away. Rowan used the noise and drove his knee into the crate for balance.
+"Every time you say that," the guard muttered, "something becomes an incident."
 
-The thing yanked the pole toward the water door. Rowan went with it for one step, then planted his feet and pulled back. His shoulder tore hot. He bit down on a shout and kept his grip.
+"That's slander," Lysette said.
 
-The thing struck at his face. Rowan ducked under the claw and rammed the pole butt into its chest. It slid back over the wet stone, leaving dark smear marks from the lake water on its shoes.
+The guard waved them through.
 
-Rowan's breath came in hard pulls. Air was moving now. Not enough, and enough.
+The print row behind Hallowcrest was a narrow strip of old shops: ink sellers, paper binders, a stamp maker, a tea room with one broken chair outside. Service stairs climbed between buildings like ribs. The afternoon crowd made enough noise to hide footsteps.
 
-He swung the pole again, low. The wood cracked against its leg. The thing dropped to one knee and came up swinging. Rowan blocked with the pole shaft, felt the impact shake his arms, and shoved it away.
+Lysette kept her coat buttoned and her badge visible.
 
-His shoulder screamed. Warm blood ran down his arm under his coat. He could hear his own breathing now, rough and broken, but air was coming in.
+Visible meant legal.
 
-The thing pulled. Rowan's boots slid on the wet stone. The lamp flame dipped.
+It also meant obvious.
 
-He counted without meaning to. One breath, and two, and the lamp would not last. The oil in it was already low when he took it from the hook. By twenty breaths there would be no light at all, only the water door and the dark.
+She hated that trade.
 
-The thing knew it too. It stopped rushing and began to circle, keeping him turned so the lamp stayed behind it.
+They waited across from the print row for twenty minutes. Felix bought a paper cup of tea he didn't drink. Mira counted tram bells. Eden stood with his back to a wall, eyes moving over doors and windows in a slow pattern.
 
-"Sunward," Rowan said.
+He looked like he was waiting for a bus.
 
-The word came out clear. A round shield dropped into his left hand at once.
+He looked like he was memorizing exits.
 
-It was his own **[Sunward]**, the broad shield from the drill list bound to his Vault Card, solid metal with a plain rim and a worn grip. No armor came with it. He was off duty. But the shield was real, and it was in his hand the moment he said the word.
+Lysette knew because she was doing the same thing.
 
-Rowan slammed it into the thing's face. The impact snapped its head back. The borrowed face twisted, and for a moment Pella's smile hung crooked on something that was no longer trying to look human.
+"Two clerks left," Mira murmured. "One binder boy. No one used the stair."
 
-The thing came again at once. Rowan met it with the shield rim and felt the hit run up his arm. He pushed back, slid one foot, and shoved the thing into the oar frame.
+"Yet," Felix said.
 
-The frame shook. An oar fell and hit the floor. The thing lunged under the shield.
+A delivery trolley rattled past. The smell of ink and wet paper drifted from the binder shop. Lysette's fingers stayed near her Vault Card. The pistol inside was registered, legal, and still felt heavier when she thought about using it in a stair full of echoes.
 
-Rowan turned with it. He caught the claws on the shield rim and drove the carrying pole into the thing's knee. The knee bent the wrong way. The thing dropped, then came up again.
+She had drilled this. Year 5 field law, close-space restraint, warning first when possible.
 
-Rowan hit it across the chest with the pole. The wood cracked. He reversed the pole and jabbed the end into its shoulder to keep it away from his cut side. The thing grabbed the pole again. Rowan let go with one hand, punched the shield forward, and tore the pole free.
+The receipt in her pocket said *after curfew*. The borrowed face in the school stair said warning was not always enough.
 
-The lamp flame guttered. Rowan's arms shook. He put his back to the frame crates so it could not get behind him. The shield was heavy. The pole was heavier, and blood made his grip slick.
+Her aura stayed tight.
 
-The thing rushed him again. Rowan stepped left and slammed the shield into its shoulder. The blow turned it, but not enough. A claw scraped across the shield face with a sound that made his teeth ache.
+Her mana stayed ready.
 
-He swung the pole at its ribs. The thing caught the shaft. Rowan drove forward anyway and pushed it back into the oar bundle. Wood cracked. Oars spilled around their feet.
+"Back stair," Felix said, nodding to the gap between the binder shop and a shuttered office.
 
-The thing kicked at his knee. Rowan blocked with his shin, felt the pain shoot up his leg, and answered with the shield edge. He hit hard. The thing's head snapped sideways.
+Mira checked the corners. "Two exits. Street and upper walkway."
 
-It still came on. Rowan hooked the pole behind its ankle and pulled. The thing fell to one knee. Rowan raised the pole for a hard strike.
+Eden looked up. "Three. Roof ladder."
 
-The thing leapt before the strike could land. The thing crouched low, ready to jump.
+Lysette followed his gaze.
 
-A black lance came out of the dark above the boat racks and punched through its chest. The force drove the thing into the stone floor. Rowan stared.
+He was right.
 
-A hooded man stood on the beam above the oar frame, one hand still on the lance shaft. He dropped down between Rowan and the thing. Black armor covered him from shoulder to boot, close fitted and dark, with a thin gold line along the plates. The lamp light slid over it and did not make it bright.
+Annoying.
 
-The thing on the floor clawed at the lance. The hooded man pressed the lance down once more. The thing broke apart.
+"Positions," she said. "Felix and Mira watch the street mouth. Eden takes the upper walkway. I take the stair."
 
-Gray dust rose from the empty coat and the torn school cloth. It spread over the floor, over the broken crate, over Rowan's boots. No body stayed behind. No blood, and no Pella.
+Eden's eyes narrowed. "Alone?"
 
-Only gray dust. Rowan held the shield up for one more breath because his arms had not understood it was over. The hooded man pulled the lance free.
+"It's a stair, not a war."
 
-Rowan swallowed. "Pella..."
+"Last time it was a stair," he said, "a borrowed face came down it."
 
-The hooded man looked at the gray dust, then at Rowan's shoulder.
+The memory of the canteen stair flashed in her mind. The smell of oil. The wrong smile.
 
-"You're cut," he said.
+Lysette kept her face hard.
 
-It was not a question.
+"That's why I'm taking it," she said.
 
-"I can stand," Rowan said.
+Eden did not like it. She could see that in the small stillness he got before arguing.
 
-He tried. His legs worked, and that felt like luck. The hooded man looked once at the door, once at the water door, once at the dark path outside. Then he stepped back into the shadow by the racks.
+He nodded once.
 
-"Tell no one you saw me," he said.
+"Call if it turns," he said.
 
-Rowan's mouth opened. "Wait-"
+"I know how to work."
 
-The shadow moved. The man was gone. The lamp gave one last weak flutter and went out.
+"I know."
 
-Rowan stood in the dark with **[Sunward]** on his arm, the carrying pole in his hand, and gray dust on his boots. He waited until his breathing slowed enough to move. Then he lit the spare match from his pocket, found the nearest frame crate, and took three frames because he had come for frames and because he needed something normal to hold.
+The words should have sounded normal.
 
-He left the empty coat where it lay. Outside, the path up to the wall was still quiet.
+They did.
 
-He did not go to the office. He did not go to the Committee room. He went to the one place he could think of.
+That was the problem. Somewhere between the alley and the canteen and all the almost-truths, Eden's concern had stopped feeling like annoyance and started feeling like something she expected.
 
-Clara opened the dorm common-room door and went still when she saw the blood on his sleeve.
+Lysette pushed the thought away.
 
-"Rowan?"
+Work.
 
-"I'm fine," he said.
+She took the back stair.
 
-She pulled him inside by the wrist. "That is not fine."
+The stairwell was tight and smelled of damp paper and old ink. Light came through slits in the wall, thin bars across the steps. Her boots made no sound. She kept her mana low, aura close to her skin, the way Year 5 field law drilled into them. A loud aura was a warning. A tight one was a tool.
 
-Rowan let her push him onto a bench. He set the frames down carefully. The shield was already gone back to its card when he had the breath to dismiss it.
+She had learned that lesson the hard way in third year, when she burned through half her mana on a simple barrier and spent the rest of the exercise shaking.
 
-"It was Pella," he said.
+Not today.
 
-Clara's hands stopped over his sleeve. "Pella is missing."
+She went up.
 
-"I know." Rowan looked at the floor. The words sounded wrong even to him. "It looked like her. Then it didn't."
+Halfway, she heard movement.
 
-Clara's face changed. She did not ask ten questions. She took a clean cloth and pressed it to his shoulder.
+A footstep above.
 
-"Tell me," she said. "Only me."
+Someone trying to be quiet.
 
-Rowan nodded. Outside the store, under the eaves by the water door, a new brass lock hung on the outer latch. It was bright against the old wood, fitted neatly from outside.
+Lysette stopped.
 
-Rowan had not noticed it on the way in.
+The person stopped too.
 
-* * *
+She moved one step up.
 
-Eden stayed in the rafters until Rowan's footsteps faded up the path. The store was dark below him. The dead lamp smoked on the floor. Gray dust lay in a thin heap where the Veil had broken apart, already settling into the cracks between stones.
+A shadow shifted on the wall.
 
-Eden waited one more count. No voices. No boots, and no second breathing.
+"Committee inspector," Lysette called. "Come down slowly."
 
-Only water against the outside wall. He dropped from the beam and landed beside the frame crates. The black plate was still on him.
+A laugh came down the stairwell.
 
-It had come when he needed it, one hard beat from shadow to steel, the way it always did. The gold seam along the arm was dull in the dark. The shoulder piece was dented where the thing had struck him on the way down.
+Soft.
 
-He stood still and let the room come back into place. The fight was over. Rowan was alive, and the Veil was gray dust. No one had seen his face.
+Wrong in its timing.
 
-Eden breathed out. The plate came off the same way it came on. It did not drop piece by piece. One blink of weight, one cold pull through his skin, and the black armor folded back into shadow.
+Lysette's hand went to the Item Vault Card at her belt.
 
-The Chill stayed.
+The footsteps ran.
 
-It sat in his fingers first, then in his wrists, then deeper, like he had held snow too long and forgotten to let go. He flexed his hand once. The hand moved, and it did not feel warm.
+Up.
 
-He hated that part. He pulled his glove back on and waited for the feeling to return.
+Lysette swore and ran after them.
 
-The cold always came after the armor. It was the price of putting that much weight on a body fast and making it move. He could carry it. He just could not make it pleasant.
+The stair turned once, then opened onto a narrow service landing with a door to the upper walkway. A figure in a dark coat reached for the door handle.
 
-The black lance leaned against the oar frame beside him. It was long and dark, with a plain shape, except for the ring near its end where a folded wing mechanism sat shut. In the store's dark it looked like a piece of night someone had forgotten to put away.
+Lysette tapped her Vault Card.
 
-He touched the shaft and let **[Exa]** break into shadow.
+Aiwa-spark answered. Her compact pistol snapped into her hand, cold and familiar.
 
-The lance broke into shadow and returned to its Heaven Vault slot. Eden crouched by the gray dust heap.
+"Stop!" she said.
 
-There was no body. There never was when a Veil wore someone too long. Pella Dunmore's face had been on that thing, but Pella had not been in the room.
+The figure turned.
 
-That was the part Rowan would carry. Eden could not take it from him.
+Not a borrowed face.
 
-He looked at the empty coat. At the lake water on the stone. At the frames Rowan had dragged away in a hurry.
+A man. Human, from the look of him. Thin, sharp chin, eyes too awake. He held a short knife in one hand and a bundle of papers in the other.
 
-The store should have been harmless. It was a place for wood and rope and school banners. Someone had still used it as a place to wait.
+The papers mattered.
 
-Eden stood and checked the door. The old latch was there. So was the new brass lock on the outside hasp, bright and clean, fitted from outside by someone with time and the right tools.
+Lysette saw the stamp edge sticking out.
 
-A lock like that did not appear by accident. He touched the metal once, lightly. Then he stepped back into the dark, climbed the beam, and took the long way up to the wall where the lamps would not catch him.
+"Drop the knife," she said.
 
-By the time he reached the school path, his fingers had begun to warm again. The Chill faded slowly, the way it always did.
+The man smiled.
 
-The hooded man was gone from the lake store. Eden walked back to Hallowcrest with his hands in his pockets and his face blank, like a student who had stayed out too late and had nothing to show for it.
+"No."
 
+He moved.
 
+He was fast for the tight space.
+
+The knife came in low, aiming for her ribs.
+
+Lysette stepped into the attack instead of back. Backward on stairs killed people.
+
+She caught his knife wrist with her left hand and drove the pistol grip into his forearm.
+
+The knife jolted.
+
+He slammed his shoulder into her.
+
+Lysette hit the wall. Pain flashed through her shoulder.
+
+She kept hold.
+
+The man kneed at her leg.
+
+Lysette turned her hip, took the hit on muscle, and stomped on his foot.
+
+He hissed.
+
+The knife came up again.
+
+She shoved his arm wide and fired once.
+
+The mana shot cracked past his ear and punched a hole in the plaster.
+
+The sound was huge in the stairwell.
+
+The man flinched.
+
+Lysette used the flinch. She twisted his wrist, forced the knife down, and drove her knee into his stomach.
+
+He folded.
+
+For a second she had him.
+
+Then he bit her sleeve and tore.
+
+Lysette jerked back on instinct.
+
+He ripped free, spun, and ran for the walkway door.
+
+Lysette went after him.
+
+The landing was too narrow for clean angles. He swung the knife backhand without looking. She ducked under it and felt the blade cut wind above her hair.
+
+She grabbed his coat.
+
+He yanked hard.
+
+They slammed into the railing.
+
+Old wood creaked.
+
+Lysette's boot slipped on grit.
+
+The man saw it and drove the knife toward her throat.
+
+She got her forearm up.
+
+The blade cut skin.
+
+Hot pain.
+
+She hissed and slammed her forehead into his nose.
+
+Cartilage crunched.
+
+The man reeled, blood running over his lip.
+
+He tried to knee her again.
+
+Lysette dropped her weight, hooked his ankle with her boot, and shoved.
+
+He hit the landing door shoulder-first.
+
+The door rattled but held.
+
+He turned, wild now.
+
+No training. Just panic and speed.
+
+He slashed.
+
+She parried with the pistol frame.
+
+He slashed again.
+
+She stepped inside, caught his wrist, and twisted until the knife angle died.
+
+Her cut arm shook. She fed mana into her grip, just enough to keep her fingers from opening. The cost hit immediately: a drain behind her eyes, breath shortening.
+
+Hold.
+
+She kicked the inside of his knee.
+
+The man dropped half a step.
+
+"Drop it!" she said.
+
+He spat in her face.
+
+She turned her head and felt spit hit her cheek instead of her eyes. Small mercy. Ugly one.
+
+Lysette blinked through it and headbutted him again, shorter this time.
+
+The knife finally slipped from his fingers and clattered across the landing.
+
+"Lysette!" Eden's voice came from above.
+
+The door burst open.
+
+Eden came through from the walkway, coat flying, eyes taking in everything at once.
+
+The man skidded.
+
+No exit.
+
+He turned back.
+
+Lysette was already moving.
+
+She holstered the pistol with a snap, dropped low, and swept his injured foot.
+
+The man fell hard on the landing.
+
+The papers flew.
+
+He scrambled for the knife.
+
+Lysette kicked it away.
+
+The man lunged at her face with bare hands.
+
+She caught his collar, drove him face-down, and put her knee between his shoulders.
+
+"Don't," she said.
+
+He bucked.
+
+Lysette pressed down.
+
+"Don't."
+
+His body went tight, then sagged.
+
+Breathing hard. Cursing.
+
+Alive.
+
+Eden crouched and picked up the knife by the handle.
+
+"You're bleeding," he said.
+
+Lysette looked down.
+
+A cut ran along her forearm where the blade had kissed skin.
+
+"It's shallow," she said.
+
+Eden's jaw tightened.
+
+Footsteps pounded below.
+
+Felix and Mira came up the stairs.
+
+Felix took one look at the pinned man and exhaled. "You got him."
+
+Mira looked at Lysette's arm. "You also got stabbed."
+
+"Lightly stabbed," Lysette said.
+
+Mira stared. "That's not better."
+
+Tomas's voice came from below, panicked. "Did someone get lightly murdered?"
+
+"Stay down!" Lysette called.
+
+Piers called back, "We are staying down heroically!"
+
+Eden tore a strip from his own sleeve.
+
+Lysette blinked. "Don't."
+
+"Too late," he said.
+
+He tied the cloth around her arm. His hands were quick and careful, not gentle in a soft way. Gentle in a practical way.
+
+The knot was ugly.
+
+It held.
+
+Lysette looked at it.
+
+"Your knot is terrible," she said.
+
+"It works."
+
+She hated that he was right.
+
+She hated that the knot made her chest feel warm.
+
+The man on the floor laughed into the stone.
+
+"You're all late," he croaked.
+
+Lysette pressed her knee harder. "For what?"
+
+He smiled with bloody teeth.
+
+"For the name," he said. "It already went down."
+
+Mira froze. "Down where?"
+
+The man blinked.
+
+His smile slipped.
+
+"I..." He swallowed. "I don't remember."
+
+Felix swore quietly.
+
+Lysette felt the cold again.
+
+Not a borrowed face.
+
+A human runner.
+
+And still the same hole where memory should have been.
+
+She looked at the papers scattered on the landing.
+
+Delivery slips. A hand-drawn stair map. A strip of cloth with oil stains.
+
+And one stamped note.
+
+Mawgate tunnel access. Night shift.
+
+Lysette picked it up with two fingers.
+
+Mawgate tunnel.
+
+The name from Felix's map.
+
+No longer just a rumor.
+
+A place with shifts.
+
+Eden looked at the stamp.
+
+His face went very still.
+
+Lysette stood, pulling the man up with Mira's help.
+
+"Can you walk?" she asked him.
+
+He spat on the floor. "Can you listen?"
+
+"I am listening."
+
+He leaned close, eyes wild.
+
+"Don't go under," he whispered. "The faces down there aren't done."
+
+Lysette's grip tightened.
+
+"Whose faces?"
+
+The man blinked.
+
+The confusion hit him like a wave.
+
+He looked around the stairwell as if he had forgotten why he was there.
+
+"I was cleaning coats," he said.
+
+Mira stared at him. "You were holding a knife."
+
+The man looked at his empty hand.
+
+His face crumpled.
+
+Lysette felt anger rise, clean and sharp.
+
+Not at him.
+
+At whatever kept taking pieces out of people.
+
+She handed the stamped note to Felix.
+
+"Evidence," she said.
+
+Felix nodded.
+
+Eden looked at her arm.
+
+"You should get Clara to see that," he said.
+
+"It's a scratch."
+
+"It's a cut."
+
+Lysette met his eyes.
+
+Worry sat there, plain and inconvenient.
+
+"Fine," she said.
+
+Eden's shoulders eased by a fraction.
+
+Mira made a gagging sound. "Are we done?"
+
+"No," Lysette said. "Now we report."
+
+Piers came up the stairs at last, red-faced.
+
+"Did I miss the fight?"
+
+"Yes," Tomas said behind him.
+
+Piers bent over, hands on knees. "I ran all this way for character development."
+
+Lysette almost laughed.
+
+Almost.
+
+She made herself breathe.
+
+The stairwell still rang in her ears from the shot. Her forearm burned. Her mana was lower than it should have been for one suspect. Tight spaces ate control. Fear ate it faster.
+
+She looked at the man.
+
+"Name," she said.
+
+He blinked at her.
+
+For a second there was nothing behind his eyes. Just blank effort.
+
+"Coat runner," he said.
+
+"That's not a name."
+
+He frowned. The frown looked real. "It's what I am."
+
+Mira's voice went quiet. "He doesn't know."
+
+Lysette hated that quiet.
+
+She hated pity in an interrogation. It made people sloppy.
+
+She also felt it.
+
+"Search him," she told Felix.
+
+Felix patted the man's pockets carefully. "Coin. String. No ID. No house key. Just papers and lint."
+
+No name.
+
+No home.
+
+A person turned into an errand.
+
+Lysette took out her notebook and wrote every detail while it was fresh. Time. Stair. Knife. Stamp. Oil cloth. The exact words he said before memory slipped.
+
+Procedure was a handhold.
+
+She needed one.
+
+The paper shook once in her hand before she forced it still.
+
+She hated that too.
+
+Eden stood by the railing, watching the street below through the slat.
+
+"Patrol?" he asked.
+
+"Two minutes," Felix said. "I hear boots."
+
+Lysette nodded. "Good. We give them the runner and keep the copies."
+
+Mira lifted the stamped note in a folded handkerchief. "Already done."
+
+Lysette looked at her.
+
+Mira shrugged. "You looked busy getting stabbed."
+
+"Lightly stabbed."
+
+"Still stabbed."
+
+Tomas came up last, carrying Piers's dropped chestnuts for some reason.
+
+"I saved these," he said.
+
+Piers took them with deep emotion. "You are a true friend."
+
+Mira said, "He saved the worst possible thing."
+
+The normal nonsense helped. A little.
+
+She looked down the stairwell.
+
+A human runner. A fake memory. A stamp with Mawgate on it.
+
+The route was no longer hiding.
+
+It was inviting them.
+
+Patrol took the runner down the back stairs in cuffs.
+
+The man looked back once.
+
+Not at Lysette.
+
+At Eden.
+
+His eyes narrowed, confused.
+
+"Do I know you?" he asked.
+
+Eden's face stayed flat.
+
+"No," he said.
+
+The man blinked again. The question dissolved.
+
+He was gone.
+
+Lysette watched Eden.
+
+He did not look after the runner. He looked at the cut on Lysette's arm, then away.
+
+"Clinic," he said.
+
+"I said fine."
+
+"You're still bleeding through my bad knot."
+
+Lysette looked down.
+
+He was right.
+
+She sighed. "Fine."
+
+Clara would scold her. Rowan would hover. Piers would ask if the scar would look heroic. Tomas would ask if scars were contagious.
+
+She could already see it.
+
+The thought should have annoyed her more than it did.
+
+They walked back toward Hallowcrest as the print row returned to normal. A binder boy carried paper bundles. A tram bell rang. Someone laughed at nothing.
+
+Lysette held the copied note in her pocket.
+
+tunnel tunnel Mawgate. Night shift.
+
+And Lysette, against every rule in her body, was starting to understand why Eden kept running first.

@@ -1,221 +1,649 @@
-# Chapter 19: Sealed Form
+# Chapter 19: Mawgate Rumor
 
-The discipline room at Hallowcrest was a narrow office behind the committee corridor, with one desk, two hard chairs, and a wall board covered in duty lists. A mana lamp burned in a wire cage above the desk, and the drain map for the atrium lay rolled open beside the ink tray. Eden stood by the door because Lysette had told Squad Nine to stand there, and standing by doors made it easy to look harmless.
+The name would not leave Eden alone.
 
-It was Tuesday morning, 17 November. The corridor outside still smelled of wet stone and floor polish.
+Mawgate tunnel.
 
-Lysette had arrived before him. She checked the register, checked the copy slip in her folder, checked the desk, then checked the register again. When Eden came in, she looked at him as if he had made the room untidy by existing.
+It sat in his head like a stone in a boot. Not loud. Not sharp. Just there every step.
 
-"Stay by the door," she said. Eden took the place by the door.
+By Friday the committee room had turned the word into paper.
 
-"You do not know why we were called," Lysette said.
+Lysette was starting to trust Eden's instincts, against every rule in her body, and she was beginning to understand why he kept running first. That annoyed her more than the rumor did. Lysette had copied the stamp. Felix had copied the map. Mira had drawn a cleaner version on tracing sheet. Piers had labeled it in big letters and then been forced to make a second copy because the first one said *MAW GATE (BAD DOOR)*.
 
-"No," Eden said.
+"That is accurate," Piers said.
 
-"Good. Keep it that way until someone asks you."
+"It is not official," Lysette replied.
 
-It was almost advice, and it was annoying because it helped.
+"It is emotionally official."
 
-Ysolde Lisle arrived a minute later with a clerk behind her and no wasted movement at all. The clerk left as soon as he put a chair straight. Ysolde sat on the visitor's side of the desk with her coat buttoned to the throat and a thin folder on her lap. She looked like the kind of secretary who remembered every name she heard and every name she did not. Her dark hair was pinned back, and her face gave nothing away.
+Eden stood over the table and looked at the lines.
 
-Lysette stood behind the desk with her committee folder.
+North Lantern. Canal. Lamp depot road. Tram underpass. Service stairs. A mark near the old river wall where the city map went vague.
 
-"Attendance register," Ysolde said. "And the ball security sheet."
+Mawgate.
 
-Lysette gave her the register first. "Squad Nine's section is marked. The absences are marked too."
+Rowan leaned in, squinting. "Looks like a fish."
 
-Ysolde turned the pages without hurry. Eden watched her eyes instead of her hands. Her eyes moved like she was counting something the page had not written.
+Mira turned the map. "Now it looks like a dead fish."
 
-"You're the supervisor," Ysolde said. "Yes." "You keep these yourself."
+"Still fish," Rowan said.
 
-"I keep copies," Lysette said. "The office keeps the originals."
+Clara tapped a point near the river wall. "The clinic ledger has that district. Old flood storage. People don't live there now. Just maintenance crews and bad stories."
 
-Ysolde looked up. "And which one do you trust?"
+Tomas shivered. "I don't like bad stories."
 
-Lysette's mouth tightened by a small amount. "I trust the one I can compare."
+"Nobody likes bad stories," Felix said. "That's why they survive."
 
-It was a good answer. Eden would have given a worse one and sounded guilty.
+Lysette spread two more papers beside the map. One was the runner's stamp. One was a city maintenance index from twenty years ago.
 
-Ysolde opened the thin folder on her lap. Eden saw the edge of an exchange log inside it, neat rows in blue ink. There was a crown seal stamp on the corner, red and clean.
+"Mawgate isn't on current street maps," she said. "I found it in old flood records. Service gate under the river embankment. Built for water control. Closed after a collapse."
 
-"Arlo Fenn," Ysolde said. "Junior switchboard boy, Solmarch Exchange.".
+Piers frowned. "So it's a door for water?"
 
-She said the name as if she had already checked his age, his shift, and where he slept.
+"It was," Lysette said.
 
-Lysette's shoulders went still. "I don't know that name."
+Eden looked at the old drawing.
 
-"You know the school," Ysolde said. She turned the log so Lysette could see the top lines. "Eleven calls to Hallowcrest on Saturday night. One marked answered."
+A gate in stone. Iron teeth. A channel below.
 
-Eden kept his face blank. He had not told anyone about the exchange. He had not needed to. The paper had done its own work.
+A place made to hold something back.
 
-Lysette leaned in. "Answered by who?"
+He felt the chill in the back of his neck.
 
-"The line is marked to a student house," Ysolde said. "The name beside it is Pella Dunmore."
+Lysette turned the maintenance index so everyone could see.
 
-The room went quieter.
+"Flood gate service has three parts," she said. "Outer gate, inner channel, and relief room. The relief room had a bell line to the embankment office. If bells rang, workers were supposed to check pressure."
 
-Lysette's hand flattened on the desk. "Pella is missing."
+Felix frowned. "So if someone rings them now..."
 
-"Yes," Ysolde said.
+"Either they know the system," Lysette said, "or they learned it from someone who did."
 
-She said it like a fact, not a comfort. Ysolde let the silence sit long enough to make the point. Then she turned another page in her folder and brought out a copy of a slip. Eden recognized the shape before he saw the writing. A ball slip, on committee paper.
+Mira pointed at the map. "The old service road here is gone on the city chart. But tram maintenance still uses this tunnel marker."
 
-Lysette recognized it too. "That is Pella Dunmore's copy," Lysette said.
+She tapped a little square symbol.
 
-"You gave the office the original," Ysolde said.
+"That means power," she said. "Or old cable. Something still runs through there."
 
-"I gave the office what I had," Lysette said. Her voice stayed level, but Eden heard the edge under it. "I kept a copy."
+Clara hugged her folder. "People go missing near places everyone stopped looking at."
 
-Ysolde held the paper up to the lamp. "Who took the original?"
+Rowan said, "Like under bridges."
 
-"The clerk," Lysette said. "He signed the receipt." "Did he give the original back?"
+"Like under paperwork," Piers added.
 
-Lysette paused. Eden remembered the office, the tray, the too-neat loops on the form. He remembered Lysette asking for the file and being made to wait.
+Rowan came back before sunset with Tomas and a paper bag of roasted chestnuts.
 
-"No," Lysette said.
+Lysette looked at the bag. "Observation?"
 
-Ysolde nodded once, as if the answer had gone into a box in her head.
+"Food," Rowan said. "Also observation."
 
-"Give me this copy," she said.
+Tomas nodded quickly. "The chestnut vendor near the embankment said he heard bells three nights ago. He thought it was maintenance. Then he saw a man come out of the service lane with wet shoes."
 
-Lysette hesitated. It was small, but Eden saw it. The paper was hers, her proof, and her work.
+Felix looked up. "Wet shoes?"
 
-Then she handed it over. Ysolde slid the copy into her folder with the exchange log. The folder closed over both papers with a soft sound.
+"River wet," Tomas said. "Not rain wet. Muddy."
 
-"Security for the ball," she said.
+Mira wrote it down. "Time?"
 
-Lysette unrolled the drain map. The map showed the atrium, the kitchen wing, the service hall, and a line of old drains under the floor. Small circles marked mana stones set into the line. Someone had written numbers beside them in pencil.
+"After midnight," Tomas said. "He remembered because the tram had already stopped."
 
-Ysolde tapped one circle with her nail. "This is the drain circuit."
+Lysette took the note. "Did he see the face?"
 
-Eden looked at the map.
+Tomas shook his head. "He said the man kept looking down. Coat hood up. Walked like he knew where not to step."
 
-The circuit was simple when he saw it drawn. A mana stone sat in a metal box. The box fed a line. The line carried power to pumps and lamps under the hall. It was the same idea as a lamp line in a house, only bigger and buried under stone.
+Knew the route.
 
-"Sound stones and cracked stones," Ysolde said. "Tell me the difference."
+Eden felt the pieces lock.
 
-Lysette answered at once. "A sound stone holds and feeds. A cracked stone leaks."
+Rowan offered the chestnuts around. Clara took one. Piers took four. Mira took one and pretended not to.
 
-"And if the leak has nowhere to go?"
+Eden took one when Rowan held the bag out to him.
 
-Lysette's eyes moved over the circles. "Then it builds."
+"Eat," Rowan said.
 
-"Into what?" Ysolde asked.
+It was not advice. It was care disguised as instruction.
 
-Eden saw it before Lysette said it. Pressure in a closed box. Heat where there should be flow.
+Eden ate.
 
-"A local bomb," Lysette said.
+The chestnut was warm and dry and a little burnt.
 
-Ysolde nodded. "One box. One room, not a city, and not a wall. Enough to break a hall and kill the people near it."
+It helped anyway.
 
-She tapped the metal box drawn around the stone. "The box is supposed to let the heat out through the line. If the stone is cracked and the line is blocked, the heat stays in the box. The stone keeps pushing mana into a place that cannot take it. Then the box breaks."
+Lysette wrote *after midnight / wet shoes / service lane* and boxed it.
 
-Eden looked at the little circles on the map. They were only marks on paper. In the floor under the atrium they would be iron boxes, bolts, and stone.
+A map was becoming a plan.
 
-"A sound stone just feeds the line," Ysolde said. "It runs the pumps. It runs the lamps. It does its job until it is empty. A cracked one is the problem."
+That should have felt good.
 
-Eden kept still. A cracked stone was not a story. It was a bad piece in a machine. That was worse. Machines were everywhere.
+It felt like standing closer to an open mouth.
 
-"And a sound stone?" Ysolde asked. Lysette said, "It is just a stone."
+Eden looked at the boxed words and made himself memorize them anyway.
 
-"Good," Ysolde said. "Remember that, people panic at words. I need people who can read a map."
+Fear was useful only when it stayed very quiet.
 
-She rolled the drain map halfway, then stopped. "Show me the service hall," she said.
+Everyone looked at him.
 
-Lysette pointed with a pencil. "Kitchen wing here, service hall here. The drain line runs under both and comes up behind the atrium screen."
+Piers blinked. "What? Sometimes I say good things."
 
-Ysolde followed the line with her eyes. "And the guard posts?"
+"It happens," Mira said.
 
-"Two at the atrium doors," Lysette said. "One at the kitchen hall, one on the stair. Committee officers inside."
+"Who uses a flood gate for a route?" Mira asked.
 
-"Night of the ball?" "Same posts. More people in the hall."
+"Someone who wants to move under the city," Felix said.
 
-"Royal Guard?" Ysolde asked.
+"Or someone who wants to disappear," Clara said.
 
-"At the outer doors," Lysette said. "Not in the service hall."
+Eden's finger hovered over the map.
 
-Ysolde looked back at the thin line under the floor. "Then the service hall is where a person goes if they do not want to be seen."
+Disappear.
 
-Lysette did not answer. She did not need to.
+Sera Iven.
 
-Lysette's grip on the pencil tightened. "I asked for extra staff."
+The missing names.
 
-"Did you get them?" "Not yet." "Ask again," Ysolde said. "In writing."
+Borrowed faces.
 
-Lysette gave a short nod. Eden could tell from her face that she had already asked twice and hated having to ask again.
+A gate under the river.
 
-Ysolde made a small sound that might have meant anything. She looked down at the map again, then at the list of names on the register.
+He kept his mana quiet and his face quieter.
 
-"Who signs for maintenance?"
+Lysette watched him. "You know something."
 
-"The school head's office," Lysette said. "Or the vice-headmaster when he is away."
+It was not a question.
 
-"Names," Ysolde said.
+Eden looked up.
 
-"Vice-headmaster Halvard Strent signs most routine papers," Lysette said.
+The room waited.
 
-Eden watched Ysolde's face when the name was said. Nothing moved in it. If the name meant something to her, she did not give it away.
+He chose the safe edge of truth.
 
-"Who has access to this route?" she asked.
+"I know old gates like that have service pockets," he said. "If it's still standing, there are side tunnels. Maintenance, drainage, storage. Enough room for people."
 
-"Maintenance," Lysette said. "Committee officers, the school head's office. the Crown Police if there is an order."
+"How do you know?" Piers asked.
 
-"That is too many hands," Ysolde said. Lysette did not argue. "Yes."
+Eden shrugged. "I read."
 
-Ysolde tapped the map once more. "A cracked stone does not need a speech. It needs a hand, a box, and time."
+Mira stared at him. "You read flood infrastructure manuals for fun?"
 
-The sentence made the room feel smaller. Eden looked at the map's little circles and thought of the atrium full of students in dress coats and borrowed shoes. He thought of music covering small sounds. He thought of how easy it was to call a machine problem an accident.
+"Sometimes."
 
-Ysolde looked at Eden for the first time. He felt the look settle on him and made himself bored under it. Rank eighty-eight, late, and quiet. Not worth the trouble.
+Felix snorted. "Of course you do."
 
-"You are Eden," she said. "Yes, ma'am." "Squad Nine."
+Lysette did not look convinced.
+
+She looked interested.
+
+Which was worse.
+
+"Fine," she said. "We treat Mawgate tunnel as a location lead. Not a destination. We do not go underground. We gather surface information."
+
+Rowan nodded. "So we ask around."
+
+"Carefully," Lysette said.
+
+Clara raised a hand. "The clinic gets old workers from that district. Some still come for cough medicine. I can ask."
+
+"I can ask tram maintenance," Felix said.
+
+Mira tapped her notebook. "I can check old route permits."
+
+Piers said, "I can ask people dramatically."
+
+"No," everyone said.
+
+Tomas lifted his own hand. "I can listen."
+
+Lysette paused.
+
+"Yes," she said. "Tomas can listen."
+
+Tomas looked shocked by his own success.
+
+Eden almost smiled.
+
+The meeting broke into tasks.
+
+Lysette gave assignments like she was building a bridge out of people.
+
+"Clara, clinic records from the last two months. Felix, tram maintenance office, ask about bell lines. Mira, permits and old closures. Rowan and Piers, ask street vendors near the embankment if they heard night bells. No alleys. No heroics."
+
+Rowan saluted with a bread roll.
+
+Piers saluted with the wrong hand.
+
+Tomas said, "I can come with Rowan."
+
+Lysette nodded. "Good. You hear things people don't notice."
+
+Tomas looked pleased and terrified.
+
+Eden gathered the old district names. "I'll map the surface points."
+
+Lysette glanced at him. "From here."
+
+"From here," he agreed.
+
+He meant the first hour.
+
+He took the old flood record and copied the street names by hand. The archive room was busy, so he sat in the corner of the committee office with a pencil and a ruler.
+
+The work was simple.
+
+It kept his hands from thinking.
+
+Mawgate tunnel.
+
+A name with a mouth in it.
+
+He remembered the handler in the canal dark, voice wet with fear. *Names are doors.*
+
+He remembered the borrowed voice saying Sera Iven's plea.
+
+He pressed the pencil harder.
+
+The lead snapped.
+
+"Eden," Lysette said.
+
+He looked up.
+
+She was standing by the tea tray. She held a cup out.
+
+"You broke your pencil," she said.
+
+He looked down at the snapped wood.
 
 "Yes."
 
-"Did you see anything strange around the ball preparations?"
+She set the cup beside him.
 
-Eden thought of the folded paper in his pocket. He thought of the exchange, the lake store, the gray dust on Rowan's boots. He thought of Pella's name on the log.
+"Drink."
 
-"No, ma'am," he said.
+Eden took it.
 
-It was the safest true lie he had. Ysolde held his gaze for one breath longer than she needed to. Then she looked back at Lysette.
+The tea was too hot and too sweet. Piers's doing, probably.
 
-"I will take the copy and the attendance sheet," she said. She opened her folder again and wrote a short note on the inside cover, quick and small.
+"Thanks," he said.
 
-"I am filing a Form 13-B," she said. "That means the routes, the names, and this log go into a sealed report. You will keep your mouth shut about the exchange log."
+Lysette watched him over her own cup. "You missed lunch."
 
-Lysette's chin lifted. "My students are missing."
+"I ate bread."
 
-"That is why your mouth stays shut," Ysolde said. "If this becomes a story, the people making it will move."
+"That is not lunch."
 
-The words were plain, they were also ugly. Lysette swallowed once. "Understood."
+"It was bread-shaped."
 
-Ysolde stood. She tucked the folder under her arm and smoothed her coat.
+"That is worse."
 
-"There is one more thing," Lysette said. Ysolde waited.
+He drank to end the argument.
 
-"The original slip," Lysette said. "The one the clerk kept, i want it back.".
+The sweetness sat on his tongue. The warmth reached his hands. He had not noticed how cold they were.
 
-Ysolde's face did not change. "If it matters, I will find it."
+Lysette went back to her papers. "The old worker Clara mentioned is coming tomorrow. Cough medicine appointment. If he heard bells, he may know which line."
 
-That was not yes. It was also not no. Ysolde stepped past Eden into the corridor. Her shoes made no extra sound.
+Eden nodded. "Bell lines run on maintenance mana. They don't ring by themselves."
 
-Lysette stood by the desk after she left, looking down at the drain map. Eden waited by the door.
+"Everything in this case rings by itself," Lysette muttered.
 
-He knew where the copy had gone now. Not into the office tray. Not into a pile where it could be lost by accident. It had gone to Ysolde Lisle, and now the copy belonged to her office, not the school.
+"That's why it's bad."
 
-"She took everything," Lysette said. "She took enough," Eden said.
+She looked at him.
 
-Lysette looked at him. "That is not comforting, and it wasn't meant to be."
+"You're calm," she said.
 
-For a moment her tired eyes stayed on him, sharp and searching. Then she rolled the map shut.
+"No."
 
-"Go," she said. "Both of you. Before I find work for you."
+"You look calm."
 
-Eden went. In the corridor, he looked back once through the narrow glass in the door. Lysette was still there, standing over the desk, her hand resting beside the place where the slip had been.
+"That's different."
 
-Ysolde would not post what she knew. She would not warn the school. She would make a file and lock it.
+Lysette's mouth twitched. Not quite a smile.
 
-That was the kind of answer the palace liked. Clean paper. Quiet halls. No panic in the atrium before the ball.
+"Annoying," she said.
 
-It also meant the danger would stay where it was, moving under the paper. By the time Eden reached the stairs, he understood the shape of it. Ysolde files a sealed form for things the public is not told.
+"Occupational habit."
+
+She threw a paper scrap at him.
+
+It hit his shoulder and fell into his tea.
+
+They both stared at it.
+
+Piers, from the doorway, gasped. "Violence!"
+
+Mira pulled Piers away by his collar.
+
+Eden fished the paper out of the cup.
+
+Lysette looked away first.
+
+"Get back to work," she said.
+
+He did.
+
+Lysette sat across from him with her own cup. Her bandaged arm rested on the table. Clara had redressed it that morning and scolded her in a gentle voice that somehow sounded scarier than shouting.
+
+For a while they worked in silence.
+
+It was not uncomfortable.
+
+That was new.
+
+Eden listened to the radio murmur from the next room, the scratch of Lysette's pen, the distant canteen noise. Outside, a mana bus hissed as it stopped on the hill road.
+
+He let his aura settle.
+
+"You're doing it again," Lysette said.
+
+He blinked. "What?"
+
+"That thing where you look calm and your shoulders get tighter."
+
+Eden looked at his shoulders.
+
+They were tight.
+
+He forced them down.
+
+"Occupational habit," he said.
+
+"What occupation?"
+
+The question was light.
+
+The edge under it was not.
+
+Eden kept his face easy.
+
+"Student," he said.
+
+Lysette looked at him for a moment.
+
+Then she said, "Bad answer."
+
+He waited.
+
+She went back to writing.
+
+He did not know whether that was mercy or postponement.
+
+Clara came in with a folded note and saved him.
+
+"Clinic worker from Old Embankment," she said. "He said people used to hear bells under the flood gate when the river was low. Maintenance bells. But one night he heard them when no crew was scheduled."
+
+Felix looked up. "When?"
+
+"Two months ago."
+
+Mira frowned. "Around the first missing report?"
+
+Clara nodded.
+
+Rowan rubbed his arms. "Bells under the ground is bad."
+
+Piers whispered, "Bad door."
+
+Lysette gave him a look.
+
+Piers lifted both hands. "Sorry. Bad gate."
+
+Tomas sat down hard. "Why is there always a worse name?"
+
+Eden looked at the map again.
+
+A gate under the river.
+
+Bells at night.
+
+Missing people.
+
+Borrowed faces.
+
+Not a ghost story.
+
+A system.
+
+He thought of the Hallowcrest service stair. The oil smell. The way the thing had worn Sera's face and smiled late.
+
+It was learning the city.
+
+Or the city had taught it.
+
+He stood.
+
+"Where are you going?" Lysette asked.
+
+"Walk," Eden said.
+
+"Observation?"
+
+"Fresh air."
+
+Lysette's eyes narrowed.
+
+Eden added, "I'll stay on grounds."
+
+That much was true.
+
+He left before she could find the hole in it.
+
+Hallowcrest's back garden was empty in the late afternoon. The winter trees looked stripped and honest. He walked the path behind the old stone wall and let the cold clear his head.
+
+Mawgate tunnel.
+
+If the route went there, the missing people might be there.
+
+If Sera was alive, she might be there.
+
+If Sera was not—
+
+He stopped.
+
+No.
+
+He did not get to decide that before evidence.
+
+He breathed in.
+
+Breathed out.
+
+His mana settled. His aura held.
+
+A small sound came from the wall.
+
+Eden turned.
+
+Nothing.
+
+Just ivy moving in wind.
+
+He waited.
+
+The ivy moved again.
+
+No wind.
+
+Eden stepped closer.
+
+A voice came through the leaves, very soft.
+
+"Eden."
+
+He froze.
+
+It sounded like Lysette.
+
+Not Lysette behind him.
+
+Lysette somewhere he could not see.
+
+He knew it was wrong.
+
+His body still moved before his mind.
+
+He reached for the wall.
+
+Then he stopped.
+
+Lysette was in the committee room. He had left her there thirty seconds ago.
+
+He pulled his hand back.
+
+The voice came again.
+
+"Eden, please."
+
+Closer.
+
+Sweeter.
+
+Wrong.
+
+Eden let aura harden around his arm.
+
+"Come out," he said.
+
+The ivy rustled.
+
+Nothing came.
+
+Only the fading sound of someone else's breath.
+
+Then silence.
+
+Eden stood in the cold garden with his heart beating hard.
+
+The thing was close.
+
+It knew his name.
+
+Or it knew how to steal the right one.
+
+He forced his breathing to slow.
+
+In. Four steps. Out. Four steps.
+
+The way he did before a fight.
+
+His aura had gone tight without permission. Good for survival. Bad if he wanted to look like a normal student when he walked back inside.
+
+He loosened it by degrees.
+
+The cold helped.
+
+He scanned the garden again. Stone wall. Ivy. Bare trees. The laundry wing window. The path back to the yard.
+
+No movement.
+
+No borrowed face.
+
+No voice.
+
+He walked the path once, slow, pretending to look at the trees.
+
+At the base of the wall he found a mark in the dirt.
+
+Not a footprint.
+
+A drag line, thin, as if cloth had brushed the ground.
+
+It led to the drain grate.
+
+He crouched.
+
+The grate was old iron, bolted down. No way through for a person.
+
+For something that could change shape, maybe.
+
+He did not touch it.
+
+He did not call it.
+
+He memorized it.
+
+Drain grate. Garden wall. Service stair side.
+
+Another line on the map.
+
+The cost of knowing settled in his chest.
+
+The school was not safe just because it had rules.
+
+It never had been.
+
+He stood and brushed dirt from his knee.
+
+A normal student would have gone back inside annoyed at the cold.
+
+Eden went back inside carrying one more secret.
+
+He looked back at the lit windows of Hallowcrest.
+
+Normal school.
+
+Warm rooms.
+
+Tea and paper and bad jokes.
+
+He had to keep it that way.
+
+He turned and walked back inside.
+
+The hallway was warm. A pair of first-years ran past laughing, shoes loud on stone. Someone had left a practice spear by the wall and forgotten it.
+
+Normal life was still here.
+
+He had to keep his face normal too.
+
+That cost more than the garden cold.
+
+In the committee room, Mira was pinning thread on the map. Felix had returned with a maintenance note. Rowan and Piers were arguing about whether a fish-shaped route could also be a snake.
+
+"It can be a snake fish," Piers said.
+
+"That is not a thing," Mira said.
+
+"It is if you believe."
+
+Lysette looked up when Eden entered.
+
+"Fresh air?" she asked.
+
+Eden nodded.
+
+"Anything?" she asked.
+
+He looked at her.
+
+The real Lysette. Ink on her finger. Bandage on her arm. Eyes sharp from too little sleep.
+
+Alive. Here.
+
+"No," he said.
+
+The lie tasted bad.
+
+But if he said *something called me with your voice*, the room would break open. Lysette would push. The squad would push. They would go looking in the wrong dark with the wrong map.
+
+He needed to be sure.
+
+He needed to be ready.
+
+"Good," Lysette said, though she watched him a second too long.
+
+Eden sat down and picked up his pencil.
+
+His hand was steady.
+
+He made it steady.
+
+The map on the table looked harmless in lamplight. Lines, names, old paper.
+
+Under the names, under the river, something waited in a place called tunnel Mawgate, a tunnel under the city.
+
+Eden wrote the name once at the bottom of his page.
+
+Then he underlined it.
+
+Some truths were knives.
+
+He needed to know where to point this one before he put it in her hand.

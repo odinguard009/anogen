@@ -1,159 +1,437 @@
-# Chapter 6: Depot Check
+# Chapter 6: Wrong Face
 
-The abandoned tram depot sat beyond the academy wall, past the delivery road where the street lamps thinned and the guarded grounds ended. Rusted rails cut through weeds and broken concrete. The depot roof had fallen in on one side, leaving a dark mouth of bent metal and old shadow.
+Saturday night in Norhaven made every street look like it had a second purpose.
 
-Campus police had given Squad Nine permission to walk the outer yard and look for anything the first search missed. They were not here to fight. They were here to see.
+After the evidence room, the case no longer felt like a rumor. It had weight, and that weight pulled them toward the depot on the lower road.
 
-Eden adjusted the strap of his academy-issued Ward-Plate V at the shoulder. The plate was light enough for training and patrol work, but the edges still pressed when he moved wrong. It was clean, plain, and marked with the school seal. Every piece of it had come from a Vault Card in his pocket, summoned that afternoon in the equipment hall with a spoken seal word and a free hand. The card had shown the armor's picture and name before the plate settled over him in an instant.
+The place sat behind a row of shuttered shops, a box of concrete and iron with a yard full of crates. A mana lamp above the gate buzzed and flickered, throwing light in uneven pulses. Rain had stopped an hour ago, but water still dripped from the roof edges and gathered in black lines between the stones.
 
-Rowan stood at the depot gate with a map on his record slate, **[Sunward]** settled on his left arm, and **[Oris]** summoned in his right hand. Rank twelve showed in the way he held the ground, calm and direct.
+The place had the smell of wet cardboard, machine oil, and old rope. Crates were stacked in uneven towers along the walls. A chain hung from a loading arm above the office door. Somewhere inside the building, a generator hummed and then coughed, making the lamp flicker again.
 
-"We stay together unless I call a split," he said. "Police want eyes, not heroes. We look for signs tied to the missing keys and the dead officer."
+Eden hated the flicker.
 
-Felix checked the rifle card at his belt, where his other Vault Cards sat flat and ready, and nodded. Piers kept close to Clara, carrying the supply kit card and a lamp card. Clara watched the dark depot with a tight mouth.
+Flicker meant shadow. Shadow meant room for a face to change.
 
-"Perimeter first," Rowan said. "Eden, take the left side. Stay in sight of the lamp line. If you hear anything, call it out."
+Eden Wren crouched behind a delivery truck with Lysette Hollen beside him.
 
-Eden gave a short nod and moved into the yard. The place smelled of oil, wet dirt, and old iron. His boots crunched over gravel as he passed a row of dead tram cars. Windows were gone. Seats had been ripped out long ago. The place looked empty in the way empty places often did, too quiet and too wide.
+Felix had marked the place on a scrap map before they left. *Drop route. Crates moved after dark. No office stamp.*
 
-He kept his breathing steady and let his awareness spread. Trained knights could hold aura as an invisible pressure field, a thin layer of focus pushed out from the body. It was not a shield by itself. It did not make him stronger than his own limits. It cost mana and concentration, and if he held it too hard for too long, his thoughts would slow before his legs did. Eden kept it low, just enough to feel the air around him.
+It was the kind of place where a missing route slip could feel at home.
 
-The depot answered with nothing but old boot prints, a crushed can, and rain marks in the dirt. Human traces, old and useless. He marked the positions in his head and kept moving along the rail line.
+"Two exits," Lysette whispered. "Gate and side alley." She touched the small Item Vault Card at her belt, a habit before bad work.
 
-Behind him, Rowan's voice carried low. "Office door is loose."
+"I see three," Eden said.
 
-"Copy," Felix answered.
+"Where?"
 
-Eden moved farther down the left row where the lamp line from the gate did not reach. His own shadow stretched long across the rails. He almost missed it.
+He pointed with two fingers. "Broken vent window above the office."
 
-Behind the third tram car, the gravel had been dragged smooth in a narrow line, as if something heavy had pulled itself under the frame and stopped. The smell there was wrong for an old depot. Not oil. Not rust. A faint rot, buried under damp metal.
+Lysette looked. The window was dark and narrow, but a person who did not care about shoulders could fit.
 
-Eden crouched and held his breath.
+She made a note in her head, not on paper. Paper made noise.
 
-A smear of gray film clung to the underside of the tram car. Old, thin, almost cleaned away by rain. Veil traces did not last long in open weather, but this one had stayed where the roof kept the rain off.
+Across the yard, Piers and Tomas waited by the side alley. Mira stood farther back near the street, ready to block anyone from running into civilians. Clara was not there; Lysette had sent her to the infirmary desk with a fake question so no one asked why a medical student was out after dark.
 
-This was not a random attack. It was a hiding place.
+It was not a perfect plan. It was a small one.
 
-Veils, the human-faced monsters, did not rush lit yards or groups of armed people. They hid, watched, and took the lone one when no one would ask the right questions. If Rowan's group kept searching, someone would end up alone near this row.
+The gate opened.
 
-Eden looked back toward the lamp line. Rowan and Felix were on the far side of the yard, speaking with one of the campus officers through the gate. Clara's lamp glowed near the office door. No one was close enough to see him.
+A man came out pushing a handcart. He wore a dock coat and cap, ordinary in every way except one. He walked like he had practiced being ordinary.
 
-He could call it in and bring Rowan's group straight to it. Or he could pull it deeper into the depot, away from the lamp line and the open yard, before it chose its prey.
+Corby's route. Corby's lane. The same kind of ordinary.
 
-Eden tapped the tram frame once with his knuckle, soft and deliberate. The scrape came from under the car, slow and careful. It was not a blind charge. Something was listening.
+Lysette touched Eden's sleeve.
 
-Eden stepped away from the lamp line and moved between the tram cars.
+"Wait," she breathed.
 
-The depot swallowed sound. His own footsteps felt too loud. He passed a broken ticket booth and ducked under a hanging beam. The farther he went, the less the outside lamps mattered. Rusted metal closed around him in narrow rows.
+The man parked the trolley by the office door and knocked twice. The door opened from inside.
 
-Eden slipped back before the sound grew closer. The narrow gap between two tram cars offered a pocket of shadow, low and tight, with a broken wheel housing high enough to block the lamp line. He crouched behind it and kept still. If the thing came out, he needed to see where it went without leading it toward the squad.
+A woman stepped out.
 
-The Veil crawled out from beneath a collapsed tram. It was thin and long, with joints that bent the wrong way. Its pale mask face turned toward the open yard, empty and smooth. Claws dug into the concrete as it dragged itself forward, leaving a faint gray smear where its fingers scraped stone.
+Eden went still.
 
-Eden held his breath and kept his aura low, just enough to feel the movement in the air. The pressure field was thin and invisible, a habit from training rather than a weapon. He stayed down behind the wheel housing and watched through a gap in the rusted metal.
+She looked young, maybe twenty, with brown hair tied back and a dock badge clipped to her coat. Her face was plain and forgettable in the way witnesses always described later. But Eden knew the wrongness before the thought finished.
 
-The Veil paused, head tilting as if it had heard something deeper in the depot.
+It was in the delay.
 
-Another sound answered it. A soft step on gravel. Controlled. Close.
+The way her eyes found the man a fraction too late. The way her smile came after the moment that needed it.
 
-A hooded figure in black armor moved into the row between the trams. The armor was dark from helm to boots, fitted tight to the body, with no school seal and no visible insignia. A black lance rested in the figure's hands, held low and ready. The hood shadowed the helmet's line, making the shape hard to read in the dark.
+Lysette felt him tense.
 
-Eden did not move. From his cover, he could not see the face, only the black armor and the angle of the lance.
+"What?" she whispered.
 
-The Veil rushed.
+"Her face is wrong," Eden said.
 
-It came low, claws wide, moving faster than its broken shape should have allowed. The hooded figure stepped in instead of back and drove the black lance toward its shoulder. The point hit hard. Metal rang against bone-like flesh, and the impact carried through the shaft.
+Lysette's grip tightened on his sleeve. "Wrong how?"
 
-The Veil slid off the point and scraped past. The hooded figure turned with it, boots grinding on stone, and cut across its back before it could climb the tram. The blade tore through dark flesh and gray dust spilled instead of blood.
+"It arrives late."
 
-The creature did not slow.
+The woman laughed at something the man said. The laugh was soft and normal. It made Eden's skin go cold.
 
-It climbed the side of a tram car in three jerks and launched from above. The hooded figure raised the lance shaft across the body and caught the drop. The weight slammed the armored boots across the gravel. For a moment the figure's shoulder struck the tram door behind, then the Veil was shoved aside.
+He had heard that kind of normal before, in Tallow Row.
 
-The Veil hit the ground, rolled, and came again. Its claws raked toward the hooded helm. The figure dropped a shoulder under the strike and drove the lance butt into the mask. The blow snapped its head back.
+The woman took a paper from the man and turned her head.
 
-No pause followed.
+For one second the mana lamp above the gate flickered.
 
-The hooded figure stepped forward and thrust at the chest. The point went in, but not deep enough. The Veil twisted around the shaft, claws catching on black armor at the ribs. The figure yanked the lance free, turned the wrist, and cut low across its leg.
+In the flicker, her face slipped.
 
-The leg tore. Gray dust poured out.
+Not fully. Just enough. The smile held while the eyes did not. The mouth moved a beat after the sound.
 
-The Veil lunged anyway. It drove off its good leg and slammed in shoulder first. The hooded figure staggered back into a tram door. The metal dented. The lance came up across the body and caught the next claw strike on the shaft.
+Then the light steadied and the woman was ordinary again.
 
-A kick took the Veil's knee sideways. When it bent, the hooded figure shoved the shaft forward and pushed it off. The Veil scraped across the gravel, then sprang again with both claws aimed at the helm.
+Lysette saw it too.
 
-The hooded figure ducked under the swipe. The claws cut air above the dark helmet. A pivot on the back foot, a short burst of movement, and the lance butt drove into the Veil's side. The hit folded it.
+Eden knew because she stopped breathing for one count.
 
-The figure reversed grip and slashed upward. The blade opened the Veil from hip to shoulder. More gray dust spilled across the rails.
+"That is not a dock worker," she whispered.
 
-The Veil still crawled, dragging itself by one arm toward the open yard. Eden saw the line of lamp light between two tram cars and went cold still. If it reached that gap, the squad would see it.
+"No."
 
-The hooded figure moved first.
+The man with the trolley looked around the yard. "You said no students," he said.
 
-Two quick steps, a planted foot, and the lance punched through the Veil's back and pinned it to a rusted support beam.
+The woman's smile stayed. "I said no one important."
 
-The creature twisted on the steel. Its mouth opened in a silent stretch. Claws scraped along the lance shaft, reaching for the armored hands.
+Lysette's jaw tightened.
 
-The hooded figure tightened the grip and pushed. The lance shook under the force. Then the figure drove it forward and down. The point crushed through the beam and the body on it. The lance pulled back, turned, and cut once more across the neck.
+Eden touched the folded lance at his side. Not the real one. A plain steel practice shaft, legal, dull, and better than nothing.
 
-The Veil tore apart around the steel. Its body came undone in a rush of gray dust that fell over the concrete and drifted into the weeds. The mask cracked once, then crumbled. No blood. No body. Only gray dust, a bent beam, and deep marks in old stone.
+Lysette looked at him. "We take the paper."
 
-The hooded figure held the lance up for three more breaths, watching the dark between the trams. Then the black armor and lance withdrew deeper into the depot rows, moving without hurry and without sound. In a few steps the dark swallowed the shape.
+"And if she runs?"
 
-Eden stayed behind the wheel housing until he was sure nothing else moved. His legs ached from crouching and his breath came shallow from holding still too long. He let the thin aura fade and waited one more count.
+"Then we learn where."
 
-He listened for voices from the yard. He heard a distant metal clink and Rowan calling Felix's name, but no alarm and no running feet.
+She stood.
 
-Eden checked the ground once more. Gray dust had already thinned into the dirt between weeds. The claw marks on the beam could have been old damage. The depot was full of old damage.
+The movement was clean and sudden. No hesitation, no speech.
 
-By the time he walked out of the tram rows, he looked like a student who had gone too far on patrol.
+"Norhaven student council," Lysette called. "Step away from the trolley."
 
-"Eden!" Rowan's voice carried from the yard.
+The man bolted.
 
-"Here," Eden called back.
+The woman turned.
 
-Rowan met him near the broken ticket booth, **[Sunward]** up and **[Oris]** lowered but ready. Felix was behind him. Clara's lamp lifted, throwing light over Eden's face.
+Her smile widened in a way no human smile should.
 
-"You went off the line," Rowan said.
+Lysette moved first.
 
-"I heard movement," Eden said. "It was old metal shifting. Nothing alive."
+She crossed the yard in three fast steps and fired a warning shot from the small mana pistol at her belt into the crate beside the woman. The shot cracked wood and sent splinters into the air.
 
-Rowan looked past him into the dark depot. His eyes stayed there for a moment, measuring the shadows.
+"Paper down!" Lysette said.
 
-"Don't do that again without calling it."
+The woman dropped the paper.
 
-Eden nodded. "Understood."
+Then she moved.
 
-Clara stepped in and touched his arm. "You're pale."
+She came at Lysette with a speed that did not match the dock coat or the plain shoes. Lysette fired again, low and controlled. The woman twisted aside. The shot burned past her shoulder and hit the office door.
 
-"Just winded," Eden said. It was true enough. The run through the dark rows and the wait in the cold had left his breath short.
+Eden ran in.
 
-Piers came around the office corner holding a torn ledger scrap in a cloth. "Captain Rowan. We found this under the desk drawer. It was jammed in the wood."
+The woman slashed with a thin blade pulled from under her coat. Lysette blocked with her forearm guard and felt the impact rattle through bone. She stepped in, close, too close for a clean shot.
 
-Rowan took it carefully.
+Eden hit the woman's wrist with the practice shaft.
 
-Eden leaned in with the others. The torn ledger scrap was part of a page, ripped down one side. Half a supply list remained, marked with numbers and a short note about copied keys. The writing was rough, but the meaning was clear enough.
+The blade flew.
 
-Felix read the numbers under his breath. "These are supply counts."
+The woman hissed and grabbed Lysette by the collar.
 
-"And service keys," Rowan added.
+Lysette drove her knee into the woman's stomach and shoved her back. The woman slid on wet stone but did not fall. Her head tilted, listening to something no one else could hear.
 
-Piers pointed at the ground near the office step. "Boot marks. Two sets, and one is heavy."
+The trolley rolled between them. Lysette used it. She kicked the trolley hard into the woman's legs and forced her to stumble back into a crate stack.
 
-Clara crouched, lamp low. The prints were clear in the damp dirt. Someone had stood there often. Someone had waited.
+The woman climbed over the crates instead of around them. Her fingers bent too far on the wood.
 
-Piers turned the scrap so the lamp hit the ink. "Look at this side. It's not a school inventory code. It's a hand code."
+Lysette fired again. The shot chipped the crate beside the woman's head.
 
-"Private count," Rowan said. "For someone moving things off record."
+"Stop moving!" Lysette shouted.
 
-Eden looked at the marks and kept his voice plain. "If keys were copied, that gives a reason to threaten the officer."
+The woman smiled. "No."
 
-Rowan nodded once. "Blackmail, maybe, or panic."
+She jumped from the crate stack with the blade's broken handle in her hand, stabbing down. Lysette twisted aside and felt the point tear cloth at her shoulder.
 
-The campus officer at the gate called them back. The light was fading fast, and the depot was no place to stay after dark.
+Eden swung the shaft into the woman's side. The impact should have dropped her.
 
-Felix took a quick sketch of the boot marks on his record slate. Piers marked the office location, wrapped the scrap again, and handed it to the officer.
+She only bent and turned.
 
-As Squad Nine walked out, Eden took one last look over his shoulder. The tram rows stood silent. The gray dust was already thinning in the wind, mixing with old dirt where no one would think to look.
+The blow came back at Eden fast. He blocked, but the force numbed his hands. The woman was stronger than the body she wore. Every hit felt like striking a person wrapped around stone.
 
-No one asked about the deeper damage in the depot. No one had seen what happened in the dark rows. Eden kept his hands loose at his sides and walked with Squad Nine into the last of the dusk.
+"Lysette," Eden said.
+
+"I see her."
+
+The woman came again.
+
+This time Lysette did not shoot. She stepped into the attack, caught the woman's arm, turned her hip, and threw her over the trolley handle. The woman hit the ground hard.
+
+It was a good throw. Clara would have called it clean.
+
+The woman laughed.
+
+She got up with her neck bent wrong.
+
+Eden's blood went cold.
+
+Lysette fired a third shot. It took the woman in the shoulder and spun her back into the crate stack.
+
+Black blood, not red, soaked the dock coat.
+
+The woman looked down at it and smiled.
+
+"Wrong place," she said in a voice that was not the same as before. "Wrong girl."
+
+Lysette's face stayed hard. "Then stop wearing her."
+
+The woman lunged.
+
+Eden met her.
+
+He drove the practice shaft into her ribs, felt it crack against something too hard, and shoved her away from Lysette. The woman clawed at his face. He ducked, swept her legs, and slammed the shaft down across her arm when she tried to rise.
+
+She moved like pain was only information.
+
+Eden hit her again. Once to the shoulder. Once to the knee. The knee bent and snapped back.
+
+It should have ended the fight.
+
+The woman looked down at her own leg, then back at Eden, and smiled as if the pain belonged to someone else.
+
+She rushed him.
+
+Eden barely got the shaft up in time. The impact drove him back into a crate. Wood cracked behind his shoulders. His wounded back screamed. He tasted copper.
+
+Lysette fired. The shot grazed the woman's arm and tore another strip from the dock coat.
+
+The woman did not stop.
+
+She grabbed the shaft and yanked. Eden held on and let the pull move him forward instead of back. He slammed his forehead into her face.
+
+The pain flashed white behind his eyes.
+
+The woman's nose bent. Black blood ran from it.
+
+She laughed.
+
+"Good," she said in a voice that sounded borrowed from three throats at once.
+
+Lysette came in from the side and kicked the woman's knee hard. This time the joint folded the right way. The woman dropped to one knee.
+
+Eden swung the shaft across her back.
+
+The woman caught it.
+
+For a second they struggled there, human breath against something that did not breathe right. Eden felt the cold coming off her skin through the wood.
+
+Ash-cold.
+
+The same wrongness as the alley. The same wrongness as the card.
+
+Lysette saw his face.
+
+"Don't let go," she said.
+
+"I'm not."
+
+The woman twisted the shaft and nearly ripped it from his hands. Lysette fired into the ground beside her head. Stone chips burst up.
+
+The woman flinched.
+
+That was enough.
+
+Eden yanked the shaft free and drove the butt into her throat.
+
+Lysette circled left.
+
+"Keep her off the alley!" she shouted.
+
+Mira's voice came from the street side. "Alley blocked!"
+
+Piers and Tomas burst in from the other end, too late and too loud.
+
+"Which one?" Piers yelled.
+
+"The one with the wrong face!" Tomas shouted.
+
+The woman turned toward the sound.
+
+Eden saw the opening.
+
+"Lysette!"
+
+Lysette took it.
+
+She stepped in, pressed the mana pistol to the woman's chest, and fired at point-blank range.
+
+The shot threw the woman into the office door.
+
+Smoke rose from the dock coat.
+
+The impact shook the metal frame. A hanging chain clanged somewhere above them.
+
+Lysette kept the pistol up, both hands steady. Eden moved to her flank with the shaft ready.
+
+"Stay behind me," she said.
+
+"You moved first," Eden said.
+
+"That was different."
+
+"How?"
+
+"I had a plan."
+
+Eden almost laughed. It came out as a breath instead.
+
+For one breath, Eden thought it was over.
+
+Then the woman stood up.
+
+Half her face had slipped now. The human skin hung wrong around the eyes. Under it was something pale and dead that did not belong in a dock yard.
+
+She looked at Eden.
+
+Not Lysette.
+
+Eden.
+
+"You," she said with Corby's voice.
+
+Lysette went very still.
+
+The woman smiled with the stolen voice and ran.
+
+She hit the side alley at full speed. Mira tried to block her. The woman dropped low, slid under Mira's arm, and vanished into the dark between buildings.
+
+Piers threw the crate hook too late.
+
+It clanged against the wall.
+
+"Sorry!" he said.
+
+Mira stared at him. "Why do you still have that?"
+
+The yard went quiet except for rainwater dripping from the roof.
+
+Eden's shoulder throbbed where the woman had slammed him into the crate. He rolled it once and felt the pain answer. Not broken. Not good.
+
+Lysette checked the yard with quick, practical glances. Gate. Office door. Alley. Roofline. She was angry, but the anger did not make her sloppy.
+
+"She came for the paper," Eden said.
+
+"She came for us too," Lysette replied.
+
+"She looked at me."
+
+Lysette's eyes stayed on the alley. "I know."
+
+The two words were heavier than a question.
+
+Piers picked up the dropped crate hook and then thought better of it when Mira looked at him.
+
+Tomas pointed at the black blood trail. "Is that... normal?"
+
+"No," Lysette said. "Do not touch it."
+
+"Was not planning to," Tomas said quickly.
+
+Lysette lowered her gun slowly.
+
+Eden stood with the practice shaft in his hands, breathing hard, heart pounding against bruised ribs.
+
+The woman had looked at him.
+
+Had known him.
+
+Lysette turned to him.
+
+"She knew your voice?" Lysette asked.
+
+"She knew Corby's," Eden said.
+
+It was true. It was also not the whole truth.
+
+Lysette looked like she knew that too.
+
+She walked to the dropped paper and picked it up with gloved fingers.
+
+It was a route sketch. Crude lines. Warehouse. Market road. North Lantern. A circle around the back street behind the lantern row.
+
+She held it up.
+
+"North Lantern," she said.
+
+Eden nodded.
+
+His hands were still shaking. He curled them around the shaft until they stopped.
+
+Lysette looked at him for a moment.
+
+"I saw the face slip," she said. "I don't know what that was. But I saw it."
+
+The trust in that sentence was dangerous.
+
+It was also warm.
+
+"Thank you," Eden said.
+
+Lysette's expression hardened, but not against him. "Don't thank me. Next time, we bring more people."
+
+"Next time she might bring more faces," Eden said.
+
+That silenced both of them.
+
+Mira came back from the alley, angry and breathless. "She's gone."
+
+Tomas bent over, hands on knees. "I ran very fast."
+
+"You ran very loud," Piers said.
+
+Lysette folded the route sketch into an evidence sleeve.
+
+"Back to campus," she said. "No one talks about this in the dorm halls."
+
+Eden looked once more at the dark alley where the woman had vanished.
+
+Lysette looked at the torn cloth on her shoulder and then at Eden's bruised hands.
+
+"We have the sketch," she said. "And we have us."
+
+The word sat strangely in the cold yard.
+
+Eden wanted to argue with it. Us meant being seen. Us meant questions. But the yard had almost gone bad in three directions at once, and Lysette had stepped into it anyway.
+
+He nodded.
+
+Piers looked at the office door where the shot had landed. "Are we going to get in trouble for that?"
+
+"Yes," Lysette said.
+
+Piers winced. "Can we get in trouble after we sleep?"
+
+"No."
+
+Mira handed Lysette a strip of cloth for the shoulder cut. Tomas raised a hand to vote for sleep and got a look that ended democracy.
+
+"Back to campus," she said. "No one talks about this in the dorm halls."
+
+Mira swore once under her breath. Tomas bent over, still catching up. Piers pretended the missed crate hook had been a tactical choice. No one believed him, which was also normal. Mira took it away before he could prove anything else.
+
+Eden looked once more at the dark alley where the woman had vanished. Rainwater was already thinning the black blood into the drain line.
+
+Eden looked at his hands. Dark blood that was not his marked the knuckles. He wiped them on a rag until the stain faded, then wiped again.
+
+Lysette watched him do it. "You're used to this."
+
+"I'm used to bad nights," Eden said.
+
+It was not enough. But it was something.
+
+The mana lamp above the gate flickered once more and steadied. For a moment everything looked normal: crates, chain, rainwater, students where students should not be.
+
+Then Eden saw the wet tracks leading to the alley and remembered the smile arriving late.
+
+Normal was a thin coat over the wrong thing, and now Eden knew the route under it led to North Lantern where more faces could be borrowed. The next mistake would cost more than a torn sleeve. Eden felt that truth settle in his bruised ribs as he followed Lysette out of the yard.
+
+The wrong face was gone.
+
+The route was not.

@@ -1,0 +1,33 @@
+# Progress
+Kind: STATE
+- 2026-12-19: Aevum v4 reset + canon restore.
+- 2026-12-21: Full rewrite Arc 0. Old drafts/releases archived; GitHub release deleted. CR-7332.
+- 2026-12-21: CH-001 finalized (active) from user text + canon/logical fixes. CR-7333.
+- 2026-12-21: Owner input batch (solo battle, Corvine before Arc 2, war scales/11 wars, Arc 1 13th Vigil opening, Knight Order check). CR-7334.
+- 2026-12-21: Prep updated (beat sheet/cards/war registry/arc outlines/world-lock section 24/encoding). CR-7335. Supersede note for CR-7330/7331. CR-7336.
+- 2026-12-21: Canon check fixed to PASS (0 errors). CR-7337.
+- 2026-12-21: Battle progression log rule added (per battle/character). CR-7338/7339.
+- 2026-12-21: World-lock card wajib + disclosure/progression fields aligned. CR-7340.
+- 2026-12-21: Storage/Vault Card/Stillwater/tech-1980 lock reconciled. CR-7341/7342/7343/7344.
+- 2026-12-21: Workflow alignment (word range 2500-4000, audit skips, refs fixed, arc outlines aligned). CR-7345.
+- 2026-12-21: Worldbuilding-per-chapter system (World Slice/ledger/70-30/rotation/staged reveal) applied. CR-7346/7347.
+- 2026-12-21: Arc 0 production prep hardened (summaries/threads/continuity/state/checklist). CR-7348.
+- 2026-12-21: OpenCode-only workflow + character progression ledger + CH-001 QA baseline applied in local anogen. CR-7349.
+- 2026-12-21: CH-002 drafted (Window Seat). CR-7352.
+- 2026-12-21: CH-003 drafted (Registry Card). CR-7353.
+- 2026-12-21: CH-004 drafted (Market Route, WAR-001 S). CR-7354.
+- 2026-12-21: CH-005 drafted (Cold Card). CR-7355.
+- 2026-12-21: CH-006 drafted (Wrong Face). CR-7356.
+- 2026-12-21: CH-007 drafted (Debrief). CR-7357.
+- 2026-12-21: CH-008 drafted (North Lantern Rain). CR-7358.
+- 2026-12-21: CH-009 drafted (Rain on Iron). CR-7359.
+- 2026-12-21: CH-010 drafted (Human Knot). Arc 0 draft complete. CR-7360.
+- 2026-12-21: Arc 0 QA/build/release complete. GitHub release arc-0-ch001-010-by-opencode (EPUB+DOCX, Ch 001-010). CR-7361.
+- 2026-12-22: Fix pass Arc 0: CH-007/010 top-up >=2500, hook continuity, Vault Card prose (CH-002/004/008), wrong surnames fixed (CH-002..004), canon_check PASS, export+release assets updated. CR-7362.
+- 2026-12-22: All warnings cleared (canon_check 0/0, calendar_check 0/0). weekend:ok CH1/6/7, weekday-accepted CH3/4/10, hook fixes CH4/CH8. Rules tightened. CR-7364.
+- 2026-12-22: Terminology rename repo-wide: istilah lama energi -> mana, istilah lama tubuh -> aura (CR-7366). canon/calendar 0/0. Release updated.
+- 2026-12-22: Arc 1 prep complete (CH-011..054 beat sheet + outline rows, WAR-002, solo Clara/Felix, full-team, Corvine cameo). canon/calendar 0/0. CR-7369.
+- 2026-12-22: Arc 1 prep polished (template normalized; all 44 chapters have Ability/Romance/Comedy/Horror/Heart/Cost/Disclosure/Progression/World fields). canon/calendar 0/0.
+- 2026-12-22: CH-011..CH-020 drafted (Arc 1 batch 1). canon/calendar 0/0. Release 001-020 prepared.
+- 2026-12-22: CH-031..CH-040 drafted (Arc 1). QA: wordcount 2500-4000, no forbidden terms, canon_check 0/0, calendar_check 0/0. Next: export+release 001-040, then CH-041.
+- 2026-12-22: CH-041..CH-054 drafted (Arc 1 complete). QA: wordcount 2500-4000, no forbidden terms, canon_check 0/0, calendar_check 0/0. Releases 001-050 and 001-054 created (cumulative from CH-001, By Opencode).

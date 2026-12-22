@@ -1,233 +1,1447 @@
-# Chapter 43: Young Eyes
+# Chapter 43: Mawgate Breach
 
-The royal inspection came on a gray morning that made everyone stand straighter than they needed to.
+The first borrowed face came through the crack before Sera's blood hit the floor.
 
-Rowan stood in the line with **[Oris]** grounded beside his boot and **[Sunward]** on his left arm. His gloves were clean. His coat was brushed. His face was trying to look like the face of a person who had never done anything wrong in his life.
+Eden kicked it back.
 
-It was hard work.
+It snapped at his boot and screamed with a voice that sounded like a child.
 
-He had spent the last ten minutes standing still, which was enough time for his brain to offer him every bad thing he could do. Drop the spear, sneeze. Say "Your Highness" by mistake. Say nothing at all when someone asked him a question. Answer a question no one had asked.
+Lysette fired.
 
-Piers stood two places down, his mouth open like a man trying not to exist.
+The shot lit the side room white.
 
-"Stop looking guilty," Piers whispered. "I am not guilty," Rowan whispered back.
+"Move!" she shouted.
 
-"Then why do you look like that?" "This is my face."
+Rowan hauled Sera into his arms.
 
-"Bad luck."
+Clara kept a hand on Sera's leg.
 
-Lysette's eyes cut toward them from the supervisor line. Rowan looked straight ahead at once. Piers became very interested in the sky.
+"Careful. Fracture."
 
-Up and down the yard, Wall men and Year 5 students had been turned into a neat display. Shields aligned, spears straight, and boots in the snow. The camp commander walked ahead of the royal party with his chin up and his smile fixed too tight.
+"I've got her," Rowan said.
 
-King Theodric IV walked the line in a dark coat trimmed with white fur. He looked older than the stamps on school papers, but not less awake. His guards stayed close. A clerk carried a board. A Crown Police officer kept one hand near his belt and his eyes on everything.
+Mira grabbed the rope.
 
-Rowan tried not to look at the king's sword. He looked at the king's sword.
+Piers and Tomas were already in the crawl.
 
-Tamu hung at the king's side, plain gray in its scabbard, as if it had no idea it was famous. Rowan looked away fast and found himself staring at the king's face instead, which was worse.
+"Go, go go!"
 
-Eden stood three places down the line, looking bored in a respectful way. Felix was beside him. Clara stood with the supply group. Mira and Tomas held their places like good students. Piers had his shield on the correct arm, which felt like a small miracle.
+The crawl was too small.
 
-Rowan told himself to breathe. The commander stopped in front of the row.
+Too slow.
 
-"Your Majesty," he said, "this is the mixed Year 5 squad posted to the south stair. They have kept good order since arrival."
+The borrowed faces came through the crack.
 
-The king's eyes moved over them. Rowan felt sweat under his collar in cold weather. That should not have been possible.
+Three.
 
-The commander went on. "The cistern behind the stair is under repair, so there is no need to trouble the party with it."
+Four.
 
-The king looked past him toward the sealed cistern door. The dark notice was still there. Harrow's order. Sealed until inspection.
+Too many.
 
-"Repair," the king said.
+Felix fired from the top.
 
-"Yes, Your Majesty. A small leak. The fire marshal has it in hand."
+"Keep moving!"
 
-Rowan saw Eden's eyes move, just once, toward the commander and back. The king made a small sound, not quite a laugh.
+Lysette pushed Mira.
 
-"And you," the commander said, turning suddenly to Rowan. "Tallis, step forward. Show the shield line."
+Mira crawled.
 
-Rowan's mind went empty. It was not a hard order. He had done shield-line drills since he was old enough to hold a strap. He could do it in his sleep. He could do it while hungry, which was most of the time.
+Clara crawled.
 
-But the king was looking at him. Rowan stepped forward, his boot caught on nothing, and he still almost tripped.
+Rowan crawled with Sera against his chest.
 
-He caught himself, lifted **[Sunward]**, and got the shield too high. He corrected it. Too low. He corrected again and felt his face heat.
+Sera screamed.
 
-"Shield line," he said, because his mouth needed to do something.
+Clara said, "I know, I know, almost there."
 
-No one had asked him to speak. Felix closed his eyes for half a second.
+Eden stayed.
 
-Rowan set his feet. He brought **[Sunward]** up to the proper angle, spear back, shoulder behind the rim. The drill came back into his body before his brain could ruin it more.
+Lysette stayed.
 
-He held. The king watched him, and rowan held harder. The commander looked ready to jump in with helpful words, which would have made it worse. The king raised one hand. The commander stopped.
+"Don't you dare," Lysette said.
 
-"You are Rowan Tallis," the king said. Rowan swallowed. "Yes, Your Majesty."
+"Cover," Eden said.
 
-"The shield is heavy?"
+They took the room.
 
-Rowan looked at **[Sunward]**. "Only when I think about it."
+Eden at left.
 
-It came out before he could stop it. A guard coughed. It might have been a cough.
+Lysette at right.
 
-The king's mouth moved, just a little. "Then stop thinking about it."
+The bell lines were cut, but the room still hummed.
 
-"Yes, Your Majesty."
+The circle mark glowed.
 
-The king let him stand there one more breath, then looked down the line. His eyes stopped on Eden.
+Names in the dark.
 
-Rowan felt the change, though he could not have named it. The king's face did not become soft. It did not become sharp either. It became careful.
+The first borrowed face lunged.
 
-"And you," the king said. "Eden." Eden stepped forward one pace. "Yes, Your Majesty."
+Eden met it.
 
-"Rank eight." "Yes, Your Majesty."
+He used the knife.
 
-The commander smiled too fast. "A hard worker, Your Majesty, very quiet."
+Steel, not relic.
 
-The king did not look at the commander. He looked at Eden the way a man looks at a thing he is glad to see still in one piece. Rowan blinked.
+He drove it into the thing's shoulder and slammed it into the wall.
 
-The king asked, "Have you eaten this morning?"
+It bit.
 
-It was such a dull question that Rowan almost answered it himself.
+He headbutted it.
 
-Eden paused. "Yes, Your Majesty."
+Black blood.
 
-"Good," the king said. "Cold work makes fools of hungry boys."
+It fell.
 
-The commander laughed as if this was a normal camp joke. The king turned back to the cistern door. He studied it for a moment, the chain, the fresh metal, the dark notice.
+Lysette shot the second.
 
-"Who sealed it?" he asked.
+The third grabbed her arm.
 
-Harrow stepped forward before the commander could answer. "I did, Your Majesty. On my order."
+Eden cut it free.
 
-The king looked at him. Rowan saw the burned shoulder of Harrow's coat in full daylight. The mark looked worse there. Old fire, badly hidden.
+They moved back to the crawl.
 
-"And the reason?" the king asked.
+"Now," Lysette said.
 
-"Leak," Harrow said. "Bad stone in the lower ring. I did not want men falling through in the dark."
+Eden went first this time.
 
-"A careful answer," the king said.
+Lysette behind.
 
-Harrow bowed his head. "I try to be careful, Your Majesty."
+A hand caught Lysette's boot.
 
-The king let the silence sit. Rowan's shoulders hurt from holding still.
+Lysette kicked.
 
-"If there is a leak," the king said at last, "the Year 5 squad can open it and look. Young eyes miss nothing."
+The hand held.
 
-The commander stiffened. "Your Majesty, the fire marshal said--"
+Eden turned in the crawl.
 
-"I heard what he said," the king replied.
+Tight.
 
-His voice stayed mild. The yard still went quieter.
+Bad angle.
 
-The commander tried again. "It may not be safe for students."
+He grabbed Lysette's wrist.
 
-"Then they will take a supervisor," the king said. "And they will take care. But sealed doors make me curious. I have found that useful in my old age."
+The hand below pulled.
 
-The king looked at the clerk. "Record it. The mixed Year 5 squad will inspect the cistern today with the supervisor present. If there is a leak, they will find it. If there is not, we will know that too."
+Eden pulled.
 
-The clerk wrote fast. Harrow, standing near the office shed, did not move. His burnt sleeve hung at his side. His face gave nothing away.
+Mana into arms.
 
-Rowan felt a small prickle at the back of his neck. The king's gaze returned to Eden.
+Aura tight.
 
-"Take care of the camp," he said.
+His shoulder burned.
 
-It was not loud. It was not for the whole yard. But Rowan heard it.
+"Let go!" he snarled.
 
-Eden bowed his head. "Yes, Your Majesty."
+He kicked down.
 
-The king nodded once, as if that settled something, and moved on down the line. The commander hurried after him.
+The face below looked up.
 
-For a moment no one in the line moved. Then the yard noise came back in pieces. Boots, low voices, and a wheel creak. Someone laughing too late.
+Sera's face.
 
-Rowan let out the breath he had been holding and lowered **[Sunward]**. His arm ached.
+Not Sera.
 
-Mira leaned in from behind him. "You looked very brave."
+Sera was above.
 
-"I looked like a chair," Rowan said. "Yes," Mira said. "A brave chair."
+Eden's heart broke and held.
 
-Piers nodded. "I believed in you." "That makes one of us," Felix said.
+He kicked the borrowed face.
 
-Eden stepped back into place.
+It fell.
 
-Rowan leaned toward him. "Why did he ask if you ate?"
+He hauled Lysette up.
 
-Eden looked straight ahead. "Because he is old." Rowan considered this for a moment. "Maybe."
+They crawled.
 
-Felix made a quiet sound through his nose that might have been a laugh. The inspection broke apart by noon. The royal party rode on to the upper posts, the commander went with them, and the yard returned to its normal mess of boots, orders, and cold food.
+The tunnel shook.
 
-The order did not disappear with them. Lysette found Squad Nine by the barracks wall with the clerk's note in her hand.
+Stone dust fell.
 
-"The cistern," she said. "Today, before dusk.".
+Mira's voice from above.
 
-Rowan looked at the sealed door across the yard. "We are really opening it?"
+"Faster!"
 
-"That is what the note says."
+They came out into the drain.
 
-Piers groaned. "I was hoping he meant a different cistern. A nice one. With no problems in it."
+Felix dragged Lysette.
 
-"There is one cistern," Mira said.
+Rowan dragged Eden.
 
-"That is exactly the kind of answer I feared."
+Piers pulled.
 
-Felix pulled a folded letter from inside his coat as they gathered their kit.
+Tomas fell over.
 
-Rowan blinked. "Where did you get that?"
+Everyone fell over.
 
-"Royal post," Felix said. "It came with the inspection bags."
+The drain floor was mud and iron.
 
-He looked at the front, then at Eden. Eden kept his face still.
+Clara was already wrapping Sera's leg.
 
-Rowan bumped Felix with an elbow. "Go on. If she wrote it, it is probably important."
+Sera was crying.
 
-"Or loud," Felix said. "Same thing," Piers said.
+Alive.
 
-Clara gave them both a look. "Let him read." 
+Alive.
 
-Felix broke the seal and read. "From Seraphine," he said.
+Mira held Sera's face.
 
-Rowan grinned. "Read it."
+"You're real?"
 
-Felix gave him a flat look, but Clara said, softer, "Read it."
+Sera laughed through blood.
 
-Felix looked back at the page. His ears went a little pink. He read in a plain voice, as if making it boring would save him.
+"You're annoying."
 
-"'Felix. I hope the Wall is still standing and that you are still remembering to eat. The academy is dull without people doing stupid brave things in front of me. Do not let Rowan freeze. Do not let Eden vanish. Do not stand in front of a door if someone can shoot through it. That is all. Seraphine.'"
+Mira sobbed.
 
-There was a small pause, rowan nodded. "That sounded like her."
+"Real."
 
-"She told you not to stand in front of doors," Clara said.
+The hatch above was open.
 
-"That is the nice part," Felix muttered, folding the letter.
+Night air.
 
-Piers leaned in. "Did she draw a heart?"
+Rain.
 
-Felix put the letter away and said, "No." Piers looked disappointed at him. "You coward."
+"Up," Lysette said.
 
-Felix's ears went pinker.
+Rowan climbed with Sera.
 
-Lysette tapped the clerk's note against her glove. "Enough, bring lamps and tools. The king gave an order."
+Hard.
 
-Rowan looked across the yard again. Harrow was by the cistern now, speaking to two guards. He pointed at the seal, then at the notice, then at the squad.
+Slow.
 
-He did not look pleased. One of the guards shook his head. Harrow answered him with a short sharp gesture and sent him away. Lysette watched that too.
+Eden pushed from below.
 
-"Before dusk," she said again, quieter this time.
+Clara climbed.
 
-Rowan nodded. He wished the king had ordered them to inspect something safer, like bread, or a chair, or a hill very far away.
+Mira.
 
-Felix shouldered his case. Clara checked the rope knot at her belt. Eden picked up the lamp without a word.
+Tomas.
 
-The squad moved across the yard together. Harrow looked up as they passed. For a moment his eyes met Rowan's, then slid past him to Eden.
+Piers.
 
-Rowan felt that look in his teeth, cold and very sharp, and did not like it at all. He tightened his grip on **[Sunward]** and kept walking.
+Felix dropped down to help.
 
-The king had called it a leak. Rowan had the bad feeling that leaks were not supposed to need guards. He picked up **[Sunward]** and rolled his shoulder.
+Lysette and Eden last.
 
-"Young eyes," he said. "I hate when old people say that."
+The drain below screamed.
 
-"Why?" Piers asked.
+Not voices.
 
-"Because it means we are about to find something."
+Stone.
 
-Eden stayed quiet. He was looking at the cistern door, at the seal, at Harrow's back. Rowan remembered the king's voice, low and careful in the noisy yard.
+The circle mark's glow came up through the crawl.
 
-Take care of the camp.
+The whole drain hummed.
+
+Lysette looked down.
+
+Faces.
+
+Dozens.
+
+Pressing up.
+
+"Go!" she shouted.
+
+Eden climbed.
+
+Lysette climbed.
+
+Felix hauled them.
+
+They hit the chapel yard mud.
+
+Rowan laid Sera down.
+
+Clara cut cloth.
+
+Mira held Sera's hand.
+
+The hatch shook.
+
+Piers and Tomas threw the chain.
+
+It missed.
+
+Rowan grabbed the chain.
+
+Eden grabbed the wheel.
+
+Together.
+
+Mana. Aura. Muscle.
+
+The wheel turned.
+
+The hatch slammed.
+
+The chain wrapped.
+
+Rowan locked it.
+
+The hatch boomed.
+
+Once.
+
+Twice.
+
+Then silence.
+
+Rain fell.
+
+No one spoke.
+
+Sera breathed.
+
+Shallow.
+
+Real.
+
+Clara pressed bandage to her leg.
+
+"She needs clinic. Now."
+
+Lysette nodded.
+
+She couldn't speak.
+
+Eden knelt in the mud.
+
+His hands shook.
+
+Black blood on the knife.
+
+Mud on his coat.
+
+Sera alive.
+
+He looked up.
+
+Lysette was looking at him.
+
+She saw the knife.
+
+The blood.
+
+The way he had moved.
+
+He waited.
+
+Lysette said nothing.
+
+She looked away.
+
+"Move," she said.
+
+Rowan lifted Sera.
+
+Mira held the blue thread.
+
+Clara walked beside them.
+
+Tomas and Piers cleared the path.
+
+Felix covered the rear.
+
+Eden walked last.
+
+The hatch stayed shut.
+
+Behind it, the Mawgate tunnel breathed.
+
+But they had taken one name back.
+
+Eden looked at Sera.
+
+Alive.
+
+He touched the wrapped knot on his wrist.
+
+One.
+
+He would come back for the rest.
+
+The crawl out was chaos.
+
+Stone scraped knees.
+
+Mud swallowed hands.
+
+Sera's breath came in sharp sobs.
+
+"Left," she whispered. "Left, left, not the singing."
+
+Clara crawled beside her.
+
+"No singing. I've got you."
+
+Piers's voice came from ahead.
+
+"Is this left? This feels left."
+
+Mira shouted, "It's the only way, idiot!"
+
+"Helpful!"
+
+Tomas banged his shoulder on stone.
+
+He yelped.
+
+"Quiet," Felix hissed from above.
+
+The drain answered.
+
+A voice.
+
+Tomas's voice.
+
+"Help me. I'm stuck."
+
+Tomas froze.
+
+Piers grabbed him.
+
+"That's you," Piers said. "You're not stuck. You're annoying."
+
+Tomas made a broken sound.
+
+"I am me."
+
+"Yes."
+
+They crawled.
+
+Eden and Lysette came out of the crack last.
+
+The side room behind them was full of movement.
+
+Hands. Faces. A wet sound.
+
+The circle mark burned pale.
+
+The warm stone turned hot.
+
+Lysette kicked a loose chain into the crawl.
+
+It bought them seconds.
+
+Seconds mattered.
+
+Eden pushed her.
+
+"Go!"
+
+Lysette crawled.
+
+Eden followed.
+
+A hand caught his ankle.
+
+He kicked.
+
+Another caught his coat.
+
+He twisted.
+
+The crawl was too tight to fight.
+
+Bad place.
+
+Bad angle.
+
+He used mana anyway.
+
+A short burst into his legs.
+
+Aura tight.
+
+He surged forward.
+
+The hand ripped cloth.
+
+Not skin.
+
+Lucky.
+
+Lysette reached the drain.
+
+Felix pulled her.
+
+Eden came after.
+
+Mira was counting.
+
+"One two three four five six—"
+
+She saw Eden.
+
+"Seven!"
+
+"Eight!" Lysette shouted.
+
+"Where's—"
+
+"All here!" Rowan roared.
+
+Sera was in his arms.
+
+Sera was real.
+
+Mira touched her face.
+
+Mud. Blood. Tears.
+
+Real.
+
+Sera looked at her.
+
+"You came."
+
+Mira choked.
+
+"Of course I came, you idiot. You owe me a book."
+
+Sera laughed.
+
+It turned into a sob.
+
+Clara pressed a cloth to Sera's leg.
+
+The wound was bad.
+
+Deep.
+
+Dirty.
+
+But not bone-deep.
+
+"She can move," Clara said. "She shouldn't. But she can."
+
+Rowan lifted her.
+
+"I've got you."
+
+Sera grabbed his coat.
+
+"Don't drop me."
+
+"I never drop people."
+
+"That's not true," Piers said.
+
+"Now is not the time!"
+
+Felix fired once into the drain.
+
+The mana round flashed.
+
+A borrowed face fell back.
+
+"Move!"
+
+They ran.
+
+The chapel yard was rain and mud.
+
+The hatch clanged.
+
+Rowan climbed first with Sera.
+
+Eden braced his legs and pushed.
+
+His shoulders burned.
+
+His cut arm screamed.
+
+He pushed anyway.
+
+Sera grabbed the edge.
+
+Felix pulled.
+
+Rowan heaved.
+
+They got her out.
+
+Mira came up.
+
+Tomas.
+
+Piers.
+
+Clara.
+
+Lysette.
+
+Eden last.
+
+The thing below grabbed air.
+
+Missed.
+
+Eden rolled into the mud.
+
+Lysette and Rowan slammed the hatch.
+
+The chain wrapped.
+
+The lock clicked.
+
+The yard went silent except for rain.
+
+And Sera's breathing.
+
+Clara worked fast.
+
+Bandage. Splint. Water.
+
+Sera drank.
+
+She coughed.
+
+She drank again.
+
+"Slow," Clara said.
+
+Sera nodded.
+
+Her eyes were huge.
+
+"There's more," she whispered.
+
+Lysette knelt.
+
+"How many?"
+
+Sera shook her head.
+
+"I don't know. They keep them in dark rooms. Some don't answer anymore."
+
+Mira's face broke.
+
+Lysette's jaw tightened.
+
+"We'll come back," Lysette said.
+
+Sera grabbed her sleeve.
+
+"Don't make it a promise if you can't."
+
+Lysette looked at her.
+
+Then at the squad.
+
+Mud. Blood. Rain.
+
+All here.
+
+"I can promise this," Lysette said. "We won't forget."
+
+Sera cried.
+
+Mira held her.
+
+Rowan looked away.
+
+Piers wiped his face with a muddy sleeve.
+
+It made it worse.
+
+Tomas gave him a cleaner cloth.
+
+Felix stood watch.
+
+Eden sat in the rain.
+
+The knife in his hand shook.
+
+Lysette saw it.
+
+He put it away.
+
+Too late.
+
+She had seen.
+
+Not the blade.
+
+The way he held it.
+
+Like it belonged.
+
+Eden met her eyes.
+
+Rain ran down his face.
+
+No words.
+
+Lysette looked at Sera.
+
+Alive.
+
+One name back.
+
+She stood.
+
+"Clinic. Now."
+
+They moved.
+
+The hatch stayed chained.
+
+Under the stone, the Mawgate was awake.
+
+Eden felt it.
+
+A pressure.
+
+A hunger.
+
+He had taken something back.
+
+The dark did not like that.
+
+Good.
+
+The run through the yard was a blur.
+
+Rain.
+
+Mud.
+
+Sera's weight in Rowan's arms.
+
+Mira's hand locked in Sera's.
+
+Clara shouting instructions.
+
+Piers crying and running.
+
+Tomas holding the gate.
+
+Felix on the roof, firing once to scare off a shape in the dark.
+
+Lysette counting heads.
+
+Eden at the rear.
+
+Always the rear.
+
+He looked back once.
+
+The drain grate was still.
+
+The chain held.
+
+No faces.
+
+But the pressure was there.
+
+Watching.
+
+He turned and ran.
+
+The clinic doors burst open.
+
+Clara took over.
+
+"Table. Warm water. Light."
+
+Rowan laid Sera down.
+
+Sera clung to Mira.
+
+"Don't go."
+
+"I'm not going."
+
+Clara cut the dirty cloth.
+
+The leg was bad.
+
+Bruised. Cut. Swollen.
+
+But there.
+
+Sera was there.
+
+Alive.
+
+Mira laughed and sobbed.
+
+"You smell awful."
+
+Sera laughed.
+
+"You smell worse."
+
+Piers said, "She's back."
+
+Tomas nodded, crying.
+
+Rowan sat on the floor.
+
+Just sat.
+
+Felix came in soaked.
+
+He put [Nera] down and leaned on the wall.
+
+Lysette stood at the door.
+
+Watching the hall.
+
+Counting.
+
+Always counting.
+
+Eden stood outside the clinic.
+
+Rain on his face.
+
+Blood on his hands.
+
+Not his.
+
+Mostly.
+
+He looked at his knuckles.
+
+Split.
+
+He had hit something hard.
+
+He couldn't remember what.
+
+He remembered Sera's face.
+
+Real.
+
+He remembered the blue thread.
+
+He remembered Lysette's hand in his.
+
+The pull.
+
+The moment in the crawl.
+
+He had almost lost her.
+
+His stomach turned.
+
+He sat on the step.
+
+Lysette came out.
+
+She didn't speak.
+
+She sat beside him.
+
+Rain fell.
+
+After a while she said, "You used a knife."
+
+"Yes."
+
+"Kitchen knife."
+
+"Yes."
+
+"You fight well with a kitchen knife."
+
+Eden looked at the rain.
+
+"Rowan taught me."
+
+It was not a full lie.
+
+Rowan had taught him to hold a line.
+
+The rest came from darker places.
+
+Lysette didn't push.
+
+"Thank you," she said.
+
+"For what?"
+
+"Not letting go."
+
+Eden looked at her.
+
+Her sleeve was torn.
+
+Mud on her cheek.
+
+Eyes exhausted.
+
+"Same," he said.
+
+Lysette nodded.
+
+Inside, Sera laughed at something Mira said.
+
+A real laugh.
+
+Weak.
+
+Alive.
+
+Lysette closed her eyes.
+
+Eden looked at the rain.
+
+One name back.
+
+Twenty-four left.
+
+He stood.
+
+"Tomorrow," he said.
+
+Lysette opened her eyes.
+
+"Tomorrow."
+
+They went inside.
+
+Sera was asleep.
+
+Mira sat beside her, holding the blue thread.
+
+Clara covered them with a blanket.
+
+Rowan snored on the floor.
+
+Piers and Tomas leaned against each other.
+
+Felix watched the door.
+
+The squad.
+
+Broken.
+
+Alive.
+
+Eden took the chair by the wall.
+
+He would keep watch.
+
+Lysette took the other.
+
+Of course.
+
+They sat in silence.
+
+The clinic lamp hummed.
+
+Outside, the hatch held.
+
+For now.
+
+At the clinic, Clara took command.
+
+"Hot water. Clean cloth. Everyone out except Mira."
+
+"No," Piers said.
+
+"Out."
+
+Piers went.
+
+Rowan went.
+
+Tomas went.
+
+Felix stayed by the door.
+
+Eden stayed by the wall.
+
+Lysette stayed because no one could move her.
+
+Clara glared.
+
+Lysette glared back.
+
+Clara gave up.
+
+She cleaned Sera's leg.
+
+Sera bit a cloth and screamed.
+
+Mira held her.
+
+"It's okay. It's okay. I've got you."
+
+Sera sobbed.
+
+"Don't leave."
+
+"I won't."
+
+Clara wrapped the leg.
+
+Not broken.
+
+Badly torn.
+
+Infected risk.
+
+"She stays here," Clara said.
+
+Lysette nodded.
+
+Sera grabbed Mira's sleeve.
+
+"There's a door," Sera whispered.
+
+The room went still.
+
+Eden looked up.
+
+Lysette stepped closer.
+
+"What door?"
+
+Sera's eyes were unfocused.
+
+"Stone. Circle. They called it the mouth. When it opens, people go quiet."
+
+Clara's hand stilled.
+
+Mira went pale.
+
+Sera gripped harder.
+
+"It knows names. It eats names. I heard mine. I kept saying it so it wouldn't take it."
+
+Mira pressed the blue thread into Sera's hand.
+
+"Keep it."
+
+Sera closed her fingers.
+
+Her breathing slowed.
+
+Sleep took her.
+
+Mira didn't move.
+
+Clara pulled a blanket over them.
+
+Lysette looked at Eden.
+
+He knew.
+
+He had seen the door open.
+
+He said, "We saw it."
+
+Lysette's voice was low.
+
+"How bad?"
+
+Eden remembered the shape.
+
+The pressure.
+
+The voices.
+
+"Bad," he said.
+
+Felix swore softly.
+
+Lysette closed her eyes.
+
+One rescue.
+
+One door.
+
+One more thing waiting.
+
+She opened her eyes.
+
+"Tomorrow we report," she said.
+
+Mira looked up.
+
+"Report? They won't do anything."
+
+"Then we make them," Lysette said.
+
+Eden looked at Sera.
+
+Alive.
+
+Mira beside her.
+
+The squad in the hall.
+
+He had one more thing to tell them.
+
+The circle mark.
+
+The system.
+
+The name-count.
+
+Not tonight.
+
+Tonight Sera slept.
+
+That was enough.
+
+He stood guard by the wall.
+
+Lysette took the door.
+
+Felix took the window.
+
+Three watchers.
+
+No one alone.
+
+The clinic lamp hummed.
+
+Sera breathed.
+
+Mira held the thread.
+
+Outside, rain washed the mud from the chapel yard.
+
+The hatch stayed shut.
+
+But the door below had opened.
+
+And Eden knew it would not forget them.
+
+Later, when Sera slept and the squad dozed in chairs, Lysette stepped outside.
+
+The rain had stopped.
+
+The city smelled clean.
+
+A lie.
+
+Eden followed.
+
+"Don't start," Lysette said.
+
+"I didn't."
+
+She looked at him.
+
+"You saw the door."
+
+"Yes."
+
+"Before the others."
+
+"Yes."
+
+She waited.
+
+Eden leaned on the wall.
+
+"The circle mark is a sign. Not just a scratch. It's on the file, the drain, the hatch, the gate. Someone is marking territory."
+
+Lysette absorbed it.
+
+"Human?"
+
+"Partly."
+
+She closed her eyes.
+
+"That's worse."
+
+"Yes."
+
+She looked at him.
+
+"You went alone before. To the side room."
+
+He nodded.
+
+"Why?"
+
+Eden chose the words.
+
+"Because I thought I could move faster."
+
+"And?"
+
+"And I was wrong."
+
+Lysette stared.
+
+That was not what she expected.
+
+He gave her more.
+
+"I found the name list. I found the man. He said the door opens when enough names are called."
+
+Lysette's face went white.
+
+"Enough."
+
+"Yes."
+
+She looked at the clinic.
+
+Sera.
+
+Mira.
+
+The others.
+
+"How many is enough?"
+
+"I don't know."
+
+Silence.
+
+Lysette pressed her hand to her forehead.
+
+"I want to scream."
+
+"Me too."
+
+She laughed.
+
+One sharp breath.
+
+"Don't tell anyone I said that."
+
+"Okay."
+
+She looked at him.
+
+The bruise.
+
+The knife.
+
+The secrets.
+
+"You're still hiding things," she said.
+
+Eden didn't deny it.
+
+"Yes."
+
+"Will it hurt the squad?"
+
+"No."
+
+"Will it hurt you?"
+
+He paused.
+
+"Maybe."
+
+Lysette's voice softened.
+
+"Idiot."
+
+"Probably."
+
+She went back inside.
+
+Eden stayed.
+
+The moon came out.
+
+He looked at it.
+
+He thought of the gate.
+
+The shape.
+
+The names.
+
+He would not let it have them.
+
+Not one more.
+
+He went in.
+
+Mira was asleep by Sera.
+
+The blue thread was in Sera's hand.
+
+Eden took a blanket and put it over Mira's shoulders.
+
+Mira didn't wake.
+
+Good.
+
+He sat.
+
+Watch.
+
+Again.
+
+Always.
+
+But not alone.
+
+Lysette was at the door.
+
+Felix at the window.
+
+Rowan on the floor.
+
+Clara in the chair.
+
+Piers and Tomas by the wall.
+
+Sera breathing.
+
+Mira holding the thread.
+
+One name back.
+
+Eden let himself breathe.
+
+Just once.
+
+In the morning the clinic smelled like soup.
+
+Piers had made it.
+
+Again.
+
+Mira woke first.
+
+She saw Sera.
+
+Sera was awake.
+
+Staring at the ceiling.
+
+Mira froze.
+
+"Sera?"
+
+Sera turned her head.
+
+"Hey."
+
+Mira burst into tears.
+
+Sera blinked.
+
+"You're crying."
+
+"Shut up."
+
+"You cried before too."
+
+"Shut up forever."
+
+Sera smiled.
+
+Weak.
+
+Real.
+
+Clara came in.
+
+She checked the leg.
+
+Changed the bandage.
+
+"Pain?"
+
+"Yes."
+
+"Good. You can feel it."
+
+"That's your logic?"
+
+"Yes."
+
+Sera laughed and winced.
+
+Rowan brought water.
+
+Tomas brought bread.
+
+Felix stood at the door.
+
+Lysette came in last.
+
+She looked at Sera.
+
+Sera looked at her.
+
+"Supervisor," Sera said.
+
+Lysette's eyes went wet.
+
+"Don't do that again."
+
+"Get kidnapped?"
+
+"Yes."
+
+Sera smiled.
+
+"I'll try."
+
+Eden stood in the doorway.
+
+Sera saw him.
+
+"You," she said.
+
+Eden nodded.
+
+"Me."
+
+"You came down."
+
+"Yes."
+
+Sera's eyes dropped to the blue thread in her hand.
+
+"Thank you."
+
+Eden shook his head.
+
+"Mira kept the thread."
+
+Mira hit him.
+
+"Take the thanks."
+
+Eden looked at Sera.
+
+"Okay."
+
+Sera nodded.
+
+The room was warm.
+
+Crowded.
+
+Loud.
+
+Alive.
+
+Lysette let it last one minute.
+
+Then she said, "Report time."
+
+Everyone groaned.
+
+Lysette held up the paper.
+
+"We make them listen."
+
+Eden looked at the squad.
+
+One name back.
+
+The count had changed.
+
+He would change it again.

@@ -1,206 +1,1709 @@
-# Chapter 50: Thin Light
+# Chapter 50: Lysette's Choice
 
-Felix lay on the camp wall on Tuesday night with **[Nera]** against his shoulder and snow melting into his sleeves. From below, it looked like his usual bad habit.
+Lysette submitted the report at dawn.
 
-The night watch had learned to leave him alone when he did this. Felix Ashgrove, the quiet one with the rifle, staring into the dark and missing shots he never took. It was a useful story. It kept people from asking better questions.
+All of it.
 
-He liked bad stories when they worked.
+Photos.
 
-The Choir peak was close. Everyone could feel it in the way the officers spoke too quickly and the ward-lights hummed too low. If Bram was going to move, he would move before the silence came down and made every mistake harder to fix.
+Names.
 
-Felix needed him before that.
+Sera's statement.
 
-Knight Bram stood in the yard below, laughing with two younger soldiers by the brazier. He was not Old Bram the groundskeeper. He was a Wall knight, trusted and known by name. He was broad through the shoulders, bald at the top of his head, and easy with everyone. He gave away sweets from home. He checked boots. He knew names.
+The relay device.
 
-Trusted men were the best masks. Felix lowered his eye from **[Nera]**'s sight and let the rifle rest.
+The map.
 
-He had no need for the shot. He needed the line.
+She put it on the captain's desk.
 
-He slid back from the wall, climbed down the side steps, and moved into the narrow passage between the stores and the outer barracks. The mana lamp there was dim. Snow had piled in the corner and left a strip of bare stone near the wall.
+He was not there.
 
-Felix crouched and put two fingers to the cold floor. He went still.
+She waited.
 
-Trail was not a loud Tenet. It did not flash. It did not burn. When he made himself quiet enough, a thin washed-out line of light rose where boots had passed and where stone had been dragged. It showed him the path of movement like chalk rubbed almost away. It needed silence and still ground. In a crowd the lines blurred into nothing, and if he held it too long the back of his eyes started to ache.
+An hour.
 
-He breathed in once and let the noise of the camp fall away. The line came.
+Two.
 
-Faint at first, then clearer. Pale tracks crossed the passage in layers. Old boot marks. A drag mark. The scuff where someone had turned too fast.
+He came.
 
-Felix followed the freshest one. It ran along the wall, behind the brazier yard, past the closed kitchen door, and toward the officers' quarters.
+He read.
 
-Bram's quarters. Felix moved slowly, keeping his steps light. The line stayed low and thin, bright only when he did not look straight at it.
+His face changed.
 
-At the corner he heard voices. He froze.
+"This is..."
 
-Bram's voice came first, warm and rough. "Go on. Sleep. If the Choir sings tomorrow, you'll want your ears rested."
+"Evidence," Lysette said.
 
-A younger soldier laughed. "You make it sound nice."
+He nodded.
 
-"It isn't," Bram said. "That's why I make jokes."
+"I'll escalate."
 
-Footsteps moved away. Felix waited until the yard went quiet again. The pain behind his eyes had started. He blinked hard and kept going.
+"Now."
 
-Bram's door was shut. The trail line slipped under it. Felix stood, pressed his shoulder to the wall, and listened. No snoring, no movement, and no armor being laid down.
+"Now."
 
-The room was empty. He looked back along the line. It did not stop at the door. It came out again.
+He picked up the phone.
 
-A second line, fresher than the first, ran from Bram's threshold to the side stair and up toward the wall walk. Felix felt the back of his neck go tight.
+Lysette left.
 
-Bram had left his room after sending the soldier to bed. Felix took the stair.
+Outside, the squad waited.
 
-The wind hit harder at the top. The wall lamps shook in their cages. Snow blew sideways across the stone.
+Mira stood.
 
-Bram stood near the signal bell with his back to Felix, looking out over the dark land beyond the camp. He looked like any tired knight on watch. Felix lifted **[Nera]**.
+"Well?"
 
-"Knight Bram," he said.
+"He escalated."
 
-Bram turned his head a little.
+Piers cheered.
 
-"Felix," he said. "You'll freeze your bad aim off up here."
+Mira kicked him.
 
-Felix kept the rifle up. "Step away from the bell."
+"Not a victory."
 
-Bram turned fully now. His face was calm. His hands stayed open at his sides.
+"Small victory."
 
-"The bell?" he said. "Boy, if I wanted to ring it, I would have rung it."
+Lysette looked at them.
 
-"Maybe," Felix said.
+Tired. Dirty. Hopeful.
 
-He let the Trail rise again. It hurt this time. The line came thin and broken, but it was there.
+She made a choice.
 
-Bram's steps glowed faintly on the stone. They came from the officers' quarters.
+"We keep going," she said.
 
-They went to the wall. Then they went past the wall. Felix's eyes followed the pale line to the signal bell post, around its base, and down the narrow service ladder on the outer side.
+Eden nodded.
 
-No one on night watch used that ladder. It led to a dead strip of rock and snow above the ditch.
+Rowan nodded.
 
-The line came back up from it. Boots had gone down. Boots had come back. Bram had met someone below the wall.
+Clara nodded.
 
-Felix's mouth went dry.
+Felix nodded.
 
-"What were you doing on the outer ladder?" he asked.
+Mira nodded.
 
-Bram's smile did not change.
+Tomas nodded.
 
-"I dropped a glove," he said.
+Piers nodded.
 
-Felix almost laughed. It was a bad lie, too small, and too easy.
+Eight.
 
-"Bad place to drop a glove," Felix said.
+Sera would be nine when she healed.
 
-"I am bad at many things," Bram said. "Ask anyone."
+Lysette looked at the school.
 
-The smile stayed. The wind cut between them, and felix's head throbbed. He held **[Nera]** tighter.
+The chapel.
 
-"Say your middle name," he said.
+The hatch.
 
-That made Bram go still. Just for a breath.
+The mouth below.
 
-Then he sighed. "You children and your names."
+"We don't wait for them to save us," she said.
 
-"Say it."
+No one argued.
 
-Bram looked at him with the same tired kindness he used on new recruits.
+They never did.
 
-"Felix," he said gently, "go to bed."
+Lysette turned.
 
-Felix fired. The shot went wide. It hit the stone beside Bram's shoulder and threw sparks.
+"Rest today. Tomorrow we plan the next breach."
 
-Bram did not flinch. Felix's bad aim had never been so useful. The miss made Bram step in. That was what Felix wanted.
+Eden looked at the hatch.
 
-Bram came fast, much faster than a tired old knight should have moved. He grabbed the rifle barrel and drove it up.
+Lysette followed his gaze.
 
-Felix let the barrel go where it was pushed and slammed his forehead into Bram's nose. The crack was solid. Bram stumbled back and swung at him.
+"Together," she said.
 
-Felix ducked, stepped in, and swung the rifle stock into Bram's knee. Bram went down on one leg and caught himself on the wall.
+Eden nodded.
 
-For a moment Felix saw real pain in his face. Then the face slipped.
+"Together."
 
-It was small. A wrong looseness around the mouth. A delay in the blink.
+The squad walked back.
 
-Felix stared as Bram smiled through blood. The smile came one beat late.
+The sun came up.
 
-"Should have stayed in bed," Bram said.
+Norhaven woke.
 
-The voice was Bram's voice. The thing wearing it was not. Felix dropped **[Nera]**, drew his belt knife, and cut at Bram's throat. Bram caught his wrist and held it. The grip was crushing.
+Under it, the mouth waited.
 
-Felix drove his boot into Bram's bad knee and kicked again. Bram hissed, but the grip held. He shoved Felix back into the wall hard enough to knock the air from his chest.
+Lysette held the file copy.
 
-Felix hit stone, pushed off the wall, and slashed again. Bram knocked the knife aside with his forearm and punched Felix in the ribs.
+Names.
 
-Pain flashed through Felix's side. He ducked the next punch, stepped in close, and drove the knife toward Bram's shoulder.
+One hundred and twelve.
 
-Bram twisted away, but the blade cut cloth and skin. No blood came. Gray dust leaked through the tear.
+One crossed out.
 
-Felix saw it and felt his stomach turn. Bram grabbed Felix by the collar and threw him across the wall walk. Felix rolled, hit the parapet, and scrambled to his feet as Bram rushed him.
+She would cross out more.
 
-Felix kicked snow into his face. Bram flinched, and Felix lunged and stabbed low.
+One by one.
 
-Bram caught his arm again, but this time Felix dropped his weight and hooked Bram's leg. They crashed down together and hit the stone hard.
+She walked with her squad.
 
-Felix landed on top and drove his fist into Bram's jaw. The jaw moved under his hand in a wrong way. Bram threw him off with one hard shove and rolled away.
+Not enough.
 
-Felix slid across the stone and grabbed for the knife. His fingers touched the handle, but Bram kicked the blade away and stomped down.
+Still moving.
 
-The knife spun over the snow and vanished near the edge. Felix swore and rolled back to his feet. Bram came at him with both hands out. Felix stepped left, caught Bram's sleeve, and yanked him forward.
+That was her choice.
 
-Bram's shoulder hit the parapet. Felix drove his elbow into Bram's back and pushed him hard. Bram grunted and struck back with his elbow. The hit caught Felix in the mouth.
+The captain's escalation came by noon.
 
-Felix tasted blood. He grabbed Bram's belt and tried to throw him down. Bram held the parapet and kicked back. The boot hit Felix's shin and cut his balance.
+A sealed letter.
 
-Felix's leg buckled. Bram turned and punched him in the stomach, then grabbed his shoulder and shoved him back. Felix folded over the fist and nearly went down. He grabbed Bram's coat to stay up.
+Lysette opened it.
 
-Bram's face was close again. The skin looked wrong now, loose around the eyes like a mask pulled too hard. Felix struck his chest and tried to shove him back.
+*Joint patrol tomorrow. 0600. Restricted access. Student involvement prohibited.*
 
-"You should have kept to your rifle," Bram said.
+She read it.
 
-"Bad aim," Felix said, and smashed his head into Bram's face again.
+Read it again.
 
-This time Bram reeled. Felix shoved him into the signal post. The bell rope shook above them. Felix's vision flashed white.
+Laughed.
 
-The Trail was still there, faint in the corner of his eye. Bram's line on the stone led to the ladder. To the dark. To the place below the wall where no loyal knight should have been.
+Mira looked over.
 
-Proof.
+"Prohibited?"
 
-Felix spat blood and grinned. "Bad glove," he said.
+"Prohibited."
 
-Bram's face twisted. He grabbed Felix's collar and pulled him toward the edge. Felix dug his boots into the stone and pushed back, but Bram dragged him another step.
+Piers said, "So we're going at 0500."
 
-Felix hooked his heel behind Bram's boot and threw his weight sideways. They fell together onto the snow-covered stone. The knife was gone, and Bram got on top of him.
+Lysette looked at him.
 
-Up close, the borrowed face looked wrong in every small way. The skin was too still. The eyes held the wrong light. Felix hit his jaw and tried to push him off.
+Piers froze.
 
-Bram's hands went for Felix's throat. Felix grabbed the nearest thing he could reach.
+"That was a joke."
 
-The signal bell rope. He yanked it hard. The bell rang once, loud and raw over the camp.
+"It was a plan," Felix said.
 
-Bram flinched at the sound. Felix used the moment to drive his knee up and roll them. Boots pounded on the steps.
+Lysette folded the letter.
 
-"Here!" Felix shouted. "On the wall!"
+The patrol would come.
 
-Bram shoved him off and ran for the ladder. Felix threw himself after him and caught his coat.
+Good.
 
-The cloth tore. Bram hit the ladder anyway, and Felix grabbed his shoulder. Bram's boot came back hard and smashed into Felix's leg. Pain shot up through his thigh and hip. Felix's grip broke.
+They would also go slow.
 
-For one second, Bram looked back. The stolen face sagged. Under it, in the thin lamp light, something gray showed through the skin like a crack in plaster. Then the guards reached the top of the wall.
+Bad.
 
-Bram dropped. He went down the outer ladder fast, too fast, and vanished into the dark below.
+The mouth would not wait.
 
-Felix crawled to the edge and looked down. Snow, rock, and no body.
+Sera's words.
 
-Only darkness. The guards hauled him back from the edge.
+*Some don't answer anymore.*
 
-"Are you mad?" one of them shouted. "What happened?"
+Lysette made her choice.
 
-Felix lay on his back on the cold stone and breathed. His head ached, his ribs hurt, and his lip was bleeding. His leg burned where Bram had kicked him.
+"0500," she said.
 
-But the line had been there. The ladder, the meeting below the wall, and the face that slipped. He looked at the guard.
+The squad looked at her.
 
-"That wasn't Bram," he said.
+No one argued.
 
-The guard stared at him. Behind them, the camp bells began to answer the first one, one after another, as if the whole wall had decided to wake.
+Eden nodded.
 
-Far to the north, under the heavy clouds, a low sound rolled through the air. The Choir was rising toward its peak.
+"Before the patrol."
 
-Felix closed his eyes for one second. He had found the proof. He had also run out of time.
+"Yes."
 
+Mira grinned.
+
+Tomas looked terrified.
+
+He nodded.
+
+Rowan cracked his knuckles.
+
+Clara checked her case.
+
+Felix loaded [Nera].
+
+Piers packed sand.
+
+Lysette looked at them.
+
+"Prohibited," she said.
+
+Piers grinned.
+
+"By Opencode," he said.
+
+Mira hit him.
+
+"Wrong thing."
+
+But the mood lifted.
+
+Just a little.
+
+Lysette took it.
+
+She went to the chapel.
+
+The hatch was chained.
+
+The guards were bored.
+
+She looked at the stone.
+
+Under it.
+
+Names.
+
+Sera had come back.
+
+Others were still there.
+
+Lysette touched the chain.
+
+"Hold," she said.
+
+Tomorrow.
+
+0500.
+
+No permission.
+
+No waiting.
+
+She turned.
+
+Eden was there.
+
+Of course.
+
+"You should sleep," she said.
+
+"You too."
+
+They stood.
+
+The chapel was quiet.
+
+"Thank you," he said.
+
+"For what?"
+
+"For not giving up."
+
+Lysette looked at him.
+
+"I don't know how."
+
+Eden nodded.
+
+"Me neither."
+
+They went back.
+
+The squad was asleep in the committee room.
+
+Piers on the floor.
+
+Tomas on a chair.
+
+Mira on the table.
+
+Rowan sitting up.
+
+Clara by Sera.
+
+Felix by the window.
+
+Lysette took the last chair.
+
+Eden took the wall.
+
+Morning would come.
+
+They would go.
+
+Together.
+
+That night Lysette held a vigil.
+
+Not formal.
+
+Just the squad in the committee room.
+
+Sera on the couch.
+
+Mira on the floor.
+
+Rowan by the door.
+
+Clara with tea.
+
+Felix with [Nera].
+
+Tomas with a blanket.
+
+Piers with nothing to say.
+
+Eden by the window.
+
+Lysette at the table.
+
+No one spoke for a long time.
+
+Then Sera said, "He was nice."
+
+The patrol man.
+
+The one who ran.
+
+No one knew his name.
+
+That hurt.
+
+Mira wrote in the ledger.
+
+*Patrol officer. Unknown name. Lost in hall.*
+
+Unknown name.
+
+The worst kind.
+
+Lysette closed her eyes.
+
+She had chosen to go.
+
+She had known.
+
+It still hurt.
+
+Eden said, "He followed us."
+
+"Yes."
+
+"That's on them."
+
+"And on me."
+
+Eden looked at her.
+
+"On the mouth," he said.
+
+Lysette nodded.
+
+The mouth.
+
+The system.
+
+The names.
+
+She opened the file.
+
+V. Corvine.
+
+Relay.
+
+Circle mark.
+
+Gate.
+
+A chain.
+
+Human hands.
+
+She wrote.
+
+*Escalate to noble house inquiry.*
+
+A dangerous line.
+
+She wrote it.
+
+Mira looked up.
+
+"Corvine?"
+
+Lysette nodded.
+
+Eden's face didn't move.
+
+Mira saw it.
+
+Felix saw it.
+
+No one pushed.
+
+Not tonight.
+
+Lysette closed the file.
+
+"Tomorrow we rest."
+
+Lies.
+
+They all knew.
+
+Tomorrow they would plan.
+
+The day after they would go.
+
+The mouth would keep eating.
+
+Until they broke it.
+
+Lysette looked at her squad.
+
+Tired.
+
+Hurt.
+
+Still here.
+
+"Go to bed," she said.
+
+No one moved.
+
+She sighed.
+
+"Fine. Sleep here."
+
+Piers was already asleep.
+
+Tomas followed.
+
+Mira lay down.
+
+Sera closed her eyes.
+
+Rowan leaned back.
+
+Clara covered them.
+
+Felix stayed at the window.
+
+Eden stayed at the wall.
+
+Lysette stayed at the table.
+
+The lamp burned low.
+
+Outside, Norhaven slept.
+
+Under it, the mouth breathed.
+
+Lysette wrote one more line.
+
+*We are not done.*
+
+She underlined it.
+
+Then she slept.
+
+For one hour.
+
+It was enough.
+
+Lysette made the final plan at midnight.
+
+The squad around the table.
+
+Sera too.
+
+The map.
+
+The hall.
+
+The door.
+
+The names.
+
+"Patrol goes at 0600," she said. "We go at 0500. We get Bran. We get anyone else we can. We get out before the gate wakes."
+
+Mira pointed.
+
+"Left pillar. Bran. Second chamber behind it. Maybe two more."
+
+Rowan cracked his knuckles.
+
+"Front."
+
+Clara checked the case.
+
+"Behind front."
+
+Felix tapped [Nera].
+
+"Roof to grate. Then down."
+
+Tomas held rope.
+
+"Anchor."
+
+Piers held sand.
+
+"Sand."
+
+Lysette nodded.
+
+Eden said, "I can reach the door."
+
+"No."
+
+"I can mark it."
+
+Lysette stared.
+
+"Mark. Not touch."
+
+"Mark."
+
+She hated this.
+
+"Fine."
+
+Sera raised her hand.
+
+"I stay."
+
+"Yes."
+
+Sera nodded.
+
+She hated it too.
+
+Lysette looked at the map.
+
+One more breach.
+
+Maybe the last.
+
+She looked at her squad.
+
+"Sleep," she said.
+
+No one moved.
+
+"Try."
+
+Piers lay down.
+
+Tomas lay down.
+
+Mira curled up.
+
+Rowan sat.
+
+Clara checked supplies.
+
+Felix closed his eyes.
+
+Eden watched the window.
+
+Lysette watched them.
+
+Her squad.
+
+Her choice.
+
+She would bring them back.
+
+All of them.
+
+She picked up the pen.
+
+Wrote.
+
+*Arc 1 breach plan. 0500. Bring names back.*
+
+She closed the notebook.
+
+The lamp burned.
+
+The city slept.
+
+Tomorrow the mouth would open.
+
+They would be there.
+
+Together.
+
+The week ended with rain.
+
+The yard was mud.
+
+The seal was stone.
+
+The school reopened.
+
+Slow.
+
+Careful.
+
+The squad went back to class.
+
+Strange.
+
+Math.
+
+History.
+
+Spellcraft.
+
+Normal words.
+
+After a mouth.
+
+Mira sat in class and drew arrows.
+
+Lysette taught procedure.
+
+Clara treated colds.
+
+Rowan carried chairs.
+
+Felix watched roofs.
+
+Tomas counted rope.
+
+Piers made bad jokes.
+
+Eden sat by the window.
+
+Watching.
+
+Always.
+
+But he answered when called.
+
+He ate.
+
+He slept.
+
+Sometimes.
+
+He stayed.
+
+That was new.
+
+Vespera came once.
+
+With guards.
+
+She brought a file.
+
+Old Corvine records.
+
+Gate marks.
+
+Circle and line.
+
+Lysette read.
+
+Mira copied.
+
+Eden watched Vespera.
+
+She watched back.
+
+"You're still doing it," she said.
+
+"Doing what?"
+
+"Carrying everything."
+
+Eden looked away.
+
+Mira pretended not to listen.
+
+Failed.
+
+Vespera left.
+
+The file stayed.
+
+A weapon.
+
+Paper.
+
+Lysette liked paper.
+
+The captain's investigation moved.
+
+Slow.
+
+But moving.
+
+The man with the ring vanished.
+
+Of course.
+
+Lysette expected it.
+
+Mira added him to the board.
+
+*Ring man. Missing.*
+
+A different list.
+
+The board held both.
+
+Rescued.
+
+Hunted.
+
+Mira capped the marker.
+
+Arc 1 was ending.
+
+The gate was closed.
+
+The mouth was quiet.
+
+The man was gone.
+
+The names remained.
+
+Lysette gathered the squad.
+
+"Good work," she said.
+
+Piers waited.
+
+"That's it?"
+
+"Yes."
+
+"Disappointing."
+
+Rowan laughed.
+
+Clara smiled.
+
+Felix nodded.
+
+Tomas exhaled.
+
+Mira rolled her eyes.
+
+Eden looked at the board.
+
+Seven names.
+
+Then nine.
+
+Then twelve.
+
+Mira kept crossing.
+
+The count changed.
+
+That was the point.
+
+Lysette stood.
+
+"Rest. Real rest."
+
+This time maybe.
+
+They left.
+
+Eden stayed.
+
+Lysette stayed.
+
+The board glowed in lamplight.
+
+Names.
+
+Lines.
+
+Hope.
+
+"One at a time," Lysette said.
+
+Eden nodded.
+
+"One at a time."
+
+They turned off the lamp.
+
+The room went dark.
+
+The board stayed.
+
+Tomorrow would come.
+
+The work would wait.
+
+They would be there.
+
+On the last day of the arc, Lysette gathered the squad.
+
+The board behind her.
+
+Twelve names crossed.
+
+More to go.
+
+Varin gone.
+
+Gate sealed.
+
+Mouth quiet.
+
+"We did not finish it," she said.
+
+Mira nodded.
+
+"But we broke it."
+
+Also true.
+
+Sera stood.
+
+With her leg.
+
+Bran and Lila beside her.
+
+Hanna by the window.
+
+The twins holding Tomas's hands.
+
+Survivors.
+
+Real.
+
+Lysette looked at them.
+
+"This is what we got back."
+
+Silence.
+
+Good silence.
+
+Rowan clapped.
+
+Piers whooped.
+
+Mira threw chalk.
+
+Felix smiled.
+
+Clara cried.
+
+Tomas stood tall.
+
+Eden nodded.
+
+Lysette let it happen.
+
+One minute.
+
+Then.
+
+"Back to work."
+
+Groans.
+
+But they moved.
+
+The squad.
+
+Still here.
+
+Still working.
+
+Lysette looked at Eden.
+
+He looked at the board.
+
+Not at her.
+
+At the names.
+
+Carrying them.
+
+She knew.
+
+"Together," she said.
+
+He looked at her.
+
+"Together."
+
+Mira wrote.
+
+*Arc 1 end. 12 back. Not done.*
+
+She underlined it.
+
+The lamp hummed.
+
+The city slept.
+
+The gate was sealed.
+
+The work waited.
+
+They would be there.
+
+The final patrol found Kellan Ro.
+
+The clerk.
+
+Curled in a side chamber.
+
+Alive.
+
+Muttering.
+
+Clara came.
+
+"Kellan."
+
+He looked.
+
+"Did I fall?"
+
+"Yes," Clara said. "But we got you."
+
+He cried.
+
+She held him.
+
+Mira crossed.
+
+Twelve.
+
+Kellan.
+
+The man who bled.
+
+The man who forgot.
+
+Back.
+
+Clara treated him.
+
+Gentle.
+
+"Paper smell," he whispered.
+
+"What?"
+
+"She smelled like paper."
+
+Lysette heard.
+
+"Varin?"
+
+Kellan flinched.
+
+"I don't know. Coat. Ring. Paper."
+
+Yes.
+
+Him.
+
+Lysette filed.
+
+The net tightened.
+
+Varin was gone.
+
+But his name was everywhere.
+
+Eden stood at the window.
+
+He felt the city.
+
+Quiet.
+
+The pressure gone.
+
+The gates sealed.
+
+The man running.
+
+Good.
+
+Lysette came.
+
+"You're still here."
+
+"Yeah."
+
+"Good."
+
+She stood beside him.
+
+The board.
+
+Twelve.
+
+So many left.
+
+But twelve.
+
+"We did this," she said.
+
+Eden looked.
+
+"Yes."
+
+She touched his hand.
+
+The burned one.
+
+Careful.
+
+Eden didn't pull away.
+
+Mira saw.
+
+Smiled.
+
+Turned.
+
+Some things.
+
+Yes.
+
+The lamp burned.
+
+The room was warm.
+
+The squad slept.
+
+Arc 1 ended.
+
+Not with a bang.
+
+With a board.
+
+Twelve lines.
+
+A sealed gate.
+
+A running man.
+
+And a squad.
+
+Still here.
+
+Still together.
+
+Eden breathed.
+
+Lysette breathed.
+
+The city breathed.
+
+Tomorrow.
+
+More.
+
+Always more.
+
+But together.
+
+The captain brought the official seal order.
+
+Seven sites.
+
+All closed.
+
+By law.
+
+Lysette framed the order.
+
+Piers made a ribbon.
+
+It was ugly.
+
+She kept it.
+
+Mira updated the board.
+
+Seven seals.
+
+Twelve names.
+
+One arc.
+
+She drew a line under it.
+
+ARC 1.
+
+Done.
+
+Not finished.
+
+Done.
+
+Sera came with her cane.
+
+She crossed the last name herself.
+
+Kellan.
+
+She remembered him.
+
+The clerk.
+
+He had given her water once.
+
+Before.
+
+Mira watched.
+
+Sera put the marker down.
+
+"That's all I can do."
+
+"That's enough," Mira said.
+
+Sera nodded.
+
+Bran and Lila brought flowers.
+
+For the board.
+
+Stupid.
+
+Sweet.
+
+Mira put them in a cup.
+
+The twins brought drawings.
+
+Pia drew a frog.
+
+Ruo drew bread.
+
+Tomas pinned them.
+
+The board looked ridiculous.
+
+Perfect.
+
+Lysette took a photo.
+
+For the record.
+
+Not for the captain.
+
+For them.
+
+Eden stood in the back.
+
+Felix beside him.
+
+Rowan leaning.
+
+Clara sitting.
+
+Piers posing.
+
+Tomas smiling.
+
+Sera standing tall.
+
+Mira in front.
+
+The squad.
+
+Arc 1.
+
+Lysette looked at the photo.
+
+"Good."
+
+Mira nodded.
+
+"Good."
+
+They left the room.
+
+The board stayed.
+
+Twelve flowers.
+
+Two drawings.
+
+Twelve lines.
+
+One medal.
+
+A lot of chalk.
+
+And the names.
+
+Still there.
+
+Waiting.
+
+But quieter.
+
+For now.
+
+Eden was the last out.
+
+He looked at the board.
+
+Touched the frame.
+
+Then left.
+
+Lysette waited.
+
+Together.
+
+They walked.
+
+The hall was bright.
+
+Students passed.
+
+Normal.
+
+Earned.
+
+The arc was done.
+
+The next would come.
+
+But tonight.
+
+Food.
+
+Sleep.
+
+Squad.
+
+Mira's laugh.
+
+Piers's sand.
+
+Tomas's knots.
+
+Rowan's chair-breaking.
+
+Clara's bandages.
+
+Felix's silence.
+
+Lysette's lists.
+
+Eden's watch.
+
+All here.
+
+All alive.
+
+That was Arc 1.
+
+Lysette held the final meeting.
+
+Short.
+
+"Arc 1 is closed," she said.
+
+"Closed?"
+
+"Closed. Not over."
+
+Mira nodded.
+
+Rowan stretched.
+
+Clara packed.
+
+Felix cleaned.
+
+Tomas filed.
+
+Piers yawned.
+
+Eden watched.
+
+Sera stood.
+
+"We're still here," Sera said.
+
+Lysette nodded.
+
+"Yes."
+
+That was the point.
+
+Twelve saved.
+
+Gate sealed.
+
+Ring man named.
+
+Sites closed.
+
+Not perfect.
+
+Real.
+
+Lysette dismissed them.
+
+They didn't leave.
+
+Of course.
+
+Piers brought cards.
+
+Rowan lost.
+
+Badly.
+
+Clara won.
+
+Quietly.
+
+Mira cheated.
+
+Got caught.
+
+Tomas laughed.
+
+Felix watched.
+
+Sera teased.
+
+Eden sat.
+
+Lysette allowed it.
+
+One hour.
+
+The room was warm.
+
+No maps.
+
+No blood.
+
+Just cards.
+
+Piers accused Mira.
+
+Mira accused Piers.
+
+Rowan ate the snacks.
+
+Clara took the cards.
+
+"Enough."
+
+Groans.
+
+But they obeyed.
+
+Lysette looked at them.
+
+Her squad.
+
+Arc 1 survivors.
+
+She said nothing.
+
+She didn't need to.
+
+Mira saw.
+
+Smiled.
+
+The hour ended.
+
+They left.
+
+Lysette turned off the lamp.
+
+The board glowed faint.
+
+Twelve names.
+
+Crossed.
+
+She touched the frame.
+
+Tomorrow.
+
+Arc 2.
+
+She locked the door.
+
+Went to sleep.
+
+Real sleep.
+
+One night.
+
+Before bed, Mira went to the wall.
+
+The carved names.
+
+She touched each.
+
+Real.
+
+Stone.
+
+Sun.
+
+She added one more.
+
+Not a rescue.
+
+A word.
+
+*REMEMBER.*
+
+Tomas saw.
+
+"Good."
+
+Piers added a star.
+
+Badly.
+
+Felix fixed it.
+
+Rowan nodded.
+
+Clara touched the stone.
+
+Eden stood back.
+
+Lysette came last.
+
+She read.
+
+Nodded.
+
+"Yes."
+
+The squad stood in the dark yard.
+
+The wall held.
+
+The names held.
+
+The city slept.
+
+Arc 1 ended.
+
+Mira felt it.
+
+A door closing.
+
+Not the gate.
+
+A chapter.
+
+She looked at Eden.
+
+"Ready?"
+
+"For what?"
+
+"Next."
+
+He looked at the wall.
+
+The stars.
+
+The squad.
+
+"Yes."
+
+Mira smiled.
+
+"Good."
+
+They went in.
+
+Lights off.
+
+Doors locked.
+
+The wall stayed.
+
+Names in stone.
+
+Alive.
+
+Mira stayed behind a moment.
+
+She looked at the board.
+
+Twelve names.
+
+Seven seals.
+
+One ring man.
+
+It was a lot.
+
+It was not enough.
+
+She wrote a small note.
+
+*Arc 2: find Varin. find the rest.*
+
+She stuck it to the corner.
+
+Lysette would see.
+
+Lysette would sigh.
+
+Mira smiled.
+
+Sera came back.
+
+"Forgot my cane."
+
+She grabbed it.
+
+Looked at the board.
+
+"Nice."
+
+"Yeah."
+
+Sera bumped her shoulder.
+
+"You did good."
+
+"We did."
+
+Sera nodded.
+
+"Yeah."
+
+They left.
+
+The room was dark.
+
+The board stayed.
+
+Outside, the rain stopped.
+
+Clouds broke.
+
+A little moon.
+
+Mira looked up.
+
+Breathed.
+
+The air smelled clean.
+
+No ash.
+
+No gate.
+
+Just night.
+
+She went to bed.
+
+Slept.
+
+No dreams.
+
+When morning came, the board was still there.
+
+Waiting.
+
+Good.
+
+Mira got up.
+
+Work.
+
+Lysette came back.
+
+She saw Mira's note.
+
+*Arc 2: find Varin. find the rest.*
+
+She sighed.
+
+She smiled.
+
+She took the note.
+
+Pinned it.
+
+Not in corner.
+
+Center.
+
+Mira would see.
+
+The room was dark.
+
+The board was ready.
+
+Lysette touched the frame.
+
+Twelve names.
+
+Seven seals.
+
+One squad.
+
+Enough.
+
+For now.
+
+She left.
+
+The hall was quiet.
+
+Her boots soft.
+
+The school slept.
+
+Somewhere, Varin ran.
+
+Somewhere, others waited.
+
+But tonight.
+
+The gate was closed.
+
+The kids were safe.
+
+The squad was alive.
+
+Lysette went to bed.
+
+Slept.
+
+Morning.
+
+Sun.
+
+Mira was already at the board.
+
+Of course.
+
+Lysette smiled.
+
+"Eat."
+
+"After."
+
+"Now."
+
+Mira ate.
+
+Lysette drank.
+
+The day began.
+
+Arc 1 done.
+
+Arc 2 coming.
+
+Together.
+
+Always.

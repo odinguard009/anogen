@@ -1,42 +1,139 @@
 {
+  "version": "aevum-v4-rebuild-2026-12-19",
   "arcs": {
-    "1": {
+    "0": {
       "start": 1,
-      "end": 44,
-      "name": "Arc 1",
-      "max": 44,
+      "end": 10,
+      "name": "Rooftop Before the Case",
       "status": "complete"
+    },
+    "1": {
+      "start": 11,
+      "end": 54,
+      "name": "Mawgate Night",
+      "status": "done"
     },
     "2": {
-      "start": 45,
-      "end": 90,
-      "name": "Inheritance",
-      "max": 60,
-      "status": "complete"
+      "start": 55,
+      "end": 100,
+      "name": "The Inheritance Docket",
+      "status": "planned"
     },
     "3": {
-      "start": 91,
-      "end": 142,
-      "name": "Thirteen",
-      "max": 60,
+      "start": 101,
+      "end": 150,
+      "name": "Red Road War",
       "status": "planned"
     },
     "4": {
-      "start": 143,
-      "end": 190,
-      "name": "Order",
-      "max": 60,
+      "start": 151,
+      "end": 200,
+      "name": "The Empty Arsenal",
+      "status": "planned"
+    },
+    "5": {
+      "start": 201,
+      "end": 250,
+      "name": "Banners of False Dawn",
+      "status": "planned"
+    },
+    "6": {
+      "start": 251,
+      "end": 295,
+      "name": "The Black Ledger Sea",
+      "status": "planned"
+    },
+    "7": {
+      "start": 296,
+      "end": 340,
+      "name": "Aster in Exile",
+      "status": "planned"
+    },
+    "8": {
+      "start": 341,
+      "end": 385,
+      "name": "The Quiet Season",
+      "status": "planned"
+    },
+    "9": {
+      "start": 386,
+      "end": 435,
+      "name": "The Borrowed Face War",
+      "status": "planned"
+    },
+    "10": {
+      "start": 436,
+      "end": 480,
+      "name": "The Severed Lines",
+      "status": "planned"
+    },
+    "11": {
+      "start": 481,
+      "end": 525,
+      "name": "The Twelve Seats",
+      "status": "planned"
+    },
+    "12": {
+      "start": 526,
+      "end": 570,
+      "name": "A Vault That Remembers",
+      "status": "planned"
+    },
+    "13": {
+      "start": 571,
+      "end": 615,
+      "name": "The Name We Choose",
+      "status": "planned"
+    },
+    "14": {
+      "start": 616,
+      "end": 660,
+      "name": "The Living Accord",
+      "status": "planned"
+    },
+    "15": {
+      "start": 661,
+      "end": 705,
+      "name": "The Night Queen's Wake",
+      "status": "planned"
+    },
+    "16": {
+      "start": 706,
+      "end": 760,
+      "name": "The Long Siege of Dawn",
+      "status": "planned"
+    },
+    "17": {
+      "start": 761,
+      "end": 810,
+      "name": "The Door of Black Sun",
+      "status": "planned"
+    },
+    "18": {
+      "start": 811,
+      "end": 860,
+      "name": "The Ark of Last Names",
+      "status": "planned"
+    },
+    "19": {
+      "start": 861,
+      "end": 940,
+      "name": "The Hollow Sovereign",
+      "status": "planned"
+    },
+    "20": {
+      "start": 941,
+      "end": 1000,
+      "name": "The Hearth After Names",
       "status": "planned"
     }
   },
   "batch": {
     "mode": "arc",
-    "target": 0,
-    "arc": 1,
-    "max": 44,
-    "start_chapter": 1,
-    "status": "running",
-    "stop_reason": ""
+    "arc": 0,
+    "status": "arc_1_complete",
+    "stop_reason": "arc 1 complete",
+    "note": "CH-001..054 done. Canon/calendar 0/0. Releases 001-020,001-030,001-040,001-050,001-054 pending/created."
   },
   "hold": {
     "active": false,
@@ -44,9 +141,235 @@
   },
   "quality_gate": {
     "strict": true,
-    "min_words": 2000,
-    "max_words": 2500
+    "min_words": 2500,
+    "max_words": 4000
   },
-  "next_chapter": 1,
-  "reason": "rebuild v5 2026-12-13: old arcs and batch reset; arc 1 is re-planned from outline/arc-1.md; no writing order yet"
+  "next_chapter": 11,
+  "reason": "Arc 1 complete. CH-001-054 done.",
+  "current_chapter": 10,
+  "chapter": 54,
+  "arc": 1,
+  "status": "done",
+  "chapters": {
+    "11": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "12": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "13": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "14": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "15": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "16": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "17": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "18": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "19": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "20": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "21": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "22": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "23": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "24": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "25": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "26": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "27": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "28": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "29": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "30": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "31": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "32": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "33": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "34": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "35": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "36": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "37": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "38": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "39": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "40": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "41": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "42": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "43": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "44": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "45": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "46": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "47": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "48": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "49": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "50": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "51": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "52": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "53": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    },
+    "54": {
+      "status": "done",
+      "arc": 1,
+      "words": 0
+    }
+  }
 }

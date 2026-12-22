@@ -1,223 +1,1309 @@
-# Chapter 39: True Hand
+# Chapter 39: Eden's Door
 
-The police headquarters smelled like ink, wet wool, and old metal.
+Eden went back before dawn.
 
-Lysette had grown up with that smell. It used to mean her mother's coat by the door, clean boots in the hall, and the low sound of papers being sorted after supper. Today it meant a waiting bench, a numbered door, and a clerk who would not look at her for more than one breath.
+He told no one.
 
-The bench was too hard. Lysette Hollen sat with her knees together, her clipboard on her lap, and her gloves still on because taking them off would have felt too much like settling in.
+That was the plan he hated and still chose.
 
-She had come here straight from the academy. Her coat still held the cold from the street, and the stamp ink on her fingers had not fully washed off. She had told herself all morning that this would be simple. Hear the statement. Compare the signatures, and leave with something real.
+The chapel yard was empty. The hatch wheel was chained now. Lysette's chain. Good lock.
 
-Her mother was behind the numbered door. Commissioner Beatrix Hollen.
+Eden had brought bolt cutters.
 
-The title still sounded strange when Lysette said it in her head. Not because it did not fit. It fit too well. Commissioner was the top rank in the city's Crown Police, the one that made other officers stand straighter when boots came down the hall. It was a rank built from years, cases, and hard choices.
+He hated that too.
 
-It was also just Mother. The door opened. A young officer stepped out, saw Lysette, and stopped so fast his heels clicked.
+He cut the chain.
 
-"Cadet Hollen," he said.
+The sound was soft.
 
-"Miss Hollen is fine," Lysette said.
+Too soft.
 
-He looked relieved to have a smaller word. "Commissioner Hollen will see you."
+He froze.
 
-Lysette stood, smoothed her coat, and went in.
+No one came.
 
-Her mother's office was neat in the way a blade drawer was neat. No loose papers. No dead cups, and one lamp. One map board. One desk with three folders laid out in a straight line. The window behind the desk looked over the gray city and made the winter light colder.
+He opened the hatch one hand-width.
 
-Beatrix Hollen stood with her back to the room. She wore the dark Crown Police coat with the commissioner's silver at the collar. Her hair was pinned up tight. Even from behind, she looked like a rule.
+Cold air.
 
-"Sit," Beatrix said.
+No voices.
 
-Lysette sat. Beatrix turned. Her face was tired in a controlled way. The same sharp eyes as her daughter's. The same mouth that did not give much away.
+He slipped in.
 
-For a moment neither of them spoke. Then Beatrix looked at the folder on the left.
+The tunnel smelled like ash and wet stone.
 
-"Corby," she said.
+He carried no lamp.
 
-The name made Lysette's fingers tighten on her clipboard.
+He let his mana sit low and his aura tight.
 
-"His statement came in," Beatrix said. "You asked to hear it."
+Darkness was not new.
 
-"I asked for an inquiry."
+He counted steps.
 
-"You asked to hear it," her mother repeated.
+At the split he went left.
 
-Lysette swallowed the first answer that came up. It would have been sharp. It would have been true, and it would not have helped.
+Not to the stone door.
 
-"Yes," she said.
+To the side drain where the borrowed face had come from.
 
-Beatrix opened the folder and read. She did not make it dramatic. She did not soften it either. She read in her office voice, flat and clear, the way she had once read school reports at the kitchen table.
+A narrow crawl.
 
-Corby, lower city, age thirty. Statement given under police witness mark. Night of the tenth of November. that alley near the phone exchange.
+He fit.
 
-He and two others had followed a woman in an exchange operator's coat. They thought she would be easy to rob.
+Barely.
 
-Lysette kept her eyes on the edge of the desk. The woman had turned too late when grabbed. Her smile had come wrong. Her face had split. The coat had gone empty in gray dust.
+The drain opened into a service room.
 
-Corby's words, not the clerk's: *It wasn't a person after that.* He had fallen. The thing had reached for him. Then a hooded man had come out of the dark.
+Old tools. Rusted chains. A wall map half eaten by damp.
 
-A black lance, a hard crack. A voice saying, "Run."
+Eden lit a small mana spark in his palm.
 
-Corby had run. He had looked back once.
+Low.
 
-He said the man had moved like a knight and fought like something worse. He said there had been black plate with a gold line. He said the hooded man had said one word after it was over.
+The room was empty.
 
-Fine. Lysette's pen tip dug into her clipboard paper. Fine. She had heard that word in Eden's mouth too many times. Flat. Dry, and a door closing.
+But used.
 
-She made herself breathe. It was not proof. It was one word in a scared thief's statement. Anyone could say fine.
+Boot prints in dust.
 
-Her mother finished reading and closed the folder. The room was very quiet.
+Fresh.
 
-"That is all," Beatrix said.
+A table held papers.
 
-Lysette looked up. "All?"
+Eden moved closer.
 
-"That is the full statement."
+Names.
 
-"No," Lysette said. "I mean, that is all you are going to do?"
+Missing names.
 
-Beatrix's face did not change. "The police will take the statement. It will be filed."
+Sera Iven.
 
-Lysette waited for the rest. No rest came, and the lamp hummed. A truck rolled somewhere outside the window. Her mother's office stayed neat and still, as if neatness could make the answer less ugly.
+Leni.
 
-"Filed."
+Nera Vale.
+
+Tomas Hine.
+
+Lysette Hollen.
+
+His hand stopped.
+
+Lysette's name.
+
+He touched the paper.
+
+Ink still fresh.
+
+A sound came behind him.
+
+Eden killed the spark.
+
+He turned.
+
+A shape stood in the crawl entrance.
+
+A man.
+
+Not borrowed.
+
+Human.
+
+Breathing hard.
+
+Knife in hand.
+
+"You're not supposed to be here," the man whispered.
+
+Eden said nothing.
+
+The man lunged.
+
+Eden moved.
+
+The knife scraped the wall.
+
+Eden caught the man's wrist.
+
+They crashed into the table.
+
+Papers flew.
+
+The man was strong.
+
+Desperate.
+
+He drove a knee into Eden's thigh.
+
+Eden grunted.
+
+He twisted the wrist.
+
+The knife dropped.
+
+The man punched.
+
+Eden took it on the jaw.
+
+Pain flashed.
+
+He tasted blood.
+
+He slammed the man into the wall.
+
+The man clawed for a chain.
+
+Eden kicked the chain away.
+
+The man grabbed Eden's coat.
+
+"She'll wear your face," he hissed.
+
+Eden froze for half a beat.
+
+The man headbutted him.
+
+Eden reeled.
+
+The man ran for the crawl.
+
+Eden tackled him.
+
+They rolled in dust.
+
+The knife was on the floor.
+
+Both saw it.
+
+Both went.
+
+Eden got there first.
+
+He didn't take the knife.
+
+He kicked it into the dark.
+
+The man swung wild.
+
+Eden caught his arm, spun, and locked it behind his back.
+
+The man screamed.
+
+"Quiet," Eden said.
+
+The man sobbed.
+
+"Let me go. It hears."
+
+Eden pressed him to the floor.
+
+"What is it?"
+
+The man shook.
+
+"I don't know. They give names. They take names. The door opens when enough names are called."
+
+Eden's blood went cold.
+
+"Where?"
+
+The man laughed.
+
+Broke.
+
+"Below the gate. It knows your fake name."
+
+Eden's grip tightened.
+
+"What fake name?"
+
+The man went still.
+
+His eyes rolled.
+
+Blood came from his nose.
+
+No.
+
+Eden loosened the hold.
+
+"Stay with me."
+
+The man whispered, "Eden..."
+
+Then his face went blank.
+
+He slumped.
+
+Alive.
+
+Empty.
+
+Eden sat back in the dust.
+
+Breathing hard.
+
+His jaw throbbed.
+
+His knuckles bled.
+
+He had answers.
+
+And no way to carry the man alone.
+
+He looked at the papers.
+
+He took the page with the names.
+
+He took nothing else.
+
+He dragged the man to the crawl.
+
+Heavy.
+
+He got him to the hatch.
+
+Dawn was coming.
+
+He pushed the hatch up.
+
+Grey light.
+
+He hauled the man out.
+
+Then himself.
+
+He closed the hatch.
+
+Rechained it badly.
+
+No time.
+
+He dragged the man to the chapel wall and left him where patrol would pass.
+
+Anonymous.
+
+Alive.
+
+Eden slipped back through the yard.
+
+At the dorm he washed blood from his face.
+
+His reflection looked like a liar.
+
+He hid the paper under the floorboard.
+
+Lysette's name was on it.
+
+He sat on the bed.
+
+He had gone alone.
+
+He had gotten answers.
+
+He had almost lost control.
+
+The cost sat in his chest.
+
+But now he knew.
+
+Mawgate fed on names.
+
+And it knew his.
+
+Eden cleaned the cut on his jaw before anyone saw it.
+
+He was bad at lying to Clara.
+
+He was worse at lying to Lysette.
+
+So he avoided both.
+
+At breakfast he kept his head down.
+
+Mira dropped a roll on his tray.
+
+"Eat," she said.
+
+He ate.
+
+Felix watched him.
+
+"Rough night?"
+
+"Didn't sleep."
+
+Felix nodded.
+
+No push.
+
+Good.
+
+Rowan limped in and announced he was healed.
+
+Clara hit him with a spoon.
+
+Piers told Tomas a story about a heroic rat.
+
+Tomas asked if the rat was real.
+
+Piers said, "Emotionally."
+
+Lysette arrived with the new plan.
+
+She looked like she hadn't slept either.
+
+Her eyes went to Eden.
+
+To the bruise.
+
+He saw it.
+
+She saw him see it.
+
+"Outside," she said.
+
+Eden followed.
+
+In the hall, she stopped.
+
+"Where were you?" she asked.
+
+"Walking."
+
+"Before dawn."
+
+"Couldn't sleep."
+
+Lysette stared at his jaw.
+
+"Who hit you?"
+
+Eden said nothing.
+
+Lysette's voice dropped.
+
+"Eden."
+
+He gave her one piece.
+
+"The hatch area isn't empty."
+
+Her eyes sharpened.
+
+"You went back."
+
+He didn't deny.
+
+Lysette looked angry enough to slap him.
+
+She didn't.
+
+"Did you see anyone?"
+
+"One man."
+
+"Alive?"
+
+"Alive when I left him."
+
+Lysette closed her eyes.
+
+"You're impossible."
+
+"Probably."
+
+She opened her eyes.
+
+"Anything useful?"
+
+Eden took the folded page from his pocket.
+
+Lysette unfolded it.
+
+The names.
+
+Her name.
+
+She went very still.
+
+Eden watched her.
+
+Not the supervisor.
+
+The person.
+
+She folded the paper.
+
+"Thank you," she said.
+
+The words were tight.
+
+She wanted to shout.
+
+He could tell.
+
+"Next time," she said, "you wake me."
+
+Eden nodded.
+
+Another maybe.
+
+Lysette stepped closer.
+
+"If your name is on this thing," she said, "you don't get to carry it alone."
+
+Eden looked at her.
+
+The hall was empty.
+
+For a second he wanted to tell her everything.
+
+The hood.
+
+The hatch in his other life.
+
+The circle mark.
+
+The way the dark said his fake name.
+
+He didn't.
+
+"I'll try," he said.
+
+Lysette held his gaze.
+
+"Try harder."
+
+She walked away.
+
+Eden stood in the hall.
+
+The paper was gone.
+
+The secret was not.
+
+But one piece of it was shared.
+
+That felt dangerous.
+
+It also felt lighter.
+
+Lysette did not sleep after that.
+
+She sat in the committee room with Eden's paper.
+
+Her name.
+
+Written in clean ink.
+
+She traced the letters.
+
+Lysette Hollen.
+
+A name was supposed to be yours.
+
+The thing below was turning names into keys.
+
+She folded the paper.
+
+Unfolded it.
+
+Folded it.
+
+Mira came in with two cups.
+
+"You're doing the scary staring thing," Mira said.
+
+Lysette took a cup.
+
+"Drink."
+
+Lysette drank.
+
+Bad tea.
+
+Useful.
+
+Mira sat.
+
+"Was it Eden?"
+
+Lysette didn't answer.
+
+Mira nodded.
+
+"Thought so."
+
+"You knew?"
+
+"I know when he sneaks out."
+
+Lysette looked at her.
+
+"And you didn't tell me?"
+
+Mira shrugged.
+
+"I followed the pattern. He always comes back with something."
+
+Lysette wanted to be angry.
+
+She was.
+
+At Eden.
+
+At the gate.
+
+At herself.
+
+"Next time," she said, "we chain him to Rowan."
+
+Mira smiled.
+
+"Rowan would apologize."
+
+Probably.
+
+Lysette looked at the name.
+
+Hers.
+
+Eden had risked his neck for that paper.
+
+Idiot.
+
+Useful idiot.
+
+She stood.
+
+"Call the squad," she said.
+
+"We plan."
+
+Mira stood too.
+
+"For once," she said, "a plan before disaster."
+
+Lysette almost smiled.
+
+"Don't jinx it."
+
+The bruise on Eden's jaw darkened by noon.
+
+Clara saw it at lunch.
+
+Of course.
+
+"Sit," she said.
+
+"I'm fine."
+
+"Sit."
+
+He sat.
+
+She tilted his chin.
+
+Her fingers were cool.
+
+"Who hit you?"
+
+"A wall."
+
+"Eden."
+
+"A bad wall."
+
+Mira snorted.
+
+Lysette looked over from the next table.
+
+Eden kept his face still.
+
+Clara pressed the bruise.
+
+He flinched.
+
+"Wall doesn't hit back," she said.
+
+"That one did."
+
+She sighed.
+
+"Idiot."
+
+But she put a cold wrap on his jaw.
+
+He held it there.
+
+"Thank you."
+
+"Stop getting hurt in stupid ways."
+
+"I'll try for smart ways."
+
+"Not what I meant."
+
+Rowan sat down with a tray.
+
+"Who are we fighting?"
+
+"No one," Clara said.
+
+"That wall," Piers offered.
+
+Rowan nodded seriously.
+
+"I hate walls."
+
+Felix said, "You are a wall."
+
+Rowan considered this.
+
+"I hate me?"
+
+"No," Clara said.
+
+The table laughed.
+
+Even Eden.
+
+It hurt his jaw.
+
+He didn't mind.
+
+That afternoon, Lysette called them to the yard.
+
+"Drill," she said.
+
+No tunnels.
+
+No hatches.
+
+Just rope, signals, and movement.
+
+Rowan practiced shield turns.
+
+Clara practiced drag carries.
+
+Felix practiced low-light aim with spent coils.
+
+Mira practiced chalk marks at speed.
+
+Piers and Tomas practiced hauling.
+
+Eden practiced listening.
+
+Lysette gave commands.
+
+"Split."
+
+"No," Mira said.
+
+Lysette glared.
+
+"Drill answer."
+
+"Oh. Split bad."
+
+"Right."
+
+"Call."
+
+"Check name and detail."
+
+"Smoke."
+
+"Low. Cloth. Right wall."
+
+"Breach."
+
+"Together."
+
+They moved.
+
+Not perfect.
+
+Better.
+
+Eden watched Lysette.
+
+She was tired.
+
+Still sharp.
+
+She gave Rowan a correction.
+
+She gave Piers a warning.
+
+She gave Eden a look.
+
+The look said *I know*.
+
+He looked away.
+
+After drill, he found the empty service room paper in his mind.
+
+The names.
+
+The line.
+
+*The door opens when enough names are called.*
+
+Enough.
+
+How many was enough?
+
+He didn't know.
+
+That scared him.
+
+He looked at the squad.
+
+Rowan laughing.
+
+Clara scolding.
+
+Piers falling over a rope.
+
+Tomas helping him up.
+
+Mira writing.
+
+Felix reloading.
+
+Lysette watching.
+
+Too many names.
+
+Not enough people to lose.
+
+Eden picked up the rope.
+
+"Again," he said.
+
+Lysette raised an eyebrow.
+
+"Again," she agreed.
+
+They drilled until dark.
+
+After drill they ate in the yard.
+
+No one had the energy to go to the canteen.
+
+Tomas brought bread.
+
+Clara brought apples.
+
+Rowan brought too much cheese.
+
+Piers brought a jar of pickles no one asked for.
+
+Mira brought her notebook.
+
+Lysette brought the map.
+
+Eden brought himself.
+
+That was enough.
+
+They ate in a loose circle.
+
+The evening was cool.
+
+Lanterns came on around the yard.
+
+Students laughed somewhere far away.
+
+A normal school.
+
+A fake peace.
+
+Piers opened the pickle jar.
+
+It made a loud pop.
+
+Everyone flinched.
+
+Piers froze.
+
+"Sorry," he said.
+
+Tomas put a hand on his chest.
+
+"My heart."
+
+Mira threw an apple at Piers.
+
+Piers caught it.
+
+"Thank you."
+
+"That was not a gift."
+
+Rowan laughed.
+
+Clara shook her head.
+
+Felix leaned back on his hands.
+
+Lysette almost smiled.
+
+Eden looked at them.
+
+The names on the paper.
+
+The door below.
+
+The thing that wanted enough.
+
+He made a decision.
+
+Not a big one.
+
+A small one.
+
+He took a piece of bread.
+
+"Pass the cheese," he said.
+
+Rowan grinned and handed him half the block.
+
+"Finally eating," Rowan said.
+
+"Don't make it weird."
+
+Mira pointed. "He stole my line."
+
+Piers said, "He learns from the best."
+
+"Shut up, Piers."
+
+The circle laughed.
+
+Eden ate.
+
+The bread was dry.
+
+The cheese was too much.
+
+The moment was small.
+
+He kept it.
+
+After, when they packed up, Lysette walked beside him.
+
+"You stayed," she said.
 
 "Yes."
 
-Lysette felt heat rise in her neck. "A man described a Veil in the city. He described a hooded fighter with black armor and a gold line. He gave a place, a night, and a name. And you are going to file it."
+"Good."
+
+He nodded.
+
+The hatch was still there.
+
+The names were still on the list.
+
+But tonight he was in the yard.
+
+With bread.
+
+With the squad.
+
+That mattered too.
+
+Before sleep, Eden checked the floorboard.
+
+The paper was gone.
+
+Lysette had it.
+
+That was good.
+
+And bad.
+
+He lay back and stared at the ceiling.
+
+The man in the drain had said the door opens when enough names are called.
+
+Enough.
+
+Who counted?
+
+Who called?
+
+He thought of the circle mark.
+
+The same mark from Sera's file.
+
+A system.
+
+Human and not.
+
+Both.
+
+He hated both.
+
+A knock.
+
+"Sleep," Lysette's voice said through the door.
+
+He blinked.
+
+"How did you know?"
+
+"I know."
+
+He almost laughed.
 
 "Yes."
 
-"Mother."
+"Good night."
 
-The word came out before she could stop it.
+"Good night."
 
-Beatrix's eyes sharpened a little. "Commissioner."
+Her steps went away.
 
-Lysette sat back. The correction hurt more because it was fair.
+Eden closed his eyes.
 
-She tried again. "Commissioner Hollen, this matches the other reports. The missing students and the exchange line, the Ball. It is not one drunk story from that alley."
+He still had secrets.
 
-"I know what it matches," Beatrix said.
+Too many.
 
-"Then why?"
+But not all.
 
-Beatrix folded her hands on the desk. Her gloves were off. Lysette saw the old scar across her mother's knuckle and hated how much she wanted to reach for it.
+Tomorrow he would tell her about the circle.
 
-"Because that sealed form is not a public case file," Beatrix said. "And because this office cannot open an inquiry that names what the city is not ready to hear."
+Not everything.
 
-Lysette stared at her. Form 13-B, and she knew the form. Ysolde had filed it after the boat house. A sealed form for things the public was not told. Veil reports. Missing faces. Matters that went up, not out.
+Something.
 
-"Say it plainly," Lysette said.
+It was a start.
 
-Beatrix held her gaze. "A sealed Form 13-B file is sealed. It can be read by Crown Police command, by the king's office, and by officers named on its chain. It does not go to street posts. It does not go to open court. It does not become a city hunt because a cadet wants it to."
+He slept.
 
-"I'm not a cadet asking for noise," Lysette said. "I'm asking for action."
+Late that night Eden went to the chapel.
 
-Her mother's mouth tightened. "You are asking for the kind of action that makes people panic and makes the wrong men clean their hands."
+Not the hatch.
 
-Lysette looked down at the folder. The unfair part was that her mother was not wrong.
+The chapel.
 
-If the city heard Veil and panic spread, doors would lock, crowds would push, and the real hunters would have time to clean their hands. Lysette knew that. She had written reports with that same cold care.
+He sat in the back pew.
 
-The worse part was that being not wrong still left Corby's words in a drawer.
+The place smelled like old wood and wax.
 
-"Fine," Lysette said.
+No one else was there.
 
-Beatrix's eyes flicked at the word. Lysette heard it too late.
+He needed that.
 
-She forced her shoulders down. "May I see the signature file?"
+He took out the circle mark sketch.
 
-Beatrix was quiet for a beat. "Which one?"
+A circle with a line through it.
 
-"Vice-Headmaster Strent," Lysette said. "The office log from the ball prep. The one with his name on it."
+He had seen it in Sera's file.
 
-"And why?"
+On the gate stone.
 
-Lysette opened her own clipboard. Her notes were neat. She had made them neat on purpose because neat was the only thing she could control.
+On the drain.
 
-"Because the log uses his name," she said. "And because the receipt in the committee room used a hand that looked like his. I thought it was him. I was wrong to say it before I proved it."
+He did not know its name.
 
-It cost her something to say that. Her mother watched her face. Then she reached for the second folder.
+He knew its shape.
 
-"The register keeps true signatures," Beatrix said. "Every Crown officer, every school head, every licensed clerk. When we need to know a hand, we do not guess. We compare."
+A mark.
 
-She took out two sheets and placed them side by side. The first was a copy from the register. Halvard Strent, written in a careful, narrow hand. The letters leaned a little right. The t crossed low. The final t ended in a small clean hook.
+A claim.
 
-The second was the office log page from the vice-headmaster's room. Lysette leaned in.
+A route sign.
 
-The name on the log looked close at first. Close enough to fool a tired student. Close enough to fool her.
+He folded the paper.
 
-But the lean was wrong. The t crossed too high. The hook at the end curled back on itself, trying too hard.
+Footsteps.
 
-Lysette pulled her own copy from the clipboard, the one she had taken from the receipt file. She set it beside the other two.
+He tensed.
 
-The same wrong hand. Her breath left her slowly.
+Lysette came down the aisle.
 
-"It isn't his," she said.
+She saw him.
 
-"No," Beatrix said.
+"Couldn't sleep," she said.
 
-"The log is forged."
+"Me neither."
+
+She sat in the other pew.
+
+Not beside him.
+
+Close enough.
+
+"You're going to tell me," she said.
+
+Eden looked at the altar.
+
+"The circle mark. It's on the hatch too. Same as Sera's file."
+
+Lysette went still.
+
+"Why didn't you say?"
+
+"Because I found it when I went alone."
+
+She closed her eyes.
+
+Opened them.
+
+"Thank you for saying it now."
+
+Eden nodded.
+
+It felt small.
+
+It felt huge.
+
+Lysette looked at the dark windows.
+
+"A circle with a line."
 
 "Yes."
 
-"And the receipt."
+"Like a gate."
+
+Eden's chest tightened.
+
+"Maybe."
+
+They sat in silence.
+
+The chapel was quiet.
+
+No voices.
+
+No echoes.
+
+Just two tired people sharing one more piece of the dark.
+
+Lysette stood.
+
+"Tomorrow," she said.
+
+"Tomorrow."
+
+She left.
+
+Eden stayed a moment.
+
+He put the sketch away.
+
+One secret less.
+
+Too many left.
+
+But less.
+
+He stood and walked out.
+
+The night air was cold.
+
+Clean.
+
+He breathed it in.
+
+The next morning Eden told Lysette about the circle mark.
+
+Not all of it.
+
+Enough.
+
+They stood by the chapel wall.
+
+"The circle is on the drain stone," he said. "And on the hatch. Same as the file."
+
+Lysette's face went still.
+
+"You're sure."
 
 "Yes."
 
-Lysette sat very still.
+"Why didn't you tell me?"
 
-For weeks she had carried Strent's name like a stone. She had seen it on papers, heard it in her own suspicions, felt it sour every room he walked into. Halvard Strent, who brought tea to tired students and smiled too kindly and signed where he should not have signed.
+Because I found it alone.
 
-Only he had not. Someone had used him. Someone had worn his name the way a Veil wore a face.
+Because I was hiding other things.
 
-"Strent is clear," Lysette said.
+Because I didn't know how.
 
-"On this page," Beatrix answered. "His true hand differs from the log. That clears him of this signature."
+He chose the smallest truth.
 
-On this page. Beatrix never gave more than the evidence gave. Lysette nodded once. She should have been glad, and she was glad. It was just a sharp kind of glad, the kind that came with shame.
+"Because I wasn't sure at first."
 
-She had been ready to hate the wrong man.
+Lysette looked at him.
 
-That was the part she could not put in a report. She had built her suspicion piece by piece, and the pieces had looked clean. A copied hand. A school office. A kind man in the wrong place. It had felt like sense.
+She knew it wasn't the whole answer.
 
-It had been easy. Easy was dangerous. Beatrix gathered the papers, tapped them once on the desk to square them, and slid them back into the folder.
+She took it anyway.
 
-"The statement is filed," she said. "The signature comparison is noted. That is what I can give you."
+"Thank you," she said.
 
-Lysette looked at her mother. There were so many other things she wanted. An arrest. A raid, and a name. A promise that the next child would not be called out by a dead woman's voice.
+The words surprised him.
 
-Her mother's office gave her paper.
+He nodded.
 
-"Thank you," Lysette said.
+Lysette touched the stone.
 
-The words were small. They were also true.
+"Circle with line," she said. "A gate sign."
 
-Beatrix's expression changed by less than a breath. "You did the comparison work cleanly."
+"Or a claim."
 
-It was not praise, not the way other mothers gave it. From Beatrix Hollen it was almost a hand on the shoulder.
+She looked at him.
 
-Lysette stood. She reached the door before her mother spoke again.
+"Claim of what?"
 
-"Lysette."
+Eden thought of the paper.
 
-She turned. Beatrix held out a thin envelope. Lysette took it with both hands. The paper felt heavier than it should have.
+Names.
 
-For a heartbeat she thought of her own bed at the academy, and then she thought of the names on the missing-student file.
+Door.
 
-"The winter orders came this morning," she said. "For Hallowcrest's upper years."
+Enough.
 
-Lysette took it. The paper was heavy, and the seal was Crown Police. She opened it and read the first line. Winter rotation. The southern wall camp.
+"Territory," he said.
 
-The room seemed to narrow around the words. She looked up. Her mother's face was back in place, commissioner again. But her eyes stayed on Lysette a moment too long.
+Lysette's jaw tightened.
 
-"Pack warm," Beatrix said.
+"Then someone thinks this city is theirs."
 
-Lysette closed the envelope. Outside her mother's office, the hallway sounded the same as before. Boots. Paper, and low voices, and the city going on.
+Eden looked at the hatch.
 
-She held the order flat against her clipboard and walked back past the waiting bench.
+"Yes."
 
-"Yes, Commissioner," she said.
+She stood.
 
-This time the title did not hurt as much. It hurt in a different way.
+"Then we take it back."
+
+Simple.
+
+Hard.
+
+Right.
+
+Eden nodded.
+
+"Together."
+
+Lysette looked at him.
+
+"Don't make me regret trusting that."
+
+"I'll try."
+
+"Try harder."
+
+He almost smiled.
+
+He would.
+
+For her.
+
+For the squad.
+
+For Sera.
+
+For the names on the list.
+
+He followed Lysette back to the committee room.
+
+The map was waiting.
+
+So was the work.
+
+When Eden returned to the dorm, Piers was awake.
+
+He was eating dry cereal from a cup.
+
+"Want some?" Piers asked.
+
+"No."
+
+"It's crunchy."
+
+"It's 2 a.m."
+
+Piers shrugged.
+
+"Crunchy has no time."
+
+Eden sat on his bed.
+
+Piers studied him.
+
+"You look like a man who did a stupid thing."
+
+Eden looked at him.
+
+Piers grinned.
+
+"I know that look. I invented that look."
+
+Despite everything, Eden huffed.
+
+"Maybe."
+
+Piers offered the cup again.
+
+Eden took one piece.
+
+It was stale.
+
+Terrible.
+
+He chewed.
+
+Piers nodded.
+
+"See? Bad food makes feelings smaller."
+
+"That's not how feelings work."
+
+"It is for me."
+
+Eden looked at him.
+
+Piers was ridiculous.
+
+He was also awake at 2 a.m. offering cereal.
+
+"Thanks," Eden said.
+
+Piers saluted with the cup.
+
+Cereal spilled.
+
+"Disaster," Piers whispered.
+
+He picked it up.
+
+Eden lay back.
+
+The ceiling was dark.
+
+The circle mark was still in his head.
+
+The names.
+
+The door.
+
+But Piers was picking cereal off the floor and muttering to himself.
+
+The world was strange.
+
+It still had this in it.
+
+Eden closed his eyes.
+
+He slept.
+
+Piers kept the cereal.
+
+For emergencies.

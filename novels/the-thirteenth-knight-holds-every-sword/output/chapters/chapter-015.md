@@ -1,147 +1,509 @@
-# Chapter 15: Same Hand
+# Chapter 15: Under the Tram
 
-The committee office sat behind the main hall, a narrow room with a counter, two desks, and shelves of files tied with string. On Saturday morning the place was quieter than the day before, but Lysette could still hear ball prep in the hall outside, chairs moving and students calling names. Lysette Hollen stood at the counter with Pella Dunmore's file under one arm and the acceptance slip in a paper sleeve in her hand.
+Felix Ashford liked high places because people lied less when they thought no one was above them.
 
-She had not wanted to wait until Monday.
+On Monday morning he was not high. He was under the North Lantern tram line with cold water in his boots and Mira Dosh reading a maintenance map like it had personally insulted her.
 
-The walk from the committee room to the office had taken her through the worst of the weekend prep. Younger students carried ribbon boxes past in both directions. A pair of boys argued over a folded banner and nearly hit her with the pole. Lysette had kept the file close to her side and said nothing, because every minute spent arguing was a minute the office could bury Pella's paper under ten more.
+The oil smell from Sera Iven's shop still clung to his coat cuffs. Clara had said she could still smell it after the clinic shift; Felix had pretended not to notice, but the tram wind had not taken it either.
 
-Near the stair, she had seen Eden.
+"This is upside down," Mira said.
 
-He was standing by the notice board with a stack of duty forms in his hands, looking like he had been sent on an errand and had forgotten where to go. When he saw her, his eyes dropped to the file under her arm and then moved away. He did not speak. He did not come over. He just shifted his weight and let a group of students pass between them.
+"It's rotated," Felix said.
 
-It was nothing. Eden avoided work the way cats avoided water.
+"It's wrong."
 
-Still, Lysette remembered the way he had watched the table yesterday when Pella's name was called. He had been too still then, listening too closely for someone who usually tried to sleep through his own duties. She pushed the thought aside and went into the office.
+He crouched beside her under the steel support beams. The tram ran overhead every six minutes, a metal groan followed by sparks from the line and the smell of hot dust. Below, the service lane carried rainwater, old oil, and the kind of footprints nobody came back to claim.
 
-The slip had bothered her all night. Pella had not answered roll. Pella had not come to duty. Yet the slip had been there, neat as a drawing, and Lysette did not like things that looked right when the person behind them was missing.
+Lysette had given them one job: track the route from the lantern shop to the depot road and mark anything that looked like a handoff point. No heroics. No crawling into forbidden holes.
 
-The office clerk looked up from behind the counter. He was a thin man with ink on his fingers and a tired smile that had probably been useful for years. "Morning, Miss Hollen," he said. "Ball trouble already?"
+Felix looked at the service grate in front of them.
 
-"Ball paper," Lysette said. She set the file and the paper sleeve on the counter. "I need to check a student record and leave a note on it. Pella Dunmore, Year 5."
+It was, technically, a forbidden hole.
 
-The clerk took the file, read the name, and nodded. "Dunmore. Yes. We had that one come through."
+Mira followed his gaze. "No."
 
-Lysette kept her face still. "Come through how?"
+"You said the map was wrong," Felix said.
 
-"Office copy," he said, turning to the shelf behind him. "Slip, note, the usual. Vice-headmaster signed the receipt batch this morning."
+"I said wrong. Not illegal."
 
-He said it the way people said things when they wanted a question to go away. Not rude. Just smooth. Lysette had heard that tone in police halls too, from clerks who knew where every paper was and hated being asked to prove it.
+"It can be both."
 
-That should have made it simple. The office had a system. The system had steps. Lysette had grown up around systems like that, in a house where rules were supposed to hold when people did not.
+Piers's voice came from the lane behind them. "Are we doing crimes? I brought chestnuts."
 
-Still, she watched his hands.
+Mira didn't turn around. "Stop announcing food during investigations."
 
-The shelves behind him were packed tight with file bands, all labeled by year and class. He found the right row without searching, pulled Pella's folder free, and brought it back to the counter. He did it fast. Too fast, maybe. Or maybe he just knew his own room.
+Piers held up the bag anyway. Tomas stood beside him, holding a folded umbrella like a weapon he did not trust.
 
-The clerk pulled a receipt book from under the counter and opened it. He wrote Pella's name, the file number, and the time. His writing was neat, round, and careful. He turned the book so she could see it.
+Eden and Lysette were one block back, asking a line clerk about night access panels. Rowan and Clara were at the clinic, following up on Rhea's missing sister record.
 
-"Receipt for file check," she read.
+Felix had volunteered for the tram line because it made sense. If someone moved people or papers through North Lantern without being seen, they used noise. Trams were noise.
 
-"For your note," he said. "You can sign below."
+He tapped the map. "The mark from the shop wall. Three lines and a hook. It points down, not north."
 
-Lysette took the pen. Before she signed, she looked down at the receipt line and then at the paper sleeve beside it. The slip inside was turned so Pella's signature showed through the thin paper.
+Mira frowned. "Drain route?"
 
-The loops looked the same.
+"Service route."
 
-She told herself not to jump. A neat hand was a neat hand. Some people wrote like that. Clerks especially wrote like that. She signed her name anyway, because suspicion without a record was just a feeling.
+She looked at the grate again. Her annoyance shifted into focus.
 
-"Was there a note with the slip?" Lysette asked.
+"I hate when you're useful," she said.
 
-The clerk kept his eyes on the receipt book. "A normal office note. Student name, class, received for ball. Nothing strange."
+"Rare feeling?"
 
-"Who brought it in?"
+"Very."
 
-He looked up then, and the tired smile came back into place. "Morning traffic. I don't remember every hand. If I did, I would be wasted in this room."
+Felix smiled a little.
 
-It was a fair answer. It also told her nothing useful at all.
+He took the compact mana-lock sniper rifle from the case at his back. [Nera] came apart into pieces for carry, but he kept it assembled in the under-tram shadows where no one sensible looked. The metal was dull, built for work, not parade. He checked the coil with a thumb. Full enough.
 
-The inner office door opened, and Halvard Strent came in with a stack of forms against his chest. He looked tired in the kind way, his gray-brown hair neat and his teacher's coat buttoned wrong at the bottom. When he saw her, he smiled.
+A folded notice sat in his coat pocket beside a strip of cleaning cloth. Seraphine's name was on the notice, printed under a city bulletin about southern road patrol rotations. She was still out there somewhere doing loud, impossible work and making it look easy. Felix had read the line three times that morning before folding it away.
 
-"Miss Hollen," he said. "You are up early."
+Mira had caught him.
 
-"Ball prep," Lysette said.
+"Fan club?" she had asked.
 
-"Of course it is ball prep," Strent said. He set the forms down and looked at the file on the counter. "Is there a problem?"
+"Public information," he had said.
 
-Lysette chose her words carefully. "Pella Dunmore missed duty and roll. Her acceptance slip came in anyway. I want the record checked."
+Mira had not believed him. She was right not to.
 
-Strent's smile faded into concern. He did not look annoyed or defensive. He looked like someone hearing a worry he wanted to solve. "That is worth checking," he said. "Thank you for bringing it in."
+He pushed the thought down. Work first. Feelings were bad at aiming.
 
-He took the receipt book, read the line, and signed under the clerk's note. His signature was plain and a little tired, the letters leaning as if he had signed too many papers that week.
+The tram line above them shook as another car passed. Felix counted the seconds between wheel clatter and line spark. Six minutes by schedule. Four by Norhaven habit. The maintenance boards on the pillar were old, painted over twice. Old cable, new lock. New lock, old screws.
 
-"Keep the copy with the file," Strent told the clerk. "And if Miss Dunmore comes in, send word to the committee."
+Someone had repaired this panel recently and tried to make it look forgotten.
 
-"Yes, sir," the clerk said.
+His Item Vault Card hung inside his coat, warm from his body. He had pulled [Nera]'s case out before they came under the line; no point flashing a Weapon Vault Card in public and making patrol curious.
 
-Strent gave Lysette a small nod. "You did right to bring it early."
+Mira saw the check. "Expecting trouble?"
 
-"Thank you, sir," Lysette said.
+"Always."
 
-He gathered his forms and left with the same mild hurry he brought into every room. Lysette watched the door close behind him. Strent was kind. Everyone said so. Kind people still signed papers, and papers still went where people sent them.
+"That's depressing."
 
-When he left, the office felt quieter than before. The clerk slid the receipt book back under the counter and reached for the file.
+"It's efficient."
 
-"I can keep this here," he said. "It will be easier."
+A tram roared overhead.
 
-Lysette should have let him. That was the normal thing to do. The office kept files. The office kept receipts. The office was built for this.
+The grate rattled.
 
-But the neat loops were still in her mind.
+Felix held still until the noise passed.
 
-"May I use the desk for a moment?" she asked. "I need to copy the note for my own list."
+When it did, he heard something else.
 
-The clerk hesitated, then pointed to the smaller desk by the wall. "Quickly. We have more coming."
+Metal on metal. Under the grate.
 
-Lysette sat down with the paper sleeve and her own notebook. The desk was bare except for a blotter, a pen tray, and a lamp with a green shade. From here she could see the counter, the receipt book, and the shelf where the clerk had found the file. She put her hand on the desk's edge to steady her notebook.
+Not maintenance rhythm. Too light. Too careful.
 
-She could use her Tenet here.
+He raised two fingers.
 
-The thought came with the old warning she had learned to respect. Her Tenet, **[Witness]**, let her touch a place and see what had happened there a little while ago. It showed her the room's last minutes as ghost-light, like people moving through water, but it did not show her thoughts and it did not answer every question. It also hurt.
+Mira went quiet.
 
-She had first felt it on her fever night at thirteen, when the world had gone too bright and too loud and then left her with this strange sight. Only a few children ever had that fever night, the Kindling, and that was why the school kept a list of them. Lysette had been on the list since.
+Piers opened his mouth.
 
-She pressed her palm flat to the committee office desk. The room thinned.
+Tomas clapped a hand over Piers's mouth.
 
-For a breath she saw the office as it was now and as it had been. Ghost-light figures moved over the real ones: the clerk standing at the counter, the receipt book open, a hand placing a slip down. The shapes had no faces, only the lines of their movement. Lysette held her breath and watched the hand.
+The chestnut bag crinkled loudly.
 
-It moved with quick confidence, it set the paper down, and it turned the receipt book. It wrote. There was no hurry in it, no pause to check a name, as if the person had done this before and knew exactly where each line should go.
+Felix closed his eyes for one second.
 
-The ghost-light faded.
+The sound under the grate stopped.
 
-Pain pricked behind Lysette's eyes and settled into a dull headache at the front of her head. She blinked hard and kept her face still. One use. That was all she had wanted, and one use was enough to leave her paying for it.
+Then a bolt scraped.
 
-"Miss Hollen?" the clerk asked.
+Someone was moving.
 
-"Fine," Lysette said, though her head was not fine at all.
+Felix leaned toward the grate. "Norhaven Maintenance," he said, voice flat. "Open the panel."
 
-She looked down at the real receipt book where he had left it open. Then she looked at the slip in the sleeve.
+For a moment there was no answer.
 
-The same hand had made the same kind of loops. The same neat pressure, the same careful circles, and the same small drag at the end of each downstroke.
+Then a voice came up from below, young and rough.
 
-Lysette opened her notebook and copied the receipt line exactly as she saw it. Then she copied the shape of the signature loops beside it, not pretty, just close enough to remember. Her pencil pressed harder than it needed to. The headache made the letters swim if she looked too long.
+"Maintenance doesn't come through puddles."
 
-She compared them side by side.
+Fair point.
 
-Strent's signature on the receipt was tired and plain. The clerk's writing under it was smooth and practiced. Pella's name on the slip was smooth too, too smooth, as if someone had made a name look like a name.
+Mira muttered, "He got you."
 
-Lysette rubbed her temple with two fingers and looked again. The headache made her want to close her eyes, but she kept them open. Pain was easy. Missing a detail was worse.
+The grate shot up.
 
-It could still be nothing. It could still be a clerk doing his job. But the ghost-light had shown the slip coming in by a hand that moved like it belonged here, and now the receipt in front of her looked too much like it.
+A man came out fast, shoulder first, tool hook in hand. He swung the hook at Felix's face.
 
-If the office copy was made by the same hand, then the trail did not start with Pella at all. It started behind this counter.
+Felix dropped back. The hook sparked off the tram support where his head had been.
 
-That meant the office was not just keeping the paper. Someone in it could touch the paper first.
+Piers yelped. "Crime!"
 
-Lysette closed her notebook and breathed through the ache behind her eyes. She wanted to trust the office. She wanted one place in this school to be as clean as it claimed to be. Wanting it did not make it true.
+Mira kicked the chestnut bag out of her own way and went low. Tomas grabbed Piers by the coat and pulled him behind a pillar.
 
-If she was wrong, she would look like a nervous girl making trouble over tidy writing. Her mother would hate that. The thought made Lysette's jaw tighten. She was not making trouble. She was looking at what was in front of her.
+The saboteur scrambled out of the grate, small and quick, coat patched with depot worker cloth. He had no crest. He had a runner's legs.
 
-The clerk had a neat hand. The receipt had a neat hand. The slip had a neat hand. Three papers, one room, one missing student.
+He saw Felix's rifle and bolted.
 
-She stood, tucked the paper sleeve under her arm, and brought the file back to the counter. The clerk reached for it with his ink-stained fingers and that tired, useful smile.
+Toward the open lane.
 
-Outside the office door, through the narrow glass panel, Lysette saw a dark coat pass and pause. Eden again. He did not look in. He kept walking, but the pause was there, long enough to show he had seen the counter and the file in her hands.
+Toward the crowd beyond the underpass.
 
-He had noticed the paper too. She was sure of it now, and she did not like that she was sure at all.
+Felix swore.
 
-"All done," he said. "Do you want the original back?"
+If the man reached the tram platform with a weapon and panic, people would get hurt.
+
+He moved.
+
+The fight turned tight and ugly in the space of a breath.
+
+The saboteur swung the hook back again. Felix caught the man's wrist with his left hand and drove the rifle butt into his ribs. The man grunted, twisted, and slammed his forehead into Felix's nose.
+
+Pain flashed white.
+
+Felix tasted blood.
+
+He kept hold.
+
+Mira came in from the side and tried to sweep the man's legs. The man jumped her sweep and kicked her shoulder.
+
+Mira hit the puddle hard.
+
+"Rude!" she spat.
+
+The saboteur ripped free and ran again.
+
+Felix raised [Nera].
+
+The lane was too tight. A tram platform sat beyond the pillars. He could hear children. He could hear a vendor bell.
+
+No shot.
+
+He lowered the muzzle and ran.
+
+His boots splashed through oily water. The saboteur vaulted a cable box and cut left toward the maintenance ladder.
+
+Felix followed.
+
+The man reached the ladder and grabbed the access panel lock.
+
+He had a key.
+
+Of course he did.
+
+Felix lunged and caught his coat.
+
+The man spun with the hook.
+
+Felix let go of the coat instead of taking the hook in the neck. The fabric tore. He stumbled back one step.
+
+The saboteur grinned, missing one tooth.
+
+"Tell your inspector to stop sniffing," he said.
+
+Felix wiped blood from his nose with his sleeve. "Tell your boss to learn better locks."
+
+The man's grin twitched.
+
+He yanked the panel open.
+
+Behind it was not wiring.
+
+It was a narrow drop shaft with ladder rungs and old signal bells hanging on a wire.
+
+A route.
+
+The saboteur grabbed the rung.
+
+Felix had one clean line.
+
+He braced [Nera] against his shoulder, breath in, mana pushed through the coil. The rifle hummed low. Not a lethal shot. He took the man's thigh, above the knee.
+
+The crack echoed under the tram line.
+
+The saboteur screamed and fell back from the ladder.
+
+The hook clattered away.
+
+Mira was there before he could crawl. She dropped her knee on his arm and twisted the tool hook out of reach.
+
+"Stay," she said.
+
+The saboteur bucked under her. He was stronger than he looked, all wiry panic. He drove an elbow toward her face.
+
+Felix caught the elbow with his forearm.
+
+"Stop," he said.
+
+The man did not stop. He spat blood at Mira's cheek and twisted his hips, trying to roll into the puddle and under the ladder again.
+
+Mira flinched back from the spit.
+
+Felix dropped his weight, pinned the man's shoulder with the rifle stock, and used his boot to shove the hook farther down the lane.
+
+The man grabbed for Felix's belt.
+
+Felix slammed a palm into the side of his head. Not hard enough to break. Hard enough to make the next bad idea arrive late.
+
+The saboteur still reached with his free hand, fingers clawing toward the open panel.
+
+Mira saw it and stomped on his wrist.
+
+He howled.
+
+"Don't touch the bell," she said.
+
+The man laughed through the pain. "Too late to unring."
+
+He was right about one thing. The sound had already gone.
+
+Felix kept him down anyway. His own breath came rough. The nosebleed dripped into his lip. He could feel his mana settling after the shot, the coil in [Nera] cooling against his arm. One shot was cheap. One shot in the wrong place was expensive.
+
+He had made the right shot.
+
+He needed to remember that before the pain made him doubt it.
+
+Tomas ran up, pale. "You shot him!"
+
+"Leg," Felix said. "He's alive."
+
+Piers arrived with the chestnuts, looked at the bleeding man, and almost dropped the bag. "I missed everything again. Also are we allowed to do that?"
+
+"No one is allowed to miss with my nose," Felix said.
+
+He lowered [Nera] and breathed.
+
+The mana drain was small but real. His shoulder ached from the brace. His nose throbbed. He kept his aura tight around the pain so his hands would not shake.
+
+The saboteur spat blood and laughed.
+
+It was a wet, scared sound.
+
+"You think this is one hole?" he said. "You found a bell. Good job. Ring it and see what comes."
+
+Felix looked at the open panel.
+
+Cold air came up from below.
+
+Not sewer stink.
+
+Something older. Damp stone and ash-frost.
+
+Mira smelled it too. Her face changed.
+
+"That's wrong," she said.
+
+The saboteur smiled wider. "Now you're learning."
+
+He moved his free hand.
+
+Felix saw it too late.
+
+The man slapped a small alarm lever inside the panel.
+
+A bell rang under the tram line.
+
+Then another.
+
+Then three more down the service route, one after another, fading into distance.
+
+A signal system.
+
+Felix grabbed the man by the collar. "Who did you call?"
+
+The saboteur's eyes rolled with pain and delight. "Everyone."
+
+Up on the street, someone shouted.
+
+A tram brake screeched.
+
+Crowd noise rose.
+
+Mira looked at Felix. "Patrol will come."
+
+"Yes."
+
+"And not only patrol."
+
+"Yes."
+
+The saboteur went limp, either from pain or from deciding he had done enough.
+
+Felix searched his coat quickly.
+
+No ID. No house mark. A folded scrap of paper in the inner pocket.
+
+Felix pulled it out.
+
+A route map. Rough lines. North Lantern. Canal. Lamp depot road. And one name written in cramped ink.
+
+**MAWGATE**.
+
+Felix's blood went cold.
+
+Mira leaned in. "What is that?"
+
+"I don't know," Felix said.
+
+He did know it was bad.
+
+He tucked the paper into his own coat.
+
+Up on the platform, the crowd noise got worse.
+
+A child started crying.
+
+Felix looked through the pillars and saw a small boy frozen near the edge of the tram stop, too close to the yellow line. A woman was pushing through people, calling his name. The next tram bell clanged somewhere down the line.
+
+Too soon.
+
+Felix swore and ran.
+
+"Eden!" he barked, though Eden was not there yet.
+
+He hit the stairs up to the platform two at a time. The boy stood still, hands over his ears, eyes shut.
+
+The tram's lamp rounded the bend.
+
+Felix grabbed the boy by the back of his coat and pulled him hard off the edge.
+
+They fell backward onto the platform stones.
+
+The tram roared past, wind and sparks and heat rushing over the place where the boy had been standing.
+
+For a second Felix just lay there with the kid clutched against his chest, heart hammering.
+
+The mother dropped to her knees beside them. "Kellan! Kellan!"
+
+The boy sobbed into Felix's coat.
+
+Felix sat up, awkward. "He's okay. He's okay."
+
+The mother touched the boy's face, then Felix's shoulder. "Thank you. Thank you."
+
+Felix nodded, because words were not working properly.
+
+Mira appeared at the stair top, pale. "You idiot."
+
+"He's fine," Felix said.
+
+"I meant you."
+
+Piers arrived too, panting. "The tram almost ate a child! Also I think I ate a bad chestnut."
+
+Tomas bent over, hands on knees. "Wrong order of bad things."
+
+Felix handed the boy to his mother and stood. His legs felt loose. He kept his aura tight so no one would see the shake.
+
+The mother carried the child away, still crying.
+
+Felix looked back down at the lane.
+
+The alarm bell had made chaos. That was the point.
+
+Footsteps came fast from below.
+
+Lysette and Eden rounded the pillar.
+
+Lysette took in the scene in one sweep: open panel, bleeding man, Felix's rifle, Mira's scraped knee, Tomas holding Piers back.
+
+Her voice went flat. "Explain."
+
+Felix pointed at the panel. "Service route. He came out, fought, rang the bells, and dropped this."
+
+He handed her the map.
+
+Lysette looked at the word.
+
+Mawgate tunnel.
+
+Eden looked too.
+
+His expression did not change much. But Felix saw the stillness in him, the kind of stillness that meant a word had landed somewhere deep.
+
+A shout came from the tram platform.
+
+"Kids! Down there! Someone's hurt!"
+
+Lysette swore under her breath.
+
+The saboteur's alarm had done its work.
+
+People were coming.
+
+So would patrol.
+
+So would anyone else listening to those bells.
+
+Eden stepped to the panel and looked down the shaft.
+
+Cold air touched his face.
+
+He closed the panel halfway, not fully.
+
+"Felix," he said.
+
+"Yeah?"
+
+"Good shot."
+
+Felix wiped blood from his nose again. "Bad place for it."
+
+Eden looked at the map in Lysette's hand.
+
+"Now we know where the route goes," he said.
+
+Lysette folded the map once, sharp.
+
+"No," she said. "Now we know where it wants us to look."
+
+Patrol whistles finally cut through the street noise.
+
+Two officers came down the lane with hands on their sidearms. Lysette met them before they could turn it into a shouting match, showed her committee badge, and gave them the clean version: suspect, illegal panel, weapon, injured leg, alarm lever.
+
+The officers took the saboteur.
+
+The saboteur looked at Eden once as they dragged him up.
+
+His eyes narrowed, like he was trying to place a face from a dream.
+
+Then the pain took him and he looked away.
+
+Felix saw it.
+
+He glanced at Eden.
+
+Eden's expression gave nothing.
+
+Lysette questioned the officers, demanded the panel be sealed, and lost the argument in three sentences. Patrol would "inspect later." Later meant paperwork. Paperwork meant time.
+
+Time was what the bells had bought.
+
+Mira sat on a cable box while Clara's name came up in Felix's mind and then he remembered Clara was not here. He handed Mira a clean cloth from his pocket instead.
+
+"Press your knee," she said to herself, then took it. "You press your face."
+
+"My face is pressing itself," Felix said.
+
+Tomas hovered nearby. "Should we report to Clara?"
+
+"After we report to not dying," Mira said.
+
+Piers offered everyone chestnuts.
+
+No one took one.
+
+Felix looked at the sealed panel one last time as patrol taped it off.
+
+The word on the map sat in his coat like a weight.
+
+Mawgate tunnel.
+
+He had wanted a route.
+
+Now they had a name.
+
+Names were supposed to make things smaller.
+
+This one didn't.
+
+Felix looked at the half-closed panel.
+
+The bells had stopped.
+
+The city noise came back.
+
+But under the tram line, in the cold coming up from the shaft, it felt like something had heard its name.

@@ -1,159 +1,1347 @@
-# Chapter 42: Silent Minute
+# Chapter 42: Door Return
 
-The south face of the Wall was colder than the yard below it.
+Lysette Hollen had made bad plans before.
 
-Rowan felt it through the seams of his gloves as he stood on the wall walk with **[Oris]** in one hand and **[Sunward]** strapped to his left arm. The spear was long and plain in the gray light, with a gold band just under the head. The shield was heavy, broad, and scratched from old drills. Both were real in his hands. That mattered today.
+This one was at least honest.
 
-He had once told Felix that **[Sunward]** was the smart half of him because it knew when to shut up. Felix had said that explained a lot.
+"Full team," she said. "We breach the wall. We take Sera. We get out. If the door opens, we do not go through it."
 
-Below the Wall, the land fell away into snow and broken rock. Beyond that was white mist, and beyond the mist was the south, where the bad things came from.
+The committee room was silent.
 
-Okoru had warned them the day before in his own blunt way. "Draw before the Choir. If your hand is empty when the sound goes, your hand stays empty."
+Piers raised a hand.
 
-Rowan had laughed then. He was not laughing now. The horn sounded over the camp. The Choir came with it.
+"Yes?" Lysette said.
 
-The first thing Rowan noticed was the way the horn seemed to cut off halfway through its own note. The second thing was the voices. A captain down the walk shouted an order, and Rowan saw his mouth open wide. The sound that reached Rowan was thin and broken, like a shout heard through a closed door.
+"What if the door looks cool?"
 
-Then even that went. Snow still moved under boots. A truck chain still rattled somewhere below. But the human sounds, the words, the warnings, the swearing, the names, all of it was gone.
+"No."
 
-The silence was not empty. It pressed on the ears.
+"Okay."
 
-Rowan looked left and right. Year 5 and Wall men stood along the walk with drawn steel and ready shields. No one was reaching for a card now. No one was trying to call anything. The smart ones had their kit in hand before the horn.
+Mira slammed her notebook down.
 
-A Wall soldier near Rowan lifted his spear and made a quick sign with two fingers. Hold. Rowan nodded.
+"She's alive. She answered the code. She's alive."
 
-He planted his boots on the stone. The wall walk was wide enough for two men to pass if they were careful and hated each other. The outer edge had a chest-high wall of stone. The inner side opened to stairs, ladders, and the drop into the camp. Snow had been swept into dirty lines along the edge.
+"I know," Lysette said.
 
-Clara was farther down with the water team, crouched behind a supply box. Felix was on the inner stair with his rifle up, one eye on the ramp below. Eden stood with Mira and Tomas near the cistern gate, a plain spear in his hands, his face calm in a way that made Rowan feel both annoyed and steadier.
+"Then we go."
 
-Rowan wanted to ask him if this counted as bad. He did not bother. The Choir would eat the question.
+"We go tonight."
 
-Movement came from the mist. At first Rowan thought it was only cloud shifting. Then the gray line on the horizon moved again, and he understood it was not cloud.
+Mira's hands shook.
 
-Something huge stood far out in the white.
+She gripped the blue thread.
 
-It was taller than the low clouds, a gray shape with shoulders like broken hills. It did not charge. It did not roar. It only moved once, slow and heavy, as if turning its head to look at the Wall.
+"Tonight."
 
-Rowan's stomach went cold. He tapped the soldier beside him and pointed. The soldier looked. His face changed. He made a sign Rowan did not know, then a second one that was clear enough. Rowan copied the clear one and passed it down his side.
+Lysette laid the plan out.
 
-Do not stare. Easy for him to say. The gray shape moved once more and was gone behind the mist.
+Felix would cut the remaining bell lines at dusk.
 
-The ramp bell clanged below. Rowan snapped his eyes down. A Veil knight was climbing the south ramp.
+Rowan and Eden would take the breach point.
 
-It wore camp plate and a Wall cloak, but the cloak hung wrong on its shoulders, and its feet hit the stone in a bad rhythm. Its face was too still. Its eyes were fixed on the wall walk as if it had already chosen where to bite.
+Clara would set triage in the chapel yard.
 
-Behind it came two more. Rowan lifted **[Sunward]**. The first Veil hit the top of the ramp at a run.
+Tomas would run rope.
 
-Rowan stepped into it.
+Piers would... carry things.
 
-The shield took the rush with a hard crack that ran up his arm. The Veil's weight slammed into him, claws scraping over the shield face. Rowan's boots slid on snow. He dropped his hips, leaned in, and held.
+Piers saluted.
 
-No voice, no calling for help, and no brave line. Just hold. The Veil shoved again. Rowan shoved back and drove the butt of **[Oris]** into its knee. The knee bent the wrong way. The Veil did not care.
+Mira would mark the route.
 
-It climbed the shield. Rowan saw its teeth too close. He twisted and let the weight slide left, then slammed the shield edge into the Veil's head. The thing fell sideways into the stone wall.
+Lysette would command.
 
-The second Veil came over it. A Wall soldier beside Rowan thrust his spear. The point took the Veil in the shoulder. Not deep enough. The Veil grabbed the shaft.
+No one would go alone.
 
-The soldier pulled back. The Veil pulled with him.
+No one would answer a voice without code.
 
-Rowan moved on instinct. He stepped in, set his boot behind the soldier's heel so the man would not slide off the walk, and drove **[Oris]** into the gap under the Veil's arm. He felt the point go in. He ripped it free.
+No one would pass the gate.
 
-Gray dust puffed from the wound. The Veil still came. It should have dropped, and anything human would have dropped.
+Eden stood by the wall.
 
-Rowan slammed **[Sunward]** into its face. The rim hit bone with a dull crack. The Veil's head snapped back, then came forward again with the same empty hunger.
+He nodded.
 
-To the left, another Wall man went down under a Veil's weight. Rowan heard boots scrape stone. He could not hear the man shout.
+Lysette watched him.
 
-He had no room to help. He kept his own. The Veil in front of him clawed at the top of **[Sunward]**. Its fingers scraped metal. Rowan shoved up hard, lifted the claws away from his eyes, and kicked at its knee.
+He had promised Sera.
 
-The knee bent. The Veil dropped one hand to the stone to catch itself. That was enough.
+He had promised her.
 
-Rowan drove **[Oris]** down through the back of its neck. The point hit stone under it. Gray dust burst across the wall walk and blew into the snow.
+Too many promises.
 
-He pulled the spear free and sucked in a breath. The fallen Wall man on the left was back up, bleeding from the brow, swinging his spear with both hands. Tomas had reached him and was dragging him by the collar away from the edge.
+But this one she wanted.
 
-Rowan turned back to the ramp. Another Veil was already coming. This one carried a broken spear. It came up fast, low, using the ramp wall for cover. Rowan saw the point first and dropped **[Sunward]** just in time.
+"Question," Felix said.
 
-The point hit the shield and scraped down with a scream of metal. Rowan shoved forward. The Veil shoved back. They locked there on the narrow top of the ramp, boots sliding in snow, shoulders burning.
+Lysette looked at him.
 
-He could not hear his own breathing. He could only feel it. He angled **[Sunward]** left and let the broken spear slide past the rim. The Veil stumbled forward with its own push. Rowan stepped aside and drove **[Oris]** into its side.
+"The door. The one in the tunnel. If it opens?"
 
-The point went in deep. The Veil swung at him anyway. Its arm caught Rowan across the helmet. His head rang. He saw white for a blink and held on to the spear by force.
+Lysette looked at the map.
 
-He pulled **[Oris]** free, fell back one step, and raised **[Sunward]** again. The Veil came on.
+The Mawgate mark.
 
-Felix fired from the stair. The shot hit the Veil in the chest and threw it back a half step. Rowan used that half step. He rushed in behind the shield and rammed the Veil off the ramp edge.
+The circle with a line.
 
-It fell hard on the stones below. Gray dust rose up from the drop.
+"We don't fight a door," she said. "We fight what's in front of it. We take Sera. We leave."
 
-Rowan stood at the ramp top with his shield up, chest heaving, waiting for the next one. The next one climbed over its own dead and came at his throat.
+Rowan nodded.
 
-Rowan put **[Sunward]** between himself and the claws and thought, very clearly, that he would have liked one loud warning from someone. That was when the black-armored man landed on the wall walk.
+Simple.
 
-He came from above, from the higher line of stone near the relay post. One moment the walk was snow, steel, and gray bodies. The next there was a man in black plate with gold lines at the seams, standing between Rowan and the third Veil.
+Clara asked, "What if there are others?"
 
-He did not shout. He did not need to. The armor made no ceremony of appearing. It was simply there, closed over him, hard and dark in the weak light.
+Lysette's chest tightened.
 
-The Veil knight lunged. The black-armored man moved first.
+Others.
 
-He stepped in, not back. His lance came out of the dark at his side and opened in his hands. **[Exa]** was long and black, and as it moved two black wings snapped wide from it, hard as iron. The wings caught the Veil's rush and stopped it dead.
+The count.
 
-Rowan had seen shields break under less. The Veil struck the black wings and bounced back. It came again at once, claws up, faster than before.
+Twenty-five names.
 
-The black-armored man turned the lance, caught the claws on the shaft, and shoved the Veil sideways into the stone wall. Stone chipped. The Veil scraped at his helmet.
+She looked at Mira.
 
-He slammed his forearm into its throat, pinned it for one breath, and kicked its legs out. The Veil dropped to one knee.
+Mira's face was hard.
 
-The man folded the wings in and drove the lance through the Veil's chest in one clean thrust. He pulled the lance free as the body broke.
+"We take who we can," Mira said.
 
-Gray dust burst over the snow. Rowan stared. The hooded man did not look at him. He pulled the lance free, turned, and ran along the wall walk toward the relay stone.
+The room went quiet.
 
-A relay stone sat in a metal frame near the cistern gate, humming under the Choir's pressure. Rowan had passed it a hundred times without caring. Now he saw the black-armored man hit it once with the butt of **[Exa]**, then cut the frame's side latch with a short, sharp strike.
+It was the right answer.
 
-The stone jumped in its frame. The hum broke. Sound rushed back in. It was only a minute, but it felt like a door opening.
+It was ugly.
 
-"Left!" someone shouted.
+Lysette nodded.
 
-"Ramp! Two more on the ramp!"
+"Who we can."
 
-"Hold the line!"
+She hated it.
 
-Rowan's own breath came back loud in his ears. He heard Clara's voice from below, calling for water. He heard Felix swear once, sharp and surprised.
+But she would not promise what she couldn't carry.
 
-The Veil on the stone in front of Rowan twitched and tried to rise. Rowan did not give it the chance.
+Not anymore.
 
-He planted **[Sunward]** on its shoulder and drove **[Oris]** through its neck. The Veil clawed at his leg. Rowan kicked it off, ripped the spear free, and struck its head with the shield rim.
+They prepared all afternoon.
 
-The body came apart into gray dust that blew across his boots.
+Clara packed bandages, tonic, splints, antidotes.
 
-The soldier beside him looked at Rowan, then at the broken relay. "What did he do?"
+Tomas coiled rope.
 
-Rowan looked too.
+Rowan checked his shield.
 
-Another Veil tried to climb the ramp through the gap. Rowan lunged, caught its collar on **[Sunward]**'s rim, and shoved it back. The soldier beside him stabbed low and drove it down the stones. Rowan finished it with one hard thrust and kicked the body back over the edge.
+Felix cleaned [Nera] and packed two coils.
 
-The black-armored man was already moving away from the stone, one hand pressed to his left arm. Dark blood ran between the plates at his upper arm where a claw had caught him.
+Mira drew the breach map three times.
 
-He had been hit. He still ran.
+Piers filled buckets with sand.
 
-"Fixed it," Rowan said, because that was the only answer he had.
+No one stopped him.
 
-The minute ended. The Choir came down again, softer at first, then heavy. The shouts thinned. The words broke apart. The wall walk fell back into that strange, pressed quiet.
+Eden sharpened a plain knife.
 
-But the line was still holding. Rowan lifted his shield again, his arms shook, and his breath was too fast. He made himself count.
+Not Eden's armament.
 
-One Veil down, two in gray dust, and ramp clear for now. He looked toward the cistern gate.
+Just steel.
 
-The hooded man was gone from the walk. Only the cut relay stone remained, its frame bent and humming wrong, and a thin line of blood on the snow where the black-armored man had stood. Rowan swallowed and tightened his grip on **[Oris]**.
+Lysette noticed.
 
-He had seen the gray shape on the horizon. He had seen the hooded man cut through a Veil knight like it was practice. He had heard sound come back for one minute because of a broken relay.
+"Where did you get that?"
 
-That was a lot for one cold morning. A soldier made a sign from the inner stair and pointed down.
+"Kitchen."
 
-Rowan followed the sign. Below, by the camp wall, a cistern door stood half in shadow. Two men were trying to pull it shut while another waved them back.
+She stared.
 
-Even in the Choir's silence, Rowan could tell something was wrong. The cistern door was moving.
+"Legal kitchen borrowing?"
 
-Not open. Not closed.
+"Sure."
 
-Moving, as if someone on the other side was pushing it.
+She let it go.
+
+At dusk they gathered in the chapel yard.
+
+Rain misted the stone.
+
+The hatch was already chained open for access.
+
+The air below smelled wrong.
+
+Lysette looked at her squad.
+
+Eight tired students.
+
+Armor. Rifles. Med case. Rope. Chalk.
+
+Sand.
+
+She almost laughed.
+
+She didn't.
+
+"Code check," she said.
+
+They went down the line.
+
+Names.
+
+Details.
+
+Real.
+
+Lysette breathed.
+
+"Move."
+
+They went down.
+
+The drain was tighter than the stair.
+
+Eden went first.
+
+Lamp low.
+
+Aura tight.
+
+Stone cold under his hands.
+
+The crawl opened into the side room.
+
+Same table.
+
+Same chains.
+
+Same circle mark.
+
+Warm.
+
+Lysette felt it.
+
+The whole room felt awake.
+
+Mira went to the wall.
+
+"Sera?" she whispered.
+
+A pause.
+
+Then.
+
+"Mira?"
+
+Mira pressed her forehead to the stone.
+
+"We're here."
+
+Sera sobbed.
+
+"Don't let it hear."
+
+Too late.
+
+The circle mark on the wall glowed.
+
+Faint.
+
+Pale.
+
+Like breath on glass.
+
+Lysette's blood went cold.
+
+"Eden."
+
+He was already moving.
+
+"Back from the wall," he said.
+
+Mira didn't move.
+
+"Sera is there."
+
+"We know. Back."
+
+Rowan pulled Mira gently.
+
+Mira fought.
+
+Then heard it.
+
+Scratching.
+
+Not from behind the wall.
+
+From above.
+
+From the crawl.
+
+From everywhere.
+
+The room breathed.
+
+The circle mark flared.
+
+And the stone wall cracked.
+
+Not from Rowan's side.
+
+From Sera's.
+
+Something was breaking through.
+
+Lysette drew her pistol.
+
+"Positions!"
+
+Rowan raised shield.
+
+Eden moved to the crack.
+
+Clara pulled Mira behind her.
+
+Felix aimed at the crawl.
+
+Piers and Tomas held the rope.
+
+The crack widened.
+
+A hand came through.
+
+Human.
+
+Thin.
+
+Bloody.
+
+Sera.
+
+"Pull!" Eden shouted.
+
+Rowan grabbed the hand.
+
+Eden braced the stone.
+
+Mira grabbed Rowan's belt.
+
+"On three," Lysette said.
+
+"One."
+
+The wall shook.
+
+"Two."
+
+A scream came from the dark behind Sera.
+
+Not hers.
+
+Something else.
+
+"Three!"
+
+They pulled.
+
+The stone gave.
+
+Sera came through.
+
+Small. Dirty. Bleeding.
+
+Alive.
+
+Clara caught her.
+
+Sera clutched Clara's coat.
+
+"Run," she gasped.
+
+Behind her, in the dark gap, something moved.
+
+Many somethings.
+
+Borrowed faces.
+
+Pale hands.
+
+A voice like a crowd.
+
+Calling names.
+
+Lysette fired into the gap.
+
+"GO!"
+
+The planning was ugly.
+
+No one pretended otherwise.
+
+Mira drew the side room.
+
+The crack.
+
+The crawl.
+
+The drain.
+
+The yard.
+
+The street.
+
+Too many choke points.
+
+Felix marked sight lines.
+
+"Top cover here. Here. If they come out of the drain, I can hold for maybe twenty seconds."
+
+"Twenty?" Rowan asked.
+
+"Against that many? Yes."
+
+Piers swallowed.
+
+Tomas wrote twenty and underlined it.
+
+Clara set the triage point.
+
+"Yard wall. Behind the chapel steps. I need light, water, bandages, splints. If she has a break, I need to set it before we move her far."
+
+Rowan nodded.
+
+"I'll carry."
+
+"Slow carry," Clara said.
+
+"I can do slow."
+
+Mira looked at him.
+
+"Can you?"
+
+Rowan frowned.
+
+"Yes."
+
+Piers said, "He only has one speed. Hero speed."
+
+"Today he has careful speed," Clara said.
+
+Rowan saluted.
+
+Clara hit his arm.
+
+"Don't salute. Save your shoulder."
+
+Lysette watched them.
+
+The banter was thin.
+
+But it meant they were still here.
+
+She turned to Eden.
+
+"You and Rowan breach the wall. Wedges, not hammer. I want controlled break. Mira marks the weak points."
+
+Eden nodded.
+
+He had looked at the crack.
+
+The stone around it was old.
+
+Wet.
+
+It would give.
+
+The question was what else would give with it.
+
+He said, "The circle mark is warm. It's tied to something."
+
+Lysette looked at him.
+
+"Tied how?"
+
+"I don't know."
+
+Honest.
+
+Bad.
+
+Mira said, "Like a mana line. Or a trigger."
+
+Felix said, "Or a lock."
+
+Clara said, "Or a ward."
+
+Piers said, "Or a bad thing."
+
+Everyone looked at him.
+
+"Still accurate," Tomas said.
+
+Lysette rubbed her eyes.
+
+"Assume trigger. Fast in, fast out."
+
+Eden looked at the map.
+
+Fast.
+
+Sera was behind stone.
+
+Fast could break her.
+
+Slow could bury them.
+
+No good answer.
+
+He hated no-good-answer rooms.
+
+He said, "I'll go first."
+
+Lysette said, "No."
+
+"Rowan can't fit the crawl first."
+
+"Then Rowan goes second and I go third."
+
+"And Sera?"
+
+Lysette stopped.
+
+Eden waited.
+
+Lysette looked at the map.
+
+"I go third," she said again. "That's final."
+
+Eden nodded.
+
+He would take it.
+
+For now.
+
+Mira caught his eye.
+
+She knew.
+
+He looked away.
+
+Clara checked Sera's likely condition.
+
+"Dehydration. Leg injury. Shock. Maybe infection. If she's been down there since vanishing, she may not trust what she sees."
+
+Mira gripped the thread.
+
+"She trusted the code."
+
+"She trusted your voice," Clara said. "The dark also uses voices."
+
+The room went cold.
+
+Mira nodded.
+
+"I'll ask the code again."
+
+Tomas said, "And I'll ask mine."
+
+Piers said, "And I'll be annoying."
+
+Felix said, "So normal."
+
+A small laugh.
+
+Lysette held onto it.
+
+At dusk, before they left, she made them eat.
+
+Piers complained.
+
+Lysette made him eat anyway.
+
+Eden ate bread.
+
+It tasted like dust.
+
+He ate it.
+
+Rowan ate too much.
+
+Clara allowed it.
+
+Mira couldn't eat.
+
+She held the bread.
+
+Then gave it to Tomas.
+
+Tomas ate it quietly.
+
+Felix checked [Nera] one more time.
+
+The coil clicked.
+
+He looked at Eden.
+
+"Roof or ground?"
+
+"Ground," Eden said. "We need you on the top."
+
+Felix nodded.
+
+He didn't like it.
+
+He did it.
+
+Lysette stood.
+
+"Last thing," she said.
+
+They looked at her.
+
+"If someone is taken," she said, voice hard, "we do not trade ourselves for a voice. We come back with a plan."
+
+No one spoke.
+
+"Say it," Lysette said.
+
+Rowan said, "Yes."
+
+Clara said, "Yes."
+
+Mira hesitated.
+
+Then, "Yes."
+
+Eden said nothing.
+
+Lysette looked at him.
+
+"Eden."
+
+He met her eyes.
+
+"Yes," he said.
+
+The lie tasted worse than bread.
+
+But he said it.
+
+They went into the rain.
+
+The chapel yard waited.
+
+The hatch was dark.
+
+The circle mark below was warm.
+
+Eden touched the knife at his belt.
+
+Sera.
+
+Hold on.
+
+He went down.
+
+The rain got heavier as they moved.
+
+Hallowcrest's lamps blurred in the wet.
+
+The chapel yard was dark.
+
+Felix went up to the roof first.
+
+Mira stayed below as radio partner.
+
+No radio.
+
+Just hand signs.
+
+Old-school.
+
+Felix gave a thumbs up.
+
+Mira gave him a flat palm.
+
+He rolled his eyes.
+
+Piers whispered, "They're flirting."
+
+Mira whispered, "I will bury you."
+
+Lysette pinched the bridge of her nose.
+
+"Focus."
+
+They focused.
+
+Rowan tested the drain grate.
+
+It came up easy.
+
+Too easy.
+
+Eden noticed.
+
+"Someone used this recently."
+
+Lysette nodded.
+
+"Or left it for us."
+
+Mira's face tightened.
+
+"Bait."
+
+"Maybe."
+
+Sera's voice from memory.
+
+*Please don't forget.*
+
+Lysette made the call.
+
+"We go."
+
+Eden went down.
+
+The crawl was worse in rain.
+
+Water ran along the stone.
+
+Cold.
+
+He moved by touch.
+
+The lamp showed only mud and rust.
+
+The side room came.
+
+Empty.
+
+Table.
+
+Chains.
+
+Circle mark.
+
+Warm glow.
+
+He hated that glow.
+
+Lysette came down.
+
+Rowan.
+
+Clara.
+
+Mira.
+
+The rope line went taut.
+
+Tomas and Piers held above.
+
+Felix was a shadow on the roof.
+
+All in place.
+
+Mira went to the wall.
+
+She pressed the blue thread to the stone.
+
+"Sera?"
+
+A breath.
+
+Then.
+
+"Mira."
+
+Mira's knees almost gave.
+
+"Code."
+
+"Being wrong," Sera whispered.
+
+Mira laughed.
+
+Wet. Broken.
+
+"Yes."
+
+Eden touched the crack.
+
+Wider than before.
+
+The stone around it was damp.
+
+He looked at Rowan.
+
+Rowan nodded.
+
+Wedges.
+
+Slow.
+
+Eden slid the first wedge in.
+
+Tap.
+
+Small.
+
+The stone clicked.
+
+Sera gasped.
+
+"It's okay," Clara said. "We're here."
+
+Eden tapped again.
+
+The crack widened.
+
+A finger came through.
+
+Mira grabbed it.
+
+Sera's finger squeezed.
+
+Real.
+
+Mira sobbed.
+
+"I've got you."
+
+Eden tapped the third wedge.
+
+The wall trembled.
+
+The circle mark flared.
+
+Lysette said, "Hurry."
+
+Eden hit the wedge once.
+
+Hard.
+
+The stone broke.
+
+The gap opened.
+
+Sera's face appeared.
+
+Thin. Dirty. Eyes too big.
+
+Alive.
+
+"Pull," Eden said.
+
+Then the room woke.
+
+The circle mark burned white.
+
+The chains on the table rattled.
+
+The drain water rose.
+
+And the screaming started.
+
+From everywhere.
+
+Not one voice.
+
+Many.
+
+Names.
+
+Eden heard his.
+
+He heard Lysette's.
+
+He heard Mira's.
+
+Sera screamed.
+
+"Go!"
+
+No.
+
+Not without her.
+
+Eden reached into the crack.
+
+Rowan reached.
+
+Mira held the rope.
+
+Lysette aimed.
+
+Clara shouted, "Now!"
+
+They pulled.
+
+Stone tore.
+
+Sera came through.
+
+The dark behind her came too.
+
+The side room shook.
+
+Dust fell.
+
+The circle mark flared and dimmed.
+
+Eden held Sera's wrist.
+
+Rowan held her arm.
+
+Mira pulled the rope.
+
+Sera screamed as the stone scraped her leg.
+
+Clara shouted, "Slow!"
+
+"We don't have slow!" Eden shouted.
+
+The voices in the dark got louder.
+
+Names.
+
+Sera.
+
+Mira.
+
+Lysette.
+
+Eden.
+
+His own name hit him like a hand.
+
+He ignored it.
+
+The borrowed voices could have it.
+
+The real Sera was in his hands.
+
+He pulled.
+
+Stone broke.
+
+Sera came free.
+
+Rowan caught her.
+
+The crawl behind the wall exploded with movement.
+
+Pale hands.
+
+Too many.
+
+Lysette fired.
+
+The muzzle flash lit the room.
+
+Eden saw the door at the back of the side room.
+
+The stone door.
+
+The one with the circle mark.
+
+It was opening.
+
+Slow.
+
+Dark.
+
+A breath came from it.
+
+Cold.
+
+Old.
+
+Wrong.
+
+Eden felt the pressure in his teeth.
+
+"Lysette," he said.
+
+She saw it too.
+
+"Go," she said.
+
+Mira was already in the crawl.
+
+Rowan pushed Sera in.
+
+Clara followed.
+
+Piers and Tomas pulled from above.
+
+Eden backed to the crawl.
+
+Lysette backed with him.
+
+The stone door opened wider.
+
+Something looked out.
+
+Not a face.
+
+A shape.
+
+Too many edges.
+
+Too many voices.
+
+Eden slammed a stone wedge into the ground.
+
+It wouldn't stop anything.
+
+It made him feel less helpless.
+
+Lysette fired again.
+
+"Move!"
+
+They dove into the crawl.
+
+The dark behind them roared.
+
+Not sound.
+
+Pressure.
+
+The circle mark burned.
+
+Eden felt it in his bones.
+
+He crawled.
+
+Lysette behind him.
+
+The drain shook.
+
+Water rose.
+
+Mira's voice.
+
+"Faster!"
+
+Eden crawled faster.
+
+His knee hit stone.
+
+Pain.
+
+He kept going.
+
+The hatch light was above.
+
+Small.
+
+Far.
+
+He reached.
+
+Rowan grabbed him.
+
+Pulled.
+
+Eden came out into rain.
+
+Lysette came after.
+
+Felix fired into the drain.
+
+"Chain!"
+
+Rowan threw it.
+
+The hatch slammed.
+
+The lock clicked.
+
+The yard went silent.
+
+Then Sera coughed.
+
+Alive.
+
+Mira laughed and cried.
+
+Alive.
+
+Eden lay in the mud.
+
+The stone door had opened.
+
+He had seen it.
+
+A gate.
+
+A real one.
+
+Mawgate tunnel.
+
+The name fit.
+
+A mouth.
+
+He sat up.
+
+Lysette was staring at the hatch.
+
+She had seen it too.
+
+No one spoke.
+
+Clara said, "Clinic. Now."
+
+They moved.
+
+The question stayed.
+
+What had they opened?
+
+The yard was chaos.
+
+Felix fired down the drain.
+
+One shot.
+
+Two.
+
+The coil whined.
+
+"Last!" he shouted.
+
+Rowan held the chain.
+
+Tomas pulled with him.
+
+Piers threw sand into the drain.
+
+It vanished into dark.
+
+"Why sand?" Felix shouted.
+
+"TRADITION!" Piers screamed.
+
+Lysette would have laughed.
+
+She was too busy dragging Eden from the hatch.
+
+"Move!"
+
+Eden rolled.
+
+The hatch slammed.
+
+The chain locked.
+
+A boom hit from below.
+
+Mud jumped.
+
+The hatch held.
+
+Silence.
+
+Rain.
+
+Breathing.
+
+Sera's sob.
+
+Mira's laugh.
+
+Clara's orders.
+
+Rowan's prayer.
+
+Piers's hiccup.
+
+Tomas's quiet "we're alive."
+
+Felix's long breath.
+
+Lysette's count.
+
+"Eden."
+
+"Here."
+
+"Lysette."
+
+"Here."
+
+She laughed once.
+
+Broken.
+
+Real.
+
+Eden lay in the mud and stared at the sky.
+
+Rain hit his face.
+
+He had seen the door.
+
+The gate.
+
+The shape behind it.
+
+He knew now.
+
+This was not a hole in the city.
+
+It was a mouth.
+
+And it had tasted them.
+
+He sat up.
+
+Sera was alive.
+
+Mira held her.
+
+Clara wrapped the leg.
+
+That was the win.
+
+He stood.
+
+"Clinic," he said.
+
+Lysette nodded.
+
+They carried Sera through the rain.
+
+Norhaven slept.
+
+No one saw.
+
+No one knew.
+
+Eight muddy students and one rescued girl.
+
+A whole war in a drain.
+
+Eden looked back once.
+
+The chapel hatch sat in the yard.
+
+Chained.
+
+Quiet.
+
+He felt the pressure in his teeth.
+
+Faint.
+
+Angry.
+
+He turned away.
+
+Not tonight.
+
+Tonight they had won something back.
+
+Before they left the yard, Mira went back.
+
+Lysette grabbed her.
+
+"Where are you going?"
+
+"The book."
+
+"What?"
+
+"The book. In my bag. I said I'd bring it."
+
+Lysette stared.
+
+Mira's face was wild.
+
+She needed this.
+
+Something small.
+
+Something promised.
+
+Lysette let go.
+
+"Make it fast."
+
+Mira ran.
+
+She came back with the book wrapped in cloth.
+
+She tucked it into Sera's blanket.
+
+Sera's fingers touched it in sleep.
+
+Mira smiled.
+
+Broke.
+
+Smiled again.
+
+Rowan wiped his eyes.
+
+"Something in the rain," he said.
+
+"Sure," Felix said.
+
+Piers sniffed loudly.
+
+Tomas handed him another cloth.
+
+The squad stood in the rain around Sera.
+
+Not a victory parade.
+
+Not clean.
+
+But real.
+
+Lysette looked at them.
+
+"Move," she said softly.
+
+They moved.
+
+Eden took the rear.
+
+He kept his aura tight and his mana low.
+
+No sign.
+
+No trail.
+
+The city did not need to know what had walked under it.
+
+He looked at the hatch one last time.
+
+The circle mark's warmth was fading.
+
+Or sleeping.
+
+He did not trust either.
+
+He followed the squad.
+
+Mira's voice carried back.
+
+Soft.
+
+Annoying.
+
+Alive.
+
+Sera's thread was on her wrist.
+
+The book was in Sera's hands.
+
+One small promise kept.
+
+Eden held that.
+
+It mattered.

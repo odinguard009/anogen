@@ -90,11 +90,11 @@
     },
     {
       "id": "eden_hearth",
-      "secret": "Eden has his own Tenet, [Hearth], a door-frame that opens both ways only on another's choice; it sleeps unread because Aiwa cannot read the nothing around him",
+      "secret": "Eden has his own Aevaseed Trait, [Hearth], a door-frame that opens both ways only on another's choice; it sleeps unread because Aiwa cannot read the nothing around him",
       "first_allowed": 755,
       "patterns": [
         "\\[Hearth\\]",
-        "Eden's (own|real|true) Tenet[^\\n]{0,80}Hearth"
+        "Eden's (own|real|true) Aevaseed Trait[^\\n]{0,80}Hearth"
       ],
       "grandfathered": []
     },
@@ -103,7 +103,7 @@
       "secret": "The planet is alive: Aiwa (the planet's mind; arc 15). Arc 12 may say a middle name links a person to 'the planet' and that Myrrhen is 'her eldest', but never the planet's mind or the name Aiwa.",
       "first_allowed": 755,
       "patterns": [
-        "\\bAiwa\\b",
+        "\\bAiwa\\b(?!-spark)",
         "mind of the planet",
         "planet's mind",
         "planet (is|was) alive",

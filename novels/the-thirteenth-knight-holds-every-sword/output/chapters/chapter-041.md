@@ -1,177 +1,1261 @@
-# Chapter 41: Burnt Coat
+# Chapter 41: Sera's Thread
 
-The Southern Wall camp sat under the Wall like a box of gray wood and iron set against a mountain. Snow lay on the roofs in thin hard sheets, and the wind coming off the stone face carried a smell of wet soot and old metal. Eden walked through the gate with his kit bag on his shoulder, his Vault Card in his coat pocket, and the plain face of a Year 5 student who had been sent where he was told.
+Eden found the thread by accident.
 
-That was the job today. Arrive, be counted, and stay boring.
+Mira had been staring at Sera's name in the ledger until the ink blurred. Now there was something better than ink.
 
-A clerk at the gate took his name, checked a list, and pointed him toward the long barracks on the east side. Rowan Tallis was already there, dropping his bag onto a bunk and looking around as if the room might offer him food out of pity. Clara Belmont stood by the stove with her hands near the heat. Felix Ashgrove set his rifle case down with care and scanned the corners before he sat. When Eden passed him a cup, Felix glanced at Eden's cold fingers, remembered the fever night he still did not understand, and chose not to ask.
+He was checking the laundry drain for the fourth time when his lamp caught a snag on the iron grate.
 
-Two more from the squad came in behind Eden, both red from the cold. Piers arrived last, carrying two bags because he had picked up the wrong one and then refused to admit it until the owner complained.
+Blue thread.
 
-"It is not the wrong bag," Piers said, out of breath. "It is a spare bag that happens to have someone else's socks in it."
+Wool.
 
-Rowan looked at the socks hanging from the open strap. "Then your spare bag has bad taste."
+Frayed.
 
-Piers pulled the strap shut. "My spare bag is brave."
+He froze.
 
-It was stupid enough to make the room feel normal for one breath. Eden put his own bag down on the lower bunk and counted the exits. A door. A window. A narrow gap between the stove pipe and the wall. Old habit. He wanted nothing from this camp except a dull week, a wall to stand on, and no one looking at him twice.
+Sera had worn a blue scarf. Mira had complained about it every week. *Too bright. Too loose. You'll trip.*
 
-Outside, a horn blew once. The squads were called to the yard.
+Eden pulled the thread free with careful fingers.
 
-The yard was packed snow and frozen mud, fenced by rope and supply trucks. Men and students from different units stood in lines while a camp officer read names from a board. Behind him, near the weapon line, a man in a dark coat was posting squad slips on a nail.
+It was damp.
 
-Eden saw the coat first.
+Old.
 
-It was black wool, burned along the left sleeve and across the back shoulder. The burn had been scrubbed and brushed, but fire leaves a shape that soap does not remove. The edge of the damage curled like a dry leaf. The cloth around it was darker where smoke had sunk in.
+But real.
 
-Eden knew that coat.
+He closed his hand around it.
 
-He had seen it at the bake, in the heat and smoke and shouting, when someone in that same burnt sleeve had turned away from the table and vanished into the crowd. Eden had seen only the back and the sleeve then. No face. No name, and just the coat.
+"Lysette," he said into the dark.
 
-Now the coat had a face above it.
+She was behind him with the lamp.
 
-The man was broad, tired-looking, with gray at his beard and a red line across one knuckle. He moved like someone used to being obeyed in small places. He pinned another slip to the board and said, "Wall squads, read and remember. Choir hour starts at dawn and at dusk. If you are late, you are blind."
+She saw the thread.
 
-Eden kept his eyes on the board, not the man.
+Her face changed.
 
-Lysette stood with the other supervisors near the rope line, her braid tucked under her cap. She watched the yard the way she watched everything, as if every loose nail belonged to her personally. When her eyes passed over Eden, they paused for the smallest moment. Then she looked away.
+No words.
 
-He was glad. He wanted to be a name on a list.
+Just the sharp breath of someone trying not to hope too hard.
 
-The officer finished the roll and nodded at the man by the board. "Fire Marshal Harrow will post your duty."
+Mira came next.
 
-So the burnt coat had a name.
+She saw the blue.
 
-Harrow lifted another slip. "Year five mixed squad. Eden, Tallis, Belmont, Ashgrove, Lund, and two more. South stair, second watch. You draw gear before Choir hour. Not after."
+Her hand went to her mouth.
 
-Rowan leaned toward Eden. "I like him," he whispered. "He sounds angry in a useful way."
+"That's hers," she whispered.
 
-Eden did not answer. He was looking at Harrow's sleeve.
+Eden nodded.
 
-Harrow went on, louder. "And if you think you can sing through the Choir, save your breath. You can't. The Choir cuts spoken sound. Hand signs still work, but slow. Plan for slow."
+He gave it to Mira.
 
-A student near the front raised a hand. "Sir, can we still call kit from cards?"
+Mira held it like it might break.
 
-Harrow looked at him as if he had asked whether snow was wet.
+"It is," she said.
 
-"You can try," Harrow said. "A Vault Card answers to a listed holder with a free hand and the spoken seal word. The Choir takes the spoken part. No word, no summon. So if your spear is in a slot when the Choir starts, it stays in the slot. Draw before the hour. That is not hard. If you need to pass an order after that, use hand signs. Your mouth will be useless."
+Her voice cracked.
 
-The student lowered his hand.
+She cleared her throat hard.
 
-Eden had heard enough rules in enough places to know when one mattered. This one mattered. A Vault Card was simple when the world was normal. You held the card, kept one hand free, said the seal word, and the bound thing came to your hand at once. It was fast, clean, and easy to trust.
+"Evidence," she added.
 
-The Choir made it useless.
+"Yes," Lysette said.
 
-He looked at the weapon line by the wall. Real steel and wood hung there, already drawn, already dull in the snow light. No one would be calling a shield out of air once the Choir began. If they forgot, they would stand there with a card and no voice.
+But her eyes were wet.
 
-Rowan muttered, "So no calling my shield after I forget it. That feels personal."
+Rowan stood guard at the drain mouth.
 
-"Then do not forget it," Felix said.
+Clara knelt by the grate.
 
-"I was going to forget it in a brave way."
+Felix watched the street.
 
-Clara gave him a look. "There is no brave way."
+Piers and Tomas held the rope.
 
-Harrow slapped the last slip onto the board. "Read the list. Learn your stair. Do not make me learn your face."
+The whole squad.
 
-The yard began to break up. Eden stayed still for a moment, letting the line move around him. Harrow turned from the board and walked toward the office shed, boots crunching in the snow. The burnt sleeve swung once at his side.
+All here.
 
-Back. Sleeve, and same burn.
+Because a thread was not enough to send one person down.
 
-Eden could not prove it. He had no witness, no drawing, no captured coat. He had only a memory from a smoky yard and a bad feeling that fit too well. Bad feelings were not evidence. Ysolde liked evidence, and she also liked leads.
+Not anymore.
 
-He stepped behind the barracks where the wind cut between two sheds and the yard noise was thinner. His fingers were cold inside his gloves. He took out the small message card Ysolde had given him before the camp run, the one meant for short reports and nothing else.
+Mira tied the blue thread around her wrist.
 
-He wrote one line. *Fire marshal Harrow wears burnt coat from bake. Back and sleeve match. No proof.*
+"Marker," she said.
 
-He fed the card into the little relay box by the post line and closed it. The box clicked once. The message was gone.
+Eden looked at it.
 
-Eden stood there and waited. He did not expect an answer fast. Ysolde answered when she wanted to, and she wanted to when the answer would make him do something.
+A knot.
 
-The relay box clicked again. He opened it. One line came back in her neat hand.
+Like Lysette's bandage knot.
 
-*Watch him. He is the only lead to the nest. Do not be seen.*
+Like a promise.
 
-Eden read it twice. So that was it. He had come to the Wall camp to be boring, and now he had an order to watch the camp's fire marshal.
+"Okay," he said.
 
-He put the card away and looked at the gray sky above the Wall. The stone face rose so high it made the clouds look low. From somewhere up on the walk came a long horn note, then another. Men moved. A bell rang. The yard shifted before he understood why.
+Lysette pointed her lamp into the drain.
 
-Then the sound went wrong. It did not become loud, and it became thin.
+Iron rungs. Wet stone. Dark below.
 
-The officer's voice at the far end of the yard kept moving, but Eden heard only a piece of it, like a word spoken through cloth. A laugh from the truck line broke off in the middle. Boots still crunched in snow, but even that seemed farther away than it should have been.
+"Map says this drops to the side room," Mira said. "The one you found."
 
-The Choir hour had started.
+Eden nodded.
 
-Eden had heard the name before, but hearing a name was not the same as standing inside it. The Choir was not singing he could follow. It was a pressure in the air, a set of low notes that did not belong to any throat. The notes ate other sounds. They did not stop a hand from moving or a blade from cutting. They took speech.
+He didn't mention the circle mark again.
 
-A squad captain near the gear benches opened his mouth and gave an order. Eden saw the shape of the words. He heard almost nothing.
+They all knew.
 
-The captain tried again. Nothing useful came out. He swore, or looked like he did, then lifted both hands and made sharp signs instead. Point. Stow, and draw, and move.
+"The plan," Lysette said. "We don't breach the gate. We confirm. We look for survivors. We come back."
 
-The squad moved, slower than before. Hands asked questions. Hands answered. It worked, but it worked like men talking through mud.
+Rowan tapped his shield.
 
-Rowan came up beside Eden and said something. Eden saw his mouth move.
+Clara checked the med case.
 
-"What?" Eden asked, or tried to.
+Felix loaded [Nera].
 
-He felt his own throat make the effort. He heard only a dull scrap of sound.
+Mira chalked the wall.
 
-Rowan frowned, pointed at his own ear, and shook his head. Felix touched Eden's sleeve and made a short sign toward the gear benches. He had already understood. Of course he had.
+Piers whispered, "I hate this."
 
-Eden nodded. They crossed to the issue table where Harrow's posted squad was supposed to draw. On the table lay straps, shields, spare spear heads, and a row of bound cards in wooden slots.
+"Noted," Tomas said.
 
-Rowan reached for his own Vault Card by habit. He tapped the card, took a breath, and shaped the seal word.
+Eden took the first rung.
 
-Nothing happened. He tried again, harder, his mouth moving clearly. The card stayed a card. Rowan looked at it, offended.
+Cold iron.
 
-Eden tapped Rowan's wrist and pointed at the table. Then he pointed at his own mouth and made a cut sign across his throat.
+Rust.
 
-No voice. No summon, and rowan's shoulders dropped. He mouthed something that looked very much like a bad word.
+The smell of ash-frost rose.
 
-Eden almost smiled.
+He climbed down.
 
-He took a spear from the table and put it in Rowan's hand. Rowan took **[Sunward]** too, the broad round shield with its dull metal face, and slid his arm through the straps. Felix lifted a plain kit blade from the issue line, since his rifle was already with him. Clara took a water flask and a strap bag. Piers grabbed a shield and looked proud until he realized he was holding it upside down.
+The side room was where he remembered it.
 
-Eden handed him the shield the right way. Piers made a small bow.
+Table. Chains. Damp map.
 
-The Choir hummed over all of it. The yard moved in gestures and nods and pointed fingers. It was strange how fast a place could become quiet without becoming calm.
+No man.
 
-Harrow stood by the office shed, watching the squads with both hands behind his back. He did not shout now. He did not need to. He just watched who had drawn early and who had been foolish.
+No blood.
 
-His eyes passed over Eden's squad. For a moment they rested on Eden.
+Just the paper scraps.
 
-Eden looked down at the spear in his hand and made his face empty. Just a student with borrowed kit. Just another name on a bad list.
+Lysette came down behind him.
 
-Harrow's gaze moved on. The horn blew again after a long minute. The thin pressure in the air eased. Sound came back like water returning to a dry channel.
+Then Rowan.
 
-Rowan sucked in a breath. "I hate that," he said. "My mouth was doing all the work and getting no pay."
+Then Clara.
 
-Felix checked the strap on his case. "Then speak before the hour."
+Mira.
 
-"That is what I tried to do," Rowan said. "The hour did not listen."
+Felix stayed at the top with Piers and Tomas.
 
-Clara tied the water flask down. "At least we know now."
+The room was empty.
 
-Eden nodded. Now they knew, and the Choir cut speech. Hand signs still worked. A Vault Card needed the spoken seal word, so under the Choir it failed. Anyone who wanted to fight had to draw from the issue table before the hour began.
+But not untouched.
 
-Simple. Easy to remember. Easy to die from if you forgot. He looked back at the board.
+Mira went to the table.
 
-Harrow had posted the south stair squads in a neat line. Eden's name sat there in plain ink, beside Rowan's and the others. Duty times. Stair numbers, and gear draw before horn.
+"More names," she said.
 
-It all looked ordinary. That was the problem. A man with a burnt coat from a bad night had walked into this camp, taken a marshal's post, and started telling trained squads where to stand.
+Eden looked.
 
-Eden picked up his bag when the yard was dismissed. He kept his pace even. He kept his face dull. He went with the others back toward the barracks and listened to Rowan complain about silent breakfasts and silent orders and silent heroic speeches.
+New paper.
 
-"Imagine saving someone in the Choir," Rowan said. "You do a brave line and no one hears it. Tragic."
+Fresh ink.
 
-"Good," Felix said.
+His stomach dropped.
 
-Piers laughed too loud, then looked around to see if Harrow had heard him. Eden said nothing.
+Clara's name.
 
-He had Ysolde's order in his pocket and Harrow's burnt sleeve in his mind. Watch him. The only lead to the nest.
+Rowan's.
 
-The camp bell rang once more as they reached the barracks. A runner came down the line from the office shed, posting another notice with quick hard taps. Men leaned in to read it.
+Piers.
 
-Eden did too. The notice was short.
+Tomas.
 
-*Cistern access sealed by order of Fire Marshal Harrow until inspection.*
+Mira's.
+
+All of them.
+
+Written in a neat list.
+
+Lysette picked up the page.
+
+Her hand shook.
+
+"They're counting us," she said.
+
+Eden looked at the wall.
+
+The circle mark was there.
+
+Line through it.
+
+He touched it.
+
+The stone was warm.
+
+Wrong.
+
+Stone should not be warm.
+
+He pulled his hand back.
+
+"Warm," he said.
+
+Lysette touched it too.
+
+She flinched.
+
+Mira came closer.
+
+"Mana?"
+
+"Maybe," Eden said.
+
+Or something else.
+
+A sound came from the drain behind the wall.
+
+Not a voice.
+
+A scrape.
+
+Metal on stone.
+
+Then a sob.
+
+Small.
+
+Human.
+
+Clara froze.
+
+"That's real," she whispered.
+
+They all heard it.
+
+A real sob.
+
+Not borrowed.
+
+Too messy.
+
+Too broken.
+
+Eden moved to the wall.
+
+"Hello?" he said.
+
+The sob stopped.
+
+Silence.
+
+Then a voice.
+
+Weak.
+
+"Please... don't let it hear."
+
+Eden's chest tightened.
+
+Sera.
+
+Maybe.
+
+Lysette grabbed his arm.
+
+"Code," she hissed.
+
+Eden swallowed.
+
+"What's Mira's least favorite thing?"
+
+A pause.
+
+The voice came back.
+
+"Being... wrong."
+
+Mira made a sound.
+
+Half laugh. Half sob.
+
+"That's her," she said.
+
+Lysette closed her eyes.
+
+"Where are you?" she asked.
+
+"Behind the wall," Sera whispered. "There's a crawl. They put me there when I scream."
+
+Clara pressed her hand to the stone.
+
+"Are you hurt?"
+
+"My leg. I can't run."
+
+Eden looked at the wall.
+
+No door.
+
+Just stone.
+
+He ran his hand along the seam.
+
+There.
+
+A crack.
+
+Thin.
+
+Rowan stepped up.
+
+"I can break it."
+
+"No," Lysette said. "Noise."
+
+Felix's voice came from above.
+
+"Movement on street. Two men. Watching the drain."
+
+Lysette cursed.
+
+Clock.
+
+Eden looked at the crack.
+
+He could pull.
+
+He could open.
+
+He could risk it.
+
+Sera's voice came again.
+
+"Please."
+
+Eden looked at Lysette.
+
+Lysette looked at the warm circle mark.
+
+At the names.
+
+At the crack.
+
+"Not today," she said.
+
+Mira grabbed her.
+
+"She's right there!"
+
+"I know."
+
+Lysette's voice broke.
+
+"I know. But if we break this wall now, we bring the whole place down on us. We need the full breach. Rope. Wedges. A way out."
+
+Sera sobbed.
+
+Eden pressed his hand to the stone.
+
+"Sera," he said. "We're coming back. I swear."
+
+A pause.
+
+"Promise?"
+
+Eden closed his eyes.
+
+"Yes."
+
+The blue thread on Mira's wrist shook.
+
+Mira leaned to the crack.
+
+"Sera. It's Mira. You still owe me a book."
+
+A weak sound.
+
+A laugh.
+
+Broken.
+
+"You're still... annoying."
+
+Mira laughed through tears.
+
+"Yeah."
+
+Lysette touched the stone.
+
+"We come back with everyone," she said. "Tonight. Full breach."
+
+"Tonight," Sera whispered.
+
+Eden stepped back.
+
+It hurt.
+
+Leaving.
+
+Again.
+
+But this time he had a direction.
+
+A voice.
+
+A code.
+
+A thread.
+
+He climbed up.
+
+The others followed.
+
+Mira came last.
+
+She looked back at the wall.
+
+"I'll bring the book," she whispered.
+
+No one answered.
+
+They sealed the drain.
+
+Felix marked the street watchers.
+
+Lysette made the call.
+
+"Tonight. Full team. We breach."
+
+Eden looked at the blue thread on Mira's wrist.
+
+Sera was alive.
+
+For now.
+
+He would make it enough.
+
+He wrapped his hand once.
+
+The knuckles ached.
+
+He welcomed it.
+
+Pain meant he had work to do.
+
+The walk to the laundry drain had been quiet.
+
+Too quiet.
+
+Eden had felt it in his teeth the whole way. The pressure. The listening. Since the bell lines were cut the pressure had changed. Less hum. More attention. Like something had noticed the silence and turned its head.
+
+Mira walked beside him with the blue thread wrapped around her wrist.
+
+She kept touching it.
+
+"She used to pull it when she was nervous," Mira said.
+
+Eden looked at her.
+
+"The scarf."
+
+"Yeah. In class. During exams. She'd twist it and pretend she wasn't scared."
+
+Mira swallowed.
+
+"She was always scared. She still came to committee every day."
+
+Eden said nothing.
+
+He knew that kind of courage.
+
+Small. Stubborn. Not loud.
+
+The kind people missed.
+
+Lysette walked ahead.
+
+Her shoulders were tight.
+
+She had not slept. Eden could tell by the way she checked every corner twice.
+
+Rowan carried the med pack because Clara had ordered him to.
+
+Clara carried the actual med pack because she didn't trust him not to put sandwiches in it.
+
+Felix had [Nera] in case form.
+
+Piers carried rope.
+
+Tomas carried chalk and a lamp.
+
+The squad moved through the laundry yard like a strange work crew.
+
+A woman hanging sheets looked at them.
+
+Piers waved.
+
+The woman did not wave back.
+
+"Friendly place," Piers muttered.
+
+"Shut up," Mira said.
+
+But her voice was thin.
+
+At the grate, Felix knelt and listened.
+
+He tapped the iron.
+
+Once.
+
+Twice.
+
+No answer.
+
+He looked at Eden.
+
+Eden listened deeper.
+
+Not with ears.
+
+With mana. With the low sense he had learned to trust and hate.
+
+Warmth below.
+
+Movement.
+
+And the faint pull of the circle mark.
+
+"Something's there," he said.
+
+Lysette nodded.
+
+"Then we do it clean."
+
+They lifted the grate.
+
+The smell hit them.
+
+Ash. Damp cloth. Old blood.
+
+Clara covered her mouth.
+
+Tomas went pale.
+
+Rowan set his jaw.
+
+Mira's fingers tightened on the thread.
+
+Eden went first.
+
+The rungs were slick.
+
+He went slow.
+
+One hand. One foot.
+
+Lamp in his mouth.
+
+He hated the dark below.
+
+He went anyway.
+
+The room opened around him.
+
+He lifted the lamp.
+
+The table was still there.
+
+The chains.
+
+The map on the wall.
+
+The circle mark.
+
+And now the names.
+
+He read them.
+
+Lysette. Mira. Clara. Rowan. Felix. Tomas. Piers.
+
+Eden.
+
+His own name looked wrong on paper.
+
+Too plain.
+
+Like it belonged to someone else.
+
+Lysette came down.
+
+She saw the list.
+
+Her face went very still.
+
+"That's everyone," she said.
+
+"Yes."
+
+Mira dropped beside them.
+
+She saw her name.
+
+Then Clara's.
+
+Then Sera's old name scratched in the corner.
+
+She made a sound.
+
+Eden caught her arm.
+
+"Breathe."
+
+Mira breathed.
+
+"I'm fine."
+
+Lie.
+
+Useful lie.
+
+Sera's sob came then.
+
+Soft.
+
+Real.
+
+Eden's whole body went cold.
+
+He went to the wall.
+
+"Sera?"
+
+Silence.
+
+Then the sob.
+
+He asked the code question.
+
+When Sera answered, Mira broke.
+
+Not loud.
+
+Just a crack in the face.
+
+A hand over mouth.
+
+Tears.
+
+Eden felt it too.
+
+Hope.
+
+Terrible, sharp hope.
+
+He pressed his forehead to the stone.
+
+"We're here," he said.
+
+Sera's voice came through.
+
+"I tried to stay awake. They say names in the dark. I kept saying mine."
+
+Mira sobbed.
+
+"Good. Keep saying it."
+
+"I said yours too," Sera whispered.
+
+Mira laughed and cried.
+
+"Of course you did."
+
+Lysette touched the wall.
+
+"How many others?"
+
+A pause.
+
+"I hear them. Sometimes. Not always people."
+
+Clara closed her eyes.
+
+Rowan's grip tightened on the shield.
+
+Felix's voice came from above.
+
+"Street watchers still there. One is moving."
+
+Clock.
+
+Always a clock.
+
+Lysette made the hard choice.
+
+Eden hated her for it.
+
+He loved her for it.
+
+Both.
+
+They could not break the wall now.
+
+Not with watchers.
+
+Not with one exit.
+
+Not with Sera injured.
+
+It would be a rescue and a burial.
+
+Lysette said tonight.
+
+Full breach.
+
+Full team.
+
+Eden made himself believe it.
+
+Sera whispered, "Don't forget."
+
+Mira pressed the blue thread to the crack.
+
+"I won't."
+
+When they climbed out, the rain had started.
+
+The yard smelled like wet stone.
+
+Mira stood in the rain and held the thread.
+
+"She's alive," she said.
+
+"Yes," Lysette said.
+
+Mira nodded.
+
+Then she punched Eden's arm.
+
+Hard.
+
+"Ow."
+
+"That's for finding her and for not breaking the wall."
+
+"That is contradictory."
+
+"I contain multitudes."
+
+Piers sniffed. "She stole my line."
+
+Mira kicked him.
+
+The small chaos helped.
+
+Not enough.
+
+But enough to move.
+
+Lysette looked at the drain.
+
+"Tonight," she said.
+
+Eden looked at the thread on Mira's wrist.
+
+Blue.
+
+Real.
+
+He nodded.
+
+Tonight.
+
+On the way back to school, Mira would not let go of the thread.
+
+Clara walked beside her.
+
+"You're shaking," Clara said.
+
+"Adrenaline."
+
+"And?"
+
+"And fear."
+
+Clara nodded.
+
+"Yes."
+
+Mira looked at her.
+
+"You're not going to say 'don't be afraid'?"
+
+"No. I am afraid."
+
+Mira huffed.
+
+"Good. I hate brave people."
+
+Rowan, ahead of them, said, "Hey."
+
+"You're not brave," Mira said. "You're a wall."
+
+Rowan considered.
+
+"Thank you?"
+
+Piers laughed.
+
+Felix said, "Don't encourage him."
+
+The sound of them helped.
+
+A little.
+
+Eden walked at the back.
+
+He kept looking behind.
+
+Lysette noticed.
+
+"Nothing followed," she said.
+
+"You don't know that."
+
+"I know we chained the grate."
+
+Eden looked at the chain.
+
+He had checked it twice.
+
+He still wanted to check it again.
+
+Lysette touched his sleeve.
+
+"Walk," she said.
+
+He walked.
+
+At the committee room, Mira pinned the blue thread to the board.
+
+Under it she wrote: *SERA. ALIVE. CONFIRMED.*
+
+The words looked too bright.
+
+She didn't care.
+
+Tomas wrote the code detail in the log.
+
+Felix marked the watcher positions.
+
+Rowan sat down hard.
+
+Clara made him drink water.
+
+Piers fell asleep in a chair.
+
+Lysette stood in front of the board.
+
+"Tonight," she said.
+
+Everyone nodded.
+
+Eden looked at the list of names.
+
+All of them.
+
+His own.
+
+He thought of the warm circle mark.
+
+The way it had felt.
+
+Awake.
+
+He would go back.
+
+He would take Sera.
+
+And he would see what that door was.
+
+Lysette looked at him.
+
+"No heroics," she said.
+
+He gave her the only answer he could.
+
+"I'll come back."
+
+Not the same thing.
+
+Close enough.
+
+Mira threw a chalk at him.
+
+"Bring rope, idiot."
+
+He caught it.
+
+"Yes."
+
+The room held.
+
+For now.
+
+Night came fast.
+
+The rain did not stop.
+
+Eden checked his gear.
+
+Knife.
+
+Lamp.
+
+Rope.
+
+Bandage.
+
+No Eden armament. Not here. Not with witnesses.
+
+Just enough.
+
+He looked at his reflection in the dark window.
+
+Mud on his collar.
+
+Cut on his arm.
+
+Tired eyes.
+
+A normal boy.
+
+He almost laughed.
+
+Lysette knocked once.
+
+"Ready?"
+
+"Yes."
+
+She paused.
+
+"Eat."
+
+He had.
+
+"Eat more."
+
+He took the bread she handed him.
+
+"Bossy."
+
+"Yes."
+
+She left.
+
+Eden ate.
+
+The bread was dry.
+
+He thought of Sera in the dark.
+
+Saying her own name.
+
+Saying Mira's.
+
+He stood.
+
+No more waiting.
+
+The board in the committee room still had the blue thread.
+
+SERA. ALIVE. CONFIRMED.
+
+Mira had underlined it three times.
+
+Eden touched the thread once.
+
+Then he went out into the rain.
+
+The squad was waiting.
+
+Rowan with his shield.
+
+Clara with the case.
+
+Felix with [Nera].
+
+Mira with chalk.
+
+Tomas with rope.
+
+Piers with sand.
+
+Lysette with the key.
+
+Eden with a kitchen knife and a promise.
+
+Not enough.
+
+It would have to be.
+
+Mira sat by the board after the others left.
+
+The blue thread glowed in the lamp light.
+
+Not magic.
+
+Just wool.
+
+Just Sera.
+
+She took out the romance book from her bag.
+
+The stupid one.
+
+Sera had borrowed it and never returned it.
+
+Mira had kept it in her bag anyway.
+
+She didn't know why.
+
+Yes she did.
+
+She put the book on the table.
+
+"For later," she said.
+
+The room was empty.
+
+It didn't answer.
+
+She liked it better that way.
+
+Down in the clinic, Clara prepared the triage kit again.
+
+Bandages. Tonic. Splints. Pain relief.
+
+She checked the vials.
+
+Twelve.
+
+Enough.
+
+She hoped enough.
+
+Rowan came in and sat.
+
+"Tell me what to carry."
+
+"Everything."
+
+"Good."
+
+He liked simple jobs.
+
+Clara looked at him.
+
+"Rowan."
+
+"Yeah?"
+
+"If it goes bad..."
+
+"It won't."
+
+"If it does. You grab Sera. You don't wait."
+
+Rowan frowned.
+
+"What about you?"
+
+"I'll be behind you."
+
+"Promise?"
+
+Clara hesitated.
+
+Then nodded.
+
+"Promise."
+
+A small lie.
+
+Maybe.
+
+She would try.
+
+Felix sat on the roof and watched the rain.
+
+The chapel yard below was a dark square.
+
+He checked [Nera].
+
+Coil full.
+
+Sight clear.
+
+He thought of Seraphine.
+
+*Stay alive.*
+
+He should have sent the card.
+
+Tomorrow.
+
+If there was tomorrow.
+
+He hated that thought.
+
+He pushed it down.
+
+Mira climbed up with a blanket.
+
+"You're going to freeze."
+
+"I'm fine."
+
+"You're dramatic."
+
+"You're annoying."
+
+She sat beside him.
+
+They watched the yard.
+
+"She's alive," Mira said.
+
+"Yeah."
+
+"We're going to get her."
+
+"Yeah."
+
+Mira pulled the blanket over both of them.
+
+Felix didn't complain.
+
+Below, the hatch waited.
+
+The rain kept falling.
+
+Felix rested his hand on [Nera].
+
+Tomorrow would be loud.
+
+Tonight was quiet.
+
+He took the quiet.
+
+Lysette sent a runner to the north patrol post.
+
+A real one.
+
+No radio.
+
+The runner came back with a note.
+
+*No units available. Maintain watch. Do not engage.*
+
+Lysette read it twice.
+
+Then she folded it and put it in her pocket.
+
+Mira saw her face.
+
+"Nothing?"
+
+"Nothing."
+
+Rowan swore.
+
+Felix said, "Expected."
+
+Clara said, "Then we set triage like they are coming."
+
+Piers said, "Who?"
+
+"Us," Clara said.
+
+Piers nodded.
+
+"Right. Us."
+
+Eden looked at the map.
+
+No patrol.
+
+No seal.
+
+No help.
+
+Just Squad Nine and a blue thread.
+
+He had expected it.
+
+It still made him cold.
+
+He looked at Lysette.
+
+"We're enough," he said.
+
+Lysette met his eyes.
+
+"Yes."
+
+She did not sound sure.
+
+She sounded decided.
+
+That was better.
+
+They went out at midnight.
+
+The city was asleep.
+
+The laundry yard was dark.
+
+The grate waited.
+
+Eden touched the iron.
+
+Cold.
+
+He looked at Mira.
+
+Mira held the thread.
+
+"Ready?" he asked.
+
+"No," she said. "Go."
+
+Eden lifted the grate.
+
+The dark opened.
+
+The smell came up.
+
+Ash. Damp. Iron.
+
+Somewhere below, something moved.
+
+Eden went first.
+
+The squad followed.
+
+One by one.
+
+Into the mouth.
+
+Sera's thread glowed blue in Mira's hand.
+
+A small color.
+
+A small hope.
+
+Eden held onto it as he climbed down.

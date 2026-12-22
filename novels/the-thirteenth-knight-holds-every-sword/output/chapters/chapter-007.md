@@ -1,179 +1,457 @@
-# Chapter 7: Timing Check
+# Chapter 7: Debrief
 
-The Discipline Committee room smelled of paper, ink, and cold tea. Lysette Hollen stood at the end of the table while two committee clerks sorted patrol logs into neat stacks. Morning light came through the high window and lay across the floor in pale squares. Outside, the academy grounds were back to normal on the surface. Students crossed the yard while instructors called names and the bell rang on time. But the murder of the campus officer still sat under every conversation like a stone under water.
+Sunday morning made the academy look innocent.
 
-Lysette felt the weight of it in her own shoulders.
+Bells rang for breakfast. Students crossed the courtyard with bread in paper wraps and coffee in tin cups. A groundsman swept wet leaves from the path as if the city had not almost broken open two nights ago.
 
-Her squad had been under watch since the first report. Service-key access, route records, missing signatures, old disagreements with the dead officer. Every detail had been turned over and turned over again. The pressure had eased a little this morning when the audit clerk found a stamped gate record that cleared two of her people from the worst window. It was not enough to wash the suspicion away. It was enough to let them breathe.
+Lysette Hollen hated it a little.
+
+She sat in the empty classroom with the windows cracked open and the route sketch spread on the desk. The black blood was gone from her sleeve. The tear remained.
+
+Eden Wren came in without knocking.
+
+"You look like a report," he said.
+
+"I am a report."
+
+He shut the door behind him. He looked worse in daylight. The bruise under his jaw had deepened. He moved his left shoulder carefully, the way people did when they wanted no one to notice.
+
+Lysette noticed.
+
+"Sit," she said.
+
+"I'm fine."
+
+"That was not a request."
+
+Eden sat.
+
+Piers and Tomas arrived next, arguing about whether a crate hook counted as a weapon if you never successfully hit anyone with it. Mira came in after them and told them to shut up before they made the whole dorm curious. Rowan filled the doorway last, carrying a paper bag of bread rolls like a peace offering.
+
+Clara should have been there too, but she had morning infirmary duty. Lysette had left her a note.
+
+The room still carried the faint smell of chalk and wet coats. A kettle sat on the back shelf beside paper cups no one had washed properly. The academy looked normal on the surface, which made the route sketch on the desk feel more obscene.
+
+Rowan put the bag on the desk. "Food."
+
+Piers grabbed one immediately. "Debrief bread."
+
+"Do not name it," Mira said.
+
+Lysette waited until they were all looking at her.
+
+"Last night was not a patrol," she said. "It was not a school exercise. It was an off-grounds encounter with a hostile actor wearing a human face."
+
+Tomas blinked. "When you say it like that, it sounds bad."
+
+"It was bad," Lysette said.
+
+Eden said nothing.
+
+Lysette tapped the route sketch. "We have this. We have the exchange trail. We have the card reaction from the evidence room. We have Nerrin's witness statement. We do not have Corby. We do not have the original duty sheet. We do not have the person who used the registry stamp."
+
+Rowan chewed slowly. "So we have a lot and not enough."
+
+"Yes."
+
+Mira leaned against a desk. "The woman knew Eden."
+
+The room went quiet.
+
+Eden's face stayed still.
+
+Lysette had spent all night deciding how to hold this.
+
+"She said a voice," Lysette said carefully. "A stolen voice. Corby's voice. That does not mean she knew Eden. It means she knew the alley."
+
+It was a gift. A narrow one.
+
+Eden looked at her.
+
+He understood what she was doing.
+
+He did not thank her.
+
+Piers broke the tension by dropping crumbs on the floor. "So what do we do? Because if the answer is wait, I am bad at waiting."
+
+"You are bad at everything quiet," Tomas said.
+
+"That is not true. I can sleep."
+
+"You snore."
+
+Lysette closed her eyes for one second.
+
+"Focus," she said.
+
+They focused, more or less.
+
+Lysette laid out the route. Depot to market road to North Lantern. The circle on the sketch marked the back street behind the lantern row, where old shops and service doors made a narrow maze.
+
+She had copied the sketch twice before bed. One copy was in her notebook. One was under the loose board in her desk drawer. The original sat in an evidence sleeve inside her bag.
+
+Piers stared at the map. "Why do all bad places have back streets?"
+
+"Because front streets have witnesses," Mira said.
+
+Tomas traced the line with his finger. "If we come from the tram stop, we can see the lantern row before we enter it. But if someone runs, they can cut through here, here, and here."
+
+He tapped three service alleys.
+
+Rowan frowned. "That's a lot of here."
+
+"It's a maze," Tomas said. "Mazes are rude." 
+
+"North Lantern is crowded at night," Mira said. "Street food, tram stop, workers going home."
+
+"That's why it works," Eden said.
+
+Everyone looked at him.
+
+He looked down at the sketch. "Crowds make bad witnesses. Lamps make people trust what they see. If a face slips, everyone blames the light."
+
+Lysette felt the cold recognition again.
+
+"Yes," she said.
+
+Rowan rubbed the back of his neck. "So we go at night?"
+
+"We go tomorrow before dark," Lysette said. "We watch. We do not chase unless there is no choice. If there is a civilian risk, we pull back and call patrol."
+
+Piers raised his hand. "What if the face-wrong thing chases us?"
+
+"Then we stop being polite."
+
+Tomas looked pale. "I hate this plan."
+
+"Good," Mira said. "That means you understand it."
+
+Lysette turned to Eden.
+
+"You're hurt," she said.
+
+"It's not bad."
+
+"That is what people say before it becomes bad."
+
+He met her eyes. "I can move."
+
+She believed him. She also believed he would say the same thing with a broken rib.
+
+"Clara looks at you before we leave," she said.
+
+"No."
+
+"Yes."
+
+Rowan swallowed his bread. "She's scary when she uses that voice."
+
+"I am always using this voice," Lysette said.
+
+"That's true," Piers muttered.
+
+The room loosened by a fraction.
+
+It did not last.
 
 A knock came at the door.
 
-"Enter," Lysette said.
+Every one of them went still.
 
-Rowan Tallis, Squad Nine's captain, stepped in with the others behind him. He looked tired, though his voice was steady when he spoke. "Supervisor Hollen. Okoru assigned us to assist with timeline checks. We brought the depot notes."
+Lysette stood, smoothed her skirt, and opened it.
 
-Mira followed with her shield card clipped at her belt. Clara carried a folded folder. Piers had a record slate tucked under his arm. Tomas stayed near the door, ready to run messages if needed. Eden came last, quiet as usual, his academy jacket buttoned and his armor training card clipped inside his pocket.
+Instructor Harrow stood in the hall with chalk on his cuffs and a folded paper in his hand.
 
-Lysette's eyes rested on him for one beat longer than the others. Eden. Rank eighty-eight. The student who missed class often enough to make her pen stop over attendance sheets. The student who still turned up in the middle of trouble and did useful work without asking for credit.
+"Miss Hollen," he said. "The office wants to know why five Year 5 students were seen near the lower depot after dark."
 
-"Put the notes on the table," she said.
+Piers made a sound that died immediately.
 
-Rowan spread the torn ledger scrap copy, the boot-mark sketch, and the depot report. "Campus police confirmed the scrap points to copied service keys and missing supplies. They think the officer found out."
+Lysette's mind moved fast.
 
-Lysette nodded. "That matches the audit trail. The question is who had the access and the time."
+"We were following a public notice," she said. "A missing exchange worker. We found a route sketch and turned it in."
 
-She looked at the clerks. "Bring the service-key list."
+Harrow looked at her. Then at the room behind her. Rowan with bread. Tomas pale. Piers guilty. Mira defiant. Eden too still.
 
-One clerk placed a sheet on the table. Names filled the page: maintenance staff, two contractors, three senior students assigned to equipment delivery, and one records aide. Lysette read each name once, then again.
+"The office also received a report of a mana shot near the depot," Harrow said.
 
-"Too many," Tomas muttered.
+Lysette did not blink. "There was a hostile actor. We defended ourselves and withdrew. No civilians harmed."
 
-"Then we cut it down," Lysette said.
+Harrow held her gaze for a moment.
 
-Her Tenet, a rare inner power, stirred at the edge of her thoughts, quiet and familiar. It was no spell and no learned trick. For her, it came as a clean line of order inside noise. It did not drain her mana. It did not take blood or years or pain. It only asked for attention, and attention was something she had trained all her life.
+He had taught Aevum Doctrine and Field Law long enough to know how much of a report was missing.
 
-She let it settle. The room's cluttered details lined up in her mind: names, doors, shifts, signatures. When she focused, the noise fell into order and the next useful question came clear.
+"The office likes complete stories," he said.
 
-"Start with access that fits the depot," she said. "Not everyone on this list could move supplies off the grounds without being seen. Cross it with patrol logs and class schedules."
+"The office likes safe stories," Lysette replied.
 
-Piers opened his record slate. "I can sort by shift."
+Harrow's mouth twitched, almost a smile and not quite.
 
-Clara took the class schedule sheets. "I have second-year and third-year attendance copies."
+"Write your complete story," he said. "On paper. Leave out anything you cannot prove. Bring it to me before evening."
 
-Rowan looked to his squad. "Mira, Tomas, check the west gate logs with the police desk. Piers, Clara, stay on the lists, and Eden, take the maintenance schedule." They moved without arguing.
+He handed her the folded paper.
 
-Lysette watched them work and felt some of the tightness in her chest ease. Squad Nine was not flashy. They were young, uneven, and still rough in places. But they listened. That mattered more than rank in a room like this.
+A formal inquiry notice.
 
-One of the committee members, a third-year sitting across from her, slammed his hand on the table. "This is a waste of time. We already know it was someone from Lysette's squad. The officer argued with them twice."
+Lysette took it.
 
-The words hit the room like a thrown cup. Clara flinched, Tomas stopped at the door, and Rowan's shoulders went stiff.
+"And Wren," Harrow said.
 
-Lysette kept her voice level. She looked at him and let the calm line of her Tenet hold. "No," she said. The single word was enough to stop the next sentence in his mouth.
+Eden looked up.
 
-Lysette kept her gaze on him. "We do not know that. An argument is not a killing. Access alone is not a killing. We follow the record."
+"Try arriving at class before trouble finds you," Harrow said.
 
-The member's face reddened. "Your squad's name is all over the key logs."
+Eden's voice was dry. "I can try."
 
-"And the logs also show when they signed in and out," Lysette said. Her voice stayed level. "If you want to help, read. If you want to accuse someone, bring proof."
+Harrow walked away.
 
-The room went quiet. The committee member sat back, jaw tight.
+Lysette closed the door and leaned her forehead against it for one second.
 
-Lysette turned to the table again. "Continue." The work took the rest of the morning.
+Then she turned back.
 
-Piers read names. Clara matched them to class bells. Mira and Tomas came and went with gate copies and patrol notes. Rowan marked each person with a clean line when the times did not fit. The list shrank.
+"New rule," she said. "No one improvises. No one goes alone. If anything looks wrong, you say it out loud."
 
-A maintenance contractor had been off-site. A records aide was in an exam. One senior student had been on the training field in front of twenty witnesses.
+Piers saluted with the bread roll. "Yes, captain."
 
-Lysette's own team members came up again and again. Each time, the record gave them something back: a gate stamp, a patrol sign-in, a classroom count.
+"I'm not your captain."
 
-Not innocence in everyone's eyes. But not guilt either.
+"You are a little bit our captain," Rowan said.
 
-By noon, only four names remained. Lysette rubbed the bridge of her nose. The pressure behind her eyes had grown dull and heavy. Calm authority was not calm feeling. It meant holding the room still even while she shook inside.
+Lysette looked at the route sketch.
 
-She sent a clerk for water and made herself drink half a cup before speaking again. The room did not need her sharp. It needed her steady.
+North Lantern. Tomorrow night.
 
-"Again," she said. "From the top. No guessing. Read what is there."
+The case was moving faster than school rules.
 
-Mira returned with another gate sheet and set it beside the others. "West gate confirms Voss signed out a service truck at five fifty-two. No return stamp."
+"Eat," she said. "Then we plan."
 
-Piers looked up. "That fits the corridor window."
+Eden picked up a bread roll and did not eat it.
 
-Tomas frowned. "But if he took a service truck, someone should have seen it on the main road."
+Lysette watched him and thought of the evidence room, the frost on the card, the way he had said *tired of cold things pretending to be ordinary*.
 
-"Not if he used the south delivery cut," Rowan said. "It runs behind the old storage wall. Students don't use it."
+She had wanted to be angry with him for hiding things.
 
-Lysette nodded. "And most staff avoid it before sunrise."
+She still was.
 
-The details were small on their own. Together they made a line she could follow. That was the part of committee work people never saw. Not the sharp words in a hallway. The hours of paper, cross marks, and tired eyes.
+But when she imagined the alley without him there, the anger had nowhere useful to go.
 
-The same committee member shifted in his chair, quieter now. He did not apologize. Lysette did not expect him to. She cared only that he had stopped poisoning the room. She took the four names and split the work again.
+"After this," she said quietly, so only he heard, "you tell me what you actually know."
 
-"Piers, read their route permissions," she said. "Mira, where were the west gate officers during each window- Tomas, confirm the delivery truck signatures. Clara, check whether any of these names appear in infirmary or class excuse slips."
+Eden looked at the bread in his hands.
 
-They answered with quick nods. The room settled into the sound of paper and low voices. It was slow work, and good work usually was. Piers frowned at his record slate. "Two of them had route permission. Neither had after-hours storage access."
+"If we all come back," he said.
 
-"Then they could move trucks, not open the locked cage," Mira said.
+The answer was unacceptable.
 
-Tomas came back from the hall with another page. "Cart signatures for those two are clean. Morning only."
+Lysette took it anyway, because for now it was the only one he could give.
 
-Clara looked up from the excuse slips. "No infirmary visit for Voss. No class excuse either. He wasn't expected in class, but there's no outside appointment listed."
+* * *
 
-Lysette wrote that down. Little by little, the names lost their cover.
+They spent the afternoon making the lie look like a report.
 
-A second contractor had been at the north dock with two officers. A senior student had signed out a key for ten minutes and returned it in front of staff. Another staff member's route never went near the south delivery road.
+Lysette sat at the desk with a clean form and wrote in block letters. Date. Location. Reason for presence. Public notice reference. Civilian risk observed. Action taken. Withdrawal.
 
-That left one name standing in the middle of too many open lines. Rellan Voss, a campus contractor.
+The truth sat beside every line like a shadow.
 
-Eden stood at the side of the table, looking down at two sheets. He had been quiet for so long that Lysette almost forgot he was there. He tapped one line with his finger.
+Reason for presence: following a public missing-worker notice. True.
+Hostile actor encountered. True.
+Mana shot fired in self-defense. True.
+The actor's face slipped. Not on paper.
 
-"Captain Tallis," he said.
+Piers leaned over her shoulder. "Write that I was brave."
 
-Rowan looked over. "What is it-"
+Mira pulled him back by the collar. "Write that he was late and loud."
 
-Eden slid the maintenance schedule beside the west-gate patrol log. "This window. The service corridor check is marked complete at six forty. But the west gate patrol passed that corridor at six thirty and saw it open. No truck. No staff."
+"Both can be true," Tomas said.
 
-Piers leaned in. "That means the sign-in was written after, or written wrong."
+Rowan sat on the bench by the wall, shield beside him, eating the second bread roll slowly. "Write that nobody died."
 
-"Or written to cover a gap," Rowan said.
+Lysette paused.
 
-Lysette stepped closer.
+Then she wrote: *No civilian casualties observed. Students withdrew.*
 
-The name beside the corridor check was Rellan Voss, a campus contractor assigned to equipment transport. His route covered storage rooms, service doors, and riverside delivery access. He had the right keys. He had the right hours. He also had no class schedule to anchor him.
+That line mattered more than the rest.
 
-Lysette felt the Tenet line in her mind tighten, with clarity, not force.
+Clara arrived when the light through the windows had turned gold.
 
-"Good catch," Rowan said to Eden.
+She took one look at Eden and dropped her bag on the nearest chair.
 
-Eden shook his head once. "You had the sheets lined up. I just saw the times."
+"Sit," she said.
 
-It was a small deflection. Lysette noticed it anyway. He gave the credit away before anyone could hand it to him.
+Eden looked at Lysette for rescue.
 
-She looked at the two sheets again. The gap was real and the times were plain. Anyone could have seen it, but Eden had seen it first.
+Lysette looked back at her form. "Sit."
 
-"Write Voss at the top," Lysette told the clerk.
+Clara peeled back Eden's collar and checked the bruise and the cut under the old bandage. Her fingers were gentle and annoyed.
 
-The clerk hesitated. "Supervisor, he's not a student."
+"You fought again," she said.
 
-"I can read," Lysette said. "Write him at the top."
+"Briefly."
 
-The committee member opened his mouth, then closed it.
+"You bled again."
 
-Lysette turned back to Rowan. "Where does this route go after the service corridor-"
+"Also briefly."
 
-Rowan traced the line with his finger. "Service corridor, south delivery road, then riverside maintenance path. If someone wanted to move supplies off grounds without passing the main gate, that's the way."
+Clara wrapped the shoulder with clean cloth and tied it off. "If you tear this before tomorrow, I will tie you to the infirmary bed."
 
-Mira frowned. "The riverside path is outside the wall."
+Piers grinned. "Romantic."
 
-"Outside the guarded grounds," Rowan said.
+Clara threw a roll of gauze at his head without looking.
 
-The words made the room feel colder. Lysette remembered the depot report, the torn ledger scrap, the copied keys. A staff route. A hidden exchange. A human crime with a human motive.
+"Ow," Piers said.
 
-"Riverside exchange," she said.
+"You'll live," Clara said.
 
-Rowan nodded. "It fits."
+The room felt almost normal for a minute. Bread. Bad jokes. Gauze. Rain drying on shoes by the door.
 
-Lysette gathered the papers into one stack. Her movements were careful and exact. "Take this to campus police. Not as an accusation, but as a timing lead."
+Lysette let herself have the minute.
 
-"Yes, Supervisor," Rowan said.
+Then she went back to the form.
 
-Squad Nine began to pack up, and clara tied the folder shut. Tomas took the copied sheets. Piers tucked the record slate under his arm. Mira checked her shield card at her belt.
+Harrow's inquiry was not just school trouble. It was a boundary. Students were not supposed to chase monsters through depots. Students were not supposed to fire mana shots off campus. Students were not supposed to know there was anything worse than gangs in the dark.
 
-Eden lingered a moment by the table.
+The system wanted them inside the lines.
 
-Lysette met his eyes. "You were late to first bell on Tuesday."
+The thing in North Lantern did not care about lines.
 
-Eden blinked. "I was."
+When the report was done, Lysette read it once, then again.
 
-"Don't make it a habit," she said.
+It was thin. It was safe. It would survive the office.
 
-It was not the thing she meant most. It was the thing she could say in a room full of clerks and committee members.
+Eden stood by the window, looking out at the courtyard where younger students crossed in groups.
 
-Eden nodded once. "I'll try."
+"Do you think they believe it?" he asked.
 
-Lysette watched Squad Nine leave. The pressure on her own squad was lighter than yesterday, but it was still there. A timing lead was still only a lead. A narrowed list still left her squad under suspicion.
+"The office?"
 
-Still, the record had moved. She looked down at Voss's name on the top sheet and tapped the paper once.
+"The city."
 
-Service-key access, a bad timing gap, and a riverside exchange point. The case was no longer staring at the wrong people. It was finally looking in the right direction.
+Lysette capped her pen.
 
-Lysette sat down at last and rolled her shoulders once. Her squad was not fully clear yet. Even so, the path forward was visible. She could work with that. She gathered the remaining sheets, labeled them in her clean hand, and locked the copies in the committee drawer before anyone could blur the timeline again. Tomorrow would bring more questions, but now they would start from the right name.
+"I think the city believes whatever lets it open shops tomorrow," she said.
+
+Eden nodded.
+
+That was the ugly truth of it. People needed normal. She needed normal too. But normal had teeth now.
+
+Clara packed her bag. "Everyone sleeps tonight. Real sleep. If I hear one of you did patrol heroics alone, I will know."
+
+She looked at Eden when she said it.
+
+Eden raised both hands. "I like sleep."
+
+Lysette almost laughed.
+
+Almost.
+
+After the others left, the room went quiet again. The route sketch lay on the desk between Lysette and Eden.
+
+Tomorrow night.
+
+North Lantern.
+
+Lysette gathered the papers into her bag. Her fingers brushed the torn sleeve where the woman at the depot had cut cloth instead of skin.
+
+She could still feel the wrongness of that face.
+
+"Eden," she said.
+
+He waited.
+
+"Tomorrow, if I tell you to pull back, you pull back."
+
+He hesitated.
+
+"That is the rule," she said.
+
+"I know."
+
+"Say yes."
+
+He looked at her, tired and stubborn and carrying something she could not name.
+
+"Yes," he said.
+
+It was probably a lie.
+
+Lysette took it anyway.
+
+She slung the bag over her shoulder and walked to the door.
+
+"Get some sleep," she said.
+
+"You too."
+
+She paused with her hand on the handle.
+
+"I don't sleep much before operations," she admitted.
+
+Eden's voice came quietly behind her. "Then at least close your eyes for a while. That's what people say, right?"
+
+It was such an ordinary thing to say.
+
+It made the room feel less cold.
+
+Lysette opened the door.
+
+"Tomorrow night," she said.
+
+"Tomorrow night."
+
+She left him there with the empty cups and the chalk dust and the map they were both pretending was only paper.
+
+Outside, the academy bells rang the hour. Students laughed on the stairs. A tram passed beyond the wall.
+
+Normal life held.
+
+For now.
+
+Lysette walked the corridor to the council office and handed Harrow the report before evening.
+
+He read it standing up.
+
+His eyes moved once over the lines, then once over her face.
+
+"This is the safe version," he said.
+
+"It is the version I can prove."
+
+Harrow tapped the paper. "The missing exchange worker is real. The route sketch is real. The patrol memo is real. You did not imagine this."
+
+Lysette held still.
+
+"Be careful," Harrow said. "Boring cases become dangerous when someone wants them to stay boring."
+
+He signed the receipt and gave her a copy.
+
+Lysette tucked it into her notebook.
+
+On the way out she passed the notice board. The missing-worker paper was still there, curled at one corner. Beside it someone had pinned a new tram schedule and a market holiday notice.
+
+The city kept putting ordinary paper over fear.
+
+Lysette touched the corner of the missing-worker notice and went back to the dorms.
+
+Tomorrow night, she would need more than paper. She would need luck, and a team that did not break, and one stubborn boy who kept too many secrets. Lysette hated that the plan depended on trust as much as timing. But trust was what they had, thin and real, and she would use it. She checked the names in her head once more: Rowan, Clara, Felix, Piers, Mira, Tomas, Eden. No one expendable. No one left behind.
+
+She also thought of the city around North Lantern. Tram workers. Shop owners. People going home with dinner in paper bags. A wrong move would not just hurt Squad Nine.
+
+Command mattered because panic made crowds stupid and fear made good people break.
+
+Lysette wrote one more line at the bottom of the plan.
+
+*Protect civilians first.*
+
+Then she underlined it once.
+
+If they forgot everything else tomorrow, they could not forget that.
+
+She folded the map once, then again, smaller each time until it fit in her palm. A small thing. A dangerous thing.
+
+Outside the office window, a tram bell rang and a student laughed at something on the stairs. The world kept moving.
+
+Lysette let it.
+
+Then she went to find Clara, because if Eden would not protect himself, she would make it harder for him to bleed in silence. That, at least, was a plan she could control when everything else in this case refused to stay still. She held on to it as she left the office and went to find Clara.
+
+
+The school settled around them, still loud, still alive.

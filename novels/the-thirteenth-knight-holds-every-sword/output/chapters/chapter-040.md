@@ -1,227 +1,1285 @@
-# Chapter 40: Scar Lines
+# Chapter 40: Count
 
-The Belmont clinic smelled like boiled cloth and mint.
+Mira Dosh counted the names.
 
-It was a small place in the lower city, tucked between a lamp shop and a stair that went up to three crowded flats. The front room had two chairs, one table, a kettle that never rested, and a bell over the door that rang too loudly for how small it was. Clara Belmont liked it.
+That was the only thing left that made sense.
 
-The school infirmary was clean and bright and full of rules. Home was narrow, warm, and full of people who came in wet boots and said sorry too much.
+The committee room was quiet.
 
-"Sorry," said the woman on the table now, gripping her own sleeve while Clara cut the cloth away from her arm.
+Too quiet.
 
-"You don't have to be sorry," Clara said.
+Piers was asleep on two chairs. Tomas was copying names with shaking hands. Rowan stared at the wall. Clara cleaned a cut on Eden's jaw without asking permission.
 
-"It's supper time."
+Lysette stood over the table.
 
-"Bleeding doesn't care about supper."
+Felix looked at the map.
 
-The woman's cut was long but shallow. A kitchen knife, bad luck, a rush to finish before the children came home. Easy work.
+Mira looked at the list.
 
-Clara washed her hands, set out clean bandage, and breathed in slowly.
+Sera Iven.
 
-Her Tenet was not a big spell. It did not come with light that filled a room or a song people could clap to. It was a warm pull in her palms when she chose to heal. The warmth went into the hurt place and asked the flesh to close.
+Leni.
 
-The price came back. Clara laid her hands over the cut. The skin warmed under her fingers. The torn edge softened and pulled together.
+Nera Vale.
 
-Across Clara's own forearm, in the same place, pain opened. She bit the inside of her cheek and kept her hands steady.
+Lysette Hollen.
 
-It was not the woman's blood. It was not the same cut. It was the feeling of it, sharp and hot, copied into Clara's body because that was how her healing worked. She felt every wound she healed. A bruise came as her own bruise. A burn came as her own burn. She had learned not to flinch where patients could see.
+Eden Wren.
 
-The woman let out a breath. "Oh."
+She circled the last two.
 
-"There," Clara said.
+Her pencil snapped.
 
-The cut closed to a pink line. Clara wrapped it anyway. People trusted bandages more than miracles.
+Everyone looked up.
 
-The pain in her own arm faded to a dull sting.
+"Sorry," she said.
 
-"Thank you, love," the woman said, already digging for coins.
+She wasn't.
 
-Clara's mother waved the coins away from behind the counter. "Pay next week. Take soup if there's any left."
+Eden sat still while Clara dabbed his jaw.
 
-When the bell rang and the woman went out into the cold, Clara sat down on the stool and flexed her fingers. Her arm still hurt.
+"Where did you get this?" Mira asked.
 
-She would not say that. Her mother would make her drink ginger tea and sit still for an hour. Sitting still was hard when the chair kept filling.
+Eden said, "Near the hatch."
 
-* * *
+Lysette's eyes narrowed.
 
-The week moved like that. Monday brought the knife cut, a boy with a split lip, and an old man who had slipped on the ice and bruised his ribs purple. Clara healed the lip and left the ribs alone.
+"Near."
 
-She could have helped the ribs. She wanted to. But bruised ribs meant a wide ache, and if she took that into her own chest she would be useless by evening. Her mother had taught her the hard part of healing: choose.
+"Yes."
 
-So she packed the old man's side with cloth, taped it, and told him to breathe slowly. He called her a kind girl and a mean one in the same sentence. Clara took both.
+Mira wanted to scream.
 
-On Tuesday two children came in with coughs and red cheeks. No wounds. Just winter. Clara made them warm drinks and listened to their breathing while her mother scolded their father for letting them run in the snow with wet socks.
+Instead she counted.
 
-On Wednesday a courier brought in a woman with a burn from a mana-lamp spill. Clara cooled it first with water, then used her Tenet for the worst of it.
+"Sixteen names on the old list," she said. "Nine new. Twenty-five."
 
-The burn rose on Clara's own wrist. She hissed through her teeth before she could stop herself.
+Clara's hand paused.
 
-"Clara?" her mother said.
+"Twenty-five missing?"
 
-"I'm fine."
+"Missing, targeted, or used," Mira said.
 
-Her mother gave her the look that meant she was not fine and they both knew it. Clara wrapped the woman's wrist and smiled until the woman left.
+The room felt smaller.
 
-Afterward she sat by the kettle and pressed her own burned-feeling wrist to the cool side of the table. The skin there was unmarked. The pain did not care.
+Rowan's voice was low. "Sera's on it."
 
-"You're taking too much," her mother said.
+Mira nodded.
 
-"I'm taking enough."
+She hated that nod.
 
-"That's the same thing with you."
+Tomas whispered, "My name was in the tunnel."
 
-Clara looked at the little front room. The empty chair, the clean bandages, and the bell over the door.
+Clara touched his shoulder.
 
-"People come here because they need enough," she said.
+Mira kept going.
 
-Her mother sighed and poured tea. "Drink."
+"If this is a count," she said, "then it's not random. It's a list. Someone is collecting."
 
-Clara drank.
+Eden said, "Or feeding."
 
-By Thursday morning her shoulder still remembered the bruise from the old man's ribs, even though she had left that wound alone. That was the other cruel part. Sometimes pain lingered in the body just from wanting to help.
+The word made Piers wake up.
 
-A little girl came in with her father before noon, crying over a finger caught in a door. The nail was broken and dark.
+"What?"
 
-Clara could have wrapped it and sent her home. She looked at the child's wet face and reached for the warm pull instead.
+"Nothing," Lysette said.
 
-"Small," she told herself.
+Too late.
 
-The nail bed knit. Clara felt a bright stab in her own finger and curled her toes inside her boots so she would not jerk away.
+Piers sat up.
 
-The girl stopped crying. The father thanked her three times. Clara smiled and hid her hand in her apron pocket until the sting faded to a throb.
+His face was pale.
 
-* * *
+"Say it," he said.
 
-The graft patient came on Thursday, just before dark. The bell rang hard. Cold air rushed in with a man who smelled of river mud and old blood.
+Mira looked at him.
 
-He was middle-aged, thin, with a dock worker's shoulders and a coat too light for winter. One arm was clutched tight against his chest. His face was gray with pain.
+He deserved the truth.
 
-"Help him," said the woman holding him up. Her voice was sharp with fear. "Please."
+"We think the gate uses names," she said.
 
-Clara was already moving. They got him to the table. Clara cut the coat away.
+Piers swallowed.
 
-The room went quiet. Under the cloth, his shoulder and upper arm were marked with scars.
+Tomas looked sick.
 
-Not cuts from one bad night. Not burns. Lines.
+Rowan clenched his fists.
 
-They ran in narrow bands around the arm and over the shoulder, some old and pale, some newer and red. In places they crossed. In places they curled into tight loops, as if something had been tied there and pulled and tied again.
+Clara went very still.
 
-Clara had seen metal grafts in school books. Plates and bolts fixed to bone. Ugly, but clean in their own way.
+Lysette said, "So we stop giving it names."
 
-This was not metal. This was flesh that had been made to hold something it should not have held.
+Mira laughed once.
 
-"Who did this?" Clara's mother asked.
+No humor.
 
-The man shook his head hard. His eyes were wide and wet.
+"It's already got them."
 
-"Sit still," Clara said. "I'm going to look."
+Silence.
 
-He flinched when she touched near the shoulder. The scars were warm. The newest ones were swollen. Under the skin she felt a wrongness, a deep ache that did not sit like a broken bone.
+Mira looked down at the list.
 
-A graft.
+She had always liked numbers.
 
-The word came from lessons and rumors, ugly and simple. A graft was when someone forced a piece of Hush work into a living body. Not a true change. Not a clean one. Just pain and damage made to stay.
+Numbers were honest.
 
-Clara swallowed.
+This number was honest too.
 
-"Did a creature do this?" she asked.
+Twenty-five.
 
-The woman holding him looked at the floor.
+Too many.
 
-The man made a small sound. "It had my foreman's face."
+She felt fear then.
 
-Clara's hands went still. She did not know what could wear a borrowed face, and this was not the place to guess. Proof was not the point in a room with blood on the table.
+Real fear.
 
-"All right," she said softly. "All right. Look at me."
+Not jump-scare fear.
 
-His eyes found hers.
+The slow kind.
 
-"I'm Clara," she said. "This is my family's clinic. I'm going to help with the pain and the worst of the tear. It will hurt. Then it will hurt less."
+The kind that made the map feel bigger than them.
 
-It would hurt her too. She washed her hands. Her mother brought the clean cloth and the boiled water. The kettle clicked behind them.
+She put the pencil down.
 
-Clara placed her palms over the newest scar line where the skin had split. She called the warmth.
+"I'm scared," she said.
 
-It came. The split skin began to close. The pain hit Clara's shoulder like a hook.
+No one made a joke.
 
-She saw white at the edge of her sight. Her own shoulder burned and pulled, as if the scar lines were being drawn into her. She felt the deep wrong ache under it too, a sick twist that made her stomach turn.
+Rowan nodded.
 
-She kept her hands there. The man gasped. Clara breathed through her teeth, in, and out. In.
+"Me too," he said.
 
-"Stay with me," she said, and did not know if she meant him or herself.
+Clara whispered, "Me too."
 
-The torn place closed, the swelling eased a little, and not all of it. She could not take all of it. If she tried, she would be on the floor and no good to anyone.
+Tomas nodded hard.
 
-She pulled her hands back. The pain stayed in her shoulder, hot and mean. Clara sat down hard on the stool.
+Piers raised a hand. "Terrified."
 
-"Clara," her mother said.
+Felix said, "Yeah."
 
-"I'm all right."
+Lysette looked at Eden.
 
-It was not true. It was close enough to be useful. The man lay back, breathing easier. His face had some color now. The scar lines were still there, pale and ugly under the lamplight.
+Eden said, "Yes."
 
-Scar lines. Not metal, and that mattered.
+Mira breathed.
 
-"Can you take them off?" the woman asked.
+Okay.
 
-Clara shook her head. "No, not like this. I can close what is torn. I can ease some pain, but I can't pull this out of him."
+Scared together.
 
-The woman bit her lip. "He said it came from the dark place. He said they took people."
+Better.
 
-Clara looked at the man. He stared at the ceiling as if the ceiling might turn into a face.
+She picked up a new pencil.
 
-"Where?" Clara asked.
+"Then we count better," she said.
 
-His mouth moved. At first no sound came, and clara waited. She did not push. Pushing made hurt things go quiet.
+Lysette nodded.
 
-The man swallowed.
+"Count everything," she said. "Names. Places. Times. Who saw what."
 
-"South," he said.
+Mira wrote at the top of a new page.
 
-The word hung in the warm little room. Clara felt her mother's eyes on her.
+*MAWGATE COUNT.*
 
-"South where?" her mother asked.
+She underlined it.
 
-The man closed his eyes. His face twisted, not from the shoulder this time. From memory.
+Then she wrote Sera's name first.
 
-"South," he said again, weaker.
+Not as a number.
 
-Then he would say no more.
+As a person.
 
-* * *
+"We get her back," Mira said.
 
-They kept him for an hour.
+No one corrected her.
 
-Clara's mother gave him broth. Clara changed the dressing and wrote the scar pattern in the clinic book so she would not forget it. Her shoulder ached the whole time, a borrowed pain with no mark.
+Not even Eden.
 
-Before he left, she made him drink water and eat a spoon of soup. His hands shook around the cup.
+Mira held on to that.
 
-"Do not go back there," Clara said.
+The count took all day.
 
-The man gave a tired laugh that had no humor in it. "People like me don't choose where work is."
+Mira made columns.
 
-Clara hated that answer because it was true.
+Name.
 
-She packed a small bundle of clean cloth and salve for the woman beside him. "Change this tomorrow. If the skin turns hot, come back."
+Last seen.
 
-The woman nodded. Her eyes kept dropping to the scar lines. When the man and the woman finally left, the bell rang behind them and the room felt too big. Clara stood at the table and looked at the bowl of bloody water.
+Place.
 
-Scar lines, not metal. A face that was not his foreman's. South. She washed her hands until the water ran clear.
+Voice heard.
 
-Her mother came to her side. "You should rest."
+Object remembered.
 
-"In a bit."
+Survivor.
 
-"Clara."
+The last column stayed mostly empty.
 
-"In a bit," Clara said again.
+That made her furious.
 
-She dried her hands and reached for the clinic book. Her shoulder throbbed when she moved. She welcomed the pain a little. It meant the healing had been real.
+Piers brought chalk.
 
-Outside, the lower city was dark and noisy and alive. Somewhere south of it, someone was making scars like that.
+Tomas brought copies.
 
-Clara wrote the date, the time, and one word under the man's name. SOUTH.
+Felix brought patrol schedules.
 
-She closed the book and rested her hand on the cover. Her shoulder still hurt. The clinic still smelled like mint and boiled cloth. The bell over the door was quiet for once.
+Clara brought clinic files.
 
-None of that made the word feel any smaller.
+Rowan brought tea and stood around like a pillar.
+
+Lysette brought authority.
+
+Eden brought silence.
+
+Mira used all of it.
+
+By afternoon the board was full.
+
+Twenty-five names.
+
+Six likely survivors.
+
+Nineteen unknown.
+
+She circled Sera's name.
+
+Still unknown.
+
+Clara sat beside her.
+
+"We'll find her," Clara said.
+
+Mira wanted to believe her.
+
+She nodded.
+
+"Yes."
+
+Lysette pointed at the cluster.
+
+"Three zones," she said. "Chapel. Weir. Laundry."
+
+Mira tapped the map.
+
+"All feed to one point."
+
+tunnel Mawgate.
+
+The bad door.
+
+Rowan said, "Then we go to the door."
+
+Lysette said, "We go with a plan."
+
+Felix said, "We need to cut the bells."
+
+Clara said, "We need med stations."
+
+Piers said, "We need snacks."
+
+Mira said, "We need to not die."
+
+Everyone looked at her.
+
+She shrugged.
+
+"It should be on the list."
+
+Tomas wrote *snacks* and *not die* on a scrap paper.
+
+Piers nodded seriously.
+
+Mira almost laughed.
+
+Almost.
+
+She looked at Eden.
+
+He was staring at the map.
+
+At the chapel side.
+
+At the place he had gone alone.
+
+Mira leaned close.
+
+"Next time," she whispered, "I map your route before you sneak out."
+
+Eden looked at her.
+
+"How did you—"
+
+"I'm not stupid."
+
+He closed his mouth.
+
+Mira nodded.
+
+Good.
+
+She wrote one more line.
+
+*No one alone.*
+
+She underlined it three times.
+
+The count was ugly.
+
+The board was ugly.
+
+The plan would be ugly.
+
+But it was theirs.
+
+Mira capped the pencil.
+
+"Okay," she said. "Now we know how big it is."
+
+Lysette nodded.
+
+"Now we make it smaller."
+
+Mira looked at Sera's name.
+
+"One person at a time," she said.
+
+The room held.
+
+For now, that was enough.
+
+Night came.
+
+The board stayed lit.
+
+Mira finally put the pencil down.
+
+Her fingers were cramped.
+
+Clara made her open and close her hands.
+
+"You're not a machine," Clara said.
+
+"Machines don't panic."
+
+"Yes they do. They smoke."
+
+Piers pointed. "Like us."
+
+Mira threw a cloth at him.
+
+Lysette rolled the map.
+
+"Enough for today."
+
+No one moved.
+
+The board was too heavy.
+
+Twenty-five names.
+
+Sera.
+
+Leni.
+
+Their own.
+
+Rowan broke the silence.
+
+"We'll bring them back."
+
+Mira looked at him.
+
+"How?"
+
+Rowan shrugged.
+
+"We go in. We hold. We pull them out."
+
+Simple.
+
+Impossible.
+
+Mira nodded.
+
+"Okay," she said.
+
+Felix stood.
+
+"I'll map the roof lines."
+
+Clara stood.
+
+"I'll prep med kits."
+
+Tomas stood.
+
+"I'll carry."
+
+Piers stood.
+
+"I'll... also carry."
+
+Eden stood.
+
+"I'll scout the hatch."
+
+"No," Lysette and Mira said together.
+
+Eden blinked.
+
+Lysette said, "You'll scout with us."
+
+He paused.
+
+Then nodded.
+
+"With us."
+
+Mira wrote one last thing.
+
+*Team goes in together.*
+
+She circled it.
+
+The count was done.
+
+Now came the hard part.
+
+Mira did not sleep.
+
+She stayed in the committee room with the board.
+
+The names stared back.
+
+She rearranged them.
+
+By location.
+
+By date.
+
+By last voice heard.
+
+A pattern appeared.
+
+The ones heard after vanishing were always near bells.
+
+Chapel.
+
+Weir.
+
+Laundry.
+
+The ones who came back empty were near drains.
+
+She drew a line.
+
+Bells to call.
+
+Drains to carry.
+
+Gate to keep.
+
+Her pencil shook.
+
+She wrote it down anyway.
+
+When dawn came, Lysette found her asleep on the floor with the board above her.
+
+Lysette didn't wake her.
+
+She put a coat over her.
+
+Mira woke an hour later with ink on her cheek.
+
+Piers saw it and said nothing.
+
+For once.
+
+Mira sat up.
+
+The board was still there.
+
+The pattern still held.
+
+She stood.
+
+"Lysette," she said.
+
+Lysette looked up.
+
+"I know how it moves."
+
+Lysette came over.
+
+Mira showed her.
+
+Bells. Drains. Gate.
+
+Lysette's face hardened.
+
+"That's a system," she said.
+
+"Yes."
+
+Systems could be broken.
+
+Mira felt something close to hope.
+
+Small.
+
+Sharp.
+
+Useful.
+
+She gathered the chalk.
+
+"Let's break it," she said.
+
+Lysette nodded.
+
+"Together."
+
+Mira looked at the names.
+
+Sera Iven.
+
+Wait for us.
+
+She packed the map.
+
+The count was done.
+
+The hunt was next.
+
+Lysette called the final meeting before midnight.
+
+No one complained.
+
+They were past complaining.
+
+The board showed the full map.
+
+Bells.
+
+Drains.
+
+Gate.
+
+Twenty-five names.
+
+Six likely survivors.
+
+Lysette pointed.
+
+"We don't break everything at once. We break the bell line first. No calls. No lures. Then we go in."
+
+Felix nodded. "I can cut the junctions."
+
+"With me," Lysette said.
+
+Mira tapped the drain line.
+
+"I mark the route. If it loops, I catch it."
+
+Rowan raised his shield hand.
+
+"Front."
+
+Clara lifted the med case.
+
+"Behind front."
+
+Tomas swallowed.
+
+"I'll carry rope."
+
+Piers said, "I'll carry Tomas if needed."
+
+Tomas looked offended.
+
+Eden said, "I'll take point with Rowan."
+
+Lysette looked at him.
+
+"No solo."
+
+"With Rowan."
+
+Rowan grinned.
+
+"Big and bigger."
+
+Eden sighed.
+
+Mira smirked.
+
+The room felt ready.
+
+Not safe.
+
+Ready.
+
+Lysette looked at the names.
+
+Sera Iven.
+
+Leni.
+
+The others.
+
+"Tomorrow," she said. "We cut the bells."
+
+Everyone nodded.
+
+Mira erased one corner of the board and rewrote it cleaner.
+
+Clara checked the med kit.
+
+Felix checked [Nera].
+
+Rowan rolled his shoulders.
+
+Tomas tied and retied the rope.
+
+Piers packed sand.
+
+No one asked.
+
+Eden looked at the map.
+
+The circle mark from the drain was still in his memory.
+
+He had not told them.
+
+He would.
+
+Soon.
+
+When it mattered.
+
+For now, the squad had a plan.
+
+He put his hand on the table.
+
+"Together," he said.
+
+Lysette nodded.
+
+"Together."
+
+Mira capped her marker.
+
+Piers whispered, "Team B for brave."
+
+Mira didn't kick him.
+
+Progress.
+
+The lamp burned low.
+
+The board waited.
+
+Tomorrow the bells would stop.
+
+And Mawgate tunnel would hear them anyway.
+
+Mira woke to the coat over her shoulders.
+
+Lysette's coat.
+
+She sat up fast.
+
+Lysette was at the table, writing.
+
+"You should have woken me," Mira said.
+
+"You were dead."
+
+"Rude."
+
+"Accurate."
+
+Mira rubbed her face.
+
+Ink.
+
+Great.
+
+She looked at the board.
+
+The pattern was still there.
+
+Bells. Drains. Gate.
+
+"It works," she said.
+
+Lysette nodded.
+
+"It works."
+
+Mira stood.
+
+Her legs ached.
+
+Her head ached.
+
+She felt good.
+
+"We can break it," she said.
+
+Lysette looked at her.
+
+"Yes."
+
+No maybe.
+
+Mira smiled.
+
+Piers came in with tea.
+
+He saw Mira's face.
+
+"Why is there writing on your face?"
+
+Mira froze.
+
+Lysette sipped her tea.
+
+Piers grinned.
+
+Mira chased him out of the room.
+
+Lysette let herself smile.
+
+Just once.
+
+Then she looked back at the map.
+
+Tomorrow.
+
+Bells first.
+
+Then the gate.
+
+Then Sera.
+
+One by one.
+
+No one alone.
+
+The squad gathered at dawn.
+
+No one was late.
+
+That alone felt like a miracle.
+
+Piers yawned.
+
+Mira hit him with a folder.
+
+"Awake?"
+
+"Painfully."
+
+Rowan bounced on his heels.
+
+Clara checked his bandage.
+
+Felix checked [Nera].
+
+Tomas checked the rope.
+
+Lysette checked the map.
+
+Eden checked the exits.
+
+Old habits.
+
+He caught Mira watching him.
+
+She raised an eyebrow.
+
+He stopped.
+
+She nodded.
+
+Progress.
+
+Lysette rolled up the map.
+
+"Bell line first," she said. "Felix, Eden, with me. The rest hold the yard and keep civilians away."
+
+Rowan frowned.
+
+"I want in."
+
+"You are in. You're the wall."
+
+Rowan accepted this.
+
+Clara handed out cloth masks.
+
+"Just in case."
+
+Piers took one and put it on his forehead.
+
+"No," Clara said.
+
+He moved it.
+
+Mira passed out chalk.
+
+Tomas passed out water.
+
+The squad looked like a bad parade.
+
+Eden almost smiled.
+
+Lysette looked at them.
+
+Young. Tired. Scared.
+
+Still here.
+
+"Listen," she said.
+
+They listened.
+
+"We cut the bells. We don't chase voices. We come back."
+
+Simple.
+
+Mira said, "Then we go down."
+
+Lysette gave her a look.
+
+"Then we plan to go down."
+
+Mira grinned.
+
+Same thing.
+
+Eden looked at the chapel.
+
+The hatch.
+
+The drain.
+
+The gate below.
+
+Sera.
+
+Leni.
+
+The names.
+
+"Let's go," he said.
+
+They moved.
+
+Together.
+
+The morning bells of Hallowcrest rang.
+
+Normal bells.
+
+For now.
+
+Eden counted the sound.
+
+One.
+
+Two.
+
+Three.
+
+No delay.
+
+He held onto that.
+
+The dark could wait one more hour.
+
+The squad was coming.
+
+Before they moved, Clara pulled Eden aside.
+
+"Your arm," she said.
+
+"It's fine."
+
+She unwrapped it.
+
+Not fine.
+
+Red. Swollen.
+
+"Idiot," she said.
+
+"Efficient idiot."
+
+"That's not a thing."
+
+She cleaned it.
+
+He hissed.
+
+"Good," she said. "Pain means you feel it."
+
+"I'd prefer less feeling."
+
+"Then stop getting cut."
+
+He nodded.
+
+She wrapped it again.
+
+Tighter.
+
+"Thank you," he said.
+
+Clara looked at him.
+
+"Come back," she said.
+
+He paused.
+
+"I'm just cutting a bell line."
+
+"Come back anyway."
+
+Eden nodded.
+
+"Okay."
+
+Mira called from the yard.
+
+"Move, lovebirds!"
+
+Clara went red.
+
+Eden choked.
+
+"We are not—" Clara began.
+
+Mira was already gone.
+
+Lysette shouted, "Focus!"
+
+Eden pulled his coat on.
+
+The arm hurt.
+
+The face burned.
+
+The squad was loud.
+
+He could live with that.
+
+He stepped into the yard.
+
+Rowan bumped his shoulder.
+
+Felix handed him a coil cutter.
+
+Tomas gave him rope.
+
+Piers gave him sand.
+
+"Why?" Eden asked.
+
+Piers shrugged.
+
+"Sand is versatile."
+
+Eden took the sand.
+
+Lysette looked at the sky.
+
+Grey. Cold.
+
+"Go," she said.
+
+They went.
+
+The bell line junction under the chapel stairs was dark and dusty.
+
+Felix opened the panel.
+
+Eden held the lamp.
+
+Lysette watched the door.
+
+The wires were there.
+
+Old copper.
+
+New thread.
+
+Felix cut the thread.
+
+The line went dead.
+
+One.
+
+They moved to the second.
+
+Cut.
+
+Two.
+
+The third was near the laundry drain.
+
+Mira marked the path.
+
+Rowan guarded.
+
+Clara watched the street.
+
+Tomas and Piers carried the tools.
+
+Eden knelt at the box.
+
+Cut.
+
+Three.
+
+The city went a little quieter.
+
+No one else would notice.
+
+Eden did.
+
+The pressure in his teeth eased.
+
+Lysette looked at him.
+
+"Done?"
+
+"For now."
+
+She nodded.
+
+"Back."
+
+They returned to the yard.
+
+Muddy. Cold. Alive.
+
+Mira checked the map.
+
+"Three down."
+
+"Good," Lysette said.
+
+Eden looked at the hatch.
+
+The bell lines were cut.
+
+The gate was still there.
+
+The names were still there.
+
+Sera.
+
+Tomorrow they would go deeper.
+
+He tightened his grip on the coil cutter.
+
+Not a weapon.
+
+Enough.
+
+For now.
+
+After the bell lines were cut, the squad sat in the yard.
+
+No one cheered.
+
+The work was too small for that.
+
+Three wires.
+
+A city full of dark.
+
+But Mira marked them on the map.
+
+Three red X's.
+
+"Done," she said.
+
+Lysette nodded.
+
+Felix packed the cutter.
+
+Rowan rolled his shoulders.
+
+Clara counted heads.
+
+Tomas drank water.
+
+Piers lay in the grass.
+
+Eden looked at the chapel.
+
+The hatch was still chained.
+
+The stone was quiet.
+
+No hum.
+
+No bell.
+
+He let out a breath.
+
+Lysette sat beside him.
+
+"You told me about the circle," she said.
+
+"Yes."
+
+"Anything else?"
+
+The question was soft.
+
+Heavy.
+
+Eden looked at the squad.
+
+Mira arguing with Piers.
+
+Rowan laughing.
+
+Clara smiling tiredly.
+
+Felix watching the roof.
+
+Tomas tying knots.
+
+He could say it.
+
+The hood.
+
+The other nights.
+
+The names he carried.
+
+He almost did.
+
+"Not now," he said.
+
+Lysette's jaw tightened.
+
+But she nodded.
+
+"Later."
+
+"Later."
+
+She stood.
+
+"Everyone inside. We plan the next descent."
+
+Mira groaned.
+
+"Planning again?"
+
+"Planning keeps you alive."
+
+"Debatable."
+
+"Mira."
+
+"Fine."
+
+They went in.
+
+The committee room was warm.
+
+The board was full.
+
+Mira added the three X's.
+
+Lysette wrote the next steps.
+
+Clara packed med kits.
+
+Felix drew sight lines.
+
+Rowan and Tomas checked rope.
+
+Piers made labels.
+
+Eden stood at the edge.
+
+He watched them.
+
+The circle mark.
+
+The door.
+
+The name-count.
+
+The borrowed voices.
+
+The gate below.
+
+He did not know what waited past that door.
+
+He knew who would go with him.
+
+That changed the math.
+
+Lysette looked up.
+
+"Eden."
+
+He met her eyes.
+
+"Together," she said.
+
+He nodded.
+
+"Together."
+
+Mira wrote it on the board.
+
+TOGETHER.
+
+Underlined.
+
+Twice.
+
+The squad got to work.
+
+Outside, Norhaven moved through another day.
+
+Under it, Mawgate waited.
+
+The count was rising.
+
+So was the squad.
+
+Eden picked up a rope coil.
+
+"Let's finish this," he said.
+
+Rowan grinned.
+
+Piers cheered.
+
+Mira threw chalk at Piers.
+
+Lysette sighed.
+
+Clara smiled.
+
+Felix checked the coil.
+
+Tomas said, "Please don't die."
+
+No one promised.
+
+They just kept working.
+
+That was their answer.
+
+Mira looked at Sera's name one more time. The ink had smudged where her hand rested. She traced it once, careful, then closed the ledger. Tomorrow they would move. Tonight the count held. Twenty-five names. Eight people in this room. She would make the math change.

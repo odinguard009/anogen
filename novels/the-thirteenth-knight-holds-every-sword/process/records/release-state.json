@@ -1,0 +1,65 @@
+{
+  "reset": "2026-12-21",
+  "note": "Arc 0 complete; warnings cleared (canon_check+calendar_check 0). Assets updated 2026-12-22.",
+  "releases": [
+    {
+      "arc": 0,
+      "chapters": "001-010",
+      "tag": "arc-0-ch001-010-by-opencode",
+      "url": "https://github.com/odinguard009/anogen/releases/tag/arc-0-ch001-010-by-opencode",
+      "assets": [
+        "The-Thirteenth-Knight-Holds-Every-Sword_Arc-0_Ch-001-010_By-Opencode.epub",
+        "The-Thirteenth-Knight-Holds-Every-Sword_Arc-0_Ch-001-010_By-Opencode.docx"
+      ],
+      "by": "Opencode",
+      "date": "2026-12-21",
+      "updated": "2026-12-22",
+      "update_note": "CH-007/010 wordcount top-up; hook continuity; Vault Card prose shown (CH-002/004/008); wrong surnames fixed (CH-002..004). Assets re-uploaded."
+    },
+    {
+      "tag": "ch001-020-by-opencode",
+      "from": 1,
+      "to": 20,
+      "cumulative": true,
+      "by": "Opencode"
+    },
+    {
+      "tag": "ch001-030-by-opencode",
+      "from": 1,
+      "to": 30,
+      "cumulative": true,
+      "by": "Opencode"
+    },
+    {
+      "tag": "ch001-040-by-opencode",
+      "from": 1,
+      "to": 40,
+      "cumulative": true,
+      "by": "Opencode"
+    },
+    {
+      "tag": "ch001-050-by-opencode",
+      "from": 1,
+      "to": 50,
+      "cumulative": true,
+      "by": "Opencode"
+    },
+    {
+      "tag": "ch001-054-by-opencode",
+      "from": 1,
+      "to": 54,
+      "cumulative": true,
+      "by": "Opencode"
+    }
+  ],
+  "latest_tag": "ch001-020-by-opencode",
+  "latest_range": "001-020",
+  "latest_url": "https://github.com/odinguard009/anogen/releases/tag/ch001-020-by-opencode",
+  "latest": {
+    "tag": "ch001-054-by-opencode",
+    "from": 1,
+    "to": 54,
+    "cumulative": true,
+    "by": "Opencode"
+  }
+}

@@ -1,188 +1,565 @@
-# Chapter 17: Gear Night
+# Chapter 17: Canteen Noise
 
-The Assembly hall at Hallowcrest was wide enough to hold the whole year at once, with rows of iron chairs, a stone floor worn smooth by boots, and tall windows that let in the gray Monday morning light. A long table had been set near the stage for the ball papers, and another table stood by the side door with a wooden box on it. Eden stood with Squad Nine in the middle row, close enough to see the box and far enough to look like he was only waiting for class to end.
+By Wednesday the rumor had learned to walk faster than the truth.
 
-It was Monday, 16 November, and the hall smelled of wet coats and old chalk.
+Eden Wren heard it three times before first bell.
 
-The ball slips were being collected first. Students came up in pairs or in stiff little groups, handed over folded paper, and tried to look as if they had never cared about any of it. Rowan stood beside Clara with his slip held too tight. Clara held hers flat and neat, as if it were a bandage she did not want to wrinkle.
+A girl from Year 4 said someone had seen a ghost at North Lantern. A boy from the tram club said patrol had found a secret room full of masks. A third student, whispering too loudly near the stair, said Hallowcrest's discipline committee was hiding a missing-body case.
 
-Felix leaned toward Eden. "If he drops it, do I catch him or the paper?"
+None of them had Sera Iven's name right.
 
-"The paper," Eden said. "He can stand up by himself."
+That was almost worse.
 
-Felix nodded as if this was wise. Rowan reached the table, put his slip down, and knocked Clara's with his knuckle by accident. Clara caught both before they slid off. The clerk at the table gave them a tired look.
+Eden kept his tray balanced and followed Rowan Tallis through the canteen line.
 
-"Names are already on them," Clara said.
+The Hallowcrest canteen at noon was a kind of war with spoons. Steam rose from the soup pots. Bread trays vanished under hands. Students shouted over each other about drills, exams, and who had stolen whose seat. A mana heater rattled in the corner, making the windows sweat.
 
-The clerk checked, grunted, and pushed the slips into the stack.
+Normal.
 
-Rowan came back red in the ears. "I did that well."
+He had missed normal enough to know how much work it took.
 
-"You almost threw it at the floor," Clara said.
+He set his bowl down and felt the heat through the ceramic. The canteen mana heater made the air dry, but the floor near the door still held winter from outside. Students came in with red ears and wet hems, tapped Item Vault Cards at the side counter, and pulled out lunch tokens, spare gloves, handkerchiefs. The little clicks of Aiwa-spark were so common no one looked up.
 
-"But I did not."
+A Year 3 boy dropped his card. It skittered under a table.
 
-Clara looked at him for one second, then looked away. "Yes. You did not."
+Tomas bent, picked it up, and handed it back without making a big deal.
 
-Eden watched the line move. Princess Seraphine of Crown Aurenmark came up from the front row when the committee called her house group. She wore a red ribbon at her wrist and carried her slip between two fingers, smiling as if the whole room had been arranged for her. When she passed Eden's row, her eyes moved once to him and then away.
+The boy mumbled thanks and ran.
 
-It was quick. Most people would have missed it. Eden did not miss it. He also did not give it anything back. A look could turn into talk, and talk could turn into trouble. He kept his eyes on the stage and let the moment pass like it belonged to someone else.
+Eden watched it happen and thought, absurdly, that this was what a school was supposed to be. Small lost things returned before they became stories.
 
-Lysette Hollen stood by the side wall with a folder against her coat, doing committee rounds. She was not smiling. She watched the table, the line, and the students who thought nobody was watching them. When her eyes passed over Eden, he looked at the stage like a man with no thoughts at all.
+Rowan leaned down. "Bread or rice?"
 
-The second table was the one that mattered. Sergeant Okoru came in from the yard door with his sleeves rolled up and his one arm bare. He set a stack of keys on the table beside the wooden box and looked over the hall until the noise dropped.
+"Bread," Eden said.
 
-"Gear prep nights," he said.
+Rowan took four rolls.
 
-The hall went quieter. Gear prep was dull work, but it was the kind of dull work that decided who got the easy evening and who got the cold one.
+"For who?" Eden asked.
 
-Okoru tapped the box. "Each squad draws one night. You go to the store room, check the assigned gear, count it, lock it, return the key. No trading after the draw. No stories after the draw."
+"Us."
 
-Felix whispered, "I have a story already." "No," Eden said.
+"There are two of us."
 
-Okoru's eyes moved toward their row. Felix stood straighter. A committee clerk sat behind the box with the draw slips. He was young, with ink on his fingers and a neat collar that did not fit his neck. Eden had seen him in the office before, carrying papers and looking useful.
+Rowan looked at the rolls as if counting them might offend them. "And Piers."
 
-The first squads went up. Some boys cheered when they got later nights. One girl groaned when she got Thursday and made it sound like she had been sent to war.
+Piers appeared on cue, tray already overloaded. "I heard my name and assumed food."
 
-When Squad Nine was called, Rowan went up first because Rowan always went first.
+Mira followed behind him with one cup of tea and no patience. "You assumed correctly and still shamefully."
 
-"Draw," Okoru said.
+They found a table near the wall. Clara arrived with Tomas and Felix, both carrying extra chairs because the table had six seats and Squad Nine had eight bodies and too many elbows.
 
-Rowan reached into the box. The clerk's hand moved at the same time. It was a small movement, the kind a person made when they were adjusting a box that did not need adjusting. He tilted the wooden side toward Rowan by a finger's width.
+Lysette Hollen came last.
 
-Rowan's hand went in at the angle the tilt made. He pulled out a slip.
+She set her folder down before she sat. Even in the canteen she looked like a report was about to happen.
 
-The clerk looked at it before Rowan did. That was another small thing.
+"Eat," Clara told her.
 
-"Monday," Rowan said.
+"I am eating," Lysette said.
 
-There were a few laughs from the older rows. Monday was the first night, the cold one, the one before people had settled into the week.
+She had not touched her food.
 
-Felix clapped once. "We get it over with." Clara looked at Rowan and said, "That means tonight."
+Eden tore his bread and listened.
 
-"Tonight is fine," Rowan said. He said it too fast, the way he said things when he had already decided to be useful.
+The canteen noise rolled around them. Forks, laughter, boots, a dropped cup, someone cursing at soup. Under it all, the same rumor kept changing shape.
 
-Eden looked at the clerk.
+*Mask room.*
 
-The clerk had his face down now, sorting the next slips. His hands were steady. His collar still did not fit. There was nothing on him that said guilty. There was only the tilt of the box, the quick look at the slip, and the fact that Squad Nine now had the lake store on the emptiest night.
+*Missing body.*
 
-Eden kept his face flat. He wanted to know who had made that hand move. He wanted to know why Monday mattered. He did not have enough to say either out loud.
+*Ghost.*
 
-* * *
+He looked at the table.
 
-The yard behind the Assembly hall was packed dirt edged with stone, marked with white lines for drills. Practice lances and blunt shields stood by the wall in issue slots. Beyond the yard, the school grounds fell away toward trees and the path that led down past the inner wall to the old lake store.
+Piers was trying to stack carrot slices into a tower. Tomas was pretending not to help. Rowan had given Clara the better roll without making it obvious. Felix read a folded bulletin and watched the room over the edge of the paper. Mira stirred tea she had no intention of drinking.
 
-Okoru walked the squad out after the draw.
+A squad.
 
-"Distance," he said. "If you do not know distance, you do not know a fight."
+A real one.
 
-He pointed with his chin at Rowan. "Spear."
+The thought was dangerous because it felt warm.
 
-Rowan lifted a practice lance. The wooden shaft was scarred from years of hands.
+Lysette opened her folder a crack.
 
-"Ten steps," Okoru said. "A lance owns about ten steps if the hands are good. Closer than that, you are in trouble. Farther than that, you are waiting."
+"Patrol accepted Bram's confirmation," she said quietly. "The fake statement is now officially fake."
 
-He made Rowan walk it out. Rowan paced ten steps from the line, then turned and set the practice lance. From where Eden stood, ten steps looked close enough to see a person's eyes and far enough to die before you reached them.
+Piers clapped once.
 
-"That is lance distance," Okoru said. "You step in late, you get the point. You step in early, you eat the shaft."
+Lysette pointed a spoon at him. "Quietly."
 
-He pointed at a cadet with a practice crossbow. "Bolt."
+Piers clapped once more, softer.
 
-"Thirty," the cadet said.
+Mira said, "Celebration."
 
-The cadet paced thirty steps. The yard suddenly felt wider.
+Felix folded the bulletin. "It only means someone lied on paper. We knew that."
 
-"About thirty," Okoru said. "If the shooter is calm and the lane is clean. Thirty steps is far enough to feel safe and close enough to be dead."
+"We knew," Lysette said. "Now the city knows."
 
-Then he looked at Felix. Felix raised the practice rifle from the issue slot with both hands, careful as if it might insult him.
+Eden chewed bread and said nothing.
 
-"Gun," Okoru said. "Fifty steps, if you know what you are doing. More, if you are lucky. Lucky does not count in drills."
+The city knowing and the city acting were different animals.
 
-Felix squinted down the yard as if fifty steps were a personal insult. "Fifty is a lot."
+"Any move on Sera?" Clara asked.
 
-"Fifty is a lot until someone can see you," Okoru said.
+Lysette's voice dropped. "Patrol posted a notice. No search team. No new witness."
 
-Felix nodded. "I never count on lucky."
+No urgency.
 
-"Good," Okoru said. "Your hands are bad enough without it."
+A missing lamp worker did not bend schedules.
 
-A few students laughed. Felix smiled and took the laugh like he had paid for it. Okoru made them run the yard.
+Eden watched a first-year laugh at the next table and felt the old cold pass through him.
 
-It was not a long run, but it was fast, and the cold air bit Eden's throat. Boots hit dirt. Someone cursed. Someone else slipped and caught himself. By the time Okoru raised his hand, half the line was breathing hard.
+Sera Iven had laughed somewhere too. Had closed a shop. Had looked at someone she almost recognized.
 
-"Cards," Okoru said.
+He forced himself to swallow.
 
-The students reached for their Vault Cards. Eden kept his hand easy. His own card sat in his pocket, warm from his body. The picture and name on it were plain: a school lance, nothing more.
+"Then we keep to observation," he said.
 
-Okoru looked down the line. "A Vault Card answers fast. It is instant when it works. But it needs a clear spoken word, and it needs a free hand. If you cannot say the seal word, you get nothing."
+Lysette gave him a long look. "You say that like you mean it."
 
-He pointed at a broad-shouldered boy near the end. "You. Call your practice shield."
+"I do."
 
-The boy was still bent over, sucking air. He lifted his card, fumbled his grip, and tried to speak.
+"Mm."
 
-"Sun-" He coughed, dragged in breath, and tried again. "Sunw-"
+Mira leaned across the table. "That was the least convincing agreement I've ever heard."
 
-Nothing came, the yard stayed empty. The boy's face went red. "I have it."
+Piers nodded. "I've heard more convincing lies from myself."
 
-"I can see that," Okoru said. "Your lungs do not."
+"That's not the support you think it is," Tomas said.
 
-He waited until the boy stood straighter. "Breathe first," Okoru said. "Then speak."
+Clara's smile came back for a second. "At least eat before you go be responsible."
 
-The boy swallowed, lifted the card again, and said, "Sunward."
+Eden looked down at his bread.
 
-A round shield dropped into his hand at once, solid and real, the metal rim catching the gray light. The line made a small sound of surprise even though they had all seen summons before.
+He ate.
 
-Okoru nodded. "Instant. Not magic words in the air. You say it. It comes. You choke on it, it does not."
+The bread was still warm. The butter was too much. Rowan had probably put it there.
 
-He looked over the rest of them. "The drill list bound to your Vault Card can be called any time. Your duty plate comes only on a signed duty. Do not mix those up."
+After lunch they had a short field-law drill on the yard. No live blades, no heroics, just Year 5 pairs moving through response forms while Instructor Harrow called mistakes by surname.
 
-Eden filed the rule away. It was simple. Simple rules were the ones that got people hurt when they forgot them.
+"Wren, eyes up."
 
-Lysette came out of the hall doorway while Okoru was talking. She stopped at the edge of the yard with her folder, watching the drill with the same look she gave broken locks and bad forms. Discipline Committee round. Of course.
+"Yes, sir."
 
-Rowan lifted his hand. "Sergeant. Squad Nine has lake store tonight."
+"Tallis, stop trying to shield the whole province."
 
-"I know," Okoru said.
+"Yes, sir."
 
-"I can go ahead after class," Rowan said. "The others can finish the count when they come down. It saves time."
+"Hollen, if you glare at the dummy it will not confess."
 
-Clara turned her head. "Why alone?"
+Lysette's jaw tightened. "Yes, sir."
 
-"Because it's just frames," Rowan said. "I carry them, we check them, done. You wanted the banner cloth sorted before supper."
+Piers laughed, caught Harrow's look, and died inside.
 
-Clara's mouth opened, then shut. The banner cloth mattered to her. Eden could see the exact moment that mattered more than the path.
+It should have been annoying.
 
-"I can come," Clara said.
+It was, a little.
 
-"You have the list," Rowan said, smiling. "I'll be quick."
+It was also the first hour all day where Eden's shoulders dropped.
 
-Okoru shrugged. "One squad, one key, so just don't lose it."
+When the drill ended, Lysette passed him a canteen towel without looking.
 
-Rowan patted the key in his pocket like it was a prize.
+"You're bleeding," she said.
 
-Eden looked past him to the tree line. The lake path went down between bare branches and stone posts. In daylight it was only a path. At night, after rain, with the lamps lit low and the grounds empty, it was a long quiet place where no one would hear a shout right away.
+Eden touched his lip. A small split from yesterday, reopened.
 
-It was also the easiest route on school grounds. That was why it looked safe.
+"It's nothing."
 
-Lysette's gaze crossed the yard and found Eden. For a moment he thought she might say something about Rowan. She did not. She only looked at him the way she looked at students who made her work harder.
+"That's your favorite sentence," she said.
 
-Eden looked back at Okoru.
+"Because it's often true."
 
-Felix leaned close, voice low. "You think too much."
+Lysette finally looked at him.
 
-"Someone should," Eden said. Felix grinned. "Not me, my hands are bad."
+For a second the argument faded. Just a tired Year 5 supervisor and a tired Year 5 student in a noisy yard, both pretending this was only school.
 
-Eden nodded. "Your hands are bad," he agreed. Felix looked pleased to be right.
+"Try not to make it true today," she said.
 
-When the drill broke up, Rowan slid the practice lance back into the issue slot and turned to Clara. "I'll get the frames before supper. You can fix the cloth. Then tomorrow we don't run around."
+Eden nodded.
 
-Clara pointed a finger at him. "Do not drop them in the mud."
+"I'll try."
 
-"I would never drop school property in mud," Rowan said.
+It was not a promise.
 
-Eden watched him take the path key from the hook by the wall and close his fingers around it. The clerk from the box was gone. The draw was done. The night was set.
+But she took it like one.
 
-Rowan would go to the lake store alone tonight.
+Eden folded the towel and put it in his pocket.
 
+Around them, Squad Nine gathered their practice gear, complaining and alive. Rowan argued with Piers about who had dropped more training markers. Clara checked Tomas's scraped knuckle. Felix stood with his hands in his pockets, eyes already back on the gate.
 
+Normal, for now.
 
+Eden let himself keep it for one breath.
+
+Lysette looked at him.
+
+"That's what I said," she replied.
+
+"I know."
+
+"Good."
+
+Piers leaned in. "Can observation include asking around the canteen? Because I am very good at asking around food."
+
+"No," Mira said.
+
+"Yes," Felix said at the same time.
+
+They looked at each other.
+
+Felix shrugged. "Rumors are bad evidence. They're also maps of fear. If people saw something strange, it'll come out crooked here first."
+
+Lysette hesitated.
+
+Eden saw the calculation on her face. Procedure against usefulness.
+
+"Fine," she said. "No leading questions. No panic. No telling first-years there's a mask ghost eating people."
+
+Felix gave her a small nod. "We ask about sounds, times, places. Not monsters."
+
+"Monsters are your word," Lysette said.
+
+"It's an efficient word."
+
+Clara looked between them. "Just... be gentle. If someone saw something bad, making them repeat it badly hurts twice."
+
+Eden heard that. He remembered Rhea's hand around Clara's, cold and shaking.
+
+"I'll be gentle," Piers promised.
+
+Mira and Felix both turned to him.
+
+"I can!" Piers said.
+
+"You can be loud," Mira said.
+
+"Loudly gentle."
+
+Tomas patted his shoulder. "Just let Clara talk if it's serious."
+
+Piers deflated. "Fine.
+
+Piers looked disappointed. "That was my opening."
+
+Tomas put a hand over his face.
+
+They ate for five minutes like normal students.
+
+Then Piers got up for more soup and came back with gossip.
+
+"Year 3 girls say they saw someone near the service gate humming," he said.
+
+"Humming?" Clara asked.
+
+Piers nodded. "Old Bram tram-song. My aunt used to sing it. The creepy one about lanterns and bones."
+
+Mira stared. "Why do all old songs have bones?"
+
+"History was bad," Piers said.
+
+Felix's eyes sharpened. "When?"
+
+"Last night. After curfew."
+
+Lysette's spoon stopped.
+
+"After curfew means report," she said.
+
+"She didn't report because she was also after curfew," Piers said.
+
+Mira sighed. "Of course."
+
+Eden looked toward the service gate side of the canteen. Through the windows he could see the path to the back stairs and the old laundry wing.
+
+A place where sound carried.
+
+A place where someone could stand and not be seen.
+
+"I'll get water," he said.
+
+Lysette gave him a look.
+
+"Water," he repeated.
+
+She did not like it. She let him go.
+
+The water barrel stood near the side exit. Eden filled his cup slowly and listened.
+
+Two Year 3 students stood by the window, whispering.
+
+"—I swear it was her," one said.
+
+"Her who?"
+
+"The lantern shop lady. Miss Iven. The one on the notice."
+
+Eden kept his eyes on the cup.
+
+"She was humming," the first girl said. "And then she looked up."
+
+"And?"
+
+The girl rubbed her arms.
+
+"Her face wasn't right."
+
+Eden turned slightly.
+
+The girls saw his Hallowcrest pin and went quiet.
+
+He gave them the harmless look he had practiced. Tired student. No threat.
+
+"Sorry," he said. "Did you say you saw Miss Iven?"
+
+The girls hesitated.
+
+Lysette would have made them comfortable with rules. Clara would have made them comfortable with kindness.
+
+Eden had neither skill.
+
+He tried honesty.
+
+"My squad is helping with the missing report," he said. "If you saw something, it matters."
+
+The first girl swallowed. "We were coming back from laundry duty. We heard humming by the back stairs. I thought it was one of the cleaners. Then she turned."
+
+The second girl nodded fast. "It looked like the woman from the lamp shop poster. Same coat. Same hair."
+
+Eden's pulse went still.
+
+"Saw her clearly?" he asked.
+
+"No," the first girl said. "Just for a blink. Then she smiled and it was... wrong. Like her mouth moved after the rest of her."
+
+The cup in Eden's hand felt too cold.
+
+A borrowed face.
+
+Here.
+
+At Hallowcrest.
+
+He kept his voice level. "Where did she go?"
+
+"Down the back stairs," the girl said. "We ran."
+
+Good.
+
+Eden nodded. "Thank you. Tell Inspector Hollen, not everyone in the canteen."
+
+The girls hurried away.
+
+Eden stood by the water barrel.
+
+The canteen noise kept going. Someone laughed. A tray fell. Piers shouted about soup betrayal.
+
+The world stayed normal.
+
+A thing wearing a missing woman's face had stood by the school back stairs.
+
+Eden carried the water back to the table.
+
+He set the cup down and kept his hand on it for a second so no one would see the tightness in his fingers.
+
+Aevaseed, mana, aura. The basics every Year 5 student could recite in class. Keep mana moving. Keep aura close. Don't let fear spend what your body needs.
+
+He pulled his aura in anyway, a quiet clamp around his ribs.
+
+Lysette saw his face and stood a little straighter.
+
+"What?"
+
+"Year 3 students saw a woman by the back stairs last night," he said. "Singing. Looked like Sera Iven." "
+
+Clara's hand went to her mouth.
+
+Mira's chair scraped. "On campus?"
+
+"Near service stairs," Eden said.
+
+Felix was already up. "Show me."
+
+Lysette's eyes flashed. "No one goes alone."
+
+"I said show me, not chase me," Felix said.
+
+Rowan stood, broad and solid. "We all go."
+
+Piers swallowed. "Can we go bravely but slowly?"
+
+"No," Lysette said.
+
+They left the trays.
+
+The canteen lady shouted after them about unfinished soup.
+
+Piers shouted back, "Emergency!"
+
+That did not help.
+
+The back stairs were colder than the canteen. The laundry smell gave way to damp stone and old soap. A mana lamp buzzed overhead, weak and yellow.
+
+The stairwell was empty.
+
+Lysette checked the corners. Felix looked at the floor. Mira touched the railing and frowned.
+
+"Dust is disturbed," she said.
+
+Clara knelt near the bottom step.
+
+"Something wet," she said.
+
+Eden looked.
+
+A dark drop on stone.
+
+Small.
+
+Not blood.
+
+He crouched and smelled it.
+
+Oil. Lamp oil.
+
+The same smell from North Lantern.
+
+Lysette saw his face. "What?"
+
+"Oil," he said.
+
+A soft sound came from above.
+
+All of them looked up.
+
+For one blink, Eden saw a shape at the turn of the stairs.
+
+A woman in a dark coat.
+
+Sera Iven's face.
+
+Her mouth opened.
+
+The hum came down the stairwell, thin and wrong.
+
+Then she smiled.
+
+The smile arrived late.
+
+Eden's hand moved before thought.
+
+He was on the stairs in three steps.
+
+"Wait!" Lysette snapped.
+
+The shape flinched back from the light.
+
+By the time Eden reached the turn, the stair was empty.
+
+Only the fading smell of lamp oil and something like cold ash remained.
+
+He stood there, breathing hard.
+
+Lysette came up behind him, pistol not drawn but hand near her coat.
+
+"Did you see her?"
+
+Eden looked at the empty landing.
+
+"Yes," he said.
+
+Clara climbed up, pale. "Was it Sera?"
+
+Eden remembered the delayed smile.
+
+"No," he said.
+
+The word hurt anyway.
+
+Rowan's fists clenched. "It came here."
+
+Felix looked at the service window latch. Scratched.
+
+Mira touched the wall and pulled her fingers back. "Cold."
+
+Piers hugged his own arms. "I hate this. I want boring soup crimes."
+
+Tomas nodded hard. "I vote soup crimes."
+
+Lysette's face was controlled, but her voice had gone tight.
+
+"No one reports this as ghost," she said. "No one spreads panic. We log it. We seal this stair. We tell the committee head."
+
+She looked at Eden.
+
+"And you don't run up dark stairs alone again."
+
+Eden nodded.
+
+He had run because a face had looked wrong.
+
+He had run because for one second he thought Sera might still be alive.
+
+He did not say that.
+
+Lysette took control of the hallway with three sentences.
+
+She sent Tomas to fetch the duty prefect. She sent Felix to the outer window to check the service yard. She told Piers to stop looking like he was about to faint in public.
+
+"I am not fainting," Piers said.
+
+"You are pale in a dramatic way," Mira said.
+
+"I'm pale in a normal way."
+
+Clara touched the cold wall once more, then pulled her hand back. "We should tell the clinic to watch for confusion cases. If this thing passed near students..."
+
+Lysette nodded. "I'll write it."
+
+Rowan stayed near the stair, big body blocking the lower steps without making it obvious. He looked at Eden.
+
+"You ran fast," he said.
+
+Eden shrugged. "Stairs."
+
+Rowan did not smile.
+
+"You looked scared," he said.
+
+Eden had no good answer for that.
+
+He looked down the empty stairwell.
+
+For one blink he had wanted it to be Sera. Alive. Lost. Human.
+
+That wanting had almost made him stupid.
+
+"I didn't want it to be her," he said.
+
+That was true.
+
+It was not the whole truth.
+
+Lysette came back from the landing with her folder pressed to her chest. The hard supervisor look was back on her face. Under it, something else moved.
+
+"We log it and we go back," she said.
+
+"Back to class?" Piers asked.
+
+"Back to normal," Lysette said.
+
+The way she said it made clear she did not believe in normal either.
+
+They went back down together.
+
+The canteen noise reached them before they reached the hall.
+
+Laughter. Trays. Normal life.
+
+Eden looked at his untouched bread on the table.
+
+The rumor had been wrong.
+
+There was no mask room.
+
+There was something worse.
+
+A borrowed face had learned the way into their school.

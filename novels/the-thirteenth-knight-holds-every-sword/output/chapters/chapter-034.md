@@ -1,145 +1,1035 @@
-# Chapter 34: Pulled Posts
+# Chapter 34: Borrowed Names
 
-The old glass hall smelled of flowers, hot wax, and too many people trying to be seen. From the atrium floor the Winter Ball looked like a machine made of silk and noise, with couples turning under mana lamps and officers standing by the doors in dress coats that did not fit their shoulders. Lysette Hollen lasted twenty minutes inside it before the heat and the music pushed her up the side stair.
+Lysette Hollen spread the roster sheets across the committee table and hated every neat line.
 
-The roof above the glass atrium was a narrow service walk with a low iron rail and a view down through the glass panels. Cold air came through the gaps and cooled the sweat at the back of her neck. Below her, the ball moved in bright pieces: white gloves, red ribbons, the dark line of Crown Police posts at the four doors.
+Names were supposed to be simple.
 
-She counted them because counting was easier than thinking.
+This one was alive. This one was absent. This one transferred. This one dead.
 
-Four doors, two posts at each, and sticks on their belts. Shield cards in the armory slots by the frames. She had asked for double posts at the drain and the service stair too. She had asked for the second signature to be read by a real person. Her mother had said she would pass it through the proper desk.
+The borrowed-face case had ruined even that.
 
-Lysette put both hands on the rail and tried to believe that proper desks were enough.
+Mira stood beside her with ink on her fingers and murder in her eyes. Felix leaned against the wall, bandage on his cheek. Clara sat with the clinic list. Eden watched the door. Rowan and Tomas carried boxes. Piers had been given the harmless job of holding stamps.
 
-Down on the floor, Rowan spun Clara once and almost hit a waiter. Clara laughed and pulled him back into place by the sleeve. Seraphine stood near the front with Valerius, bright and restless, her red ribbon moving when she turned her head. Felix was by a pillar, pretending not to watch anyone and watching everyone.
+He had already dropped them twice.
 
-It should have been fine. The alarm bell rang.
+"Stop touching things," Mira said.
 
-It was not the soft hall bell for speeches. It was the hard fire bell from the service wing, three fast rings, then a pause, then three again. The sound cut through the music and turned every head.
+"I'm holding things," Piers said.
 
-People froze. A woman near the band laughed once, unsure.
+"That's worse."
 
-The posts at the east door moved first. One of them pulled his Vault Card from the slot at his belt. A thin Zerphinia card with a stick and shield pictured on its face and the names written under them. He spoke the seal word, short and clear, and the black stick dropped into his free hand at once. The second post did the same. Shield, stick, one call each, fast and practiced.
+Lysette tapped the first sheet.
 
-"Fire order!" someone shouted from the service corridor. "East wing! Move, move!"
+"Three fake names," she said. "L. Marrow. K. Morrel. S. Iven entry copy with wrong stamp. All attached to places near vents, service stairs, or chapel routes."
 
-Lysette leaned over the rail. "No," she said, but the music and the bell ate the word.
+Mira added a fourth sheet.
 
-The east-door posts ran. The south-door posts hesitated, looked at each other, then followed when another shout came. A captain waved them on, pointing hard toward the smoke that was beginning to curl from the service hall.
+"Now this."
 
-The drain. The service stair. Lysette's stomach went cold.
+Lysette read it.
 
-She turned from the rail and ran for the stair down. Her shoe slipped on a metal step and she caught herself with her palm. The bell kept ringing. Below, the crowd moved the wrong way. Everyone asked questions at once, and no one listened.
+Transfer request. Night class. Signed and approved.
 
-A couple blocked the stair landing, frozen with their hands locked together.
+Name: Nera Vale.
 
-"Move!" Lysette said.
+She looked up.
+
+Felix's face went still.
+
+"That's not funny," he said.
+
+Mira's voice was flat. "It's in the file."
+
+Lysette felt cold.
+
+The enemy was not just taking names.
+
+It was using names close to them.
+
+Eden stepped closer.
+
+"Recent?" he asked.
+
+"Yesterday," Mira said.
+
+Yesterday.
+
+After the hatch.
+
+After the bell.
+
+After the roof.
+
+Lysette forced her breath steady.
+
+"Okay," she said. "We treat this as identity contamination. No panic. No rumors. We verify every name against class, dorm, and clinic."
+
+Piers held up a stamp. "I can stamp VERIFIED."
+
+"No," everyone said.
+
+Tomas asked, "How do you verify a person?"
+
+Clara's voice was soft. "You ask what they remember."
+
+Lysette nodded.
+
+"And what they can't forget."
+
+They spent the day in records.
+
+The archive room under the east stair smelled like dust and glue. Lysette had hated it before. Now she hated it more.
+
+Mira checked signatures.
+
+Felix checked patrol names.
+
+Clara checked clinic admissions.
+
+Eden read old transfer slips with a stillness that made Lysette uneasy.
+
+He found patterns too fast.
+
+"Here," he said.
+
+He laid two forms side by side.
+
+Different names.
+
+Same handwriting.
+
+Same little hook on the last letter.
+
+Lysette leaned in.
+
+Mira swore.
+
+"Same hand," Mira said.
+
+Lysette's pulse kicked.
+
+A real person.
+
+A human hand.
+
+Not a monster in the dark.
+
+Someone in the city writing ghosts into systems.
+
+"Can we trace the form stock?" she asked.
+
+Mira flipped it.
+
+"South Weir office."
+
+Of course.
+
+Everything went back to the water.
+
+Lysette stood.
+
+"Felix, with me. Mira, keep copying. Eden—"
+
+Eden was already looking at the door.
+
+"I know," he said. "Stay."
+
+Lysette hated that he always knew.
+
+She hated that part of her was glad.
+
+At South Weir office, the clerk was nervous before they spoke.
+
+Bad sign.
+
+Lysette showed her badge.
+
+"We need transfer forms issued this month," she said.
+
+The clerk swallowed. "Forms are public."
+
+"Then this will be easy."
+
+It was not easy.
+
+The clerk fumbled. Sweated. Dropped a pen.
+
+Felix watched his hands.
+
+Lysette watched his eyes.
+
+"Who signed these?" she asked.
+
+The clerk looked at the names.
+
+His face changed.
+
+"I don't remember," he said.
+
+Lysette's stomach dropped.
+
+Not him too.
+
+Felix stepped forward. "Look at me. What's your name?"
+
+"Kellan," the clerk said.
+
+"Good. Where are you?"
+
+"South Weir office."
+
+"Good. Who brought these forms?"
+
+Kellan pressed his fingers to his temple.
+
+"I... she was..."
+
+His nose bled.
+
+Lysette caught him before he fell.
+
+Felix swore.
+
+The office went silent.
+
+Kellan blinked up at them.
+
+"Why am I on the floor?" he asked.
+
+Lysette held his shoulders.
+
+The same empty hole.
+
+The same stolen memory.
+
+She felt rage.
+
+Clean and hot.
+
+Someone was using this office like a mouth.
+
+She took the remaining forms.
+
+"Felix," she said. "We go."
+
+Back at Hallowcrest, Clara treated Kellan's nosebleed after patrol brought him in. Mira compared the forms. Rowan guarded the door because Lysette asked and because he needed a job.
+
+Piers brought water and dropped only one cup.
+
+Eden stood by the map.
+
+Lysette looked at the board.
+
+Borrowed names.
+
+Borrowed faces.
+
+Borrowed voices.
+
+Now borrowed entries.
+
+The enemy was building a fake city inside the real one.
+
+She picked up the stamp.
+
+For once, she stamped something.
+
+*CONTAMINATED.*
+
+The red ink looked right.
+
+Piers whispered, "That was satisfying."
+
+"Yes," Lysette said.
+
+It was.
+
+It was also not enough.
+
+She looked at Eden.
+
+He was staring at the name Nera Vale.
+
+"Do you know a Nera?" she asked.
+
+Eden's eyes flicked to Felix.
+
+Felix's jaw tightened.
+
+"My rifle," Felix said. "It's named Nera."
+
+The room went colder.
+
+The thing below was listening.
+
+Learning.
+
+Picking names from their mouths.
+
+Lysette closed the file.
+
+"Then we stop saying names carelessly," she said.
+
+Mira gave a humorless laugh.
+
+"Great," she said. "Now even words are traps."
+
+Lysette looked at the contaminated stamp.
+
+"Yes," she said. "So we make our own."
+
+She wrote one line under the roster.
+
+*If a name has no person, it is a weapon.*
+
+The words sat there.
+
+Ugly.
+
+True.
+
+Eden nodded once.
+
+He looked tired.
+
+Everyone did.
+
+Lysette picked up the next form.
+
+Work was the only answer she had.
+
+So she worked.
+
+The contaminated stamp sat on the table like a small victory.
+
+It wasn't.
+
+Lysette knew that.
+
+She kept stamping anyway.
+
+Mira copied the false names into a clean ledger.
+
+Clara cross-checked clinic entries.
+
+Felix paced, then sat, then paced again.
+
+Rowan brought chairs from the hall.
+
+Tomas made tea.
+
+Piers labeled the tea cups.
+
+He labeled one *TEA* and one *ALSO TEA*.
+
+Mira stared.
+
+"You're not helping."
+
+Piers looked wounded.
+
+Lysette drank the tea anyway.
+
+It was bad.
+
+It was warm.
+
+The forms from South Weir sat in a sealed folder.
+
+She opened it again.
+
+Same hook on the letters.
+
+Same pressure.
+
+Same hand.
+
+A human hand.
+
+That meant a human could be found.
+
+Lysette held onto that.
+
+"Clerk's name is Kellan," she said. "He said 'she was' before the bleed."
+
+Mira looked up.
+
+"A woman?"
+
+"Maybe."
+
+Clara frowned. "Or someone with a woman's voice."
+
+Lysette nodded.
+
+They could not trust voice.
+
+They could not trust name.
+
+What could they trust?
+
+Paper.
+
+Ink.
+
+Pressure.
+
+The ugly things.
+
+Eden stood by the window.
+
+"You're looking for a handler," he said.
+
+Lysette looked at him.
+
+"Yes."
+
+"Handlers keep distance," he said. "They use people like Kellan. They don't stand in front."
+
+Lysette folded her arms.
+
+"You know a lot about handlers."
+
+Eden's gaze stayed on the street.
+
+"I know enough."
+
+The answer was thin.
+
+Lysette let it sit.
+
+For now.
+
+Felix said, "If they use our names, we change how we confirm."
+
+Mira nodded. "Code words."
+
+Piers perked up. "Like secret agent words?"
+
+"Like practical words," Lysette said.
+
+Rowan said, "My code word can be bread."
+
+"No," everyone said.
+
+Clara smiled despite herself.
+
+Lysette wrote on the board.
+
+*Verification: ask for a memory, not a name.*
+
+Tomas nodded. "Something only we know."
+
+Mira looked at Piers.
+
+"What's my least favorite thing?"
+
+Piers said, "Being wrong."
+
+Mira blinked.
+
+"That was fast."
+
+Piers shrugged. "I pay attention."
+
+For once, no one mocked him.
+
+Lysette capped the marker.
+
+The room felt a little more solid.
+
+A small defense.
+
+But real.
+
+She looked at the roster.
+
+Nera Vale.
+
+A fake name built from something they loved.
+
+That was personal.
+
+The thing below was not just hunting.
+
+It was studying.
+
+Lysette gathered the files.
+
+"Tomorrow we check the weir office again," she said.
+
+"And Kellan?" Clara asked.
+
+"I'll go to the clinic."
+
+Eden said, "He won't remember."
+
+Lysette met his eyes.
+
+"Then we remind him gently."
+
+It was the only kindness she had left for the night.
+
+She turned off the lamp.
+
+The red CONTAMINATED stamp glowed faint in the dark.
+
+A warning.
+
+A promise.
+
+The next morning Lysette went to the clinic.
+
+Kellan sat on a cot with a bandage over his nose.
+
+He looked normal.
+
+That was the worst part.
+
+"Do you remember me?" Lysette asked.
+
+Kellan frowned. "The inspector? From the office?"
+
+"Yes."
+
+He touched his nose. "I fell?"
+
+"You bled."
+
+He looked embarrassed. "I get nosebleeds when I stress."
+
+Clara stood behind him and gave Lysette a tiny shake of the head.
+
+No memory.
+
+Lysette kept her voice gentle.
+
+"The forms," she said. "The transfer forms. A woman brought them?"
+
+Kellan's eyes went distant.
+
+"I... maybe. I think she smelled like paper."
+
+Lysette waited.
+
+"Or ink."
+
+He winced.
+
+Blood touched his lip.
+
+Clara stepped in.
+
+"That's enough," she said.
+
+Lysette nodded.
+
+Outside the clinic she stood in the hall and breathed.
+
+Smelled like paper.
+
+Ink.
+
+A clerk.
+
+An archive.
+
+A school.
+
+Too close.
+
+Eden was waiting at the end of the hall.
+
+He saw her face.
+
+"Nothing," he said.
+
+"Something," Lysette replied. "But it hurts him."
+
+Eden nodded.
+
+"Then we find the hand without breaking him."
+
+Lysette looked at him.
+
+"That's kinder than I expected."
+
+Eden shrugged.
+
+"I'm learning."
+
+From who?
+
+Lysette didn't ask.
+
+She walked back to the committee room.
+
+The contaminated stamp was still there.
+
+She picked it up.
+
+Red ink.
+
+Human lies.
+
+She could fight this.
+
+Monsters in the dark were one thing.
+
+Paper was her weapon.
+
+She sat down and opened the next file.
+
+The work went on.
+
+That afternoon they ran the code-word drill.
+
+It should have been funny.
+
+It was, for five minutes.
+
+Piers failed first.
+
+Mira asked, "What's my least favorite thing?"
+
+Piers said, "When I breathe?"
+
+"Correct."
+
+Tomas laughed.
+
+Then Mira asked again, serious this time.
+
+A practice runner came around the corner wearing a committee armband.
+
+"Message from Lysette," he said.
+
+Mira lifted her hand.
+
+"What's the detail?"
+
+The runner blinked.
+
+"What?"
+
+"The detail."
+
+The runner looked confused.
+
+"I don't know what that means."
+
+Felix stepped in front of Mira.
+
+"Who sent you?"
+
+"Lysette Hollen."
+
+Felix's eyes narrowed.
+
+"What did she have for breakfast?"
+
+The runner hesitated.
+
+"Uh... bread?"
+
+Eden came around the corner behind him.
+
+"No," Eden said.
+
+The runner flinched.
+
+The real Lysette came from the other hall.
+
+"Why is everyone in a circle?" she asked.
+
+Mira pointed.
+
+The runner looked at Lysette.
+
+He looked confused.
+
+"I was told to—"
+
+He stopped.
+
+His nose bled.
+
+Clara caught him.
+
+"Easy," she said.
+
+The boy blinked.
+
+"I was... looking for the toilet."
+
+Mira swore.
+
+Lysette went still.
+
+The squad moved around the boy.
+
+Clara checked him.
+
+No injury.
+
+No memory.
+
+The armband was real.
+
+The message was not.
+
+Eden picked up the folded note in the boy's hand.
+
+Blank.
+
+Just a crease.
+
+Like someone had held it to remember a shape.
+
+Lysette took it.
+
+Her face was hard.
+
+"They're testing us," she said.
+
+Felix looked down the hall.
+
+Empty.
+
+"Or practicing," he said.
+
+Mira felt cold.
+
+The code word had worked.
+
+Barely.
+
+A simple question.
+
+A wrong answer.
+
+A nosebleed.
+
+It was not enough.
+
+But it was something.
+
+She wrote in the ledger.
+
+*Code-word drill interrupted real probe. Runner memory gap. Blank note.*
+
+Piers stood close to Tomas.
+
+For once he wasn't joking.
+
+"Good thing you asked," he said.
+
+Mira nodded.
+
+Her hands were shaking.
+
+She put them in her pockets.
+
+"Yeah," she said.
+
+Good thing.
+
+The thing below had reached into a school hall in daylight.
+
+With a blank note and a borrowed errand.
+
+Mira looked at the names on the board.
+
+It was getting better at this.
+
+So were they.
+
+She had to believe that.
+
+The ledger grew heavy.
+
+Mira carried it like a weapon.
+
+By evening her fingers were ink-stained and her eyes were red.
+
+Lysette told her to stop.
+
+Mira said, "One more."
+
+She said it six times.
+
+On the seventh, Eden took the pencil from her hand.
+
+Mira glared.
+
+"Give it back."
+
+"Tomorrow."
+
+"I can finish."
+
+"You can sleep."
+
+Mira hated that he was calm.
+
+She hated that he was right.
+
+She took the pencil back anyway.
+
+Then put it down.
+
+"Fine."
+
+Eden nodded.
+
+He looked at the board.
+
+The names sat in rows.
+
+Real people.
+
+Borrowed by a thing under the city.
+
+He said, "We'll get them out."
+
+Mira looked at him.
+
+"You don't know that."
+
+"No."
+
+"Then why say it?"
+
+Eden was quiet.
+
+"Because you wrote them down," he said.
+
+Mira blinked.
+
+She looked at the ledger.
+
+Twenty-five names.
+
+She had written every one.
+
+She shut the book.
+
+"Go away," she said.
+
+Eden went.
+
+Mira sat in the dark committee room.
+
+She opened the book again.
+
+One more page.
+
+One more line.
+
+*If a name is written, it can be found.*
+
+She left it there.
+
+Then she finally slept.
+
+The next day Mira made a new rule.
+
+No one said names in the open yard.
+
+They used hand signs.
+
+Piers made his hand sign a dramatic explosion.
+
+Mira changed it to a closed fist.
+
+Piers made the fist explode anyway.
+
+Tomas made his sign a book.
+
+Clara made hers a small cross.
+
+Rowan made his a shield.
+
+Felix made his two fingers pointing.
+
+Lysette made hers a flat palm.
+
+Eden made his a tap to the wrist.
+
+Mira made hers a circle.
+
+They practiced in the yard.
+
+It looked like a strange dance.
+
+A first-year watched from the stairs.
+
+"Are they doing theater?" the first-year asked.
+
+"Yes," Piers said. "Tragedy."
+
+Mira kicked him.
+
+But the signs worked.
+
+In the hall, Lysette raised a flat palm.
+
+Everyone stopped.
+
+A runner passed.
+
+No problem.
+
+Lysette dropped the hand.
 
 They moved.
 
-She pushed past a waiter carrying a tray of glasses he had forgotten to put down. The glasses chimed against each other as he turned. Somewhere below, a captain was still shouting about the east wing, pulling people toward the smoke.
+Simple.
 
-"Not the east!" Lysette yelled over the rail. "Hold the drain!"
+Quiet.
 
-No one heard her. The bell and the music and the fear were louder.
+Mira wrote it in the ledger.
 
-She reached the atrium level as the first scream came from the service side. It was not a fire scream. It was the sound a person makes when they see a face do something a face should not do.
+*Hand signs reduce spoken names.*
 
-The drain grate under the service stair had been pushed up. Water ran around it in a thin black line. Two Crown Police posts lay beside it, one reaching for a card that had slid out of his hand, the other not moving at all.
+Small thing.
 
-A Veil climbed out of the drain.
+Another layer.
 
-It wore a service man's coat and a dead man's face. The face smiled too late. Its shadow came after it, dragging across the wet floor as if it had to remember where to go. Another Veil came behind it, then another, gray hands gripping the stone edge.
+She looked at Eden's sign.
 
-Lysette stopped at the corner of the stair and pressed herself back against the wall. Her heart hit hard enough to hurt.
+Tap to wrist.
 
-The nearest post, a young man with a cut on his cheek, pushed himself up on one knee and reached for his dropped card. The first Veil kicked the card across the wet stone. The post lunged after it anyway. The Veil caught him by the collar and threw him into the stair rail.
+The knot.
 
-The rail rang. The post slid down and stayed there.
+Lysette's knot.
 
-"Back!" someone shouted. "Get back from the drain!"
+Mira noticed.
 
-Two guests in evening coats tried to run past the service stair. One of them slipped in the black water. He went down hard. The other grabbed him, pulled him up, and both ran the wrong way, straight into the crowd.
+She said nothing.
 
-The posts were gone. The doors were open. The floor was full of people.
+Some things were not for the ledger.
 
-The Veils did not rush the crowd like beasts. They moved through the panic with ugly purpose, taking the open space, cutting off the nearest exits, turning the room into a box.
+At dusk they gathered in the committee room.
 
-One Veil went left and shoved a serving trolley into the side corridor, blocking it. Another grabbed a door bar and dropped it into place with a metal slam. A third climbed onto a table, kicked flowers and glasses aside, and looked over the room as if counting heads.
+The board was full.
 
-A Crown Police post from the front hall pushed through the crowd. He had his stick in hand. He swung at the table Veil's leg. The Veil jumped down and took the blow on its arm. Then it drove its elbow into the man's throat. The stick clattered away.
+The map was fuller.
 
-Lysette made herself move.
+Lysette stood in front of it.
 
-She stepped off the stair and grabbed the stick from the floor. She swung it at the Veil's knee. The hit landed. The Veil's leg bent the wrong way, then straightened again with a sick jerk.
+"Tomorrow we verify Kellan again. And we cut one bell line."
 
-Lysette's stomach turned.
+Felix nodded.
 
-The Veil came for her. She backed into the stair post, lifted the stick, and hit its shoulder. The impact numbed her hands. The Veil caught the stick on the next swing. It ripped the stick from her grip.
+Eden nodded.
 
-A shout came from the front hall. "Hollen! Down!"
+Mira tapped her circle sign.
 
-Lysette dropped. A thrown chair hit the Veil in the side. It knocked the Veil back one step. It was enough for her to crawl behind the stair rail and get her feet under her again.
+Ready.
 
-Her hands shook. She made them stop. A tall woman climbed out behind them.
+Piers made his fist.
 
-Ilsabet Rorke stepped onto the atrium floor with water on her boots and an ice axe in her human hand. Her gray arm hung bare at her side. She looked at the flowers, the band, the screaming guests, and the broken line of doors with calm interest.
+No explosion.
 
-"doors," she said.
+Progress.
 
-The Veils moved.
+They left the room one by one.
 
-One slammed the west door shut and dropped the bar. Another dragged a fallen post away from the south door and took his place. The music died in a strangled squeal as the band dropped their instruments and ran.
+Mira stayed last.
 
-Lysette forced herself to breathe, count, and think.
+She looked at the names.
 
-Three Veils visible, Ilsabet, and the drain. The east posts gone to the false fire. The south and west doors barred from inside now. The front hall still open, but filling with people who could not get through.
+Then at the signs.
 
-A nobleman near the center tried to run. A Veil caught him by the coat and threw him down hard enough to slide across the floor.
+They were learning.
 
-Another man swung a chair. The Veil he hit lost its grip on a woman, but the second Veil took the chair, broke it against a pillar, and kept coming. The man fell back over a table and crawled away on his hands.
+The dark was learning too.
 
-Lysette saw a young post at the front hall try to call a shield from his belt card. His hands shook so badly he messed up the seal word. He tried again. The card flashed once and stayed dead. The nearest Veil gave him no third try.
+She erased nothing.
 
-It hit him in the stomach and sent him into the door frame.
+She would need every mark.
 
-"Stop fighting!" someone cried. "Just stop!"
+After the drill, Clara found Mira in the records room.
 
-It was bad advice and good advice at the same time. Fighting without a line was getting people hurt. But stopping meant giving the room away.
+Mira was rechecking the same form for the fourth time.
 
-Ilsabet lifted the ice axe.
+"You're going to burn a hole in it," Clara said.
 
-"Stay where you are," she said. Her voice was not loud, but it carried in the broken room. "Open a door and I cut forty throats before the first one reaches the street."
+"Maybe the hole will reveal secrets."
 
-The room heard her. People stopped, some dropped, and some held each other. A child cried somewhere near the bandstand, and the sound made Lysette's hands shake.
+"Or maybe you're tired."
 
-A guard near the west wall lowered his stick. Another looked at the blocked door, then at Ilsabet's axe, then at the floor.
+Mira put the form down.
 
-Lysette wanted to scream at them to hold. She also knew what forty throats meant in a room this full.
+Her eyes were dry.
 
-She needed to know where they had come from. She needed the route. Lysette pressed two fingers to the wet wall beside the drain stair and called her Tenet.
+"She said my name," Mira said.
 
-**[Witness]** came the way it always did: not as a light she could hold, but as a thin change in the world. The noise around her dulled. Ghost-light traced the last minutes in the place, faint and gray, like wet chalk lines redrawn over stone. She saw the drain grate lift. She saw the posts turn toward the fire bell. She saw the Veils climb up through the dark, one by one, following the route from the service shaft.
+Clara waited.
 
-The route was clear, drain to service stair, and service stair to atrium floor. The fire order had pulled the posts away exactly when the drain opened. Pain stabbed behind Lysette's eyes.
+"On the list. Lysette's name. Your name. Mine. All of us."
 
-She pulled her hand back and bit down on a gasp. The ghost-light vanished. The room came back hard and bright, and the headache settled in at once, sharp and mean.
+Clara sat beside her.
 
-She had what she needed. It did not help. A post near the front hall tried to raise his stick. A Veil knocked it from his hand. Another Veil seized a girl by the arm and dragged her toward the center where Ilsabet stood.
+"Yes."
 
-Seraphine's voice cut through the noise. "Let her go!"
+"How are we supposed to fight something that already wrote us down?"
 
-Lysette looked across the atrium and saw Seraphine pushing forward, Valerius catching her wrist too late. Ilsabet turned her head toward the sound, amused.
+Clara thought.
 
-Lysette pressed her back to the wall, her headache pounding, and understood the shape of the whole thing. The fire order had been the hook. The pulled posts had been the opening. The drain had been the door.
+She didn't have a big answer.
 
-The old glass hall was no longer a trap for the cell. Lysette pressed her sleeve to her nose. She felt warm wetness. Nosebleed. The price for pushing when she was already tired.
+She had a small one.
 
-She looked once more at the drain grate, at the wet footprints, at the barred doors, at the people on the floor.
+"By writing back," she said.
 
-Every piece of it pointed the same way. The fire order had pulled the posts. The drain had opened. The second signature had done its quiet work.
+Mira blinked.
 
-She had seen the weak point two days ago. She had said it out loud. The room had still opened the wrong way.
+Clara pointed at the ledger.
 
-The music was gone. The doors were barred. The wrong people held the floor, and the people who should have stopped them were gone or down.
+"You made a map. A count. A code. That's writing back."
 
-The atrium had fallen to the cell, and she could only watch it happen.
+Mira looked at the book.
+
+Her handwriting.
+
+Messy. Sharp. Hers.
+
+She nodded.
+
+"Yeah."
+
+Piers stuck his head in.
+
+"Are we having a sad meeting?"
+
+"No," Mira said.
+
+"Good. I brought biscuits."
+
+He left the biscuits and vanished.
+
+Clara took one.
+
+Mira took one.
+
+They were stale.
+
+They ate them anyway.
+
+"Tell anyone I cried, and I'll put your name on the fake list," Mira said.
+
+Clara smiled.
+
+"Your secret is safe."
+
+Mira wiped her eyes with her sleeve.
+
+"Good."
+
+They went back to work.
+
+The names were still there.
+
+But so were they.

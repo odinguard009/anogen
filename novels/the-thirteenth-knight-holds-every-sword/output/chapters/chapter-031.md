@@ -1,165 +1,957 @@
-# Chapter 31: Blank Line
+# Chapter 31: First Descent
 
-That afternoon the Committee's west room was narrow as a pantry, with one long table, two mana lamps, and a stack of Winter Ball slips thick enough to stop a door. Eden stood at the end of the table because Lysette had put him there, and because standing at the end meant he could see the door, the window, and the way people held their hands. The room smelled of ink and warm paper, and the sound of the hall outside came through the wall in soft bursts whenever someone laughed too loud.
+The service hatch under the chapel yard smelled like old rain and rust.
 
-Felix sat beside the stack with a pencil behind his ear and counted slips the way he counted rifle shots, which meant he counted them twice and still looked unhappy. Rowan leaned over Clara's shoulder to see her name on the list, and Clara pushed him back with one finger and a smile she tried to hide. Lysette stood at the head of the table with the register open, lamplight catching the edge of her hair, her face set in the careful look she wore when she wanted the room to behave.
+Eden Wren crouched beside it and listened.
 
-"Rowan Tallis and Clara Belmont," she said, and wrote the pair down without looking up. "If either of you changes this after I ink it, I will make you carry chairs until your arms fall off."
+Mira's dream warning from the night before felt close now, the bells in her head stopped and replaced by real silence.
 
-Rowan grinned at Clara. "You heard that, we're official."
+No bells.
 
-"It is a slip, not a wedding," Clara said, but her ears went pink and she did not take her hand off the table when Rowan's sleeve brushed it.
+No footsteps.
 
-Eden watched the ink dry and kept his own face still. The Ball was still on, even after all the noise from the offices and the ministers, and that meant the glass atrium would be full of people in good coats pretending nothing had gone wrong this term. He wanted the night to pass without his name on anything that could be remembered. A blank space was safer than a story, and he had spent enough years making himself into a blank space.
+Just water moving somewhere far below.
 
-Lysette turned a page and checked the next line with the tip of her pencil. "Princess Seraphine of Crown Aurenmark," she read. "No pair written."
+Lysette knelt on the other side of the hatch with the maintenance map open. Felix watched the street. Mira held chalk. Rowan carried the rope coil like it weighed nothing. Clara checked the med kit. Piers and Tomas stood back to back, trying to look useful.
 
-Felix made a small sound through his nose. "That's going to be trouble."
+They did not look useful.
 
-"It is not trouble," Lysette said, which was the same thing as saying it was trouble.
+They looked scared.
 
-The door opened before Felix could answer. Seraphine came in with her red ribbon tied too neatly for someone who claimed not to care, and the two guards behind her stayed in the hall because she waved them off with a quick hand. She looked at the table, at the slips, at Lysette's pencil, and then at Eden as if the room had only one chair in it.
+That was fair.
 
-"Eden," she said.
+Lysette touched the iron wheel.
 
-He knew that tone. It was bright on purpose, the kind she used when she had already decided to be brave and wanted the rest of the world to catch up. He also knew the answer he had to give, and he hated that the answer was easy and still felt bad.
+"This is observation only," she said.
 
-"Princess," he said.
+Mira said, "We've said that before."
 
-Seraphine stepped closer to the table and put her own slip down beside the register. The paper was clean, folded once, and her name was written in a quick hand that pressed harder than it needed to. "The slips close today," she said. "I want you to take mine."
+"This time I mean it."
 
-Felix looked at the ceiling. Clara looked at her hands. Rowan looked at Eden with the open pity of a man watching someone step on a rake.
+Eden looked at the hatch.
 
-Lysette did not look at Eden at all. She looked at the slip, and her pencil stopped.
+Three lines and a hook were scratched into the rust.
 
-Eden kept his voice flat because flat was the only safe shape for it. "No," he said.
+Fresh.
 
-The word sat on the table between them. Seraphine's smile stayed for one beat too long, and then it changed into something smaller and more real. She did not shout. That would have been easier.
+He kept his voice low. "They've used it."
 
-"Why?" she asked.
+Lysette's jaw tightened.
 
-He could have said he was busy. He could have said he could not dance. He could have made a joke and let Felix carry it away. Instead he gave her the true part he was allowed to give. "I don't go to things like that," he said. "People look. I don't like it."
+She made the call.
 
-Seraphine held his eyes, and for a moment she looked less like a princess and more like the girl who had once waited in snow for someone to come back. "People are already looking," she said. "That is what a ball is."
+"Open. Two minutes. We look. We mark. We leave."
 
-"Then they can look at someone else."
+Rowan stepped forward. "I turn it."
 
-She let out a breath through her nose, half laugh and half defeat. "You are impossible," she said.
+"Slow," Clara said.
 
-"Yes."
+Rowan nodded.
 
-The answer made Felix cough into his sleeve. Seraphine picked up her slip, tapped it once against the table, and forced her smile back into place. "Fine," she said. "I will find someone who knows how to say yes."
+He tapped his Armor Vault Card and brought out his gloves, then gripped the wheel.
 
-She turned and left before anyone could make it worse. The door shut, the guards' boots moved in the hall, and the room felt too quiet for a place with four people in it.
+The metal groaned.
 
-Rowan waited exactly three seconds. "That went well," he said.
+Eden felt the vibration through the stone.
 
-"Rowan," Clara and Lysette said together.
+Something below moved.
 
-Eden looked down at the stack of slips so he would not have to look at anything else. He had done the right thing. A princess on his arm would put a lamp on him in a room full of nobles, officers, and cameras, and he could not afford a lamp. Still, the right thing had left a bad taste in his mouth, and he did not like that he noticed.
+Not water.
 
-Lysette dipped her pen and wrote Seraphine's name in the register. Beside it there was a blank line for the pair. She held the pen over the line, stopped, and then wrote a name in small letters, neat and careful.
+A shift.
 
-Eden saw the first stroke before he meant to. He knew her hand.
+A listening.
 
-Lysette saw him see it. Her shoulders went stiff. For one breath neither of them moved, and the only sound was Felix scratching his pencil on the edge of the table.
+He touched his mana and held his aura close.
 
-Then Lysette drew the pen back and erased the name with a hard stroke that tore the paper's surface. The blank line came back, rougher than before.
+"Slow," he said.
 
-"Clerical error," she said.
+Rowan turned the wheel another inch.
 
-Felix nodded too fast. "Happens all the time."
+The hatch loosened with a wet sigh.
 
-"No, it doesn't," Rowan said.
+Cold air came up.
 
-Clara kicked him under the table.
+Ash-frost.
 
-Lysette closed the register harder than she needed to and gathered the slips into a square stack. "The list is done," she said. "Take these to the office box, Eden."
+Clara flinched. "Same smell."
 
-It was not a request. It was also, he noticed, a way to get him out of the room before he said something stupid. He took the stack.
+Lysette nodded. "Masks up. Not your faces. Cloth."
 
-* * *
+They tied cloth over mouths and noses.
 
-After dusk the roof garden above the old observatory was colder than the west room, and the wind up there smelled of wet stone and winter leaves. Eden liked it because it was ugly in an honest way: broken pots, a dead vine on the rail, a bench with one bad leg, and a view of the school roofs that made people look small. He had come here for years when he wanted to be a person no one needed.
+Eden pulled his scarf up.
 
-He set the slips down on the bench and put a stone on top so the wind would not take them. The city below the hill was a blur of mana lamps and tram lines, and somewhere down there the Ball hall was being cleaned and dressed for people who thought a dance could make a week safe. Eden knew better than to trust a room just because it had flowers in it.
+The dark below the hatch was a throat of stone steps.
 
-He heard the door behind him and did not turn. He knew the step.
+A mana lamp on Mira's belt gave a weak circle of light.
 
-"Same roof," Lysette said, as if she had checked it before and found him the same way. "You missed a spot on the list."
+Lysette went first.
 
-"No, I didn't."
+Eden wanted to argue.
 
-She came to the rail and stood a little to his left, close enough to talk, far enough to pretend this was an inspection. Her coat collar was turned up against the wind, and her hands were bare, which meant she had left the room too fast to think about gloves.
+He didn't.
 
-"You could have said it more kindly," she said.
+He went second.
 
-"Would it have changed anything?"
+The steps were slick. The walls sweated. The bell line ran along the ceiling, old iron wire disappearing into black.
 
-"No," she said, after a pause. "It would have changed how it sounded."
+Mira counted steps under her breath.
 
-Eden looked at the lamps below. "She'll be fine, she likes loud people. I'm not loud."
+"Twenty. Twenty-one. Twenty-two."
 
-"That is not what I asked."
+The sound of their boots came back late.
 
-Eden kept his eyes on the city lights. "It is the answer I have."
+Eden stopped.
 
-Lysette's fingers tightened on the rail. "That is not the point."
+Lysette felt him stop.
 
-He waited. Lysette was bad at leaving a thought half finished when it mattered to her. It was one of the things that made her useful in a crisis and dangerous in a conversation.
+"What?" she whispered.
 
-"The point," she said, and stopped again. The wind pushed a loose strand of hair across her cheek, and she tucked it back with an angry little motion. "The point is that you make it hard to know where you will be."
+"Echo," he said.
 
-Eden turned his head then. "I'm here."
+Mira froze.
 
-"Tonight," she said. "Tomorrow you will be on some stair or in some corner or asleep on a bench, and when something goes wrong I will have to look for you."
+They listened.
 
-He almost smiled. It would have been the wrong thing to do. "You make it sound like I disappear."
+A bootstep sounded below.
 
-"You do disappear," Lysette said. "You have been doing it since Year 1."
+Then another.
 
-That was true. It was also not a complaint he could fix without making everything worse. He picked up the stone, tapped it once against the bench, and set it down again. "The slips are due," he said. "That's what you came for."
+Late.
 
-Lysette looked at the stack under the stone. Her eyes went to the rough place on the top page, where the erased line had been. The wind moved the corner of the paper, but the stone held.
+Not theirs.
 
-"I erased a name," she said.
+Piers's whisper cracked. "Nope."
 
-"I know."
+Lysette lifted a hand.
 
-"It was a mistake."
+Silence.
 
-"All right."
+The echo came again.
 
-She made a frustrated sound, the kind she made when Rowan missed something obvious. "You are not supposed to say 'all right' like that."
+One step.
 
-"Like what?"
+A pause.
 
-"Like you are closing a door."
+Then a step that matched no one.
 
-Eden looked at her then, really looked. The cold had put a little color in her cheeks, and the tired line between her brows was there again, the one she got when she was carrying more than she said. He thought of the blank line on the register, the rough paper, the name she had not let stay. He thought of how easy it would be to let this become a joke and vanish from it.
+Clara's fingers tightened around the med kit.
 
-He did not vanish.
+Rowan shifted his shield.
 
-"I heard you," he said. "I just don't have a good answer."
+Eden looked down into the dark.
 
-Lysette's grip on the rail eased. She looked out at the city because looking at him seemed to cost her something. "The Ball is in three days," she said. "There will be too many people, too many doors, and too much noise. I don't trust it."
+The lamp light reached only so far.
 
-That, at least, was solid ground. "I don't trust it either."
+Beyond it, something moved.
 
-"Good," she said. "Then don't wander off where no one can find you."
+A shape climbed the steps.
 
-"I'm not on your duty list."
+Human-sized.
 
-"You are on my squad," she said. "That is worse."
+Wrong pace.
 
-The dry honesty of it pulled a breath out of him that was almost a laugh. Lysette heard it and looked offended on principle.
+Lysette raised her pistol.
 
-"I'm serious," she said.
+"Stop," she called.
 
-"I know."
+The thing stopped.
 
-She picked up the slips, checked the stone mark on the top page, and tucked the stack under her arm. For a moment she stood there as if she had one more thing to say and hated all the available words.
+Then it spoke.
 
-"Then I will know where to find you," she said.
+In Tomas's voice.
 
-It was not a question. It was not quite an order either. Eden watched her walk to the door, the slips held tight against her coat, and understood that the blank line on the page was not empty at all.
+"Help me."
+
+Tomas made a strangled sound behind them.
+
+"That is not me," he whispered.
+
+"Obviously," Mira hissed.
+
+The thing climbed one more step.
+
+The light caught it.
+
+A borrowed face.
+
+A boy's face.
+
+Tomas's face.
+
+Tomas went pale.
+
+The thing smiled late.
+
+It lunged.
+
+"Back!" Lysette shouted.
+
+Eden met it.
+
+He slammed his forearm into its chest and drove it down one step.
+
+Claws scraped stone.
+
+The thing grabbed his coat.
+
+Cold.
+
+Heavy.
+
+Eden kicked its knee.
+
+It hissed.
+
+Another shape moved below.
+
+Then another.
+
+Mira shouted, "More!"
+
+Felix fired from above.
+
+The mana shot cracked in the tunnel.
+
+The sound was brutal.
+
+The first thing fell back.
+
+The second came up fast.
+
+Rowan shoved past Piers and planted his shield on the narrow stair.
+
+"Get behind!" he roared.
+
+The second thing hit the shield.
+
+Rowan slid down one step.
+
+"Rowan!" Clara cried.
+
+"I'm good!"
+
+He wasn't.
+
+Eden grabbed the shield rim and braced.
+
+Lysette fired past them.
+
+The shot hit the tunnel wall and threw sparks.
+
+Too tight.
+
+"Can't shoot clean!" Felix called.
+
+"Then we climb!" Lysette said.
+
+The borrowed Tomas-face thing grabbed Eden's ankle.
+
+Eden stabbed down with the heel of his boot.
+
+Bone cracked.
+
+The thing laughed in Tomas's voice.
+
+"Come below."
+
+Tomas sobbed.
+
+Mira grabbed his coat. "Move, idiot!"
+
+She hauled him up.
+
+Rowan shoved the shield forward.
+
+The thing on it fell.
+
+Eden kicked the ankle free.
+
+"Up!" he barked.
+
+They climbed.
+
+Lysette first. Mira dragging Tomas. Piers scrambling. Clara. Rowan backing up. Eden last.
+
+The things came after them.
+
+Hands. Claws. Voices.
+
+Piers heard his own voice below.
+
+"Wait for me!"
+
+Piers screamed. "I am me!"
+
+"Keep climbing!" Mira yelled.
+
+Felix reached down from the hatch.
+
+Lysette grabbed his hand.
+
+He hauled her out.
+
+Mira pushed Tomas through.
+
+Piers crawled out on his belly.
+
+Clara came.
+
+Rowan shoved his shield up.
+
+Eden pushed from below.
+
+The shield caught on the hatch edge.
+
+"Drop it!" Eden shouted.
+
+"No!"
+
+"Rowan!"
+
+Rowan let go.
+
+Eden grabbed him and threw him up.
+
+Felix and Lysette dragged Rowan out.
+
+A claw caught Eden's boot.
+
+Eden slammed his free foot down.
+
+The claw snapped.
+
+He pulled himself through.
+
+"Close it!" Lysette shouted.
+
+Rowan and Eden grabbed the wheel.
+
+They turned.
+
+The hatch fought.
+
+Something below pushed.
+
+Eden fed mana into his arms.
+
+Aura tight.
+
+Burn.
+
+The wheel moved.
+
+The hatch dropped.
+
+It slammed shut.
+
+The sound echoed through the chapel yard.
+
+Silence.
+
+Then a voice from below.
+
+Sera Iven's voice.
+
+"Thank you for opening it."
+
+Everyone froze.
+
+The voice faded.
+
+Gone.
+
+No one moved.
+
+Rain began to fall.
+
+Tomas was crying.
+
+Piers held him and was also crying.
+
+Mira sat hard on the stone.
+
+Rowan bent over, hands on knees.
+
+Clara checked Eden's boot.
+
+A claw had cut leather and skin.
+
+"You're bleeding," she said.
+
+Eden looked at the hatch.
+
+"Yes," he said.
+
+Lysette's hands were shaking.
+
+She made them into fists.
+
+"Map," she said.
+
+Mira opened her notebook with trembling fingers.
+
+"Steps. Echo delay. Three contacts. Voices. Tight stair. Hatch opens inward pressure."
+
+Felix wiped rain from his face.
+
+"We can't fight in there like that," he said.
+
+"No," Lysette said.
+
+Eden looked at the hatch.
+
+But now they knew.
+
+It was real.
+
+It was awake.
+
+And it knew their voices.
+
+He touched the cut on his ankle.
+
+Small cost.
+
+The bigger cost was the sound still in his head.
+
+Thank you for opening it.
+
+He had opened a door.
+
+Now he had to close one.
+
+They did not go back to Hallowcrest right away.
+
+Lysette made them sit in the chapel yard under the broken awning while Clara checked everyone.
+
+"Boots off," Clara said.
+
+"That is not happening," Mira said.
+
+"Boots off, or I cut them off."
+
+Mira took her boots off.
+
+Piers had scraped palms. Tomas had a bruised elbow. Rowan's shoulder was swelling. Eden's ankle bled through the cloth.
+
+Clara worked in silence.
+
+Her hands shook once.
+
+She pressed them flat on her knees, breathed, and kept going.
+
+Rowan watched her. "You okay?"
+
+"I should be asking that."
+
+"Ask it anyway."
+
+"I'm okay," Clara said.
+
+She wasn't.
+
+No one was.
+
+But the answer kept them moving.
+
+Lysette walked the yard perimeter.
+
+Felix went with her.
+
+When they came back, Felix said, "No witnesses. Street's empty."
+
+"Good," Lysette said.
+
+She looked at the hatch.
+
+The iron wheel sat still.
+
+It looked harmless.
+
+It had almost eaten them.
+
+Mira was sketching with angry lines.
+
+"Stair width," she muttered. "Bad. Sight line bad. Echo bad. Everything bad."
+
+Piers leaned over. "Can you draw me winning?"
+
+"I can draw you crying."
+
+"Accurate."
+
+Tomas hugged his knees.
+
+Eden sat beside him.
+
+"You know it wasn't you," Eden said.
+
+Tomas nodded.
+
+His face said something else.
+
+"It used my voice," he said. "It sounded like me."
+
+Eden looked at the hatch.
+
+"That's why it's dangerous," he said. "It doesn't need to be strong if it can make us hesitate."
+
+Tomas swallowed.
+
+"Would you hesitate?"
+
+Eden thought of Lysette's voice in the garden.
+
+Sera's voice in the dark.
+
+His own voice from the scout.
+
+"Yes," he said.
+
+Tomas looked surprised.
+
+Eden added, "Then I have to learn not to."
+
+Tomas nodded slowly.
+
+It was not comfort.
+
+It was honesty.
+
+Sometimes honesty worked better.
+
+Lysette gathered the map.
+
+"We don't go down again until we have light, rope discipline, and a way to block the stair," she said.
+
+Rowan rubbed his shoulder. "And bigger boots."
+
+Clara tied off Eden's ankle. "And no infections."
+
+Eden flexed his foot.
+
+Pain.
+
+Manageable.
+
+"You felt it too," Lysette said to him quietly.
+
+Eden looked up.
+
+"The pressure," she said. "Before it came up."
+
+He nodded.
+
+"It was listening," he said.
+
+Lysette's face tightened.
+
+She hated this.
+
+He did too.
+
+Not the danger.
+
+The helplessness.
+
+They had opened the hatch and learned one thing: the enemy below was ready.
+
+Mira closed her notebook.
+
+"Next time," she said, "we bring bells of our own."
+
+Felix raised an eyebrow. "Bells?"
+
+"Sound traps. If echoes answer late, we know."
+
+Lysette nodded.
+
+"Good."
+
+Mira blinked. "Did you just approve one of my ideas?"
+
+"Don't get used to it."
+
+Piers whispered, "She got used to it."
+
+Mira kicked him lightly.
+
+The group stood.
+
+The chapel yard looked normal in rain.
+
+Stone. Moss. A broken bench.
+
+Under it, a hatch to a place that stole voices.
+
+Eden took one last look.
+
+The cut on his ankle throbbed.
+
+The smell of ash-frost clung to his scarf.
+
+He had wanted proof.
+
+Now he had it.
+
+Proof always came with a price.
+
+On the walk back, no one spoke much.
+
+The city was waking. Shop shutters opened. A tram bell rang. A woman swept water from her front step.
+
+Normal life moved over the top of the nightmare.
+
+Eden watched it.
+
+That was the point.
+
+Keep the city normal.
+
+Keep the people above from knowing what was below.
+
+Lysette walked ahead with the map case.
+
+Rowan limped but refused help.
+
+Clara stayed close to him.
+
+Mira counted corners.
+
+Felix watched roofs.
+
+Piers and Tomas shared a piece of bread and did not joke.
+
+At Hallowcrest gate, the guard looked at their muddy boots.
+
+"Observation?" he asked.
+
+Lysette stared.
+
+The guard sighed and signed them in.
+
+In the dorm washroom, Eden washed ash from his hands.
+
+The water ran grey.
+
+He scrubbed harder.
+
+The smell stayed.
+
+Tomas came in and washed his face three times.
+
+"Still me?" he asked.
+
+Eden looked at him.
+
+"Still you," he said.
+
+Tomas nodded.
+
+He looked like he wanted to believe it.
+
+Eden did too.
+
+When he got to his room, he wrote one line in his hidden notebook.
+
+*Chapel hatch confirmed. Echoes answer late. Voices collected.*
+
+He closed the notebook.
+
+The hatch was shut.
+
+The thing below had thanked him.
+
+He would make sure it regretted that.
+
+He lay down but did not sleep.
+
+Every time he closed his eyes, he heard the stair.
+
+Not the sound.
+
+The delay.
+
+A bootstep, then silence, then the answer.
+
+Like the dark needed time to learn.
+
+He sat up.
+
+If it learned, they could teach it wrong.
+
+He took a pencil and paper.
+
+Mira's bell idea.
+
+Sound traps.
+
+False calls.
+
+Timing.
+
+He sketched the stair.
+
+Narrow. Bad angle. One shield line.
+
+Rowan at front.
+
+Felix at top.
+
+Lysette control.
+
+Clara back.
+
+Mira markers.
+
+Piers and Tomas carry and run.
+
+Him where the gap opened.
+
+Always the gap.
+
+He rubbed his ankle.
+
+The cut was shallow.
+
+The lesson was not.
+
+Next time they went down, they would not be curious.
+
+They would be ready.
+
+He folded the sketch and put it with the map notes.
+
+Tomorrow he would give it to Lysette.
+
+He would keep the other notes hidden.
+
+The ones with names no one else should see.
+
+The names he carried alone.
+
+For now, that was the cost.
+
+He blew out the lamp.
+
+Darkness filled the room.
+
+He did not flinch.
+
+He was used to darker.
+
+A soft knock came at the door.
+
+Eden was on his feet before he thought.
+
+"Who?" he asked.
+
+"Me," Lysette said.
+
+He opened the door.
+
+She stood in the hall with a bandage roll and the tired look of someone who had also not slept.
+
+"You left before Clara finished," she said.
+
+"She finished enough."
+
+Lysette pushed past him and pointed at the chair.
+
+Eden sat.
+
+She knelt and checked the ankle.
+
+Her hands were firm.
+
+No drama.
+
+"Stupid," she said.
+
+"Probably."
+
+"You could have lost the foot."
+
+"I didn't."
+
+"That's not the point."
+
+Eden looked at her.
+
+In the lamplight she looked less like a supervisor than a tired girl carrying too much.
+
+"You opened it with us," he said.
+
+"I'm in charge."
+
+"That's not the same thing."
+
+She tied the bandage.
+
+"Don't do that," she said.
+
+"What?"
+
+"Make it sound like I had a choice."
+
+Eden was quiet.
+
+She stood.
+
+"Get sleep," she said.
+
+"You too."
+
+She paused at the door.
+
+"Tomorrow we plan," she said. "Properly."
+
+"Together?"
+
+Her eyes met his.
+
+"Together," she said.
+
+Then she left.
+
+Eden looked at the fresh bandage.
+
+The knot was better than his.
+
+He lay back down.
+
+This time, when the stair echo came in his mind, it had a handhold.
+
+Not alone.
+
+Not completely.
+
+He slept.
+
+He woke before dawn from habit, not rest.
+
+The ankle hurt when he put weight on it.
+
+Good.
+
+Pain meant the body still had opinions.
+
+He wrapped it tighter, pulled on his coat, and went to the yard.
+
+The chapel was grey in early light.
+
+The hatch sat under its stone lip like a closed eye.
+
+Eden stood far enough not to touch it.
+
+He could still hear Sera's borrowed voice.
+
+*Thank you for opening it.*
+
+He hated that it had thanked him.
+
+He hated more that it had been right.
+
+They had opened it.
+
+They had seen the stair.
+
+They had learned the echo.
+
+Knowledge was a kind of key.
+
+He crouched and looked at the wheel marks.
+
+Fresh scratches.
+
+Not from last night.
+
+Older.
+
+Layered.
+
+People had been opening this hatch for a while.
+
+Or things had.
+
+He took out his notebook and copied the scratch pattern.
+
+Three lines.
+
+Hook.
+
+The same route mark.
+
+Mira would want to see it.
+
+He would show her.
+
+He would not show her the other thing.
+
+A second mark, lower on the stone, half hidden by moss.
+
+A circle with a line through it.
+
+The same wax-mark shape from Sera's file.
+
+Eden's stomach tightened.
+
+Records office.
+
+Gate.
+
+Same sign.
+
+This was not a street monster problem.
+
+It was a system.
+
+He rubbed dirt over the circle until it looked like moss again.
+
+Then he stood.
+
+Felix was at the yard edge.
+
+Eden did not jump.
+
+He had felt him coming.
+
+"You're bad at resting," Felix said.
+
+"So are you."
+
+Felix looked at the hatch.
+
+"Find anything?"
+
+Eden made the choice.
+
+"Old scratches," he said. "Same route mark."
+
+Not the circle.
+
+Not yet.
+
+Felix nodded.
+
+"Lysette wants everyone in the committee room before class."
+
+"Of course she does."
+
+They walked back together.
+
+The school was waking.
+
+Buckets. Bells. Voices.
+
+Eden kept the circle in his head.
+
+A mark in a file.
+
+A mark on a gate.
+
+Someone was signing the dark.
+
+He would find out whose hand it was. Before it closed around anyone else. The city above was already moving, unaware. He intended to keep it that way as long as he could. And when he could not, he would be ready to act. No matter the cost.

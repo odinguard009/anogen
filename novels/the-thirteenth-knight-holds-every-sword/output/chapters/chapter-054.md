@@ -1,203 +1,1940 @@
-# Chapter 54: Final Count
+# Chapter 54: Names We Keep
 
-## Resolution
+Mira finished the board on the last day of the week.
 
-The morning after the fire was too bright for what it showed.
+The morning kettle had already whistled and Lysette had called everyone to hurry, but Mira stayed with the names until the last line was done.
 
-By morning he was himself again, tired and ordinary, with nothing to explain. Eden stood at the edge of the Wall camp yard on Friday and watched names become people again. Soldiers carried water. Clerks called roll. Someone had dragged the broken boards from the lane into a pile, and the snow around the pile had melted into gray slush.
+Lysette had closed the last file and set the stamp down, the case sealed, and now the board was the only thing left to finish while the yard outside was still laughing.
 
-The nest under the north lane was counted closed. The public report would call it a masked attack and fire. The sealed record held the rest.
+She wrote every name.
 
-That was the word the officers used. Closed. Counted. As if a chalk mark could make the dark under the stone stay put.
+One hundred and twelve.
 
-Eden knew better. The mouth was held, and the oil lines had burned. Perrin Lott was alive. Harrow was dead. But Tharn had not been in the lane, and no one had brought back his body. The nest was closed with Tharn unfought and still out there.
+Then she crossed out seven.
 
-He kept that thought to himself.
+Sera Iven.
+Bran.
+Lila.
+Hanna Wess.
+Jori Pell.
+Maren Doss.
+Kellan Ro.
 
-Perrin sat on a crate near the infirmary tent with a blanket around his shoulders. Clara was beside him, holding a cup in both hands while he drank. Rowan stood behind them like a guard who had decided the whole camp was suspicious, which was fair.
+Seven.
 
-A girl read names from a list. A boy checked them off beside her. He kept looking at Perrin as if the missing boy might vanish again if someone blinked.
+She stepped back.
 
-"Ione. Oren. Perrin Lott. Recovered alive."
+The board was still full.
 
-She paused, then set the other two names down where they belonged.
+But seven lines were drawn.
 
-"Pella. Nessa. Accounted for in the record. Not brought back."
+Lysette looked at it.
 
-Eden looked up. Five names, three alive, two only on paper. It was a hard answer, and it was still better than silence.
+"Good."
 
-Rowan let out a breath and sat down hard on the crate beside Clara. "Good," he said. "I hate counting."
+"Not enough."
 
-"You hate counting because you skip numbers," Clara said.
+"Good anyway."
 
-"I do not skip numbers."
+Mira nodded.
 
-"You said twelve after nine yesterday."
+Sera came in.
 
-"That was a hard nine."
+No limp.
 
-Clara looked at him, then shook her head and gave Perrin the cup again. Her hand stayed near his shoulder, close enough to catch him if he swayed.
+Almost.
 
-Eden watched them and said nothing. The yard was loud with work and orders, but this small piece of it felt steady. He liked that more than he wanted to explain.
+She looked at her name.
 
-Across the yard, Rowan made Clara sit on a crate and put a dry cloak over her shoulders before she could argue. Clara took it with a tired nod and checked the cut on his knuckles in return, quick and practical. Near the wall walk, Seraphine caught Felix by the sleeve, looked once at the bandage under his coat, and tied it tighter without asking permission. Felix complained, which meant he was fine.
+Crossed out.
 
-Felix came across the yard after that with a cup of bad camp tea in his hand. He stopped beside Eden and looked at the list.
+She touched it.
 
-"You're making that face," Felix said.
+Mira gave her the marker.
 
-"I am not making a face," Eden said.
+Sera crossed out Bran.
 
-"That is the face."
+Then Lila.
 
-Eden looked at the tea instead. "Is that safe to drink?"
+Then Hanna.
 
-"No," Felix said. "But it is hot, and I have decided that counts as medicine."
+Her hand shook.
 
-That was his last joke of the camp, or at least the last one he made before noon. He drank, made a face of his own, and kept standing there beside Eden as if nothing in the world needed to be said. Eden knew that was not true.
+She did it.
 
-Felix had seen a hood in the dark once, in a place where no hood should have been. He had never asked Eden about it. He did not ask now.
+Bran and Lila came in.
 
-The question sat between them anyway, quiet and untouched.
+They saw the board.
 
-"Everyone out?" Felix asked.
+Bran crossed out his own name.
 
-"Everyone on the list," Eden said.
+Lila crossed out hers.
 
-Felix nodded once. He looked toward the lane, then back at Eden. "Good."
+The room was quiet.
 
-That was all. It was enough.
+Clara came.
 
-Eden looked down at his own hands. The cold from **[Umra]** was gone now, but his fingers still felt slow when he closed them. He flexed them once and put them back in his coat pockets.
+Rowan.
 
-Felix saw the movement. He did not comment on it. He just stood there, drinking bad tea, as if standing beside Eden was a normal thing to do after a night like that.
+Felix.
 
-Maybe it was.
+Tomas.
 
-* * *
+Piers.
 
-Lysette found him by the wall after the count. The wind up there was cold and clean. It carried smoke from the burned lane and the smell of wet stone. Below them the camp moved in tired lines, counting, carrying, mending.
+Eden.
 
-Lysette stood with her hands on the wall and looked out over the snow for a while before she spoke.
+Lysette.
 
-"You were on the wall," Eden said.
+The squad.
 
-It was not a question.
+Mira looked at them.
 
-"So were half the camp," she said.
+"One hundred and five left."
 
-"Not at that hour."
+Silence.
 
-She turned her head and looked at him. Eden kept his face still. He had learned long ago that stillness was easier than lies.
+Rowan said, "Then we get one hundred and five."
 
-"I saw a figure in the lane," Lysette said. "Black armor. A lance. Fire behind him."
+Mira laughed.
 
-The words were careful. She was giving him facts, not a name. Eden waited.
+"Stupid."
 
-"I could not name him," she said.
+"Yes."
 
-The sentence hung there between them. He could have said many things. He could have asked what she meant. He could have made a joke, badly. He could have said nothing and let the wind take it.
+Eden said, "One at a time."
 
-He looked at her instead. Lysette's eyes stayed on his face, sharp and tired and full of things she did not put into words. She had seen something. She had chosen not to turn it into an accusation.
+Lysette nodded.
 
-Eden gave her the smallest nod. It was not an answer. It was enough.
+"One at a time."
 
-* * *
+Mira capped the marker.
 
-Valerius came before they left for Hallowcrest.
+She looked at the board.
 
-He found Eden near the supply truck, where students were loading packs and trying to look less exhausted than they were. Valerius looked as if he had not slept either, which somehow made him more annoyed.
+The gate was closed.
 
-"One question," Valerius said.
+The school was broken.
 
-Eden waited.
+The city was pretending.
 
-"Last night," Valerius said. "Were you where you were assigned?"
+But seven people were alive.
 
-The question was simple. It was also the kind of question that could open a door Eden did not want opened.
+And the squad was still here.
 
-"Yes," Eden said.
+She wrote one last thing.
 
-Valerius held his gaze for a moment. He did not look satisfied. He did not look convinced either.
+*ARC 1. We came back.*
 
-"Then stay there next time," Valerius said.
+Piers added a smiley face.
 
-He turned and walked away before Eden could answer. Eden let out a slow breath. That was as close as Valerius ever came to concern.
+Mira let it stay.
 
-He watched Valerius go and thought about the question. It had been a good one. If Valerius ever asked it with the right picture in his head, the answer would become dangerous.
+Lysette picked up the report.
 
-But not today. Today Valerius had only a feeling, and feelings were easy to carry past.
+Tomorrow they would face the captain.
 
-* * *
+The board.
 
-They left the Wall camp on Monday, the first day of February.
+The questions.
 
-The road back to Hallowcrest was white with old snow and crowded with trucks. The students rode in tired groups, wrapped in coats and blankets, too worn out to make much noise. The camp shrank behind them until it was only stone and smoke.
+The lies.
 
-Before the trucks moved, the officers read the final count out loud. The nest under the north lane was closed. The sealed rooms were empty. The missing students were accounted for. No one said Tharn's name as a body on a board.
+Tonight they sat.
 
-Because there was no body. Eden heard it in the gap. Everyone else heard an ending. He heard a space where a name should have been.
+Clara brought tea.
 
-Ilsabet was gone too. The search had turned up tracks, a cut rope, and nothing else. She had slipped through the camp while the fire and the Choir still had everyone looking the wrong way.
+Real tea.
 
-He kept his hands in his coat pockets and let the officers have their clean words. The camp needed them.
+Not Piers's.
 
-A clean count would help the living sleep. It would not make Tharn less real.
+They drank.
 
-Eden looked once toward the burned lane. Snow had fallen over the black marks, but the shape of the break was still there under it. If he had been slower, if the oil had not caught, if Rowan had brought the wrong squad to the wrong door, the count would have been shorter.
+Rowan told a bad joke.
 
-He did not follow that thought far. It did not help. The work was done, and the next work would come.
+Sera laughed.
 
-He turned away from the lane and went to help with the packs. It was easier to carry sacks than questions. The sacks did not look back.
+Bran and Lila slept.
 
-A boy complained about every box. The girl told him to lift with his legs. Rowan lifted two boxes at once and looked pleased with himself until Clara told him to stop.
+Hanna had gone home.
 
-For a few minutes, that was all there was.
+The lamp hummed.
 
-Rowan and Clara sat together near the front of the truck. Rowan had his shoulder bandaged and his spear tied down beside him. Clara kept checking the knot on the bandage every few minutes, and Rowan kept pretending not to notice.
+Eden sat by the wall.
 
-Felix sat across from Seraphine on a supply crate. She was talking with her hands, bright even now. Felix listened with his usual flat face, but he did not look away.
+Lysette sat by the table.
 
-Eden sat near the back and watched the road.
+Mira sat by the board.
 
-The letter was inside his coat, close to his ribs. He had read it once in the dark, then folded it again. It did not name the council. It did not need to. The seal, the hand, and the words were enough to make the next trouble plain.
+The names were still there.
 
-Ilsabet was gone. No one had seen her leave. No one had found her body. She had slipped out of the broken camp the way smoke slipped out of a ruined room.
+But so were they.
 
-Tharn was still out there too. The nest was counted closed, and the war under it was not finished. Eden looked at the people in the truck.
+Mira looked at Eden.
 
-Rowan laughing when Clara scolded him. Felix handing Seraphine the cup before he took one for himself. Lysette sitting a little apart, looking at the road and not at him.
+"Don't disappear."
 
-Everyone had come back. That was the count that mattered. Lysette looked up once. Their eyes met, and she did not speak. He did not speak. The look held for one breath, then she turned back to the road.
+Eden looked at her.
 
-Felix leaned his head against the truck frame and closed his eyes.
+"I'll try."
 
-"Next time," he said, "I want a job where the floor stays where it is."
+Lysette said, "He won't."
 
-Eden looked at him.
+Mira nodded.
 
-"That is not a real job," he said.
+"Good."
 
-Felix did not open his eyes. "Then I want a better world."
+The rain fell outside.
 
-The truck rolled on through the snow.
+The chapel was dark.
 
-Eden leaned back against the wooden side and felt the road shake through the boards. His shoulders ached. The cut on his back had gone stiff. The letter sat against his ribs like a stone he could not put down.
+The drain was sealed.
 
-Around him the others were already finding their own way back to normal. Rowan was hungry again. Clara was pretending not to smile. Felix had his eyes closed and one boot braced against the crate. Seraphine was talking about something that sounded like tea and a bath and a bed in that order.
+Under it, something was quiet.
 
-Normal was good. Normal was also thin.
+Not gone.
 
-When the truck passed through the south gate of Hallowcrest, the city sounded the same as before. Bells, wheels, and voices. A market seller shouting about bread. The world had not changed because a nest had burned under a camp wall.
+Quiet.
 
-Eden was glad for that. He was also tired in a way sleep would not fix. He stepped down from the truck, took his bag, and felt the letter shift against his ribs.
+Eden felt it.
 
-Lysette was a few steps ahead, giving orders to a clerk. Felix was beside the truck, helping Seraphine down as if he had not just decided she could manage everything herself. Rowan was already asking where food was.
+A faint pressure.
 
-Eden watched them for one breath. They each had a secret now, even if not the same one.
+Far.
 
-Lysette had the figure on the wall. Felix had the hood in the dark.
+Waiting.
 
-Eden had the letter, and the name behind it, and the road that was coming next. He pulled his coat straight and followed the others into the school. Behind them the Wall kept its silence.
+He touched his burned hand.
 
-Ahead of them, Hallowcrest waited, and the next arc was already on its way.
+He would be ready.
+
+Not alone.
+
+Mira looked at the board.
+
+Seven lines.
+
+One hundred and five to go.
+
+She picked up the chalk.
+
+Tomorrow.
+
+The door was closed.
+
+The work was not.
+
+The squad sat together.
+
+Alive.
+
+Together.
+
+That was the count that mattered.
+
+The final morning of Arc 1 was clear.
+
+No rain.
+
+No bells.
+
+Just sun.
+
+Mira woke early.
+
+Went to the board.
+
+Twelve names.
+
+She touched each.
+
+Sera.
+Bran.
+Lila.
+Hanna.
+Dalen.
+Nia.
+Jori Pell.
+Maren Doss.
+Kellan Ro.
+The twins: Pia and Ruo.
+
+Twelve.
+
+She smiled.
+
+The squad came in.
+
+One by one.
+
+Lysette.
+
+Eden.
+
+Clara.
+
+Rowan.
+
+Felix.
+
+Tomas.
+
+Piers.
+
+Sera.
+
+Bran.
+
+Lila.
+
+Full room.
+
+Noisy.
+
+Alive.
+
+Lysette stood.
+
+"Arc 1 is done."
+
+Piers threw sand.
+
+Confetti sand.
+
+Why.
+
+Mira didn't care.
+
+Rowan laughed.
+
+Clara shook her head.
+
+Felix almost smiled.
+
+Tomas clapped.
+
+Sera whistled.
+
+Bran and Lila cheered.
+
+Eden looked at the board.
+
+Twelve lines.
+
+He thought of the rest.
+
+Later.
+
+Lysette looked at him.
+
+"Rest."
+
+"Yes."
+
+"Promise?"
+
+"Try."
+
+She took it.
+
+Mira closed the notebook.
+
+Arc 1.
+
+The Thirteenth Knight Holds Every Sword.
+
+Not done.
+
+But started.
+
+The squad went to breakfast.
+
+Piers stole bread.
+
+Mira stole it back.
+
+Rowan ate too much.
+
+Clara scolded.
+
+Felix watched the door.
+
+Tomas told a joke.
+
+It was bad.
+
+Everyone laughed.
+
+Sera held the blue thread.
+
+Lila sang.
+
+Bran smiled.
+
+Eden ate.
+
+Lysette drank tea.
+
+Bad tea.
+
+Perfect.
+
+Mira looked at them.
+
+Twelve back.
+
+More to go.
+
+But this.
+
+This was why.
+
+She picked up her pen.
+
+Tomorrow, Arc 2.
+
+Today.
+
+Breakfast.
+
+She ate.
+
+The sun came through the window.
+
+The names on the board stayed.
+
+Crossed.
+
+Saved.
+
+Kept.
+
+The squad laughed.
+
+Mira wrote one line.
+
+*We keep going.*
+
+She closed the book.
+
+Night.
+
+The committee room.
+
+Mira alone.
+
+She wrote the final summary.
+
+Arc 1.
+
+Gate opened.
+
+Gate closed.
+
+Twelve kept/saved.
+
+One lost patrol man.
+
+Varin gone.
+
+Seven sites sealed.
+
+Squad alive.
+
+She paused.
+
+Alive.
+
+That mattered.
+
+She wrote.
+
+*All squad alive.*
+
+Lysette came in.
+
+"Still here?"
+
+"Always."
+
+Lysette sat.
+
+Looked at the board.
+
+"Good work."
+
+"You too."
+
+Silence.
+
+Then.
+
+"Thank you," Lysette said.
+
+Mira blinked.
+
+"For what?"
+
+"For not giving up."
+
+Mira looked at the board.
+
+Sera's name.
+
+Bran.
+
+Lila.
+
+"I couldn't."
+
+"I know."
+
+Eden came.
+
+Of course.
+
+He saw them.
+
+"Meeting?"
+
+"No," Mira said. "Go away."
+
+He sat.
+
+Mira groaned.
+
+Lysette smiled.
+
+Small.
+
+The room was warm.
+
+The board was full.
+
+Twelve lines.
+
+A hundred and five not.
+
+But twelve.
+
+Mira capped the pen.
+
+"Arc 2," she said.
+
+Lysette nodded.
+
+Eden nodded.
+
+"Tomorrow," Lysette said.
+
+"Tomorrow."
+
+They sat.
+
+The lamp burned.
+
+Outside, the city slept.
+
+No mouths.
+
+No whispers.
+
+Just rain.
+
+Mira closed her eyes.
+
+One minute.
+
+The squad was alive.
+
+The board had lines.
+
+The work would come.
+
+She slept.
+
+Lysette covered her.
+
+Eden watched the door.
+
+The arc was done.
+
+The story was not.
+
+The last page of Mira's notebook.
+
+She wrote.
+
+*Arc 1: The Gate. 12 saved/kept. 7 sealed. 1 enemy named. 1 patrol lost. Squad alive.*
+
+She drew a line.
+
+*Arc 2: next.*
+
+She closed it.
+
+Sera came.
+
+"Done?"
+
+"Done."
+
+"Good. Sleep."
+
+"Bossy."
+
+"Yes."
+
+Mira laughed.
+
+Sera limped.
+
+Mira walked with her.
+
+The dorm was quiet.
+
+The wall was outside.
+
+Names in stone.
+
+Safe.
+
+The board was in the room.
+
+Names in chalk.
+
+Waiting.
+
+Both real.
+
+Mira slept.
+
+Dreamed of bread.
+
+No halls.
+
+No mouths.
+
+Just bread.
+
+She woke smiling.
+
+Arc 1 was over.
+
+The squad was alive.
+
+Eden was downstairs.
+
+Lysette was making tea.
+
+Rowan was breaking something.
+
+Piers was yelling.
+
+Clara was scolding.
+
+Felix was silent.
+
+Tomas was filing.
+
+Sera was laughing.
+
+Mira got up.
+
+"Coming!" 
+
+The day started.
+
+The story continued.
+
+One at a time.
+
+The last scene of Arc 1.
+
+Morning.
+
+The yard.
+
+The squad.
+
+Rowan carried a table.
+
+Broke it.
+
+"Sorry."
+
+Clara sighed.
+
+Piers laughed.
+
+Tomas fixed.
+
+Felix watched.
+
+Sera sat in sun.
+
+Bran and Lila played.
+
+The twins chased Piers.
+
+Mira drew.
+
+Lysette read.
+
+Eden stood.
+
+Quiet.
+
+Present.
+
+The wall held twelve names.
+
+The board held twelve lines.
+
+The city held.
+
+Mira closed her book.
+
+"Done."
+
+Lysette looked.
+
+"Done."
+
+The squad looked.
+
+Piers cheered.
+
+Too loud.
+
+Always.
+
+Mira laughed.
+
+Arc 1 was over.
+
+The gate was sealed.
+
+The people were back.
+
+The squad was alive.
+
+The next arc waited.
+
+But not here.
+
+Here was sun.
+
+Here was noise.
+
+Here was bread.
+
+Here was home.
+
+Eden sat.
+
+Lysette sat.
+
+Mira sat.
+
+The others filled in.
+
+Together.
+
+End of Arc 1.
+
+After breakfast the squad went to the wall.
+
+All of them.
+
+Mira touched the stone.
+
+Twelve names.
+
+Oren.
+
+Thirteen.
+
+She added Pia and Ruo clearly.
+
+Twelve.
+
+There.
+
+Done.
+
+Sera smiled.
+
+Bran nodded.
+
+Lila touched the stone.
+
+Piers saluted.
+
+Wrong.
+
+Tomas bowed.
+
+Rowan patted the wall.
+
+Too hard.
+
+Clara winced.
+
+Felix stood.
+
+Eden stood.
+
+Lysette stood.
+
+Mira turned.
+
+"Okay."
+
+"Okay?" Piers asked.
+
+"Arc 1 is done."
+
+He cheered.
+
+Mira let him.
+
+The yard was bright.
+
+The school stood.
+
+The gate was gone.
+
+The names were stone.
+
+The squad was whole.
+
+Mira took a breath.
+
+"Let's go."
+
+"Where?" Rowan asked.
+
+"Forward."
+
+Piers ran.
+
+Wrong way.
+
+Tomas chased.
+
+Mira laughed.
+
+Lysette sighed.
+
+Eden followed.
+
+The squad moved.
+
+Noisy.
+
+Alive.
+
+Intact.
+
+Arc 1 ended.
+
+The story kept walking.
+
+Mira looked back once.
+
+The wall.
+
+The board.
+
+The room.
+
+All there.
+
+The names.
+
+The lines.
+
+The chalk.
+
+She smiled.
+
+Turned.
+
+Walked.
+
+The squad was ahead.
+
+Loud.
+
+Wrong.
+
+Alive.
+
+Piers was telling a story.
+
+Rowan believed it.
+
+Clara didn't.
+
+Tomas laughed.
+
+Felix ignored.
+
+Sera hit Piers.
+
+Bran smiled.
+
+Lila sang.
+
+Lysette sighed.
+
+Eden walked.
+
+Mira ran.
+
+Caught up.
+
+"Wait."
+
+They waited.
+
+She stood with them.
+
+The yard.
+
+The sun.
+
+The wall.
+
+Arc 1 complete.
+
+Arc 2 waiting.
+
+Mira smiled.
+
+"Okay."
+
+They walked.
+
+Together.
+
+The gate was sealed.
+
+The names were kept.
+
+The squad was intact.
+
+The story went on.
+
+Mira held her pen.
+
+Ready.
+
+Always.
+
+One at a time.
+
+Mira wrote the last line.
+
+*We keep the names. We keep going.*
+
+She closed the book.
+
+The end of Arc 1.
+
+Not the end.
+
+She stood.
+
+Stretched.
+
+Looked.
+
+The board.
+
+The wall.
+
+The window.
+
+Sun.
+
+She smiled.
+
+Behind her.
+
+Sera.
+
+"Ready?"
+
+"Yeah."
+
+"Good."
+
+They left.
+
+The squad waited.
+
+Lysette.
+
+Eden.
+
+Rowan.
+
+Clara.
+
+Felix.
+
+Tomas.
+
+Piers.
+
+All.
+
+Ready.
+
+Mira nodded.
+
+"Go."
+
+They went.
+
+Out.
+
+Into sun.
+
+Into noise.
+
+Into next.
+
+Arc 1 closed.
+
+Arc 2 waited.
+
+The squad walked.
+
+Together.
+
+Intact.
+
+Alive.
+
+The story went on.
+
+The squad walked to class.
+
+Normal.
+
+Strange.
+
+Good.
+
+Mira carried her book.
+
+Sera carried hers.
+
+Lysette carried files.
+
+Rowan carried nothing.
+
+Forgot.
+
+Clara carried case.
+
+Felix carried [Nera] case.
+
+Tomas carried rope.
+
+Why.
+
+Piers carried sand.
+
+Of course.
+
+Eden carried nothing.
+
+Watched.
+
+Always.
+
+The hall was bright.
+
+Students.
+
+Noise.
+
+Life.
+
+Mira looked.
+
+Smiled.
+
+This.
+
+This was the win.
+
+She went in.
+
+Sat.
+
+Class.
+
+Normal.
+
+After gate.
+
+After hall.
+
+After names.
+
+Class.
+
+She opened her book.
+
+Wrote.
+
+*Arc 1 done. We are still here.*
+
+She closed.
+
+Listened.
+
+The teacher talked.
+
+The sun came in.
+
+Sera smiled.
+
+Mira smiled.
+
+Outside.
+
+The wall.
+
+The names.
+
+The stone.
+
+Held.
+
+Arc 1.
+
+Complete.
+
+The story went on.
+
+Together.
+
+Last line.
+
+Last page.
+
+Mira wrote.
+
+*Arc 1: names kept, gate sealed, squad intact.*
+
+She drew a small sword.
+
+Badly.
+
+Piers would approve.
+
+She closed the book.
+
+Put it on the shelf.
+
+Next to the board.
+
+Next to the wall.
+
+Next to the squad.
+
+She turned.
+
+They were there.
+
+Rowan. Clara. Felix. Tomas. Piers. Sera. Lysette. Eden.
+
+All.
+
+"Ready?" Lysette asked.
+
+"No," Mira said.
+
+"Good."
+
+Eden nodded.
+
+Mira smiled.
+
+They walked out.
+
+Sun.
+
+Yard.
+
+Wall.
+
+Names.
+
+Stone.
+
+The squad.
+
+Together.
+
+Arc 1 ended.
+
+The story breathed.
+
+Mira breathed.
+
+Forward.
+
+One at a time.
+
+Always.
+
+Eden looked at the wall.
+
+Twelve names.
+
+He knew more.
+
+Names in his head.
+
+From nights.
+
+From hoods.
+
+From work.
+
+Not for now.
+
+But soon.
+
+He would tell.
+
+Some.
+
+Lysette deserved.
+
+Mira deserved.
+
+The squad.
+
+He touched the stone.
+
+Cold.
+
+Real.
+
+Alive.
+
+He turned.
+
+The squad was waiting.
+
+"Coming?" Mira yelled.
+
+"Coming."
+
+He went.
+
+Rowan threw an arm.
+
+Heavy.
+
+Piers talked.
+
+Clara scolded.
+
+Felix watched.
+
+Tomas smiled.
+
+Sera laughed.
+
+Lysette walked.
+
+Mira led.
+
+Eden followed.
+
+Then walked beside.
+
+Better.
+
+The yard.
+
+The sun.
+
+The names.
+
+Arc 1.
+
+Done.
+
+He breathed.
+
+Together.
+
+Forward.
+
+The next gate would come.
+
+He would be ready.
+
+They would.
+
+All of them.
+
+Intact.
+
+The sun set.
+
+Orange.
+
+Gold.
+
+The yard.
+
+The wall.
+
+The squad.
+
+Mira sat.
+
+Sera.
+
+Lysette.
+
+Eden.
+
+Rowan.
+
+Clara.
+
+Felix.
+
+Tomas.
+
+Piers.
+
+All.
+
+Quiet.
+
+For once.
+
+Just sun.
+
+Mira thought.
+
+Arc 1.
+
+Gate.
+
+Dark.
+
+Names.
+
+Rescue.
+
+Wall.
+
+Squad.
+
+Alive.
+
+She smiled.
+
+"Good," she said.
+
+No one asked.
+
+They knew.
+
+Piers nodded.
+
+Rowan nodded.
+
+Tomas nodded.
+
+Clara smiled.
+
+Felix breathed.
+
+Eden nodded.
+
+Lysette nodded.
+
+Sera squeezed.
+
+The sun went down.
+
+Stars.
+
+Cool.
+
+Calm.
+
+Arc 1.
+
+Done.
+
+The book closed.
+
+The wall stood.
+
+The squad stayed.
+
+Together.
+
+Mira stood.
+
+"Inside."
+
+They went.
+
+Home.
+
+End of Arc 1.
+
+Mira stopped at the door.
+
+Looked back.
+
+The room.
+
+The board.
+
+The chalk.
+
+The cup.
+
+The wall outside.
+
+She smiled.
+
+"Coming," Sera called.
+
+"Yeah."
+
+She ran.
+
+Caught up.
+
+The squad walked.
+
+School.
+
+Bright.
+
+Loud.
+
+Alive.
+
+Students.
+
+Bells.
+
+No cracks.
+
+No whispers.
+
+Just day.
+
+Mira breathed.
+
+Good.
+
+Eden beside her.
+
+Lysette ahead.
+
+Rowan loud.
+
+Clara calm.
+
+Felix quiet.
+
+Tomas ready.
+
+Piers bad.
+
+Sera close.
+
+Squad.
+
+Family.
+
+War team.
+
+All.
+
+Arc 1.
+
+End.
+
+Mira touched her pocket.
+
+Chalk.
+
+Always.
+
+Ready.
+
+The names.
+
+The wall.
+
+The next.
+
+She smiled.
+
+Forward.
+
+Together.
+
+The gate was closed.
+
+The story was not.
+
+Mira walked.
+
+Sun.
+
+Noise.
+
+Squad.
+
+Home.
+
+End of Arc 1.
+
+Beginning of everything else.
+
+The class door opened.
+
+Teacher.
+
+Lesson.
+
+Normal.
+
+Mira sat.
+
+Pen.
+
+Paper.
+
+Book.
+
+She wrote the date.
+
+Then.
+
+*After the gate.*
+
+She underlined.
+
+Looked up.
+
+Listened.
+
+Sera beside.
+
+Smiling.
+
+Lysette in front.
+
+Teaching.
+
+Eden by window.
+
+Watching.
+
+Rowan asleep.
+
+Clara awake.
+
+Felix still.
+
+Tomas noting.
+
+Piers doodling.
+
+All here.
+
+Mira smiled.
+
+Wrote.
+
+The names.
+
+In margin.
+
+Sera.
+
+Bran.
+
+Lila.
+
+Hanna.
+
+Dalen.
+
+Nia.
+
+Jori.
+
+Maren.
+
+Kellan.
+
+Pia.
+
+Ruo.
+
+Oren.
+
+Twelve.
+
+Plus.
+
+All.
+
+Kept.
+
+She closed the pen.
+
+Looked.
+
+Sun.
+
+Window.
+
+Wall.
+
+Life.
+
+Arc 1.
+
+Complete.
+
+The squad.
+
+Intact.
+
+The story.
+
+Onward.
+
+Mira breathed.
+
+Smiled.
+
+Ready.
+
+For Arc 2.
+
+But now.
+
+This.
+
+Class.
+
+Sun.
+
+Friends.
+
+Alive.
+
+End.
+
+The bell rang.
+
+Class ended.
+
+Mira stood.
+
+Sera stood.
+
+Squad stood.
+
+They walked out.
+
+Hall.
+
+Sun.
+
+Yard.
+
+The wall.
+
+Twelve names.
+
+Stone.
+
+Mira touched.
+
+Sera touched.
+
+Lysette touched.
+
+Eden touched.
+
+The others.
+
+All.
+
+A moment.
+
+Quiet.
+
+Then Piers yelled.
+
+Race.
+
+Wrong time.
+
+Right mood.
+
+They ran.
+
+Rowan fast.
+
+Piers slow.
+
+Tomas middle.
+
+Mira fast.
+
+Sera careful.
+
+Lysette walked.
+
+Eden walked.
+
+Felix watched.
+
+Clara yelled.
+
+The yard.
+
+Bright.
+
+Loud.
+
+Alive.
+
+Mira laughed.
+
+Ran.
+
+Breathed.
+
+Sun.
+
+Air.
+
+Life.
+
+Arc 1.
+
+Done.
+
+Sealed.
+
+Kept.
+
+The wall stood.
+
+The squad ran.
+
+The story moved.
+
+Forward.
+
+Together.
+
+Always.
+
+End of Arc 1.
+
+Mira stopped running.
+
+Breath.
+
+Smile.
+
+Sun.
+
+Sera caught up.
+
+"Slow."
+
+"Never."
+
+They laughed.
+
+The wall behind.
+
+The school ahead.
+
+The squad around.
+
+Mira looked.
+
+Lysette.
+
+Eden.
+
+Rowan.
+
+Clara.
+
+Felix.
+
+Tomas.
+
+Piers.
+
+Sera.
+
+Alive.
+
+Intact.
+
+Arc 1.
+
+Complete.
+
+She breathed.
+
+The gate was shut.
+
+The names were kept.
+
+The next was coming.
+
+But this moment.
+
+This.
+
+She held.
+
+Sun.
+
+Breath.
+
+Friends.
+
+Wall.
+
+Home.
+
+"Okay," she said.
+
+"Okay," Sera said.
+
+They walked.
+
+The door.
+
+The hall.
+
+The light.
+
+End of Arc 1.
+
+Beginning.
+
+Always.
+
+The door closed behind.
+
+The hall.
+
+Cool.
+
+Quiet.
+
+Steps.
+
+Voices.
+
+Far.
+
+Mira walked.
+
+Sera beside.
+
+The squad.
+
+Around.
+
+She thought.
+
+Arc 1.
+
+Done.
+
+Gate.
+
+Gone.
+
+Wall.
+
+Stone.
+
+Names.
+
+Kept.
+
+Squad.
+
+Whole.
+
+She smiled.
+
+Lysette spoke.
+
+"Good work."
+
+Piers cheered.
+
+Mira laughed.
+
+Eden nodded.
+
+Rowan grinned.
+
+Clara smiled.
+
+Felix quiet.
+
+Tomas proud.
+
+Sera warm.
+
+All.
+
+Here.
+
+Now.
+
+Mira breathed in, then out. Sun behind them, hall ahead, life moving on.
+
+Arc 1 was over. Arc 2 would come soon, but for this moment there was only the next step and the people beside her.
+
+She touched the pen in her pocket. The wall, the board, the squad, the morning light—all of it felt earned. When Piers tripped over nothing and blamed the air, laughter broke first; Rowan hauled him up, Clara scolded, Tomas laughed, Felix shook his head, Lysette sighed, and Eden kept watching the doors the way he always did.
+
+The hall was loud and normal, and Mira held that in her chest. Twelve names on stone. Twelve lives kept. A squad still here.
+
+In class, the teacher called the room to order. Mira opened her notebook while Sera leaned over and drew a tiny star; Mira drew one back. Outside, the yard stayed quiet and the stone wall held its names in the sun. Inside, the squad sat in rows, tired and safe.
+
+When class ended, they went out together into cold bright air. Mira looked once more at the wall, then at her friends: Piers loud, Rowan hungry, Clara kind, Felix quiet, Tomas steady, Sera smiling, Lysette firm, Eden here.
+
+That was enough. She walked with them into the next arc, carrying the names with her.

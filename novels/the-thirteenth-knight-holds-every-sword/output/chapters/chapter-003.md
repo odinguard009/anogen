@@ -1,210 +1,333 @@
-# Chapter 3: Card Drill
+# Chapter 3: Registry Card
 
-The next morning, the squad was back in the west yard before the first bell finished ringing. The stone was still damp from night rain. A thin line of mist hung over the training field, and the mana lamps along the wall had not fully dimmed. Okoru stood by the same metal table as the day before, one hand behind his back, his pinned sleeve still in the cold air.
+The rain on Wednesday came in a thin, steady line that made Norhaven look honest.
 
-Six metal cards lay on the table. Eden stopped with the others and looked at them. As fifth-years, none of them were new to Vault Cards. They had been summoning school gear since their first year. But today was the end-of-year inspection before Wall-internship prep, and Okoru wanted every card checked before anyone carried bad habits into Year 6.
+Eden Wren had gone back to the dormitories the day before with his invisibility in pieces and the notice-board crowd still in his head. By morning, the only useful thing left to do was follow the paper.
 
-"Vault Card drill," Okoru said, and "No running. No shouting. You learn this until it is boring."
+Lysette Hollen stood under the awning of the exchange office and watched the water run off the roof edge into the drain. The city always looked cleaner in rain. It was a lie she understood. Rain washed mud from stone, but it never washed ink from paper.
 
-Rowan yawned into his fist. "Sir, some of us were born boring."
+Eden stood beside her, too quiet for a boy who had turned up late to class the day before and somehow made a whole yard watch him.
 
-Clara elbowed him lightly. "You were not."
+"You said you had a morning errand," he said.
 
-"That hurts," Rowan said, grinning.
+"This is a morning errand."
 
-Okoru ignored them. He picked up the first card. "This is a normal Vault Card," he said. "Metal. Bound to one Heaven Vault slot. The slot belongs to a school armory issue line, and your names are on the holder list for this drill."
+"The exchange office is not a school errand."
 
-He turned the card so they could all see its face. A picture of a round practice shield was etched into the metal. Below it, in plain stamped letters, was the name: practice shield.
+Lysette opened her notebook. "A missing exchange worker is a school errand when the notice board hangs on school property and the street is two turns from our patrol route."
 
-"The picture tells you what is stored," Okoru said. "The name tells you what to say. If you hold the wrong card, the picture and name should stop you before you make a fool of yourself."
+Eden looked at the office door. The glass panel had a crack in one corner, mended with tape. Behind it, a clerk moved between shelves and a radio played weather in a low voice.
 
-Mira leaned in. "So we don't have to guess."
+"You could have brought a patrol," Eden said.
 
-"You should never guess," Okoru said.
+"I brought you."
 
-He set the shield card down and picked up another. It showed a folded scout kit and the name scout kit. Another showed a healer's staff. Another showed a spear. The last two showed a support kit and a training lance. Eden's eyes rested on the lance card for a moment. The etched picture was plain and clean. No special mark. No hidden edge. Just a school weapon in a school slot.
+"That is worse."
 
-Okoru tapped the table with one knuckle. "The item is not inside the card," he said. "I said this yesterday. I will say it until it stays in your heads. The item is in a Heaven Vault slot, in a vault dimension. The card calls it to your hand."
+"It is cheaper," Lysette said, and stepped inside before he could make another argument, the folded notice already in her hand from her Item Vault Card.
 
-Piers frowned. "A whole dimension?"
+The exchange office smelled of paper, damp coats, and old metal. A counter ran the length of the room, scarred by keys and stamped forms. Behind it, shelves held boxes labeled by district and week. The place was built for small trust: wages, duty sheets, route slips, names written by tired hands.
 
-"A storage dimension," Okoru said. "Not a place you crawl into. You don't need to understand the whole thing to use the card. You need to understand the rules."
+The clerk at the counter was a woman with gray hair tucked under a cap. She looked at Lysette's school badge, then at Eden's plain coat.
 
-He held up one finger, and "One. You must be a listed holder."
+"Students," she said.
 
-A second finger. "Two. You must say the seal word clearly. For school cards, the seal word is the item name."
+"Student council," Lysette corrected. "We are following the missing-worker notice."
 
-A third finger, and "Three. You must have a free hand."
+The clerk's mouth tightened. "Then you are late. Patrol already came yesterday."
 
-Rowan lifted his own hand. "What if I have two free hands and a good attitude?"
+"Patrol asked the wrong question," Lysette said.
 
-"Then you still need to say the word," Okoru said.
+Eden gave her a look that told her she could not know that.
 
-Mira's mouth twitched. Okoru gave the shield card to her. "Mira. Start."
+Lysette ignored it. She did not know. She was guessing. Good guesses still needed paper.
 
-Mira stepped forward and planted her feet. She passed her strap bag to Tomas so her left hand was empty. The card sat flat in her right palm. She looked at the picture once, then at the name.
+The clerk slid a tray across the counter. "Duty records for public review are on this side. No back room. No names I did not already give the patrol."
 
-"Practice shield," she said.
+Lysette put on cotton gloves from her pocket. She had brought them because paper remembered fingers. She took the tray and moved to the side table by the window.
 
-Light flashed above her open hand. The shield came down into her grip with a solid weight. The sound was not loud, just a clean thump of metal and wood settling into place. Mira bent her knees under the weight and adjusted her hold.
+The table had a stamped ledger book, a date ruler, and a tray for carbon copies. A telephone sat on the counter behind the clerk, black and heavy, beside a radio that muttered weather and road closures. Nothing in the room was fast. That was the point. The office survived on routine: write, stamp, file, call, confirm.
 
-"Good," Okoru said. "Return it."
+The duty sheets were carbon copies, some blurred by damp. Dates, routes, signatures, stamp boxes. Most were boring in the way useful things were boring.
 
-Mira lifted the card again. "Practice shield."
+Lysette read them the way Harrow taught them to read incident scenes: not for the dramatic line, but for the line that should have been there and was not.
 
-The shield broke into pale light and vanished. Her hand stayed where it was for a beat, as if her body expected the weight to remain.
+"You're checking every page," Eden said.
 
-"Again," Okoru said. "The return is part of the drill. People forget that when they get excited."
+"I'm checking the habit," Lysette replied. "A lie is easier to see when the rest of the pages are tired and honest." 
 
-Mira repeated the summon and return twice more. By the third time, her movement was smooth.
+Eden leaned over the table, careful not to touch.
 
-"Clara," Okoru said.
+"You're looking for Tallow Row," he said.
 
-Clara stepped up and took the staff card. She held it carefully, as if it might bruise. Her free hand hovered near her chest.
+Lysette did not look up. "You say that as if everyone says Tallow Row before breakfast."
 
-"Read the card first," Okoru said.
+"It was on the notice."
 
-Clara nodded. "Healer's staff."
+"It was," she admitted.
 
-"Good. Now summon."
+She found the sheet by the third pass. Exchange duty sheet, lower city route, Sunday night into Monday morning. The signature at the bottom was half-smeared, but the route mark was clear: Tallow Row, then North Lantern, then back to the office.
 
-Clara took a breath. "Healer's staff."
+Lysette tapped the corner with one gloved finger.
 
-The staff appeared in a soft line of light. She caught it with both hands, then remembered and let one hand go so the card remained alone in the other. Her cheeks colored.
+"Last route before he vanished," she said.
 
-"Sorry," she said.
+Eden's gaze stayed on the paper. "Who signed it out?"
 
-"Do not be sorry," Okoru said. "Fix it."
+There was a stamp in the box where a staff mark should have been. Not the office stamp. A smaller one, oval, with a registry code pressed too hard into the paper.
 
-Clara adjusted her grip, and the next summon was cleaner while the return was cleaner still. On the third try, she made it look easy.
+Lysette turned the sheet so the light from the window caught the ridge of ink.
 
-Tomas went after her. He called the scout kit, checked the buckles by habit, then sent it back. He was quick, but he did not rush the words. That was good. Scouts who rushed checks caused trouble.
+"Registry staff card," she said.
 
-Then Okoru looked at Eden. "Eden."
+The clerk looked over. "We don't stamp with registry cards."
 
-Eden stepped forward and took the lance card. The metal was cool from the table. The etched lance on its face was the same one he had called yesterday. He wrapped his fingers around the edge and kept his other hand open at his side.
+Lysette held the sheet up. "Then someone did."
 
-He could feel Lysette watching from the walkway above the yard. She was not part of the drill, but she was there anyway, record slate in hand, eyes on the squad. On him. He made his breathing normal.
+The clerk came around the counter, slower now. She looked at the stamp and her face changed by a small, honest fraction.
 
-"Training lance," he said.
+"That's not ours," she said.
 
-The light flashed, and the lance dropped into his hand. The weight was familiar. School iron, balanced and plain, with no surprises. He let it settle, checked the shaft once like any careful cadet would, and nodded.
+"Can staff borrow registry cards?"
 
-"Return," Okoru said.
+"No." The answer came too fast. Then she added, "Not unless they want to lose their job and their teeth."
 
-"Training lance."
+Eden's eyes moved to the back hall. "Who was on desk Sunday night?"
 
-The lance vanished.
+The clerk hesitated.
 
-"Again."
+Lysette waited. Silence was a tool when used gently.
 
-Eden did it again. And again. He kept his face plain and his movements simple. No flourish. No speed that would make Rowan whistle. Just a cadet following instructions.
+"Corby brought parcels sometimes," the clerk said at last. "Not staff. He ran errands. He knew which doors were left open when it rained."
 
-Okoru watched him for a moment longer than Eden liked. "Acceptable," Okoru said at last.
+The name landed between them.
 
-It was the best kind of praise.
+Eden's face did not change much. That was the problem. When most people heard a useful name, they reacted. Eden went still in a way that looked practiced.
 
-"Piers," Okoru said.
+Lysette wrote the name down. Corby.
 
-Piers wiped his hands on his trousers before taking the support kit card. That was his first mistake. The second was trying to hold the card while still fishing a second Vault Card from his pocket.
+"Address?" she asked.
 
-"Piers," Okoru said.
+"I don't give addresses to students."
 
-"Yes, sir. Sorry. I just thought I should write down-"
+"You gave me a name."
 
-"Free hand."
+The clerk's jaw worked. "North side of the market road. Behind the tea warehouse. If he is there, he will lie."
 
-Piers froze, looked at his full hands, and gave the extra Vault Card to Tomas. "Right. Free hand."
+Lysette closed her notebook. "Everyone lies. Some people leave paper."
 
-He held up the card, and his voice came out too fast. "Supportkit."
+* * *
 
-Nothing happened. Rowan bit his lip. Clara gave Piers an encouraging look that somehow made him more nervous.
+The tea warehouse behind the market road smelled of wet leaves and old smoke. Rain dripped from the sign and darkened the crates stacked along the wall. The lane beside it was narrow enough that two people could pass only by turning their shoulders.
 
-Piers cleared his throat. "Support kit."
+Felix Ashford was already there, standing under the warehouse eave as if rain had personally offended him.
 
-The light flashed late, as if it had needed the words to arrive in the right order. A metal case appeared in his hand. He grabbed it too hard, fumbled, and nearly dropped it. Mira caught the edge before it hit the stone.
+"You said office errand," he told Lysette.
 
-"Thank you," Piers said, mortified.
+"I said errand," Lysette replied.
 
-"Hold it like it matters," Mira said.
+"You brought Wren to an errand in a rain lane behind a warehouse. That is not an errand. That is a story adults tell you not to do."
 
-Piers nodded hard and hugged the case to his chest.
+Eden looked at Felix. "Why are you here?"
 
-"Return it," Okoru said.
+Felix lifted a folded note from his pocket. "She left this on my desk. It said if I was late, I would regret it."
 
-Piers looked down at the case, then at the card, then at his own hands. He was still holding the case with both arms.
+Lysette had written *be useful*.
 
-Rowan finally laughed. "You need one of those hands, Piers."
+"It was polite," she said.
 
-Piers made a strangled sound, shifted the case to one arm, lifted the card, and said, "Support kit."
+Felix stared at her. "No, it was not."
 
-The case vanished. He stood there with both hands empty, breathing like he had survived a cliff.
+A movement at the end of the lane cut the argument short.
 
-"Better," Okoru said. "Again."
+A man in a brown cap came out from behind the crates, saw them, and stopped so hard his boots splashed.
 
-The second time, Piers got it right. The third time, he only hesitated a little. Eden watched the whole thing without smiling. Piers was clumsy when people stared at him, but he listened. That mattered more.
+Corby looked older in daylight than Lysette had expected. Thin face, quick eyes, a cut on his lip that had not healed well. He held a canvas bag against his chest.
 
-"Rowan, and clara," Okoru said, and "Together. Practice side by side. I want to see you keep your own card and your own word straight."
+"Corby," Lysette said.
 
-Rowan took the spear card and spun it once across his knuckles.
+The man looked at her badge, at Eden, at Felix. Then he ran.
 
-"Don't," Clara said immediately.
+"Go," Lysette said.
 
-Rowan stopped. "I was just-"
+Felix moved first.
 
-"Don't," she said again, softer.
+The lane was slick and crowded with crates, puddles, and hanging laundry lines. Corby went through it like a rat that knew every hole. Felix went after him with less noise than Lysette expected from someone carrying a training rifle case strapped across his back.
 
-He held the card properly. Clara took the staff card and stepped to his left. They stood with enough space between them to avoid hitting each other.
+Eden ran too, but Lysette saw the way he held himself back, measuring the lane before each step. He did not sprint blind. He looked at corners, at crate gaps, at the space where a person could step out with a knife.
 
-"Rowan first," Okoru said.
+"Left," Felix called.
 
-"Training spear," Rowan said.
+Corby darted left, toward a side passage between the warehouse and a closed tea shop. Lysette followed, boots slipping on wet stone. Her breath burned in her throat. Rain got into her collar.
 
-The spear flashed into his hand. He rolled his shoulder under the weight and gave the shaft a small turn, testing the balance. It looked natural on him.
+The side passage narrowed. A line of laundry hung above it, dripping water onto the stones. The smell of tea leaves mixed with rust and old oil from a delivery trolley. Lysette saw Corby's shoulder flash past the hanging sheets and then vanish behind another stack.
 
-"Clara," Okoru said.
+Felix saw the ambush before Lysette did.
 
-"Healer's staff," Clara said.
+A second man stepped out from behind a stack of crates, arm raised with a short iron hook. He had been waiting low, where the laundry shadow cut the lane. He did not shout. He simply swung.
 
-Her staff appeared in a greenish line of light from the summon. She set the butt against the stone and glanced at Rowan to make sure she had enough room.
+"Down!" Felix shouted.
 
-"Return together on my count," Okoru said. "Three, and two. One."
+Lysette dropped on instinct. The hook swung over her head and hit the crate behind her with a dull crack. Splinters jumped against her sleeve.
 
-"Training spear," Rowan said.
-"Healer's staff," Clara said.
+Felix did not stop to think. He slid on one knee through the puddle, caught the ambusher's wrist with both hands, and drove the man's arm into the crate edge. The hook fell. Felix twisted, used his shoulder, and sent the man down hard on the wet stone.
 
-Both items vanished at the same time. Piers clapped once, then stopped when Okoru looked at him.
+The ambusher kicked out. His boot caught Felix in the thigh and sent him sideways into a crate stack. Felix took the hit, rolled with it, and came up before the man could stand.
 
-They ran it again. Clara's timing stayed steady. Rowan's was a hair early the first time and a hair late the second, which somehow fit him. On the third try, they matched.
+It was quick, ugly, and precise.
 
-Eden stood back with Mira and Tomas and watched the yard. It was all normal: a table, six cards, and six students saying simple names. The only strange thing was how easy it was to forget that the items were not coming from nowhere. They came from a place far away and close at the same time, a vault dimension tied to a card and a name on a list.
+The ambusher tried to rise with a box cutter in his other hand. Lysette saw the blade late.
 
-A Heaven Vault slot was not a box in a room and not a physical storage place with a key. It was a held space outside the yard, outside the building, outside any place a person could walk to. The card reached into that space and pulled the right thing back. Simple, and useful. Normal.
+Felix saw it in time.
 
-Felix passed by the edge of the yard on his way to the rifle range, school coat open, a rifle Vault Card clipped at his collar. He saw Eden, lifted two fingers in greeting, and kept walking. He did not stop. He knew better than to make Eden look interesting in front of Lysette. Eden returned the greeting with a small nod.
+He knocked the man's elbow with the rifle case, stepped inside the wild swing, and drove his forearm into the man's throat. Not enough to crush it. Enough to steal the breath. When the man folded, Felix hooked the wrist, turned, and pinned him face down on the wet stone.
 
-Okoru gathered the cards from the table. "That is enough for this morning. You all know how to summon. Now learn to do it without making noise in your heads."
+"Stay," Felix said, as if speaking to a dog that had embarrassed itself.
 
-"Is that a real lesson?" Rowan asked.
+Lysette's heart hammered against her ribs. The whole fight had taken less than a minute, but her hands felt as if they had been holding a door shut for an hour.
 
-"Yes," Okoru said. "The ones who panic drop things."
+Lysette scrambled up. Her knee stung. Her glove was torn.
 
-Piers looked down at his empty hands and nodded with deep personal understanding.
+Corby was gone.
 
-Okoru handed each of them a folded schedule slip. "Drill yard at noon, and equipment check after lunch. Keep your cards on you. If you lose a card, report it. Do not go looking for clever fixes."
+The side passage was empty except for rain, a rolling bottle, and the canvas bag lying in a puddle.
 
-Eden slid the slip into his coat. Boring. Good.
+Eden reached the passage a second later. He looked at the empty lane, then at the bag, then at Felix.
 
-Mira was asking Tomas where the south stair route was fastest. Clara was reminding Piers to keep his card pocket closed. Rowan was trying to balance his summoned practice spear across his shoulders until Okoru took it away with one look. Eden let the noise settle around him. This was the kind of school morning he wanted. Names, schedules, practice, small mistakes that could be fixed by saying a word clearly.
+"You saw him," Eden said.
 
-He turned toward the dormitory stairs with the others. The campus bell rang once.
+"He wasn't looking at the lane," Felix said. "He was looking at the crate shadow. That's where you wait when you know someone is coming."
 
-Then it rang again, harder. A third strike hit before the second faded. The sound was wrong for class change. It was too fast, too sharp, and it did not stop. Students across the yard froze.
+Lysette picked up the canvas bag. It was lighter than it should have been. Inside were two damp route slips, a broken stamp pad, and no registry card.
 
-Okoru's head lifted toward the main hall. The easy training mood left his face at once. An officer's voice carried from the corridor, strained and loud.
+No duty sheet either.
 
-"All cadets, hold position, and instructors to the south office. This is an emergency notice."
+She swallowed the frustration before it reached her face.
 
-The bell kept ringing. Eden looked at Rowan, then at Clara. Piers had gone pale. Mira's hand had already gone to the empty place where her shield would be. No one moved.
+The ambusher under Felix laughed once, a wet sound. "Wrong door, school girl."
 
-The morning routine had broken in the middle of a sentence.
+Lysette crouched beside him. "No. Right lane."
+
+He smiled up at her. Blood sat at the corner of his mouth where Felix had driven him into the crate.
+
+"You won't find him," he said. "He doesn't like being remembered."
+
+The words made the rain feel colder.
+
+Lysette kept her voice level. "Who doesn't?"
+
+The man blinked. For a second he looked confused.
+
+"I..." He frowned, as if searching a shelf in his own head and finding dust. "The man. The one who paid. He had a face. I had it."
+
+Eden went still.
+
+Lysette felt it too, the wrongness under the sentence. Not fear of naming someone. Absence.
+
+"What did he look like?" she asked.
+
+The ambusher's eyes moved, trying to hold the memory. "He looked..." He swallowed. "He looked like he was supposed to be there."
+
+That was not an answer.
+
+It was worse.
+
+Felix eased the pressure on the man's back but did not let him go. "That's not a face."
+
+"I know it's not a face!" the man snapped, suddenly angry at his own empty memory. "It was there. It was right there."
+
+Lysette stood.
+
+The rain kept falling. The lane kept being a lane. Crates, puddles, tea smell, broken stamp pad. Ordinary things. The gap in the man's memory sat among them like a missing tooth.
+
+She looked at Eden.
+
+He was watching the ambusher with an expression she had not seen in class. Not confusion. Recognition.
+
+He knew this shape of wrongness.
+
+Lysette did not ask how.
+
+Not there. Not in front of Felix and a bleeding man in the rain.
+
+"Take the slips," she told Eden.
+
+He picked them up carefully.
+
+"Felix, can you hold him until patrol?"
+
+Felix looked down at the man. "I can hold him until he gets bored of being stupid."
+
+"That may be a long time," Eden said.
+
+Felix's mouth twitched. "Then I will need lunch."
+
+The small joke did not warm the lane.
+
+Lysette looked once more down the passage where Corby had vanished. The rain had already blurred the footprints.
+
+They had a name, a route, a stamp that did not belong, and a witness who could not remember a face.
+
+It was enough to keep going.
+
+It was not enough to be safe.
+
+* * *
+
+Patrol took the ambusher and the broken stamp pad under a gray tarp and asked questions Lysette answered with clean omissions.
+
+No, they had not planned to chase anyone. Yes, they had followed a public notice. No, they had not seen where Corby went.
+
+The patrolman looked tired enough to accept the version that made his form shorter.
+
+When they were finally free, the three of them stood under the tea warehouse eave while the rain softened.
+
+Felix wrung water from his sleeve. "Next time your errand has a hook in it, write that on the note."
+
+"I did not know there was a hook," Lysette said.
+
+"You brought me," Felix replied. "You knew there might be a hook."
+
+Eden handed Lysette the route slips in their cloth wrap. "He knew the lane. Corby didn't run blind."
+
+Lysette nodded. "Which means this is a route, not a panic."
+
+She took the slips and felt the damp paper through the cloth. Evidence always felt smaller than the danger that made it.
+
+Eden looked at the route marks, then at the lane where Corby had disappeared. "You should not have stepped into that passage first."
+
+"You should not have come to a rain lane with a wrapped injury," Lysette said.
+
+Neither of them called it concern. They stood with it anyway, a practical thing between two people who did not know what to do with softer words.
+
+Felix looked at Eden. "You didn't jump when the hook came out."
+
+"I was behind you."
+
+"That's not what I said."
+
+Eden met his eyes for a moment, then looked away. "You were fast."
+
+Felix accepted that, but not fully. Lysette could see it.
+
+She could also see the way Eden's left hand stayed close to his side, guarding the old injury from yesterday's yard drill and whatever else he was carrying.
+
+She should have asked.
+
+She did not.
+
+"Tomorrow we follow the route mark," she said instead. "North Lantern after school. Public road. No hooks."
+
+Felix gave her a flat look.
+
+"No promises," Lysette corrected.
+
+Eden almost smiled. It was small and tired and gone at once.
+
+Lysette wrote the time in her notebook when they parted. She wrote Corby. She wrote registry stamp. She wrote no-face witness.
+
+Then, after a pause, she wrote one more line.
+
+*Wren knew the wrongness before I named it.*
+
+She closed the notebook before the rain could touch the ink.

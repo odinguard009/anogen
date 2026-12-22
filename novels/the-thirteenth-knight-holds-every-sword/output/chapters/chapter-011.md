@@ -1,67 +1,449 @@
-﻿# Chapter 11: Alley
+# Chapter 11: Masked Hunt
 
-The alley behind the closed pawnshop on Tallow Row ran long and narrow. It was as wide as three old road lanes laid side by side, with wet stone underfoot and a drain down the middle that carried rainwater toward the lower street. Corby stood near the stacked crates by the back wall with two other thieves, close enough to smell river mud in the water and old oil on the wood. One mana lamp on a bracket at the alley mouth threw a pale circle over the only way out. A woman in an exchange operator's coat lingered under that lamp with her hands folded, and the coat looked too clean for a place where men came to steal.
+> "Night work leaves no clean witness." - 13th Vigil field note
 
-"Easy," Hask whispered, though his eyes kept moving from the woman to the street beyond the light. Corby wanted the purse on her belt and the quick laugh they would have after, because rent was due and easy money was better than a hard night. He watched the way she stood so still and felt a small itch at the back of his neck, the kind he got before a bad dice game. He told himself a tired worker from the phone exchange was no reason to turn around.
+The rain had stopped by Wednesday, but Norhaven still held the cold in its stone.
 
-They had watched the alley for three nights and learned its habits. The delivery carts came before dark, the pawnshop shut its back door at the ninth bell, and the patrol on Tallow Row liked the wide street better than the wet back lanes. Corby owed Nerrin coin for a bad week and a worse bet, and the debt sat in his gut heavier than food. One clean purse would buy him room to breathe.
+Eden Wren left Hallowcrest after evening roll call through the service stair behind the laundry room, the one with the broken lamp and the loose window latch. He had learned its habits in his first week. The school had learned his absence only when he let it.
 
-The younger thief stepped out first. Pell always stepped out first, and then blamed someone else when it went wrong. "Evening, miss," he said, putting on the smile he used when he wanted to look harmless. The woman turned her head toward them a little late, as if the sound had taken an extra moment to reach her. Corby saw her smile arrive after her eyes, and that made his stomach tighten.
+Tonight he did not let it.
 
-"Lost?" Pell asked, and he reached for the sleeve of her coat. Corby wanted to tell him to grab the purse and be done with it, because standing in the open made him feel naked. The words stayed in his mouth because the woman's shadow did not move when her arm did. It lay on the wet stone under the lamp and then lifted, slow and wrong, peeling up in thin ribbons while her feet stayed in place.
+He crossed the back garden, climbed the wall where the ivy made a ladder, and dropped into the service lane with his coat pulled close. A tram bell rang somewhere beyond the hill. A radio in a downstairs room murmured weather and road closures. Normal sounds. Useful cover.
 
-Pell's fingers closed on the cloth. The woman's smile widened a beat too late. The skin at her cheek split like wet paper, opening in a dark seam that ran toward her ear. Corby heard Hask make a sound like a kicked dog. For one stupid breath he still thought it was a trick of the lamp, because lamps flickered and tired eyes lied. Then the woman's face tore further, and gray showed under it where blood should have been.
+He did not go toward North Lantern as Eden Wren.
 
-"Run!" Hask shouted, already running. Pell stumbled backward into a crate and went down hard, his hands slipping on the wet wood. Corby turned with him, boots sliding in the drain water, and the alley mouth seemed farther away than it had a minute ago. He wanted the street, the noise, any place with people, but his heel caught on the crate edge and he fell flat on his back.
+Two streets from the river he stepped into a narrow passage between a closed print shop and a shuttered tea office. The mana lamp above the passage flickered once when he passed under it. He waited until the light steadied, until the street was empty, until the city had no eyes left to lend him.
 
-The woman came after him on all fours, fast and low. Her coat dragged through the dirty water and left a dark trail behind her. Corby scrambled with his hands and found nothing to hold but wet stone and grit. When he looked up, her split face was above him, hanging open in the wrong places. Her fingers reached for his throat, and he thought, in a clear and useless way, that Joss had been right for once about Tallow Row.
+Then he called the dark.
 
-A hooded man stepped in from the side of the lamp light. Corby saw only the shape at first, one boot in the pale circle and the rest of him in dark, a long black lance held in both hands. Then there was one flash and one hard sound, like metal locking into place all at once. Black plate covered the hooded man from shoulder to boot, gold lines running through it, and a narrow helm slit hid his face before Corby could even blink. The armor made him look larger in the tight alley, but he moved as if the weight was nothing.
+It came the way it always did, quiet and obedient, rising from the seam where wall met stone. It did not roar. It did not shine. It swallowed the shape of a boy in a school coat and gave back a hooded figure in black plate. The helm closed over his face. The weight settled on his shoulders like a familiar lie.
 
-The black lance shot out and hit the reaching arm with a hard crack. The force knocked the woman sideways into the wall, and her fingers scraped stone instead of Corby's throat. Corby sucked in air and rolled onto his side, his whole body shaking. The hooded man did not look down at him. "Run," he said.
+No one on the lane saw.
 
-Corby ran. He got to his feet slipping and cursing, his lungs burning, and made it to the crates before fear made him look back. The hooded man stayed near the lamp mouth with the lance lowered across his body, as if he meant to keep the thing away from the street. Above him, the woman in the torn coat was climbing the blind wall with her fingers dug into the stone like hooks. Corby pressed himself against the crates and stayed because his legs would not take another step.
+That was the first rule.
 
-The woman hung above them for a breath. Her shadow writhed over the wall in strips, reaching farther than her arms. Then she dropped straight down at the hooded man. He stepped aside, not fast and not slow, and the lance butt hit the stones where her head had been. She came up again at once and caught the mana lamp bracket with one hand. She tried to tear it down, and the light swung wild over the wet alley.
+The second rule was simpler: if someone did see, they would not remember a Hallowcrest student.
 
-Corby understood then that the light mattered. If the lamp broke, the alley would go black except for what little came from the street, and he did not want to be in the dark with that thing. The hooded man seemed to understand it too, because he kept his feet near the lamp's edge and did not chase her into the deeper dark.
+He moved.
 
-He drove the lance point into her wrist before the bracket could break. She screamed, a thin sound that did not match any human voice Corby had ever heard. Black fluid ran over her hand onto the wall and dripped into the drain water below. The smell hit Corby a moment later, sharp and rotten, and he pressed his sleeve over his mouth. His eyes burned, but he could not make himself look away. The hooded man moved in front of the lamp again, placing himself between the broken thing and the street as if the people out there mattered more than the fight.
+Norhaven at night had two maps. The one on paper showed roads, tram lines, bridges, and district names. The one in his head showed where voices carried, where lamps failed, where patrols grew lazy, and where people vanished without making enough noise to bother a clerk.
 
-The thing in the exchange coat dropped from the wall and rushed him low. It tried to get inside the lance, moving with a quickness that made Corby's eyes lose it for half a breath. The hooded man turned the shaft and took the hit on the black plates of his shoulder. He shoved her back with the wide wings of the lance, which opened for a moment like dark metal doors and then closed again. Corby had no word for what he was seeing. He only knew the wings were there to block, not to cut.
+Sera Iven had vanished from North Lantern.
 
-She hit the crates beside Corby and snapped her head toward him again, mouth opening too wide. Corby threw up his hands, useless as they were, and felt the crate shake against his back. The hooded man was already there. He drove the lance forward through her chest, through the place where a person's heart should have been, and the blow pinned her to the blind wall hard enough to shake stone dust loose.
+Corby had named a voice he could not remember.
 
-The woman jerked once, twice, and then came apart into gray dust that fell over the coat and the wet ground. The coat dropped empty. The lamp buzzed on its bracket, steady and plain, as if nothing had climbed the wall at all. The gray dust washed thin in the drain water and slid toward the lower street.
+The borrowed-face thing had run toward lamp depot road with blood that was not quite blood.
 
-Corby could not breathe right. He stared at the empty coat and the dust until his eyes watered, then looked at the armored man pulling the lance free from the wall. "What was that?" he asked, and hated how small his voice sounded.
+Three pieces. One route.
 
-The hooded man did not answer the question. He crouched by the coat with one gloved hand and turned the cloth over. Corby saw the inside pocket hanging open and a corner of folded paper caught in the wet lining. Then Hask's voice shouted from somewhere near the alley mouth, high and panicked, and Corby flinched and looked that way. When he looked back, the hooded man was standing again, and the coat lay flat in the water.
+Eden reached the old canal footbridge and stopped under the iron ribs. The water below smelled of rust and oil. A barge lamp burned far down the channel, too weak to touch the shadows here.
 
-"Fine," the hooded man said.
+He was not alone.
 
-Corby waited for more. He wanted a warning, a name, anything that would make sense of the dead thing on the stones and the gray dust on his boots. The man looked toward the alley mouth as if the street mattered more than Corby's shaking hands. The message was plain enough. Corby pushed himself off the crates and ran.
+The shadows along the bridge supports thickened first. Then they stood.
 
-He slipped once in the drain water and caught himself on the wall, smearing his hand through something wet he did not want to name. The alley seemed longer on the way out than it had on the way in. Every crate looked like a place for that thing to rise again, and every shadow looked wrong. He kept his eyes on the lamp mouth and ran until the street noise hit him like a wall.
+Three figures came out of them in silence. They wore dark coats over armor plates, faces hidden behind plain masks with no crest, no house mark, no name. Void Knights, called and bound to the work. Behind them the street-dark stretched and moved again as more shapes took position along the roofs and the far bank. A cordon, not a crowd.
 
-He burst onto Tallow Row, where carts rolled past and people shouted over one another like the world was still normal. His knees hurt from the fall, and his palms were scraped raw. He bent over with his hands on his legs and tried to get his breath back while the street noise washed over him. The ordinary sounds should have helped. They did not.
+Vesk stepped from the deepest patch under the bridge. The Ember-Eyed Pillar looked human only when he wanted to. Tonight he wanted to less. His eyes caught the weak lamp and held it like a coal.
 
-Hask was there by a closed fruit stall, white-faced and swearing. Pell came out of a side lane a moment later with a cut on his chin and no pride left at all. Neither of them asked if Corby was all right. They asked what they had seen, both talking at once, both trying to make it smaller by naming it.
+"You are late," Vesk said.
 
-"I saw a monster," Pell said. "A monster in a woman's coat."
+"I am on time," Eden said. His voice came out lower under the helm. "You were early."
 
-"It was a trick," Hask said, but his voice shook. "Had to be. Some gang trick. Some rich bastard with a toy."
+Vesk's mouth twitched. "The living always think that is the same thing."
 
-Corby looked back toward the alley. From the street he could see only the lamp glow on wet stone and the dark mouth between buildings. No crowd had gathered. No one screamed. The city had swallowed it already, the way it swallowed everything that happened off the main roads.
+Eden looked past him to the others. No wasted movement. No noise. Good.
 
-He knew what he had seen. The wrong smile, the split face, the gray under the skin, the way it came apart into dust. If he kept it in his mouth, it would sit there like poison. He needed someone to hear it, someone who knew things, someone who would tell him what to do with a story like that.
+"Report," he said.
 
-Pell grabbed his sleeve. "We don't say anything," Pell said. "We were robbing her. You want the Crown Police asking why we were in that alley?"
+Vesk flicked two fingers. A shadow soldier knelt and unrolled a scrap of route paper on a crate. Not a school map. Not a city office copy. Their own marks.
 
-Corby pulled his arm free. Pell was scared, and scared people wanted holes to hide in. Corby wanted money, and he wanted the weight off his chest. A story like this had value if he took it to the right room.
+"Three missing in ten days," Vesk said. "Lantern shop worker. Tram-yard runner. Night washer. All near North Lantern and canal line. One thing seen twice."
 
-"The right room" was not a guard post. It was the back room behind the Brass Kettle, where Nerrin the fence bought watches, rings, and loose talk for the same cheap price. Nerrin always knew which ears were paying that week. Nerrin would know what a monster in an exchange coat was worth.
+"The borrowed face," Eden said.
 
-Corby wiped his wet hands on his trousers and started down Tallow Row. Hask called after him, "Where are you going?"
+Vesk nodded. "It wears voices. It likes places where people pass fast and look down."
 
-"To somebody who pays for bad news," Corby said, and he did not look back.
+Eden looked at the marks. Canal footbridge. Lamp depot road. Iron yard. Back stair near the tea warehouse.
+
+The route made a jaw.
+
+"Tonight we use the jaw," Eden said.
+
+He crouched and touched the route paper with one gloved finger. "Bait at the footbridge. Civilian shape, one voice, one lamp. Cordon on the roofs and both banks. No one moves before I mark. When it comes, we cut the road, not the throat. I want evidence. I want the thing alive if it can be alive. If it can't, I want what it leaves."
+
+A masked knight tilted his head. "And if it brings handlers?"
+
+"Then we take the handlers," Eden said. "Quietly."
+
+Vesk's grin showed teeth. "You heard him. Quietly. That means no heroic stupidity."
+
+One of the shadow soldiers made an offended sound.
+
+"I was looking at you," Vesk said.
+
+Eden stood. "Positions."
+
+The dark moved.
+
+That was the method. No speeches in the open. No charging in blind. Find the pattern. Build the lie. Make the city hold still for one breath. Then break the enemy's route.
+
+He took the bait position himself.
+
+Not as Eden Wren.
+
+As a tired dock worker with a bad shoulder and a cheap coat over armor, hood up, lamp hanging from his hand. He let his steps drag. He let the lamp swing. He let his mana stay low and tight around his body, just enough aura to keep his breath steady and his feet silent when they needed to be.
+
+A borrowed-face thing hunted by sound and habit. So he gave it both.
+
+He crossed the footbridge once.
+
+Then again.
+
+On the third pass he stopped and spoke into the dark, low and rough.
+
+"South dock," he said, as if answering someone no one else could hear. "I saw her. She went under the bridge."
+
+The words were bait. Sera Iven's route. The kind of sentence a tired liar would carry for coin.
+
+The canal answered with water and metal.
+
+Then something answered from under the bridge.
+
+A voice came up through the ribs of iron.
+
+"Help me," it said.
+
+Eden did not move.
+
+The voice was young. Female. Frayed at the edge.
+
+Sera Iven's voice, if Sera Iven had been dragged through cold water and fear.
+
+His grip tightened on the lamp.
+
+The bait had teeth.
+
+Vesk's signal came from above, a scrape of stone no ordinary ear would catch. *Left bank. One moving.*
+
+Eden kept his shoulders loose.
+
+"Where are you?" he called.
+
+"Under here," the voice said. "Please. He took my face."
+
+The words were wrong.
+
+Sera Iven might say help. She might say please. She would not know to say *took my face*.
+
+Eden lifted the lamp a little.
+
+"Come to the light," he said.
+
+The thing under the bridge laughed.
+
+The laugh came out in Corby's voice.
+
+Then it changed again.
+
+"Press here," it said in Clara's gentle tone. "Do not be brave."
+
+Eden's blood went cold.
+
+He gave the mark.
+
+The lamp in his hand flared once, bright and hard, then died.
+
+Darkness snapped shut over the footbridge.
+
+The cordon moved.
+
+Shadow soldiers dropped from the roofline to the far bank. Two more hit the near stones and cut the road back toward the market. Vesk landed on the iron rib above the bridge like a crow made of knives.
+
+The thing under the bridge shrieked and ran.
+
+It came out fast, low, wearing a dock worker's face over the wrong smile. Its coat flapped wet around its legs. Its hands were too long in the fingers.
+
+"Alive if possible," Eden said.
+
+The thing did not care what was possible.
+
+It lunged for the nearest shadow soldier and raked claws across the mask. The mask held. The soldier's head snapped back.
+
+Eden moved.
+
+He hit the bridge stones at speed, mana pushed through his legs, aura tight around his ribs. The lance came to his hand from the dark in one clean motion. No flourish. No name spoken loud.
+
+He took the thing's wrist with the shaft and turned the lunge aside.
+
+The claws cut sparks from iron.
+
+The borrowed face snapped toward him.
+
+It wore Nerrin's face now.
+
+"Watch the apples," it said in Nerrin's market voice.
+
+Eden drove his knee into its stomach.
+
+It folded, but it did not breathe like a man. The sound it made was cloth tearing underwater.
+
+It slashed back.
+
+Eden stepped inside the cut, let aura harden across his forearm guard, and took the blow on black plate. Pain jumped up his arm. He turned the pain into movement and slammed the lance butt into the thing's jaw.
+
+The jaw broke.
+
+The face did not.
+
+It smiled wider.
+
+"Good," Vesk called from above. "It's ugly. I hate when they look normal."
+
+Two shadow soldiers closed from the left.
+
+The thing spat something dark.
+
+Not blood. Not smoke.
+
+A wet black thread hit the stone and smoked where it landed.
+
+"Back!" Eden barked.
+
+The soldiers jumped clear. The thread ate a shallow mark into the bridge stone and died.
+
+Evidence. Dangerous evidence.
+
+The thing used the gap to run.
+
+It went over the side of the bridge.
+
+Eden was already moving.
+
+He dropped to the lower bank, boots sliding on canal mud. The thing hit the waterline and scrambled up toward the lamp depot road.
+
+A second figure came from the culvert.
+
+Human.
+
+A man in a dock coat, face wrapped in scarf, holding a mana pistol with shaking hands.
+
+Handler.
+
+"Don't let them take it!" the man screamed.
+
+He fired.
+
+The shot went wild and cracked against the bridge rib.
+
+Eden did not slow.
+
+Vesk dropped behind the handler like a bad thought. One knife tapped the man's wrist. The pistol fell. Vesk's other arm hooked the man's throat and pulled him down into shadow.
+
+"Alive," Eden said.
+
+"I know," Vesk hissed. "I'm being gentle."
+
+The handler sobbed.
+
+The borrowed-face thing reached the road.
+
+It had nowhere left to go.
+
+The cordon had closed. Three masked knights stood in the rain-dark lane. Two more on the roof. Eden behind it.
+
+The thing looked left, right, up.
+
+Then it smiled with Sera Iven's stolen mouth.
+
+"She is still calling," it said.
+
+The air above the road tore.
+
+Not loud. Not bright.
+
+A black shape dropped through the dark like a blade falling point-first.
+
+Wings snapped open once, wide and silent.
+
+Corvine hit the road between the borrowed-face thing and the open lane.
+
+The raven was larger than any natural bird, black feathers edged in faint shadow, talons biting stone. Its eyes fixed on the thing with an old, cold hate.
+
+The borrowed-face flinched.
+
+For the first time, it looked afraid.
+
+Eden felt the brief pull in his chest. The bond answered. Not words. Not comfort. Just readiness.
+
+"Cut it off," Eden said.
+
+Corvine moved.
+
+The borrowed-face lunged.
+
+Corvine met it in the air above the stones. Wings beat once, hard enough to throw dirty water from the canal edge. Talons raked across the thing's shoulder and pinned the claw arm down. The thing screamed in a dozen stolen voices at once.
+
+Eden came in low.
+
+He did not go for the kill.
+
+He drove the lance shaft across the thing's legs and swept it down. A shadow soldier slammed a chain over its wrists. Another drove a hooked pole into the road beside its neck, close enough to pin movement without taking the head.
+
+The thing bucked.
+
+Corvine's beak struck its shoulder.
+
+Dark matter tore.
+
+The borrowed-face convulsed.
+
+Its stolen face slipped.
+
+For one ugly second Eden saw Sera Iven's eyes, then Corby's mouth, then Nerrin's brow, then nothing that belonged to a person at all.
+
+Then the thing went still.
+
+Not dead.
+
+Not alive in any clean way.
+
+The body sagged into wet cloth and dark residue, leaving behind the coat, a strip of lamp-yard badge, and a smear that smoked faintly on the stone.
+
+Eden stepped back.
+
+His arm burned. His breath came hard. The mana he had spent sat in his muscles like sand.
+
+Vesk crouched by the residue and poked it with a knife.
+
+"Disgusting," he said cheerfully.
+
+"Bag it," Eden said.
+
+A shadow soldier sealed the residue in a metal tin. Another lifted the lamp-yard badge with tongs.
+
+Eden looked at the handler.
+
+The man was crying now, eyes wide, snot and rain on his face.
+
+"I didn't know," he babbled. "It said easy money. It said nobody would remember. It said—"
+
+Eden crouched in front of him.
+
+The helm made his voice flat.
+
+"What did it ask you to bring?"
+
+The handler shook. "Names. Night names. People who close shops late. People nobody watches. The lantern woman. The tram runner. It said names are doors."
+
+Sera Iven.
+
+Eden kept his face still.
+
+"Who paid you?"
+
+The man blinked hard. "I don't— I can't—"
+
+He grabbed his own head.
+
+His eyes rolled.
+
+"Cold," he whispered. "His face was... it was..."
+
+Blood ran from his nose.
+
+Vesk swore.
+
+Eden caught the man before he hit the stone.
+
+"Enough," Eden said.
+
+The handler went limp, breathing but gone somewhere behind his eyes.
+
+Not dead.
+
+Wiped.
+
+Eden lowered him.
+
+The old anger came up, quiet and familiar. The kind that did not make him shout. The kind that made the world very clear.
+
+"Take him to a dry corner where patrol will find him," Eden said. "No marks from us. Leave the pistol far from his hand. Leave him breathing."
+
+"And this?" Vesk asked, lifting the tin.
+
+"That goes with us."
+
+A patrol whistle sounded far off.
+
+Too far to see them. Close enough to matter.
+
+Eden looked at the cordon.
+
+"Clean," he said.
+
+The shadow soldiers vanished first. The residue, the badge, the hook pole, the chain. No footprints where they could help it. No black marks except the one the city would blame on oil.
+
+Corvine hopped once on the stone, shook rain from its feathers, and looked at Eden.
+
+Eden touched two fingers to the air near its wing.
+
+"Go," he said.
+
+Corvine launched upward. The dark took it.
+
+Vesk lingered.
+
+"You could have let me keep the handler," he said.
+
+"No."
+
+"He is useless."
+
+"He is alive."
+
+Vesk rolled his eyes. "That is not the same thing."
+
+"Tonight it is."
+
+Vesk looked at him for a moment, then gave a small, mocking bow.
+
+"Yes, little emperor."
+
+"Don't call me that here."
+
+Vesk grinned and was gone.
+
+The footbridge was empty again.
+
+Only rainwater, canal stink, and a man slumped in a doorway remained. The man would wake to patrol lights and questions. He would remember coin and fear and a face that would not stay.
+
+He would not remember Eden Wren.
+
+Eden crossed the canal by the lower walk and did not look back.
+
+By the time he reached the academy wall, the black armor had sunk into shadow and the school coat was back on his shoulders. The cut on his arm had reopened under the bandage. His legs felt heavy. His mana was low, scraped thin by the run and the force he had used to keep the cordon tight.
+
+He climbed the wall, crossed the garden, and slipped through the laundry stair window.
+
+The dorm corridor smelled of soap and damp wool.
+
+Normal.
+
+He washed the mud from his boots in the service sink, wrapped the cut again, and hid the lamp-yard badge and sealed tin inside the loose floorboard under his bed. The residue could wait for a safer look. The badge could not go to any office.
+
+He lay back on the bed.
+
+For a while he only listened to the building breathe.
+
+Somewhere below, a student laughed. Somewhere outside, a tram passed. The city kept moving.
+
+Sera Iven was still missing.
+
+The thing that took names was still out there.
+
+But tonight one route was broken, one handler was alive, and no one had seen Eden Wren.
+
+He closed his eyes.
+
+The borrowed voices followed him into sleep anyway.

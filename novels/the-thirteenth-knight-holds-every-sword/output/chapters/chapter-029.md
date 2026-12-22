@@ -1,267 +1,1005 @@
-# Chapter 29: Wrong Flour
+# Chapter 29: Clara Stands
 
-The school kitchen was hot before the ovens were even lit.
+Clara Belmont was carrying antidote vials when the corridor went wrong.
 
-On Friday morning, 4 December, the long room smelled of yeast, soap, and old bread. Copper pots hung above the work tables. A row of mana ovens sat along the back wall, their stone doors shut and their heat stones dark. Pale flour hung in the air and settled on every sleeve.
+Mira's route map had made the school feel like a pattern. It could not stop being a route. The locker room notes were still in her head when the corridor made it feel like a trap.
 
-Eden stood at the nearest table with his sleeves rolled up and regretted every choice that had brought him here.
+It was supposed to be a simple transfer. Clinic storage to infirmary cabinet. Twelve glass vials in a padded case, each one tagged and counted. Mira had logged them. Lysette had signed the transfer. Clara had checked the seals twice.
 
-Ball week had made the Committee generous with duties. Lysette's squad had been told to help with the bake for the student halls. Lysette had called it useful. Rowan had called it a feast. Felix had called it a trap.
+The service corridor behind the training hall was quiet at this hour. Afternoon classes were still running. The mana lamps hummed overhead. Rain tapped the narrow window at the end.
 
-Felix had been right.
+Normal.
 
-"Arms," Rowan said.
+Clara shifted the case to her left arm and kept her right hand free.
 
-Felix looked up from the sack he was trying to lift. "What?"
+Aevaseed calm. Mana steady. Aura close.
 
-"You have arms," Rowan said. "Use them."
+The lessons had been drilled into them since Year 3. In clinic work, calm was not personality. It was equipment.
 
-"I am using them," Felix said. "The sack is winning."
+She reached the turn by the old supply closet.
 
-The flour sack sat on the floor like a dead animal. Felix had both hands under it, his knees bent, and the expression of a man being punished by grain.
+A man stood there.
 
-Eden watched him try again. The sack did not move.
+Not a student.
 
-"You should eat breakfast," Eden said.
+He wore maintenance grey, but the boots were wrong. Clean. New. No dust.
 
-"I did eat breakfast," Felix said.
+Clara stopped.
 
-"What did you eat?"
+"Can I help you?" she asked.
 
-Felix paused. "Part of an apple."
+The man smiled.
 
-"That is not breakfast."
+The smile came late.
 
-"It was a big part."
+Clara's blood went cold.
 
-Rowan laughed and came around the table. "Move. I have this."
+She stepped back.
 
-He grabbed the sack, lifted it in one pull, and set it on the table with a thump. Flour puffed out around the seam.
+The man moved.
 
-Felix coughed. "Show-off."
+Fast.
 
-Clara tied her apron tighter and tried to hide a smile. "Please do not throw the food."
+He pulled a short blade from under his coat and came straight at her.
 
-"I did not throw it," Rowan said. "I placed it with love."
+No warning.
 
-Eden brushed flour off his sleeve. "The flour did not feel loved."
+No demand.
 
-Clara pushed a bowl toward Rowan. "Stir."
+The blade aimed for the case.
 
-Rowan took the spoon like he had been given a sword. "Yes, healer."
+Not her throat.
 
-"It is a spoon," Clara said.
+The case.
 
-"I can still do my best."
+Clara turned her body and pulled the case behind her.
 
-Eden took the count board from the hook by the door because Lysette would ask later and because counting things kept him away from the bowl. The board listed the morning delivery: six sacks of flour, two jars of oil, one box of salt, one crate of eggs.
+The blade sliced across her sleeve.
 
-He looked at the sacks lined up by the wall. One. Two, and three, and four, and five. Six.
+Pain flashed.
 
-He counted again because counting once was how people got surprised. Seven. He looked at the board, and six expected. That was a small wrong thing. Small wrong things were the ones he liked least.
+She kicked the supply closet door.
 
-"Clara," he said. "How many sacks came?"
+It banged open.
 
-Clara looked over. "Six, the steward said six."
+She threw herself inside.
 
-Eden tapped the board with his finger. "There are seven."
+The man came after her.
 
-Rowan leaned over his shoulder. "Maybe one is extra."
+Clara slammed the door into him.
 
-"Extra flour is still flour," Felix said. "Nobody sends extra flour for free."
+The impact jolted her arms.
 
-Clara wiped her hands on her apron. "Which one?"
+He shoved back.
 
-Eden pointed at the back row.
+Stronger.
 
-* * *
+Clara stumbled into shelves. Bandage rolls fell. A tin of burn paste hit the floor.
 
-The seventh sack was near the back, pushed a little out of line.
+The case.
 
-It looked the same as the others from far away. Same brown cloth. Same size, and same knot at the top. Up close, the stamp on the side was wrong in a way that made Eden's stomach go tight.
+She held it tight.
 
-He had seen that stamp before. Not in this kitchen. On the black card trail Felix had come home with, and on the papers that kept pointing back to the same people.
+The man came in and shut the door behind him.
 
-"Do not open that one," Eden said.
+Bad.
 
-Rowan was already reaching for it.
+No hallway. No witnesses.
 
-"Why?"
+Just a narrow room and shelves and one exit blocked.
 
-"Because I said so."
+The man tilted his head.
 
-Rowan stopped with his hand over the knot. "That is not a reason."
+"Give it," he said.
 
-"It is from me," Eden said. "Take it as a gift."
+His voice was flat.
 
-Felix came over, flour still on his coat. He saw the stamp and his joking face went flat.
+Clara's heart hammered.
 
-"That is bad," Felix said.
+She made herself breathe.
 
-Clara looked between them. "Bad how?"
+In.
 
-Before Eden could answer, Rowan pulled the knot loose. The top of the sack fell open. Inside there was no flour.
+Out.
 
-The sack was full of dull gray chips, broken and sharp, like stones smashed with a hammer. The smell hit Eden at once. Ozone, sharp and clean in a bad way, like the air before lightning.
+"You're in the wrong building," she said.
 
-Cracked mana-stone chips.
+The man lunged.
 
-A mana stone was made to hold charge. When it cracked, the charge did not sit still. It could burn, throw heat, and break things around it. Ashen Crowns cells used broken stones like that when they wanted a cheap, dirty fire.
+Clara dropped low.
 
-"Back," Eden said.
+The blade cut air above her head.
 
-He grabbed Rowan's sleeve and pulled. Rowan stepped away, but one chip fell from the edge of the sack and hit the hot metal rim by the oven's soot tray.
+She slammed the case into his knee.
 
-The chip snapped with a bright crack. Sparks jumped. The oil on the table caught first. A blue-white line of fire ran across the spilled drops and licked up the side of a cloth.
+He grunted.
 
-Clara moved before anyone shouted. She snatched the water bucket from the wash bench and threw it over the table. Water hit the cloth and the oil and sent steam up in a hard hiss.
+Clara drove her shoulder into his stomach and tried to get past.
 
-"Another!" she said.
+He caught her hair.
 
-Rowan grabbed the second bucket. "Got it."
+Pain snapped her head back.
 
-He threw too hard. The water hit the table, the floor, Eden's boots, and Felix's legs.
+Clara bit back a scream.
 
-The fire on the cloth died. The chips in the sack popped again.
+She stomped on his foot.
 
-"Still bad," Felix said, hopping back from the wet floor.
+He didn't let go.
 
-A girl from another squad ran in from the prep room with a staff in her hand. Her robe was blue from neck to ankle, with a stiff collar and silver thread at the cuffs, the kind of robe mages wore so they could keep chalk, cards, and little tools close. She held the staff with both hands, and the clear stone at its top gave off a low hum.
+The blade came up.
 
-Eden knew her by sight, not by name. A Mage class student from Year 5.
+Clara grabbed a jar from the shelf and smashed it into his face.
 
-A mage fought with learned spell patterns instead of close steel. The pattern needed words or hand signs and a little time, so a mage was strong from far away and easy to hit up close. That was why the second student stayed right beside her, one hand on the mage's shoulder and eyes on the room.
+Glass and tonic burst.
 
-"Clear the table," the mage said.
+The man reeled.
 
-Her guard pulled Clara back.
+Clara tore free.
 
-The mage planted her feet, spoke one short line under her breath, and moved the staff in a tight circle. The air above the sack bent and cooled. A thin skin of water and frost spread over the stone chips and smothered the grease fire in one wet breath.
+Hair came with his hand.
 
-The popping stopped. Steam rose from the table. The room smelled of burnt oil, wet flour, and ozone.
+She didn't care.
 
-Eden waited until the steam thinned. He wanted to see the chips stay dead before he trusted them.
+She put the shelf between them.
 
-His boots were soaked. His heart was beating too fast for a kitchen.
+Her sleeve was wet.
 
-Rowan looked at the mop in the corner. Then he looked at the wet floor. Then he looked at Eden.
+Blood.
 
-"No," Eden said.
+Not deep.
 
-Rowan picked up the mop anyway.
+She could still move.
 
-"I can help," Rowan said.
+The man wiped tonic from his eyes.
 
-He took one step, the mop hit the puddle, and the handle slid sideways. Rowan went with it. He did not fall all the way, but he did a wild dance with the mop that made Felix grab the table.
+His smile came back.
 
-Clara covered her mouth.
+Late.
 
-"Don't laugh," she told herself.
+Wrong.
 
-She laughed.
+"Clara Belmont," he said.
 
-Felix wiped water from his face. "I said it was a trap."
+Clara froze.
 
-Rowan set the mop down very carefully. "The floor attacked me."
+He knew her name.
 
-"The floor did nothing," Clara said.
+"You're tired," he said in a softer voice.
 
-"It did something," Rowan said. "You all saw it."
+A borrowed voice.
 
-Eden looked at the scorched cloth, the wet stone, and the sack of broken chips. The floor was the least dangerous thing in the room.
+Rowan's.
 
-He crouched by the table edge and kept his hands back. Up close, the chips still smelled like a storm. He counted them by sight, not by touch. Too many for an accident. Someone had packed a full sack.
+Clara's chest clenched.
 
-"Nobody bakes with this," Felix said.
+The man saw it.
 
-"No," Eden said. "You do not bake with it. You burn with it."
+He stepped left.
 
-Clara's smile faded. "You think it was meant to go in the oven?"
+Clara threw a roll of bandages at his face.
 
-"I think it was meant to be here," Eden said.
+He swatted it away.
 
-Rowan looked from the sack to the oven doors. "That would have blown the whole table."
+She ran right.
 
-"And the room," the mage said from behind them. She had lowered her staff, but her guard still stayed close to her shoulder. "Cracked stone does not care what it hits."
+He caught her arm.
 
-Felix let out a breath through his teeth. "Great. Ball week."
+The blade pressed close.
 
-Eden stood up. His wet boots left marks on the stone. He looked at the count board again. Seven sacks, six expected. One extra, pushed to the back, marked with a stamp he knew.
+Clara's mind went sharp.
 
-That was not bad luck. That was a hand placing something where it would look normal.
+Panic was a flood.
 
-He looked at the door to the yard and then at the kitchen windows. If the truck had come in through the front gate, someone had let it in. If the driver had signed the board, someone had watched him sign and still missed the count.
+Training was a rope.
 
-"Did you see the driver?" Eden asked Clara.
+Aevaseed. Mana. Aura.
 
-She shook her head. "I was in the back room. I only heard the truck."
+She pushed mana into her legs.
 
-Felix rubbed his wet sleeve. "I saw a coat, burnt at the edge."
+Not much.
 
-"Burnt," Eden said.
+Enough.
 
-That fit too well.
+She dropped her weight, twisted her wrist the way Lysette had drilled in committee self-defense, and broke his grip.
 
-* * *
+The blade grazed her upper arm.
 
-The steward came in red-faced and angry, with two cooks behind him.
+She hissed.
 
-"What happened?" he asked.
+The case slipped.
 
-"Fire," Rowan said.
+Clara caught it before it hit the floor.
 
-The steward stared at the blackened cloth, the wet floor, and the smoking sack.
+The vials clinked.
 
-"I can see that."
+Still intact.
 
-Eden pointed at the count board. "Six sacks expected. Seven here."
+The man kicked her in the stomach.
 
-The steward looked at the board. His mouth opened, then closed.
+Clara flew back into the shelf.
 
-The mage lifted her staff away from the sack. "Cracked mana-stone chips. Don't touch them with your hands."
+Pain stole her breath.
 
-One of the cooks swore under his breath.
+The shelf rattled.
 
-"Chips?" the steward said. "In my flour?"
+Something fell.
 
-"In a flour sack," Eden said. "Not the same thing."
+A metal staff.
 
-The steward looked like he wanted to be angry at Eden for that answer. Then he looked at the burn mark on the table and chose the better target.
+A floor-cleaning handle.
 
-"Get those chips in a metal bucket," he told the cooks. "And keep them away from heat."
+No.
 
-"Yes, sir," one cook said.
+The old practice staff from storage.
 
-The mage nodded. "Do not seal the bucket. If one cracks more, let the heat out."
+Clara grabbed it.
 
-The steward went pale. "There is more?"
+The man came in.
 
-"There can always be more," she said.
+She swung.
 
-Eden left them to the bucket and the swearing. He went to the side door that opened to the delivery yard. He wanted the driver.
+The staff cracked against his wrist.
 
-He was already late. The yard was gray and cold. A handcart stood by the wall. A horse stamped once, bothered by the smell from the kitchen.
+The blade flew.
 
-The delivery driver was on the truck seat with the reins in his hands.
+It stuck in the wall.
 
-He was a scarred man in a burnt coat, the burn marks dark around the collar and one sleeve. He had signed the count board and left his mark in a quick, rough hand. Now he looked at Eden for one short moment.
+Clara didn't stop.
 
-No smile. No hurry. Just a look, like he was checking a face.
+She swung again.
 
-Then he snapped the reins. The truck rolled out through the gate. Eden took one step after it and stopped.
+He caught the staff.
 
-Running into a yard with no plan was a good way to become the next problem. He had no proof, no guard, and no reason the man would stop.
+They struggled.
 
-He watched the burnt coat disappear past the wall. When he came back in, the steward was holding the sack stamp between two fingers.
+He was stronger.
 
-"Which supplier?" the steward asked.
+Her arms shook.
 
-Eden looked at the stamp. It was the same stamp mark he had seen on the copied receipt trail.
+She could feel her mana thinning.
 
-He did not say the name. He did not say the words that would make this room louder and less safe.
+No more bursts.
 
-He looked at the steward and said, "The one you should stop using."
+Use the room.
 
-The steward stared at him, then at the stamp, then at the burned table.
+Use the room.
 
-Outside the open door, the sound of the truck wheels was already gone.
+Clara looked past him.
+
+The door.
+
+The shelf.
+
+The spilled tonic.
+
+The broken glass.
+
+She let him push.
+
+She stepped back.
+
+Her boot slid on tonic.
+
+She controlled the slide.
+
+The man didn't.
+
+His foot hit the wet patch.
+
+He slipped.
+
+Clara drove the butt of the staff into his throat.
+
+Not full force.
+
+Enough.
+
+He choked.
+
+She hit his knee.
+
+He dropped.
+
+Clara spun the staff and slammed it across his shoulder.
+
+The man fell.
+
+She planted the staff at his throat.
+
+Breathing hard.
+
+Shaking.
+
+Alive.
+
+The man looked up at her.
+
+Blood ran from his nose.
+
+He smiled.
+
+"Good," he said.
+
+Not Rowan's voice.
+
+Not anyone's.
+
+Just his.
+
+Then his eyes went unfocused.
+
+"The door is open," he whispered.
+
+Clara's grip tightened.
+
+"What door?"
+
+He blinked.
+
+Confusion washed his face.
+
+"I... I was cleaning," he said.
+
+Clara's stomach turned.
+
+Again.
+
+The same emptying.
+
+She kept the staff on him.
+
+With her other hand she tapped her Item Vault Card.
+
+The case latch clicked. She checked the vials by touch.
+
+One. Two. Three.
+
+All there.
+
+She pulled the clinic alarm cord by the shelf.
+
+The bell rang through the corridor.
+
+Footsteps came.
+
+Fast.
+
+"Clara!"
+
+Rowan.
+
+The door burst open.
+
+Rowan filled the doorway with shield up.
+
+Lysette came behind him.
+
+Eden behind Lysette.
+
+Rowan saw Clara standing over the man with a staff.
+
+He stopped.
+
+His eyes went wide.
+
+Clara's arms were shaking.
+
+Blood ran down her sleeve.
+
+She was still standing.
+
+"Don't come closer," she said. "Glass."
+
+Rowan froze.
+
+Lysette moved around him carefully.
+
+She saw the knife in the wall.
+
+The broken vials.
+
+The case.
+
+The man on the floor.
+
+"Clara," Lysette said.
+
+Clara swallowed.
+
+"He wanted the case," she said.
+
+Lysette nodded.
+
+"Good work."
+
+The words almost broke her.
+
+Clara nodded once.
+
+Then her knees shook harder.
+
+Rowan dropped his shield and came in anyway.
+
+He stepped over the glass and took the staff gently from her hands.
+
+Clara let him.
+
+Her hands were empty now.
+
+They hurt.
+
+Rowan looked at the cut on her arm.
+
+His face went dark.
+
+"He did that?"
+
+Clara gave a tiny laugh.
+
+"I did worse."
+
+Rowan looked at the man on the floor.
+
+The man was still blinking in confusion.
+
+Lysette cuffed him.
+
+Eden picked up the fallen case and checked the latch.
+
+"All there," he said.
+
+Clara exhaled.
+
+The breath came out shaky.
+
+Eden looked at her.
+
+"You're hurt," he said.
+
+"I know."
+
+"Sit."
+
+She sat on the supply step.
+
+Rowan knelt in front of her.
+
+He didn't touch the wound.
+
+He just looked at her like the world had come too close.
+
+"You were alone," he said.
+
+"Yes."
+
+"You fought."
+
+"Yes."
+
+His voice roughened.
+
+"You won."
+
+Clara looked at him.
+
+The fear was still there.
+
+But under it was something else.
+
+Pride.
+
+Not loud.
+
+Solid.
+
+"Yes," she said.
+
+Rowan let out a breath and smiled, helpless and relieved.
+
+Clara smiled back.
+
+Then she winced.
+
+"Ow," she said.
+
+Rowan panicked. "What? Where? Clara?"
+
+"It's my arm, not my soul."
+
+Lysette looked at the man.
+
+He was mumbling about cleaning supplies.
+
+No memory.
+
+No answers.
+
+Just a borrowed voice and a knife.
+
+She looked at Clara.
+
+"You stood your ground," Lysette said.
+
+Clara nodded.
+
+She had.
+
+Her hands were still shaking.
+
+But she had stood.
+
+The infirmary was too bright.
+
+Clara sat on the cot while Mira cleaned the cut on her arm.
+
+"Ow," Clara said.
+
+"I haven't touched it yet," Mira said.
+
+"Ow in advance."
+
+Mira snorted.
+
+Lysette stood by the wall with her arms crossed. Rowan stood too close to the cot, trying not to hover and failing.
+
+Eden leaned by the door.
+
+The case of antidote vials sat on the table, untouched.
+
+Twelve.
+
+All there.
+
+Clara kept counting them with her eyes.
+
+Mira dabbed antiseptic.
+
+This time it hurt.
+
+Clara hissed.
+
+Rowan flinched. "Sorry."
+
+"It's not your arm," Mira said.
+
+"I know. I just feel sorry."
+
+Clara looked at him.
+
+He meant it.
+
+Of course he meant it.
+
+She softened. "I'm okay."
+
+Rowan's jaw tightened. "He knew your name."
+
+The room went quiet.
+
+Clara nodded.
+
+"He used your voice too," she said.
+
+Rowan went still.
+
+Lysette's eyes sharpened.
+
+"What did it say?"
+
+Clara swallowed.
+
+"It said I was tired."
+
+Mira's cloth paused.
+
+That was such a small thing.
+
+Such a real thing.
+
+Rowan had said that to her a hundred times.
+
+The borrowed thing had stolen it.
+
+Clara looked at her hands.
+
+They were clean now.
+
+They still shook.
+
+"I hate that," she said.
+
+Rowan knelt in front of her.
+
+"Then we make it useless," he said.
+
+Clara blinked. "How?"
+
+"Next time it uses my voice," he said, voice rough, "I'll say something only I would say."
+
+Mira raised an eyebrow. "Like what?"
+
+Rowan thought.
+
+"Like... sorry I broke your chair."
+
+Despite everything, Clara laughed.
+
+It hurt.
+
+She laughed anyway.
+
+Lysette's mouth twitched.
+
+"Debrief," she said.
+
+Clara nodded.
+
+She told them everything.
+
+The boots.
+
+The late smile.
+
+The way he went for the case.
+
+The voice.
+
+The confusion after.
+
+Mira wrote it down.
+
+Felix, when he arrived, checked the corridor and came back with the knife in a cloth.
+
+"No prints worth keeping," he said. "Handle wiped."
+
+Lysette swore quietly.
+
+Eden looked at Clara.
+
+"You could have given him the case," he said.
+
+Clara met his eyes.
+
+"No," she said.
+
+The answer was simple.
+
+The case was medicine.
+
+Medicine was for people who would need it.
+
+Maybe for Rowan.
+
+Maybe for Tomas.
+
+Maybe for some stranger she would never meet.
+
+She did not give medicine to monsters.
+
+Eden nodded once.
+
+Respect.
+
+That felt good.
+
+When Mira finished the bandage, Clara stood.
+
+Her legs wobbled.
+
+Rowan reached out.
+
+Clara took his hand.
+
+Just for balance.
+
+She let go after.
+
+But not too fast.
+
+Lysette picked up the case.
+
+"I'll transfer it with two escorts," she said.
+
+"Three," Rowan said.
+
+"Two and you is three," Lysette said.
+
+Rowan blinked. "Oh. Yes."
+
+Mira patted his shoulder. "Math is hard after fear."
+
+Clara looked at the corridor through the infirmary window.
+
+A normal hall.
+
+Lamps. Doors. A student laughing somewhere.
+
+She had almost died there.
+
+She touched the bandage on her arm.
+
+The fear was still there.
+
+But so was the memory of the staff in her hands.
+
+She had not frozen.
+
+She had not given up.
+
+She had stood.
+
+Next time, she would stand faster.
+
+That night Clara could not sleep.
+
+Every time she closed her eyes she saw the late smile.
+
+She got up, checked the med cabinet, and counted the vials again.
+
+Twelve.
+
+Still twelve.
+
+She touched each seal.
+
+Her hands steadied.
+
+The infirmary door opened.
+
+Rowan stood there with two cups.
+
+"I couldn't sleep," he said.
+
+"Me neither."
+
+He came in.
+
+They sat on the bench.
+
+He gave her tea.
+
+Too sweet.
+
+Piers had definitely made it.
+
+Clara drank anyway.
+
+Rowan stared at the floor.
+
+"I should have been there," he said.
+
+"You were there after."
+
+"After is late."
+
+Clara looked at him.
+
+"Rowan."
+
+He looked up.
+
+"You can't stand in every corridor."
+
+He frowned. "I can try."
+
+She smiled.
+
+"I know."
+
+They sat in silence.
+
+The clock ticked.
+
+Clara's shoulder ached.
+
+Rowan noticed her shift and adjusted the pillow behind her without asking.
+
+The small care undid her.
+
+Tears came.
+
+She hated that.
+
+Rowan panicked. "Did I hurt you?"
+
+"No."
+
+"Then why—"
+
+"Because you're kind," she said.
+
+Rowan went red.
+
+"Oh."
+
+Clara laughed through tears.
+
+"You're impossible."
+
+"Sorry."
+
+"Don't be."
+
+She leaned her head on his shoulder.
+
+Just for a moment.
+
+Rowan went very still.
+
+Then he relaxed.
+
+Outside the infirmary, Hallowcrest slept.
+
+Inside, Clara let herself rest.
+
+Tomorrow there would be more doors.
+
+Tonight she was not alone.
+
+Before dawn Clara returned to the infirmary cabinet and checked the vials one more time. Twelve seals. Twelve intact. She wrote the count in the logbook, then underlined it. The man had wanted medicine. That meant someone below needed it, or feared it. Either way, next time she would be ready before the door opened.
+
+When Clara finally lay down, she kept the staff within reach. Not because she thought the door would open. Because it made her breathing easier. Her shoulder throbbed in time with the rain. She counted the beats until they slowed. Twelve vials. One staff. One locked door. She had survived. More than survived. She had won. The thought settled in her bones, warm and new. Clara closed her eyes and held onto it. Tomorrow she would still be scared. She would also still be standing.
+
+The next day Lysette posted two committee students outside the infirmary corridor.
+
+Clara thanked them.
+
+Then she thanked Rowan.
+
+Then she told Piers to stop telling people she had "murdered a man with a mop handle."
+
+"It was a staff," Piers said.
+
+"It was defensive," Clara corrected.
+
+"It was awesome," Mira said.
+
+Clara covered her face.
+
+Rowan laughed.
+
+The sound made the corridor feel normal.
+
+Almost.
+
+Clara lowered her hands.
+
+Normal was good.
+
+Normal was what they were fighting for.
+
+She picked up the transfer case again.
+
+Lysette walked with her.
+
+Rowan on the other side.
+
+Mira behind.
+
+Felix ahead.
+
+Eden at the rear.
+
+A whole squad for twelve vials.
+
+It should have felt excessive.
+
+It felt right.
+
+Clara walked the corridor.
+
+This time the door stayed shut.
+
+This time the man was in custody.
+
+This time she was not alone.
+
+She kept her chin up.
+
+The fear was there.
+
+So was her squad.
+
+Both could walk with her.
+
+On the way out of the corridor, Clara saw the scratch on the wall where the knife had hit.
+
+Someone had tried to scrub it.
+
+The mark remained.
+
+She touched the stone.
+
+Her shoulder hurt.
+
+Her hands remembered the staff.
+
+Lysette watched her.
+
+"Second thoughts?" Lysette asked.
+
+Clara shook her head.
+
+"Second thoughts mean I shouldn't have fought."
+
+"And?"
+
+"I should have fought sooner."
+
+Lysette's expression softened.
+
+"Good," she said.
+
+They walked on.
+
+Rowan matched her pace.
+
+He didn't speak.
+
+He didn't need to.
+
+At the clinic door, Clara paused.
+
+Inside were bandages, tonic, vials, people.
+
+The things she knew how to protect.
+
+She stepped in.
+
+"Back to work," she told herself.
+
+The fear came with her.
+
+So did the strength.
+
+She could carry both.
+
+That afternoon Clara wrote her own report.
+
+She hated writing reports.
+
+Patients moved. Reports sat still.
+
+But the words mattered.
+
+She wrote: *attacker used known voice. Targeted antidote case. No memory after restraint.*
+
+She paused at the last line.
+
+No memory.
+
+Another person emptied.
+
+She felt anger then.
+
+Not fear.
+
+Anger.
+
+Someone was using people like gloves.
+
+Clara set the pen down.
+
+Her hand did not shake.
+
+Good.
+
+She looked at the bandage on her arm.
+
+It would scar.
+
+Fine.
+
+Scars were proof.
+
+She had been there.
+
+She had held.
+
+She picked up the pen and finished the report.
+
+When she signed her name, she wrote it clear.
+
+Clara Belmont.
+
+No borrowed voice would take it. She closed the logbook, blew out the lamp, and let the dark settle. The ache in her arm stayed. So did the certainty. She would not be easy prey again, not ever.

@@ -1,179 +1,485 @@
-# Chapter 14: Neat Line
+# Chapter 14: Witness Room
 
-The committee room smelled of paper, ink, and the hot metal of a mana lamp that had been on since breakfast. On Friday afternoon it was crowded with Year 5 students dropping off Winter Ball slips, and the long table in the middle had turned into a pile of forms, envelopes, and ribbon-tied lists. Eden stood near the end of that table with Squad Nine, a stack of blank slips in his hands, and watched the room instead of the paper.
+The Hallowcrest clinic always smelled like boiled linen and mint tonic, no matter how many windows Clara Belmont opened.
 
-He had a reason to watch. Pella Dunmore's name was still sitting in his head from the notice board.
+By Saturday morning the smell was losing.
 
-The Winter Ball was the one school night everyone talked about, even people who pretended they did not care. First came the written invitation, then the acceptance slip that went back to the committee, then the prep duties that kept half the year busy carrying chairs and hanging cloth. It was all paper before it was music. Eden had never liked events with that many eyes, but paper was useful. Paper left marks.
+Every bed in the front room was occupied. A boy with a tram-line burn sat on a stool. A woman with ash in her cough waited by the wall. Two junior students argued over whose nose was bleeding more, which would have been funny if one of them had not looked ready to faint.
 
-Lysette stood at the head of the table with the roll book open beside her elbow. She worked through the slips with stiff, clean movements, checking each name, each class mark, and each line where a student had signed. When she found a mistake, her pencil tapped once. When she found no mistake, she still looked as if she might.
+Clara tied her apron, tucked a loose strand of hair behind her ear, and took the next chart.
 
-A first-year boy came up with his slip held in both hands. "Do I give this to you or to the box?" he asked.
+Her hands still remembered the oil smell from North Lantern.
 
-"To me," Lysette said. "The box is for prep duty forms. The acceptance slip comes to the table so I can check the name against the roll book."
+She had washed them three times. The smell had stayed anyway.
 
-The boy nodded too fast and gave her the wrong paper. Lysette looked at it. Then she looked at him.
+"Next," she said.
 
-"The other one," she said.
+The witness from the lantern shop case was not injured.
 
-He swapped the papers, red in the face, and hurried away. Lysette put the slip in the right pile and made a note without changing her expression.
+That was what the patrol note said.
 
-Eden watched her do it. The system was plain: invitation out, slip back, name checked, duty assigned. If a name was wrong, the whole thing went wrong. Most people saw the ball. Lysette saw the trail. That was why he was standing near her table instead of leaving this to someone else.
+*No visible wounds. Shock. Confused memory. Needs calm interview.*
 
-"Acceptance slips go in this pile," she said. "Prep duty forms in that one. If you hand me the wrong thing, I will know."
+Clara had learned that people with no visible wounds were often the ones who broke in quieter ways.
 
-Rowan held up two papers. "Which one is this?"
+The woman sat on the bench outside the exam room with both hands around a paper cup. She was maybe thirty, coat collar turned up, eyes fixed on a crack in the floor like it might explain something.
 
-"That is the wrong one," Lysette said without looking.
+Rowan Tallis stood a few steps away, too large for the hallway and trying to make himself smaller by holding his own elbows. He gave Clara a look that asked *is this okay?*
 
-Rowan turned the papers over. "How did you know?"
+Clara nodded.
 
-"Because you looked hopeful," she said.
+He stayed where he was.
 
-Felix, standing beside the wall hooks, made a quiet sound through his nose. Clara took the papers from Rowan before he could mix them again.
+"Miss Rhea?" Clara asked gently.
 
-"This one is the acceptance slip," Clara said, pointing. "You sign it and hand it in. The other one is for hall duty."
+The woman flinched at her own name.
 
-Rowan nodded seriously. "Right, I knew that."
+"Yes?"
 
-Clara looked at him. "You did not know that," she said.
+"I'm Clara Belmont. Year 5 medical track, attached to discipline committee observation. Can I sit with you?"
 
-"I knew it a little."
+The woman looked at Clara's apron, then at the Hallowcrest crest, then at Rowan.
 
-Eden passed a stack of blank slips down the table. The work was simple, and simple work let him listen. Students came in, said their names, laughed about dresses and coats, and complained about the ball like it was both a bother and the best thing in the term. It all sounded normal. The Winter Ball always made people noisy.
+"He's not coming in?"
 
-Pella Dunmore did not come in.
+Rowan lifted both hands. "I'll wait here. I am bad at small rooms."
 
-Lysette checked another slip, then looked at the roll book. "Rowan Tallis," she said.
+It was true. It also made people feel less trapped.
 
-"Here," Rowan said.
+The woman nodded.
 
-"You are not supposed to answer like roll call. Just give me the slip."
+Clara opened the exam room door.
 
-Rowan handed it over with a grin. Clara's slip came right after his, her writing small and careful. Lysette looked at the two slips side by side, and for a moment her face changed in a way most people would have missed.
+The room was small: cot, chair, sink, cabinet, mana-lamp in a cage. A wall chart listed emergency signs in faded red ink. Clara had drawn little stars next to the ones first-years always forgot.
 
-Eden did not miss it. Lysette's mouth went tight at one corner. Her eyes stayed on Rowan's name a second too long, then moved to Clara's and softened just a little. She wrote both names down with quick hard strokes.
+"Sit wherever feels better," she said.
 
-"Accepted," she said. "Next."
+The woman took the chair. Clara sat on the stool, not the cot. Sitting lower helped. It made her less of an official shape.
 
-Rowan leaned toward Eden after he stepped away. "She looked angry. Was that angry?"
+Piers arrived in the doorway with three cups.
 
-"That was normal," Eden said.
+"I brought tea," he announced.
 
-It was not normal. It was the look Lysette got when Rowan smiled at the wrong person and did not know he was doing it. Eden kept his face blank and handed another stack of slips to Piers.
+Rowan looked at the cups. "Why are there three?"
 
-Felix came over from the wall hooks with his thin Zerphinia card in hand. "I need the spare sign box," he said.
+"One for the witness, one for Clara, one for emotional support."
 
-"It's on the upper shelf," Piers said.
+"You're not in this interview," Clara said.
 
-"I can see that," Felix said. "I am not climbing it."
+Piers looked at the third cup. "Then I will emotionally support myself outside."
 
-Lysette did not even look up. "Use the card and stop making it a speech."
+He handed Clara the wrong cup.
 
-Felix held the card in his free hand. The picture on its face showed a wooden box with a blue mark on the side, and the name under the picture matched the label on the shelf. He spoke the seal word in a clear voice. The box landed in his other hand a moment later, heavier than it looked.
+Clara looked down at it.
 
-Mira reached for it. "Got it?"
+It was onion soup.
 
-"No," Felix said, holding it tighter. "I'm going to count it first."
+"Piers."
 
-He opened the lid and counted the paper signs inside, moving his lips. "Twelve, thirteen, and twelve... fourteen."
+"Yes?"
 
-Tomas watched him with flat patience. "That's not how numbers work," he said.
+"This is soup."
 
-"It is how they work when I count them," Felix said.
+He blinked. "That explains the smell."
 
-Tomas took the box from him and counted in silence. "Thirteen."
+Rowan took the cup from him with the care of a man disarming a bomb. "Go."
 
-Felix nodded. "So I was close."
+Piers retreated.
 
-Eden watched the card go back into Felix's pocket. No one in the room treated it as anything special. A card, a word, a free hand, and the box came down from its place. On a normal day, that was all it was.
+The witness watched him go. For the first time, a tiny piece of tension left her mouth.
 
-He looked back to the table. The accepted pile was growing, each slip laid down in the same direction. Names, signatures, class marks. It was the kind of system Lysette loved because it made people into lines on paper. Eden usually liked that too. Lines on paper were easier to read than people.
+"He's always like that?" she asked.
 
-Today the lines bothered him.
+"Unfortunately," Clara said.
 
-He had checked the notice board last night and seen Pella Dunmore marked absent. If she had been sick, there should have been no slip. If she had come back this morning, someone would have said so. He listened to the room and heard nothing about her except the ordinary shuffle of students who were not missing.
+The woman breathed out. It was almost a laugh.
 
-"Next," Lysette said.
+Clara let the room hold that almost-laugh for a moment.
 
-A pair of Year 5 girls handed in their slips together, whispering about gloves. Lysette checked the names, checked the signatures, and slid them into the pile. Another boy came up with ink on his cuff and swore he had signed the right line. He had not. Lysette made him do it again.
+Then she set the real tea down where the woman could reach it if she wanted.
 
-Eden passed more blank forms down when Piers asked for them. He kept his place at the end of the table and kept his eyes on the names. He told himself he was only being careful. Careful was fine. Careful did not make him the hooded man in an alley. It just meant he was paying attention.
+"I'm not here to force answers," Clara said. "I just need to understand what you saw near North Lantern. If something feels wrong, we can stop."
 
-The trouble was that paying attention was how trouble started.
+The woman nodded.
 
-A boy from another class laughed about forgetting his date's name and getting hit with a fan. Two girls argued over which color ribbon counted as silver. The room stayed warm and loud and stupid in the normal way. Eden watched it all and waited for one name to cut through it.
+Her fingers tightened around the paper cup until it bent.
 
-Lysette called the next names, the line moved, and Eden kept listening for one.
+"I live above the watch repair stall," she said. "I knew Sera. Miss Iven. She fixed my lamp twice. She gave my little sister a red glass bead once. Said it was cracked stock, but she polished it first."
 
-"Pella Dunmore," Lysette said.
+Clara kept her voice soft. "When did you last see her?"
 
-No one answered. Eden's fingers tightened on the slips.
+"Mon 10 Nov evening. I heard her close the shop. The bell above her door has a bad ring. Everyone on the street knows it."
 
-Lysette looked up from the roll book, her pencil still. "Pella Dunmore?" she said again.
+Clara wrote *bell / Mon 10 Nov evening*.
 
-The room went on around her. Someone laughed near the door, a chair scraped, and no one came forward.
+"Did you see anyone with her?"
 
-Lysette made a small mark in the book. "Not here," she said, and reached for the next slip in the pile.
+The woman's eyes moved to the wall chart.
 
-"There was one in the pile," a girl from another squad said from the side table. "I saw it there this morning."
+"I saw..." She stopped.
 
-Lysette paused. She went through the stack again, slower. Eden watched her hands. He could see the moment she found it because her shoulders changed, just a little.
+Clara waited.
 
-"This one," Lysette said.
+The woman swallowed. "I saw a man across the street."
 
-She pulled the slip free and set it on the table.
+The same start as the mother with the toy trolley.
 
-Eden stepped closer as if he was bringing more blank forms. From where he stood, he could see the name line. Pella Dunmore. The letters were neat and even, each one the same height, each loop closed in the same careful way.
+Clara's pen stayed still.
 
-Lysette set Rowan's slip beside it.
+"Can you tell me about him?"
 
-Rowan's name looked like Rowan had written it while walking. The letters leaned, the R was too big, and the last letters ran into each other as if they had been in a hurry to leave.
+The woman frowned hard.
 
-Clara's was small and tidy, but it still had life in it. A pressed dot. A little hook at the end.
+"He was standing by the tram post. Dark coat. Hands in pockets. He looked like he was waiting for someone. Sera came out with her keys. She looked at him. She knew him."
 
-Pella's line had none of that. It looked like someone had drawn a name instead of signing it.
+Clara's pulse ticked up. "She knew him?"
 
-Lysette's pencil hovered over the paper. "That's strange," she said quietly.
+"I think so. She said a name."
 
-Eden kept his voice low. "Strange how?"
+The room seemed to narrow.
 
-Lysette glanced at him, then back at the slip. For a second he thought she would tell him to mind his work. Instead she tapped the edge of the paper.
+Clara kept her face calm. "What name?"
 
-"People rush signatures," she said. "They don't make them perfect."
+The woman opened her mouth.
 
-The girl who had spoken before shrugged. "Maybe she was trying to be neat."
+Nothing came.
 
-"Maybe," Lysette said.
+Her brows pulled together. Pain flashed across her expression, quick and real.
 
-She did not sound like she believed it. She turned the slip slightly so the lamp light fell across the ink. Eden leaned in just enough to see what she was seeing. The lines were smooth. There was no place where the pen had paused, no blot where a hand had rested too long.
+"I heard it," she said. "I did. It was short. Or maybe not short. It sounded..." She shook her head. "I can't hold it."
 
-"Where did you see it?" Lysette asked the girl.
+Clara put the pen down.
 
-"On the table," the girl said. "This morning. I came in early for ribbon duty and it was in the pile."
+She made herself breathe first. In clinic work, panic moved faster than blood. If she let her own pulse run ahead, the patient would follow it.
 
-"With the others?"
+"Miss Rhea," she said, voice even. "I need to check something simple. May I?"
 
-"I think so. I just saw the name."
+The woman nodded, shaky.
 
-Lysette nodded once and wrote that down in the margin of her roll book. The movement was small and exact. She was building a trail without saying that was what she was doing.
+Clara tapped the small Item Vault Card clipped inside her apron pocket. A soft click answered her Aiwa-spark, and her med kit opened on the cot in a neat fold of bandage rolls, tonic vials, and a palm-size mana lamp for pupil checks. She had packed it herself. The school issued kits, but students filled them with their own habits.
 
-Eden felt a cold thread of respect for her. He also felt the danger in it. Lysette saw paper the way he saw exits.
+She took the mana lamp and turned the dial down until the light was warm, not sharp.
 
-But she did not put the slip back in the accepted pile. She placed it beside the roll book, separate from the others, and wrote Pella's name again with a hard stroke.
+"Look at the light. Not into it. Just near it."
 
-Eden looked at the neat line until the letters seemed too clean to be real. He had come into the room looking for a missing name. Now the name was here, and that was worse.
+The woman obeyed.
 
-A slip could come in without the person who signed it.
+Clara watched her pupils. Slow response. Not poison. Not a blow to the head. Shock, and something stranger under it.
 
-He set the blank forms down and made himself step back into place. "Do you need these sorted?" he asked.
+She checked the pulse at Rhea's wrist. Fast. Skin cold.
 
-"Yes," Lysette said. Her eyes were still on the slip. "Put the duty forms on the right."
+"You're not hurt," Clara said. "Your body is scared. That counts."
 
-Eden took the duty forms and moved them one by one. His hands were steady. His thoughts were not. If Pella had not shown up today, then who had brought in a slip with her name written so carefully? And if that same person had the paper from the Veil's coat, then the ball lists and the missing names were touching the same place.
+She poured a measured sip of mint tonic into a clean cup. "Small sips. It helps with the shaking."
 
-He did not have enough to say that out loud. He had a note board, a stolen paper, and one too-neat signature.
+Rhea took the cup with both hands.
 
-It was not nothing at all. Lysette closed the roll book halfway, then opened it again as if she had forgotten something. She looked at the slip one more time.
+Clara kept her own aura settled while she worked. She had learned in Year 3 that healing hands were useless if the rest of you came in loud. Mana was for tools and tonics; aura was for the room. If she let hers fray, patients felt it before they understood it.
 
-Pella's signature was too neat, like a copy.
+It took effort today. Her own mana was thin after a morning of burn dressings and nosebleeds.
+
+"It's all right," she said.
+
+The woman's breathing had quickened. "No, it's not. I heard her. I looked right at her. She turned back and said—"
+
+She stopped again.
+
+Her eyes went wet.
+
+"She said my sister's name."
+
+Clara went very still.
+
+"Your sister's name?"
+
+The woman nodded, tears spilling now. "She looked right at me and said it. Like she knew I was at the window. Like she wanted me to come down."
+
+Clara leaned forward slightly. "What is your sister's name?"
+
+The woman stared at her.
+
+The silence stretched.
+
+The woman blinked once.
+
+Twice.
+
+Her mouth opened.
+
+"I..." Her voice cracked. "I don't know."
+
+The words fell into the room like a dropped glass.
+
+Clara felt cold all through her fingers.
+
+The woman grabbed her own head. "No. No, that's wrong. I have a sister. I have a sister. She lives in South Weir. She has a little boy. He likes wooden trolleys. She—"
+
+She choked.
+
+"I can't see her face."
+
+Clara moved off the stool and knelt beside the chair.
+
+Not touching yet.
+
+"Look at me," she said softly. "Can you look at me?"
+
+The woman did.
+
+Her pupils were wide. Her breath came too fast.
+
+"My name is Clara," Clara said. "You are in Hallowcrest clinic. It is Saturday morning. You are safe in this room."
+
+The woman clutched the paper cup.
+
+"I know your name," she whispered. "Why do I know your name and not hers?"
+
+Clara's own throat tightened.
+
+Because something had taken it.
+
+She did not say that.
+
+"I don't know yet," Clara said. "But your memory not holding a name does not mean your sister is gone. It means something hurt you. We can work with that."
+
+The woman shook her head, crying harder. "She had a red bead. Sera gave her a red bead. I remember the bead. I remember the bead more than her face."
+
+A bead.
+
+A detail.
+
+A hook.
+
+Clara held to it.
+
+"That's good," she said. "The bead is real. Keep that. We can keep that."
+
+The woman nodded desperately.
+
+Clara reached out slowly, giving her time to pull away.
+
+"May I hold your hand?"
+
+The woman grabbed Clara's hand first.
+
+Her grip was ice-cold.
+
+Clara held on.
+
+She did not squeeze too hard. She did not tell her to calm down. She let her breathe badly until breathing got a little less bad.
+
+Outside the room, Rowan's shadow moved once across the frosted glass. He did not come in.
+
+He waited.
+
+Clara was grateful.
+
+When the woman's breathing slowed, Clara asked, "Can I ask one more thing? Just one."
+
+The woman wiped her face with her sleeve. "Okay."
+
+"The man across the street. You said Sera looked like she knew him. Before the name. Before everything got hard. What did it feel like?"
+
+The woman closed her eyes.
+
+Clara waited.
+
+"Wrong," the woman whispered.
+
+"Wrong how?"
+
+"He stood like someone who had practiced standing there." Her fingers tightened around Clara's. "And when Sera looked at him... it was like she recognized him and didn't at the same time. Like looking at a word spelled almost right."
+
+A word spelled almost right.
+
+Clara thought of Tallow Row. The smile that came late. The voice that fit badly.
+
+A borrowed thing.
+
+She kept her face steady.
+
+"Thank you," she said. "That helps."
+
+The woman opened her eyes. "Can you find my sister?"
+
+Clara wanted to say yes.
+
+She did not lie to patients.
+
+"I can make sure the right people hear this," she said. "And I will not let your sister become just a missing line on paper."
+
+The woman's grip loosened a little.
+
+"Her bead was red," she said again.
+
+"I know," Clara said. "Red bead."
+
+She stayed until the woman could drink tea without spilling it.
+
+When Clara stepped out, she closed the exam room door softly.
+
+Rowan straightened immediately. "Is she okay?"
+
+"No," Clara said. "But she's breathing."
+
+Rowan's face fell. "That's not the answer I wanted."
+
+"It's the honest one."
+
+He nodded and looked at the door. "Did she see Sera?"
+
+"She saw something." Clara held her notebook against her chest. "She remembered a red bead. She remembered Sera's bell. She remembered a man Sera almost recognized."
+
+Rowan waited.
+
+"She forgot her own sister's name while saying it," Clara finished.
+
+Rowan went very still.
+
+The hallway noise went on around them: footsteps, coughing, a nurse calling for clean water.
+
+Rowan's voice came low. "Forgot... her own sister?"
+
+"Mid-sentence."
+
+Rowan looked at the floor, then at the wall, then at nothing. When he got angry, he usually got quiet first.
+
+"That's not normal," he said.
+
+"No."
+
+"That's not city crime normal."
+
+Clara shook her head.
+
+Rowan's hands curled once, then opened. "What do we do?"
+
+Clara looked at the exam room door.
+
+Inside, a woman was holding onto the memory of a red bead because a face had been taken from her.
+
+Clara thought of her own sister. Of Rowan's little brothers. Of Tomas's laugh. Of Eden's bandaged wrist and the way he looked at danger like it was an old schedule.
+
+She took a breath.
+
+"We make the record clean," she said. "We don't let anyone call this confusion and move on."
+
+Rowan nodded. "I'll carry the report."
+
+"It's paper."
+
+"I can carry paper angrily."
+
+That got a tiny smile out of her.
+
+They walked back to the committee room.
+
+Lysette was there with Felix, Mira, and a tray of forms. Piers was balancing a chair on two legs. Tomas was watching him with the expression of someone witnessing an avoidable future.
+
+Lysette looked up. "Report?"
+
+Clara set her notebook on the table.
+
+"The witness saw Sera on Mon 10 Nov night," she said. "Sera recognized a man across the street. Or almost recognized him. The witness heard Sera say a name. Then the witness lost her own sister's name while trying to tell me."
+
+The chair legs hit the floor.
+
+Piers stopped smiling.
+
+Felix's face went hard. "Lost it?"
+
+"Completely," Clara said. "She remembered a red glass bead. She remembered the sound of Sera's shop bell. She couldn't remember her sister's face or name."
+
+Mira swore under her breath.
+
+Lysette's pen hovered over the paper.
+
+"That's the same pattern," she said.
+
+"Memory hole," Felix said.
+
+"Borrowed face," Rowan added.
+
+Eden came in last.
+
+Clara had not heard the door.
+
+He looked at the notebook, then at Clara.
+
+"You okay?" he asked.
+
+The question was simple.
+
+It hit harder than it should have.
+
+Clara nodded. "I am. She isn't."
+
+Eden's gaze dropped to Clara's hands.
+
+They were still cold.
+
+He did not comment. He just pulled a chair out and sat, making space at the table without making it a thing.
+
+Lysette wrote in sharp strokes.
+
+*Witness memory loss during recall. Trigger: missing person name. Retained detail: red bead.*
+
+Clara looked at the words.
+
+It was a clean line.
+
+It did not hold the fear in the woman's voice.
+
+Paper never did.
+
+Lysette slid a second form under the first, carbon sheet between them. "Witness statement, clinic copy, patrol copy," she said. "If we keep it in one notebook, it disappears the moment someone spills tea."
+
+Piers looked offended. "Why is everyone looking at me?"
+
+"History," Mira said.
+
+Lysette ignored him. "Clara, sign as attending student medic. I'll sign as committee supervisor. Felix, you were not present, so don't touch it."
+
+Felix, who had been leaning in to read upside down, leaned back. "I was reading with my eyes."
+
+"That's still touching," Lysette said.
+
+Clara signed. Her hand ached from writing and from holding Rhea's cold fingers. She noticed only when the pen paused.
+
+Lysette saw the pause. She didn't make a speech of it. She just pushed the tea tray an inch toward Clara.
+
+"Drink," she said. "Then finish your shift. No hero collapse in my office."
+
+"Yes, supervisor," Clara said.
+
+It was almost normal. Almost.
+
+When the meeting broke, Clara went back to the clinic.
+
+She checked the boy with the burn. She changed the bandage. She told the nosebleed juniors to stop competing.
+
+Then she went to the supply cabinet, took out a fresh paper cup, and filled it with tea.
+
+Not soup.
+
+She carried it to the exam room.
+
+The woman was asleep on the cot now, exhausted from crying.
+
+Clara set the tea where she would see it when she woke.
+
+On the cup sleeve she wrote, in small clear letters:
+
+*Red bead. You remembered.*
+
+It was not much.
+
+It was something.
+
+Clara stood there for a second with her hand on the back of the chair.
+
+Then she went back to work.
+
+The clinic still smelled like mint and boiled linen.
+
+Under it, she could still smell oil.

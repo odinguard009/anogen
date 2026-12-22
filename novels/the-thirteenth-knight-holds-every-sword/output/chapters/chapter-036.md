@@ -1,133 +1,1265 @@
-# Chapter 36: Window Hood
+# Chapter 36: False Safehouse
 
-Late on Saturday night, the atrium still smelled of smoke and wet flowers when Felix Ashgrove slipped away from the broken side door.
+Clara Belmont should have known from the smell.
 
-People were counting heads now. That was the problem. Crown Police posts were shouting names. Students were crying, laughing, sitting down hard on the floor as if their legs had only just remembered fear. Valerius was still holding the left door with his lance in hand, because of course he was. Seraphine was on the floor with a torn shoulder and a smile that looked like it hurt.
+The safehouse near the chapel yard smelled like tea and clean blankets.
 
-Felix had already done the useful part. He had pulled a younger boy out from behind the fallen bandstand, tied a scarf around a post's bleeding arm, and pointed three lost guests toward the front stairs. No one needed him for the counting.
+Too clean.
 
-The roof would. If the night watch list came out and his bed was empty, someone would ask where Ranger Ashgrove had gone. Then they would ask why. Then there would be questions he wanted no part of.
+No dust. No damp. No sick-room sourness.
 
-He took the service stair two steps at a time, rifle case bumping against his back. The case was empty. **[Nera]** was still in his room, where a sensible student would have left it before a ball. Felix had been late, annoyed, and carrying an empty case because he hated leaving it behind. There had been no free hand in the atrium panic, no clean lane, and no time to summon a rifle without making the crowd worse. It was a stupid habit. Tonight it made him look even more useless.
+A place that had held frightened people should not smell this neat.
 
-The stair window on the third landing was narrow and dirty. It looked down over the north service lane behind the atrium, where the kitchen trolleys came in during the day. At night the lane was only stone, drain covers, and one mana lamp by the corner. The lamp's light was weak and yellow, smeared by smoke.
+Mira noticed it too.
 
-Felix stopped because something moved below. He pressed his shoulder to the wall and looked.
+She stopped in the doorway.
 
-At first he saw only the drain line. A dark metal channel ran along the lane to a square plate in the stone, the kind of plate service crews used when they wanted guests to smell nothing. A thin line of fuse lay across the wet stone beside it. The fuse burned with a small, angry hiss, eating its way toward the plate.
+"Too clean," she said.
 
-One minute. Maybe less. Ilsabet Rorke stood over it with her ice axe on her shoulder.
+Lysette lifted a hand.
 
-She looked wrong in the plain lane. In the atrium she had looked like a threat in a dress and boots. Here, with smoke behind her and the weak lamp in front of her, she looked like a worker waiting for a job to finish. Two gray figures stood near her, one by the drain, one by the wall. Their faces were stolen and still. Their shadows sat wrong under their feet.
+"Eyes up."
 
-Felix's mouth went dry. He should run for the Crown Police posts. He should shout. He should do the smart thing.
+The safehouse was one room. Table. Two cots. Stove. Water jug. Family photos on the wall.
 
-The fuse hissed shorter. A shape dropped from the roofline at the far end of the lane.
+A woman sat on one cot holding a child.
 
-It landed in a crouch, one hand touching stone, the other holding a long dark lance. No shout. No stumble, and no wasted motion. For a breath Felix thought it was another gray figure. Then the lamp light caught it.
+Both were pale.
 
-Black plate. A hood pulled low. A long dark lance in one hand.
+Both were alive.
 
-The figure stood between the lamp and the drain, and the weak yellow light seemed to bend around him instead of settling. Ilsabet turned her ice axe toward him.
+Clara moved first.
 
-"You're late," she said.
+"Medic," she said gently. "I'm Clara. Are you hurt?"
 
-The hooded man gave her no answer. The nearer gray figure moved first. It came fast, low, claws out, mouth opening too wide for the face it wore. Felix had seen enough in the atrium to know that speed. He gripped the window frame and held his breath.
+The woman nodded.
 
-The hooded man moved to meet it. He shifted his front foot, turned the lance, and drove the point through the gray figure's chest.
+The child hid in her coat.
 
-Through the place where the thing held itself together. The gray figure jerked once. Its stolen face sagged. Then the body came apart into gray dust that blew across the wet stone and vanished.
+Rowan stood by the door with his shield. Eden checked the corners. Felix watched the window. Piers and Tomas stayed outside with the radio.
 
-The empty coat hit the ground before the gray dust had even settled. Felix stared.
+Lysette took the table.
 
-He had heard stories. Everyone at Hallowcrest had heard stories. A black-armored knight on the roads. A hood at the edge of bad nights. Rumors for first-years and bored guards.
+Mira checked the stove.
 
-The hood in the lane was no story. The second gray figure rushed in from the wall side. It scraped its claws along the stone and leapt for the hooded man's back.
+Cold.
 
-The hooded man pulled the lance free, dropped low, and caught the gray figure's arm on the shaft. He slammed it into the drain channel. Stone chipped. The gray figure clawed for his hood.
+Clara knelt by the cot.
 
-He let it get close.
+She tapped her Item Vault Card and opened her med kit.
 
-That was the mad part. He let the claw come near his shoulder, then turned inside it, hooked the shaft behind the gray figure's neck, and drove the lance through its core from below. Another burst of gray dust. The coat collapsed on the stone. Another empty coat falling flat.
+"Can I check your pulse?"
 
-Felix's fingers hurt. He loosened his grip on the window frame and forced air into his chest. Ilsabet ran at him while the gray dust was still falling through the lamp light.
+The woman offered her wrist.
 
-She swung the ice axe in a hard downward cut. The hooded man raised the lance shaft and caught it. Metal rang against metal. The blow drove him back one step on the wet stone.
+Fast.
 
-Ilsabet did not give him room.
+Cold.
 
-She yanked the axe free, stepped in, and cut again from the side. He parried. She twisted the handle and brought the axe head up toward his ribs. He knocked it away with the lance butt, stepped off the line, and slid left toward the drain.
+Fear.
 
-Toward the fuse. Ilsabet saw it and moved with him.
+Clara softened her voice.
 
-"So that is it," she said. "The line."
+"You're safe."
 
-She planted her boots and swung low. The axe scraped sparks off the lane stones. The hooded man jumped the blow, landed, and stabbed for her shoulder. Ilsabet turned her shoulder and let the point tear cloth instead of flesh.
+The woman looked at the photos on the wall.
 
-She answered with a short chop at his knee. He pulled his leg back. The axe bit stone where his knee had been.
+"That's my family," she whispered.
 
-Felix leaned closer to the glass.
+Clara followed her gaze.
 
-"Come on," he whispered, though he knew no one below could hear him.
+A man. Two boys. A dog.
 
-Ilsabet pressed hard, axe rising and falling in tight, heavy arcs. She fought fair. That was the strange, terrible thing. No cheap grab for the back, no call for another gray figure, no trick with the fuse. She used her axe like a soldier used a weapon she trusted. Heavy cut. Short pull, and another cut, and her boots stayed planted. Her shoulders stayed square.
+The woman and child on the cot.
 
-The hooded man gave ground once, then twice.
+A perfect family picture.
 
-He caught one cut high. He turned the next aside. The third scraped along his arm plate and sent a harsh ring down the lane. Felix flinched at the sound and bit his own knuckle to keep quiet.
+Too perfect.
 
-His heel slid near the drain channel. Ilsabet saw the slip and drove the axe down at his collar.
+Mira's voice came from behind her.
 
-He caught the axe head on the lance shaft and held it there. The two of them locked close, black plate against dark coat, hood bent toward pale hair. Felix could see the strain in Ilsabet's arms. He could see nothing of the man's face.
+"Lysette."
 
-Ilsabet's boot slipped on the wet stone. It was only a little slip. The hooded man used it.
+Lysette turned.
 
-He dropped his weight, drove the butt of the lance into her knee, and ripped the axe aside. The blade of the axe scraped across his shoulder plate with a sound that made Felix flinch.
+Mira held one of the photos.
 
-The hooded man kept moving. He turned the lance and cut across Ilsabet's wrist.
+The frame was new.
 
-It was quick. Not wild, and not meant to kill. Ilsabet hissed and let go of the axe. The weapon clattered on the stone. She grabbed her wrist, blood dark between her fingers, and looked up at him.
+The image was old.
 
-For a breath Felix was sure the hooded man would finish it. The lane was dark. No witnesses close enough to matter. The fuse was still burning. A dead enemy was one less enemy.
+"These were placed," Mira said.
 
-The hooded man stepped past her. He went for the fuse. Ilsabet stared at his back, then at her axe, then at the lane mouth. She could have reached for the axe. She could have tried one last desperate thing.
+Clara's stomach dropped.
 
-She held her bleeding wrist and ran. Felix let out a breath that shook on the way out.
+The woman gripped Clara's hand.
 
-The hooded man dropped to one knee beside the drain plate. The fuse was almost there now, the hiss close to the metal. He caught the burning line with his gloved hand and cut it with the edge of his lance head. The spark died.
+Hard.
 
-Not enough. The cut end still glowed.
+"Don't leave," she said.
 
-He snapped the fuse back with his fingers, tore it away from the plate, and crushed the glowing end under the lance butt until the last red spark died. Then he drove the lance point into the seam of the square plate and twisted. Metal screamed.
+Clara looked at her.
 
-The plate had been loosened. Felix could see it now, the bolts half turned, the edge lifted just enough for someone to feed a line through to the shaft below. The shaft under it would go down into the old service route. Down toward the hall.
+The woman's smile came late.
 
-The hooded man shoved the lance in deeper and pinned the plate down.
+Clara moved.
 
-He worked fast, shoulders tight, breath hard. He pulled a strip of loose metal from the broken drain bracket and jammed it into the seam. He struck it once with the lance butt. Twice. Three times, and the plate sat flat again.
+"Back!"
 
-He hit the seam one more time for spite. Then he pressed his boot on the plate and tested it. The metal held firm there.
+The woman lunged.
 
-The lane went quiet. No hiss. No fire, and no running feet. Only the weak mana lamp buzzing by the corner and the smoke drifting over the stones. The hooded man stayed on one knee for a moment.
+The child lunged too.
 
-His left hand opened and closed once. The fingers looked stiff, as if the cold had got into them through the black plate. He rolled his shoulder where Ilsabet's axe had hit, slow and careful.
+Not a child.
 
-Then he stood. Felix should have moved. He should have gone back up the stair before the man looked up.
+Claws.
 
-He stayed frozen at the glass. The hooded man turned his head slightly, just enough that the lamp light touched the edge of the hood. Felix saw no face. No hair, and no mark he could name.
+Clara threw herself backward.
 
-Only black plate, dark cloth, and the sense of someone listening to the whole lane at once. Felix pulled back from the glass.
+The med kit flew.
 
-His heart was beating too hard for a boy who was supposed to be back on a roof. He waited one count. Two, and three.
+The antidote case inside it skidded across the floor.
 
-When he looked again, the lane below was empty. The broken axe lay by the drain. The two gray coats lay flat where the gray figures had fallen. The fuse was a dead black line on the stone.
+Rowan roared.
 
-The hooded man was gone. Felix stood in the stairwell with his hand on the empty rifle case and tried to make the world fit again.
+"Clara!"
 
-A gray figure in the atrium. A fire order, and a fuse. A hooded man in black plate who killed with a lance through the core and spared a woman who had tried to kill a hundred people.
+He slammed his shield between Clara and the woman.
 
-It did not fit. He knew that black plate from rumors. He knew the word people used when they wanted to sound brave in taverns. The Thirteenth.
+The thing hit the shield.
 
-Felix swallowed. He did not know who was under the hood. He did know what he had seen.
+The family photos fell.
 
-He took the stairs up before anyone could count his bed, and by the time he reached the roof door his hands still shook.
+Glass broke.
+
+The room changed.
+
+The stove burst open.
+
+Smoke poured out.
+
+A trap.
+
+Lysette fired.
+
+Felix kicked the window.
+
+"Out!"
+
+Eden grabbed the back of Clara's coat and pulled her.
+
+The child-thing slashed.
+
+Clara felt claws cut her sleeve.
+
+She kicked the thing in the chest.
+
+It fell.
+
+The woman-thing climbed over Rowan's shield.
+
+Rowan shoved.
+
+"Go!"
+
+Mira grabbed the med kit.
+
+"No case!" she shouted.
+
+Clara saw it.
+
+Under the cot.
+
+The antidote case.
+
+The woman-thing saw her see it.
+
+It smiled.
+
+Clara dove.
+
+"Clara!" Rowan shouted.
+
+She slid under the cot.
+
+Glass cut her palm.
+
+She grabbed the case.
+
+The cot flipped.
+
+The woman-thing came down.
+
+Clara rolled.
+
+A claw pinned her hair.
+
+She slammed the case into the thing's face.
+
+It shrieked.
+
+Clara kicked up.
+
+Her boot caught its chin.
+
+She scrambled out.
+
+Eden was there.
+
+He pulled her behind him.
+
+Rowan hit the thing with the shield.
+
+Lysette fired.
+
+The thing fell.
+
+The child-thing leaped at Felix.
+
+Felix used the rifle as a bar.
+
+Piers burst in through the door.
+
+"Bad time to help?!"
+
+"Yes!" everyone shouted.
+
+Piers threw a bucket of sand.
+
+Why sand?
+
+The sand hit the child-thing.
+
+It screeched.
+
+Tomas swung a mop.
+
+Of course.
+
+Mira grabbed Clara.
+
+"Window!"
+
+Smoke filled the room.
+
+Clara coughed.
+
+She held the case to her chest.
+
+Twelve vials.
+
+She would not lose them.
+
+Eden broke the back shutter.
+
+"Out!"
+
+Mira went.
+
+Clara went.
+
+Rowan shoved Piers.
+
+Tomas fell out.
+
+Felix came last.
+
+Lysette counted.
+
+"All?"
+
+"All!" Rowan said.
+
+The room behind them hissed.
+
+The stove trap flared.
+
+Fire licked the blankets.
+
+The family photos burned.
+
+Clara sat in the mud, coughing.
+
+Her hand bled.
+
+The case was still in her arms.
+
+Rowan dropped beside her.
+
+"Are you hurt?"
+
+"Hand," she said.
+
+"Only hand?"
+
+"Yes."
+
+He laughed once.
+
+It sounded broken.
+
+Mira sat down hard.
+
+"Staged," she said. "All of it. The photos. The stove. The victims."
+
+Clara looked at the burning window.
+
+A safehouse.
+
+A trap made from kindness.
+
+That was cruel.
+
+Eden stared at the fire.
+
+"They're learning what we protect," he said.
+
+Clara hugged the case tighter.
+
+Yes.
+
+That was it.
+
+They had used victims as bait.
+
+They had used Clara's instinct to help.
+
+She hated them.
+
+Lysette stood.
+
+Her face was ash-pale.
+
+"Nobody enters a room alone again," she said.
+
+No one argued.
+
+Piers raised a sandy hand.
+
+"I helped."
+
+Mira looked at him.
+
+"Why sand?"
+
+Piers shrugged.
+
+"It was there."
+
+Tomas nodded. "It was effective."
+
+Felix coughed. "Don't encourage him."
+
+Clara looked at her bleeding palm.
+
+She had gone in to heal.
+
+She had come out carrying proof.
+
+The case was safe.
+
+The people had never been real.
+
+That hurt more than the cut.
+
+Rowan wrapped her hand with cloth.
+
+His fingers were gentle.
+
+"Next time," he said, "I go first."
+
+Clara looked at him.
+
+"Next time," she said, "we go together."
+
+He nodded.
+
+The safehouse burned behind them.
+
+A fake home.
+
+A real warning.
+
+They watched the safehouse burn until patrol arrived.
+
+The officers asked questions.
+
+Lysette gave clean answers.
+
+No, they did not know who set it.
+
+No, they did not see the attackers clearly.
+
+Yes, students were too close.
+
+No, there would not be a next time.
+
+That last one was a lie.
+
+After patrol left, the squad sat in the chapel yard.
+
+No one spoke for a while.
+
+Clara unwrapped and rewrapped her hand.
+
+The cut was shallow.
+
+The deeper cut was elsewhere.
+
+"They used a child," she said.
+
+Rowan's fists clenched.
+
+Mira stared at the ground.
+
+Piers looked sick.
+
+Tomas wiped his eyes.
+
+Felix said nothing.
+
+Eden looked at the burned window.
+
+Lysette finally spoke.
+
+"We don't blame ourselves for helping," she said.
+
+Clara looked up.
+
+"That's what they want," Lysette said. "They want us to hesitate."
+
+Clara swallowed.
+
+"I hesitated," she said.
+
+"No," Eden said.
+
+Everyone looked at him.
+
+"You checked," he said. "You moved. You got the case. You got out."
+
+Clara's eyes burned.
+
+"She looked real."
+
+"I know."
+
+Eden's voice was quiet.
+
+"That's why it's cruel."
+
+Mira picked up one burned photo corner.
+
+The family in it was smiling.
+
+No names.
+
+No context.
+
+Just a picture stolen to make a trap.
+
+Mira dropped it.
+
+"I hate this case," she said.
+
+"Get in line," Felix muttered.
+
+Rowan stood.
+
+He offered Clara his hand.
+
+She took it.
+
+He pulled her up gently.
+
+"Together," he said.
+
+Clara nodded.
+
+Piers tried to lighten it.
+
+"At least the sand worked."
+
+Mira stared.
+
+Piers defended himself. "It did!"
+
+Tomas nodded. "It was surprisingly effective."
+
+Felix said, "I still can't believe you brought sand."
+
+Piers crossed his arms. "I bring what speaks to me."
+
+"Don't let sand speak to you," Mira said.
+
+A tiny laugh broke.
+
+Just a little.
+
+Enough.
+
+Lysette looked at the squad.
+
+"Back to school," she said. "Food. Rest. No one alone."
+
+Eden lingered.
+
+Lysette saw it.
+
+"Eden."
+
+"I'm coming."
+
+He looked once more at the safehouse.
+
+A fake home.
+
+A lesson.
+
+The enemy knew their hearts.
+
+That meant the next trap would be worse.
+
+He turned and followed the others.
+
+Clara walked beside Rowan.
+
+Mira argued with Piers.
+
+Tomas carried the broken med kit.
+
+Felix limped.
+
+Lysette kept count.
+
+Eden watched the edges.
+
+Still together.
+
+Still moving.
+
+For now, that was victory.
+
+That night Clara dreamed of the child.
+
+Not claws.
+
+Just a child holding a blanket.
+
+She woke up sweating.
+
+The infirmary was dark.
+
+Mira was asleep in the next chair.
+
+Rowan was on the cot by the wall, snoring softly.
+
+He had refused to leave.
+
+Clara sat up.
+
+Her hand throbbed.
+
+She checked the case.
+
+Twelve vials.
+
+Still there.
+
+She breathed.
+
+The door creaked.
+
+Eden stood there.
+
+"Sorry," he said.
+
+"Can't sleep?"
+
+He shook his head.
+
+Clara nodded to the chair.
+
+He sat.
+
+For a while neither spoke.
+
+Then Eden said, "You did right."
+
+Clara looked at him.
+
+"It was a trap."
+
+"Yes."
+
+"I still went in."
+
+"Yes."
+
+He looked at her.
+
+"That's why you're you."
+
+Clara's eyes stung.
+
+"Is that good?"
+
+Eden thought.
+
+"Yes," he said. "Dangerous. But good."
+
+She laughed weakly.
+
+"Everything is dangerous."
+
+"True."
+
+He stood.
+
+"Get sleep."
+
+"You too."
+
+He paused.
+
+"I'll try."
+
+The same answer.
+
+But he left quieter.
+
+Clara lay down.
+
+Rowan snored.
+
+Mira muttered in her sleep.
+
+The case sat by her bed.
+
+Twelve vials.
+
+A room full of friends.
+
+A world full of traps.
+
+She slept anyway.
+
+The patrol debrief took an hour.
+
+Lysette answered the same question four times.
+
+Who saw the attackers.
+
+How many.
+
+Why were students there.
+
+Where did the fire start.
+
+Each time she gave the same narrow truth.
+
+A stove trap. Unknown intruders. No civilians lost.
+
+The officer frowned.
+
+"This is the third strange incident near the chapel this month."
+
+Lysette kept her face flat.
+
+"Yes."
+
+"You students should stay away."
+
+"Yes."
+
+He left.
+
+Mira waited until he was gone.
+
+Then she said, "He means no."
+
+"Of course he means no," Lysette said.
+
+Rowan kicked a stone.
+
+"We save people and get scolded."
+
+"Welcome to paperwork," Felix said.
+
+Clara looked at her bandaged hand.
+
+She flexed the fingers.
+
+They worked.
+
+Good.
+
+Piers came back with bread he had somehow acquired.
+
+No one asked.
+
+Tomas split it into equal pieces.
+
+Even in chaos, Tomas.
+
+Eden took a piece and didn't eat it.
+
+Lysette noticed.
+
+"Eat," she said.
+
+He ate.
+
+The bread was dry.
+
+It tasted like normal.
+
+Normal was useful.
+
+Mira spread her sketch of the safehouse on the bench.
+
+"Staged room," she said. "Photos placed to pull eyes. Stove rigged. Cot position forced us in. It was built for us."
+
+Clara felt sick.
+
+"For us?"
+
+"Or for anyone kind enough to walk in," Mira said.
+
+That was worse.
+
+Rowan said, "So we stop being kind?"
+
+"No," Clara said.
+
+The word came out hard.
+
+Everyone looked at her.
+
+Clara held the case.
+
+"We get smarter," she said. "Not colder."
+
+Lysette nodded.
+
+"Smarter."
+
+Mira drew two exits on the sketch.
+
+"Next time we check windows first. No one kneels with back to room. No one touches photos."
+
+Felix added, "And no buckets of sand unless announced."
+
+Piers opened his mouth.
+
+"No," Felix said.
+
+Piers closed his mouth.
+
+Tomas patted his shoulder.
+
+Clara looked at the burned safehouse.
+
+The smoke was gone.
+
+The smell remained.
+
+She thought of the woman on the cot.
+
+The smile.
+
+The child's weight.
+
+Her throat tightened.
+
+Rowan noticed.
+
+He didn't say anything.
+
+He just stood a little closer.
+
+Not touching.
+
+Just there.
+
+Clara breathed.
+
+The fear was still there.
+
+The instinct was too.
+
+Next time she would still help.
+
+She would just keep her knife hand free.
+
+Lysette stood.
+
+"Clinic," she said. "Then class. Then we meet."
+
+Class.
+
+The word felt absurd.
+
+Clara almost laughed.
+
+They were hunting a thing that stole names.
+
+And she still had to attend medicine theory.
+
+She stood.
+
+"Fine," she said. "But if anyone gives me a fake patient in class, I'm leaving."
+
+Piers said, "What if it's a real fake patient?"
+
+Mira stared at him.
+
+He thought about it.
+
+"I'm confused," he admitted.
+
+"Always," Felix said.
+
+They walked back to school.
+
+The city moved around them.
+
+Carts. Bells. Voices.
+
+Clara held the case close.
+
+Twelve vials.
+
+Twelve chances.
+
+She would not let the dark turn medicine into bait.
+
+At the clinic, Clara washed the blood from her palm.
+
+The cut was thin.
+
+It still shook her.
+
+Not because of pain.
+
+Because of the moment before.
+
+The moment she had believed.
+
+She looked at the clean water.
+
+It ran pink.
+
+Mira sat on the next cot, legs swinging.
+
+"You did the right thing," Mira said.
+
+"You don't know that."
+
+"I know the case is here."
+
+Clara looked at the antidote case.
+
+Twelve vials.
+
+Safe.
+
+Mira was right.
+
+And still.
+
+"A real person would have died if I didn't move," Clara said.
+
+Mira nodded.
+
+"A fake person almost killed you because you did."
+
+Both true.
+
+Clara hated both.
+
+She wrapped her hand.
+
+Rowan appeared in the doorway.
+
+He had soot on his face.
+
+"All clear," he said.
+
+Clara nodded.
+
+"Thanks."
+
+He lingered.
+
+"You're mad," he said.
+
+"Yes."
+
+"At me?"
+
+"No."
+
+He relaxed.
+
+"Good."
+
+She almost smiled.
+
+"Sit down, Rowan. You're swaying."
+
+"I'm not swaying."
+
+He swayed.
+
+Clara pointed at the cot.
+
+He sat.
+
+She checked his shoulder.
+
+Burn mark through cloth.
+
+"Idiot," she said.
+
+"You're one to talk."
+
+"Yes."
+
+They sat in silence.
+
+It was a good silence.
+
+Outside, Piers was telling Tomas a story about heroic sand.
+
+Tomas was taking notes.
+
+Felix was cleaning his rifle.
+
+Lysette was arguing with a patrol officer.
+
+Eden was nowhere in sight.
+
+Clara sighed.
+
+"He's gone again," she said.
+
+Rowan looked around.
+
+"Who?"
+
+She didn't answer.
+
+He followed her gaze to the empty doorway.
+
+His face changed.
+
+"Ah."
+
+They didn't say the name.
+
+The clinic smelled like mint and smoke.
+
+Clara closed the case.
+
+The next trap would be smarter.
+
+So would she.
+
+Before bed, Clara checked the safehouse list.
+
+Three other sites.
+
+All marked safe by old records.
+
+She didn't trust old records.
+
+She wrote to Lysette.
+
+*Recheck all safehouses. Assume staged.*
+
+She paused.
+
+Then added.
+
+*Bring no one in alone.*
+
+She sealed the note.
+
+Rowan offered to deliver it.
+
+"Now?"
+
+"Now."
+
+He went.
+
+Mira watched him run.
+
+"He's fast when scared," she said.
+
+"He's always scared for people," Clara said.
+
+Mira looked at her.
+
+"That includes you."
+
+Clara looked at the bandage on her hand.
+
+"I know."
+
+That was the problem.
+
+And the comfort.
+
+She lay down.
+
+The infirmary ceiling was familiar.
+
+Cracks. Lamp. Shadow.
+
+She counted the vials in her mind.
+
+Twelve.
+
+Then counted the squad.
+
+Eight.
+
+All alive.
+
+She held that number.
+
+The dark could take names.
+
+It could not take this.
+
+Not if she could help it.
+
+She closed her eyes.
+
+The safehouse burned in memory.
+
+She let it burn.
+
+Then she slept.
+
+The next morning Lysette burned the staged photos.
+
+She did it behind the committee room in a metal tin.
+
+Mira watched.
+
+"Evidence," Mira said.
+
+"Poison," Lysette replied.
+
+Mira understood.
+
+Some things didn't need to be kept.
+
+The fire curled the paper.
+
+The fake family smiled up.
+
+Then blackened.
+
+Gone.
+
+Clara stood beside them.
+
+Her hand was bandaged.
+
+Her face was calm.
+
+"Good," Clara said.
+
+Lysette looked at her.
+
+"You okay?"
+
+"No. But I'm working."
+
+Lysette nodded.
+
+That was the best anyone could do.
+
+Eden came with a report.
+
+Two more safehouses checked.
+
+One clean.
+
+One empty.
+
+Too empty.
+
+No dust. No beds. No rats.
+
+Mira swore.
+
+"Another stage."
+
+Lysette closed her eyes.
+
+She opened them.
+
+"Mark it."
+
+Mira marked it red.
+
+The map was getting crowded.
+
+Lysette hated red.
+
+She picked up the next file.
+
+Work.
+
+Clara picked up the med kit.
+
+Rowan waited by the door.
+
+Felix checked the windows.
+
+Piers brought bad tea.
+
+Tomas brought cups.
+
+Eden stood where he always stood.
+
+Close enough to move.
+
+Far enough to vanish.
+
+Lysette looked at him.
+
+Not today.
+
+"Stay where I can see you," she said.
+
+Eden blinked.
+
+"Okay."
+
+Mira's eyebrows went up.
+
+Lysette ignored her.
+
+The squad moved out.
+
+Together.
+
+The red marks could wait.
+
+The people couldn't.
+
+The empty safehouse was worse than the burned one.
+
+At least the burned one admitted what it was.
+
+This one was clean.
+
+Too clean.
+
+Mira stood in the doorway and didn't go in.
+
+"Same smell," she said.
+
+Lysette nodded.
+
+"Don't enter."
+
+Felix checked the window from outside.
+
+No movement.
+
+Eden listened.
+
+Nothing.
+
+Rowan stayed back with Clara.
+
+Piers whispered, "I hate clean houses."
+
+Tomas whispered, "Me too now."
+
+Mira marked the door with red chalk.
+
+A small X.
+
+A warning.
+
+Lysette wrote the report.
+
+Clara added a medical note.
+
+*Psychological trap pattern. Bait by care response.*
+
+She hated writing it.
+
+It made the cruelty official.
+
+On the way back, a child ran past with a toy sword.
+
+Rowan flinched.
+
+Clara saw it.
+
+She touched his arm.
+
+He breathed.
+
+"Sorry," he said.
+
+"Don't be."
+
+The child laughed and disappeared around a corner.
+
+Normal.
+
+Clara held onto it.
+
+Eden watched the street.
+
+"Two more safehouses," he said.
+
+Lysette nodded.
+
+"Tomorrow."
+
+No one argued.
+
+The day had already taken enough.
+
+At school, Clara put the med case away.
+
+She counted the vials.
+
+Twelve.
+
+She wrote the number.
+
+She underlined it.
+
+Mira came in.
+
+"You okay?"
+
+"No."
+
+Mira nodded.
+
+"Me neither."
+
+They sat together.
+
+No fixing.
+
+No speeches.
+
+Just two tired girls in a room full of bandages.
+
+It helped.
+
+A little.

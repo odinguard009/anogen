@@ -1,223 +1,773 @@
-# Chapter 30: Glass Hall
+# Chapter 30: Mawgate Map
 
-The palace council room smelled of old paper, hot tea, and too many men in one place.
+The committee room looked like a war against paper.
 
-On Monday morning, 7 December, Valerius sat at the long table beside his father's chair and tried to look like a prince instead of a tired student. The windows were shut against the winter wind. A mana lamp hummed above the map board. Ministers sat along both sides of the table with folders, stamps, and faces that all looked ready to blame someone else.
+Clara Belmont's report lay on top of the pile, her name signed clear in the logbook. No borrowed voice would take it.
 
-King Theodric came in last. He did not hurry, and he never did. He took his seat, set one hand on the table, and looked over the room as if he had already heard the whole meeting and found it disappointing.
+Mira Dosh stood in the middle of it and decided paper was losing.
 
-"Begin," he said.
+Maps covered the table. Copies covered the floor. String ran from pin to pin. Lysette's handwriting crossed Felix's sketches. Clara's clinic list sat at one corner with red marks.
 
-Lord Pellin began at once. He was the minister of city order, a round man who treated every problem like a stain on his own coat.
+At the center was the name.
 
-"Your Majesty, the Winter Ball should be cancelled," he said. "The school has had missing students, a break-in, and a fire. We close the lake, we close the stores, and then we invite half the court into one room. It is foolish."
+MAWGATE.
 
-Minister Harte nodded so hard his pen jumped. "Foolish and dangerous."
+Piers held a piece of toast in his mouth and stared at the map.
 
-"The old glass atrium is hard to guard," said another minister. "Too many doors. Too much glass. Too many guests who think rules are for other people."
+"It still looks like a fish," he said.
 
-Valerius kept his eyes on the map board. He agreed with half of that. He hated agreeing with them.
+"It's a throat," Mira said.
 
-The king looked at him. "Valerius."
+Rowan leaned in. "A fish throat?"
 
-Valerius sat straighter. "Cancelling tells whoever made this mess that they can move us with fear."
+"Stop helping."
 
-Pellin spread his hands. "And holding it tells them where to find us."
+Eden stood by the window, quiet. He had been quieter since Clara's attack. Clara sat with her bandaged arm in a sling she kept trying to remove.
 
-"Yes," the king said.
+"Keep it on," Lysette said without looking.
 
-The room went quiet.
+Clara froze. "I wasn't."
 
-Pellin blinked. "Your Majesty?"
+"You were thinking it."
 
-"We keep the Ball," the king said. "And we use it."
+Tomas brought tea. Felix brought the maintenance records. Mira brought the final piece.
 
-Valerius had expected this. He still felt the room shift around the words.
+A service map from the old embankment office.
 
-Pellin found his voice first. "Use it how? We are not soldiers in a yard. We are talking about court families, students, musicians, cooks, people with silk shoes."
+It had cost her three signatures, one lie about a class project, and a favor to a clerk who liked strawberry candy.
 
-"That is why you should have thought before inviting them to a school with a hole in its guard," Harte muttered.
+She dropped it on the table.
 
-Pellin turned on him. "You approved the guest list."
+The room leaned in.
 
-"I approved a list," Harte said. "Not an attack."
+The map showed the flood system under South Weir.
 
-A third minister, old and thin, lifted his hand. "Your Majesty, if there is even a chance of danger, the safe choice is to send everyone home. Let the students have bread in their halls. No music, no crowd, no trouble."
+Outer gate. Inner channel. Relief room.
 
-"No trouble for us," Valerius said before he could stop himself.
+And below the relief room, a blacked-out section.
 
-The old minister frowned. "That is not fair."
+No label.
 
-"It is fair enough," Valerius said. "We would be safe in this room. The school would still have the same problem tomorrow."
+No measurement.
 
-Pellin gave him a sharp look. "You are eighteen."
+Just a thick ink mark where the mapmaker had refused to draw.
 
-"Yes," Valerius said. "I go to that school."
+Piers swallowed his toast. "That's evil."
 
-The king let them talk for three breaths. Then he tapped the map board once.
+Mira pointed at the mark. "That's Mawgate tunnel."
 
-The sound was small. The room still stopped. A simple drawing of the Ball wing was pinned there: the glass atrium, the service hall, the kitchen yard, and the drain line under the floor.
+Lysette traced the route with her finger.
 
-"The drain," the king said. "Explain it."
+Lantern shop. Canal. Tram underpass. Service stairs. South Weir. Relief room.
 
-* * *
+All lines led to the blacked-out section.
 
-The court engineer, a thin woman with chalk on her cuffs, stepped forward. She pointed her pencil at the line under the atrium.
+A mouth under the city.
 
-"The drain takes rainwater and meltwater from the roof gutters down under the hall," she said. "The water turns a small mana wheel. The wheel keeps the pump moving. The pump keeps the lower drain from backing up."
+Rowan rubbed his arms. "Why would anyone build that?"
 
-Pellin frowned. "So it is a pipe."
+"Flood control," Felix said. "Then something else."
 
-"It is a pipe with a moving part," the engineer said. "If someone puts a bad thing in the shaft below it, the pump can carry it in. If someone jams the wheel, the water rises and the guards run to the wrong place."
+Clara's voice was small. "Something that takes names."
 
-Valerius leaned forward. "So one person at the wrong point can move the whole room."
+Mira pinned the clinic list beside the map.
 
-"Yes," the engineer said. "Not with magic. With timing."
+Red marks for memory loss.
 
-That was worse. Magic made people look for mages. Timing made people trust habits.
+Blue marks for sightings.
 
-"Can you lock it?" Valerius asked.
+Black marks for missing.
 
-"Yes," the engineer said. "A lock on the service gate. And a rule."
+The black marks clustered near the route.
 
-Harte leaned in. "What rule?"
+Sera Iven.
 
-"Two signatures before the gate is opened," the engineer said. "One from the palace. One from the school. If one person can open it alone, one person can open it for the wrong reason."
+Leni.
 
-Pellin nodded fast, happy to have a rule to love. "Good, two signatures. Safe."
+Others.
 
-Valerius watched the engineer's face. She did not look happy.
+Too many.
 
-"Safe is a strong word," she said. "A routine weak point is still weak. If the same second signature is used every time, people stop looking at the name. They see the habit."
+Mira's hand shook.
 
-The king's eyes stayed on the board. "Who is the school's second signature?"
+She put the pin down before anyone saw.
 
-"Vice-Headmaster Halvard Strent," the engineer said. "He signs the maintenance book now. It is honest work. He does it on time."
+Eden did.
 
-Valerius knew Strent. Everyone knew Strent. He was the sort of man who carried extra chalk and remembered students' names. If Strent signed something, people trusted it because Strent was Strent.
+He didn't say anything.
 
-That was the weak point. Not a lie, and a habit.
+He just moved a chair closer to the table.
 
-Pellin looked relieved anyway. "Then it is fine, Strent is clean."
+Mira sat.
 
-"Strent is clean," the engineer said. "The routine is not."
+Lysette looked at the map.
 
-Valerius almost thanked her. It was rare to hear someone in this room say the true thing without wrapping it in five soft words.
+"We have enough for a formal request," she said.
 
-"Keep Strent's signature," the king said. "Add the lock. Add a palace guard at the gate. And add my trap."
+Felix snorted. "A formal request to what? Patrol says upper roads. Records says records. Committee says be careful."
 
-Pellin made a small sound. "Trap, Your Majesty?"
+"Then we make a better request," Lysette said.
 
-"Yes," the king said. "The Ball stays open. The guest list stays as it is. The guards change in ways the court will not see. If someone reaches for the drain, I want hands on them."
+"And if they still do nothing?" Mira asked.
 
-Harte looked offended by the idea of being useful. "And if the guests panic?"
+Lysette was quiet.
 
-"Then they panic in a room full of guards," Valerius said.
+The answer hung there.
 
-His father gave him a look that might have been approval. It was hard to tell with the king.
+Then we go anyway.
 
-Harte pulled at his cuff. "We could still make the Ball smaller. Fewer guests, fewer doors open, fewer chances."
+No one said it.
 
-"Fewer guests means a new list," Valerius said. "A new list means new messengers, new copies, and new hands on it. We already know copied paper is part of this."
+Everyone heard it.
 
-Pellin opened his mouth, then shut it. For once he had no form ready.
+Piers broke the silence.
 
-The king nodded once. "No new list."
+He picked up a marker and wrote under the blacked-out section.
 
-Valerius looked back at the engineer. "Where do the guards stand if they are not seen?"
+*BAD DOOR.*
 
-"Service hall," she said. "Kitchen yard. The stair behind the musicians' screen. Not all at the doors. If every guard stands at a door, the door is the only thing being watched."
+Mira grabbed the marker. "Stop."
 
-"And the drain gate?" Valerius asked.
+"It's accurate."
 
-"One guard in sight," she said. "Two out of sight. The lock stays shut unless both signatures are on the book in front of a witness."
+"It's not official."
 
-Valerius pictured it. A normal ball, music, glass, silk shoes. Under it, a locked gate, a signed book, and men waiting in the places guests never looked.
+"It should be."
 
-It could work. It could also fail if one person treated the routine like a ritual and stopped thinking.
+Clara laughed once, then winced and held her arm.
 
-"Strent will sign because it is his job," Valerius said.
+Rowan looked ready to catch the pain.
 
-"Yes," the engineer said.
+Mira watched them.
 
-"He will not think twice."
+The squad was bruised and scared and still making stupid jokes.
 
-"No," she said. "That is why the witness must think twice for him."
+It was annoying.
 
-The king's hand rested on the table. "Then the witness will."
+It was also why they were still here.
 
-* * *
+Mira took a breath.
 
-Count Merrow spoke for the first time.
+"I can map the descent points," she said.
 
-He sat near the end of the table, neat and quiet, with a gray coat and a smile that came a little after everyone else's. Valerius had never liked him. The man always looked like he was listening to a different meeting.
+Lysette nodded.
 
-"If the drain is the risk," Merrow said softly, "then the hall matters too. Which hall will hold the lamps and the music? The old glass hall, or the stone hall by the court?"
+"Only map," Lysette said.
 
-The question sounded harmless. Valerius felt it catch anyway. The engineer looked at the king. The king answered before anyone else could make it into a speech.
+Mira met her eyes.
 
-"The old glass hall," he said. "The atrium. That is where the Ball has always been."
+"Only map," she lied.
 
-Merrow nodded, thoughtful. "Of course. The guests do love the glass roof."
+Lysette's look said she knew.
 
-"Do you have a reason for asking?" Valerius said.
+Eden looked at the blacked-out section.
 
-Merrow looked at him with mild surprise, as if the question had come from a chair.
+His face was still.
 
-"Only care," Merrow said. "If the drain is the worry, then the room above it matters. Old glass is beautiful. It is also old."
+Too still.
 
-"The room has held balls for fifty years," Pellin said.
+Mira remembered the way he moved in fights. The way he knew where to stand. The way he came back with injuries and no story.
 
-"And things that hold for fifty years fail in the fifty-first," Merrow said, smiling.
+He knew more.
 
-Valerius did not smile back. The words sounded wise. They also sounded like a man measuring a door.
+She was sure now.
 
-He took a small card from his pocket and wrote something on it with a silver pen. Valerius watched the pen move.
+She also knew pushing him wrong would make him vanish.
 
-Maybe it was a note about seating. Maybe it was a note about wine. Maybe it was nothing.
+So she pushed the map instead.
 
-Valerius did not believe in nothing.
+"If the bell line still runs," she said, "there's a service hatch here. Old iron. Manual wheel. If it opens, it opens loud."
 
-Pellin was still talking. "We should at least reduce the guest count, no common students, no outside families, no-"
+Felix pointed. "Ventilation here."
 
-"No," the king said.
+Clara pointed. "And if anyone comes out hurt, they come out here. Closest to the street."
 
-Pellin shut his mouth. The king stood. The meeting ended the way his meetings always ended: not when people were done talking, but when he was done listening.
+Rowan nodded. "I can carry from there."
 
-"Lock the drain," he said to the engineer. "Double the unseen guard. Strent signs when needed, with a palace witness beside him. Valerius, you will walk the hall before the doors open."
+Tomas said, "I can run messages."
 
-"Yes," Valerius said.
+Piers said, "I can scream."
 
-The ministers gathered their papers, chairs scraped, and the mana lamp hummed on. Merrow stood last.
+"Yes," Mira said. "You can."
 
-He slipped the card into his coat with the same small smile. Valerius saw the edge of the writing as it disappeared.
+Piers looked proud.
 
-Just one line. A place name, and the old glass hall. Merrow bowed to the king and walked out with the others.
+Lysette gathered the papers.
 
-Valerius stayed by the map board after the room emptied. The drain line on the drawing looked harmless, a thin mark under a place made for music. A lock, a second signature, and a habit.
+"No one acts alone," she said.
 
-He understood now how a safe thing became weak. The weak point was not the bad man. It was the good one who did the same honest thing every day until no one looked at his hands.
+Her eyes went to Eden.
 
-He touched the edge of the map with one finger.
+Eden nodded.
 
-The king picked up his gloves. "You saw him."
+Mira looked down at the map.
 
-"Yes," Valerius said.
+The blacked-out section waited.
 
-"Good," the king said. "Then watch the room, not only the doors."
+Mawgate.
 
-"Should I have stopped him?" Valerius asked.
+A bad door.
 
-His father looked at the door where Merrow had gone. "If you stop a man for asking a question, you learn nothing. If you watch him after, you may learn where he runs."
+A mouth.
 
-Valerius hated that answer. He also understood it. He looked at the empty chairs around the table. The ministers had gone back to their offices with their clean folders. None of them would stand in the drain corridor when the music started.
+She wrote one small word beside it.
 
-He would. When his father left, Valerius looked down at the map once more.
+*Soon.*
 
-He traced the drain line from the service gate to the hall above it. One lock, one guard in sight, and two out of sight. One honest signature that could become a habit.
+They worked until dark.
 
-It was a good plan. It still depended on people doing the small things right when the room was loud and full of music. Valerius picked up his gloves from the table.
+Mira assigned each person a piece.
 
-He would walk the hall before the doors opened. He would look at the drain gate, the stairs, and the faces that smiled too late in the crowd. The trap was set.
+Felix took maintenance schedules and bell-line reports.
 
-And someone outside the room now knew exactly which hall to name.
+Clara took clinic intake patterns.
+
+Rowan and Tomas checked public routes and shelter points.
+
+Piers copied names badly until Mira took the pen away.
+
+Lysette wrote the formal request.
+
+Eden traced the old service lanes against the new city map.
+
+It fit too well.
+
+Mira hated that.
+
+"Look," she said.
+
+She laid the old flood chart over the tram map.
+
+The blacked-out section sat under three things: the weir, a closed chapel yard, and a disused laundry line.
+
+"Three mouths," Felix said.
+
+"One throat," Mira corrected.
+
+Lysette nodded. "We block civilians from all three if this goes bad."
+
+"If," Mira said.
+
+Lysette's eyes were hard. "When."
+
+The room got quiet.
+
+Clara touched the red-marked list. "At least six missing in the last month. More confused cases. If we wait for patrol to get brave, there will be more."
+
+Rowan clenched his fist. "Then we don't wait."
+
+Lysette shot him a look.
+
+"We don't rush," she said.
+
+Same thing. Different speed.
+
+Mira pinned another string.
+
+The board now looked insane.
+
+Good.
+
+Insane was honest.
+
+A knock came at the door.
+
+Everyone froze.
+
+Lysette opened it.
+
+It was only a prefect with a delivery slip.
+
+Mira let out a breath.
+
+The prefect left.
+
+Piers whispered, "I thought it was a monster."
+
+"That's because your brain is soup," Mira said.
+
+"My brain is stew. More complex."
+
+Tomas nodded seriously. "Stew has vegetables."
+
+Piers beamed.
+
+Eden almost smiled.
+
+The moment passed.
+
+Mira looked back at the map.
+
+The blacked-out section did not care about jokes.
+
+She wrote the descent options.
+
+A: service hatch. Loud. Direct.
+
+B: drainage tunnel. Hidden. Flood risk.
+
+C: relief room from chapel yard. Long. Possibly watched.
+
+Lysette tapped C.
+
+"Most survivors come up near chapel yard reports," she said.
+
+Clara nodded. "The confused ones. The ones who got away."
+
+Mira circled it.
+
+"Then the door breathes both ways," she said.
+
+That made it worse.
+
+It also made it a plan.
+
+Piers raised his hand.
+
+"Yes?" Lysette said.
+
+"If we die, I want it written that I was brave."
+
+Mira said, "I'll write that you were loud."
+
+"Also acceptable."
+
+Rowan gave a weak grin.
+
+Clara leaned back, tired.
+
+Felix checked his rifle case.
+
+Eden looked at the map one more time.
+
+Mira watched him.
+
+"You're thinking of going first," she said.
+
+Eden didn't deny it.
+
+Lysette looked at him.
+
+"No," she said.
+
+Eden said nothing.
+
+Mira hated that silence.
+
+It meant he was counting them.
+
+It meant he was planning to leave them out.
+
+She stood.
+
+"Listen," she said.
+
+They looked at her.
+
+Mira hated speeches.
+
+She gave one anyway.
+
+"I make maps. Maps don't work if one idiot runs off and changes the roads. So if anyone goes first, we go first. Together. Or this whole board is trash."
+
+Piers clapped.
+
+Mira glared at him.
+
+He clapped softer.
+
+Lysette nodded once.
+
+"Together," she said.
+
+Eden looked at the board.
+
+At the pins.
+
+At the red marks.
+
+At the names.
+
+"Together," he said.
+
+Mira didn't fully believe him.
+
+But she wrote it at the top of the map anyway.
+
+*TOGETHER.*
+
+If he tried to make it a lie, she would have evidence.
+
+They broke the plan into pieces.
+
+Mira took a fresh sheet and drew the surface.
+
+"Chapel yard," she said. "One entrance from the street. One from the laundry line. If we use it, someone needs to watch the street."
+
+Felix nodded. "Roofline across from it gives me sight."
+
+"No solo roof heroics," Lysette said.
+
+Felix looked offended. "I don't do heroics."
+
+Mira said, "You do dramatic silence."
+
+"That's different."
+
+Rowan pointed at the lower lane. "If people come out panicked, they'll run here. Narrow. Bad for crowds."
+
+Clara tapped the same spot. "Then we put med triage here. Dry stone. Close to water pump."
+
+Mira marked it.
+
+Eden leaned over the map.
+
+"Bell line," he said. "If it's live, they can signal. We cut it or we use it."
+
+Lysette looked at him. "Can you cut a mana bell line?"
+
+"Yes."
+
+Too fast.
+
+Mira filed that away.
+
+Lysette did too.
+
+"How?" Lysette asked.
+
+Eden shrugged. "Basic field training."
+
+Mira had taken the same training.
+
+She did not remember bell-line sabotage.
+
+She said nothing.
+
+Piers raised a finger. "Question. If we hear our own voices from below, what do we do?"
+
+The room stilled.
+
+It was a good question.
+
+Mira hated that.
+
+Clara answered first.
+
+"We check with something real," she said. "A detail. Something the thing can't know."
+
+Rowan nodded. "Like Piers breaking the chair."
+
+"I did not break it. I weakened it."
+
+"Like that," Clara said.
+
+Mira wrote: *voice check = personal detail*.
+
+Eden looked at the words.
+
+His face was unreadable.
+
+Lysette touched her bandaged arm.
+
+"Tomorrow we submit the request," she said. "Today we gather supplies. Rope, lamps, chalk, med kits, water, food."
+
+Tomas lifted his notebook. "I can make a list."
+
+"Good," Lysette said.
+
+Piers saluted. "I can carry the list."
+
+"Also good."
+
+Mira looked at the old flood chart again.
+
+The blacked-out section seemed larger every time she looked.
+
+"Why would they black it out?" she asked.
+
+Felix said, "Bad engineering."
+
+Lysette said, "Bad records."
+
+Eden said, "Something they didn't want mapped."
+
+They all looked at him.
+
+He didn't take it back.
+
+Mira felt the cold again.
+
+A city could bury a mistake.
+
+A city could also bury a door.
+
+She rolled the chart carefully.
+
+"Whatever it is," she said, "it has a shape now."
+
+Rowan nodded. "Shapes can be hit."
+
+Clara said, "Shapes can be treated."
+
+Felix said, "Shapes can be shot."
+
+Piers said, "Shapes can be screamed at."
+
+Mira looked at Eden.
+
+He said, "Shapes can be entered."
+
+Lysette closed the folder.
+
+"Not yet," she said.
+
+The word held.
+
+For now.
+
+Night settled over Hallowcrest.
+
+The room emptied one by one.
+
+Rowan carried the heavy box of files. Clara took the med list. Felix took the maintenance copies. Tomas followed Piers to return the tea cups.
+
+Mira stayed.
+
+Eden stayed too.
+
+She pretended not to notice.
+
+She rechecked the pins.
+
+He rechecked the exits.
+
+After a while she said, "You're not sleeping."
+
+"Neither are you."
+
+"That's because I'm useful."
+
+Eden's mouth moved slightly. "Also that."
+
+Mira capped her pen.
+
+"If you go without us," she said, "I will map your stupidity."
+
+Eden looked at the board.
+
+The word TOGETHER sat at the top.
+
+"I know," he said.
+
+Mira watched him.
+
+For once, she believed he meant it.
+
+She packed the maps into her case.
+
+The blacked-out section disappeared under paper.
+
+But she could still see it.
+
+A mouth under the city.
+
+Waiting.
+
+Mira slung the case over her shoulder.
+
+"Come on," she said. "If we die tomorrow, I want sleep first."
+
+"We're not dying tomorrow," Eden said.
+
+"That's exactly what people say before bad maps happen."
+
+He held the door.
+
+Mira walked out.
+
+Behind them, the committee room lights went off.
+
+The map stayed in the dark.
+
+So did the name.
+
+Mawgate tunnel.
+
+Mira paused at the stairwell and looked back at the dark committee room. The map was inside. The names were inside. The bad door was under all of it. She tightened her grip on the case strap. Tomorrow would be paper and requests. After that, if the city stayed blind, the squad would need to see for themselves. She hated that. She was ready anyway.
+
+In her room, Mira unrolled the map one last time. The pins were gone, but she could see where they had been. Every mark was a choice. Every line was a risk. She traced the chapel yard with one finger and stopped at the blacked-out section. 'Soon,' she said again, quieter. Then she packed the map away, set her alarm, and lay down. Sleep came late. When it came, it carried the sound of bells under water.
+
+At breakfast the next day, the squad pretended to be normal.
+
+Piers stole Tomas's bread.
+
+Mira stole it back.
+
+Rowan ate three bowls.
+
+Clara told him to slow down.
+
+Felix read the bulletin board.
+
+Lysette reviewed a form.
+
+Eden drank tea and watched the room.
+
+Mira watched him watching.
+
+She leaned over.
+
+"You're doing it again," she said.
+
+"What?"
+
+"The looking-at-exits thing."
+
+Eden looked at the exits.
+
+Then at her.
+
+"Force of habit," he said.
+
+Mira tapped her spoon against her cup.
+
+"Bad habits get people killed," she said.
+
+"Good ones too."
+
+She hated when he was right.
+
+The committee room map waited upstairs.
+
+The request waited.
+
+The city waited.
+
+Mawgate tunnel waited most of all.
+
+Mira finished her tea.
+
+"Okay," she said. "Let's go make a plan they'll ignore."
+
+Piers grinned. "My favorite kind."
+
+Tomas sighed.
+
+Rowan stood.
+
+Clara gathered her notes.
+
+Felix folded the bulletin.
+
+Lysette closed her file.
+
+Eden put his cup down.
+
+They stood up together.
+
+Not a battle line.
+
+Not yet.
+
+But close.
+
+Later, in the yard, Mira found Eden by the old wall.
+
+He was looking at the drain grate.
+
+Of course he was.
+
+"Thinking of going down there?" she asked.
+
+Eden didn't jump.
+
+"Thinking of not," he said.
+
+Mira crouched beside the grate.
+
+Cold air came up.
+
+She smelled river mud.
+
+And something else.
+
+Old iron.
+
+"Service hatch is close," she said.
+
+"Yes."
+
+"You know where."
+
+Eden was silent.
+
+Mira stood.
+
+"I knew it."
+
+"Don't," he said.
+
+"Don't what?"
+
+"Don't follow me."
+
+Mira laughed once, sharp.
+
+"Too late. We're already on the same map."
+
+Eden looked at her.
+
+For once he looked tired of lying.
+
+"Then stay behind me," he said.
+
+"No."
+
+He sighed.
+
+Mira patted his shoulder once.
+
+"Together means together, idiot."
+
+She walked back to the dorm.
+
+Eden stayed by the grate.
+
+Mira did not look back.
+
+She didn't need to.
+
+She had already marked the place.
+
+Mira went to bed with the case by her pillow.
+
+She woke once in the dark and checked it.
+
+Still there.
+
+Maps did not fix anything by themselves.
+
+But they made the next step possible.
+
+In the morning, she would hand Lysette the descent options.
+
+Lysette would hand the city a request.
+
+The city would probably hand back silence.
+
+Mira already knew.
+
+She turned over and forced herself to breathe slow.
+
+If silence came, they would still have the map.
+
+If the gate opened, they would still have each other.
+
+That was the plan under the plan.
+
+Mira closed her eyes.
+
+The bells in her dream rang once.
+
+Then stopped. She opened her eyes in the dark and whispered, 'Not yet.' The word was a promise and a warning. When the time came, she would be the one holding the map at the door. And she would not look away. She rolled to her side and faced the wall. No more maps tonight. No more doors. Just sleep, if it would come. Tomorrow the city could have its papers. She would keep the truth in her head where no clerk could stamp it away.

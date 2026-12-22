@@ -1,218 +1,1679 @@
-# Chapter 48: Ledger Trail
+# Chapter 48: Chain of Faces
 
-The quartermaster's office was colder than the yard because no one in it moved enough to earn heat.
+Felix found the device in the weir office.
 
-Eden sat at the narrow table on Tuesday morning with the ledger open, a cup of water gone flat beside his elbow, and a stack of issue slips weighted down by a whetstone. The room was little more than a box of stone with shelves, a lamp, and paper that smelled of damp ink. Every time the door opened, wind came in and tried to lift the corners.
+A signal box.
 
-He held the corners down. Lysette had left him the short version before dawn duty.
+Small.
 
-The sergeant in the store room had worn a loved face even in death. The missing card had been in his coat. The transfer slip under the board had carried the same copied hand they had been chasing since Hallowcrest.
+Mana coil.
 
-That meant the sergeant had used the card. That left room for one more hand. Eden looked at the ledger.
+Copper wire.
 
-Ledger work was boring in a useful way. A ledger never smiled and never felt sorry for anyone. It only told you who signed, when they signed, and where they said they had been. If you asked it the same question enough times, it started to show where it was lying.
+New.
 
-He pulled the card log closer. Tuesday was for the last month. He read each line with his finger under the words. Name. Card number, and cage, and time. Duty mark. Return mark.
+He held it up.
 
-Most lines were clean. Morning flour, and midday oil, and rope count. Lamp wick.
+Lysette came in.
 
-Then he found the first wrong one.
+"That's not maintenance."
 
-A cage opened for salt on a night when no salt had been issued to the kitchen. The line carried the quartermaster's mark, but the time sat between the second and third watch, when the quartermaster was on the wall roster.
+"No."
 
-Eden copied the line onto a scrap sheet. Who signed. When, and from where.
+Mira took it.
 
-He kept going, line by line, until his eyes burned and the small office felt even smaller around him by very late noon. By noon he had five lines.
+Her eyes lit.
 
-All five used the missing card. All five were signed with marks that looked right at a glance.
+"Relay."
 
-All five happened at times when the named person was somewhere else. That was the first lesson of a bad ledger. The name on the line was not always the hand on the line.
+"Can you read it?"
 
-Piers came in with bread and dropped it on the table.
+"Maybe."
 
-"You look like a man reading his own crimes," he said.
+She opened it.
 
-"I'm reading other people's," Eden said.
+Inside was a coil tuned to the bell line frequency.
 
-Piers looked pleased by that and left. Eden ate the bread without tasting it and went back to the book.
+And a name tag.
 
-On Wednesday he changed the question. Instead of looking for bad signatures, he looked for the room around them.
+Not a city tag.
 
-Who had been on duty. Who had been near the store. Who had signed in from the yard, the gate, the kitchen, the north lane.
+A private one.
 
-He made four columns on a fresh sheet. Name. Time, and place, and card.
+*V. Corvine.*
 
-The pattern came slowly, the way real patterns did. It never jumped out and waved. It sat there and waited for him to be tired enough to miss it.
+Felix froze.
 
-Three of the bad lines had one thing in common.
+Eden went still.
 
-The duty location was written as "yard work" or "south path" or "tool return." Different words. Same kind of place. Outdoor work, and work that moved. Work no one watched closely because it looked harmless.
+Lysette saw it.
 
-Eden tapped the pen once against the table. He asked the clerk for the grounds rota.
+"Corvine," she said.
 
-The clerk, a woman with ink on her knuckles and no patience left, dropped it in front of him. "If this is about the beans, I am going to bite someone."
+Eden's face gave nothing.
 
-"It's about the beans," Eden said.
+Felix watched him.
 
-She narrowed her eyes.
+Nothing.
 
-"And other things," he added.
+Too nothing.
 
-That was enough to make her leave. He read the rota beside the ledger, line by line. When a name appeared on both, he marked it with a dot. When the times matched too well, he marked it twice.
+"Know it?" Felix asked.
 
-By the time the lamp burned low, his scrap sheet had dots all over it. Most names had one.
+"No," Eden said.
 
-One name had four. Eden sat back and looked at the page. Four was not bad luck. Four was a bad habit.
+Lie.
 
-The grounds rota was simpler than the ledger. It listed who cut ice, who carried gravel, who cleared drains, who mended the wall path. One name came back again and again on the same days as the bad lines.
+Felix knew lies.
 
-Old Bram. The contract groundskeeper. Eden sat still.
+Lysette knew lies.
 
-Old Bram was the sort of man people stepped around without thinking. He trimmed the dry brush by the wall. He shoveled snow from the stairs. He nodded at officers and remembered where tools were kept. He had been at the camp longer than half the soldiers.
+Mira was too busy with the coil.
 
-Lysette had said the groundskeeper had smiled at her from the yard. Eden looked at the times.
+Tomas said, "Corvine like the old family?"
 
-Tuesday, before dawn. Card used for the salt cage. Bram signed in for yard work.
+Piers said, "Like a bird."
 
-Thursday, second watch. Card used for lamp oil. Bram signed in for drain clearing.
+Rowan said, "Like a bad feeling."
 
-Friday, after supper. Card used for rope bin. Bram signed in for tool return.
+Clara said, "Focus."
 
-The ledger gave him who. The rota gave him when. The place was always somewhere a groundskeeper could be without anyone asking why.
+Lysette took the tag.
 
-Eden closed his eyes for one second. A loved face in the store room.
+She put it in the file.
 
-A quiet face in the yard. The camp had been looking at the wrong kind of danger.
+"We don't know what it means," she said.
 
-On Thursday morning he checked one more thing. He called in the two guards who had signed the yard gate book on the same nights.
+But she looked at Eden.
 
-The first guard frowned at the ledger sheet. "I was at the west stairs then," he said. "I never touched the salt cage."
+Eden looked at the wall.
 
-The second rubbed his jaw. "Drain clearing? No, and i was sick that night. Brenner took my place."
+Felix kept his mouth shut.
 
-Eden wrote both answers down. The ledger had lied for them. That made the real hand behind the lines easier to see. He took the sheet to Lysette on Thursday afternoon.
+For now.
 
-She read it once, then again slower. The headache still showed around her eyes when she frowned.
+Outside, the weir water moved.
 
-"You think it's Bram," she said.
+Dark.
 
-"I think the ledger thinks it's Bram," Eden said.
+Fast.
 
-"That's the same thing."
+Felix looked at the signal box.
 
-"No. A ledger can point. It can't open a mouth."
+A chain.
 
-Lysette looked at him.
+Faces. Names. Bells. Wires.
 
-"The middle name," she said.
+Someone had built this.
+
+Someone human.
+
+He touched the coil.
+
+Cold.
+
+He thought of Seraphine.
+
+He thought of the borrowed voice.
+
+He thought of the tag.
+
+Corvine.
+
+Another name.
+
+Another thread.
+
+He would follow it.
+
+Quietly.
+
+He looked at Eden.
+
+Eden was watching the water.
+
+Carrying something.
+
+Always carrying.
+
+Felix turned away.
+
+"Map the relays," he said to Mira.
+
+Mira nodded.
+
+"On it."
+
+The chain got longer.
+
+But now they had a link.
+
+Felix took the relay apart in the committee room.
+
+Mira watched.
+
+Piers tried to touch it.
+
+Felix slapped his hand.
+
+"Ow."
+
+"Don't."
+
+The coil was tuned to a narrow frequency.
+
+Not school.
+
+Not city.
+
+Private.
+
+"Someone paid for this," Felix said.
+
+Lysette looked at the tag.
+
+V. Corvine.
+
+"Corvine is a noble name," she said.
+
+Tomas blinked. "Old nobility?"
+
+"Old."
+
+Felix looked at Eden.
+
+Eden's face was blank.
+
+Too blank.
+
+Felix filed it.
+
+Later.
+
+Mira traced the relay's wire.
+
+"It links to the chapel junction. Then down."
+
+"To the gate," Clara said.
+
+Mira nodded.
+
+Felix packed the pieces.
+
+Evidence.
+
+He looked at the window.
+
+Dark.
+
+The weir.
+
+The drain.
+
+The school.
+
+All wired.
+
+All claimed.
+
+He thought of the tag.
+
+V.
+
+A first initial.
+
+A family.
+
+A chain.
+
+He wanted to hit something.
+
+Instead he cleaned [Nera].
+
+Coil. Barrel. Sight.
+
+The clicks were steady.
+
+His hands were not.
+
+Lysette touched his shoulder.
+
+"Eat."
+
+"Not hungry."
+
+"Eat anyway."
+
+He ate.
+
+The bread was dry.
+
+He thought of Seraphine.
+
+She would have told him to blow the whole line.
+
+He smiled.
+
+Bad idea.
+
+Good feeling.
+
+Mira sat beside him.
+
+"You okay?"
+
+"No."
+
+"Same."
+
+They sat.
+
+Two tired snipers of problems.
+
+Felix looked at her.
+
+"Don't tell anyone I'm worried."
+
+"About who?"
+
+He looked away.
+
+Mira smirked.
+
+"Secret safe."
+
+He hated that she was smart.
+
+He was glad too.
+
+The relay sat on the table.
+
+A chain.
+
+Tomorrow they would pull it.
+
+The relay chain led to three more boxes.
+
+One in the weir.
+
+One in the laundry.
+
+One in the chapel.
+
+Felix cut them all.
+
+Mira mapped each.
+
+Clara logged.
+
+Lysette stamped.
+
+Tomas carried.
+
+Piers complained.
+
+Rowan kept watch.
+
+Eden listened.
+
+After the third cut, the pressure changed.
+
+Like a breath held.
+
+Mira felt it.
+
+"You feel that?"
+
+Felix nodded.
+
+"Quiet."
+
+Too quiet.
+
+Lysette said, "It noticed."
+
+Eden looked at the drain.
 
 "Yes."
 
-"Then we ask him a question he should know," she said.
+They moved faster.
 
-They found Old Bram by the tool shed behind the south wall, where the snow had been beaten flat by boots and wheel tracks. He was sorting spades into a tool frame, moving slowly, humming under his breath. His coat was too thin for the weather. His gloves were cut at the fingers so he could work the knots.
+The fourth box was not in a building.
 
-He looked up and smiled. It was a small, easy smile. Eden hated how normal it looked.
+It was under a street grate.
 
-"Lieutenant," Bram said to Lysette. "Lancer. Need a path cleared?"
+Felix knelt.
 
-Lysette stopped three steps away.
+Opened it.
 
-"What's your full name?" she asked.
+The coil inside was bigger.
 
-Bram blinked. "Old Bram, if the boys are being rude. Bram Holt, if you're writing me down."
+Hot.
 
-"Holt," Lysette repeated.
+Mira hissed.
 
-She glanced at Eden. Eden had the rota in his coat. Bram Holt was the name on it.
+"Active."
 
-Lysette kept her face still.
+"Can you cut it?"
 
-"And your middle name?" she asked.
+"Yes."
 
-The shovel in Bram's hand stopped moving. The wind pushed snow across the yard.
+"Then cut."
 
-Bram scratched his cheek with one cut glove. "Nobody uses that one."
+Felix cut.
 
-"I do," Lysette said.
+The coil sparked.
 
-Bram gave a little laugh. "You officers and your papers."
+A wave went through the stone.
 
-"Say it," Lysette said.
+Mira fell.
 
-The smile stayed on Bram's face. It stayed a fraction too long. Eden felt his shoulders go tight. Bram opened his mouth.
+Eden caught her.
 
-No name came out. He swung the shovel instead.
+Felix swore.
 
-Eden moved before he thought. He caught the wooden handle on the way up and drove his shoulder into Bram's chest. The old man went back into the tool frame. Spades and hooks clattered down around them.
+The box went dead.
 
-Bram moved too fast for an old groundskeeper. He came off the tool frame with a knife from under his coat. Lysette drew **[Rill]**.
+The street went silent.
 
-"Don't," she said.
+Lysette's radio crackled.
 
-Bram looked at her, at the pistol, at the yard behind her. Then the smile broke.
+Then died.
 
-The thing under it was gray and hungry. It ran. Not toward them, and toward the open yard. Eden swore and went after him.
+Good.
 
-Bram was quick, but he ran like someone wearing a body that fit badly. His feet slipped in the snow. His shoulder hit the corner of the shed. He kept going anyway, toward the gap between the store wall and the barracks.
+Felix breathed.
 
-Lysette's shot cracked behind Eden. The knife flew from Bram's hand. Bram stumbled, caught himself, and kept running. A Wall soldier stepped out from the barracks path and froze at the sight of him.
+"Done."
 
-"Bram?" the soldier said.
+Mira held her head.
 
-Eden hit Bram from the side before the soldier could do anything kind and stupid. They went down hard in the snow.
+"The thing screamed."
 
-Bram clawed at Eden's face. His fingers were cold in a way that had nothing to do with winter.
+"Where?"
 
-Eden jammed his forearm under Bram's chin and pinned him. Lysette arrived with two soldiers behind her.
+"Down."
 
-"Hold him," she said.
+They all looked.
 
-The soldiers grabbed Bram's arms. Bram stopped struggling. He looked up at Eden with Old Bram's eyes and gave him nothing.
+The grate.
 
-The smile was gone now. So was the man. By the time they dragged him to the store office, the gray had already started to show at the edges of his eyes. In the lamp light, it was impossible to miss.
+The dark.
 
-The clerk from the office made a sound like she had swallowed a stone.
+Far below, something moved.
 
-"I gave him tea," she said.
+Not a voice.
 
-Lysette's mouth tightened. "Everyone did."
+A groan.
 
-They locked Bram in the iron holding room behind the quartermaster's office. Two guards stayed on the door. A third was sent for the commander.
+Stone.
 
-Eden stood in the hall outside and listened to the camp noise come back in pieces. Boots. Voices, and a bucket scraped over stone. Someone laughed too loud and then stopped.
+The gate.
 
-The groundskeeper had been caught. The ledger had been right, and it should have felt finished. It refused to.
+Lysette grabbed the map.
 
-On Friday morning, before the commander came to hear the full report, Eden went back to the store room with the clerk and the key ring. The room had been sealed after Bram was taken to lock-up on Thursday. Eden wanted one thing. He wanted to know what the groundskeeper had taken.
+"It's reacting."
 
-If Bram had used the card, he had used it for a reason. Food and oil were one thing. A way into a sealed room was another.
+Eden said, "We hurt it."
 
-The store room door was shut. The seal cord was still tied through the iron ring. The wax mark on it was unbroken.
+Rowan grinned.
 
-Eden looked at it for a long time.
+"Good."
 
-The clerk frowned. "That's the commander's seal, so no one touched it."
+Clara said, "It will hurt back."
 
-Eden touched the cord anyway. The knot was still tight, and the wax was still whole. He looked at the door.
+Silence.
 
-Then he looked at the hinges on the inside wall, visible through the narrow side slit. The inner bar was down. From inside.
+She was right.
 
-The clerk saw his face. "That can't be."
+Lysette stood.
 
-Eden pulled the seal cord free and opened the door. Cold air came out.
+"Then we hit first."
 
-The store room was empty. Not empty of goods. The shelves still held rope, oil, and grain.
+Felix looked at [Nera].
 
-Empty of people. The iron bar on the inside of the door lay on the floor, as if someone had dropped it after locking themselves in.
+Ready.
 
-Or after locking themselves out the other way. Eden stepped inside and looked around the room.
+He looked at Eden.
 
-No footprints in the stone dust near the back wall. No open window.
+Eden nodded.
 
-No broken hatch. Just the bar on the floor and the commander's seal broken in his hand.
+The chain was cut.
 
-Behind him, the clerk whispered, "How did they get in?"
+The mouth was angry.
 
-Eden stared at the inner bar. That was the wrong question. The store seal had been broken from inside.
+Midnight would be fun.
 
+Felix sat with Eden on the chapel steps.
+
+The relay pieces lay between them.
+
+"Corvine," Felix said.
+
+Eden said nothing.
+
+"You know the name."
+
+Eden looked at the dark yard.
+
+"Yes."
+
+Felix waited.
+
+"She's not the enemy," Eden said.
+
+Felix absorbed that.
+
+"She?"
+
+"Vespera Corvine. A friend."
+
+Friend.
+
+Felix looked at him.
+
+"Your friend builds signal boxes under my school?"
+
+"No. Someone used her name. Or used her work."
+
+Felix rubbed his face.
+
+"That's a big difference."
+
+"I know."
+
+"You should have said."
+
+Eden was quiet.
+
+"Yes."
+
+Felix looked at the tag.
+
+V. Corvine.
+
+"Tell Lysette."
+
+"I will."
+
+"When?"
+
+"Soon."
+
+Felix laughed once.
+
+No humor.
+
+"You're killing me, Wren."
+
+"Sorry."
+
+Felix stood.
+
+He picked up the relay.
+
+"Tell her before this thing gets worse."
+
+Eden nodded.
+
+Felix walked away.
+
+He didn't look back.
+
+He wanted to.
+
+He didn't.
+
+Inside, Mira was mapping.
+
+Clara was sleeping.
+
+Rowan was eating.
+
+Tomas was fixing rope.
+
+Piers was labeling sand.
+
+Sera was reading.
+
+Lysette was writing.
+
+The squad.
+
+Felix looked at them.
+
+His squad.
+
+He would keep them alive.
+
+Even from their own secrets.
+
+He set the relay down.
+
+"Corvine tag," he said.
+
+Lysette looked up.
+
+Mira looked up.
+
+Everyone looked.
+
+Eden stood in the doorway.
+
+Felix nodded at him.
+
+Your turn.
+
+Eden stepped in.
+
+"I know that name," he said.
+
+Silence.
+
+Lysette waited.
+
+Eden spoke.
+
+"Not an enemy. A friend. I don't know why her name is on this."
+
+Lysette stared.
+
+Then nodded.
+
+"Tell me everything you can."
+
+Eden did.
+
+Not everything.
+
+Enough.
+
+Felix watched.
+
+The chain moved.
+
+Slow.
+
+But it moved.
+
+The inquiry came three days later.
+
+A hall.
+
+A table.
+
+Noble crests.
+
+Lysette sat.
+
+The captain sat.
+
+Mira sat with the file.
+
+Eden stood behind.
+
+Silent.
+
+A man with a silver ring sat across.
+
+He smiled.
+
+Thin.
+
+Polite.
+
+"House Corvine regrets the misuse of old materials," he said.
+
+Materials.
+
+Mira's pen snapped.
+
+Lysette's face didn't move.
+
+"People," Lysette said.
+
+The man smiled.
+
+"Of course."
+
+Vespera Corvine sat beside him.
+
+Young.
+
+Pale.
+
+Eyes sharp.
+
+She looked at Eden.
+
+Eden's face changed.
+
+Just a fraction.
+
+Mira saw.
+
+Vespera said, "I did not authorize the relay."
+
+The man with the ring said, "Cousin."
+
+Vespera didn't look at him.
+
+"I did not."
+
+Lysette placed the tag.
+
+V. Corvine.
+
+Vespera looked.
+
+"That's not mine."
+
+The man said, "A forgery."
+
+Felix, in the back, said, "Tuned to your family frequency."
+
+The room went still.
+
+The man looked at him.
+
+Felix didn't blink.
+
+Vespera said, "I can prove it."
+
+The man touched his ring.
+
+Circle.
+
+Line.
+
+Mira saw.
+
+Her blood went cold.
+
+"Eden," she whispered.
+
+Eden saw.
+
+His hand tightened.
+
+Lysette saw.
+
+The room held.
+
+Lysette said, "That ring."
+
+The man smiled.
+
+"An old family mark."
+
+"Like the mark under the chapel."
+
+Silence.
+
+The man stood.
+
+"This is speculation."
+
+He left.
+
+Guards followed.
+
+Vespera stayed.
+
+She looked at Eden.
+
+"You're hurt."
+
+"I'm fine."
+
+"You always say that."
+
+Mira blinked.
+
+Lysette blinked.
+
+Felix stared.
+
+Vespera looked at them.
+
+"My cousin uses old gates. I don't. I can help."
+
+Lysette studied her.
+
+"Why?"
+
+Vespera looked at the photo.
+
+The hall of names.
+
+Her face hardened.
+
+"Because those are my family's dead too."
+
+The room breathed.
+
+A new thread.
+
+Dangerous.
+
+Useful.
+
+Lysette nodded.
+
+"Slowly."
+
+Vespera nodded.
+
+Eden said nothing.
+
+But he stayed.
+
+The chain had a new link.
+
+Not clean.
+
+Real.
+
+Vespera brought maps.
+
+Old ones.
+
+Corvine estate lines.
+
+Gate sites.
+
+The circle mark.
+
+"These were ward points," she said. "Old. Broken. My family forgot them."
+
+"Someone didn't," Lysette said.
+
+Vespera nodded.
+
+"Varin. He was always quiet. Always reading."
+
+Eden said, "Where?"
+
+Vespera looked at him.
+
+"West chapel. Old vault."
+
+Mira wrote.
+
+Lysette stood.
+
+"Tonight?"
+
+"No," Vespera said. "He'll run. Give me one day. I can confirm."
+
+Lysette didn't like it.
+
+"One day."
+
+Vespera left.
+
+Felix watched her go.
+
+"Trust her?"
+
+Eden said, "Yes."
+
+Felix looked at him.
+
+"That's a lot from you."
+
+Eden shrugged.
+
+Mira watched them.
+
+Boys.
+
+She went back to the map.
+
+West chapel.
+
+Old vault.
+
+Circle mark.
+
+Gate.
+
+A plan formed.
+
+Not clean.
+
+A plan.
+
+Rowan sharpened his practice blade.
+
+Clara packed.
+
+Tomas prayed.
+
+Piers packed sand.
+
+Felix loaded [Nera].
+
+Lysette wrote.
+
+Eden sat.
+
+Quiet.
+
+Mira looked at him.
+
+"You knew her."
+
+"Yes."
+
+"She's important?"
+
+Eden didn't answer.
+
+Mira sighed.
+
+"Secrets."
+
+"Sorry."
+
+"Stop being sorry and be useful."
+
+He nodded.
+
+"I will."
+
+Tomorrow.
+
+One day.
+
+Then the vault.
+
+Mira circled it.
+
+The last door.
+
+Maybe.
+
+She hoped.
+
+She drew a small frog by the circle.
+
+For the kid.
+
+For the names.
+
+For luck.
+
+The day passed slow.
+
+Vespera's confirmation came at dusk.
+
+A note.
+
+*West vault. He was there. Left this morning. But the room is active.*
+
+Active.
+
+Lysette stood.
+
+"Now."
+
+The squad moved.
+
+West chapel.
+
+Old stone.
+
+Dust.
+
+A locked door.
+
+Vespera opened it.
+
+The vault was small.
+
+Table.
+
+Papers.
+
+Circle mark carved deep.
+
+Names.
+
+More names.
+
+Mira's stomach dropped.
+
+Another list.
+
+Varin's writing.
+
+Clean.
+
+Neat.
+
+Like a ledger.
+
+"Enough names open the mouth," Vespera read.
+
+Her voice shook.
+
+Lysette took the paper.
+
+Evidence.
+
+Clara found vials.
+
+Empty.
+
+Smelled like ash.
+
+Felix found a relay.
+
+Bigger.
+
+Rowan found a rope going down.
+
+A hole.
+
+Another way.
+
+Eden looked down.
+
+He felt it.
+
+Faint.
+
+The gate below.
+
+Not gone.
+
+"Close it," Lysette said.
+
+The captain's men came.
+
+Stone.
+
+Iron.
+
+Salt.
+
+They sealed the hole.
+
+The rope.
+
+The vault.
+
+Everything.
+
+Varin was gone.
+
+But his room was dead.
+
+Lysette held the papers.
+
+Proof.
+
+Mira copied.
+
+The names.
+
+New ones.
+
+Not taken.
+
+Yet.
+
+She burned the copy.
+
+Kept the original.
+
+No more food.
+
+Vespera watched.
+
+"I should have seen."
+
+Eden said, "You see now."
+
+She nodded.
+
+Outside, rain.
+
+The chapel was quiet.
+
+The vault sealed.
+
+Another door closed.
+
+Lysette breathed.
+
+Eden breathed.
+
+Mira wrote.
+
+*Vault sealed. Varin fled. List secured.*
+
+A win.
+
+Small.
+
+Real.
+
+Piers said, "Can we go home?"
+
+"Yes," Lysette said.
+
+They went.
+
+Tired.
+
+Alive.
+
+The work went on.
+
+The vault room gave them more.
+
+Not names.
+
+Plans.
+
+Varin had mapped the city.
+
+Old marks.
+
+Seven sites.
+
+The chapel was one.
+
+The weir.
+
+The laundry.
+
+The old mill.
+
+The bridge.
+
+The north stair.
+
+The school basement.
+
+Seven mouths.
+
+Mira stared.
+
+"Seven."
+
+Lysette swore.
+
+Felix said, "We sealed one."
+
+"Six left."
+
+Vespera went pale.
+
+"I didn't know."
+
+Lysette nodded.
+
+"Now we do."
+
+She sent the captain to the mill.
+
+Guards to the bridge.
+
+Felix to the north stair.
+
+Rowan to the weir.
+
+Eden to the basement.
+
+"With team," Lysette said.
+
+Eden nodded.
+
+Mira went with Eden.
+
+Basement.
+
+Dark.
+
+Old.
+
+The mark was there.
+
+Faint.
+
+Cold.
+
+No breathing.
+
+No voices.
+
+"Empty," Mira said.
+
+"Sleeping," Eden said.
+
+Worse.
+
+They sealed it.
+
+Stone.
+
+Salt.
+
+Iron.
+
+Mira marked the map.
+
+One sealed.
+
+Two.
+
+Three.
+
+Reports came in.
+
+Mill sealed.
+
+Bridge sealed.
+
+Weir sealed.
+
+North stair sealed.
+
+Seven.
+
+All sealed.
+
+Lysette sat.
+
+Breathed.
+
+Eden leaned on the wall.
+
+"Good."
+
+"For now."
+
+"Yes."
+
+Vespera looked at the maps.
+
+"My family did this."
+
+"Varin did this."
+
+"My family let it rot."
+
+Eden said nothing.
+
+No comfort.
+
+Just truth.
+
+Mira looked at the sealed marks.
+
+Seven.
+
+A number.
+
+Better than one hundred and twelve.
+
+She wrote.
+
+*7 sites sealed.*
+
+The board grew.
+
+The work grew.
+
+But they were moving.
+
+Not just reacting.
+
+Moving.
+
+Piers brought tea.
+
+"Victory tea."
+
+It was bad.
+
+Everyone drank.
+
+Sera laughed.
+
+Bran slept.
+
+Lila hummed.
+
+The twins played.
+
+Dalen ate potatoes.
+
+Nia watched the bakery sign.
+
+Hanna went home.
+
+Twelve safe.
+
+Seven sealed.
+
+One man gone.
+
+Lysette looked at the board.
+
+Not enough.
+
+But real.
+
+She nodded.
+
+"Keep going."
+
+After the vault was sealed, the squad walked back in rain.
+
+Mira's shoes were soaked.
+
+Piers offered her a bag to wear on her feet.
+
+"No."
+
+"It works."
+
+"No."
+
+He wore them.
+
+Tomas sighed.
+
+Rowan laughed.
+
+Clara shook her head.
+
+Eden walked behind.
+
+Lysette beside him.
+
+"You knew Vespera," Lysette said.
+
+"Yes."
+
+"From before Hallowcrest?"
+
+"Yes."
+
+"She called you by your name."
+
+"She knows it."
+
+Lysette waited.
+
+Eden gave a small piece.
+
+"We worked together. Once. Before school."
+
+Lysette absorbed.
+
+"On what?"
+
+"Not this."
+
+True.
+
+Not enough.
+
+But true.
+
+"She cares about you," Lysette said.
+
+Eden looked surprised.
+
+"She's a friend."
+
+Mira, ahead, turned.
+
+"She looked at you like a friend who wants to hit you."
+
+Eden blinked.
+
+Felix snorted.
+
+Vespera was not here.
+
+But the point landed.
+
+Lysette almost smiled.
+
+"Good," she said. "More people to hit you when you're stupid."
+
+"Great."
+
+The rain fell.
+
+The city lights blurred.
+
+Mira thought of the seven seals.
+
+Seven.
+
+She counted on her fingers.
+
+Chapel.
+
+Weir.
+
+Laundry.
+
+Mill.
+
+Bridge.
+
+North stair.
+
+Basement.
+
+All closed.
+
+All quiet.
+
+But the names on the board.
+
+Still there.
+
+She clenched her hand.
+
+"We'll get them," she said.
+
+No one asked who.
+
+They knew.
+
+Rowan said, "Yeah."
+
+Clara said, "Yes."
+
+Tomas said, "One at a time."
+
+Piers said, "With sand."
+
+Felix said, "With plans."
+
+Lysette said, "Together."
+
+Eden said nothing.
+
+Mira looked at him.
+
+He nodded.
+
+Good enough.
+
+The school gate came up.
+
+Warm light.
+
+The squad went in.
+
+Wet.
+
+Tired.
+
+Alive.
+
+Mira hung her coat.
+
+Wrote on the board.
+
+*7 sealed.*
+
+She looked at the number.
+
+A good number.
+
+She added.
+
+*14 saved.*
+
+Better.
+
+She put the chalk down.
+
+Tomorrow.
+
+More.
+
+Always more.
+
+But tonight she had dry socks.
+
+Someone had left them.
+
+Tomas.
+
+She smiled.
+
+Good squad.
+
+That night Mira couldn't sleep.
+
+She went to the yard.
+
+The new stone was pale.
+
+The old crater still showed.
+
+Eden was there.
+
+Of course.
+
+He was doing slow forms.
+
+No blade.
+
+Just hands.
+
+Mana.
+
+Aura.
+
+Control.
+
+Mira watched.
+
+"You should rest."
+
+"This is rest."
+
+"It looks like work."
+
+"It is quiet."
+
+She sat.
+
+Watched.
+
+The movements were clean.
+
+Too clean.
+
+Soldier clean.
+
+She filed it.
+
+"Where did you learn that?"
+
+"Old teacher."
+
+"Name?"
+
+He paused.
+
+"No."
+
+Mira sighed.
+
+"Secrets."
+
+"Sorry."
+
+"Stop saying sorry."
+
+He stopped.
+
+Finished the form.
+
+Sat.
+
+They looked at the wall.
+
+Names in stone.
+
+"Twelve," she said.
+
+"Twelve," he said.
+
+"Not enough."
+
+"Not yet."
+
+She liked that.
+
+Not yet.
+
+A promise without a promise.
+
+Piers came out.
+
+In pajamas.
+
+With bread.
+
+"Midnight snack?"
+
+Mira took bread.
+
+Eden took bread.
+
+Piers sat.
+
+"Can't sleep," he said.
+
+"Same," Mira said.
+
+"Same," Eden said.
+
+They ate.
+
+The bread was cold.
+
+The stars were out.
+
+The wall held the names.
+
+Mira leaned on her knees.
+
+"Tomorrow we find Varin."
+
+"Maybe," Eden said.
+
+"We will."
+
+He nodded.
+
+Piers yawned.
+
+"After sleep."
+
+"Yes," Mira said.
+
+They went in.
+
+Mira left the bread crust for the birds.
+
+A small thing.
+
+A normal thing.
+
+The yard kept it.
+
+Before sleep, Mira checked the board.
+
+Twelve.
+
+Seven seals.
+
+The ring mark.
+
+Varin.
+
+A chain.
+
+She added a line.
+
+*If the man is human, he can be caught.*
+
+She liked that.
+
+Monsters were hard.
+
+Men left footprints.
+
+Varin had left a ring.
+
+A coat.
+
+A smell.
+
+A tune.
+
+Footprints.
+
+Mira smiled.
+
+"Got you," she said.
+
+The board didn't answer.
+
+But it felt like it did.
+
+She turned off the lamp.
+
+Went to bed.
+
+Sera was already asleep.
+
+Breathing.
+
+Safe.
+
+Mira lay down.
+
+The thread was in her drawer.
+
+The book was on the shelf.
+
+The names were on the wall.
+
+All in place.
+
+She slept.
+
+No hall.
+
+No mouth.
+
+Just sleep.
+
+A gift.
+
+In the morning she woke to Piers yelling.
+
+Normal.
+
+She threw a pillow.
+
+Also normal.
+
+The arc went on.

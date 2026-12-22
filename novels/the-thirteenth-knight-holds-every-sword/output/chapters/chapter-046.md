@@ -1,253 +1,1599 @@
-# Chapter 46: Loved Face
+# Chapter 46: Sera's Grip
 
-The store room under the camp wall smelled of oil, damp rope, and old grain. On the way in, Lysette had passed the north-lane drain and caught a faint smell of wet iron and root-rot; a maintenance note hung beside it, marked for later.
+Rowan carried Sera to the yard for air.
 
-Lysette Hollen stood inside the store room on Wednesday morning with a ledger board in her hands. Light came through one narrow slit high in the stone, and a mana lamp showed stone dust on the floor. Everyone worked as if the room was safe because the people in it were known.
+The healer said sun would help.
 
-That was the problem.
+Sera said the healer was bossy.
 
-Sergeant Halden stood by the open card cage with his sleeves rolled up and a smile ready for anyone who looked at him. He remembered birthdays, carried extra bread, and knew which boys missed home. When the quartermaster's card went missing, people said bad luck before they said Halden.
+Clara, from the window, said, "I heard that."
 
-Lysette had said nothing.
+Sera grinned.
 
-She had spent two days watching him carry boxes, laugh at bad jokes, and answer questions too smoothly. On the third morning he failed to say a cadet's middle name during roll, and that had been enough.
+Mira walked beside them, book in hand.
 
-A Veil could wear a face and a voice. It could not say the middle name that belonged to the real life behind the face. Lysette stepped closer to the cage.
+The blue thread was still around Sera's wrist.
 
-"Sergeant Halden," she said.
+The yard was bright.
 
-He looked up at once. "Lieutenant Hollen, here to count rope again? I can save you the pain. It is still rope."
+Normal.
 
-The clerk gave a tired laugh. Lysette kept her face still.
+Students crossing. Bells ringing.
 
-"I need one thing from the roster," she said. She kept her voice flat and official, the way she used it when she wanted people to think this was only paperwork. "Cadet Renn. You signed him out for the lamp detail yesterday."
+Sera flinched at every bell.
 
-Halden's smile stayed in place. "Did I?"
+Rowan felt it.
 
-"You did."
+He didn't say anything.
 
-He rubbed his chin, thinking. The gesture was right, the timing almost right.
+He just held her steadier.
 
-"Renn," he said. "Small fellow. Red ears. Always drops things."
+"Sorry," Sera said.
 
-"His middle name," Lysette said.
+"Don't."
 
-The room kept its noise. The soldiers at the back kept moving sacks. The clerk turned a page. A mouse could have crossed the floor and made more noise than the question made.
+"I'm heavy."
 
-But Lysette heard it anyway. Halden blinked once.
+"You're not."
 
-"Now that is a cruel question before lunch," he said, smiling wider. "You know I am bad with the full lists."
+"You're lying."
 
-"You signed the full list," Lysette said.
+"Yes."
 
-He chuckled. "I signed the part that mattered."
+Sera laughed.
 
-"The middle name matters," Lysette said.
+Mira sat on the bench.
 
-For one breath, his eyes stayed on her face and gave her nothing.
+"Read," Mira said.
 
-Then he said, "Joren."
+Sera blinked.
 
-The wrong name. Lysette knew it was wrong because she had checked the roster before she came down. Cadet Renn's middle name was Tomas.
+"The book?"
 
-She felt the answer land in her stomach like a stone. The loved face was wrong.
+"You owe me."
 
-"Thank you," she said.
+Sera took it.
 
-Halden's smile twitched. "Was that it?"
+Her hands shook.
 
-"No," Lysette said. "Step away from the cage."
+She read anyway.
 
-The clerk looked up.
+Rowan sat on the grass.
 
-"Step away," Lysette said again.
+He watched the yard.
 
-Halden raised both hands, palms open, the picture of an innocent man confused by a rude officer. "Easy now. If this is about the card, I already told the quartermaster I had it only for the morning count."
+The drain grate in the distance.
 
-That was the second wrong thing. Lysette had not said card. She moved her hand to the shelf beside the cage and touched the wood.
+The chapel.
 
-The Witness came when she reached for it, but it never came free. She had to hold still and let the place give its last minutes back. A thin ache began behind her eyes as ghost-light rose over the room like a pale breath. The sacks, the shelves, the cage, all of them stayed where they were. Over them, the room's memory moved.
+The hatch.
 
-Lysette saw the store room from less than an hour ago.
+He hated this place.
 
-The clerk was there, counting. Halden stood at the cage with the store card in his hand. He bent over the ledger. He looked over his shoulder once, then slid a folded transfer slip from his sleeve and pressed it flat under the board.
+He hated that Sera had been under it.
 
-Lysette knew the hand on it. The same neat loops. The same copied hand from the ball slips and office papers at Hallowcrest.
+He hated the names.
 
-The memory moved on. Halden took the card, touched it to the plate, and spoke low. The cage clicked. He reached inside, took a small iron seal box, tucked it under his coat, and smiled at the clerk as if he had done nothing at all.
+Most of all he hated the feeling.
 
-The ghost-light faded. Lysette pulled her hand back from the shelf. The pain behind her eyes stayed.
+The feeling that he had been too slow.
 
-"Lieutenant?" the clerk asked.
+He clenched his hands.
 
-"Lock the door," Lysette said.
+Clara came out.
 
-Halden's smile dropped for the first time.
+She saw his hands.
 
-"Now wait," he said. "I don't know what you think you saw."
+She sat beside him.
 
-"I saw you," Lysette said.
+"Stop," she said.
 
-The soldiers at the back had stopped moving. One of them, a young man with flour on his sleeves, looked from Lysette to Halden and back again.
+"Stop what?"
 
-"Sergeant?" he asked.
+"Breaking yourself."
 
-Halden turned his head toward the boy. The smile came back one beat late. Lysette saw it. The clerk saw something too, because she took a step back before she seemed to know why.
+Rowan looked at her.
 
-"Get behind me," Lysette told the clerk.
+"I'm fine."
 
-Halden moved.
+"You're bleeding."
 
-He rushed, but not like a man in panic. He moved fast and clean, like someone who had been waiting for the room to turn. His hand went into his coat and came out with the missing store card and a short knife.
+He looked down.
 
-Lysette shoved the clerk hard toward the shelves. The knife came across the space where the clerk's throat had been.
+His knuckles.
 
-Lysette drew **[Rill]** from inside her coat. The short pistol was heavy in her hand, its glass tube dull in the lamp light. She kept the barrel low. There were too many people, too much oil, too little room.
+Split from the wall.
 
-"Out!" she shouted. "Both of you, out now!"
+Again.
 
-The two soldiers ran for the door. The clerk stumbled after them. Halden lunged for the door too. Lysette stepped into his path.
+Clara took his hand.
 
-He slammed into her shoulder and drove her back against the shelf. Pain jumped through her arm. Bottles rattled above her head. The lamp swung and threw the room's shadows across his face.
+She cleaned it.
 
-One shadow lagged. It was small, just a wrong delay in the dark shape on the wall, but Lysette had learned to look for small wrong things.
+"Idiot," she said.
 
-"You're not him," she said.
+"Yes."
 
-Halden's face twisted. The pleasant lines broke into something flat and hungry.
+"You saved her."
 
-"Names," he said, and his voice lost the warmth it had borrowed. "Always names."
+"Not enough."
 
-He cut at her. Lysette dropped under the blade and kicked the cage door shut between them. The iron bars rang. His knife bit into the metal and stuck for one breath.
+Clara pressed the cloth harder.
 
-One breath was enough. Lysette raised **[Rill]** and fired. The shot was loud in the stone room. The heavy slug took Halden in the shoulder and spun him back into the shelves. Sacks burst. Grain poured down around his boots.
+He winced.
 
-He came up again. A Veil would not stop for one shoulder. Lysette backed toward the door and kept the pistol on his chest. Her headache throbbed with each heartbeat.
+"That was for the not enough," she said.
 
-"Stay down," she said.
+Rowan looked at her.
 
-Halden rolled his wounded shoulder as if the shot had only annoyed him. Gray dust marked the torn cloth, but his hand still held the knife.
+She was close.
 
-"You shoot like a clerk," he said.
+Angry.
 
-"Clerks file better," Lysette said.
+Worried.
 
-He kicked a sack at her. Lysette threw her arm up. The sack hit her forearm and burst, grain spilling into her eyes and mouth. She turned her face away and blinked through it.
+Beautiful.
 
-Halden came through the grain. Lysette heard him before she saw him. His boots scraped. The cage rattled. She stepped left, not right, and his knife cut through the place where her throat had been.
+He blinked.
 
-The blade sliced her collar and scratched skin. She felt the sting and moved anyway.
+Bad time.
 
-Lysette caught his knife wrist with both hands. He was stronger than Halden should have been. The borrowed body pushed her back step by step until her hip hit the table.
+He looked away.
 
-The ledger board fell. Papers slid across the floor.
+"Sorry."
 
-"Lieutenant!" the clerk shouted from the doorway.
+"For what?"
 
-"Stay out!" Lysette shouted back.
+"Being a wall."
 
-Halden's face was close now. Up close the wrongness was worse. The skin looked right. The sweat looked right. The eyes were empty in a way no tired soldier's eyes should be.
+Clara's voice softened.
 
-He smiled again. Lysette drove her knee into his leg. The smile twitched, but he held on. She let go of his wrist with one hand and slammed the heel of her palm into the lamp shelf beside her.
+"You're a good wall."
 
-The mana lamp rocked, Halden's eyes flicked to it, and Lysette used that. She shoved the shelf hard.
+Rowan's ears went red.
 
-The lamp fell and smashed on the stone. Oil spread in a bright line. The light jumped and broke into smaller shadows across the room.
+Piers shouted from across the yard, "THEY'RE HOLDING HANDS."
 
-Halden lunged through them. Lysette dropped low, swept his ankle with her boot, and put the table between them. He hit the table edge with his hip and snarled.
+Clara dropped Rowan's hand.
 
-He came around the table fast. Lysette grabbed a tin cup from the shelf and threw it at his face. It hit his brow and bounced away. He blinked once, more annoyed than hurt.
+Rowan nearly fell over.
 
-She fired. The shot went wide and punched into a sack of flour.
+Mira threw a book at Piers.
 
-White flour burst into the air. Halden used it. He rushed through the white cloud and caught her by the coat.
+Sera laughed.
 
-Lysette twisted, broke one button free, and slammed her elbow into his mouth. His teeth cut her skin. She felt the shock run up her arm.
+Really laughed.
 
-He pulled her close and lifted the knife. Lysette trapped his arm against her shoulder and drove her forehead into his nose.
+Rowan looked at Clara.
 
-The hit made her own head ring. Halden reeled back one step, and Lysette kicked his knee. He dropped half a pace.
+Clara covered her face.
 
-He swung at her with his empty hand. She caught his arm, turned, and threw him against the table.
+"He's dead," she said.
 
-The table legs scraped across stone. Halden pushed up and rushed her again.
+"Probably," Rowan agreed.
 
-Lysette met him with a hard shove and drove him into the cage bars. She kicked the fallen ledger board into his shin to keep him there.
+But he was smiling.
 
-The bars clanged. He caught the bars and tried to rise. He grabbed the bars with one hand and pushed himself back toward her. Lysette stepped in and stomped on his hand.
+The laugh died when the bell rang.
 
-He hissed and swung the knife low. Lysette jumped back. The blade cut air under her ribs.
+Sera froze.
 
-She caught a sack from the shelf and shoved it into his chest. He stumbled into the cage door.
+Mira grabbed her.
 
-Lysette slammed the cage door into him with her shoulder. The iron hit his face and knocked him sideways.
+"Hey. Here. Me. Book. Stupid hero."
 
-He fell to one knee. Lysette kicked the knife from his hand. The blade slid across the stone and under the shelf.
+Sera breathed.
 
-Halden lunged anyway, bare-handed, and grabbed for her pistol. Lysette twisted the gun away and struck his jaw with the barrel.
+"Stupid hero."
 
-He reeled, hit the table, and came up again. Lysette rushed him before he could find his feet.
+"Yes."
 
-She drove her shoulder into his chest and pushed him back against the shelves. He clawed at her coat and tore the sleeve.
+The moment passed.
 
-She punched his jaw. He struck her shoulder. She hit him again and drove him back.
+Rowan stood.
 
-He swung at her. She ducked and drove her fist into his stomach.
+He looked at the drain.
 
-He bent forward with a grunt. Lysette hooked her foot behind his heel and shoved.
+No more waiting.
 
-He fell over the broken sack and hit the floor hard. He tried to crawl toward the door.
+"Lysette wants to go back," he said.
 
-Lysette stepped on his wrist and pinned it to the stone. He still reached for her with the other hand.
+Clara stood.
 
-She kicked that hand away and backed toward the table to clear her line. If he got past her, he would reach the yard in that loved face.
+"I know."
 
-She could not let him pass. Halden rushed her around the table. Lysette picked up the broken lamp base and swung it at his head. He ducked.
+"You're going?"
 
-She threw the base into his chest and drove him back one step. He slipped in the spilled oil and went down on one knee.
+"Yes."
 
-Lysette lunged, caught his coat, and slammed him into the shelf. He shoved her off and swung wild.
+He nodded.
 
-Lysette ducked under the swing and punched his ribs with her free hand. He grabbed her wrist and twisted.
+"Then I'm in front."
 
-Lysette turned with the twist, pulled free, and kicked his thigh. He stumbled back into the table. Lysette raised **[Rill]** and fired again.
+Clara looked at him.
 
-The second shot hit lower, through the side of his chest. He staggered, caught himself on the shelf, and looked down at the wound with mild surprise.
+"Together."
 
-Blood should have come out. Gray dust leaked from the torn coat. The clerk screamed from the doorway. Halden looked at Lysette and smiled with the dead man's stolen mouth.
+"Together."
 
-Then he pushed off the shelf and came at her again. Lysette stepped aside and grabbed his sleeve.
+The word was getting easier.
 
-She yanked him past her. He hit the wall shoulder-first and turned with a snarl.
+And scarier.
 
-Lysette kicked his chest. He fell back into the shelves. He climbed up through spilled grain and lunged one last time. Lysette sidestepped, caught his arm, and drove him down to his knees.
+Sera looked at them.
 
-He fought to rise and grabbed her coat. Lysette tore free and struck his shoulder with the pistol.
+"Bring them back," she said.
 
-"Enough," she said.
+Rowan nodded.
 
-When he looked up with the wrong smile, she put **[Rill]** under his jaw and fired the third shot. The recoil snapped her wrist up. Halden stopped.
+"All of them."
 
-The body hit the stone floor and broke apart in a dry rush. The coat fell flat. The knife clattered away. A thin heap of gray dust spread where Sergeant Halden had been standing a moment before.
+He meant it.
 
-The store room went still. Lysette lowered **[Rill]**, her hands steady. Her head was not.
+He would break every wall in that hall.
 
-The headache sat behind her eyes like a nail. The young soldier crept back to the door and stared at the empty coat.
+One by one.
 
-"That was Sergeant Halden," he said.
+Until the names stopped.
 
-"No," Lysette said. The word came out rough. "It wore his face."
+The alarm came at noon.
 
-The clerk pressed a hand to her mouth. "He brought me tea yesterday."
+Not a bell.
 
-Lysette looked at the gray dust, the fallen grain, and the open cage. A loved face was the cruelest place for a monster to hide. She holstered **[Rill]** and made herself breathe slowly.
+A scream.
 
-"Get the quartermaster," she said. "No one touches that transfer slip under the board."
+From the east yard.
 
-The clerk nodded and ran. Lysette picked up the store card with two fingers. The scratch on its edge was the same one the quartermaster had complained about all week.
+Rowan was on his feet before the sound finished.
 
-The missing card. If a Veil could sit in the camp for days wearing a loved sergeant's face, then the store room was not the only place it could have reached.
+Clara grabbed her case.
 
-Lysette looked toward the yard and thought of the groundskeeper who had waved at her that morning. He had known her name too.
+Eden ran.
 
-And he had smiled.
+The squad followed.
+
+Students were running.
+
+A teacher shouted.
+
+In the yard, two borrowed faces had a first-year by the arms.
+
+The boy kicked.
+
+Screamed.
+
+Rowan roared.
+
+"HEY!"
+
+The borrowed faces looked up.
+
+One smiled.
+
+Rowan hit it.
+
+Full body.
+
+Shield first.
+
+The thing flew.
+
+The boy fell.
+
+Clara caught him.
+
+"Go!" she shouted.
+
+The boy ran.
+
+The second borrowed face lunged at Rowan.
+
+Rowan swung.
+
+Missed.
+
+The thing got under his guard.
+
+Claws scraped his chest plate.
+
+Sparks.
+
+Rowan punched.
+
+His fist hit cold flesh.
+
+The thing grabbed him.
+
+Rowan headbutted it.
+
+It reeled.
+
+Eden came in from the side.
+
+Low.
+
+Fast.
+
+He kicked the thing's knee.
+
+Broke it.
+
+Rowan finished with the shield.
+
+Down.
+
+The first one got up.
+
+Felix fired from the stairs.
+
+The shot took its shoulder.
+
+It turned.
+
+Lysette fired.
+
+It dropped.
+
+Mira dragged the first-year clear.
+
+Piers and Tomas blocked the path.
+
+Students screamed.
+
+The yard was chaos.
+
+A third borrowed face came from the drain.
+
+Clara saw it.
+
+"Rowan!"
+
+Rowan turned.
+
+Too slow.
+
+The thing leaped.
+
+Clara threw the med case.
+
+It hit the thing in the face.
+
+The case opened.
+
+Vials flew.
+
+One broke.
+
+Clara swore.
+
+The thing landed.
+
+Rowan tackled it.
+
+They rolled.
+
+Clara grabbed a broken vial.
+
+Glass.
+
+Sharp.
+
+The thing pinned Rowan.
+
+Rowan held its wrists.
+
+"Clara!"
+
+Clara stabbed the glass into the thing's neck.
+
+Black blood.
+
+The thing shrieked.
+
+Rowan threw it off.
+
+Eden stomped.
+
+It stopped.
+
+Silence.
+
+Broken by crying.
+
+Students.
+
+Teachers.
+
+Guards running late.
+
+Rowan lay on his back.
+
+Breathing.
+
+Clara dropped beside him.
+
+"Idiot."
+
+"You threw the case."
+
+"It worked."
+
+He laughed.
+
+Blood on his lip.
+
+Clara checked him.
+
+Cuts.
+
+Bruises.
+
+Alive.
+
+"You held," she said.
+
+Rowan looked at her.
+
+"So did you."
+
+Mira ran up.
+
+"Anyone dead?"
+
+"No," Clara said.
+
+"Good."
+
+Mira looked at the broken vials.
+
+"Two lost."
+
+Clara's chest hurt.
+
+Two.
+
+But the boy was alive.
+
+Lysette barked orders.
+
+Guards. Perimeter. Names.
+
+The school went into lockdown.
+
+Eden stood over the drain.
+
+The grate was open.
+
+Fresh scratches.
+
+They were coming up.
+
+In daylight.
+
+Lysette saw it.
+
+Her face went cold.
+
+"No more waiting," she said.
+
+Eden nodded.
+
+Rowan stood.
+
+Clara stood.
+
+The squad gathered.
+
+Muddy. Bleeding. Ready.
+
+"Tonight," Lysette said.
+
+"Tonight," Rowan said.
+
+Clara held his hand.
+
+One squeeze.
+
+He squeezed back.
+
+After the yard fight the school went into lockdown.
+
+Parents came.
+
+Guards came.
+
+Questions came.
+
+Lysette answered them.
+
+Mira stood by Sera.
+
+Clara treated the first-year.
+
+Rowan sat on a bench with ice on his knuckles.
+
+Eden cleaned the drain grate.
+
+Felix watched the roofs.
+
+Piers and Tomas gave statements.
+
+Bad ones.
+
+Confused ones.
+
+But honest.
+
+The captain came back.
+
+This time he looked pale.
+
+"Three in daylight," he said.
+
+"Yes," Lysette said.
+
+"On school grounds."
+
+"Yes."
+
+"With witnesses."
+
+"Yes."
+
+He looked at the drain.
+
+At the black blood on the stone.
+
+At the claw marks.
+
+He swallowed.
+
+"Tomorrow."
+
+"Tonight," Lysette said.
+
+He looked at her.
+
+"That's not—"
+
+"My students are bleeding. My survivor says there are more. There is a door under your school. Tonight."
+
+The captain stared.
+
+Eden stood behind Lysette.
+
+Quiet.
+
+Present.
+
+The captain broke.
+
+"Midnight. Small team. My men."
+
+"With us," Lysette said.
+
+"That's not procedure."
+
+"Neither is a mouth in the ground."
+
+The captain closed his eyes.
+
+"Fine."
+
+He left.
+
+Lysette exhaled.
+
+Mira grabbed her arm.
+
+"Midnight."
+
+"Midnight."
+
+Rowan stood.
+
+Knuckles bruised.
+
+Grin tired.
+
+"Finally."
+
+Clara wrapped his hand.
+
+"Don't smile. You're injured."
+
+"I'm ready."
+
+"Same thing to you."
+
+He laughed.
+
+Sera limped over.
+
+"Take the book," she said to Mira.
+
+Mira took it.
+
+"For luck," Sera said.
+
+Mira hugged her.
+
+Hard.
+
+"Stay here."
+
+"I hate here."
+
+"Stay."
+
+Sera nodded.
+
+Piers gave Rowan a sandwich.
+
+"For strength."
+
+Rowan ate it.
+
+Cried.
+
+"Why is it spicy?"
+
+Piers looked innocent.
+
+Tomas said, "I told you not to use that sauce."
+
+Felix loaded a fresh coil.
+
+Eden checked the rope.
+
+Lysette checked the map.
+
+Clara checked the case.
+
+The squad moved.
+
+Night came.
+
+The chapel yard was dark.
+
+The captain's men arrived.
+
+Three.
+
+Tired.
+
+Armed.
+
+Better than none.
+
+Lysette looked at Eden.
+
+"With me."
+
+"With you."
+
+Mira touched the blue thread.
+
+Sera's voice.
+
+*Bring them back.*
+
+Mira nodded.
+
+"Let's go."
+
+The drain opened.
+
+The dark waited.
+
+Eden went first.
+
+This time the whole squad went with him.
+
+No one alone.
+
+Not anymore.
+
+The midnight rescue was harder.
+
+The captain's men were nervous.
+
+They should be.
+
+The hall was worse at night.
+
+The names whispered louder.
+
+Eden felt it in his teeth.
+
+A pull.
+
+Like hooks.
+
+He kept his aura tight.
+
+Mana low.
+
+Breath slow.
+
+Rowan led.
+
+Shield up.
+
+The captain followed.
+
+Two men.
+
+Lysette behind.
+
+Mira marked.
+
+Clara ready.
+
+Felix on rear.
+
+Tomas and Piers in middle.
+
+The chalk marks from earlier were still there.
+
+Mira's arrows.
+
+Good.
+
+They reached the left pillar.
+
+Bran's chamber was empty now.
+
+Good.
+
+Another chamber.
+
+Mira listened.
+
+Breathing.
+
+"Hello?" she whispered.
+
+A woman's voice.
+
+"Don't."
+
+Code.
+
+Lysette asked, "What's the first thing you see in the morning?"
+
+Silence.
+
+Then.
+
+"The crack in my ceiling. It looks like a rabbit."
+
+Mira looked at Lysette.
+
+Lysette nodded.
+
+Real.
+
+"What's your name?" Lysette asked.
+
+"Hanna."
+
+Mira's heart jumped.
+
+Hanna Wess.
+
+Alive.
+
+On the wall.
+
+Here.
+
+"Can you move?" Clara asked.
+
+"My ankle."
+
+Rowan moved in.
+
+"Coming."
+
+He broke the stone.
+
+Careful.
+
+Wedges.
+
+Eden helped.
+
+The stone gave.
+
+Hanna crawled out.
+
+Older.
+
+Grey.
+
+Alive.
+
+She saw them.
+
+"Students?"
+
+Mira said, "Long story."
+
+A whisper hit the hall.
+
+*Hanna.*
+
+Hanna screamed.
+
+Clara grabbed her.
+
+"We have you."
+
+The hall woke.
+
+Faces came.
+
+The captain's man panicked.
+
+He fired.
+
+Too loud.
+
+The hall roared.
+
+"Out!" Lysette shouted.
+
+Rowan carried Hanna.
+
+Eden covered.
+
+A face lunged.
+
+Eden cut.
+
+Another.
+
+Felix shot.
+
+A third grabbed Piers.
+
+Piers screamed.
+
+Tomas hit it with the rope coil.
+
+"Let go!"
+
+The thing let go.
+
+Piers ran.
+
+"THANK YOU."
+
+Tomas ran after him.
+
+The captain shot wild.
+
+Lysette grabbed him.
+
+"Save it!"
+
+They ran.
+
+The crawl.
+
+The drain.
+
+One guard fell.
+
+Rowan turned.
+
+"No!"
+
+Eden grabbed Rowan.
+
+"I've got him."
+
+Eden went back.
+
+The guard was on the floor.
+
+A face over him.
+
+Eden kicked.
+
+Pulled.
+
+The guard screamed.
+
+Eden dragged.
+
+The face grabbed his leg.
+
+Eden stabbed.
+
+Black blood.
+
+The guard kicked.
+
+They moved.
+
+Lysette pulled them.
+
+The grate.
+
+Light.
+
+Hands.
+
+Out.
+
+Everyone.
+
+Hanna alive.
+
+Guard alive.
+
+All out.
+
+The grate slammed.
+
+Boom.
+
+Silence.
+
+Rain.
+
+The captain stared.
+
+He counted his men.
+
+All there.
+
+He looked at Eden.
+
+Eden was bleeding.
+
+Again.
+
+The captain said nothing.
+
+But he nodded.
+
+Hanna held Clara's hand.
+
+"The rabbit," Hanna said.
+
+Clara blinked.
+
+"What?"
+
+"My ceiling crack. I kept thinking about it. That's how I stayed."
+
+Clara smiled.
+
+Tears.
+
+"Good."
+
+Mira sat in the mud.
+
+Three.
+
+Sera. Bran. Hanna.
+
+Three names.
+
+She laughed.
+
+Cried.
+
+Laughed.
+
+Rowan lay down.
+
+"I'm never getting up."
+
+Piers lay beside him.
+
+"Me neither."
+
+Tomas sat.
+
+Shaking.
+
+But there.
+
+Eden stood.
+
+Bleeding.
+
+Lysette looked at him.
+
+"Clinic."
+
+"Yes."
+
+He went.
+
+This time he didn't argue.
+
+Mira watched him.
+
+He was limping.
+
+He hid it.
+
+Badly.
+
+She wrote in her notebook.
+
+*Eden hurt. Again.*
+
+She would tell Clara.
+
+The squad gathered.
+
+Wet. Muddy. Alive.
+
+Three names back.
+
+The count was changing.
+
+Mira held the book.
+
+For luck.
+
+It was working.
+
+A little.
+
+After Hanna was out, the captain's team sealed the grate.
+
+Temporary.
+
+Metal plate.
+
+Bolts.
+
+Mira watched.
+
+"That won't hold."
+
+The captain heard.
+
+"It will hold tonight."
+
+Mira looked at him.
+
+"You saw the hall."
+
+He had.
+
+He looked away.
+
+"It will hold tonight."
+
+Mira let it go.
+
+She went to Hanna.
+
+Hanna was in the clinic with Clara.
+
+The old woman held a cup.
+
+Hands shaking.
+
+Clara sat close.
+
+"You're safe," Clara said.
+
+Hanna nodded.
+
+"The rabbit crack."
+
+"Yes."
+
+"I kept seeing it. I told myself if I could see it again, I was alive."
+
+Clara's eyes burned.
+
+"You will."
+
+Hanna looked at her.
+
+"You're a kind girl."
+
+Clara laughed.
+
+Small.
+
+"Sometimes."
+
+Mira sat.
+
+"Tell us what you remember."
+
+Hanna closed her eyes.
+
+"Names. Scratching. Singing. A boy saying Lila. A girl crying. Then a man in a coat who came and wrote on paper."
+
+Mira froze.
+
+"A man?"
+
+"Not like the faces. A man. Shoes. Coat. He smelled like ink."
+
+Lysette leaned in.
+
+"Did you see his face?"
+
+"No. But he had a ring. Silver. With a mark."
+
+Eden's head came up.
+
+"What mark?"
+
+Hanna drew in the air.
+
+A circle.
+
+A line through it.
+
+Lysette looked at Eden.
+
+Eden's face was still.
+
+The circle.
+
+The mark.
+
+The gate.
+
+The file.
+
+A human hand.
+
+A ring.
+
+Mira wrote it down.
+
+*Man. Coat. Ink smell. Silver ring. Circle/line.*
+
+Lysette stood.
+
+"That's a lead."
+
+Felix said, "That's a noble."
+
+Lysette nodded.
+
+The room went cold.
+
+Nobles.
+
+Politics.
+
+Danger.
+
+Mira didn't care.
+
+A man with a ring had written names.
+
+She wanted his hands.
+
+Sera limped in.
+
+She heard.
+
+"Coat," she said. "I remember a coat. He said 'enough names soon'."
+
+Clara went pale.
+
+Enough.
+
+Mira thought of the list.
+
+One hundred and twelve.
+
+How many was enough?
+
+Eden said, "Too many already."
+
+Lysette looked at the board.
+
+"Then we stop him."
+
+Rowan stood.
+
+"Tell us who."
+
+Lysette looked at the tag.
+
+V. Corvine.
+
+She looked at Eden.
+
+Eden met her eyes.
+
+"I know Vespera," he said. "I don't think it's her."
+
+"Then who?"
+
+Eden hesitated.
+
+"She has family."
+
+Silence.
+
+Felix said, "The relay tag was V. Corvine."
+
+"V can be many names."
+
+"Or a lie."
+
+Lysette sat.
+
+The board was bigger now.
+
+Not just a mouth.
+
+A man.
+
+A ring.
+
+A system.
+
+A house.
+
+Mira wrote.
+
+*Corvine lead. Do not accuse. Verify.*
+
+Lysette nodded.
+
+"Verify."
+
+But the line was there.
+
+A name.
+
+A house.
+
+A mark.
+
+The gate was not just hunger.
+
+It was owned.
+
+That changed everything.
+
+Eden looked at his burned hand.
+
+He knew more than he said.
+
+Lysette knew he did.
+
+Not tonight.
+
+Tonight they had Hanna.
+
+Three names.
+
+A lead.
+
+Mira looked at the board.
+
+The fight was getting bigger.
+
+She drew a new circle.
+
+Around the ring mark.
+
+Human.
+
+Enemy.
+
+She capped the marker.
+
+"We need sleep," Clara said.
+
+Nobody slept.
+
+They planned.
+
+Until dawn.
+
+Hanna stayed in the clinic that night.
+
+Mira sat with her.
+
+Sera came too.
+
+Three survivors in one room.
+
+Mira looked at them.
+
+Real.
+
+Breathing.
+
+Hanna held the cup.
+
+Sera held the thread.
+
+Bran sat by the door.
+
+His eyes kept going to the hall.
+
+"She's coming," Mira said.
+
+Bran nodded.
+
+He didn't believe it yet.
+
+Mira understood.
+
+Belief was hard underground.
+
+She took out the book.
+
+"Read," she told Sera.
+
+Sera read.
+
+Badly.
+
+Dramatically.
+
+Bran laughed.
+
+Hanna smiled.
+
+The room changed.
+
+Not safe.
+
+Warmer.
+
+Mira wrote in her notebook.
+
+*Names come back with names. Sera brought Bran. Bran brought Lila's song.*
+
+A pattern.
+
+Human.
+
+Good.
+
+Eden passed the door.
+
+He saw them.
+
+He didn't come in.
+
+Mira got up.
+
+"Hey."
+
+He stopped.
+
+"You can sit."
+
+"I'm on watch."
+
+"Sit for one minute."
+
+He hesitated.
+
+Then sat.
+
+Sera read louder.
+
+Bad romance.
+
+Terrible lines.
+
+Eden's mouth twitched.
+
+Mira saw it.
+
+Victory.
+
+One minute.
+
+He stood.
+
+"That's enough."
+
+"One more."
+
+"No."
+
+He left.
+
+Mira sat.
+
+Still a win.
+
+Lysette came later.
+
+She looked at the three survivors.
+
+Her face softened.
+
+"Good work," she said.
+
+Mira shook her head.
+
+"Not done."
+
+"No. But good."
+
+Mira nodded.
+
+She took it.
+
+Outside, the rain stopped.
+
+The grate was bolted.
+
+The hall was quiet.
+
+For now.
+
+Mira held the chalk.
+
+Tomorrow.
+
+More names.
+
+More threads.
+
+More doors.
+
+She would keep going.
+
+One at a time.
+
+The next morning Mira found another mark.
+
+On the chapel stone.
+
+Fresh.
+
+Not old.
+
+Someone had come in the night.
+
+She called Eden.
+
+He came.
+
+Looked.
+
+His jaw tightened.
+
+"Same ring mark."
+
+Mira touched the stone.
+
+Cold.
+
+"But the gate is sealed."
+
+"For now."
+
+Mira looked at him.
+
+"You think he's coming back."
+
+"I think men like him don't stop."
+
+Mira wrote it.
+
+Felix photographed.
+
+Lysette filed.
+
+The captain said, "We'll increase patrols."
+
+They had heard that.
+
+But the patrols came.
+
+Two guards.
+
+Real.
+
+Mira gave them the code rule.
+
+They looked confused.
+
+She made them learn.
+
+"What's the question?"
+
+"Favorite food."
+
+"What's the wrong answer?"
+
+"Anything the dark says."
+
+The guards blinked.
+
+Mira nodded.
+
+"Good."
+
+Rowan laughed.
+
+"She's training soldiers."
+
+"Someone has to."
+
+Clara brought tea.
+
+Hanna sat in the sun.
+
+Bran read a book.
+
+Sera practiced walking.
+
+Lila sang softly.
+
+The yard was broken.
+
+The people were healing.
+
+Mira watched.
+
+This was the part worth writing.
+
+Not the gate.
+
+This.
+
+She drew it.
+
+Not the hall.
+
+The yard.
+
+The cup.
+
+The song.
+
+The sun.
+
+Eden looked over her shoulder.
+
+"That's good."
+
+Mira jumped.
+
+"Stop doing that."
+
+"Sorry."
+
+"No you're not."
+
+He almost smiled.
+
+She kept drawing.
+
+The man with the ring was out there.
+
+The gate was sealed.
+
+The work was not done.
+
+But for this minute.
+
+Sun.
+
+Song.
+
+Tea.
+
+Mira took it.

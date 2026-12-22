@@ -1,179 +1,573 @@
-# Chapter 21: Yard
+# Chapter 21: South Weir Lead
 
-The arms yard behind the training hall was a wide square of packed dirt, with white lines chalked across it and practice lances and blunt shields set in issue slots along the stone wall. It was Thursday morning, 19 November, and the cold air made every breath show for a moment before it vanished. Eden stood with Squad Nine in the second row while Sergeant Okoru walked the line with his one sleeve rolled up and his scarred hand resting on the stone rail.
+Mira Dosh did not trust maps that looked too clean.
 
-Eden wanted the class to end with no one looking at him twice.
+The one on the committee table had been cleaned by Lysette, copied by Felix, labeled by Piers, and corrected by Mira in red ink until it looked like a wounded animal.
 
-That was the whole plan. He would block, step, lose cleanly, and go back to being the quiet lancer from the middle of the Ladder. After the lake store two nights ago, he wanted the yard to feel boring. Boring meant safe. Boring meant nobody asked why he had been awake before dawn or why his hands still felt cold in warm gloves.
+"Stop drawing on my arrows," Piers said.
 
-Rowan stood two places down, shoulder wrapped under his coat and grin too wide for a boy who had come back bleeding. Clara kept looking at that shoulder as if she could see through cloth.
+"Your arrows were lying," Mira replied.
 
-"Stop moving," Clara said. "I am standing still," Rowan said.
+Eden stood at the window, watching the yard below. Rowan sat on the floor because the chair had made a threatening sound when he tried it. Clara sorted witness notes into stacks. Tomas was asleep sitting up with his eyes open, which was either talent or a medical problem.
 
-"You are standing loudly."
+Lysette tapped the map.
 
-Felix leaned toward Eden with a broom he had been told to put back by the wall. "If Rowan dies, do I sweep before or after?"
+"South Weir," she said.
 
-"After," Eden said. "It is easier."
+Mira nodded.
 
-Felix nodded and held the broom like he had been given real work.
+The stamp fragment Eden had brought back from the night route had been enough to confirm one thing: the Mawgate line did not stop at the embankment. It bent south, under old waterworks and through a maintenance strip the city had stopped caring about.
 
-Piers Lund snorted from the row behind them. "You two are awful."
+"Three points," Mira said. "Lantern shop. Tram underpass. Embankment lane. Fourth point is South Weir gate. Same service marks. Same old bell line."
 
-"We are practical," Felix said.
+Felix leaned over the map. "And patrol doesn't watch it."
 
-Okoru tapped the stone rail with his knuckles. The small sound cut through the yard. "Pairs. Shields up first. I want to see a block, not a dance."
+"Nobody watches it," Mira said. "It's ugly."
 
-He looked over them, slow and mean in the way teachers used when they wanted everyone to feel seen. "And listen. A blow does not hit your body first. It hits your aura. Aura is the pressure a trained fighter holds around the body. If your aura is weak, the blow goes through. If your aura holds, the block has a chance. Your shield is not magic. It is the thing you put behind that pressure."
+Piers looked offended. "I could watch ugly things."
 
-Eden had heard versions of this before. He still watched the way the younger students listened, because the ones who forgot got hit in the mouth. The yard was full of small mistakes waiting to happen: loose grips, narrow feet, boys looking at their friends instead of the line in front of them.
+"You are an ugly thing," Mira said.
 
-Okoru pointed at a broad boy in front. "Show me a shield stance."
+"Rude."
 
-The boy lifted his practice shield too high and tucked his chin into his own shoulder.
+Lysette ignored them. "We go in daylight. Public edges only. We ask workers, check the gate, and leave."
 
-"No," Okoru said. He kicked the boy's foot a finger wider. "Feet apart. Shield in front, not over your head. Elbow tight. You hold a line. You do not hide under it."
+Eden turned from the window. "No one goes alone."
 
-The boy fixed it.
+Lysette gave him a look. "You say that a lot for someone who keeps appearing from nowhere."
 
-"That is a shield stance," Okoru said. "It is boring. Boring keeps your teeth in your head."
+Eden's face did not change.
 
-Felix whispered, "I like boring." "For once," Eden said.
+Mira watched him.
 
-Okoru made them repeat it, feet, and shield. Elbow. Breath. He walked down the line and shoved a shoulder here, kicked a heel there, and told one girl her shield looked like a scared umbrella. By the time he was done, even Rowan was standing the way he was supposed to.
+He had come in before breakfast with a split lip and a fresh bruise under his eye. He said he fell on the dorm stairs.
 
-"Good," Okoru said, which from him sounded like an insult that had failed.
+Mira had fallen on stairs before. Stairs did not usually leave finger-shaped marks.
 
-He pointed with his chin. "Mira, Tomas, show the class."
+She said nothing.
 
-Mira Voss stepped forward with a blunt shield and set her feet. Tomas Rellan took the practice lance opposite her. He looked nervous, which made sense because Tomas looked nervous in most situations that involved moving objects.
+Not because she didn't care.
 
-"Slow," Okoru said.
+Because some truths needed the right pressure.
 
-Tomas came in with a careful thrust. Mira caught it on the shield and slid one foot back.
+South Weir smelled like iron, mud, and old river water. The district sat lower than the rest of Norhaven, where flood walls and channel gates kept the city from remembering it had been built beside something that could drown it.
 
-"Better," Okoru said. "You felt that?" Mira nodded. "It pushed first."
+Tram lines did not come this far. The road turned to stone and then to packed grit. Warehouses leaned over narrow lanes. A mana crane stood idle by the water, its hook swaying in the wind.
 
-"That is the aura," Okoru said. "Then the wood, then your bad habits. In that order."
+Mira pulled her coat tighter.
 
-A few students laughed. Okoru did not smile. "You two, up."
+"Charming," Piers said.
 
-Eden felt the plan tighten. Crown Prince Valerius Aurenmark stepped out from the first row. He was tall and straight-backed, neat even in the cold, his practice blade held like it belonged in a better room. He looked at Eden with the same calm interest he gave a problem he meant to solve.
+"You chose to come," Felix reminded him.
 
-Eden picked up the issued practice lance from the slot. It was plain school metal, heavier than it looked, with a blunt tip wrapped in cloth. He had used it all term. In his hands it still felt too light, like a tool made for someone else's war.
+"I chose adventure. This is wet."
 
-Valerius took the other lane. "Begin," Okoru said.
+Rowan looked around. "At least it's open. Hard to get jumped in open space."
 
-Valerius came in fast. The first strike was clean and straight, aimed at Eden's shoulder. Eden lifted the lance shaft, set his feet the way Okoru had shown, and let his aura meet it.
+Mira pointed at the stacked crates by the channel. "Easy to get jumped from behind those."
 
-He felt the hit before the wood touched him. The pressure came first, a hard push in the air against his chest and arms. Then the practice blade struck the shaft. The block held because he had his body behind it and because he had let his aura take the first hit.
+Rowan paused. "Less charming."
 
-The force still ran up his wrists. Valerius stepped back and came again.
+They walked in pairs.
 
-Eden blocked the second strike too. He could see the line. He could see Valerius's shoulder turn before the cut. He could see where the third step would land and how much weight Valerius was willing to give away for speed.
+Lysette and Eden took the front. Clara and Rowan behind. Felix and Mira checked the side lanes. Piers and Tomas carried the excuse: a box of committee forms for district maintenance.
 
-That was the problem. If he answered the way he wanted to, the class would stop being boring.
+Piers held the box like a sacred relic.
 
-Valerius struck a third time, harder. Eden let the block come late. Not late enough to look stupid. Just late enough to be pushed off line. The practice blade slid down his shaft, bumped his ribs, and made him step back.
+"If anyone asks, we are boring," he said.
 
-"Point," Okoru said. Valerius lowered his blade a little. "Again."
+Tomas nodded. "We are boring."
 
-Eden nodded. They reset. Around them, other pairs clacked wood on wood. Rowan was laughing at something Piers said and getting scolded for it. Clara called his name from the side. Mira held a shield in front of Tomas and told him to stop leaning back.
+"Not you," Piers said kindly. "You're naturally mysterious."
 
-"Eyes up, Tomas," Mira said. "I'm looking," Tomas said.
+Tomas looked confused by the compliment.
 
-"You're looking at the ground." "The ground is where I fall."
+Mira scanned the walls.
 
-"Then stop planning it," Mira said.
+There.
 
-Eden kept his eyes on Valerius. Valerius came in with less speed this time and more care. He was testing him. Eden could feel it in the angle of the strikes, in the way Valerius watched his feet instead of his face. It was good work, clean, and patient.
+A chalk mark near a drain pipe. Three lines and a hook.
 
-So Eden gave him what he expected. He made the next block rough. He let his back foot drag. When Valerius pressed, Eden caught the strike, lost the angle, and went down on one knee in the dirt.
+She touched Felix's sleeve.
 
-The yard went quiet for a breath as Eden stayed there. It would have been easy to turn the fall into a sweep: one hook behind Valerius's ankle, one shove, done.
+He saw it.
 
-He did not do it. He let the point stand.
+His jaw tightened.
 
-Valerius held his blade still. "You saw that one."
+Mira took out her notebook and copied the mark. Her hands were steady.
 
-Eden looked up at him. "I saw it late."
+Her stomach was not.
 
-It was true enough. Okoru's shadow fell over them. He looked at Eden, then at Valerius, then at Eden's hands on the practice lance. His eyes stayed there a moment longer than Eden liked.
+The marks were no longer random. They were directions.
 
-"Fine," Okoru said.
+A route through the city.
 
-He said it the same way he had said it to the boy with the bad shield stance and the girl who dropped her practice sword. Just a word to move the line.
+A route through people.
 
-"Again," Okoru told the yard.
+On the way down to the lower channel, they passed a row of pump houses with numbered doors. Each door had a mana gauge beside it, needle sitting in the green when the system was healthy. Two gauges were dead. One had been smashed and repaired with wire.
 
-Valerius offered Eden a hand. Eden took it because refusing would make a different kind of scene. Valerius's grip was firm and dry.
+Felix pointed at the wire. "Recent."
 
-"You move like someone who has drilled more than this," Valerius said.
+Mira crouched. "Bad repair. Someone wanted it working, not safe."
 
-Eden brushed dirt from his knee. "I move like someone who fell."
+A woman carrying a bucket of valve parts paused to watch them. Lysette showed her badge and asked about night traffic.
 
-Valerius watched him for one more moment, then turned back to his place. Eden went back to the second row.
+The woman snorted. "Night? People come at night when they shouldn't. I've heard the chain move."
 
-His heart was steady, his hands were steady, and that was good. The lie had worked.
+"The gate chain?" Clara asked.
 
-Felix leaned in with a grin. "Beautiful fall. Very moving."
+"Not this one. Lower one. Near the old service walk." The woman shifted the bucket. "I told patrol. Patrol told me rivers make sounds."
 
-"Thank you," Eden said. "I think I cried." "Do it quieter."
+Mira wrote *lower chain / night movement / patrol ignored*.
 
-Rowan came over during the water break, still grinning. "You almost had him."
+The woman looked at the Hallowcrest crest on Lysette's coat. "You kids shouldn't be here."
 
-"No," Eden said. "You did, I saw it."
+Lysette's voice was polite. "We're not kids on paper."
 
-Clara handed Rowan his cup before he could keep talking. "Drink. And stop moving your shoulder when you lie."
+The woman gave her a tired smile. "Paper doesn't pull you out of water."
 
-"I'm not lying," Rowan said. "You are always lying a little," Clara said.
+She left.
 
-Rowan drank, then looked at her over the cup. "You stayed up last night fixing the banner cloth."
+Mira looked at Lysette.
 
-Clara's face warmed. "That was committee work." "It looked nice though," Rowan said.
+Lysette's mouth tightened. "Noted."
 
-Eden watched the dirt and gave them the mercy of not looking up.
+They followed the service walk.
 
-Felix leaned on the broom. "If they get married, I'm leaving the city."
+The lower channel was narrower, with slick steps cut into stone. Mana lamps in cage housings ran along the wall, every third one dead. The water below moved dark and fast, carrying leaves and oil sheen.
 
-"You are not invited," Clara said.
+Mira hated water she couldn't see through.
 
-Felix looked relieved. Okoru called the yard back into line before Rowan could make it worse. The last drills were simple blocks and short pushes. Eden took his turns, made the right mistakes, and earned no praise.
+She kept one hand on the rail.
 
-That was perfect. Near the end of class, Okoru made them hold the shield stance until arms shook. Sweat cooled fast in the wind. Eden kept his breathing even and his eyes on the line.
+Piers leaned over to look. "If I fall in, tell my story."
 
-Lysette stood at the yard edge with her folder, watching the rows. She was on committee duty, not in the drill, but she still looked like she could grade every foot out of place. When Okoru dismissed them, she walked over to Rowan first.
+"You're not dying in a ditch," Mira said.
 
-"You are favoring the shoulder," she said. "It's fine," Rowan said.
+"It's a channel."
 
-"It is not fine," Clara said at the same time.
+"A wet ditch."
 
-Lysette's eyes moved to the wrapped shoulder, then to Eden. "If he falls over, leave him. Tell me."
+Tomas held the form box tighter. "Please don't fall in any shape of ditch."
 
-"Yes," Eden said.
+Rowan walked on the outside, between them and the drop, without saying anything about it.
 
-Rowan looked offended. "Why am I being discussed like furniture?"
+Mira noticed.
 
-"Because furniture does not run into store rooms alone," Lysette said.
+She said nothing.
 
-Rowan had no answer for that. Eden picked up the straps before anyone could ask him another question.
+They reached the weir gate at noon.
 
-* * *
+It was bigger than Mira expected: two iron doors set into stone, chains thick as her wrist, a control wheel rusted in place. A mana-lamp housing hung above it, dead. Old flood numbers were painted on the wall and crossed out twice.
 
-After class, the squads broke into chores. Some carried racks back into the hall. Some swept the chalk lines. Eden took the long way around the yard with a bundle of practice straps because it gave him a reason to walk near the trees.
+A city worker sat on a crate nearby eating bread.
 
-The lake path lay below the wall, past the last stone post and the bare brush. He stopped when he saw the ground.
+Lysette showed her badge.
 
-The rain from earlier in the week had dried in most places, but the path near the trees was still soft. New boot marks cut across it. They came in from the side, not from the school steps, and went down toward the old lake store.
+"Discipline committee," she said. "Routine follow-up. Has this gate been serviced recently?"
 
-Eden crouched. The marks were deep at the heel and clean at the edge. Not students in school shoes. Not Rowan's wide steps, and someone heavier. Someone who had walked there recently enough that the mud had not broken down.
+The worker squinted. "No. That thing's been dead since before my kid was born."
 
-He put his own boot beside one print without pressing down. Bigger. He looked toward the store roof through the trees. He could not see anyone. He could not hear anyone.
+"Anyone come by at night?"
 
-That did not mean the path was empty. A crow called once from the wall and went quiet. The yard noise sounded far away now, softened by stone and trees. Eden stayed crouched one breath longer and listened for anything that did not belong: a branch moving back, cloth on bark, a boot on wet leaves.
+The worker chewed. "Kids. Drunks. Once a man asking about old bell lines."
 
-Nothing. He stood, shifted the straps on his shoulder, and walked back toward the hall like he had seen nothing.
+Mira stepped forward. "What did he look like?"
 
-He would not go down there now. Daylight, school grounds, too many eyes. But the marks were there in the mud, plain as a warning in the mud.
+The worker shrugged.
 
-And they had not been there before.
+"Normal," he said.
+
+Mira's pen paused.
+
+Normal.
+
+Again.
+
+"Coat?" she asked.
+
+"Dark."
+
+"Face?"
+
+The worker frowned, annoyed now at his own memory. "I don't... I know he had a voice like he was apologizing for something. That's all."
+
+A voice.
+
+Not a face.
+
+Mira wrote it down.
+
+Lysette asked two more questions. The worker gave two more useless answers.
+
+They moved away.
+
+At the edge of the gate yard, a maintenance board listed shift times in faded chalk. Mira copied them. The night slot was blank.
+
+Not empty.
+
+Erased.
+
+She rubbed the chalk dust between her fingers.
+
+Someone had wiped one line and left the rest.
+
+Lysette saw it. "Take a note, not a photo."
+
+"I know," Mira said.
+
+No one had easy cameras here. Patrol had a few heavy press units. Hallowcrest had none. Notes were still the fastest truth.
+
+Mira wrote the shift board down line by line. Her hand cramped. She switched the pencil to her other fingers and kept going.
+
+Eden stood watch while she wrote. He didn't hover. He just made sure no one came close enough to read over her shoulder.
+
+When a dockhand passed too near, Eden shifted his stance. Nothing aggressive. Just enough.
+
+The dockhand went around.
+
+Mira finished the last line.
+
+"Got it," she said.
+
+Eden nodded.
+
+Clara came over with a small packet. "Eat."
+
+Mira blinked. "What is it?"
+
+"Crackers. You get mean when you're hungry."
+
+"I get precise."
+
+"Precisely mean," Clara said.
+
+Mira took a cracker.
+
+It tasted like paper and salt.
+
+She ate it anyway.
+
+Her mana was fine. Her aura was steady. Her head still felt thin from staring at marks and numbers too long. Food helped the boring human parts.
+
+Clara was right.
+
+Annoying.
+
+Clara exhaled. "Same pattern."
+
+Felix looked at the dead lamp housing. "And same place type. Quiet. Old infrastructure. Easy to forget."
+
+Mira looked at the gate.
+
+Easy to forget.
+
+That was how cities killed people without calling it murder.
+
+Piers came back from the corner with Tomas.
+
+"Good news," Piers said. "No one suspects us."
+
+"Bad news," Tomas added. "There are missing posters."
+
+Mira's head snapped up.
+
+"Where?"
+
+Tomas pointed.
+
+A message board by the public pump. Three posters. Four. Five.
+
+Mira walked to it.
+
+Faces looked back at her.
+
+A dock runner. A laundress. A boy with a chipped tooth. A tram cleaner.
+
+Sera Iven.
+
+Mira read every name.
+
+She made herself read every name.
+
+The paper edges were torn the same way on two posters. Not weather. Not random.
+
+A clean tear at the bottom corner.
+
+The same corner.
+
+Mira touched the edge lightly.
+
+"Someone took the contact slips," she said.
+
+A city worker came by with a paste brush and a roll of new posters under his arm.
+
+Lysette stepped aside. "These are new?"
+
+"Every week," the worker said. He slapped paste on the board and pressed a fresh sheet over an older one. "More lately."
+
+Mira caught the edge before he covered it.
+
+"Wait."
+
+The worker frowned. "Hey."
+
+She pointed to the lower corner.
+
+The same tear.
+
+The worker looked. His frown softened into discomfort.
+
+"Yeah," he said. "I seen that. Thought it was kids."
+
+"Kids tear the same corner every time?" Felix asked.
+
+The worker had no answer.
+
+He went back to pasting.
+
+Mira's chest felt tight.
+
+Someone was not just taking people.
+
+Someone was tracking the notices.
+
+Checking which names stayed up.
+
+Which ones got replaced.
+
+Which faces the city was willing to forget.
+
+"System," she said.
+
+Lysette looked at her. "What?"
+
+"Not just a route," Mira said. "A system. They watch the city response."
+
+Eden's expression darkened.
+
+"Then they know when we're close," he said.
+
+The thought settled over all of them like cold river mist from below.
+
+Felix leaned in. "Or marked them."
+
+"Or counted them," Eden said.
+
+Mira looked at him.
+
+His eyes were on the torn corners.
+
+He looked like someone counting graves.
+
+A cold line went down Mira's back.
+
+She had maps. She had routes. She had marks.
+
+Now she had faces.
+
+Too many.
+
+She swallowed.
+
+For a second the paper blurred.
+
+She hated that.
+
+Mira Dosh did not blur.
+
+She breathed in through her nose and made the world sharp again.
+
+"Hey," Rowan said quietly.
+
+She looked up.
+
+He was holding out a cup of hot water from the pump station. Not tea. Just warm.
+
+"You're pale," he said.
+
+"I'm always pale."
+
+"More pale."
+
+Mira took the cup.
+
+Her fingers had been colder than she thought.
+
+"Thanks," she muttered.
+
+Rowan nodded. He didn't make it a speech.
+
+That was why she could stand him.
+
+Lysette gathered them by the channel rail.
+
+"Surface confirmed," she said. "The route points here. We don't touch the gate. We don't go in. We report and request patrol watch."
+
+Piers saluted. "Boring and alive."
+
+"Correct," Lysette said.
+
+They spent another hour on the edge of the district.
+
+Felix asked a crane operator about night bells. The operator said he heard one, thought he was tired, and went home.
+
+Clara asked a tea stall owner if anyone had come in confused, wet, or bleeding. The owner said two people in the last week. One had cried about a mother who wasn't there. One had forgotten where they lived.
+
+Same pattern.
+
+Lysette bought cheap tea from the stall to keep the questions polite. Piers tried to pay with the wrong coin and got lectured by the stall owner for five minutes.
+
+"That was valuable intelligence," Piers said after.
+
+"You learned money," Mira said.
+
+"Painfully."
+
+Eden came back from the lower walk with mud on his boots.
+
+"Anything?" Lysette asked.
+
+"More marks," he said. "On the service rail. Fresh scratches. Someone goes down there often."
+
+Mira looked at his boots.
+
+He had gone closer to the water than any of them.
+
+Of course he had.
+
+"Did you see anyone?" she asked.
+
+"No."
+
+"Did anyone see you?"
+
+Eden paused.
+
+"Maybe not."
+
+Mira wanted to hit him with her notebook.
+
+Lysette looked like she wanted the same.
+
+Clara just handed him a cloth. "Wipe your hands. The rail is rusty."
+
+Eden took it.
+
+"Thanks," he said.
+
+Mira watched the small exchange.
+
+Clara cared in simple lines. Eden accepted care like he didn't know where to put it.
+
+Romance was not her subject. Patterns were.
+
+But even she could see the pattern between Clara and Rowan when Rowan checked Clara's cup before his own. Easy. Quiet. No performance.
+
+She looked away before it made her chest ache.
+
+Mira looked at the missing posters one more time.
+
+She thought of the voice the worker had heard. Apologizing.
+
+She thought of Sera's missing face.
+
+She thought of a gate under a city that everyone had decided to forget.
+
+Her voice came out before she could make it dry.
+
+"I'm scared," she said.
+
+The squad went quiet.
+
+Mira hated the silence immediately.
+
+"I mean," she added, "statistically. This is bad."
+
+Clara stepped closer and bumped her shoulder gently. "It's okay to be scared."
+
+Mira stared at the water.
+
+"Scared makes me sloppy," she said.
+
+Eden looked at the gate.
+
+"Scared makes you careful," he said.
+
+Mira snorted. "When did you become wise?"
+
+"Bad hobbies," he said.
+
+Felix's mouth twitched.
+
+Lysette closed her notebook.
+
+"Good," she said. "Be scared. Be careful. Stay alive."
+
+The wind came off the water, cold and smelling of rust.
+
+Mira held the warm cup in both hands and watched the weir gate.
+
+Somewhere behind that iron, the route kept going.
+
+And now she knew it had enough faces to fill a wall.
+
+On the tram ride back, no one talked much.
+
+Piers fell asleep against the window. Tomas fell asleep against Piers. Rowan held the form box so it wouldn't slide off the seat. Clara watched the city pass with tired eyes.
+
+Mira kept her notebook open.
+
+She drew the route again from memory.
+
+Not because she needed to.
+
+Because if she stopped drawing, she would start seeing the faces.
+
+Lysette sat across from her.
+
+"You did good work," Lysette said.
+
+Mira shrugged. "I drew lines."
+
+"You found a pattern."
+
+Mira looked down at the page.
+
+The lines made a shape now. Not a fish. Not a snake.
+
+A throat.
+
+She closed the notebook.
+
+"Next time," she said, "I want to be wrong."
+
+Lysette's voice was quiet.
+
+"Me too."
+
+Eden stood by the tram door, one hand on the rail, watching the stations pass. His reflection in the glass looked like any other tired student.
+
+Mira knew better.
+
+She looked back at her closed notebook.
+
+Scared made her careful.
+
+She would be very careful.
+
+And if the thing under South Weir had a throat, she would help them find where to cut.
+
+The tram rattled over a bridge.
+
+Mira opened her notebook one last time and wrote a single line under the route.
+
+*South Weir = active.*
+
+Then she closed it.
+
+The city outside the window kept moving.
+
+Somewhere under it, so did the thing they were hunting.
+
+When they got off the tram, Mira looked back once at South Weir's direction. The district was already hidden by buildings. That did not make it gone. She tucked the notebook against her chest and walked faster. If the thing under the city wanted to count names, she would count faster.

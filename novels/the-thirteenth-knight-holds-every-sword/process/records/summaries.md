@@ -1,246 +1,102 @@
-# Summaries
-Kind: RECORD | Owns: one block per written chapter with tags (written by bk.py) | Not here: plans -> input/outline/
+# Chapter Summaries
+Kind: STATE
 
-## Arc 0 (Ch1-10, redesign 2026-12-17) - active canon
-Arc question: Can Eden keep a low profile in normal school life when a real case pulls his squad in?
-Arc answer: He can for now, but only by staying careful and keeping his secret.
+## Ch 1
+- Malam Minggu 1 Nov PR 112, Tallow Row Norhaven: hooded stranger (Eden, identitas rahasia) membunuh makhluk penyamar bentuk gadis; Corby selamat/lari; Eden mengambil exchange duty sheet + Registry staff card.
+- Pagi Senin 2 Nov PR 112, Hallowcrest rooftop: Eden Wren (Year 5, 18) tertangkap bolos oleh Lysette Hollen (Year 5, Student Council/Vice President, 18) lalu dipaksa masuk Aevum Doctrine and Field Law.
+- Fakta aktif: Ashenford, Wystan, Norhaven, mana lamp, winter market, Aevum/Aevaseed disebut publik-safe di kelas; [Exa]/[Inead] tidak muncul.
+world: Tallow Row alley/mana lamp + Hallowcrest roof garden + disiplin/kelas Year 5 | hook: Lysette memaksa Eden masuk Aevum Doctrine and Field Law besok; jejak duty sheet + Registry card + Corby masih terbuka | open: THR-ARC0-VEIL, THR-ARC0-EDEN-SECRET | debts: identitas hooded stranger belum terbongkar; Corby lolos | knows: Lysette tahu Eden bolos/cedera ringan; Eden tahu pola penyamar suara/wajah | first-use: Tallow Row, exchange duty sheet, Registry staff card, Aevum Doctrine and Field Law, Observatory roof garden
 
-- Ch1 (Sat 31 Oct PR 112, pov: thug/girl then man/eden): In a backstreet off-grounds, thugs corner a girl who is bait; a man appears (Eden, unnamed in public) and kills the Veil when it reveals. No public witnesses. Next morning Lysette catches Eden sleeping/skipping on Hallowcrest roof and decides to watch him.
-- Ch2 (Sun 1 Nov PR 112, pov: eden): Mana orb/class/job routine. Okoru assigns Squad Nine (Rowan rank 12, Clara rank 48, Piers, Eden rank 88, Mira, Tomas). Lysette supervises and watches Eden's attendance. Gear uses Vault Cards.
-- Ch3 (Mon 2 Nov PR 112, pov: eden): Vault Card drill: Heaven Vault dimension storage (not locker/physical box), card shows item picture+name, summon by listed holder + spoken seal word + free hand. Emergency notice interrupts.
-- Ch4 (Tue 3 Nov PR 112, pov: lysette): Campus officer found murdered (human crime). Lysette's squad exposed by patrol-log audit/route-kit custody. Okoru assigns Squad Nine to assist supervised legwork.
-- Ch5 (Wed 4 Nov PR 112, pov: clara): Route retrace finds mundane discrepancies (missing log page, oil-smudge trail, broken cuff button, timing gap). Witness tip points off-grounds.
-- Ch6 (Thu 5 Nov PR 112, pov: eden): Off-grounds tram depot check. Eden secretly fights Veil #2 (black lance/armor), uses aura and feels mana fatigue; no public learns. Squad finds torn ledger scrap/boot marks tied to supply-key smuggling/blackmail.
-- Ch7 (Fri 6 Nov PR 112, pov: lysette): Interviews narrow suspects with service-key access. Lysette uses calm authority/Tenet pressure control; Eden gives quiet timing clue. Lead points to contractor Rellan Voss/riverside route.
-- Ch8 (Sat 7 Nov PR 112, pov: eden): Off-grounds riverside workshed. Eden secretly fights Veil #3 before squad arrives; uses field gear (movement) vs practice armor (protection) tradeoff and aura cost. No public learns. Smuggling exchange point confirmed.
-- Ch9 (Sun 8 Nov PR 112, pov: rowan): Evidence proves human culprit Rellan Voss killed officer during blackmail confrontation over stolen service-key copies/smuggled supplies. Campus police arrest him. Lysette's squad cleared.
-- Ch10 (Mon 9 Nov PR 112, pov: eden): Case closed, routine returns. Gear returned via vault cards to Heaven Vault dimension. Lysette still watches Eden's attendance; Eden keeps Thirteenth secret and all Veil fights private.
+## Ch 2
+- Selasa 3 Nov PR 112, Hallowcrest: Lysette memaksa Eden masuk kelas Aevum Doctrine and Field Law (Year 5); Eden duduk di kursi jendela yang disimpan Lysette.
+- Sore di yard: Squad Nine latihan kontrol (Rowan, Clara, Piers, Mira, Tomas; Lysette supervisor; Felix hadir di pinggir). Eden menahan diri tapi sekali slip menunjukkan kontrol.
+- Papan pengumuman memuat kasus orang exchange hilang terkait Tallow Row; Eden menyimpan duty sheet/card rahasia.
+world: prosedur sekolah Aevum Doctrine and Field Law (Year 5) + yard drill Squad Nine | hook: rumor orang exchange hilang di rute Tallow Row mengarah ke kasus berikutnya | open: THR-ARC0-CORBY, THR-ARC0-DUTY-SHEET, THR-ARC0-VEIL, THR-ARC0-EDEN-SECRET | debts: identitas hooded stranger; isi duty sheet/card belum dibaca tuntas | knows: Lysette sadar Eden menahan diri; Felix mencurigai cara Eden menghitung gerak | first-use: Squad Nine yard line, Aevum Doctrine and Field Law class, notice board missing exchange worker
 
-## Notes
-- Veil fights in Arc 0: #1 Ch1 backstreet (off-grounds), #2 Ch6 tram depot (off-grounds), #3 Ch8 riverside workshed (off-grounds). No Veil inside guarded school grounds. No public Veil knowledge.
-- Arc 2 continuity note (owner): Eden and Lysette are already acquainted since Arc 1/rooftop; Lysette still has Eden's mother's handkerchief from pre-Ch1 rooftop moment (lent by Eden, not yet returned); Arc 2 handles return/callback and Ch66 flashback explains origin.
-- Arc 2 planning reconcile (2026-12-17): Arc 2 renumbered to Ch55-Ch100 (A2-55..A2-100). Added full plotline/cards + romance/family/power/battle ledgers. Ch65 includes winter-holiday Silverfell flashback clue; Ch66 is Lysette POV rooftop-handkerchief flashback (~1 month before Ch1, early Oct PR 112, not first meet; Rowan likes Clara and plans to ask her to Winter Ball later) -> explains why Lyss notices/checks Eden in Ch1. Ch91-93 Silverfell visit + Gold Hearth/Wystan/Duke/Liora toast. Argentine reader clues allowed (not too strict); public declaration Arc 3 Ch150 provisional.
+## Ch 3
+- Rabu 4 Nov PR 112, Norhaven: Lysette dan Eden memeriksa exchange office; menemukan duty sheet Tallow Row dengan stempel Registry staff card palsu/tidak sah dan nama Corby.
+- Di lane belakang tea warehouse, Corby kabur; Felix membaca ambush dan men-disable penyerang. Bukti route slip/stamp pad didapat, tapi duty sheet/card dan Corby lolos.
+- Saksi ambush tidak bisa mengingat wajah pemberi perintah.
+world: prosedur investigasi dokumen kota (exchange office, carbon copy, telepon/radio, cap stempel) | hook: route mark mengarah ke North Lantern; Corby masih buron | open: THR-ARC0-CORBY, THR-ARC0-DUTY-SHEET, THR-ARC0-VEIL, THR-ARC0-EDEN-SECRET | debts: Corby lolos; duty sheet/card belum kembali; identitas wajah kosong | knows: Lysette tahu Eden mengenali pola salah itu; Felix curiga | first-use: exchange office procedure, Registry staff card stamp, North Lantern route mark
 
-## Arc 1 Planning (locked 2026-12-17)
-- Arc 1 plan reconciled to Arc 0 canon: active post-Arc 0 timeline (starts Tue 10 Nov PR 112), Winter Ball retained (no lamp plot), missing-person case + Wall camp nest, reader reveal at A1-08, victims renamed (Perrin Lott/Oren Vell) to avoid Squad Nine collision, no first-meeting/handkerchief, Vault/Veil/Witness rules aligned.
-- Arc 1 (Ch11-Ch54/A1-11..A1-54) drafted complete: missing-student trail -> Winter Ball terror -> Wall-camp nest. Ch18 reader reveal (Eden is hooded man/Thirteenth) held; characters do not learn. Tharn unfought/still out there, Ilsabet gone, Perrin Lott found alive; Lysette/Felix hold unnamed secrets. All chapters strict-checked; releases Ch1-20/30/40/50/54 published (by opencode).
+## Ch 4
+- Kamis 5 Nov PR 112, winter market Norhaven: tim mengikuti route Corby dan mewawancarai Nerrin; saksi melihat wajah berubah saat mana lamp flicker.
+- Ember gang bentrok dengan patrol kota (WAR-001 S). B1: Eden melindungi Nerrin. B2: Rowan menahan bread lane, tim evakuasi warga.
+- Pasar rusak, korban selamat; Eden luka kecil.
+world: winter market/logistik kota + respons darurat sipil (WAR-001 S) | hook: saksi konfirmasi wajah berubah saat lampu mati; route menuju North Lantern makin nyata | open: THR-ARC0-CORBY,THR-ARC0-DUTY-SHEET,THR-ARC0-VEIL,THR-ARC0-EDEN-SECRET | debts: Corby belum tertangkap; wajah-kosong belum dijelaskan | knows: Nerrin lihat perubahan wajah; tim lihat pola insiden | first-use: WAR-001 Norhaven street break, winter market evac route
 
-## Ch 11 - Off-grounds Veil killed; hooded man in black armor
-- date: night of Tue 10 Nov to Wed 11 Nov; pov: corby (scene 1), eden (scene 2); type: battle
-- beat: Off-grounds robbery turns wrong; exchange-coat figure is a Veil; hooded man in black armor kills it. Eden keeps the exchange sheet as private unease.
-hook: normal morning; Eden keeps the sheet as private unease | open: missing-student case seeded | debts: exchange sheet | knows: reader sees hooded man, not identity | first-use: none
+## Ch 5
+- Jumat 6 Nov PR 112, evidence room Hallowcrest: Lysette dan Eden memeriksa Registry staff card, route slip, stamp pad.
+- Card menunjukkan suhu abnormal/frost tipis dan memicu alarm minor; Lysette mengisolasi bukti dan menyalin data.
+- Lysette mencurigai Eden tahu lebih banyak; mereka sepakat lanjut prosedur.
+world: prosedur evidence room 1980+mana (log, radio/telepon, detektor, isolasi bukti) | hook: card bereaksi dingin; rute North Lantern jadi target berikutnya | open: THR-ARC0-CORBY,THR-ARC0-DUTY-SHEET,THR-ARC0-VEIL,THR-ARC0-EDEN-SECRET | debts: sumber anomali belum diketahui | knows: Lysette punya bukti anomali; Eden sadar bahaya | first-use: evidence room protocol, ash-frost indicator on card
 
-## Ch 12 - Eden stays invisible while the ball season starts
-- date: Wed 11 Nov; pov: eden; type: calm
-- beat: a normal school day stays normal on the surface -> Eden stays invisible while the ball season starts
-hook: none (end on normal routine). | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
 
-## Ch 13 - it points to a missing student
-- date: Thu 12 Nov (night); pov: eden; type: mystery
-- beat: Eden thinks the sheet is only odd loot -> it points to a missing student
-hook: one name on the sheet is a Year 5 student who did not show up today. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
+## Ch 6
+- Sabtu 7 Nov PR 112, depot Norhaven: Lysette, Eden, Mira, Piers, Tomas menyergap jalur drop. Wajah-wrong penyamar muncul, bertarung, lalu kabur.
+- Lysette menembak/menahan; Eden menahan serangan; peta rute ke North Lantern back street diamankan.
+world: depot/drop network Norhaven (yard, loading arm, crate route) | hook: peta lingkari North Lantern back street | open: THR-ARC0-VEIL,THR-ARC0-DUTY-SHEET,THR-ARC0-EDEN-SECRET | debts: penyamar lolos; identitas Eden nyaris terbaca | knows: Lysette melihat wajah slip | first-use: depot drop node, North Lantern route sketch
 
-## Ch 14 - one signature looks copied
-- date: Fri 13 Nov; pov: eden; type: calm
-- beat: ball prep looks routine -> one signature looks copied
-hook: Pella's signature is too neat, like a copy. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
+## Ch 7
+- Minggu 8 Nov PR 112, Hallowcrest: debrief Squad Nine. Lysette menyusun rencana North Lantern untuk Senin malam; Harrow memberi inquiry notice.
+- Eden menolak buka rahasia; Lysette menuntut kejujuran setelah misi.
+world: batas institusi sekolah/patroli + prosedur inquiry/report | hook: operasi North Lantern besok malam; inquiry sekolah | open: THR-ARC0-VEIL,THR-ARC0-EDEN-SECRET,THR-ARC0-DUTY-SHEET | debts: Eden belum jujur; penyamar masih bebas | knows: tim tahu rencana node North Lantern | first-use: inquiry notice, patrol plan
 
-## Ch 15 - the slip and receipt carry the same clerk's hand
-- date: Sat 14 Nov; pov: lysette; type: mystery
-- beat: Lysette trusts the office -> the slip and receipt carry the same clerk's hand
-hook: the clerk asks, "Do you want the original back?" | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
+## Ch 8
+- Senin 9 Nov PR 112 malam, North Lantern: umpan suara memancing penyamar wajah-pinjaman. Eden duel sengit; tim masuk saat chaos pecah.
+- Clara menyelamatkan Eden dari shock-stick; Rowan menahan lane; Mira/Tomas/Piers mengendalikan evakuasi; Lysette memimpin. Penyamar kabur ke arah lamp depot road.
+world: North Lantern night infrastructure (mana lamp, tram, radio, crowd control) | hook: penyamar terluka kabur ke lamp depot road | open: THR-ARC0-VEIL,THR-ARC0-EDEN-SECRET | debts: target belum tertangkap | knows: North Lantern node terkonfirmasi | first-use: North Lantern node, sound bait, mana flare
 
-## Ch 16 - the supervisor is a Veil wearing a dead grandmother's voice and the hooded man kills it
-- date: Sat 14 Nov (night); pov: arlo; type: battle
-- beat: a night shift at the exchange -> the supervisor is a Veil wearing a dead grandmother's voice and the hooded man kills it
-hook: the "answered" line. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
+## Ch 9
+- Senin 9 Nov PR 112 malam, setelah North Lantern: pengejaran ke iron yard. Lysette memimpin dan bertarung dekat; sisa gang ditangkap/diusir; borrowed-face lolos setelah menjatuhkan rak pipa.
+- Eden terluka; Lysette mengikat perban (HEART-01). Tim memutuskan tutup sisi manusia besok.
+world: iron yard/lamp depot road + penanganan luka lapangan | hook: target lolos tapi terluka; sisi manusia akan ditutup | open: THR-ARC0-CORBY,THR-ARC0-VEIL,THR-ARC0-EDEN-SECRET | debts: borrowed-face belum tertangkap | knows: tim tahu darah/anomali bukan normal | first-use: iron yard/lamp depot road
 
-## Ch 17 - Rowan must fetch the lamps alone from the lake store tonight
-- date: Mon 16 Nov; pov: eden; type: calm
-- beat: a drill and a draw -> Rowan must fetch the lamps alone from the lake store tonight
-hook: Rowan goes to the lake store alone tonight. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 18 - Rowan survives lake-store Veil; reader learns hooded man is Eden
-- date: Mon 16 Nov (night); pov: rowan (scene 1), eden (scene 2); type: battle
-- beat: Rowan fights a Veil with a carrying pole, summons [Sunward] once he can breathe, and the hooded man finishes it. Alone after, Eden removes armor and the reader learns he is the hooded man/Thirteenth; characters do not learn.
-hook: new brass lock on the store door, fitted from outside | open: Eden identity known to reader only | debts: store lock / who fitted it | knows: reader=Eden is Thirteenth; characters=no | first-use: [Sunward] (Rowan), [Umra]/[Exa] shadow call shown
-
-## Ch 19 - Ysolde files Form 13-B and now holds the routes
-- date: Tue 17 Nov; pov: eden; type: mystery
-- beat: a polite secretary visits -> Ysolde files Form 13-B and now holds the routes
-hook: "Ysolde files a sealed form for things the public is not told." | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 20 - a crushed e ties them to one machine but her mother forbids her
-- date: Wed 18 Nov; pov: lysette; type: emotional
-- beat: Lysette thinks the letters are a school matter -> a crushed e ties them to one machine but her mother forbids her
-hook: the warrant needs a Crown Police countersignature. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 21 - he loses to Valerius on purpose and boot marks appear on the lake path
-- date: Thu 19 Nov; pov: eden; type: calm
-- beat: Eden keeps his cover in class -> he loses to Valerius on purpose and boot marks appear on the lake path
-hook: new boot marks on the lake path. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 22 - Oren Vell is found and says the captives went south
-- date: Fri 20 Nov; pov: lysette; type: mystery
-- beat: the store room looks empty -> Oren Vell is found and says the captives went south
-hook: Perrin Lott was taken south. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 23 - Oren Vell names Perrin Lott and the captors want faces
-- date: Sat 21 Nov; pov: eden; type: mystery
-- beat: the sergeant sees runaways -> Oren Vell names Perrin Lott and the captors want faces
-hook: "Some faces are already ready." | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 24 - Strent shows kindness and Oren Vell will not explain south
-- date: Sun 22 Nov; pov: eden; type: comic
-- beat: a comic walk to the infirmary -> Strent shows kindness and Oren Vell will not explain south
-hook: Clara asks Oren Vell what "south" means, and Oren Vell will not say. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 25 - Corby is found with a black card and gives a statement that includes Fine
-- date: Tue 24 Nov; pov: felix; type: mystery
-- beat: Felix runs a family errand -> Corby is found with a black card and gives a statement that includes Fine
-hook: an Ember sees Felix's school pin. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 26 - he notes trained footwork and a snow memory he cannot place
-- date: Wed 25 Nov; pov: valerius; type: emotional
-- beat: Valerius closes the lake and tests Eden -> he notes trained footwork and a snow memory he cannot place
-hook: the snow memory of a lodge he cannot place. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 27 - the records show her name was used after she vanished
-- date: Thu 26 Nov; pov: eden; type: mystery
-- beat: a dead operator's file is only a file -> the records show her name was used after she vanished
-hook: "Someone is using dead people's names." | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 28 - the guest list reprints the eleven drop-box names and the crushed e is on the Committee ma
-- date: Fri 27 Nov to Thu 3 Dec; pov: eden; type: calm
-- beat: Ball prep is dull -> the guest list reprints the eleven drop-box names and the crushed e is on the Committee machine
-hook: the crushed e on the Committee typewriter. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 29 - a sack holds cracked stone chips, a fire starts and Clara's water stops it
-- date: Fri 4 Dec; pov: eden; type: comic
-- beat: a Ball-week bake -> a sack holds cracked stone chips, a fire starts and Clara's water stops it
-hook: the steward asks which supplier. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 30 - the king keeps it as bait and Merrow learns which hall holds the lamps
-- date: Mon 7 Dec; pov: valerius; type: political
-- beat: ministers want the Ball cancelled -> the king keeps it as bait and Merrow learns which hall holds the lamps
-hook: Merrow writes the answer on a card. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 31 - he refuses Seraphine, Lysette erases a name and says she will know where to find him
-- date: Tue 8 Dec; pov: eden; type: romance
-- beat: Eden wants to stay unseen -> he refuses Seraphine, Lysette erases a name and says she will know where to find him
-hook: Lysette: "Then I will know where to find you." | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 32 - a Pale patch kills locks and charge stones and the plan is a sealed charge under the ball 
-- date: Wed 9 Dec (night); pov: an ember (Tolan Cask); type: battle
-- beat: the Ashen cell guards its plan -> a Pale patch kills locks and charge stones and the plan is a sealed charge under the ball hall
-hook: the second route crossed out. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 33 - Lysette sees the shaft is a local bomb and the drain's routine second signature is a weak 
-- date: Thu 10 Dec; pov: lysette; type: mystery
-- beat: the police copy looks like a plan -> Lysette sees the shaft is a local bomb and the drain's routine second signature is a weak point
-hook: the old glass hall is the target. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 34 - a fire order pulls the posts, the Veils come through the drain and the atrium falls
-- date: Sat 12 Dec; pov: lysette; type: battle
-- beat: Lysette goes up for air -> a fire order pulls the posts, the Veils come through the drain and the atrium falls
-hook: the atrium falls to the cell. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 35 - Seraphine's swap saves one and the Veils fall back to the north lane
-- date: Sat 12 Dec; pov: seraphine; type: battle
-- beat: hostages at a Veil's blade -> Seraphine's swap saves one and the Veils fall back to the north lane
-hook: Ilsabet and her Veils fall back to the north lane to guard the fuse. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 36 - Eden spares Ilsabet and cuts it and Felix sees a hood from a window
-- date: Sat 12 Dec (late); pov: felix; type: battle
-- beat: the fuse burns toward the shaft -> Eden spares Ilsabet and cuts it and Felix sees a hood from a window
-hook: Felix saw. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 37 - the school tightens the drain and posts and Eden keeps rank 8
-- date: Mon 14 to Fri 18 Dec; pov: eden; type: calm
-- beat: finals week -> the school tightens the drain and posts and Eden keeps rank 8
-hook: winter break; Felix stays. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 38 - a gruff parcel comes, Felix asks about the fever night, Eden lies, and a letter names the 
-- date: Sat 19 to Tue 22 Dec; pov: eden; type: emotional
-- beat: an empty school -> a gruff parcel comes, Felix asks about the fever night, Eden lies, and a letter names the Southern Wall camp
-hook: the letter names the Southern Wall camp. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 39 - the Crown Police take Corby's statement and nothing more, but Strent's true signature prov
-- date: Wed 23 Dec; pov: lysette; type: emotional
-- beat: Lysette expects an inquiry -> the Crown Police take Corby's statement and nothing more, but Strent's true signature proves the log was forged and clears him
-hook: the Wall order. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 40 - a graft patient shows that graft marks are scar lines and says south
-- date: Mon 28 Dec to Sun 3 Jan; pov: clara; type: emotional
-- beat: a quiet family clinic -> a graft patient shows that graft marks are scar lines and says south
-hook: a graft patient says "south". | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 41 - he finds the burnt coat of the bake on the camp's fire marshal and is ordered to watch him
-- date: Mon 4 Jan; pov: eden; type: calm
-- beat: Eden arrives to stay boring -> he finds the burnt coat of the bake on the camp's fire marshal and is ordered to watch him, while the Choir shows that a summon by card fails without the spoken seal word
-hook: the camp's cistern is sealed. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 42 - Rowan holds with only the kit already drawn and the hooded man cuts a relay so the Choir b
-- date: Tue 5 Jan; pov: rowan; type: battle
-- beat: the south face under the Choir's silence -> Rowan holds with only the kit already drawn and the hooded man cuts a relay so the Choir breaks for a minute
-hook: a cistern door. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 43 - the king orders the cistern opened and sends Eden's squad to it
-- date: Thu 7 Jan; pov: rowan; type: comic
-- beat: an inspection meant to show nothing -> the king orders the cistern opened and sends Eden's squad to it
-hook: "Take care of the camp." | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 44 - the squad breaks the Choir node and the hooded man closes the sprout, but the water runs d
-- date: Sat 9 Jan; pov: rowan; type: battle
-- beat: a sealed cistern -> the squad breaks the Choir node and the hooded man closes the sprout, but the water runs deeper
-hook: a deeper nest. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 45 - a quartermaster's card is missing
-- date: Mon 11 Jan; pov: eden; type: comic
-- beat: ration week -> a quartermaster's card is missing
-hook: whose card. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 46 - Lysette's Witness shows his face is a Veil's
-- date: Wed 13 Jan; pov: lysette; type: battle
-- beat: a loved sergeant -> Lysette's Witness shows his face is a Veil's
-hook: the groundskeeper. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 47 - Felix pulls two men out and Perrin Lott's sealed cell is found
-- date: Fri 15 Jan; pov: felix; type: emotional
-- beat: a night barracks fire -> Felix pulls two men out and Perrin Lott's sealed cell is found
-hook: Perrin Lott's sealed cell is found at the north lane. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 48 - the quartermaster's ledger shows the groundskeeper is a Veil
-- date: Tue 19 to Fri 22 Jan; pov: eden; type: mystery
-- beat: a missing card -> the quartermaster's ledger shows the groundskeeper is a Veil
-hook: the store seal is broken from inside. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 49 - Lysette sees Eden on the wall, and she and Rowan part as friends
-- date: Sat 23 Jan; pov: eden; type: emotional
-- beat: the night before the storm -> Lysette sees Eden on the wall, and she and Rowan part as friends
-hook: the storm of the Choir. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 50 - Felix's Trail proves he is a Veil
-- date: Tue 26 Jan; pov: felix; type: battle
-- beat: Bram is a trusted knight -> Felix's Trail proves he is a Veil
-hook: the Choir peak. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 51 - forty people leave the yard and Felix holds the corridor with a shield he did not bring
-- date: Wed 27 Jan; pov: felix; type: battle
-- beat: the Choir peaks -> forty people leave the yard and Felix holds the corridor with a shield he did not bring
-hook: Harrow's graft swells. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 52 - Eden holds Tharn's nest mouth as the Thirteenth in front of the reader
-- date: Thu 28 Jan; pov: eden; type: battle
-- beat: the reader already knows who he is -> Eden holds Tharn's nest mouth as the Thirteenth in front of the reader
-hook: from the wall, a figure Lysette cannot name. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 53 - Perrin Lott is alive and Harrow dies saying the council is watching
-- date: Thu 28 Jan (night); pov: eden; type: battle
-- beat: a sealed cell -> Perrin Lott is alive and Harrow dies saying the council is watching
-hook: the council's letter. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
-
-## Ch 54 - the nest is counted closed with Tharn unfought and still out there, Ilsabet is gone, and L
-- date: Fri 29 Jan to Mon 1 Feb; pov: eden; type: calm
-- beat: the morning after -> the nest is counted closed with Tharn unfought and still out there, Ilsabet is gone, and Lysette and Felix each hold a secret they do not name
-hook: arc 2. | open: arc-1 active | debts: per state/threads | knows: per reveal gates | first-use: per chapter
+## Ch 10
+- Selasa 10 Nov PR 112: Squad Nine menangkap Corby di canal lane. Corby mengaku dipakai orang berwajah biasa yang tak bisa diingat; kartu/stamp dari orang itu.
+- Laporan resmi menutup sisi manusia. Lysette menemukan nama Sera Iven (North Lantern) di slip missing person. Eden memilih tetap di tim.
+world: prosedur penutupan kasus manusia vs anomali (report/stamp/slip missing person) | hook: Sera Iven hilang -> Arc 1 | open: THR-ARC0-VEIL,THR-ARC0-MISSING,THR-ARC0-EDEN-SECRET | debts: identitas borrowed-face masih misteri | knows: Corby ingat cloak di alley; Lysette curiga | first-use: canal lane arrest, Sera Iven name
+Ch 11 (The Masked Hunt) — date: Wed 11 Nov PR 112 | id: A1-01 | pov: Eden | type: covert-action+war-scene | goal: hunt borrowed-face cell | conflict: mimic cell | turn: Corvine cameo pins target | payoff: cell broken, evidence partial | hook: Sera Iven voice used | htype: threat | thread: THR-ARC0-VEIL | reveal: none | new: 13th Vigil method | stakes: identity leak risk | romance: ROM-001 2->2 | comedy: dry | world: covert night procedure (70/30 Known->New) | card: place=Norhaven canal/off-grounds; foe=borrowed-face cell; stakes=witness+evidence; clock=before dawn; beats=umban>cordon>strike>vanish; new=shadow-soldier cordon | phases=probe>escalate>low>turn>finish>aftermath | cost=mana/aura drain
+Ch 12 (Missing Slip) — date: Thu 12 Nov PR 112 | id: A1-02 | pov: Lysette | type: investigation | goal: file Sera Iven lead | conflict: admin limit | turn: name in two logs | payoff: case thread opened | hook: lantern shop | htype: clue | thread: THR-ARC0-MISSING | reveal: none | new: admin paperwork flow | stakes: authority limit | romance: ROM-001 2->2 | comedy: Piers forms | world: school/city admin (70/30 Known->New)
+Ch 13 (The Lantern Shop) — date: Fri 13 Nov PR 112 | id: A1-03 | pov: Eden | type: investigation+action | goal: inspect lantern shop | conflict: lookout ambush | turn: struggle signs | payoff: residue found | hook: witness room | htype: threat | thread: THR-ARC0-MISSING | reveal: none | new: lantern shop mana-lamp service | stakes: lookout escapes | romance: ROM-001 2->2 | comedy: bell rope | world: shop infrastructure (70/30 Known->New) | card: place=lantern shop; foe=human lookout; stakes=clue; clock=before patrol; beats=search>ambush>disarm>escape; new=oil lamp hazard | phases=probe>escalate>low>turn>finish>aftermath | cost=minor bruise
+Ch 14 (Witness Room) — date: Sat 14 Nov PR 112 | id: A1-04 | pov: Clara | type: investigation+heart | goal: interview witness | conflict: memory slip | turn: sister face forgotten | payoff: missing-faces pattern | hook: tram route | htype: horror | thread: THR-ARC0-MISSING | reveal: none | new: witness procedure | stakes: unreliable memory | romance: ROM-002 2->2 | comedy: wrong tea | world: clinic/witness (70/30 Known->New)
+Ch 15 (Under the Tram) — date: Mon 16 Nov PR 112 | id: A1-05 | pov: Felix | type: action+investigation | goal: track tram route | conflict: saboteur | turn: map scrap | payoff: access panel found | hook: two logs | htype: clue | thread: THR-ARC0-VEIL | reveal: none | new: tram maintenance underworks | stakes: alarm | romance: ROM-003 0->0 seed | comedy: conductor | world: tram infrastructure (70/30 Known->New) | card: place=under tram; foe=saboteur; stakes=map; clock=tram arrival; beats=track>spot>fight>alarm; new=service panel | phases=probe>escalate>low>turn>finish>aftermath | cost=noise
+Ch 16 (The Two Logs) — date: Tue 17 Nov PR 112 | id: A1-06 | pov: Lysette | type: investigation | goal: reconcile logs | conflict: duplicate identity | turn: same signature twice | payoff: admin contradiction | hook: canteen rumor | htype: clue | thread: THR-ARC0-MISSING | reveal: none | new: archive/log office | stakes: false trail | romance: ROM-001 2->2 | comedy: misfile | world: archive (70/30 Known->New)
+Ch 17 (Canteen Noise) — date: Wed 18 Nov PR 112 | id: A1-07 | pov: Eden | type: school+social | goal: keep cover | conflict: rumors | turn: wrong-face blink | payoff: squad bonds | hook: backstairs | htype: unease | thread: THR-ARC0-EDEN-SECRET | reveal: none | new: canteen routine | stakes: suspicion | romance: ROM-001 2->3 | comedy: tray chaos | world: school canteen (70/30 Known->New)
+Ch 18 (Backstairs) — date: Thu 19 Nov PR 112 | id: A1-08 | pov: Lysette | type: action | goal: follow suspect | conflict: stair ambush | turn: no-blink suspect | payoff: capture | hook: Mawgate name | htype: threat | thread: THR-ARC0-VEIL | reveal: none | new: service stairs | stakes: no confession | romance: ROM-001 3->3 | comedy: stuck door | world: old stairwells (70/30 Known->New) | card: place=backstairs; foe=suspect; stakes=capture; clock=escape window; beats=tail>corner>fight>capture; new=tight stair combat | phases=probe>escalate>low>turn>finish>aftermath | cost=knife cut
+Ch 19 (The Mawgate Rumor) — date: Fri 20 Nov PR 112 | id: A1-09 | pov: Eden | type: investigation | goal: decode map | conflict: unknown name | turn: Mawgate marked | payoff: new target | hook: night watch | htype: clue | thread: THR-ARC0-VEIL | reveal: none | new: undercity map culture | stakes: unknown route | romance: ROM-001 3->3 | comedy: Rowan names lines | world: undercity map (70/30 Known->New)
+Ch 20 (Night Watch) — date: Sat 21 Nov PR 112 | id: A1-10 | pov: Eden | type: action | goal: test night route | conflict: borrowed-face scout | turn: mimic Lysette voice | payoff: scout retreats | hook: South Weir | htype: horror | thread: THR-ARC0-VEIL | reveal: none | new: night watch routes | stakes: secret strain | romance: ROM-001 3->3 | comedy: none | world: night watch (70/30 Known->New) | card: place=night route; foe=borrowed-face scout; stakes=secrecy; clock=patrol pass; beats=bait>duel>pin>retreat; new=voice lure | phases=probe>escalate>low>turn>finish>aftermath | cost=mana/aura drain | weekend: ok
+Ch 21 (Lead to South Weir) — date: Mon 23 Nov PR 112 | id: A1-11 | pov: Mira | type: investigation | goal: confirm South Weir lead | conflict: false posters | turn: tear pattern | payoff: route confirmed | hook: weir gate | htype: clue | thread: THR-ARC0-MISSING | reveal: none | new: weir edge district | stakes: public panic | romance: ROM-002 2->2 | comedy: deadpan | world: industrial water edge (70/30 Known->New)
+Ch 22 (The Weir Gate) — date: Tue 24 Nov PR 112 | id: A1-12 | pov: Rowan | type: action | goal: inspect weir gate | conflict: smugglers | turn: hidden scratches | payoff: access found | hook: clinic shift | htype: threat | thread: THR-ARC0-VEIL | reveal: none | new: weir gate mechanics | stakes: injury risk | romance: ROM-002 2->2 | comedy: Piers wet | world: weir gate (70/30 Known->New) | card: place=weir gate; foe=smugglers; stakes=access; clock=water flow; beats=inspect>ambush>hold>retreat; new=gate lock scratches | phases=probe>escalate>low>turn>finish>aftermath | cost=bruises
+Ch 23 (Clara's Shift) — date: Wed 25 Nov PR 112 | id: A1-13 | pov: Clara | type: medical+social | goal: treat panic cases | conflict: overload | turn: same wrong mother story | payoff: pattern confirmed | hook: weir break | htype: horror | thread: THR-ARC0-MISSING | reveal: none | new: clinic load response | stakes: burnout | romance: ROM-002 2->3 | comedy: chair too small | world: clinic (70/30 Known->New)
+Ch 24 (The Weir Break) — date: Thu 26 Nov PR 112 | id: A1-14 | pov: Eden | type: battle+war-scene | goal: break weir cell | conflict: cell+crowd | turn: reflection mimic | payoff: cell broken | hook: after water | htype: threat | thread: THR-ARC0-VEIL | reveal: none | new: weir night operation | stakes: civilians | romance: ROM-001 3->3 | comedy: wrong whistle | world: weir infrastructure (70/30 Known->New) | card: place=South Weir; foe=borrowed-face cell+smugglers; stakes=civilians+evidence; clock=flood gate; beats=cordon>clash>rescue>break; new=water reflection lure | phases=probe>escalate>low>turn>finish>aftermath | cost=team fatigue
+Ch 25 (After the Water) — date: Fri 27 Nov PR 112 | id: A1-15 | pov: Lysette | type: aftermath | goal: sort evidence | conflict: wet chaos | turn: rat then clue | payoff: next route | hook: Rowan guard | htype: unease | thread: THR-ARC0-VEIL | reveal: none | new: post-incident admin | stakes: lost evidence | romance: ROM-001 3->3 | comedy: wet uniforms | world: admin (70/30 Known->New)
+Ch 26 (Rowan's Wall) — date: Sat 28 Nov PR 112 | id: A1-16 | pov: Rowan | type: action | goal: protect evac lane | conflict: ambush | turn: split pressure | payoff: evac succeeds | hook: quiet report | htype: threat | thread: THR-ARC0-VEIL | reveal: none | new: warehouse evacuation | stakes: civilians | romance: ROM-002 3->3 | comedy: apologizes to crate | world: warehouse lane (70/30 Known->New) | card: place=warehouse lane; foe=hammer gang; stakes=evac; clock=before second wave; beats=brace>hold>counter>clear; new=solo shield lane | phases=probe>escalate>low>turn>finish>aftermath | cost=bruised arms | weekend: ok
+Ch 27 (Quiet Report) — date: Mon 30 Nov PR 112 | id: A1-17 | pov: Eden | type: investigation | goal: file report | conflict: secrecy | turn: Sera file stamped seen | payoff: cover holds | hook: ash locker | htype: clue | thread: THR-ARC0-EDEN-SECRET | reveal: none | new: report office | stakes: suspicion | romance: ROM-001 3->3 | comedy: Tomas sleeps | world: report office (70/30 Known->New)
+Ch 28 (Ash in the Locker) — date: Tue 1 Dec PR 112 | id: A1-18 | pov: Mira | type: school+action | goal: inspect vent | conflict: scuffle | turn: ash trace | payoff: clue found | hook: Clara stands | htype: horror | thread: THR-ARC0-VEIL | reveal: none | new: school vents/facilities | stakes: student safety | romance: ROM-002 3->3 | comedy: mop weapon | world: locker room vents (70/30 Known->New) | card: place=locker vents; foe=intruder; stakes=students; clock=bell; beats=inspect>grab>scuffle>escape; new=vent trace | phases=probe>escalate>low>turn>finish>aftermath | cost=bruise
+Ch 29 (Clara Stands) — date: Wed 2 Dec PR 112 | id: A1-19 | pov: Clara | type: action | goal: protect antidote kit | conflict: cornered attacker | turn: uses terrain | payoff: attacker down | hook: Mawgate map | htype: threat | thread: THR-ARC0-VEIL | reveal: none | new: service corridor | stakes: kit loss | romance: ROM-002 3->4 | comedy: apology | world: service corridor (70/30 Known->New) | card: place=service corridor; foe=attacker; stakes=med kit; clock=before escape; beats=corner>evade>strike>capture; new=medic solo fight | phases=probe>escalate>low>turn>finish>aftermath | cost=shaken hands
+Ch 30 (Mawgate Map) — date: Thu 3 Dec PR 112 | id: A1-20 | pov: Lysette | type: planning | goal: assemble Mawgate map | conflict: missing pieces | turn: throat shape | payoff: descent plan | hook: first descent | htype: horror | thread: THR-ARC0-VEIL | reveal: none | new: cartography/archive | stakes: wrong map | romance: ROM-001 3->3 | comedy: bad door label | world: archive map (70/30 Known->New)
+Ch 31 (The First Descent) — date: Fri 4 Dec PR 112 | id: A1-21 | pov: Eden | type: action | goal: probe chapel hatch | conflict: borrowed voices in tunnel | turn: voice uses Sera | payoff: hatch resealed | hook: old signals | htype: threat | thread: THR-ARC0-VEIL | reveal: none | new: chapel service stair | stakes: team injury | romance: ROM-001 3->3 | comedy: Piers mop panic | world: underground stair (70/30 Known->New) | card: place=chapel hatch stair; foe=borrowed faces; stakes=team+intel; clock=before voices trap; beats=descend>echo>fight>retreat; new=echo delay/voice lure | phases=probe>escalate>low>turn>finish>aftermath | cost=ankle cut/fear
+Ch 32 (Old Signals) — date: Sat 5 Dec PR 112 | id: A1-22 | pov: Felix | type: investigation | goal: map bell lines | conflict: junction spliced | turn: wall answers bell | payoff: lines mapped | hook: roof watch | htype: unease | thread: THR-ARC0-VEIL | reveal: none | new: bell junction system | stakes: signal trap | romance: ROM-003 0->1 | comedy: Piers tea timing | world: maintenance junctions (70/30 Known->New) | weekend: ok
+Ch 33 (Felix Alone) — date: Mon 7 Dec PR 112 | id: A1-23 | pov: Felix | type: action | goal: stop flare trap | conflict: borrowed-face saboteur | turn: Seraphine voice used | payoff: student saved | hook: borrowed names | htype: threat | thread: THR-ARC0-VEIL | reveal: none | new: roof watch protocol | stakes: civilian panic | romance: ROM-003 1->1 | comedy: Piers hero biscuit | world: chapel yard/roofs (70/30 Known->New) | card: place=chapel yard/roof; foe=saboteur+borrowed face; stakes=students; clock=flare ignition; beats=watch>shot>jump>fight; new=roof solo defense | phases=probe>escalate>low>turn>finish>aftermath | cost=coil spent/face cut
+Ch 34 (The Borrowed Names) — date: Tue 8 Dec PR 112 | id: A1-24 | pov: Lysette | type: investigation | goal: trace fake names | conflict: memory wipe on clerk | turn: Nera Vale appears | payoff: contamination stamped | hook: smoke test | htype: clue | thread: THR-ARC0-MISSING | reveal: none | new: transfer-form forgery | stakes: identity erosion | romance: ROM-001 3->3 | comedy: Piers stamps | world: records office (70/30 Known->New)
+Ch 35 (Smoke Test) — date: Wed 9 Dec PR 112 | id: A1-25 | pov: Eden | type: action | goal: test tunnel airflow | conflict: smoke-shaped lure | turn: enemy learns route | payoff: dead pocket mapped | hook: safehouse trap | htype: threat | thread: THR-ARC0-VEIL | reveal: none | new: vent dead pocket | stakes: suffocation | romance: ROM-001 3->3 | comedy: Tomas soaks Felix | world: service tunnel vents (70/30 Known->New) | card: place=service tunnel; foe=borrowed faces; stakes=squad; clock=smoke spread; beats=test>shape>fight>retreat; new=smoke control | phases=probe>escalate>low>turn>finish>aftermath | cost=wrist bruise/smoke burn
+Ch 36 (The Safehouse That Wasn't) — date: Thu 10 Dec PR 112 | id: A1-26 | pov: Clara | type: action+horror | goal: check safehouse | conflict: staged victims | turn: fake family trap | payoff: case saved | hook: split routes | htype: horror | thread: THR-ARC0-VEIL | reveal: none | new: staged safehouse | stakes: med case/civilians | romance: ROM-002 4->4 | comedy: sand bucket | world: safehouse (70/30 Known->New) | card: place=safehouse; foe=staged victims; stakes=antidote case; clock=fire trap; beats=enter>reveal>fight>escape; new=staged rescue bait | phases=probe>escalate>low>turn>finish>aftermath | cost=hand cut/burned kit
+Ch 37 (Split Routes) — date: Fri 11 Dec PR 112 | id: A1-27 | pov: Lysette | type: investigation | goal: check two mouths | conflict: radios hijacked | turn: voices on wire | payoff: split rule ended | hook: second descent | htype: unease | thread: THR-ARC0-VEIL | reveal: none | new: voice over radio | stakes: team split | romance: ROM-001 3->3 | comedy: bread codeword | world: weir/clinic routes (70/30 Known->New)
+Ch 38 (The Second Descent) — date: Sat 12 Dec PR 112 | id: A1-28 | pov: Eden | type: action | goal: confirm Mawgate door | conflict: tunnel collapse/voices | turn: Sera voice behind door | payoff: team escapes | hook: Eden's door | htype: threat | thread: THR-ARC0-MISSING | reveal: none | new: stone gate/side drain | stakes: squad trapped | romance: ROM-001 3->3 | comedy: Piers lost shoe | world: Mawgate tunnel (70/30 Known->New) | card: place=Mawgate left tunnel; foe=borrowed faces; stakes=survivor+team; clock=collapse; beats=descend>door>attack>retreat; new=Mawgate stone door | phases=probe>escalate>low>turn>finish>aftermath | cost=cuts/fatigue | weekend: ok
+Ch 39 (Eden's Door) — date: Mon 14 Dec PR 112 | id: A1-29 | pov: Eden | type: action+reveal-lite | goal: scout alone | conflict: human handler | turn: name-count paper found | payoff: Lysette learns circle mark | hook: the count | htype: clue | thread: THR-ARC0-EDEN-SECRET | reveal: none | new: service room/name list | stakes: trust/identity | romance: ROM-001 3->4 | comedy: Piers cereal | world: side drain room (70/30 Known->New) | card: place=drain service room; foe=human handler; stakes=names/intel; clock=dawn; beats=enter>find>fight>escape; new=name-count paper | phases=probe>escalate>low>turn>finish>aftermath | cost=jaw bruise/trust strain
+Ch 40 (The Count) — date: Fri 18 Dec PR 112 | id: A1-30 | pov: Mira | type: planning+horror | goal: count names and routes | conflict: scale of missing | turn: bells/drains/gate pattern | payoff: bell lines cut | hook: bell cut / deeper descent | htype: horror | thread: THR-ARC0-MISSING | reveal: none | new: system map | stakes: 25 names | romance: ROM-001 4->4 | comedy: ink face | world: planning board (70/30 Known->New)
+Ch 41 (Sera's Thread) — date: Mon 21 Dec PR 112 | id: A1-31 | pov: Eden | type: rescue+clue | goal: confirm Sera | conflict: warm gate | turn: Sera answers code | payoff: rescue planned | hook: return to door | htype: clue | thread: THR-ARC0-MISSING | reveal: none | new: side-room wall | stakes: Sera alive | romance: ROM-001 4->4 | comedy: Piers friendly place | world: drain chamber (70/30 Known->New)
+Ch 42 (Return to the Door) — date: Tue 22 Dec PR 112 | id: A1-32 | pov: Lysette | type: breach setup+horror | goal: breach wall | conflict: gate wakes | turn: stone door opens | payoff: Sera pulled | hook: breach chaos | htype: threat | thread: THR-ARC0-VEIL | reveal: none | new: gate pressure | stakes: trap | romance: ROM-001 4->4 | comedy: sand tradition | world: Mawgate side room (70/30 Known->New)
+Ch 43 (The Mawgate Breach) — date: Wed 23 Dec PR 112 | id: A1-33 | pov: Eden | type: action | goal: escape with Sera | conflict: borrowed faces | turn: Lysette grabbed | payoff: Sera rescued | hook: mouth below | htype: threat | thread: THR-ARC0-MISSING | reveal: none | new: rescue crawl | stakes: team lives | romance: ROM-001 4->5 | comedy: Piers sand | world: drain escape (70/30 Known->New) | card: place=side room/crawl; foe=borrowed faces; stakes=Sera+team; clock=collapse; beats=breach>pull>fight>escape; new=full rescue | phases=probe>escalate>low>turn>finish>aftermath | cost=cuts/bruises
+Ch 44 (The Mouth Below) — date: Thu 24 Dec PR 112 | id: A1-34 | pov: Clara | type: horror+action | goal: map hall | conflict: faces in hall | turn: door/mouth seen | payoff: film proof | hook: names in wall | htype: horror | thread: THR-ARC0-VEIL | reveal: none | new: name hall | stakes: sanity | romance: ROM-002 4->4 | comedy: Piers traumatized | world: Mawgate hall (70/30 Known->New) | card: place=name hall; foe=borrowed faces; stakes=proof; clock=door pressure; beats=map>ambush>fight>escape; new=wall of names | phases=probe>escalate>low>turn>finish>aftermath | cost=smoke/shock
+Ch 45 (The Names in the Wall) — date: Fri 25 Dec PR 112 | id: A1-35 | pov: Mira | type: mystery+rescue | goal: copy names/find Bran | conflict: name mine | turn: Bran alive | payoff: Bran rescued | hook: Sera grip | htype: clue | thread: THR-ARC0-MISSING | reveal: none | new: name system | stakes: Mira named | romance: ROM-001 5->5 | comedy: grief cookies | world: hall chambers (70/30 Known->New) | card: place=left chamber; foe=gate whispers; stakes=Bran; clock=patrol | beats=search>code>pull>escape; new=code anchor | phases=probe>escalate>low>turn>finish>aftermath | cost=fear/sleepless
+Ch 46 (Sera's Grip) — date: Sat 26 Dec PR 112 | id: A1-36 | pov: Rowan | type: action+rescue | goal: rescue Hanna | conflict: yard ambush/hall fight | turn: guard saved | payoff: Hanna rescued | hook: cost | htype: threat | thread: THR-ARC0-MISSING | reveal: none | new: daylight attack | stakes: students | romance: ROM-002 4->5 | comedy: spicy sandwich | world: yard+hall (70/30 Known->New) | card: place=yard/hall; foe=borrowed faces; stakes=Hanna+guard; clock=panic; beats=ambush>rescue>fight>escape; new=daylight breach | phases=probe>escalate>low>turn>finish>aftermath | cost=injuries | weekend: ok
+Ch 47 (The Cost of the Gate) — date: Mon 28 Dec PR 112 | id: A1-37 | pov: Lysette | type: aftermath+action | goal: force action/rescue | conflict: captain weak | turn: joint breach | payoff: Dalen+Nia saved | hook: chain of faces | htype: unease | thread: THR-ARC0-VEIL | reveal: none | new: patrol response | stakes: authority | romance: ROM-001 5->5 | comedy: bell prank | world: admin+hall (70/30 Known->New) | card: place=hall; foe=faces; stakes=Dalen/Nia; clock=collapse; beats=brief>enter>rescue>run; new=patrol join | phases=probe>escalate>low>turn>finish>aftermath | cost=chamber lost
+Ch 48 (The Chain of Faces) — date: Tue 29 Dec PR 112 | id: A1-38 | pov: Felix | type: investigation | goal: trace relay/Corvine | conflict: noble lead | turn: ring mark | payoff: vault found | hook: Tomas door | htype: clue | thread: THR-ARC0-CORVINE | reveal: CORVINE-NAME (public tag only) | new: relay chain | stakes: politics | romance: ROM-003 1->1 | comedy: Piers ribbon | world: vault/office (70/30 Known->New)
+Ch 49 (Tomas and the Door) — date: Wed 30 Dec PR 112 | id: A1-39 | pov: Tomas | type: horror+rescue | goal: survive voice/rescue twins | conflict: own voice | turn: carries child | payoff: twins saved | hook: Lysette choice | htype: horror | thread: THR-ARC0-VEIL | reveal: none | new: child chamber | stakes: Tomas fear | romance: ROM-002 5->5 | comedy: socks | world: stair/hall (70/30 Known->New) | card: place=stair/hall; foe=borrowed voice/faces; stakes=twins; clock=panic; beats=freeze>run>rescue>carry; new=Tomas rescue | phases=probe>escalate>low>turn>finish>aftermath | cost=shock
+Ch 50 (Lysette's Choice) — date: Thu 31 Dec PR 112 | id: A1-40 | pov: Lysette | type: aftermath/choice | goal: seal sites/close arc | conflict: politics | turn: Kellan rescued | payoff: 14 saved/seals | hook: arc2 | htype: resolve | thread: THR-ARC0-VEIL | reveal: none | new: seal order | stakes: future gates | romance: ROM-001 5->5 | comedy: cards | world: command (70/30 Known->New)
+Ch 51 (Breach Plan) — date: Fri 1 Jan PR 113 | id: A1-41 | pov: Mira | type: action/rescue | goal: rescue Lila | conflict: hall wake | turn: Lila found | payoff: Lila rescued | hook: gate wakes | htype: threat | thread: THR-ARC0-MISSING | reveal: none | new: chamber song | stakes: Lila | romance: ROM-001 5->5 | comedy: Piers dots | world: hall (70/30 Known->New) | card: place=left chamber; foe=gate faces; stakes=Lila; clock=whispers; beats=plan>breach>pull>escape; new=song clue | phases=probe>escalate>low>turn>finish>aftermath | cost=exhaustion
+Ch 52 (The Gate Wakes) — date: Sat 2 Jan PR 113 | id: A1-42 | pov: Eden | type: battle/climax | goal: stop mouth | conflict: gate erupts | turn: squad pushes mark | payoff: gate closed | hook: after mouth | htype: threat | thread: THR-ARC0-VEIL | reveal: none | new: mark break | stakes: school | romance: ROM-001 5->5 | comedy: Piers hate school | world: yard rupture (70/30 Known->New) | card: place=chapel yard; foe=mouth mass; stakes=school; clock=eruption; beats=evac>hit>mark>close; new=mark crack | phases=probe>escalate>low>turn>finish>aftermath | cost=burned hand | weekend: ok
+Ch 53 (After the Mouth) — date: Sun 3 Jan PR 113 | id: A1-43 | pov: Clara | type: aftermath | goal: heal/count | conflict: trauma | turn: 7+ saved | payoff: school reopens | hook: names kept | htype: calm | thread: THR-ARC0-MISSING | reveal: none | new: recovery | stakes: trauma | romance: ROM-002 5->5 | comedy: grief soup | world: recovery (70/30 Known->New) | weekend: ok
+Ch 54 (The Names We Keep) — date: Mon 4 Jan PR 113 | id: A1-44 | pov: Mira | type: closure | goal: close arc | conflict: names remain | turn: wall carved | payoff: arc ends | hook: arc2 | htype: hope | thread: THR-ARC0-MISSING | reveal: none | new: name wall | stakes: future work | romance: ROM-001 5->5 | comedy: bread chase | world: school normal (70/30 Known->New)

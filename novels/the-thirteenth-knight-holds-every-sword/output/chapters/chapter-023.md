@@ -1,231 +1,681 @@
-# Chapter 23: Form
+# Chapter 23: Clara's Shift
 
-The infirmary side room was small and white, with two narrow beds, a sink, and a table pushed against the wall so there was just enough space for chairs. It was Saturday morning, 21 November, and the room smelled of soap and boiled cloth. Eden stood near the sink because it gave him a place to put his hands and a wall at his back.
+The clinic smelled like mint, boiled linen, and panic.
 
-Ione Marsh sat on the first bed with a blanket around her shoulders. Oren Vell lay on the second, pale and awake, his eyes fixed on the ceiling as if the ceiling might move first.
+Clara Belmont knew the panic smell. It was sweat and cold breath and the way people held their own wrists too tightly.
 
-The squad filled the room badly. Rowan stood too close to the foot of Oren's bed. Clara kept checking the water cup. Felix had found a chair and looked unhappy to be in it. Lysette stood by the table with her folder, face tight from lack of sleep.
+By Wednesday afternoon every cot in Hallowcrest's front clinic was taken. Two chairs held patients. One boy sat on the floor with a bucket between his knees. A second-year nurse had run out of clean cups and started using jars.
 
-Ysolde Lisle sat in the only comfortable chair. She had arrived with a clerk, two plain folders, and the kind of calm that made other people feel noisy. Her coat neat, her pen already in hand.
+The city had sent no warning.
 
-A sergeant stood by the door. He was broad, tired, and impatient in the way men got when paper had made them miss breakfast.
+It never did.
 
-"Runaways," he said. Lysette's head turned. "No."
+Panic came in like weather. One person with a bad story. Two. Five. Then a room full of people trying to breathe around the same invisible thing.
 
-The man lifted one hand. "Miss Hollen, I know the family names, and I know the age. They were missing, now they are found outside school grounds. It happens."
+Clara had read about surge response in class. In class it was a chart.
 
-Ione flinched at the word missing. Eden watched Ysolde instead of the sergeant.
+In real life it was a line at the door and not enough hands.
 
-Ysolde did not look up from her folder. "If they are runaways, Sergeant, you may write that after they speak. It is difficult to run away while tied in a rafter."
+"Intake first," she told the second-year. "Name, district, what they saw, what they remember. No rumors in the chart."
 
-The sergeant's mouth tightened.
+The second-year nodded, pale. "Yes."
 
-Ysolde turned a page and looked at them. "Sit or stand quietly, those are also good choices."
+"Water station by the wall. If anyone faints, call me."
 
-Felix looked down at his own hands to hide a smile.
+"Yes."
 
-Ysolde looked at Ione first. "Miss Marsh. You can stop when you want. Start where you remember."
+Clara tied her sleeves and kept moving.
 
-Ione held the blanket tighter. "I was at the public box near the south gate. Thursday night. My mother called."
+"Next," Clara said.
 
-Clara's voice softened. "You were going to call home?"
+Rowan stood by the door with his arms crossed, taking up space and making it useful. He had insisted on coming after the weir fight. Officially to carry supplies. Actually because he still limped and refused to admit it.
 
-Ione shook her head. "The box rang when I passed it. I picked up because I thought... I thought maybe it was the matron. Then it was my mother's voice."
+"You can sit," Clara told him.
 
-Eden kept still. He had heard that shape before. The exchange. A voice borrowed from somewhere it should not have been.
+"I'm guarding."
 
-Ione's fingers dug into the blanket. "I knew it was wrong, but I still went. That is the stupid part."
+"You're blocking air."
 
-"It is not stupid," Clara said at once.
+"I'm guarding air."
 
-Rowan nodded hard. "If someone used my mother's voice, I would run out too."
+Piers, sitting in the waiting chair with a bandage around his own hand from a completely avoidable crate incident, raised a finger. "He is too big for the chair anyway."
 
-Felix looked at him. "You would run out if someone used a pie."
+Rowan looked at the chair.
 
-"That is different," Rowan said. "It is not," Felix said.
+He sat in it to prove a point.
 
-Ysolde lifted her pen a little. The room quieted again.
+The chair made a sound of deep suffering.
 
-"Did she say her name?" Ysolde asked.
+Clara pressed her lips together.
 
-"She said mine," Ione whispered. "She said, 'Ione, come out, I am waiting.' She sounded wrong. Too close, too fast. But it was her voice."
+Piers grinned. "Told you."
 
-The sergeant shifted. "Public boxes make bad lines."
+Rowan stood up very slowly. "The chair is weak."
 
-Ione looked at him. "It was not a bad line."
+"The chair is innocent," Clara said.
 
-Ysolde's pen did not stop. "What happened then?"
+The next patient came in.
 
-"I went outside the gate," Ione said. "I thought I would see her across the road. There was a woman by the lamp. She had a coat. I don't remember the face right. After that it was dark. I woke up in the store room."
+A woman from South Weir district, coat damp, eyes red. She held a child against her side.
 
-Rowan's hands closed into fists at his sides. Ysolde nodded once. "Thank you."
+Clara softened her voice.
 
-She wrote for a moment, then looked up again. "Did the woman at the lamp touch you?"
+"What's wrong?"
 
-Ione shook her head. "I don't think so. I remember the coat, and it smelled wet, like river water."
+The woman swallowed. "My mother. She was at the pump station. I looked away for one minute. When I looked back she was talking to a man."
 
-"And the voice?" Ysolde asked.
+Clara's stomach tightened.
 
-"It was my mother's voice," Ione said. Then she swallowed, "But my mother was home. I found out after. She never called."
+"Did he hurt her?"
 
-Clara's hand tightened on the chair back.
+"No. He just..." The woman shook her head. "He called her by name. She went with him. When I caught up, she was standing by the channel alone. She said no one had been there."
 
-Lysette Hollen spoke from the table. "You did the right thing telling us."
+The child hid his face in his mother's coat.
 
-Ione looked at her, wanting to believe that.
+Clara knelt to the child's level.
 
-The sergeant shifted his weight. "People make mistakes at night. A tired girl hears a voice and thinks-"
+"Hey," she said gently. "Are you hurt?"
 
-"She was tied in a rafters room," Lysette said. Her voice was level, which made it worse. "That is not a mistake."
+The child shook his head.
 
-The sergeant shut his mouth. Eden watched Ione's hands. They kept twisting the blanket edge, over and over. Fear did that. It gave the body small work when the big thing was too much.
+"Good. Can you hold this for me?"
 
-He wanted to ask about the coat, the street, the lamp, anything that would make a map. He kept still and let Ysolde lead. Questions from too many mouths only made people shut down.
+She tapped her Item Vault Card and let her med kit open. A clean cloth folded out. She handed it to the child.
 
-He looked at Oren. Oren's eyes moved slowly from the ceiling to her.
+He took it with both hands.
 
-"Mr. Vell," Ysolde said. "Do you know where they took you after the store room?"
+A job.
 
-Oren swallowed. "I heard them."
+Children did better with jobs.
 
-The sergeant let out a breath. "He heard them. That is not an address."
+Clara stood and looked at the woman.
 
-Ysolde did not even glance at him. "What did you hear?"
+"Did your mother remember the man?"
 
-Oren's fingers picked at the blanket edge. "They said Perrin was ready."
+The woman's face crumpled.
 
-Lysette went very still. "Perrin Lott?" Oren nodded, and Ysolde asked, "When?"
+"She said there was no man. She said I was tired. Then she asked me where my sister was."
 
-"Before us," Oren said. "Or before me. I don't know the day, and I was in the dark. They said Perrin was ready and the next one had to be clean."
+Clara waited.
 
-The room got quieter. Clara's hand stopped on the water cup. Eden felt the words line up with the folded paper he had taken from the alley. Names. Times, and marks, and a route.
+"I don't have a sister," the woman whispered.
 
-He kept his face empty for a moment. "Ready for what?" Ysolde asked him at once.
+The room felt colder.
 
-Oren's mouth opened. Then he shut it hard. He looked at the sergeant, at the door, at Lysette's folder.
+Rowan's chair-problem silence changed into something heavier.
 
-"Faces," he said, the sergeant frowned. "Faces?"
+Clara kept her hands busy.
 
-Oren nodded once, sharp and miserable. "They said keep the faces. They said some were already ready."
+Pulse. Pupils. Temperature.
 
-Ione made a small sound and pulled the blanket over her mouth.
+No fever. No injury.
 
-Rowan took a step forward. "What does that mean?"
+Just fear and a missing piece.
 
-"I don't know," Oren said, his voice cracked on it. "I only heard it. They talked like people talk about coats. Keep it clean, keep it ready. Don't mark the face."
+"You're safe here," Clara said. "Your mother is safe?"
 
-Lysette's fingers had gone white around her folder.
+"She's at home. My neighbor is with her. She keeps asking for tea and for someone named Leni." The woman wiped her face. "There is no Leni."
 
-The sergeant looked from Oren to Ysolde. "This is nonsense. You can hear all kinds of nonsense in a dark room."
+Clara wrote it down.
 
-Ysolde capped her pen. The click was small. It still made the sergeant look at her.
+*South Weir. Missing man. No memory. Wrong sister name.*
 
-"No," Ysolde said. "This is a statement."
+Another case.
 
-She opened the second folder. Inside was a printed form with a black seal in the corner.
+She gave the woman mint tonic and a written slip for patrol follow-up.
 
-Eden saw the title before she turned it. Form 13-B. Ysolde laid it on the table so Lysette and the sergeant could both see it.
+The woman left clutching it.
 
-"This case is under Form 13-B," Ysolde said. "That means the details are sealed. You do not put them in public reports. You do not tell parents there was a monster in the road. You do not repeat words like faces in a hallway."
+The next patient was a tram worker with a cut hand.
 
-The sergeant stared at her. "I have never filed a 13-B."
+Then a student with panic breathing.
 
-"Then today is educational," Ysolde said. Lysette found her voice. "Why seal it?"
+Then an old man who said he had seen his dead brother at the weir.
 
-Ysolde looked at her. The answer came plain, with no drama.
+Clara treated the cut. She coached the breathing. She sat with the old man until his hands stopped shaking.
 
-"Because panic makes people easy to move," she said. "Because false stories spread faster than true ones. And because if the thing taking students learns what we know, it changes its route."
+Between them came a dock girl with scraped palms and no memory of falling.
 
-Eden watched the sergeant's face as that settled. The man did not like it. But he understood fear of panic. Everyone in a city understood that.
+A bus driver who kept asking if his route had always ended at South Weir.
 
-"So we call them runaways?" the sergeant asked.
+A mother and son who both swore they had heard someone calling from under the drain grate.
 
-"We call them missing students recovered under seal," Ysolde said. "And you will keep your mouth shut."
+Clara wrote every answer down.
 
-The sergeant looked at Oren, then at Ione. He nodded once.
+Patterns.
 
-Ysolde turned back to the table. "Miss Marsh. Mr. Vell, and you are not in trouble. You will stay here. You will not give interviews to brave boys from your class."
+The city called them coincidence when it was tired.
 
-Ione nodded quickly.
+She used the clinic mana lamp for checks, kept her aura low and steady, and made herself drink water when her own hands began to shake. Healing work was simple to romanticize and stupid to do without limits. Every bit of mana she pushed into a calming pulse was mana she did not have for the next person.
 
-Oren's eyes moved to Lysette. "Perrin," he said again, as if saying the name might pull him back.
+By the fourth case, her tongue tasted like metal.
 
-Lysette leaned in. "We heard you."
+By the sixth, her shoulders burned.
 
-Oren swallowed. "They said some faces are already ready."
+She kept going.
 
-Eden looked at the wall so no one would look at his face. Faces. Ready.
+"Clara," Rowan said once, low.
 
-He had the paper from the alley in his room. He had seen the Veil in Pella's stolen shape at the lake store. He knew what ready could mean.
+"I'm fine."
 
-Ysolde closed the form folder. "That is enough for this morning," she said.
+He didn't argue.
 
-The sergeant left first. The clerk followed with the papers. When the door shut, the room felt too small for what had been said. Clara gave Ione the water cup. Rowan stood by Oren's bed like a guard who did not know where to put his shield.
+He just moved the water jar closer.
 
-Lysette looked at Ysolde. "Perrin Lott is south." "Yes," Ysolde said, very quietly to her.
+That was worse. He knew she wasn't.
 
-"To the Wall," Lysette said.
+A nurse from city patrol dropped off a box of forms and left before Clara could ask for help.
 
-Ysolde's face gave nothing. "That is what he said."
+Of course.
 
-Eden kept his eyes on the table. Outside the room, boots passed in the hall and someone laughed at something far away. Normal school noise.
+The forms asked for cause of injury.
 
-Inside, the sealed form sat on the table. It had a number, a stamp, and no comfort in it at all.
+Clara wrote *confusion / panic / memory disturbance* and hated how small it looked.
 
-* * *
+The second-year nurse came back with empty cups.
 
-Ysolde waited until the clerk's steps faded before she gathered the papers.
+"We're out of mint tonic," she said.
 
-"Miss Marsh should sleep," she said. "Mr. Vell too. No visitors except this squad and the infirmary staff."
+Clara looked at the cabinet.
 
-Clara nodded. "I can stay."
+She had three bottles left.
 
-"You can stay for one hour," Ysolde said. "Then you eat. That is not a request."
+"Use water for anyone who can drink. Tonic for shaking and nausea only."
 
-Clara looked ready to argue, then thought better of it.
+"What about the ones crying?"
 
-Rowan rubbed the back of his neck. "So we just sit here while they took Perrin south?"
+Clara looked at the waiting room.
 
-"No," Ysolde said. "You sit here while I decide what can be moved without making it worse."
+Crying was not on the form.
 
-"That sounds like sitting," Rowan muttered.
+"Chair, water, and someone sitting with them," she said. "That's treatment too."
 
-Felix looked at him. "It sounds like not getting more people taken."
+The nurse nodded and hurried off.
 
-Rowan's mouth opened, then closed. Eden was glad Felix had said it. It saved him from speaking.
+Clara rubbed her own wrists.
 
-Ysolde stood and tucked Form 13-B into her folder. "Miss Hollen. A word."
+Aevaseed work was not endless. She had learned that early. Push mana too hard and the body started making mistakes. Push aura too wide and you felt everyone in the room and drowned in it.
 
-Lysette followed her into the corridor. Eden stayed by the sink with the others. Through the half-open door he could hear the low shape of Ysolde's voice and Lysette's sharper one. He could not hear the words, and he let them stay that way.
+She pulled her aura in tight.
 
-Clara checked Oren's cup and set it closer to his hand. Ione had lain back on the pillow, eyes open, watching the ceiling.
+Just this room.
 
-"Do you think they are still near?" Ione asked.
+Just the next patient.
 
-Clara hesitated.
+Just the next breath.
 
-Eden answered before the silence got heavy. "The school is full of people. Rest now."
+It was the only way to keep from breaking.
 
-It was not an answer to the question. It was the only useful thing to say.
+His brother, it turned out, had been dead for ten years.
 
-Ione nodded anyway. When Lysette came back in, her face was controlled and angry.
+The old man knew that.
 
-"What did she say?" Rowan asked.
+"Then why did I answer him?" he asked.
 
-"She said keep the statement inside this room," Lysette said.
+Clara had no answer.
 
-"That's all?" "That's all she gave us."
+She held his hand anyway.
 
-Felix leaned back in his chair. "So the secret has a number now."
+When the old man left with his daughter, Clara washed her hands and found them trembling.
 
-Lysette looked at the folder in her hands. "Yes."
+She gripped the sink edge.
 
-Eden thought of the alley, the paper in his pocket, and the gray dust on the lake store floor. The secret had always had a shape. Now it had a file name.
+Not now.
 
-That did not make it smaller. He looked at Oren, asleep now, and at Ione's white knuckles on the blanket.
+"Sit down," Rowan said from the doorway.
 
-The two of them were alive. That mattered. Perrin Lott was still somewhere south.
+She hadn't heard him.
 
-Eden pushed off the sink and followed the others out when Ysolde opened the door. He kept his face blank, his steps normal, his hands in his pockets.
+"I have two more," she said.
 
-There was work to do. He would start with the names on the paper and the road south. And no one could see him do it, not even the people he was trying to keep alive.
+"You have two minutes."
+
+"Rowan."
+
+He came in and set a stool behind her knees.
+
+"Sit," he said, gentler.
+
+She sat.
+
+The stool held.
+
+He handed her water.
+
+She drank.
+
+The clinic noise went on outside the door. A cough. A crying child. Footsteps. A cup breaking.
+
+Clara closed her eyes for three breaths.
+
+When she opened them, the fear was still there.
+
+But it had edges again.
+
+"Thank you," she said.
+
+Rowan rubbed the back of his neck. "You do that for everyone. Somebody has to do it for you."
+
+The words landed warm.
+
+Clara looked at him.
+
+He looked embarrassed by his own sentence.
+
+She smiled. "That was very wise."
+
+"Don't tell anyone."
+
+"I will tell everyone."
+
+He groaned.
+
+By evening her mana was low and her back ached.
+
+She stepped into the supply room and closed the door for one breath.
+
+Just one.
+
+The shelves were lined with bandage rolls, tonic bottles, burn paste, splints. The mana lamp above the sink hummed softly.
+
+Clara leaned her hands on the sink.
+
+Her reflection in the metal tap looked tired.
+
+She had wanted to be useful since she was little. Useful was clean. Useful meant people hurt less.
+
+Today useful felt like catching rain with cloth.
+
+She breathed in.
+
+Out.
+
+Aevaseed steady. Mana low. Aura close.
+
+She couldn't heal panic with mana. She could only make room for people to breathe.
+
+She filled a jar with water and went back out.
+
+Rowan was still there.
+
+He had found a stool somehow.
+
+"Drink," he said.
+
+He held out a cup.
+
+Clara blinked. "Where did you get that?"
+
+"Kitchen. I asked nicely."
+
+Piers said, "He intimidated the kettle."
+
+"I did not intimidate a kettle."
+
+Clara took the cup.
+
+Warm.
+
+She drank.
+
+"Thank you," she said.
+
+Rowan looked relieved, as if being useful had saved him too.
+
+Mira came in with a folder of posters.
+
+"Two more names," she said.
+
+Clara's stomach dropped.
+
+"From where?"
+
+"South Weir and canal road."
+
+Clara set the cup down.
+
+The folder felt heavy when Mira handed it to her.
+
+Faces.
+
+Names.
+
+She forced herself to look.
+
+One of the names had a red bead drawn in the corner by a family member.
+
+Clara's breath caught.
+
+The witness from the clinic.
+
+Rhea's sister.
+
+She had a name.
+
+Leni.
+
+The woman today had asked for Leni.
+
+Clara's skin went cold.
+
+"Rowan," she said.
+
+He stood immediately.
+
+Clara showed him the name.
+
+Rowan's face hardened.
+
+"That's not coincidence."
+
+"No."
+
+Mira's voice was flat. "The thing is using names now. Real ones."
+
+The clinic room suddenly felt too small.
+
+Clara thought of every patient she had touched today.
+
+How many had lost a name?
+
+How many had gone home with a hole in their family and called it stress?
+
+She looked at the intake forms on the desk.
+
+Dozens.
+
+The city would see paperwork.
+
+She saw a pattern eating people.
+
+"We need to make one list," she said. "Not separate slips. One list. Names, districts, missing words, what they heard."
+
+Mira nodded. "I can build it."
+
+"Tonight," Clara said.
+
+Mira's eyebrows rose. "You should sleep."
+
+"So should you."
+
+Mira's mouth twitched. "Bad argument."
+
+Rowan looked between them. "I'll carry the files."
+
+Clara pointed at his leg. "You'll sit and carry the files."
+
+"That is not how carrying works."
+
+"It is today."
+
+Piers came back in with three cups and no tray.
+
+He dropped one.
+
+It bounced.
+
+He caught it on the second bounce and looked shocked by his own success.
+
+"See?" he said. "I am helping."
+
+Mira said, "The floor helped."
+
+Tomas followed with a stack of clean cloths. "I found these."
+
+Clara took them. "Thank you."
+
+He smiled, proud.
+
+The little things.
+
+A cup. A cloth. A stool.
+
+A wall of small kindnesses against something that wanted people to forget each other.
+
+A child coughed in the waiting area. A nurse called for clean water. Normal sounds.
+
+Clara looked at the red bead drawing.
+
+A little detail.
+
+A hook.
+
+A stolen thing.
+
+She pressed the folder to her chest.
+
+"I'm going to find where they went," she said.
+
+Rowan nodded. "We'll go with you."
+
+Clara looked at him.
+
+The weir fight had left bruises on his arm. He still stood like a door.
+
+She felt something warm and painful in her chest.
+
+"Okay," she said.
+
+Mira rolled her eyes, but gently. "You two are exhausting."
+
+Piers looked between them. "Are we having a moment? I can leave."
+
+"Please leave," Mira said.
+
+Piers left.
+
+He came back two seconds later. "I forgot my bandage hand."
+
+Mira threw a cloth at him.
+
+Clara laughed.
+
+It surprised her.
+
+The laugh was small and tired, but it was real.
+
+Rowan smiled like he'd won something.
+
+Clara held the folder tighter.
+
+The panic smell was still in the room.
+
+But so was this.
+
+People staying.
+
+She could work with that.
+
+They worked until the clinic lamps dimmed for evening.
+
+Mira built the list on the back desk. Names in one column. District in another. Missing word. Heard voice. Seen face.
+
+The page filled too fast.
+
+"Cross out duplicates," Clara said.
+
+"There are no duplicates," Mira replied.
+
+That was the answer Clara feared.
+
+Different people.
+
+Different districts.
+
+Same holes.
+
+Mira tapped her pencil against the desk. "Look. South Weir, canal road, tram edge. All near water or underpasses. All heard a voice before they forgot."
+
+Clara leaned over the list.
+
+"Voice first," she said.
+
+"Voice first," Mira agreed.
+
+A hook through the ear.
+
+Then the face.
+
+Then the name.
+
+Clara felt sick.
+
+She made herself keep writing.
+
+If they could name the pattern, they could warn people.
+
+If they could warn people, maybe someone would get to keep a sister.
+
+She thought of Rhea's red bead.
+
+Small proof.
+
+She added a column.
+
+*Object remembered.*
+
+The first row was empty.
+
+The second.
+
+The third.
+
+On the fourth she wrote: *red bead*.
+
+Her hand stopped.
+
+The room seemed to tilt.
+
+"Clara?" Mira asked.
+
+Clara swallowed.
+
+"I know this one," she said.
+
+She told Mira about Rhea.
+
+Mira went very still.
+
+Then she wrote Leni's name beside the red bead.
+
+The list stopped being paper.
+
+It became a map of stolen people.
+
+Clara stared at it until the letters blurred.
+
+Mira nudged a cup toward her. "Water."
+
+Clara drank.
+
+The water tasted like iron from the clinic pipes.
+
+She drank it anyway.
+
+"Thank you," she said.
+
+Mira shrugged. "Don't make me be the responsible one. It feels wrong."
+
+Clara let out a tired breath that was almost a laugh.
+
+"Too late."
+
+Mira's pencil moved again.
+
+So did Clara's.
+
+They kept writing until the names stopped swimming on the page and the city outside finally went quiet at last around them.
+
+Clara copied the worst cases in cleaner handwriting for patrol.
+
+Rowan carried boxes he should not have carried and got scolded twice.
+
+Felix came by with bread from the canteen and left without making it a big deal.
+
+Eden arrived near sunset, stood in the doorway, and asked, "How many?"
+
+Clara looked at the list.
+
+"Too many," she said.
+
+Eden's eyes moved over the names.
+
+He stopped on Sera Iven.
+
+Stopped on Leni.
+
+His face gave away almost nothing.
+
+Almost.
+
+"South Weir again," he said.
+
+"Yes."
+
+He nodded once. "Then we go back."
+
+Lysette's voice came from behind him. "We go back with a plan."
+
+Eden stepped aside to let her in.
+
+Lysette looked exhausted too. Her bandaged arm was hidden under her sleeve, but Clara saw the way she held it.
+
+"You're overdue for a dressing change," Clara said.
+
+Lysette opened her mouth.
+
+"No," Clara added.
+
+Lysette shut her mouth.
+
+Piers whispered to Tomas, "She can do that to supervisors."
+
+Tomas looked awed.
+
+Clara pointed at a chair. "Sit."
+
+Lysette sat.
+
+Clara changed the dressing. The cut was clean but angry. She cleaned it, wrapped it, and tied the knot.
+
+Lysette watched her hands.
+
+"You're good at this," she said.
+
+Clara kept wrapping. "I had practice."
+
+"On who?"
+
+"Everyone."
+
+Lysette was quiet for a moment.
+
+"Thank you," she said.
+
+Clara smiled.
+
+Outside, the rain started again.
+
+The clinic roof ticked with it.
+
+People in cots turned in their sleep.
+
+The list on the desk waited.
+
+Clara looked at Rowan.
+
+He was asleep sitting up in the bad chair, chin on his chest.
+
+She took a blanket from the supply shelf and laid it over his shoulders.
+
+He didn't wake.
+
+Clara went back to the desk.
+
+One more form.
+
+One more name.
+
+One more line against forgetting.
+
+She would not let the list be the end of them.

@@ -1,179 +1,1217 @@
-# Chapter 33: Second Signature
+# Chapter 33: Felix Alone
 
-The police copy came to the Hollen house, Lysette Hollen's home, in a gray folder tied with red string, and Lysette knew it was bad before she untied it. Good papers came clean. Bad ones came copied, numbered, and carried by someone who would not meet her eyes.
+Felix Ashford took the roof because no one else would.
 
-She sat at the kitchen table with the folder, a pot of tea, and her mother's cold silence from the hall. The house was quiet in the way police houses got quiet when work had followed someone home. A wall clock ticked above the sink. The mana lamp over the table hummed. Outside the window, rain ran down the glass and made the street lamps blur.
+He had hoped the dark would stay quiet. It never did.
 
-The copy was the ice-house plan from the night before. Lysette had already heard the short version: a lower-city ice house, dead locks, Ashen men found tied and angry, and a plan pinned to an office wall for the police to find. She had also heard the part nobody wanted to say out loud. Someone had got there first.
+That was the lie he told himself.
 
-She opened the folder.
+The truth was simpler: from the roof he could see the whole chapel yard, the service lane, and the hatch without being in the way.
 
-The first page showed the service shaft under the old glass hall. The lines were rough, but the labels were clear enough: drain line, service stair, shaft mouth, hall floor, roof frame. The second page showed a packing note. Cracked mana stones. Sealed casing, and timed fuse.
+Also if he missed, no one would be close enough to see his face.
 
-Lysette read it twice, then once more with her finger under each line. A bomb.
+The morning was cold and clear. Norhaven roofs were slick with old frost. Smoke rose from kitchen chimneys. A tram bell rang in the distance.
 
-Not a fire, not a scare, not a broken window. Someone wanted the old glass hall to come down with people inside it.
+Normal.
 
-"Do not touch that."
+The hatch below was not.
 
-Her mother stood in the hall doorway with her coat still on and rain on her shoulders. Her mother looked at the papers the way she looked at knives on a table: not afraid, just tired of finding them where they should not be.
+Lysette had approved a daylight watch. No descent. No bait. Just eyes.
 
-"It is a copy," Lysette said.
+Eden and Rowan watched the chapel door. Lysette and Mira took the street. Clara and Tomas stayed at the clinic with a radio. Piers was in class where he could do the least damage.
 
-"It is police work," her mother said. "Not school work. Not yours."
+Felix lay on the roof with [Nera] assembled and his coat collar up.
 
-Lysette kept her finger on the shaft drawing. "The Winter Ball is in the old glass hall."
+The rifle's weight was familiar.
 
-"I know where the Winter Ball is."
+He checked the coil.
 
-"Then you know what this is."
+Full.
 
-Her mother crossed the room, poured herself tea, and did not sit. "I know it is a case. I know the king has chosen to keep the Ball open. I know you are going to make that choice harder if you put your hands where they do not belong."
+Checked the line.
 
-Lysette looked up. "The king is using it as bait."
+Clear.
 
-The words came out sharper than she meant. She had heard enough in the office, enough in her mother's voice, enough in the way people said "security" when they meant "trap."
+Checked his breathing.
 
-Her mother's eyes narrowed. "You heard that from where?"
+Too fast.
 
-"From listening."
+He slowed it.
 
-"Stop listening."
+Aevaseed steady. Mana low. Aura tight.
 
-Lysette bit the inside of her cheek. She could argue, and she would lose. Her mother did not lose arguments in her own kitchen. So she changed the angle.
+Sniper work was mostly waiting.
 
-"The plan says cracked mana stones," she said. "If someone puts enough mana into one place, can they make a bigger blast? Enough to bring down the hall without stones?"
+Waiting was where thoughts got loud.
 
-Her mother held her eyes, then called over her shoulder. "Hask. Kitchen."
+He thought of the bell answering from below.
 
-A police engineer came in from the front room, boots wet, sleeves rolled up, a pencil stuck behind his ear. He looked like a man who had been awake too long and had decided to be annoyed about it.
+He thought of Seraphine's bulletin.
 
-"Miss Hollen wants a lesson," her mother said.
+He thought of Eden's silence.
 
-Hask looked at the copy, then at Lysette. "A mana bomb is not a bigger bucket," he said. "People think mana works like oil. Pour more in, get more fire. It doesn't."
+He adjusted the sight.
 
-Lysette waited.
+Movement.
 
-"Mana is a field," Hask said. He held his hands apart as if holding an invisible rope. "You shape it. To make a city-sized pulse, you would have to line up Crown Wells or well-grade stones into one pattern and let them go together. The lining breaks. The field snaps back. We call that a vein recoil."
+South lane.
 
-"Vein recoil," Lysette repeated.
+A man in maintenance grey crossed toward the chapel yard.
 
-"It breaks the wells," Hask said. "It tears the vein. It can leave a dead patch or worse. You might knock a hole in a city and lose the grid that runs the hospitals and the wards. Against the Hush, it's even dumber. You hit what you can see, and you leave sick ground behind."
+Felix's finger rested beside the trigger.
 
-He tapped the packing note with his pencil. "Cracked stones are different, small, dirty, and local. One casing, one room, one stupid man with a fuse. It can kill everyone in that hall, and it will not tear the vein under Solmarch."
+Not on it.
 
-Lysette felt the tea go cold in her stomach. So the plan was not grand. It was practical. That made it worse.
+The man carried a coil case.
 
-"Thank you," her mother said.
+He walked like he knew where to go.
 
-Hask took his pencil and left, glad to escape.
+He stopped by the hatch.
 
-Lysette looked back at the shaft drawing. The shaft ran from the drain line up through a service stair to the hall floor. A person could not carry a casing through the front doors without being seen. The drain was the quiet way in.
+Looked around.
 
-She traced the line with her eyes. Drain line. Service stair, and shaft mouth.
+Then knelt.
 
-Lysette went to the window and looked toward the hill where the old glass hall sat above the river road. From here she could not see the hall itself, only the dark line of the district and the wet shine of tram rails. On ball night that road would be full of motor cars and hired cars and people in good coats. It would look safe because it looked expensive.
+Felix keyed the radio once.
 
-She hated that.
+"Contact. Chapel hatch. One male. Maintenance coat."
 
-"You're thinking too loud," her mother said.
+Lysette's voice came back. "Hold. Observe."
 
-Lysette turned from the window. "Someone has to."
+The man took a tool from the case.
 
-"Someone is," her mother said. "And that someone has a badge, a gun, and twenty years of bad nights. You have school."
+Not maintenance.
 
-"I have eyes."
+A hook pry.
 
-Her mother gave her a look that had ended arguments with grown officers. It did not work as well on her daughter, which was another thing that tired her. "Eyes are not a warrant."
+Felix's pulse sharpened.
 
-Lysette came back to the table. "Then use mine and get one."
+The man looked up.
 
-Then she saw the note at the side. Second signature: routine. Her pencil hand went still.
+Not at the hatch.
 
-"The drain," she said.
+At the roofs.
 
-Her mother's cup stopped halfway to her mouth. "Lysette."
+At Felix.
 
-"There is a rule," Lysette said, talking faster now because the shape had become clear. "The drain seal needs two signatures to open. Everyone is watching the front doors and the guest list because that is where people look. The drain only needs one tired officer to sign because the second signature is routine."
+Felix went still.
 
-"It is routine because it has been checked before," her mother said.
+The man smiled.
 
-"That is why it is weak," Lysette said. "A routine mark is the one no one reads."
+Late.
 
-Her mother set her cup down. The sound was small and hard.
+Borrowed.
 
-"You will not touch this plan," she said. "You will not go to the hall. You will not play detective with a bomb under rich people's shoes."
+Then he pulled something from his coat.
 
-Lysette stood. "I am not playing."
+A flare tube.
 
-"Sit down."
+He pointed it at the chapel windows.
 
-Lysette sat, because she had been raised in this house and because standing up did not win against her mother. But she did not close the folder.
+If he fired, the yard would fill with smoke and panic. Students. Clerks. Civilians.
 
-"The posts," she said. "Double them at the drain and the service stair. Not just the doors. If there is a fire order or any order that pulls people away from the atrium, make the drain the one place that does not move."
+Felix had one shot.
 
-Her mother watched her. Rain tapped the window behind her.
+The angle was bad.
 
-"And the second signature," Lysette said. "Make someone read it. A real person. Not a stamp, not a habit."
+Wind mild.
 
-Her mother's eyes stayed hard. "You want me to rebuild hall security from my kitchen."
+Distance short.
 
-"I want you to stop one bad habit from opening a drain."
+The man moved.
 
-"You think the second signer is in on it?"
+Felix fired.
 
-"I think it does not matter," Lysette said. "If they are in on it, it is a door. If they are tired, it is a door. If they are following routine, it is still a door."
+The mana round cracked.
 
-"And the fire order?" her mother asked.
+It hit the man's shoulder.
 
-Lysette went still. "What about it?"
+The flare tube spun from his hand.
 
-"If someone wants posts gone from a door, they do not need to bribe every guard. They make a bigger noise somewhere else. Fire is the oldest noise."
+The man fell.
 
-The words landed in Lysette's chest like a stone. She had seen it in drills. She had seen it in real calls. People ran toward smoke. People ran away from it. Either way, they left where they had been told to stand.
+Felix exhaled.
 
-"Then the drain posts cannot move," Lysette said. "Not for fire. Not for shouting. Not unless you yourself pull them."
+"Down. Non-lethal. Flare on ground," he said into radio.
 
-Her mother held her eyes. "You are very free with my name."
+"Moving," Lysette answered.
 
-"Because they will listen to it."
+The man rolled.
 
-For a moment Lysette thought her mother would throw her out of the kitchen. Then her mother took the folder, turned it so she could see the drain note, and read the line herself. Her mouth tightened.
+He got up.
 
-"I will pass the warning," she said. "Through the proper desk. Through me. You will do nothing."
+Shoulder bleeding.
 
-Lysette nodded once. It was the best she was going to get.
+Still moving.
 
-Her mother tied the folder again and tucked it under her arm. "You think because you found one bad line on paper, you can see the whole room," she said.
+Tough.
 
-"No," Lysette said. "I think one bad line is enough to kill people."
+He grabbed the flare tube again.
 
-Her mother paused at the hall door. She looked older in the rain light, and for a second Lysette saw not the Commissioner but the woman who had come home with smoke on her coat too many times.
+Felix cursed.
 
-"Stay away from the old glass hall," her mother said.
+He cycled [Nera].
 
-When she was gone, Lysette sat alone at the table with the tea and the clock and the rain.
+The coil whined.
 
-The old glass hall was the target. She could see the shaft now, the drain, the routine second signature, the neat little place where habit would open a door for a bomb.
+Too slow.
 
-She stood, cleared her cup, and set it in the sink because if she sat still she would start thinking in circles. The file was gone with her mother. The copy was gone. The only thing left was the map in her head.
+The man aimed at the chapel.
 
-Drain line. Back stair, and shaft mouth, and floor above. If the fire bell rang, the posts would move. If the posts moved, the drain would be alone. If the second signature was routine, the seal would open for anyone who knew how to ask.
+Felix stood.
 
-She dried her hands on a cloth and looked at the clock. Thursday. The Ball was on Saturday.
+No time for perfect.
 
-Two days was enough time to fix a line on paper. It was also enough time for someone to make sure the paper was never read.
+He ran along the roof edge.
 
-She thought of the atrium as she had seen it in daylight: glass roof, white stone, flowers hung too high, and all those smiling people packed in where sound bounced. A cracked-stone blast in the shaft below would not need to be clever. It would only need to be close.
+The man looked up.
 
-She thought of Seraphine's red ribbon. Of Rowan's laugh. Of Clara's hand on a sleeve. Of Eden somewhere on the edge of a room, looking for exits and pretending he was bored.
+Felix jumped.
 
-Her mother had told her to do nothing. Lysette went to her room, took out her own notebook, and wrote the words down before she could soften them.
+Bad idea.
 
-Old glass hall. Service drain, and second signature. She looked at the words until they stopped being ink and became a door in her mind.
+He hit the awning, rolled, dropped into the yard.
 
-She underlined the last two words until the pencil nearly tore the page. She had warned the right person. She had done the proper thing.
+Pain shot through his ankle.
 
-It still did not feel like enough. The rain kept tapping the glass as if the house agreed.
+He kept moving.
 
-She put on her coat, blew out the lamp, and stood in the dark kitchen for one breath longer. Then she went to find a telephone and make sure her mother had really passed the warning on.
+The man fired the flare.
+
+It burst against stone.
+
+Smoke exploded.
+
+White. Thick. Bitter.
+
+The yard vanished.
+
+Students shouted.
+
+A bell rang somewhere.
+
+Felix coughed.
+
+He heard footsteps.
+
+Close.
+
+He dropped low.
+
+A blade cut through smoke where his neck had been.
+
+Felix rolled.
+
+He came up with [Nera] as a club.
+
+The rifle stock hit something.
+
+A grunt.
+
+The borrowed-face man swung again.
+
+Felix blocked with the rifle body.
+
+Metal rang.
+
+His arms shook.
+
+The man was stronger than he looked.
+
+Felix kicked his knee.
+
+The man stumbled.
+
+Felix reversed [Nera], cycled by touch, and fired point blank.
+
+The shot took the man's leg.
+
+The man went down screaming.
+
+Smoke swirled.
+
+Another shape moved in it.
+
+Felix turned.
+
+Second contact.
+
+No.
+
+A student.
+
+"Down!" Felix shouted.
+
+The student dropped.
+
+The second shape behind the student was not a student.
+
+It wore a clerk's face.
+
+It reached for the kid.
+
+Felix threw himself forward.
+
+He tackled the student out of the way.
+
+Claws scraped his coat.
+
+He hit stone hard.
+
+The rifle slid.
+
+Gone.
+
+The borrowed clerk-face came down on him.
+
+Felix grabbed its wrists.
+
+Cold.
+
+Strong.
+
+Its smile twitched.
+
+"Felix," it said.
+
+His own name.
+
+In Seraphine's voice.
+
+Felix's heart punched.
+
+For one second he saw her.
+
+Laughing. Alive. Impossible.
+
+The thing used the second.
+
+It headbutted him.
+
+Pain flashed white.
+
+Felix tasted blood.
+
+He lost one wrist.
+
+Claws raked his cheek.
+
+He drove his knee up.
+
+The thing hissed.
+
+Felix rolled.
+
+His hand found a broken piece of roof tile.
+
+He smashed it into the thing's face.
+
+The face dented.
+
+It kept smiling.
+
+Felix hit it again.
+
+And again.
+
+The thing grabbed his throat.
+
+Pressure.
+
+Dark spots.
+
+Felix reached.
+
+Fingers touched metal.
+
+[Nera].
+
+He dragged it in.
+
+The thing leaned close.
+
+Seraphine's voice whispered, "Missed me?"
+
+Felix jammed the rifle barrel under its chin and fired.
+
+The mana shot blew it back.
+
+It hit the chapel wall.
+
+Slid down.
+
+Residue.
+
+No body.
+
+Felix lay on his back, gasping.
+
+Smoke thinned.
+
+He heard boots.
+
+Lysette.
+
+Eden.
+
+Rowan.
+
+"Felix!" Mira shouted.
+
+He coughed. "Here."
+
+Mira dropped beside him.
+
+Her face was furious.
+
+"You jumped off a roof."
+
+"Yeah."
+
+"Alone."
+
+"Yeah."
+
+"That was stupid."
+
+"Yeah."
+
+She punched his shoulder.
+
+Then grabbed his sleeve.
+
+"Don't do it again."
+
+Felix blinked.
+
+"Okay."
+
+Lysette secured the wounded man.
+
+Clara treated the student.
+
+Rowan put out the flare embers.
+
+Eden looked at Felix.
+
+He saw the cut on Felix's cheek.
+
+He saw the look in his eyes.
+
+"You heard her," Eden said quietly.
+
+Felix didn't ask how he knew.
+
+"Yeah."
+
+Eden nodded.
+
+No pity.
+
+Just understanding.
+
+That was worse.
+
+Felix sat up.
+
+His ankle hurt.
+
+His face burned.
+
+His hands shook.
+
+He looked at [Nera].
+
+The coil was spent.
+
+He had one more shot in him, maybe.
+
+He had used it.
+
+He looked at the students being led away.
+
+Alive.
+
+Worth it.
+
+Lysette crouched in front of him.
+
+"You disobeyed watch protocol," she said.
+
+Felix nodded.
+
+"You also stopped a panic."
+
+He nodded.
+
+Lysette exhaled.
+
+"Clinic," she said.
+
+Felix looked at the hatch.
+
+The man had been trying to open it.
+
+Or signal it.
+
+Or feed it.
+
+Felix's hands tightened.
+
+"Next time," he said, "I take the roof again."
+
+Lysette stared.
+
+Then she nodded once.
+
+"Next time," she said, "you take a radio partner."
+
+Felix looked at Mira.
+
+Mira scowled.
+
+"Fine," she said. "But if you jump, I'm pushing you first."
+
+Felix almost smiled.
+
+His cheek hurt too much.
+
+He stood.
+
+The yard smelled like smoke and ash-frost.
+
+Under it, he could still hear Seraphine's borrowed voice.
+
+He loaded that anger into the quiet part of himself.
+
+The part that waited.
+
+The part that aimed.
+
+Next time he would not miss.
+
+Clara cleaned the cut on his cheek in the clinic.
+
+It stung.
+
+Felix sat still.
+
+"You're lucky," she said.
+
+"I got hit in the face."
+
+"Lucky it was your face."
+
+Mira snorted from the doorway.
+
+Felix glared at both of them.
+
+Rowan brought him water.
+
+Tomas brought him his coat.
+
+Piers brought him a sweet bun and said, "For the hero."
+
+"Don't," Felix said.
+
+Piers's face fell.
+
+Felix sighed.
+
+"Thanks," he said.
+
+Piers lit up again.
+
+Annoying.
+
+Warm.
+
+Lysette came in last.
+
+She set [Nera] on the table.
+
+The rifle looked wrong in the clean clinic light.
+
+Too honest.
+
+"Coil's spent," she said.
+
+"I know."
+
+"You'll need to recharge before you can fire again."
+
+"I know."
+
+Lysette looked at his hands.
+
+They were still shaking.
+
+Felix curled them into fists.
+
+"I heard her voice," he said.
+
+Lysette didn't pretend not to understand.
+
+"The thing?"
+
+"Yes."
+
+It was easier than saying Seraphine.
+
+Lysette nodded.
+
+"It used mine too," she said.
+
+Felix looked up.
+
+That helped.
+
+Not much.
+
+A little.
+
+"How do you not freeze?" he asked.
+
+Lysette thought.
+
+"I freeze," she said. "Then I move anyway."
+
+Felix nodded.
+
+He could do that.
+
+He had done that.
+
+He looked at Mira.
+
+She was pretending to read a poster.
+
+"Thanks," he said.
+
+Mira didn't look at him.
+
+"For what?"
+
+"Not letting me lie here."
+
+Mira shrugged.
+
+"You'd do it for me."
+
+"Yeah."
+
+She looked at him then.
+
+"Don't make me prove it."
+
+Felix smiled.
+
+His cheek hurt.
+
+After they left, he sat alone with the rifle.
+
+He took the coil out.
+
+Set it to charge.
+
+The faint hum filled the room.
+
+He touched the stock.
+
+The roof jump had been stupid.
+
+He knew that.
+
+He also knew he would do it again.
+
+The student had been there.
+
+The choice had been simple.
+
+Felix leaned back.
+
+His body ached.
+
+His mana was low.
+
+His mind kept replaying Seraphine's borrowed voice.
+
+*Missed me?*
+
+He closed his eyes.
+
+The real Seraphine would have called him an idiot.
+
+Then she would have asked if he hit the shot.
+
+He opened his eyes.
+
+"Yeah," he said to the empty room.
+
+He had.
+
+Next time he would hit faster.
+
+He picked up the rifle case.
+
+The clinic lamp hummed.
+
+Outside, rain started.
+
+Felix stood.
+
+Roof tomorrow.
+
+Watch again.
+
+He would not be alone.
+
+That was new.
+
+He found he didn't hate it.
+
+He dreamed of the roof.
+
+In the dream the smoke never cleared.
+
+He fired and fired and the coil kept emptying.
+
+When he woke, his hands were clenched around nothing.
+
+Morning light came through the dorm window.
+
+He sat up.
+
+His cheek hurt.
+
+Good.
+
+Real.
+
+He checked [Nera].
+
+The coil had taken enough charge.
+
+One shot.
+
+Not enough for comfort.
+
+Enough for one choice.
+
+He dressed and went to the yard.
+
+Lysette was there.
+
+Of course.
+
+She looked at his face.
+
+"Sleep?"
+
+"Some."
+
+"Liar."
+
+"Yeah."
+
+She handed him a mug.
+
+Tea.
+
+Terrible.
+
+He drank it.
+
+"Thank you," he said.
+
+Lysette nodded toward the chapel roof.
+
+"No jumping today."
+
+"Wasn't planning to."
+
+"Also liar."
+
+Felix almost smiled.
+
+Mira arrived with a bandaged elbow and a stolen muffin.
+
+She broke it in half and gave him the bigger piece.
+
+"Don't die," she said.
+
+"Noted."
+
+Piers arrived and asked if Felix could teach him to shoot.
+
+"No," Felix and Lysette said together.
+
+Tomas asked if Felix was okay.
+
+Felix said yes.
+
+That one was half true.
+
+Rowan clapped his shoulder too hard.
+
+Felix winced.
+
+"Sorry," Rowan said.
+
+Clara checked his cheek again.
+
+Eden stood at the edge of the yard, watching.
+
+The squad.
+
+Noisy.
+
+Alive.
+
+Felix looked at them and felt the tight thing in his chest loosen.
+
+The borrowed voice had used Seraphine to hurt him.
+
+It had failed.
+
+Not because he was strong.
+
+Because there were people behind him.
+
+He picked up [Nera].
+
+"Alright," he said. "Who wants to map a line?"
+
+Mira raised her hand.
+
+Tomas raised his hand.
+
+Piers raised both.
+
+Felix sighed.
+
+"Not you," he told Piers.
+
+Piers lowered one hand.
+
+Progress.
+
+The watch that night was quiet.
+
+Too quiet.
+
+Felix lay on the roof again, Mira beside him with a notebook and a blanket.
+
+She was supposed to be radio partner.
+
+She was mostly eating dried fruit.
+
+"Can you chew quieter?" he asked.
+
+"No."
+
+He sighed.
+
+The chapel yard below was empty.
+
+Moonlight on stone.
+
+The hatch looked like a normal drain cover.
+
+Felix knew better.
+
+"Why did you jump?" Mira asked.
+
+Felix kept his eye on the yard.
+
+"Student was there."
+
+"You could have shot again."
+
+"Coil was cycling."
+
+"You could have called."
+
+"No time."
+
+Mira was quiet.
+
+Then: "Okay."
+
+Felix looked at her.
+
+"Okay?"
+
+"Yeah. Bad math. Right choice."
+
+He didn't know what to do with that.
+
+"Thanks," he said.
+
+Mira threw a dried fruit at him.
+
+"Don't get emotional."
+
+"I'm not."
+
+"You sound emotional."
+
+He almost laughed.
+
+Below, a cat crossed the yard.
+
+Mira tensed.
+
+Felix didn't.
+
+"Cat," he said.
+
+"How do you know?"
+
+"Tail."
+
+Mira watched the cat.
+
+The cat sat on the hatch.
+
+Licked its paw.
+
+Then froze.
+
+Its ears went back.
+
+It hissed at the stone.
+
+Then ran.
+
+Felix's blood cooled.
+
+Mira sat up.
+
+"You saw that."
+
+"Yeah."
+
+The hatch did not move.
+
+Nothing came out.
+
+But the cat had heard something.
+
+Or felt something.
+
+Felix keyed the radio.
+
+"Movement under hatch. No visual. Cat reaction."
+
+Lysette's voice came back. "Copy. Hold."
+
+They held.
+
+Ten minutes.
+
+Twenty.
+
+Nothing.
+
+Mira wrote in her notebook.
+
+*Cat hissed at hatch. No visible movement.*
+
+She underlined it.
+
+"Even the cat knows," she said.
+
+Felix packed the coil.
+
+"Yeah."
+
+When the watch ended, he climbed down first and offered Mira a hand.
+
+She took it.
+
+"Still stupid," she said.
+
+"Still here."
+
+"Both can be true."
+
+They walked back across the yard.
+
+Felix looked at the hatch once more.
+
+The cat had been right.
+
+Something was down there.
+
+Waiting.
+
+Listening.
+
+He touched the rifle case.
+
+Let it listen.
+
+Next time he would not jump alone.
+
+Next time he would bring the whole roof down on it.
+
+He wrote the report at dawn.
+
+Mira added the cat.
+
+Piers added a drawing of the cat.
+
+Lysette crossed out the drawing.
+
+Piers drew another one smaller.
+
+Lysette gave up.
+
+Felix wrote the facts.
+
+*Flare trap. Two contacts. Civilian present. No fatality. Enemy used known voice.*
+
+Known voice.
+
+He stared at the words.
+
+Lysette read over his shoulder.
+
+"You can leave that line out," she said.
+
+"No," Felix said.
+
+"It matters?"
+
+"It matters."
+
+She nodded.
+
+He left it in.
+
+Clara changed his bandage.
+
+Rowan brought breakfast.
+
+Tomas checked the roof access log.
+
+Mira slept with her face on the table.
+
+Eden stood by the window, awake, watching the yard.
+
+Felix joined him.
+
+"The cat was right," Felix said.
+
+Eden nodded.
+
+"Animals notice first."
+
+"Do you notice first?"
+
+Eden didn't answer.
+
+Felix looked at him.
+
+"Yeah," Felix said. "You do."
+
+He went back to the table.
+
+The squad moved around the room in tired circles.
+
+No one said hero.
+
+Good.
+
+Felix hated that word.
+
+He picked up [Nera].
+
+The coil was charged.
+
+The day was starting.
+
+The hatch was still there.
+
+He would be on the roof when it mattered.
+
+Not alone.
+
+He glanced at Mira.
+
+She was drooling on her notebook.
+
+"Radio partner," he muttered.
+
+Mira, asleep, gave him a thumbs up.
+
+Felix shook his head.
+
+But he stayed.
+
+The clinic window rattled in the wind.
+
+Felix watched the rain start.
+
+He should rest.
+
+He didn't.
+
+He took out the small card.
+
+*Stay alive.*
+
+He added one more line.
+
+*Saw a cat today. Mean thing. Reminded me of you.*
+
+He stared at it.
+
+Too much.
+
+He crossed the second line out.
+
+Then he put the card in an envelope.
+
+The envelope had no address yet.
+
+He would find one.
+
+Mira would probably steal the post office if he asked.
+
+He put the envelope in his coat.
+
+Lysette came back in.
+
+"You're still here."
+
+"Observant."
+
+"Go sleep."
+
+"In a minute."
+
+She looked at the envelope.
+
+She didn't ask.
+
+"Minute," she said.
+
+She left.
+
+Felix leaned his head back.
+
+The roof. The smoke. The voice.
+
+He let the anger sit.
+
+Then he put it away.
+
+Anger was fuel.
+
+He would use it later.
+
+For now he needed sleep.
+
+He stood.
+
+His ankle complained.
+
+He ignored it.
+
+The cat had hissed at the hatch.
+
+That meant something was close.
+
+Tomorrow he would tell Mira to bring extra chalk.
+
+And maybe fruit.
+
+He smiled once.
+
+Then he went to sleep.
+
+Before he left the clinic, Felix looked at the student he had tackled.
+
+A first-year boy. Scraped knee. Wide eyes.
+
+"Thank you," the boy said.
+
+Felix didn't know what to do with that.
+
+"Watch where you run," he said.
+
+The boy nodded hard.
+
+Mira smacked Felix's arm.
+
+"Say you're welcome."
+
+Felix sighed.
+
+"You're welcome."
+
+The boy smiled and ran off.
+
+Mira grinned.
+
+"Character growth."
+
+"Shut up."
+
+But he watched the boy go.
+
+Alive.
+
+That was the point.
+
+On the roof later, he sat with his back to a chimney and looked at the city.
+
+Norhaven at dusk.
+
+Smoke. Bells. Tram lines.
+
+People going home.
+
+They didn't know about the hatch.
+
+They didn't know about borrowed voices.
+
+Good.
+
+Felix pulled the envelope from his coat.
+
+He wrote the address.
+
+South road post, relay point.
+
+Seraphine D'Aramond.
+
+He stared at the name.
+
+The borrowed voice had used it.
+
+The real Seraphine would hate that.
+
+He sealed the envelope.
+
+"Stay alive," he said again.
+
+This time it felt like a shot fired into the dark.
+
+He would keep firing.
+
+As long as he had one coil.
+
+As long as he had one roof.
+
+As long as the squad kept showing up behind him.
+
+He stood.
+
+The wind was cold.
+
+He welcomed it.
+
+It meant he was still here.

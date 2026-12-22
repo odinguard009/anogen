@@ -1,205 +1,301 @@
-# Chapter 2: Morning Count
+# Chapter 2: Window Seat
 
-The mana orb hall smelled of warm stone and metal polish. Morning light came through the high windows and lay in pale strips across the floor while students stood in a loose line with their right hands bare and their collars straight. Eden joined the end of the line and kept his eyes on the floor tiles.
+The bell for the first lesson rang while Eden Wren was still on the stairs.
 
-He had slept on the observatory roof again, and his coat still held the cold from it. The collar was buttoned, the cuffs were buttoned, and if he stood still and did the routine the same way as everyone else, no one would have a reason to look at him twice. The line moved forward one step at a time.
+Lysette had told him to attend class tomorrow. She had meant it.
 
-At the front, a clerk sat beside a waist-high stone pedestal. A clear mana orb rested on top of it, fixed in a brass ring, and when each student placed a palm on the mana orb, the light inside woke and gave off a low hum. The student ahead of Eden, a broad-shouldered boy from another squad, pressed his hand to the glass.
+He had tried to arrive late enough to be ordinary and early enough not to be noticed. The plan failed at the classroom door. Lysette Hollen stood beside it with her black notebook against her chest, as if she had been there long enough to become part of the frame.
 
-The mana orb rang once, then again, then a third and a fourth time before the clerk nodded and wrote in the ledger. "Tank four, class knight, job lancer, rank forty-two."
+"You came," she said.
 
-The boy lifted his hand and stepped away. Eden watched the next two students take their turns. One rang three tones. One rang five. The clerk read the same things each time: tank size, class, job, rank. No one called the tones power. No one called them skill. The mana orb measured how much mana a person could hold, the way a cup measured water. Mana was the fuel. Aura came later, when a trained knight learned to push that mana out through breath and body. What the person did with either came down to training.
+"You said you would see to it personally."
 
-When it was Eden's turn, he set his palm on the mana orb. The glass was cool under his skin. He breathed in once and let his mana rise the way the instructors taught first-years to do it, not much, just enough for the reading.
+"I did." She looked at his shirt collar, at the place where the bandage under it made the cloth sit wrong, and then at his face. "Third row. Window."
 
-The mana orb rang once, twice, then three times before it stopped.
+The room smelled of chalk, wet wool, and the faint oil used on training weapons. Morning light came through the tall panes and lay in pale squares across the desks. A mana lamp above the board was still on, though the day outside was bright enough without it, because someone had forgotten to switch it off or no one had wanted to touch it in front of the instructor.
 
-The clerk glanced at the glow, then at Eden's file card and read it aloud. "Tank three, class knight, job lancer, private rank, rank eighty-eight."
+Eden took the seat by the window because Lysette was still watching him.
 
-"Thank you," Eden said.
+She sat one row ahead and to the left, close enough to see him if she turned her head, far enough to pretend she was not doing it. Around them, Year 5 students settled into the noise of chairs, bags, and low talk. A few looked at Eden the way people looked at a chair that had been empty for a long time and was now suddenly occupied.
 
-He took his hand back and stepped aside before the clerk could ask anything else. Three tones was common. Rank eighty-eight was low enough to be forgettable. Lancer matched the gray training lance he had been issued and the forms he drilled in class. There was nothing in it worth a second look, and that was the point.
+"That is Wren?" someone whispered behind him.
 
-He moved to the side wall where students waited after their readings. Felix, his friend from another squad, was there already, a rifle Vault Card clipped at his belt. He still looked half asleep. He looked Eden over once, the quick check he always did.
+"He exists," another voice said.
 
-"Eaten today?" Felix asked.
+Eden kept his eyes on the desk.
 
-"Not yet."
+At the front, Instructor Harrow set a stack of papers down and waited until the room remembered it was a class. He was a thin man with chalk on his cuffs and a voice that did not need to rise to be obeyed.
 
-Felix reached into his coat pocket and held out a wrapped bun without another word. Eden took it. The bread was still warm.
+"Aevum Doctrine and Field Law," he said. "Year 5. If you are here to sleep, do it somewhere I do not have to write your name."
 
-Across the hall, the instructors began calling names. Okoru, the one-armed training instructor, stood on the low platform at the front, one hand resting on the rail. His empty sleeve was pinned neatly at his side. His voice stayed low. When Okoru looked at a group of students, they quieted.
+A few students laughed. Lysette did not. She wrote the lesson title in her notebook as if the board might be wrong.
 
-"Fifth-year class," Okoru said. "Year-end mana checks come first. The board needs your current tank and class record before posting season. After that, you will hear your new squad assignments."
+Harrow tapped the board once. "Public doctrine first," he said. "Not tavern stories, not family stories, but what the kingdom teaches, what the law permits, and what gets you killed when you confuse the two."
 
-A boy near the front muttered, "Again?" 
+He drew four lines in chalk.
 
-"Again," Okoru said. "Because next year is not classroom play. Year six puts you on Wall internship rotation. You need a squad that can move together before you go near that place."
+"Aevum," he said. "The power system of the living world. It is not a blessing you can spend like pocket money. It is structure. It is burden. It is contact."
 
-He let that sit for a breath.
+He wrote the words Aevaseed, mana, and aura, then the older name for the source beneath them.
 
-"New mixed training squads, for Wall-internship preparation. You will drill together and run field routines together. Assigned duties come after that. When your name is called, step forward."
+"The old doctrine says the Aevaseed was planted in humankind," he said. "The seed answers to the person, and the flow is what moves through it. Some of you think that means anyone with a loud voice can call themselves chosen, but the graveyards are full of loud voices."
 
-He read from the slate in his hand. "Squad Nine."
+Eden looked down at his hands on the desk. They looked like ordinary hands. He kept them still.
 
-Eden swallowed the bite of bread and straightened.
+Harrow went on, plain and exact. "An Aevaseed manifests through a Trait. The Trait is not a title. It is a behavior. You do not tell your power what it is by giving it a pretty name. You learn what it does, what it costs, and where it fails."
 
-"Rowan, vanguard. Spear and round shield. Rank twelve."
+A student in the front row raised a hand. "Instructor, is mana the same as aura?"
 
-A tall boy with sun-brown skin and messy light-brown hair pushed off the wall and walked forward with an easy grin, as if he had been called to breakfast instead of duty. His worn school coat sat on him like field gear.
+"Mana is the fuel," Harrow said. "Aura is how you force your body to carry it. Mix them up and you either burn out or break your own bones. The names are simple. The mistakes are not."
 
-"Clara, mender and field healer. Rank forty-eight."
+He tapped the board once.
 
-A small girl with a dark-brown braid stepped out of the line. She held her staff case close and nodded once, careful and polite.
+"Do not chase advanced forms before you can hold the basics. If you cannot explain the effect, the limit, and the cost, you do not use it outside controlled training."
 
-"Piers. Support."
+Lysette's pen moved in quick, neat strokes. Eden could tell without looking that her notes would be cleaner than the board.
 
-Piers came forward too quickly, almost tripping on the heel of the student in front of him. He caught himself, muttered an apology, and found a place beside Clara with red ears.
+Harrow's chalk moved to another corner. "Field law. Aevum incidents are not only combat incidents. They are evidence incidents. If there is a body, a witness, a broken street lamp, or a mana-trace, your first job is not to look heroic. Your first job is to keep the scene from getting worse."
 
-"Eden, lancer, rank eighty-eight."
+He looked over the class. "You live in a city with trams, radios, telephones, patrol cars, and guns, and that makes some of you lazy," he said. "You think machines make danger smaller, but mana does not care about your machines. A ward fails, a circuit fouls, a crowd panics, and then the question is whether you can think."
 
-Eden walked to the front and took his place. He kept his face calm and his shoulders loose.
+The mention of a crowd made Eden think of Tallow Row. Wet stone. A lamp's white circle. The wrong face turning after it should have stayed dead.
 
-"Mira. Shield carrier."
+He kept his eyes on the chalk.
 
-A broad-shouldered girl with short black hair and a shield harness on her back moved into line. She gave Eden a brief nod, the kind that measured weight and distance.
+Harrow finished with the board and picked up his papers. "This term you will learn public procedure: threat identification, civilian distance, evidence preservation, and report language. You will not learn family myths. If your family has myths, keep them at dinner."
 
-"Tomas. Runner."
+The class gave the tired laugh of students who had survived enough family dinners to understand.
 
-Tomas was thin, quick on his feet, and already looking around as if mapping exits. He slid into place at the end of the squad and adjusted the strap of his message bag.
+When Harrow told them to copy the board, Lysette finally turned her head.
 
-Okoru lowered the board. "Squad Nine, you are assigned under my training schedule. Mixed squad. You will learn each other's pace before you learn anything fancy."
+"You are pale," she said quietly.
 
-Rowan lifted a hand. "Sir, do we get a team breakfast before the fancy part?"
+"I am in class," Eden replied.
 
-"No," Okoru said.
+"That was not the question."
 
-Rowan kept his grin. "Worth asking."
+"It is the answer I have."
 
-A few students laughed. Okoru's eyes moved over them, and the laughter settled down on its own.
+Her eyes dropped to his hand, to the way he held the pen too carefully. She did not ask about the bandage. She looked back to her own notes, but she shifted her book half an inch so he could see the heading she had written.
 
-"Discipline Committee supervision," Okoru continued.
+The lesson title, the date, and the seat by the window.
 
-Lysette stepped up beside the platform. She wore the dark academy coat with the white collar. Her eyes moved over the formed squads and stopped on Eden.
+Under it she had added, in smaller letters, *Attend.*
 
-Eden felt the stop like a finger tap between his shoulders. Lysette did not look angry, and that was worse. She looked prepared.
+Eden looked at the word and then at the window.
 
-"Cadet Lysette is top ten and Discipline Committee," Okoru said. "She will supervise assigned squad conduct this term. Squad Nine will report to her for attendance and discipline checks when required."
+Outside, a tram bell rang somewhere beyond the academy wall. The sound was ordinary and far away. It made the room feel stranger, as if the city and the class were pretending to belong to the same morning.
 
-Lysette's gaze stayed on Eden. "Some cadets need more checking than others."
+* * *
 
-Rowan leaned slightly toward Eden and whispered, "Do you know her?"
+The yard after lunch was louder than the classroom.
 
-"Not really," Eden said.
+Wooden practice lances clacked against shields. Boots scraped on packed dirt. A whistle hung from Instructor Harrow's neck now, useless while he shouted over the noise. The first-year students had already gone, leaving Year 5 to the open square behind the equipment shed.
 
-He knew her name because everyone knew the top ten. He knew the Discipline Committee coat and the way people made room for her. They had spoken on the rooftop more than once, when she came looking for him, but that was not the same thing as knowing her.
+"Squad Nine," Harrow called. "West line. You are late to being useful."
 
-Lysette stepped down from the platform and stopped in front of him. "Cadet Eden."
+Lysette was already there. Year 5, Squad Nine, and the discipline committee badge on her coat made her presence feel inevitable.
 
-"Yes."
+Rowan Tallis stood beside her with a round shield strapped to his arm and a practice spear resting against his shoulder. He was broad in the way doors were broad, simple and hard to move. Clara Belmont waited behind him with a kit bag and rolled sleeves, watching the yard the way medics watched roads before accidents happened.
 
-"You were on the observatory roof yesterday morning."
+Piers Lund and Mira Dosh were arguing over a bundle of practice markers Mira had pulled from her Item Vault Card. Only students with an Aiwa-spark could use one, and every card answered to its own category. Tomas Hine sat on the bench tying and retying the strap on his guard, missing the same loop twice.
 
-The students nearest them went quiet in the way students did when trouble was more interesting than breakfast. Eden kept his voice even. "Yes."
+Felix Ashford leaned on the fence just outside the line, close enough to be part of the noise and far enough to pretend he was not. He had a wooden training rifle and the expression of someone who had counted every mistake in the yard before anyone else noticed it.
 
-"Roll call was in the south yard."
+Eden stopped at the edge of the line.
 
-"Yes."
+Lysette looked at him once. "You are with us."
 
-"That was not a suggestion."
+"Since when?"
 
-Eden looked at her and saw no room to joke his way out. Lysette had the kind of face that remembered names and excuses. The shadowed tiredness under her eyes did not make her softer. It made her look like someone who had already run out of patience before the day began.
+"Since your name was put on paper," she said. "And since I am tired of looking for you on roofs. Off-grounds without leave means inquiry, Wren."
 
-"I fell asleep," he said.
+Rowan grinned. "The roof ghost is real."
 
-Behind her, Rowan made a small sound that might have been a laugh turning into a cough. Lysette did not turn around. "You fell asleep during assigned hours, on a roof you are not permitted to use as a bed."
+"I am not a ghost," Eden said.
 
-"Yes."
+"That is exactly what a ghost would say," Piers said, dropping the markers. They scattered across the dirt.
 
-"Then I will watch you," she said. "If you skip again, I will write you up. If you hide again, I will find you. If you think rank eighty-eight makes you invisible, it does not."
+Mira kicked one back toward him. "Pick them up before they become a formation."
 
-Eden held still. "Understood."
+"That was a formation," Piers said.
 
-Her eyes narrowed a fraction, as if she had expected an excuse and did not trust the plain answer. "Good," she said, and "Be at roll call. On time. Awake."
+"It was a mistake," Felix said.
 
-She moved on, stopping in front of the rest of the squad. "Rowan, Clara, Piers, Mira, Tomas. You are now responsible for each other during assigned drills. If one of you is missing, I want to know why before I hear it from someone else."
+Tomas lifted his hand. "I can map a route for the markers."
 
-Rowan gave her a salute that was almost proper. "Yes, supervisor."
+"No one needs a route for the markers," Mira said.
 
-Mira nodded. Clara said, "Yes, cadet." Piers said yes too, a beat late. Tomas lifted his message bag strap like a promise.
+Lysette closed her eyes for one measured breath. When she opened them, the squad had become a line again, mostly because Rowan stepped into the place where the line should be.
 
-Lysette looked back at Eden one last time. Then she walked away to check another squad. Rowan let out a breath. "She seems friendly."
+Harrow pointed his whistle at them. "Basic control drill," he said. "No heroics, no live techniques, and no broken teeth. If you break teeth, I break your schedule." Then he pointed down the line. "Rowan, front. Mira, support. Lysette, command. Wren, you move."
 
-"She seems awake," Clara said.
+Eden had hoped to remain furniture.
 
-Mira adjusted her shield harness. "She seems like she means it."
+He stepped onto the yard.
 
-Eden took another bite of bread and watched Lysette move through the hall. Being watched was bad for a quiet life. It meant he would have to be on time, in place, and ordinary in ways that took effort.
+The drill was simple on paper. Rowan held the center with shield and spear. Mira covered his left. Tomas called movement from behind. Clara stayed off-line and watched for injuries. Felix marked openings with the training rifle, calling angles instead of firing. Piers ran the markers and got in the way. Lysette gave the commands.
 
-Okoru clapped his one hand against the rail. "Squad Nine, equipment issue, and west yard. Vault Card practice before drill."
+Eden was given a wooden lance and told to test the line.
 
-The squad followed him out of the mana orb hall into the cold morning. The west yard was a wide strip of stone behind the training building. No weapon stands lined the walls, and no personal storage sat out in the open. The academy did not leave gear where anyone could grab it or count it. Everything issued for training came through a Heaven Vault slot, a bound space in a storage dimension. Fifth-years had used Vault Cards for years, but end-of-year checks still had to be done by the book.
+He would have liked to refuse. Refusal would make a different kind of noise.
 
-Okoru stopped beside a metal table. On it lay a row of thin metal cards, each one the size of a palm.
+"Begin," Harrow said.
 
-"Vault Cards," Okoru said, and "Standard issue. You have seen them before. Today you do it cleanly."
+Rowan came first.
 
-He picked up one card and held it so the squad could see. On the face of the card was a small etched picture of a training lance. Under the picture, in plain letters, was the item name: training lance.
+The shield hit like a door swung by someone who did not know his own strength. Eden let the impact slide off the lance shaft, turned his feet, and moved out of the center. The yard dirt shifted under his boots. He tapped Rowan's shoulder with the wooden point and stepped back before the return strike could catch him.
 
-"You know the rule," Okoru said. "A Vault Card is bound to a Heaven Vault slot. The item stays in that vault dimension until a listed holder calls it."
+"Point," Tomas called, half a beat late.
 
-Piers leaned in. "Still feels strange every time. The lance is back in the vault slot, then it's just there."
+"It was a point before you said it," Felix said.
 
-"No," Okoru said. "The card is the key and the call. The item stays in its Heaven Vault slot until a listed holder summons it."
+Mira came in from the left, lower and faster than Rowan. Eden caught her practice blade on the lance and felt the shock in his sore back. The wound from Tallow Row pulled tight under the bandage. He kept his face flat.
 
-He looked down the line, and "A listed holder. The spoken seal word, and a free hand. Those are the rules. You miss one, you get nothing."
+He could have broken through. He saw the gap under Mira's guard, the place where Rowan's shield had drifted too wide, the angle where Felix's call would come a second after the opening closed.
 
-Eden looked at the row of cards. Each one had a different picture and name. The cards were easy to tell apart. Simple and practical. That was the trouble. People expected simple things to be done perfectly.
+He did not take it.
 
-Okoru handed the lance card to Eden. The metal was warm from the sun. The etched lance on its face was plain and school-issued, with no mark of his own.
+He let Rowan recover. He let Mira push him back two steps. He turned the lance and made the next move small enough to look like effort instead of choice.
 
-"seal word is the item name," Okoru said. "Say it clear."
+Lysette saw it.
 
-Eden held the card in his free hand. He kept his other hand open. "Training lance," he said.
+He knew she did because her voice changed.
 
-The air above his palm tightened for a beat. Light flashed once, thin and white. A gray practice lance dropped into his hand, solid and balanced, the same lance shown on the card.
+"Rowan, hold. Mira, press. Wren, stop giving away ground you do not need to give away."
 
-Piers flinched. Mira held still.
+"I need to give it away," Eden said, catching Rowan's next hit.
 
-"Good," Okoru said. "Return it."
+"That is a lie," Lysette said.
 
-Eden spoke the same word and let the lance go. The weapon broke into light and vanished. The card in his hand stayed warm.
+The drill tightened.
 
-"Again," Okoru said, and "Not because you failed. Because routine should be boring."
+Rowan's shield slammed in again and Eden slid left, while Mira followed and Tomas shouted "right" when Eden was already going right. Piers tripped over one of his own markers and nearly took out Felix's line of sight.
 
-Eden summoned and returned the lance twice more. Each time the weight landed in his hand the same way. Each time it left cleanly, and he made his face show just enough effort to look normal.
+"Marker down!" Piers yelled, because of course it was his.
 
-Rowan went next. His round shield came to hand first, then his spear, both settling into place with a snap of light. He grinned and rolled his shoulder under the shield strap. Clara summoned her staff more carefully, both hands steady before she lifted one away. Mira called her shield and rolled her shoulder under the weight. Tomas summoned a scout kit case, then checked the strap at once. Piers fumbled his first try by trying to hold his support kit card and a second Vault Card in the same hand.
+"It was always down," Felix said.
 
-"Free hand," Okoru reminded him.
+Clara lifted a hand from the side before the argument could grow legs. "If anyone falls on that, I am making you carry your own splint," she said.
 
-Piers switched hands, said the seal word too fast, then said it again clearly. The support kit appeared. He looked so relieved that Clara smiled.
+Piers froze. "I can carry my own splint."
 
-Eden watched them and learned their habits. Rowan moved first. Clara checked before she acted. Mira planted her feet before every motion. Tomas watched exits and timing. Piers rushed when he was nervous. It was an ordinary squad on an ordinary morning, and that was exactly what Eden needed.
+"You cannot carry a marker," Mira said.
 
-Lysette stood at the edge of the yard with a thin record slate, summoned from its Vault Card, watching the drill. Her eyes passed over the whole squad, but they returned to Eden often enough to make the point.
+The distraction opened a seam.
 
-Okoru took the cards back and gave each student their assigned training slot for the day. When he reached the squad, he did not dismiss them with the others.
+Eden moved before he could make himself slower.
 
-"One more thing," he said.
+He hooked Mira's practice blade aside, stepped inside Rowan's shield arc, and set the wooden lance point against the strap at Rowan's chest. The touch was light. It would have been enough.
 
-The squad waited.
+For one breath the whole line went still.
 
-"Discipline Committee has a support duty this week," Okoru said. "Cadet Lysette's squad is handling a patrol-log audit and related paperwork. They are short on people. Squad Nine will assist."
+Rowan looked down at the lance point, then up at Eden. "You were holding back."
 
-Lysette kept her face level, but Eden saw the slight tightening in her shoulders.
+Eden stepped away. "I slipped."
 
-"Assist how?" Rowan asked.
+Felix made a short sound through his nose. "No, you didn't."
 
-"Supervised legwork," Okoru said. "You run errands, carry records, confirm times, and keep your mouths shut unless asked. You do not act on your own. You report through cadet Lysette."
+Lysette's gaze pinned him in place harder than the drill had. "Again," she said.
 
-His eyes moved to Eden. "And you," Okoru added, "will be where you are assigned."
+They went again.
 
-Eden nodded. "Yes, sir."
+This time Eden kept the restraint tighter. He watched Rowan's feet, the way Mira leaned before she lunged, the rhythm of Tomas's late calls, the gap where Piers's chaos made everyone look away. He learned the squad by letting it hit him.
 
-It should have sounded like a small, boring duty. But Lysette was still watching him, and now his whole squad had been tied to her work.
+Rowan drove him back with shield pressure. Mira clipped his sleeve. Felix called an angle that would have caught him if he had been anyone else. Eden took the hit on the lance shaft, rolled the force away, and gave ground.
+
+Sweat ran down his back and made the bandage itch. His lungs burned. The restraint cost more than winning would have.
+
+"Enough," Harrow said at last.
+
+The squad broke apart, breathing hard.
+
+Rowan dropped his shield and laughed. "You really do exist."
+
+"Unfortunately," Eden said.
+
+Clara came over and looked at Eden's shoulder, not touching him. "You moved stiff on the left."
+
+"Old habit."
+
+"Bad habit," she said. "If it tears, come to the infirmary before it becomes my problem in a hallway."
+
+"It is not a problem."
+
+Mira handed him a cup of water. "Everyone who says that bleeds on someone later."
+
+Piers picked up the markers with wounded dignity. Tomas checked his strap again and found it tied wrong in the opposite direction.
+
+Felix looked at Eden's hands. "You count before you move."
+
+Eden drank the water. "Everyone counts."
+
+"Not like that," Felix said.
+
+Lysette stood a little apart with her notebook closed. She had not written during the drill. That, somehow, felt worse than if she had.
+
+* * *
+
+The notice board by the yard gate was crowded when class ended.
+
+Students gathered in front of it in uneven clusters, reading the fresh paper pinned over older notices. A patrol posting. A disciplinary reminder. A missing exchange worker notice from the lower city, stamped and plain.
+
+Eden stopped behind the crowd.
+
+He did not need to push forward because he could read enough from where he stood: Tallow Row, exchange duty office, missing person, witnesses requested.
+
+The paper did not say monster. It did not say dead girl with the wrong voice. It did not say lantern, alley, or the way cold moved before a knife came out.
+
+It said missing.
+
+Tomas leaned in, squinting. "That is near the winter market road, right?"
+
+"Near enough," Mira said.
+
+Piers made a face. "My uncle says lower-city papers always say missing when they mean trouble."
+
+"Your uncle says many things," Felix said.
+
+Clara's voice was quieter. "Someone still has to look."
+
+Lysette read the notice without speaking. Her eyes moved once over the date, once over the location, then once over the edge of the paper where the stamp had smeared.
+
+Eden felt the old cold in his ribs, faint as breath on metal.
+
+He had the exchange duty sheet in his room. He had the Registry staff card wrapped in cloth under the floorboard, where no one would look unless they already knew. He had the memory of the thing in the alley wearing a girl's face and asking for help with a voice borrowed from somewhere else.
+
+He said nothing.
+
+Lysette turned from the board and found him in the crowd.
+
+For a moment neither of them spoke. The noise of students moved around them, boots and laughter and the clatter of practice weapons being put away.
+
+"You know that street," she said.
+
+It was not an accusation, which made it worse, because it was an observation.
+
+"I know the market road," Eden said.
+
+Lysette held his gaze. The bell rang somewhere above the yard, late and metallic. She looked like she wanted to ask another question and had decided, carefully, not to.
+
+"Tomorrow," she said instead, "you come to class before the bell."
+
+"That depends."
+
+"On what?"
+
+"On whether you keep standing by the door like a tax."
+
+The words came out before he could smooth them down.
+
+Lysette blinked. Then, to Eden's surprise, the corner of her mouth moved.
+
+"I am cheaper than a tax," she said. "And harder to avoid."
+
+She stepped past him toward the stairs.
+
+Eden stayed by the notice board until the crowd thinned. The missing-person paper fluttered once in the wind from the open gate. The stamp at the bottom had dried badly, the ink slightly blurred.
+
+He looked at it long enough to remember the other paper in his room.
+
+Then he turned back toward the dormitories, carrying the wooden practice lance in one hand and his invisibility in pieces behind him.

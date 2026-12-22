@@ -1,141 +1,899 @@
-# Chapter 32: Dead Locks
+# Chapter 32: Old Signals
 
-Tolan Cask liked the ice house after midnight because cold kept people honest. The stone racks sweated, the salt crates left pale salt on his boots, and the mana lamps on the walls made every breath look thin and clean. He stood on the gallery above the loading floor with a mug of bad tea in one hand and a mana-lock pistol in the other, and he counted the same four doors he had counted all night.
+Felix Ashford spent the morning with a maintenance bell and a headache.
 
-Below him, Hob stamped his feet by the office steps and swore at the cold. Mera sat on a crate near the loading door with her coat pulled tight and her card case open on her knee, the little Zerphinia card catching the lamp light when she moved. Tolan had told her twice to put it away. She had told him twice that if something came through the door she wanted her blade in her hand before her manners.
+Eden's warning about a hand signing the dark still sat in the room, and Felix wanted something solid to close around it.
 
-"Your feet are going to fall off," Mera called.
+The bell sat on the committee table like a dead animal. Bronze body. Cracked rim. A mana coil soldered to the back in an old, practical repair style.
 
-"My feet are loyal," Hob said. "They complain, but they stay."
+Mira had found it in the chapel storage room.
 
-Tolan took a drink of tea and wished he was anywhere else. Guard work paid, and Ashen work paid better, but guard work in a freezing room still felt like guard work. The plan was in the office behind him, the hall above it was booked for rich people in three days, and all he had to do was keep the building boring until dawn.
+Piers had rung it once.
 
-He looked down the gallery again. The main floor was a wide box of stone and ice, with racks on the left, salt on the right, and a ramp down to the loading door at the far end. A man could cross it in ten quick steps. A pistol shot could cross it faster than a man could think. That was the whole lesson Tolan trusted: close room, short distance, no heroes.
+Everyone had hated Piers for ten seconds.
 
-The office door opened behind him.
+Now Felix turned it over in his hands and tried to understand why a flood service bell needed a private coil.
 
-Ilsabet Rorke stepped out, tall enough to duck the frame, her gray arm bare to the elbow as if cold was for other people. She held the office key in her human hand and looked over the gallery the way a butcher looks at hooks.
+"You're staring at it like it owes you money," Mira said.
 
-"Still quiet?" she asked.
+"It owes me sleep," Felix replied.
 
-"Quiet," Tolan said. "Hob's feet are filing a complaint."
+Mira sat cross-legged on the floor with three old maintenance diagrams around her. Tomas was copying numbers into a clean list. Lysette had gone to the committee office to argue for gate access. Rowan and Clara were at the clinic, pretending Rowan was resting.
 
-Hob shut his mouth.
+Eden was somewhere.
 
-Ilsabet looked over the racks, the loading door, the office lock, and then the dark mouth of the cold store at the back without smiling. "Keep it quiet," she said. "The truck comes at dawn, and nobody opens that office."
+Felix had stopped asking where somewhere was. He just noted the pattern.
 
-She went down the steps, crossed the loading floor, and spoke one low word to Mera. Mera nodded and slid her card case shut. Then Ilsabet lifted the bar on the loading door, slipped out into the alley, and pulled the door shut behind her.
+The room smelled like dust and tea. A mana lamp hummed above the table.
 
-The room felt colder after she left. Tolan was still watching the bar when the first mana lamp on the gallery wall dimmed.
+Felix tapped the bell's coil.
 
-He frowned at it. Mana lamps did not dim like old wick flames. They held their light until the stone in them gave out, and the stones in this house had been charged that morning. The lamp flickered once, twice, and went dead.
+A faint vibration answered.
 
-The second lamp died. Then the third.
+"Still active," he said.
 
-"Hey," Hob said. "Who touched the line?"
+Mira looked up. "Can you trigger it?"
 
-"No one touched the line," Tolan said.
+"Can I make noise? Yes. Can I make the wrong noise and wake the undercity? Also yes."
 
-The dark came down the room in pieces, not all at once. A lamp by the salt crates stayed on. Another by the office steps held for one breath and then failed. The loading floor fell into shadow, and the cold store at the back became a black square cut into the wall.
+Mira crawled over. "Show me."
 
-Tolan blinked hard and waited for his eyes to catch up. They did not. The dark was not normal dark. It felt thick, as if the room had been packed with cold wool.
+Felix pointed at the coil housing. "Old signal bells run on paired mana pulses. One long, two short. Emergency. Three short means crew. Two long means pressure."
 
-He put his mug down on the rail. The tea had gone flat and cold in his hand.
+Tomas wrote that down. "What means stop?"
 
-Tolan's skin prickled. He had worked near Hush jobs long enough to know bad cold from normal cold. This was worse. It sat in the teeth and made the air feel dead, like the place around a wound after the blood has gone wrong. A cracked Hush-tainted stone fragment could do that. The Pale was land the Hush had touched and left sick, and a smuggled piece from that land could upset mana things nearby. Tolan had never seen one up close. The thought made his jaw tighten.
+"None," Felix said.
 
-"Hob," he said. "Get away from the store."
+Tomas blinked. "That's bad design."
 
-"I am away from it," Hob said. He was not. He had backed into a salt crate and looked stuck to it.
+"Welcome to old infrastructure."
 
-"Mera," he said. "Back from the store."
+Mira traced the diagram. "So if the borrowed faces used bells, someone taught them the pattern. Or someone rang for them."
 
-Mera was already standing. She looked at the dark store mouth, then at her pistol. "My lock's dead," she said.
+Felix nodded.
 
-Tolan squeezed his own trigger by habit. The mechanism clicked and gave him nothing. No spark, no kick, no shot. The mana-lock in the grip was as dead as a spoon.
+He didn't like the second option.
 
-Hob pulled his own gun and got the same click. "It's the stones," he said, voice too high. "The room's eating the stones."
+The first option meant monsters were learning.
 
-"Then use steel," Tolan snapped.
+The second meant people were helping.
 
-Mera dropped the useless pistol, opened her card case, and pulled out her Vault Card. The thin Zerphinia card showed a short blade on its face, with the name etched under the picture. She held it in her free hand, set her feet, and spoke the seal word clear.
+Both were bad.
 
-Nothing came. She said it again, harder, and the card stayed a card. No blade, no weight, no steel in her hand.
+He set the bell down.
 
-Tolan felt his stomach tighten. A Vault Card was supposed to answer its listed holder at once, as long as the holder had a free hand and a voice to give the seal word. If a Hush-tainted stone could upset the mana around them, then the room had just lost its easy edge.
+"Let's test range," he said.
 
-"It's dead," Mera said. She stared at the card as if it had insulted her.
+Mira grinned. "Field trip."
 
-Shapes moved at the four doors.
+"Basement. Not field."
 
-Tolan saw them in the last weak lamp light: black figures standing still in doorways, not rushing, not shouting, just there. One on the gallery stair, one by the salt crates, and one at the office corner. One near the loading door where Ilsabet had gone out.
+"Basement field trip."
 
-"Ambush!" Tolan shouted.
+Tomas looked worried. "Do we have permission?"
 
-The figure on the stair came first.
+Mira and Felix looked at him.
 
-Tolan swung his dead pistol like a club because it was in his hand and because panic makes stupid choices fast. The figure took the blow on a forearm, stepped inside Tolan's reach, and drove a knee into his ribs. Pain broke his breath. The mug he had set down earlier went over the rail and shattered somewhere below.
+Tomas sighed. "I'll bring the list so it looks official."
 
-Close room, ten steps, and no room to miss.
+Good kid.
 
-Tolan grabbed for the knife at his belt. The figure caught his wrist and slammed him into the wall hard enough to rattle his teeth. In the dim light Tolan saw black cloth, a hood, and no face he could use.
+They carried the bell to the storage basement under the east stair. The same basement where Lysette had found the two logs. Dust. Glue. Paper.
 
-He tried to headbutt the man. The hooded figure shifted back and Tolan hit nothing but air and wall. His nose filled with pain anyway.
+And now, apparently, a bell line junction box.
 
-Tolan drove his shoulder forward and pushed the man into the rail. For one moment he thought he had him. Then the man hooked Tolan's ankle, twisted, and slammed him down onto the gallery boards. The impact knocked the breath out of him.
+Felix found it behind a shelf.
 
-Tolan rolled, kicked at a knee, and missed. The hooded man stepped on his wrist and pinned it to the floor.
+Iron panel. Service label. New screws.
 
-Below, Hob screamed and ran at the shape by the crates. That was Hob: loyal feet, bad ideas. He swung a chain hook in a wild arc. The shape stepped under it, caught Hob's coat, and drove him face first into a salt sack. Hob went down clutching his knee and swearing into the salt.
+He called Eden on the way down.
 
-"Hob, stay down!" Tolan spat.
+Not with a voice line.
 
-Hob tried to stand. The black figure put a boot on his shoulder and pressed him back into the sack like a man pinning a rat.
+With habit.
 
-Mera threw her dead card at the figure near the office and came in behind it with a hook from the wall peg. She was brave. It did not help. The figure ducked the hook, caught her arm, and used her own speed to throw her into the rail. Metal rang. Mera hung there for a breath, then dropped to the loading floor on her side.
+He looked over his shoulder and there Eden was at the stair.
 
-She rolled and came up on one elbow. "My leg," she said, angry more than scared.
+Felix didn't jump.
 
-The figure near her kicked the hook away before she could grab it again. Tolan got his knife free and cut low. The hooded man stepped back just enough for the blade to miss cloth.
+He was getting used to it.
 
-Hooded man. Tolan had heard that from runners and liars and people who wanted to sound important. Seeing one in his own room was different. The man in front of him did not waste movement. He gave no answer. He came in again, hit Tolan's knife hand against the wall, and took the knife away.
+That was concerning.
 
-Tolan swung a fist. The hooded man let it pass and drove an elbow into Tolan's chest.
+"How do you do that?" Felix asked.
 
-Tolan went down on one knee. His ribs burned. He grabbed the rail and forced himself up anyway, because the office was behind him and the plan was in the office.
+"Do what?"
 
-The hooded man put a hand on his shoulder and shoved him back down.
+"Appear."
 
-Tolan twisted under the hand and threw a wild punch at the man's ribs. His fist hit cloth and something hard under it. The man did not even step back. He caught Tolan's wrist, bent it, and forced him flat against the boards.
+Eden shrugged. "I walk."
 
-It was not a hard shove. That was worse. It felt like being moved by someone who had already decided how much effort Tolan was worth.
+Mira said, "He materializes like guilt."
 
-Around the room the other black figures had finished their work with the same ugly speed: doors held, mouths shut, weapons taken. Mera lay on the floor with her teeth bared, one hand on her leg. Hob had stopped trying to stand. Nobody fired. Their dead guns left them with hands and fear.
+Eden ignored that.
 
-The whole ice house had been turned into a box of cold stone and dead metal. The hooded man stepped past Tolan and went into the office.
+He looked at the junction box.
 
-"Don't," Tolan tried to say, but it came out as breath.
+"New screws," he said.
 
-He crawled to the office doorway and pulled himself up by the frame. Inside, the last lamp on the desk still burned, weak and yellow. The hooded man stood over the table with the shaft plan open under his hand. He read it once, his head tilted slightly, as if he was memorizing a street.
+Felix nodded.
 
-Tolan saw the plan too, because he had helped carry it there. The old ball hall. The service shaft. The sealed charge of cracked mana stones packed where the floor would carry the blast up. It was ugly work. It was also supposed to be safe from heroes.
+Same story every time.
 
-The hooded man picked up a piece of charcoal from the desk. Tolan thought he would burn the plan. Or take it.
+Old system. New hands.
 
-Instead the man drew one black line through the second route on the paper, the one Ilsabet had marked for the getaway if the drain failed. He crossed it out hard enough to snap the charcoal tip. Then he took a nail from the board by the door, pinned the plan to the office wall, and drove the nail in with the heel of his hand.
+Felix opened the panel.
 
-For the police.
+Wires ran inside, old copper wrapped in cloth and newer mana-thread tied in badly.
 
-The thought made Tolan's mouth go dry. This was not a robbery. This was not a rival cell. Someone had come in, broken his room, read the plan, and left it where the Crown Police would have to see it.
+Someone had spliced the line.
 
-The hooded man turned from the wall. For a moment he looked at Tolan in the doorway. Tolan could not see his eyes under the hood, only the still shape of him and the black cloth at his throat.
+Tomas leaned in. "Is that supposed to look like that?"
 
-Tolan's hand shook on the frame. "Who are you?" he asked.
+"No," Felix said.
 
-The hooded man gave him nothing.
+Mira whistled softly. "That's recent."
 
-He walked past Tolan, down the gallery steps, and across the loading floor. The black figures at the doors pulled back one by one, like shadows leaving when a lamp is carried away. They walked out at an easy pace. They did not need to.
+Felix touched the mana-thread.
 
-By the time Tolan reached the rail, the loading door was open, the alley beyond it was empty, and the ice house was full of groaning men and dead locks.
+A pulse jumped.
 
-The plan hung on the office wall, pinned through the paper, with the second route crossed out in charcoal.
+The bell in Mira's hands rang once.
+
+All of them froze.
+
+The sound was small.
+
+The echo was not.
+
+It went into the wall.
+
+Down.
+
+Then came back.
+
+A second ring.
+
+Not from Mira's bell.
+
+From somewhere below.
+
+Tomas grabbed Felix's sleeve.
+
+Mira's face went pale.
+
+Eden stared at the wall.
+
+The answering ring came late.
+
+One beat.
+
+Two.
+
+Like last time.
+
+Felix felt the hair on his arms rise.
+
+Mira whispered, "It answered."
+
+Felix forced his hands steady.
+
+He had been in bad places. He had heard bad sounds. A sniper nest in rain. A mana line about to blow. Seraphine laughing right before she did something suicidal.
+
+This was worse.
+
+This was the city answering back.
+
+He closed the panel.
+
+The vibration stopped.
+
+Silence.
+
+The basement felt smaller.
+
+Piers came down the stairs with two cups and a smile.
+
+"I brought tea—"
+
+Mira threw a rag at him.
+
+"Shut up."
+
+Piers froze.
+
+Tomas whispered, "The wall rang back."
+
+Piers's smile died.
+
+He set the tea down very carefully.
+
+"Okay," he said. "I hate this."
+
+Felix took out his notebook.
+
+He wrote.
+
+*Chapel bell line active. Basement junction spliced. Manual pulse triggered response below. Delay present.*
+
+Mira looked at the words.
+
+"Delay means distance," she said.
+
+"Or listening," Eden said.
+
+Felix looked at him.
+
+Eden's face was calm.
+
+Too calm.
+
+Felix remembered the weir.
+
+The night Eden had moved before anyone else.
+
+The way he knew where to stand.
+
+Felix put the pencil down.
+
+"You've heard this before," he said.
+
+Eden didn't answer.
+
+The silence was answer enough.
+
+Mira looked between them.
+
+Piers looked confused.
+
+Tomas looked scared.
+
+Felix kept his voice level.
+
+"I'm not asking for your life story," he said. "I'm asking if this thing has a pattern."
+
+Eden met his eyes.
+
+"Yes," he said.
+
+Felix nodded.
+
+Good.
+
+A pattern could be killed.
+
+"Then tell us the pattern," he said.
+
+Eden looked at the junction box.
+
+"It listens first," he said. "It copies what works. It answers late because it's choosing."
+
+Choosing.
+
+Felix hated that word.
+
+He packed the bell.
+
+"We map every junction," he said. "Every line. Every splice. If they have a signal system, we can blind it."
+
+Mira nodded. "And if we ring it on purpose, we can bait it."
+
+Lysette's voice came from the stairs.
+
+"Absolutely not."
+
+They all turned.
+
+Lysette stood there with a folder under her arm and murder in her eyes.
+
+Piers pointed at Mira. "It was her idea."
+
+Mira kicked him.
+
+Lysette came down.
+
+She looked at the junction box.
+
+Her anger cooled into something worse.
+
+Fear, controlled.
+
+"Report," she said.
+
+Felix gave it to her.
+
+When he finished, Lysette closed her eyes for one second.
+
+Then she opened them.
+
+"No baiting," she said. "No solo trips. No touching lines without me."
+
+Mira opened her mouth.
+
+Lysette looked at her.
+
+Mira closed her mouth.
+
+Eden said, "We should still map them."
+
+Lysette nodded. "We map. Together."
+
+Felix looked at Eden.
+
+Eden nodded.
+
+For once, no argument.
+
+They went back upstairs.
+
+The school day went on around them.
+
+Bells. Boots. Laughter.
+
+Felix sat in class and heard none of it.
+
+He kept seeing the junction box.
+
+New screws.
+
+New thread.
+
+Old bell.
+
+Someone had tied the school to the dark below.
+
+After class he found a quiet corner and took out the folded bulletin from his pocket.
+
+Seraphine D'Aramond. Southern road patrol. Commended for convoy response.
+
+Her name in print.
+
+Alive.
+
+Loud.
+
+Still impossible.
+
+Felix stared at it.
+
+He should write.
+
+He should say something normal.
+
+He should not say *the walls answered me today*.
+
+He folded the bulletin and put it back.
+
+Mira passed by and saw the motion.
+
+"Letter?" she asked.
+
+"Bulletin," he said.
+
+"Same thing."
+
+"No."
+
+She smirked.
+
+Felix looked at her.
+
+"You're not telling anyone," he said.
+
+Mira shrugged. "Everyone already knows you like dangerous women."
+
+Felix looked away.
+
+"I like competent women."
+
+"That's worse."
+
+He almost laughed.
+
+The laugh died when he remembered the bell answering from below.
+
+He stood.
+
+"Come on," he said. "We have lines to map."
+
+Mira picked up her notebook.
+
+Tomas followed.
+
+Piers followed Tomas.
+
+Eden fell into step behind Felix.
+
+Felix didn't look back.
+
+But he was glad.
+
+If the dark was going to answer again, he wanted all of them there.
+
+Especially the ones who could hear patterns.
+
+Especially the one who was still lying.
+
+Felix would get that truth later.
+
+First, the lines.
+
+He could cut a line.
+
+He could not cut a secret until he found where it was buried.
+
+By afternoon they had mapped three junctions.
+
+One behind the chapel.
+
+One under the east stair.
+
+One near the laundry drain.
+
+All spliced.
+
+All new thread over old wire.
+
+Mira marked each one in red.
+
+"The school is wired," she said.
+
+Felix hated the sentence.
+
+Rowan cracked his knuckles. "Then we unwire it."
+
+"No," Lysette said. "We document it. Then we cut what we can without collapsing the building's systems."
+
+Piers looked disappointed. "No dramatic cutting?"
+
+"Controlled dramatic cutting," Felix said.
+
+Piers accepted that.
+
+They ate in the committee room because no one wanted the canteen.
+
+Clara brought soup.
+
+Rowan brought bread.
+
+Tomas brought extra cups.
+
+Eden brought nothing and still somehow had the seat with the best view of the door.
+
+Felix watched him over the rim of his cup.
+
+Eden listened to everything.
+
+He gave away nothing.
+
+It was useful.
+
+It was maddening.
+
+"You're thinking too loud," Mira told Felix.
+
+"That's impossible."
+
+"You're doing it."
+
+Felix looked at the bell on the table.
+
+The coil gleamed dully.
+
+A thing that carried messages.
+
+He thought of Seraphine again.
+
+He should send a message.
+
+Not about the bell.
+
+Not about the voice in the smoke.
+
+Just: *alive. tired. don't do anything stupid.*
+
+He smiled faintly.
+
+She would do something stupid anyway.
+
+Mira saw the smile.
+
+"Write to her," she said.
+
+Felix choked on tea. "What?"
+
+"The convoy girl."
+
+"How do you know it's a girl?"
+
+Mira gave him a look.
+
+Felix gave up.
+
+"Maybe," he said.
+
+Mira went back to her map.
+
+"Good," she said. "Someone should get a normal message."
+
+Felix looked at the junction diagram.
+
+Normal.
+
+He wasn't sure he remembered how.
+
+After dark, Lysette locked the bell in the evidence cabinet.
+
+Felix stayed behind.
+
+He wrote on a small card.
+
+*Busy week. Don't be reckless.*
+
+He crossed out *don't be reckless*.
+
+It was pointless.
+
+He wrote instead:
+
+*Busy week. Stay alive.*
+
+He signed it F.
+
+Then he put the card in his pocket.
+
+He would send it tomorrow.
+
+If tomorrow stayed normal.
+
+He went to the roof.
+
+The city was dark and quiet.
+
+He looked toward the south road.
+
+Somewhere out there Seraphine was probably laughing at danger.
+
+Felix touched the rail.
+
+"Stay alive," he said to the dark.
+
+The dark did not answer.
+
+For once, he was grateful.
+
+Before locking up, Felix walked the basement once more.
+
+The junction box sat silent now.
+
+He still didn't trust it.
+
+He tapped the wall with two fingers.
+
+No answer.
+
+Good.
+
+He went upstairs and found the old service manual in the archive drawer. The pages smelled like dust and oil. Diagrams showed the bell lines as simple loops. A clean system for a cleaner city.
+
+Someone had made it dirty.
+
+He copied the loop onto his own paper.
+
+Three junctions. One master line. One dead branch.
+
+The dead branch ran toward South Weir.
+
+Felix circled it.
+
+"Mawgate," he murmured.
+
+Eden appeared at the door.
+
+Felix didn't flinch this time.
+
+"You need to stop doing that," he said.
+
+"Doing what?"
+
+"Being a ghost."
+
+Eden looked at the map. "Dead branch goes to the weir."
+
+"Yeah."
+
+They stood in silence.
+
+Felix could ask now.
+
+He could ask where Eden went at night.
+
+He could ask why his eyes always looked like they had already seen the worst version of a room.
+
+He didn't.
+
+Not because he didn't care.
+
+Because he knew what it was to carry one thing alone.
+
+"Tomorrow we cut the laundry line," Felix said.
+
+Eden nodded.
+
+"I'll be there."
+
+"Of course you will."
+
+Felix rolled up the map.
+
+"Get sleep."
+
+"You first."
+
+Neither moved.
+
+Then Felix snorted and left.
+
+At the dorm he set the card for Seraphine by his bag.
+
+*Stay alive.*
+
+He lay down.
+
+The bell did not ring.
+
+But in his dream it did.
+
+And something below rang back.
+
+Felix took the bell apart after the others left.
+
+Not fully. He was not stupid. But enough to see the coil seat and the trigger tongue.
+
+The tongue had been filed.
+
+Someone wanted it to ring softer.
+
+Or closer.
+
+He sat back on his heels.
+
+A soft ring in a basement would carry down a wall better than a loud one in a yard. Less chance for students to hear. More chance for the thing below to listen.
+
+That was deliberate.
+
+He put the bell back together.
+
+Mira came back with two rolls and threw one at his head.
+
+He caught it.
+
+"Progress," she said.
+
+"I'm talented."
+
+"You're fed. Different thing."
+
+She sat across from him and opened the signal chart.
+
+"I found a fourth mark," she said.
+
+Felix stopped chewing.
+
+"Where?"
+
+"Laundry drain. Not a junction box. A hand mark. Same hook as the transfer forms."
+
+Felix swore quietly.
+
+The hook again.
+
+A human hand.
+
+Mira watched his face.
+
+"You okay?" she asked.
+
+"Fine."
+
+"That's your lying voice."
+
+Felix looked at her.
+
+Mira's deadpan was annoying because it was usually right.
+
+"I heard something under the yard," he said.
+
+"The answer ring."
+
+"No. Before that. When it was quiet."
+
+Mira waited.
+
+Felix hated this part.
+
+"It sounded like someone I know," he said.
+
+Mira's face changed.
+
+Not pity.
+
+Understanding.
+
+"The thing does that," she said.
+
+"I know."
+
+"Doesn't make it less bad."
+
+Felix looked at the bell.
+
+"No."
+
+Mira tapped the chart.
+
+"Then we make it deaf," she said.
+
+He snorted.
+
+"How?"
+
+"Cut lines. Jam signals. False patterns. If it listens, we feed it garbage."
+
+Felix looked at her.
+
+That was actually good.
+
+"You're scary," he said.
+
+"Efficient."
+
+"Same thing."
+
+She threw a pencil at him.
+
+He caught that too.
+
+For the first time since the roof, the tight knot in his chest eased.
+
+Not gone.
+
+Easier.
+
+He stood.
+
+"Come on," he said. "Let's go make garbage."
+
+Mira grinned.
+
+"Romantic."
+
+"Never say that again."
+
+They spent the evening drawing false signal patterns.
+
+Three short, one long. Nonsense.
+
+Two long, one short, one long. Also nonsense.
+
+Piers wanted to name the patterns.
+
+Mira banned him from naming anything.
+
+Tomas asked if the thing below could learn fake patterns.
+
+Felix said, "Good. Let it learn wrong."
+
+Lysette approved the plan with a tired stare.
+
+"One test," she said. "Controlled. With me."
+
+Mira saluted.
+
+Felix packed the bell.
+
+The school darkened around them.
+
+Somewhere below, the lines waited.
+
+Felix touched [Nera]'s case.
+
+Tomorrow they would ring the wrong bell.
+
+He hoped the dark hated it.
+
+On the way out, Mira paused by the stair.
+
+"Felix," she said.
+
+"Yeah?"
+
+"If you hear her voice again. The one you know."
+
+He waited.
+
+"Tell me," she said. "Don't just shoot the wall."
+
+Felix looked at the cracked plaster.
+
+"I didn't shoot the wall."
+
+"You looked like you wanted to."
+
+He exhaled.
+
+"Fine," he said.
+
+Mira nodded.
+
+No speech.
+
+No pity.
+
+She just walked up the stairs.
+
+Felix followed.
+
+The bell stayed in the box.
+
+The line stayed quiet.
+
+He still felt it in his teeth.
+
+A listening city.
+
+He hated cities that listened.
+
+Back in the dorm he took apart [Nera]'s coil housing and cleaned it.
+
+Routine.
+
+Oil. Cloth. Check. Refit.
+
+The motions calmed him.
+
+His hands knew what to do.
+
+Shoot. Breathe. Wait.
+
+Protect.
+
+The last one was new.
+
+He had come to Hallowcrest to watch Eden and keep his distance.
+
+Distance was gone.
+
+Mira was on the roof with him.
+
+Piers threw tea.
+
+Tomas wrote lists.
+
+Clara patched people.
+
+Rowan stood in front of them.
+
+Lysette carried the weight and pretended it was light.
+
+And Eden...
+
+Eden carried something else.
+
+Felix didn't know what.
+
+He knew the shape of a secret when he saw one.
+
+He set [Nera] down.
+
+Tomorrow.
+
+He would watch.
+
+He would map.
+
+He would cut.
+
+And if the dark used Seraphine's voice again, he would shoot the right thing.
+
+He hoped.

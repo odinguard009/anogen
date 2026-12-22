@@ -1,243 +1,1797 @@
-# Chapter 49: Night Watch
+# Chapter 49: Tomas at Door
 
-The wall was colder at night than it looked from the yard.
+Tomas heard the voice in the stairwell.
 
-Eden stood on the south walk with his cloak pulled tight and his hands tucked under his arms, watching the dark beyond the camp. Snow had stopped falling an hour ago, but the wind still pushed loose powder along the stone like dry sand. Below him, the gate torches burned in their iron baskets. Above him, the clouds were low and heavy, the kind that made the whole sky feel close.
+His own.
 
-The camp had gone quiet in the way camps did before bad weather. Fewer voices. Fewer boots. Men moved fast when they moved at all. Even the dogs had gone under the trucks.
+"Come down."
 
-Eden liked night watch because no one asked him to be interesting. He could stand still, count the torches, listen to the wind, and let his thoughts line up one by one.
+He stopped.
 
-The groundskeeper had been caught. The store seal had been broken from inside. Perrin Lott was somewhere behind that gray-rooted door at the north lane, alive enough to tap.
+The squad was ahead.
 
-That was too many pieces moving at once.
+Clara's bandage roll.
 
-He watched the line of torches below the gate. Four baskets. Four flames. One guard by the left post, one by the road stone, one at the inner table with the ledger. The last one walked the road and stamped his feet to keep warm.
+Rowan's laugh.
 
-Eden counted them again. Counting helped. It gave his mind a job that stayed honest.
+Mira's pen scratching.
 
-He thought of the ledger in the quartermaster's office, the transfer slips, the copied hand. The cell had been close enough to touch the camp's paper for days. Maybe longer.
+Piers humming.
 
-That meant the next move would come through something ordinary. A gate, a name, and a face. He breathed out slowly and watched his breath fade.
+Felix silent.
 
-"You're going to freeze into the wall," Rowan said.
+Lysette talking.
 
-Eden heard the steps in time. Rowan came up the walk with two cups in his hands and a scarf wrapped badly around his neck. The scarf had come loose on one side and was doing nothing useful.
+Eden...
 
-Eden looked at it.
+Eden was looking at him.
 
-"It's helping," Rowan said.
+Tomas's blood went cold.
 
-"It is losing a fight," Eden said.
+The voice came again.
 
-Rowan grinned and handed him one cup. "Then drink this before you join it."
+"Tomas. It's dark."
 
-The drink was hot barley water with too much salt. Eden held it anyway because warm was warm.
+His voice.
 
-Rowan leaned on the wall beside him and looked out into the dark. For a while they said nothing.
+But younger.
 
-The quiet was easy with Rowan. He could fill a room when he wanted to, but he did not mind silence when it was real.
+Scared.
 
-"Clara says your arm is healing," Eden said.
+Tomas stepped back.
 
-Rowan lifted his burned forearm a little. The bandage was clean. "Clara says I am lucky. Clara also says if I touch the bandage again she will tie me to a bed."
+The stairwell went cold.
 
-"She should," Eden said.
+A shape moved below.
 
-"That's not support."
+Small.
 
-"It is support."
+Pale.
 
-Rowan laughed under his breath. Below, at the gate, two figures stood in the torchlight.
+Him.
 
-Eden knew Lysette's walk before he knew her face. Straight back, hands behind her, and no wasted movement. The other figure beside her was smaller in the dark until the torchlight caught the braid across her head.
+Tomas's own face looked up.
 
-Rowan saw her too. His smile changed, and not gone. Just quieter.
+Smiling.
 
-"I should go down," he said.
+Late.
 
-Eden took a sip of the bad barley water. "You should fix your scarf."
+"Tomas," Eden said.
 
-"I can do one brave thing at a time."
+Tomas couldn't move.
 
-He pushed off the wall and went down the steps. Eden stayed where he was.
+The thing climbed.
 
-He told himself it was because the wall needed watching. It was also because he had no good place to stand when Lysette and Rowan were in the same place and the air changed around them. He watched from above.
+"Tomas!"
 
-Lysette stood by the gate with a ledger board under one arm. Rowan stopped in front of her and said something that made her look at his scarf.
+Eden grabbed him.
 
-She frowned. "How do you lose a knot while standing still?"
+Pulled him back.
 
-"Talent," Rowan said.
+The thing lunged.
 
-She reached up, pulled the scarf once, and tied it properly with sharp, quick hands. Rowan stood still and let her.
+Lysette fired.
 
-"There," she said. "Now it may survive you."
+The shot cracked.
 
-"That is the nicest thing you've said to me all week," Rowan said.
+The thing fell.
 
-Lysette gave him a look. It was not sharp enough to be a real one.
+Scrambled.
 
-When she finished, she stepped back. They talked. Eden could not hear every word from the wall. He could hear enough of the shape of them. Rowan rubbed the back of his neck. Lysette looked down at the board, then up again.
+Vanished.
 
-"I heard about Clara," Lysette said.
+Tomas sat on the stairs.
 
-Rowan's smile came easier this time. "She says I'm bad at resting."
+Breathing.
 
-"She is right."
+Shaking.
 
-"You too?"
+Eden knelt.
 
-"I am always right," Lysette said.
+"Code," he said.
 
-Rowan laughed, then looked at the ground. When he spoke again, his voice was softer.
+Tomas swallowed.
 
-Eden missed the words. But he saw Rowan's shoulders lift and drop, like a person setting something down.
+"I hate tunnels."
 
-Lysette's shoulders dropped too. It was a small thing. Most people would have missed it.
+Eden nodded.
 
-Eden saw it. She nodded once, and Rowan nodded too. Then he said one more thing, touched two fingers to his brow in a silly salute, and walked away toward the barracks. Lysette stayed by the gate.
+"You're here."
 
-She watched the yard for a moment, then looked back at her ledger. She looked tired, but not hurt.
+Tomas nodded.
 
-Eden looked back out at the dark before she could look up and find him watching. The wind shifted.
+He was.
 
-It brought the smell of wet stone and iron from below, and something else under it. Not smoke. Not rot.
+Barely.
 
-A wrong cold. Eden's fingers tightened around the cup. He set it down on the wall.
+Lysette stood over him.
 
-The gate guard below called out, "Name and business."
+"Did it touch you?"
 
-Eden moved to the inner edge of the walk and looked down. A boy stood outside the gate in travel clothes too thin for the weather. Snow clung to his hair and shoulders. He held a folded paper in both hands and kept his head down.
+"No."
 
-Eden knew the face. Perrin Lott. For one bad second his mind tried to accept it.
+"Good."
 
-Then the second thought came, harder. Perrin Lott was in the sealed cell at the north lane.
+Clara came down.
 
-The boy at the gate lifted his face. It was Perrin's face. The same round cheeks, and the same small mouth. The same nervous look that made older students talk over him.
+She checked him.
 
-The gate guard took the paper.
+Pupils. Pulse.
 
-"Transfer slip," the guard said. He read it under the torchlight. "Says you're back from family leave."
+"Shock."
 
-The boy nodded.
+Piers sat beside him.
 
-The guard squinted at him. "Family leave in this weather?"
+No jokes.
 
-The boy shifted his feet. "My mother was sick."
+Just there.
 
-The guard grunted. He had heard that kind of story before. War made every story tired and possible at the same time.
+Rowan blocked the stair.
 
-"Name," the guard said.
+Felix aimed.
 
-"Perrin Lott," the boy said.
+Mira wrote.
 
-The voice was right too. That was the worst part. The face, the voice, the paper. All the easy things matched.
+Tomas breathed.
 
-Lysette had turned toward the gate now. Eden saw her go still.
+Eden stayed.
 
-The guard grunted. "You've been gone long enough. Cold night to come walking in."
+"You pulled me," Tomas said.
 
-The boy smiled. It was a little late, and eden's stomach went cold.
+Eden nodded.
 
-The guard looked back down at the paper. "Family leave approved, south road office stamp." He sounded annoyed, not suspicious. "All right, middle name."
+Tomas looked at his own hands.
 
-The boy blinked. The wind moved the torch flame.
+"I froze."
 
-"Just the middle name," the guard said. "For the line."
+"Everyone freezes."
 
-The boy's mouth opened. No sound came, and he tried again. His lips moved, but the name was not there.
+"You don't."
 
-The guard frowned. "Come on, lad, you know your own name."
+Eden was quiet.
 
-The boy looked down at his boots as if the answer might be written in the snow. Lysette took one step forward.
+"Yes I do," he said.
 
-"Ask him again," she said.
+Tomas looked at him.
 
-The guard glanced at her. "Lieutenant?"
+Eden's face was tired.
 
-"Again," Lysette said.
+Honest.
 
-The guard frowned and looked at the boy. "Middle name, cadet."
+Tomas breathed.
 
-The boy's smile twitched. He looked at Lysette. Then he looked past her, up at the wall.
+"Okay."
 
-For a breath Eden was sure the thing saw him. The borrowed face held no fear. No shame. Just a flat, measuring look.
+He stood.
 
-Then the boy stepped back from the gate. He moved fast.
+Legs shaking.
 
-"Hey!" the guard shouted.
+He stood.
 
-The boy turned and ran into the dark. Two soldiers started after him.
+Lysette nodded.
 
-Lysette lifted her hand. "Stop."
+"Back to room."
 
-The soldiers halted.
+They went.
 
-"But Lieutenant..."
+Tomas looked back once.
 
-"Don't chase it into the dark," Lysette said. "Not from this gate. Not at night."
+The stair was empty.
 
-The guard looked at the empty road, then at the paper in his hand.
+His voice was gone.
 
-"What was that?" he asked.
+But he could still hear it.
 
-Lysette took the transfer slip from him.
+He walked faster.
 
-"Close the gate," she said to the guard. "Full bar."
+Piers walked with him.
 
-The guard moved at once. Lysette held the paper up to the torch.
+No jokes.
 
-Eden watched her read it. Even from above, he could see the change in her face.
+Just company.
 
-She knew the hand. He knew it too. A Veil in Perrin Lott's face.
+It was enough.
 
-A transfer slip. A gate. The camp passed students through on paper and habit. If the thing had said one middle name, it might have walked in.
+Tomas sat in the committee room with a blanket.
 
-That was why the cell needed faces. Not just to hide. To enter. Eden felt sick and cold at the same time.
+Piers brought him tea.
 
-The pieces were ugly once they fit. Take a student. Keep the real body hidden. Wear the face at the gate. Walk in with the right paper and the right look.
+Mira brought him socks.
 
-No wall climb. No broken lock. Just a borrowed life, walking in. Below, Lysette gave the guard orders. Keep the gate shut. Double the watch. No one in on old slips.
+Why socks?
 
-The guard nodded, suddenly pale.
+"Warm feet help," Mira said.
 
-"Lieutenant," he said, "if that was Perrin Lott..."
+Tomas put on the socks.
 
-"It wasn't," Lysette said.
+They were orange.
 
-The guard swallowed. "Then where is he?"
+Piers's socks.
 
-Lysette looked north, toward the lane behind the barracks.
+He didn't ask.
 
-"We found where," she said. "Now we make sure no one else walks in wearing his face."
+Clara checked him again.
 
-The guard nodded again, faster this time. Lysette stood alone after the soldiers moved. She looked down at the transfer slip once more.
+"You can rest," she said.
 
-Eden could see the way her thumb pressed the edge of the paper. Not hard enough to tear it. Hard enough to hold on to something real.
+"I don't want to be alone."
 
-Then she looked up. Her eyes found Eden on the wall. Eden stayed still on the wall. The torchlight did not reach him fully. He knew that. He was just a dark shape by the stone.
+"You won't be."
 
-Still, she looked right at him. He expected her to call out. To ask why he was there. To make it a duty question.
+Rowan sat by the door.
 
-She held the moment without speaking. The wind moved her hair across her cheek. She pushed it back with one hand and kept looking.
+Big. Solid.
 
-Eden lifted his cup a little, because he had no better answer in his hands. It was a stupid thing to do.
+Guarding.
 
-Lysette's mouth moved. Not a smile, and something smaller. The kind of look a person gives when they see you where you said you would be.
+Felix sat by the window.
 
-Then she turned back to the gate and spoke to the guard again. Eden breathed out slowly.
+Lysette at the table.
 
-The wind came harder over the wall and bit through his cloak. He stayed where he was and watched the road until the dark settled back into place.
+Eden in the corner.
 
-No one came out of it. That was not comfort. It only meant the thing had found another way to wait.
+Mira on the floor.
 
-He put his hands back on the cold stone wall and looked out over the dark empty road one last time. The camp thought gates and paper kept people safe.
+Piers beside Tomas.
 
-Tonight had shown him how thin that safety was. Far off, beyond the dark line of the land, something low rolled through the clouds.
+Nobody left.
 
-Not thunder. A deep sound that made the stone under his hands feel thin.
+Tomas's throat tightened.
 
-Eden looked north. The storm was coming.
+"Thank you," he said.
 
-And this time it would not be weather.
+Piers bumped his shoulder.
+
+"Team."
+
+Tomas nodded.
+
+Team.
+
+He looked at Eden.
+
+"How did you know?"
+
+Eden looked up.
+
+"Know what?"
+
+"That it wasn't me."
+
+Eden paused.
+
+"You walk differently."
+
+Tomas blinked.
+
+"That's it?"
+
+"Yes."
+
+Tomas laughed.
+
+It shook.
+
+But it was a laugh.
+
+Rowan said, "I walk heroically."
+
+"You walk loudly," Mira said.
+
+Clara said, "You walk into furniture."
+
+Sera, from the couch, said, "He does."
+
+Rowan groaned.
+
+The room laughed.
+
+Tomas held the tea.
+
+Warm.
+
+Real.
+
+The voice in the stair had been cold.
+
+This was warm.
+
+He looked at the squad.
+
+His squad.
+
+He was not the fighter.
+
+Not the leader.
+
+Not the scout.
+
+But he was here.
+
+He would carry rope.
+
+He would carry names.
+
+He would not go down alone.
+
+Eden looked at him.
+
+Tomas nodded.
+
+Eden nodded back.
+
+Enough.
+
+Tomas drank the tea.
+
+It was bad.
+
+Piers had made it.
+
+Of course.
+
+He drank it anyway.
+
+The midnight breach came.
+
+The patrol went in first.
+
+Three men.
+
+Captain.
+
+Torches.
+
+Guns.
+
+Lysette's squad followed at distance.
+
+The tunnel was quiet.
+
+Too quiet.
+
+The side room was empty.
+
+The broken wall gaped.
+
+The hall beyond was dark.
+
+The captain's torch shook.
+
+"Names," he whispered.
+
+On the walls.
+
+Everywhere.
+
+Mira counted under her breath.
+
+Tomas held the rope.
+
+His hands shook.
+
+Piers held his sleeve.
+
+Eden moved ahead.
+
+Lysette grabbed him.
+
+"Together."
+
+He nodded.
+
+The hall breathed.
+
+A whisper.
+
+*Tomas.*
+
+Tomas froze.
+
+The captain heard it.
+
+"What was that?"
+
+Tomas's voice came from the dark.
+
+"Help me."
+
+The captain turned.
+
+A borrowed face lunged from a pillar.
+
+The captain fired.
+
+Loud.
+
+Wrong.
+
+The hall woke.
+
+Faces came from the walls.
+
+Hands from the floor.
+
+Names screamed.
+
+"Back!" Lysette shouted.
+
+The patrol panicked.
+
+One man ran.
+
+Wrong way.
+
+Into the hall.
+
+"No!" Rowan shouted.
+
+The man screamed.
+
+A hand pulled him.
+
+Gone.
+
+The captain fired.
+
+Empty.
+
+Eden grabbed Tomas.
+
+"Run!"
+
+They ran.
+
+The hall collapsed into chaos.
+
+Borrowed faces.
+
+Whispers.
+
+Stone cracking.
+
+Felix fired.
+
+Lysette fired.
+
+Rowan swung.
+
+Clara dragged the captain.
+
+Mira marked.
+
+Piers threw sand.
+
+Tomas ran.
+
+His fear ran with him.
+
+But he ran.
+
+They hit the crawl.
+
+Out.
+
+Drain.
+
+Grate.
+
+Air.
+
+One patrol man missing.
+
+The captain on his knees.
+
+Pale.
+
+"That was..."
+
+"Yes," Lysette said.
+
+Tomas sat in the mud.
+
+Crying.
+
+Alive.
+
+Eden knelt.
+
+"You ran."
+
+Tomas nodded.
+
+"I ran."
+
+"Good."
+
+Tomas laughed.
+
+Broken.
+
+The captain looked at Lysette.
+
+"Now?"
+
+"Now you bring everyone," Lysette said.
+
+The captain nodded.
+
+No argument.
+
+He had seen.
+
+Mira looked at the grate.
+
+One man lost.
+
+Tomas alive.
+
+Sera alive.
+
+The count changed.
+
+Both ways.
+
+She hated the math.
+
+She wrote it anyway.
+
+After the failed patrol breach, Tomas couldn't stop shaking.
+
+He sat in the clinic.
+
+Blanket.
+
+Tea.
+
+Piers's socks.
+
+Clara watched him.
+
+"Delayed," she said.
+
+"What?"
+
+"Fear comes late sometimes."
+
+Tomas nodded.
+
+The hall.
+
+The voice.
+
+His own face.
+
+The captain's man.
+
+Gone.
+
+"I ran," he said.
+
+"Yes."
+
+"I left him."
+
+Clara sat beside him.
+
+"You couldn't carry him."
+
+"I could have tried."
+
+"Then you'd be gone too."
+
+Tomas looked at his hands.
+
+Empty.
+
+"I hate this."
+
+"Me too."
+
+Piers came in.
+
+"Snack?"
+
+"No."
+
+Piers sat.
+
+Put the snack down.
+
+Stayed.
+
+Mira came.
+
+Sat on the floor.
+
+No notebook.
+
+Just sat.
+
+Rowan came.
+
+Too big for the room.
+
+Sat anyway.
+
+Felix leaned on the door.
+
+Eden by the window.
+
+Lysette at the foot of the bed.
+
+Sera in the chair.
+
+No one spoke.
+
+Tomas looked around.
+
+The squad.
+
+All here.
+
+He breathed.
+
+The shaking slowed.
+
+Not gone.
+
+Slower.
+
+"Okay," he said.
+
+No one moved.
+
+"Okay," he said again.
+
+Piers nodded.
+
+"Okay."
+
+Mira nodded.
+
+Rowan nodded.
+
+Clara squeezed his shoulder.
+
+Tomas picked up the snack.
+
+A biscuit.
+
+He ate it.
+
+Dry.
+
+Sweet.
+
+Real.
+
+He stood.
+
+"Let's work," he said.
+
+Lysette looked at him.
+
+"You sure?"
+
+"No. But I want to."
+
+She nodded.
+
+"Then work."
+
+Tomas picked up the rope.
+
+His hands still shook.
+
+He tied a knot.
+
+Then another.
+
+The knots held.
+
+So did he.
+
+Eden watched him.
+
+A quiet pride.
+
+Tomas saw it.
+
+Looked away.
+
+Smiled.
+
+Small.
+
+Real.
+
+The voice had not won.
+
+Not today.
+
+Tomas helped map the next chamber.
+
+He didn't want to.
+
+He did.
+
+The hall was quieter now.
+
+The gate cracked.
+
+The mouth closed.
+
+But the whispers remained.
+
+Faint.
+
+He heard his name once.
+
+He stopped.
+
+Eden stopped.
+
+"Code," Eden said.
+
+Tomas swallowed.
+
+"I hate tunnels."
+
+"Good."
+
+They moved.
+
+The chamber was empty.
+
+Another.
+
+A voice.
+
+"Hello?"
+
+Small.
+
+A child.
+
+Tomas's heart broke.
+
+"Code. What animal do you like?"
+
+"Frogs."
+
+Real.
+
+Tomas smiled.
+
+"Okay. Frogs. We're coming."
+
+The wall was thin.
+
+Rowan broke it.
+
+A girl came out.
+
+Six.
+
+Maybe.
+
+Clutching a stone.
+
+She looked at Tomas.
+
+"Are you real?"
+
+Tomas knelt.
+
+"I hope so."
+
+She touched his face.
+
+"Warm."
+
+"Yes."
+
+She cried.
+
+Tomas held her.
+
+Careful.
+
+Like glass.
+
+Clara wrapped her.
+
+Mira marked.
+
+*Child. Age 6. Alive.*
+
+Tomas carried her out.
+
+The tunnel was long.
+
+The girl held his shirt.
+
+"Don't drop me."
+
+"I won't."
+
+He meant it.
+
+They came out.
+
+Light.
+
+The girl blinked.
+
+Sun.
+
+She cried.
+
+Tomas cried.
+
+Piers cried.
+
+Everyone cried.
+
+It was a mess.
+
+Lysette let it be.
+
+The captain took the girl.
+
+Careful.
+
+Kind.
+
+Tomas watched.
+
+His hands shook.
+
+But he had carried her.
+
+Out.
+
+Alive.
+
+Eden clapped his shoulder.
+
+"Good."
+
+Tomas nodded.
+
+He looked at the drain.
+
+Still dark.
+
+Still bad.
+
+But he had gone in.
+
+And come out.
+
+With a life.
+
+He could do it again.
+
+He would.
+
+For the next voice.
+
+Two more children came out the next day.
+
+Twins.
+
+Holding hands.
+
+The patrol found them in a side chamber.
+
+Alive.
+
+Scared.
+
+Mira crossed two names.
+
+Eleven.
+
+Twelve.
+
+She cried in the bathroom.
+
+Alone.
+
+Then came out.
+
+Work.
+
+Tomas carried blankets.
+
+The twins hid behind him.
+
+He looked terrified.
+
+He stayed.
+
+Piers made faces.
+
+The twins laughed.
+
+Rowan gave them bread.
+
+Clara checked them.
+
+Lysette wrote.
+
+Eden watched.
+
+Felix stood guard.
+
+Mira wrote.
+
+Twelve names.
+
+Twelve lives.
+
+The board looked different.
+
+Still full.
+
+But marked.
+
+The squad ate together.
+
+The twins sat with Tomas.
+
+He cut their food.
+
+Careful.
+
+Big hands.
+
+Gentle.
+
+Mira smiled.
+
+Sera nudged her.
+
+"You're soft."
+
+"Shut up."
+
+Sera smiled.
+
+The room was warm.
+
+No gate.
+
+No hall.
+
+Just soup.
+
+Bad soup.
+
+Good room.
+
+Lysette watched.
+
+Her choice had cost.
+
+But it had given too.
+
+Twelve back.
+
+She held that.
+
+Eden sat by the door.
+
+His hand healed.
+
+Scarred.
+
+He looked at it.
+
+A mark.
+
+His own.
+
+Not the gate's.
+
+Lysette saw.
+
+"Still hurts?"
+
+"Less."
+
+"Good."
+
+He nodded.
+
+The rain hit the window.
+
+Soft.
+
+The city was quiet.
+
+For now.
+
+The twins' names were Pia and Ruo.
+
+Mira wrote them.
+
+Pia liked frogs.
+
+Ruo liked bread.
+
+Simple.
+
+Real.
+
+Tomas learned this.
+
+He brought frogs.
+
+Not real.
+
+Carved.
+
+From Piers.
+
+Badly carved.
+
+Pia loved them.
+
+Ruo loved the bread.
+
+Tomas sat with them.
+
+He told them about the rope.
+
+How to tie.
+
+How to hold.
+
+Pia tied a knot.
+
+Wrong.
+
+Tomas fixed it.
+
+She tried again.
+
+Better.
+
+"Good," he said.
+
+Pia beamed.
+
+Tomas felt something in his chest.
+
+Not fear.
+
+Purpose.
+
+He looked at Eden.
+
+Eden nodded.
+
+Tomas nodded.
+
+He went to the hall once more.
+
+With Lysette.
+
+With Rowan.
+
+With Felix.
+
+One chamber.
+
+Empty.
+
+One more.
+
+A voice.
+
+Old.
+
+Tired.
+
+"Still there?"
+
+Lysette answered.
+
+"Yes."
+
+A man.
+
+Maren Doss.
+
+Mira's list.
+
+Circle.
+
+Alive.
+
+Rowan broke stone.
+
+Maren came out.
+
+Thin.
+
+Grey.
+
+But alive.
+
+He looked at the sky.
+
+Cried.
+
+Tomas cried.
+
+Rowan carried him.
+
+Out.
+
+Thirteen.
+
+Mira crossed.
+
+Thirteen.
+
+Maren asked for water.
+
+Clara gave.
+
+He drank.
+
+"Thank you," he said.
+
+Lysette nodded.
+
+"Rest."
+
+The man slept.
+
+Tomas sat by him.
+
+Guard.
+
+No fear now.
+
+Just work.
+
+Eden passed.
+
+"Good."
+
+Tomas smiled.
+
+"Yeah."
+
+The hall was quieter.
+
+The gate was sealed.
+
+The mouths were closed.
+
+But names were still there.
+
+Tomas would keep going.
+
+Rope in hand.
+
+Knots ready.
+
+One at a time.
+
+That evening Tomas wrote the report.
+
+He hated reports.
+
+He wrote it anyway.
+
+Names.
+
+Times.
+
+Chambers.
+
+What worked.
+
+What failed.
+
+He wrote about the girl with the stone.
+
+How she touched his face.
+
+How he carried her.
+
+His hand shook.
+
+He kept writing.
+
+Lysette read it.
+
+"Good."
+
+Tomas blinked.
+
+"Good?"
+
+"Clear. Honest. Useful."
+
+Tomas sat straighter.
+
+Piers looked over.
+
+"You're a writer now."
+
+"No."
+
+"Author Tomas."
+
+"Stop."
+
+Mira said, "Let him have it."
+
+Tomas smiled.
+
+Small.
+
+He looked at the report.
+
+His name at the bottom.
+
+Tomas Hine.
+
+Real.
+
+His.
+
+Not a borrowed voice.
+
+Not a whisper in a hall.
+
+His.
+
+He filed it.
+
+Lysette stamped it.
+
+The stamp sounded solid.
+
+Tomas breathed.
+
+Rowan came in.
+
+"Food."
+
+They went.
+
+The canteen was loud.
+
+Normal.
+
+Tomas sat with the squad.
+
+The twins waved.
+
+Pia held her frog.
+
+Ruo held bread.
+
+Tomas waved back.
+
+Eden sat across.
+
+Quiet.
+
+Eating.
+
+Here.
+
+Tomas thought of the hall.
+
+The voice.
+
+His own face.
+
+He touched the table.
+
+Solid.
+
+Real.
+
+Piers threw a pea.
+
+It hit Felix.
+
+Felix threw bread.
+
+Rowan caught it.
+
+Ate it.
+
+Clara yelled.
+
+Lysette sighed.
+
+Mira laughed.
+
+Tomas laughed.
+
+The fear was there.
+
+But smaller.
+
+The table was louder.
+
+He ate.
+
+The knot held.
+
+Pia showed him her knot.
+
+Wrong.
+
+He fixed it.
+
+She beamed.
+
+"Again," she said.
+
+He showed her again.
+
+The canteen noise washed over them.
+
+Normal.
+
+Earned.
+
+Mira found Tomas in the archive.
+
+He was sorting the new files.
+
+Neat piles.
+
+Labels.
+
+Dates.
+
+"You made a system," she said.
+
+Tomas jumped.
+
+"Yes."
+
+"It's good."
+
+He blushed.
+
+"Thanks."
+
+Piers would have made a joke.
+
+Piers was not here.
+
+Mira sat.
+
+"How's your head?"
+
+"Loud."
+
+"Mine too."
+
+They sat in the dust.
+
+The archive smelled like paper.
+
+Safe.
+
+Boring.
+
+Good.
+
+"Do you think he'll come back?" Tomas asked.
+
+"Varin?"
+
+"Yes."
+
+Mira thought.
+
+"Yes."
+
+Tomas nodded.
+
+"Me too."
+
+"Scared?"
+
+"Yes."
+
+"Me too."
+
+He smiled.
+
+"You're always scared."
+
+"Rude."
+
+"But you go anyway."
+
+Mira looked at him.
+
+"You too."
+
+Tomas looked at his hands.
+
+"I ran."
+
+"You ran out. With a kid."
+
+He blinked.
+
+"Oh."
+
+"Yeah. Oh."
+
+He smiled.
+
+Bigger.
+
+Mira stood.
+
+"Come on. Food."
+
+"Coming."
+
+They left.
+
+The files sat in neat piles.
+
+Tomas's work.
+
+Solid.
+
+Quiet.
+
+Needed.
+
+Like him.
+
+Mira bumped his shoulder.
+
+"Good job."
+
+He bumped back.
+
+Small.
+
+Brave.
+
+The hall was bright.
+
+No voices.
+
+Just them.
+
+For now.
+
+The next morning Tomas found a note in his file.
+
+Good work. - L
+
+Lysette.
+
+He stared.
+
+Piers saw.
+
+"Ooooh."
+
+"Shut up."
+
+Piers grinned.
+
+Tomas folded the note.
+
+Put it in his pocket.
+
+Small thing.
+
+Big.
+
+He went to the yard.
+
+The twins were there.
+
+Pia ran.
+
+"Rope man!"
+
+Tomas laughed.
+
+"Not my name."
+
+"It is now."
+
+He accepted.
+
+Rope man.
+
+Better than scared boy.
+
+He taught them knots.
+
+Safe knots.
+
+Easy ones.
+
+They learned.
+
+Mira watched.
+
+Gave a thumbs up.
+
+Tomas stood taller.
+
+The yard was loud.
+
+Kids.
+
+Sun.
+
+No gate.
+
+He looked at the stone.
+
+Sealed.
+
+He looked at the sky.
+
+Open.
+
+He breathed.
+
+The fear was still there.
+
+But so was this.
+
+He chose this.
+
+All day.
+
+That afternoon Tomas went with Clara to the clinic.
+
+The twins were there.
+
+Pia had a cold.
+
+Ruo had a scraped knee.
+
+Small things.
+
+Normal things.
+
+Clara treated.
+
+Tomas held the bandage.
+
+Pia sneezed.
+
+"Sorry."
+
+"Bless you."
+
+She sneezed again.
+
+Piers, from the door, yelled "BLESS YOU" loud enough to scare a cat.
+
+The twins laughed.
+
+Clara threw a roll at Piers.
+
+Piers dodged.
+
+Hit Rowan.
+
+Rowan didn't notice.
+
+Tomas laughed.
+
+The room was chaos.
+
+Good chaos.
+
+No whispers.
+
+No gates.
+
+Just a sneeze and bad aim.
+
+Clara wrapped Ruo's knee.
+
+"There."
+
+Ruo looked.
+
+"Frog?"
+
+Clara drew a frog.
+
+Badly.
+
+Pia approved.
+
+Tomas watched.
+
+This was the after.
+
+The part no one wrote.
+
+Bandages on knees.
+
+Frogs on skin.
+
+Laughter.
+
+He wanted to protect it.
+
+Not with rope.
+
+With this.
+
+He took the tray.
+
+Cleaned up.
+
+Clara nodded.
+
+"Thanks."
+
+"Yeah."
+
+He went out.
+
+The sun was low.
+
+The yard was gold.
+
+Mira sat on the wall.
+
+Writing.
+
+Lysette reading.
+
+Eden watching.
+
+Felix cleaning.
+
+Rowan eating.
+
+Piers singing badly.
+
+Sera smiling.
+
+The squad.
+
+Tomas sat.
+
+Breathed.
+
+Home.
+
+For now.
+
+He held that.
+
+At dusk Clara found Tomas on the steps.
+
+He was watching the twins.
+
+"You're good with them," she said.
+
+He shrugged.
+
+"They're easy. They just need someone there."
+
+"That's not easy."
+
+Tomas thought.
+
+"Maybe not."
+
+Clara sat.
+
+The wind was cool.
+
+"How are you?"
+
+"Better."
+
+"Truth?"
+
+"Better. Still scared. But better."
+
+She nodded.
+
+"Good truth."
+
+He looked at the sealed gate.
+
+"Do you think there are more?"
+
+"Yes."
+
+He nodded.
+
+No panic.
+
+Just acceptance.
+
+"Then we keep going."
+
+"Yes."
+
+Rowan passed.
+
+Dropped a sandwich in Tomas's lap.
+
+"Eat."
+
+Tomas ate.
+
+Piers sat.
+
+"Meeting?"
+
+"No."
+
+"Good. I'm tired of meetings."
+
+Mira came.
+
+Sera came.
+
+Lysette came.
+
+Eden came.
+
+Felix came.
+
+The steps filled.
+
+No plan.
+
+No war.
+
+Just sunset.
+
+The city glowed.
+
+The seals held.
+
+The names on the wall.
+
+Tomas looked.
+
+Twelve.
+
+He would add more.
+
+One at a time.
+
+He finished the sandwich.
+
+Stood.
+
+"Tomorrow."
+
+They nodded.
+
+Tomorrow.
+
+Together.
+
+Mira looked over and nodded. Good. The board would wait. The rope held. So did they. Tomorrow would bring more work, but for now the canteen was warm and the twins were safe. Tomas kept the note in his pocket and smiled.

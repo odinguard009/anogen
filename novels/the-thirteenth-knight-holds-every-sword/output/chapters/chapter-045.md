@@ -1,207 +1,1554 @@
-# Chapter 45: Missing Card
+# Chapter 45: Names in Wall
 
-Ration week made the camp meaner in small ways. Eden noticed it at breakfast, when the bread was cut thinner and the stew had more water than meat. No one said the word *less*. They just looked at their bowls and became worse people.
+Mira copied the names.
 
-Rowan stared into his cup as if he could make more food appear by sadness.
+All of them.
 
-"This is soup," he said. "It is breakfast," Clara said.
+It took three trips down and two almost-panics.
 
-"It is hot water with a memory of beans."
+Each time the whispers started.
 
-Piers leaned over his bowl. "My bean is lonely."
+Each time she asked for the code.
 
-Felix ate without comment, which somehow made it worse.
+Each time Eden or Lysette pulled her back when she went too deep.
 
-Eden took his bread and sat on the bench by the wall. The camp stores were open across the yard, and a line of soldiers waited with empty sacks and bad moods. Ration week happened at the start of every long cold stretch, or so the quartermaster had said. Boxes came out, counts went in, and everyone pretended the numbers were fair.
+By the end, her notebook was full.
 
-It was the kind of work that made Eden look useful without making him seen. He could do useful. He could do unseen.
+One hundred and twelve names.
 
-He stood, brushed crumbs from his coat, and crossed the yard at an easy pace. The wind pushed snow along the ground. Two Wall men were arguing by the wood pile about whose turn it was to carry water. A runner passed with a box on his shoulder and a face full of regret. Normal camp noise. Normal camp trouble.
+Mira sat in the committee room and stared at the number.
 
-Eden liked trouble that stayed at that size.
+One hundred and twelve.
 
-A quartermaster clerk waved him over. "You there, Eden. You can count."
+Sera's name was there.
 
-That was not a compliment. "Yes," Eden said.
+Crossed out now.
 
-The stores were a low stone room behind the armory, lined with shelves and iron cages. Crates sat in rows with chalk marks on the sides. Flour, salt, and dried meat. Lamp oil, nails, and bandage rolls. Every useful thing in the camp seemed to pass through this room and become smaller.
+Mira had crossed it out herself.
 
-The clerk handed Eden a ledger board.
+One.
 
-"Read the line," she said. "I open, you count.".
+Hanna Wess was there.
 
-The lock on the first cage was not a key lock. It was a card plate.
+Alive.
 
-Eden had seen this before in school stores, but the camp version was heavier. A Vault Card hung on the clerk's cord, bound to the store slot in the Heaven Vault dimension. She held it up, said the seal word, and kept her other hand clear.
+Still in the clinic.
 
-The air above the receiving table shimmered for a breath. A stack of ration boxes appeared in the marked square, each one numbered. The card did not make food from nothing. It only called up the things already listed and stored for the camp.
+Mira circled her.
 
-Simple. Counted. Hard to steal from if the ledger was honest.
+Kellan.
 
-The clerk tapped the board. "Camp storage runs on cards and ledgers," she said. "Card opens. Ledger proves. If one is wrong, I shout."
+The clerk.
 
-"Good system," Eden said. "It is when people are not stupid."
+Circled.
 
-That left room for trouble. They worked down the row, the clerk called the slot, and Eden tallied the boxes. Piers carried sacks and complained about the weight of hunger. Rowan was told to move a crate and asked whether moving it counted as lunch.
+Maren.
 
-"It counts as moving a crate," Mira said. Rowan lifted it anyway.
+A child from the missing poster.
 
-At the armory table near the side wall, the camp armorer was fitting a helm for a Wall soldier. He was a short man with thick arms and old burn marks up to his wrists. When he turned the helm in his hands, the light caught the grain in his palms.
+Mira's hand shook.
 
-Not dirt. Not scars. Brass-colored lines ran through the skin of his palms and fingers, like metal threads under the surface. A Spinewright.
+She kept writing.
 
-Eden had heard the name in passing. Seeing it was clearer.
+Lysette read over her shoulder.
 
-A Spinewright had metal in the body from birth or craft-line, and the best of them could shape metal by hand and by mana. This one held the helm steady, pressed his thumb along the inside rim, and the rough edge bent smooth. He took a small iron pen, touched it to the inner band, and cut a name into the metal with three neat strokes.
+"Any pattern?"
 
-The soldier leaned in. "Why inside?"
+Mira nodded.
 
-The armorer did not look up. "Because if you drop it, the name stays with the helm. If you wear it, the name stays where your head goes."
+"Oldest names are deepest in the hall. Near the door. Newer names near the entrance. Like layers."
 
-He handed the helm back. The soldier nodded, satisfied by sense. Eden looked back to the ledger. Cards and ledgers. Names in the right place. It all worked when people did the boring parts.
+Felix said, "Like feeding."
 
-The clerk opened the next cage. "Salt," she said.
+Clara flinched.
 
-Eden made the count, "Twelve." "Good." The next cage was dry meat.
+Mira hated him.
 
-Eden checked the row. "Eight."
+He was right.
 
-The clerk frowned at the board. "Should be ten."
+Piers sat on the floor.
 
-Rowan, passing with a crate, said, "Maybe the meat left because it heard about the soup."
+"How long?"
 
-The clerk did not smile, eden counted again. "Eight."
+Mira did the math.
 
-She made a mark and muttered something about cooks. They moved on. The next cage held soap bars and cloth. Eden went through them while Piers tried to stack the bars into a tower.
+The oldest name she recognized was from a missing case three years ago.
 
-The tower fell. "That was a test," Piers said.
+Three years.
 
-"What did it test?" Mira asked. "My spirit."
+The mouth had been eating for three years.
 
-Mira picked up two bars and put them on the shelf. "Your spirit failed."
+Under a school.
 
-Rowan came back from the yard with another crate and set it down too hard. The clerk looked at him.
+Under a city.
 
-"Sorry," Rowan said. "The crate is angry." "Crates are not angry," the clerk said.
+Under their feet.
 
-"This one is. It misses lunch."
+Tomas made a small sound.
 
-The clerk pointed at the ledger. "If you have energy to talk, you have energy to carry."
+Rowan punched the wall.
 
-Rowan saluted with the wrong hand and picked up the next crate. Eden checked the cloth rolls, twelve, and marked the board. The work was dull, but dull work let him watch the room.
+"Stop," Clara said.
 
-He watched who came in. Who waited. Who looked at the cages too long.
+Rowan shook his hand.
 
-A runner from the office brought a folded note and handed it to the quartermaster. The quartermaster read it, grunted, and shoved it under the board. Harrow's runner came in after that, asked a question about lamp oil, and left with the answer. No card changed hands while Eden was looking. That meant nothing. A handoff could happen in one breath.
+"Sorry."
 
-The armorer called from his table, "Boy with the quiet face. Hold this."
+The wall had a dent.
 
-Eden looked up. The armorer meant him. He went to the table and held the helm while the Spinewright turned it. The brass lines in the man's palms caught the light again. When he pressed his thumb to a dent, the metal gave under it like stiff clay and then held its new shape.
+Lysette looked at the list.
 
-"Spinewright work?" Eden asked.
+"Names are called," she said. "The man told Eden. The door opens when enough names are called."
 
-The man grunted. "Family work. My mother could bend a horseshoe while scolding me. Better grip than mine."
+Mira looked up.
 
-"Useful," Eden said.
+"How many?"
 
-"Useful is the point." The armorer tapped the inside of the helm. "A name here. A mark there. If the man loses his head, at least the helm knows who it was for."
+Silence.
 
-Rowan, passing behind them, heard that and made a face. "Can we not lose heads before lunch?"
+Eden stood by the window.
 
-"Then eat fast," the armorer said.
+"I don't know."
 
-Piers laughed. The clerk did not. By the third row, the line outside had grown. Cold made people hungry and hunger made people rude. A soldier argued about flour. Another argued about oil. Someone asked why the bean count was always wrong.
+Mira looked at the wall map.
 
-Piers came back from the yard with an empty sack. "Bad news," he said.
+Bells. Drains. Gate.
 
-Mira did not look up. "You dropped the beans."
+Calling.
 
-"Worse. I did not get beans."
+Carrying.
 
-Eden checked the next line. Lamp oil. The cage should have held six tins.
+Keeping.
 
-It held four. The clerk's frown deepened. "That is wrong too," she said.
+"It's a system," she said. "The bells call. The borrowed faces take. The drain carries. The gate keeps."
 
-She checked her own board, then the wall ledger, then the board again. Eden waited. He did not like the shape this was making.
+Lysette nodded.
 
-One wrong count could be a bad cook. Two wrong counts could be bad counting. Wrong counts in a room that ran on cards and ledgers meant something else.
+"A machine."
 
-The clerk closed the cage and walked fast to the back table.
+"A mouth," Clara said.
 
-"Quartermaster's card," she said to the older man there.
+Both.
 
-The quartermaster was a thin man with ink on his fingers and a tired neck. He patted his coat.
+Mira wrote it down.
 
-Then he patted it again, his face changed. "It was here," he said.
+She didn't care what it was called.
 
-The clerk waited. The quartermaster checked the other pocket. He checked the table. He looked under the ledger board, as if a Vault Card might be hiding from shame.
+She wanted to know how to break it.
 
-No card. Eden watched his hands, they were not acting, and the worry was real.
+She looked at the list.
 
-"Where did you last use it?" the clerk asked.
+One hundred and twelve.
 
-"Morning," the quartermaster said. "I opened the flour cage. I checked the oil with Harrow's runner. Then I came back here."
+Twenty-five recent.
 
-Harrow. The name sat in Eden's mind like a stone in a boot. He kept his face still.
+Six survivors.
 
-The clerk swore under her breath. "You lost a store card in ration week?"
+Nineteen missing.
 
-"I did not lose it." "You do not have it."
+Sera back.
 
-The quartermaster looked at the cages, then at the line outside, then at the ledger. Eden looked too.
+One.
 
-A missing card was not just a missing thing. It could open what it was listed for. It could move goods without a key. It could make every wrong count look like weather.
+She circled the number.
 
-The clerk shut the store room door halfway to keep the line from hearing. It did not help much. A room full of missing food has a way of talking.
+One was not enough.
 
-"Check the cages again," the quartermaster said.
+It was something.
 
-"We checked the cages," the clerk said. "The cages are not the problem."
+She thought of Sera's hand on the book.
 
-Eden went back down the row with her. He counted the flour sacks by touch, hand to canvas, one by one. The count stayed wrong, he checked the oil tins, and wrong. He looked over the rope bin. The rope was there, but a coil of lamp wick was gone.
+Mira's throat tightened.
 
-Small things, easy to carry, and easy to hide.
+"We go back," she said.
 
-"Could be kitchen," Piers offered. "Kitchen does not take lamp wick," Mira said.
+Lysette nodded.
 
-"Maybe they are making a very sad cake." Mira stared at him.
+"With patrol."
 
-He looked down at his sack. "I will stop helping."
+"The patrol won't come."
 
-The quartermaster rubbed his face. "If that card is out, I have to report it."
+"I'll make them."
 
-The clerk gave him a hard look. "You should have reported it before I found three bad counts."
+Mira believed her.
 
-"I thought it was in my pocket."
+Lysette could make stone move.
 
-"Things in your pocket do not open rope lockers by themselves."
+Sometimes.
 
-Rowan leaned near Eden and whispered, "Is this bad bad, or normal bad?"
+Eden said, "I can mark the other survivors. The ones still answering."
 
-Eden watched the quartermaster's hands. They were still searching, still hoping cloth would turn into metal.
+Mira looked at him.
 
-"Bad," Eden said.
+"How?"
 
-The quartermaster turned the ledger toward them. His finger stopped on the last line signed out.
+He hesitated.
 
-Flour cage, oil cage, and rope bin. All opened that morning. All signed with his mark. Eden read the line below it.
+"I know the drain paths."
 
-The next space was blank. No return mark, and no card. He looked at the time mark beside the last entry. Morning bell, before the yard work, and before the Choir hour.
+Of course he did.
 
-That meant the card had been missing for hours. Enough time to open one cage. Enough time to open five.
+Mira wanted to ask how.
 
-The clerk saw it too. Her mouth tightened. "We lock the room now," she said.
+She saw Lysette's face.
 
-"And tell who?" the quartermaster asked.
+Not now.
 
-The clerk looked through the half-open door toward the yard. Harrow was crossing the snow with two runners behind him, his burnt coat dark against the white.
+"Show me," Mira said.
 
-The clerk's voice went flatter. "We tell the fire marshal."
+Eden came to the map.
 
-Eden kept his face empty. That was the worst person to tell.
+He pointed.
 
-Piers leaned close to Eden. "So," he whispered, "when food goes missing, is that a crime or a tragedy?"
+"Side room. Left hall. Two small chambers behind the pillars. I heard breathing."
 
-Eden kept his eyes on the ledger. The quartermaster was still searching his pockets, as if hope might turn cloth into metal. Eden looked at the blank line in the ledger and thought one plain question.
+Mira marked them.
 
-Whose card was it now?
+Red circles.
+
+Survivors.
+
+Maybe.
+
+Rowan stood.
+
+"Then we pull them."
+
+"Not today," Lysette said.
+
+Rowan's fists clenched.
+
+"Rowan," Clara said.
+
+He looked at her.
+
+Her face was tired.
+
+Pleading.
+
+He sat.
+
+"Tomorrow."
+
+"Tomorrow," Lysette agreed.
+
+Mira kept copying names.
+
+Her hand cramped.
+
+She didn't stop.
+
+Every name was a person.
+
+Every person was a reason.
+
+She got to the last name.
+
+Fresh scratch.
+
+The ink was still wet.
+
+She leaned close.
+
+Her blood went cold.
+
+*Mira Dosh.*
+
+She dropped the pen.
+
+The room went silent.
+
+Eden was at her side.
+
+He saw it.
+
+Lysette saw it.
+
+Clara covered her mouth.
+
+Rowan stood so fast the chair fell.
+
+Mira stared at her own name.
+
+Written under the city.
+
+Waiting.
+
+Her hand shook.
+
+She made a fist.
+
+"Good," she said.
+
+Her voice came out thin.
+
+"Good?"
+
+"Now I know it's personal."
+
+Eden looked at her.
+
+"You're scared."
+
+"Yes."
+
+"Good."
+
+Mira laughed.
+
+It broke.
+
+Clara hugged her.
+
+Mira let her.
+
+For one second.
+
+Then she pulled back.
+
+She picked up the pen.
+
+She drew a line through her name.
+
+Hard.
+
+"No," she said.
+
+The room breathed.
+
+Lysette nodded.
+
+"No," she said.
+
+Eden looked at the wall.
+
+The mouth had called her.
+
+Too bad.
+
+Mira was loud.
+
+Mira was here.
+
+Mira was going to be very hard to eat.
+
+The room stayed quiet after that.
+
+No one joked.
+
+Piers didn't move.
+
+Even Rowan's breathing sounded careful.
+
+Mira looked at the line through her name.
+
+The pen had torn the paper.
+
+Good.
+
+Lysette picked up the notebook.
+
+"That name was written recently," she said.
+
+"Because I went down," Mira said.
+
+"Yes."
+
+"So it reacts. It learns."
+
+Eden nodded.
+
+"It listens."
+
+Mira felt sick.
+
+All those times they had spoken names in the tunnel.
+
+All those code words.
+
+The mouth had heard.
+
+She looked at the map.
+
+"We need to stop calling names out loud," she said.
+
+"Code only," Lysette said.
+
+"And not names as codes," Felix added.
+
+Piers raised a hand.
+
+"Can my code be sandwiches?"
+
+"No."
+
+Tomas said, "We can use numbers."
+
+Mira nodded.
+
+"Numbers are mine."
+
+Clara squeezed her hand.
+
+"You're not on that wall."
+
+Mira looked at the crossed-out name.
+
+"Not anymore."
+
+That night Mira couldn't sleep.
+
+She went to the clinic.
+
+Sera was awake.
+
+"Can't sleep?" Sera asked.
+
+Mira sat.
+
+"Your name was on the wall."
+
+Sera went still.
+
+"I know."
+
+"I crossed it out."
+
+Sera smiled.
+
+"That's very you."
+
+Mira gave her the book.
+
+"Page thirty-two. The hero is stupid."
+
+Sera laughed.
+
+"Like Rowan."
+
+"Exactly like Rowan."
+
+They laughed.
+
+Quiet.
+
+Real.
+
+Mira felt the fear loosen.
+
+A little.
+
+She stayed until Sera slept.
+
+Then she went back to the board.
+
+One hundred and twelve names.
+
+One crossed out.
+
+She would cross out more.
+
+She picked up the pen.
+
+Not to write names.
+
+To make a plan.
+
+Bells. Drains. Gate.
+
+Break the system.
+
+Free the names.
+
+She worked until dawn.
+
+When Eden came in, she didn't look up.
+
+"Found another pattern," she said.
+
+"What?"
+
+"The fresh names are all near the school."
+
+Eden's face went still.
+
+"Inside the bell line."
+
+"Yes."
+
+Mira looked at him.
+
+"It's closing around us."
+
+Eden nodded.
+
+"Then we break it first."
+
+The next morning Lysette brought the patrol captain to the committee room.
+
+Mira left the name list on the table.
+
+She put her own name on top.
+
+Crossed out.
+
+The captain looked at it.
+
+"That's your name."
+
+"Yes."
+
+"Why is it on this list?"
+
+"Because I went underground and something wrote it."
+
+The captain stared.
+
+Mira stared back.
+
+She was tired of being polite.
+
+Felix put the photo beside the list.
+
+The hall.
+
+The names.
+
+The blur in the door.
+
+The captain picked it up.
+
+His hand paused.
+
+"That's under the chapel?"
+
+"Yes."
+
+"How many names?"
+
+"One hundred and twelve," Mira said.
+
+The captain's mouth opened.
+
+No sound.
+
+Mira pressed.
+
+"One is back. Sera Iven. She's in the clinic. You can talk to her. The others are still down there."
+
+The captain looked at Lysette.
+
+Lysette said nothing.
+
+Let him sit in it.
+
+The captain put the photo down.
+
+"I need to make calls."
+
+"Make them."
+
+He left.
+
+Mira sat.
+
+Her hands were shaking.
+
+Lysette put a cup of tea in front of her.
+
+"Good," Lysette said.
+
+Mira drank.
+
+Bad tea.
+
+Piers's.
+
+"Disgusting."
+
+"Yes."
+
+Mira drank it anyway.
+
+Rowan came in.
+
+"Did he look scared?"
+
+"He looked sick," Mira said.
+
+"Good."
+
+Clara came with Sera's breakfast.
+
+Sera was walking now.
+
+Limping.
+
+But walking.
+
+She saw the list.
+
+She saw her crossed-out name.
+
+She touched it.
+
+Mira watched her.
+
+Sera looked at the other names.
+
+"Some of them talked back," Sera said.
+
+The room went still.
+
+"Talked back?" Lysette asked.
+
+"In the dark. When the mouth called. Some of us said our names. Some said other things. A boy kept saying his sister's name. Over and over."
+
+Mira's pen hovered.
+
+"What was his name?"
+
+"I don't know. But he was near me. Left side. Behind the second pillar."
+
+Eden stepped forward.
+
+"Alive?"
+
+"Last time I heard him. Yes."
+
+Mira marked the map.
+
+Left side. Second pillar.
+
+A red circle.
+
+A maybe.
+
+A person.
+
+Sera sat down.
+
+Her leg shook.
+
+Mira knelt.
+
+"We'll get him."
+
+Sera looked at her.
+
+"Don't promise."
+
+Mira looked at the crossed-out name.
+
+"Okay. I'll try."
+
+Sera nodded.
+
+That was enough.
+
+Eden looked at the map.
+
+Two chambers.
+
+Left side.
+
+He had heard breathing.
+
+Now they had a voice.
+
+A boy saying his sister's name.
+
+He held onto that.
+
+Names could be food.
+
+They could also be anchors.
+
+Lysette rolled the map.
+
+"We go tomorrow. Small team first. Confirm. Then full breach with patrol or without."
+
+Rowan said, "Without."
+
+"Probably without," Lysette admitted.
+
+Felix checked [Nera].
+
+Clara packed the case.
+
+Mira packed chalk.
+
+Tomas packed rope.
+
+Piers packed sand.
+
+Eden packed nothing visible.
+
+Lysette watched him.
+
+He caught her.
+
+"With you," he said.
+
+She nodded.
+
+The list sat on the table.
+
+One hundred and twelve.
+
+One crossed out.
+
+Mira touched the paper.
+
+"Hold on," she whispered.
+
+To all of them.
+
+Mira went back to the hall.
+
+She hated it.
+
+She went anyway.
+
+Lysette, Eden, Rowan, and two patrol guards.
+
+The guards were pale.
+
+Good.
+
+They should be.
+
+The hall smelled like wet stone and old breath.
+
+The names were still there.
+
+Mira didn't look at them.
+
+She looked at the map.
+
+Left side.
+
+Second pillar.
+
+Sera's direction.
+
+She chalked the floor.
+
+Arrow.
+
+Numbers.
+
+A line.
+
+Eden moved ahead.
+
+He stopped.
+
+Listened.
+
+Mira heard it.
+
+A voice.
+
+Small.
+
+"My sister's name is Lila. My name is Bran. My sister's name is Lila."
+
+Again.
+
+Again.
+
+An anchor.
+
+Mira's eyes burned.
+
+"Bran," she said.
+
+The voice stopped.
+
+"Who?"
+
+Mira swallowed.
+
+"Code question. What's your sister's name?"
+
+"I just said it."
+
+Eden looked at her.
+
+Mira nodded.
+
+Real.
+
+Messy.
+
+Real.
+
+"We're coming," Mira said.
+
+A sob.
+
+"Please."
+
+Rowan stepped forward.
+
+"Where?"
+
+"Behind the stone. Left. There's a gap."
+
+Mira marked it.
+
+Lysette nodded.
+
+"Not today. We mark. We come back with tools."
+
+Bran sobbed.
+
+"No. Don't leave."
+
+Mira pressed her hand to the wall.
+
+"I left my friend once. I came back. I'm coming back."
+
+Silence.
+
+"Promise?"
+
+Mira looked at Lysette.
+
+Lysette nodded.
+
+"Promise," Mira said.
+
+She hated promises.
+
+She made it.
+
+They marked the spot.
+
+Chalk.
+
+Rope.
+
+Cloth.
+
+Then they left.
+
+The hall whispered.
+
+Mira didn't listen.
+
+She held the chalk.
+
+Outside, rain.
+
+The guard vomited.
+
+Mira didn't blame him.
+
+Rowan punched the wall.
+
+Lightly.
+
+Progress.
+
+Lysette looked at the map.
+
+"Two confirmed now."
+
+Sera.
+
+Bran.
+
+Two.
+
+Mira wrote it.
+
+*BRAN. LEFT PILLAR. ALIVE.*
+
+She underlined it.
+
+Eden looked at the drain.
+
+"More voices."
+
+"I know."
+
+"Next time bigger team."
+
+"Next time."
+
+Mira looked at her crossed-out name.
+
+Then at Bran's.
+
+She would make another line.
+
+She would keep making lines.
+
+Until the wall was empty.
+
+Piers met them at the gate.
+
+"Did you die?"
+
+"No," Mira said.
+
+"Disappointing. I made grief cookies."
+
+Tomas said, "They're just cookies."
+
+"Grief cookies."
+
+Mira took one.
+
+It was burnt.
+
+She ate it.
+
+"Terrible."
+
+"Thank you."
+
+Clara checked her.
+
+No injuries.
+
+Just shaking.
+
+Clara held her hand.
+
+Mira let her.
+
+Sera limped in.
+
+"Well?"
+
+"Bran," Mira said. "Left pillar. Alive."
+
+Sera closed her eyes.
+
+"Bran. I heard him."
+
+"You were right."
+
+Sera cried.
+
+Mira cried.
+
+Rowan looked away.
+
+Felix stared at the ceiling.
+
+Lysette wrote the report.
+
+Eden watched the door.
+
+The room was full.
+
+The wall was still full too.
+
+But now they had two names.
+
+Sera.
+
+Bran.
+
+Mira went to the board.
+
+She wrote:
+
+*1. Sera - back.*
+*2. Bran - next.*
+
+She capped the marker.
+
+"Tomorrow," she said.
+
+Lysette nodded.
+
+"Tomorrow."
+
+Mira slept that night.
+
+Three hours.
+
+No dreams.
+
+A win.
+
+Mira kept watch on the board that afternoon.
+
+The names.
+
+The circles.
+
+The arrows.
+
+Her head hurt.
+
+She didn't stop.
+
+Eden came with water.
+
+"Drink."
+
+She drank.
+
+He looked at the map.
+
+"You're missing one thing."
+
+"What?"
+
+"Exit."
+
+Mira blinked.
+
+He was right.
+
+They had marked entries. Paths. Names.
+
+No exit.
+
+She swore.
+
+"Idiot."
+
+"Me?"
+
+"Me."
+
+She drew exits.
+
+Three.
+
+Red.
+
+Eden nodded.
+
+"Better."
+
+Mira looked at him.
+
+"Why do you always think about exits?"
+
+Eden was quiet.
+
+"Old habit."
+
+Mira wanted to ask.
+
+She didn't.
+
+Not now.
+
+"Thanks," she said.
+
+He nodded.
+
+Lysette called a meeting.
+
+The squad came.
+
+Sera limped in.
+
+Mira gave her a chair.
+
+The plan was simple.
+
+Go in.
+
+Find Bran.
+
+Pull out.
+
+No door.
+
+No heroics.
+
+Rowan frowned.
+
+"What about the others?"
+
+Mira's chest hurt.
+
+"We get Bran first. Then we know we can do it."
+
+Rowan didn't like it.
+
+He nodded.
+
+Clara said, "Medical priority. Bran, anyone injured, then out."
+
+Felix said, "I can give you twenty seconds at the grate."
+
+"Make it thirty," Lysette said.
+
+"I can give twenty."
+
+"Twenty."
+
+Tomas raised his hand.
+
+"If I freeze..."
+
+Piers said, "I'll drag you."
+
+Tomas smiled.
+
+"Okay."
+
+Mira looked at the board.
+
+One name.
+
+Bran.
+
+A boy saying his sister's name in the dark.
+
+She touched the map.
+
+"We're coming," she said.
+
+Lysette nodded.
+
+"Gear up."
+
+They moved.
+
+Mira packed chalk.
+
+Rope.
+
+Lamp.
+
+The blue thread.
+
+The book.
+
+She put the book in her bag.
+
+For luck.
+
+Sera saw.
+
+Smiled.
+
+Mira looked away.
+
+"Don't die," Sera said.
+
+"Don't boss me."
+
+"Don't die."
+
+Mira nodded.
+
+"I'll try."
+
+She went out.
+
+The yard was grey.
+
+The drain waited.
+
+Mira's name was still scratched under the stone.
+
+She touched the thread.
+
+No.
+
+Not today.
+
+Not ever.
+
+She followed Lysette.
+
+The squad went down.
+
+Dark.
+
+Cold.
+
+Ash.
+
+The hall breathed.
+
+Mira marked the wall.
+
+Arrow.
+
+Number.
+
+Bran's voice came.
+
+"My sister's name is Lila."
+
+Mira whispered.
+
+"We're here."
+
+This time they had tools.
+
+Rowan wedged the stone.
+
+Eden pulled.
+
+Lysette covered.
+
+Felix watched the dark.
+
+Clara held the med bag.
+
+Mira reached in.
+
+A hand.
+
+Small.
+
+Cold.
+
+"Bran?"
+
+"Yes."
+
+"I'm Mira."
+
+"I don't know you."
+
+"That's fair. I know your sister's name."
+
+The hand gripped.
+
+Mira pulled.
+
+Rowan pulled.
+
+The stone gave.
+
+A boy came out.
+
+Thin.
+
+Dirty.
+
+Eyes huge.
+
+Alive.
+
+Bran.
+
+Mira laughed.
+
+She couldn't help it.
+
+"We got you."
+
+Bran sobbed.
+
+"Is Lila okay?"
+
+Mira froze.
+
+She didn't know.
+
+She said the only true thing.
+
+"We're going to find out."
+
+Bran nodded.
+
+Clara wrapped him.
+
+Rowan lifted.
+
+"Out."
+
+The hall whispered.
+
+Mira's name.
+
+She didn't look.
+
+She ran.
+
+They got out.
+
+Rain.
+
+Air.
+
+Bran alive.
+
+Mira fell on her knees.
+
+Two.
+
+Two names.
+
+She crossed out Bran in her mind.
+
+Not on the wall.
+
+In her mind.
+
+That counted.
+
+Bran looked at her.
+
+"Thank you."
+
+Mira wiped her face.
+
+"Don't thank me. I need you to tell us everything."
+
+Bran nodded.
+
+"I will."
+
+Lysette looked at the drain.
+
+Faces in the dark.
+
+Watching.
+
+She pulled the grate shut.
+
+"Go."
+
+They went.
+
+Two names back.
+
+The wall still full.
+
+But less.
+
+Mira held the chalk.
+
+She would come back.
+
+After Bran was out, the clinic was loud.
+
+Clara cleaned him.
+
+Mira asked questions.
+
+Lysette wrote.
+
+Rowan stood guard.
+
+Felix watched the hall.
+
+Tomas brought water.
+
+Piers brought socks.
+
+Bran looked at them.
+
+"You're students."
+
+"Yes," Mira said.
+
+"You're crazy."
+
+"Also yes."
+
+Bran laughed.
+
+Then cried.
+
+Sera held his hand.
+
+"You're out."
+
+"Lila?"
+
+Sera looked at Mira.
+
+Mira nodded.
+
+"Next."
+
+Bran's grip tightened.
+
+"She sings when she's scared. Listen for singing."
+
+Mira wrote it.
+
+*Sings when scared.*
+
+A detail.
+
+A thread.
+
+Like the blue thread.
+
+She looked at Sera.
+
+Sera nodded.
+
+The squad had a way now.
+
+Not just force.
+
+Find the thread.
+
+Pull.
+
+Clara checked Bran's legs.
+
+Bruised.
+
+Weak.
+
+No breaks.
+
+"Food. Water. Rest."
+
+Bran nodded.
+
+He ate.
+
+Slow.
+
+Then fast.
+
+Rowan gave him more bread.
+
+Tomas gave him water.
+
+Piers gave him a cookie.
+
+Burnt.
+
+Bran ate it.
+
+"Bad," he said.
+
+"Grief cookie," Piers said.
+
+Bran laughed.
+
+The room warmed.
+
+Mira stepped out.
+
+Eden was in the hall.
+
+"You're bleeding," she said.
+
+"It's not mine."
+
+"That's worse."
+
+He looked at his sleeve.
+
+"Maybe some."
+
+Mira dragged him to Clara.
+
+Clara glared.
+
+"Sit."
+
+Eden sat.
+
+Mira stood over him.
+
+"Stop doing that."
+
+"Getting cut?"
+
+"Getting cut and not saying."
+
+Eden looked at her.
+
+"I said I'd try."
+
+"Try harder."
+
+Clara wrapped the arm.
+
+Lysette watched from the door.
+
+Her squad.
+
+Bleeding. Arguing. Alive.
+
+She took the report to the captain.
+
+This time she had three names.
+
+Sera.
+
+Bran.
+
+Hanna.
+
+Three living people.
+
+Three crossed-out lines.
+
+The captain read.
+
+He went pale.
+
+"Three."
+
+"Three," Lysette said. "And more."
+
+He picked up the phone.
+
+Called.
+
+Spoke low.
+
+Lysette waited.
+
+He hung up.
+
+"Tomorrow. Full team."
+
+Lysette nodded.
+
+She didn't trust tomorrow.
+
+She trusted today.
+
+She went back.
+
+Mira was asleep on the table.
+
+Eden was asleep in the chair.
+
+Clara had put blankets on both.
+
+Lysette stood there.
+
+For a moment.
+
+Just a moment.
+
+She let herself feel it.
+
+They were winning.
+
+Small.
+
+Costly.
+
+Real.
+
+She went to work.
+
+The board still needed names.
+
+The plan still needed exits.
+
+The gate still waited.
+
+But three names were home.
+
+She held that.

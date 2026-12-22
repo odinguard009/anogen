@@ -4,11 +4,12 @@
 Usage: check_chapter.py chapters/chapter-012.md [--strict]   (--strict: exit 1 when any ISSUE remains)
 """
 import difflib
+import json
 import re
 import sys
 from pathlib import Path
 
-from common import (chapter_word_range, story_language, STORY, TOOLS, body_text, canon_tokens, chapter_files, clean_body, heading_issue, BIBLE, STYLE, OUTLINE,
+from common import (chapter_word_range, story_language, STORY, TOOLS, RULES, body_text, canon_tokens, chapter_files, clean_body, heading_issue, BIBLE, STYLE, OUTLINE,
                      novel_cfg, read, sentences, setting_int, settings, words)
 
 STOP = set("""a an the and or but if then so of to in on at by for with from as is are was were be been being
@@ -117,7 +118,27 @@ def plain_check(num, body):
             continue
         linked = re.search(rf"\b{first}(?: [A-Z][a-z]+)* {last}\b", body)
         if not linked:
-            found.append(f"plain: surname '{last}' is never linked to '{first}' in this chapter: write '{first} {last}' once")
+            # Skip when the linked full form would violate an active reveal guard for this chapter.
+            full = f"{first} {last}"
+            blocked = False
+            try:
+                rg = json.loads(read(RULES / "reveal-guard.json"))
+                for e in rg.get("entries", []):
+                    if int(e.get("first_allowed", 1)) <= (num or 0):
+                        continue
+                    for pat in e.get("patterns", []):
+                        try:
+                            if re.search(pat, full):
+                                blocked = True
+                                break
+                        except re.error:
+                            pass
+                    if blocked:
+                        break
+            except Exception:
+                blocked = False
+            if not blocked:
+                found.append(f"plain: surname '{last}' is never linked to '{first}' in this chapter: write '{first} {last}' once")
     # Readability grade (Flesch-Kincaid, approximate): a GUIDE only. A hard grade-6 ceiling pushed writers to chop sentences.
     soft = []
     def _syllables(w):

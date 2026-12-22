@@ -1,193 +1,905 @@
-# Chapter 26: Chalk Line
+# Chapter 26: Rowan's Wall
 
-The yard behind the main hall smelled of wet stone and chalk dirt on Wednesday morning, 25 November. A pale winter light lay over the training ground, and the breath of the boys at the rail came out in white clouds. Valerius stood at the edge of the chalked square with a folded paper in his hand and his greatsword **[Kest]** resting point-down beside his boot.
+Rowan Tallis hated hospitals, clinics, and any room where he had to sit still while other people worked.
 
-He had read the paper twice before breakfast and once more on the walk down. It was a royal order with the king's seal, short and plain: the lake and the lower path were closed until further notice. After the boot marks by the water and the missing students, no one was meant to go near it alone.
+After the weir, the dark had tried to have the last word. He refused to give it. The cabinet was locked, the numbers written, and he was still here.
 
-Valerius wanted the yard to feel normal anyway. If he made the order sound like fear, the younger students would hear fear. If he made it sound like routine, they would complain and then obey.
+The Hallowcrest side infirmary was all three.
 
-He chose routine.
+He lasted until noon.
 
-"Lysette's squad," he called. "You are late by twelve breaths."
+Then he stood, tested his leg, and decided pain was a suggestion.
 
-Lysette stopped at the chalk line with her squad behind her. Felix had his hands in his coat pockets. Rowan was still chewing something. Clara looked like she had run from the infirmary stairs. Eden stood at the back, with his issued academy lance on his shoulder and the same calm face he always wore.
+Clara appeared in the doorway as if summoned by bad decisions.
 
-Valerius looked at Eden for one moment longer than he needed to. It was not suspicion. It was the kind of annoyance that came back every time he watched Eden move through a place as if nobody could touch him.
+"Sit down," she said.
 
-"Lake is closed," Valerius said, holding up the paper. "Royal order. No walks, no errands, no brave ideas. If I find anyone near the lower path, I will write your name myself."
+"I'm just checking the hall."
 
-Rowan swallowed. "Even if we drop a ball?"
+"You're limping in the hall."
 
-"Then the ball learns to swim," Valerius said.
+"It's a walking limp."
 
-Felix made a small sound through his nose. Lysette shot Rowan a look that could have stopped a truck.
+She pointed at the cot.
 
-"Is this because of the boot marks?" Lysette asked.
+Rowan sat.
 
-Valerius met her eyes. She was not asking to argue. She was asking so she could make the rule hold.
+The cot complained.
 
-"Yes," he said. "And because I said so."
+Clara did not.
 
-Lysette gave one short nod. "Good, then it is clear."
+She knelt, checked the bandage, and pressed around the bruise.
 
-He was glad she did not make him say more. She had a way of taking a messy order and turning it into a clean line other people would follow.
+Rowan hissed.
 
-Valerius folded the paper and tucked it into his belt. "Sparring drill. Two at a time. You hold the line, or you lose it."
+"Scale of one to ten," she said.
 
-* * *
+"Two."
 
-The drill was simple on purpose. A chalk line ran across the yard from the water barrel to the rail, and the defender had to keep the attacker from crossing it for three breaths. No tricks, no crowd, no hero moves. Just feet, weight, and the choice to stand where you said you would stand.
+"Rowan."
 
-Valerius took the first turn because he wanted the students to see the pace. He handed **[Kest]** to a waiting cadet and used a practice blade instead. The prince against a fourth-year boy was not fair, but fairness was not the lesson. The lesson was the line.
+"Five."
 
-When the boy came in hard, Valerius let his Tenet rise.
+She gave him a look.
 
-A Tenet was a rare power, born from a deep belief in a person who had gone through the kindling, that fever night some children had between twelve and fourteen. Most students never had that night and never got a Tenet, and they still became full knights with training and steel. Valerius had burned through his own kindling at thirteen, sick with fever in a dark room, holding to one stubborn thought: if he gave his word, the world should hold still long enough for the word to matter. The answer had come back to him like a bell in his bones. Few were kindled. He had been one of them.
+"Six," he admitted.
 
-Now the answer had a name.
+Clara wrapped the leg again and tied it off. "No solo heroics."
 
-**[Verdict]** made his ruling real in the space around him. When he used one of its skills, **[Injunction]**, he set a clear rule in a small place and his power pushed people to obey it. He stepped back, pointed the practice blade at the chalk, and spoke in a flat voice.
+"I don't do solo heroics."
 
-"Do not cross this line."
+"You do solo furniture."
 
-The words were not loud, but the air in front of the chalk seemed to tighten. The fourth-year boy ran, hit the invisible weight of the ruling, and had to drag his boots as if the yard had turned thick. For three breaths he pushed and got nowhere. On the fourth breath Valerius let the skill go.
+"That chair was weak."
 
-The pressure vanished. The boy stumbled over the chalk and nearly fell. Valerius's head throbbed once behind his right eye. The headache always came after **[Injunction]**, sharp and mean, as if the ruling had used a nail inside his skull. He kept his face still.
+A knock came at the infirmary door.
 
-"Again," he said. "You watched my mouth. Watch my feet."
+Mira stepped in with a folder. "Good, you're both here. Warehouse lane behind South Weir. Patrol found movement. Lysette wants eyes on evac route in case civilians get caught."
 
-The boy nodded, rubbed his shoulder, and went back to the mark. The second try was better. He still crossed the line, but later.
+Clara stood. "Civilians?"
 
-"Better," Valerius said. "You waited."
+"Market workers. It's delivery day."
 
-"Yes, Your Highness."
+Rowan was on his feet before he thought.
 
-"Do not call me that in the yard," Valerius said. "Call me senior. I am already tired."
+Clara caught his arm.
 
-A few students laughed. The sound eased the yard, which was what he wanted.
+"No," she said.
 
-He called the next pair. Then the next. He watched shoulders, hips, and habits. Most students were easy to read. The loud ones leaned too early. The scared ones looked at their own feet. The good ones watched the other person's chest.
+"People," he said.
 
-He made Rowan defend once, just to see him. Rowan lasted two breaths by standing square and smiling like a wall. On the third breath he got excited, stepped forward, and forgot the line behind him.
+She looked at him.
 
-"Out," Valerius said.
+The argument lasted one second.
 
-Rowan looked down at his own boot. "The line moved."
+Then she exhaled hard. "I come with you. You do not run."
 
-"The line did not move," Lysette said.
+"I can jog sadly."
 
-"It felt like it moved."
+"Rowan."
 
-Eden, behind her, said nothing. He just looked at the chalk as if the answer was written there.
+"Walk fast. I can walk fast."
 
-When Valerius called Eden, the yard got a little quieter. Not silent. Just quieter, the way people got when they expected something odd and did not know what.
+Mira muttered, "This is why I work with maps."
 
-Eden handed his lance to Felix and took the practice blade. He rolled his shoulder once, not like a show, just like a person checking if a joint still moved.
+At the gate they signed out. The guard saw Rowan's limp and opened his mouth.
 
-"Defend," Valerius said.
+"Observation," Clara said first.
 
-Eden nodded and stood behind the chalk. Valerius came in fast. He did not use **[Injunction]**. He wanted to know what Eden did without a ruling pressing on him. He wanted the plain answer.
+The guard closed his mouth.
 
-The first strike went for Eden's shoulder. Eden stepped off the line by half a foot, let the blade pass, and came back to the same spot before Valerius could turn. The second strike came low. Eden's feet moved again, light and exact, and his weight never fell where it should have.
+Mira showed the committee slip.
 
-Valerius pressed harder.
+The guard sighed. "Why is it always you people?"
 
-Eden gave ground in inches, not steps. He did not waste breath. He did not look at Valerius's face. He watched the shoulder and the hip, the places where a strike was born before it became a strike.
+"Bad luck," Mira said.
 
-It was good footwork. Too good for a boy who slept through class and carried his lance like a broom.
+They met Felix and Tomas at the corner. Lysette and Eden were already at the weir road with patrol liaison. Piers had been sent to the committee office to copy reports, which meant he was both safe and offended.
 
-Valerius changed the angle and drove him toward the rail. For a moment he thought he had him. Eden's back foot touched the chalk edge.
+Felix looked at Rowan's leg. "You're supposed to be in bed."
 
-Then Eden turned his wrist, tapped the practice blade aside, and slid left. His boot made no scrape. He was back behind the line as if the yard had made room for him.
+"Bed was boring."
 
-Valerius stopped. The headache from before was still there, a dull nail behind his eye. The cold air touched the sweat on his neck.
+"Pain is also boring."
 
-"Where did you learn that?" he asked.
+"Pain is loud."
 
-Eden looked at him. "Here."
+Tomas handed Rowan a wrapped bun. "Clara said eat."
 
-"That is not an answer."
+Rowan looked at Clara.
 
-"It is where I am," Eden said.
+Clara lifted her chin. "Medic order."
 
-Seraphine bit her apple loudly. "He has you there."
+He ate.
 
-"Eat quieter," Valerius said.
+The bun helped more than pride.
 
-"I am supporting you," she said.
+The warehouse lane sat two streets above the lower gate. Long brick buildings. Loading doors. Crates stacked high. A mana truck idled at the end, engine humming.
 
-"Support me from farther away."
+Workers were shouting.
 
-Lysette's mouth twitched, then went flat again. Felix looked down at his own boots, but Valerius saw the corner of his smile.
+Not market shouting.
 
-Valerius pointed his blade at Eden again. "Hold the line."
+Fear shouting.
 
-This time he used **[Injunction]**.
+Mira pointed. "There."
 
-"Do not cross this line," he said, and pushed the ruling into the chalk between them.
+Three men with hammers and hooks were pushing through the lane. Behind them, two borrowed-face shapes moved low, wearing dock worker faces that did not fit.
 
-The air tightened. Eden felt it too; Valerius saw it in the way his shoulders set. But Eden did not shove against it like the fourth-year boy had. He shifted his stance, took the pressure on the side, and let it pass around him by inches. He stayed inside the line.
+Civilians ran.
 
-For three breaths they stood there, close enough to hear each other breathe. Valerius saw Eden's eyes then, dark and calm in the winter light. And something old moved in his memory.
+A little girl tripped near a crate.
 
-Snow. A lodge in the trees. A red ribbon in white frost. A child crying, and someone else standing in the dark with a soldier's stillness. The memory was broken into pieces, and when Valerius tried to hold it, it slipped away.
+Rowan moved.
 
-He let **[Injunction]** drop. The pressure vanished. The headache struck harder, sharp enough to make him blink.
+"Rowan!" Clara shouted.
 
-Eden lowered his practice blade.
+Too late.
 
-"Enough," Valerius said.
+He ran.
 
-The word came out rougher than he meant.
+Pain flared in his leg. He pushed aura into it and kept going.
 
-* * *
+The lane smelled like wet dust and oil. A mana truck's engine coughed somewhere ahead. People shouted names. A crate fell and broke open, spilling onions across the stones.
 
-He ended the drill ten minutes later and sent the squads to warm up. The yard emptied by habit, boots thumping on stone, voices coming back now that the prince was no longer watching every step. Seraphine stayed.
+Rowan jumped over the onions.
 
-She held out the apple. "You got the angry line again."
+A worker ran past him carrying a child.
 
-"I do not have an angry line."
+Another tripped.
 
-"You do. It is right here." She poked the air between his eyebrows.
+Rowan grabbed the man's coat and hauled him up without stopping.
 
-Valerius moved her finger away. "Do not."
+"Go!" he barked.
 
-"You used **[Injunction]** too much," she said, and for once the teasing was thinner than the worry under it. "You always get the headache when you do that."
+The man went.
 
-"It is fine."
+Rowan's lungs burned.
 
-"It is not fine. It is your face."
+Good.
 
-"My face is none of your business."
+Burning meant moving.
 
-Seraphine took another bite and spoke around it. "That is a strange thing to say to your twin."
+The nearest hammer man saw the girl and raised his weapon.
 
-He almost smiled. Almost.
+Rowan hit him with shoulder and shield.
 
-"Go bother someone else," he said.
+The impact threw the man into a stack of empty boxes.
 
-"I am the student council," she said. "Bothering people is a service."
+The girl screamed.
 
-She left before he could answer, which was also a service. Valerius stood alone by the chalk line and looked at the place where Eden had stood.
+Rowan dropped to one knee beside her.
 
-The boy's footwork had been trained. Not school trained. Not the clean yard style the masters taught in rows. It was the kind that knew where to put weight when the ground was bad and the fight was close.
+"Hey," he said, trying to make his big voice small. "I'm here. Bad day. Very bad. Can you run?"
 
-That did not make Eden a criminal. It made him a question. Valerius picked up the folded order from his belt and walked to the lake path gate. Two school guards stood there in heavy coats, stamping their feet against the cold.
+The girl stared at his shield.
 
-"Post this," Valerius said. "No students past the rope. Not for a ball, not for a dare, not for a love letter."
+Then at his face.
 
-The older guard took the paper. "Yes, sir. The lower path too?"
+She nodded.
 
-"The lower path too," Valerius said. "If anyone argues, send them to me."
+Clara arrived and scooped the girl up.
 
-The guard nodded and tied the notice to the post. Valerius watched the paper flap once in the wind. It looked thin for something that was meant to keep people alive.
+"Go!" Clara told a warehouse woman. "Take her!"
 
-He walked back toward the yard with his hands behind his back. The headache had faded to a dull pressure, but the other thing had not faded at all.
+The woman grabbed the child and ran.
 
-The snow memory came back once more, faint and useless. A lodge, white trees, and a red ribbon.
+Mira pulled Tomas behind a crate.
 
-He had been twelve. Seraphine had been lost in the snow and brought back safe. Everyone had said it was luck, or guards, or a story that got bigger every year. Valerius had believed that because it was easier than believing he had missed something.
+Felix took position at the corner and fired a warning shot into the wall.
 
-Now he saw a dark-haired boy in a yard, moving with the same quiet skill he remembered from that night. He looked toward the hall where Eden had gone. He could not place the memory.
+The mana crack echoed down the lane.
 
-That bothered him more than the headache.
+The smugglers flinched.
+
+The borrowed faces did not.
+
+One turned toward Rowan.
+
+Its face was a young man he had never seen.
+
+Then the face changed.
+
+It became Piers.
+
+Rowan froze.
+
+Piers's voice came out.
+
+"Rowan, help me."
+
+The hammer man on the ground swung at Rowan's leg.
+
+Pain exploded.
+
+Rowan fell.
+
+The fake Piers lunged.
+
+Clara shouted.
+
+Rowan rolled and got his shield up.
+
+Claws scraped metal.
+
+The fake Piers smiled.
+
+"Wrong one," it said.
+
+Mira threw a chalk marker into its face.
+
+White dust burst.
+
+The thing recoiled.
+
+Felix shot its shoulder.
+
+It stumbled.
+
+Rowan forced himself up.
+
+His leg screamed.
+
+He stood anyway.
+
+"Clara, Mira, Tomas," he said. "Get the workers out. That side lane."
+
+Mira looked at the two borrowed faces. "And you?"
+
+"I'll hold."
+
+"That is a stupid sentence," Mira said.
+
+"Go."
+
+Clara grabbed his coat. "Rowan."
+
+He looked at her.
+
+Her eyes were scared and angry.
+
+"Come back," she said.
+
+He nodded.
+
+"I will."
+
+He turned before he could make it a promise he couldn't keep.
+
+The lane narrowed between two warehouse walls. Good.
+
+Narrow meant one wall could matter.
+
+Rowan planted his feet.
+
+Aevaseed awake. Mana low. Aura tight.
+
+He tapped the Armor Vault Card again and felt the shield lock to his arm.
+
+The first borrowed face came.
+
+It hit the shield hard.
+
+Rowan slid back one inch.
+
+He did not fall.
+
+The second came from the side.
+
+Rowan swung the shield edge.
+
+It caught the thing in the ribs.
+
+It hissed.
+
+A smuggler rushed behind it with a hook.
+
+Rowan kicked a crate into his path.
+
+The man tripped.
+
+Rowan stomped his hook hand.
+
+The hook skidded away.
+
+The borrowed face clawed over the crate.
+
+Rowan met it.
+
+The fight became close and ugly.
+
+No room for heroics.
+
+Just weight and breath and pain.
+
+Claw.
+
+Shield.
+
+Step.
+
+Shove.
+
+A crate splintered beside his head.
+
+He smelled rot and river water.
+
+The borrowed face on his left hissed with a woman's voice.
+
+The one on his right used Piers's again.
+
+"Help me, Rowan."
+
+Rowan's chest hurt.
+
+He knew it wasn't Piers.
+
+The voice still found a hook.
+
+He answered with his shield.
+
+The impact numbed his arm.
+
+He stepped in.
+
+A hammer came for his ribs.
+
+He turned.
+
+The hammer glanced off the shield edge.
+
+He punched the man holding it.
+
+His knuckles split.
+
+He didn't care.
+
+Another worker screamed down the lane.
+
+Rowan risked one glance.
+
+Mira was dragging a man by the collar. Clara had the girl bundled in one arm and was still shouting orders. Tomas was holding the side door open with his whole body.
+
+Good.
+
+Still moving.
+
+A claw raked Rowan's shoulder plate.
+
+He dropped low.
+
+The borrowed face overreached.
+
+Rowan drove up and threw it into the wall.
+
+The wall shook.
+
+The thing slid down.
+
+It got up.
+
+Of course it got up.
+
+Rowan's breath came ragged.
+
+His mana was draining fast now, every aura push taking more than it gave.
+
+He could feel the tremor in his hands.
+
+He made his hands stop.
+
+A shield that shook was still a shield.
+
+The hammer man came back with blood on his mouth.
+
+He swung.
+
+Rowan blocked.
+
+The impact shook his arm.
+
+He headbutted the man.
+
+Both of them reeled.
+
+The borrowed face slashed Rowan's shoulder.
+
+Plate held.
+
+The second claw caught his bad leg.
+
+Rowan roared.
+
+He slammed his shield down on the claw.
+
+Bone cracked.
+
+The thing screamed in three voices.
+
+Rowan pushed aura into his leg.
+
+The cost hit.
+
+His vision went white at the edges.
+
+Too much.
+
+He pulled back.
+
+Not enough.
+
+He held.
+
+Behind him he heard Clara's voice.
+
+"Keep moving! This way!"
+
+Workers' feet.
+
+Crying.
+
+A child.
+
+Then quieter.
+
+Good.
+
+They were getting out.
+
+Rowan spat blood.
+
+"Just me," he told the monsters.
+
+The fake Piers smiled.
+
+"Rowan," it said again.
+
+Rowan hit it in the face.
+
+"Don't," he said.
+
+The thing laughed.
+
+The hammer man circled.
+
+Rowan backed one step to keep the lane.
+
+His bad leg buckled.
+
+He dropped to one knee.
+
+The smuggler saw it.
+
+He charged.
+
+Rowan waited.
+
+One breath.
+
+Two.
+
+Now.
+
+He drove the shield up.
+
+The rim caught the man under the chin.
+
+The smuggler dropped.
+
+The borrowed face leaped over him.
+
+Rowan raised the shield.
+
+Claws hit.
+
+Weight hit.
+
+He went down.
+
+Stone slammed his back.
+
+The thing's face hung over him.
+
+Piers's face.
+
+Wrong smile.
+
+"Hold," it mocked.
+
+Rowan grabbed its wrist.
+
+His other hand found a broken chain on the ground.
+
+He wrapped it around the thing's neck and pulled.
+
+It clawed his chest plate.
+
+Sparks.
+
+Rowan pulled harder.
+
+His arms shook.
+
+His leg was fire.
+
+His mana was almost gone.
+
+"Get," he growled, "off."
+
+A shot cracked.
+
+The borrowed face jerked.
+
+Felix.
+
+Another shot.
+
+The thing fell sideways.
+
+Rowan rolled away, gasping.
+
+Mira and Tomas ran in from the side lane.
+
+"Clear!" Mira shouted. "Workers are out!"
+
+Clara was right behind them.
+
+She dropped beside Rowan.
+
+"You're alive," she said.
+
+"Mostly."
+
+"You idiot."
+
+"Yeah."
+
+She pressed her hands to his leg.
+
+Warm mana flowed.
+
+Rowan closed his eyes.
+
+The pain eased.
+
+The world came back.
+
+Felix covered the lane. Mira kicked the smuggler's hammer away. Tomas stood over Rowan with a broken broom like it was a holy sword.
+
+Rowan laughed weakly.
+
+"Nice broom," he said.
+
+Tomas nodded seriously. "Thank you."
+
+Patrol arrived late.
+
+Of course.
+
+They took the smugglers.
+
+They found no borrowed-face bodies.
+
+Only residue and claw marks.
+
+Lysette arrived with Eden and swore under her breath.
+
+Clara looked up at her. "He held the lane."
+
+Lysette looked at Rowan.
+
+Her expression softened one fraction.
+
+"Good wall," she said.
+
+Rowan smiled.
+
+Then the little girl from earlier ran back through the crowd.
+
+Her mother tried to stop her.
+
+The girl ducked under and held out a wrapped bun.
+
+"For shield man," she said.
+
+Rowan took it with both hands.
+
+"Thank you," he said.
+
+The girl nodded and ran away.
+
+Rowan looked at the bun.
+
+His hands were shaking.
+
+He ate anyway.
+
+It was warm.
+
+He looked at Clara.
+
+She was pretending not to cry.
+
+Rowan looked back at the lane.
+
+He would hold it again.
+
+Every time.
+
+On the way back, Clara made him sit in the back of a supply trolley.
+
+Rowan protested once.
+
+Clara said his name.
+
+He sat.
+
+Mira walked beside the trolley, writing. Felix watched the roofs. Tomas fell asleep sitting up with the broom.
+
+Eden came by and handed Rowan a water flask.
+
+"You held," Eden said.
+
+Rowan drank. "You shot."
+
+Eden shrugged.
+
+Rowan looked at him. "You always know where to be."
+
+Eden's eyes went still for a moment.
+
+"Luck," he said.
+
+Rowan grunted.
+
+Maybe.
+
+Maybe not.
+
+He was too tired to argue.
+
+Lysette walked ahead, talking to patrol, spine straight even with rain in her hair.
+
+Squad Nine looked like a mess.
+
+But they were a mess that had brought people home.
+
+Rowan leaned his head back and closed his eyes.
+
+His leg throbbed.
+
+His arms shook.
+
+The kid's bun sat warm in his stomach.
+
+Worth it.
+
+When the trolley hit a bump, Clara steadied him without thinking.
+
+Rowan opened one eye.
+
+"Still here," he said.
+
+Clara looked at him.
+
+"Good," she said.
+
+And for once, Rowan let himself rest while someone else kept watch.
+
+That night Rowan dreamed of the lane.
+
+In the dream the crates were higher and the borrowed faces wore everyone he knew.
+
+Piers.
+
+Tomas.
+
+Clara.
+
+He woke with his shield arm jerking up.
+
+The infirmary was dark.
+
+A mana lamp glowed low by the sink.
+
+Clara sat in the chair beside his cot.
+
+Not asleep this time.
+
+"Bad dream?" she asked.
+
+Rowan swallowed.
+
+"Yeah."
+
+She didn't ask what.
+
+She just poured water and handed it to him.
+
+He drank.
+
+His hand shook.
+
+Clara pretended not to see.
+
+"Thank you," he said.
+
+"For water?"
+
+"For staying."
+
+Clara looked down at her own bandaged fingers.
+
+"I keep thinking about the clinic list," she said. "All those names. All those people who went home wrong."
+
+Rowan set the cup down.
+
+"We got some out today."
+
+"I know."
+
+"It matters."
+
+Clara nodded.
+
+Her eyes were wet.
+
+Rowan wanted to hug her.
+
+He did not know if he should.
+
+He held out his hand instead.
+
+Clara took it.
+
+Her fingers were cold.
+
+His were rough.
+
+They fit anyway.
+
+"Next time," she said, "don't do the wall thing alone."
+
+Rowan smiled tiredly.
+
+"Next time bring a bigger wall."
+
+"Rowan."
+
+"I'll try."
+
+She squeezed his hand.
+
+He squeezed back.
+
+Outside, rain hit the infirmary window.
+
+Inside, for a moment, the lane was far away.
+
+Rowan breathed.
+
+The wall could rest.
+
+Just for now.
+
+Before sleep took him, Rowan thought of the child with the bun. He did not know her name. He hoped he never saw it on a missing poster. The thought made his chest hurt worse than his leg. He turned his shield hand palm up on the blanket, empty, and promised the dark he would keep it that way.
+
+He woke once more before dawn and checked the room. Clara was still there, head bowed, hand still in his. Rowan let his eyes close. For the first time since the lane, sleep came without the sound of claws. When he breathed in, the infirmary smelled like clean cloth and mint. It was not safety. But it was enough to let him heal. He would need his strength. The gate was still waiting. So were the people behind it. Rowan meant to bring them back. All of them. That was a wall's job too. He slept holding that thought. Clara's hand stayed warm in his. Outside, the city kept breathing.
+
+In the morning the infirmary smelled like porridge.
+
+Piers brought it.
+
+That explained the smell.
+
+"Eat," he said proudly.
+
+Rowan looked at the bowl. "What is it?"
+
+"Food."
+
+"That's not an answer."
+
+Tomas peered in. "It used to be oats."
+
+Clara came in with a tray and rescued him.
+
+"Actual food," she said.
+
+Piers looked wounded. "Mine was actual."
+
+Mira appeared at the door with the map case. "Is he alive?"
+
+"Alive," Rowan said.
+
+"Annoying," Clara added.
+
+"Both," Mira said. "Good. We need him."
+
+Rowan sat up straighter.
+
+Need was good.
+
+Need meant he still had a job.
+
+He took the real porridge from Clara.
+
+"Where's Eden?" he asked.
+
+The room shifted.
+
+Lysette answered from the hall. "He's with Felix checking the chapel yard."
+
+Rowan frowned.
+
+Eden again.
+
+Always moving.
+
+Always first.
+
+Rowan looked at his bandaged leg.
+
+Next time he would be first.
+
+Or at least close enough to matter.
+
+He ate the porridge.
+
+It tasted like salt and oats.
+
+Perfect.
+
+After breakfast Rowan visited the warehouse lane.
+
+Not alone. Clara would have killed him.
+
+Lysette came, and Felix, and two patrol officers who looked bored.
+
+The lane was cleaned.
+
+No blood.
+
+No claw marks.
+
+Just wet stone and a new crate stack.
+
+The city erased fast.
+
+Rowan hated that.
+
+A kid's chalk drawing sat near the wall.
+
+A stick figure with a big shield.
+
+Rowan stopped.
+
+Felix saw it too.
+
+"Famous," Felix said.
+
+Rowan rubbed his neck.
+
+The patrol officer said, "No signs of disturbance."
+
+Rowan looked at the chalk shield.
+
+"Sure," he said.
+
+Lysette's mouth tightened.
+
+They filed the note anyway.
+
+On the way out, Rowan touched the wall once.
+
+He remembered the weight.
+
+The fear.
+
+The girl running.
+
+He would come back.
+
+Not because the lane was clean.
+
+Because he knew what had been there.

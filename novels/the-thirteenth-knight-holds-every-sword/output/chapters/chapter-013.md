@@ -1,103 +1,583 @@
-# Chapter 13: Folded Paper
+# Chapter 13: Lantern Shop
 
-The prep room on the third floor had been busy all afternoon, full of chairs, ribbon rolls, and students carrying boxes for the Winter Ball, but after supper it went quiet. Eden slipped in when the last pair of Year 4 students left with a crate between them, then sat alone on the edge of a table near the window. One mana lamp burned low on the wall, and the rest of the room lay in soft shadow.
+Patrol arrived twenty minutes later, which in Norhaven meant the city had decided the problem was probably not on fire.
 
-He had spent the day doing errands that were easy to forget. He had carried frames, sorted lists, and stood in the right places when Lysette looked over. It had been a good day for staying invisible, which was what he wanted. The folded paper in his coat had pressed against him through every one of those normal jobs.
+Two officers in navy coats looked at the alley, looked at the smear, looked at the scratched mark, and wrote down exactly enough to say they had looked.
 
-During the last run he had passed the committee room twice, each time with his arms full and his head down. He had heard names read out, heard someone complain about missing slips, and heard Lysette tell a first-year to speak up. None of it had sounded dangerous. That was the trouble with paper work. It all sounded harmless until you knew what to look for.
+"No forced entry," one of them said. "No body. Could be animal blood."
 
-Now there was no one to watch his hands.
+Mira stared at him. "What animal draws route marks?"
 
-Eden took the paper out and laid it on the table. It was creased into a small square, soft at the corners from being folded and unfolded before it ever reached him. He smoothed it open with his thumb and held it flat under the lamp light.
+The officer gave her the flat stare adults reserved for students who were technically correct. "Don't touch anything. We'll file it."
 
-At first it looked like nothing worth keeping. There were names written down one side in quick ink, some in full and some cut short. Beside them were times, written in the short school way, and small marks that looked like ticks, circles, and one line scratched out hard enough to tear the paper's surface.
+Lysette's jaw tightened. "The missing-person report and this mark are connected."
 
-He had expected a thief's note, maybe debts or a place to meet. That would have been easy to throw away. He leaned closer and read the names again, slower this time, because the shape of the list did not feel like money.
+"Maybe," the officer said. "Maybe it's kids."
 
-Three names he did not know. One he did from a class roll. Another had "Year 5" written beside it in the same tight hand.
+Felix looked at the crooked sign on the shop door. "Kids who steal people?"
 
-Eden sat back a little. The room was still empty, but he looked at the door anyway. The hall outside was quiet except for someone far off dragging a chair. He listened until the sound faded, then looked down at the paper again.
+The officer's pen paused for half a second.
 
-Student names. Times, and marks.
+Then he closed his notebook.
 
-He moved his finger under the first line, not touching the ink. The time beside it was late, after classes. The mark was a small circle. The second line had a later time and a tick. The third had a name he knew from morning roll and a line scratched through it so hard the pen had nearly cut the page.
+"Keep your squad out of the way, Inspector," he said to Lysette. "If we need academy help, we'll ask."
 
-He did not know what the marks meant. He knew what they felt like. They felt like someone keeping track.
+He left the words *we won't* hanging in the air.
 
-That thought made the room seem colder than it was. Eden turned the paper over, looking for more writing, but the back was blank except for a dirty thumb mark. He turned it back and read the times again. Two of them were close to evening exchange hours, when students used the school lines or sent messages through town.
+When the officers moved on to question the watch repair stall owner, Lysette gathered Squad Nine under the tram awning across the street.
 
-The exchange coat from Tallow Row came back to him at once. The dead Veil had worn that coat. It had waited near the Phone Exchange like someone with a reason to be there.
+"Observation only," she said again, but this time it sounded like she was trying to convince the rule itself.
 
-Eden folded the paper halfway, then stopped. He wanted this to be random. Random was safe. Random meant he had picked up trash in a dark alley and could throw it away before it pulled him into something he could not control.
+Rowan shifted his shield case on his back. "They didn't even go inside."
 
-He looked at the Year 5 name again. Pella Dunmore.
+"They can't without cause," Clara said. She didn't sound happy about it. "No blood confirmed. No witness. No sound."
 
-He knew that name. He had heard it two days ago in passing, when a teacher asked if Pella Dunmore's seat was empty and someone else said she had gone to the office. Maybe she had come back. Maybe there was a normal reason. Eden tried to make the thought stay ordinary.
+Eden watched the patrol officers' backs.
 
-It did not.
+Cause was a funny thing. It always arrived after damage.
 
-He rubbed his thumb over the edge of the table and thought through the day. He had seen most of Year 5 at ball-prep errands, in halls, in lines, at the practice room door. He had not seen Pella. That did not prove anything. A school this big could swallow one student for a day.
+"The mark means route," he said. "If this was a stop, there's another stop."
 
-But the paper in his hand had her name on it, beside a time and a mark.
+Lysette looked at him. "That is not permission to chase."
 
-Eden breathed in slowly and let it out. He needed to be careful with jumps like this. One missing face and one dirty note were not the same as proof. He could go to Lysette and hand her the paper, but then he would have to explain where he got it. He could drop it in a box and walk away, but then he would not know what happened next.
+"I know."
 
-He hated both choices.
+He meant it. He also knew he would remember every turn from here to the lamp depot road.
 
-The mana lamp hummed above him. He looked at the scratched-out line again and felt a pressure behind his breastbone, sudden and sharp, like a hand pressing once from the inside. It was not pain. It was not a voice. It was the kind of warning he had learned not to ignore, the bond in him tightening when he thought too long about the Veil's route through the city.
+Piers leaned over, whispering, "Do we get to do secret detective work?"
 
-Eden went still. He waited for more. No words came, and no picture came. The pressure eased after a breath, leaving only the steady beat of his heart and the faint hum of the lamp.
+Mira pulled him back by the collar. "You can't even do public walking."
 
-So that was all. A warning with no answer. He looked down at the paper and felt his tiredness change into something colder. If the bond was pressing him now, then the list was not just trash. It was close to something bad.
+Tomas pointed at the shop window. "The clock."
 
-He read the lines again, this time not as a thief's note but as a trail. Names. Times, and the exchange. Marks that could mean called, answered, missed, taken. He did not know which mark meant which, and guessing too much would make him stupid. But the pattern was there.
+They all looked.
 
-The Winter Ball prep had put every Year 5 student on lists all week. Slips, duties, room assignments, names called out in halls. If someone wanted to find students and know where they would be, this was the season for it. Eden had spent the whole afternoon carrying those lists from room to room, and he had not thought twice about it because everyone else was doing the same.
+Behind the dusty glass, above the counter, hung a cheap wall clock with a brass rim. Its hands had stopped at 9:17.
 
-That was the annoying part. Bad things liked places where everyone was busy.
+Clara frowned. "Shops close at nine."
 
-He thought back over the day with that in mind. In the morning he had carried a box of name cards to the committee room. At noon he had stood by the stairs while Piers read out duty groups. In the afternoon he had watched Lysette check a stack of slips against a roll book, her pencil moving fast while students came and went. Every job had been normal. Every job had also put names, rooms, and times in plain sight.
+"Maybe the spring broke," Rowan offered.
 
-He smoothed the paper once more and made himself read it like a clerk, not like a tired boy in a dark room. The first name had no year beside it. The second had a class mark he did not recognize. The third was Pella Dunmore, Year 5, with a circle beside the time and a short note that might have been a room number.
+Felix shook his head. "Mana clocks don't stop at a clean minute when the spring breaks. They drag."
 
-He looked at the circle and then at the tick on the line above it. Two different marks. Two different outcomes, maybe. He tapped the paper once with his finger and stopped himself there. Guessing was easy. Wrong guesses were easy too, and he had no room for either.
+Lysette took out her notebook and wrote *9:17*.
 
-What he did know was simple. The paper had come from a Veil near the Phone Exchange. The Veil had been watching people, not stealing coins. That meant the list was about people.
+Eden looked at the clock and felt the small wrongness settle in.
 
-He checked the room number against what he remembered. Third floor. West side. Ball-prep storage and the committee rooms were on that side too. It was not proof, but it was close enough to make his stomach go tight.
+Not blood. Not a body.
 
-Eden folded the paper and pressed it flat with his palm.
+A time.
 
-He thought of Lysette in the practice hall, sharp-eyed and already watching him for smaller things than this. He thought of Rowan laughing over gray stew, of Clara's careful hands, of Felix's deadpan face. Squad Nine was loud and normal and close enough to be seen. That was good cover until it was not.
+A place cleaned too well.
 
-The prep room door clicked.
+A missing name.
 
-Eden slipped the paper into his coat at once and picked up the nearest ribbon roll as if he had been sent to fetch it. A cleaning boy came in with a bucket, saw him, and stopped.
+The city could call that nothing.
 
-"Sorry," the boy said. "I thought everyone was out."
+He had seen enough nothings become graves.
 
-"Just leaving," Eden said.
+"Lysette," he said.
 
-The boy nodded and went to the far corner, where a stack of chairs had left marks on the floor. Eden waited one breath, two, then walked out with the ribbon roll under his arm so he looked like he belonged to some errand. His heart was beating faster than the moment deserved.
+She heard the change in his voice. Her eyes sharpened. "What?"
 
-In the hall he put the ribbon roll on a window ledge and left it there. The corridor was dim, lit by mana lamps spaced far apart, and the stair shadow fell long across the floor. He could go back to the dorms and sleep. That would be the easy choice. He was good at easy choices.
+"Let us ask the neighbors. Just questions. Public street. No entry."
 
-He went the other way.
+It fit procedure. Barely.
 
-The school at night felt different from the school by day. The same halls were there, the same stone and wood and lamp brackets, but the noise was gone and every small sound had room to travel. Eden kept to the side of the corridor and moved at an easy pace, not too fast and not too slow. If someone saw him, he was just a Year 5 student going somewhere he had been told to go.
+Lysette held his gaze for a moment, then nodded.
 
-He passed a classroom with its door ajar and heard two girls laughing inside over ribbon choices. He passed the stair down to the yard and felt cold air climb up through the gap. He kept his face blank and his hands out of his pockets.
+"Pairs," she said. "Clara and Rowan, tea house side. Felix and Mira, tram stop. Piers and Tomas, watch repair stall. Eden with me."
 
-The Year 5 notice board hung outside the committee anteroom, behind a glass panel with a brass latch. It was the kind of place students passed without looking unless their own name was on it. Eden stopped at the corner first and listened. No voices. No steps. He moved to the board and scanned the papers pinned inside.
+Piers saluted. "Detective pair."
 
-Duty rosters. Ball-prep shifts. A list of students who still needed to turn in acceptance slips.
+"Victim pair," Mira corrected.
 
-He found Pella Dunmore's name on the third sheet. A line had been drawn beside it in fresh ink: absent from afternoon duty. Another note under it said she had not answered the matron's call.
+They split.
 
-Eden stood very still. He read the line again to make sure he was not seeing what he expected to see. The words did not change. Pella Dunmore had not shown up.
+The street kept moving around them. A bus hissed at the corner. A delivery boy pushed a trolley of bottled milk. Two old women argued about radish prices. The normal life of North Lantern made the dark shop look even more out of place.
 
-For a moment he just looked at her name through the glass. He had wanted the paper to be old trash, or the kind of strange thing that meant nothing once morning came. The board made that harder to believe. A missing duty was small on its own, but small things were how bad trails started.
+Lysette and Eden took the alley side, where a narrow service door led to the back of the lamp shop.
 
-The folded paper in his coat suddenly felt too warm against his ribs. He looked down the hall both ways, then back at the board. Anyone could miss a duty. Anyone could be sick, or late, or hiding from work. He wanted one of those to be true.
+The door was locked.
 
-But one name on the sheet was a Year 5 student who did not show up today.
+A small mana-lamp housing sat above it, the glass removed for maintenance. Wires hung loose, capped with cloth.
+
+Eden crouched.
+
+The ground here was stone, hard to read. But stone still kept stories if someone had been careless.
+
+A thin line of black dust lay in the crack near the threshold.
+
+He touched the air above it, not the dust itself.
+
+"Oil ash," he said.
+
+Lysette crouched beside him. "From a lamp?"
+
+"From a mana lamp when the coil burns wrong."
+
+He had seen it in field kits, in bad workshops, in places where someone used too much mana and not enough patience.
+
+Lysette leaned closer. "Could be maintenance."
+
+"Could be," Eden said.
+
+Then he saw the second thing.
+
+A child's wooden toy trolley, no bigger than his palm, wedged under the drain grate.
+
+He pulled it free carefully.
+
+The wheel was broken.
+
+Lysette looked at it. "From the street?"
+
+"Maybe."
+
+Eden stood and looked toward the road.
+
+A little boy stood near the tram stop with his mother, crying in the angry, heartbroken way children cried when the world had committed a serious injustice. The mother was rummaging through a bag.
+
+Eden walked over.
+
+Lysette hissed, "Eden—"
+
+"Question," he said.
+
+He stopped a polite distance from the mother and held up the toy.
+
+"Is this yours?"
+
+The boy's face lit through tears. "My trolley!"
+
+The mother exhaled. "Oh, thank the saints. Where did you find it?"
+
+"By the drain," Eden said. He handed it over.
+
+The boy grabbed it like treasure.
+
+The mother smiled. "Thank you, student."
+
+Eden nodded.
+
+He should have walked back.
+
+Instead he asked, "Did you come by this street Mon 10 Nov night?"
+
+The mother frowned. "Mon 10 Nov? Yes. We passed late. The lamp shop was still open. My boy wanted to look at the blue glass."
+
+Lysette came up beside him, silent now.
+
+Eden kept his voice easy. "Did you see anyone?"
+
+The mother hesitated.
+
+"Just the worker," she said. "Miss Iven. She was locking up. And... a man. Across the street."
+
+Lysette's pen came out. "A man?"
+
+"I thought he was waiting for the tram," the mother said. "Dark coat. Hood. He had one of those little Item Vault Cards on a chain. He kept touching it."
+
+Eden's eyes narrowed.
+
+An Item Vault Card on a chain was common. Half the city wore one that way.
+
+It was still a detail.
+
+"What did he look like?" Lysette asked.
+
+The mother opened her mouth.
+
+Then she frowned.
+
+"I..." She looked at her son, then at the shop, then back at Lysette. "He was... normal?"
+
+Lysette's voice stayed gentle. "Hair? Face? Tall?"
+
+The mother rubbed her forehead. "I was holding groceries. My boy was crying about the trolley wheel. I remember the coat. I remember the card chain. I don't remember his face."
+
+The cold touched Eden's neck.
+
+Again.
+
+A face that would not stay.
+
+The mother saw their expressions and pulled her son closer. "Is something wrong?"
+
+Lysette softened her face by force. "No, ma'am. Thank you. If you remember anything, contact patrol."
+
+The mother nodded quickly and hurried away.
+
+The boy waved the broken trolley over his shoulder.
+
+Eden watched them go.
+
+A small good thing. A broken toy returned.
+
+It did not make the street lighter.
+
+Lysette looked at him.
+
+"You got lucky," she said.
+
+"I asked," Eden said.
+
+"That was still luck."
+
+He almost smiled.
+
+They turned back toward the shop.
+
+That was when Felix whistled from across the street.
+
+Not loud. The kind of whistle he used when he wanted attention without giving it to everyone.
+
+Lysette and Eden crossed.
+
+Felix stood by the tram stop with Mira. Tomas and Piers were a few steps behind, Piers holding a bag of chestnuts he definitely had not had before.
+
+"Where did you get those?" Lysette asked.
+
+Piers froze. "A man sold them."
+
+"That is what buying is," Mira said.
+
+Felix ignored them. "Back room window. Second floor. Above the tea house."
+
+Eden looked up.
+
+The tea house beside the lamp shop had a storage floor with a narrow window. The glass was dusty. The latch looked newer than the frame.
+
+"Someone's in there," Felix said.
+
+Mira nodded. "Curtain moved."
+
+Lysette's hand went to her belt. "Could be tenant."
+
+"Could be," Felix said. "Could also be why the shop looks too clean."
+
+The patrol officers were now two blocks down, still talking to the stall owner.
+
+Too far.
+
+Lysette made a decision in one breath.
+
+"Rowan, Clara, with me. Front. We ask the tea house owner if anyone is upstairs. Felix, Eden, Mira, back alley. Eyes only. Piers, Tomas, stay on the street and yell if patrol comes back."
+
+Piers looked offended. "I can do more than yell."
+
+"Then yell intelligently," Lysette said.
+
+Tomas raised his hand. "What is intelligent yelling?"
+
+"Go," Lysette snapped.
+
+They moved.
+
+The alley behind the tea house was narrower than the front street, damp and boxed in by brick. A service stair climbed to the second floor. The mana-lamp above it was dead.
+
+Felix went first, quiet for a boy with a rifle case strapped under his coat. Mira followed, boots light. Eden took the rear.
+
+He kept his mana low and let aura settle under his skin. Not enough to glow. Just enough to sharpen breath and balance. In a tight place, panic wasted more energy than power did.
+
+Felix reached the stair and looked up.
+
+The second-floor door was cracked.
+
+A shadow moved behind it.
+
+Felix raised two fingers.
+
+Mira's hand went to the small marker case at her belt. Eden saw the motion and the faint click as she tapped her Item Vault Card. The case snapped into being in her grip, metal dull in the dim alley.
+
+Felix gave her a look.
+
+Mira mouthed, *just in case*.
+
+The door above them opened.
+
+A man came out fast.
+
+He was thin, in a dock worker's coat, face slick with sweat. He saw them and froze for one bad second.
+
+Then he ran.
+
+Down the stairs.
+
+Straight at them.
+
+"Stop!" Felix shouted.
+
+The man did not stop.
+
+He jumped the last four steps.
+
+Felix moved to block.
+
+The man slammed into him shoulder-first.
+
+Felix hit the brick wall hard, breath bursting out.
+
+Mira lunged, trying to hook the man's leg.
+
+The man kicked wild and caught her in the thigh.
+
+Mira went down with a curse.
+
+Eden stepped in.
+
+No blade. No big move. No spectacle.
+
+He shifted his weight, let the man's momentum pass his center, caught the coat at the shoulder and elbow, and turned.
+
+The man hit the alley floor on his back.
+
+The impact knocked a gasp out of him.
+
+He still had fight.
+
+He twisted, pulled a short knife from his sleeve, and slashed up.
+
+Eden dropped his hips and leaned back. The blade cut air where his throat had been.
+
+He caught the man's wrist.
+
+The knife hand shook hard.
+
+Eden tightened his grip and drove the wrist down against the stone.
+
+"Drop it," he said.
+
+The man snarled and swung his other hand.
+
+A glass bottle came out of his coat.
+
+Lamp oil.
+
+He smashed it against the wall beside Eden's head.
+
+Glass burst.
+
+Oil splashed.
+
+The stink hit immediately, sharp and heavy.
+
+The man slashed the knife again through the oil mist, wild now.
+
+If he had a spark coil, the alley would go up.
+
+Eden moved faster.
+
+He released the wrist, struck the inside of the man's elbow with his palm, and caught the knife as it loosened. He did not keep it. He threw it behind him, out of reach.
+
+The man scrambled back on his hands and kicked oil toward Eden's face.
+
+Eden turned his head. Oil hit his coat collar and hair.
+
+Mira was up again, limping.
+
+Felix pushed off the wall, coughing.
+
+The man saw the space open and ran.
+
+He made it three steps.
+
+Mira threw a chalk marker under his boot.
+
+The man slipped.
+
+Felix tackled him from the side.
+
+They went down hard.
+
+The man punched Felix in the ribs.
+
+Felix grunted and still held on.
+
+Eden dropped to one knee, pinned the man's shoulder, and pressed his forearm across the collarbone. Enough pressure to stop movement. Not enough to crush.
+
+"Stay down," Eden said.
+
+The man bucked once.
+
+Twice.
+
+Then he went still, chest heaving.
+
+Mira kicked the broken bottle farther away.
+
+Felix rolled off and sat up, one hand on his ribs. "I hate stairs."
+
+"Stairs won," Mira said, breathing hard.
+
+Footsteps pounded from the front alley.
+
+Lysette came around the corner with Rowan and Clara behind her.
+
+Lysette took in the scene in one look: oil on the wall, Felix bruised, Mira limping, Eden pinning the man.
+
+Her eyes went sharp.
+
+"I said eyes only."
+
+"He came down first," Felix said.
+
+Lysette looked at the man. "Who is he?"
+
+The man laughed.
+
+It was a thin, ugly sound.
+
+"Too late," he said.
+
+Eden felt the words land wrong.
+
+"Too late for what?" he asked.
+
+The man grinned up at him.
+
+His teeth were yellow. His eyes were bright with fear.
+
+"It said close the lamp," he whispered. "It said make her quiet. It said no one would remember."
+
+Clara went still.
+
+Sera.
+
+Lysette crouched. "Who said that?"
+
+The man blinked.
+
+His grin twitched.
+
+"I don't..." He swallowed. "I don't know."
+
+Eden pressed a little harder on his shoulder. "You know."
+
+The man's eyes darted around the alley, to the dead lamp, to the oil, to the sky.
+
+"I met him by the depot road," he said quickly. "Paid in coin. Said take the back room and watch the shop. Said if students came, run. Said if patrol came, run. Said if the hooded one came..."
+
+He stopped.
+
+Lysette leaned in. "Said what?"
+
+The man licked his lips.
+
+Fear moved over his face.
+
+"Said run faster," he whispered.
+
+Eden's blood cooled.
+
+The hooded one.
+
+It could mean anything. A rumor. A story. A drunk fear.
+
+It could also mean him.
+
+Lysette's gaze flicked to Eden.
+
+Just for a second.
+
+Then she looked back at the man.
+
+Rowan pulled rope from his pack. "Tie him?"
+
+"Yes," Lysette said. "Clara, check Felix and Mira."
+
+Clara was already moving. "Felix, breathe slow. Mira, let me see your leg."
+
+"I'm fine," Mira said.
+
+"You're limping angrily," Clara said. "That's still limping."
+
+Piers and Tomas arrived at the alley mouth, out of breath.
+
+Piers saw the oil, the tied man, and Eden's soaked collar.
+
+He put both hands on his head.
+
+"We missed everything," he said.
+
+Tomas looked relieved and disappointed at once.
+
+Lysette pulled out her radio.
+
+"North Lantern desk," she said. "Hallowcrest observer. We have a suspect in custody behind Iven Lamps & Repair. Attempted assault. Oil hazard. Request immediate patrol."
+
+This time the answer came faster.
+
+Eden eased his weight back but kept close.
+
+The man looked up at him.
+
+For a moment his expression changed.
+
+Not fear.
+
+Recognition.
+
+Then confusion washed it away.
+
+"You..." the man murmured.
+
+Eden's heart thudded once.
+
+Lysette heard it too. "What?"
+
+The man blinked hard.
+
+"Nothing," he said. "I thought... nothing."
+
+He looked at Eden's face like it was a word on the tip of his tongue.
+
+Then the memory slipped.
+
+His shoulders sagged.
+
+Eden stood.
+
+Lysette rose beside him.
+
+She did not ask the question.
+
+Not here.
+
+Patrol boots came running from the street.
+
+The city took the man, the oil, the knife, and the alley.
+
+It did not take the words.
+
+*It said close the lamp. It said make her quiet. It said no one would remember.*
+
+Eden looked at the dark second-floor window above the tea house.
+
+A route had touched this place.
+
+Sera Iven had been here.
+
+And someone had wanted the shop to look empty long after it stopped being safe.
+
+Lysette closed her notebook.
+
+"Back to Hallowcrest," she said.
+
+Her voice was calm.
+
+Her eyes were not.
+
+As they walked to the tram stop, Eden felt the oil drying stiff in his collar. His shoulder ached where the wall had nearly taken him. The mana he had used was small, but the day had taken more than mana.
+
+Behind him, North Lantern kept moving.
+
+A bus passed. A bell rang. Someone laughed.
+
+The city did normal very well.
+
+Eden kept Sera Iven's stopped clock in his mind.
+
+9:17.
+
+A time someone had left behind.

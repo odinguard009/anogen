@@ -12,7 +12,7 @@ Rowan pointed at the weir. "Civilians there." Clara touched the laundry drain. "
 
 No good choice. "Split," she said, and Eden looked at her.
 
-She expected him to argue. He didn't. That worried her.
+She expected him to argue. He didn't, and that worried her.
 
 "Two teams," she said. "team A: me, Rowan, Clara, Tomas. Weir. Public-facing. Keep civilians clear. team B: Felix, Mira, Piers, Eden. Chapel and laundry line. Signal watch and route mapping." Piers saluted. "team B for brilliant."
 

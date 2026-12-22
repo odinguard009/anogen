@@ -4,7 +4,7 @@ The second descent was worse because they knew what was down there. Eden stood a
 
 Piers tried once. Mira told him to save it for after survival. He agreed.
 
-Lysette checked the line: rope, chalk, lamp, radio off, signal clicks only. "Two teams inside," she said. "I don't like it. But the tunnel splits. We need eyes."
+Lysette checked the line: rope, chalk, lamp, radio off, signal clicks only. "Two teams inside," she said. "I don't like it, but the tunnel splits and we need eyes."
 
 Eden hated it too. But the map was clear. If Mawgate had a throat, this was one side of it.
 

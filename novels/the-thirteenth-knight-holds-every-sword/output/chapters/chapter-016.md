@@ -38,7 +38,7 @@ Lysette's stomach tightened. "Gate log was forged," she said. Mira's eyebrows ro
 
 Lysette looked at him. He pointed at the patrol copy. "If patrol log says she gave a statement near tea house at 9:12, and gate log says she exited Hallowcrest at 9:12, then no one can place her at the lantern shop."
 
-No place. No time. No person.
+No place, no time, no person.
 
 A missing girl turned into paperwork fog. Mira let out a low breath. "That's disgusting." Piers frowned, for once not joking. "So somebody made her harder to look for."
 

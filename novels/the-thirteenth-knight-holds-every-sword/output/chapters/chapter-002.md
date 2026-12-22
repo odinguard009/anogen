@@ -12,11 +12,11 @@ Eden took the seat by the window because Lysette was still watching him.
 
 She sat one row ahead and to the left, close enough to see him if she turned her head, far enough to pretend she was not doing it, while around them, year 5 students settled into the noise of chairs and low talk. A few looked at Eden the way people looked at a chair that had been empty for a long time and was now suddenly occupied.
 
-"That is Wren?" someone whispered behind him. "He exists," another voice said. Eden kept his eyes on the desk.
+"That is him?" someone whispered behind him. "He exists," another voice said. Eden kept his eyes on the desk.
 
-At the front, Instructor Harrow set a stack of papers down and waited until the room remembered it was a class. He was a thin man with chalk on his cuffs and a voice that did not need to rise to be obeyed.
+At the front, Harrow set a stack of papers down and waited until the room remembered it was a class. He was a thin man with chalk on his cuffs and a voice that did not need to rise to be obeyed.
 
-"Aevum Doctrine and Field Law," he said. "Year 5. If you are here to sleep, do it somewhere I do not have to write your name." A few students laughed. Lysette did not. She wrote the lesson title in her notebook as if the board might be wrong.
+"Aevum doctrine and field law," he said. "Year 5. If you are here to sleep, do it somewhere I do not have to write your name." A few students laughed. Lysette did not. She wrote the lesson title in her notebook as if the board might be wrong.
 
 Harrow tapped the board once. "public doctrine first," he said. "Not tavern stories, not family stories, but what the kingdom teaches, what the law permits, and what gets you killed when you confuse the two."
 
@@ -30,7 +30,7 @@ Eden looked down at his hands on the desk. They looked like ordinary hands. He k
 
 Harrow went on, plain and exact. "An Aevaseed manifests through a trait. The trait is not a title. It is a behavior. You do not tell your power what it is by giving it a pretty name. You learn what it does and what it costs, and where it fails."
 
-A student in the front row raised a hand. "Instructor, is mana the same as aura?" "Mana is the fuel," Harrow said. "Aura is how you force your body to carry it. mix them up and you either burn out or break your own bones. The names are simple. The mistakes are not."
+A student in the front row raised a hand. "is mana the same as aura?" "Mana is the fuel," Harrow said. "Aura is how you force your body to carry it. mix them up and you either burn out or break your own bones. The names are simple. The mistakes are not."
 
 He tapped the board once. "Do not chase advanced forms before you can hold the basics. If you cannot explain the effect and the cost, you do not use it outside controlled training." Lysette's pen moved in quick, neat strokes. Eden could tell without looking that her notes would be cleaner than the board.
 
@@ -54,19 +54,19 @@ Outside, a tram bell rang somewhere beyond the academy wall. The sound was ordin
 
 * * * The yard after lunch was louder than the classroom.
 
-Wooden practice lances clacked against shields. Boots scraped on packed dirt. A whistle hung from Instructor Harrow's neck now, useless while he shouted over the noise. The first-year students had already gone, leaving Year 5 to the open square behind the equipment shed.
+Wooden practice lances clacked against shields. Boots scraped on packed dirt. A whistle hung from Harrow's neck now, useless while he shouted over the noise. The first-year students had already gone, leaving Year 5 to the open square behind the equipment shed.
 
-"Squad Nine," Harrow called. "West line. You are late to being useful." Lysette was already there. Year 5, Squad Nine, and the discipline committee badge on her coat made her presence feel inevitable.
+"the squad," Harrow called. "West line. You are late to being useful." Lysette was already there. Year 5, the squad, and the discipline committee badge on her coat made her presence feel inevitable.
 
-Rowan Tallis stood beside her with a round shield strapped to his arm and a practice spear resting against his shoulder. He was broad in the way doors were broad, simple and hard to move. Clara Belmont waited behind him with a kit bag and rolled sleeves, watching the yard the way medics watched roads before accidents happened.
+Rowan stood beside her with a round shield strapped to his arm and a practice spear resting against his shoulder. He was broad in the way doors were broad, simple and hard to move. Clara waited behind him with a kit bag and rolled sleeves, watching the yard the way medics watched roads before accidents happened.
 
-Piers Lund and Mira Dosh were arguing over a bundle of practice markers Mira had pulled from her Item Vault Card. Only students with an Aiwa-spark could use one, and every card answered to its own category. Tomas Hine sat on the bench tying and retying the strap on his guard, missing the same loop twice.
+Piers and Mira were arguing over a bundle of practice markers Mira had pulled from her item vault card. Only students with an Aiwa-spark could use one, and every card answered to its own category. Tomas sat on the bench tying and retying the strap on his guard, missing the same loop twice.
 
-Felix Ashgrove leaned on the fence just outside the line, close enough to be part of the noise and far enough to pretend he was not. He had a wooden training rifle and the expression of someone who had counted every mistake in the yard before anyone else noticed it.
+Felix leaned on the fence just outside the line, close enough to be part of the noise and far enough to pretend he was not. He had a wooden training rifle and the expression of someone who had counted every mistake in the yard before anyone else noticed it.
 
 Eden stopped at the edge of the line. Lysette looked at him once. "You are with us." "Since when?"
 
-"Since your name was put on paper," she said. "And since I am tired of looking for you on roofs. Off-grounds without leave means inquiry, Wren." Rowan grinned. "The roof ghost is real." "I am not a ghost," Eden said.
+"Since your name was put on paper," she said. "And since I am tired of looking for you on roofs. Off-grounds without leave means inquiry." Rowan grinned. "The roof ghost is real." "I am not a ghost," Eden said.
 
 "That is exactly what a ghost would say," Piers said, dropping the markers. They scattered across the dirt. Mira kicked one back toward him. "Pick them up before they become a formation." "That was a formation," Piers said.
 
@@ -94,7 +94,7 @@ He could have broken through. He saw the gap under Mira's guard, the place where
 
 He let Rowan recover. He let Mira push him back two steps. He turned the lance and made the next move small enough to look like effort instead of choice. Lysette saw it. He knew she did because her voice changed.
 
-"Rowan, hold. Mira, press. Wren, stop giving away ground you do not need to give away." "I need to give it away," Eden said, catching Rowan's next hit. "That is a lie," Lysette said.
+"Rowan, hold. Mira, press. Eden, stop giving away ground you do not need to give away." "I need to give it away," Eden said, catching Rowan's next hit. "That is a lie," Lysette said.
 
 The drill tightened. Rowan's shield slammed in again and Eden slid left, while Mira followed and Tomas shouted "right" when Eden was already going right. Piers tripped over one of his own markers and nearly took out Felix's line of sight.
 
@@ -134,7 +134,7 @@ Piers made a face. "My uncle says lower-city papers always say missing when they
 
 Lysette read the notice without speaking. Her eyes moved once over the date, once over the location, then once over the edge of the paper where the stamp had smeared. Eden felt the old cold in his ribs, faint as breath on metal.
 
-He had the exchange duty sheet in his room. He had the Registry staff card wrapped in cloth under the floorboard, where no one would look unless they already knew. He had the memory of the thing in the alley wearing a girl's face and asking for help with a voice borrowed from somewhere else.
+He had the exchange duty sheet in his room. He had the registry staff card wrapped in cloth under the floorboard, where no one would look unless they already knew. He had the memory of the thing in the alley wearing a girl's face and asking for help with a voice borrowed from somewhere else.
 
 He said nothing. Lysette turned from the board and found him in the crowd. For a moment neither of them spoke. The noise of students moved around them, boots and laughter and the clatter of practice weapons being put away.
 

@@ -1,6 +1,6 @@
 # Chapter 44: Mouth Below
 
-Clara did not want to go back down. She went anyway. Sera was safe in the clinic with two patrol guards Lysette had finally forced out of the office. Real guards. Bored, but present. Mira stayed with Sera.
+Clara did not want to go back down. She went anyway. Sera was safe in the clinic with two patrol guards Lysette had finally forced out of the office. Real guards, bored but present. Mira stayed with Sera.
 
 The rest of the squad went to the drain. Not to breach the gate. To map it. To confirm.
 

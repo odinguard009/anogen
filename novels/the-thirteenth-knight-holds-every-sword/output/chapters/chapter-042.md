@@ -1,6 +1,6 @@
 # Chapter 42: Door Return
 
-Lysette Hollen had made bad plans before. This one was at least honest. "Full team," she said. "We breach the wall. We take Sera. We get out. If the door opens, we do not go through it."
+Lysette Hollen had made bad plans before. This one was at least honest. "Full team," she said. "We breach the wall, we take Sera, we get out. If the door opens, we do not go through it."
 
 The committee room was silent. Piers raised a hand. "Yes?" Lysette said.
 

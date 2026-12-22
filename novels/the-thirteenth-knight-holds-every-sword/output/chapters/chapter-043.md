@@ -20,7 +20,7 @@ A third grabbed Eden's coat. He slammed his elbow into its face, tore free, and 
 
 He drove it into the thing's shoulder and slammed it into the wall. It bit. He headbutted it.
 
-Black blood. It fell. Lysette shot the second.
+Black blood. It fell, and Lysette shot the second.
 
 The third grabbed her arm. Eden cut it free. They moved back to the crawl.
 

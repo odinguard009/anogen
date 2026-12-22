@@ -2,7 +2,7 @@
 
 Eden found the thread by accident. Mira had been staring at Sera's name in the ledger until the ink blurred. Now there was something better than ink. He was checking the laundry drain for the fourth time when his lamp caught a snag on the iron grate.
 
-Blue thread. Wool. Frayed.
+Blue thread, wool, frayed.
 
 He froze. Sera had worn a blue scarf. Mira had complained about it every week. *Too bright. Too loose. You'll trip.* Eden pulled the thread free with careful fingers.
 

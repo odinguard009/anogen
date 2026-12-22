@@ -1,6 +1,6 @@
 # Chapter 37: Split Routes
 
-Lysette Hollen hated split routes. She hated them because maps made them look clean. Two lines. Two teams. Simple.
+Lysette Hollen hated split routes. She hated them because maps made them look clean: two lines, two teams, simple.
 
 Real streets were not lines. They were corners, crowds, bad lights, and people who panicked at the wrong time. The committee room was full of bad options.
 
@@ -10,7 +10,7 @@ Old laundry drain. "All active," Mira said. "All too far apart." Felix pointed a
 
 Rowan pointed at the weir. "Civilians there." Clara touched the laundry drain. "And this one is closest to school." Lysette looked at the map.
 
-No good choice. "Split," she said. Eden looked at her.
+No good choice. "Split," she said, and Eden looked at her.
 
 She expected him to argue. He didn't. That worried her.
 

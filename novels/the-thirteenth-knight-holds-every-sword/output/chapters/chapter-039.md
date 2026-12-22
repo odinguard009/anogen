@@ -2,7 +2,7 @@
 
 Eden went back before dawn. He told no one. That was the plan he hated and still chose.
 
-The chapel yard was empty. The hatch wheel was chained now. Lysette's chain. Good lock. Eden had brought bolt cutters. He hated that too.
+The chapel yard was empty. The hatch wheel was chained now. Lysette's chain. Good lock. Eden had brought bolt cutters, and he hated that too.
 
 He cut the chain. The sound was soft. Too soft.
 

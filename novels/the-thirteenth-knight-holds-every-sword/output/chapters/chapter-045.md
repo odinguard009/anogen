@@ -4,7 +4,7 @@ That day, Mira copied the names. All of them. It took three trips down and two a
 
 Each time she asked for the code. Each time Eden or Lysette pulled her back when she went too deep. By the end, her notebook was full. One hundred and twelve names.
 
-Mira sat in the committee room and stared at the number. One hundred and twelve. Sera's name was there. Crossed out now.
+Mira sat in the committee room and stared at the number. One hundred and twelve. Sera's name was there, crossed out now.
 
 Mira had crossed it out herself. One. Hanna Wess was there. Alive.
 

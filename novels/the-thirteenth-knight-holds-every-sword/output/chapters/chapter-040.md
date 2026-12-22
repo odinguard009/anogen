@@ -4,7 +4,7 @@ Mira Dosh counted the names. That was the only thing left that made sense. The c
 
 Too quiet. Piers was asleep on two chairs. Tomas was copying names with shaking hands. Rowan stared at the wall. Clara cleaned a cut on Eden's jaw without asking permission. Lysette stood over the table.
 
-Felix looked at the map. Mira looked at the list. Sera Iven.
+Felix looked at the map while Mira looked at the list. Sera Iven.
 
 Leni. Nera Vale. Lysette Hollen.
 

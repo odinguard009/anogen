@@ -56,9 +56,9 @@ The stairwell was tight and smelled of damp paper and old ink. Light came throug
 
 She had learned that lesson the hard way in third year, when she burned through half her mana on a simple barrier and spent the rest of the exercise shaking. Not today. She went up.
 
-Halfway, she heard movement. A footstep above. Someone trying to be quiet.
+Halfway, she heard movement. A footstep above, someone trying to be quiet.
 
-Lysette stopped. The person stopped too. She moved one step up.
+Lysette stopped, and the person stopped too. She moved one step up.
 
 A shadow shifted on the wall. "Committee inspector," Lysette called. "Come down slowly." A laugh came down the stairwell.
 
@@ -68,7 +68,7 @@ The footsteps ran. Up. Lysette swore and ran after them.
 
 The stair turned once, then opened onto a narrow service landing with a door to the upper walkway. A figure in a dark coat reached for the door handle. Lysette tapped her Vault Card. Aiwa-spark answered. Her compact pistol snapped into her hand, cold and familiar.
 
-"Stop!" she said. The figure turned. Not a borrowed face.
+"Stop!" she said. The figure turned, and it was not a borrowed face.
 
 A man. Human, from the look of him. Thin, sharp chin, eyes too awake. He held a short knife in one hand and a bundle of papers in the other. The papers mattered. Lysette saw the stamp edge sticking out.
 
@@ -78,7 +78,7 @@ He moved. He was fast for the tight space. The knife came in low, aiming for her
 
 Lysette stepped into the attack instead of back. Backward on stairs killed people. She caught his knife wrist with her left hand and drove the pistol grip into his forearm. The knife jolted.
 
-He slammed his shoulder into her. Lysette hit the wall. Pain flashed through her shoulder. She kept hold.
+He slammed his shoulder into her and Lysette hit the wall. Pain flashed through her shoulder, but she kept hold.
 
 The man kneed at her leg. Lysette turned her hip, took the hit on muscle, and stomped on his foot. He hissed.
 

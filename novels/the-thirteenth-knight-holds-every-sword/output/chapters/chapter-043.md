@@ -118,31 +118,11 @@ Mira sobbed.
 
 The hatch above was open.
 
-Night air.
-
-Rain.
+Night air and rain hit them as they reached the hatch.
 
 "Up," Lysette said.
 
-Rowan climbed with Sera.
-
-Hard.
-
-Slow.
-
-Eden pushed from below.
-
-Clara climbed.
-
-Mira.
-
-Tomas.
-
-Piers.
-
-Felix dropped down to help.
-
-Lysette and Eden last.
+Rowan climbed with Sera, hard and slow, while Eden pushed from below. Clara climbed, then Mira, Tomas, and Piers. Felix dropped down to help, leaving Lysette and Eden last.
 
 The drain below screamed.
 

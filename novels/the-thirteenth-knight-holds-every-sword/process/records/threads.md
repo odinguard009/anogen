@@ -1,15 +1,15 @@
 # Threads
-Kind: LEDGER | Owns: story threads with chapter opened, due arc and status | Not here: single events -> summaries.md
+Kind: RECORD | Owns: thread tracker | Not here: chapter prose
+Code: THR-001
 
-## Open (story state after Ch10 / Arc 0)
-- [A] Eden keeps Thirteenth identity hidden while living as ordinary student (opened ch1; reinforced ch6/8/10). No one learns. Owner: Eden. Pressure: Lysette watches attendance; off-grounds Veil fights leave no public proof.
-- [B-light] Lysette continues watching Eden's attendance/low-profile behavior after case (opened ch2/ch10). Owner: Lysette.
+- THR-ARC0-CORBY: Corby ditangkap CH-010; sisi manusia ditutup. CLOSED.
+- THR-ARC0-DUTY-SHEET: bukti trail dipakai untuk penangkapan Corby (CH-010); bukti fisik asli sebagian masih hilang, kasus manusia ditutup. CLOSED (Arc 0).
+- THR-ARC0-VEIL: pola penyamar wajah/suara off-grounds Norhaven; identitas/asal belum terungkap. OPEN.
+- THR-ARC0-EDEN-SECRET: Eden adalah hooded stranger; menyembunyikan luka/kekuatan; Lysette curiga ringan. OPEN.
+- THR-ARC0-LYSETTE-CLASS: Lysette memaksa Eden masuk Aevum Doctrine and Field Law (CH-002). DONE.
+- THR-ARC0-MISSING: Sera Iven (lantern shop worker, North Lantern) muncul di slip missing person CH-010. OPEN -> Arc 1.
 
-## Planned for Arc 1 (A1-11..A1-54, not opened in prose yet)
-- [A1-main] Missing Year 5 students / exchange-call trail / Winter Ball threat / Wall-camp nest. Owner: Eden/Lysette/Squad Nine. Opens A1-11 (Ch11). Planned payoff A1-54 (Ch54).
-- [A1-reader] Reader knows Eden is the Thirteenth from A1-18 (Ch18); characters do not. Owner: narration/reader contract.
-- [A1-case] Ione Marsh/Oren Vell/Perrin Lott missing-student chain; Pella Dunmore stolen identity. Owner: Hushborn/Solmarch cell vs Squad Nine/Ysolde.
-- [A1-felix-lysette] Felix/Lysette hold partial secrets after Wall (hood/white light) into Arc 2 hook.
-
-## Closed
-- [B-arc0] Campus officer murder case (human crime, procedural pressure on Lysette's squad) opened ch4, solved ch9 with Rellan Voss arrest. Residual admin cleared ch10.
+## Arc 1 (active prep)
+- THR-ARC1-MAWGATE: rute Mawgate ditemukan dari missing-faces case; pintu/struktur belum dibuka penuh. OPEN.
+- THR-ARC1-SERA: Sera Iven masih missing; jejak scarf/evidence diharapkan di Arc 1. OPEN.
+- THR-ARC1-HANDLER: handler jaringan borrowed-face belum terungkap. OPEN.

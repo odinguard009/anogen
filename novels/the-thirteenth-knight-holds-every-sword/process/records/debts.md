@@ -1,4 +1,3 @@
 # Debts
-Kind: LEDGER | Owns: small promises that must be paid | Not here: big threads -> threads.md
-
-None yet (baseline 2026-12-14).
+Kind: RECORD | Owns: debt tracker | Not here: chapter prose
+- Reset 2026-12-19. Track setup/payoff debts here.

@@ -110,7 +110,7 @@ Corby did not know what that meant, but he knew he wanted to be far away. He ran
 
 He did not stop. He did not look behind him. He ran until his chest burned.
 
-The stranger stood over the empty coat and bent to pick up two things from the gray dust by the empty operator coat: a folded exchange duty sheet and a Registry staff card. He held the sheet under the lamp and read it.
+The stranger stood over the empty coat and bent to pick up two things from the gray dust by the empty operator coat: a folded exchange duty sheet and a registry staff card. He held the sheet under the lamp and read it.
 
 Corby could not see the words, but he saw the stranger's head tilt once. "Fine," the stranger said.
 

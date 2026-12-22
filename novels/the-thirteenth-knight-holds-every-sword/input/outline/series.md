@@ -1,6 +1,8 @@
 # Series map: sixteen arcs, no fixed chapter total (rebuild v5, owner order 2026-12-13; renumbered 2026-12-17 post Arc 0-1)
 Kind: PLAN | Owns: map of arcs and the direction of the ending | Not here: per chapter -> outline/arc-1.md and the other arc files
 
+Note: Arc 0-20 (21 arcs), final boss Arc 19 = Ulmereth/Hollow Sovereign.
+
 Chapter policy: working target ~810 chapters (provisional; owner order 2026-12-15 target ~800, +10 after Arc 0/Arc 1 renumber). Arc 0 = Ch1-10 (done). Arc 1 = Ch11-54 (done, 44 chapters). Arcs 2-16 = Ch55 onward, spread as the table shows. Numbers stay provisional until each arc's cards pass the arc gate. Arc 1 has chapter cards; arcs 2-16 have causal beat sheets in `outline/arc-2.md` to `arc-16.md` (Gate B) and get cards before production reaches them. Dates and ages: bible/timeline.md (wins). Register: rules/world-lock.md section 24.
 
 Spine question: can a world keep the names, debts and duties of its dead and missing without letting the living be owned by their names, while the Hush eats its trust from inside?

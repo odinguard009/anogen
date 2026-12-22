@@ -12,7 +12,7 @@ Rowan rolled his shoulders and tapped his Armor Vault Card. His shield came out 
 
 Tomas clutched the lantern. "Why am I holding the lantern?" he whispered. "Because if you hold a weapon you'll apologize to it," Mira said.
 
-"Fair." Lysette looked at each of them. "Pairs. Rowan with Clara. Felix with Mira. Piers with Tomas on the upper walk. Eden with me."
+"Fair." Lysette looked at each of them. "Pairs: Rowan with Clara. Felix with Mira. Piers with Tomas on the upper walk. Eden with me."
 
 Eden nodded. Her trust sat badly in his chest. If the borrowed face came wearing someone she knew, if it came wearing her own face again, she would look to him.
 

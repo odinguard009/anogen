@@ -12,11 +12,11 @@ Just residue and the memory of a face in water. Piers sniffed his sleeve. "I sme
 
 Clara checked his bandage. "Don't flex." "I'm not flexing." "You're flexing at the bread."
 
-Felix sat by the radio with a towel over his bruised nose. He looked like he wanted to sleep for a year and settle one more thing first. Eden stood near the wall. Dry coat now. Same tired eyes.
+Felix sat by the radio with a towel over his bruised nose. He looked like he wanted to sleep for a year and settle one more thing first. Eden stood near the wall with a dry coat now and the same tired eyes.
 
 Lysette watched him. He had said, *I've heard it do that.* Not *I heard it tonight*.
 
-Heard it. Before. She filed the thought.
+Heard it before. She filed the thought.
 
 Not now. Now was procedure. Procedure was how she kept fear from driving.
 

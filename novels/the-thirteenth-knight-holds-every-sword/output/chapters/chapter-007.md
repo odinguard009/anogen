@@ -98,9 +98,9 @@ The answer was unacceptable. Lysette took it anyway, because for now it was the 
 
 They spent the afternoon making the lie look like a report. Lysette sat at the desk with a clean form and wrote in block letters. Date. Location. Reason for presence. Public notice reference. Civilian risk observed. Action taken. Withdrawal.
 
-The truth sat beside every line like a shadow. Reason for presence: following a public missing-worker notice. True.
-Hostile actor encountered. True.
-Mana shot fired in self-defense. True.
+The truth sat beside every line like a shadow. Reason for presence: following a public missing-worker notice, true.
+Hostile actor encountered, true.
+Mana shot fired in self-defense, true.
 The actor's face slipped. Not on paper.
 
 Piers leaned over her shoulder. "Write that I was brave." Mira pulled him back by the collar. "Write that he was late and loud." "Both can be true," Tomas said.
@@ -131,7 +131,7 @@ It was thin. It was safe. It would survive the office. Eden stood by the window,
 
 "I think the city believes whatever lets it open shops tomorrow," she said. Eden nodded. That was the ugly truth of it. People needed normal. She needed normal too. But normal had teeth now.
 
-Clara packed her bag. "Everyone sleeps tonight. Real sleep. If I hear one of you did patrol heroics alone, I will know." She looked at Eden when she said it. Eden raised both hands. "I like sleep."
+Clara packed her bag. "everyone sleeps tonight, real sleep. If I hear one of you did patrol heroics alone, I will know." She looked at Eden when she said it. Eden raised both hands. "I like sleep."
 
 Lysette almost laughed. Almost. After the others left, the room went quiet again. The route sketch lay on the desk between Lysette and Eden.
 
@@ -153,7 +153,7 @@ It was such an ordinary thing to say. It made the room feel less cold. Lysette o
 
 "Tomorrow night," she said. "Tomorrow night." She left him there with the empty cups and the chalk dust and the map they were both pretending was only paper.
 
-Outside, the academy bells rang the hour. Students laughed on the stairs. A tram passed beyond the wall. Normal life held. For now.
+outside, the academy bells rang the hour. Students laughed on the stairs. A tram passed beyond the wall, and normal life held, for now.
 
 Lysette walked the corridor to the council office and handed Harrow the report before evening. He read it standing up. His eyes moved once over the lines, then once over her face.
 

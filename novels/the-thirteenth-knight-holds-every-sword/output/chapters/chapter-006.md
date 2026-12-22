@@ -18,9 +18,9 @@ Across the yard, Piers and Tomas waited by the side alley. Mira stood farther ba
 
 It was not a perfect plan. It was a small one. The gate opened. A man came out pushing a handcart. He wore a dock coat and cap, ordinary in every way except one. He walked like he had practiced being ordinary.
 
-Corby's route. Corby's lane. The same kind of ordinary. Lysette touched Eden's sleeve. "Wait," she breathed.
+Corby's route, Corby's lane, the same kind of ordinary. Lysette touched Eden's sleeve. "Wait," she breathed.
 
-The man parked the trolley by the office door and knocked twice. The door opened from inside. A woman stepped out. Eden went still.
+The man parked the trolley by the office door and knocked twice. The door opened from inside, and a woman stepped out. Eden went still.
 
 She looked young, maybe twenty, with brown hair tied back and a dock badge clipped to her coat. Her face was plain and forgettable in the way witnesses always described later. But Eden knew the wrongness before the thought finished.
 
@@ -46,7 +46,7 @@ Eden touched the folded lance at his side. Not the real one. A plain steel pract
 
 Her smile widened in a way no human smile should. Lysette moved first. She crossed the yard in three fast steps and fired a warning shot from the small mana pistol at her belt into the crate beside the woman. The shot cracked wood and sent splinters into the air.
 
-"Paper down!" Lysette said. The woman dropped the paper. Then she moved.
+"Paper down!" Lysette said. The woman dropped the paper, then she moved.
 
 She came at Lysette with a speed that did not match the dock coat or the plain shoes. Lysette fired again, low and controlled. The woman twisted aside. The shot burned past her shoulder and hit the office door.
 
@@ -76,13 +76,13 @@ Eden met her.
 
 He drove the practice shaft into her ribs, felt it crack against something too hard, and shoved her away from Lysette. The woman clawed at his face. He ducked, swept her legs, and slammed the shaft down across her arm when she tried to rise.
 
-She moved like pain was only information. Eden hit her again. Once to the shoulder. Once to the knee. The knee bent and snapped back. It should have ended the fight.
+She moved like pain was only information. Eden hit her again, once to the shoulder and once to the knee. The knee bent and snapped back, but it should have ended the fight.
 
-The woman looked down at her own leg, then back at Eden, and smiled as if the pain belonged to someone else. She rushed him. Eden barely got the shaft up in time. The impact drove him back into a crate. Wood cracked behind his shoulders. His wounded back screamed. He tasted copper.
+The woman looked down at her own leg, then back at Eden, and smiled as if the pain belonged to someone else. She rushed him before Eden barely got the shaft up in time. The impact drove him back into a crate. Wood cracked behind his shoulders, his wounded back screamed, and he tasted copper.
 
 Lysette fired. The shot grazed the woman's arm and tore another strip from the dock coat. The woman did not stop. She grabbed the shaft and yanked. Eden held on and let the pull move him forward instead of back. He slammed his forehead into her face.
 
-The pain flashed white behind his eyes. The woman's nose bent. Black blood ran from it. She laughed.
+The pain flashed white behind his eyes as the woman's nose bent. Black blood ran from it, and she laughed.
 
 "Good," she said in a voice that sounded borrowed from three throats at once. Lysette came in from the side and kicked the woman's knee hard. This time the joint folded the right way. The woman dropped to one knee.
 
@@ -104,23 +104,23 @@ Lysette took it. She stepped in, pressed the mana pistol to the woman's chest, a
 
 Smoke rose from the dock coat. The impact shook the metal frame. A hanging chain clanged somewhere above them. Lysette kept the pistol up, both hands steady. Eden moved to her flank with the shaft ready.
 
-"Stay behind me," she said. "You moved first," Eden said. "That was different."
+"Stay behind me," she said. "You moved first," Eden said. "That was different," she shot back.
 
 "How?" "I had a plan." Eden almost laughed. It came out as a breath instead.
 
 For one breath, Eden thought it was over. Then the woman stood up. Half her face had slipped now. The human skin hung wrong around the eyes. Under it was something pale and dead that did not belong in a dock yard.
 
-She looked at Eden. Not Lysette. Eden.
+She looked at Eden, not Lysette.
 
 "You," she said with Corby's voice. Lysette went very still. The woman smiled with the stolen voice and ran.
 
 She hit the side alley at full speed. Mira tried to block her. The woman dropped low, slid under Mira's arm, and vanished into the dark between buildings. Piers threw the crate hook too late.
 
-It clanged against the wall. "Sorry!" he said. Mira stared at him. "Why do you still have that?"
+It clanged against the wall. "Sorry!" he said. Mira stared at him and asked, "Why do you still have that?"
 
 The yard went quiet except for rainwater dripping from the roof. Eden's shoulder throbbed where the woman had slammed him into the crate. He rolled it once and felt the pain answer. Not broken. Not good.
 
-Lysette checked the yard with quick, practical glances. Gate. Office door. Alley. Roofline. She was angry, but the anger did not make her sloppy. "She came for the paper," Eden said. "She came for us too," Lysette replied.
+Lysette checked the yard with quick, practical glances: gate, office door, alley, roofline. She was angry, but the anger did not make her sloppy. "She came for the paper," Eden said. "She came for us too," Lysette replied.
 
 "She looked at me." Lysette's eyes stayed on the alley. "I know." The two words were heavier than a question.
 
@@ -132,9 +132,9 @@ The woman had looked at him. Had known him. Lysette turned to him.
 
 "She knew your voice?" Lysette asked. "She knew Corby's," Eden said. It was true. It was also not the whole truth.
 
-Lysette looked like she knew that too. She walked to the dropped paper and picked it up with gloved fingers. It was a route sketch. Crude lines. Warehouse. Market road. North Lantern. A circle around the back street behind the lantern row.
+Lysette looked like she knew that too. She walked to the dropped paper and picked it up with gloved fingers. It was a route sketch with crude lines: warehouse, market road, North Lantern, and a circle around the back street behind the lantern row.
 
-She held it up. "North Lantern," she said. Eden nodded.
+She held it up. "North Lantern," she said, and Eden nodded.
 
 His hands were still shaking. He curled them around the shaft until they stopped. Lysette looked at him for a moment. "I saw the face slip," she said. "I don't know what that was. But I saw it."
 

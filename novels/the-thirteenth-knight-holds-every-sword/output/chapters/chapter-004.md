@@ -8,13 +8,13 @@ The winter market on the lower road had not opened fully yet. Stalls were still 
 
 The market smelled of bread, fish, coal smoke, and wet wool. Delivery trucks idled at the curb while workers dragged crates down by hand. A public telephone booth stood near the crossing, its glass fogged from the cold, and a paper sign beside it listed emergency numbers in black ink. Everything here moved by habit. People knew where to stand, where to push, where to leave room for trolleys.
 
-Eden Wren kept to the edge of the crowd with the route slip in his pocket. Lysette had marked the route in her notebook: exchange office, tea warehouse lane, winter market, North Lantern road. On paper it looked clean. In the street it looked like too many places for a man to disappear.
+Eden kept to the edge of the crowd with the route slip in his pocket. Lysette had marked the route in her notebook: exchange office, tea warehouse lane, winter market, North Lantern road. On paper it looked clean. In the street it looked like too many places for a man to disappear.
 
 "Eyes on the stall line," Lysette said through the noise. "I have eyes," Eden said. "Use both."
 
-Rowan Tallis walked ahead of them with a round shield on his back and a folded spear in his hand, both pulled from his Armor Vault Card before they left campus. He looked like he belonged in a field, not between bread stalls and fish crates. Clara Belmont kept close to the side, medical bag under her coat. Tomas Hine checked the route map once, then again, then frowned at it as if the paper had moved.
+Rowan walked ahead of them with a round shield on his back and a folded spear in his hand, both pulled from his Armor Vault Card before they left campus. He looked like he belonged in a field, not between bread stalls and fish crates. Clara Belmont kept close to the side, medical bag under her coat. Tomas Hine checked the route map once, then again, then frowned at it as if the paper had moved.
 
-Piers Lund carried a crate hook he was not supposed to be carrying. "Put that down," Mira Dosh said. "It is useful," Piers said.
+Piers carried a crate hook he was not supposed to be carrying. "Put that down," Mira said. "It is useful," Piers said.
 
 "It is stolen from a fish stall." "I'm borrowing it from the economy." Mira took the hook from him and handed it back to the vendor without breaking stride. The vendor stared. Mira nodded as if this happened every day.
 

@@ -1,10 +1,10 @@
 # Chapter 2: Window Seat
 
-The bell for the first lesson rang while Eden Wren was still on the stairs. Lysette had told him to attend class tomorrow. She had meant it.
+The bell for the first lesson rang while Eden was still on the stairs. Lysette had told him to attend class tomorrow. She had meant it.
 
 He had tried to arrive late enough to be ordinary and early enough not to be noticed. The plan failed at the classroom door. Lysette Hollen stood beside it with her black notebook against her chest, as if she had been there long enough to become part of the frame.
 
-"You came," she said. "You said you would see to it personally." "I did." She looked at his shirt collar, at the place where the bandage under it made the cloth sit wrong, and then at his face. "Third row. Window."
+"You came," she said. "You said you would see to it personally." "I did." She looked at his shirt collar, at the place where the bandage under it made the cloth sit wrong, and then at his face. "Third row, by the window."
 
 The room smelled of chalk and wet wool, with the faint oil used on training weapons. Morning light came through the tall panes and lay in pale squares across the desks. A mana lamp above the board was still on, though the day outside was bright enough without it, because someone had forgotten to switch it off or no one had wanted to touch it in front of the instructor.
 
@@ -28,7 +28,7 @@ He wrote the words Aevaseed, mana, aura, then the older name for the source bene
 
 Eden looked down at his hands on the desk. They looked like ordinary hands. He kept them still.
 
-Harrow went on, plain and exact. "An Aevaseed manifests through a Trait. The Trait is not a title. It is a behavior. You do not tell your power what it is by giving it a pretty name. You learn what it does and what it costs, and where it fails."
+Harrow went on, plain and exact. "An Aevaseed manifests through a trait. The trait is not a title. It is a behavior. You do not tell your power what it is by giving it a pretty name. You learn what it does and what it costs, and where it fails."
 
 A student in the front row raised a hand. "Instructor, is mana the same as aura?" "Mana is the fuel," Harrow said. "Aura is how you force your body to carry it. Mix them up and you either burn out or break your own bones. The names are simple. The mistakes are not."
 

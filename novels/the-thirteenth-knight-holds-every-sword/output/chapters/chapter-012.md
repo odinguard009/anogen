@@ -4,7 +4,7 @@ The discipline committee office smelled like ink, wet wool, and old paper that h
 
 It was ordinary work. That was the problem.
 
-People went missing in Norhaven the way bolts went missing from tram seats: often enough to make clerks tired, rarely enough to make anyone important change a schedule. A form came in. A stamp went on. A copy went to patrol. Another copy went into a drawer that smelled like dust and forgetfulness.
+People went missing in the city the way bolts went missing from tram seats: often enough to make clerks tired, rarely enough to make anyone important change a schedule. A form came in. A stamp went on. A copy went to patrol. Another copy went into a drawer that smelled like dust and forgetfulness.
 
 Sera's name should not have felt different. It did. Lysette read the slip again.
 
@@ -22,7 +22,7 @@ North Lantern watch did not use morning drops. They used the radio room or sent 
 
 A person brought a slip to a public desk in daylight and left no face behind in memory. She thanked the clerk, took a copy, and stepped into the corridor.
 
-Hallowcrest was already awake. year five students passed in uniform coats, books under arms, vault cards clipped to belts or collars depending on habit. The item vault cards were the common ones, matte little plates that looked harmless until someone tapped one with a spark and pulled out a pen case or med kit. Weapon and armor cards were rarer in the halls, and spirit vault cards rarer still. At this hour most of them were just part of getting dressed.
+The school was already awake. year five students passed in uniform coats, books under arms, vault cards clipped to belts or collars depending on habit. The item vault cards were the common ones, matte little plates that looked harmless until someone tapped one with a spark and pulled out a pen case or med kit. Weapon and armor cards were rarer in the halls, and spirit vault cards rarer still. At this hour most of them were just part of getting dressed.
 
 Normal school life. Lysette had learned to trust normal school life the way she trusted bridge rails. Useful, until the one day it broke. Piers came around the corner carrying a stack of forms high enough to hide his bad decisions.
 
@@ -56,7 +56,7 @@ Eden's face gave away nothing. That was his best trick. It was also why Lysette 
 
 "Yes," Lysette said. "A missing-person report came in this morning. No name on the drop. No clear memory of who brought it." Felix's eyes narrowed. "That sounds like a bad joke." "It's not funny," Mira said.
 
-Piers opened his mouth, saw Lysette's look, and closed it. Lysette tapped the slip against her palm. "Officially, this is a city case. Not an academy case. Hallowcrest has no authority to run off-grounds investigations without a patrol lead or committee assignment."
+Piers opened his mouth, saw Lysette's look, and closed it. Lysette tapped the slip against her palm. "Officially, this is a city case. Not an academy case. the school has no authority to run off-grounds investigations without a patrol lead or committee assignment."
 
 Tomas frowned. "But we found the route paper." "We found a trail," Lysette corrected. "Corby is in custody. The handoff happened off grounds. The school can justify observation, witness follow-up, and written coordination. It cannot justify the squad running around Norhaven like bored heroes."
 
@@ -72,7 +72,7 @@ Eden's expression did not change. "Understood," he said. She did not trust how e
 
 "the squad," she said. "Committee room. Now." The committee room was too small for eight people and Piers's personality.
 
-A long table took most of the space. A radio sat on the sideboard beside a tray of stamps and carbon paper. A wall map of Norhaven showed districts in faded ink: Hallowcrest, Tallow Row, North Lantern, South Weir, the old tram line. Someone had pinned string between three points and then given up.
+A long table took most of the space. A radio sat on the sideboard beside a tray of stamps and carbon paper. A wall map of the city showed districts in faded ink: the hill campus, Tallow Row, North Lantern, south weir, the old tram line. Someone had pinned string between three points and then given up.
 
 Lysette put Sera's slip beside last night's report.
 
@@ -110,7 +110,7 @@ They left, Piers whispering apologies to future mops. The room felt less crowded
 
 "Patrol coordination first," she said. She switched the radio on. The mana coil hummed, warming. She waited through static, then gave the school call code and asked for North Lantern desk. A man's voice came back, tired and bored.
 
-"North Lantern. Go ahead." "Discipline committee, Hallowcrest. Lysette Hollen. We received a missing-person slip for Sera Iven, lantern shop worker. Requesting status and scene restriction." Paper rustled on the other end.
+"North Lantern. Go ahead." "Discipline committee, the school. Lysette Hollen. We received a missing-person slip for Sera Iven, lantern shop worker. Requesting status and scene restriction." Paper rustled on the other end.
 
 "No active restriction," the officer said. "Shop's closed. Patrol looked once. No blood. No forced lock. Family contact none. We'll post a notice." That was it. A missing girl reduced to a notice.
 
@@ -118,7 +118,7 @@ Lysette kept her voice level. "Any witness?" "No witness. Neighbor report only."
 
 A pause. "Desk says drop slip." Lysette looked at Clara.
 
-Clara looked back, worry plain in her face. "Understood," Lysette said into the radio. "If Hallowcrest observers visit the exterior, any objection?" "Keep students out of trouble," the officer said. "And keep them out of my paperwork."
+Clara looked back, worry plain in her face. "Understood," Lysette said into the radio. "If school observers visit the exterior, any objection?" "Keep students out of trouble," the officer said. "And keep them out of my paperwork."
 
 The line clicked dead. Piers and Rowan returned at that exact moment with the forms. Piers held them triumphantly. A mop handle stuck out behind him like evidence. Mira pointed. "You fought the locker."
 
@@ -180,7 +180,7 @@ Lysette felt the cold again. This was not a missing shop girl who forgot to open
 
 Piers bumped into Tomas behind them. "What are we looking at? Is it a code? I love codes. I am bad at codes." "You're bad at standing," Tomas whispered. Lysette stepped back into the street and pulled the radio from her belt.
 
-She kept her voice steady. "North Lantern desk, this is Hallowcrest observer. We have possible sign of struggle at Sera's shop. Exterior only. Requesting patrol." The radio crackled.
+She kept her voice steady. "North Lantern desk, this is school observer. We have possible sign of struggle at Sera's shop. Exterior only. Requesting patrol." The radio crackled.
 
 Then the bored officer answered. "Stay clear. Unit will pass when available." When available.
 

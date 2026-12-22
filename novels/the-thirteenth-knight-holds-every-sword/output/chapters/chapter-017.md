@@ -100,7 +100,7 @@ The city knowing and the city acting were different animals.
 
 "Any move on Sera?" Clara asked.
 
-Lysette's voice dropped. "Patrol posted a notice. No search team. No new witness."
+Lysette's voice dropped. "Patrol posted a notice, no search team, no new witness."
 
 No urgency.
 
@@ -350,7 +350,7 @@ The girls hurried away.
 
 Eden stood by the water barrel.
 
-The canteen noise kept going. Someone laughed. A tray fell. Piers shouted about soup betrayal.
+The canteen noise kept going while someone laughed, a tray fell, and Piers shouted about soup betrayal.
 
 The world stayed normal.
 

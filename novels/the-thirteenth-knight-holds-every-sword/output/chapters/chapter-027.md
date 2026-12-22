@@ -190,7 +190,7 @@ He did not sleep. He sat at the desk and copied the mark again and again until h
 
 Eden kept his. The difference was he intended to open his. Before they boarded the tram, Lysette stopped by a public phone box and called the patrol desk.
 
-Eden stood far enough not to hear every word. Close enough to hear the answer. Lysette hung up harder than necessary.
+Eden stood far enough not to hear every word, close enough to hear the answer. Lysette hung up harder than necessary.
 
 "No watch increase," she said. Mira cursed. Felix looked unsurprised.
 

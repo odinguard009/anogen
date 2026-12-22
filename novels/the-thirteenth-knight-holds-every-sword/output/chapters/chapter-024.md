@@ -36,7 +36,7 @@ Piers gave a weak thumbs up. Clara's voice was calm. "If anyone gets hurt, call 
 
 He gave a small nod. The squad moved. They went down the service walk.
 
-The gate loomed ahead, wet iron and old teeth. The scratches on the lock looked darker in rain. Eden scanned the yard. Crates. Crane. Channel. Walkway. Doorway.
+The gate loomed ahead, wet iron and old teeth. The scratches on the lock looked darker in rain. Eden scanned the yard: crates, crane, channel, walkway, doorway.
 
 Too many shadows. "Something's wrong," he said. Lysette looked at him. "What?"
 

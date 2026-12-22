@@ -82,7 +82,7 @@ Lysette's voice cut clean. "Squad, move. Civilians first. No hero charges."
 
 The market became noise.
 
-People ran into each other. A stall collapsed. Apples rolled under boots. A child fell near the bread table and vanished under the moving crowd.
+People ran into each other as a stall collapsed and apples rolled under boots. A child fell near the bread table and vanished under the moving crowd.
 
 Rowan moved before anyone else.
 

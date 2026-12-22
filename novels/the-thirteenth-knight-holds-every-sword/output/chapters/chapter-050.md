@@ -444,13 +444,7 @@ The mouth would keep eating.
 
 Until they broke it.
 
-Lysette looked at her squad.
-
-Tired.
-
-Hurt.
-
-Still here.
+Lysette looked at her squad, tired, hurt, and still here.
 
 "Go to bed," she said.
 
@@ -1620,17 +1614,7 @@ Work.
 
 Lysette came back.
 
-She saw Mira's note.
-
-*Arc 2: find Varin. find the rest.*
-
-She sighed.
-
-She smiled.
-
-She took the note.
-
-Pinned it.
+She saw Mira's note and sighed, then smiled. She took it and pinned it.
 
 Not in corner.
 

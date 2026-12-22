@@ -6,7 +6,7 @@ One hundred and twelve. Then she crossed out seven: Sera Iven, Bran, Lila, Hanna
 
 Sera came in. No limp. Almost. She looked at her name. Crossed out. She touched it. Mira gave her the marker. Sera crossed out Bran. Then Lila. Then Hanna. Her hand shook. She did it.
 
-Bran and Lila came in. They saw the board. Bran crossed out his own name. Lila crossed out hers. The room was quiet. Then the squad came in, Clara with Rowan, Felix, Tomas, Piers, Eden, and Lysette. Mira looked at them. "One hundred and five left." Silence. Rowan said, "Then we get one hundred and five."
+Bran came in with Lila. They saw the board. Bran crossed out his own name, and Lila crossed out hers. The room was quiet. Then the rest came in behind Clara and Rowan, with Felix, Tomas, Piers, Eden, and Lysette. Mira looked at them. "One hundred and five left." Silence. Rowan said, "Then we get one hundred and five."
 
 Mira laughed. "Stupid." "Yes." Eden said, "One at a time." Lysette nodded. "One at a time." Mira capped the marker. She looked at the board. The gate was closed. The school was broken. The city was pretending. But seven people were alive.
 

@@ -1,3 +1,3 @@
 # Debts
-Kind: RECORD | Owns: debt tracker | Not here: chapter prose
+Kind: LEDGER | Owns: debt tracker | Not here: chapter prose
 - Reset 2026-12-19. Track setup/payoff debts here.

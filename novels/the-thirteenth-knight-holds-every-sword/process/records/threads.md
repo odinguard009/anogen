@@ -1,5 +1,5 @@
 # Threads
-Kind: RECORD | Owns: thread tracker | Not here: chapter prose
+Kind: LEDGER | Owns: thread tracker | Not here: chapter prose
 Code: THR-001
 
 - THR-ARC0-CORBY: Corby ditangkap CH-010; sisi manusia ditutup. CLOSED.

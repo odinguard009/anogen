@@ -262,7 +262,7 @@ Mira tapped the map.
 
 "All feed to one point."
 
-tunnel Mawgate.
+Tunnel Mawgate.
 
 The bad door.
 
@@ -512,7 +512,7 @@ Lysette came over.
 
 Mira showed her.
 
-Bells. Drains. Gate.
+Bells, drains, and the gate.
 
 Lysette's face hardened.
 
@@ -708,7 +708,7 @@ She looked at the board.
 
 The pattern was still there.
 
-Bells. Drains. Gate.
+Bells, drains, and the gate.
 
 "It works," she said.
 
@@ -836,7 +836,7 @@ Eden almost smiled.
 
 Lysette looked at them.
 
-Young. Tired. Scared.
+Young, tired, and scared.
 
 Still here.
 
@@ -1062,7 +1062,7 @@ She nodded.
 
 They returned to the yard.
 
-Muddy. Cold. Alive.
+Muddy, cold, and alive.
 
 Mira checked the map.
 

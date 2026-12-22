@@ -6,7 +6,7 @@ There was no frost, no borrowed voices, and no black blood. Just paper. The knot
 
 That was the point. "Human side first," she said.
 
-Squad Nine stood around the desk in the empty club room. Rowan had brought bread again. Clara had brought clean bandages and the expression of someone who would tackle Eden if he lied about pain. Piers had a pencil behind his ear and no idea where it came from. Tomas had the route copied in his own hand, neater than the original. Mira leaned by the door. Felix sat on the windowsill with his rifle case at his feet.
+the squad stood around the desk in the empty club room. Rowan had brought bread again. Clara had brought clean bandages and the expression of someone who would tackle Eden if he lied about pain. Piers had a pencil behind his ear and no idea where it came from. Tomas had the route copied in his own hand, neater than the original. Mira leaned by the door. Felix sat on the windowsill with his rifle case at his feet.
 
 Eden stood a little apart, as always. Lysette looked at him once, at the fresh knot on his wrist that had held through the night, then back to the papers. "Corby ran because he is human," she said. "Humans need places to sleep. They need food. They need someone to be angry at. The thing in the dark may not need that. Corby does."
 
@@ -114,7 +114,7 @@ On the way out, a junior runner bumped into Lysette in the hall and dropped a st
 
 One slip was not a notice. It was a missing-person form, half-copied, edges misaligned. Lysette's eyes caught the name before the girl snatched the papers back.
 
-Sera Iven. Lantern shop worker. North Lantern. Last seen: Monday night.
+Sera Iven. Lantern shop worker. North Lantern. Last seen: monday night.
 
 Lysette stood slowly. Eden saw her face. "What?" he asked.
 
@@ -152,7 +152,7 @@ And this time, Eden would not face it from a rooftop alone. He had a squad, a na
 
 That night, in the dorm room he barely used, Eden unwrapped the cloth around his wrist and looked at the bruises underneath. The skin was purple and swollen. The cut had closed badly. He cleaned it the way he had learned to clean things: quietly, quickly, without making it someone else's problem.
 
-The exchange duty sheet and the Registry staff card were still under the floorboard. He took them out and looked at them in the dim mana light. Paper. Ink. A stamp that should not have existed.
+The exchange duty sheet and the registry staff card were still under the floorboard. He took them out and looked at them in the dim mana light. Paper. Ink. A stamp that should not have existed.
 
 Corby had been the human knot. Pull him, and the route came loose. But the route had not started with Corby. Someone had given him the card. Someone had spoken in a voice that did not stay in memory.
 

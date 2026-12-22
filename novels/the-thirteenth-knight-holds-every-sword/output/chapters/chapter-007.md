@@ -4,7 +4,7 @@ Sunday morning made the academy look innocent. Bells rang for breakfast. Student
 
 Lysette Hollen hated it a little. She sat in the empty classroom with the windows cracked open and the route sketch spread on the desk. The black blood was gone from her sleeve. The tear remained.
 
-Eden Wren came in without knocking. "You look like a report," he said. "I am a report."
+Eden came in without knocking. "You look like a report," he said. "I am a report."
 
 He shut the door behind him. He looked worse in daylight. The bruise under his jaw had deepened. He moved his left shoulder carefully, the way people did when they wanted no one to notice.
 
@@ -66,19 +66,19 @@ She believed him. She also believed he would say the same thing with a broken ri
 
 A knock came at the door. Every one of them went still. Lysette stood, smoothed her skirt, and opened it.
 
-Instructor Harrow stood in the hall with chalk on his cuffs and a folded paper in his hand. "Miss Hollen," he said. "The office wants to know why five Year 5 students were seen near the lower depot after dark."
+Instructor Harrow stood in the hall with chalk on his cuffs and a folded paper in his hand. "Miss Hollen," he said. "The office wants to know why five year 5 students were seen near the lower depot after dark."
 
 Piers made a sound that died immediately. Lysette's mind moved fast. "We were following a public notice," she said. "A missing exchange worker. We found a route sketch and turned it in."
 
 Harrow looked at her. Then at the room behind her. Rowan with bread. Tomas pale. Piers guilty. Mira defiant. Eden too still. "The office also received a report of a mana shot near the depot," Harrow said.
 
-Lysette did not blink. "There was a hostile actor. We defended ourselves and withdrew. No civilians harmed." Harrow held her gaze for a moment. He had taught Aevum Doctrine and Field Law long enough to know how much of a report was missing.
+Lysette did not blink. "There was a hostile actor. We defended ourselves and withdrew. No civilians harmed." Harrow held her gaze for a moment. He had taught Aevum doctrine and field law long enough to know how much of a report was missing.
 
 "The office likes complete stories," he said. "The office likes safe stories," Lysette replied. Harrow's mouth twitched, almost a smile and not quite.
 
 "Write your complete story," he said. "On paper. Leave out anything you cannot prove. Bring it to me before evening." He handed her the folded paper. A formal inquiry notice.
 
-Lysette took it. "And Wren," Harrow said. Eden looked up.
+Lysette took it. "And Eden," Harrow said. He looked up.
 
 "Try arriving at class before trouble finds you," Harrow said. Eden's voice was dry. "I can try." Harrow walked away.
 
@@ -167,7 +167,7 @@ The city kept putting ordinary paper over fear. Lysette touched the corner of th
 
 Tomorrow night, she would need more than paper. She would need luck, and a team that did not break, and one stubborn boy who kept too many secrets. Lysette hated that the plan depended on trust as much as timing. But trust was what they had, thin and real, and she would use it. She checked the names in her head once more: Rowan, Clara, Felix, Piers, Mira, Tomas, Eden. No one expendable. No one left behind.
 
-She also thought of the city around North Lantern. Tram workers. Shop owners. People going home with dinner in paper bags. A wrong move would not just hurt Squad Nine. Command mattered because panic made crowds stupid and fear made good people break.
+She also thought of the city around North Lantern. Tram workers. Shop owners. People going home with dinner in paper bags. A wrong move would not just hurt the squad. Command mattered because panic made crowds stupid and fear made good people break.
 
 Lysette wrote one more line at the bottom of the plan. *Protect civilians first.* Then she underlined it once.
 

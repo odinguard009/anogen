@@ -1,596 +1,202 @@
 # Chapter 30: Mawgate Map
 
-The committee room looked like a war against paper.
+The committee room looked like a war against paper. Clara Belmont's report lay on top of the pile, her name signed clear in the logbook. No borrowed voice would take it. Mira Dosh stood in the middle of it and decided paper was losing.
 
-Clara Belmont's report lay on top of the pile, her name signed clear in the logbook. No borrowed voice would take it.
+Maps covered the table. Copies covered the floor. String ran from pin to pin. Lysette's handwriting crossed Felix's sketches. Clara's clinic list sat at one corner with red marks. At the center was the name.
 
-Mira Dosh stood in the middle of it and decided paper was losing.
+MAWGATE. Piers held a piece of toast in his mouth and stared at the map. "It still looks like a fish," he said.
 
-Maps covered the table. Copies covered the floor. String ran from pin to pin. Lysette's handwriting crossed Felix's sketches. Clara's clinic list sat at one corner with red marks.
+"It's a throat," Mira said. Rowan leaned in. "A fish throat?" "Stop helping."
 
-At the center was the name.
+Eden stood by the window, quiet. He had been quieter since Clara's attack. Clara sat with her bandaged arm in a sling she kept trying to remove. "Keep it on," Lysette said without looking. Clara froze. "I wasn't."
 
-MAWGATE.
+"You were thinking it." Tomas brought tea. Felix brought the maintenance records. Mira brought the final piece. A service map from the old embankment office.
 
-Piers held a piece of toast in his mouth and stared at the map.
+It had cost her three signatures, one lie about a class project, and a favor to a clerk who liked strawberry candy. She dropped it on the table. The room leaned in.
 
-"It still looks like a fish," he said.
+The map showed the flood system under South Weir. Outer gate. Inner channel. Relief room. And below the relief room, a blacked-out section.
 
-"It's a throat," Mira said.
+No label. No measurement. Just a thick ink mark where the mapmaker had refused to draw.
 
-Rowan leaned in. "A fish throat?"
+Piers swallowed his toast. "That's evil." Mira pointed at the mark. "That's Mawgate tunnel." Lysette traced the route with her finger.
 
-"Stop helping."
+Lantern shop. Canal. Tram underpass. Service stairs. South Weir. Relief room. All lines led to the blacked-out section. A mouth under the city.
 
-Eden stood by the window, quiet. He had been quieter since Clara's attack. Clara sat with her bandaged arm in a sling she kept trying to remove.
+Rowan rubbed his arms. "Why would anyone build that?" "Flood control," Felix said. "Then something else." Clara's voice was small. "Something that takes names."
 
-"Keep it on," Lysette said without looking.
+Mira pinned the clinic list beside the map. Red marks for memory loss. Blue marks for sightings.
 
-Clara froze. "I wasn't."
+Black marks for missing. The black marks clustered near the route. Sera Iven.
 
-"You were thinking it."
+Leni. Others. Too many.
 
-Tomas brought tea. Felix brought the maintenance records. Mira brought the final piece.
+Mira's hand shook. She put the pin down before anyone saw. Eden did.
 
-A service map from the old embankment office.
+He didn't say anything. He just moved a chair closer to the table. Mira sat.
 
-It had cost her three signatures, one lie about a class project, and a favor to a clerk who liked strawberry candy.
+Lysette looked at the map. "We have enough for a formal request," she said. Felix snorted. "A formal request to what? Patrol says upper roads. Records says records. Committee says be careful."
 
-She dropped it on the table.
+"Then we make a better request," Lysette said. "And if they still do nothing?" Mira asked. Lysette was quiet.
 
-The room leaned in.
+The answer hung there. Then we go anyway. No one said it.
 
-The map showed the flood system under South Weir.
+Everyone heard it. Piers broke the silence. He picked up a marker and wrote under the blacked-out section.
 
-Outer gate. Inner channel. Relief room.
+*BAD DOOR.* Mira grabbed the marker. "Stop." "It's accurate."
 
-And below the relief room, a blacked-out section.
+"It's not official." "It should be." Clara laughed once, then winced and held her arm.
 
-No label.
+Rowan looked ready to catch the pain. Mira watched them. The squad was bruised and scared and still making stupid jokes.
 
-No measurement.
+It was annoying. It was also why they were still here. Mira took a breath.
 
-Just a thick ink mark where the mapmaker had refused to draw.
+"I can map the descent points," she said. Lysette nodded. "Only map," Lysette said.
 
-Piers swallowed his toast. "That's evil."
+Mira met her eyes. "Only map," she lied. Lysette's look said she knew.
 
-Mira pointed at the mark. "That's Mawgate tunnel."
+Eden looked at the blacked-out section. His face was still. Too still.
 
-Lysette traced the route with her finger.
+Mira remembered the way he moved in fights. The way he knew where to stand. The way he came back with injuries and no story. He knew more. She was sure now.
 
-Lantern shop. Canal. Tram underpass. Service stairs. South Weir. Relief room.
+She also knew pushing him wrong would make him vanish. So she pushed the map instead. "If the bell line still runs," she said, "there's a service hatch here. Old iron. Manual wheel. If it opens, it opens loud."
 
-All lines led to the blacked-out section.
+Felix pointed. "Ventilation here." Clara pointed. "And if anyone comes out hurt, they come out here. Closest to the street." Rowan nodded. "I can carry from there."
 
-A mouth under the city.
+Tomas said, "I can run messages." Piers said, "I can scream." "Yes," Mira said. "You can."
 
-Rowan rubbed his arms. "Why would anyone build that?"
+Piers looked proud. Lysette gathered the papers. "No one acts alone," she said.
 
-"Flood control," Felix said. "Then something else."
+Her eyes went to Eden. Eden nodded. Mira looked down at the map.
 
-Clara's voice was small. "Something that takes names."
+The blacked-out section waited. Mawgate. A bad door.
 
-Mira pinned the clinic list beside the map.
+A mouth. She wrote one small word beside it. *Soon.*
 
-Red marks for memory loss.
+They worked until dark. Mira assigned each person a piece. Felix took maintenance schedules and bell-line reports.
 
-Blue marks for sightings.
+Clara took clinic intake patterns. Rowan and Tomas checked public routes and shelter points. Piers copied names badly until Mira took the pen away.
 
-Black marks for missing.
+Lysette wrote the formal request. Eden traced the old service lanes against the new city map. It fit too well.
 
-The black marks clustered near the route.
+Mira hated that. "Look," she said. She laid the old flood chart over the tram map.
 
-Sera Iven.
+The blacked-out section sat under three things: the weir, a closed chapel yard, and a disused laundry line. "Three mouths," Felix said. "One throat," Mira corrected.
 
-Leni.
+Lysette nodded. "We block civilians from all three if this goes bad." "If," Mira said. Lysette's eyes were hard. "When."
 
-Others.
+The room got quiet. Clara touched the red-marked list. "At least six missing in the last month. More confused cases. If we wait for patrol to get brave, there will be more." Rowan clenched his fist. "Then we don't wait."
 
-Too many.
+Lysette shot him a look. "We don't rush," she said. Same thing. Different speed.
 
-Mira's hand shook.
+Mira pinned another string. The board now looked insane. Good.
 
-She put the pin down before anyone saw.
+Insane was honest. A knock came at the door. Everyone froze.
 
-Eden did.
+Lysette opened it. It was only a prefect with a delivery slip. Mira let out a breath.
 
-He didn't say anything.
+The prefect left. Piers whispered, "I thought it was a monster." "That's because your brain is soup," Mira said.
 
-He just moved a chair closer to the table.
+"My brain is stew. More complex." Tomas nodded seriously. "Stew has vegetables." Piers beamed.
 
-Mira sat.
+Eden almost smiled. The moment passed. Mira looked back at the map.
 
-Lysette looked at the map.
+The blacked-out section did not care about jokes. She wrote the descent options. A: service hatch. Loud. Direct.
 
-"We have enough for a formal request," she said.
+B: drainage tunnel. Hidden. Flood risk. C: relief room from chapel yard. Long. Possibly watched. Lysette tapped C.
 
-Felix snorted. "A formal request to what? Patrol says upper roads. Records says records. Committee says be careful."
+"Most survivors come up near chapel yard reports," she said. Clara nodded. "The confused ones. The ones who got away." Mira circled it.
 
-"Then we make a better request," Lysette said.
+"Then the door breathes both ways," she said. That made it worse. It also made it a plan.
 
-"And if they still do nothing?" Mira asked.
+Piers raised his hand. "Yes?" Lysette said. "If we die, I want it written that I was brave."
 
-Lysette was quiet.
+Mira said, "I'll write that you were loud." "Also acceptable." Rowan gave a weak grin.
 
-The answer hung there.
+Clara leaned back, tired. Felix checked his rifle case. Eden looked at the map one more time.
 
-Then we go anyway.
+Mira watched him. "You're thinking of going first," she said. Eden didn't deny it.
 
-No one said it.
+Lysette looked at him. "No," she said. Eden said nothing.
 
-Everyone heard it.
+Mira hated that silence. It meant he was counting them. It meant he was planning to leave them out.
 
-Piers broke the silence.
+She stood. "Listen," she said. They looked at her.
 
-He picked up a marker and wrote under the blacked-out section.
+Mira hated speeches. She gave one anyway. "I make maps. Maps don't work if one idiot runs off and changes the roads. So if anyone goes first, we go first. Together. Or this whole board is trash."
 
-*BAD DOOR.*
+Piers clapped. Mira glared at him. He clapped softer.
 
-Mira grabbed the marker. "Stop."
+Lysette nodded once. "Together," she said. Eden looked at the board.
 
-"It's accurate."
+At the pins. At the red marks. At the names.
 
-"It's not official."
+"Together," he said. Mira didn't fully believe him. But she wrote it at the top of the map anyway.
 
-"It should be."
+*TOGETHER.* If he tried to make it a lie, she would have evidence. They broke the plan into pieces.
 
-Clara laughed once, then winced and held her arm.
+Mira took a fresh sheet and drew the surface. "Chapel yard," she said. "One entrance from the street. One from the laundry line. If we use it, someone needs to watch the street." Felix nodded. "Roofline across from it gives me sight."
 
-Rowan looked ready to catch the pain.
+"No solo roof heroics," Lysette said. Felix looked offended. "I don't do heroics." Mira said, "You do dramatic silence."
 
-Mira watched them.
+"That's different." Rowan pointed at the lower lane. "If people come out panicked, they'll run here. Narrow. Bad for crowds." Clara tapped the same spot. "Then we put med triage here. Dry stone. Close to water pump."
 
-The squad was bruised and scared and still making stupid jokes.
+Mira marked it. Eden leaned over the map. "Bell line," he said. "If it's live, they can signal. We cut it or we use it."
 
-It was annoying.
+Lysette looked at him. "Can you cut a mana bell line?" "Yes." Too fast.
 
-It was also why they were still here.
+Mira filed that away. Lysette did too. "How?" Lysette asked.
 
-Mira took a breath.
+Eden shrugged. "Basic field training." Mira had taken the same training. She did not remember bell-line sabotage.
 
-"I can map the descent points," she said.
+She said nothing. Piers raised a finger. "Question. If we hear our own voices from below, what do we do?" The room stilled.
 
-Lysette nodded.
+It was a good question. Mira hated that. Clara answered first.
 
-"Only map," Lysette said.
+"We check with something real," she said. "A detail. Something the thing can't know." Rowan nodded. "Like Piers breaking the chair." "I did not break it. I weakened it."
 
-Mira met her eyes.
+"Like that," Clara said. Mira wrote: *voice check = personal detail*. Eden looked at the words.
 
-"Only map," she lied.
+His face was unreadable. Lysette touched her bandaged arm. "Tomorrow we submit the request," she said. "Today we gather supplies. Rope, lamps, chalk, med kits, water, food."
 
-Lysette's look said she knew.
+Tomas lifted his notebook. "I can make a list." "Good," Lysette said. Piers saluted. "I can carry the list."
 
-Eden looked at the blacked-out section.
+"Also good." Mira looked at the old flood chart again. The blacked-out section seemed larger every time she looked.
 
-His face was still.
+"Why would they black it out?" she asked. Felix said, "Bad engineering." Lysette said, "Bad records."
 
-Too still.
+Eden said, "Something they didn't want mapped." They all looked at him. He didn't take it back.
 
-Mira remembered the way he moved in fights. The way he knew where to stand. The way he came back with injuries and no story.
+Mira felt the cold again. A city could bury a mistake. A city could also bury a door.
 
-He knew more.
+She rolled the chart carefully. "Whatever it is," she said, "it has a shape now." Rowan nodded. "Shapes can be hit."
 
-She was sure now.
+Clara said, "Shapes can be treated." Felix said, "Shapes can be shot." Piers said, "Shapes can be screamed at."
 
-She also knew pushing him wrong would make him vanish.
+Mira looked at Eden. He said, "Shapes can be entered." Lysette closed the folder.
 
-So she pushed the map instead.
+"Not yet," she said. The word held. For now.
 
-"If the bell line still runs," she said, "there's a service hatch here. Old iron. Manual wheel. If it opens, it opens loud."
+Night settled over Hallowcrest. The room emptied one by one. Rowan carried the heavy box of files. Clara took the med list. Felix took the maintenance copies. Tomas followed Piers to return the tea cups.
 
-Felix pointed. "Ventilation here."
+Mira stayed. Eden stayed too. She pretended not to notice.
 
-Clara pointed. "And if anyone comes out hurt, they come out here. Closest to the street."
+She rechecked the pins. He rechecked the exits. After a while she said, "You're not sleeping."
 
-Rowan nodded. "I can carry from there."
+"Neither are you." "That's because I'm useful." Eden's mouth moved slightly. "Also that."
 
-Tomas said, "I can run messages."
+Mira capped her pen. "If you go without us," she said, "I will map your stupidity." Eden looked at the board.
 
-Piers said, "I can scream."
+The word TOGETHER sat at the top. "I know," he said. Mira watched him.
 
-"Yes," Mira said. "You can."
+For once, she believed he meant it. She packed the maps into her case. The blacked-out section disappeared under paper.
 
-Piers looked proud.
+But she could still see it. A mouth under the city. Waiting.
 
-Lysette gathered the papers.
+Mira slung the case over her shoulder. "Come on," she said. "If we die tomorrow, I want sleep first." "We're not dying tomorrow," Eden said.
 
-"No one acts alone," she said.
+"That's exactly what people say before bad maps happen." He held the door. Mira walked out.
 
-Her eyes went to Eden.
-
-Eden nodded.
-
-Mira looked down at the map.
-
-The blacked-out section waited.
-
-Mawgate.
-
-A bad door.
-
-A mouth.
-
-She wrote one small word beside it.
-
-*Soon.*
-
-They worked until dark.
-
-Mira assigned each person a piece.
-
-Felix took maintenance schedules and bell-line reports.
-
-Clara took clinic intake patterns.
-
-Rowan and Tomas checked public routes and shelter points.
-
-Piers copied names badly until Mira took the pen away.
-
-Lysette wrote the formal request.
-
-Eden traced the old service lanes against the new city map.
-
-It fit too well.
-
-Mira hated that.
-
-"Look," she said.
-
-She laid the old flood chart over the tram map.
-
-The blacked-out section sat under three things: the weir, a closed chapel yard, and a disused laundry line.
-
-"Three mouths," Felix said.
-
-"One throat," Mira corrected.
-
-Lysette nodded. "We block civilians from all three if this goes bad."
-
-"If," Mira said.
-
-Lysette's eyes were hard. "When."
-
-The room got quiet.
-
-Clara touched the red-marked list. "At least six missing in the last month. More confused cases. If we wait for patrol to get brave, there will be more."
-
-Rowan clenched his fist. "Then we don't wait."
-
-Lysette shot him a look.
-
-"We don't rush," she said.
-
-Same thing. Different speed.
-
-Mira pinned another string.
-
-The board now looked insane.
-
-Good.
-
-Insane was honest.
-
-A knock came at the door.
-
-Everyone froze.
-
-Lysette opened it.
-
-It was only a prefect with a delivery slip.
-
-Mira let out a breath.
-
-The prefect left.
-
-Piers whispered, "I thought it was a monster."
-
-"That's because your brain is soup," Mira said.
-
-"My brain is stew. More complex."
-
-Tomas nodded seriously. "Stew has vegetables."
-
-Piers beamed.
-
-Eden almost smiled.
-
-The moment passed.
-
-Mira looked back at the map.
-
-The blacked-out section did not care about jokes.
-
-She wrote the descent options.
-
-A: service hatch. Loud. Direct.
-
-B: drainage tunnel. Hidden. Flood risk.
-
-C: relief room from chapel yard. Long. Possibly watched.
-
-Lysette tapped C.
-
-"Most survivors come up near chapel yard reports," she said.
-
-Clara nodded. "The confused ones. The ones who got away."
-
-Mira circled it.
-
-"Then the door breathes both ways," she said.
-
-That made it worse.
-
-It also made it a plan.
-
-Piers raised his hand.
-
-"Yes?" Lysette said.
-
-"If we die, I want it written that I was brave."
-
-Mira said, "I'll write that you were loud."
-
-"Also acceptable."
-
-Rowan gave a weak grin.
-
-Clara leaned back, tired.
-
-Felix checked his rifle case.
-
-Eden looked at the map one more time.
-
-Mira watched him.
-
-"You're thinking of going first," she said.
-
-Eden didn't deny it.
-
-Lysette looked at him.
-
-"No," she said.
-
-Eden said nothing.
-
-Mira hated that silence.
-
-It meant he was counting them.
-
-It meant he was planning to leave them out.
-
-She stood.
-
-"Listen," she said.
-
-They looked at her.
-
-Mira hated speeches.
-
-She gave one anyway.
-
-"I make maps. Maps don't work if one idiot runs off and changes the roads. So if anyone goes first, we go first. Together. Or this whole board is trash."
-
-Piers clapped.
-
-Mira glared at him.
-
-He clapped softer.
-
-Lysette nodded once.
-
-"Together," she said.
-
-Eden looked at the board.
-
-At the pins.
-
-At the red marks.
-
-At the names.
-
-"Together," he said.
-
-Mira didn't fully believe him.
-
-But she wrote it at the top of the map anyway.
-
-*TOGETHER.*
-
-If he tried to make it a lie, she would have evidence.
-
-They broke the plan into pieces.
-
-Mira took a fresh sheet and drew the surface.
-
-"Chapel yard," she said. "One entrance from the street. One from the laundry line. If we use it, someone needs to watch the street."
-
-Felix nodded. "Roofline across from it gives me sight."
-
-"No solo roof heroics," Lysette said.
-
-Felix looked offended. "I don't do heroics."
-
-Mira said, "You do dramatic silence."
-
-"That's different."
-
-Rowan pointed at the lower lane. "If people come out panicked, they'll run here. Narrow. Bad for crowds."
-
-Clara tapped the same spot. "Then we put med triage here. Dry stone. Close to water pump."
-
-Mira marked it.
-
-Eden leaned over the map.
-
-"Bell line," he said. "If it's live, they can signal. We cut it or we use it."
-
-Lysette looked at him. "Can you cut a mana bell line?"
-
-"Yes."
-
-Too fast.
-
-Mira filed that away.
-
-Lysette did too.
-
-"How?" Lysette asked.
-
-Eden shrugged. "Basic field training."
-
-Mira had taken the same training.
-
-She did not remember bell-line sabotage.
-
-She said nothing.
-
-Piers raised a finger. "Question. If we hear our own voices from below, what do we do?"
-
-The room stilled.
-
-It was a good question.
-
-Mira hated that.
-
-Clara answered first.
-
-"We check with something real," she said. "A detail. Something the thing can't know."
-
-Rowan nodded. "Like Piers breaking the chair."
-
-"I did not break it. I weakened it."
-
-"Like that," Clara said.
-
-Mira wrote: *voice check = personal detail*.
-
-Eden looked at the words.
-
-His face was unreadable.
-
-Lysette touched her bandaged arm.
-
-"Tomorrow we submit the request," she said. "Today we gather supplies. Rope, lamps, chalk, med kits, water, food."
-
-Tomas lifted his notebook. "I can make a list."
-
-"Good," Lysette said.
-
-Piers saluted. "I can carry the list."
-
-"Also good."
-
-Mira looked at the old flood chart again.
-
-The blacked-out section seemed larger every time she looked.
-
-"Why would they black it out?" she asked.
-
-Felix said, "Bad engineering."
-
-Lysette said, "Bad records."
-
-Eden said, "Something they didn't want mapped."
-
-They all looked at him.
-
-He didn't take it back.
-
-Mira felt the cold again.
-
-A city could bury a mistake.
-
-A city could also bury a door.
-
-She rolled the chart carefully.
-
-"Whatever it is," she said, "it has a shape now."
-
-Rowan nodded. "Shapes can be hit."
-
-Clara said, "Shapes can be treated."
-
-Felix said, "Shapes can be shot."
-
-Piers said, "Shapes can be screamed at."
-
-Mira looked at Eden.
-
-He said, "Shapes can be entered."
-
-Lysette closed the folder.
-
-"Not yet," she said.
-
-The word held.
-
-For now.
-
-Night settled over Hallowcrest.
-
-The room emptied one by one.
-
-Rowan carried the heavy box of files. Clara took the med list. Felix took the maintenance copies. Tomas followed Piers to return the tea cups.
-
-Mira stayed.
-
-Eden stayed too.
-
-She pretended not to notice.
-
-She rechecked the pins.
-
-He rechecked the exits.
-
-After a while she said, "You're not sleeping."
-
-"Neither are you."
-
-"That's because I'm useful."
-
-Eden's mouth moved slightly. "Also that."
-
-Mira capped her pen.
-
-"If you go without us," she said, "I will map your stupidity."
-
-Eden looked at the board.
-
-The word TOGETHER sat at the top.
-
-"I know," he said.
-
-Mira watched him.
-
-For once, she believed he meant it.
-
-She packed the maps into her case.
-
-The blacked-out section disappeared under paper.
-
-But she could still see it.
-
-A mouth under the city.
-
-Waiting.
-
-Mira slung the case over her shoulder.
-
-"Come on," she said. "If we die tomorrow, I want sleep first."
-
-"We're not dying tomorrow," Eden said.
-
-"That's exactly what people say before bad maps happen."
-
-He held the door.
-
-Mira walked out.
-
-Behind them, the committee room lights went off.
-
-The map stayed in the dark.
-
-So did the name.
+Behind them, the committee room lights went off. The map stayed in the dark. So did the name.
 
 Mawgate tunnel.
 
@@ -598,176 +204,62 @@ Mira paused at the stairwell and looked back at the dark committee room. The map
 
 In her room, Mira unrolled the map one last time. The pins were gone, but she could see where they had been. Every mark was a choice. Every line was a risk. She traced the chapel yard with one finger and stopped at the blacked-out section. 'Soon,' she said again, quieter. Then she packed the map away, set her alarm, and lay down. Sleep came late. When it came, it carried the sound of bells under water.
 
-At breakfast the next day, the squad pretended to be normal.
+At breakfast the next day, the squad pretended to be normal. Piers stole Tomas's bread. Mira stole it back.
 
-Piers stole Tomas's bread.
+Rowan ate three bowls. Clara told him to slow down. Felix read the bulletin board.
 
-Mira stole it back.
+Lysette reviewed a form. Eden drank tea and watched the room. Mira watched him watching.
 
-Rowan ate three bowls.
+She leaned over. "You're doing it again," she said. "What?"
 
-Clara told him to slow down.
+"The looking-at-exits thing." Eden looked at the exits. Then at her.
 
-Felix read the bulletin board.
+"Force of habit," he said. Mira tapped her spoon against her cup. "Bad habits get people killed," she said.
 
-Lysette reviewed a form.
+"Good ones too." She hated when he was right. The committee room map waited upstairs.
 
-Eden drank tea and watched the room.
+The request waited. The city waited. Mawgate tunnel waited most of all.
 
-Mira watched him watching.
+Mira finished her tea. "Okay," she said. "Let's go make a plan they'll ignore." Piers grinned. "My favorite kind."
 
-She leaned over.
+Tomas sighed. Rowan stood. Clara gathered her notes.
 
-"You're doing it again," she said.
+Felix folded the bulletin. Lysette closed her file. Eden put his cup down.
 
-"What?"
+They stood up together. Not a battle line. Not yet.
 
-"The looking-at-exits thing."
+But close. Later, in the yard, Mira found Eden by the old wall. He was looking at the drain grate.
 
-Eden looked at the exits.
+Of course he was. "Thinking of going down there?" she asked. Eden didn't jump.
 
-Then at her.
+"Thinking of not," he said. Mira crouched beside the grate. Cold air came up.
 
-"Force of habit," he said.
+She smelled river mud. And something else. Old iron.
 
-Mira tapped her spoon against her cup.
+"Service hatch is close," she said. "Yes." "You know where."
 
-"Bad habits get people killed," she said.
+Eden was silent. Mira stood. "I knew it."
 
-"Good ones too."
+"Don't," he said. "Don't what?" "Don't follow me."
 
-She hated when he was right.
+Mira laughed once, sharp. "Too late. We're already on the same map." Eden looked at her.
 
-The committee room map waited upstairs.
+For once he looked tired of lying. "Then stay behind me," he said. "No."
 
-The request waited.
+He sighed. Mira patted his shoulder once. "Together means together, idiot."
 
-The city waited.
+She walked back to the dorm. Eden stayed by the grate. Mira did not look back.
 
-Mawgate tunnel waited most of all.
+She didn't need to. She had already marked the place. Mira went to bed with the case by her pillow.
 
-Mira finished her tea.
+She woke once in the dark and checked it. Still there. Maps did not fix anything by themselves.
 
-"Okay," she said. "Let's go make a plan they'll ignore."
+But they made the next step possible. In the morning, she would hand Lysette the descent options. Lysette would hand the city a request.
 
-Piers grinned. "My favorite kind."
+The city would probably hand back silence. Mira already knew. She turned over and forced herself to breathe slow.
 
-Tomas sighed.
+If silence came, they would still have the map. If the gate opened, they would still have each other. That was the plan under the plan.
 
-Rowan stood.
-
-Clara gathered her notes.
-
-Felix folded the bulletin.
-
-Lysette closed her file.
-
-Eden put his cup down.
-
-They stood up together.
-
-Not a battle line.
-
-Not yet.
-
-But close.
-
-Later, in the yard, Mira found Eden by the old wall.
-
-He was looking at the drain grate.
-
-Of course he was.
-
-"Thinking of going down there?" she asked.
-
-Eden didn't jump.
-
-"Thinking of not," he said.
-
-Mira crouched beside the grate.
-
-Cold air came up.
-
-She smelled river mud.
-
-And something else.
-
-Old iron.
-
-"Service hatch is close," she said.
-
-"Yes."
-
-"You know where."
-
-Eden was silent.
-
-Mira stood.
-
-"I knew it."
-
-"Don't," he said.
-
-"Don't what?"
-
-"Don't follow me."
-
-Mira laughed once, sharp.
-
-"Too late. We're already on the same map."
-
-Eden looked at her.
-
-For once he looked tired of lying.
-
-"Then stay behind me," he said.
-
-"No."
-
-He sighed.
-
-Mira patted his shoulder once.
-
-"Together means together, idiot."
-
-She walked back to the dorm.
-
-Eden stayed by the grate.
-
-Mira did not look back.
-
-She didn't need to.
-
-She had already marked the place.
-
-Mira went to bed with the case by her pillow.
-
-She woke once in the dark and checked it.
-
-Still there.
-
-Maps did not fix anything by themselves.
-
-But they made the next step possible.
-
-In the morning, she would hand Lysette the descent options.
-
-Lysette would hand the city a request.
-
-The city would probably hand back silence.
-
-Mira already knew.
-
-She turned over and forced herself to breathe slow.
-
-If silence came, they would still have the map.
-
-If the gate opened, they would still have each other.
-
-That was the plan under the plan.
-
-Mira closed her eyes.
-
-The bells in her dream rang once.
+Mira closed her eyes. The bells in her dream rang once.
 
 Then stopped. She opened her eyes in the dark and whispered, 'Not yet.' The word was a promise and a warning. When the time came, she would be the one holding the map at the door. And she would not look away. She rolled to her side and faced the wall. No more maps tonight. No more doors. Just sleep, if it would come. Tomorrow the city could have its papers. She would keep the truth in her head where no clerk could stamp it away.

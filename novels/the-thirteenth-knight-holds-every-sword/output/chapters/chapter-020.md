@@ -4,675 +4,234 @@ Eden left Hallowcrest after lights-out through the laundry stair and hated himse
 
 The route was muscle now. Loose window latch. Ivy wall. Service lane. Keep to the dark where the mana lamps flickered. Do not look like a student. Do not look like a thief. Look like someone with nowhere better to be.
 
-He told himself he was only checking the garden drain and the embankment road.
-
-He told himself he would not engage.
-
-The lie was thin.
+He told himself he was only checking the garden drain and the embankment road. He told himself he would not engage. The lie was thin.
 
 North Lantern at night was quieter than day but never still. A tram clattered far off. A radio played behind a closed window. Somewhere near the canal a dog barked once and gave up. The river smell came up through the streets, wet stone and rust.
 
-Eden kept his coat collar up and his mana low.
+Eden kept his coat collar up and his mana low. He had no armor tonight. No hooded shape. No Vesk. No soldiers. Just Eden Wren, Year 5 student, off grounds without permission.
 
-He had no armor tonight. No hooded shape. No Vesk. No soldiers.
+If patrol caught him, Lysette would kill him. If he did nothing, the thing that had worn her voice might come back. He reached the embankment road.
 
-Just Eden Wren, Year 5 student, off grounds without permission.
+The old flood wall rose on one side, black stone slick with moisture. The service lane ran below it, narrow and uneven. A mana lamp at the corner buzzed and dimmed, buzzed and dimmed. By day this road carried maintenance trolleys and bored inspectors. By night it became a throat. The wall kept sound in. The river kept people away. Even the tram line above felt distant.
 
-If patrol caught him, Lysette would kill him.
-
-If he did nothing, the thing that had worn her voice might come back.
-
-He reached the embankment road.
-
-The old flood wall rose on one side, black stone slick with moisture. The service lane ran below it, narrow and uneven. A mana lamp at the corner buzzed and dimmed, buzzed and dimmed.
-
-By day this road carried maintenance trolleys and bored inspectors. By night it became a throat. The wall kept sound in. The river kept people away. Even the tram line above felt distant.
-
-Eden walked it once like a student cutting home late.
-
-Then he walked it again like someone hunting.
-
-He checked corners. Door seams. Drain mouths. Loose stone. The places where a person could hide and where a thing that was not a person could hide better.
+Eden walked it once like a student cutting home late. Then he walked it again like someone hunting. He checked corners. Door seams. Drain mouths. Loose stone. The places where a person could hide and where a thing that was not a person could hide better.
 
 His shoulder still ached from the last fight. His mana was full enough, but full did not mean careless. He kept aura tight around his ribs and ankles, enough to move quietly, not enough to burn.
 
-If Lysette knew he was here, she would drag him back by the collar.
+If Lysette knew he was here, she would drag him back by the collar. The thought almost made him turn around. Almost.
 
-The thought almost made him turn around.
+Eden stopped under the broken light. The drain grate from the garden was not here. But the route marks were. Three lines and a hook, scratched into the stone near a maintenance door.
 
-Almost.
+Fresh. He crouched. The scratches still held pale dust.
 
-Eden stopped under the broken light.
+Tonight. His pulse slowed. He touched the mark lightly and felt cold through his glove.
 
-The drain grate from the garden was not here. But the route marks were.
+Then he heard footsteps. One person. Coming down the service lane.
 
-Three lines and a hook, scratched into the stone near a maintenance door.
+Eden stood and stepped into the shadow beside the maintenance door. A figure passed under the failing lamp. Dark coat. Hood. Small build.
 
-Fresh.
+The figure moved like someone listening to the street. It stopped. Turned.
 
-He crouched.
+Looked right at Eden's shadow. "You're late," the figure said. The voice was Lysette's.
 
-The scratches still held pale dust.
+Eden's blood went cold. The figure smiled. The smile came late.
 
-Tonight.
+Not Lysette. The borrowed-face scout tilted its head, Lysette's face sitting wrong on it. In the dim lamp it almost passed. Up close the eyes were too still. The blink came after the smile, not before.
 
-His pulse slowed.
+Eden stepped out. "That's not yours," he said. The thing wearing Lysette's face laughed.
 
-He touched the mark lightly and felt cold through his glove.
+"She says your name when she's angry," it said. Eden's hands tightened. It had listened.
 
-Then he heard footsteps.
+It had been close. The anger came hot and clean. He pushed it down.
 
-One person.
+Anger made noise. He needed control. "Who sent you?" he asked.
 
-Coming down the service lane.
+The scout's smile widened. "The gate is hungry." Not an answer. A hook.
 
-Eden stood and stepped into the shadow beside the maintenance door.
+Eden took one step left, putting his back away from the river drop and the open lane behind the scout. He needed the narrowest line. He needed no witnesses. The scout moved with him. Its feet made no right sound on stone.
 
-A figure passed under the failing lamp.
+Eden breathed in. Mana to legs. Aura to ribs and forearms. No weapon from the dark. Not here. Not as Eden Wren.
 
-Dark coat. Hood. Small build.
+Hands. Terrain. Restraint. The scout lunged. It was fast.
 
-The figure moved like someone listening to the street.
+Claws flashed from under Lysette's sleeve where fingers should have been. Eden twisted aside. The claws cut his coat and grazed skin. He caught the scout's wrist.
 
-It stopped.
+Cold. Wrong. The scout's other hand snapped toward his throat.
 
-Turned.
+Eden blocked with his forearm, took the impact, and drove his knee into the thing's stomach. It folded and hissed. The hiss sounded like steam through teeth.
 
-Looked right at Eden's shadow.
+It slashed again. Eden ducked under the cut, stepped in close, and slammed his shoulder into its chest. They hit the maintenance door.
 
-"You're late," the figure said.
+The door boomed. Too loud. Eden used the noise as cover.
 
-The voice was Lysette's.
+He hooked the scout's leg and tried to drop it. The thing jumped the hook. It landed light, too light, and raked at his eyes.
 
-Eden's blood went cold.
+Eden threw his head back. Claws cut across his eyebrow. Warm blood ran down. He blinked through it.
 
-The figure smiled.
+The scout pressed in. Left claw. Right claw. A snap at his throat. Eden gave ground one step, two, letting it think he was breaking.
 
-The smile came late.
+On the third step he planted his boot on the wall seam and shoved himself forward. His shoulder hit the scout's chest. They crashed into the opposite wall.
 
-Not Lysette.
+The scout's head snapped back against stone. It did not stop smiling. "She'll cry when they find you," it said in Lysette's voice.
 
-The borrowed-face scout tilted its head, Lysette's face sitting wrong on it. In the dim lamp it almost passed. Up close the eyes were too still. The blink came after the smile, not before.
+Eden's fist hit its jaw. The jaw shifted under skin. He hit again.
 
-Eden stepped out.
+The scout grabbed his coat and pulled him close. For a heartbeat they were face to face. Lysette's eyes. Wrong light behind them.
 
-"That's not yours," he said.
+A trap. Eden drove his knee up. The scout loosened.
 
-The thing wearing Lysette's face laughed.
+He tore free and stepped back, breathing hard. The narrow lane gave him two advantages: no crowd and no room for the thing to circle wide. It also gave him no exits if he fell.
 
-"She says your name when she's angry," it said.
+The lamp buzzed overhead. The scout crouched. It came in low this time, aiming for his legs.
 
-Eden's hands tightened.
+Eden jumped the sweep and kicked down. His heel caught its shoulder. The thing rolled, came up, and slashed his thigh.
 
-It had listened.
+Pain flashed hot. Eden hissed and forced aura to the leg. Not healing. Just holding. Keep the muscle working. The drain made his fingers tingle.
 
-It had been close.
+He had minutes, not hours. Eden swore under his breath. The scout clawed at his face.
 
-The anger came hot and clean.
+He caught both wrists this time and pinned them to the door. Up close, Lysette's borrowed eyes stared at him. "Help me," it said in Lysette's voice.
 
-He pushed it down.
+The words hit a place he hated. He tightened his grip. "No."
 
-Anger made noise.
+The scout's mouth tore wider. It headbutted him. Pain burst across Eden's nose.
 
-He needed control.
+He lost one wrist. The claw raked down his shoulder. Fabric tore. Skin opened.
 
-"Who sent you?" he asked.
+Eden hissed and drove his forehead into the thing's face. The face dented. For a blink it looked like Lysette.
 
-The scout's smile widened. "The gate is hungry."
+Then the shape slipped, nose flattening, cheek sagging like wet wax. Horror moved through him. He kept moving.
 
-Not an answer.
+The scout kicked his knee. Eden's leg buckled. He dropped and rolled as claws scraped stone where his neck had been.
 
-A hook.
+The scout came down after him. Eden caught a loose brick from the lane edge and smashed it into the thing's knee. The knee bent wrong.
 
-Eden took one step left, putting his back away from the river drop and the open lane behind the scout. He needed the narrowest line. He needed no witnesses.
+The scout shrieked in a voice that was not Lysette's and not human. Good. No more borrowed kindness.
 
-The scout moved with him.
+It scrambled up anyway. Eden rose with it. His shoulder burned. His nose bled. His mana was already dropping from the quick bursts. He could not trade blows for long.
 
-Its feet made no right sound on stone.
+He needed to end it. The scout feinted left. Eden didn't buy it.
 
-Eden breathed in.
+It went right, toward the open lane. Toward the road. Toward lights.
 
-Mana to legs. Aura to ribs and forearms.
+No. If it reached the road wearing Lysette's face, the damage would be worse than a cut shoulder. Eden lunged.
 
-No weapon from the dark. Not here. Not as Eden Wren.
+He caught the back of its coat and yanked. The scout spun, claws out. Eden stepped inside the arc. The claws missed his throat by inches.
 
-Hands. Terrain. Restraint.
+He hooked the thing's arm, turned his hip, and threw it into the flood wall. Stone cracked. The scout hit hard and slid down.
 
-The scout lunged.
+Eden followed. The thing lashed out with both hands. He jumped back. One claw ripped his sleeve.
 
-It was fast.
+He kicked the claw hand into the wall. Kicked again. Bone broke.
 
-Claws flashed from under Lysette's sleeve where fingers should have been.
+The scout laughed through pain. "She'll look for you," it said in Eden's own voice now. Eden froze for half a beat.
 
-Eden twisted aside. The claws cut his coat and grazed skin.
+His voice. From its mouth. The scout used the beat.
 
-He caught the scout's wrist.
+It surged up and slammed into him. They went down together. Eden hit the stone. Air punched out of his lungs.
 
-Cold.
+The scout straddled him, claws raised. Its face flickered. Lysette.
 
-Wrong.
+Sera. Eden. A dozen almost-faces.
 
-The scout's other hand snapped toward his throat.
+Eden shoved his aura out hard, a short burst from his core through his arms. Not a spell. Not a named art. Just force.
 
-Eden blocked with his forearm, took the impact, and drove his knee into the thing's stomach.
+The scout flew back. Eden rolled to his feet, gasping. The burst cost him.
 
-It folded and hissed.
+His vision narrowed at the edges. His mana dropped like water through a crack. One more mistake and he would be the one on the ground.
 
-The hiss sounded like steam through teeth.
+The scout crouched by the maintenance door, breathing in wet rattles. It looked at him. It smiled with Sera Iven's mouth.
 
-It slashed again.
+"Come to the gate," Sera's voice said. "Please." Eden's chest hurt. He took one step.
 
-Eden ducked under the cut, stepped in close, and slammed his shoulder into its chest.
+The scout tensed to run. It was baiting him. Not to kill.
 
-They hit the maintenance door.
+To pull. To make him chase. To make him follow into dark where it wanted him.
 
-The door boomed.
+Eden stopped. The hardest move was stillness. "No," he said.
 
-Too loud.
+The scout's smile twitched. For the first time it looked confused. Eden picked up the loose brick again.
 
-Eden used the noise as cover.
+The scout flinched. Eden threw it. Not at the thing.
 
-He hooked the scout's leg and tried to drop it.
+At the mana lamp above it. The lamp shattered. Darkness fell over the service lane.
 
-The thing jumped the hook.
+The scout hissed. Eden moved through the dark by memory and breath. He did not chase deep.
 
-It landed light, too light, and raked at his eyes.
+He drove his boot into the scout's injured knee, grabbed its collar as it fell, and slammed it face-first into the stone. Once. Twice.
 
-Eden threw his head back. Claws cut across his eyebrow.
+Enough. The scout went limp. Its body twitched.
 
-Warm blood ran down.
+Then the borrowed face began to melt. Eden jumped back. The shape collapsed into wet cloth, dark residue, and a strip of paper stuck to the stones.
 
-He blinked through it.
+No body to carry. No prisoner. Only proof.
 
-The scout pressed in.
+Eden stood over it, breathing hard. His shoulder bled. His nose bled. His mana was thin and shaky. The cut on his ribs stung every breath. He waited for the urge to chase to fade.
 
-Left claw. Right claw. A snap at his throat.
+It didn't. He made himself stay anyway. He checked the lane mouth. Still empty. A tram light passed far above on the hill line. A cat crossed the far road and vanished.
 
-Eden gave ground one step, two, letting it think he was breaking.
+No witness. No patrol. No Lysette.
 
-On the third step he planted his boot on the wall seam and shoved himself forward.
+Good. He bent and looked at the residue. It smoked faintly in the cold, then thinned. The smell was ash and river mud and something sweet gone rotten.
 
-His shoulder hit the scout's chest.
+He did not touch it bare-handed. He tore a piece of waxed paper from the old notice board by the door and used it to lift the stamp fragment. Small evidence. Real evidence.
 
-They crashed into the opposite wall.
+It would have to be enough. He listened. No patrol whistle.
 
-The scout's head snapped back against stone.
+No shout. No witness. The lane was still empty.
 
-It did not stop smiling.
+He crouched and picked up the paper strip with his glove. A stamp fragment. The same mark as the runner's note.
 
-"She'll cry when they find you," it said in Lysette's voice.
+Mawgate. Under it, in smeared ink: *night watch confirmed*. Eden closed his hand around it.
 
-Eden's fist hit its jaw.
+Confirmed. It had been watching. Watching the school.
 
-The jaw shifted under skin.
+Watching him. He looked toward the dark end of the service lane. The maintenance door behind him was ajar now, cracked by the fight.
 
-He hit again.
+Eden pushed it with his foot. A short stone passage opened inside. Old flood-service steps went down into black water smell. The bell line Mira had found ran along the ceiling, iron wire vanishing into dark.
 
-The scout grabbed his coat and pulled him close.
+Mawgate tunnel's breath. Every instinct in him wanted to go down. He could end it tonight. Find the route. Find Sera. Tear the mouth off whatever kept stealing faces.
 
-For a heartbeat they were face to face.
+He could also die in a tunnel with no backup and no explanation. Worse, he could lead the thing back to Hallowcrest. He could follow the residue trail. He could chase the route now, while it was fresh.
 
-Lysette's eyes. Wrong light behind them.
+His body wanted to. His anger wanted to. He thought of the crowd at the tram line. Of Clara in the clinic. Of Lysette's voice saying *no heroics*.
 
-A trap.
+He thought of Sera's borrowed mouth saying *please*. A trap. He stayed.
 
-Eden drove his knee up.
+The choice felt like swallowing glass. He pulled the maintenance door shut and jammed a loose stone under it. It would not stop anything serious.
 
-The scout loosened.
+It would make a sound. Sometimes sound was enough. He limped back under the broken lamp.
 
-He tore free and stepped back, breathing hard.
+His leg trembled once when he put weight on it. He tightened his aura around the muscle and kept walking. The mana cost hit late. It always did. The fight gave you heat, then took it back and left you hollow.
 
-The narrow lane gave him two advantages: no crowd and no room for the thing to circle wide. It also gave him no exits if he fell.
+By the time he reached the canal road, sweat had cooled under his shirt. He stopped in a doorway and pressed his forehead to the cold wood. Lysette's borrowed voice came back in his head.
 
-The lamp buzzed overhead.
+*She'll cry when they find you.* He knew it was a trick. It still found the soft place.
 
-The scout crouched.
+He thought of Lysette in the committee room, ink on her fingers, throwing paper at his tea. He thought of the real her seeing his blood and getting angry because anger was easier than fear.
 
-It came in low this time, aiming for his legs.
+He could not give that thing her face again. That meant he had to be smarter. It meant he had to be alone.
 
-Eden jumped the sweep and kicked down.
+He hated that too. But hatred was simple. Useful. He could carry it without dropping it.
 
-His heel caught its shoulder.
+He pushed off the door, checked the street, and went. One step. Then another. No witnesses. No heroics. No grave.
 
-The thing rolled, came up, and slashed his thigh.
+That would have to count as a win. Tonight, anyway. Tomorrow the gate would still be there, waiting under the city like a held breath in the dark and cold stone.
 
-Pain flashed hot.
+Eden wiped his face on his sleeve, pressed cloth to his shoulder, and forced his breathing to slow. When he could stand without swaying, he turned back toward Hallowcrest. He took the long route.
 
-Eden hissed and forced aura to the leg. Not healing. Just holding. Keep the muscle working.
+He washed blood from his hands in a public pump and hid the paper strip inside his boot. He climbed the ivy wall with his bad shoulder and nearly slipped. He made it.
 
-The drain made his fingers tingle.
+In the dorm washroom he looked at himself in the mirror. Split lip. Bruised nose. Cut shoulder. Eden Wren, Year 5 student, looking like he had fallen down stairs.
 
-He had minutes, not hours.
+Good enough. He wrapped the shoulder. The cloth turned red.
 
-Eden swore under his breath.
+He wrapped it tighter. His mana would recover by morning if he slept. If.
 
-The scout clawed at his face.
+He lay down in bed and stared at the ceiling. The scout had used Lysette's voice. It had used his.
 
-He caught both wrists this time and pinned them to the door.
+It had used Sera's. It knew where to cut. Eden closed his eyes.
 
-Up close, Lysette's borrowed eyes stared at him.
-
-"Help me," it said in Lysette's voice.
-
-The words hit a place he hated.
-
-He tightened his grip.
-
-"No."
-
-The scout's mouth tore wider.
-
-It headbutted him.
-
-Pain burst across Eden's nose.
-
-He lost one wrist.
-
-The claw raked down his shoulder.
-
-Fabric tore. Skin opened.
-
-Eden hissed and drove his forehead into the thing's face.
-
-The face dented.
-
-For a blink it looked like Lysette.
-
-Then the shape slipped, nose flattening, cheek sagging like wet wax.
-
-Horror moved through him.
-
-He kept moving.
-
-The scout kicked his knee.
-
-Eden's leg buckled.
-
-He dropped and rolled as claws scraped stone where his neck had been.
-
-The scout came down after him.
-
-Eden caught a loose brick from the lane edge and smashed it into the thing's knee.
-
-The knee bent wrong.
-
-The scout shrieked in a voice that was not Lysette's and not human.
-
-Good.
-
-No more borrowed kindness.
-
-It scrambled up anyway.
-
-Eden rose with it.
-
-His shoulder burned. His nose bled. His mana was already dropping from the quick bursts. He could not trade blows for long.
-
-He needed to end it.
-
-The scout feinted left.
-
-Eden didn't buy it.
-
-It went right, toward the open lane.
-
-Toward the road.
-
-Toward lights.
-
-No.
-
-If it reached the road wearing Lysette's face, the damage would be worse than a cut shoulder.
-
-Eden lunged.
-
-He caught the back of its coat and yanked.
-
-The scout spun, claws out.
-
-Eden stepped inside the arc. The claws missed his throat by inches.
-
-He hooked the thing's arm, turned his hip, and threw it into the flood wall.
-
-Stone cracked.
-
-The scout hit hard and slid down.
-
-Eden followed.
-
-The thing lashed out with both hands.
-
-He jumped back. One claw ripped his sleeve.
-
-He kicked the claw hand into the wall.
-
-Kicked again.
-
-Bone broke.
-
-The scout laughed through pain.
-
-"She'll look for you," it said in Eden's own voice now.
-
-Eden froze for half a beat.
-
-His voice.
-
-From its mouth.
-
-The scout used the beat.
-
-It surged up and slammed into him.
-
-They went down together.
-
-Eden hit the stone. Air punched out of his lungs.
-
-The scout straddled him, claws raised.
-
-Its face flickered.
-
-Lysette.
-
-Sera.
-
-Eden.
-
-A dozen almost-faces.
-
-Eden shoved his aura out hard, a short burst from his core through his arms.
-
-Not a spell. Not a named art.
-
-Just force.
-
-The scout flew back.
-
-Eden rolled to his feet, gasping.
-
-The burst cost him.
-
-His vision narrowed at the edges.
-
-His mana dropped like water through a crack.
-
-One more mistake and he would be the one on the ground.
-
-The scout crouched by the maintenance door, breathing in wet rattles.
-
-It looked at him.
-
-It smiled with Sera Iven's mouth.
-
-"Come to the gate," Sera's voice said. "Please."
-
-Eden's chest hurt.
-
-He took one step.
-
-The scout tensed to run.
-
-It was baiting him.
-
-Not to kill.
-
-To pull.
-
-To make him chase.
-
-To make him follow into dark where it wanted him.
-
-Eden stopped.
-
-The hardest move was stillness.
-
-"No," he said.
-
-The scout's smile twitched.
-
-For the first time it looked confused.
-
-Eden picked up the loose brick again.
-
-The scout flinched.
-
-Eden threw it.
-
-Not at the thing.
-
-At the mana lamp above it.
-
-The lamp shattered.
-
-Darkness fell over the service lane.
-
-The scout hissed.
-
-Eden moved through the dark by memory and breath.
-
-He did not chase deep.
-
-He drove his boot into the scout's injured knee, grabbed its collar as it fell, and slammed it face-first into the stone.
-
-Once.
-
-Twice.
-
-Enough.
-
-The scout went limp.
-
-Its body twitched.
-
-Then the borrowed face began to melt.
-
-Eden jumped back.
-
-The shape collapsed into wet cloth, dark residue, and a strip of paper stuck to the stones.
-
-No body to carry.
-
-No prisoner.
-
-Only proof.
-
-Eden stood over it, breathing hard.
-
-His shoulder bled. His nose bled. His mana was thin and shaky. The cut on his ribs stung every breath.
-
-He waited for the urge to chase to fade.
-
-It didn't.
-
-He made himself stay anyway.
-
-He checked the lane mouth. Still empty. A tram light passed far above on the hill line. A cat crossed the far road and vanished.
-
-No witness.
-
-No patrol.
-
-No Lysette.
-
-Good.
-
-He bent and looked at the residue.
-
-It smoked faintly in the cold, then thinned. The smell was ash and river mud and something sweet gone rotten.
-
-He did not touch it bare-handed.
-
-He tore a piece of waxed paper from the old notice board by the door and used it to lift the stamp fragment.
-
-Small evidence. Real evidence.
-
-It would have to be enough.
-
-He listened.
-
-No patrol whistle.
-
-No shout.
-
-No witness.
-
-The lane was still empty.
-
-He crouched and picked up the paper strip with his glove.
-
-A stamp fragment.
-
-The same mark as the runner's note.
-
-Mawgate.
-
-Under it, in smeared ink: *night watch confirmed*.
-
-Eden closed his hand around it.
-
-Confirmed.
-
-It had been watching.
-
-Watching the school.
-
-Watching him.
-
-He looked toward the dark end of the service lane.
-
-The maintenance door behind him was ajar now, cracked by the fight.
-
-Eden pushed it with his foot.
-
-A short stone passage opened inside. Old flood-service steps went down into black water smell. The bell line Mira had found ran along the ceiling, iron wire vanishing into dark.
-
-Mawgate tunnel's breath.
-
-Every instinct in him wanted to go down.
-
-He could end it tonight. Find the route. Find Sera. Tear the mouth off whatever kept stealing faces.
-
-He could also die in a tunnel with no backup and no explanation.
-
-Worse, he could lead the thing back to Hallowcrest.
-
-He could follow the residue trail. He could chase the route now, while it was fresh.
-
-His body wanted to.
-
-His anger wanted to.
-
-He thought of the crowd at the tram line. Of Clara in the clinic. Of Lysette's voice saying *no heroics*.
-
-He thought of Sera's borrowed mouth saying *please*.
-
-A trap.
-
-He stayed.
-
-The choice felt like swallowing glass.
-
-He pulled the maintenance door shut and jammed a loose stone under it.
-
-It would not stop anything serious.
-
-It would make a sound.
-
-Sometimes sound was enough.
-
-He limped back under the broken lamp.
-
-His leg trembled once when he put weight on it. He tightened his aura around the muscle and kept walking.
-
-The mana cost hit late. It always did. The fight gave you heat, then took it back and left you hollow.
-
-By the time he reached the canal road, sweat had cooled under his shirt.
-
-He stopped in a doorway and pressed his forehead to the cold wood.
-
-Lysette's borrowed voice came back in his head.
-
-*She'll cry when they find you.*
-
-He knew it was a trick.
-
-It still found the soft place.
-
-He thought of Lysette in the committee room, ink on her fingers, throwing paper at his tea.
-
-He thought of the real her seeing his blood and getting angry because anger was easier than fear.
-
-He could not give that thing her face again.
-
-That meant he had to be smarter.
-
-It meant he had to be alone.
-
-He hated that too.
-
-But hatred was simple. Useful.
-
-He could carry it without dropping it.
-
-He pushed off the door, checked the street, and went.
-
-One step. Then another.
-
-No witnesses. No heroics. No grave.
-
-That would have to count as a win.
-
-Tonight, anyway.
-
-Tomorrow the gate would still be there, waiting under the city like a held breath in the dark and cold stone.
-
-Eden wiped his face on his sleeve, pressed cloth to his shoulder, and forced his breathing to slow.
-
-When he could stand without swaying, he turned back toward Hallowcrest.
-
-He took the long route.
-
-He washed blood from his hands in a public pump and hid the paper strip inside his boot.
-
-He climbed the ivy wall with his bad shoulder and nearly slipped.
-
-He made it.
-
-In the dorm washroom he looked at himself in the mirror.
-
-Split lip. Bruised nose. Cut shoulder.
-
-Eden Wren, Year 5 student, looking like he had fallen down stairs.
-
-Good enough.
-
-He wrapped the shoulder.
-
-The cloth turned red.
-
-He wrapped it tighter.
-
-His mana would recover by morning if he slept.
-
-If.
-
-He lay down in bed and stared at the ceiling.
-
-The scout had used Lysette's voice.
-
-It had used his.
-
-It had used Sera's.
-
-It knew where to cut.
-
-Eden closed his eyes.
-
-He did not sleep.
-
-Every time he drifted, he heard Lysette say his name from the wrong dark.
-
-He would be ready.
-
+He did not sleep. Every time he drifted, he heard Lysette say his name from the wrong dark. He would be ready.
 
 The room stayed quiet after that, and the work waited.

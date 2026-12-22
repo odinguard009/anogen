@@ -1,649 +1,227 @@
 # Chapter 19: Mawgate Rumor
 
-The name would not leave Eden alone.
-
-Mawgate tunnel.
-
-It sat in his head like a stone in a boot. Not loud. Not sharp. Just there every step.
+The name would not leave Eden alone. Mawgate tunnel. It sat in his head like a stone in a boot. Not loud. Not sharp. Just there every step.
 
 By Friday the committee room had turned the word into paper.
 
 Lysette was starting to trust Eden's instincts, against every rule in her body, and she was beginning to understand why he kept running first. That annoyed her more than the rumor did. Lysette had copied the stamp. Felix had copied the map. Mira had drawn a cleaner version on tracing sheet. Piers had labeled it in big letters and then been forced to make a second copy because the first one said *MAW GATE (BAD DOOR)*.
 
-"That is accurate," Piers said.
+"That is accurate," Piers said. "It is not official," Lysette replied. "It is emotionally official."
 
-"It is not official," Lysette replied.
+Eden stood over the table and looked at the lines. North Lantern. Canal. Lamp depot road. Tram underpass. Service stairs. A mark near the old river wall where the city map went vague. Mawgate.
 
-"It is emotionally official."
+Rowan leaned in, squinting. "Looks like a fish." Mira turned the map. "Now it looks like a dead fish." "Still fish," Rowan said.
 
-Eden stood over the table and looked at the lines.
+Clara tapped a point near the river wall. "The clinic ledger has that district. Old flood storage. People don't live there now. Just maintenance crews and bad stories." Tomas shivered. "I don't like bad stories."
 
-North Lantern. Canal. Lamp depot road. Tram underpass. Service stairs. A mark near the old river wall where the city map went vague.
+"Nobody likes bad stories," Felix said. "That's why they survive." Lysette spread two more papers beside the map. One was the runner's stamp. One was a city maintenance index from twenty years ago. "Mawgate isn't on current street maps," she said. "I found it in old flood records. Service gate under the river embankment. Built for water control. Closed after a collapse."
 
-Mawgate.
+Piers frowned. "So it's a door for water?" "It was," Lysette said. Eden looked at the old drawing.
 
-Rowan leaned in, squinting. "Looks like a fish."
+A gate in stone. Iron teeth. A channel below. A place made to hold something back. He felt the chill in the back of his neck.
 
-Mira turned the map. "Now it looks like a dead fish."
+Lysette turned the maintenance index so everyone could see. "Flood gate service has three parts," she said. "Outer gate, inner channel, and relief room. The relief room had a bell line to the embankment office. If bells rang, workers were supposed to check pressure."
 
-"Still fish," Rowan said.
+Felix frowned. "So if someone rings them now..." "Either they know the system," Lysette said, "or they learned it from someone who did." Mira pointed at the map. "The old service road here is gone on the city chart. But tram maintenance still uses this tunnel marker."
 
-Clara tapped a point near the river wall. "The clinic ledger has that district. Old flood storage. People don't live there now. Just maintenance crews and bad stories."
+She tapped a little square symbol. "That means power," she said. "Or old cable. Something still runs through there." Clara hugged her folder. "People go missing near places everyone stopped looking at."
 
-Tomas shivered. "I don't like bad stories."
+Rowan said, "Like under bridges." "Like under paperwork," Piers added. Rowan came back before sunset with Tomas and a paper bag of roasted chestnuts.
 
-"Nobody likes bad stories," Felix said. "That's why they survive."
+Lysette looked at the bag. "Observation?" "Food," Rowan said. "Also observation." Tomas nodded quickly. "The chestnut vendor near the embankment said he heard bells three nights ago. He thought it was maintenance. Then he saw a man come out of the service lane with wet shoes."
 
-Lysette spread two more papers beside the map. One was the runner's stamp. One was a city maintenance index from twenty years ago.
+Felix looked up. "Wet shoes?" "River wet," Tomas said. "Not rain wet. Muddy." Mira wrote it down. "Time?"
 
-"Mawgate isn't on current street maps," she said. "I found it in old flood records. Service gate under the river embankment. Built for water control. Closed after a collapse."
+"After midnight," Tomas said. "He remembered because the tram had already stopped." Lysette took the note. "Did he see the face?" Tomas shook his head. "He said the man kept looking down. Coat hood up. Walked like he knew where not to step."
 
-Piers frowned. "So it's a door for water?"
+Knew the route. Eden felt the pieces lock. Rowan offered the chestnuts around. Clara took one. Piers took four. Mira took one and pretended not to.
 
-"It was," Lysette said.
+Eden took one when Rowan held the bag out to him. "Eat," Rowan said. It was not advice. It was care disguised as instruction.
 
-Eden looked at the old drawing.
+Eden ate. The chestnut was warm and dry and a little burnt. It helped anyway.
 
-A gate in stone. Iron teeth. A channel below.
+Lysette wrote *after midnight / wet shoes / service lane* and boxed it. A map was becoming a plan. That should have felt good.
 
-A place made to hold something back.
+It felt like standing closer to an open mouth. Eden looked at the boxed words and made himself memorize them anyway. Fear was useful only when it stayed very quiet.
 
-He felt the chill in the back of his neck.
+Everyone looked at him. Piers blinked. "What? Sometimes I say good things." "It happens," Mira said.
 
-Lysette turned the maintenance index so everyone could see.
+"Who uses a flood gate for a route?" Mira asked. "Someone who wants to move under the city," Felix said. "Or someone who wants to disappear," Clara said.
 
-"Flood gate service has three parts," she said. "Outer gate, inner channel, and relief room. The relief room had a bell line to the embankment office. If bells rang, workers were supposed to check pressure."
+Eden's finger hovered over the map. Disappear. Sera Iven.
 
-Felix frowned. "So if someone rings them now..."
+The missing names. Borrowed faces. A gate under the river.
 
-"Either they know the system," Lysette said, "or they learned it from someone who did."
+He kept his mana quiet and his face quieter. Lysette watched him. "You know something." It was not a question.
 
-Mira pointed at the map. "The old service road here is gone on the city chart. But tram maintenance still uses this tunnel marker."
+Eden looked up. The room waited. He chose the safe edge of truth.
 
-She tapped a little square symbol.
+"I know old gates like that have service pockets," he said. "If it's still standing, there are side tunnels. Maintenance, drainage, storage. Enough room for people." "How do you know?" Piers asked. Eden shrugged. "I read."
 
-"That means power," she said. "Or old cable. Something still runs through there."
+Mira stared at him. "You read flood infrastructure manuals for fun?" "Sometimes." Felix snorted. "Of course you do."
 
-Clara hugged her folder. "People go missing near places everyone stopped looking at."
+Lysette did not look convinced. She looked interested. Which was worse.
 
-Rowan said, "Like under bridges."
+"Fine," she said. "We treat Mawgate tunnel as a location lead. Not a destination. We do not go underground. We gather surface information." Rowan nodded. "So we ask around." "Carefully," Lysette said.
 
-"Like under paperwork," Piers added.
+Clara raised a hand. "The clinic gets old workers from that district. Some still come for cough medicine. I can ask." "I can ask tram maintenance," Felix said. Mira tapped her notebook. "I can check old route permits."
 
-Rowan came back before sunset with Tomas and a paper bag of roasted chestnuts.
+Piers said, "I can ask people dramatically." "No," everyone said. Tomas lifted his own hand. "I can listen."
 
-Lysette looked at the bag. "Observation?"
+Lysette paused. "Yes," she said. "Tomas can listen." Tomas looked shocked by his own success.
 
-"Food," Rowan said. "Also observation."
-
-Tomas nodded quickly. "The chestnut vendor near the embankment said he heard bells three nights ago. He thought it was maintenance. Then he saw a man come out of the service lane with wet shoes."
-
-Felix looked up. "Wet shoes?"
-
-"River wet," Tomas said. "Not rain wet. Muddy."
-
-Mira wrote it down. "Time?"
-
-"After midnight," Tomas said. "He remembered because the tram had already stopped."
-
-Lysette took the note. "Did he see the face?"
-
-Tomas shook his head. "He said the man kept looking down. Coat hood up. Walked like he knew where not to step."
-
-Knew the route.
-
-Eden felt the pieces lock.
-
-Rowan offered the chestnuts around. Clara took one. Piers took four. Mira took one and pretended not to.
-
-Eden took one when Rowan held the bag out to him.
-
-"Eat," Rowan said.
-
-It was not advice. It was care disguised as instruction.
-
-Eden ate.
-
-The chestnut was warm and dry and a little burnt.
-
-It helped anyway.
-
-Lysette wrote *after midnight / wet shoes / service lane* and boxed it.
-
-A map was becoming a plan.
-
-That should have felt good.
-
-It felt like standing closer to an open mouth.
-
-Eden looked at the boxed words and made himself memorize them anyway.
-
-Fear was useful only when it stayed very quiet.
-
-Everyone looked at him.
-
-Piers blinked. "What? Sometimes I say good things."
-
-"It happens," Mira said.
-
-"Who uses a flood gate for a route?" Mira asked.
-
-"Someone who wants to move under the city," Felix said.
-
-"Or someone who wants to disappear," Clara said.
-
-Eden's finger hovered over the map.
-
-Disappear.
-
-Sera Iven.
-
-The missing names.
-
-Borrowed faces.
-
-A gate under the river.
-
-He kept his mana quiet and his face quieter.
-
-Lysette watched him. "You know something."
-
-It was not a question.
-
-Eden looked up.
-
-The room waited.
-
-He chose the safe edge of truth.
-
-"I know old gates like that have service pockets," he said. "If it's still standing, there are side tunnels. Maintenance, drainage, storage. Enough room for people."
-
-"How do you know?" Piers asked.
-
-Eden shrugged. "I read."
-
-Mira stared at him. "You read flood infrastructure manuals for fun?"
-
-"Sometimes."
-
-Felix snorted. "Of course you do."
-
-Lysette did not look convinced.
-
-She looked interested.
-
-Which was worse.
-
-"Fine," she said. "We treat Mawgate tunnel as a location lead. Not a destination. We do not go underground. We gather surface information."
-
-Rowan nodded. "So we ask around."
-
-"Carefully," Lysette said.
-
-Clara raised a hand. "The clinic gets old workers from that district. Some still come for cough medicine. I can ask."
-
-"I can ask tram maintenance," Felix said.
-
-Mira tapped her notebook. "I can check old route permits."
-
-Piers said, "I can ask people dramatically."
-
-"No," everyone said.
-
-Tomas lifted his own hand. "I can listen."
-
-Lysette paused.
-
-"Yes," she said. "Tomas can listen."
-
-Tomas looked shocked by his own success.
-
-Eden almost smiled.
-
-The meeting broke into tasks.
-
-Lysette gave assignments like she was building a bridge out of people.
+Eden almost smiled. The meeting broke into tasks. Lysette gave assignments like she was building a bridge out of people.
 
 "Clara, clinic records from the last two months. Felix, tram maintenance office, ask about bell lines. Mira, permits and old closures. Rowan and Piers, ask street vendors near the embankment if they heard night bells. No alleys. No heroics."
 
-Rowan saluted with a bread roll.
+Rowan saluted with a bread roll. Piers saluted with the wrong hand. Tomas said, "I can come with Rowan."
 
-Piers saluted with the wrong hand.
+Lysette nodded. "Good. You hear things people don't notice." Tomas looked pleased and terrified. Eden gathered the old district names. "I'll map the surface points."
 
-Tomas said, "I can come with Rowan."
+Lysette glanced at him. "From here." "From here," he agreed. He meant the first hour.
 
-Lysette nodded. "Good. You hear things people don't notice."
+He took the old flood record and copied the street names by hand. The archive room was busy, so he sat in the corner of the committee office with a pencil and a ruler. The work was simple.
 
-Tomas looked pleased and terrified.
+It kept his hands from thinking. Mawgate tunnel. A name with a mouth in it.
 
-Eden gathered the old district names. "I'll map the surface points."
+He remembered the handler in the canal dark, voice wet with fear. *Names are doors.* He remembered the borrowed voice saying Sera Iven's plea. He pressed the pencil harder.
 
-Lysette glanced at him. "From here."
+The lead snapped. "Eden," Lysette said. He looked up.
 
-"From here," he agreed.
+She was standing by the tea tray. She held a cup out. "You broke your pencil," she said. He looked down at the snapped wood.
 
-He meant the first hour.
+"Yes." She set the cup beside him. "Drink."
 
-He took the old flood record and copied the street names by hand. The archive room was busy, so he sat in the corner of the committee office with a pencil and a ruler.
+Eden took it. The tea was too hot and too sweet. Piers's doing, probably. "Thanks," he said.
 
-The work was simple.
+Lysette watched him over her own cup. "You missed lunch." "I ate bread." "That is not lunch."
 
-It kept his hands from thinking.
+"It was bread-shaped." "That is worse." He drank to end the argument.
 
-Mawgate tunnel.
+The sweetness sat on his tongue. The warmth reached his hands. He had not noticed how cold they were. Lysette went back to her papers. "The old worker Clara mentioned is coming tomorrow. Cough medicine appointment. If he heard bells, he may know which line."
 
-A name with a mouth in it.
+Eden nodded. "Bell lines run on maintenance mana. They don't ring by themselves." "Everything in this case rings by itself," Lysette muttered. "That's why it's bad."
 
-He remembered the handler in the canal dark, voice wet with fear. *Names are doors.*
+She looked at him. "You're calm," she said. "No."
 
-He remembered the borrowed voice saying Sera Iven's plea.
+"You look calm." "That's different." Lysette's mouth twitched. Not quite a smile.
 
-He pressed the pencil harder.
+"Annoying," she said. "Occupational habit." She threw a paper scrap at him.
 
-The lead snapped.
+It hit his shoulder and fell into his tea. They both stared at it. Piers, from the doorway, gasped. "Violence!"
 
-"Eden," Lysette said.
+Mira pulled Piers away by his collar. Eden fished the paper out of the cup. Lysette looked away first.
 
-He looked up.
+"Get back to work," she said. He did. Lysette sat across from him with her own cup. Her bandaged arm rested on the table. Clara had redressed it that morning and scolded her in a gentle voice that somehow sounded scarier than shouting.
 
-She was standing by the tea tray. She held a cup out.
+For a while they worked in silence. It was not uncomfortable. That was new.
 
-"You broke your pencil," she said.
+Eden listened to the radio murmur from the next room, the scratch of Lysette's pen, the distant canteen noise. Outside, a mana bus hissed as it stopped on the hill road. He let his aura settle.
 
-He looked down at the snapped wood.
+"You're doing it again," Lysette said. He blinked. "What?" "That thing where you look calm and your shoulders get tighter."
 
-"Yes."
+Eden looked at his shoulders. They were tight. He forced them down.
 
-She set the cup beside him.
+"Occupational habit," he said. "What occupation?" The question was light.
 
-"Drink."
+The edge under it was not. Eden kept his face easy. "Student," he said.
 
-Eden took it.
+Lysette looked at him for a moment. Then she said, "Bad answer." He waited.
 
-The tea was too hot and too sweet. Piers's doing, probably.
-
-"Thanks," he said.
-
-Lysette watched him over her own cup. "You missed lunch."
-
-"I ate bread."
-
-"That is not lunch."
-
-"It was bread-shaped."
-
-"That is worse."
-
-He drank to end the argument.
-
-The sweetness sat on his tongue. The warmth reached his hands. He had not noticed how cold they were.
-
-Lysette went back to her papers. "The old worker Clara mentioned is coming tomorrow. Cough medicine appointment. If he heard bells, he may know which line."
-
-Eden nodded. "Bell lines run on maintenance mana. They don't ring by themselves."
-
-"Everything in this case rings by itself," Lysette muttered.
-
-"That's why it's bad."
-
-She looked at him.
-
-"You're calm," she said.
-
-"No."
-
-"You look calm."
-
-"That's different."
-
-Lysette's mouth twitched. Not quite a smile.
-
-"Annoying," she said.
-
-"Occupational habit."
-
-She threw a paper scrap at him.
-
-It hit his shoulder and fell into his tea.
-
-They both stared at it.
-
-Piers, from the doorway, gasped. "Violence!"
-
-Mira pulled Piers away by his collar.
-
-Eden fished the paper out of the cup.
-
-Lysette looked away first.
-
-"Get back to work," she said.
-
-He did.
-
-Lysette sat across from him with her own cup. Her bandaged arm rested on the table. Clara had redressed it that morning and scolded her in a gentle voice that somehow sounded scarier than shouting.
-
-For a while they worked in silence.
-
-It was not uncomfortable.
-
-That was new.
-
-Eden listened to the radio murmur from the next room, the scratch of Lysette's pen, the distant canteen noise. Outside, a mana bus hissed as it stopped on the hill road.
-
-He let his aura settle.
-
-"You're doing it again," Lysette said.
-
-He blinked. "What?"
-
-"That thing where you look calm and your shoulders get tighter."
-
-Eden looked at his shoulders.
-
-They were tight.
-
-He forced them down.
-
-"Occupational habit," he said.
-
-"What occupation?"
-
-The question was light.
-
-The edge under it was not.
-
-Eden kept his face easy.
-
-"Student," he said.
-
-Lysette looked at him for a moment.
-
-Then she said, "Bad answer."
-
-He waited.
-
-She went back to writing.
-
-He did not know whether that was mercy or postponement.
-
-Clara came in with a folded note and saved him.
+She went back to writing. He did not know whether that was mercy or postponement. Clara came in with a folded note and saved him.
 
 "Clinic worker from Old Embankment," she said. "He said people used to hear bells under the flood gate when the river was low. Maintenance bells. But one night he heard them when no crew was scheduled."
 
-Felix looked up. "When?"
+Felix looked up. "When?" "Two months ago." Mira frowned. "Around the first missing report?"
 
-"Two months ago."
+Clara nodded. Rowan rubbed his arms. "Bells under the ground is bad." Piers whispered, "Bad door."
 
-Mira frowned. "Around the first missing report?"
+Lysette gave him a look. Piers lifted both hands. "Sorry. Bad gate." Tomas sat down hard. "Why is there always a worse name?"
 
-Clara nodded.
+Eden looked at the map again. A gate under the river. Bells at night.
 
-Rowan rubbed his arms. "Bells under the ground is bad."
+Missing people. Borrowed faces. Not a ghost story.
 
-Piers whispered, "Bad door."
+A system. He thought of the Hallowcrest service stair. The oil smell. The way the thing had worn Sera's face and smiled late. It was learning the city.
 
-Lysette gave him a look.
+Or the city had taught it. He stood. "Where are you going?" Lysette asked.
 
-Piers lifted both hands. "Sorry. Bad gate."
+"Walk," Eden said. "Observation?" "Fresh air."
 
-Tomas sat down hard. "Why is there always a worse name?"
+Lysette's eyes narrowed. Eden added, "I'll stay on grounds." That much was true.
 
-Eden looked at the map again.
+He left before she could find the hole in it. Hallowcrest's back garden was empty in the late afternoon. The winter trees looked stripped and honest. He walked the path behind the old stone wall and let the cold clear his head.
 
-A gate under the river.
+Mawgate tunnel. If the route went there, the missing people might be there. If Sera was alive, she might be there.
 
-Bells at night.
+If Sera was not— He stopped. No.
 
-Missing people.
+He did not get to decide that before evidence. He breathed in. Breathed out.
 
-Borrowed faces.
+His mana settled. His aura held. A small sound came from the wall. Eden turned.
 
-Not a ghost story.
+Nothing. Just ivy moving in wind. He waited.
 
-A system.
+The ivy moved again. No wind. Eden stepped closer.
 
-He thought of the Hallowcrest service stair. The oil smell. The way the thing had worn Sera's face and smiled late.
+A voice came through the leaves, very soft. "Eden." He froze.
 
-It was learning the city.
+It sounded like Lysette. Not Lysette behind him. Lysette somewhere he could not see.
 
-Or the city had taught it.
+He knew it was wrong. His body still moved before his mind. He reached for the wall.
 
-He stood.
+Then he stopped. Lysette was in the committee room. He had left her there thirty seconds ago. He pulled his hand back.
 
-"Where are you going?" Lysette asked.
+The voice came again. "Eden, please." Closer.
 
-"Walk," Eden said.
+Sweeter. Wrong. Eden let aura harden around his arm.
 
-"Observation?"
+"Come out," he said. The ivy rustled. Nothing came.
 
-"Fresh air."
+Only the fading sound of someone else's breath. Then silence. Eden stood in the cold garden with his heart beating hard.
 
-Lysette's eyes narrowed.
+The thing was close. It knew his name. Or it knew how to steal the right one.
 
-Eden added, "I'll stay on grounds."
+He forced his breathing to slow. In. Four steps. Out. Four steps. The way he did before a fight.
 
-That much was true.
+His aura had gone tight without permission. Good for survival. Bad if he wanted to look like a normal student when he walked back inside. He loosened it by degrees. The cold helped.
 
-He left before she could find the hole in it.
+He scanned the garden again. Stone wall. Ivy. Bare trees. The laundry wing window. The path back to the yard. No movement. No borrowed face.
 
-Hallowcrest's back garden was empty in the late afternoon. The winter trees looked stripped and honest. He walked the path behind the old stone wall and let the cold clear his head.
+No voice. He walked the path once, slow, pretending to look at the trees. At the base of the wall he found a mark in the dirt.
 
-Mawgate tunnel.
+Not a footprint. A drag line, thin, as if cloth had brushed the ground. It led to the drain grate.
 
-If the route went there, the missing people might be there.
+He crouched. The grate was old iron, bolted down. No way through for a person. For something that could change shape, maybe.
 
-If Sera was alive, she might be there.
+He did not touch it. He did not call it. He memorized it.
 
-If Sera was not—
+Drain grate. Garden wall. Service stair side. Another line on the map. The cost of knowing settled in his chest.
 
-He stopped.
+The school was not safe just because it had rules. It never had been. He stood and brushed dirt from his knee.
 
-No.
+A normal student would have gone back inside annoyed at the cold. Eden went back inside carrying one more secret. He looked back at the lit windows of Hallowcrest.
 
-He did not get to decide that before evidence.
+Normal school. Warm rooms. Tea and paper and bad jokes.
 
-He breathed in.
+He had to keep it that way. He turned and walked back inside. The hallway was warm. A pair of first-years ran past laughing, shoes loud on stone. Someone had left a practice spear by the wall and forgotten it.
 
-Breathed out.
+Normal life was still here. He had to keep his face normal too. That cost more than the garden cold.
 
-His mana settled. His aura held.
+In the committee room, Mira was pinning thread on the map. Felix had returned with a maintenance note. Rowan and Piers were arguing about whether a fish-shaped route could also be a snake. "It can be a snake fish," Piers said.
 
-A small sound came from the wall.
+"That is not a thing," Mira said. "It is if you believe." Lysette looked up when Eden entered.
 
-Eden turned.
+"Fresh air?" she asked. Eden nodded. "Anything?" she asked.
 
-Nothing.
+He looked at her. The real Lysette. Ink on her finger. Bandage on her arm. Eyes sharp from too little sleep. Alive. Here.
 
-Just ivy moving in wind.
+"No," he said. The lie tasted bad. But if he said *something called me with your voice*, the room would break open. Lysette would push. The squad would push. They would go looking in the wrong dark with the wrong map.
 
-He waited.
+He needed to be sure. He needed to be ready. "Good," Lysette said, though she watched him a second too long.
 
-The ivy moved again.
+Eden sat down and picked up his pencil. His hand was steady. He made it steady.
 
-No wind.
+The map on the table looked harmless in lamplight. Lines, names, old paper. Under the names, under the river, something waited in a place called tunnel Mawgate, a tunnel under the city. Eden wrote the name once at the bottom of his page.
 
-Eden stepped closer.
-
-A voice came through the leaves, very soft.
-
-"Eden."
-
-He froze.
-
-It sounded like Lysette.
-
-Not Lysette behind him.
-
-Lysette somewhere he could not see.
-
-He knew it was wrong.
-
-His body still moved before his mind.
-
-He reached for the wall.
-
-Then he stopped.
-
-Lysette was in the committee room. He had left her there thirty seconds ago.
-
-He pulled his hand back.
-
-The voice came again.
-
-"Eden, please."
-
-Closer.
-
-Sweeter.
-
-Wrong.
-
-Eden let aura harden around his arm.
-
-"Come out," he said.
-
-The ivy rustled.
-
-Nothing came.
-
-Only the fading sound of someone else's breath.
-
-Then silence.
-
-Eden stood in the cold garden with his heart beating hard.
-
-The thing was close.
-
-It knew his name.
-
-Or it knew how to steal the right one.
-
-He forced his breathing to slow.
-
-In. Four steps. Out. Four steps.
-
-The way he did before a fight.
-
-His aura had gone tight without permission. Good for survival. Bad if he wanted to look like a normal student when he walked back inside.
-
-He loosened it by degrees.
-
-The cold helped.
-
-He scanned the garden again. Stone wall. Ivy. Bare trees. The laundry wing window. The path back to the yard.
-
-No movement.
-
-No borrowed face.
-
-No voice.
-
-He walked the path once, slow, pretending to look at the trees.
-
-At the base of the wall he found a mark in the dirt.
-
-Not a footprint.
-
-A drag line, thin, as if cloth had brushed the ground.
-
-It led to the drain grate.
-
-He crouched.
-
-The grate was old iron, bolted down. No way through for a person.
-
-For something that could change shape, maybe.
-
-He did not touch it.
-
-He did not call it.
-
-He memorized it.
-
-Drain grate. Garden wall. Service stair side.
-
-Another line on the map.
-
-The cost of knowing settled in his chest.
-
-The school was not safe just because it had rules.
-
-It never had been.
-
-He stood and brushed dirt from his knee.
-
-A normal student would have gone back inside annoyed at the cold.
-
-Eden went back inside carrying one more secret.
-
-He looked back at the lit windows of Hallowcrest.
-
-Normal school.
-
-Warm rooms.
-
-Tea and paper and bad jokes.
-
-He had to keep it that way.
-
-He turned and walked back inside.
-
-The hallway was warm. A pair of first-years ran past laughing, shoes loud on stone. Someone had left a practice spear by the wall and forgotten it.
-
-Normal life was still here.
-
-He had to keep his face normal too.
-
-That cost more than the garden cold.
-
-In the committee room, Mira was pinning thread on the map. Felix had returned with a maintenance note. Rowan and Piers were arguing about whether a fish-shaped route could also be a snake.
-
-"It can be a snake fish," Piers said.
-
-"That is not a thing," Mira said.
-
-"It is if you believe."
-
-Lysette looked up when Eden entered.
-
-"Fresh air?" she asked.
-
-Eden nodded.
-
-"Anything?" she asked.
-
-He looked at her.
-
-The real Lysette. Ink on her finger. Bandage on her arm. Eyes sharp from too little sleep.
-
-Alive. Here.
-
-"No," he said.
-
-The lie tasted bad.
-
-But if he said *something called me with your voice*, the room would break open. Lysette would push. The squad would push. They would go looking in the wrong dark with the wrong map.
-
-He needed to be sure.
-
-He needed to be ready.
-
-"Good," Lysette said, though she watched him a second too long.
-
-Eden sat down and picked up his pencil.
-
-His hand was steady.
-
-He made it steady.
-
-The map on the table looked harmless in lamplight. Lines, names, old paper.
-
-Under the names, under the river, something waited in a place called tunnel Mawgate, a tunnel under the city.
-
-Eden wrote the name once at the bottom of his page.
-
-Then he underlined it.
-
-Some truths were knives.
-
-He needed to know where to point this one before he put it in her hand.
+Then he underlined it. Some truths were knives. He needed to know where to point this one before he put it in her hand.

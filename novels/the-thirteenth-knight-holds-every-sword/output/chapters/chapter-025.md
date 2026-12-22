@@ -1,734 +1,252 @@
 # Chapter 25: After the Water
 
-The evidence room smelled like wet wool, rust, and burnt oil.
-
-Lysette Hollen stood at the table and tried to make the night fit on paper.
-
-It would not.
+The evidence room smelled like wet wool, rust, and burnt oil. Lysette Hollen stood at the table and tried to make the night fit on paper. It would not.
 
 Clara's report sat on the left: dock worker, head wound, shock, no lethal injury. Felix's sketch of the yard sat in the middle. Mira's marked map sat on the right, chalk smudges turned into lines and arrows.
 
-In the center, inside a sealed tin, lay the strip of dark cloth Eden had brought back.
+In the center, inside a sealed tin, lay the strip of dark cloth Eden had brought back. No blood. No body.
 
-No blood.
+Just residue and the memory of a face in water. Piers sniffed his sleeve. "I smell like river and fear." "You smell like river," Mira said.
 
-No body.
+"The fear is inside." Tomas wrung out his hair over a bucket. "My socks are dead." Rowan sat on a bench with his leg wrapped, eating bread like the bread had insulted him personally.
 
-Just residue and the memory of a face in water.
+Clara checked his bandage. "Don't flex." "I'm not flexing." "You're flexing at the bread."
 
-Piers sniffed his sleeve. "I smell like river and fear."
+Felix sat by the radio with a towel over his bruised nose. He looked like he wanted to sleep for a year and settle one more thing first. Eden stood near the wall. Dry coat now. Same tired eyes.
 
-"You smell like river," Mira said.
+Lysette watched him. He had said, *I've heard it do that.* Not *I heard it tonight*.
 
-"The fear is inside."
+Heard it. Before. She filed the thought.
 
-Tomas wrung out his hair over a bucket. "My socks are dead."
-
-Rowan sat on a bench with his leg wrapped, eating bread like the bread had insulted him personally.
-
-Clara checked his bandage. "Don't flex."
-
-"I'm not flexing."
-
-"You're flexing at the bread."
-
-Felix sat by the radio with a towel over his bruised nose. He looked like he wanted to sleep for a year and settle one more thing first.
-
-Eden stood near the wall.
-
-Dry coat now. Same tired eyes.
-
-Lysette watched him.
-
-He had said, *I've heard it do that.*
-
-Not *I heard it tonight*.
-
-Heard it.
-
-Before.
-
-She filed the thought.
-
-Not now.
-
-Now was procedure.
-
-Procedure was how she kept fear from driving.
+Not now. Now was procedure. Procedure was how she kept fear from driving.
 
 She set three lamps on, warmed the evidence lens, and laid out dry tags. The room had one window and she locked it. No drafts. No accidental contamination. No one walking in with a story before the facts were on the table.
 
-"Boots off the bench," she told Piers.
+"Boots off the bench," she told Piers. Piers looked down at his muddy boots on the bench. "They were resting." "The bench is not for boots."
 
-Piers looked down at his muddy boots on the bench. "They were resting."
+Rowan lifted Piers's feet by the ankles and moved them. "Hey!" Piers said. "Procedure," Rowan said.
 
-"The bench is not for boots."
+Mira snorted. Clara hung wet coats near the heater, far enough not to burn. Felix checked the radio battery and wrote the time. Eden stood where he could see the door and the table at once.
 
-Rowan lifted Piers's feet by the ankles and moved them.
+Lysette noticed that too. Of course he did. "Report order," Lysette said.
 
-"Hey!" Piers said.
+They all looked at her. "Felix, timeline. Mira, map. Clara, injuries. Rowan, civilian account. Piers and Tomas, what you saw. Eden..." She paused. "What you saw." Eden nodded.
 
-"Procedure," Rowan said.
+No complaint. No extra words. They went through it.
 
-Mira snorted.
+The dock worker's scream. Three attackers, then four. Oil fire.
 
-Clara hung wet coats near the heater, far enough not to burn. Felix checked the radio battery and wrote the time. Eden stood where he could see the door and the table at once.
+The thing in water. Voices. Faces.
 
-Lysette noticed that too.
+Lysette wrote each line. When she wrote *copy used supervisor's voice*, her hand paused. Only for a second.
 
-Of course he did.
+She kept writing. The discipline committee would want clean facts. The patrol office would want fewer facts. The city would want this to become a drunk story by morning. Lysette was not giving them that.
 
-"Report order," Lysette said.
+She opened the evidence locker and set out a tray. "Cloth first," she said. Eden brought the tin.
 
-They all looked at her.
+Clara pulled on gloves and tapped her Item Vault Card. A small evidence kit came out: tongs, seal tags, a mana-lamp lens. "Careful," Lysette said. Clara nodded.
 
-"Felix, timeline. Mira, map. Clara, injuries. Rowan, civilian account. Piers and Tomas, what you saw. Eden..." She paused. "What you saw."
+She opened the tin. The cloth inside was black, damp, and wrong. The edges looked burned, but the burn did not follow fire. It curled inward like paper touched by cold. The room leaned in.
 
-Eden nodded.
+Piers whispered, "I hate it." "Useful contribution," Mira said. Clara lifted the cloth with tongs.
 
-No complaint.
+Something moved under it. Piers screamed. Tomas screamed because Piers screamed.
 
-No extra words.
+Rowan stood up too fast and hit his bad leg. "Ow." Mira grabbed a mop. Lysette reached for her pistol.
 
-They went through it.
+The thing skittered out. A rat. A wet, normal, angry rat.
 
-The dock worker's scream.
+It ran across the table, over Felix's map, and dove behind the bucket. Silence. Piers clutched his chest. "I saw my life."
 
-Three attackers, then four.
+"It was a rat," Felix said. "It was a fast rat." Mira lowered the mop. "I'm still hitting something."
 
-Oil fire.
+"Do not hit the evidence," Lysette said. Mira looked at the mop. "This is evidence of my fear." Lysette almost smiled.
 
-The thing in water.
+Almost. Clara exhaled and looked back at the tray. "There's something else," she said.
 
-Voices.
+Lysette came closer. Under where the rat had been sat a small metal tag. Round. Rusted. Stamped.
 
-Faces.
+Lysette picked it up with tongs. A number. And a symbol.
 
-Lysette wrote each line.
+Not city patrol. Not school. An old flood-service mark.
 
-When she wrote *copy used supervisor's voice*, her hand paused.
+Mawgate tunnel line. The room went quiet again. This time no one screamed.
 
-Only for a second.
+It was worse. Felix leaned in. "That's a service tag." Mira nodded. "Inner gate crew. Old system."
 
-She kept writing.
+Rowan frowned. "Why would a monster have a service tag?" Eden said, "Because someone gave it one." Lysette looked at him.
 
-The discipline committee would want clean facts. The patrol office would want fewer facts. The city would want this to become a drunk story by morning.
+He met her gaze. Tired. Certain. She hated how much that certainty helped.
 
-Lysette was not giving them that.
+"Tag goes in seal," she said. Clara sealed it. Lysette wrote the number down twice.
 
-She opened the evidence locker and set out a tray.
+She held the tag to the lamp. The flood-service symbol was old, but the cut was not. Someone had used this recently. "Inner gate crew," Felix said. "That means keys. Or access."
 
-"Cloth first," she said.
+"Or stolen tags," Mira said. "Or both," Eden said. Lysette made a box in her notes.
 
-Eden brought the tin.
+*Access source unknown.* Unknown was a dangerous word. It meant the route could open from inside the city's own systems. She looked at the cloth again.
 
-Clara pulled on gloves and tapped her Item Vault Card. A small evidence kit came out: tongs, seal tags, a mana-lamp lens.
+"Clara, any heat?" Clara held the mana-lamp lens near it. "No. It takes heat. It doesn't give it." Ash-frost.
 
-"Careful," Lysette said.
+The same wrong cold from the route. Lysette's pen pressed harder. The city's normal crimes did not leave cold burns and borrowed voices.
 
-Clara nodded.
+She still wrote them down like crimes. Because if she wrote them like myths, no one would act. When the reports were done, the squad sagged.
 
-She opened the tin.
+The adrenaline had gone. What was left was bruise and shake. Clara handed out tea. Piers took his with both hands. "I would like to thank the rat for exposing the clue."
 
-The cloth inside was black, damp, and wrong. The edges looked burned, but the burn did not follow fire. It curled inward like paper touched by cold.
+"No," Mira said. Rowan drank and winced. "My leg hates stairs." "Then don't fight three monsters on stairs-adjacent terrain," Clara said.
 
-The room leaned in.
+"I'll try." Tomas stared into his cup. "It had my voice." The room stilled.
 
-Piers whispered, "I hate it."
+Lysette looked at him. "What?" Tomas swallowed. "When it came up the walk. Before the fire. It said my name. In my voice. It said *help me, Tomas*."
 
-"Useful contribution," Mira said.
+Piers went pale. Mira's fingers tightened around her cup. Felix looked at the sealed tag.
 
-Clara lifted the cloth with tongs.
+Eden's face went very still. Lysette felt cold spread through her ribs. Not just her.
 
-Something moved under it.
+Not just the dock worker. All of them. It was collecting.
 
-Piers screamed.
+She set her pen down. "Listen," she said. They looked at her.
 
-Tomas screamed because Piers screamed.
+Her team. Wet, bruised, too young for this, still here. "We report what we can prove," she said. "The attacks. The injuries. The residue. The tag. The voices." She paused.
 
-Rowan stood up too fast and hit his bad leg. "Ow."
+"And we do not carry this alone." Piers blinked. "Is that an emotional speech?" "It's an order."
 
-Mira grabbed a mop.
+Rowan nodded. "Good order." Clara's eyes softened. Mira looked away and muttered, "Fine."
 
-Lysette reached for her pistol.
+Felix gave a small nod. Tomas wiped his face. Eden said nothing.
 
-The thing skittered out.
+But he stayed. Lysette gathered the sealed evidence. "Go sleep," she said. "All of you. That's also an order."
 
-A rat.
+Piers stood. "I will sleep heroically." "Sleep quietly," Mira said. They filed out.
 
-A wet, normal, angry rat.
+At the door, Eden paused. "Lysette," he said. She looked up.
 
-It ran across the table, over Felix's map, and dove behind the bucket.
+He seemed to choose the words carefully. "You did well tonight." The simple thing hit harder than it should have.
 
-Silence.
+Lysette kept her voice level. "So did you." He nodded and left.
 
-Piers clutched his chest. "I saw my life."
+Lysette stood alone in the evidence room. The sealed tag sat under the mana lamp. A number.
 
-"It was a rat," Felix said.
+A line into Mawgate tunnel. She touched the edge of the table and let herself breathe. Her arm ached under the dressing. Her coat was still damp at the hem. She had spent mana she didn't have on the cordon shots and the run.
 
-"It was a fast rat."
+She could feel the cost now. A dull headache. Slow hands. The urge to sit down and not get up. She did not sit.
 
-Mira lowered the mop. "I'm still hitting something."
+She copied the tag number into the second ledger, then the third. Redundant copies. If one went missing, another would speak. She wrote the yard layout from memory while it was fresh. Chain post. Crane. Upper walk. Exit two by water.
 
-"Do not hit the evidence," Lysette said.
+The pen shook once. She tightened her grip. A supervisor was allowed to be tired.
 
-Mira looked at the mop. "This is evidence of my fear."
+A supervisor was not allowed to be vague. When the copies were done, she boxed the sealed tin, signed the custody line, and locked the cabinet. The key went into her pocket.
 
-Lysette almost smiled.
+She looked at the empty table. Tonight they had all come back. That should have been enough.
 
-Almost.
+She remembered her own voice coming out of the water. *Eden, please.* Her skin crawled.
 
-Clara exhaled and looked back at the tray.
+She picked up the pen and wrote one more line in the report. *Target can mimic squad voices.* She underlined it.
 
-"There's something else," she said.
+Once. Hard. Then she turned off the lamp, stood in the dark for one breath, and went to make sure the kids had actually gone to sleep.
 
-Lysette came closer.
+The corridor outside the evidence room was quiet. Hallowcrest after midnight had a different sound. No bells. No boots in drills. Just old pipes and the soft hum of mana lamps. Lysette walked the dorm wing anyway.
 
-Under where the rat had been sat a small metal tag.
+Piers and Tomas were in the common room, both asleep sitting up. Piers had a blanket over his head. Tomas had fallen sideways into Piers's shoulder. The kettle on the table was cold. Mira had left a note beside it.
 
-Round. Rusted. Stamped.
+*If you drink this it is poison now. - M* Lysette moved the kettle. In the boys' infirmary bay, Rowan was on a cot with his leg elevated. Clara sat in the chair beside him, asleep with her chin in her hand.
 
-Lysette picked it up with tongs.
+Lysette looked at them. Rowan snored once. Clara did not wake.
 
-A number.
+Lysette took another blanket and put it over Clara. She did not make it a moment. She made it practical.
 
-And a symbol.
+People recovered better when warm. Felix was awake in the study room, rifle case open, cleaning [Nera] with slow careful movements. "You're supposed to be asleep," Lysette said.
 
-Not city patrol.
+"So are you," he replied. She almost argued. He was right.
 
-Not school.
+"Ten minutes," she said. "Fifteen," he countered. "Ten."
 
-An old flood-service mark.
+Felix nodded. He would probably take twenty. Lysette let him.
 
-Mawgate tunnel line.
+At the end of the hall, Eden's door was closed. A line of light showed under it. Lysette stopped.
 
-The room went quiet again.
+She could knock. She could ask what he had heard before tonight. She could ask why the borrowed thing knew exactly how to use her voice on him.
 
-This time no one screamed.
+She raised her hand. Then lowered it. Not tonight.
 
-It was worse.
+Not with him behind a door and her anger too close to the surface. She knocked once anyway. "Sleep," she said.
 
-Felix leaned in. "That's a service tag."
+A pause. "I am," Eden's voice came. Liar.
 
-Mira nodded. "Inner gate crew. Old system."
+"Try harder," she said. Another pause. "Yes, supervisor."
 
-Rowan frowned. "Why would a monster have a service tag?"
+Lysette stood there one second longer. Then she walked back to her own room. The evidence was locked.
 
-Eden said, "Because someone gave it one."
+The squad was alive. The questions could wait until morning. She lay down without changing out of her shirt and stared at the ceiling.
 
-Lysette looked at him.
+The river sound stayed in her ears. When sleep came, it came thin. Before dawn she woke to a knock.
 
-He met her gaze.
+For one bad heartbeat she thought of water and her own voice. Then Clara's voice came through the door. "Lysette? It's morning meds."
 
-Tired. Certain.
+Real voice. Real Clara. Lysette sat up. "Come in."
 
-She hated how much that certainty helped.
+Clara entered with a tray and tired eyes. "You didn't sleep," Clara said. "I slept."
 
-"Tag goes in seal," she said.
+"That's your Eden answer." Lysette almost smiled. "Don't compare me to him." Clara set the tray down. "Drink. Then eat. Then check the evidence lock before you ask your brain to work."
 
-Clara sealed it.
+Lysette obeyed in order. The tea was bitter. The bread was dry.
 
-Lysette wrote the number down twice.
+Both helped. Clara changed her dressing in silence. "How's Rowan?" Lysette asked.
 
-She held the tag to the lamp.
+"Stubborn. Healing. He tried to stand on his bad leg to get water." "Of course he did." "I told him if he did it again I'd tie him to the cot."
 
-The flood-service symbol was old, but the cut was not. Someone had used this recently.
+Lysette nodded. "Good medicine." Clara smiled faintly. At the window, Norhaven was grey and wet. The river district would still be there. The gate would still be there.
 
-"Inner gate crew," Felix said. "That means keys. Or access."
+So would the questions. Lysette stood, put on her coat, and checked the key in her pocket. "Back to work," she said.
 
-"Or stolen tags," Mira said.
+Clara walked with her. In the hall, Piers was trying to explain to Tomas that rats could be brave. Tomas looked unconvinced.
 
-"Or both," Eden said.
+Mira passed them with a mug and said, "If the rat joins Squad Nine I'm leaving." Normal noise. Fragile.
 
-Lysette made a box in her notes.
+Lysette held it for one breath. Then she went to the evidence room. The evidence cabinet was still locked.
 
-*Access source unknown.*
+Good. Lysette opened it, checked the seals, and wrote the morning status. Tin intact.
 
-Unknown was a dangerous word. It meant the route could open from inside the city's own systems.
+Tag intact. Cloth residue dry. No tampering.
 
-She looked at the cloth again.
+The simple words steadied her. She brought the file to the committee office and laid out the next steps. Patrol request. Gate watch. Civilian warning through clinic channels. No public panic.
 
-"Clara, any heat?"
+Mira arrived with fresh copies of the map. Felix brought the timeline. Clara brought the injury list. Eden came last. He looked like he had slept even less than she had.
 
-Clara held the mana-lamp lens near it. "No. It takes heat. It doesn't give it."
+Lysette handed him a cup. He looked at it. "Drink," she said.
 
-Ash-frost.
+He drank. For now, that was enough. The work went on.
 
-The same wrong cold from the route.
+The next report was worse. It came by patrol runner just after breakfast: two dock workers missing from the lower weir, one found wandering with no memory of his own name. Lysette read it once.
 
-Lysette's pen pressed harder.
+Then again. The room was too quiet. Felix set his cup down. "Same pattern."
 
-The city's normal crimes did not leave cold burns and borrowed voices.
+Clara closed her eyes for a moment. "I need to go to the clinic." "Go," Lysette said. "Take Piers and Tomas. No one goes alone." Piers saluted. "Escort duty."
 
-She still wrote them down like crimes.
+Tomas nodded. "We'll be careful." Mira tapped the map. "If the lower weir is active, the route is moving in daylight now." That changed everything.
 
-Because if she wrote them like myths, no one would act.
+Night had rules. Daylight made people careless. Eden looked at the report.
 
-When the reports were done, the squad sagged.
+Two missing. One empty. The thing was feeding.
 
-The adrenaline had gone. What was left was bruise and shake.
+He kept his face still. Lysette gave orders. Felix to maintenance office.
 
-Clara handed out tea.
+Mira to map updates. Eden with her to patrol liaison. Rowan would stay in infirmary if Clara tied him down.
 
-Piers took his with both hands. "I would like to thank the rat for exposing the clue."
+Clara said, "I will tie him down." From the hall, Rowan's voice came: "I heard that!" "Good!" Clara shouted back.
 
-"No," Mira said.
+The normal shout almost broke Lysette. Almost. She picked up the file.
 
-Rowan drank and winced. "My leg hates stairs."
+The city could pretend this was small. She had seen the water. It was not small.
 
-"Then don't fight three monsters on stairs-adjacent terrain," Clara said.
+As they left, Mira pressed a folded copy of the list into Lysette's hand. "Backup," she said. Lysette nodded.
 
-"I'll try."
+Backup mattered. Paper mattered. People mattered more.
 
-Tomas stared into his cup. "It had my voice."
+She looked at her squad. Tired. Bruised. Young. Still showing up.
 
-The room stilled.
-
-Lysette looked at him.
-
-"What?"
-
-Tomas swallowed. "When it came up the walk. Before the fire. It said my name. In my voice. It said *help me, Tomas*."
-
-Piers went pale.
-
-Mira's fingers tightened around her cup.
-
-Felix looked at the sealed tag.
-
-Eden's face went very still.
-
-Lysette felt cold spread through her ribs.
-
-Not just her.
-
-Not just the dock worker.
-
-All of them.
-
-It was collecting.
-
-She set her pen down.
-
-"Listen," she said.
-
-They looked at her.
-
-Her team. Wet, bruised, too young for this, still here.
-
-"We report what we can prove," she said. "The attacks. The injuries. The residue. The tag. The voices."
-
-She paused.
-
-"And we do not carry this alone."
-
-Piers blinked. "Is that an emotional speech?"
-
-"It's an order."
-
-Rowan nodded. "Good order."
-
-Clara's eyes softened.
-
-Mira looked away and muttered, "Fine."
-
-Felix gave a small nod.
-
-Tomas wiped his face.
-
-Eden said nothing.
-
-But he stayed.
-
-Lysette gathered the sealed evidence.
-
-"Go sleep," she said. "All of you. That's also an order."
-
-Piers stood. "I will sleep heroically."
-
-"Sleep quietly," Mira said.
-
-They filed out.
-
-At the door, Eden paused.
-
-"Lysette," he said.
-
-She looked up.
-
-He seemed to choose the words carefully.
-
-"You did well tonight."
-
-The simple thing hit harder than it should have.
-
-Lysette kept her voice level.
-
-"So did you."
-
-He nodded and left.
-
-Lysette stood alone in the evidence room.
-
-The sealed tag sat under the mana lamp.
-
-A number.
-
-A line into Mawgate tunnel.
-
-She touched the edge of the table and let herself breathe.
-
-Her arm ached under the dressing. Her coat was still damp at the hem. She had spent mana she didn't have on the cordon shots and the run.
-
-She could feel the cost now.
-
-A dull headache. Slow hands. The urge to sit down and not get up.
-
-She did not sit.
-
-She copied the tag number into the second ledger, then the third. Redundant copies. If one went missing, another would speak.
-
-She wrote the yard layout from memory while it was fresh. Chain post. Crane. Upper walk. Exit two by water.
-
-The pen shook once.
-
-She tightened her grip.
-
-A supervisor was allowed to be tired.
-
-A supervisor was not allowed to be vague.
-
-When the copies were done, she boxed the sealed tin, signed the custody line, and locked the cabinet.
-
-The key went into her pocket.
-
-She looked at the empty table.
-
-Tonight they had all come back.
-
-That should have been enough.
-
-She remembered her own voice coming out of the water.
-
-*Eden, please.*
-
-Her skin crawled.
-
-She picked up the pen and wrote one more line in the report.
-
-*Target can mimic squad voices.*
-
-She underlined it.
-
-Once.
-
-Hard.
-
-Then she turned off the lamp, stood in the dark for one breath, and went to make sure the kids had actually gone to sleep.
-
-The corridor outside the evidence room was quiet.
-
-Hallowcrest after midnight had a different sound. No bells. No boots in drills. Just old pipes and the soft hum of mana lamps.
-
-Lysette walked the dorm wing anyway.
-
-Piers and Tomas were in the common room, both asleep sitting up. Piers had a blanket over his head. Tomas had fallen sideways into Piers's shoulder.
-
-The kettle on the table was cold.
-
-Mira had left a note beside it.
-
-*If you drink this it is poison now. - M*
-
-Lysette moved the kettle.
-
-In the boys' infirmary bay, Rowan was on a cot with his leg elevated. Clara sat in the chair beside him, asleep with her chin in her hand.
-
-Lysette looked at them.
-
-Rowan snored once.
-
-Clara did not wake.
-
-Lysette took another blanket and put it over Clara.
-
-She did not make it a moment.
-
-She made it practical.
-
-People recovered better when warm.
-
-Felix was awake in the study room, rifle case open, cleaning [Nera] with slow careful movements.
-
-"You're supposed to be asleep," Lysette said.
-
-"So are you," he replied.
-
-She almost argued.
-
-He was right.
-
-"Ten minutes," she said.
-
-"Fifteen," he countered.
-
-"Ten."
-
-Felix nodded.
-
-He would probably take twenty.
-
-Lysette let him.
-
-At the end of the hall, Eden's door was closed.
-
-A line of light showed under it.
-
-Lysette stopped.
-
-She could knock.
-
-She could ask what he had heard before tonight.
-
-She could ask why the borrowed thing knew exactly how to use her voice on him.
-
-She raised her hand.
-
-Then lowered it.
-
-Not tonight.
-
-Not with him behind a door and her anger too close to the surface.
-
-She knocked once anyway.
-
-"Sleep," she said.
-
-A pause.
-
-"I am," Eden's voice came.
-
-Liar.
-
-"Try harder," she said.
-
-Another pause.
-
-"Yes, supervisor."
-
-Lysette stood there one second longer.
-
-Then she walked back to her own room.
-
-The evidence was locked.
-
-The squad was alive.
-
-The questions could wait until morning.
-
-She lay down without changing out of her shirt and stared at the ceiling.
-
-The river sound stayed in her ears.
-
-When sleep came, it came thin.
-
-Before dawn she woke to a knock.
-
-For one bad heartbeat she thought of water and her own voice.
-
-Then Clara's voice came through the door.
-
-"Lysette? It's morning meds."
-
-Real voice.
-
-Real Clara.
-
-Lysette sat up. "Come in."
-
-Clara entered with a tray and tired eyes.
-
-"You didn't sleep," Clara said.
-
-"I slept."
-
-"That's your Eden answer."
-
-Lysette almost smiled. "Don't compare me to him."
-
-Clara set the tray down. "Drink. Then eat. Then check the evidence lock before you ask your brain to work."
-
-Lysette obeyed in order.
-
-The tea was bitter.
-
-The bread was dry.
-
-Both helped.
-
-Clara changed her dressing in silence.
-
-"How's Rowan?" Lysette asked.
-
-"Stubborn. Healing. He tried to stand on his bad leg to get water."
-
-"Of course he did."
-
-"I told him if he did it again I'd tie him to the cot."
-
-Lysette nodded. "Good medicine."
-
-Clara smiled faintly.
-
-At the window, Norhaven was grey and wet. The river district would still be there. The gate would still be there.
-
-So would the questions.
-
-Lysette stood, put on her coat, and checked the key in her pocket.
-
-"Back to work," she said.
-
-Clara walked with her.
-
-In the hall, Piers was trying to explain to Tomas that rats could be brave.
-
-Tomas looked unconvinced.
-
-Mira passed them with a mug and said, "If the rat joins Squad Nine I'm leaving."
-
-Normal noise.
-
-Fragile.
-
-Lysette held it for one breath.
-
-Then she went to the evidence room.
-
-The evidence cabinet was still locked.
-
-Good.
-
-Lysette opened it, checked the seals, and wrote the morning status.
-
-Tin intact.
-
-Tag intact.
-
-Cloth residue dry.
-
-No tampering.
-
-The simple words steadied her.
-
-She brought the file to the committee office and laid out the next steps.
-
-Patrol request. Gate watch. Civilian warning through clinic channels. No public panic.
-
-Mira arrived with fresh copies of the map. Felix brought the timeline. Clara brought the injury list.
-
-Eden came last.
-
-He looked like he had slept even less than she had.
-
-Lysette handed him a cup.
-
-He looked at it.
-
-"Drink," she said.
-
-He drank.
-
-For now, that was enough.
-
-The work went on.
-
-The next report was worse.
-
-It came by patrol runner just after breakfast: two dock workers missing from the lower weir, one found wandering with no memory of his own name.
-
-Lysette read it once.
-
-Then again.
-
-The room was too quiet.
-
-Felix set his cup down. "Same pattern."
-
-Clara closed her eyes for a moment. "I need to go to the clinic."
-
-"Go," Lysette said. "Take Piers and Tomas. No one goes alone."
-
-Piers saluted. "Escort duty."
-
-Tomas nodded. "We'll be careful."
-
-Mira tapped the map. "If the lower weir is active, the route is moving in daylight now."
-
-That changed everything.
-
-Night had rules.
-
-Daylight made people careless.
-
-Eden looked at the report.
-
-Two missing.
-
-One empty.
-
-The thing was feeding.
-
-He kept his face still.
-
-Lysette gave orders.
-
-Felix to maintenance office.
-
-Mira to map updates.
-
-Eden with her to patrol liaison.
-
-Rowan would stay in infirmary if Clara tied him down.
-
-Clara said, "I will tie him down."
-
-From the hall, Rowan's voice came: "I heard that!"
-
-"Good!" Clara shouted back.
-
-The normal shout almost broke Lysette.
-
-Almost.
-
-She picked up the file.
-
-The city could pretend this was small.
-
-She had seen the water.
-
-It was not small.
-
-As they left, Mira pressed a folded copy of the list into Lysette's hand.
-
-"Backup," she said.
-
-Lysette nodded.
-
-Backup mattered.
-
-Paper mattered.
-
-People mattered more.
-
-She looked at her squad.
-
-Tired. Bruised. Young.
-
-Still showing up.
-
-"Move," she said.
-
-And they moved.
+"Move," she said. And they moved.
 
 Lysette took one last look at the cabinet before leaving the office. Locked. Tagged. Real. The city could ignore a story. It was harder to ignore a number. She would give them numbers until someone choked on them. Then she would give them more.
 

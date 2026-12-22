@@ -1,1569 +1,525 @@
 # Chapter 47: Gate Cost
 
-Lysette counted the damage.
+Lysette counted the damage. Not the stone. The people.
 
-Not the stone.
+Sera: leg wound, infection risk, malnutrition, shock. Rowan: split knuckles, shoulder strain. Eden: cut arm, bruised ribs, exhaustion.
 
-The people.
+Clara: hand cut, smoke strain. Felix: burned palm, spent coils. Mira: no sleep.
 
-Sera: leg wound, infection risk, malnutrition, shock.
+Tomas: bruised shoulder. Piers: bruised everything. Lysette: a headache that felt like a nail.
 
-Rowan: split knuckles, shoulder strain.
+She wrote it down. The cost. She hated costs.
 
-Eden: cut arm, bruised ribs, exhaustion.
+The patrol office finally sent someone. A captain. Two days late.
 
-Clara: hand cut, smoke strain.
+He sat in the committee room and looked at the file. The photos. The names.
 
-Felix: burned palm, spent coils.
+The medical report. Sera's statement. He frowned.
 
-Mira: no sleep.
+"This is serious." Lysette stared. Mira made a sound.
 
-Tomas: bruised shoulder.
+Felix looked at the ceiling. "Yes," Lysette said. "It is." "We'll need to verify."
 
-Piers: bruised everything.
+"The photos are verified." "The location is restricted." "The location is under the school."
 
-Lysette: a headache that felt like a nail.
+The captain shifted. "That complicates things." Lysette smiled.
 
-She wrote it down.
+It was not a nice smile. "Then uncomplicated them." The captain left with the file.
 
-The cost.
+He promised a team. Lysette did not believe him. She went to the clinic.
 
-She hated costs.
+Sera was eating soup. Mira was reading. Clara was changing bandages.
 
-The patrol office finally sent someone.
+Rowan was asleep in a chair. Eden was gone. Of course.
 
-A captain.
+Lysette found him at the chapel. He was looking at the hatch. "Don't," she said.
 
-Two days late.
+"I wasn't." "You were." He didn't deny it.
 
-He sat in the committee room and looked at the file.
+She sat beside him. "The captain came." "And?"
 
-The photos.
+"He'll do nothing." Eden nodded. "Then we do it."
 
-The names.
+"Yes." They sat in silence. The hatch was chained.
 
-The medical report.
+The stone was quiet. Lysette thought of the names. One hundred and twelve.
 
-Sera's statement.
+She thought of Sera's voice. *It eats names.* She thought of her own name on the paper.
 
-He frowned.
+Lysette Hollen. She had always liked her name. Now it felt like a target.
 
-"This is serious."
+Eden said, "I'm sorry." She looked at him. "For what?"
 
-Lysette stared.
+"For going alone. For not telling you sooner. For making this harder." Lysette looked at the hatch. "Yes," she said. "That was stupid."
 
-Mira made a sound.
+He nodded. She sighed. "Don't do it again."
 
-Felix looked at the ceiling.
+"I'll try." "Better." She stood.
 
-"Yes," Lysette said. "It is."
+"Come on. Clara will yell if you skip food." Eden stood. "She's scary."
 
-"We'll need to verify."
+"Yes." They walked back. The squad was in the clinic.
 
-"The photos are verified."
+Piers was feeding Rowan soup while Rowan slept. It was going badly. Tomas was trying to help.
 
-"The location is restricted."
+Worse. Mira was laughing. Sera was laughing.
 
-"The location is under the school."
+Clara was yelling. Felix was filming with his eyes. Lysette stopped in the doorway.
 
-The captain shifted.
+This was the cost. And the reason. She stepped in.
 
-"That complicates things."
+"Eat," she said. Eden ate. The room was loud.
 
-Lysette smiled.
+Alive. She let it be. The captain returned that evening.
 
-It was not a nice smile.
+He brought two guards. Not a team. Two.
 
-"Then uncomplicated them."
+Lysette stared at him. "That's it?" "That's what I can spare."
 
-The captain left with the file.
+Mira laughed. It was not funny. Lysette dismissed the guards to the chapel yard.
 
-He promised a team.
+At least they were bodies. She went back to the committee room. The squad was there.
 
-Lysette did not believe him.
+Sera too, on a chair with her leg up. Mira had given her a bell. "For emergencies," Mira said.
 
-She went to the clinic.
+Piers said, "If you ring it I will cry." Sera rang it. Piers cried.
 
-Sera was eating soup.
+Tomas patted him. Felix almost smiled. Clara checked Sera's leg.
 
-Mira was reading.
+Better. Still bad. Rowan sat on the floor by Sera's chair.
 
-Clara was changing bandages.
+Guarding. Eden stood at the window. Lysette looked at them.
 
-Rowan was asleep in a chair.
+Her squad. Her mess. "The captain gave us two guards," she said.
 
-Eden was gone.
+Booing. From Piers. Mira threw a paper ball.
 
-Of course.
+Lysette let them. Then she said, "We go tonight anyway." Silence.
 
-Lysette found him at the chapel.
+Sera spoke. "Take me with you." "No," everyone said.
 
-He was looking at the hatch.
+Sera glared. "I know the hall." Mira knelt in front of her.
 
-"Don't," she said.
+"You know the way out. That's what you gave us. That's enough." Sera's eyes filled. She hated it.
 
-"I wasn't."
+She nodded. "Bring them back." Mira took her hand.
 
-"You were."
+"I will." Lysette looked at Eden. He was quiet.
 
-He didn't deny it.
+Too quiet. "Eden." He looked at her.
 
-She sat beside him.
+"Stay with us." "Yes." "Mean it."
 
-"The captain came."
+He held her gaze. "Yes." She believed him.
 
-"And?"
+Mostly. That would have to do. The cost was already high.
 
-"He'll do nothing."
+She would not pay more if she could help it. She looked at the map. The mouth.
 
-Eden nodded.
+The names. The door. Tomorrow the city might help.
 
-"Then we do it."
+Tonight it was them. Lysette picked up her pistol. "Check gear," she said.
 
-"Yes."
+The squad moved. A machine made of tired kids and bad jokes. She loved them.
 
-They sat in silence.
+She would never say it. She didn't need to. Mira looked at her and nodded.
 
-The hatch was chained.
+She knew. The night before the joint operation, Lysette couldn't rest. She walked the chapel yard.
 
-The stone was quiet.
+The guards were smoking. Bored. She envied them.
 
-Lysette thought of the names.
+Eden came out. "You're counting again," he said. "How do you know?"
 
-One hundred and twelve.
+"Your lips move." She stopped. Annoying.
 
-She thought of Sera's voice.
+"Go to bed." "You first." They stood.
 
-*It eats names.*
+The chapel loomed. "Do you think we can close it?" she asked. Eden thought.
 
-She thought of her own name on the paper.
+"The gate?" "Yes." "I think we can hurt it."
 
-Lysette Hollen.
+"Not the same." "No." Lysette looked at the hatch.
 
-She had always liked her name.
+"Then we hurt it." Eden nodded. Mira came out with a blanket.
 
-Now it felt like a target.
+"You two look tragic." "Thanks," Lysette said. Mira threw the blanket at them.
 
-Eden said, "I'm sorry."
+"Sleep. Both of you." She left. Lysette looked at the blanket.
 
-She looked at him.
+Eden took it. Split it. Gave her half.
 
-"For what?"
+They sat on the chapel step. Not touching. Close.
 
-"For going alone. For not telling you sooner. For making this harder."
+The night was cold. The city slept. Tomorrow would be bad.
 
-Lysette looked at the hatch.
+Lysette closed her eyes. "Don't die," she said. "You too."
 
-"Yes," she said. "That was stupid."
+It was not a plan. It was enough. Morning came.
 
-He nodded.
+The patrol arrived. Helmets. Guns. Orders. The captain looked at Lysette.
 
-She sighed.
+"Students stay back." Lysette smiled. "Of course."
 
-"Don't do it again."
+Mira, behind her, had her bag. Clara had her case. Rowan had his shield.
 
-"I'll try."
+Felix had [Nera]. Tomas had rope. Piers had sand.
 
-"Better."
+Eden had nothing. Which meant he had everything. The captain did not notice.
 
-She stood.
+The hatch opened. The patrol went down. Lysette waited.
 
-"Come on. Clara will yell if you skip food."
+Counted. Twenty breaths. Then.
 
-Eden stood.
+"Go," she said. The squad moved. Into the dark.
 
-"She's scary."
+Again. The joint operation went wrong at noon. Not midnight.
 
-"Yes."
+Noon. Because the captain moved early. Lysette heard the bells.
 
-They walked back.
+Not school bells. Alarm bells. She ran.
 
-The squad was in the clinic.
+The squad ran. The chapel yard was chaos. Patrol guards. Smoke. Screaming.
 
-Piers was feeding Rowan soup while Rowan slept.
+The captain stumbled out of the drain. Blood on his face. "They took Jori."
 
-It was going badly.
+Lysette grabbed him. "Who?" "My man. The hall. It pulled him."
 
-Tomas was trying to help.
+Eden was already at the grate. Lysette shouted. "Eden!"
 
-Worse.
+He stopped. Looked back. The look on his face.
 
-Mira was laughing.
+Not fear. Guilt. "With us," Lysette said.
 
-Sera was laughing.
+He nodded. The squad went in. Not planned.
 
-Clara was yelling.
+Not clean. But now. Rowan first.
 
-Felix was filming with his eyes.
+Eden. Lysette. Felix.
 
-Lysette stopped in the doorway.
+Mira. Clara. Tomas.
 
-This was the cost.
+Piers last. The hall was awake. Voices everywhere.
 
-And the reason.
+The patrol man, Jori, was on the ground. A borrowed face over him. Rowan hit it.
 
-She stepped in.
+Shield. The thing broke. Jori screamed.
 
-"Eat," she said.
+Clara dropped to him. "Alive!" "Move him!"
 
-Eden ate.
+Rowan lifted. Jori's leg was mangled. Clara wrapped.
 
-The room was loud.
+Fast. "Go!" More faces.
 
-Alive.
+Six. Seven. The hall breathed.
 
-She let it be.
+Names. Lysette fired. Felix fired.
 
-The captain returned that evening.
+Eden cut. Rowan blocked. Mira dragged Jori's arm.
 
-He brought two guards.
+Clara held the leg. Piers threw sand. Tomas held rope.
 
-Not a team.
+Chaos. A face grabbed Mira. Mira screamed.
 
-Two.
+Eden turned. He slammed into it. They fell.
 
-Lysette stared at him.
+The face bit his shoulder. Eden stabbed. Black blood.
 
-"That's it?"
+The thing held. Lysette shot it. Point blank.
 
-"That's what I can spare."
+It dropped. Eden got up. Bleeding.
 
-Mira laughed.
+"Fine," he said. "Not fine!" "Later!"
 
-It was not funny.
+They ran. The crawl. The drain.
 
-Lysette dismissed the guards to the chapel yard.
+The grate. Light. They came out.
 
-At least they were bodies.
+Jori alive. Barely. The captain on his knees.
 
-She went back to the committee room.
+Clara shouting for medics. Rowan covered in black blood. Eden bleeding.
 
-The squad was there.
+Lysette shaking. Mira crying. Piers throwing up.
 
-Sera too, on a chair with her leg up.
+Tomas holding the rope like a lifeline. Felix spent. The yard was a mess.
 
-Mira had given her a bell.
+But Jori was alive. Lysette looked at the captain. "Now do you understand?"
 
-"For emergencies," Mira said.
+He nodded. Couldn't speak. Good.
 
-Piers said, "If you ring it I will cry."
+She turned to her squad. "Clinic. Now." They moved.
 
-Sera rang it.
+Broken. Alive. Again.
 
-Piers cried.
+The cost kept rising. So did the count. Two back.
 
-Tomas patted him.
+One patrol saved. How many left? Lysette looked at the grate.
 
-Felix almost smiled.
+Too many. She would come back. That was not a choice anymore.
 
-Clara checked Sera's leg.
+It was a debt. The debrief room smelled like dust. The captain sat.
 
-Better.
+Lysette stood. Mira put the photos down. Clara put the medical reports.
 
-Still bad.
+Felix put the relay. Eden put nothing. He said nothing.
 
-Rowan sat on the floor by Sera's chair.
+But he was there. The captain looked at everything. The gate.
 
-Guarding.
+The names. The ring. The relay.
 
-Eden stood at the window.
+"Corvine," he said. Lysette nodded. "That's dangerous."
 
-Lysette looked at them.
+"Yes." "Politically." Lysette stared.
 
-Her squad.
+"The children under the school are also dangerous. For the children." The captain winced. He picked up the photo.
 
-Her mess.
+The hall. The names. He put it down.
 
-"The captain gave us two guards," she said.
+"I'll take it up." "Today." "Today."
 
-Booing.
+Lysette left. Outside, the squad waited. Mira asked.
 
-From Piers.
+"Today?" "Today." No one cheered.
 
-Mira threw a paper ball.
+They had heard today before. But the captain had seen the hall. That changed him.
 
-Lysette let them.
+Maybe. Eden walked beside Lysette. "He's scared," Eden said.
 
-Then she said, "We go tonight anyway."
+"Good." "Scared people make bad moves." Lysette looked at him.
 
-Silence.
+"Then we make ours." Eden nodded. They went to the yard.
 
-Sera spoke.
+The crater was still there. Stone and mud. The hatch gone.
 
-"Take me with you."
+The gate sealed. Workers were filling it. Iron. Stone. Salt.
 
-"No," everyone said.
+Old methods. Mira asked a worker. "Will that hold?"
 
-Sera glared.
+The worker shrugged. "It holds what it holds." Not helpful.
 
-"I know the hall."
+Mira wrote it down anyway. Piers brought lunch. Bread.
 
-Mira knelt in front of her.
+Cheese. No sand. Progress.
 
-"You know the way out. That's what you gave us. That's enough."
+They ate in the yard. Watching workers close a monster hole. Normal day.
 
-Sera's eyes filled.
+Tomas said, "Do you think it's over?" No one answered. Sera looked at the sealed stone.
 
-She hated it.
+"It doesn't feel over." Eden nodded. The pressure was gone.
 
-She nodded.
+But not dead. He knew the difference. Lysette knew he knew.
 
-"Bring them back."
+She said, "Then we stay ready." Rowan nodded. Clara nodded.
 
-Mira took her hand.
+Felix nodded. Mira nodded. Tomas nodded.
 
-"I will."
+Piers nodded. Sera nodded. Bran and Lila nodded.
 
-Lysette looked at Eden.
+Hanna, from the bench, nodded. A whole room of survivors and tired students. Lysette looked at them.
 
-He was quiet.
+Not enough. Still here. Eden touched his burned hand.
 
-Too quiet.
+The mark had cracked. His mana had answered. He had used too much.
 
-"Eden."
+The cost was in his bones. He hid it. Lysette saw.
 
-He looked at her.
+Of course. "Rest," she said. He nodded.
 
-"Stay with us."
+He didn't. He watched the workers. The stone.
 
-"Yes."
+The closure. The dark below. Closed.
 
-"Mean it."
+For now. He would be ready when it opened. Because it would.
 
-He held her gaze.
+Mouths like that didn't forget. The next day the captain brought ten men. Real men.
 
-"Yes."
+Helmets. Ropes. Lanterns.
 
-She believed him.
+Lysette briefed them. No names. No shouting.
 
-Mostly.
+Follow chalk. If you hear your voice, stop. The captain nodded.
 
-That would have to do.
+Pale. But here. The squad stood behind.
 
-The cost was already high.
+Not allowed. Officially. Lysette looked at the captain.
 
-She would not pay more if she could help it.
+"We go to the first chamber. You watch the exit." He opened his mouth. She looked at him.
 
-She looked at the map.
+He closed it. The squad went in. Ten men.
 
-The mouth.
+Eight students. One mission. The hall was different.
 
-The names.
+Quieter. The mark was cracked. The pressure weak.
 
-The door.
+Eden felt it. "Hurt," he said. "Good," Rowan said.
 
-Tomorrow the city might help.
+They moved. Chalk marks. Mira's arrows.
 
-Tonight it was them.
+Chamber one. Empty. Chamber two.
 
-Lysette picked up her pistol.
+A voice. "I can hear you." Lysette stopped.
 
-"Check gear," she said.
+"Code. Favorite food." A pause. "Potatoes. Too many potatoes."
 
-The squad moved.
+Tomas laughed. Sobbing. "I know him. Jori's friend. Dalen."
 
-A machine made of tired kids and bad jokes.
+Dalen. A name. Mira wrote.
 
-She loved them.
+Rowan broke the wall. A boy came out. Sixteen.
 
-She would never say it.
+Maybe. Bruised. Alive.
 
-She didn't need to.
+Dalen. He collapsed. Clara caught him.
 
-Mira looked at her and nodded.
+"Out." They moved. Another voice.
 
-She knew.
+"Is someone there?" Mira's heart. Another.
 
-The night before the joint operation, Lysette couldn't rest.
+"Name?" "Nia." "Code. What do you see?"
 
-She walked the chapel yard.
+"Dark. I see dark. But I remember the bakery sign. Red." Real. Mira marked.
 
-The guards were smoking.
+Rowan broke. A girl. Young.
 
-Bored.
+Alive. Nia. Two more.
 
-She envied them.
+The hall stirred. Faces woke. "Go!" Felix shouted.
 
-Eden came out.
+The patrol held. Shots. Noise.
 
-"You're counting again," he said.
+Smoke. The squad ran. Dalen.
 
-"How do you know?"
+Nia. Out. Grate.
 
-"Your lips move."
+Light. Air. Dalen vomited.
 
-She stopped.
+Nia cried. Clara worked. Lysette counted.
 
-Annoying.
+All there. Two more. Mira crossed them.
 
-"Go to bed."
+Nine. The captain looked at the kids. He looked at Lysette.
 
-"You first."
+"Again tomorrow." Lysette nodded. "Again."
 
-They stood.
+The closure was not the end. The work was. One at a time.
 
-The chapel loomed.
+Mira wrote. *9 back.* Her hand shook.
 
-"Do you think we can close it?" she asked.
+She wrote it anyway. Dalen and Nia recovered in the clinic. Dalen asked for potatoes.
 
-Eden thought.
+Clara gave him potatoes. He cried. Nia asked for a window.
 
-"The gate?"
+Mira opened it. The bakery sign was red across the street. Nia stared.
 
-"Yes."
+"It's real." "It's real," Mira said. Nia cried.
 
-"I think we can hurt it."
+Mira sat with her. No words. Just there.
 
-"Not the same."
+That night the squad met. Lysette. "We're not done."
 
-"No."
+No one thought they were. "Gate is sealed. Patrol is in. But the man with the ring is out there. Vespera says her cousin Varin is missing." Varin.
 
-Lysette looked at the hatch.
+The name. Ring man. Mira wrote it.
 
-"Then we hurt it."
+*Varin Corvine. Ring. Ink smell. Gate mark.* Felix said, "I'll track the relay purchases." Clara said, "I'll watch for memory cases."
 
-Eden nodded.
+Rowan said, "I'll hit him." "No," Lysette said. "Lightly."
 
-Mira came out with a blanket.
+"No." Eden said, "I'll find him." Lysette looked at him.
 
-"You two look tragic."
+"With us." Eden held. "With us."
 
-"Thanks," Lysette said.
+Mira nodded. Progress. Piers said, "I can make a wanted poster."
 
-Mira threw the blanket at them.
+"Absolutely not." Tomas said, "I can file reports." "Yes."
 
-"Sleep. Both of you."
+Sera said, "I can identify his voice." Lysette softened. "From safety."
 
-She left.
+"From safety." Bran and Lila listened. Lila said, "He hummed."
 
-Lysette looked at the blanket.
+Everyone looked. "Hummed what?" Lila hummed.
 
-Eden took it.
+Low. Old. A chapel tune.
 
-Split it.
+Mira's skin went cold. The chapel. Lysette wrote.
 
-Gave her half.
+*Chapel tune. Access to chapel.* The circle got smaller. Eden stood.
 
-They sat on the chapel step.
+"I know the chapel." "Everyone knows the chapel." "I know the back rooms."
 
-Not touching.
+Lysette looked at him. He looked away. Secrets.
 
-Close.
+Always. But useful. "Show us," Lysette said.
 
-The night was cold.
+"Tomorrow." "Tomorrow." The squad broke.
 
-The city slept.
+Mira stayed. She drew Varin's ring. Circle. Line.
 
-Tomorrow would be bad.
+She crossed it. Not yet. Soon.
 
-Lysette closed her eyes.
+She slept on the table. Again. Eden put a coat on her.
 
-"Don't die," she said.
+Again. She didn't wake. The board watched.
 
-"You too."
+Nine names back. One man to find. The work went on.
 
-It was not a plan.
+The rescues changed the school. People saw Dalen. People saw Nia.
 
-It was enough.
+They saw children come out of the drain. The story broke. Not the full story.
 
-Morning came.
+Enough. Parents came. The mayor came.
 
-The patrol arrived.
+The captain got more men. Lysette got a meeting. She brought the board.
 
-Helmets. Guns. Orders.
+Twelve names. Crossed. The mayor looked.
 
-The captain looked at Lysette.
+"Children?" "Yes." He sat.
 
-"Students stay back."
+"How long?" "Years." He closed his eyes.
 
-Lysette smiled.
+Lysette waited. He opened them. "Whatever you need."
 
-"Of course."
+Finally. Lysette gave him a list. Men. Lanterns. Medics. Barrier stone.
 
-Mira, behind her, had her bag.
+He nodded. The patrol grew. The work got faster.
 
-Clara had her case.
+Mira mapped. Felix cut relays. Clara treated.
 
-Rowan had his shield.
+Rowan carried. Tomas logged. Piers... helped.
 
-Felix had [Nera].
+Eden scouted. Always there. Always first.
 
-Tomas had rope.
+Lysette watched him. He was burning. She could see it.
 
-Piers had sand.
+The way he moved. The way he didn't sleep. "Eden."
 
-Eden had nothing.
+"Yeah." "Rest." "After."
 
-Which meant he had everything.
+"Now." He looked at her. Tired.
 
-The captain did not notice.
+Really tired. "One hour," he said. "Two."
 
-The hatch opened.
+"One." She took it. He slept in the chair.
 
-The patrol went down.
+Lysette covered him. Mira saw. Said nothing.
 
-Lysette waited.
+Good girl. The next rescue was worse. A chamber collapsed.
 
-Counted.
+Rowan held stone. Felix shot a face. Clara dragged a boy.
 
-Twenty breaths.
+Eden woke to the alarm and ran. Of course. Lysette swore.
 
-Then.
+They got the boy. Lost the chamber. The cost.
 
-"Go," she said.
+Always cost. But the boy breathed. Mira crossed another name.
 
-The squad moved.
+Thirteen. She wrote it with shaking hands. The board was changing.
 
-Into the dark.
+The school was changing. The city was changing. Slow.
 
-Again.
+But moving. Lysette looked at the sealed gate. Cracked.
 
-The joint operation went wrong at noon.
+Quiet. Not dead. She knew.
 
-Not midnight.
-
-Noon.
-
-Because the captain moved early.
-
-Lysette heard the bells.
-
-Not school bells.
-
-Alarm bells.
-
-She ran.
-
-The squad ran.
-
-The chapel yard was chaos.
-
-Patrol guards. Smoke. Screaming.
-
-The captain stumbled out of the drain.
-
-Blood on his face.
-
-"They took Jori."
-
-Lysette grabbed him.
-
-"Who?"
-
-"My man. The hall. It pulled him."
-
-Eden was already at the grate.
-
-Lysette shouted.
-
-"Eden!"
-
-He stopped.
-
-Looked back.
-
-The look on his face.
-
-Not fear.
-
-Guilt.
-
-"With us," Lysette said.
-
-He nodded.
-
-The squad went in.
-
-Not planned.
-
-Not clean.
-
-But now.
-
-Rowan first.
-
-Eden.
-
-Lysette.
-
-Felix.
-
-Mira.
-
-Clara.
-
-Tomas.
-
-Piers last.
-
-The hall was awake.
-
-Voices everywhere.
-
-The patrol man, Jori, was on the ground.
-
-A borrowed face over him.
-
-Rowan hit it.
-
-Shield.
-
-The thing broke.
-
-Jori screamed.
-
-Clara dropped to him.
-
-"Alive!"
-
-"Move him!"
-
-Rowan lifted.
-
-Jori's leg was mangled.
-
-Clara wrapped.
-
-Fast.
-
-"Go!"
-
-More faces.
-
-Six.
-
-Seven.
-
-The hall breathed.
-
-Names.
-
-Lysette fired.
-
-Felix fired.
-
-Eden cut.
-
-Rowan blocked.
-
-Mira dragged Jori's arm.
-
-Clara held the leg.
-
-Piers threw sand.
-
-Tomas held rope.
-
-Chaos.
-
-A face grabbed Mira.
-
-Mira screamed.
-
-Eden turned.
-
-He slammed into it.
-
-They fell.
-
-The face bit his shoulder.
-
-Eden stabbed.
-
-Black blood.
-
-The thing held.
-
-Lysette shot it.
-
-Point blank.
-
-It dropped.
-
-Eden got up.
-
-Bleeding.
-
-"Fine," he said.
-
-"Not fine!"
-
-"Later!"
-
-They ran.
-
-The crawl.
-
-The drain.
-
-The grate.
-
-Light.
-
-They came out.
-
-Jori alive.
-
-Barely.
-
-The captain on his knees.
-
-Clara shouting for medics.
-
-Rowan covered in black blood.
-
-Eden bleeding.
-
-Lysette shaking.
-
-Mira crying.
-
-Piers throwing up.
-
-Tomas holding the rope like a lifeline.
-
-Felix spent.
-
-The yard was a mess.
-
-But Jori was alive.
-
-Lysette looked at the captain.
-
-"Now do you understand?"
-
-He nodded.
-
-Couldn't speak.
-
-Good.
-
-She turned to her squad.
-
-"Clinic. Now."
-
-They moved.
-
-Broken.
-
-Alive.
-
-Again.
-
-The cost kept rising.
-
-So did the count.
-
-Two back.
-
-One patrol saved.
-
-How many left?
-
-Lysette looked at the grate.
-
-Too many.
-
-She would come back.
-
-That was not a choice anymore.
-
-It was a debt.
-
-The debrief room smelled like dust.
-
-The captain sat.
-
-Lysette stood.
-
-Mira put the photos down.
-
-Clara put the medical reports.
-
-Felix put the relay.
-
-Eden put nothing.
-
-He said nothing.
-
-But he was there.
-
-The captain looked at everything.
-
-The gate.
-
-The names.
-
-The ring.
-
-The relay.
-
-"Corvine," he said.
-
-Lysette nodded.
-
-"That's dangerous."
-
-"Yes."
-
-"Politically."
-
-Lysette stared.
-
-"The children under the school are also dangerous. For the children."
-
-The captain winced.
-
-He picked up the photo.
-
-The hall.
-
-The names.
-
-He put it down.
-
-"I'll take it up."
-
-"Today."
-
-"Today."
-
-Lysette left.
-
-Outside, the squad waited.
-
-Mira asked.
-
-"Today?"
-
-"Today."
-
-No one cheered.
-
-They had heard today before.
-
-But the captain had seen the hall.
-
-That changed him.
-
-Maybe.
-
-Eden walked beside Lysette.
-
-"He's scared," Eden said.
-
-"Good."
-
-"Scared people make bad moves."
-
-Lysette looked at him.
-
-"Then we make ours."
-
-Eden nodded.
-
-They went to the yard.
-
-The crater was still there.
-
-Stone and mud.
-
-The hatch gone.
-
-The gate sealed.
-
-Workers were filling it.
-
-Iron. Stone. Salt.
-
-Old methods.
-
-Mira asked a worker.
-
-"Will that hold?"
-
-The worker shrugged.
-
-"It holds what it holds."
-
-Not helpful.
-
-Mira wrote it down anyway.
-
-Piers brought lunch.
-
-Bread.
-
-Cheese.
-
-No sand.
-
-Progress.
-
-They ate in the yard.
-
-Watching workers close a monster hole.
-
-Normal day.
-
-Tomas said, "Do you think it's over?"
-
-No one answered.
-
-Sera looked at the sealed stone.
-
-"It doesn't feel over."
-
-Eden nodded.
-
-The pressure was gone.
-
-But not dead.
-
-He knew the difference.
-
-Lysette knew he knew.
-
-She said, "Then we stay ready."
-
-Rowan nodded.
-
-Clara nodded.
-
-Felix nodded.
-
-Mira nodded.
-
-Tomas nodded.
-
-Piers nodded.
-
-Sera nodded.
-
-Bran and Lila nodded.
-
-Hanna, from the bench, nodded.
-
-A whole room of survivors and tired students.
-
-Lysette looked at them.
-
-Not enough.
-
-Still here.
-
-Eden touched his burned hand.
-
-The mark had cracked.
-
-His mana had answered.
-
-He had used too much.
-
-The cost was in his bones.
-
-He hid it.
-
-Lysette saw.
-
-Of course.
-
-"Rest," she said.
-
-He nodded.
-
-He didn't.
-
-He watched the workers.
-
-The stone.
-
-The closure.
-
-The dark below.
-
-Closed.
-
-For now.
-
-He would be ready when it opened.
-
-Because it would.
-
-Mouths like that didn't forget.
-
-The next day the captain brought ten men.
-
-Real men.
-
-Helmets.
-
-Ropes.
-
-Lanterns.
-
-Lysette briefed them.
-
-No names.
-
-No shouting.
-
-Follow chalk.
-
-If you hear your voice, stop.
-
-The captain nodded.
-
-Pale.
-
-But here.
-
-The squad stood behind.
-
-Not allowed.
-
-Officially.
-
-Lysette looked at the captain.
-
-"We go to the first chamber. You watch the exit."
-
-He opened his mouth.
-
-She looked at him.
-
-He closed it.
-
-The squad went in.
-
-Ten men.
-
-Eight students.
-
-One mission.
-
-The hall was different.
-
-Quieter.
-
-The mark was cracked.
-
-The pressure weak.
-
-Eden felt it.
-
-"Hurt," he said.
-
-"Good," Rowan said.
-
-They moved.
-
-Chalk marks.
-
-Mira's arrows.
-
-Chamber one.
-
-Empty.
-
-Chamber two.
-
-A voice.
-
-"I can hear you."
-
-Lysette stopped.
-
-"Code. Favorite food."
-
-A pause.
-
-"Potatoes. Too many potatoes."
-
-Tomas laughed.
-
-Sobbing.
-
-"I know him. Jori's friend. Dalen."
-
-Dalen.
-
-A name.
-
-Mira wrote.
-
-Rowan broke the wall.
-
-A boy came out.
-
-Sixteen.
-
-Maybe.
-
-Bruised.
-
-Alive.
-
-Dalen.
-
-He collapsed.
-
-Clara caught him.
-
-"Out."
-
-They moved.
-
-Another voice.
-
-"Is someone there?"
-
-Mira's heart.
-
-Another.
-
-"Name?"
-
-"Nia."
-
-"Code. What do you see?"
-
-"Dark. I see dark. But I remember the bakery sign. Red."
-
-Real.
-
-Mira marked.
-
-Rowan broke.
-
-A girl.
-
-Young.
-
-Alive.
-
-Nia.
-
-Two more.
-
-The hall stirred.
-
-Faces woke.
-
-"Go!" Felix shouted.
-
-The patrol held.
-
-Shots.
-
-Noise.
-
-Smoke.
-
-The squad ran.
-
-Dalen.
-
-Nia.
-
-Out.
-
-Grate.
-
-Light.
-
-Air.
-
-Dalen vomited.
-
-Nia cried.
-
-Clara worked.
-
-Lysette counted.
-
-All there.
-
-Two more.
-
-Mira crossed them.
-
-Nine.
-
-The captain looked at the kids.
-
-He looked at Lysette.
-
-"Again tomorrow."
-
-Lysette nodded.
-
-"Again."
-
-The closure was not the end.
-
-The work was.
-
-One at a time.
-
-Mira wrote.
-
-*9 back.*
-
-Her hand shook.
-
-She wrote it anyway.
-
-Dalen and Nia recovered in the clinic.
-
-Dalen asked for potatoes.
-
-Clara gave him potatoes.
-
-He cried.
-
-Nia asked for a window.
-
-Mira opened it.
-
-The bakery sign was red across the street.
-
-Nia stared.
-
-"It's real."
-
-"It's real," Mira said.
-
-Nia cried.
-
-Mira sat with her.
-
-No words.
-
-Just there.
-
-That night the squad met.
-
-Lysette.
-
-"We're not done."
-
-No one thought they were.
-
-"Gate is sealed. Patrol is in. But the man with the ring is out there. Vespera says her cousin Varin is missing."
-
-Varin.
-
-The name.
-
-Ring man.
-
-Mira wrote it.
-
-*Varin Corvine. Ring. Ink smell. Gate mark.*
-
-Felix said, "I'll track the relay purchases."
-
-Clara said, "I'll watch for memory cases."
-
-Rowan said, "I'll hit him."
-
-"No," Lysette said.
-
-"Lightly."
-
-"No."
-
-Eden said, "I'll find him."
-
-Lysette looked at him.
-
-"With us."
-
-Eden held.
-
-"With us."
-
-Mira nodded.
-
-Progress.
-
-Piers said, "I can make a wanted poster."
-
-"Absolutely not."
-
-Tomas said, "I can file reports."
-
-"Yes."
-
-Sera said, "I can identify his voice."
-
-Lysette softened.
-
-"From safety."
-
-"From safety."
-
-Bran and Lila listened.
-
-Lila said, "He hummed."
-
-Everyone looked.
-
-"Hummed what?"
-
-Lila hummed.
-
-Low.
-
-Old.
-
-A chapel tune.
-
-Mira's skin went cold.
-
-The chapel.
-
-Lysette wrote.
-
-*Chapel tune. Access to chapel.*
-
-The circle got smaller.
-
-Eden stood.
-
-"I know the chapel."
-
-"Everyone knows the chapel."
-
-"I know the back rooms."
-
-Lysette looked at him.
-
-He looked away.
-
-Secrets.
-
-Always.
-
-But useful.
-
-"Show us," Lysette said.
-
-"Tomorrow."
-
-"Tomorrow."
-
-The squad broke.
-
-Mira stayed.
-
-She drew Varin's ring.
-
-Circle. Line.
-
-She crossed it.
-
-Not yet.
-
-Soon.
-
-She slept on the table.
-
-Again.
-
-Eden put a coat on her.
-
-Again.
-
-She didn't wake.
-
-The board watched.
-
-Nine names back.
-
-One man to find.
-
-The work went on.
-
-The rescues changed the school.
-
-People saw Dalen.
-
-People saw Nia.
-
-They saw children come out of the drain.
-
-The story broke.
-
-Not the full story.
-
-Enough.
-
-Parents came.
-
-The mayor came.
-
-The captain got more men.
-
-Lysette got a meeting.
-
-She brought the board.
-
-Twelve names.
-
-Crossed.
-
-The mayor looked.
-
-"Children?"
-
-"Yes."
-
-He sat.
-
-"How long?"
-
-"Years."
-
-He closed his eyes.
-
-Lysette waited.
-
-He opened them.
-
-"Whatever you need."
-
-Finally.
-
-Lysette gave him a list.
-
-Men. Lanterns. Medics. Barrier stone.
-
-He nodded.
-
-The patrol grew.
-
-The work got faster.
-
-Mira mapped.
-
-Felix cut relays.
-
-Clara treated.
-
-Rowan carried.
-
-Tomas logged.
-
-Piers... helped.
-
-Eden scouted.
-
-Always there.
-
-Always first.
-
-Lysette watched him.
-
-He was burning.
-
-She could see it.
-
-The way he moved.
-
-The way he didn't sleep.
-
-"Eden."
-
-"Yeah."
-
-"Rest."
-
-"After."
-
-"Now."
-
-He looked at her.
-
-Tired.
-
-Really tired.
-
-"One hour," he said.
-
-"Two."
-
-"One."
-
-She took it.
-
-He slept in the chair.
-
-Lysette covered him.
-
-Mira saw.
-
-Said nothing.
-
-Good girl.
-
-The next rescue was worse.
-
-A chamber collapsed.
-
-Rowan held stone.
-
-Felix shot a face.
-
-Clara dragged a boy.
-
-Eden woke to the alarm and ran.
-
-Of course.
-
-Lysette swore.
-
-They got the boy.
-
-Lost the chamber.
-
-The cost.
-
-Always cost.
-
-But the boy breathed.
-
-Mira crossed another name.
-
-Thirteen.
-
-She wrote it with shaking hands.
-
-The board was changing.
-
-The school was changing.
-
-The city was changing.
-
-Slow.
-
-But moving.
-
-Lysette looked at the sealed gate.
-
-Cracked.
-
-Quiet.
-
-Not dead.
-
-She knew.
-
-Eden knew.
-
-But today.
-
-Thirteen.
+Eden knew. But today. Thirteen.
 
 She took it and kept it close.

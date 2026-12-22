@@ -1,1247 +1,417 @@
 # Chapter 35: Smoke Test
 
-The smoke test was Mira's idea.
+The smoke test was Mira's idea. That should have been the first warning. Eden stood in the service tunnel under the chapel yard with a cloth over his mouth and listened to Mira explain why filling a confined space with smoke was "controlled."
 
-That should have been the first warning.
+"It's a controlled test," she said. Rowan coughed. "It's smoke." "Controlled smoke."
 
-Eden stood in the service tunnel under the chapel yard with a cloth over his mouth and listened to Mira explain why filling a confined space with smoke was "controlled."
+Piers held up a bucket. "I brought water." Tomas held up another bucket. "I brought more water." Felix held [Nera] and looked done with life.
 
-"It's a controlled test," she said.
+Lysette Hollen stood at the front with a hand lamp. "Rules," she said. "We test the vents. We mark airflow. If smoke moves wrong, we leave. No heroics." Eden nodded.
 
-Rowan coughed. "It's smoke."
+He checked the tunnel. Stone walls. Low ceiling. Old drain channels. Bell wire overhead. The hatch above was open.
 
-"Controlled smoke."
+Daylight made a pale square behind them. Good. An exit.
 
-Piers held up a bucket. "I brought water."
+Mira set three chalk markers by the wall. "Green for clean flow," she said. "Red for dead pocket. Yellow for bad." Piers asked, "What's bad?"
 
-Tomas held up another bucket. "I brought more water."
+Mira looked at him. "Bad." Clara checked everyone's cloth masks.
 
-Felix held [Nera] and looked done with life.
+"Pull it up," she told Eden. He pulled it up. She tied it tighter.
 
-Lysette Hollen stood at the front with a hand lamp.
+Her fingers brushed his jaw. "Don't breathe deep," she said. "Yes, medic."
 
-"Rules," she said. "We test the vents. We mark airflow. If smoke moves wrong, we leave. No heroics."
+Lysette lit the smoke tin. The tin hissed. Grey smoke curled out.
 
-Eden nodded.
+At first it moved like it should. Up. Toward the vent grate.
 
-He checked the tunnel.
+Mira watched, eyes sharp. "Good," she said. "Flowing." Eden counted breaths.
 
-Stone walls. Low ceiling. Old drain channels. Bell wire overhead.
+One. Two. Three.
 
-The hatch above was open.
+The smoke thinned near the left wall. Then stopped. It curled back.
 
-Daylight made a pale square behind them.
+Against the airflow. Mira frowned. "That's wrong."
 
-Good.
+The smoke gathered in a corner. It thickened. It formed a shape.
 
-An exit.
+A hand. Piers screamed into his cloth. Tomas grabbed his bucket.
 
-Mira set three chalk markers by the wall.
+The smoke hand opened. Then vanished. Clara's voice shook. "Did everyone see—"
 
-"Green for clean flow," she said. "Red for dead pocket. Yellow for bad."
+"Yes," Lysette said. Eden felt the pressure in his teeth. Listening.
 
-Piers asked, "What's bad?"
+The bell wire above them trembled. Mira stepped back. "Out." Too late.
 
-Mira looked at him.
+Something moved in the smoke. A borrowed face came out of it. Then another.
 
-"Bad."
+No. Three. Lysette shouted, "Back to hatch!"
 
-Clara checked everyone's cloth masks.
+The first thing lunged. Rowan slammed his shield into it. The impact echoed.
 
-"Pull it up," she told Eden.
+Smoke shook. Felix fired once. The shot hit stone.
 
-He pulled it up.
+"Too close!" Lysette barked. The tunnel filled with grey. Eden grabbed Mira's coat.
 
-She tied it tighter.
+"This way!" "I can see the markers!" "See with your feet!"
 
-Her fingers brushed his jaw.
+A claw cut through smoke. Eden pulled Mira down. The claw missed her head.
 
-"Don't breathe deep," she said.
+He drove his elbow into the shape. It felt like cold cloth and bone. Mira coughed.
 
-"Yes, medic."
+Piers threw water. The bucket hit a borrowed face. The thing hissed.
 
-Lysette lit the smoke tin.
+"That worked?" Piers yelled. "Do it again!" Tomas shouted. Tomas threw his bucket.
 
-The tin hissed.
+He missed and soaked Felix. Felix wiped his face. "I will remember this," he said.
 
-Grey smoke curled out.
+Lysette fired at the tunnel floor. The mana shot cracked stone and forced one shape back. "Move!"
 
-At first it moved like it should.
+Clara dragged Piers by the collar. Rowan backed up, shield up. A borrowed face climbed over his shield.
 
-Up.
+Eden surged forward. He hit it with both hands. Mana into arms.
 
-Toward the vent grate.
+Aura tight. The thing slammed into the wall. Eden coughed.
 
-Mira watched, eyes sharp.
+Smoke burned his throat. The thing grabbed his wrist. Its face shifted.
 
-"Good," she said. "Flowing."
+Lysette's. No. Eden headbutted it.
 
-Eden counted breaths.
+The face slipped. He shoved it into the drain channel. Rowan stomped.
 
-One.
+The shape broke. Residue. More came.
 
-Two.
+The smoke made them everywhere. Mira shouted, "Vent's pulling left! Dead pocket there! Go right!" Eden trusted her.
 
-Three.
+"Right!" he shouted. Lysette heard. "Right!"
 
-The smoke thinned near the left wall.
+They moved. Felix covered. One shot.
 
-Then stopped.
+Another. The spent coil whined. "Last!" he warned.
 
-It curled back.
+Rowan blocked a claw. The shield rang. "Clara, get out!"
 
-Against the airflow.
+"I'm not leaving you!" "Go!" Piers grabbed Clara and pulled.
 
-Mira frowned.
+Clara kicked him. Then saw the hatch light. "Fine!"
 
-"That's wrong."
+They reached the ladder. Tomas climbed. Piers climbed.
 
-The smoke gathered in a corner.
+Mira climbed. Clara climbed. Lysette shoved Rowan.
 
-It thickened.
+"Up!" Rowan climbed. The thing grabbed Eden from behind.
 
-It formed a shape.
+Cold arms. A whisper in his ear. His own voice.
 
-A hand.
+"Come below." Eden slammed his head back. He broke free.
 
-Piers screamed into his cloth.
+Felix turned. No shot. Spent.
 
-Tomas grabbed his bucket.
+He threw the rifle case. It hit the thing's face. Eden climbed.
 
-The smoke hand opened.
+Lysette grabbed his hand. Felix grabbed his coat. They hauled him out.
 
-Then vanished.
+Rowan slammed the hatch wheel. It stuck. "Turn!" Rowan roared.
 
-Clara's voice shook. "Did everyone see—"
+Eden dropped beside him. They turned together. The wheel moved.
 
-"Yes," Lysette said.
+The hatch shut. Something hit it from below. Once.
 
-Eden felt the pressure in his teeth.
+Twice. Then silence. They lay in the chapel yard, coughing.
 
-Listening.
+Smoke leaked from the hatch seams. Then thinned. Gone.
 
-The bell wire above them trembled.
+Mira rolled onto her back. "Controlled test," she said. Felix coughed. "Never speak again."
 
-Mira stepped back. "Out."
+Piers was crying and laughing. "I threw water at a ghost." Tomas patted him. "It was brave." Clara checked Eden's wrist.
 
-Too late.
+Bruised. "Can you move it?" "Yes."
 
-Something moved in the smoke.
+"Good. Don't." Lysette sat up. Her face was pale.
 
-A borrowed face came out of it.
+Her eyes were hard. "We learned something," she said. Mira nodded weakly.
 
-Then another.
+"Dead pocket on the left. Smoke can be shaped. They wait in bad air." Eden looked at the hatch. And one more thing.
 
-No.
+They knew his voice now. He stood. Lysette looked at him.
 
-Three.
+"No more tests without me," she said. Eden almost smiled. "You were here."
 
-Lysette shouted, "Back to hatch!"
+"I mean no more ideas." Mira raised a hand. "No," Lysette said.
 
-The first thing lunged.
+Mira put the hand down. The yard smelled like smoke. Under it, the hatch waited.
 
-Rowan slammed his shield into it.
+Eden touched his bruised wrist. The dark had learned. So had they.
 
-The impact echoed.
+Clara made Eden sit on the chapel step after. He sat. Mostly because his legs were shaking.
 
-Smoke shook.
+Mira lay flat on her back and stared at the sky. "Never again," she said. Lysette said, "Never again."
 
-Felix fired once.
+Felix said, "Never again." Piers said, "I would do the water again." Everyone looked at him.
 
-The shot hit stone.
+Piers shrugged. "It was my moment." Tomas handed him a cloth. "You were very brave." Piers beamed.
 
-"Too close!" Lysette barked.
+Rowan coughed smoke and laughed. Clara checked throats and eyes. "Any dizziness?" she asked.
 
-The tunnel filled with grey.
+"Yes," Mira said. "From bad leadership decisions." Lysette looked at her. Mira pointed at herself. "My decisions."
 
-Eden grabbed Mira's coat.
+Lysette's mouth twitched. Eden breathed slowly. The smoke was still in his lungs.
 
-"This way!"
+The whisper was still in his ear. *Come below.* In his own voice.
 
-"I can see the markers!"
+He hated that the thing could sound like him. He hated that part of him understood why. A voice was a key.
 
-"See with your feet!"
+He had used keys all his life. Lysette sat beside him. "You're quiet," she said.
 
-A claw cut through smoke.
+"I'm often quiet." "More than usual." Eden looked at the hatch.
 
-Eden pulled Mira down.
+"It used my voice." Lysette went still. He hadn't meant to say it.
 
-The claw missed her head.
+Too late. "Down there?" she asked. He nodded.
 
-He drove his elbow into the shape.
+Lysette looked at the hatch. Her hands clenched. "Then it's close," she said.
 
-It felt like cold cloth and bone.
+"Yes." She didn't ask how close. Maybe she didn't want the answer.
 
-Mira coughed.
+Mira sat up. "The smoke moved against flow," she said. "That means either pressure pockets or control. Vents. Someone can pull air." Felix nodded. "Or something."
 
-Piers threw water.
+Mira rubbed her face. "I need a better map." "You need sleep," Clara said.
 
-The bucket hit a borrowed face.
+"I need both." Rowan stood. "I need food."
 
-The thing hissed.
+Piers said, "I can help with food." Tomas said, "I can help with carrying food." Lysette stood.
 
-"That worked?" Piers yelled.
+"Everyone eats. Then we report. No one goes underground today." Eden nodded. His wrist throbbed.
 
-"Do it again!" Tomas shouted.
+His lungs burned. He had enough. For now.
 
-Tomas threw his bucket.
+As they walked back, he looked once at the chapel hatch. The seam still smoked faintly. A mouth breathing out.
 
-He missed and soaked Felix.
+He turned away. Mira fell into step beside him. "Next time," she said, "if I say smoke test, stop me."
 
-Felix wiped his face.
+Eden looked at her. "Okay." She squinted.
 
-"I will remember this," he said.
+"You won't." "No." Mira sighed.
 
-Lysette fired at the tunnel floor.
+"At least you're honest." He almost smiled. Honest was a strange word for him.
 
-The mana shot cracked stone and forced one shape back.
+But sometimes he could afford it. The squad sat in the canteen after, smelling like smoke. People stared.
 
-"Move!"
+Piers announced, "Science experiment." Mira announced, "Shut up." Rowan ate three bowls of soup.
 
-Clara dragged Piers by the collar.
+Clara made him drink water. Tomas kept checking his own voice by humming. Felix cleaned his spent coil with a cloth.
 
-Rowan backed up, shield up.
+Lysette wrote the report in a corner. Eden watched the room. Always the room.
 
-A borrowed face climbed over his shield.
+A first-year dropped a spoon. Eden flinched. Lysette saw it.
 
-Eden surged forward.
+Not much. Just enough. He was frayed.
 
-He hit it with both hands.
+They all were. She stood and came over. "Walk," she said.
 
-Mana into arms.
+Eden followed her out. The yard was cool. Better than smoke.
 
-Aura tight.
+Lysette handed him a folded cloth. "For your wrist." He took it.
 
-The thing slammed into the wall.
+"Thank you." They stood by the wall. "You said it used your voice," Lysette said.
 
-Eden coughed.
+Eden nodded. Lysette swallowed. "What did it say?"
 
-Smoke burned his throat.
+Eden looked at the stone. "Come below." The words hung.
 
-The thing grabbed his wrist.
+Lysette felt cold. "Did you want to?" Eden was quiet.
 
-Its face shifted.
+"Part of me did," he said. Honest. Too honest.
 
-Lysette's.
+Lysette's chest tightened. "That's how it works," she said. "Yes."
 
-No.
+She looked at him. "Next time you hear me and it isn't me..." "I know."
 
-Eden headbutted it.
+"No," she said. "Ask me what I had for breakfast." Eden's mouth twitched. "Nothing."
 
-The face slipped.
+"Right." She bumped his shoulder lightly. It was awkward.
 
-He shoved it into the drain channel.
+It was real. Eden looked surprised. Lysette looked away.
 
-Rowan stomped.
+"Go sleep," she said. This time, he did. Lysette made them debrief in the yard.
 
-The shape broke.
+No one wanted to go back inside. The sky was grey and honest. Felix sat on the step cleaning mud from [Nera]. Rowan stretched his shoulder and winced. Piers squeezed water from his shirt. Tomas stared at the hatch.
 
-Residue.
+Mira drew the tunnel from memory. "Dead pocket here," she said. "Vent pull here. If it controls air, it controls panic." Clara nodded. "Smoke makes people stupid."
 
-More came.
+"I was already stupid," Piers said. "Yes," Mira said. "But brave." Piers blinked.
 
-The smoke made them everywhere.
+He looked at her like she'd given him a medal. "Don't make it weird," Mira said. Lysette looked at Eden.
 
-Mira shouted, "Vent's pulling left! Dead pocket there! Go right!"
+"How did it grab you?" she asked. Eden touched his wrist. "From behind. It knew where I would step."
 
-Eden trusted her.
+Mira frowned. "Because you stepped right," she said. The map.
 
-"Right!" he shouted.
+The markers. He had followed her. The thing had followed too.
 
-Lysette heard.
+Mira's stomach turned. "It watched us choose," she said. Felix looked up.
 
-"Right!"
+"Or heard us." The bell wire. The wall.
 
-They moved.
+The tunnels. Lysette's jaw tightened. "No more shouting plans in tunnels," she said.
 
-Felix covered.
+Rowan raised a hand. "How do we talk?" Lysette threw him a chalk stick. "We write. We point. We learn."
 
-One shot.
+Piers took the chalk and wrote BAD on the stone. Mira kicked his foot. "But accurate," Lysette said.
 
-Another.
+Piers beamed. Clara bandaged the last scrape on Eden's wrist. Her fingers were gentle.
 
-The spent coil whined.
+"You keep getting grabbed," she said. "I'm working on it." "Work harder."
 
-"Last!" he warned.
+He nodded. Mira watched them. The squad was damp, dirty, and still making jokes.
 
-Rowan blocked a claw.
+The horror had not broken that. She turned back to the map. If the thing wanted to learn from them, she would make sure it learned the wrong lesson.
 
-The shield rang.
+She drew a fake route. Then a real one under it. "Two maps," she said.
 
-"Clara, get out!"
+Lysette looked. "One for us. One for anyone listening." Felix smiled, tired.
 
-"I'm not leaving you!"
+"Now that's mean." Mira capped her chalk. "Good."
 
-"Go!"
+The report went badly. The officer in charge read Lysette's notes and frowned. "Smoke in a service tunnel. Student injury. Unauthorized entry."
 
-Piers grabbed Clara and pulled.
+"Unauthorized discovery," Mira muttered. Lysette stepped on her foot. The officer sighed.
 
-Clara kicked him.
+"Miss Hollen, you are a school supervisor, not a patrol captain." "Then send a patrol captain," Lysette said. The officer looked away.
 
-Then saw the hatch light.
+No captain. No patrol. No budget.
 
-"Fine!"
+Lysette's jaw tightened. "At least seal the hatch," she said. "We'll review it."
 
-They reached the ladder.
+Review. The word meant nothing. Lysette left the office with a smile that could cut glass.
 
-Tomas climbed.
+Mira followed. "That went well," Mira said. "Shut up, Mira."
 
-Piers climbed.
+"Yes, supervisor." Outside, Rowan punched a wall. Clara grabbed his hand.
 
-Mira climbed.
+"Don't break yourself." "It deserves it." "The wall?"
 
-Clara climbed.
+"Everything." Felix lit a match and watched it burn out. Eden said nothing.
 
-Lysette shoved Rowan.
+Piers offered everyone candy. Tomas took one. Even Lysette took one.
 
-"Up!"
+It was sour. "Of course," she said. Piers shrugged. "I contain multitudes."
 
-Rowan climbed.
+Mira looked at the group. No patrol. No captain.
 
-The thing grabbed Eden from behind.
+No seal. Just them. She hated that.
 
-Cold arms.
+She also believed in them. Annoying. "Fine," she said. "We do it ourselves."
 
-A whisper in his ear.
+Lysette nodded. "Carefully." "Sure."
 
-His own voice.
+No one believed the carefully. But they believed the together. That night the yard was quiet.
 
-"Come below."
+Eden sat on the step with the bandage on his wrist. Lysette came out with two cups. Tea.
 
-Eden slammed his head back.
+He took one. "Still bad," he said. "Always."
 
-He broke free.
+They drank. The hatch sat a few meters away. A square of iron in stone.
 
-Felix turned.
+Ordinary. Eden knew better. "You trusted Mira's call," Lysette said.
 
-No shot.
+"In the tunnel." "She saw the flow." "You still trusted it."
 
-Spent.
+Eden looked at the cup. "Yes." Lysette nodded.
 
-He threw the rifle case.
+"Good." A small word. It landed heavy.
 
-It hit the thing's face.
+Eden had spent so long making choices alone. Trust was harder than fighting. Lysette stood.
 
-Eden climbed.
+"Tomorrow we cut the laundry line," she said. "With Felix." "Yes."
 
-Lysette grabbed his hand.
+"And no tunnels." "No tunnels," he agreed. This time he meant it.
 
-Felix grabbed his coat.
+Lysette looked at him. "Sleep." He nodded.
 
-They hauled him out.
+She went inside. Eden stayed one minute more. The hatch did not move.
 
-Rowan slammed the hatch wheel.
+He listened anyway. No voice. No echo.
 
-It stuck.
+Just rain starting. He went in. The wrist ached.
 
-"Turn!" Rowan roared.
+The squad was alive. The map was better. For now, that was enough.
 
-Eden dropped beside him.
+Eden woke before dawn. The wrist was stiff. He flexed it.
 
-They turned together.
+Good enough. He went to the yard. Rowan was there, running laps with a shield on his back.
 
-The wheel moved.
+Of course. "Morning," Rowan panted. "You're insane."
 
-The hatch shut.
+"Training." "You were in a smoke tunnel yesterday." "Exactly. Need to be better."
 
-Something hit it from below.
+Eden watched him. The big idiot would break himself for anyone. Eden understood.
 
-Once.
+That was the problem. "Rest day exists," Eden said. "After we win."
 
-Twice.
+Eden shook his head. He picked up a practice sword. "Fine. Ten minutes."
 
-Then silence.
+Rowan grinned. They sparred in the grey light. Wood on wood.
 
-They lay in the chapel yard, coughing.
+Footwork. Breath. Mana low. Rowan was strong. Eden was faster.
 
-Smoke leaked from the hatch seams.
+Rowan caught him once on the shoulder. Eden swept his leg. Rowan fell.
 
-Then thinned.
+The ground shook. "Sorry," Rowan said. "For what?"
 
-Gone.
+"Being heavy." Eden offered a hand. Rowan took it.
 
-Mira rolled onto her back.
+They stood. Rowan looked at him. "You're worried," he said.
 
-"Controlled test," she said.
+Eden almost denied it. "Yes." Rowan nodded.
 
-Felix coughed. "Never speak again."
+"Me too." He didn't ask more. He just picked up his shield.
 
-Piers was crying and laughing. "I threw water at a ghost."
+"Again?" Eden raised the practice sword. "Again."
 
-Tomas patted him. "It was brave."
+The yard rang with wood. No voices from below. Just effort.
 
-Clara checked Eden's wrist.
+Just breath. Just two boys trying to be enough. Clara insisted on checking everyone before class.
 
-Bruised.
+No one escaped. She looked at throats, eyes, and hands. Piers had a bruise.
 
-"Can you move it?"
+Tomas had a scrape. Rowan had everything. Felix pretended to be fine.
 
-"Yes."
+Clara made him open his hand. Burn mark. "Felix."
 
-"Good. Don't."
+"It was the flare." "Why didn't you say?" "Because you were busy."
 
-Lysette sat up.
+She glared. "Sit." He sat.
 
-Her face was pale.
+Mira watched from the side. "He's bad at that," Mira said. "At what?"
 
-Her eyes were hard.
+"Being a person." Felix threw a gauze roll at her. Mira caught it.
 
-"We learned something," she said.
+Clara wrapped his hand. The burn was small. The habit was not.
 
-Mira nodded weakly.
+"Next time," Clara said, "you tell me." Felix nodded. He would probably forget.
 
-"Dead pocket on the left. Smoke can be shaped. They wait in bad air."
+But he nodded. Lysette came in with a paper. "Patrol denied the seal."
 
-Eden looked at the hatch.
+No one was surprised. Lysette crumpled the paper. "Then we seal it ourselves."
 
-And one more thing.
+Mira grinned. "Illegal." "Creative."
 
-They knew his voice now.
+"Same thing." Eden stood. "I can rig the chain."
 
-He stood.
+Lysette looked at him. "Legally." "I can rig the chain badly in a legal-looking way."
 
-Lysette looked at him.
+Lysette rubbed her temple. "Fine." Rowan lifted the chain.
 
-"No more tests without me," she said.
+"Where?" "Chapel yard," Lysette said. They went together.
 
-Eden almost smiled.
+The hatch looked innocent. It wasn't. Rowan wrapped the chain.
 
-"You were here."
+Eden locked it. Felix tested the wheel. Solid.
 
-"I mean no more ideas."
+Mira chalked a mark. Piers put up a warning sign: DANGER BAD DOOR. Mira turned it around.
 
-Mira raised a hand.
+Tomas wrote a proper notice. Lysette signed it. A stupid little ritual.
 
-"No," Lysette said.
+It made them feel better. Clara looked at the hatch. "Stay shut," she said.
 
-Mira put the hand down.
-
-The yard smelled like smoke.
-
-Under it, the hatch waited.
-
-Eden touched his bruised wrist.
-
-The dark had learned.
-
-So had they.
-
-Clara made Eden sit on the chapel step after.
-
-He sat.
-
-Mostly because his legs were shaking.
-
-Mira lay flat on her back and stared at the sky.
-
-"Never again," she said.
-
-Lysette said, "Never again."
-
-Felix said, "Never again."
-
-Piers said, "I would do the water again."
-
-Everyone looked at him.
-
-Piers shrugged. "It was my moment."
-
-Tomas handed him a cloth. "You were very brave."
-
-Piers beamed.
-
-Rowan coughed smoke and laughed.
-
-Clara checked throats and eyes.
-
-"Any dizziness?" she asked.
-
-"Yes," Mira said. "From bad leadership decisions."
-
-Lysette looked at her.
-
-Mira pointed at herself. "My decisions."
-
-Lysette's mouth twitched.
-
-Eden breathed slowly.
-
-The smoke was still in his lungs.
-
-The whisper was still in his ear.
-
-*Come below.*
-
-In his own voice.
-
-He hated that the thing could sound like him.
-
-He hated that part of him understood why.
-
-A voice was a key.
-
-He had used keys all his life.
-
-Lysette sat beside him.
-
-"You're quiet," she said.
-
-"I'm often quiet."
-
-"More than usual."
-
-Eden looked at the hatch.
-
-"It used my voice."
-
-Lysette went still.
-
-He hadn't meant to say it.
-
-Too late.
-
-"Down there?" she asked.
-
-He nodded.
-
-Lysette looked at the hatch.
-
-Her hands clenched.
-
-"Then it's close," she said.
-
-"Yes."
-
-She didn't ask how close.
-
-Maybe she didn't want the answer.
-
-Mira sat up.
-
-"The smoke moved against flow," she said. "That means either pressure pockets or control. Vents. Someone can pull air."
-
-Felix nodded. "Or something."
-
-Mira rubbed her face.
-
-"I need a better map."
-
-"You need sleep," Clara said.
-
-"I need both."
-
-Rowan stood.
-
-"I need food."
-
-Piers said, "I can help with food."
-
-Tomas said, "I can help with carrying food."
-
-Lysette stood.
-
-"Everyone eats. Then we report. No one goes underground today."
-
-Eden nodded.
-
-His wrist throbbed.
-
-His lungs burned.
-
-He had enough.
-
-For now.
-
-As they walked back, he looked once at the chapel hatch.
-
-The seam still smoked faintly.
-
-A mouth breathing out.
-
-He turned away.
-
-Mira fell into step beside him.
-
-"Next time," she said, "if I say smoke test, stop me."
-
-Eden looked at her.
-
-"Okay."
-
-She squinted.
-
-"You won't."
-
-"No."
-
-Mira sighed.
-
-"At least you're honest."
-
-He almost smiled.
-
-Honest was a strange word for him.
-
-But sometimes he could afford it.
-
-The squad sat in the canteen after, smelling like smoke.
-
-People stared.
-
-Piers announced, "Science experiment."
-
-Mira announced, "Shut up."
-
-Rowan ate three bowls of soup.
-
-Clara made him drink water.
-
-Tomas kept checking his own voice by humming.
-
-Felix cleaned his spent coil with a cloth.
-
-Lysette wrote the report in a corner.
-
-Eden watched the room.
-
-Always the room.
-
-A first-year dropped a spoon.
-
-Eden flinched.
-
-Lysette saw it.
-
-Not much.
-
-Just enough.
-
-He was frayed.
-
-They all were.
-
-She stood and came over.
-
-"Walk," she said.
-
-Eden followed her out.
-
-The yard was cool.
-
-Better than smoke.
-
-Lysette handed him a folded cloth.
-
-"For your wrist."
-
-He took it.
-
-"Thank you."
-
-They stood by the wall.
-
-"You said it used your voice," Lysette said.
-
-Eden nodded.
-
-Lysette swallowed.
-
-"What did it say?"
-
-Eden looked at the stone.
-
-"Come below."
-
-The words hung.
-
-Lysette felt cold.
-
-"Did you want to?"
-
-Eden was quiet.
-
-"Part of me did," he said.
-
-Honest.
-
-Too honest.
-
-Lysette's chest tightened.
-
-"That's how it works," she said.
-
-"Yes."
-
-She looked at him.
-
-"Next time you hear me and it isn't me..."
-
-"I know."
-
-"No," she said. "Ask me what I had for breakfast."
-
-Eden's mouth twitched.
-
-"Nothing."
-
-"Right."
-
-She bumped his shoulder lightly.
-
-It was awkward.
-
-It was real.
-
-Eden looked surprised.
-
-Lysette looked away.
-
-"Go sleep," she said.
-
-This time, he did.
-
-Lysette made them debrief in the yard.
-
-No one wanted to go back inside.
-
-The sky was grey and honest.
-
-Felix sat on the step cleaning mud from [Nera]. Rowan stretched his shoulder and winced. Piers squeezed water from his shirt. Tomas stared at the hatch.
-
-Mira drew the tunnel from memory.
-
-"Dead pocket here," she said. "Vent pull here. If it controls air, it controls panic."
-
-Clara nodded. "Smoke makes people stupid."
-
-"I was already stupid," Piers said.
-
-"Yes," Mira said. "But brave."
-
-Piers blinked.
-
-He looked at her like she'd given him a medal.
-
-"Don't make it weird," Mira said.
-
-Lysette looked at Eden.
-
-"How did it grab you?" she asked.
-
-Eden touched his wrist.
-
-"From behind. It knew where I would step."
-
-Mira frowned.
-
-"Because you stepped right," she said.
-
-The map.
-
-The markers.
-
-He had followed her.
-
-The thing had followed too.
-
-Mira's stomach turned.
-
-"It watched us choose," she said.
-
-Felix looked up.
-
-"Or heard us."
-
-The bell wire.
-
-The wall.
-
-The tunnels.
-
-Lysette's jaw tightened.
-
-"No more shouting plans in tunnels," she said.
-
-Rowan raised a hand. "How do we talk?"
-
-Lysette threw him a chalk stick.
-
-"We write. We point. We learn."
-
-Piers took the chalk and wrote BAD on the stone.
-
-Mira kicked his foot.
-
-"But accurate," Lysette said.
-
-Piers beamed.
-
-Clara bandaged the last scrape on Eden's wrist.
-
-Her fingers were gentle.
-
-"You keep getting grabbed," she said.
-
-"I'm working on it."
-
-"Work harder."
-
-He nodded.
-
-Mira watched them.
-
-The squad was damp, dirty, and still making jokes.
-
-The horror had not broken that.
-
-She turned back to the map.
-
-If the thing wanted to learn from them, she would make sure it learned the wrong lesson.
-
-She drew a fake route.
-
-Then a real one under it.
-
-"Two maps," she said.
-
-Lysette looked.
-
-"One for us. One for anyone listening."
-
-Felix smiled, tired.
-
-"Now that's mean."
-
-Mira capped her chalk.
-
-"Good."
-
-The report went badly.
-
-The officer in charge read Lysette's notes and frowned.
-
-"Smoke in a service tunnel. Student injury. Unauthorized entry."
-
-"Unauthorized discovery," Mira muttered.
-
-Lysette stepped on her foot.
-
-The officer sighed.
-
-"Miss Hollen, you are a school supervisor, not a patrol captain."
-
-"Then send a patrol captain," Lysette said.
-
-The officer looked away.
-
-No captain.
-
-No patrol.
-
-No budget.
-
-Lysette's jaw tightened.
-
-"At least seal the hatch," she said.
-
-"We'll review it."
-
-Review.
-
-The word meant nothing.
-
-Lysette left the office with a smile that could cut glass.
-
-Mira followed.
-
-"That went well," Mira said.
-
-"Shut up, Mira."
-
-"Yes, supervisor."
-
-Outside, Rowan punched a wall.
-
-Clara grabbed his hand.
-
-"Don't break yourself."
-
-"It deserves it."
-
-"The wall?"
-
-"Everything."
-
-Felix lit a match and watched it burn out.
-
-Eden said nothing.
-
-Piers offered everyone candy.
-
-Tomas took one.
-
-Even Lysette took one.
-
-It was sour.
-
-"Of course," she said.
-
-Piers shrugged. "I contain multitudes."
-
-Mira looked at the group.
-
-No patrol.
-
-No captain.
-
-No seal.
-
-Just them.
-
-She hated that.
-
-She also believed in them.
-
-Annoying.
-
-"Fine," she said. "We do it ourselves."
-
-Lysette nodded.
-
-"Carefully."
-
-"Sure."
-
-No one believed the carefully.
-
-But they believed the together.
-
-That night the yard was quiet.
-
-Eden sat on the step with the bandage on his wrist.
-
-Lysette came out with two cups.
-
-Tea.
-
-He took one.
-
-"Still bad," he said.
-
-"Always."
-
-They drank.
-
-The hatch sat a few meters away.
-
-A square of iron in stone.
-
-Ordinary.
-
-Eden knew better.
-
-"You trusted Mira's call," Lysette said.
-
-"In the tunnel."
-
-"She saw the flow."
-
-"You still trusted it."
-
-Eden looked at the cup.
-
-"Yes."
-
-Lysette nodded.
-
-"Good."
-
-A small word.
-
-It landed heavy.
-
-Eden had spent so long making choices alone.
-
-Trust was harder than fighting.
-
-Lysette stood.
-
-"Tomorrow we cut the laundry line," she said.
-
-"With Felix."
-
-"Yes."
-
-"And no tunnels."
-
-"No tunnels," he agreed.
-
-This time he meant it.
-
-Lysette looked at him.
-
-"Sleep."
-
-He nodded.
-
-She went inside.
-
-Eden stayed one minute more.
-
-The hatch did not move.
-
-He listened anyway.
-
-No voice.
-
-No echo.
-
-Just rain starting.
-
-He went in.
-
-The wrist ached.
-
-The squad was alive.
-
-The map was better.
-
-For now, that was enough.
-
-Eden woke before dawn.
-
-The wrist was stiff.
-
-He flexed it.
-
-Good enough.
-
-He went to the yard.
-
-Rowan was there, running laps with a shield on his back.
-
-Of course.
-
-"Morning," Rowan panted.
-
-"You're insane."
-
-"Training."
-
-"You were in a smoke tunnel yesterday."
-
-"Exactly. Need to be better."
-
-Eden watched him.
-
-The big idiot would break himself for anyone.
-
-Eden understood.
-
-That was the problem.
-
-"Rest day exists," Eden said.
-
-"After we win."
-
-Eden shook his head.
-
-He picked up a practice sword.
-
-"Fine. Ten minutes."
-
-Rowan grinned.
-
-They sparred in the grey light.
-
-Wood on wood.
-
-Footwork. Breath. Mana low.
-
-Rowan was strong.
-
-Eden was faster.
-
-Rowan caught him once on the shoulder.
-
-Eden swept his leg.
-
-Rowan fell.
-
-The ground shook.
-
-"Sorry," Rowan said.
-
-"For what?"
-
-"Being heavy."
-
-Eden offered a hand.
-
-Rowan took it.
-
-They stood.
-
-Rowan looked at him.
-
-"You're worried," he said.
-
-Eden almost denied it.
-
-"Yes."
-
-Rowan nodded.
-
-"Me too."
-
-He didn't ask more.
-
-He just picked up his shield.
-
-"Again?"
-
-Eden raised the practice sword.
-
-"Again."
-
-The yard rang with wood.
-
-No voices from below.
-
-Just effort.
-
-Just breath.
-
-Just two boys trying to be enough.
-
-Clara insisted on checking everyone before class.
-
-No one escaped.
-
-She looked at throats, eyes, and hands.
-
-Piers had a bruise.
-
-Tomas had a scrape.
-
-Rowan had everything.
-
-Felix pretended to be fine.
-
-Clara made him open his hand.
-
-Burn mark.
-
-"Felix."
-
-"It was the flare."
-
-"Why didn't you say?"
-
-"Because you were busy."
-
-She glared.
-
-"Sit."
-
-He sat.
-
-Mira watched from the side.
-
-"He's bad at that," Mira said.
-
-"At what?"
-
-"Being a person."
-
-Felix threw a gauze roll at her.
-
-Mira caught it.
-
-Clara wrapped his hand.
-
-The burn was small.
-
-The habit was not.
-
-"Next time," Clara said, "you tell me."
-
-Felix nodded.
-
-He would probably forget.
-
-But he nodded.
-
-Lysette came in with a paper.
-
-"Patrol denied the seal."
-
-No one was surprised.
-
-Lysette crumpled the paper.
-
-"Then we seal it ourselves."
-
-Mira grinned.
-
-"Illegal."
-
-"Creative."
-
-"Same thing."
-
-Eden stood.
-
-"I can rig the chain."
-
-Lysette looked at him.
-
-"Legally."
-
-"I can rig the chain badly in a legal-looking way."
-
-Lysette rubbed her temple.
-
-"Fine."
-
-Rowan lifted the chain.
-
-"Where?"
-
-"Chapel yard," Lysette said.
-
-They went together.
-
-The hatch looked innocent.
-
-It wasn't.
-
-Rowan wrapped the chain.
-
-Eden locked it.
-
-Felix tested the wheel.
-
-Solid.
-
-Mira chalked a mark.
-
-Piers put up a warning sign: DANGER BAD DOOR.
-
-Mira turned it around.
-
-Tomas wrote a proper notice.
-
-Lysette signed it.
-
-A stupid little ritual.
-
-It made them feel better.
-
-Clara looked at the hatch.
-
-"Stay shut," she said.
-
-The hatch did not answer.
-
-Good.
+The hatch did not answer. Good.

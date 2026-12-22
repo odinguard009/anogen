@@ -1,1035 +1,349 @@
 # Chapter 34: Borrowed Names
 
-Lysette Hollen spread the roster sheets across the committee table and hated every neat line.
-
-Names were supposed to be simple.
-
-This one was alive. This one was absent. This one transferred. This one dead.
+Lysette Hollen spread the roster sheets across the committee table and hated every neat line. Names were supposed to be simple. This one was alive. This one was absent. This one transferred. This one dead.
 
 The borrowed-face case had ruined even that.
 
 Mira stood beside her with ink on her fingers and murder in her eyes. Felix leaned against the wall, bandage on his cheek. Clara sat with the clinic list. Eden watched the door. Rowan and Tomas carried boxes. Piers had been given the harmless job of holding stamps.
 
-He had already dropped them twice.
+He had already dropped them twice. "Stop touching things," Mira said. "I'm holding things," Piers said.
 
-"Stop touching things," Mira said.
+"That's worse." Lysette tapped the first sheet. "Three fake names," she said. "L. Marrow. K. Morrel. S. Iven entry copy with wrong stamp. All attached to places near vents, service stairs, or chapel routes."
 
-"I'm holding things," Piers said.
+Mira added a fourth sheet. "Now this." Lysette read it.
 
-"That's worse."
+Transfer request. Night class. Signed and approved. Name: Nera Vale. She looked up.
 
-Lysette tapped the first sheet.
+Felix's face went still. "That's not funny," he said. Mira's voice was flat. "It's in the file."
 
-"Three fake names," she said. "L. Marrow. K. Morrel. S. Iven entry copy with wrong stamp. All attached to places near vents, service stairs, or chapel routes."
+Lysette felt cold. The enemy was not just taking names. It was using names close to them.
 
-Mira added a fourth sheet.
+Eden stepped closer. "Recent?" he asked. "Yesterday," Mira said.
 
-"Now this."
+Yesterday. After the hatch. After the bell.
 
-Lysette read it.
+After the roof. Lysette forced her breath steady. "Okay," she said. "We treat this as identity contamination. No panic. No rumors. We verify every name against class, dorm, and clinic."
 
-Transfer request. Night class. Signed and approved.
+Piers held up a stamp. "I can stamp VERIFIED." "No," everyone said. Tomas asked, "How do you verify a person?"
 
-Name: Nera Vale.
+Clara's voice was soft. "You ask what they remember." Lysette nodded. "And what they can't forget."
 
-She looked up.
+They spent the day in records. The archive room under the east stair smelled like dust and glue. Lysette had hated it before. Now she hated it more. Mira checked signatures.
 
-Felix's face went still.
+Felix checked patrol names. Clara checked clinic admissions. Eden read old transfer slips with a stillness that made Lysette uneasy.
 
-"That's not funny," he said.
+He found patterns too fast. "Here," he said. He laid two forms side by side.
 
-Mira's voice was flat. "It's in the file."
+Different names. Same handwriting. Same little hook on the last letter.
 
-Lysette felt cold.
+Lysette leaned in. Mira swore. "Same hand," Mira said.
 
-The enemy was not just taking names.
+Lysette's pulse kicked. A real person. A human hand.
 
-It was using names close to them.
+Not a monster in the dark. Someone in the city writing ghosts into systems. "Can we trace the form stock?" she asked.
 
-Eden stepped closer.
+Mira flipped it. "South Weir office." Of course.
 
-"Recent?" he asked.
+Everything went back to the water. Lysette stood. "Felix, with me. Mira, keep copying. Eden—"
 
-"Yesterday," Mira said.
+Eden was already looking at the door. "I know," he said. "Stay." Lysette hated that he always knew.
 
-Yesterday.
+She hated that part of her was glad. At South Weir office, the clerk was nervous before they spoke. Bad sign.
 
-After the hatch.
+Lysette showed her badge. "We need transfer forms issued this month," she said. The clerk swallowed. "Forms are public."
 
-After the bell.
+"Then this will be easy." It was not easy. The clerk fumbled. Sweated. Dropped a pen.
 
-After the roof.
+Felix watched his hands. Lysette watched his eyes. "Who signed these?" she asked.
 
-Lysette forced her breath steady.
+The clerk looked at the names. His face changed. "I don't remember," he said.
 
-"Okay," she said. "We treat this as identity contamination. No panic. No rumors. We verify every name against class, dorm, and clinic."
+Lysette's stomach dropped. Not him too. Felix stepped forward. "Look at me. What's your name?"
 
-Piers held up a stamp. "I can stamp VERIFIED."
+"Kellan," the clerk said. "Good. Where are you?" "South Weir office."
 
-"No," everyone said.
+"Good. Who brought these forms?" Kellan pressed his fingers to his temple. "I... she was..."
 
-Tomas asked, "How do you verify a person?"
+His nose bled. Lysette caught him before he fell. Felix swore.
 
-Clara's voice was soft. "You ask what they remember."
+The office went silent. Kellan blinked up at them. "Why am I on the floor?" he asked.
 
-Lysette nodded.
+Lysette held his shoulders. The same empty hole. The same stolen memory.
 
-"And what they can't forget."
+She felt rage. Clean and hot. Someone was using this office like a mouth.
 
-They spent the day in records.
+She took the remaining forms. "Felix," she said. "We go." Back at Hallowcrest, Clara treated Kellan's nosebleed after patrol brought him in. Mira compared the forms. Rowan guarded the door because Lysette asked and because he needed a job.
 
-The archive room under the east stair smelled like dust and glue. Lysette had hated it before. Now she hated it more.
+Piers brought water and dropped only one cup. Eden stood by the map. Lysette looked at the board.
 
-Mira checked signatures.
+Borrowed names. Borrowed faces. Borrowed voices.
 
-Felix checked patrol names.
+Now borrowed entries. The enemy was building a fake city inside the real one. She picked up the stamp.
 
-Clara checked clinic admissions.
+For once, she stamped something. *CONTAMINATED.* The red ink looked right.
 
-Eden read old transfer slips with a stillness that made Lysette uneasy.
+Piers whispered, "That was satisfying." "Yes," Lysette said. It was.
 
-He found patterns too fast.
+It was also not enough. She looked at Eden. He was staring at the name Nera Vale.
 
-"Here," he said.
+"Do you know a Nera?" she asked. Eden's eyes flicked to Felix. Felix's jaw tightened.
 
-He laid two forms side by side.
+"My rifle," Felix said. "It's named Nera." The room went colder. The thing below was listening.
 
-Different names.
+Learning. Picking names from their mouths. Lysette closed the file.
 
-Same handwriting.
+"Then we stop saying names carelessly," she said. Mira gave a humorless laugh. "Great," she said. "Now even words are traps."
 
-Same little hook on the last letter.
+Lysette looked at the contaminated stamp. "Yes," she said. "So we make our own." She wrote one line under the roster.
 
-Lysette leaned in.
+*If a name has no person, it is a weapon.* The words sat there. Ugly.
 
-Mira swore.
+True. Eden nodded once. He looked tired.
 
-"Same hand," Mira said.
+Everyone did. Lysette picked up the next form. Work was the only answer she had.
 
-Lysette's pulse kicked.
+So she worked. The contaminated stamp sat on the table like a small victory. It wasn't.
 
-A real person.
+Lysette knew that. She kept stamping anyway. Mira copied the false names into a clean ledger.
 
-A human hand.
+Clara cross-checked clinic entries. Felix paced, then sat, then paced again. Rowan brought chairs from the hall.
 
-Not a monster in the dark.
+Tomas made tea. Piers labeled the tea cups. He labeled one *TEA* and one *ALSO TEA*.
 
-Someone in the city writing ghosts into systems.
+Mira stared. "You're not helping." Piers looked wounded.
 
-"Can we trace the form stock?" she asked.
+Lysette drank the tea anyway. It was bad. It was warm.
 
-Mira flipped it.
+The forms from South Weir sat in a sealed folder. She opened it again. Same hook on the letters.
 
-"South Weir office."
+Same pressure. Same hand. A human hand.
 
-Of course.
+That meant a human could be found. Lysette held onto that. "Clerk's name is Kellan," she said. "He said 'she was' before the bleed."
 
-Everything went back to the water.
+Mira looked up. "A woman?" "Maybe."
 
-Lysette stood.
+Clara frowned. "Or someone with a woman's voice." Lysette nodded. They could not trust voice.
 
-"Felix, with me. Mira, keep copying. Eden—"
+They could not trust name. What could they trust? Paper.
 
-Eden was already looking at the door.
+Ink. Pressure. The ugly things.
 
-"I know," he said. "Stay."
+Eden stood by the window. "You're looking for a handler," he said. Lysette looked at him.
 
-Lysette hated that he always knew.
+"Yes." "Handlers keep distance," he said. "They use people like Kellan. They don't stand in front." Lysette folded her arms.
 
-She hated that part of her was glad.
+"You know a lot about handlers." Eden's gaze stayed on the street. "I know enough."
 
-At South Weir office, the clerk was nervous before they spoke.
+The answer was thin. Lysette let it sit. For now.
 
-Bad sign.
+Felix said, "If they use our names, we change how we confirm." Mira nodded. "Code words." Piers perked up. "Like secret agent words?"
 
-Lysette showed her badge.
+"Like practical words," Lysette said. Rowan said, "My code word can be bread." "No," everyone said.
 
-"We need transfer forms issued this month," she said.
+Clara smiled despite herself. Lysette wrote on the board. *Verification: ask for a memory, not a name.*
 
-The clerk swallowed. "Forms are public."
+Tomas nodded. "Something only we know." Mira looked at Piers. "What's my least favorite thing?"
 
-"Then this will be easy."
+Piers said, "Being wrong." Mira blinked. "That was fast."
 
-It was not easy.
+Piers shrugged. "I pay attention." For once, no one mocked him. Lysette capped the marker.
 
-The clerk fumbled. Sweated. Dropped a pen.
+The room felt a little more solid. A small defense. But real.
 
-Felix watched his hands.
+She looked at the roster. Nera Vale. A fake name built from something they loved.
 
-Lysette watched his eyes.
+That was personal. The thing below was not just hunting. It was studying.
 
-"Who signed these?" she asked.
+Lysette gathered the files. "Tomorrow we check the weir office again," she said. "And Kellan?" Clara asked.
 
-The clerk looked at the names.
+"I'll go to the clinic." Eden said, "He won't remember." Lysette met his eyes.
 
-His face changed.
+"Then we remind him gently." It was the only kindness she had left for the night. She turned off the lamp.
 
-"I don't remember," he said.
+The red CONTAMINATED stamp glowed faint in the dark. A warning. A promise.
 
-Lysette's stomach dropped.
+The next morning Lysette went to the clinic. Kellan sat on a cot with a bandage over his nose. He looked normal.
 
-Not him too.
+That was the worst part. "Do you remember me?" Lysette asked. Kellan frowned. "The inspector? From the office?"
 
-Felix stepped forward. "Look at me. What's your name?"
+"Yes." He touched his nose. "I fell?" "You bled."
 
-"Kellan," the clerk said.
+He looked embarrassed. "I get nosebleeds when I stress." Clara stood behind him and gave Lysette a tiny shake of the head. No memory.
 
-"Good. Where are you?"
+Lysette kept her voice gentle. "The forms," she said. "The transfer forms. A woman brought them?" Kellan's eyes went distant.
 
-"South Weir office."
+"I... maybe. I think she smelled like paper." Lysette waited. "Or ink."
 
-"Good. Who brought these forms?"
+He winced. Blood touched his lip. Clara stepped in.
 
-Kellan pressed his fingers to his temple.
+"That's enough," she said. Lysette nodded. Outside the clinic she stood in the hall and breathed.
 
-"I... she was..."
+Smelled like paper. Ink. A clerk.
 
-His nose bled.
+An archive. A school. Too close.
 
-Lysette caught him before he fell.
+Eden was waiting at the end of the hall. He saw her face. "Nothing," he said.
 
-Felix swore.
+"Something," Lysette replied. "But it hurts him." Eden nodded. "Then we find the hand without breaking him."
 
-The office went silent.
+Lysette looked at him. "That's kinder than I expected." Eden shrugged.
 
-Kellan blinked up at them.
+"I'm learning." From who? Lysette didn't ask.
 
-"Why am I on the floor?" he asked.
+She walked back to the committee room. The contaminated stamp was still there. She picked it up.
 
-Lysette held his shoulders.
+Red ink. Human lies. She could fight this.
 
-The same empty hole.
+Monsters in the dark were one thing. Paper was her weapon. She sat down and opened the next file.
 
-The same stolen memory.
+The work went on. That afternoon they ran the code-word drill. It should have been funny.
 
-She felt rage.
+It was, for five minutes. Piers failed first. Mira asked, "What's my least favorite thing?"
 
-Clean and hot.
+Piers said, "When I breathe?" "Correct." Tomas laughed.
 
-Someone was using this office like a mouth.
+Then Mira asked again, serious this time. A practice runner came around the corner wearing a committee armband. "Message from Lysette," he said.
 
-She took the remaining forms.
+Mira lifted her hand. "What's the detail?" The runner blinked.
 
-"Felix," she said. "We go."
+"What?" "The detail." The runner looked confused.
 
-Back at Hallowcrest, Clara treated Kellan's nosebleed after patrol brought him in. Mira compared the forms. Rowan guarded the door because Lysette asked and because he needed a job.
+"I don't know what that means." Felix stepped in front of Mira. "Who sent you?"
 
-Piers brought water and dropped only one cup.
+"Lysette Hollen." Felix's eyes narrowed. "What did she have for breakfast?"
 
-Eden stood by the map.
+The runner hesitated. "Uh... bread?" Eden came around the corner behind him.
 
-Lysette looked at the board.
+"No," Eden said. The runner flinched. The real Lysette came from the other hall.
 
-Borrowed names.
+"Why is everyone in a circle?" she asked. Mira pointed. The runner looked at Lysette.
 
-Borrowed faces.
+He looked confused. "I was told to—" He stopped.
 
-Borrowed voices.
+His nose bled. Clara caught him. "Easy," she said.
 
-Now borrowed entries.
+The boy blinked. "I was... looking for the toilet." Mira swore.
 
-The enemy was building a fake city inside the real one.
+Lysette went still. The squad moved around the boy. Clara checked him.
 
-She picked up the stamp.
+No injury. No memory. The armband was real.
 
-For once, she stamped something.
+The message was not. Eden picked up the folded note in the boy's hand. Blank.
 
-*CONTAMINATED.*
+Just a crease. Like someone had held it to remember a shape. Lysette took it.
 
-The red ink looked right.
+Her face was hard. "They're testing us," she said. Felix looked down the hall.
 
-Piers whispered, "That was satisfying."
+Empty. "Or practicing," he said. Mira felt cold.
 
-"Yes," Lysette said.
+The code word had worked. Barely. A simple question.
 
-It was.
+A wrong answer. A nosebleed. It was not enough.
 
-It was also not enough.
+But it was something. She wrote in the ledger. *Code-word drill interrupted real probe. Runner memory gap. Blank note.*
 
-She looked at Eden.
+Piers stood close to Tomas. For once he wasn't joking. "Good thing you asked," he said.
 
-He was staring at the name Nera Vale.
+Mira nodded. Her hands were shaking. She put them in her pockets.
 
-"Do you know a Nera?" she asked.
+"Yeah," she said. Good thing. The thing below had reached into a school hall in daylight.
 
-Eden's eyes flicked to Felix.
+With a blank note and a borrowed errand. Mira looked at the names on the board. It was getting better at this.
 
-Felix's jaw tightened.
+So were they. She had to believe that. The ledger grew heavy.
 
-"My rifle," Felix said. "It's named Nera."
+Mira carried it like a weapon. By evening her fingers were ink-stained and her eyes were red. Lysette told her to stop.
 
-The room went colder.
+Mira said, "One more." She said it six times. On the seventh, Eden took the pencil from her hand.
 
-The thing below was listening.
+Mira glared. "Give it back." "Tomorrow."
 
-Learning.
+"I can finish." "You can sleep." Mira hated that he was calm.
 
-Picking names from their mouths.
+She hated that he was right. She took the pencil back anyway. Then put it down.
 
-Lysette closed the file.
+"Fine." Eden nodded. He looked at the board.
 
-"Then we stop saying names carelessly," she said.
+The names sat in rows. Real people. Borrowed by a thing under the city.
 
-Mira gave a humorless laugh.
+He said, "We'll get them out." Mira looked at him. "You don't know that."
 
-"Great," she said. "Now even words are traps."
+"No." "Then why say it?" Eden was quiet.
 
-Lysette looked at the contaminated stamp.
+"Because you wrote them down," he said. Mira blinked. She looked at the ledger.
 
-"Yes," she said. "So we make our own."
+Twenty-five names. She had written every one. She shut the book.
 
-She wrote one line under the roster.
+"Go away," she said. Eden went. Mira sat in the dark committee room.
 
-*If a name has no person, it is a weapon.*
+She opened the book again. One more page. One more line.
 
-The words sat there.
+*If a name is written, it can be found.* She left it there. Then she finally slept.
 
-Ugly.
+The next day Mira made a new rule. No one said names in the open yard. They used hand signs.
 
-True.
+Piers made his hand sign a dramatic explosion. Mira changed it to a closed fist. Piers made the fist explode anyway.
 
-Eden nodded once.
+Tomas made his sign a book. Clara made hers a small cross. Rowan made his a shield.
 
-He looked tired.
+Felix made his two fingers pointing. Lysette made hers a flat palm. Eden made his a tap to the wrist.
 
-Everyone did.
+Mira made hers a circle. They practiced in the yard. It looked like a strange dance.
 
-Lysette picked up the next form.
+A first-year watched from the stairs. "Are they doing theater?" the first-year asked. "Yes," Piers said. "Tragedy."
 
-Work was the only answer she had.
+Mira kicked him. But the signs worked. In the hall, Lysette raised a flat palm.
 
-So she worked.
+Everyone stopped. A runner passed. No problem.
 
-The contaminated stamp sat on the table like a small victory.
+Lysette dropped the hand. They moved. Simple.
 
-It wasn't.
+Quiet. Mira wrote it in the ledger. *Hand signs reduce spoken names.*
 
-Lysette knew that.
+Small thing. Another layer. She looked at Eden's sign.
 
-She kept stamping anyway.
+Tap to wrist. The knot. Lysette's knot.
 
-Mira copied the false names into a clean ledger.
+Mira noticed. She said nothing. Some things were not for the ledger.
 
-Clara cross-checked clinic entries.
+At dusk they gathered in the committee room. The board was full. The map was fuller.
 
-Felix paced, then sat, then paced again.
+Lysette stood in front of it. "Tomorrow we verify Kellan again. And we cut one bell line." Felix nodded.
 
-Rowan brought chairs from the hall.
+Eden nodded. Mira tapped her circle sign. Ready.
 
-Tomas made tea.
+Piers made his fist. No explosion. Progress.
 
-Piers labeled the tea cups.
+They left the room one by one. Mira stayed last. She looked at the names.
 
-He labeled one *TEA* and one *ALSO TEA*.
+Then at the signs. They were learning. The dark was learning too.
 
-Mira stared.
+She erased nothing. She would need every mark. After the drill, Clara found Mira in the records room.
 
-"You're not helping."
+Mira was rechecking the same form for the fourth time. "You're going to burn a hole in it," Clara said. "Maybe the hole will reveal secrets."
 
-Piers looked wounded.
+"Or maybe you're tired." Mira put the form down. Her eyes were dry.
 
-Lysette drank the tea anyway.
+"She said my name," Mira said. Clara waited. "On the list. Lysette's name. Your name. Mine. All of us."
 
-It was bad.
+Clara sat beside her. "Yes." "How are we supposed to fight something that already wrote us down?"
 
-It was warm.
+Clara thought. She didn't have a big answer. She had a small one.
 
-The forms from South Weir sat in a sealed folder.
+"By writing back," she said. Mira blinked. Clara pointed at the ledger.
 
-She opened it again.
+"You made a map. A count. A code. That's writing back." Mira looked at the book. Her handwriting.
 
-Same hook on the letters.
+Messy. Sharp. Hers. She nodded. "Yeah."
 
-Same pressure.
+Piers stuck his head in. "Are we having a sad meeting?" "No," Mira said.
 
-Same hand.
+"Good. I brought biscuits." He left the biscuits and vanished. Clara took one.
 
-A human hand.
+Mira took one. They were stale. They ate them anyway.
 
-That meant a human could be found.
+"Tell anyone I cried, and I'll put your name on the fake list," Mira said. Clara smiled. "Your secret is safe."
 
-Lysette held onto that.
+Mira wiped her eyes with her sleeve. "Good." They went back to work.
 
-"Clerk's name is Kellan," she said. "He said 'she was' before the bleed."
-
-Mira looked up.
-
-"A woman?"
-
-"Maybe."
-
-Clara frowned. "Or someone with a woman's voice."
-
-Lysette nodded.
-
-They could not trust voice.
-
-They could not trust name.
-
-What could they trust?
-
-Paper.
-
-Ink.
-
-Pressure.
-
-The ugly things.
-
-Eden stood by the window.
-
-"You're looking for a handler," he said.
-
-Lysette looked at him.
-
-"Yes."
-
-"Handlers keep distance," he said. "They use people like Kellan. They don't stand in front."
-
-Lysette folded her arms.
-
-"You know a lot about handlers."
-
-Eden's gaze stayed on the street.
-
-"I know enough."
-
-The answer was thin.
-
-Lysette let it sit.
-
-For now.
-
-Felix said, "If they use our names, we change how we confirm."
-
-Mira nodded. "Code words."
-
-Piers perked up. "Like secret agent words?"
-
-"Like practical words," Lysette said.
-
-Rowan said, "My code word can be bread."
-
-"No," everyone said.
-
-Clara smiled despite herself.
-
-Lysette wrote on the board.
-
-*Verification: ask for a memory, not a name.*
-
-Tomas nodded. "Something only we know."
-
-Mira looked at Piers.
-
-"What's my least favorite thing?"
-
-Piers said, "Being wrong."
-
-Mira blinked.
-
-"That was fast."
-
-Piers shrugged. "I pay attention."
-
-For once, no one mocked him.
-
-Lysette capped the marker.
-
-The room felt a little more solid.
-
-A small defense.
-
-But real.
-
-She looked at the roster.
-
-Nera Vale.
-
-A fake name built from something they loved.
-
-That was personal.
-
-The thing below was not just hunting.
-
-It was studying.
-
-Lysette gathered the files.
-
-"Tomorrow we check the weir office again," she said.
-
-"And Kellan?" Clara asked.
-
-"I'll go to the clinic."
-
-Eden said, "He won't remember."
-
-Lysette met his eyes.
-
-"Then we remind him gently."
-
-It was the only kindness she had left for the night.
-
-She turned off the lamp.
-
-The red CONTAMINATED stamp glowed faint in the dark.
-
-A warning.
-
-A promise.
-
-The next morning Lysette went to the clinic.
-
-Kellan sat on a cot with a bandage over his nose.
-
-He looked normal.
-
-That was the worst part.
-
-"Do you remember me?" Lysette asked.
-
-Kellan frowned. "The inspector? From the office?"
-
-"Yes."
-
-He touched his nose. "I fell?"
-
-"You bled."
-
-He looked embarrassed. "I get nosebleeds when I stress."
-
-Clara stood behind him and gave Lysette a tiny shake of the head.
-
-No memory.
-
-Lysette kept her voice gentle.
-
-"The forms," she said. "The transfer forms. A woman brought them?"
-
-Kellan's eyes went distant.
-
-"I... maybe. I think she smelled like paper."
-
-Lysette waited.
-
-"Or ink."
-
-He winced.
-
-Blood touched his lip.
-
-Clara stepped in.
-
-"That's enough," she said.
-
-Lysette nodded.
-
-Outside the clinic she stood in the hall and breathed.
-
-Smelled like paper.
-
-Ink.
-
-A clerk.
-
-An archive.
-
-A school.
-
-Too close.
-
-Eden was waiting at the end of the hall.
-
-He saw her face.
-
-"Nothing," he said.
-
-"Something," Lysette replied. "But it hurts him."
-
-Eden nodded.
-
-"Then we find the hand without breaking him."
-
-Lysette looked at him.
-
-"That's kinder than I expected."
-
-Eden shrugged.
-
-"I'm learning."
-
-From who?
-
-Lysette didn't ask.
-
-She walked back to the committee room.
-
-The contaminated stamp was still there.
-
-She picked it up.
-
-Red ink.
-
-Human lies.
-
-She could fight this.
-
-Monsters in the dark were one thing.
-
-Paper was her weapon.
-
-She sat down and opened the next file.
-
-The work went on.
-
-That afternoon they ran the code-word drill.
-
-It should have been funny.
-
-It was, for five minutes.
-
-Piers failed first.
-
-Mira asked, "What's my least favorite thing?"
-
-Piers said, "When I breathe?"
-
-"Correct."
-
-Tomas laughed.
-
-Then Mira asked again, serious this time.
-
-A practice runner came around the corner wearing a committee armband.
-
-"Message from Lysette," he said.
-
-Mira lifted her hand.
-
-"What's the detail?"
-
-The runner blinked.
-
-"What?"
-
-"The detail."
-
-The runner looked confused.
-
-"I don't know what that means."
-
-Felix stepped in front of Mira.
-
-"Who sent you?"
-
-"Lysette Hollen."
-
-Felix's eyes narrowed.
-
-"What did she have for breakfast?"
-
-The runner hesitated.
-
-"Uh... bread?"
-
-Eden came around the corner behind him.
-
-"No," Eden said.
-
-The runner flinched.
-
-The real Lysette came from the other hall.
-
-"Why is everyone in a circle?" she asked.
-
-Mira pointed.
-
-The runner looked at Lysette.
-
-He looked confused.
-
-"I was told to—"
-
-He stopped.
-
-His nose bled.
-
-Clara caught him.
-
-"Easy," she said.
-
-The boy blinked.
-
-"I was... looking for the toilet."
-
-Mira swore.
-
-Lysette went still.
-
-The squad moved around the boy.
-
-Clara checked him.
-
-No injury.
-
-No memory.
-
-The armband was real.
-
-The message was not.
-
-Eden picked up the folded note in the boy's hand.
-
-Blank.
-
-Just a crease.
-
-Like someone had held it to remember a shape.
-
-Lysette took it.
-
-Her face was hard.
-
-"They're testing us," she said.
-
-Felix looked down the hall.
-
-Empty.
-
-"Or practicing," he said.
-
-Mira felt cold.
-
-The code word had worked.
-
-Barely.
-
-A simple question.
-
-A wrong answer.
-
-A nosebleed.
-
-It was not enough.
-
-But it was something.
-
-She wrote in the ledger.
-
-*Code-word drill interrupted real probe. Runner memory gap. Blank note.*
-
-Piers stood close to Tomas.
-
-For once he wasn't joking.
-
-"Good thing you asked," he said.
-
-Mira nodded.
-
-Her hands were shaking.
-
-She put them in her pockets.
-
-"Yeah," she said.
-
-Good thing.
-
-The thing below had reached into a school hall in daylight.
-
-With a blank note and a borrowed errand.
-
-Mira looked at the names on the board.
-
-It was getting better at this.
-
-So were they.
-
-She had to believe that.
-
-The ledger grew heavy.
-
-Mira carried it like a weapon.
-
-By evening her fingers were ink-stained and her eyes were red.
-
-Lysette told her to stop.
-
-Mira said, "One more."
-
-She said it six times.
-
-On the seventh, Eden took the pencil from her hand.
-
-Mira glared.
-
-"Give it back."
-
-"Tomorrow."
-
-"I can finish."
-
-"You can sleep."
-
-Mira hated that he was calm.
-
-She hated that he was right.
-
-She took the pencil back anyway.
-
-Then put it down.
-
-"Fine."
-
-Eden nodded.
-
-He looked at the board.
-
-The names sat in rows.
-
-Real people.
-
-Borrowed by a thing under the city.
-
-He said, "We'll get them out."
-
-Mira looked at him.
-
-"You don't know that."
-
-"No."
-
-"Then why say it?"
-
-Eden was quiet.
-
-"Because you wrote them down," he said.
-
-Mira blinked.
-
-She looked at the ledger.
-
-Twenty-five names.
-
-She had written every one.
-
-She shut the book.
-
-"Go away," she said.
-
-Eden went.
-
-Mira sat in the dark committee room.
-
-She opened the book again.
-
-One more page.
-
-One more line.
-
-*If a name is written, it can be found.*
-
-She left it there.
-
-Then she finally slept.
-
-The next day Mira made a new rule.
-
-No one said names in the open yard.
-
-They used hand signs.
-
-Piers made his hand sign a dramatic explosion.
-
-Mira changed it to a closed fist.
-
-Piers made the fist explode anyway.
-
-Tomas made his sign a book.
-
-Clara made hers a small cross.
-
-Rowan made his a shield.
-
-Felix made his two fingers pointing.
-
-Lysette made hers a flat palm.
-
-Eden made his a tap to the wrist.
-
-Mira made hers a circle.
-
-They practiced in the yard.
-
-It looked like a strange dance.
-
-A first-year watched from the stairs.
-
-"Are they doing theater?" the first-year asked.
-
-"Yes," Piers said. "Tragedy."
-
-Mira kicked him.
-
-But the signs worked.
-
-In the hall, Lysette raised a flat palm.
-
-Everyone stopped.
-
-A runner passed.
-
-No problem.
-
-Lysette dropped the hand.
-
-They moved.
-
-Simple.
-
-Quiet.
-
-Mira wrote it in the ledger.
-
-*Hand signs reduce spoken names.*
-
-Small thing.
-
-Another layer.
-
-She looked at Eden's sign.
-
-Tap to wrist.
-
-The knot.
-
-Lysette's knot.
-
-Mira noticed.
-
-She said nothing.
-
-Some things were not for the ledger.
-
-At dusk they gathered in the committee room.
-
-The board was full.
-
-The map was fuller.
-
-Lysette stood in front of it.
-
-"Tomorrow we verify Kellan again. And we cut one bell line."
-
-Felix nodded.
-
-Eden nodded.
-
-Mira tapped her circle sign.
-
-Ready.
-
-Piers made his fist.
-
-No explosion.
-
-Progress.
-
-They left the room one by one.
-
-Mira stayed last.
-
-She looked at the names.
-
-Then at the signs.
-
-They were learning.
-
-The dark was learning too.
-
-She erased nothing.
-
-She would need every mark.
-
-After the drill, Clara found Mira in the records room.
-
-Mira was rechecking the same form for the fourth time.
-
-"You're going to burn a hole in it," Clara said.
-
-"Maybe the hole will reveal secrets."
-
-"Or maybe you're tired."
-
-Mira put the form down.
-
-Her eyes were dry.
-
-"She said my name," Mira said.
-
-Clara waited.
-
-"On the list. Lysette's name. Your name. Mine. All of us."
-
-Clara sat beside her.
-
-"Yes."
-
-"How are we supposed to fight something that already wrote us down?"
-
-Clara thought.
-
-She didn't have a big answer.
-
-She had a small one.
-
-"By writing back," she said.
-
-Mira blinked.
-
-Clara pointed at the ledger.
-
-"You made a map. A count. A code. That's writing back."
-
-Mira looked at the book.
-
-Her handwriting.
-
-Messy. Sharp. Hers.
-
-She nodded.
-
-"Yeah."
-
-Piers stuck his head in.
-
-"Are we having a sad meeting?"
-
-"No," Mira said.
-
-"Good. I brought biscuits."
-
-He left the biscuits and vanished.
-
-Clara took one.
-
-Mira took one.
-
-They were stale.
-
-They ate them anyway.
-
-"Tell anyone I cried, and I'll put your name on the fake list," Mira said.
-
-Clara smiled.
-
-"Your secret is safe."
-
-Mira wiped her eyes with her sleeve.
-
-"Good."
-
-They went back to work.
-
-The names were still there.
-
-But so were they.
+The names were still there. But so were they.

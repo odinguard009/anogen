@@ -6,9 +6,9 @@ Patrol arrived twenty minutes later, which in Norhaven meant the city had decide
 
 Lysette's jaw tightened. "The missing-person report and this mark are connected." "Maybe," the officer said. "Maybe it's kids." Felix looked at the crooked sign on the shop door. "Kids who steal people?"
 
-The officer's pen paused for half a second. Then he closed his notebook. "Keep your squad out of the way, Inspector," he said to Lysette. "If we need academy help, we'll ask."
+The officer's pen paused for half a second. Then he closed his notebook. "Keep your squad out of the way, inspector," he said to Lysette. "If we need academy help, we'll ask."
 
-He left the words *we won't* hanging in the air. When the officers moved on to question the watch repair stall owner, Lysette gathered Squad Nine under the tram awning across the street. "Observation only," she said again, but this time it sounded like she was trying to convince the rule itself.
+He left the words *we won't* hanging in the air. When the officers moved on to question the watch repair stall owner, Lysette gathered the squad under the tram awning across the street. "Observation only," she said again, but this time it sounded like she was trying to convince the rule itself.
 
 Rowan shifted his shield case on his back. "They didn't even go inside." "They can't without cause," Clara said. She didn't sound happy about it. "No blood confirmed. No witness. No sound." Eden watched the patrol officers' backs.
 
@@ -56,13 +56,13 @@ The mother exhaled. "Oh, thank the saints. Where did you find it?" "By the drain
 
 The mother smiled. "Thank you, student." Eden nodded. He should have walked back.
 
-Instead he asked, "Did you come by this street Mon 10 Nov night?" The mother frowned. "Mon 10 Nov? Yes. We passed late. The lamp shop was still open. My boy wanted to look at the blue glass."
+Instead he asked, "Did you come by this street monday night, 10 Nov?" The mother frowned. "Monday night, 10 Nov? Yes. We passed late. The lamp shop was still open. My boy wanted to look at the blue glass."
 
 Lysette came up beside him, silent now. Eden kept his voice easy. "Did you see anyone?" The mother hesitated.
 
-"Just the worker," she said. "Miss Iven. She was locking up. And... a man. Across the street." Lysette's pen came out. "A man?" "I thought he was waiting for the tram," the mother said. "Dark coat. Hood. He had one of those little Item Vault Cards on a chain. He kept touching it."
+"Just the worker," she said. "Miss Iven. She was locking up. And... a man. Across the street." Lysette's pen came out. "A man?" "I thought he was waiting for the tram," the mother said. "Dark coat. Hood. He had one of those little item vault cards on a chain. He kept touching it."
 
-Eden's eyes narrowed. An Item Vault Card on a chain was common. Half the city wore one that way. It was still a detail.
+Eden's eyes narrowed. An item vault card on a chain was common. Half the city wore one that way. It was still a detail.
 
 "What did he look like?" Lysette asked. The mother opened her mouth. Then she frowned.
 
@@ -100,7 +100,7 @@ He kept his mana low and let aura settle under his skin. Not enough to glow. Jus
 
 The second-floor door was cracked. A shadow moved behind it. Felix raised two fingers.
 
-Mira's hand went to the small marker case at her belt. Eden saw the motion and the faint click as she tapped her Item Vault Card. The case snapped into being in her grip, metal dull in the dim alley.
+Mira's hand went to the small marker case at her belt. Eden saw the motion and the faint click as she tapped her item vault card. The case snapped into being in her grip, metal dull in the dim alley.
 
 Felix gave her a look. Mira mouthed, *just in case*. The door above them opened.
 

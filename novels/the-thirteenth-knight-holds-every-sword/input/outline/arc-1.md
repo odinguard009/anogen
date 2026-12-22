@@ -3,6 +3,7 @@
 - Range: CH 11-54 (44 chapters)
 - Fokus: 13th Vigil mission opens; missing faces + Mawgate
 - War: night war operation (WAR-002 S)
+Central theme: Keeping names and people alive when the system would rather forget them.
 - Status: prep (beat sheet ready 2026-12-22)
 
 ## Ringkasan

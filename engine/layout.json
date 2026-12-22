@@ -701,6 +701,67 @@
       "not_here": {
         "chapter text": "output/chapters/"
       }
+    },
+    {
+      "path": "process/records/register-governance.md",
+      "kind": "RECORD",
+      "owns": "register/governance rules for input records",
+      "not_here": "canon -> input/; chapter logs -> chapter-log.md",
+      "title": "Register governance"
+    },
+    {
+      "path": "process/records/release-state.json",
+      "kind": "STATE",
+      "owns": "latest release/upload state snapshot",
+      "not_here": "chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/war-registry.json",
+      "kind": "LEDGER",
+      "owns": "war/war-scene registry IDs and status",
+      "not_here": "chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/war-registry.md",
+      "kind": "LEDGER",
+      "owns": "war/war-scene registry human-readable view",
+      "not_here": "chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/world-reveal-ledger.md",
+      "kind": "LEDGER",
+      "owns": "world reveal status/guards",
+      "not_here": "canon facts -> input/bible/"
+    },
+    {
+      "path": "process/settings.json",
+      "kind": "CONFIG",
+      "owns": "novel process settings",
+      "not_here": "story prose or canon"
+    },
+    {
+      "path": "process/templates/battle-card.md",
+      "kind": "WORK",
+      "owns": "template for battle cards",
+      "not_here": "filled chapter records"
+    },
+    {
+      "path": "process/templates/chapter-card.md",
+      "kind": "WORK",
+      "owns": "template for chapter cards",
+      "not_here": "filled chapter records"
+    },
+    {
+      "path": "process/templates/romance-card.md",
+      "kind": "WORK",
+      "owns": "template for romance cards",
+      "not_here": "filled chapter records"
+    },
+    {
+      "path": "process/records/progress.md",
+      "kind": "STATE",
+      "owns": "latest progress snapshot",
+      "not_here": "chapter prose -> output/chapters/"
     }
   ]
 }

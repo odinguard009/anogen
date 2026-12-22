@@ -3,6 +3,7 @@
 - Range: CH 1-10 (10 chapters)
 - Fokus: Tallow Row incident -> Hallowcrest/Squad Nine -> Norhaven anomaly case
 - War: war-scene kecil (WAR-001 S)
+Central theme: Trust is built in small routines before the dark asks for a bigger price.
 - Status: in_progress (CH-001 aktif; CH-002..010 prep)
 
 ## Ringkasan

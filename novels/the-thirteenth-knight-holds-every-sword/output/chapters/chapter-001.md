@@ -14,7 +14,7 @@ Corby stepped in. "Give it," he said. The woman looked at him with wet eyes. "Pl
 
 Corby reached for the bag when someone spoke from the edge of the lamp light. "Leave her. Walk away." Corby jumped. A man stood under the bracket where the lamp's light ended. He wore a long dark cloak with the hood up. The light touched the cloak and stopped there. Corby's eyes could not find a face.
 
-The woman turned toward the hooded man. "Please," she said. Her voice was soft. It made Corby's skin itch. The big one pointed his knife at the stranger. "Four of us," the big one said. "One of you. You walk away."
+The woman turned toward the hooded man and said, "Please." Her voice was soft, and it made Corby's skin itch. The big one pointed his knife at the stranger. "Four of us," the big one said. "One of you. You walk away."
 
 The hooded man did not move. "The dangerous one in this lane is not you," he said. The grinning one laughed. "That so?" "It is her," the stranger said, and for one second nobody spoke. Then the temperature dropped.
 
@@ -144,7 +144,7 @@ Eden knew Rowan by sight: the tall boy with the sun-browned face who was always 
 
 "Did he panic?" he asked. Lysette blinked. "What?" "Rowan. Did he panic?"
 
-She opened her mouth to say something sharp, and nothing sharp came. Her shoulders dropped. "For a moment," she said. "He forgot the first line. Then he asked if she liked honey cakes, and Clara laughed, and somehow that was enough."
+She opened her mouth to say something sharp, but nothing sharp came. Her shoulders dropped as she said, "For a moment." "He forgot the first line. Then he asked if she liked honey cakes, and Clara laughed, and somehow that was enough."
 
 "Honey cakes are hard to argue with." "It was not in the plan." "Plans are like that."
 

@@ -122,9 +122,7 @@ The word tasted bad.
 
 She pulled a blank form and started a cross-reference sheet.
 
-Sera Iven. Missing slip. Gate log. Patrol copy. Saboteur map. Witness memory loss.
-
-The lines connected like wet thread.
+Sera Iven's missing slip, the gate log, the patrol copy, the saboteur map, and the witness memory loss all sat on the same line. The connections looked like wet thread.
 
 Tomas peered at the sheet. "Why would they fake a patrol statement too?"
 
@@ -146,7 +144,7 @@ She pulled the city staff index from the shelf. The index was a thick binder wit
 
 She found Bram's entry.
 
-Bram, Kessel. Desk officer. North Lantern. Night rotation.
+Bram, Kessel, desk officer, North Lantern night rotation.
 
 There was a signature sample.
 

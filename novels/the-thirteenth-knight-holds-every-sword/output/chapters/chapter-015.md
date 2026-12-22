@@ -1,6 +1,6 @@
 # Chapter 15: Under the Tram
 
-Felix Ashford liked high places because people lied less when they thought no one was above them.
+Felix Ashgrove liked high places because people lied less when they thought no one was above them.
 
 On Monday morning he was not high. He was under the North Lantern tram line with cold water in his boots and Mira Dosh reading a maintenance map like it had personally insulted her.
 
@@ -92,7 +92,7 @@ When it did, he heard something else.
 
 Metal on metal. Under the grate.
 
-Not maintenance rhythm. Too light. Too careful.
+The rhythm was not maintenance, too light and too careful.
 
 He raised two fingers.
 
@@ -328,7 +328,7 @@ No ID. No house mark. A folded scrap of paper in the inner pocket.
 
 Felix pulled it out.
 
-A route map. Rough lines. North Lantern. Canal. Lamp depot road. And one name written in cramped ink.
+A route map in rough lines marked North Lantern, the canal, the lamp depot road, and one name written in cramped ink.
 
 **MAWGATE**.
 

@@ -20,7 +20,7 @@ Piers carried a crate hook he was not supposed to be carrying. "Put that down," 
 
 Felix was somewhere else. His warning from the lane stayed with Eden anyway: *watch the shadow before the face.* Eden found himself doing it. The witness they were looking for was a market porter named Nerrin. The exchange clerk had given Lysette the name after patrol left, quietly, with the face of someone who wanted to be brave only once.
 
-Nerrin was by the fruit crates, counting sacks with a pencil stub. Lysette showed her badge. "We are asking about Sunday night. The exchange runner." Nerrin looked around before answering. "I already told patrol."
+Nerrin was by the fruit crates, counting sacks with a pencil stub. Lysette showed her badge. "We are asking about Sunday night. The exchange runner." Nerrin looked around before answering and said, "I already told patrol."
 
 "Tell us badly," Eden said. Lysette gave him a look. Nerrin swallowed. "There was a man by the lamp post. Corby. He was waiting for someone. I thought it was a delivery. Then the lamp went out."
 
@@ -36,7 +36,7 @@ A crate fell. Someone screamed. The crowd at the far end of the winter market br
 
 Behind them came city patrol, two officers in dark coats with batons and one with a mana-rifle slung tight to his chest. The red-arm gang turned into the market instead of away from it. "Ember terrorist," Rowan said.
 
-Lysette's voice cut clean. "Squad, move. Civilians first. No hero charges." The market became noise. People ran into each other as a stall collapsed and apples rolled under boots. A child fell near the bread table and vanished under the moving crowd.
+Lysette's voice cut clean: "Squad, move. Civilians first, no hero charges." The market became noise. People ran into each other as a stall collapsed and apples rolled under boots. A child fell near the bread table and vanished under the moving crowd.
 
 Rowan moved before anyone else. He ran into the flow and dropped his shield low to block the rush. The crowd hit the shield and split around it. Rowan planted his feet and held, turning his shoulder so the child had a space behind him.
 
@@ -76,7 +76,7 @@ He hit the side attacker low, shoulder first, and drove him away from Rowan's fl
 
 He kept his grip. Rowan shoved the chain man back with one hard shield strike. The man fell over a crate and did not get up quickly. The first battle ended in breaths and broken stalls.
 
-But the market did not settle. More shouting came from the north road. Not gang voices. Patrol whistles. A truck horn. The sound of running boots too many to count. Lysette looked past the stalls.
+But the market did not settle, because more shouting came from the north road. Not gang voices, but patrol whistles, a truck horn, and the sound of running boots too many to count. Lysette looked past the stalls.
 
 A second group of Ember terrorist men was coming down the road, six at least, pushing through civilians as city patrol tried to form a line. This was not a chase anymore. It was a street break.
 
@@ -84,7 +84,7 @@ A second group of Ember terrorist men was coming down the road, six at least, pu
 
 "Evac first," he said. Lysette nodded. "Evac first." Rowan planted himself at the mouth of the bread lane with Mira beside him. The shield took the first impact as fleeing civilians poured through behind them. Rowan braced, boots grinding against stone.
 
-A woman dropped a bag of flour. A man tried to pull a trolley back into the crush. Tomas shoved the trolley forward instead and nearly lost his own footing. "Leave it!" Lysette shouted. "People first!"
+A woman dropped a bag of flour as a man tried to pull a trolley back into the crush. Tomas shoved the trolley forward instead and nearly lost his own footing when Lysette shouted, "Leave it! People first!"
 
 The trolley wheel snapped against the curb. The man swore, then saw the children behind him and ran. "Go, go, go!" Rowan shouted. Clara dragged a woman with a cut arm behind the stall. Tomas waved people into the side street, counting badly and loudly.
 

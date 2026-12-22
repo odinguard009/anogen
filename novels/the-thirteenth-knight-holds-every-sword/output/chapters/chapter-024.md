@@ -98,7 +98,7 @@ The gate loomed ahead, wet iron and old teeth. The scratches on the lock looked 
 
 Eden scanned the yard.
 
-Crates. Crane. Channel. Walkway. Door.
+Crates. Crane. Channel. Walkway. Doorway.
 
 Too many shadows.
 
@@ -130,13 +130,7 @@ The first shape lunged.
 
 "Contact!" Lysette shouted.
 
-The yard exploded into movement.
-
-Rowan slammed his shield into the first attacker before the claws reached the dock worker.
-
-Metal hit flesh.
-
-The thing shrieked in a voice that sounded like an old man and a child at once.
+The yard exploded into movement. Rowan slammed his shield into the first attacker before the claws reached the dock worker. Metal hit flesh and the thing shrieked in a voice that sounded like an old man and a child at once.
 
 Clara dropped beside the dock worker and dragged him behind Rowan's shield.
 
@@ -162,13 +156,7 @@ Worse.
 
 Eden almost laughed.
 
-Then the second borrowed face came at Lysette.
-
-He moved.
-
-The thing slashed.
-
-Eden caught its arm and drove his elbow into its throat.
+Then the second borrowed face came at Lysette. He moved in, caught its slashing arm, and drove his elbow into its throat. The impact knocked it sideways, but it clawed at his coat and tried to drag him toward the water.
 
 The throat bent wrong.
 
@@ -180,65 +168,21 @@ The mana shot hit the thing's shoulder and spun it.
 
 "Don't let them near civilians!" she snapped.
 
-The third shape ran for the upper walkway.
+The third shape ran for the upper walkway toward Piers and Tomas. Tomas froze, and Piers stepped in front of him with nothing but the whistle.
 
-Toward Piers and Tomas.
+"Rowan!" Eden shouted.
 
-Tomas froze.
+Rowan couldn't leave the dock worker. Felix fired from the crane post, and the mana shot took the third thing in the leg. It fell, rolled, and kept crawling on wet stone.
 
-Piers stepped in front of him with the whistle.
+Tomas screamed and threw the lantern. The lantern shattered, oil splashed, and fire caught on the wet stones. Light burst across the yard.
 
-The whistle.
+For one second Eden saw everything: four attackers, not three. The fourth was on the walkway above, watching. In the water below, something pale moved under the surface.
 
-Eden swore.
+Clara saw it too. "There's more!" she shouted.
 
-"Rowan!" he shouted.
+Lysette made the call. "Cordon! No one falls in! Felix, high! Rowan, hold center! Mira, mark exits! Eden, with me!"
 
-Rowan couldn't leave the dock worker.
-
-Felix fired.
-
-The shot took the third thing in the leg.
-
-It fell, rolled, and kept crawling.
-
-Tomas screamed and threw the lantern.
-
-The lantern shattered.
-
-Oil splashed.
-
-Fire caught on the wet stones.
-
-Light burst across the yard.
-
-For one second Eden saw everything.
-
-Four attackers. Not three.
-
-The fourth was on the walkway above, watching.
-
-And in the water below, something pale moved under the surface.
-
-Clara saw it too.
-
-"There's more!" she shouted.
-
-Lysette made the call.
-
-"Cordon! No one falls in! Felix, high! Rowan, hold center! Mira, mark exits! Eden, with me!"
-
-The yard became a drill and a nightmare at once.
-
-The second borrowed face came back at Eden from the left.
-
-He met it with a shoulder check and drove it away from Lysette.
-
-It clawed at his ribs.
-
-Eden twisted. The claws tore cloth and skin.
-
-He hissed and kept hold.
+The yard became a drill and a nightmare at once. The second borrowed face came back at Eden from the left. He met it with a shoulder check, drove it away from Lysette, and caught its wrist before the claws found her throat. It clawed at his ribs instead. Eden twisted, felt cloth and skin tear, and kept hold.
 
 "Left!" Mira shouted.
 
@@ -246,11 +190,7 @@ He hissed and kept hold.
 
 "Then move left better!"
 
-Mira threw a marker at the thing's face.
-
-It hit the eye.
-
-The thing shrieked.
+Mira threw a chalk marker at the thing's face. It hit the eye and the thing shrieked, giving Eden room to wrench the arm down and kick its knee out. The borrowed face dropped, then lunged again low. Eden stepped back, slammed his heel into its shoulder, and pinned it long enough for Lysette to fire a close shot into the stone beside its head.
 
 Eden used the opening and kicked its knee.
 
@@ -310,13 +250,7 @@ Clara's face tightened.
 
 "I know. Look at me. Not at it."
 
-Felix fired over Rowan's shoulder.
-
-The shot hit the burning thing's head.
-
-It went still.
-
-Rowan rolled off, gasping.
+Felix fired over Rowan's shoulder. The mana shot hit the burning thing's head and it went still. Rowan rolled off, gasping.
 
 Clara was there instantly.
 
@@ -342,21 +276,7 @@ Rowan hissed.
 
 He got up anyway.
 
-Across the yard, Piers and Tomas were cornered on the upper walk.
-
-The crawler Felix had shot was climbing again.
-
-Tomas swung the empty lantern frame like a club.
-
-He missed.
-
-Piers threw the whistle.
-
-It hit the thing in the face.
-
-The whistle bounced back.
-
-Piers caught it.
+Across the yard, Piers and Tomas were cornered on the upper walk. The crawler Felix had shot was climbing again, dragging its bad leg over the rail. Tomas swung the empty lantern frame like a club and missed. The crawler lunged, Tomas stumbled back, and Piers threw the whistle hard into its face. The whistle bounced back and Piers caught it.
 
 "I helped!"
 
@@ -400,45 +320,21 @@ Piers wiped rain from his face. "I want to go home."
 
 She grabbed his sleeve and dragged both boys down to the yard.
 
-Felix dropped to one knee and fired at the crawler before it reached the boys. The shot punched through its shoulder. It screeched and tumbled into a crate stack.
-
-Piers grabbed Tomas and hauled him back.
+Felix dropped to one knee and fired at the crawler before it reached the boys. The shot punched through its shoulder. It screeched and tumbled into a crate stack, then scrambled up again. Felix fired a second shot that shattered the crate beside it and forced it back. Piers grabbed Tomas and hauled him down the walkway.
 
 "My lantern!" Tomas cried.
 
 "It tried to eat us!" Piers yelled.
 
-The fire spread along the oil line.
+The fire spread along the oil line. Bad. Civilians. Water. Narrow ground.
 
-Bad.
+Eden pushed mana into his legs and ran for the fourth attacker on the walkway. He jumped the broken step, caught the rail, and swung himself up. The borrowed face looked down at him and smiled with Sera Iven's face.
 
-Civilians.
+Sera's voice came down. "Eden, help me."
 
-Water.
+Lysette heard it and looked up. Her face went white.
 
-Narrow ground.
-
-Eden pushed mana into his legs and ran for the fourth attacker on the walkway.
-
-The borrowed face looked down at him.
-
-It smiled.
-
-With Sera Iven's face.
-
-Eden's chest locked.
-
-Sera's voice came down.
-
-"Eden, help me."
-
-Lysette heard it.
-
-She looked up.
-
-Her face went white.
-
-Eden forced himself to move.
+Eden forced himself to move. He drove his shoulder into the attacker, slammed it against the rail, and kept his knife hand away from the gap where the water waited below.
 
 "It's bait!" he shouted.
 

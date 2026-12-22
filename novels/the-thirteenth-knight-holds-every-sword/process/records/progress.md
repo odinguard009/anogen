@@ -1,5 +1,5 @@
 # Progress
-Kind: STATE
+Kind: STATE | Owns: latest progress snapshot | Not here: chapter prose -> output/chapters/
 - 2026-12-19: Aevum v4 reset + canon restore.
 - 2026-12-21: Full rewrite Arc 0. Old drafts/releases archived; GitHub release deleted. CR-7332.
 - 2026-12-21: CH-001 finalized (active) from user text + canon/logical fixes. CR-7333.

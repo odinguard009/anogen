@@ -1,4 +1,5 @@
 # Canon & World Fact Register
+Kind: RECORD | Owns: canon register index | Not here: canon facts -> input/bible/
 
 Generated from active canon/rule/outline sources. Every entry has a register ID.
 

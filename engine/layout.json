@@ -794,12 +794,6 @@
       "not_here": "story canon"
     },
     {
-      "path": "process/records/canon-register.jsonl",
-      "kind": "RECORD",
-      "owns": "canon register entry",
-      "not_here": "canon facts -> input/bible/"
-    },
-    {
       "path": "process/records/canon-register/rules__appearance-guard.json.md",
       "kind": "RECORD",
       "owns": "canon register entry",
@@ -840,6 +834,246 @@
       "kind": "RECORD",
       "owns": "canon register entry",
       "not_here": "canon facts -> input/bible/"
+    },
+    {
+      "path": "process/records/active-canon-locks.md",
+      "kind": "RECORD",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/aevum-plan/battle-power-disclosure-ladder.md",
+      "kind": "WORK",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/aevum-plan/battle-system.md",
+      "kind": "WORK",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/aevum-plan/characters-antagonists-minor.md",
+      "kind": "WORK",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/aevum-plan/characters-main.md",
+      "kind": "WORK",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/aevum-plan/characters-support.md",
+      "kind": "WORK",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/aevum-plan/ex-inead-vault-rules.md",
+      "kind": "WORK",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/aevum-plan/readme.md",
+      "kind": "WORK",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/aevum-plan/spirits-entities.md",
+      "kind": "WORK",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/aevum-plan/story-arc-overhaul-v4.md",
+      "kind": "WORK",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/aevum-plan/story-arc-overhaul-v4-additions.md",
+      "kind": "WORK",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/aevum-plan/story-arc-overhaul-v4-execution-prep.md",
+      "kind": "WORK",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/aevum-plan/story-arc-overhaul-v4-phases.md",
+      "kind": "WORK",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/aevum-plan/terms-and-rules.md",
+      "kind": "WORK",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/arc-0-beat-sheet.md",
+      "kind": "WORK",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/arc-0-production-checklist.md",
+      "kind": "WORK",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/arc-1-beat-sheet.md",
+      "kind": "WORK",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/canon-check-accepted-warnings.md",
+      "kind": "RECORD",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/canon-register/bible__appearance.md",
+      "kind": "RECORD",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/canon-register/bible__characters.md",
+      "kind": "RECORD",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/canon-register/bible__combat.md",
+      "kind": "RECORD",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/canon-register/bible__creatures.md",
+      "kind": "RECORD",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/canon-register/bible__equipment.md",
+      "kind": "RECORD",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/canon-register/bible__glossary.md",
+      "kind": "RECORD",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/canon-register/bible__groups.md",
+      "kind": "RECORD",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/canon-register/bible__kits.md",
+      "kind": "RECORD",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/canon-register/bible__premise.md",
+      "kind": "RECORD",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/canon-register/bible__relationships.md",
+      "kind": "RECORD",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/canon-register/bible__secrets.md",
+      "kind": "RECORD",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/canon-register/bible__systems.md",
+      "kind": "RECORD",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/canon-register/bible__timeline.md",
+      "kind": "RECORD",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/canon-register/bible__world.md",
+      "kind": "RECORD",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/canon-register/brief.md",
+      "kind": "RECORD",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/canon-register/index.md",
+      "kind": "RECORD",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/canon-register/input__index.md",
+      "kind": "RECORD",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/canon-register/novel.md",
+      "kind": "RECORD",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/canon-register/outline__arc-0.md",
+      "kind": "RECORD",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/canon-register/outline__arc-1.md",
+      "kind": "RECORD",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/canon-register/outline__arc-2.md",
+      "kind": "RECORD",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/canon-register/outline__series.md",
+      "kind": "RECORD",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
     }
   ]
 }

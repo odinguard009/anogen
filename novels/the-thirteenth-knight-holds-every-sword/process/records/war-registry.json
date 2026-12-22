@@ -1,0 +1,76 @@
+{
+  "_kind": "LEDGER",
+  "scale_ids": [
+    "WAR-SCALE-S",
+    "WAR-SCALE-M",
+    "WAR-SCALE-L"
+  ],
+  "wars": [
+    {
+      "id": "WAR-001",
+      "arc": 0,
+      "name": "Norhaven Street Break",
+      "scale": "WAR-SCALE-S"
+    },
+    {
+      "id": "WAR-002",
+      "arc": 1,
+      "name": "Mawgate Night Hunt",
+      "scale": "WAR-SCALE-S"
+    },
+    {
+      "id": "WAR-003",
+      "arc": 2,
+      "name": "Norhaven Lockdown Clash",
+      "scale": "WAR-SCALE-S"
+    },
+    {
+      "id": "WAR-004",
+      "arc": 3,
+      "name": "Red Road War",
+      "scale": "WAR-SCALE-M"
+    },
+    {
+      "id": "WAR-005",
+      "arc": 4,
+      "name": "The Empty Arsenal Front",
+      "scale": "WAR-SCALE-M"
+    },
+    {
+      "id": "WAR-006",
+      "arc": 5,
+      "name": "Siege of False Dawn",
+      "scale": "WAR-SCALE-M"
+    },
+    {
+      "id": "WAR-007",
+      "arc": 6,
+      "name": "Black Ledger Sea War",
+      "scale": "WAR-SCALE-M"
+    },
+    {
+      "id": "WAR-008",
+      "arc": 9,
+      "name": "Borrowed Face City War",
+      "scale": "WAR-SCALE-M"
+    },
+    {
+      "id": "WAR-009",
+      "arc": 14,
+      "name": "Accord Defense War",
+      "scale": "WAR-SCALE-M"
+    },
+    {
+      "id": "WAR-010",
+      "arc": 16,
+      "name": "Long Siege of Dawn",
+      "scale": "WAR-SCALE-L"
+    },
+    {
+      "id": "WAR-011",
+      "arc": 19,
+      "name": "Hollow Sovereign Final War",
+      "scale": "WAR-SCALE-L"
+    }
+  ]
+}

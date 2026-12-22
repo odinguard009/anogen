@@ -6,9 +6,9 @@ It was ordinary work. That was the problem.
 
 People went missing in Norhaven the way bolts went missing from tram seats: often enough to make clerks tired, rarely enough to make anyone important change a schedule. A form came in. A stamp went on. A copy went to patrol. Another copy went into a drawer that smelled like dust and forgetfulness.
 
-Sera Iven's name should not have felt different. It did. Lysette read the slip again.
+Sera's name should not have felt different. It did. Lysette read the slip again.
 
-**SERA IVEN.** Lantern shop worker. North Lantern. Nineteen. Last seen closing the shop on Mon 10 Nov night. No family in the district. Report filed by a neighbor who said the lamps had not been lit the next morning.
+**SERA IVEN.** Lantern shop worker. North Lantern. Nineteen. Last seen closing the shop on monday night, 10 Nov. No family in the district. Report filed by a neighbor who said the lamps had not been lit the next morning.
 
 The handwriting on the report was neat. Too neat for a frightened neighbor. The kind of neat that came from someone copying details they had been given. Lysette turned the slip over. No witness signature. No patrol seal. Just a receiving mark from the outer desk.
 
@@ -22,15 +22,15 @@ North Lantern watch did not use morning drops. They used the radio room or sent 
 
 A person brought a slip to a public desk in daylight and left no face behind in memory. She thanked the clerk, took a copy, and stepped into the corridor.
 
-Hallowcrest was already awake. Year 5 students passed in uniform coats, books under arms, Vault Cards clipped to belts or collars depending on habit. The Item Vault Cards were the common ones, matte little plates that looked harmless until someone tapped one with Aiwa-spark and pulled out a pen case or med kit. Weapon and Armor cards were rarer in the halls, and Spirit Vault Cards rarer still. At this hour most of them were just part of getting dressed.
+Hallowcrest was already awake. year five students passed in uniform coats, books under arms, vault cards clipped to belts or collars depending on habit. The item vault cards were the common ones, matte little plates that looked harmless until someone tapped one with Aiwa-spark and pulled out a pen case or med kit. Weapon and Armor cards were rarer in the halls, and spirit vault cards rarer still. At this hour most of them were just part of getting dressed.
 
-Normal school life. Lysette had learned to trust normal school life the way she trusted bridge rails. Useful, until the one day it broke. Piers Lund came around the corner carrying a stack of forms high enough to hide his bad decisions.
+Normal school life. Lysette had learned to trust normal school life the way she trusted bridge rails. Useful, until the one day it broke. Piers came around the corner carrying a stack of forms high enough to hide his bad decisions.
 
 "Inspector Hollen!" he said brightly. "I found the complaint file." He immediately tripped over nothing. The forms went up.
 
 Lysette caught the top half before it became weather. The bottom half hit the floor and spread across the corridor like a paper accident. Piers looked down at the mess. "I also found the floor," he said.
 
-Mira Dosh stepped over a form without looking down. "You found gravity." Tomas Hine crouched to gather the pages, moving with the careful guilt of someone who knew he might be blamed by proximity. "Which ones are we supposed to keep?"
+Mira stepped over a form without looking down. "You found gravity." Tomas crouched to gather the pages, moving with the careful guilt of someone who knew he might be blamed by proximity. "Which ones are we supposed to keep?"
 
 "The ones with writing," Mira said. Piers pointed at a blank page. "This one has potential." Lysette handed him the stack she had saved. "Piers."
 
@@ -38,7 +38,7 @@ Mira Dosh stepped over a form without looking down. "You found gravity." Tomas H
 
 Tomas whispered, "Please don't salute paperwork." Lysette looked past them.
 
-Rowan Tallis and Clara Belmont were coming from the infirmary corridor. Rowan had a training shield case on his back, the strap too small for his shoulders, and Clara carried a little box of wrapped wrist tape. Behind them, Felix Ashgrove walked with his hands in his coat pockets and a folded newspaper under one arm. Eden Wren was last, as usual, half a step behind everyone else.
+Rowan and Clara were coming from the infirmary corridor. Rowan had a training shield case on his back, the strap too small for his shoulders, and Clara carried a little box of wrapped wrist tape. Behind them, Felix Ashgrove walked with his hands in his coat pockets and a folded newspaper under one arm. Eden Wren was last, as usual, half a step behind everyone else.
 
 He looked normal. That was also becoming a problem.
 
@@ -58,7 +58,7 @@ Eden's face gave away nothing. That was his best trick. It was also why Lysette 
 
 Piers opened his mouth, saw Lysette's look, and closed it. Lysette tapped the slip against her palm. "Officially, this is a city case. Not an academy case. Hallowcrest has no authority to run off-grounds investigations without a patrol lead or committee assignment."
 
-Tomas frowned. "But we found the route paper." "We found a trail," Lysette corrected. "Corby is in custody. The handoff happened off grounds. The school can justify observation, witness follow-up, and written coordination. It cannot justify Squad Nine running around Norhaven like bored heroes."
+Tomas frowned. "But we found the route paper." "We found a trail," Lysette corrected. "Corby is in custody. The handoff happened off grounds. The school can justify observation, witness follow-up, and written coordination. It cannot justify the squad running around Norhaven like bored heroes."
 
 Piers looked wounded. "I can be a bored hero very responsibly." "No," Lysette and Mira said together. Rowan rubbed the back of his neck. "So what do we do?"
 
@@ -70,11 +70,11 @@ She also remembered him standing in front of a stranger in Tallow Row, taking a 
 
 Eden's expression did not change. "Understood," he said. She did not trust how easy he made that word sound.
 
-"Squad Nine," she said. "Committee room. Now." The committee room was too small for eight people and Piers's personality.
+"the squad," she said. "Committee room. Now." The committee room was too small for eight people and Piers's personality.
 
-A long table took most of the space. A radio sat on the sideboard beside a tray of stamps and carbon paper. A wall map of Norhaven showed districts in faded ink: Hallowcrest Hill, Tallow Row, North Lantern, South Weir, Old Tram Line. Someone had pinned string between three points and then given up.
+A long table took most of the space. A radio sat on the sideboard beside a tray of stamps and carbon paper. A wall map of Norhaven showed districts in faded ink: Hallowcrest, Tallow Row, North Lantern, South Weir, the old tram line. Someone had pinned string between three points and then given up.
 
-Lysette put Sera Iven's slip beside last night's report.
+Lysette put Sera's slip beside last night's report.
 
 "Known facts," she said. "Corby admitted taking the duty sheet for coin. He said he met a man by the lamp depot road. He could not remember the face. The exchange logbook has a cutout and a false transfer trail. Clara saw a creature in Tallow Row wearing a borrowed face and voice. The mark on the pavement looked wrong. Last night we captured Corby. This morning this missing slip appears."
 
@@ -90,11 +90,11 @@ Clara's voice softened. "People who work late." "People who close up," Felix sai
 
 Tomas swallowed. "That's awful." It was. Lysette wrote it down anyway.
 
-*Targets: late workers / low attention / easy to forget.* The words looked uglier on paper. She opened the school case ledger and filled in the header. Date. District. Cross-reference. Assigned observer unit: Year 5 Squad Nine under discipline committee supervision. Her pen paused over the signature line.
+*Targets: late workers / low attention / easy to forget.* The words looked uglier on paper. She opened the school case ledger and filled in the header. Date. District. Cross-reference. Assigned observer unit: Year 5 the squad under discipline committee supervision. Her pen paused over the signature line.
 
 If she wrote Eden's name into too many reports, she made a pattern. If she left it out, she made a blind spot. She wrote his name.
 
-Eden Wren. Present. He saw it. She knew he did. He said nothing.
+Eden. Present. He saw it. She knew he did. He said nothing.
 
 Piers raised his hand. "This is not class," Lysette said. Piers kept the hand up. "What if I have class-related anxiety?"
 
@@ -110,7 +110,7 @@ They left, Piers whispering apologies to future mops. The room felt less crowded
 
 "Patrol coordination first," she said. She switched the radio on. The mana coil hummed, warming. She waited through static, then gave the school call code and asked for North Lantern desk. A man's voice came back, tired and bored.
 
-"North Lantern. Go ahead." "Discipline Committee, Hallowcrest. Lysette Hollen. We received a missing-person slip for Sera Iven, lantern shop worker. Requesting status and scene restriction." Paper rustled on the other end.
+"North Lantern. Go ahead." "Discipline committee, Hallowcrest. Lysette Hollen. We received a missing-person slip for Sera Iven, lantern shop worker. Requesting status and scene restriction." Paper rustled on the other end.
 
 "No active restriction," the officer said. "Shop's closed. Patrol looked once. No blood. No forced lock. Family contact none. We'll post a notice." That was it. A missing girl reduced to a notice.
 
@@ -130,7 +130,7 @@ Eden's gaze went to the map. "Or no one was meant to see it as a crime," he said
 
 She looked at Eden when she said the last part. He nodded once. "Sure," he said.
 
-That was worse than *understood*. The morning classes dragged. Aevum Doctrine and Field Law was supposed to settle Lysette's mind. It usually did. Rules were clean when people were not.
+That was worse than *understood*. The morning classes dragged. Aevum doctrine and field law was supposed to settle Lysette's mind. It usually did. Rules were clean when people were not.
 
 Today the instructor's voice sounded far away. Aevaseed theory. Mana flow. Aura control. Public-safe examples. No old names that made people flinch. No stories that made the city look thinner than it wanted to be.
 
@@ -142,7 +142,7 @@ Across the room, Eden sat by the window with his chin on his hand. He looked hal
 
 He could have said pride. He could have said fear. He could have said bad mana control. He said cost. She looked down at Sera Iven's copied slip inside her notebook.
 
-Cost. After class, they signed out at the gate. The guard gave them the tired look reserved for Year 5 students with committee badges and bad timing.
+Cost. After class, they signed out at the gate. The guard gave them the tired look reserved for year five students with committee badges and bad timing.
 
 "Observation only," Lysette told him. The guard looked at the eight of them. "That is a lot of observing." "Blame the curriculum," Felix said.
 

@@ -90,7 +90,7 @@ Tomas whispered, "Please don't salute paperwork."
 
 Lysette looked past them.
 
-Rowan Tallis and Clara Belmont were coming from the infirmary corridor. Rowan had a training shield case on his back, the strap too small for his shoulders, and Clara carried a little box of wrapped wrist tape. Behind them, Felix Ashford walked with his hands in his coat pockets and a folded newspaper under one arm. Eden Wren was last, as usual, half a step behind everyone else.
+Rowan Tallis and Clara Belmont were coming from the infirmary corridor. Rowan had a training shield case on his back, the strap too small for his shoulders, and Clara carried a little box of wrapped wrist tape. Behind them, Felix Ashgrove walked with his hands in his coat pockets and a folded newspaper under one arm. Eden Wren was last, as usual, half a step behind everyone else.
 
 He looked normal.
 

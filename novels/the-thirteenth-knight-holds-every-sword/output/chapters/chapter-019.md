@@ -1,6 +1,6 @@
 # Chapter 19: Mawgate Rumor
 
-The name would not leave Eden alone. Mawgate tunnel. It sat in his head like a stone in a boot. Not loud. Not sharp. Just there every step.
+The name would not leave Eden alone. Mawgate tunnel. It sat in his head like a stone in a boot, not loud and not sharp, just there every step.
 
 By Friday the committee room had turned the word into paper.
 
@@ -8,7 +8,7 @@ Lysette was starting to trust Eden's instincts, against every rule in her body, 
 
 "That is accurate," Piers said. "It is not official," Lysette replied. "It is emotionally official."
 
-Eden stood over the table and looked at the lines. North Lantern. Canal. Lamp depot road. Tram underpass. Service stairs. A mark near the old river wall where the city map went vague. Mawgate.
+Eden stood over the table and looked at the lines: North Lantern, canal, lamp depot road, tram underpass, service stairs. A mark near the old river wall where the city map went vague. Mawgate.
 
 Rowan leaned in, squinting. "Looks like a fish." Mira turned the map. "Now it looks like a dead fish." "Still fish," Rowan said.
 
@@ -18,7 +18,7 @@ Clara tapped a point near the river wall. "The clinic ledger has that district. 
 
 Piers frowned. "So it's a door for water?" "It was," Lysette said. Eden looked at the old drawing.
 
-A gate in stone. Iron teeth. A channel below. A place made to hold something back. He felt the chill in the back of his neck.
+A gate in stone, iron teeth, a channel below. A place made to hold something back. He felt the chill in the back of his neck.
 
 Lysette turned the maintenance index so everyone could see. "Flood gate service has three parts," she said. "Outer gate, inner channel, and relief room. The relief room had a bell line to the embankment office. If bells rang, workers were supposed to check pressure."
 

@@ -12,9 +12,7 @@ He and his three friends had the woman against the crates.
 
 She wore an exchange operator's coat, dark blue with a metal clip at the collar. Her hands were up. Her shoulders shook. Her bag hung from one wrist, close and easy.
 
-The grinning one nudged the big one.
-
-"I saw it first," the grinning one said.
+The grinning one nudged the big one. "I saw it first," he said.
 
 "You saw nothing first," the big one said. "I saw her turn in."
 
@@ -26,9 +24,7 @@ The woman looked at him with wet eyes.
 
 "Please," she said. "I just finished my shift."
 
-The big one laughed.
-
-He was bald and smiling like this was a game.
+The big one laughed. He was bald and smiling like this was a game.
 
 "Shift's over," he said. "Bag too."
 
@@ -36,9 +32,7 @@ The other two moved in from the sides. One had the grin. One had the nerves.
 
 "Easy," the nervous one said. "Just take it and go."
 
-Corby reached for the bag.
-
-Someone spoke from the edge of the lamp light.
+Corby reached for the bag when someone spoke from the edge of the lamp light.
 
 "Leave her. Walk away."
 
@@ -46,11 +40,7 @@ Corby jumped.
 
 A man stood under the bracket where the lamp's light ended. He wore a long dark cloak with the hood up. The light touched the cloak and stopped there. Corby's eyes could not find a face.
 
-The woman turned toward the hooded man.
-
-"Please," she said.
-
-Her voice was soft.
+The woman turned toward the hooded man. "Please," she said. Her voice was soft.
 
 It made Corby's skin itch. The big one pointed his knife at the stranger.
 
@@ -62,7 +52,7 @@ The grinning one laughed. "That so?"
 
 "It is her," the stranger said.
 
-For one second nobody spoke. Then the temperature drop.
+For one second nobody spoke. Then the temperature dropped.
 
 Then the woman's smile widened, one beat late.
 
@@ -70,9 +60,7 @@ She laughed, and the sound was too loud for the narrow alley.
 
 "How rude..." she said. "I almost had my dinner party,"
 
-Corby felt the words in his teeth.
-
-The woman's face split at the seams like wet paper as her shadow lifted off the stones in ribbons.
+Corby felt the words in his teeth as the woman's face split at the seams like wet paper and her shadow lifted off the stones in ribbons.
 
 Her fingers bent the wrong way. Extra joints pushed out with small clicking sounds.
 

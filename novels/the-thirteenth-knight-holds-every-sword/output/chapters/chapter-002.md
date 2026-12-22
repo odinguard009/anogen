@@ -50,7 +50,7 @@ A student in the front row raised a hand. "Instructor, is mana the same as aura?
 
 He tapped the board once.
 
-"Do not chase advanced forms before you can hold the basics. If you cannot explain the effect, the limit, and the cost, you do not use it outside controlled training."
+"Do not chase advanced forms before you can hold the basics. If you cannot explain the effect and the cost, you do not use it outside controlled training."
 
 Lysette's pen moved in quick, neat strokes. Eden could tell without looking that her notes would be cleaner than the board.
 

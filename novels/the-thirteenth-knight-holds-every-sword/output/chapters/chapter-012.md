@@ -4,13 +4,13 @@ The discipline committee office smelled like ink, wet wool, and old paper that h
 
 It was ordinary work. That was the problem.
 
-People went missing in the city the way bolts went missing from tram seats: often enough to make clerks tired, rarely enough to make anyone important change a schedule. A form came in. A stamp went on. A copy went to patrol. Another copy went into a drawer that smelled like dust and forgetfulness.
+People went missing in the city the way bolts went missing from tram seats: often enough to make clerks tired, rarely enough to make anyone important change a schedule. A form came in, a stamp went on, and a copy went to patrol. Another copy went into a drawer that smelled like dust and forgetfulness.
 
 Sera's name should not have felt different. It did. Lysette read the slip again.
 
 **SERA IVEN.** Lantern shop worker. North Lantern. Nineteen. Last seen closing the shop on monday night, 10 Nov. No family in the district. Report filed by a neighbor who said the lamps had not been lit the next morning.
 
-The handwriting on the report was neat. Too neat for a frightened neighbor. The kind of neat that came from someone copying details they had been given. Lysette turned the slip over. No witness signature. No patrol seal. Just a receiving mark from the outer desk.
+The handwriting on the report was neat. Too neat for a frightened neighbor, the kind of neat that came from someone copying details they had been given. Lysette turned the slip over. No witness signature, no patrol seal, just a receiving mark from the outer desk.
 
 She looked at the clerk behind the counter. "Who brought this in?" The clerk, a narrow woman with spectacles and a ribbon tired of holding her hair, squinted at the logbook. "Morning drop. Before first bell."
 

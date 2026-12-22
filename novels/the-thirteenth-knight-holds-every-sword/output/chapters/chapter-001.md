@@ -20,9 +20,7 @@ The nervous one rolled his eyes. "Can we take the bag before you marry it?" he s
 
 Corby stepped in. "Give it," he said.
 
-The woman looked at him with wet eyes.
-
-"Please," she said. "I just finished my shift."
+The woman looked at him with wet eyes. "Please," she said. "I just finished my shift."
 
 The big one laughed. He was bald and smiling like this was a game.
 
@@ -34,9 +32,7 @@ The other two moved in from the sides. One had the grin. One had the nerves.
 
 Corby reached for the bag when someone spoke from the edge of the lamp light.
 
-"Leave her. Walk away."
-
-Corby jumped.
+"Leave her. Walk away." Corby jumped.
 
 A man stood under the bracket where the lamp's light ended. He wore a long dark cloak with the hood up. The light touched the cloak and stopped there. Corby's eyes could not find a face.
 
@@ -52,9 +48,7 @@ The grinning one laughed. "That so?"
 
 "It is her," the stranger said, and for one second nobody spoke. Then the temperature dropped.
 
-Then the woman's smile widened, one beat late.
-
-She laughed, and the sound was too loud for the narrow alley.
+Then the woman's smile widened, one beat late, and she laughed, too loud for the narrow alley.
 
 "How rude..." she said. "I almost had my dinner party,"
 
@@ -116,9 +110,7 @@ Corby did not know what that meant, but he knew he wanted to be far away. He ran
 
 He did not stop. He did not look behind him. He ran until his chest burned.
 
-The stranger stood over the empty coat and bent to pick up two things from the gray dust by the empty operator coat: a folded exchange duty sheet and a Registry staff card.
-
-He held the exchange duty sheet under the lamp and read it.
+The stranger stood over the empty coat and bent to pick up two things from the gray dust by the empty operator coat: a folded exchange duty sheet and a Registry staff card. He held the sheet under the lamp and read it.
 
 Corby could not see the words, but he saw the stranger's head tilt once. "Fine," the stranger said.
 

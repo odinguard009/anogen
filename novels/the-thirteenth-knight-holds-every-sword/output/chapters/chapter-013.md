@@ -26,7 +26,7 @@ Not blood, not a body, but a time and a place cleaned too well.
 
 A missing name. The city could call that nothing. He had seen enough nothings become graves.
 
-"Lysette," he said. She heard the change in his voice and her eyes sharpened. "What?" "Let us ask the neighbors. Just questions. Public street. No entry."
+"Lysette," he said. She heard the change in his voice and her eyes sharpened. "What?" "Let us ask the neighbors. Just questions, public street, no entry."
 
 It fit procedure. Barely. Lysette held his gaze for a moment, then nodded. "Pairs," she said. "Clara and Rowan, tea house side. Felix and Mira, tram stop. Piers and Tomas, watch repair stall. Eden with me."
 
@@ -56,23 +56,23 @@ The mother exhaled. "Oh, thank the saints. Where did you find it?" "By the drain
 
 The mother smiled. "Thank you, student." Eden nodded, though he should have walked back.
 
-Instead he asked, "Did you come by this street monday night, 10 Nov?" The mother frowned. "Monday night, 10 Nov? Yes. We passed late. The lamp shop was still open. My boy wanted to look at the blue glass."
+Instead he asked, "Did you come by this street monday night, 10 Nov?" The mother frowned. "Monday night, 10 Nov? Yes, we passed late. The lamp shop was still open. My boy wanted to look at the blue glass."
 
 Lysette came up beside him, silent now. Eden kept his voice easy. "Did you see anyone?" The mother hesitated.
 
-"Just the worker," she said. "Miss Iven. She was locking up. And... a man. Across the street." Lysette's pen came out. "A man?" "I thought he was waiting for the tram," the mother said. "Dark coat. Hood. He had one of those little item vault cards on a chain. He kept touching it."
+"Just the worker," she said. "Miss Iven. She was locking up. And... a man across the street." Lysette's pen came out. "A man?" "I thought he was waiting for the tram," the mother said. "Dark coat, hood. He had one of those little item vault cards on a chain. He kept touching it."
 
 Eden's eyes narrowed. An item vault card on a chain was common. Half the city wore one that way. It was still a detail.
 
 "What did he look like?" Lysette asked. The mother opened her mouth. Then she frowned.
 
-"I..." She looked at her son, then at the shop, then back at Lysette. "He was... normal?" Lysette's voice stayed gentle. "Hair? Face? Tall?" The mother rubbed her forehead. "I was holding groceries. My boy was crying about the trolley wheel. I remember the coat. I remember the card chain. I don't remember his face."
+"I..." She looked at her son, then at the shop, then back at Lysette. "He was... normal?" Lysette's voice stayed gentle. "Hair? Face? Tall?" The mother rubbed her forehead. "I was holding groceries. My boy was crying about the trolley wheel. I remember the coat and the card chain, but I don't remember his face."
 
 The cold touched Eden's neck. Again. A face that would not stay.
 
 The mother saw their expressions and pulled her son closer. "Is something wrong?" Lysette softened her face by force. "No, ma'am. Thank you. If you remember anything, contact patrol." The mother nodded quickly and hurried away.
 
-The boy waved the broken trolley over his shoulder. Eden watched them go. A small good thing. A broken toy returned.
+The boy waved the broken trolley over his shoulder. Eden watched them go, a small good thing in the middle of it: a broken toy returned.
 
 It did not make the street lighter. Lysette looked at him. "You got lucky," she said.
 
@@ -82,7 +82,7 @@ They turned back toward the shop. That was when Felix whistled from across the s
 
 Lysette and Eden crossed. Felix stood by the tram stop with Mira. Tomas and Piers were a few steps behind, Piers holding a bag of chestnuts he definitely had not had before. "Where did you get those?" Lysette asked.
 
-Piers froze. "A man sold them." "That is what buying is," Mira said. Felix ignored them. "Back room window. Second floor. Above the tea house."
+Piers froze. "A man sold them." "That is what buying is," Mira said. Felix ignored them. "Back room window, second floor, above the tea house."
 
 Eden looked up. The tea house beside the lamp shop had a storage floor with a narrow window. The glass was dusty. The latch looked newer than the frame. "Someone's in there," Felix said.
 
@@ -102,7 +102,7 @@ The second-floor door was cracked. A shadow moved behind it. Felix raised two fi
 
 Mira's hand went to the small marker case at her belt. Eden saw the motion and the faint click as she tapped her item vault card. The case snapped into being in her grip, metal dull in the dim alley.
 
-Felix gave her a look. Mira mouthed, *just in case*. The door above them opened.
+Felix gave her a look while Mira mouthed, *just in case*. The door above them opened.
 
 A man came out fast. He was thin, in a dock worker's coat, face slick with sweat. He saw them and froze for one bad second. Then he ran.
 

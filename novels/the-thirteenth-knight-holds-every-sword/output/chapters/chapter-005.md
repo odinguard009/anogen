@@ -30,7 +30,7 @@ The card was standard issue. Name field, registry number, issue mark, district c
 
 She checked the back. No bureau seal, no clerk initials, and that alone was enough to make it wrong. She touched the edge through the glove and felt cold.
 
-Not winter cold or rain cold, but a deep, clean cold that sat in the material like it had been stored under ice. Eden saw her fingers pause. "What?" he asked.
+Not winter cold or rain cold, but a deep, clean cold that sat in the material like it had been stored under ice, and Eden saw her fingers pause. "What?" he asked.
 
 Lysette did not answer immediately. She held the card closer to the lamp, then to the small mana detector mounted on the table. The detector was a school model, old and fussy, used for training. Its needle twitched when active mana passed near it.
 
@@ -46,7 +46,7 @@ That was the lie. She did not know what Eden would do if cornered. She only knew
 
 The detector clicked. The lamp above the table flickered once. Lysette looked up.
 
-The flicker passed. The room settled. Eden's shoulders did not. "That happens," he said.
+The flicker passed and the room settled, but Eden's shoulders did not. "That happens," he said.
 
 "Old lamps happen," Lysette replied. "Not on schedule." She placed the card on the metal tray and reached for the stamp pad. The stamp pad was ordinary. Ink, rubber, wear on the edges. The oval mark matched the one on the duty sheet. She pressed a blank corner of paper to it and made a test mark.
 
@@ -56,9 +56,9 @@ The mark came out clean. Too clean for a tool that should have been missing in r
 
 She hated that he was right. She set the test mark beside the copied route slip and compared the ovals. Same size. Same broken line on the left edge. Same pressure point where the stamp had rocked.
 
-A match. It should have felt satisfying. It felt like being led. Lysette opened the route slip and read the route again. Exchange office. Tallow Row. North Lantern. Return.
+A match. It should have felt satisfying, but it felt like being led. Lysette opened the route slip and read the route again: Exchange office, Tallow Row, North Lantern, Return.
 
-A simple loop. A public loop. The kind of route no one questioned because it looked like work. "Why North Lantern?" Eden asked. "It's bright," Lysette said. "Crowded. Close to the market road. If you wanted to move someone through a place without being remembered, you would pick a place where everyone thinks they remember everything."
+It was a simple public loop, the kind of route no one questioned because it looked like work. "Why North Lantern?" Eden asked. "It's bright," Lysette said. "Crowded. Close to the market road. If you wanted to move someone through a place without being remembered, you would pick a place where everyone thinks they remember everything."
 
 Eden's eyes narrowed slightly. "And the lamp goes out." Lysette looked at him. He said it like a fact, not a guess.
 

@@ -66,7 +66,7 @@ She made herself write it down instead of asking the next question. *North Lante
 
 She pulled the second route slip from the pouch, torn at the top. Different date, same district code, same oval stamp but lighter. "Two runs," she said. "Or more," Eden said.
 
-Lysette lined the slips by date. The pattern was there, faint but real. The office had not seen it because the slips had never sat on the same table before. This was what procedure was for. Not heroics. A table. A lamp. Enough patience to make paper tell the truth.
+Lysette lined the slips by date, and the pattern was there, faint but real. The office had not seen it because the slips had never sat on the same table before. This was what procedure was for: not heroics, just a table, a lamp, and enough patience to make paper tell the truth.
 
 She checked the evidence room clock against her notebook. Same time. Good. If the log and the clock disagreed later, she wanted to know it was not her. Small habits kept cases alive when memory became soft. She had seen enough office mistakes become graves to believe that.
 
@@ -108,9 +108,9 @@ The words hung between them. Eden's jaw tightened. He looked at the isolation sl
 
 For a moment she thought he would leave. He had that look from the rooftop, the one that kept people at a distance. Instead he asked, "Did anyone else touch the card?" The question was practical. It was also concern.
 
-Lysette's anger loosened by one thread. "Clerk, patrol, me," she said. "All gloved after intake." "Good," Eden said.
+Lysette's anger loosened by one thread. "Clerk, patrol, me," she said. "All gloved after intake." "Good," Eden said, and that was enough for now.
 
-She hated that the word relieved her, but she wrote the incident in the log. *Minor detector spike. Frost formation observed. Alarm buzz, one second. Card isolated.* Then she added a line she did not put in the official copy.
+She hated that the word relieved her, but she wrote the incident in the log anyway: *Minor detector spike. Frost formation observed. Alarm buzz, one second. Card isolated.* Then she added a line she did not put in the official copy.
 
 *Do not speak name in report.* Eden read it upside down. "Why?" he asked.
 
@@ -118,7 +118,7 @@ Lysette capped her pen. "Because every time someone in this case says too much, 
 
 Eden looked at her for a moment. "That is smart," he said. "Do not sound surprised."
 
-A corner of his mouth moved. Not a smile. Almost. Lysette packed the remaining items. The route slips went back into their pouch. The stamp pad into a box. The isolation sleeve stayed on the shelf, tagged and locked.
+A corner of his mouth moved. Not a smile, almost. Lysette packed the remaining items. The route slips went back into their pouch, the stamp pad into a box, and the isolation sleeve stayed on the shelf, tagged and locked.
 
 When she finished, she noticed her hands were shaking. She folded them behind her back. Eden noticed anyway.
 
@@ -128,11 +128,11 @@ Lysette exhaled. "I am angry first." "That sounds like you." She looked at him. 
 
 Eden glanced at the locked sleeve. "I am tired of cold things pretending to be ordinary," he said. It was the most honest thing he had given her all day.
 
-Lysette picked up the logbook. "Then help me make this ordinary. Report. Procedure. No disappearing." Eden nodded once.
+Lysette picked up the logbook. "Then help me make this ordinary. Report, procedure, no disappearing." Eden nodded once.
 
 Before they left, Lysette made copies the slow way. She traced the route lines onto a fresh form, copied the stamp code, and wrote the card number twice. If the original vanished, the copy would still exist. If the copy vanished, she would remember making it.
 
-It was not much protection. It was better than trust. Eden watched her work. "You think the card will disappear." "I think things in this case like to disappear," Lysette said.
+It was not much protection, but it was better than trust. Eden watched her work. "You think the card will disappear." "I think things in this case like to disappear," Lysette said.
 
 "And if someone asks why you copied it?" "Then I will say I am a very annoying student." Eden's mouth moved. "That will be easy to believe."
 
@@ -154,13 +154,13 @@ At the stairwell they split, Eden toward the dorm road and Lysette toward the co
 
 "I'm giving you a practical suggestion." He looked at her, then at the rain. "You too." It was not an agreement. It was close enough to matter.
 
-Lysette watched the rain hit the stone steps and thought of the market lamp Nerrin had described. A light flickers. A face changes. People call themselves tired. She had almost done the same with the card.
+Lysette watched the rain hit the stone steps and thought of the market lamp Nerrin had described. A light flickers, a face changes, and people call themselves tired. She had almost done the same with the card.
 
 That was how this thing survived. Not by roaring. By making careful people doubt their own eyes. "Bring the copy tomorrow," Eden said. Lysette nodded. "Bring yourself to class."
 
 He made a face that was almost offended. "You are impossible." "Good," she said. "That means I am still here." Lysette watched him disappear into the gray evening and then looked down at her notebook.
 
-Abnormal card. Frost. No-face witness. Route to North Lantern.
+Abnormal card, frost, no-face witness, route to North Lantern.
 
 The case was no longer a rumor on a board. It had weight now, cold and real, and it was moving under the ordinary skin of the city. Lysette did not know its name, but she knew the shape of its teeth.
 

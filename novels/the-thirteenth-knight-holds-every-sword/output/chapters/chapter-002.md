@@ -6,11 +6,11 @@ He had tried to arrive late enough to be ordinary and early enough not to be not
 
 "You came," she said. "You said you would see to it personally." "I did." She looked at his shirt collar, at the place where the bandage under it made the cloth sit wrong, and then at his face. "Third row, by the window."
 
-The room smelled of chalk and wet wool, with the faint oil used on training weapons. Morning light came through the tall panes and lay in pale squares across the desks. A mana lamp above the board was still on, though the day outside was bright enough without it, because someone had forgotten to switch it off or no one had wanted to touch it in front of the instructor.
+The room smelled of chalk and wet wool, with the faint oil used on training weapons, and morning light came through the tall panes and lay in pale squares across the desks. A mana lamp above the board was still on, though the day outside was bright enough without it, because someone had forgotten to switch it off or no one had wanted to touch it in front of the instructor.
 
 Eden took the seat by the window because Lysette was still watching him.
 
-She sat one row ahead and to the left, close enough to see him if she turned her head, far enough to pretend she was not doing it. Around them, Year 5 students settled into the noise of chairs and low talk. A few looked at Eden the way people looked at a chair that had been empty for a long time and was now suddenly occupied.
+She sat one row ahead and to the left, close enough to see him if she turned her head, far enough to pretend she was not doing it, while around them, year 5 students settled into the noise of chairs and low talk. A few looked at Eden the way people looked at a chair that had been empty for a long time and was now suddenly occupied.
 
 "That is Wren?" someone whispered behind him. "He exists," another voice said. Eden kept his eyes on the desk.
 
@@ -18,7 +18,7 @@ At the front, Instructor Harrow set a stack of papers down and waited until the 
 
 "Aevum Doctrine and Field Law," he said. "Year 5. If you are here to sleep, do it somewhere I do not have to write your name." A few students laughed. Lysette did not. She wrote the lesson title in her notebook as if the board might be wrong.
 
-Harrow tapped the board once. "Public doctrine first," he said. "Not tavern stories, not family stories, but what the kingdom teaches, what the law permits, and what gets you killed when you confuse the two."
+Harrow tapped the board once. "public doctrine first," he said. "Not tavern stories, not family stories, but what the kingdom teaches, what the law permits, and what gets you killed when you confuse the two."
 
 He drew four lines in chalk. "Aevum," he said. "The power system of the living world. It is not a blessing you can spend like pocket money. It is structure. It is burden. It is contact."
 
@@ -30,7 +30,7 @@ Eden looked down at his hands on the desk. They looked like ordinary hands. He k
 
 Harrow went on, plain and exact. "An Aevaseed manifests through a trait. The trait is not a title. It is a behavior. You do not tell your power what it is by giving it a pretty name. You learn what it does and what it costs, and where it fails."
 
-A student in the front row raised a hand. "Instructor, is mana the same as aura?" "Mana is the fuel," Harrow said. "Aura is how you force your body to carry it. Mix them up and you either burn out or break your own bones. The names are simple. The mistakes are not."
+A student in the front row raised a hand. "Instructor, is mana the same as aura?" "Mana is the fuel," Harrow said. "Aura is how you force your body to carry it. mix them up and you either burn out or break your own bones. The names are simple. The mistakes are not."
 
 He tapped the board once. "Do not chase advanced forms before you can hold the basics. If you cannot explain the effect and the cost, you do not use it outside controlled training." Lysette's pen moved in quick, neat strokes. Eden could tell without looking that her notes would be cleaner than the board.
 
@@ -112,9 +112,9 @@ This time Eden kept the restraint tighter. He watched Rowan's feet, the way Mira
 
 Rowan drove him back with shield pressure. Mira clipped his sleeve. Felix called an angle that would have caught him if he had been anyone else. Eden took the hit on the lance shaft, rolled the force away, and gave ground.
 
-Sweat ran down his back and made the bandage itch. His lungs burned. The restraint cost more than winning would have. "Enough," Harrow said at last. The squad broke apart, breathing hard.
+Sweat ran down his back and made the bandage itch. His lungs burned. The restraint cost more than winning would have. "enough," Harrow said at last. The squad broke apart, breathing hard.
 
-Rowan dropped his shield and laughed. "You really do exist." "Unfortunately," Eden said. Clara came over and looked at Eden's shoulder, not touching him. "You moved stiff on the left."
+Rowan dropped his shield and laughed. "You really do exist," Rowan added, and Eden said, "unfortunately." Clara came over and looked at Eden's shoulder, not touching him. "You moved stiff on the left."
 
 "Old habit." "Bad habit," she said. "If it tears, come to the infirmary before it becomes my problem in a hallway." "It is not a problem."
 

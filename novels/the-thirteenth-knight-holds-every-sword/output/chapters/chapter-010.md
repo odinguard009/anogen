@@ -102,7 +102,7 @@ He thought of Corby's shaking hands. Of the child in the market. Of Clara steppi
 
 Eden's mouth moved, almost a smile. "I'll stay," he said. Lysette's eyes held his.
 
-"Good," she said. "Because I still have questions." "I know." The tram bell rang.
+"Good," she said, "because I still have questions." "I know." The tram bell rang.
 
 They got off near the academy gate and walked back through the late-morning crowd. At the council office, Lysette handed in the report. The clerk stamped it. The stamp was clean, ordinary, approved. Human knot tied.
 
@@ -128,9 +128,9 @@ At breakfast, Rowan slid an extra bread roll onto Eden's tray without asking. Cl
 
 Piers complained about the rain. Tomas said the rain had stopped. Mira told them both to eat. It was ordinary. It was clumsy. It was a team. Lysette arrived last, notebook under her arm, eyes already on the next problem.
 
-When she looked at Eden, he nodded. He would stay. Not because he was safe here.
+When she looked at Eden, he nodded. He would stay. Not because he was safe here, but because for the first time, leaving felt like the wrong move.
 
-Because for the first time, leaving felt like the wrong move. Lysette found him on the steps after breakfast. "You look terrible," she said.
+Lysette found him on the steps after breakfast. "You look terrible," she said.
 
 "Good morning to you too." She handed him a folded paper. A copy of the report receipt, stamped and clean. "Human side closed," she said.
 
@@ -164,6 +164,6 @@ When it came, it brought rain and iron and borrowed voices. He woke before dawn 
 
 New city. Same war, smaller shape. He would learn the shape. He would make himself useful before it swallowed someone else. He got up, washed his face, and went to the window.
 
-Norhaven was waking up. Trams in the distance. A radio somewhere below. A delivery truck coughing smoke into the cold morning. Normal life. Eden touched the knot on his wrist.
+Norhaven was waking up. Trams in the distance. A radio somewhere below. A delivery truck coughed smoke into the cold morning, ordinary life all around. Eden touched the knot on his wrist.
 
 Tomorrow had teeth, and now he knew he would not face it alone. That did not make it safe. It only made it worth standing up for.

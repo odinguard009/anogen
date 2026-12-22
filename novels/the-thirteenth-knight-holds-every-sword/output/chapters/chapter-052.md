@@ -6,7 +6,7 @@ The hatch blew up in mud, iron, and dark as a shape rose. Not a body but a mass 
 
 "EVACUATE!" Students ran, teachers shouted, and bells rang as the thing rose, tall and dark, full of too many whispers. *Names. Names. Names.* Eden ran toward it. "Eden!" Lysette screamed, but he didn't stop.
 
-Not to fight. To draw. The mouth turned. It saw him. *Eden.* It knew. Of course. Rowan hit the thing from the side. Shield. It was like hitting water. He bounced. Clara dragged students.
+Not to fight. To draw. The mouth turned and saw him. *Eden.* It knew. Of course. Rowan hit the thing from the side. Shield. It was like hitting water. He bounced as Clara dragged students.
 
 Tomas carried a first-year. Piers threw sand. It did nothing. Felix fired. The shot went in. No effect. Mira saw the circle mark. On the stone. Glowing. "The mark!" she shouted. Lysette saw it. "Eden! The mark!"
 

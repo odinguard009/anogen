@@ -2,7 +2,7 @@
 
 The school closed for a week. Mira still woke at night listening for Sera's breathing, but the breath was there, steady and real. The peace held, the gate stayed sealed, and the wall kept the names. No one argued because the yard was a crater, the chapel was cracked, and the drain was sealed with stone and iron, real iron and real stone.
 
-Patrols everywhere. The captain called it a gas collapse. No one believed him. Everyone was glad. The squad took the week. Sera healed. Bran and Lila found a room. Hanna went home to her rabbit-crack ceiling. More names came out when the patrol went in, alive but barely, and Mira crossed them out.
+Patrols everywhere. The captain called it a gas collapse. No one believed him, but everyone was glad. The squad took the week. Sera healed. Bran and Lila found a room. Hanna went home to her rabbit-crack ceiling. More names came out when the patrol went in, alive but barely, and Mira crossed them out.
 
 One by one. The wall had more. The gate was closed. For now. Eden sat in the clinic. Clara wrapped his burned hand. Again. "You keep breaking this," she said. "I keep using it." "Same thing." He smiled. A little.
 

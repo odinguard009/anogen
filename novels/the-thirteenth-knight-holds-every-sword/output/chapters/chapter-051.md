@@ -10,7 +10,7 @@ The committee room was full. Sera sat on the couch, leg wrapped. Bran sat beside
 
 Hanna was in the clinic, sleeping. Three names back. The wall still had more.
 
-Lysette stood. "Tomorrow. 0500. Before patrol. We go in, we take Bran's sister if we can find her, and we map the gate room. No heroics. No solo runs." She looked at Eden.
+Lysette stood. "Tomorrow. 0500. Before patrol. We go in, we take Bran's sister if we can find her, and we map the gate room. No heroics, no solo runs." She looked at Eden.
 
 Eden nodded. Mira looked at the plan. "Bran said left chamber. Two voices. One was his. One was a girl."
 

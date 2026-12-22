@@ -1,6 +1,8 @@
 # Chapter 1: The Rooftop
 
-> "A closed door keeps out the rain, not the trouble." — Norhaven saying Tallow Row was a back alley behind a closed pawnshop in the lower city of Norhaven.
+> "A closed door keeps out the rain, not the trouble." — Norhaven saying
+
+Tallow Row was a back alley behind a closed pawnshop in the lower city of Norhaven.
 
 It was the night of the first of November, and the rain had left the stone wet and black. One mana lamp on a bracket at the alley mouth threw a small circle of white light over the drain, a dented bucket, the crates, and the high blind wall at the dead end. The alley was three times as wide as a lane from the old world, and Corby still felt trapped in it.
 
@@ -104,7 +106,9 @@ Nothing happened for one second. Then the wall scraped, and Lysette went from si
 
 Good reflexes, Eden thought. Better than most of the guards he knew. "It's clean," he said from under the coat. "Come out." Her eyes were red and her voice was flat. "Slowly. Hands where I can see them."
 
-* * * Eden sat up and pulled the coat on. Leaves fell out of his dark hair. He kept the handkerchief out, because putting it away now would look like hiding something. "Who are you?" she said.
+* * *
+
+Eden sat up and pulled the coat on. Leaves fell out of his dark hair. He kept the handkerchief out, because putting it away now would look like hiding something. "Who are you?" she said.
 
 "Good morning." "It is nine fifty-two." She checked a small watch on her wrist as if it might be wrong. "Name." "Eden Wren."
 
@@ -132,7 +136,9 @@ She made a small sound that was nearly a laugh, then stopped it, and her face we
 
 Eden let it go. He did not like letting it go. It was one of three things he owned that had been his mother's, and his mother had been dead for ten years. But a girl who washed things before she gave them back was a girl who would give them back.
 
-* * * A bell rang in the yard below and a hundred feet began to move on the stones. Class was ending. None of the noise came up past the apple tree. Lysette sat on the wall again, a long way from him now.
+* * *
+
+A bell rang in the yard below and a hundred feet began to move on the stones. Class was ending. None of the noise came up past the apple tree. Lysette sat on the wall again, a long way from him now.
 
 "Rowan asked Clara to walk with him at the winter market this morning," she said. She said it to the herb bed, not to him.
 

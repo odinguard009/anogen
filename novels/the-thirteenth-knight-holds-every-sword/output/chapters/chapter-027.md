@@ -108,7 +108,7 @@ Just for a second. She pulled back first. "Drink," she said.
 
 He did. The tea was bad. He drank it anyway.
 
-Outside the office, rain kept falling. Inside the records room, Sera Iven's file sat in a drawer with a fresh stamp. Eden had seen the stamp before Lysette came out.
+Outside the office, rain kept falling, and inside the records room, Sera Iven's file sat in a drawer with a fresh stamp. Eden had seen the stamp before Lysette came out.
 
 It was not patrol ink. Not school ink. A red wax mark in the corner.
 
@@ -160,9 +160,9 @@ Felix shrugged. "I told you I was following you." "Don't." "Try stopping me."
 
 The threat was gentle. It still landed. They took the tram back.
 
-The car was half empty. A worker slept with his cap over his eyes. Two students laughed over a magazine. Rain ticked on the roof. Eden sat by the window. His reflection looked back.
+The car was half empty. A worker slept with his cap over his eyes. Two students laughed over a magazine while rain ticked on the roof. Eden sat by the window. His reflection looked back.
 
-Hooded at night. Student by day. Which one was the lie? Maybe both.
+Hooded at night, student by day. Which one was the lie? Maybe both.
 
 Maybe neither. He watched the river district pass. South Weir.
 
@@ -184,7 +184,7 @@ Eden stood alone in the hall. The school hummed around him. He touched the insid
 
 A circle. A line through it. Not a patrol symbol.
 
-Not one he knew. Yet. He went to his room.
+Not one he knew yet. He went to his room.
 
 He did not sleep. He sat at the desk and copied the mark again and again until his hand cramped. Outside, Norhaven kept its secrets.
 
@@ -218,11 +218,11 @@ Circle. Line. He had seen marks like it in old places. Not often.
 
 Enough. He sat up and pulled the desk drawer open. No.
 
-He was not doing that tonight. Tonight he had promised himself one thing: keep them alive. If secrets helped, he would keep them.
+He was not doing that tonight; he had promised himself one thing: keep them alive. If secrets helped, he would keep them.
 
 If secrets killed, he would pay. He put the paper back. Outside, the rain stopped.
 
-The silence after rain was worse. It made room for listening. Morning came grey.
+The silence after rain was worse. It made room for listening, and morning came grey.
 
 Eden washed his face, hid the paper under the floorboard with the tin, and went to class. Aevum Doctrine and Field Law. Same room. Same chalk. Lysette sat one row ahead.
 
@@ -232,7 +232,7 @@ He wrote the date. He wrote nothing else. After class, Felix fell into step besi
 
 "Sleep?" Felix asked. "No." "Figures."
 
-They walked in silence. Sometimes silence was a kind of mercy. Eden took it.
+They walked in silence, and sometimes silence was a kind of mercy. Eden took it.
 
 He would need all the mercy he could get. At lunch Lysette cornered him in the committee room. Not alone. Mira was there. Felix too. That made it worse.
 
@@ -240,7 +240,7 @@ Lysette put the stamped receipt on the table. "Tell me what you meant by 'not no
 
 He had to give something. "The access was internal," he said. "Someone inside records touched Sera's file." Mira frowned. "That's obvious."
 
-"Yes," Eden said. "But obvious means easy to hide. Nobody looks for obvious." Lysette watched him. "That's all?"
+"Yes," Eden said. "But obvious means easy to hide, and nobody looks for obvious." Lysette watched him. "That's all?"
 
 Eden held her gaze. "That's all I can prove." Mira threw a pencil down. "I hate this case."
 

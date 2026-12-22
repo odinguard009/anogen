@@ -20,45 +20,17 @@ Felix fired from the top.
 
 "Keep moving!"
 
-Lysette pushed Mira.
+Lysette pushed Mira forward. Mira crawled, Clara crawled, and Rowan crawled with Sera against his chest. Sera screamed, and Clara said, "I know, I know, almost there."
 
-Mira crawled.
-
-Clara crawled.
-
-Rowan crawled with Sera against his chest.
-
-Sera screamed.
-
-Clara said, "I know, I know, almost there."
-
-Eden stayed.
-
-Lysette stayed.
+Eden stayed. Lysette stayed.
 
 "Don't you dare," Lysette said.
 
 "Cover," Eden said.
 
-They took the room.
+They took the room, Eden at left and Lysette at right. The bell lines were cut, but the room still hummed. The circle mark glowed with names in the dark.
 
-Eden at left.
-
-Lysette at right.
-
-The bell lines were cut, but the room still hummed.
-
-The circle mark glowed.
-
-Names in the dark.
-
-The first borrowed face lunged.
-
-Eden met it.
-
-He used the knife.
-
-Steel, not relic.
+The first borrowed face lunged and Eden met it. He drove the knife in with steel, not relic, and shoved the body aside.
 
 He drove it into the thing's shoulder and slammed it into the wall.
 

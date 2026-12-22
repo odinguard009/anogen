@@ -4,7 +4,7 @@ The report office had no windows. Eden sat on a hard bench outside it and listen
 
 Lysette was inside with the sealed tag, the cloth sample, and three copies of last night's report. Felix sat beside Eden with [Nera]'s case at his feet. Mira paced. Clara had gone to check Rowan. Piers and Tomas were pretending not to eavesdrop from the end of the hall.
 
-They were eavesdropping. Eden looked at his hands. Clean now.
+They were eavesdropping. Eden looked at his hands. They were clean now.
 
 They had not been clean in the weir yard. He could still feel the borrowed face's cold wrist. He could still hear Lysette's voice coming from the water.
 
@@ -18,7 +18,7 @@ It was not a question. Eden looked at the opposite wall. "I went for air."
 
 Piers leaned in from the hall. "Are they fighting quietly?" "Yes," Mira said. "Cool."
 
-Tomas pulled Piers back. The office door opened. Lysette came out.
+Tomas pulled Piers back as the office door opened. Lysette came out.
 
 Her face was controlled. That meant bad. "Patrol took the report," she said.
 
@@ -30,7 +30,7 @@ Eden stood. "The tag?" "Filed." "Filed where?"
 
 "Records." Which meant a drawer. Which meant forgotten.
 
-Lysette saw his expression. "I know," she said. The words were sharp. Not at him.
+Lysette saw his expression. "I know," she said. The words were sharp, but not at him.
 
 At the room. At the city. At all of it. Clara came down the hall then, coat damp, hair escaping its tie. "Rowan's asleep," she said. "Leg's ugly but stable."
 

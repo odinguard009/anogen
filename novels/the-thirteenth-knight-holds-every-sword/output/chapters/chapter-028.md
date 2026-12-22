@@ -10,7 +10,7 @@ Mira stood on a bench with a cloth over her nose and stared at the vent. "You're
 
 Lysette had sent them to check the service side after a Year 2 reported a strange smell near the lockers. Official reason: maintenance concern. Real reason: the canteen stair incident and the smell Clara described.
 
-Ash-frost. Mira had copied the pattern into her notebook three times. Vent. Cold. Oil. Missing names.
+Ash-frost. Mira had copied the pattern into her notebook three times. Vent, cold, oil, missing names.
 
 The vent above the locker row had a dark smear on the screws. She rubbed it lightly with cloth. The cloth came away grey-black.
 
@@ -20,7 +20,7 @@ Cold. She hissed and pulled her fingers back. Eden was there immediately.
 
 "Do you want to climb up here and do science?" He looked at the vent. "Yes."
 
-Mira hated that answer. She climbed down. Eden climbed up.
+Mira hated that answer. She climbed down as Eden climbed up.
 
 He moved quietly even on a bench. He smelled the cloth, then the vent edge. His face changed. "Ash-frost," he said.
 

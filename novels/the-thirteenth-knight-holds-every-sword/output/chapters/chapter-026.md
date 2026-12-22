@@ -24,7 +24,7 @@ Clara stood. "Civilians?" "Market workers. It's delivery day." Rowan was on his 
 
 Clara caught his arm. "No," she said. "People," he said.
 
-She looked at him. The argument lasted one second. Then she exhaled hard. "I come with you. You do not run."
+She looked at him. The argument lasted one second, then she exhaled hard. "I come with you. You do not run."
 
 "I can jog sadly." "Rowan." "Walk fast. I can walk fast."
 

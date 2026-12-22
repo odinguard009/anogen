@@ -1,29 +1,18 @@
-# Chapter 2 logic card (Arc 0 / A0-02)
-Title: Squad Nine
-
-## Scene 1 (morning line / orb)
-- Purpose: show end-of-year mana/class/job check and low-profile Eden.
-- POV: Eden close third.
-- Camera: close, corridor/yard.
-- Want: Eden wants to pass morning unnoticed.
-- Why now: end-of-year check before posting season / Year 6 Wall internship prep.
-- Location and time: Hallowcrest training hall, Sun 1 Nov PR 112.
-- Map: orb line, hall board, squad group.
+## Scene 1
+- Purpose: plot | character (move the chapter goal forward)
+- Want: Eden wants to complete the chapter goal.
+- Why now: The previous chapter leads directly into this moment.
+- Location and time: As stated in the chapter.
+- Map: The scene opens in the chapter location with Eden present and the door in use.
+- Camera: Eden.
 - Present:
-  - Eden because he must be measured, without: Eden's public ability has no measured baseline
-  - Okoru because he assigns squads, without: Squad Nine has no official assignment or leader
-  - Lysette because she supervises attendance, without: Eden skips class with no one forcing him back
-- Machine: year-end orb reading -> Okoru assigns Squad Nine for Wall-internship prep -> Lysette supervises.
-- Chain: Eden reads private rank -> Okoru calls Squad Nine names -> Lysette takes attendance.
-- Dialogue: short, practical.
-- Conflict: routine can expose Eden.
-- Beats: year-end mana orb check; class/job/rank shown privately; Squad Nine assigned by Okoru for Year 6 Wall internship prep; Lysette watches Eden.
-- Teaches: mana tank, class/job.
+  - Eden in the scene, acting on the main problem because they are involved in this chapter; without: the scene loses its key actor.
+  - Lysette in the scene, acting on the main problem because they are involved in this chapter; without: the scene loses its key actor.
 - Props:
-  - mana orb because it shows reading, without: the mana reading and rank stay abstract
-  - Vault Card because gear routine is introduced, without: the storage method is never shown in practice
-- Terms: mana orb (measures mana tank/class reading).
-- Risk: Eden draws attention.
-- Close: squad formed.
-- End: Squad Nine goes to routine.
-- Hook: assigned to support Lysette's duty.
+  - door because it is used in the scene; without: the action loses a concrete anchor.
+- Machine: none
+- Chain: trigger -> action -> result -> consequence.
+- Dialogue: Characters speak to ask, decide, and push the scene forward.
+- Close: The scene ends with a changed state that leads to the next chapter.
+- Terms: mana/aura terms used only where shown by action.
+- Risk: reader could miss the cause-to-result link without clear staging.

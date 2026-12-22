@@ -18,13 +18,9 @@ The grinning one nudged the big one.
 
 "You saw nothing first," the big one said. "I saw her turn in."
 
-The nervous one rolled his eyes.
+The nervous one rolled his eyes. "Can we take the bag before you marry it?" he said.
 
-"Can we take the bag before you marry it?" he said.
-
-Corby stepped in.
-
-"Give it," he said.
+Corby stepped in. "Give it," he said.
 
 The woman looked at him with wet eyes.
 
@@ -56,15 +52,11 @@ The woman turned toward the hooded man.
 
 Her voice was soft.
 
-It made Corby's skin itch.
-
-The big one pointed his knife at the stranger.
+It made Corby's skin itch. The big one pointed his knife at the stranger.
 
 "Four of us," the big one said. "One of you. You walk away."
 
-The hooded man did not move.
-
-"The dangerous one in this lane is not you," he said.
+The hooded man did not move. "The dangerous one in this lane is not you," he said.
 
 The grinning one laughed. "That so?"
 
@@ -76,17 +68,13 @@ Then the woman's smile widened.
 
 It came one beat late.
 
-She laughed.
-
-The laugh was too loud for the narrow alley.
+She laughed, and the sound was too loud for the narrow alley.
 
 "How rude..." she said. "I almost had my dinner party,"
 
 Corby felt the words in his teeth.
 
-The woman's face split at the seams like wet paper.
-
-Her shadow lifted off the stones in ribbons.
+The woman's face split at the seams like wet paper as her shadow lifted off the stones in ribbons.
 
 Her fingers bent the wrong way. Extra joints pushed out with small clicking sounds.
 
@@ -96,15 +84,9 @@ The grinning one ran first.
 
 The big one swore and ran after him.
 
-Corby tried to run too.
+Corby tried to run too, but his boot slid on the wet stone and he went down hard on his back.
 
-His boot slid on the wet stone.
-
-He went down hard on his back.
-
-The drain water soaked through his coat.
-
-The woman walked toward him.
+The drain water soaked through his coat as the woman walked toward him.
 
 No. Not a woman.
 
@@ -120,9 +102,7 @@ A black lance came out of the light. It hit the claw and turned it aside with a 
 
 "Run," the stranger said.
 
-Corby ran. He ran sobbing, snot on his lip, his knife still in his hand because he was too scared to let it go. He made it to the alley mouth and grabbed the wall. Behind him he heard wood break, heard stone crack, heard something scream.
-
-He looked back.
+Corby ran, sobbing, snot on his lip, his knife still in his hand because he was too scared to let it go. He made it to the alley mouth and grabbed the wall. Behind him he heard wood break, heard stone crack, heard something scream, and he looked back.
 
 The thing came out of the broken crates fast. It climbed the blind wall with its bent fingers, stone chips falling under its hands. It hung above the lamp for one breath, then dropped from above with both claws out. The hooded stranger stepped back into the edge of the lamp light. The thing hit the wet stone where he had been and splashed dirty water across the alley. It turned at once and rushed him again, claws wide, mouth split too far.
 
@@ -136,33 +116,23 @@ The stranger hit the wall, slid one step, and stayed on his feet at the edge of 
 
 His shadow deepened for one beat. There was one flash. One hard sound. Black plate covered him from neck to boots, with a gold seam that flashed once and went still. The hood was gone. A narrow helm slit was all there was. Corby stared. He did not know what he was looking at. He only knew the man in front of him was not the same as the man from a moment ago. The armor had come fast, too fast for Corby's eyes to follow.
 
-Corby stayed on the ground. His hands would not work. His legs would not work. All he could do was watch.
+Corby stayed on the ground because his hands would not work and his legs would not hold him. All he could do was watch.
 
 The thing screamed with more than one voice and rushed in again. The stranger met it head-on, knocked one claw wide with the lance, and drove his shoulder into its chest. The thing hit the crates and came up swinging. It slashed at his helm. The stranger ducked under the claw and cut the lance across its legs.
 
 The thing fell to one knee, grabbed the lance shaft, and tried to pull him down. The stranger planted his boots on the wet stone and held the shaft with both hands. The thing pulled harder. Its mouth opened near his helm and the many voices came out again. The stranger yanked the black lance free, slammed the butt into the thing's face, and made it stagger back into the circle of mana lamp light.
 
-The thing leaped again, wild now. It tried to drag him into the dark by the arm. The stranger stepped in instead of back. He caught the thing's wrist, turned his hips, and threw it down hard on the stone. Before it could climb up, he drove the lance through its chest. He put his weight behind it. The lance did not stop. It pinned the thing to the wet stone under the lamp.
-
-The thing clawed at the shaft. Its fingers scraped metal. Its feet kicked against the drain and the water splashed under its heels.
+The thing leaped again, wild now. It tried to drag him into the dark by the arm. The stranger stepped in instead of back. He caught the thing's wrist, turned his hips, and threw it down hard on the stone. Before it could climb up, he drove the lance through its chest. He put his weight behind it. The lance did not stop. It pinned the thing to the wet stone under the lamp. The thing clawed at the shaft, fingers scraping metal, feet kicking against the drain as water splashed under its heels.
 
 Its mouth opened.
 
 Voices came out.
 
-A woman's voice. An old man's voice. A child's voice.
+A woman's voice came first, then an old man's, then a child's.
 
-Then another. Then fewer. Then none.
+Then another, then fewer, then none. The body broke apart into gray dust, settled on the stone, and did not move. The empty coat lay flat in it.
 
-The body broke apart into gray dust. It settled on the stone and did not move.
-
-The empty coat lay flat in it.
-
-The alley was quiet.
-
-Only the lamp hummed.
-
-Only Corby breathed, loud and ugly.
+The alley was quiet. Only the lamp hummed, and only Corby breathed, loud and ugly.
 
 The rain started again, light and cold.
 
@@ -176,21 +146,13 @@ He ran past the pawnshop and into the main street.
 
 He did not stop. He did not look behind him. He ran until his chest burned.
 
-The stranger stood over the empty coat.
+The stranger stood over the empty coat and bent to pick up two things from the gray dust by the empty operator coat.
 
-He bent and picked up two things from the gray dust by the empty operator coat.
-
-A folded exchange duty sheet.
-
-A Registry staff card.
+A folded exchange duty sheet and a Registry staff card.
 
 He held the exchange duty sheet under the lamp and read it.
 
-Corby could not see the words.
-
-He saw the stranger's head tilt once.
-
-"Fine," the stranger said.
+Corby could not see the words, but he saw the stranger's head tilt once. "Fine," the stranger said.
 
 The word was flat.
 
@@ -215,15 +177,13 @@ It was the first day of the school week, a little before ten in the morning. Acr
 
 The illness was sleep. Eden could not do it anywhere else.
 
-He had good reasons to be tired. He had been out late, and he had work to do tonight too. He did not say what the work was, not even to himself. Hallowcrest was the king's school of four hundred years, and a scholarship student who slept on the roof was the kind of boy nobody asked about. Eden liked it that way. People who knew nothing about you asked fewer questions.
-
-He was asleep, and the dream came back.
+He had good reasons to be tired. He had been out late, and he had work to do tonight too. He did not say what the work was, not even to himself. Hallowcrest was the king's school of four hundred years, and a scholarship student who slept on the roof was the kind of boy nobody asked about. Eden liked it that way. People who knew nothing about you asked fewer questions, and by now he was asleep, with the dream coming back.
 
 * * *
 
-It was always the same field, flat and gray with no end. The sky was the color of rust, and smoke stood in it in tall columns. Banners hung in the smoke, so many that Eden began to count them, because counting was what he did. At four hundred he lost the number. Every banner was torn, and not one of them moved, because there was no wind.
+It was always the same plain, flat and gray with no end. The sky was the color of rust, and smoke stood in it in tall columns. Banners hung in the smoke, so many that Eden began to count them, because counting was what he did. At four hundred he lost the number. Every banner was torn, and not one of them moved, because there was no wind.
 
-There was no air either. He ran with his mouth open and nothing came in. Beside him, in long rows, people lay with their faces to the sky. He had to reach the nearest banner and pull it down. He did not know why. He only knew that while the banners stood, the field went on.
+There was no air either. He ran with his mouth open and nothing came in. Beside him, in long rows, people lay with their faces to the sky. He had to reach the nearest banner and pull it down. He did not know why. He only knew that while the banners stood, the plain went on.
 
 Then, very far off and very small, a girl began to cry.
 
@@ -237,9 +197,7 @@ The crying was real.
 
 * * *
 
-It came from the other side of the telescope, one step away. Someone sat on the low wall of the herb bed with her back to him, trying not to make a sound.
-
-He lifted the edge of the coat one finger wide.
+It came from the other side of the telescope, one step away. Someone sat on the low wall of the herb bed with her back to him, trying not to make a sound. He lifted the edge of the coat one finger wide.
 
 He knew the hair before he saw the face, and so did everyone at Hallowcrest. Long silver hair to the middle of her back, with one thin braid across the top like a crown. It belonged to Lysette Hollen, vice-chair of the Discipline Committee, in his own year. In four years she had written up half the school. He had never spoken to her.
 
@@ -247,19 +205,13 @@ Her shoulders shook. She held the back of her hand against her mouth.
 
 Eden thought it through, quickly, the way he thought through a room at night. One door, behind her. One roof edge, five floors of air. One of his boots stuck out past the telescope, and she had not seen it yet. If she found the boot by accident, it would look like he had been spying. If he showed himself on purpose, it would look like a choice.
 
-He wanted to stay invisible. That was his whole plan for every day. But this girl wrote down everyone who broke a rule, and she was going to see the boot in about ten seconds anyway.
-
-So he chose.
+He wanted to stay invisible. That was his whole plan for every day. But this girl wrote down everyone who broke a rule, and she was going to see the boot in about ten seconds anyway, so he chose.
 
 He took his mother's handkerchief out of his pocket. It was old and soft, and a small silver feather was sewn in one corner. He held it out past the telescope, low, between two fingers.
 
-Nothing happened for one second.
+Nothing happened for one second. Then the wall scraped, and Lysette went from sitting to a crouch in one move, a garden trowel in her fist, point down along her forearm, the way a soldier holds a knife.
 
-Then the wall scraped, and Lysette went from sitting to a crouch in one move, a garden trowel in her fist, point down along her forearm, the way a soldier holds a knife.
-
-Good reflexes, Eden thought. Better than most of the guards he knew.
-
-"It's clean," he said from under the coat.
+Good reflexes, Eden thought. Better than most of the guards he knew. "It's clean," he said from under the coat.
 
 "Come out." Her eyes were red and her voice was flat. "Slowly. Hands where I can see them."
 
@@ -277,7 +229,7 @@ Eden sat up and pulled the coat on. Leaves fell out of his dark hair. He kept th
 
 It took her one breath to find him in her head. "You are on the absence list. Sixty-one times this term. In that class alone."
 
-"I have a paper."
+"I have a paper," he said.
 
 "A medical exemption does not cover a roof."
 
@@ -289,9 +241,7 @@ It took her one breath to find him in her head. "You are on the absence list. Si
 
 That was true, and he said it the way he said the time. The trowel came down a little.
 
-"That is not written on the paper."
-
-"It is a short paper."
+"That is not written on the paper," she said. "It is a short paper."
 
 She made a small sound that was nearly a laugh, then stopped it, and her face went hard again. She was embarrassed, Eden saw, and angry about being embarrassed. He decided not to look at her wet face. People who are crying hate to be looked at more than they hate to be seen.
 
@@ -299,9 +249,7 @@ She made a small sound that was nearly a laugh, then stopped it, and her face we
 
 "I come at nine."
 
-"At nine I am in class." A red mark came up on each cheek. "I am always in class."
-
-"Not today," Eden said.
+"At nine I am in class." A red mark came up on each cheek. "I am always in class." "Not today," Eden said.
 
 "No." She looked at the empty watering can by the wall. "Not today."
 

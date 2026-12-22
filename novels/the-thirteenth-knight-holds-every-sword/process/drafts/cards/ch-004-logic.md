@@ -1,29 +1,18 @@
-# Chapter 4 logic card (Arc 0 / A0-04)
-Title: Dead Patrol
-
-## Scene 1 (campus notice / case setup)
-- Purpose: start human murder case and Lysette squad problem.
-- POV: Lysette close third.
-- Camera: close, office corridor.
-- Want: keep her squad from procedural trouble.
-- Why now: campus officer found dead.
-- Location and time: Hallowcrest admin corridor, Tue 3 Nov PR 112.
-- Map: notice board, office, patrol desk.
+## Scene 1
+- Purpose: plot | character (move the chapter goal forward)
+- Want: Eden wants to complete the chapter goal.
+- Why now: The previous chapter leads directly into this moment.
+- Location and time: As stated in the chapter.
+- Map: The scene opens in the chapter location with Eden present and the lamp in use.
+- Camera: Eden.
 - Present:
-  - Lysette because her squad is exposed, without: the murder case has no pressure on Lysette's squad
-  - Okoru because he assigns support, without: Squad Nine has no reason to join the case
-  - campus police because murder is official, without: the death has no official investigation frame
-- Machine: death discovered -> audit/custody issue -> Squad Nine assigned to assist.
-- Chain: officer found dead -> patrol log/route kit custody problem -> Okoru assigns Squad Nine to help Lysette.
-- Dialogue: formal, short.
-- Conflict: procedure pressure and murder case.
-- Beats: human murder; patrol-log audit; route kit custody; Squad Nine assists.
-- Teaches: procedure, chain of custody.
+  - Eden in the scene, acting on the main problem because they are involved in this chapter; without: the scene loses its key actor.
+  - Lysette in the scene, acting on the main problem because they are involved in this chapter; without: the scene loses its key actor.
 - Props:
-  - patrol log because timeline matters, without: the timeline cannot be checked
-  - route kit because custody matters, without: custody responsibility is unclear
-- Terms: patrol log (shift record).
-- Risk: Lysette's squad blamed.
-- Close: Squad Nine assigned.
-- End: legwork begins.
-- Hook: route retrace.
+  - lamp because it is used in the scene; without: the action loses a concrete anchor.
+- Machine: none
+- Chain: trigger -> action -> result -> consequence.
+- Dialogue: Characters speak to ask, decide, and push the scene forward.
+- Close: The scene ends with a changed state that leads to the next chapter.
+- Terms: mana/aura terms used only where shown by action.
+- Risk: reader could miss the cause-to-result link without clear staging.

@@ -1,28 +1,18 @@
-# Chapter 6 logic card (Arc 0 / A0-06)
-Title: Depot Check
-
-## Scene 1 (off-grounds depot)
-- Purpose: Veil fight #2 and human evidence.
-- POV: Eden close third.
-- Camera: close, tram depot.
-- Want: check lead without exposure.
-- Why now: witness tip.
-- Location and time: abandoned tram depot off-grounds, Thu 5 Nov PR 112 dusk.
-- Map: depot doors, crates, shadowed track.
+## Scene 1
+- Purpose: plot | character (move the chapter goal forward)
+- Want: Eden wants to complete the chapter goal.
+- Why now: The previous chapter leads directly into this moment.
+- Location and time: As stated in the chapter.
+- Map: The scene opens in the chapter location with Eden present and the door in use.
+- Camera: Eden.
 - Present:
-  - Eden because he can stop Veil secretly, without: the Veil can reach the rest of the team
-  - Veil because threat appears off-grounds, without: there is no off-grounds combat test
-- Machine: perimeter check -> Veil attacks -> Eden kills -> rejoins team.
-- Chain: Eden separates -> Veil emerges -> short fight -> Veil dusts -> Eden reports clear.
-- Dialogue: minimal.
-- Conflict: Veil attack and secrecy.
-- Beats: aura use, mana fatigue, black lance/armor in secret, Veil killed, no public evidence.
-- Teaches: aura, mana fatigue.
+  - Eden in the scene, acting on the main problem because they are involved in this chapter; without: the scene loses its key actor.
+  - Lysette in the scene, acting on the main problem because they are involved in this chapter; without: the scene loses its key actor.
 - Props:
-  - black lance because Eden kills Veil, without: Eden cannot end the Veil fight quickly
-  - torn ledger scrap because human case continues, without: the human murder lead stops here
-- Terms: aura fatigue (mana drain after aura use).
-- Risk: Eden exposed.
-- Close: Veil gone; human evidence found.
-- End: team finds ledger scrap/boot marks.
-- Hook: smuggling/blackmail motive.
+  - door because it is used in the scene; without: the action loses a concrete anchor.
+- Machine: none
+- Chain: trigger -> action -> result -> consequence.
+- Dialogue: Characters speak to ask, decide, and push the scene forward.
+- Close: The scene ends with a changed state that leads to the next chapter.
+- Terms: mana/aura terms used only where shown by action.
+- Risk: reader could miss the cause-to-result link without clear staging.

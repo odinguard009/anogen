@@ -1,65 +1,33 @@
-# Input Index (read this first)
-Kind: CONFIG | Owns: read-first index for active/optional/archive input files; navigation only, no canon | Not here: canon/rules/style/plot content -> their home files
+# Index (Aevum v4 Rebuild)
+Kind: CONFIG | Owns: index input novel aktif | Not here: canon detail (lihat bible/rules/outline)
+Code: INP-003
 
-Tujuan: baca **set terkecil** yang relevan. Jangan baca semua file input.
+## Status
+- RESET rebuild 2026-12-19. Chapter 1-100 lama diarsipkan.
+- Mulai ulang dari Arc 0 (A0-P1).
 
-## Status produksi saat ini
-- Arc 0: selesai (canon terkunci, Ch1-10).
-- Arc 1: selesai (Ch11-54, A1-11..A1-54).
-- Arc berikutnya: Arc 2 (belum mulai drafting) -> baca outline Arc 2 hanya saat planning/produksi Arc 2.
+## Kode Input (mudah dilacak)
+| Kode | File | Isi |
+|---|---|---|
+| INP-001 | `input/novel.md` | Identitas novel |
+| INP-002 | `input/brief.md` | Premis + fokus |
+| INP-003 | `input/index.md` | Index ini |
+| INP-004 | `input/inbox.md` | Input baru (wajib register CR) |
+| INP-005 | `input/modules.json` | Module index |
+| BIB-001..014 | `input/bible/*` | Premise, characters, systems, equipment, combat, world, timeline, groups, relationships, secrets, creatures, appearance, glossary, kits |
+| OUT-001 | `input/outline/series.md` | Arc 0-20 map |
+| RUL-001..007 | `input/rules/*` | World lock, guards, canon facts |
+| STY-001..006 | `input/style/*` | Style pack, profile, audience, banned, capitalization, techniques |
+| TPL-001..003 | `process/templates/*` | Chapter/battle/romance card |
+| IDX-001..012 | `process/records/aevum-plan/*` | Aevum + Arc v4 plan |
 
-## WAJIB baca (aktif / master)
-Gunakan ini sebagai sumber kebenaran. Jika ada konflik, ikuti file master + `process/decisions.md`.
+## Aturan Produksi (jelas)
+- Chapter min **2500 kata**, max 4000, no padding.
+- Battle scene min **400 kata**. 1 chapter boleh multi-battle.
+- Wajib di card: plot, battle plan, ability activation, romance progress, comedy beat, horror/mystery beat, heart-touching moment, aftermath/cost, disclosure level.
+- No harem. No explicit. Consent clear.
+- Final boss Arc 19 = Ulmereth. Melsche bukan villain.
+- Setiap input baru harus punya CR ID: `python tools/register_input.py ...`
 
-- Aturan keras / lore lock: `rules/world-lock.md` (master canon guard)
-- Gaya prosa: `style/style-pack.md` (master gaya)
-- Gate reveal: `rules/reveal-guard.json` (mesin/gate)
-- Gate teks: `rules/text-guard.json` (mesin/gate)
-- Aturan teknis: `rules/common.md`
-- Mekanik dunia: `bible/systems.md`
-- Tokoh/gear/perilaku: `bible/characters.md`
-- Timeline/anchor: `bible/timeline.md`
-- Dunia/lokasi: `bible/world.md`
-- Rahasia/larangan reveal: `bible/secrets.md`
-- Outline arc aktif/berikutnya saat dipakai:
-  - Arc 1 (selesai, referensi): `outline/arc-1.md`
-  - Arc 2 (berikutnya, saat planning/drafting): `outline/arc-2.md`
-- World pack yang relevan: `outline/world-pack-arc-1-4.md` (untuk arc 1-4)
-
-## OPSIONAL (baca saat butuh)
-- `bible/glossary.md` - istilah/nama; cek saat nama/istilah baru.
-- `bible/creatures.md` - detail Veil/creature.
-- `bible/combat.md` - detail combat.
-- `bible/equipment.md` - detail equipment.
-- `bible/appearance.md` - detail visual.
-- `bible/kits.md` - kit/teknik/item.
-- `bible/relationships.md` - relasi.
-- `bible/groups.md` - grup/faksi.
-- `bible/premise.md` - premis.
-- `outline/pacing.md`, `outline/reveals.md`, `outline/series.md`, `outline/epigraphs.md` - struktur seri.
-- `style/common.md`, `style/ch1-profile.md`, `style/profile.md`, `style/prompt-rules.md`, `style/outline-prompt.md` - referensi gaya tambahan.
-- `novel.md` - metadata novel.
-
-## ARSIP / BUKAN ACUAN DRAFTING AKTIF
-Jangan dibaca saat drafting kecuali diminta owner.
-- `proposals.md` (usulan historis; ARSIP, bukan canon aktif)
-- `proposals-audit.md` (audit usulan historis; ARSIP)
-- `../process/archive/input-archive/reference-patterns-2026-12-10.md` (riset/referensi; arsip)
-- `brief.md`, `inbox.md` (intake; canon sudah dipromosikan bila relevan)
-- `outline/arc-2.md` s/d `outline/arc-16.md` = **FUTURE PLAN** (belum produksi; jangan dipakai sebagai canon aktif kecuali arc masuk planning)
-
-## Aturan pakai cepat (agent)
-1. Mulai dari `INDEX.md` ini.
-2. Baca master aktif saja (rules/world-lock + style-pack + bible inti + arc aktif + state/process terkait).
-3. Baca file OPSIONAL hanya saat pertanyaan butuh.
-4. Jangan pakai file ARSIP/FUTURE PLAN sebagai canon drafting aktif.
-5. Jika menemukan konflik: ikuti `rules/world-lock.md`/`decisions.md`/bible master, catat isu; jangan menebak.
-
-## Peta folder
-- `bible/` = canon dunia/tokoh/mekanik.
-- `rules/` = aturan/gate keras.
-- `style/` = gaya penulisan.
-- `outline/` = rencana arc/seri.
-- `modules/`, `modules.json` = modul workflow.
-- `research/` = riset (sisa .gitkeep)
-- `../process/archive/input-archive/` = arsip input non-aktif (dipindah keluar dari `input/` agar tidak ter-scan sebagai canon aktif).
+## Next
+Beat sheet Arc 0 (A0-P1..P4) -> chapter cards -> drafting Arc 0.

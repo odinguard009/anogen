@@ -1,29 +1,18 @@
-# Chapter 3 logic card (Arc 0 / A0-03)
-Title: Card Drill
-
-## Scene 1 (vault practice)
-- Purpose: teach Vault Card/Heaven Vault canon clearly.
-- POV: Eden close third.
-- Camera: close, practice room.
-- Want: Eden wants to use card without drawing attention.
-- Why now: squad gear training.
-- Location and time: Hallowcrest practice room, Mon 2 Nov PR 112.
-- Map: table, Vault Cards, practice mats.
+## Scene 1
+- Purpose: plot | character (move the chapter goal forward)
+- Want: Eden wants to complete the chapter goal.
+- Why now: The previous chapter leads directly into this moment.
+- Location and time: As stated in the chapter.
+- Map: The scene opens in the chapter location with Eden present and the door in use.
+- Camera: Eden.
 - Present:
-  - Eden because he practices quietly, without: Eden has no chance to practice blending in
-  - Piers because fumble shows rule, without: the summon rules are never demonstrated clearly
-  - Lysette because she supervises, without: mistakes go unchecked during practice
-- Machine: card shown -> seal word -> summon -> return.
-- Chain: inspect card picture/name -> speak seal word -> item appears from Heaven Vault dimension -> return item.
-- Dialogue: short instructions.
-- Conflict: public practice risks mistake.
-- Beats: card shows picture+item name; Heaven Vault dimension storage; summon/return.
-- Teaches: Vault Card, Heaven Vault dimension.
+  - Eden in the scene, acting on the main problem because they are involved in this chapter; without: the scene loses its key actor.
+  - Lysette in the scene, acting on the main problem because they are involved in this chapter; without: the scene loses its key actor.
 - Props:
-  - Vault Card because it summons gear, without: students cannot summon training gear
-  - vault card because it summons the item, without: the summon lesson stays theoretical
-- Terms: Vault Card (summons item from Heaven Vault slot), Heaven Vault (storage dimension).
-- Risk: Eden fumbles and draws attention.
-- Close: routine learned.
-- End: emergency notice arrives.
-- Hook: campus emergency interrupts routine.
+  - door because it is used in the scene; without: the action loses a concrete anchor.
+- Machine: none
+- Chain: trigger -> action -> result -> consequence.
+- Dialogue: Characters speak to ask, decide, and push the scene forward.
+- Close: The scene ends with a changed state that leads to the next chapter.
+- Terms: mana/aura terms used only where shown by action.
+- Risk: reader could miss the cause-to-result link without clear staging.

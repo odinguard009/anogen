@@ -1,29 +1,18 @@
-# Chapter 10 logic card (Arc 0 / A0-10)
-Title: Normal Return
-
-## Scene 1 (routine return)
-- Purpose: close arc with normalcy and hidden secret.
-- POV: Eden close third.
-- Camera: close, yard/roof stairs.
-- Want: return to normal.
-- Why now: case closed.
-- Location and time: Hallowcrest yard, Mon 9 Nov PR 112.
-- Map: yard, rack point/Vault return point, stairs.
+## Scene 1
+- Purpose: plot | character (move the chapter goal forward)
+- Want: Eden wants to complete the chapter goal.
+- Why now: The previous chapter leads directly into this moment.
+- Location and time: As stated in the chapter.
+- Map: The scene opens in the chapter location with Eden present and the door in use.
+- Camera: Eden.
 - Present:
-  - Eden because secret remains, without: the arc ends with no hidden-pressure thread
-  - Lysette because she watches attendance, without: Eden has no reason to stay careful at school
-  - Squad Nine because routine restored, without: Squad Nine's routine is not restored
-- Machine: return gear -> drill -> normal banter.
-- Chain: Vault Card return -> routine drill -> Lysette watches Eden -> calm end.
-- Dialogue: light, short.
-- Conflict: Eden must stay ordinary.
-- Beats: gear returned via Vault Cards; Lysette still watching; Eden keeps secret.
-- Teaches: recap through action.
+  - Eden in the scene, acting on the main problem because they are involved in this chapter; without: the scene loses its key actor.
+  - Lysette in the scene, acting on the main problem because they are involved in this chapter; without: the scene loses its key actor.
 - Props:
-  - Vault Card because storage norm is reinforced, without: the Vault storage routine is forgotten
-  - training lance because routine returns, without: the return to normal is only stated
-- Terms: Vault Card (storage/return).
-- Risk: Eden slips.
-- Close: routine holds.
-- End: normal morning.
-- Hook: Lysette keeps watching; Eden keeps secret.
+  - door because it is used in the scene; without: the action loses a concrete anchor.
+- Machine: none
+- Chain: trigger -> action -> result -> consequence.
+- Dialogue: Characters speak to ask, decide, and push the scene forward.
+- Close: The scene ends with a changed state that leads to the next chapter.
+- Terms: mana/aura terms used only where shown by action.
+- Risk: reader could miss the cause-to-result link without clear staging.

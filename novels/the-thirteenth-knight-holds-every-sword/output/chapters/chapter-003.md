@@ -16,9 +16,9 @@ The exchange office smelled of paper, damp coats, and old metal. A counter ran t
 
 The clerk at the counter was a woman with gray hair tucked under a cap. She looked at Lysette's school badge, then at Eden's plain coat. "Students," she said. "Student council," Lysette corrected. "We are following the missing-worker notice."
 
-The clerk's mouth tightened. "Then you are late. Patrol already came yesterday." "Patrol asked the wrong question," Lysette said. Eden gave her a look that told her she could not know that.
+The clerk's mouth tightened. "Then you are late. Patrol already came yesterday." "Patrol asked the wrong question," Lysette said, and Eden gave her a look that told her she could not know that.
 
-Lysette ignored it. She did not know. She was guessing. Good guesses still needed paper. The clerk slid a tray across the counter. "Duty records for public review are on this side. No back room. No names I did not already give the patrol."
+Lysette ignored it. She did not know, and she was guessing, but good guesses still needed paper. The clerk slid a tray across the counter. "Duty records for public review are on this side. No back room. No names I did not already give the patrol."
 
 Lysette put on cotton gloves from her pocket. She had brought them because paper remembered fingers. She took the tray and moved to the side table by the window.
 
@@ -46,11 +46,11 @@ The clerk came around the counter, slower now. She looked at the stamp and her f
 
 Lysette waited. Silence was a tool when used gently. "Corby brought parcels sometimes," the clerk said at last. "Not staff. He ran errands. He knew which doors were left open when it rained." The name landed between them.
 
-Eden's face did not change much. That was the problem. When most people heard a useful name, they reacted. Eden went still in a way that looked practiced. Lysette wrote the name down. Corby. "Address?" she asked.
+Eden's face did not change much, and that was the problem. When most people heard a useful name, they reacted, but Eden went still in a way that looked practiced. Lysette wrote the name down. Corby. "Address?" she asked.
 
 "I don't give addresses to students." "You gave me a name." The clerk's jaw worked. "North side of the market road. Behind the tea warehouse. If he is there, he will lie."
 
-Lysette closed her notebook. "Everyone lies. Some people leave paper." * * *
+Lysette closed her notebook. "Everyone lies, but some people leave paper." * * *
 
 The tea warehouse behind the market road smelled of wet leaves and old smoke. Rain dripped from the sign and darkened the crates stacked along the wall. The lane beside it was narrow enough that two people could pass only by turning their shoulders.
 

@@ -32,7 +32,7 @@ Piers Lund carried a crate hook he was not supposed to be carrying.
 
 Mira took the hook from him and handed it back to the vendor without breaking stride. The vendor stared. Mira nodded as if this happened every day.
 
-Felix was not with them, but his warning from the lane was: *watch the shadow before the face.* Eden found himself doing it anyway.
+Felix was somewhere else. His warning from the lane stayed with Eden anyway: *watch the shadow before the face.* Eden found himself doing it.
 
 The witness they were looking for was a market porter named Nerrin. The exchange clerk had given Lysette the name after patrol left, quietly, with the face of someone who wanted to be brave only once.
 
@@ -86,7 +86,7 @@ People ran into each other. A stall collapsed. Apples rolled under boots. A chil
 
 Rowan moved before anyone else.
 
-He ran into the flow and dropped his shield low, not to hit but to block. The crowd hit the shield and split around it. Rowan planted his feet and held, turning his shoulder so the child had a space behind him.
+He ran into the flow and dropped his shield low to block the rush. The crowd hit the shield and split around it. Rowan planted his feet and held, turning his shoulder so the child had a space behind him.
 
 "Here!" he shouted.
 

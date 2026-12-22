@@ -1,12 +1,12 @@
 # Chapter 54: Names We Keep
 
-Mira finished the board on the last day of the week. The morning kettle had already whistled and Lysette had called everyone to hurry, but Mira stayed with the names until the last line was done. Lysette had closed the last file and set the stamp down, the case sealed, and now the board was the only thing left to finish while the yard outside was still laughing. She wrote every name.
+Mira finished the board on the last day of the week. The morning kettle had already sounded and Lysette was telling everyone to move, but Mira stayed with the names until the last line was done. Lysette had closed the last file and set the stamp down, the case sealed, and now the board was the only thing left to finish while the yard outside was still laughing. She wrote every name.
 
 One hundred and twelve. Then she crossed out seven: Sera Iven, Bran, Lila, Hanna Wess, Jori Pell, Maren Doss, and Kellan Ro. Seven. She stepped back. The board was still full. But seven lines were drawn. Lysette looked at it. "Good." "Not enough." "Good anyway." Mira nodded.
 
 Sera came in. No limp. Almost. She looked at her name. Crossed out. She touched it. Mira gave her the marker. Sera crossed out Bran. Then Lila. Then Hanna. Her hand shook. She did it.
 
-Bran came in with Lila. They saw the board. Bran crossed out his own name, and Lila crossed out hers. The room was quiet. Then the rest came in behind Clara and Rowan, with Felix, Tomas, Piers, Eden, and Lysette. Mira looked at them. "One hundred and five left." Silence. Rowan said, "Then we get one hundred and five."
+Bran came in with Lila. They saw the board. He crossed out his own name, and she crossed out hers. The room was quiet. Then the others came in behind Clara and Rowan, with Felix and Tomas, then Piers, Eden, and Lysette. Mira looked at them. "One hundred and five left." Silence. Rowan said, "Then we get one hundred and five."
 
 Mira laughed. "Stupid." "Yes." Eden said, "One at a time." Lysette nodded. "One at a time." Mira capped the marker. She looked at the board. The gate was closed. The school was broken. The city was pretending. But seven people were alive.
 

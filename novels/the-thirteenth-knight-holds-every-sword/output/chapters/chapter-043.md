@@ -124,21 +124,7 @@ Night air and rain hit them as they reached the hatch.
 
 Rowan climbed with Sera, hard and slow, while Eden pushed from below. Clara climbed, then Mira, Tomas, and Piers. Felix dropped down to help, leaving Lysette and Eden last.
 
-The drain below screamed.
-
-Not voices.
-
-Stone.
-
-The circle mark's glow came up through the crawl.
-
-The whole drain hummed.
-
-Lysette looked down.
-
-Faces.
-
-Dozens.
+The drain below screamed, not with voices but with stone. The circle mark's glow came up through the crawl and the whole drain hummed. Lysette looked down and saw faces, dozens of them.
 
 Pressing up.
 

@@ -4,7 +4,7 @@ By Tuesday morning the rain had stopped, but Norhaven still smelled like wet iro
 
 Lysette Hollen pinned the copied route sheet to the classroom desk and put four objects beside it: the stamp-pad copy, the route slips, the patrol memo, and the sketch from the depot.
 
-No frost. No borrowed voices. No black blood.
+There was no frost, no borrowed voices, and no black blood.
 
 Just paper.
 
@@ -142,7 +142,7 @@ The lane went very still.
 
 Lysette kept her voice level. "Who?"
 
-Corby's eyes darted. To the water. To the warehouse door. To Eden.
+Corby's eyes darted to the water, to the warehouse door, then to Eden.
 
 "The one with the nice face," he said. "The one who pays. He came when the lamp went out. Said if I kept the route clean, I got money. Said if I talked, my mother would forget my name."
 

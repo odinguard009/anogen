@@ -66,7 +66,7 @@ She had three bottles left. "Use water for anyone who can drink. Tonic for shaki
 
 Clara looked at the waiting room. Crying was not on the form. "Chair, water, and someone sitting with them," she said. "That's treatment too."
 
-The nurse nodded and hurried off. Clara rubbed her own wrists. Aevaseed work was not endless. She had learned that early. Push mana too hard and the body started making mistakes. Push aura too wide and you felt everyone in the room and drowned in it.
+The nurse nodded and hurried off. Clara rubbed her own wrists. Aevaseed work was not endless, and she had learned that early. Push mana too hard and the body started making mistakes. Push aura too wide and you felt everyone in the room and drowned in it.
 
 She pulled her aura in tight. Just this room. Just the next patient.
 
@@ -82,9 +82,9 @@ Not now. "Sit down," Rowan said from the doorway. She hadn't heard him.
 
 He came in and set a stool behind her knees. "Sit," he said, gentler. She sat.
 
-The stool held. He handed her water. She drank.
+The stool held. He handed her water, and she drank.
 
-The clinic noise went on outside the door. A cough. A crying child. Footsteps. A cup breaking. Clara closed her eyes for three breaths. When she opened them, the fear was still there.
+The clinic noise went on outside the door: a cough, a crying child, footsteps, a cup breaking. Clara closed her eyes for three breaths. When she opened them, the fear was still there.
 
 But it had edges again. "Thank you," she said. Rowan rubbed the back of his neck. "You do that for everyone. Somebody has to do it for you."
 

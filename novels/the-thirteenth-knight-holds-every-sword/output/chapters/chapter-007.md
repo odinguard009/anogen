@@ -8,7 +8,7 @@ Eden came in without knocking. "You look like a report," he said. "I am a report
 
 He shut the door behind him. He looked worse in daylight. The bruise under his jaw had deepened. He moved his left shoulder carefully, the way people did when they wanted no one to notice.
 
-Lysette noticed. "Sit," she said. "I'm fine."
+Lysette noticed the way he held his shoulder. "Sit," she said. "I'm fine," he insisted, but he sat anyway when she kept looking at him.
 
 "That was not a request." Eden sat.
 
@@ -24,7 +24,7 @@ Lysette waited until they were all looking at her. "Last night was not a patrol,
 
 Tomas blinked. "When you say it like that, it sounds bad." "It was bad," Lysette said. Eden said nothing.
 
-Lysette tapped the route sketch. "We have this. We have the exchange trail. We have the card reaction from the evidence room. We have Nerrin's witness statement. We do not have Corby. We do not have the original duty sheet. We do not have the person who used the registry stamp."
+Lysette tapped the route sketch. "We have this, the exchange trail, the card reaction from the evidence room, and Nerrin's witness statement. We do not have Corby, the original duty sheet, or the person who used the registry stamp."
 
 Rowan chewed slowly. "So we have a lot and not enough." "Yes." Mira leaned against a desk. "The woman knew Eden."
 
@@ -70,19 +70,19 @@ Instructor Harrow stood in the hall with chalk on his cuffs and a folded paper i
 
 Piers made a sound that died immediately. Lysette's mind moved fast. "We were following a public notice," she said. "A missing exchange worker. We found a route sketch and turned it in."
 
-Harrow looked at her. Then at the room behind her. Rowan with bread. Tomas pale. Piers guilty. Mira defiant. Eden too still. "The office also received a report of a mana shot near the depot," Harrow said.
+Harrow looked at her, then at the room behind her: Rowan with bread, Tomas pale, Piers guilty, Mira defiant, Eden too still. "The office also received a report of a mana shot near the depot," Harrow said.
 
-Lysette did not blink. "There was a hostile actor. We defended ourselves and withdrew. No civilians harmed." Harrow held her gaze for a moment. He had taught Aevum doctrine and field law long enough to know how much of a report was missing.
+Lysette did not blink. "There was a hostile actor. We defended ourselves and withdrew, and no civilians were harmed." Harrow held her gaze for a moment. He had taught Aevum doctrine and field law long enough to know how much of a report was missing.
 
 "The office likes complete stories," he said. "The office likes safe stories," Lysette replied. Harrow's mouth twitched, almost a smile and not quite.
 
 "Write your complete story," he said. "On paper. Leave out anything you cannot prove. Bring it to me before evening." He handed her the folded paper. A formal inquiry notice.
 
-Lysette took it. "And Eden," Harrow said. He looked up.
+Lysette took it. "And Eden," Harrow said, and he looked up.
 
 "Try arriving at class before trouble finds you," Harrow said. Eden's voice was dry. "I can try." Harrow walked away.
 
-Lysette closed the door and leaned her forehead against it for one second. Then she turned back. "New rule," she said. "No one improvises. No one goes alone. If anything looks wrong, you say it out loud."
+Lysette closed the door and leaned her forehead against it for one second, then she turned back. "New rule," she said. "No one improvises. No one goes alone. If anything looks wrong, you say it out loud."
 
 Piers saluted with the bread roll. "Yes, captain." "I'm not your captain." "You are a little bit our captain," Rowan said.
 
@@ -96,7 +96,7 @@ She had wanted to be angry with him for hiding things. She still was. But when s
 
 The answer was unacceptable. Lysette took it anyway, because for now it was the only one he could give. * * *
 
-They spent the afternoon making the lie look like a report. Lysette sat at the desk with a clean form and wrote in block letters. Date. Location. Reason for presence. Public notice reference. Civilian risk observed. Action taken. Withdrawal.
+They spent the afternoon making the lie look like a report. Lysette sat at the desk with a clean form and wrote in block letters: date, location, reason for presence, public notice reference, civilian risk observed, action taken, withdrawal.
 
 The truth sat beside every line like a shadow. Reason for presence: following a public missing-worker notice, true.
 Hostile actor encountered, true.
@@ -117,7 +117,7 @@ Clara peeled back Eden's collar and checked the bruise and the cut under the old
 
 Piers grinned. "Romantic." Clara threw a roll of gauze at his head without looking. "Ow," Piers said.
 
-"You'll live," Clara said. The room felt almost normal for a minute. Bread. Bad jokes. Gauze. Rain drying on shoes by the door. Lysette let herself have the minute.
+"You'll live," Clara said. The room felt almost normal for a minute: bread, bad jokes, gauze, rain drying on shoes by the door. Lysette let herself have the minute.
 
 Then she went back to the form.
 
@@ -125,11 +125,11 @@ Harrow's inquiry was not just school trouble. It was a boundary. Students were n
 
 The system wanted them inside the lines. The thing in North Lantern did not care about lines. When the report was done, Lysette read it once, then again.
 
-It was thin. It was safe. It would survive the office. Eden stood by the window, looking out at the courtyard where younger students crossed in groups. "Do you think they believe it?" he asked.
+It was thin and safe, but it would survive the office. Eden stood by the window, looking out at the courtyard where younger students crossed in groups. "Do you think they believe it?" he asked.
 
 "The office?" "The city." Lysette capped her pen.
 
-"I think the city believes whatever lets it open shops tomorrow," she said. Eden nodded. That was the ugly truth of it. People needed normal. She needed normal too. But normal had teeth now.
+"I think the city believes whatever lets it open shops tomorrow," she said. Eden nodded. That was the ugly truth of it. People needed normal, and she needed normal too, but normal had teeth now.
 
 Clara packed her bag. "everyone sleeps tonight, real sleep. If I hear one of you did patrol heroics alone, I will know." She looked at Eden when she said it. Eden raised both hands. "I like sleep."
 

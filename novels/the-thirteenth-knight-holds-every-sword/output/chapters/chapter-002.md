@@ -74,7 +74,7 @@ Eden stopped at the edge of the line, and Lysette looked at him once. "You are w
 
 Lysette closed her eyes for one measured breath. When she opened them, the squad had become a line again, mostly because Rowan stepped into the place where the line should be.
 
-Harrow pointed his whistle at them and said, "Basic control drill. No heroics, no live techniques, no broken teeth. If you break teeth, I break your schedule." Then he pointed down the line. "Rowan, front. Mira, support. Lysette, command. Wren, you move."
+Harrow pointed his whistle at them and said, "Basic control drill. No heroics, no live techniques, no broken teeth. If you break teeth, I break your schedule." Then he pointed down the line. "Rowan front, Mira support, Lysette command, Wren you move."
 
 Eden had hoped to remain furniture. He stepped onto the yard.
 
@@ -104,7 +104,7 @@ Piers froze. "I can carry my own splint." "You cannot carry a marker," Mira said
 
 Eden moved before he could make himself slower. He hooked Mira's practice blade aside, stepped inside Rowan's shield arc, and set the wooden lance point against the strap at Rowan's chest. The touch was light. It would have been enough.
 
-For one breath the whole line went still as Rowan looked down at the lance point, then up at Eden. "You were holding back." Eden stepped away. "I slipped."
+For one breath the whole line went still as Rowan looked down at the lance point, then up at Eden. "You were holding back." Eden stepped away and said, "I slipped."
 
 Felix made a short sound through his nose. "No, you didn't." Lysette's gaze pinned him in place harder than the drill had. "Again," she said. They went again.
 
@@ -120,7 +120,7 @@ Rowan dropped his shield and laughed. "You really do exist," Rowan added, and Ed
 
 Mira handed him a cup of water. "Everyone who says that bleeds on someone later." Piers picked up the markers with wounded dignity. Tomas checked his strap again and found it tied wrong in the opposite direction.
 
-Felix looked at Eden's hands. "You count before you move." Eden drank the water. "Everyone counts." "Not like that," Felix said.
+Felix looked at Eden's hands. "You count before you move." Eden drank the water and said, "Everyone counts," but Felix replied, "Not like that."
 
 Lysette stood a little apart with her notebook closed. She had not written during the drill. That, somehow, felt worse than if she had. * * * The notice board by the yard gate was crowded when class ended.
 

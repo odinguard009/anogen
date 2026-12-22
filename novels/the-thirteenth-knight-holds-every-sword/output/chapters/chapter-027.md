@@ -1,6 +1,6 @@
 # Chapter 27: Quiet Report
 
-The report office had no windows. Eden Wren sat on a hard bench outside it and listened to rain in the wall pipes. That was the kind of room Norhaven used when it wanted truth to feel small.
+The report office had no windows. Eden sat on a hard bench outside it and listened to rain in the wall pipes. That was the kind of room Norhaven used when it wanted truth to feel small.
 
 Lysette was inside with the sealed tag, the cloth sample, and three copies of last night's report. Felix sat beside Eden with [Nera]'s case at his feet. Mira paced. Clara had gone to check Rowan. Piers and Tomas were pretending not to eavesdrop from the end of the hall.
 
@@ -224,7 +224,7 @@ If secrets killed, he would pay. He put the paper back. Outside, the rain stoppe
 
 The silence after rain was worse. It made room for listening, and morning came grey.
 
-Eden washed his face, hid the paper under the floorboard with the tin, and went to class. Aevum Doctrine and Field Law. Same room. Same chalk. Lysette sat one row ahead.
+Eden washed his face, hid the paper under the floorboard with the tin, and went to class. Aevum doctrine and field law. Same room. Same chalk. Lysette sat one row ahead.
 
 She turned once. Her eyes asked the question again. Eden looked at his notebook.
 

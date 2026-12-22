@@ -14,11 +14,11 @@ No good choice. "Split," she said. Eden looked at her.
 
 She expected him to argue. He didn't. That worried her.
 
-"Two teams," she said. "Team A: me, Rowan, Clara, Tomas. Weir. Public-facing. Keep civilians clear. Team B: Felix, Mira, Piers, Eden. Chapel and laundry line. Signal watch and route mapping." Piers saluted. "Team B for brilliant."
+"Two teams," she said. "team A: me, Rowan, Clara, Tomas. Weir. Public-facing. Keep civilians clear. team B: Felix, Mira, Piers, Eden. Chapel and laundry line. Signal watch and route mapping." Piers saluted. "team B for brilliant."
 
-Mira said, "Team B for babysitting." Eden said nothing. Lysette looked at him.
+Mira said, "team B for babysitting." Eden said nothing. Lysette looked at him.
 
-"Team B stays in contact," she said. He nodded. "Say it," she said.
+"team B stays in contact," she said. He nodded. "Say it," she said.
 
 "Stay in contact," he said. His voice was calm. Too calm.
 
@@ -26,7 +26,7 @@ Lysette gave him the spare radio. "Use it." "Yes."
 
 She didn't trust that. She trusted the squad. That had to be enough.
 
-They moved before noon. Team A took the tram to South Weir. The district was busy. Too busy. Workers, trolleys, kids, market noise.
+They moved before noon. team A took the tram to South Weir. The district was busy. Too busy. Workers, trolleys, kids, market noise.
 
 Rowan walked ahead, big and visible. Good. People moved around him.
 
@@ -40,7 +40,7 @@ Lysette walked the upper rail. The water moved below. Dark.
 
 Fast. Her radio crackled. Felix's voice.
 
-"Team B. Chapel line quiet. Laundry line has fresh scratches." Lysette pressed the radio. "Copy. No entry."
+"team B. Chapel line quiet. Laundry line has fresh scratches." Lysette pressed the radio. "Copy. No entry."
 
 A pause. "Copy," Felix said. Another pause.
 
@@ -54,13 +54,13 @@ Eden's voice. "Lysette, come below." She went cold.
 
 The voice was perfect. Her own voice answered in her head. That's not him.
 
-She pressed the radio. "Team B, report." Felix came on.
+She pressed the radio. "team B, report." Felix came on.
 
 "Still here. No one moved. Eden is beside me." Lysette's grip tightened. The radio had carried Eden's voice.
 
 But Eden had not spoken. She looked at the water. A ripple moved under the gate.
 
-A pale shape. Gone. "Team A," she said. "Pull back from the rail."
+A pale shape. Gone. "team A," she said. "Pull back from the rail."
 
 Rowan moved instantly. He grabbed Tomas and Clara. They stepped away.
 
@@ -82,7 +82,7 @@ Alive. Pale. "That's not me," he whispered.
 
 Lysette's blood ran cold. The thing had learned the line. Not just voices.
 
-The radios. "Team B," she said. "Radios off. Use runners. Repeat, radios off." Static.
+The radios. "team B," she said. "Radios off. Use runners. Repeat, radios off." Static.
 
 Then Felix. "Copy." The radio went dead.
 
@@ -92,7 +92,7 @@ Tomas looked sick. "We're done here," Lysette said. "But the route—" Rowan sta
 
 "We're done before it splits us worse." They moved back through the market. Lysette kept looking over her shoulder.
 
-Every face looked normal. Every voice sounded wrong. At Hallowcrest, Team B was already in the yard.
+Every face looked normal. Every voice sounded wrong. At Hallowcrest, team B was already in the yard.
 
 Felix looked angry. Mira looked furious. Piers looked shaken.
 

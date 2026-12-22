@@ -14,7 +14,7 @@ Felix tapped the bell's coil. A faint vibration answered. "Still active," he sai
 
 Mira looked up. "Can you trigger it?" "Can I make noise? Yes. Can I make the wrong noise and wake the undercity? Also yes." Mira crawled over. "Show me."
 
-Felix pointed at the coil housing. "Old signal bells run on paired mana pulses. One long, two short. Emergency. Three short means crew. Two long means pressure." Tomas wrote that down. "What means stop?" "None," Felix said.
+Felix pointed at the coil housing. "Old signal bells run on paired mana pulses. One long, two short means emergency. Three short means crew. Two long means pressure." Tomas wrote that down. "What means stop?" "None," Felix said.
 
 Tomas blinked. "That's bad design." "Welcome to old infrastructure." Mira traced the diagram. "So if the borrowed faces used bells, someone taught them the pattern. Or someone rang for them."
 
@@ -22,7 +22,7 @@ Felix nodded. He didn't like the second option. The first option meant monsters 
 
 The second meant people were helping. Both were bad. He set the bell down.
 
-"Let's test range," he said. Mira grinned. "Field trip." "Basement. Not field."
+"Let's test range," he said. Mira grinned. "Field trip." "Basement. Not field," Felix said.
 
 "Basement field trip." Tomas looked worried. "Do we have permission?" Mira and Felix looked at him.
 

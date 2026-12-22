@@ -6,7 +6,7 @@ No bells. No footsteps. Just water moving somewhere far below.
 
 Lysette knelt on the other side of the hatch with the maintenance map open. Felix watched the street. Mira held chalk. Rowan carried the rope coil like it weighed nothing. Clara checked the med kit. Piers and Tomas stood back to back, trying to look useful.
 
-They did not look useful. They looked scared. That was fair.
+They did not look useful. They looked scared, and that was fair.
 
 Lysette touched the iron wheel. "This is observation only," she said. Mira said, "We've said that before."
 
@@ -20,7 +20,7 @@ She made the call. "Open. Two minutes. We look. We mark. We leave." Rowan steppe
 
 The metal groaned. Eden felt the vibration through the stone. Something below moved.
 
-Not water. A shift. A listening.
+Not water. A shift, a listening.
 
 He touched his mana and held his aura close. "Slow," he said. Rowan turned the wheel another inch.
 

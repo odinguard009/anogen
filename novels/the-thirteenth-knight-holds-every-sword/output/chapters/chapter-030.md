@@ -28,7 +28,7 @@ Mira pinned the clinic list beside the map. Red marks for memory loss. Blue mark
 
 Black marks for missing. The black marks clustered near the route. Sera Iven.
 
-Leni. Others. Too many.
+Leni. Others. There were too many.
 
 Mira's hand shook. She put the pin down before anyone saw. Eden did.
 
@@ -38,7 +38,7 @@ Lysette looked at the map. "We have enough for a formal request," she said. Feli
 
 "Then we make a better request," Lysette said. "And if they still do nothing?" Mira asked. Lysette was quiet.
 
-The answer hung there. Then we go anyway. No one said it.
+The answer hung there. Then we go anyway. No one said it out loud.
 
 Everyone heard it. Piers broke the silence. He picked up a marker and wrote under the blacked-out section.
 

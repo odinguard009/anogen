@@ -12,7 +12,7 @@ Rowan rolled his shoulders and adjusted the shield case on his back. "Stop loomi
 
 Lysette gathered them behind a pump house. The weir gate loomed ahead, iron and stone and old chains. "We check the lock scratches Eden reported," she said. "No entry. No touching active mechanisms. If anyone sees us, we are school observers with paperwork."
 
-She looked at Piers. Piers lifted the form box. "Boring and alive." "Good."
+She looked at Piers. Piers lifted the form box. "Boring and alive." "Good," Lysette said.
 
 Rowan nodded. He liked plans. Plans meant he knew where to put his body when things went bad. Clara checked the strap on her med kit. "If the chain moves, everyone steps back. Old iron doesn't warn twice."
 
@@ -24,9 +24,9 @@ Felix and Mira took the left side. Eden and Lysette went right. Rowan, Clara, Pi
 
 "Mean." Rowan crouched by the lock housing. Eden had been right.
 
-Scratch marks ran around the old key plate. Not rust. Not age. Tool marks. Someone had worked this lock again and again. He touched the stone beside it, careful not to touch the mechanism.
+Scratch marks ran around the old key plate. Not rust, not age, but tool marks. Someone had worked this lock again and again. He touched the stone beside it, careful not to touch the mechanism.
 
-"Clara," he said. She came close. Rowan pointed. "There."
+"Clara," he said. She came close as Rowan pointed. "There."
 
 Clara leaned in. "Those are new." The scratches curved in places. Not random. Rowan's stomach went cold.
 

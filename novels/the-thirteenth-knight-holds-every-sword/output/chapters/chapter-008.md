@@ -8,13 +8,13 @@ I kept my back to a brick wall and watched the mouth of the alley.
 
 Piers' route sketch had led us here: a line from the depot yard, through a service lane behind the tram stop, then into this narrow cut between a closed tea house and a linen store. On paper it looked simple. In the rain, with footsteps echoing off stone, every doorway looked like a place someone could borrow.
 
-Lysette stood under the lamp nearest the tram line, rain sliding off the edge of her patrol coat. She did not raise her voice. She did not need to. "Positions stay tight," she said into the mana radio clipped at her collar. "Rowan, hold the street side. Mira, keep the tram stop clear. Tomas, cordon the back exit. Piers, with me. Felix, eyes up. Clara, stay mobile."
+Lysette stood under the lamp nearest the tram line, rain sliding off the edge of her patrol coat. She did not raise her voice because she did not need to. "Positions stay tight," she said into the mana radio clipped at her collar, then gave the orders in one breath: "Rowan, hold the street side. Mira, keep the tram stop clear. Tomas, cordon the back exit. Piers, with me. Felix, eyes up. Clara, stay mobile."
 
 Rowan had his shield out from his Armor Vault Card, and Clara's med kit from her Item Vault Card hung under her coat. Felix checked the latch on his rifle case, the weapon he had drawn from his Weapon Vault Card before we moved.
 
 The radio crackled and gave back a row of short confirmations.
 
-I touched the wrapped hilt at my side and felt the ache under the bandage on my left forearm. The cut from the depot ambush had closed enough to stop bleeding, but it pulled every time I tightened my grip. I kept my breathing slow and counted the exits the way Lysette had drilled into us. Front street. Back alley. Service stair. Roof lip. Drain gap.
+I touched the wrapped hilt at my side and felt the ache under the bandage on my left forearm. The cut from the depot ambush had closed enough to stop bleeding, but it pulled every time I tightened my grip. I kept my breathing slow and counted the exits the way Lysette had drilled into us: front street, back alley, service stair, roof lip, drain gap.
 
 "Sound bait ready," Piers whispered.
 
@@ -38,7 +38,7 @@ My skin tightened. Lysette's hand lifted, two fingers, a small signal. Hold.
 
 I took one step anyway, then another, because the voice had moved and I could see the edge of a shoulder near the service stair. A figure stood just outside the lamp circle, coat collar up, face turned down. The height was wrong for the officer in the recording. The posture was wrong too, too loose, as if borrowed from someone else.
 
-"Eden," Lysette said quietly. "I see him," I said. The figure lifted its head.
+"Eden," Lysette said quietly. "I see him," I said, as the figure lifted its head.
 
 For a second it had Nerrin's face. Not close. Exact enough to punch the air out of my chest. The same tired eyes from the winter market, the same cut at the brow. Rain ran down the face and did not change it.
 
@@ -108,7 +108,7 @@ I went after him, but the pipe caught me across the shoulder and drove me to one
 
 Then a shield slammed into the pipe man from the side. Rowan crashed into the alley like a moving wall, shield up, boots digging into wet stone. He hit the man hard enough to knock him into the bins.
 
-"Eden, left!" he barked. I rolled left. Clara was already there.
+"Eden, left!" he barked. I rolled left and Clara was already there.
 
 She came in low, medical bag bouncing against her hip, short blade in hand. She did not look at my blood first. She looked at the threat. The shock-stick man lunged for my throat while I was still on one knee.
 
@@ -136,7 +136,7 @@ She was moving while she spoke, not shouting from safety. Rain flattened her hai
 
 "Drop it!" she ordered. He dropped the knife. Another man came out of the tea house doorway with a club. Lysette stepped in, trapped his arm, and drove him face-first into the wet wall. Her commands kept landing in the gaps between screams and footsteps.
 
-"Left side clear. Clara, wounded civilian. Eden, with me. Breathe and move." I breathed. Moving was harder.
+"Left side clear. Clara, wounded civilian. Eden, with me. Breathe and move." I breathed, but moving was harder.
 
 My head rang from the baton hit. My forearm leaked blood. Every step sent pain up my leg where the first strike had landed. But the borrowed-face man was still in the lane, limping toward the service stair, one hand pressed to his bleeding shoulder.
 
@@ -192,7 +192,7 @@ Rowan leaned on his shield for a breath, then straightened when another shaken p
 
 We both knew what the route sketch had really pointed to. Not just a back street. A node.
 
-North Lantern's lights, the tram stop, the service stair, the lamp depot road. Enough doors, enough noise, enough faces to steal. "He was hurt," I said. Lysette nodded once. "So we can catch him."
+North Lantern's lights, the tram stop, the service stair, the lamp depot road gave him enough doors, enough noise, and enough faces to steal. "He was hurt," I said. Lysette nodded once. "So we can catch him."
 
 The rain kept falling, washing blood into the drain grates. My body felt hollowed out, heavy and thin at the same time. I stayed on my feet because Clara's wrap held and because Lysette was still standing.
 

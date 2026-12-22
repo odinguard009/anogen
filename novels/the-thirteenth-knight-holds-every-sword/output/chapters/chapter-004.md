@@ -94,7 +94,7 @@ A gang runner tried to cut through the evac line with a knife. Rowan hit him wit
 
 Another man threw a crate. It shattered near Clara. Eden stepped in front of her without thinking. The crate edge scraped his shoulder and ripped cloth. He felt skin tear. He stayed on his feet.
 
-Clara looked up. "You're bleeding." "Later," Eden said. Lysette fired no shot because she had no gun in her hand, only command. She used it like one.
+Clara looked up. "You're bleeding." "Later," Eden said, as Lysette fired no shot because she had no gun in her hand, only command. She used it like one.
 
 "Patrol left!" she shouted to the officers. "Push them to the trolleys, not into the crowd!" The patrol officer heard her, hesitated, then moved. For a few hard minutes the street became a narrow battle of bodies, shields, batons, and panic. No magic lights. No clean lines. Just people trying not to be crushed.
 
@@ -112,7 +112,7 @@ Clara pulled a limping vendor behind the bread stall and tied a cloth around his
 
 "Left side. Two children. Cart now." The patrol officer finally understood. He shoved his baton line left and opened the lane. Rowan held the bread lane until the last child ran through.
 
-When the evac flow thinned, the Ember terrorist line broke under patrol pressure and scattered into side alleys. The noise fell away in pieces. The winter market was wrecked. Grain on stone. Broken crates. A lost shoe. A mana lamp flickering above a stall, trying to steady itself.
+When the evac flow thinned, the Ember terrorist line broke under patrol pressure and scattered into side alleys. The noise fell away in pieces. The winter market was wrecked: grain on stone, broken crates, a lost shoe. A mana lamp flickered above a stall, trying to steady itself.
 
 Rowan lowered his shield and breathed hard. His knuckles were raw. Clara checked the child, then the woman with the cut arm, then Eden's shoulder. Her hands were gentle and fast. "Idiot," she said to Eden.
 
@@ -124,7 +124,7 @@ The child hiccupped and nodded. Lysette stood in the middle of the ruined lane, 
 
 Tomas stared at him. "That is not how math works." Eden looked down the north road where the Ember terrorist men had vanished. The rain had not started yet, but the stones already looked dark anyway, and Eden knew the city would remember this corner by its bruise.
 
-Nerrin stood by a broken fruit stall, shaking. "The face," he said again. "When the lamp went out. It changed." Lysette closed her notebook.
+Nerrin stood by a broken fruit stall, shaking. "The face," he said again. "When the lamp went out, it changed." Lysette closed her notebook.
 
 "Tomorrow," she said quietly, "we stop treating this like missing paper." Eden touched the cut on his shoulder and felt blood warm under his fingers. The pain was small, but it was useful. It meant he was still here, still ordinary enough to bleed in a market like everyone else.
 

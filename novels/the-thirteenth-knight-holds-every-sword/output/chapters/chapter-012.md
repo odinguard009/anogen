@@ -58,7 +58,7 @@ Eden's face gave away nothing. That was his best trick. It was also why Lysette 
 
 Piers opened his mouth, saw Lysette's look, and closed it. Lysette tapped the slip against her palm. "Officially, this is a city case. Not an academy case. the school has no authority to run off-grounds investigations without a patrol lead or committee assignment."
 
-Tomas frowned. "But we found the route paper." "We found a trail," Lysette corrected. "Corby is in custody. The handoff happened off grounds. The school can justify observation, witness follow-up, and written coordination. It cannot justify the squad running around Norhaven like bored heroes."
+Tomas frowned. "But we found the route paper." "We found a trail," Lysette corrected. "Corby is in custody. The handoff happened off grounds. The school can justify observation, witness follow-up, and written coordination. It cannot justify the squad running around the city like bored heroes."
 
 Piers looked wounded. "I can be a bored hero very responsibly." "No," Lysette and Mira said together. Rowan rubbed the back of his neck. "So what do we do?"
 

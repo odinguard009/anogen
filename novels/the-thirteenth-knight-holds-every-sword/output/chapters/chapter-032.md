@@ -10,7 +10,7 @@ Mira sat cross-legged on the floor with three old maintenance diagrams around he
 
 Eden was somewhere. Felix had stopped asking where somewhere was. He just noted the pattern. The room smelled like dust and tea. A mana lamp hummed above the table.
 
-Felix tapped the bell's coil. A faint vibration answered. "Still active," he said.
+Felix tapped the bell's coil and a faint vibration answered. "Still active," he said.
 
 Mira looked up. "Can you trigger it?" "Can I make noise? Yes. Can I make the wrong noise and wake the undercity? Also yes." Mira crawled over. "Show me."
 
@@ -26,7 +26,7 @@ The second meant people were helping. Both were bad. He set the bell down.
 
 "Basement field trip." Tomas looked worried. "Do we have permission?" Mira and Felix looked at him.
 
-Tomas sighed. "I'll bring the list so it looks official." Good kid. They carried the bell to the storage basement under the east stair. The same basement where Lysette had found the two logs. Dust. Glue. Paper.
+Tomas sighed. "I'll bring the list so it looks official." Good kid. They carried the bell to the storage basement under the east stair. The same basement where Lysette had found the two logs: dust, glue, paper.
 
 And now, apparently, a bell line junction box. Felix found it behind a shelf. Iron panel. Service label. New screws.
 

@@ -6,13 +6,13 @@ The truth was simpler: from the roof he could see the whole chapel yard, the ser
 
 The morning was cold and clear. Norhaven roofs were slick with old frost. Smoke rose from kitchen chimneys. A tram bell rang in the distance. Normal. The hatch below was not.
 
-Lysette had approved a daylight watch. No descent. No bait. Just eyes. Eden and Rowan watched the chapel door. Lysette and Mira took the street. Clara and Tomas stayed at the clinic with a radio. Piers was in class where he could do the least damage.
+Lysette had approved a daylight watch. No descent, no bait, just eyes. Eden and Rowan watched the chapel door. Lysette and Mira took the street. Clara and Tomas stayed at the clinic with a radio. Piers was in class where he could do the least damage.
 
 Felix lay on the roof with [Nera] assembled and his coat collar up. The rifle's weight was familiar. He checked the coil.
 
-Full. Checked the line. Clear.
+Full. Checked the line. It was clear.
 
-Checked his breathing. Too fast. He slowed it.
+Checked his breathing. It was too fast, so he slowed it.
 
 Aevaseed steady. Mana low. Aura tight. Sniper work was mostly waiting. Waiting was where thoughts got loud.
 

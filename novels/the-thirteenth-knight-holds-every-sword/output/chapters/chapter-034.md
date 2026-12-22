@@ -1,6 +1,6 @@
 # Chapter 34: Borrowed Names
 
-Lysette Hollen spread the roster sheets across the committee table and hated every neat line. Names were supposed to be simple. This one was alive. This one was absent. This one transferred. This one dead.
+Lysette Hollen spread the roster sheets across the committee table and hated every neat line. Names were supposed to be simple. This one was alive, this one was absent, this one transferred, this one dead.
 
 The borrowed-face case had ruined even that.
 

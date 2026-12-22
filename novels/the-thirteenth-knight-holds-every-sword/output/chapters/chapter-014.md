@@ -1,6 +1,6 @@
 # Chapter 14: Witness Room
 
-The Hallowcrest clinic always smelled like boiled linen and mint tonic, no matter how many windows Clara Belmont opened. By Saturday morning the smell was losing.
+The Hallowcrest clinic always smelled like boiled linen and mint tonic, no matter how many windows Clara opened. By saturday morning the smell was losing.
 
 Every bed in the front room was occupied. A boy with a tram-line burn sat on a stool. A woman with ash in her cough waited by the wall. Two junior students argued over whose nose was bleeding more, which would have been funny if one of them had not looked ready to faint.
 
@@ -10,11 +10,11 @@ Clara tied her apron, tucked a loose strand of hair behind her ear, and took the
 
 *No visible wounds. Shock. Confused memory. Needs calm interview.* Clara had learned that people with no visible wounds were often the ones who broke in quieter ways. The woman sat on the bench outside the exam room with both hands around a paper cup. She was maybe thirty, coat collar turned up, eyes fixed on a crack in the floor like it might explain something.
 
-Rowan Tallis stood a few steps away, too large for the hallway and trying to make himself smaller by holding his own elbows. He gave Clara a look that asked *is this okay?* Clara nodded.
+Rowan stood a few steps away, too large for the hallway and trying to make himself smaller by holding his own elbows. He gave Clara a look that asked *is this okay?* Clara nodded.
 
 He stayed where he was. "Miss Rhea?" Clara asked gently. The woman flinched at her own name.
 
-"Yes?" "I'm Clara Belmont. Year 5 medical track, attached to discipline committee observation. Can I sit with you?" The woman looked at Clara's apron, then at the Hallowcrest crest, then at Rowan.
+"Yes?" "I'm Clara Belmont. year five medical track, attached to discipline committee observation. Can I sit with you?" The woman looked at Clara's apron, then at the Hallowcrest crest, then at Rowan.
 
 "He's not coming in?" Rowan lifted both hands. "I'll wait here. I am bad at small rooms." It was true. It also made people feel less trapped.
 
@@ -38,9 +38,9 @@ Clara let the room hold that almost-laugh for a moment. Then she set the real te
 
 The woman nodded. Her fingers tightened around the paper cup until it bent. "I live above the watch repair stall," she said. "I knew Sera. Miss Iven. She fixed my lamp twice. She gave my little sister a red glass bead once. Said it was cracked stock, but she polished it first."
 
-Clara kept her voice soft. "When did you last see her?" "Mon 10 Nov evening. I heard her close the shop. The bell above her door has a bad ring. Everyone on the street knows it."
+Clara kept her voice soft. "When did you last see her?" "monday evening, 10 Nov. I heard her close the shop. The bell above her door has a bad ring. Everyone on the street knows it."
 
-Clara wrote *bell / Mon 10 Nov evening*. "Did you see anyone with her?" The woman's eyes moved to the wall chart.
+Clara wrote *bell / monday evening, 10 Nov*. "Did you see anyone with her?" The woman's eyes moved to the wall chart.
 
 "I saw..." She stopped. Clara waited. The woman swallowed. "I saw a man across the street."
 
@@ -58,7 +58,7 @@ Clara put the pen down. She made herself breathe first. In clinic work, panic mo
 
 The woman nodded, shaky.
 
-Clara tapped the small Item Vault Card clipped inside her apron pocket. A soft click answered her Aiwa-spark, and her med kit opened on the cot in a neat fold of bandage rolls, tonic vials, and a palm-size mana lamp for pupil checks. She had packed it herself. The school issued kits, but students filled them with their own habits.
+Clara tapped the small item vault card clipped inside her apron pocket. A soft click answered her spark, and her med kit opened on the cot in a neat fold of bandage rolls, tonic vials, and a palm-size mana lamp for pupil checks. She had packed it herself. The school issued kits, but students filled them with their own habits.
 
 She took the mana lamp and turned the dial down until the light was warm, not sharp. "Look at the light. Not into it. Just near it." The woman obeyed.
 
@@ -86,7 +86,7 @@ The woman grabbed her own head. "No. No, that's wrong. I have a sister. I have a
 
 "Look at me," she said softly. "Can you look at me?" The woman did. Her pupils were wide. Her breath came too fast.
 
-"My name is Clara," Clara said. "You are in Hallowcrest clinic. It is Saturday morning. You are safe in this room." The woman clutched the paper cup. "I know your name," she whispered. "Why do I know your name and not hers?"
+"My name is Clara," Clara said. "You are in Hallowcrest clinic. It is saturday morning. You are safe in this room." The woman clutched the paper cup. "I know your name," she whispered. "Why do I know your name and not hers?"
 
 Clara's own throat tightened. Because something had taken it. She did not say that.
 
@@ -140,7 +140,7 @@ They walked back to the committee room. Lysette was there with Felix, Mira, and 
 
 Lysette looked up. "Report?" Clara set her notebook on the table.
 
-"The witness saw Sera on Mon 10 Nov night," she said. "Sera recognized a man across the street. Or almost recognized him. The witness heard Sera say a name. Then the witness lost her own sister's name while trying to tell me."
+"The witness saw Sera on monday night, 10 Nov," she said. "Sera recognized a man across the street. Or almost recognized him. The witness heard Sera say a name. Then the witness lost her own sister's name while trying to tell me."
 
 The chair legs hit the floor. Piers stopped smiling. Felix's face went hard. "Lost it?"
 

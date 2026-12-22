@@ -190,7 +190,7 @@ The man screamed.
 
 "Quiet," Eden said.
 
-The man sobbed.
+The man sobbed, breath shaking against the floor.
 
 "Let me go. It hears."
 
@@ -205,6 +205,8 @@ The man shook.
 Eden's blood went cold.
 
 "Where?"
+
+He kept his voice low.
 
 The man laughed.
 
@@ -704,6 +706,8 @@ Lysette glared.
 
 "Drill answer."
 
+Mira winced.
+
 "Oh. Split bad."
 
 "Right."
@@ -711,6 +715,8 @@ Lysette glared.
 "Call."
 
 "Check name and detail."
+
+Lysette tapped the slate.
 
 "Smoke."
 

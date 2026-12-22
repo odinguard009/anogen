@@ -60,11 +60,11 @@ A match. It should have felt satisfying, but it felt like being led. Lysette ope
 
 It was a simple public loop, the kind of route no one questioned because it looked like work. "Why North Lantern?" Eden asked. "It's bright," Lysette said. "Crowded. Close to the market road. If you wanted to move someone through a place without being remembered, you would pick a place where everyone thinks they remember everything."
 
-Eden's eyes narrowed slightly. "And the lamp goes out." Lysette looked at him. He said it like a fact, not a guess.
+Eden's eyes narrowed slightly. "And the lamp goes out." Lysette looked at him because he said it like a fact, not a guess.
 
 She made herself write it down instead of asking the next question. *North Lantern: crowd cover. Lamp failure?* The pen scratched too loud in the quiet room.
 
-She pulled the second route slip from the pouch. This one was torn at the top. Different date, same district code. Same oval stamp, lighter. "Two runs," she said. "Or more," Eden said.
+She pulled the second route slip from the pouch, torn at the top. Different date, same district code, same oval stamp but lighter. "Two runs," she said. "Or more," Eden said.
 
 Lysette lined the slips by date. The pattern was there, faint but real. The office had not seen it because the slips had never sat on the same table before. This was what procedure was for. Not heroics. A table. A lamp. Enough patience to make paper tell the truth.
 

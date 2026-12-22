@@ -1,6 +1,6 @@
 # Chapter 15: Under the Tram
 
-Felix Ashgrove liked high places because people lied less when they thought no one was above them. On Monday morning he was not high. He was under the North Lantern tram line with cold water in his boots and Mira Dosh reading a maintenance map like it had personally insulted her.
+Felix liked high places because people lied less when they thought no one was above them. On Monday morning he was not high. He was under the North Lantern tram line with cold water in his boots and Mira Dosh reading a maintenance map like it had personally insulted her.
 
 The oil smell from Sera Iven's shop still clung to his coat cuffs. Clara had said she could still smell it after the clinic shift; Felix had pretended not to notice, but the tram wind had not taken it either.
 
@@ -34,7 +34,7 @@ Mira had not believed him. She was right not to. He pushed the thought down. Wor
 
 The tram line above them shook as another car passed. Felix counted the seconds between wheel clatter and line spark. Six minutes by schedule. Four by Norhaven habit. The maintenance boards on the pillar were old, painted over twice. Old cable, new lock. New lock, old screws.
 
-Someone had repaired this panel recently and tried to make it look forgotten. His Item Vault Card hung inside his coat, warm from his body. He had pulled [Nera]'s case out before they came under the line; no point flashing a Weapon Vault Card in public and making patrol curious.
+Someone had repaired this panel recently and tried to make it look forgotten. His item vault card hung inside his coat, warm from his body. He had pulled [Nera]'s case out before they came under the line; no point flashing a weapon vault card in public and making patrol curious.
 
 Mira saw the check. "Expecting trouble?" "Always." "That's depressing."
 
@@ -48,9 +48,9 @@ Piers opened his mouth. Tomas clapped a hand over Piers's mouth. The chestnut ba
 
 Felix closed his eyes for one second. The sound under the grate stopped. Then a bolt scraped.
 
-Someone was moving. Felix leaned toward the grate. "Norhaven Maintenance," he said, voice flat. "Open the panel." For a moment there was no answer.
+Someone was moving. Felix leaned toward the grate. "Norhaven service," he said, voice flat. "Open the panel." For a moment there was no answer.
 
-Then a voice came up from below, young and rough. "Maintenance doesn't come through puddles." Fair point.
+Then a voice came up from below, young and rough. "service crews don't come through puddles." Fair point.
 
 Mira muttered, "He got you." The grate shot up. A man came out fast, shoulder first, tool hook in hand. He swung the hook at Felix's face.
 

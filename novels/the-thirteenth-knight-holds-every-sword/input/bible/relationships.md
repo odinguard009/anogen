@@ -1,10 +1,16 @@
 # Relationships
+Kind: FACT | Owns: relationship canon | Not here: chapter prose
+
+> v4 rebuild note (2026-12-19): detail hubungan dipulihkan. Referensi Arc 1-2 lama = legacy; pemetaan aktif ikut Arc 0-20 v4 (ROM IDs tetap).
 Kind: FACT | Owns: bonds that exist at the start: family, history, rivalries | Not here: how bonds develop -> process/records/ and modules/romance
+
+> V4 align (2026-12-19): istilah lama "Tenet" dipetakan ke Aevaseed Trait (Aevum v4). [Tesk] retired -> [Tollis]. Cek world-lock/systems untuk aturan final.
+
 
 
 ## Bonds at start
 - Eden and Felix: met at Hallowcrest in Year 1 and stayed close (Felix is one of the few who treated him normally early).
-- Eden and Lysette: both at Hallowcrest since Year 1, in a year of about 550 students, and they never once spoke. Their first meeting is on the observatory roof on Monday 2 Nov PR 112 (the handkerchief; outline/arc-1.md). It is a first meeting, not a reunion (owner order 2026-12-13).
+- Eden and Lysette: both at Hallowcrest since Year 1, in a year of about 550 students, and they never once spoke. Their first meeting is on the observatory roof on Monday 2 Nov PR 112 (the handkerchief; Arc 0/legacy arc ref). It is a first meeting, not a reunion (owner order 2026-12-13).
 - Eden and Wystan Wren (the Golden Hammer, Liora's foster father at Kettlewick): grandfather and grandson in all but blood; he presses the Duke like a father-in-law, and the two drink together to remember Liora and talk about Eden. Eden is Argentine and hides it at Hallowcrest, so they meet only in the holidays.
 - Squad Nine (Year 5, 6 students): Eden Wren, Rowan Tallis, Clara Belmont, Piers Lund, Mira Dosh, Tomas Hine. Lysette Maren Hollen is Discipline Committee supervisor attached to Squad Nine (not a regular member). Felix Ashgrove is Eden's close friend, not a Squad Nine member. Squad One includes Valerius and Seraphine.
 - Vesk: Pillar X (Void shadow commander), covert ally to Eden/Ysolde, not a human classmate. Never tied to Eden on the page before the arc 1 reader reveal.

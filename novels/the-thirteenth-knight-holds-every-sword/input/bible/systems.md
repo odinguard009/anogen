@@ -1,8 +1,8 @@
 # Systems
+Kind: FACT | Owns: special rules of the world (magic, technology, law, sport or school rules): limits, costs, levels | Not here: one person's abilities -> characters.md; items -> equipment.md
 > V4 ALIGN (2026-12-19): Aevum system used. Istilah **Tenet dihapus**; gunakan istilah Aevum v4 (Aevaseed/mana/aura/Wrought/Convey/Bastion/Unbind/Overbloom sesuai canon lock). Detail di bawah sebagian legacy dan harus dibaca lewat lens v4.
 > V4 LOCK: **Unbind** (2 kata); **Overbloom** (3 kata). Eden = Aster/Argentine/Wren. (Catatan align; detail legacy di bawah tidak override lock v4.)
 
-Kind: FACT | Owns: special rules of the world (magic, technology, law, sport or school rules): limits, costs, levels | Not here: one person's abilities -> characters.md; items -> equipment.md
 
 
 > **CORE (read first):**

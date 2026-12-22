@@ -76,9 +76,7 @@ Corby could not make the right word stay in his head.
 
 She came slowly, smiling with that torn face, and reached for his face.
 
-Her fingers opened.
-
-Corby could not breathe.
+Her fingers opened and Corby could not breathe.
 
 A black lance came out of the light. It hit the claw and turned it aside with a crack. The hooded stranger stepped in before the thing could recover, drove his boot into her stomach, and threw her back into the crates. Wood broke and the crates fell apart under her weight. The stranger followed with the lance point low, ready to pin her there, but the thing rolled through the broken wood and came up on all fours.
 
@@ -106,9 +104,7 @@ The thing fell to one knee, grabbed the lance shaft, and tried to pull him down.
 
 The thing leaped again, wild now. It tried to drag him into the dark by the arm. The stranger stepped in instead of back. He caught the thing's wrist, turned his hips, and threw it down hard on the stone. Before it could climb up, he drove the lance through its chest. He put his weight behind it. The lance did not stop. It pinned the thing to the wet stone under the lamp. The thing clawed at the shaft, fingers scraping metal, feet kicking against the drain as water splashed under its heels.
 
-Its mouth opened.
-
-Voices came out.
+Its mouth opened and voices came out.
 
 A woman's voice came first, then an old man's, then a child's.
 
@@ -120,9 +116,7 @@ The rain started again, light and cold.
 
 It washed the gray dust into the cracks between the stones.
 
-Corby did not know what that meant.
-
-He knew he wanted to be far away.
+Corby did not know what that meant, but he knew he wanted to be far away.
 
 He ran past the pawnshop and into the main street.
 
@@ -136,9 +130,7 @@ He held the exchange duty sheet under the lamp and read it.
 
 Corby could not see the words, but he saw the stranger's head tilt once. "Fine," the stranger said.
 
-The word was flat.
-
-It sounded like a man closing a door.
+The word was flat. It sounded like a man closing a door.
 
 The stranger folded the paper sheet once and put it inside his cloak.
 
@@ -171,9 +163,7 @@ Then, very far off and very small, a girl began to cry.
 
 The smoke thinned when she cried. The nearest column leaned and broke, and the banners went gray, then clear, then gone. Air came in, cool and sweet. At his feet one green blade of grass pushed up through the cracked earth.
 
-Eden opened his eyes.
-
-It was dark under the coat and it smelled of wool and grass. He breathed in all the way down. It was the first full breath he had taken in three days, and he noticed that, the way he would notice a change in the weather.
+Eden opened his eyes. It was dark under the coat and it smelled of wool and grass. He breathed in all the way down. It was the first full breath he had taken in three days, and he noticed that, the way he would notice a change in the weather.
 
 The crying was real.
 

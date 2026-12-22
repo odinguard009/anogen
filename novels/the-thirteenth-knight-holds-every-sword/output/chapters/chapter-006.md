@@ -412,9 +412,7 @@ Piers winced. "Can we get in trouble after we sleep?"
 
 Mira handed Lysette a strip of cloth for the shoulder cut. Tomas raised a hand to vote for sleep and got a look that ended democracy.
 
-"Back to campus," she said. "No one talks about this in the dorm halls."
-
-Mira swore once under her breath. Tomas bent over, still catching up. Piers pretended the missed crate hook had been a tactical choice. No one believed him, which was also normal. Mira took it away before he could prove anything else.
+Mira swore once under her breath. Tomas bent over, still catching up. Piers pretended the missed crate hook had been a tactical choice. No one believed him, which was also normal.
 
 Eden looked once more at the dark alley where the woman had vanished. Rainwater was already thinning the black blood into the drain line.
 

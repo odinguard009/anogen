@@ -34,25 +34,25 @@ Vesk stepped from the deepest patch under the bridge. The Ember-Eyed Pillar look
 
 "You are late," Vesk said. "I am on time," Eden said. His voice came out lower under the helm. "You were early." Vesk's mouth twitched. "The living always think that is the same thing."
 
-Eden looked past him to the others. No wasted movement. No noise. Good. "Report," he said. Vesk flicked two fingers. A shadow soldier knelt and unrolled a scrap of route paper on a crate. Not a school map. Not a city office copy. Their own marks.
+Eden looked past him to the others. No wasted movement, no noise. Good. "Report," he said. Vesk flicked two fingers. A shadow soldier knelt and unrolled a scrap of route paper on a crate. Not a school map, not a city office copy, but their own marks.
 
-"Three missing in ten days," Vesk said. "Lantern shop worker. Tram-yard runner. Night washer. All near North Lantern and canal line. One thing seen twice." "The borrowed face," Eden said. Vesk nodded. "It wears voices. It likes places where people pass fast and look down."
+"Three missing in ten days," Vesk said. "Lantern shop worker, tram-yard runner, night washer. All near North Lantern and canal line. One thing seen twice." "The borrowed face," Eden said. Vesk nodded. "It wears voices. It likes places where people pass fast and look down."
 
-Eden looked at the marks. Canal footbridge. Lamp depot road. Iron yard. Back stair near the tea warehouse. The route made a jaw. "Tonight we use the jaw," Eden said.
+Eden looked at the marks: canal footbridge, lamp depot road, iron yard, back stair near the tea warehouse. The route made a jaw. "Tonight we use the jaw," Eden said.
 
 He crouched and touched the route paper with one gloved finger. "Bait at the footbridge. Civilian shape, one voice, one lamp. Cordon on the roofs and both banks. No one moves before I mark. When it comes, we cut the road, not the throat. I want evidence. I want the thing alive if it can be alive. If it can't, I want what it leaves."
 
-A masked knight tilted his head. "And if it brings handlers?" "Then we take the handlers," Eden said. "Quietly." Vesk's grin showed teeth. "You heard him. Quietly. That means no heroic stupidity."
+A masked knight tilted his head. "And if it brings handlers?" "Then we take the handlers," Eden said. "Quietly." Vesk's grin showed teeth. "You heard him. Quietly, and that means no heroic stupidity."
 
 One of the shadow soldiers made an offended sound. "I was looking at you," Vesk said. Eden stood. "Positions."
 
-The dark moved. That was the method. No speeches in the open. No charging in blind. Find the pattern. Build the lie. Make the city hold still for one breath. Then break the enemy's route.
+The dark moved. That was the method. No speeches in the open, no charging in blind. Find the pattern, build the lie, make the city hold still for one breath, then break the enemy's route.
 
 He took the bait position himself. Not as Eden Wren.
 
 As a tired dock worker with a bad shoulder and a cheap coat over armor, hood up, lamp hanging from his hand. He let his steps drag. He let the lamp swing. He let his mana stay low and tight around his body, just enough aura to keep his breath steady and his feet silent when they needed to be.
 
-A borrowed-face thing hunted by sound and habit. So he gave it both. He crossed the footbridge once. Then again.
+A borrowed-face thing hunted by sound and habit, so he gave it both. He crossed the footbridge once, then again.
 
 On the third pass he stopped and spoke into the dark, low and rough. "South dock," he said, as if answering someone no one else could hear. "I saw her. She went under the bridge."
 

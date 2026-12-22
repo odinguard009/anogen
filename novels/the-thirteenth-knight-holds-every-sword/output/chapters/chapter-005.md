@@ -22,19 +22,19 @@ The route slips from the tea warehouse lay inside, damp at the edges but readabl
 
 Lysette had asked for it through the proper channel. She had used the right form, the right signature, and the right amount of patience. Eden watched the pouch. "They gave it to you." "I asked before someone forgot why it mattered," Lysette said.
 
-She put on gloves and laid the items in a row. Route slip. Stamp pad. Staff card. Three ordinary objects. Enough to ruin a person if read correctly.
+She put on gloves and laid the items in a row: route slip, stamp pad, staff card. Three ordinary objects, enough to ruin a person if read correctly.
 
 Eden stood on the other side of the table, hands in his coat pockets. He looked tired in a way sleep would not fix. "Start with the card," he said. Lysette turned it under the lamp.
 
 The card was standard issue. Name field, registry number, issue mark, district code. The print was a little smeared at one corner, the kind of smear that came from wet fingers or bad handling. It should have felt warm from the room by now. Plastic and paper did not keep cold this long.
 
-She checked the back. No bureau seal. No clerk initials. That alone was enough to make it wrong. She touched the edge through the glove. Cold.
+She checked the back. No bureau seal, no clerk initials, and that alone was enough to make it wrong. She touched the edge through the glove and felt cold.
 
-Not winter cold. Not rain cold. A deep, clean cold that sat in the material like it had been stored under ice. Eden saw her fingers pause. "What?" he asked.
+Not winter cold or rain cold, but a deep, clean cold that sat in the material like it had been stored under ice. Eden saw her fingers pause. "What?" he asked.
 
 Lysette did not answer immediately. She held the card closer to the lamp, then to the small mana detector mounted on the table. The detector was a school model, old and fussy, used for training. Its needle twitched when active mana passed near it.
 
-The needle moved. Not much. Enough. Lysette pulled her hand back.
+The needle moved. Not much, but enough that Lysette pulled her hand back.
 
 "Did you feel that?" Eden asked. "Yes." He stepped closer. "Let me."
 

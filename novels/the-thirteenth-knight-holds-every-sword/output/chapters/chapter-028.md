@@ -28,7 +28,7 @@ Tomas went pale. "Here?" Piers hugged a mop. No one had asked him to bring a mop
 
 Why was there always a mop? Mira took her notebook out. "Locker row C. Vent screws. Grey-black residue. Cold." Lysette arrived with Clara and Felix.
 
-"Found?" Lysette asked. Mira pointed. Felix frowned. "That's inside the school."
+"Found?" Lysette asked. Mira pointed, and Felix frowned. "That's inside the school."
 
 No one said what everyone thought. It had already been inside the school. Clara touched the air near the vent, not the residue. "It's cold. Like the back stair."
 

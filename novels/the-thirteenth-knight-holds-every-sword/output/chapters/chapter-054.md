@@ -29,7 +29,7 @@ Nia.
 Jori Pell.
 Maren Doss.
 Kellan Ro.
-The twins: Pia and Ruo. Twelve. She smiled. The squad came in. One by one they came: Lysette, Eden, Clara, Rowan, Felix, Tomas, Piers, Sera, Bran, and Lila. The room was full and noisy.
+The twins: Pia and Ruo. Twelve. She smiled. The squad came in. One by one they came: Lysette, Eden, then Clara and Rowan. Felix, Tomas, and Piers followed, then Sera with Bran and Lila. The room was full and noisy.
 
 Alive. Lysette stood. "Arc 1 is done." Piers threw sand. Confetti sand. Why. Mira didn't care. Rowan laughed. Clara shook her head. Felix almost smiled. Tomas clapped. Sera whistled.
 

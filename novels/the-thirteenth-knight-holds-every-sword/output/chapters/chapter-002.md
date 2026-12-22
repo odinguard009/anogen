@@ -6,11 +6,11 @@ He had tried to arrive late enough to be ordinary and early enough not to be not
 
 "You came," she said. "You said you would see to it personally." "I did." She looked at his shirt collar, at the place where the bandage under it made the cloth sit wrong, and then at his face. "Third row. Window."
 
-The room smelled of chalk, wet wool, and the faint oil used on training weapons. Morning light came through the tall panes and lay in pale squares across the desks. A mana lamp above the board was still on, though the day outside was bright enough without it, because someone had forgotten to switch it off or no one had wanted to touch it in front of the instructor.
+The room smelled of chalk and wet wool, with the faint oil used on training weapons. Morning light came through the tall panes and lay in pale squares across the desks. A mana lamp above the board was still on, though the day outside was bright enough without it, because someone had forgotten to switch it off or no one had wanted to touch it in front of the instructor.
 
 Eden took the seat by the window because Lysette was still watching him.
 
-She sat one row ahead and to the left, close enough to see him if she turned her head, far enough to pretend she was not doing it. Around them, Year 5 students settled into the noise of chairs, bags, and low talk. A few looked at Eden the way people looked at a chair that had been empty for a long time and was now suddenly occupied.
+She sat one row ahead and to the left, close enough to see him if she turned her head, far enough to pretend she was not doing it. Around them, Year 5 students settled into the noise of chairs and low talk. A few looked at Eden the way people looked at a chair that had been empty for a long time and was now suddenly occupied.
 
 "That is Wren?" someone whispered behind him. "He exists," another voice said. Eden kept his eyes on the desk.
 
@@ -22,13 +22,13 @@ Harrow tapped the board once. "Public doctrine first," he said. "Not tavern stor
 
 He drew four lines in chalk. "Aevum," he said. "The power system of the living world. It is not a blessing you can spend like pocket money. It is structure. It is burden. It is contact."
 
-He wrote the words Aevaseed, mana, and aura, then the older name for the source beneath them.
+He wrote the words Aevaseed, mana, aura, then the older name for the source beneath them.
 
 "The old doctrine says the Aevaseed was planted in humankind," he said. "The seed answers to the person, and the flow is what moves through it. Some of you think that means anyone with a loud voice can call themselves chosen, but the graveyards are full of loud voices."
 
 Eden looked down at his hands on the desk. They looked like ordinary hands. He kept them still.
 
-Harrow went on, plain and exact. "An Aevaseed manifests through a Trait. The Trait is not a title. It is a behavior. You do not tell your power what it is by giving it a pretty name. You learn what it does, what it costs, and where it fails."
+Harrow went on, plain and exact. "An Aevaseed manifests through a Trait. The Trait is not a title. It is a behavior. You do not tell your power what it is by giving it a pretty name. You learn what it does and what it costs, and where it fails."
 
 A student in the front row raised a hand. "Instructor, is mana the same as aura?" "Mana is the fuel," Harrow said. "Aura is how you force your body to carry it. Mix them up and you either burn out or break your own bones. The names are simple. The mistakes are not."
 
@@ -40,7 +40,7 @@ He looked over the class. "You live in a city with trams, radios, telephones, pa
 
 The mention of a crowd made Eden think of Tallow Row. Wet stone. A lamp's white circle. The wrong face turning after it should have stayed dead. He kept his eyes on the chalk.
 
-Harrow finished with the board and picked up his papers. "This term you will learn public procedure: threat identification, civilian distance, evidence preservation, and report language. You will not learn family myths. If your family has myths, keep them at dinner."
+Harrow finished with the board and picked up his papers. "This term you will learn public procedure: threat identification, civilian distance, evidence preservation, report language. You will not learn family myths. If your family has myths, keep them at dinner."
 
 The class gave the tired laugh of students who had survived enough family dinners to understand. When Harrow told them to copy the board, Lysette finally turned her head. "You are pale," she said quietly.
 
@@ -48,7 +48,7 @@ The class gave the tired laugh of students who had survived enough family dinner
 
 Her eyes dropped to his hand, to the way he held the pen too carefully. She did not ask about the bandage. She looked back to her own notes, but she shifted her book half an inch so he could see the heading she had written.
 
-The lesson title, the date, and the seat by the window. Under it she had added, in smaller letters, *Attend.* Eden looked at the word and then at the window.
+The lesson title, the date, the seat by the window. Under it she had added, in smaller letters, *Attend.* Eden looked at the word and then at the window.
 
 Outside, a tram bell rang somewhere beyond the academy wall. The sound was ordinary and far away. It made the room feel stranger, as if the city and the class were pretending to belong to the same morning.
 
@@ -74,7 +74,7 @@ Eden stopped at the edge of the line. Lysette looked at him once. "You are with 
 
 Lysette closed her eyes for one measured breath. When she opened them, the squad had become a line again, mostly because Rowan stepped into the place where the line should be.
 
-Harrow pointed his whistle at them. "Basic control drill," he said. "No heroics, no live techniques, and no broken teeth. If you break teeth, I break your schedule." Then he pointed down the line. "Rowan, front. Mira, support. Lysette, command. Wren, you move."
+Harrow pointed his whistle at them. "Basic control drill," he said. "No heroics, no live techniques, no broken teeth. If you break teeth, I break your schedule." Then he pointed down the line. "Rowan, front. Mira, support. Lysette, command. Wren, you move."
 
 Eden had hoped to remain furniture. He stepped onto the yard.
 

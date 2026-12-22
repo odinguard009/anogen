@@ -30,7 +30,7 @@ A folded notice sat in his coat pocket beside a strip of cleaning cloth. Seraphi
 
 Mira had caught him. "Fan club?" she had asked. "Public information," he had said.
 
-Mira had not believed him. She was right not to. He pushed the thought down. Work first. Feelings were bad at aiming.
+Mira had not believed him, and she was right not to. He pushed the thought down. Work first, because feelings were bad at aiming.
 
 The tram line above them shook as another car passed. Felix counted the seconds between wheel clatter and line spark. Six minutes by schedule. Four by Norhaven habit. The maintenance boards on the pillar were old, painted over twice. Old cable, new lock. New lock, old screws.
 
@@ -62,7 +62,7 @@ Toward the crowd beyond the underpass. Felix swore. If the man reached the tram 
 
 He moved. The fight turned tight and ugly in the space of a breath. The saboteur swung the hook back again. Felix caught the man's wrist with his left hand and drove the rifle butt into his ribs. The man grunted, twisted, and slammed his forehead into Felix's nose.
 
-Pain flashed white. Felix tasted blood. He kept hold.
+Pain flashed white and Felix tasted blood, but he kept hold.
 
 Mira came in from the side and tried to sweep the man's legs. The man jumped her sweep and kicked her shoulder. Mira hit the puddle hard. "Rude!" she spat.
 

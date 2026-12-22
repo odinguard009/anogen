@@ -1940,4 +1940,4 @@ In stone.
 
 Kept.
 
-Alive. She held Lila's hand and did not let go.
+Alive. She held Lila's hand and did not let go until the road turned.

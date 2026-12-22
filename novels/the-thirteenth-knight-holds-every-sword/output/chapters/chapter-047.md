@@ -1566,4 +1566,4 @@ But today.
 
 Thirteen.
 
-She took it.
+She took it and kept it close.

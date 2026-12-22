@@ -826,4 +826,4 @@ Mawgate tunnel was close.
 
 Closer than he wanted.
 
-And it knew the city's songs.
+And it knew the city's songs, and it was still listening.

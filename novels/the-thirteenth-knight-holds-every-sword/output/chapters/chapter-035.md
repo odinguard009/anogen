@@ -18,7 +18,7 @@ Tomas held up another bucket. "I brought more water."
 
 Felix held [Nera] and looked done with life.
 
-Lysette stood at the front with a hand lamp.
+Lysette Hollen stood at the front with a hand lamp.
 
 "Rules," she said. "We test the vents. We mark airflow. If smoke moves wrong, we leave. No heroics."
 

@@ -791,6 +791,6 @@ The river moved.
 
 And under the weir gate, something had learned all their names.
 
-Eden closed his hand around the wrapped cloth and followed his squad into the rain. tonight too.
+Eden closed his hand around the wrapped cloth and followed his squad into the rain.
 
-He kept moving.
+He kept moving, one step at a time, and did not look back.

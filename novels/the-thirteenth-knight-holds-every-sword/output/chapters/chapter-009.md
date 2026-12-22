@@ -4,7 +4,7 @@ The rain did not let up after North Lantern.
 
 The borrowed sound had moved farther down the street, and we went after it before the dark could swallow it whole. It followed us into the lamp depot road in cold sheets, turning the iron grates slick and the mana lamps into blurred halos. The borrowed-face man had left a trail that was not quite blood and not quite water, dark smears on the stone that vanished when the rain hit them hard enough.
 
-Lysette Hollen ran at the front. "Left," she said, voice sharp in the radio. "Mira, block the trolley lane. Tomas, keep the cordon moving. Rowan, with the civilians. Clara, stay on Eden." I tried to protest that I could run.
+Lysette Hollen ran at the front. "Left," she said, voice sharp in the radio, then gave the orders in one breath: "Mira, block the trolley lane. Tomas, keep the cordon moving. Rowan, with the civilians. Clara, stay on Eden." I tried to protest that I could run.
 
 Clara did not even look at me. "You can limp fast. That is different."
 
@@ -54,7 +54,7 @@ I had seen her command. I had seen her shoot. I had not seen her fight this clos
 
 Lysette's pistol came up and the yard went still. Rain tapped iron as the mana lamp above the gate flickered.
 
-Lysette's voice changed. Not louder, lower. "Let him go," she said. The runner laughed. "Shoot and I cut."
+Lysette's voice changed, not louder, lower. "Let him go," she said, but the runner laughed and answered, "Shoot and I cut."
 
 Piers made a small sound. "Please do not test her math." Mira crept in from the right, low behind a crate. I saw her.
 
@@ -104,9 +104,9 @@ The man looked up at it. And smiled. He grabbed a hanging chain and yanked.
 
 The chain pulled loose a rack of iron pipes above us. "Move!" Lysette shouted. She threw herself into me.
 
-The pipes came down in a deafening crash where we had been standing. Iron struck stone. Sparks jumped. The mana lamp shattered. Darkness swallowed the lane. By the time I got my breath back, the man was gone.
+The pipes came down in a deafening crash where we had been standing. Iron struck stone, sparks jumped, and the mana lamp shattered. Darkness swallowed the lane. By the time I got my breath back, the man was gone.
 
-Only the broken lamp, the blood trail, and the fading sound of running feet remained. I pushed up on one elbow. The world tilted. Lysette grabbed my shoulder. "Slow."
+Only the broken lamp, the blood trail, and the fading sound of running feet remained. I pushed up on one elbow as the world tilted, and Lysette grabbed my shoulder. "Slow."
 
 "I can—" "Slow." This time I listened.
 
@@ -128,7 +128,7 @@ Mira and Piers reached the corner. Felix came behind them, rifle case in hand, b
 
 No one spoke for a moment. The rain filled the silence. Lysette pulled a strip of cloth from her pocket. Her hands were not steady now. She wrapped the cloth around my wrist, over the ruined bandage, and tied it tight.
 
-I hissed. "Too bad," she said. But her fingers were careful.
+I hissed. "Too bad," she said, but her fingers were careful.
 
 When she finished the knot, she did not let go immediately. Her thumb pressed against the cloth, checking the pressure, making sure it would hold. It was such a small thing. After the running, the guns, the wrong voices, and the iron crashing down, that small careful touch hit harder than any of it.
 
@@ -148,11 +148,11 @@ Lysette heard it too. I saw the corner of her mouth move and then settle. She tu
 
 "We hurt him," Lysette said. "Those are both true," Felix said. Lysette stood.
 
-"Tomorrow we close the human side," she said. "Corby. The route. The office stamp. We give the school something it can understand." "And the other side?" Mira asked. Lysette looked at the dark lane where the borrowed-face man had vanished.
+"Tomorrow we close the human side," she said. "Corby, the route, the office stamp. We give the school something it can understand." "And the other side?" Mira asked. Lysette looked at the dark lane where the borrowed-face man had vanished.
 
 Her face was set. "We keep that to us." I sat in the rain with my back against the wall, listening to the iron yard settle. Every breath hurt. My head still rang from the lantern street. The cut on my arm throbbed under Lysette's knot.
 
-I had fought hard. It still had not been enough to finish it. That was the lesson. Not failure. Not victory. Just the cost of being one step behind something that did not get tired in normal ways.
+I had fought hard, and it still had not been enough to finish it. That was the lesson. Not failure, not victory, just the cost of being one step behind something that did not get tired in normal ways.
 
 Clara's voice came over the radio, thin with static. "Status." Lysette picked up. "Target escaped. Team alive. Eden injured." A pause.
 

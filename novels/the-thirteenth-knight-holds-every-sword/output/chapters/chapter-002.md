@@ -20,7 +20,7 @@ At the front, Harrow set a stack of papers down and waited until the room rememb
 
 Harrow tapped the board once. "public doctrine first," he said. "Not tavern stories, not family stories, but what the kingdom teaches, what the law permits, and what gets you killed when you confuse the two."
 
-He drew four lines in chalk. "Aevum," he said. "The power system of the living world. It is not a blessing you can spend like pocket money. It is structure. It is burden. It is contact."
+He drew four lines in chalk. "Aevum," he said, "the power system of the living world. It is not a blessing you can spend like pocket money, but structure, burden, and contact."
 
 He wrote the words Aevaseed, mana, aura, then the older name for the source beneath them.
 
@@ -64,7 +64,7 @@ Piers and Mira were arguing over a bundle of practice markers Mira had pulled fr
 
 Felix leaned on the fence just outside the line, close enough to be part of the noise and far enough to pretend he was not. He had a wooden training rifle and the expression of someone who had counted every mistake in the yard before anyone else noticed it.
 
-Eden stopped at the edge of the line. Lysette looked at him once. "You are with us." "Since when?"
+Eden stopped at the edge of the line, and Lysette looked at him once. "You are with us." "Since when?"
 
 "Since your name was put on paper," she said. "And since I am tired of looking for you on roofs. Off-grounds without leave means inquiry." Rowan grinned. "The roof ghost is real." "I am not a ghost," Eden said.
 
@@ -74,7 +74,7 @@ Eden stopped at the edge of the line. Lysette looked at him once. "You are with 
 
 Lysette closed her eyes for one measured breath. When she opened them, the squad had become a line again, mostly because Rowan stepped into the place where the line should be.
 
-Harrow pointed his whistle at them. "Basic control drill," he said. "No heroics, no live techniques, no broken teeth. If you break teeth, I break your schedule." Then he pointed down the line. "Rowan, front. Mira, support. Lysette, command. Wren, you move."
+Harrow pointed his whistle at them and said, "Basic control drill. No heroics, no live techniques, no broken teeth. If you break teeth, I break your schedule." Then he pointed down the line. "Rowan, front. Mira, support. Lysette, command. Wren, you move."
 
 Eden had hoped to remain furniture. He stepped onto the yard.
 
@@ -104,7 +104,7 @@ Piers froze. "I can carry my own splint." "You cannot carry a marker," Mira said
 
 Eden moved before he could make himself slower. He hooked Mira's practice blade aside, stepped inside Rowan's shield arc, and set the wooden lance point against the strap at Rowan's chest. The touch was light. It would have been enough.
 
-For one breath the whole line went still. Rowan looked down at the lance point, then up at Eden. "You were holding back." Eden stepped away. "I slipped."
+For one breath the whole line went still as Rowan looked down at the lance point, then up at Eden. "You were holding back." Eden stepped away. "I slipped."
 
 Felix made a short sound through his nose. "No, you didn't." Lysette's gaze pinned him in place harder than the drill had. "Again," she said. They went again.
 

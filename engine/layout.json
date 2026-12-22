@@ -792,6 +792,54 @@
       "kind": "CONFIG",
       "owns": "opencode production workflow notes",
       "not_here": "story canon"
+    },
+    {
+      "path": "process/records/canon-register.jsonl",
+      "kind": "RECORD",
+      "owns": "canon register entry",
+      "not_here": "canon facts -> input/bible/"
+    },
+    {
+      "path": "process/records/canon-register/rules__appearance-guard.json.md",
+      "kind": "RECORD",
+      "owns": "canon register entry",
+      "not_here": "canon facts -> input/bible/"
+    },
+    {
+      "path": "process/records/canon-register/rules__canon-facts.json.md",
+      "kind": "RECORD",
+      "owns": "canon register entry",
+      "not_here": "canon facts -> input/bible/"
+    },
+    {
+      "path": "process/records/canon-register/rules__lang-exceptions.json.md",
+      "kind": "RECORD",
+      "owns": "canon register entry",
+      "not_here": "canon facts -> input/bible/"
+    },
+    {
+      "path": "process/records/canon-register/rules__reveal-guard.json.md",
+      "kind": "RECORD",
+      "owns": "canon register entry",
+      "not_here": "canon facts -> input/bible/"
+    },
+    {
+      "path": "process/records/canon-register/rules__text-guard.json.md",
+      "kind": "RECORD",
+      "owns": "canon register entry",
+      "not_here": "canon facts -> input/bible/"
+    },
+    {
+      "path": "process/records/canon-register/rules__world-lock.json.md",
+      "kind": "RECORD",
+      "owns": "canon register entry",
+      "not_here": "canon facts -> input/bible/"
+    },
+    {
+      "path": "process/records/canon-register/rules__world-lock.md",
+      "kind": "RECORD",
+      "owns": "canon register entry",
+      "not_here": "canon facts -> input/bible/"
     }
   ]
 }

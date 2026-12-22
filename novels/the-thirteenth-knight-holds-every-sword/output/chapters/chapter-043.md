@@ -1,6 +1,8 @@
 # Chapter 43: Mawgate Breach
 
-The first borrowed face came through the crack before Sera's blood hit the floor. Eden kicked it back, and it snapped at his boot and screamed with a voice that sounded like a child. Lysette fired. The shot lit the side room white.
+The first borrowed face came through the crack before Sera's blood hit the floor. Eden kicked it back, and it snapped at his boot and screamed with a voice that sounded like a child. Lysette fired. The shot lit the side room white and punched the thing into the wall.
+
+A second face crawled over it. Eden swung the broken table edge into its jaw and drove it down. It clawed at his wrist, so he stomped its hand and shoved it back toward the crack.
 
 "Move!" she shouted.
 
@@ -30,7 +32,9 @@ Eden stayed. Lysette stayed.
 
 They took the room, Eden at left and Lysette at right. The bell lines were cut, but the room still hummed. The circle mark glowed with names in the dark.
 
-The first borrowed face lunged and Eden met it. He drove the knife in with steel, not relic, and shoved the body aside.
+The first borrowed face lunged and Eden met it. He drove the knife in with steel, not relic, and shoved the body aside. Another came from the low crawl. Lysette stepped in and fired point-blank, the shot throwing it back into the wall.
+
+A third grabbed Eden's coat. He slammed his elbow into its face, tore free, and cut across its arm when it reached again. Lysette kicked the door plank into a fourth body, shoved it back, and bought them one breath.
 
 He drove it into the thing's shoulder and slammed it into the wall.
 
@@ -64,37 +68,21 @@ Not Sera.
 
 Sera was above.
 
-Eden's heart broke and held.
+Eden's heart broke and held. He kicked the borrowed face in the mouth and felt teeth crack under his boot. It fell back into the dark, but another hand shot up and caught his ankle.
 
-He kicked the borrowed face.
+Eden slammed his free heel down on the fingers. Lysette twisted, fired one blind shot past his shoulder, and the blast tore stone from the crawl wall. The hand let go.
 
-It fell.
+"Move!" she shouted.
 
-He hauled Lysette up.
+They crawled hard through falling grit and struck loose hands away. The tunnel shook and stone dust poured into Eden's eyes. He blinked it away, shoved Lysette ahead by the boot, and kicked behind him when claws scraped his calf.
 
-They crawled.
+Mira's voice came from above. "Faster!"
 
-The tunnel shook.
+Lysette reached the drain lip first. Felix grabbed her coat and hauled her out. Eden came next, shoulders jammed in the broken edge until Rowan seized his forearm and pulled hard. A borrowed face lunged from below and snapped at Eden's boot. Eden kicked it square in the jaw, smashed his heel down again when it rose, and Rowan yanked him onto the drain floor.
 
-Stone dust fell.
+Piers pulled Tomas clear. Tomas fell over and took Piers with him.
 
-Mira's voice from above.
-
-"Faster!"
-
-They came out into the drain.
-
-Felix dragged Lysette.
-
-Rowan dragged Eden.
-
-Piers pulled.
-
-Tomas fell over.
-
-Everyone fell over.
-
-The drain floor was mud and iron.
+Everyone fell over on the mud and iron.
 
 Clara was already wrapping Sera's leg.
 
@@ -134,45 +122,17 @@ Eden climbed.
 
 Lysette climbed.
 
-Felix hauled them.
+Felix hauled them and they hit the chapel yard mud. Rowan laid Sera down while Clara cut cloth and Mira held Sera's hand.
 
-They hit the chapel yard mud.
+The hatch shook from below.
 
-Rowan laid Sera down.
+Piers and Tomas threw the chain. It missed and clanged off the iron rim.
 
-Clara cut cloth.
+Rowan grabbed the chain, looped it over the hasp, and braced his boots in the mud. Eden grabbed the wheel with both hands. Together they drove mana into muscle and pulled, shoulders straining as the iron groaned under them.
 
-Mira held Sera's hand.
+The wheel turned. The hatch slammed down on a grasping hand. Eden kicked the fingers clear, stomped the lid shut, and Rowan yanked the wheel again. The chain wrapped, Rowan locked it, and both of them dropped their weight on the lid.
 
-The hatch shook.
-
-Piers and Tomas threw the chain.
-
-It missed.
-
-Rowan grabbed the chain.
-
-Eden grabbed the wheel.
-
-Together.
-
-Mana. Aura. Muscle.
-
-The wheel turned.
-
-The hatch slammed.
-
-The chain wrapped.
-
-Rowan locked it.
-
-The hatch boomed.
-
-Once.
-
-Twice.
-
-Then silence.
+The hatch boomed once, twice, then went silent.
 
 Rain fell.
 

@@ -6,7 +6,7 @@ There was no frost, no borrowed voices, and no black blood. Just paper. The knot
 
 That was the point. "Human side first," she said.
 
-the squad stood around the desk in the empty club room. Rowan had brought bread again. Clara had brought clean bandages and the expression of someone who would tackle Eden if he lied about pain. Piers had a pencil behind his ear and no idea where it came from. Tomas had the route copied in his own hand, neater than the original. Mira leaned by the door. Felix sat on the windowsill with his rifle case at his feet.
+The squad stood around the desk in the empty club room. Rowan had brought bread again. Clara had brought clean bandages and the expression of someone who would tackle Eden if he lied about pain. Piers had a pencil behind his ear and no idea where it came from. Tomas had the route copied in his own hand, neater than the original. Mira leaned by the door. Felix sat on the windowsill with his rifle case at his feet.
 
 Eden stood a little apart, as always. Lysette looked at him once, at the fresh knot on his wrist that had held through the night, then back to the papers. "Corby ran because he is human," she said. "Humans need places to sleep. They need food. They need someone to be angry at. The thing in the dark may not need that. Corby does."
 
@@ -18,7 +18,7 @@ Eden's eyes narrowed. "Limp?" "Market lane," Mira said. "Maybe from when he ran,
 
 Lysette nodded. "Which means he is either scared or useful. Maybe both." Rowan cracked his knuckles. "So we bring him in." "We bring him in clean," Lysette said. "No broken bones unless he gives us a reason. No heroics. We need his mouth working."
 
-Piers looked disappointed. "Tomas, route," Lysette said. Tomas pointed to the copy. "If he leaves the tea warehouse, he can go market road, canal lane, or back to the exchange office. Exchange office is stupid. Market road is crowded. Canal lane is quiet."
+Piers looked disappointed. "Tomas, route," Lysette said. Tomas pointed to the copy. "If he leaves the tea warehouse, he can go market road, canal lane, or back to the exchange office. Exchange office is stupid, market road is crowded, and canal lane is quiet."
 
 "Quiet is where he goes," Eden said. Lysette looked at him. He had said it without thinking, the way he sometimes did when a room became a map in his head.
 
@@ -58,7 +58,7 @@ Eden felt the cold under the words. Lysette leaned closer. "What name did he giv
 
 Mira swore softly as Felix came down the stairs. "Patrol's two streets away. I heard the whistle." Of course he had.
 
-Lysette looked at Corby. "The registry card. The stamp." Corby flinched. "Yes," he said. "He gave me the card. Said it would open doors. Said no one checks the back numbers. The stamp too. I just moved paper."
+Lysette looked at Corby. "The registry card. The stamp." Corby flinched. "Yes," he said. "He gave me the card, said it would open doors, said no one checks the back numbers. The stamp too. I just moved paper."
 
 "You moved people into danger," Clara said from behind Rowan. Corby's face crumpled. "I thought it was smuggling. I thought it was just money." Eden looked at him.
 
@@ -76,11 +76,11 @@ Mira tied Corby's hands with cord from her belt. Clara checked Rowan's knuckles 
 
 Clara gave him a look. "Stop fighting doors." When patrol arrived, Lysette gave them the clean version, the one a Year 5 Squad Nine report could carry without dragging the whole school into something it could not name.
 
-Exchange worker missing. Route slips. Illegal stamp. Corby connected to the route. Knife. Arrest. No wrong face. No borrowed voice.
+Exchange worker missing, route slips, illegal stamp, Corby connected to the route, knife, arrest. No wrong face, no borrowed voice.
 
 No frost. The officer wrote it all down, grateful for a case that fit in boxes. Corby looked back once as they took him away.
 
-His eyes went to Eden. "You were there," he said. "In the alley. The hooded one. I remember the cloak." Lysette's body went still.
+His eyes went to Eden. "You were there," he said. "In the alley, the hooded one. I remember the cloak." Lysette's body went still.
 
 Eden kept his face empty. "You're confused," Lysette said to Corby. "It was dark." Corby kept staring.
 
@@ -114,9 +114,9 @@ On the way out, a junior runner bumped into Lysette in the hall and dropped a st
 
 One slip was not a notice. It was a missing-person form, half-copied, edges misaligned. Lysette's eyes caught the name before the girl snatched the papers back.
 
-Sera Iven. Lantern shop worker. North Lantern. Last seen: monday night.
+Sera Iven, lantern shop worker, North Lantern. Last seen: monday night.
 
-Lysette stood slowly. Eden saw her face. "What?" he asked.
+Lysette stood slowly, and Eden saw her face. "What?" he asked.
 
 Lysette folded the report receipt in her hand until the paper creased. "Nothing the office is ready to hear," she said. But when they stepped outside, she showed him the name she had written in her notebook.
 

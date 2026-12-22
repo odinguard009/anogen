@@ -12,9 +12,9 @@ Eden stood a little apart, as always. Lysette looked at him once, at the fresh k
 
 Piers raised a hand. "Are we sure he needs sleep? He looks like a rat." "Rats sleep," Mira said. "Tragic."
 
-Lysette ignored them. "Felix," she said. Felix slid a folded note across the desk. "Tea warehouse manager saw him before dawn. Back room. Same cap. Limp on the left side. He asked for water and a place to sit."
+Lysette ignored them. "Felix," she said. Felix slid a folded note across the desk. "Tea warehouse manager saw him before dawn. Back room, same cap, limp on the left side. He asked for water and a place to sit."
 
-Eden's eyes narrowed. "Limp?" "Market lane," Mira said. "Maybe from when he ran. Maybe from the chaos." "Or maybe someone punished him," Clara said quietly.
+Eden's eyes narrowed. "Limp?" "Market lane," Mira said. "Maybe from when he ran, maybe from the chaos." "Or maybe someone punished him," Clara said quietly.
 
 Lysette nodded. "Which means he is either scared or useful. Maybe both." Rowan cracked his knuckles. "So we bring him in." "We bring him in clean," Lysette said. "No broken bones unless he gives us a reason. No heroics. We need his mouth working."
 
@@ -32,9 +32,9 @@ Rowan and Clara waited near the warehouse mouth. Felix took the high position on
 
 No uniforms. No weapons in hand. Just two students cutting through a back street. At least, that was the shape of it. Corby came out of the storage door with a canvas bag and a limp.
 
-He saw Lysette first. His face went tight. Then he saw Eden.
+He saw Lysette first and his face went tight. Then he saw Eden.
 
-Something worse moved through his expression. Recognition. He ran. "Now," Lysette said.
+Something worse moved through his expression: recognition. He ran. "Now," Lysette said.
 
 Mira kicked the crate into the lane. Tomas stepped out and blocked the far end. Corby swerved toward the canal. Rowan moved.
 
@@ -56,7 +56,7 @@ Corby's eyes darted to the water, to the warehouse door, then to Eden. "The one 
 
 Eden felt the cold under the words. Lysette leaned closer. "What name did he give you?" Corby laughed, a broken sound. "He didn't. That's the thing. He talked and talked and after he left I couldn't remember his face. Just the voice. Just the cold."
 
-Mira swore softly. Felix came down the stairs. "Patrol's two streets away. I heard the whistle." Of course he had.
+Mira swore softly as Felix came down the stairs. "Patrol's two streets away. I heard the whistle." Of course he had.
 
 Lysette looked at Corby. "The registry card. The stamp." Corby flinched. "Yes," he said. "He gave me the card. Said it would open doors. Said no one checks the back numbers. The stamp too. I just moved paper."
 

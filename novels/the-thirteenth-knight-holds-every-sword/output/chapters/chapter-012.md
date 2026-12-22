@@ -38,7 +38,7 @@ Mira stepped over a form without looking down. "You found gravity." Tomas crouch
 
 Tomas whispered, "Please don't salute paperwork." Lysette looked past them.
 
-Rowan and Clara were coming from the infirmary corridor. Rowan had a training shield case on his back, the strap too small for his shoulders, and Clara carried a little box of wrapped wrist tape. Behind them, Felix Ashgrove walked with his hands in his coat pockets and a folded newspaper under one arm. Eden Wren was last, as usual, half a step behind everyone else.
+Rowan and Clara were coming from the infirmary corridor. Rowan had a training shield case on his back, the strap too small for his shoulders, and Clara carried a little box of wrapped wrist tape. Behind them, Felix walked with his hands in his coat pockets and a folded newspaper under one arm. Eden Wren was last, as usual, half a step behind everyone else.
 
 He looked normal. That was also becoming a problem.
 
@@ -50,7 +50,7 @@ Rowan lifted a hand. "We are all here. Clara fixed my tape. Felix bought bread. 
 
 Lysette almost smiled back. She didn't. She held up the copy.
 
-"Sera Iven," she said. The name changed the air around them. Felix's newspaper lowered a little. Mira stopped pretending not to listen. Rowan's easy posture settled into something heavier. Clara's fingers tightened around the tape box.
+"Sera," she said. The name changed the air around them. Felix's newspaper lowered a little. Mira stopped pretending not to listen. Rowan's easy posture settled into something heavier. Clara's fingers tightened around the tape box.
 
 Eden's face gave away nothing. That was his best trick. It was also why Lysette kept watching him. "The North Lantern worker," Clara said quietly. "The one from the patrol slip last night?"
 
@@ -134,13 +134,13 @@ That was worse than *understood*. The morning classes dragged. Aevum doctrine an
 
 Today the instructor's voice sounded far away. Aevaseed theory. Mana flow. Aura control. Public-safe examples. No old names that made people flinch. No stories that made the city look thinner than it wanted to be.
 
-Lysette took notes anyway. *Mana external. Aura internal. Aevaseed is the root. Control before force.* She had written the same words since Year 3.
+Lysette took notes anyway. *Mana external. Aura internal. Aevaseed is the root. Control before force.* She had written the same words since year three.
 
 Across the room, Eden sat by the window with his chin on his hand. He looked half-asleep. His pen moved when no one expected it to. When the instructor asked what made a bad field decision worse, Eden answered without looking up.
 
 "Acting fast before you know who pays for it." The instructor paused, then nodded. "Correct." Lysette stared at the side of his head.
 
-He could have said pride. He could have said fear. He could have said bad mana control. He said cost. She looked down at Sera Iven's copied slip inside her notebook.
+He could have said pride. He could have said fear. He could have said bad mana control. He said cost. She looked down at Sera's copied slip inside her notebook.
 
 Cost. After class, they signed out at the gate. The guard gave them the tired look reserved for year five students with committee badges and bad timing.
 
@@ -180,7 +180,7 @@ Lysette felt the cold again. This was not a missing shop girl who forgot to open
 
 Piers bumped into Tomas behind them. "What are we looking at? Is it a code? I love codes. I am bad at codes." "You're bad at standing," Tomas whispered. Lysette stepped back into the street and pulled the radio from her belt.
 
-She kept her voice steady. "North Lantern desk, this is Hallowcrest observer. We have possible sign of struggle at Sera Iven's shop. Exterior only. Requesting patrol." The radio crackled.
+She kept her voice steady. "North Lantern desk, this is Hallowcrest observer. We have possible sign of struggle at Sera's shop. Exterior only. Requesting patrol." The radio crackled.
 
 Then the bored officer answered. "Stay clear. Unit will pass when available." When available.
 

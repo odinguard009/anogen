@@ -16,7 +16,7 @@ A Year 3 boy dropped his card. It skittered under a table. Tomas bent, picked it
 
 Eden watched it happen and thought, absurdly, that this was what a school was supposed to be. Small lost things returned before they became stories. Rowan leaned down. "Bread or rice?" "Bread," Eden said.
 
-Rowan took four rolls. "For who?" Eden asked. "Us."
+Rowan took four rolls. "For who?" Eden asked. "Us," Rowan said.
 
 "There are two of us." Rowan looked at the rolls as if counting them might offend them. "And Piers." Piers appeared on cue, tray already overloaded. "I heard my name and assumed food."
 
@@ -80,7 +80,7 @@ Piers leaned in. "Can observation include asking around the canteen? Because I a
 
 They looked at each other. Felix shrugged. "Rumors are bad evidence. They're also maps of fear. If people saw something strange, it'll come out crooked here first." Lysette hesitated.
 
-Eden saw the calculation on her face. Procedure against usefulness. "Fine," she said. "No leading questions. No panic. No telling first-years there's a mask ghost eating people." Felix gave her a small nod. "We ask about sounds, times, places. Not monsters."
+Eden saw the calculation on her face: procedure against usefulness. "Fine," she said. "No leading questions. No panic. No telling first-years there's a mask ghost eating people." Felix gave her a small nod. "We ask about sounds, times, places. Not monsters."
 
 "Monsters are your word," Lysette said. "It's an efficient word." Clara looked between them. "Just... be gentle. If someone saw something bad, making them repeat it badly hurts twice."
 

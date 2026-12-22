@@ -26,13 +26,13 @@ The woman nodded. Clara opened the exam room door. The room was small: cot, chai
 
 "You're not in this interview," Clara said. Piers looked at the third cup. "Then I will emotionally support myself outside." He handed Clara the wrong cup.
 
-Clara looked down at it. It was onion soup. "Piers."
+Clara looked down at it. It was onion soup. "Piers," she said flatly.
 
 "Yes?" "This is soup." He blinked. "That explains the smell."
 
 Rowan took the cup from him with the care of a man disarming a bomb. "Go." Piers retreated. The witness watched him go. For the first time, a tiny piece of tension left her mouth.
 
-"He's always like that?" she asked. "Unfortunately," Clara said. The woman breathed out. It was almost a laugh.
+"He's always like that?" she asked. "Unfortunately," Clara said. The woman breathed out, and it was almost a laugh.
 
 Clara let the room hold that almost-laugh for a moment. Then she set the real tea down where the woman could reach it if she wanted. "I'm not here to force answers," Clara said. "I just need to understand what you saw near North Lantern. If something feels wrong, we can stop."
 

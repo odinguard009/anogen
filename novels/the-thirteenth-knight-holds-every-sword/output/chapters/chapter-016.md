@@ -24,7 +24,7 @@ No place, no time, no person. A missing girl turned into paperwork fog. Mira let
 
 She found Old Bram's entry. Bram, desk officer, North Lantern night rotation. There was a signature sample. Lysette set the patrol copy beside it. "Different," she said. Mira leaned in. "How different?" "The B. Bram makes his B like a boot. This one makes it like a bell." Piers squinted. "That's very specific." "That's handwriting," Lysette said.
 
-She checked the paper too. Patrol copies used a blue carbon sheet from city supply. This one was blacker, the lines sharper. Private carbon. Easy to buy. Easy to hide. The archive lamp above the table flickered once. Lysette tapped it with her knuckle and fed a thread of mana into the coil. The light steadied.
+She checked the paper too. Patrol copies used a blue carbon sheet from city supply. This one was blacker, the lines sharper: private carbon. Easy to buy, easy to hide. The archive lamp above the table flickered once. Lysette tapped it with her knuckle and fed a thread of mana into the coil. The light steadied.
 
 Mira watched. "You hate that lamp." "I hate bad light," Lysette said. "Bad light makes bad reading." "And bad reading makes bad reports," Felix said. "And bad reports make missing girls disappear," Lysette finished. Nobody joked after that. She reached for the radio on the archive table and stopped. No. Not from here. Basement walls ate signal. "Upstairs," she said. They climbed the stair with the files in a neat stack. Piers carried the box and still managed to look like the box was carrying him.
 

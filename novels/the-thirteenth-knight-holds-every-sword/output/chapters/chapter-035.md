@@ -8,7 +8,7 @@ Piers held up a bucket. "I brought water." Tomas held up another bucket. "I brou
 
 Lysette Hollen stood at the front with a hand lamp. "Rules," she said. "We test the vents. We mark airflow. If smoke moves wrong, we leave. No heroics." Eden nodded.
 
-He checked the tunnel. Stone walls. Low ceiling. Old drain channels. Bell wire overhead. The hatch above was open.
+He checked the tunnel: stone walls, low ceiling, old drain channels, bell wire overhead. The hatch above was open.
 
 Daylight made a pale square behind them. Good. An exit.
 
@@ -18,7 +18,7 @@ Mira looked at him. "Bad." Clara checked everyone's cloth masks.
 
 "Pull it up," she told Eden. He pulled it up. She tied it tighter.
 
-Her fingers brushed his jaw. "Don't breathe deep," she said. "Yes, medic."
+Her fingers brushed his jaw. "Don't breathe deep," she said. "Yes, medic," he answered.
 
 Lysette lit the smoke tin. The tin hissed. Grey smoke curled out.
 

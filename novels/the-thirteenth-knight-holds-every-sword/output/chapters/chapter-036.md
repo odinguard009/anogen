@@ -2,11 +2,11 @@
 
 Clara Belmont should have known from the smell. The safehouse near the chapel yard smelled like tea and clean blankets. Too clean.
 
-No dust. No damp. No sick-room sourness. A place that had held frightened people should not smell this neat. Mira noticed it too.
+No dust, no damp, no sick-room sourness. A place that had held frightened people should not smell this neat. Mira noticed it too.
 
 She stopped in the doorway. "Too clean," she said. Lysette lifted a hand.
 
-"Eyes up." The safehouse was one room. Table. Two cots. Stove. Water jug. Family photos on the wall. A woman sat on one cot holding a child.
+"Eyes up." The safehouse was one room: table, two cots, stove, water jug, family photos on the wall. A woman sat on one cot holding a child.
 
 Both were pale. Both were alive. Clara moved first.
 

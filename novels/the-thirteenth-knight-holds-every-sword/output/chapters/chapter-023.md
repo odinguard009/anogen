@@ -104,9 +104,7 @@ The room felt colder.
 
 Rowan's chair-problem silence changed into something heavier.
 
-Clara kept her hands busy.
-
-Pulse. Pupils. Temperature.
+Clara kept her hands busy, checking pulse, pupils, and temperature.
 
 No fever. No injury.
 
@@ -118,7 +116,7 @@ Just fear and a missing piece.
 
 Clara wrote it down.
 
-*South Weir. Missing man. No memory. Wrong sister name.*
+*South Weir, missing man, no memory, wrong sister name.*
 
 Another case.
 
@@ -290,7 +288,7 @@ She breathed in.
 
 Out.
 
-Aevaseed steady. Mana low. Aura close.
+Aevaseed steady, mana low, aura close.
 
 She couldn't heal panic with mana. She could only make room for people to breathe.
 

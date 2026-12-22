@@ -1,5 +1,5 @@
 # Chapter Summaries
-Kind: STATE
+Kind: RECORD | Owns: chapter summaries | Not here: chapter prose
 
 ## Ch 1
 - Malam Minggu 1 Nov PR 112, Tallow Row Norhaven: hooded stranger (Eden, identitas rahasia) membunuh makhluk penyamar bentuk gadis; Corby selamat/lari; Eden mengambil exchange duty sheet + Registry staff card.

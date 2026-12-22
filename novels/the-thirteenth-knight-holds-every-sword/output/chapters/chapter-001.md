@@ -4,7 +4,7 @@
 
 Tallow Row was a back alley behind a closed pawnshop in the lower city of Norhaven.
 
-It was the night of Sunday, the first of November, and the rain had left the stone wet and black. One mana lamp on a bracket at the alley mouth threw a small circle of white light over the drain, a dented bucket, the crates, and the high blind wall at the dead end. The alley was three times as wide as a lane from the old world, and Corby still felt trapped in it.
+It was the night of the first of November, and the rain had left the stone wet and black. One mana lamp on a bracket at the alley mouth threw a small circle of white light over the drain, a dented bucket, the crates, and the high blind wall at the dead end. The alley was three times as wide as a lane from the old world, and Corby still felt trapped in it.
 
 Corby was thirty-two, with a thin beard, a cracked tooth, and a knife he liked too much.
 
@@ -291,7 +291,7 @@ Lysette turned her head and looked at him properly for the first time, without a
 
 She took a black notebook from her coat and opened it on her knee. The first thing she wrote was the date, in full.
 
-"Monday, the second of November, the one hundred and twelfth year of the Pale Reckoning," she said as she wrote.
+"The second of November, the one hundred and twelfth year of the Pale Reckoning," she said as she wrote.
 
 "You write the whole year."
 

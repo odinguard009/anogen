@@ -1,4 +1,8 @@
 # Romance plan (stages per pair; owner design 2026-11-30, rebuilt by arc 2026-12-13)
+Kind: PLAN | Owns: romance plan | Not here: chapter prose
+
+> V4 align (2026-12-19): istilah lama dipetakan ke Aevum v4 (Aevaseed/Trait; senjata lama Lysette -> [Tollis]). Arc/chapter lama = legacy reference.
+
 Kind: PLAN | Owns: romance stages per pair | Not here: fixed bonds -> bible/relationships.md
 
 Owner design kept: Eden cannot feel at the start; Lysette loves Rowan first, unreturned; Seraphine has a crush on Eden first, then moves on; Felix loves Seraphine; Valerius and Ishani are rivals who become partners. Owner order 2026-12-13 adds: slow, reciprocal and earned; no stage is due because a quota says so; each person keeps an independent life; confession, then engagement well before the final battle; wedding after the war. Stages are placed by ARC (series.md); chapter numbers exist only in carded arcs (arc 1). The camera never enters Eden's feelings (RR7); his warmth is shown by behavior: he waits, remembers, changes a routine, gives an exact answer instead of an easy one, lets her see a mistake.

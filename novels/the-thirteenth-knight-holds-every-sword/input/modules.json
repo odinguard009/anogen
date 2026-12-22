@@ -2,7 +2,13 @@
   "code": "INP-005",
   "_kind": "CONFIG",
   "_about": "Minimal modules index (v4 rebuild). Old modules archived.",
-  "modules": [],
+  "modules": [
+    "creatures",
+    "combat",
+    "equipment",
+    "genres",
+    "romance"
+  ],
   "settings": {
     "chapter_words_min": "2500",
     "chapter_words_max": "4000"

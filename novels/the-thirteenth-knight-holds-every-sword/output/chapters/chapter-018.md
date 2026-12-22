@@ -1,6 +1,6 @@
 # Chapter 18: Backstairs
 
-The lead came from a laundry receipt. Lysette Hollen stared at it in the discipline committee office and wondered when her life had become a fight against paper. The receipt was from a service shop two streets behind Hallowcrest. One dark coat. One hood. Rush cleaning. Paid in cash. Dropped off after curfew and picked up before dawn.
+The lead came from a laundry receipt. Lysette Hollen stared at it in the discipline committee office and wondered when her life had become a fight against paper. The receipt was from a service shop two streets behind Hallowcrest. One dark coat, one hood, rush cleaning, paid in cash. Dropped off after curfew and picked up before dawn.
 
 The clerk remembered the coat. He did not remember the face. "Of course he doesn't," Mira said.
 
@@ -38,11 +38,11 @@ Her aura stayed tight. Her mana stayed ready. "Back stair," Felix said, nodding 
 
 Mira checked the corners. "Two exits. Street and upper walkway." Eden looked up. "Three. Roof ladder." Lysette followed his gaze.
 
-He was right. Annoying. "Positions," she said. "Felix and Mira watch the street mouth. Eden takes the upper walkway. I take the stair."
+He was right, which was annoying. "Positions," she said. "Felix and Mira watch the street mouth. Eden takes the upper walkway. I take the stair."
 
 Eden's eyes narrowed. "Alone?" "It's a stair, not a war." "Last time it was a stair," he said, "a borrowed face came down it."
 
-The memory of the canteen stair flashed in her mind. The smell of oil. The wrong smile. Lysette kept her face hard. "That's why I'm taking it," she said.
+The memory of the canteen stair flashed in her mind, the smell of oil and the wrong smile. Lysette kept her face hard. "That's why I'm taking it," she said.
 
 Eden did not like it. She could see that in the small stillness he got before arguing. He nodded once. "Call if it turns," he said.
 

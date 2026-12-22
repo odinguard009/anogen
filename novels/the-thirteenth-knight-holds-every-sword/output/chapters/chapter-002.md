@@ -1,16 +1,10 @@
 # Chapter 2: Window Seat
 
-The bell for the first lesson rang while Eden Wren was still on the stairs.
-
-Lysette had told him to attend class tomorrow. She had meant it.
+The bell for the first lesson rang while Eden Wren was still on the stairs. Lysette had told him to attend class tomorrow. She had meant it.
 
 He had tried to arrive late enough to be ordinary and early enough not to be noticed. The plan failed at the classroom door. Lysette Hollen stood beside it with her black notebook against her chest, as if she had been there long enough to become part of the frame.
 
-"You came," she said.
-
-"You said you would see to it personally."
-
-"I did." She looked at his shirt collar, at the place where the bandage under it made the cloth sit wrong, and then at his face. "Third row. Window."
+"You came," she said. "You said you would see to it personally." "I did." She looked at his shirt collar, at the place where the bandage under it made the cloth sit wrong, and then at his face. "Third row. Window."
 
 The room smelled of chalk, wet wool, and the faint oil used on training weapons. Morning light came through the tall panes and lay in pale squares across the desks. A mana lamp above the board was still on, though the day outside was bright enough without it, because someone had forgotten to switch it off or no one had wanted to touch it in front of the instructor.
 
@@ -18,23 +12,15 @@ Eden took the seat by the window because Lysette was still watching him.
 
 She sat one row ahead and to the left, close enough to see him if she turned her head, far enough to pretend she was not doing it. Around them, Year 5 students settled into the noise of chairs, bags, and low talk. A few looked at Eden the way people looked at a chair that had been empty for a long time and was now suddenly occupied.
 
-"That is Wren?" someone whispered behind him.
-
-"He exists," another voice said.
-
-Eden kept his eyes on the desk.
+"That is Wren?" someone whispered behind him. "He exists," another voice said. Eden kept his eyes on the desk.
 
 At the front, Instructor Harrow set a stack of papers down and waited until the room remembered it was a class. He was a thin man with chalk on his cuffs and a voice that did not need to rise to be obeyed.
 
-"Aevum Doctrine and Field Law," he said. "Year 5. If you are here to sleep, do it somewhere I do not have to write your name."
-
-A few students laughed. Lysette did not. She wrote the lesson title in her notebook as if the board might be wrong.
+"Aevum Doctrine and Field Law," he said. "Year 5. If you are here to sleep, do it somewhere I do not have to write your name." A few students laughed. Lysette did not. She wrote the lesson title in her notebook as if the board might be wrong.
 
 Harrow tapped the board once. "Public doctrine first," he said. "Not tavern stories, not family stories, but what the kingdom teaches, what the law permits, and what gets you killed when you confuse the two."
 
-He drew four lines in chalk.
-
-"Aevum," he said. "The power system of the living world. It is not a blessing you can spend like pocket money. It is structure. It is burden. It is contact."
+He drew four lines in chalk. "Aevum," he said. "The power system of the living world. It is not a blessing you can spend like pocket money. It is structure. It is burden. It is contact."
 
 He wrote the words Aevaseed, mana, and aura, then the older name for the source beneath them.
 
@@ -44,57 +30,33 @@ Eden looked down at his hands on the desk. They looked like ordinary hands. He k
 
 Harrow went on, plain and exact. "An Aevaseed manifests through a Trait. The Trait is not a title. It is a behavior. You do not tell your power what it is by giving it a pretty name. You learn what it does, what it costs, and where it fails."
 
-A student in the front row raised a hand. "Instructor, is mana the same as aura?"
+A student in the front row raised a hand. "Instructor, is mana the same as aura?" "Mana is the fuel," Harrow said. "Aura is how you force your body to carry it. Mix them up and you either burn out or break your own bones. The names are simple. The mistakes are not."
 
-"Mana is the fuel," Harrow said. "Aura is how you force your body to carry it. Mix them up and you either burn out or break your own bones. The names are simple. The mistakes are not."
-
-He tapped the board once.
-
-"Do not chase advanced forms before you can hold the basics. If you cannot explain the effect and the cost, you do not use it outside controlled training."
-
-Lysette's pen moved in quick, neat strokes. Eden could tell without looking that her notes would be cleaner than the board.
+He tapped the board once. "Do not chase advanced forms before you can hold the basics. If you cannot explain the effect and the cost, you do not use it outside controlled training." Lysette's pen moved in quick, neat strokes. Eden could tell without looking that her notes would be cleaner than the board.
 
 Harrow's chalk moved to another corner. "Field law. Aevum incidents are not only combat incidents. They are evidence incidents. If there is a body, a witness, a broken street lamp, or a mana-trace, your first job is not to look heroic. Your first job is to keep the scene from getting worse."
 
 He looked over the class. "You live in a city with trams, radios, telephones, patrol cars, and guns, and that makes some of you lazy," he said. "You think machines make danger smaller, but mana does not care about your machines. A ward fails, a circuit fouls, a crowd panics, and then the question is whether you can think."
 
-The mention of a crowd made Eden think of Tallow Row. Wet stone. A lamp's white circle. The wrong face turning after it should have stayed dead.
-
-He kept his eyes on the chalk.
+The mention of a crowd made Eden think of Tallow Row. Wet stone. A lamp's white circle. The wrong face turning after it should have stayed dead. He kept his eyes on the chalk.
 
 Harrow finished with the board and picked up his papers. "This term you will learn public procedure: threat identification, civilian distance, evidence preservation, and report language. You will not learn family myths. If your family has myths, keep them at dinner."
 
-The class gave the tired laugh of students who had survived enough family dinners to understand.
+The class gave the tired laugh of students who had survived enough family dinners to understand. When Harrow told them to copy the board, Lysette finally turned her head. "You are pale," she said quietly.
 
-When Harrow told them to copy the board, Lysette finally turned her head.
-
-"You are pale," she said quietly.
-
-"I am in class," Eden replied.
-
-"That was not the question."
-
-"It is the answer I have."
+"I am in class," Eden replied. "That was not the question." "It is the answer I have."
 
 Her eyes dropped to his hand, to the way he held the pen too carefully. She did not ask about the bandage. She looked back to her own notes, but she shifted her book half an inch so he could see the heading she had written.
 
-The lesson title, the date, and the seat by the window.
-
-Under it she had added, in smaller letters, *Attend.*
-
-Eden looked at the word and then at the window.
+The lesson title, the date, and the seat by the window. Under it she had added, in smaller letters, *Attend.* Eden looked at the word and then at the window.
 
 Outside, a tram bell rang somewhere beyond the academy wall. The sound was ordinary and far away. It made the room feel stranger, as if the city and the class were pretending to belong to the same morning.
 
-* * *
-
-The yard after lunch was louder than the classroom.
+* * * The yard after lunch was louder than the classroom.
 
 Wooden practice lances clacked against shields. Boots scraped on packed dirt. A whistle hung from Instructor Harrow's neck now, useless while he shouted over the noise. The first-year students had already gone, leaving Year 5 to the open square behind the equipment shed.
 
-"Squad Nine," Harrow called. "West line. You are late to being useful."
-
-Lysette was already there. Year 5, Squad Nine, and the discipline committee badge on her coat made her presence feel inevitable.
+"Squad Nine," Harrow called. "West line. You are late to being useful." Lysette was already there. Year 5, Squad Nine, and the discipline committee badge on her coat made her presence feel inevitable.
 
 Rowan Tallis stood beside her with a round shield strapped to his arm and a practice spear resting against his shoulder. He was broad in the way doors were broad, simple and hard to move. Clara Belmont waited behind him with a kit bag and rolled sleeves, watching the yard the way medics watched roads before accidents happened.
 
@@ -102,200 +64,88 @@ Piers Lund and Mira Dosh were arguing over a bundle of practice markers Mira had
 
 Felix Ashgrove leaned on the fence just outside the line, close enough to be part of the noise and far enough to pretend he was not. He had a wooden training rifle and the expression of someone who had counted every mistake in the yard before anyone else noticed it.
 
-Eden stopped at the edge of the line.
+Eden stopped at the edge of the line. Lysette looked at him once. "You are with us." "Since when?"
 
-Lysette looked at him once. "You are with us."
+"Since your name was put on paper," she said. "And since I am tired of looking for you on roofs. Off-grounds without leave means inquiry, Wren." Rowan grinned. "The roof ghost is real." "I am not a ghost," Eden said.
 
-"Since when?"
+"That is exactly what a ghost would say," Piers said, dropping the markers. They scattered across the dirt. Mira kicked one back toward him. "Pick them up before they become a formation." "That was a formation," Piers said.
 
-"Since your name was put on paper," she said. "And since I am tired of looking for you on roofs. Off-grounds without leave means inquiry, Wren."
-
-Rowan grinned. "The roof ghost is real."
-
-"I am not a ghost," Eden said.
-
-"That is exactly what a ghost would say," Piers said, dropping the markers. They scattered across the dirt.
-
-Mira kicked one back toward him. "Pick them up before they become a formation."
-
-"That was a formation," Piers said.
-
-"It was a mistake," Felix said.
-
-Tomas lifted his hand. "I can map a route for the markers."
-
-"No one needs a route for the markers," Mira said.
+"It was a mistake," Felix said. Tomas lifted his hand. "I can map a route for the markers." "No one needs a route for the markers," Mira said.
 
 Lysette closed her eyes for one measured breath. When she opened them, the squad had become a line again, mostly because Rowan stepped into the place where the line should be.
 
 Harrow pointed his whistle at them. "Basic control drill," he said. "No heroics, no live techniques, and no broken teeth. If you break teeth, I break your schedule." Then he pointed down the line. "Rowan, front. Mira, support. Lysette, command. Wren, you move."
 
-Eden had hoped to remain furniture.
-
-He stepped onto the yard.
+Eden had hoped to remain furniture. He stepped onto the yard.
 
 The drill was simple on paper. Rowan held the center with shield and spear. Mira covered his left. Tomas called movement from behind. Clara stayed off-line and watched for injuries. Felix marked openings with the training rifle, calling angles instead of firing. Piers ran the markers and got in the way. Lysette gave the commands.
 
-Eden was given a wooden lance and told to test the line.
-
-He would have liked to refuse. Refusal would make a different kind of noise.
-
-"Begin," Harrow said.
+Eden was given a wooden lance and told to test the line. He would have liked to refuse. Refusal would make a different kind of noise. "Begin," Harrow said.
 
 Rowan came first.
 
 The shield hit like a door swung by someone who did not know his own strength. Eden let the impact slide off the lance shaft, turned his feet, and moved out of the center. The yard dirt shifted under his boots. He tapped Rowan's shoulder with the wooden point and stepped back before the return strike could catch him.
 
-"Point," Tomas called, half a beat late.
-
-"It was a point before you said it," Felix said.
+"Point," Tomas called, half a beat late. "It was a point before you said it," Felix said.
 
 Mira came in from the left, lower and faster than Rowan. Eden caught her practice blade on the lance and felt the shock in his sore back. The wound from Tallow Row pulled tight under the bandage. He kept his face flat.
 
-He could have broken through. He saw the gap under Mira's guard, the place where Rowan's shield had drifted too wide, the angle where Felix's call would come a second after the opening closed.
+He could have broken through. He saw the gap under Mira's guard, the place where Rowan's shield had drifted too wide, the angle where Felix's call would come a second after the opening closed. He did not take it.
 
-He did not take it.
+He let Rowan recover. He let Mira push him back two steps. He turned the lance and made the next move small enough to look like effort instead of choice. Lysette saw it. He knew she did because her voice changed.
 
-He let Rowan recover. He let Mira push him back two steps. He turned the lance and made the next move small enough to look like effort instead of choice.
+"Rowan, hold. Mira, press. Wren, stop giving away ground you do not need to give away." "I need to give it away," Eden said, catching Rowan's next hit. "That is a lie," Lysette said.
 
-Lysette saw it.
+The drill tightened. Rowan's shield slammed in again and Eden slid left, while Mira followed and Tomas shouted "right" when Eden was already going right. Piers tripped over one of his own markers and nearly took out Felix's line of sight.
 
-He knew she did because her voice changed.
+"Marker down!" Piers yelled, because of course it was his. "It was always down," Felix said. Clara lifted a hand from the side before the argument could grow legs. "If anyone falls on that, I am making you carry your own splint," she said.
 
-"Rowan, hold. Mira, press. Wren, stop giving away ground you do not need to give away."
+Piers froze. "I can carry my own splint." "You cannot carry a marker," Mira said. The distraction opened a seam.
 
-"I need to give it away," Eden said, catching Rowan's next hit.
+Eden moved before he could make himself slower. He hooked Mira's practice blade aside, stepped inside Rowan's shield arc, and set the wooden lance point against the strap at Rowan's chest. The touch was light. It would have been enough.
 
-"That is a lie," Lysette said.
+For one breath the whole line went still. Rowan looked down at the lance point, then up at Eden. "You were holding back." Eden stepped away. "I slipped."
 
-The drill tightened.
-
-Rowan's shield slammed in again and Eden slid left, while Mira followed and Tomas shouted "right" when Eden was already going right. Piers tripped over one of his own markers and nearly took out Felix's line of sight.
-
-"Marker down!" Piers yelled, because of course it was his.
-
-"It was always down," Felix said.
-
-Clara lifted a hand from the side before the argument could grow legs. "If anyone falls on that, I am making you carry your own splint," she said.
-
-Piers froze. "I can carry my own splint."
-
-"You cannot carry a marker," Mira said.
-
-The distraction opened a seam.
-
-Eden moved before he could make himself slower.
-
-He hooked Mira's practice blade aside, stepped inside Rowan's shield arc, and set the wooden lance point against the strap at Rowan's chest. The touch was light. It would have been enough.
-
-For one breath the whole line went still.
-
-Rowan looked down at the lance point, then up at Eden. "You were holding back."
-
-Eden stepped away. "I slipped."
-
-Felix made a short sound through his nose. "No, you didn't."
-
-Lysette's gaze pinned him in place harder than the drill had. "Again," she said.
-
-They went again.
+Felix made a short sound through his nose. "No, you didn't." Lysette's gaze pinned him in place harder than the drill had. "Again," she said. They went again.
 
 This time Eden kept the restraint tighter. He watched Rowan's feet, the way Mira leaned before she lunged, the rhythm of Tomas's late calls, the gap where Piers's chaos made everyone look away. He learned the squad by letting it hit him.
 
 Rowan drove him back with shield pressure. Mira clipped his sleeve. Felix called an angle that would have caught him if he had been anyone else. Eden took the hit on the lance shaft, rolled the force away, and gave ground.
 
-Sweat ran down his back and made the bandage itch. His lungs burned. The restraint cost more than winning would have.
+Sweat ran down his back and made the bandage itch. His lungs burned. The restraint cost more than winning would have. "Enough," Harrow said at last. The squad broke apart, breathing hard.
 
-"Enough," Harrow said at last.
+Rowan dropped his shield and laughed. "You really do exist." "Unfortunately," Eden said. Clara came over and looked at Eden's shoulder, not touching him. "You moved stiff on the left."
 
-The squad broke apart, breathing hard.
+"Old habit." "Bad habit," she said. "If it tears, come to the infirmary before it becomes my problem in a hallway." "It is not a problem."
 
-Rowan dropped his shield and laughed. "You really do exist."
+Mira handed him a cup of water. "Everyone who says that bleeds on someone later." Piers picked up the markers with wounded dignity. Tomas checked his strap again and found it tied wrong in the opposite direction.
 
-"Unfortunately," Eden said.
+Felix looked at Eden's hands. "You count before you move." Eden drank the water. "Everyone counts." "Not like that," Felix said.
 
-Clara came over and looked at Eden's shoulder, not touching him. "You moved stiff on the left."
-
-"Old habit."
-
-"Bad habit," she said. "If it tears, come to the infirmary before it becomes my problem in a hallway."
-
-"It is not a problem."
-
-Mira handed him a cup of water. "Everyone who says that bleeds on someone later."
-
-Piers picked up the markers with wounded dignity. Tomas checked his strap again and found it tied wrong in the opposite direction.
-
-Felix looked at Eden's hands. "You count before you move."
-
-Eden drank the water. "Everyone counts."
-
-"Not like that," Felix said.
-
-Lysette stood a little apart with her notebook closed. She had not written during the drill. That, somehow, felt worse than if she had.
-
-* * *
-
-The notice board by the yard gate was crowded when class ended.
+Lysette stood a little apart with her notebook closed. She had not written during the drill. That, somehow, felt worse than if she had. * * * The notice board by the yard gate was crowded when class ended.
 
 Students gathered in front of it in uneven clusters, reading the fresh paper pinned over older notices. A patrol posting. A disciplinary reminder. A missing exchange worker notice from the lower city, stamped and plain.
 
-Eden stopped behind the crowd.
+Eden stopped behind the crowd. He did not need to push forward because he could read enough from where he stood: Tallow Row, exchange duty office, missing person, witnesses requested. The paper did not say monster. It did not say dead girl with the wrong voice. It did not say lantern, alley, or the way cold moved before a knife came out.
 
-He did not need to push forward because he could read enough from where he stood: Tallow Row, exchange duty office, missing person, witnesses requested.
+It said missing. Tomas leaned in, squinting. "That is near the winter market road, right?" "Near enough," Mira said.
 
-The paper did not say monster. It did not say dead girl with the wrong voice. It did not say lantern, alley, or the way cold moved before a knife came out.
+Piers made a face. "My uncle says lower-city papers always say missing when they mean trouble." "Your uncle says many things," Felix said. Clara's voice was quieter. "Someone still has to look."
 
-It said missing.
-
-Tomas leaned in, squinting. "That is near the winter market road, right?"
-
-"Near enough," Mira said.
-
-Piers made a face. "My uncle says lower-city papers always say missing when they mean trouble."
-
-"Your uncle says many things," Felix said.
-
-Clara's voice was quieter. "Someone still has to look."
-
-Lysette read the notice without speaking. Her eyes moved once over the date, once over the location, then once over the edge of the paper where the stamp had smeared.
-
-Eden felt the old cold in his ribs, faint as breath on metal.
+Lysette read the notice without speaking. Her eyes moved once over the date, once over the location, then once over the edge of the paper where the stamp had smeared. Eden felt the old cold in his ribs, faint as breath on metal.
 
 He had the exchange duty sheet in his room. He had the Registry staff card wrapped in cloth under the floorboard, where no one would look unless they already knew. He had the memory of the thing in the alley wearing a girl's face and asking for help with a voice borrowed from somewhere else.
 
-He said nothing.
+He said nothing. Lysette turned from the board and found him in the crowd. For a moment neither of them spoke. The noise of students moved around them, boots and laughter and the clatter of practice weapons being put away.
 
-Lysette turned from the board and found him in the crowd.
+"You know that street," she said. It was not an accusation, which made it worse, because it was an observation. "I know the market road," Eden said.
 
-For a moment neither of them spoke. The noise of students moved around them, boots and laughter and the clatter of practice weapons being put away.
+Lysette held his gaze. The bell rang somewhere above the yard, late and metallic. She looked like she wanted to ask another question and had decided, carefully, not to. "Tomorrow," she said instead, "you come to class before the bell."
 
-"You know that street," she said.
+"That depends." "On what?" "On whether you keep standing by the door like a tax."
 
-It was not an accusation, which made it worse, because it was an observation.
+The words came out before he could smooth them down. Lysette blinked. Then, to Eden's surprise, the corner of her mouth moved. "I am cheaper than a tax," she said. "And harder to avoid."
 
-"I know the market road," Eden said.
+She stepped past him toward the stairs. Eden stayed by the notice board until the crowd thinned. The missing-person paper fluttered once in the wind from the open gate. The stamp at the bottom had dried badly, the ink slightly blurred.
 
-Lysette held his gaze. The bell rang somewhere above the yard, late and metallic. She looked like she wanted to ask another question and had decided, carefully, not to.
-
-"Tomorrow," she said instead, "you come to class before the bell."
-
-"That depends."
-
-"On what?"
-
-"On whether you keep standing by the door like a tax."
-
-The words came out before he could smooth them down.
-
-Lysette blinked. Then, to Eden's surprise, the corner of her mouth moved.
-
-"I am cheaper than a tax," she said. "And harder to avoid."
-
-She stepped past him toward the stairs.
-
-Eden stayed by the notice board until the crowd thinned. The missing-person paper fluttered once in the wind from the open gate. The stamp at the bottom had dried badly, the ink slightly blurred.
-
-He looked at it long enough to remember the other paper in his room.
-
-Then he turned back toward the dormitories, carrying the wooden practice lance in one hand and his invisibility in pieces behind him.
+He looked at it long enough to remember the other paper in his room. Then he turned back toward the dormitories, carrying the wooden practice lance in one hand and his invisibility in pieces behind him.

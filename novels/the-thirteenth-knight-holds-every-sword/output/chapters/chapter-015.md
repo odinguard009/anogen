@@ -28,7 +28,7 @@ He took the compact mana-lock sniper rifle from the case at his back. [Nera] cam
 
 A folded notice sat in his coat pocket beside a strip of cleaning cloth. Seraphine's name was on the notice, printed under a city bulletin about southern road patrol rotations. She was still out there somewhere doing loud, impossible work and making it look easy. Felix had read the line three times that morning before folding it away.
 
-Mira had caught him. "Fan club?" she had asked. "Public information," he had said.
+Mira had caught him. "Fan club?" she had asked, and he had said, "Public information."
 
 Mira had not believed him, and she was right not to. He pushed the thought down. Work first, because feelings were bad at aiming.
 
@@ -108,7 +108,7 @@ The saboteur spat blood and laughed. It was a wet, scared sound. "You think this
 
 Felix looked at the open panel. Cold air came up from below. Not sewer stink.
 
-Something older. Damp stone and ash-frost. Mira smelled it too. Her face changed. "That's wrong," she said.
+Something older, damp stone and ash-frost. Mira smelled it too and her face changed. "That's wrong," she said.
 
 The saboteur smiled wider. "Now you're learning." He moved his free hand. Felix saw it too late.
 
@@ -118,11 +118,11 @@ Then three more down the service route, one after another, fading into distance.
 
 The saboteur's eyes rolled with pain and delight. "Everyone." Up on the street, someone shouted. A tram brake screeched.
 
-Crowd noise rose. Mira looked at Felix. "Patrol will come." "Yes."
+Crowd noise rose. Mira looked at Felix. "Patrol will come." "Yes," he said.
 
 "And not only patrol." "Yes." The saboteur went limp, either from pain or from deciding he had done enough.
 
-Felix searched his coat quickly. No ID. No house mark. A folded scrap of paper in the inner pocket. Felix pulled it out.
+Felix searched his coat quickly. No ID, no house mark. A folded scrap of paper in the inner pocket, and Felix pulled it out.
 
 A route map in rough lines marked North Lantern, the canal, the lamp depot road, and one name written in cramped ink. **MAWGATE**. Felix's blood went cold.
 
@@ -138,7 +138,7 @@ He hit the stairs up to the platform two at a time. The boy stood still, hands o
 
 They fell backward onto the platform stones. The tram roared past, wind and sparks and heat rushing over the place where the boy had been standing. For a second Felix just lay there with the kid clutched against his chest, heart hammering.
 
-The mother dropped to her knees beside them. "Kellan! Kellan!" The boy sobbed into Felix's coat. Felix sat up, awkward. "He's okay. He's okay."
+The mother dropped to her knees beside them. "Kellan! Kellan!" The boy sobbed into Felix's coat as Felix sat up, awkward. "He's okay. He's okay."
 
 The mother touched the boy's face, then Felix's shoulder. "Thank you. Thank you." Felix nodded, because words were not working properly. Mira appeared at the stair top, pale. "You idiot."
 

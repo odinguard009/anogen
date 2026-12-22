@@ -16,7 +16,7 @@ The exchange office smelled of paper, damp coats, and old metal. A counter ran t
 
 The clerk at the counter was a woman with gray hair tucked under a cap. She looked at Lysette's school badge, then at Eden's plain coat. "Students," she said. "Student council," Lysette corrected. "We are following the missing-worker notice."
 
-The clerk's mouth tightened. "Then you are late. Patrol already came yesterday." "Patrol asked the wrong question," Lysette said, and Eden gave her a look that told her she could not know that.
+The clerk's mouth tightened and said, "Then you are late. Patrol already came yesterday." "Patrol asked the wrong question," Lysette said, and Eden gave her a look that told her she could not know that.
 
 Lysette ignored it. She did not know, and she was guessing, but good guesses still needed paper. The clerk slid a tray across the counter. "Duty records for public review are on this side. No back room. No names I did not already give the patrol."
 
@@ -88,13 +88,13 @@ He knocked the man's elbow with the rifle case, stepped inside the wild swing, a
 
 "Stay," Felix said, as if speaking to a dog that had embarrassed itself. Lysette's heart hammered against her ribs. The whole fight had taken less than a minute, but her hands felt as if they had been holding a door shut for an hour.
 
-Lysette scrambled up. Her knee stung. Her glove was torn. Corby was gone. The side passage was empty except for rain, a rolling bottle, and the canvas bag lying in a puddle.
+Lysette scrambled up with a stung knee and a torn glove. Corby was gone. The side passage was empty except for rain, a rolling bottle, and the canvas bag lying in a puddle.
 
 Eden reached the passage a second later. He looked at the empty lane, then at the bag, then at Felix. "You saw him," Eden said. "He wasn't looking at the lane," Felix said. "He was looking at the crate shadow. That's where you wait when you know someone is coming."
 
 Lysette picked up the canvas bag. It was lighter than it should have been. Inside were two damp route slips, a broken stamp pad, and no registry card. No duty sheet either. She swallowed the frustration before it reached her face.
 
-The ambusher under Felix laughed once, a wet sound. "Wrong door, school girl." Lysette crouched beside him. "No. Right lane." He smiled up at her. Blood sat at the corner of his mouth where Felix had driven him into the crate.
+The ambusher under Felix laughed once, a wet sound. "Wrong door, school girl." Lysette crouched beside him and said, "No. Right lane." He smiled up at her. Blood sat at the corner of his mouth where Felix had driven him into the crate.
 
 "You won't find him," he said. "He doesn't like being remembered." The words made the rain feel colder. Lysette kept her voice level. "Who doesn't?"
 

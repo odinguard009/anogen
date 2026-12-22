@@ -1,42 +1,20 @@
 # Chapter 43: Mawgate Breach
 
-The first borrowed face came through the crack before Sera's blood hit the floor.
-
-Eden kicked it back.
-
-It snapped at his boot and screamed with a voice that sounded like a child.
-
-Lysette fired.
-
-The shot lit the side room white.
+The first borrowed face came through the crack before Sera's blood hit the floor. Eden kicked it back, and it snapped at his boot and screamed with a voice that sounded like a child. Lysette fired. The shot lit the side room white.
 
 "Move!" she shouted.
 
-Rowan hauled Sera into his arms.
-
-Clara kept a hand on Sera's leg.
+Rowan hauled Sera into his arms while Clara kept a hand on Sera's leg.
 
 "Careful. Fracture."
 
 "I've got her," Rowan said.
 
-Mira grabbed the rope.
+Mira grabbed the rope. Piers and Tomas were already in the crawl.
 
-Piers and Tomas were already in the crawl.
+"Go, go, go!"
 
-"Go, go go!"
-
-The crawl was too small.
-
-Too slow.
-
-The borrowed faces came through the crack.
-
-Three.
-
-Four.
-
-Too many.
+The crawl was too small and too slow. Borrowed faces came through the crack, three, then four, then too many.
 
 Felix fired from the top.
 

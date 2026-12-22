@@ -46,7 +46,7 @@ The clerk came around the counter, slower now. She looked at the stamp and her f
 
 Lysette waited. Silence was a tool when used gently. "Corby brought parcels sometimes," the clerk said at last. "Not staff. He ran errands. He knew which doors were left open when it rained." The name landed between them.
 
-Eden's face did not change much, and that was the problem. When most people heard a useful name, they reacted, but Eden went still in a way that looked practiced. Lysette wrote the name down. Corby. "Address?" she asked.
+Eden's face did not change much, and that was the problem. When most people heard a useful name, they reacted, but Eden went still in a way that looked practiced. Lysette wrote the name down: Corby. "Address?" she asked.
 
 "I don't give addresses to students." "You gave me a name." The clerk's jaw worked. "North side of the market road. Behind the tea warehouse. If he is there, he will lie."
 
@@ -98,7 +98,7 @@ The ambusher under Felix laughed once, a wet sound. "Wrong door, school girl." L
 
 "You won't find him," he said. "He doesn't like being remembered." The words made the rain feel colder. Lysette kept her voice level. "Who doesn't?"
 
-The man blinked. For a second he looked confused. "I..." He frowned, as if searching a shelf in his own head and finding dust. "The man. The one who paid. He had a face. I had it."
+The man blinked, and for a second he looked confused. "I..." He frowned, as if searching a shelf in his own head and finding dust. "The man who paid. He had a face, and I had it."
 
 Eden went still. Lysette felt it too, the wrongness under the sentence. Not fear of naming someone. Absence. "What did he look like?" she asked.
 
@@ -132,10 +132,10 @@ Felix looked at Eden. "You didn't jump when the hook came out." "I was behind yo
 
 Eden met his eyes for a moment, then looked away. "You were fast." Felix accepted that, but not fully. Lysette could see it. She could also see the way Eden's left hand stayed close to his side, guarding the old injury from yesterday's yard drill and whatever else he was carrying.
 
-She should have asked. She did not. "Tomorrow we follow the route mark," she said instead. "North Lantern after school. Public road. No hooks."
+She should have asked, but she did not. "Tomorrow we follow the route mark," she said instead. "North Lantern after school, public road, no hooks."
 
 Felix gave her a flat look. "No promises," Lysette corrected. Eden almost smiled. It was small and tired and gone at once.
 
-Lysette wrote the time in her notebook when they parted. She wrote Corby. She wrote registry stamp. She wrote no-face witness. Then, after a pause, she wrote one more line. *Wren knew the wrongness before I named it.*
+Lysette wrote the time in her notebook when they parted. She wrote Corby, registry stamp, and no-face witness. Then, after a pause, she wrote one more line. *Wren knew the wrongness before I named it.*
 
 She closed the notebook before the rain could touch the ink.

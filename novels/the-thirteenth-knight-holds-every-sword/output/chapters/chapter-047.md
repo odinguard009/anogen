@@ -1,6 +1,6 @@
 # Chapter 47: Gate Cost
 
-Lysette counted the damage. Not the stone. The people.
+Lysette counted the damage. Not the stone, but the people.
 
 Sera: leg wound, infection risk, malnutrition, shock. Rowan: split knuckles, shoulder strain. Eden: cut arm, bruised ribs, exhaustion.
 

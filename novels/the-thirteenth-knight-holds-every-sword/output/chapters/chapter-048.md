@@ -2,7 +2,7 @@
 
 Felix found the device in the weir office. A signal box. Small.
 
-Mana coil. Copper wire. New.
+Mana coil, copper wire, new.
 
 He held it up. Lysette came in. "That's not maintenance."
 

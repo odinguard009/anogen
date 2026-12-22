@@ -6,7 +6,7 @@ Clara, from the window, said, "I heard that." Sera grinned. Mira walked beside t
 
 The blue thread was still around Sera's wrist. The yard was bright. Normal.
 
-Students crossing. Bells ringing. Sera flinched at every bell. Rowan felt it.
+Students crossing and bells ringing. Sera flinched at every bell, and Rowan felt it.
 
 He didn't say anything. He just held her steadier. "Sorry," Sera said.
 

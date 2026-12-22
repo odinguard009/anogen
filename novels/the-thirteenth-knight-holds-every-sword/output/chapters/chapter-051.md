@@ -4,7 +4,7 @@ The breach plan covered the table. Mira had drawn it three times. The fourth was
 
 The fifth had Piers's sand drawn as little dots. "Why dots?" Felix asked. "Texture," Piers said.
 
-Lysette removed the dots. Piers added them back. Tomas sighed.
+Lysette removed the dots. Piers added them back, and Tomas sighed.
 
 The committee room was full. Sera sat on the couch, leg wrapped. Bran sat beside her, holding a cup.
 

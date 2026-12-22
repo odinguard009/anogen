@@ -2,7 +2,7 @@
 
 Lysette submitted the report at dawn. All of it. Photos.
 
-Names. Sera's statement. The relay device.
+Names, Sera's statement, the relay device.
 
 The map. She put it on the captain's desk. He was not there.
 

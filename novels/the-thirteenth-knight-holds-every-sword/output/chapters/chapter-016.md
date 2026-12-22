@@ -16,7 +16,7 @@ Tomas handed him a handkerchief. "Please don't lose to dust."
 
 It was Tuesday morning, second period, and the discipline committee office had been given "temporary archive access" to reconcile patrol paperwork with school incident records. Temporary meant the clerk did not want them upstairs.
 
-Lysette preferred the basement anyway. The basement had records. Records did not pretend.
+Lysette preferred the basement anyway because the basement had records, and records did not pretend.
 
 The table in the middle of the room held three things: the missing-person slip for Sera Iven, the map Felix had taken from the saboteur, and the two logbooks that were making Lysette's headache worse.
 

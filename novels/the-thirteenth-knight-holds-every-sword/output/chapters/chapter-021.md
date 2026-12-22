@@ -6,11 +6,11 @@ Mira Dosh did not trust maps that looked too clean. The one on the committee tab
 
 Eden stood at the window, watching the yard below. Rowan sat on the floor because the chair had made a threatening sound when he tried it. Clara sorted witness notes into stacks. Tomas was asleep sitting up with his eyes open, which was either talent or a medical problem.
 
-Lysette tapped the map. "South Weir," she said. Mira nodded.
+Lysette tapped the map. "South Weir," she said, and Mira nodded.
 
 The stamp fragment Eden had brought back from the night route had been enough to confirm one thing: the Mawgate line did not stop at the embankment. It bent south, under old waterworks and through a maintenance strip the city had stopped caring about.
 
-"Three points," Mira said. "Lantern shop. Tram underpass. Embankment lane. Fourth point is South Weir gate. Same service marks. Same old bell line." Felix leaned over the map. "And patrol doesn't watch it." "Nobody watches it," Mira said. "It's ugly."
+"Three points," Mira said. "Lantern shop, tram underpass, embankment lane. Fourth point is South Weir gate. Same service marks, same old bell line." Felix leaned over the map. "And patrol doesn't watch it." "Nobody watches it," Mira said. "It's ugly."
 
 Piers looked offended. "I could watch ugly things." "You are an ugly thing," Mira said. "Rude."
 

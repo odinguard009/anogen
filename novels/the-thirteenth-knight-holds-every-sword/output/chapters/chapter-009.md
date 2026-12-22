@@ -44,17 +44,17 @@ The chain hit the rail where her head had been. Lysette drove her elbow into his
 
 "Stay," she said. It was the same word Felix had used in the tea lane, but in Lysette's mouth it sounded like a report finding its final line. I kept my blade up and watched the shadows between the rails. My breathing was too loud. My leg wanted to fold.
 
-"Left side clear," Mira called from the crate line. "Right side still moving," Felix answered over the radio. Lysette looked at me. Just one quick look. Checking.
+"Left side clear," Mira called from the crate line. "Right side still moving," Felix answered over the radio. Lysette looked at me with one quick look, checking.
 
-I nodded. She nodded back and kept going. The whole thing took seconds. Clean. No wasted movement.
+I nodded, and she nodded back and kept going. The whole thing took seconds: clean, no wasted movement.
 
 I had seen her command. I had seen her shoot. I had not seen her fight this close with anger held so tightly it looked like calm. The third runner was smarter. He grabbed Piers.
 
 "Back!" he shouted, dragging Piers toward the rail stack with a knife at his throat. Piers froze, eyes wide. "I would like to register a complaint." "Shut up," the man hissed.
 
-Lysette's pistol came up. The yard went still. Rain tapped iron. The mana lamp above the gate flickered.
+Lysette's pistol came up and the yard went still. Rain tapped iron as the mana lamp above the gate flickered.
 
-Lysette's voice changed. Not louder. Lower. "Let him go," she said. The runner laughed. "Shoot and I cut."
+Lysette's voice changed. Not louder, lower. "Let him go," she said. The runner laughed. "Shoot and I cut."
 
 Piers made a small sound. "Please do not test her math." Mira crept in from the right, low behind a crate. I saw her.
 
@@ -80,7 +80,7 @@ She went around the corner. The borrowed-face man was there.
 
 He waited beside a stack of iron pipes, one hand on the wall, the other holding the stolen baton. His hood had fallen back. The face he wore now was no one I knew. Plain. Forgettable. Blood ran from the corner of his mouth.
 
-He looked tired. So did we. Lysette raised her pistol.
+He looked tired, and so did we. Lysette raised her pistol.
 
 "Stop," she said. The man tilted his head. When he spoke, he used Clara's voice.
 
@@ -94,7 +94,7 @@ Dark blood spilled. He stumbled into the iron pipes. The pipes clanged and rolle
 
 No hesitation. No clean duel distance. She hit him with the pistol grip, once, twice, then kicked the knife from his hand. The man caught her coat. For a second they were too close.
 
-I saw his mouth open. I saw the cold breath. "Lysette!" I shouted.
+I saw his mouth open and the cold breath. "Lysette!" I shouted.
 
 I slammed my shoulder into him and tore him off her. We hit the wet ground together. Pain exploded through my leg and back. The man clawed at my throat. I headbutted him.
 

@@ -1,26 +1,18 @@
 # Continuity Ledger
-Kind: RECORD | Owns: item/location/injury/relationship/faction state deltas | Not here: prose
+Kind: RECORD | Owns: continuity ledger | Not here: chapter prose
+Code: CTL-001
+Status: active (Arc 0 full rewrite)
 
-| Arc | Ch | Entity | Before | After | Notes |
-|---:|---:|---|---|---|---|
-| 0 | pre-Ch1 | Handkerchief (mother, silver feather) | Eden has it | Eden lends to Lysette; Lysette keeps it (not returned) | Eden cannot naturally produce it in Arc 0-1 |
-| 0 | 1 | Eden-Lysette rooftop dynamic | repeated checks before Ch1 | repeated check continues on-page | not first meeting |
-| 0 | 2 | Squad Nine assignment | unassigned | formed under Lysette supervision | baseline |
-| 0 | 4-9 | Missing-year-5 case (Arc 0 local) | unresolved | resolved by ordinary evidence | keep public-normal |
-| 0 | 10 | Eden secret / Lysette attention | secret intact | secret intact; Lysette watches closer | carry to Arc 1 |
-| 1 | 13-23 | Missing Year 5 students (Ione/Oren/Perrin/Pella/Nessa) | missing trail begins | trail points south; Oren found; Perrin still missing | Arc 1 mystery spine |
-| 1 | 54 | Tharn | alive, nest conflict | alive, unfought, out there | carry |
-| 1 | 54 | Ilsabet Rorke | active | gone south | carry |
-| 1 | 54 | Perrin Lott | missing | found alive | pay |
-| 2 | 55 | Case board | Arc 1 aftermath | 3 docket cases opened | start Arc 2 |
-| 2 | 63 | Emberhouse/Kell | unnamed pressure | Kell named; delay market exposed | same day before Ch64 |
-| 2 | 65 | Handkerchief (mother, silver feather) | Lysette still keeps it (since pre-Ch1) | still kept; memory/secret tension active | Eden cannot produce it in Arc 0-1 |
-| 2 | 66 | Handkerchief callback | Lysette keeps it | rooftop memory callback; if returned, must be shown on-page | pre-Ch1 memory; no first-meet retcon |
-| 2 | 69 | Brass store card (secret lead) | secret custody/source undisclosed | probed as abuse-risk lead; source still undisclosed | no identity leak |
-| 2 | 73 | Holders-list page | unresolved (Lysette-held Arc 1 aftermath record) | matched to dead clerk (Oct PR 112) | paid |
-| 2 | 84 | Brass store card tension | secret lead | quarrel over disclosure; source still hidden | trust cost |
-| 2 | 89 | Parade threat | 2 false faces active | both stopped off-grounds by rule/covert action | public Veil secret preserved |
-| 2 | 92 | Argentine visit | clues only | Silverfell visit gives controlled family clues | private; no public heir declaration |
-| 2 | 95 | Hald report | unknown | Hald reported north (identity unconfirmed) | pressure only |
-| 2 | 98 | Cross-border loophole | theoretical (named) | exploited by Kell via non-signatory proxy in ratification window | Arc 3 hook |
-| 2 | 100 | Docket | local cases | handed to Assembly; loophole/Tharn-Ilsebet/brass-card trail unresolved | Arc 3 hook |
+- CH-001 (Sun 1-Mon 2 Nov PR 112, PR112-W44-1..2): Tallow Row Norhaven — hooded stranger membunuh makhluk penyamar (bentuk gadis), Corby lari; stranger mengambil exchange duty sheet + Registry staff card; ash-frost tak disebut eksplisit tapi aura dingin tersirat? (tidak dikonfirmasi). Pagi di Hallowcrest observatory roof garden: Lysette Hollen (Year 5, 18) menangkap Eden Wren (Year 5, 18) bolos; Eden luka punggung ditutup; Lysette memaksa Eden hadir kelas Aevum Doctrine and Field Law (Senin). Identitas hooded stranger = rahasia. [Exa]/[Inead]/Corvine tidak muncul.
+
+- CH-002 (Tue 3 Nov PR 112): Hallowcrest class/yard. Lysette memaksa Eden masuk Aevum Doctrine and Field Law; kursi jendela disimpan. Squad Nine latihan kontrol di yard (Rowan/Clara/Piers/Mira/Tomas; Lysette supervisor; Felix hadir dekat line). Eden menahan diri tapi slip sekali. Notice board: missing exchange worker dekat Tallow Row. Eden masih menyimpan duty sheet + Registry staff card.
+- CH-003 (Wed 4 Nov PR 112): exchange office + tea warehouse lane. Duty sheet Tallow Row punya stamp Registry staff card tidak sah; Corby disebut. Ambush di lane: Felix disable penyerang (solo action). Route slips/stamp pad diamankan; duty sheet/card asli dan Corby lolos. Saksi gagal ingat wajah pemberi perintah.
+- CH-004 (Thu 5 Nov PR 112): winter market. Nerrin saksi: wajah berubah saat mana lamp flicker. WAR-001 S street break (Ember vs patrol+civilians). Rowan hold line solo beat; Eden lindungi Nerrin dan kena luka bahu kecil. Corby belum tertangkap.
+- CH-005 (Fri 6 Nov PR 112): evidence room. Registry staff card dingin abnormal, frost tipis, alarm minor; diisolasi. Route slip/stamp pad cocok. Lysette simpan salinan. Tidak ada battle.
+
+- CH-006 (Sat 7 Nov PR 112): depot ambush. Wrong-face attacker melawan Lysette/Eden, pakai suara Corby, kabur. Route sketch North Lantern diamankan.
+- CH-007 (Sun 8 Nov PR 112): debrief Squad Nine; rencana North Lantern besok malam; inquiry notice Harrow.
+- CH-008 (Mon 9 Nov PR 112): North Lantern. Duel Eden vs borrowed-face + chaos war-scene kecil. Clara combat-save; Rowan hold lane; tim evakuasi warga. Target terluka kabur ke lamp depot road.
+
+- CH-009 (Mon 9 Nov PR 112 night): kejaran ke iron yard. Lysette solo close-combat memimpin; borrowed-face lolos lewat jebakan pipa. HEART-01 Lysette ikat perban Eden. Darah anomali menipis di hujan.
+- CH-010 (Tue 10 Nov PR 112): canal lane. Corby ditangkap; mengaku kartu/stamp dari orang tak-teringat. Laporan resmi menutup sisi manusia. Slip missing person: Sera Iven, North Lantern. Eden memilih tetap.

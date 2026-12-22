@@ -249,31 +249,7 @@ She smiled.
 
 The squad came in.
 
-One by one.
-
-Lysette.
-
-Eden.
-
-Clara.
-
-Rowan.
-
-Felix.
-
-Tomas.
-
-Piers.
-
-Sera.
-
-Bran.
-
-Lila.
-
-Full room.
-
-Noisy.
+One by one they came: Lysette, Eden, Clara, Rowan, Felix, Tomas, Piers, Sera, Bran, and Lila. The room was full and noisy.
 
 Alive.
 
@@ -547,7 +523,7 @@ The last page of Mira's notebook.
 
 She wrote.
 
-*Arc 1: The Gate. 12 saved/kept. 7 sealed. 1 enemy named. 1 patrol lost. Squad alive.*
+*Arc 1: The Gate closed with twelve saved or kept, seven sealed, one enemy named, one patrol lost, and the squad alive.*
 
 She drew a line.
 
@@ -955,59 +931,17 @@ Sera.
 
 They left.
 
-The squad waited.
-
-Lysette.
-
-Eden.
-
-Rowan.
-
-Clara.
-
-Felix.
-
-Tomas.
-
-Piers.
-
-All.
-
-Ready.
+The squad waited: Lysette, Eden, Rowan, Clara, Felix, Tomas, and Piers. All ready.
 
 Mira nodded.
 
 "Go."
 
-They went.
+They went out into sun, into noise, into what came next.
 
-Out.
+Arc 1 closed and Arc 2 waited. The squad walked together, intact, alive, and the story went on.
 
-Into sun.
-
-Into noise.
-
-Into next.
-
-Arc 1 closed.
-
-Arc 2 waited.
-
-The squad walked.
-
-Together.
-
-Intact.
-
-Alive.
-
-The story went on.
-
-The squad walked to class.
-
-Normal.
-
-Strange.
+They walked to class, normal and strange at once.
 
 Good.
 
@@ -1913,7 +1847,7 @@ Arc 1 was over. Arc 2 would come soon, but for this moment there was only the ne
 
 She touched the pen in her pocket. The wall, the board, the squad, the morning light—all of it felt earned. When Piers tripped over nothing and blamed the air, laughter broke first; Rowan hauled him up, Clara scolded, Tomas laughed, Felix shook his head, Lysette sighed, and Eden kept watching the doors the way he always did.
 
-The hall was loud and normal, and Mira held that in her chest. Twelve names on stone. Twelve lives kept. A squad still here.
+The hall was loud and normal, and Mira held that in her chest while twelve names stood on stone, twelve lives were kept, and the squad was still here.
 
 In class, the teacher called the room to order. Mira opened her notebook while Sera leaned over and drew a tiny star; Mira drew one back. Outside, the yard stayed quiet and the stone wall held its names in the sun. Inside, the squad sat in rows, tired and safe.
 

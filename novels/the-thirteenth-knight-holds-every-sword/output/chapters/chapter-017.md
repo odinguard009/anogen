@@ -2,7 +2,7 @@
 
 By wednesday the rumor had learned to walk faster than the truth. Eden heard it three times before first bell.
 
-A girl from Year 4 said someone had seen a ghost at North Lantern. A boy from the tram club said patrol had found a secret room full of masks. A third student, whispering too loudly near the stair, said Hallowcrest's discipline committee was hiding a missing-body case.
+A girl from year four said someone had seen a ghost at North Lantern. A boy from the tram club said patrol had found a secret room full of masks. A third student, whispering too loudly near the stair, said Hallowcrest's discipline committee was hiding a missing-body case.
 
 None of them had Sera Iven's name right. That was almost worse. Eden kept his tray balanced and followed Rowan Tallis through the canteen line.
 
@@ -106,13 +106,13 @@ Lysette gave him a look. "Water," he repeated. She did not like it. She let him 
 
 The water barrel stood near the side exit. Eden filled his cup slowly and listened. Two Year 3 students stood by the window, whispering. "—I swear it was her," one said.
 
-"Her who?" "The lantern shop lady. Miss Iven. The one on the notice." Eden kept his eyes on the cup.
+"Her who?" "The lantern shop lady. miss Iven. The one on the notice." Eden kept his eyes on the cup.
 
 "She was humming," the first girl said. "And then she looked up." "And?" The girl rubbed her arms.
 
 "Her face wasn't right." Eden turned slightly. The girls saw his Hallowcrest pin and went quiet.
 
-He gave them the harmless look he had practiced. Tired student. No threat. "Sorry," he said. "Did you say you saw Miss Iven?" The girls hesitated.
+He gave them the harmless look he had practiced. Tired student. No threat. "Sorry," he said. "Did you say you saw miss Iven?" The girls hesitated.
 
 Lysette would have made them comfortable with rules. Clara would have made them comfortable with kindness. Eden had neither skill. He tried honesty.
 

@@ -32,7 +32,7 @@ Eden stood. "The tag?" "Filed." "Filed where?"
 
 Lysette saw his expression. "I know," she said. The words were sharp, but not at him.
 
-At the room. At the city. At all of it. Clara came down the hall then, coat damp, hair escaping its tie. "Rowan's asleep," she said. "Leg's ugly but stable."
+At the room, at the city, at all of it. Clara came down the hall then, coat damp, hair escaping its tie. "Rowan's asleep," she said. "Leg's ugly but stable."
 
 Everyone breathed out a little. Piers put a hand on his chest. "My heart did a thing." "That's called caring," Tomas said.
 

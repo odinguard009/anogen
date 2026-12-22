@@ -58,7 +58,7 @@ She hated that he was right. She set the test mark beside the copied route slip 
 
 A match. It should have felt satisfying, but it felt like being led. Lysette opened the route slip and read the route again: Exchange office, Tallow Row, North Lantern, Return.
 
-It was a simple public loop, the kind of route no one questioned because it looked like work. "Why North Lantern?" Eden asked. "It's bright," Lysette said. "Crowded. Close to the market road. If you wanted to move someone through a place without being remembered, you would pick a place where everyone thinks they remember everything."
+It was a simple public loop, the kind of route no one questioned because it looked like work. "Why North Lantern?" Eden asked. "It's bright," Lysette said, "crowded, and close to the market road. If you wanted to move someone through a place without being remembered, you would pick a place where everyone thinks they remember everything."
 
 Eden's eyes narrowed slightly. "And the lamp goes out." Lysette looked at him because he said it like a fact, not a guess.
 
@@ -108,9 +108,9 @@ The words hung between them. Eden's jaw tightened. He looked at the isolation sl
 
 For a moment she thought he would leave. He had that look from the rooftop, the one that kept people at a distance. Instead he asked, "Did anyone else touch the card?" The question was practical. It was also concern.
 
-Lysette's anger loosened by one thread. "Clerk. Patrol. Me," she said. "All gloved after intake." "Good."
+Lysette's anger loosened by one thread. "Clerk, patrol, me," she said. "All gloved after intake." "Good," Eden said.
 
-She hated that the word relieved her. She wrote the incident in the log. *Minor detector spike. Frost formation observed. Alarm buzz, one second. Card isolated.* Then she added a line she did not put in the official copy.
+She hated that the word relieved her, but she wrote the incident in the log. *Minor detector spike. Frost formation observed. Alarm buzz, one second. Card isolated.* Then she added a line she did not put in the official copy.
 
 *Do not speak name in report.* Eden read it upside down. "Why?" he asked.
 

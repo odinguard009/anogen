@@ -12,7 +12,7 @@ Lysette looked at everyone. "Rowan front. Clara middle. Piers and Tomas with sup
 
 He had spent the night sketching the stair. Now he would walk it. Rowan turned the wheel.
 
-The hatch opened. Cold ash rose. Clara handed out cloth masks.
+The hatch opened. Cold ash rose, and Clara handed out cloth masks.
 
 "Two breaths slow," she said. "Don't panic." They went down. The lamp light touched wet stone.
 

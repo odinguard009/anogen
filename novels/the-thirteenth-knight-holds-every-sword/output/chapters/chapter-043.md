@@ -40,7 +40,7 @@ Lysette reached the drain lip first. Felix grabbed her coat and hauled her out. 
 
 Piers pulled Tomas clear. Tomas fell over and took Piers with him. Everyone fell over on the mud and iron. Clara was already wrapping Sera's leg.
 
-Sera was crying. Alive. Alive.
+Sera was crying. Alive, alive.
 
 Mira held Sera's face. "You're real?" Sera laughed through blood.
 

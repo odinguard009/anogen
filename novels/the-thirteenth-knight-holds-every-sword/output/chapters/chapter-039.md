@@ -8,7 +8,7 @@ He cut the chain. The sound was soft. Too soft.
 
 He froze. No one came. He opened the hatch one hand-width.
 
-Cold air. No voices. He slipped in.
+Cold air, no voices. He slipped in.
 
 The tunnel smelled like ash and wet stone. He carried no lamp. He let his mana sit low and his aura tight.
 

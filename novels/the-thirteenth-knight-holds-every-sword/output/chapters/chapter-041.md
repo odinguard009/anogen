@@ -6,11 +6,11 @@ Blue thread, wool, frayed.
 
 He froze. Sera had worn a blue scarf. Mira had complained about it every week. *Too bright. Too loose. You'll trip.* Eden pulled the thread free with careful fingers.
 
-It was damp. Old. But real.
+It was damp and old, but real.
 
 He closed his hand around it. "Lysette," he said into the dark. She was behind him with the lamp.
 
-She saw the thread. Her face changed. No words.
+She saw the thread and her face changed. No words.
 
 Just the sharp breath of someone trying not to hope too hard. Mira came next. She saw the blue.
 

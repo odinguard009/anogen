@@ -8,7 +8,7 @@ Felix looked at the map while Mira looked at the list. Sera Iven.
 
 Leni. Nera Vale. Lysette Hollen.
 
-Eden Wren. She circled the last two. Her pencil snapped.
+Eden Wren. She circled the last two, and her pencil snapped.
 
 Everyone looked up. "Sorry," she said. She wasn't.
 

@@ -100,7 +100,7 @@ The ambusher under Felix laughed once, a wet sound. "Wrong door, school girl." L
 
 The man blinked, and for a second he looked confused. "I..." He frowned, as if searching a shelf in his own head and finding dust. "The man who paid. He had a face, and I had it."
 
-Eden went still. Lysette felt it too, the wrongness under the sentence. Not fear of naming someone. Absence. "What did he look like?" she asked.
+Eden went still. Lysette felt it too, the wrongness under the sentence. Not fear of naming someone, but absence. "What did he look like?" she asked.
 
 The ambusher's eyes moved, trying to hold the memory. "He looked..." He swallowed. "He looked like he was supposed to be there." That was not an answer. It was worse.
 

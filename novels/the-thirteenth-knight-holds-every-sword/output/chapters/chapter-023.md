@@ -6,7 +6,7 @@ The city had sent no warning. It never did. Panic came in like weather. One pers
 
 Clara had read about surge response in class. In class it was a chart. In real life it was a line at the door and not enough hands. "Intake first," she told the second-year. "Name, district, what they saw, what they remember. No rumors in the chart."
 
-The second-year nodded, pale. "Yes." "Water station by the wall. If anyone faints, call me." "Yes."
+The second-year nodded, pale and said, "Yes." "Water station by the wall. If anyone faints, call me," I told him. "Yes."
 
 Clara tied her sleeves and kept moving. "Next," Clara said. Rowan stood by the door with his arms crossed, taking up space and making it useful. He had insisted on coming after the weir fight. Officially to carry supplies. Actually because he still limped and refused to admit it.
 
@@ -16,7 +16,7 @@ Clara tied her sleeves and kept moving. "Next," Clara said. Rowan stood by the d
 
 He sat in it to prove a point. The chair made a sound of deep suffering. Clara pressed her lips together.
 
-Piers grinned. "Told you." Rowan stood up very slowly. "The chair is weak." "The chair is innocent," Clara said.
+Piers grinned and said, "Told you." Rowan stood up very slowly. "The chair is weak." "The chair is innocent," Clara said.
 
 The next patient came in. A woman from South Weir district, coat damp, eyes red. She held a child against her side. Clara softened her voice.
 
@@ -90,7 +90,7 @@ But it had edges again. "Thank you," she said. Rowan rubbed the back of his neck
 
 The words landed warm. Clara looked at him. He looked embarrassed by his own sentence.
 
-She smiled. "That was very wise." "Don't tell anyone." "I will tell everyone."
+She smiled and said, "That was very wise." "Don't tell anyone," I said, and she answered, "I will tell everyone."
 
 He groaned. By evening her mana was low and her back ached. She stepped into the supply room and closed the door for one breath.
 
@@ -104,7 +104,7 @@ She couldn't heal panic with mana. She could only make room for people to breath
 
 He had found a stool somehow. "Drink," he said. He held out a cup.
 
-Clara blinked. "Where did you get that?" "Kitchen. I asked nicely." Piers said, "He intimidated the kettle."
+Clara blinked and asked, "Where did you get that?" "Kitchen. I asked nicely." Piers said, "He intimidated the kettle."
 
 "I did not intimidate a kettle." Clara took the cup. Warm.
 
@@ -118,13 +118,13 @@ The folder felt heavy when Mira handed it to her. Faces. Names.
 
 She forced herself to look. One of the names had a red bead drawn in the corner by a family member. Clara's breath caught.
 
-The witness from the clinic. Rhea's sister. She had a name.
+The witness from the clinic was Rhea's sister. She had a name.
 
 Leni. The woman today had asked for Leni. Clara's skin went cold.
 
 "Rowan," she said. He stood immediately. Clara showed him the name.
 
-Rowan's face hardened. "That's not coincidence." "No."
+Rowan's face hardened. "That's not coincidence." "No," I said.
 
 Mira's voice was flat. "The thing is using names now. Real ones." The clinic room suddenly felt too small. Clara thought of every patient she had touched today.
 
@@ -134,9 +134,9 @@ Dozens. The city would see paperwork. She saw a pattern eating people.
 
 "We need to make one list," she said. "Not separate slips. One list. Names, districts, missing words, what they heard." Mira nodded. "I can build it." "Tonight," Clara said.
 
-Mira's eyebrows rose. "You should sleep." "So should you." Mira's mouth twitched. "Bad argument."
+Mira's eyebrows rose and said, "You should sleep." "So should you." Mira's mouth twitched and said, "Bad argument."
 
-Rowan looked between them. "I'll carry the files." Clara pointed at his leg. "You'll sit and carry the files." "That is not how carrying works."
+Rowan looked between them. "I'll carry the files." Clara pointed at his leg and said, "You'll sit and carry the files." "That is not how carrying works."
 
 "It is today." Piers came back in with three cups and no tray. He dropped one.
 

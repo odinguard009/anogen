@@ -10,7 +10,7 @@ Just residue and the memory of a face in water. Piers sniffed his sleeve. "I sme
 
 "The fear is inside." Tomas wrung out his hair over a bucket. "My socks are dead." Rowan sat on a bench with his leg wrapped, eating bread like the bread had insulted him personally.
 
-Clara checked his bandage. "Don't flex." "I'm not flexing." "You're flexing at the bread."
+Clara checked his bandage. "Don't flex." "I'm not flexing." "You're flexing at the bread," she said.
 
 Felix sat by the radio with a towel over his bruised nose. He looked like he wanted to sleep for a year and settle one more thing first. Eden stood near the wall with a dry coat now and the same tired eyes.
 
@@ -24,13 +24,13 @@ She set three lamps on, warmed the evidence lens, and laid out dry tags. The roo
 
 "Boots off the bench," she told Piers. Piers looked down at his muddy boots on the bench. "They were resting." "The bench is not for boots."
 
-Rowan lifted Piers's feet by the ankles and moved them. "Hey!" Piers said. "Procedure," Rowan said.
+Rowan lifted Piers's feet by the ankles and moved them. "Hey!" Piers said, and Rowan answered, "Procedure."
 
 Mira snorted. Clara hung wet coats near the heater, far enough not to burn. Felix checked the radio battery and wrote the time. Eden stood where he could see the door and the table at once.
 
-Lysette noticed that too. Of course he did. "Report order," Lysette said.
+Lysette noticed that too, and of course he did. "Report order," Lysette said.
 
-They all looked at her. "Felix, timeline. Mira, map. Clara, injuries. Rowan, civilian account. Piers and Tomas, what you saw. Eden..." She paused. "What you saw." Eden nodded.
+They all looked at her. "Felix, timeline. Mira, map. Clara, injuries. Rowan, civilian account. Piers and Tomas, what you saw. Eden..." She paused. "What you saw," she finished, and Eden nodded.
 
 No complaint. No extra words. They went through it.
 

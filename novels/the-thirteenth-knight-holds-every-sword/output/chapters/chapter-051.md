@@ -81,7 +81,7 @@ The song stopped, and a whisper came. "Bran?"
 Mira smiled and said, "Sent us." A sob answered, "Is he alive?"
 "Yes," Mira said, and the sob broke.
 
-Mira looked at Rowan, Rowan wedged, and Eden pulled. Stone moved and a girl came out, small, with dark hair and Bran's eyes.
+Mira looked at Rowan, Rowan wedged, and Eden pulled. Stone moved and a girl came out, small, with black hair and Bran's eyes.
 
 Lila.
 

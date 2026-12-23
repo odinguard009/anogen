@@ -160,13 +160,9 @@ She stood and said, "Clinic. Now," and then they moved.
 
 The hatch stayed chained. Under the stone, the Mawgate was awake. Eden felt it.
 
-It was a pressure, a hunger, because he had taken something back.
+It was a pressure, a hunger, because he had taken something back. The dark did not like that. Good. The run through the yard was a blur.
 
-The dark did not like that. Good. The run through the yard was a blur.
-
-Rain and mud blurred around Sera's weight in Rowan's arms.
-
-Mira's hand locked in Sera's while Clara shouted instructions and Piers cried as he ran.
+Rain and mud blurred around Sera's weight in Rowan's arms. Mira's hand locked in Sera's while Clara shouted instructions and Piers cried as he ran.
 
 Tomas holding the gate. Felix on the roof, firing once to scare off a shape in the dark. Lysette counting heads.
 

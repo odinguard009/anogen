@@ -54,11 +54,11 @@ Corby spat rainwater and hate. "You don't know what he is." The lane went very s
 
 Corby's eyes darted to the water, to the warehouse door, then to Eden. "The one with the nice face," he said. "The one who pays. He came when the lamp went out. Said if I kept the route clean, I got money. Said if I talked, my mother would forget my name."
 
-Eden felt the cold under the words as Lysette leaned closer. "What name did he give you?" Corby laughed, a broken sound. "He didn't. That's the thing. He talked and talked and after he left I couldn't remember his face, just the voice, just the cold."
+Eden felt the cold under the words as Lysette leaned closer. "What name did he give you?" Corby laughed, a broken sound. "He didn't, that's the thing. He talked and talked and after he left I couldn't remember his face, just the voice, just the cold."
 
-Mira swore softly as Felix came down the stairs. "Patrol's two streets away. I heard the whistle." Of course he had.
+Mira swore softly as Felix came down the stairs. "Patrol's two streets away, I heard the whistle," which was no surprise.
 
-Lysette looked at Corby. "The registry card. The stamp." Corby flinched. "Yes," he said. "He gave me the card, said it would open doors, said no one checks the back numbers. The stamp too. I just moved paper."
+Lysette looked at Corby. "The registry card, the stamp." Corby flinched and said, "Yes. He gave me the card, said it would open doors, said no one checks the back numbers. The stamp too. I just moved paper."
 
 "You moved people into danger," Clara said from behind Rowan. Corby's face crumpled. "I thought it was smuggling. I thought it was just money." Eden looked at him.
 
@@ -66,7 +66,7 @@ He wanted to be angry. He was angry. But Corby was also shaking like a man who h
 
 Rowan hauled Corby to his feet. Corby twisted once more, desperate and stupid. Eden blocked his shoulder. Mira caught his arm. Tomas, from behind, stumbled in and accidentally kicked Corby's boot.
 
-Corby went down to one knee again. "Sorry!" Tomas said. "That worked," Mira said.
+Corby went down to one knee again. "Sorry!" Tomas said, and Mira added, "That worked."
 
 "It was not a plan!" "Plans are overrated," Piers said. Felix came down the stair with his rifle case still on his back. "Can we stop improvising in front of the criminal?"
 
@@ -74,7 +74,7 @@ Piers picked up the fallen knife like it was a dead fish. "I am helping." "You'r
 
 Mira tied Corby's hands with cord from her belt. Clara checked Rowan's knuckles where the knife had hit the shield rim. "You'll bruise." "I've had worse from doors," Rowan said.
 
-Clara gave him a look. "Stop fighting doors." When patrol arrived, Lysette gave them the clean version, the one a Year 5 Squad Nine report could carry without dragging the whole school into something it could not name.
+Clara gave him a look. "Stop fighting doors." When patrol arrived, Lysette gave them the clean version, the one a Year 5 the squad report could carry without dragging the whole school into something it could not name.
 
 Exchange worker missing, route slips, illegal stamp, Corby connected to the route, knife, arrest. No wrong face, no borrowed voice.
 
@@ -126,7 +126,7 @@ The knot in his chest was not. The name sat in his mind beside Tallow Row, the d
 
 At breakfast, Rowan slid an extra bread roll onto Eden's tray without asking. Clara checked his wrist knot and tightened it by one finger. Felix sat across from him, said nothing, and pushed a cup of tea closer.
 
-Piers complained about the rain. Tomas said the rain had stopped. Mira told them both to eat. It was ordinary. It was clumsy. It was a team. Lysette arrived last, notebook under her arm, eyes already on the next problem.
+Piers complained about the rain. Tomas said the rain had stopped. Mira told them both to eat. It was ordinary, clumsy, and it was a team. Lysette arrived last, notebook under her arm, eyes already on the next problem.
 
 When she looked at Eden, he nodded. He would stay. Not because he was safe here, but because for the first time, leaving felt like the wrong move.
 
@@ -156,14 +156,14 @@ The exchange duty sheet and the registry staff card were still under the floorbo
 
 Corby had been the human knot. Pull him, and the route came loose. But the route had not started with Corby. Someone had given him the card. Someone had spoken in a voice that did not stay in memory.
 
-Eden wrapped the sheet and card again and put them back. He lay down on the bed and stared at the ceiling. For a moment he saw Tallow Row. The lamp. The wrong smile. The voice asking for help.
+Eden wrapped the sheet and card again and put them back. He lay down on the bed and stared at the ceiling. For a moment he saw Tallow Row. The lamp, the wrong smile, the voice asking for help.
 
 For a moment he saw Lysette tying the cloth around his wrist, angry and careful. He turned on his side and closed his eyes. Sleep did not come easy.
 
 When it came, it brought rain and iron and borrowed voices. He woke before dawn with his hand on the empty air where a weapon should have been. Old habit.
 
-New city. Same war, smaller shape. He would learn the shape. He would make himself useful before it swallowed someone else. He got up, washed his face, and went to the window.
+New city, same war, smaller shape. He would learn the shape and make himself useful before it swallowed someone else. He got up, washed his face, and went to the window.
 
-Norhaven was waking up. Trams in the distance. A radio somewhere below. A delivery truck coughed smoke into the cold morning, ordinary life all around. Eden touched the knot on his wrist.
+Norhaven was waking up, trams in the distance, a radio somewhere below. A delivery truck coughed smoke into the cold morning, ordinary life all around. Eden touched the knot on his wrist.
 
 Tomorrow had teeth, and now he knew he would not face it alone. That did not make it safe. It only made it worth standing up for.

@@ -40,7 +40,7 @@ The gate loomed ahead, wet iron and old teeth. The scratches on the lock looked 
 
 Too many shadows. "Something's wrong," he said as Lysette looked at him. "What?"
 
-"No night worker," he said. "No lamp. No maintenance trolley. But the chain is wet above the waterline." Mira cursed softly. "It moved." A scream cut through the rain.
+"No night worker," he said. "No lamp, no maintenance trolley, but the chain is wet above the waterline." Mira cursed softly. "It moved." Then a scream cut through the rain.
 
 From the lower walkway. A dock worker stumbled into the yard, slipping on wet stone. Blood ran from his forehead. Behind him came three shapes.
 
@@ -54,13 +54,13 @@ Clara dropped beside the dock worker and dragged him behind Rowan's shield. "Sta
 
 "Only clear shots!" Lysette ordered. Mira threw a chalk marker across the stones. "Left side wet!" Piers blew the whistle.
 
-The wrong signal. Three short blasts. Mira shouted, "That's retreat!"
+The wrong signal came in three short blasts, and Mira shouted, "That's retreat!"
 
 Piers panicked and blew it again. Worse. Eden almost laughed.
 
 Then the second borrowed face came at Lysette. He moved in, caught its slashing arm, and drove his elbow into its throat. The impact knocked it sideways, but it clawed at his coat and tried to drag him toward the water.
 
-The throat bent wrong. It kept coming. Lysette fired.
+The throat bent wrong, but it kept coming as Lysette fired.
 
 The mana shot hit the thing's shoulder and spun it. "Don't let them near civilians!" she snapped. The third shape ran for the upper walkway toward Piers and Tomas. Tomas froze, and Piers stepped in front of him with nothing but the whistle.
 
@@ -68,11 +68,11 @@ The mana shot hit the thing's shoulder and spun it. "Don't let them near civilia
 
 Tomas screamed and threw the lantern. The lantern shattered, oil splashed, and fire caught on the wet stones. Light burst across the yard. For one second Eden saw everything: four attackers, not three. The fourth was on the walkway above, watching. In the water below, something pale moved under the surface.
 
-Clara saw it too. "There's more!" she shouted. Lysette made the call. "Cordon! No one falls in! Felix, high! Rowan, hold center! Mira, mark exits! Eden, with me!"
+Clara saw it too and shouted, "There's more!" Lysette made the call at once: "Cordon, no one falls in! Felix, high, Rowan, hold center, Mira, mark exits, and Eden, with me!"
 
 The yard became a drill and a nightmare at once. The second borrowed face came back at Eden from the left. He met it with a shoulder check, drove it away from Lysette, and caught its wrist before the claws found her throat. It clawed at his ribs instead. Eden twisted, felt cloth and skin tear, and kept hold.
 
-"Left!" Mira shouted. "I know!" "Then move left better!"
+"Left!" Mira shouted, and he snapped, "I know!" She shot back, "Then move left better!"
 
 Mira threw a chalk marker at the thing's face. It hit the eye and the thing shrieked, giving Eden room to wrench the arm down and kick its knee out. The borrowed face dropped, then lunged again low. Eden stepped back, slammed his heel into its shoulder, and pinned it long enough for Lysette to fire a close shot into the stone beside its head.
 
@@ -92,17 +92,17 @@ Shield first. He drove it into the wet ground. The fire hissed.
 
 The thing clawed at Rowan's legs. Rowan roared and pinned it with all his weight. "Clara, move him!"
 
-Clara pulled the dock worker by the collar. "Come on, sir. Come on." The man sobbed. "It knew my brother. It knew his name."
+Clara pulled the dock worker by the collar and said, "Come on, sir. Come on." The man sobbed as he said, "It knew my brother. It knew his name."
 
-Clara's face tightened. "I know. Look at me. Not at it." Felix fired over Rowan's shoulder. The mana shot hit the burning thing's head and it went still. Rowan rolled off, gasping.
+Clara's face tightened. "I know. Look at me, not at it." Felix fired over Rowan's shoulder, and the mana shot hit the burning thing's head so it went still as Rowan rolled off, gasping.
 
-Clara was there instantly. "Burns?" "Armor took it," Rowan said.
+Clara was there instantly. "Burns?" she asked, and Rowan said, "Armor took it."
 
-"Your leg?" "Also armor." "Rowan."
+"Your leg?" she pressed, and he said, "Also armor." "Rowan."
 
 "...A little leg." Clara pressed her hand to the hot plate and pushed cooling mana through it. Rowan hissed.
 
-"Stay," she said. "Can't." He got up anyway.
+"Stay," she said. "Can't," he said, but he got up anyway.
 
 Across the yard, Piers and Tomas were cornered on the upper walk. The crawler Felix had shot was climbing again, dragging its bad leg over the rail. Tomas swung the empty lantern frame like a club and missed. The crawler lunged, Tomas stumbled back, and Piers threw the whistle hard into its face. The whistle bounced back and Piers caught it.
 
@@ -116,19 +116,19 @@ The pale hand below grabbed it. Both vanished. Mira stood at the rail, breathing
 
 Tomas stared at her. "You kicked it into the river." "Yes."
 
-"That was amazing." "Shut up and move." Tomas moved.
+"That was amazing," Tomas said, but Mira snapped, "Shut up and move." Tomas moved.
 
 Piers wiped rain from his face. "I want to go home." "Later," Mira said. She grabbed his sleeve and dragged both boys down to the yard.
 
 Felix dropped to one knee and fired at the crawler before it reached the boys. The shot punched through its shoulder. It screeched and tumbled into a crate stack, then scrambled up again. Felix fired a second shot that shattered the crate beside it and forced it back. Piers grabbed Tomas and hauled him down the walkway.
 
-"My lantern!" Tomas cried. "It tried to eat us!" Piers yelled. The fire spread along the oil line. Bad. Civilians. Water. Narrow ground.
+"My lantern!" Tomas cried. "It tried to eat us!" Piers yelled. The fire spread along the oil line, bad for civilians on narrow, wet ground.
 
 Eden pushed mana into his legs and ran for the fourth attacker on the walkway. He jumped the broken step, caught the rail, and swung himself up. The borrowed face looked down at him and smiled with Sera Iven's face.
 
 Sera's voice came down. "Eden, help me." Lysette heard it and looked up. Her face went white. Eden forced himself to move. He drove his shoulder into the attacker, slammed it against the rail, and kept his knife hand away from the gap where the water waited below.
 
-"It's bait!" he shouted. The thing jumped. Eden met it mid-landing.
+"It's bait!" he shouted as the thing jumped, and Eden met it mid-landing.
 
 They hit the wet stone hard. Claws scraped his coat. Eden got his forearm up, aura tight, and took the hit.
 
@@ -138,45 +138,45 @@ Wrong. He punched again. The thing laughed in Sera's voice.
 
 "Come below." "No." He slammed its head into the stone.
 
-The face slipped. Not Sera. Not anyone.
+The face slipped, and it was not Sera, not anyone.
 
 Just a wet mask of flesh and wrong eyes. The horror of it made his stomach turn. He kept his grip.
 
 Above the fire, Rowan was holding the center like a wall. Two attackers hit his shield. He grunted and held.
 
-Clara dragged the dock worker farther back, one hand pressed to the man's bleeding head. "Rowan, left!" she called. Rowan shifted left.
+Clara dragged the dock worker farther back, one hand pressed to the man's bleeding head. "Rowan, left!" she called, and Rowan shifted left.
 
-The hammer-claw hit shield instead of Clara. "Thank you!" Rowan yelled. "Stop thanking me and hold!"
+The hammer-claw hit shield instead of Clara, and Rowan yelled, "Thank you!" "Stop thanking me and hold!" she shot back.
 
-Mira ran along the edge, dropping markers, mapping the yard with chalk and breath. "Exit one blocked! Exit two open! Don't go to exit two!" "Why not?" Piers shouted.
+Mira ran along the edge, dropping markers, mapping the yard with chalk and breath. "Exit one blocked and exit two open, but don't go to exit two!" she called, and Piers shouted, "Why not?"
 
 Mira pointed. A pale hand reached up from the water by exit two. Piers screamed.
 
-"Good reason!" he said. Felix fired again. The mana shot cracked. The hand vanished under black water.
+"Good reason!" he said as Felix fired again. The mana shot cracked, and the hand vanished under black water.
 
 "Keep them off the edge!" Felix barked. Lysette moved through the chaos like fury given shape. She fired, ducked, kicked a crate into one attacker's path, and grabbed Tomas by the collar when he slipped.
 
-"Eyes up!" she told him. Tomas nodded, crying and furious. Eden's attacker twisted under him.
+"Eyes up!" she told him, and Tomas nodded, crying and furious, as Eden's attacker twisted under him.
 
 It bit. Teeth scraped his forearm guard. Eden drove mana into his fist and hit it again.
 
-The thing went limp. He did not trust it. He looked up.
+The thing went limp, but he did not trust it as he looked up.
 
 The dock worker was safe behind Clara. Rowan was bleeding but standing. Felix was reloading, hands fast.
 
-Mira had the exits marked. Piers and Tomas were alive. Lysette was—
+Mira had the exits marked, and Piers and Tomas were alive, but Lysette was—
 
 Lysette was looking at the water. A borrowed face rose there. Wearing her face.
 
-Lysette froze. The copy smiled. It lifted one hand.
+Lysette froze as the copy smiled and lifted one hand.
 
 Lysette's own voice came from it. "Eden, please." The yard seemed to tilt.
 
-Eden's heart slammed. Not again. "Lysette!" he shouted.
+Eden's heart slammed. Not again, he thought, and shouted, "Lysette!"
 
 She blinked. The copy reached for the edge. Lysette raised her pistol.
 
-Her hand shook. Eden ran. He did not think.
+Her hand shook as Eden ran, and he did not think.
 
 He hit the waterline and slashed the chain-hook from the crane across the copy's reaching arm. The hook caught. The copy screamed in Lysette's voice.
 
@@ -184,42 +184,29 @@ Real Lysette fired. The shot hit the copy in the chest. The thing fell back into
 
 Gone. Only ripples. Eden stood at the edge, breathing hard.
 
-Lysette stared at the water. Her pistol was still up. Her face was pale.
+Lysette stared at the water with her pistol still up, and her face was pale.
 
 "That was my voice," she said. Eden swallowed. "Yes."
 
-The fire crackled behind them. Rain hissed on it. Rowan's shield dropped an inch.
+The fire crackled behind them as rain hissed on it, and Rowan's shield dropped an inch.
 
-Clara caught him. Felix scanned the yard. No more movement.
+Clara caught him while Felix scanned the yard, and there was no more movement.
 
 Only smoke, rain, and the smell of oil. Lysette lowered her pistol. "Count," she said.
 
-They counted. "Eden."
-"Here."
-"Rowan."
-"Here."
-"Clara."
-"Here."
-"Felix."
-"Here."
-"Mira."
-"Here."
-"Piers."
-"Present and wet."
-"Tomas."
-"Here." All there.
+They counted, and the answers came back in turn: Eden here, Rowan here, Clara here, Felix here, Mira here, Piers present and wet, and Tomas here, all there.
 
-Bleeding. Shaking. Alive. Felix limped over to the dock worker. "Sir, can you stand?" The man nodded, shaking.
+Bleeding, shaking, but alive. Felix limped over to the dock worker. "Sir, can you stand?" The man nodded, shaking.
 
-Clara checked his head wound. "Deep cut. Not skull. He needs stitches." "I can walk," the man said. "You can lean," Rowan corrected, and put the man's arm over his shoulder.
+Clara checked his head wound. "Deep cut, not skull, but he needs stitches." "I can walk," the man said. "You can lean," Rowan corrected, and put the man's arm over his shoulder.
 
-Piers looked at the burning oil patch. "Should we put that out?" Mira kicked wet sand over the edge of it. "Help me." Tomas stomped with both feet. "I'm helping!"
+Piers looked at the burning oil patch. "Should we put that out?" Mira kicked wet sand over the edge of it and said, "Help me." Tomas stomped with both feet. "I'm helping!"
 
 "Don't stomp in oil," Felix said. Tomas jumped back. The fire died slowly under rain and sand.
 
 The yard smelled like burnt cloth, river mud, and blood. The dock worker sobbed. "My brother," he said. "It called me with my brother's voice."
 
-Clara held his shoulder. "I know," she said. "You're safe." It was not true yet.
+Clara held his shoulder and said, "I know. You're safe." But it was not true yet.
 
 But she made it sound possible. Lysette looked at Eden. Rain ran down her face.
 
@@ -229,25 +216,25 @@ Because he had heard it in the garden. Because he had been keeping secrets while
 
 "I've heard it do that," he said. Lysette held his gaze. The question in her eyes was sharp.
 
-She nodded once. "Later," she said. Eden nodded.
+She nodded once. "Later," she said, and Eden nodded.
 
 Later was coming. Patrol whistles finally reached the lower road. Lysette wiped rain from her face and put her supervisor voice back on like armor.
 
 "Rowan, get the civilian to the upper path. Clara, with him. Felix, Mira, collect what you can safely. No one touches the water. Piers, Tomas, stay in the light." Everyone moved. Even shaken, they moved.
 
-That was Squad Nine. Not clean. Not pretty. But moving.
+That was Squad Nine, not clean, not pretty, but moving.
 
-Eden bent and picked up a strip of cloth from where the first attacker had fallen. Burned edge. No blood. Just dark residue. He wrapped it in a scrap from his pocket. Evidence.
+Eden bent and picked up a strip of cloth from where the first attacker had fallen. It had a burned edge, no blood, just dark residue. He wrapped it in a scrap from his pocket as evidence.
 
 The water lapped against the stone. For a moment he thought he saw Lysette's face under it again. He blinked.
 
-Only rain. Mira came up beside him. "You saw it too?" Eden looked at her.
+Only rain. Mira came up beside him and asked, "You saw it too?" Eden looked at her.
 
 Mira's face was pale. "The one in the water. It looked like me for a second." Eden's throat tightened. "Yeah," he said.
 
-Mira hugged her own arms. "Hate that." "Yeah." She exhaled hard. "If I panic, slap me."
+Mira hugged her own arms. "Hate that," she said, and Eden answered, "Yeah." She exhaled hard and said, "If I panic, slap me."
 
-"I'm not slapping you." "Good. Bad plan anyway." She walked away before he could answer.
+"I'm not slapping you." "Good, bad plan anyway." She walked away before he could answer.
 
 Eden looked back at the weir gate. The scratches on the lock were wet now. In the rain they looked deeper.
 

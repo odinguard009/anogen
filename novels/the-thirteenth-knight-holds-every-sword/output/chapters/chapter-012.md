@@ -46,7 +46,7 @@ He looked like a student who had slept badly and decided to make it everyone els
 
 "Morning," he said. "You're late to not being suspicious," Lysette said. Eden blinked. "Good morning to you too."
 
-Rowan lifted a hand. "We are all here. Clara fixed my tape, Felix bought bread, and Piers attacked the floor." "I was ambushed," Piers said. Clara smiled, tired but real. "The floor won."
+Rowan lifted a hand. "We are all here. Clara fixed my tape, Felix bought bread, and Piers attacked the floor." "I was ambushed," Piers said. Clara smiled, tired but real, and said, "The floor won."
 
 Lysette almost smiled back, but she didn't. She held up the copy.
 
@@ -84,7 +84,7 @@ Mira looked at the map. "North Lantern is where Sera worked. Lamp depot road is 
 
 "Everything is a triangle if you're bad at maps," Mira said. "It's a route," Eden said. The room went quiet for half a beat.
 
-Lysette looked at him. "Explain." Eden stepped closer to the table. He did not touch the pins. He never touched things first in rooms like this, Lysette had noticed. He looked, measured, then moved. "Not a triangle," he said. "A line that bends. Shop. Handoff road. Alley. Someone moving through places where people don't keep looking."
+Lysette looked at him and said, "Explain." Eden stepped closer to the table. He did not touch the pins. He never touched things first in rooms like this, Lysette had noticed. He looked, measured, then moved. "Not a triangle," he said. "A line that bends. Shop. Handoff road. Alley. Someone moving through places where people don't keep looking."
 
 Clara's voice softened. "People who work late." "People who close up," Felix said. "People no one waits for," Mira added.
 
@@ -94,7 +94,7 @@ Tomas swallowed. "That's awful." It was, and Lysette wrote it down anyway.
 
 If she wrote Eden's name into too many reports, she made a pattern. If she left it out, she made a blind spot. She wrote his name.
 
-Eden. Present. He saw it. She knew he did. He said nothing.
+Eden was present and he saw it. She knew he did. He said nothing.
 
 Piers raised his hand. "This is not class," Lysette said. Piers kept the hand up. "What if I have class-related anxiety?"
 

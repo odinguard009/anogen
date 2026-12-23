@@ -2,7 +2,7 @@
 
 Mira finished the board on the last day of the week. The morning kettle had already sounded and Lysette was telling everyone to move, but Mira stayed with the names until the last line was done. Lysette had closed the last file and set the stamp down, the case sealed, and now the board was the only thing left to finish while the yard outside was still laughing. She wrote every name.
 
-One hundred and twelve. Then she crossed out seven: Sera Iven, then Bran, then Lila, then Hanna Wess, then Jori Pell, then Maren Doss, and then Kellan Ro. Seven. She stepped back. The board was still full. But seven lines were drawn. Lysette looked at it. "Good." "Not enough." "Good anyway." Mira nodded.
+One hundred and twelve. Then she crossed out seven: Sera Iven, then Bran, then Lila. Hanna Wess, then Jori Pell. Maren Doss, and Kellan Ro. Seven. She stepped back. The board was still full. But seven lines were drawn. Lysette looked at it. "Good." "Not enough." "Good anyway." Mira nodded.
 
 Sera came in. No limp. Almost. She looked at her name. Crossed out. She touched it. Mira gave her the marker. Sera crossed out Bran. Then Lila. Then Hanna. Her hand shook. She did it.
 

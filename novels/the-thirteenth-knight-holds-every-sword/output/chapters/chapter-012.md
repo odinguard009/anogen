@@ -108,11 +108,11 @@ Rowan stood immediately. "Yes, go with Piers and find the forms. If he opens the
 
 They left, Piers whispering apologies to future mops. The room felt less crowded and somehow worse. Lysette turned back to the radio.
 
-"Patrol coordination first," she said. She switched the radio on. The mana coil hummed, warming. She waited through static, then gave the school call code and asked for North Lantern desk. A man's voice came back, tired and bored.
+"Patrol coordination first," she said, and switched the radio on. The mana coil hummed, warming while she waited through static, then gave the school call code and asked for North Lantern desk. A man's voice came back, tired and bored.
 
 "North Lantern. Go ahead." "Discipline committee, the school. Lysette Hollen. We received a missing-person slip for Sera Iven, lantern shop worker. Requesting status and scene restriction." Paper rustled on the other end.
 
-"No active restriction," the officer said. "Shop's closed. Patrol looked once. No blood. No forced lock. Family contact none. We'll post a notice." That was it. A missing girl reduced to a notice.
+"No active restriction," the officer said. "Shop's closed, patrol looked once, no blood, no forced lock. No family contact, so we'll post a notice." That was it, a missing girl reduced to a notice.
 
 Lysette kept her voice level and asked, "Any witness?" "No witness, neighbor report only. Did the neighbor come in person?"
 
@@ -122,11 +122,11 @@ Clara looked back, worry plain in her face. "Understood," Lysette said into the 
 
 The line clicked dead. Piers and Rowan returned at that exact moment with the forms. Piers held them triumphantly. A mop handle stuck out behind him like evidence. Mira pointed. "You fought the locker."
 
-"The locker fought first," Piers said. Lysette took the forms from him before he could celebrate harder. "Patrol has no restriction," she said. "No witness. No blood. No forced lock. Which means either there is nothing, or someone cleaned it well."
+"The locker fought first," Piers said. Lysette took the forms from him before he could celebrate harder. "Patrol has no restriction," she said. "No witness, no blood, no forced lock, which means either there is nothing or someone cleaned it well."
 
 Eden's gaze went to the map. "Or no one was meant to see it as a crime," he said. Lysette hated that he was useful.
 
-"Observation only," she said. "We leave after second period. We stay together. We ask questions. We do not touch evidence unless a life is in danger. If anything looks wrong, we step back and call patrol."
+"Observation only," she said. "We leave after second period, stay together, and ask questions. We do not touch evidence unless a life is in danger, and if anything looks wrong, we step back and call patrol."
 
 She looked at Eden when she said the last part. He nodded once. "Sure," he said.
 
@@ -134,7 +134,7 @@ That was worse than *understood*. The morning classes dragged. Aevum doctrine an
 
 Today the instructor's voice sounded far away. Aevaseed theory, mana flow, aura control, public-safe examples. No old names that made people flinch. No stories that made the city look thinner than it wanted to be.
 
-Lysette took notes anyway. *Mana external. Aura internal. Aevaseed is the root. Control before force.* She had written the same words since year three.
+Lysette took notes anyway, writing the same words she had written since year three: *Mana external, aura internal; Aevaseed is the root, and control before force.*
 
 Across the room, Eden sat by the window with his chin on his hand. He looked half-asleep. His pen moved when no one expected it to. When the instructor asked what made a bad field decision worse, Eden answered without looking up.
 
@@ -150,7 +150,7 @@ The guard snorted and waved them through. North Lantern was busier by day. Tram 
 
 The lantern shop sat between a watch repair stall and a closed tea house. Its front window was dark. A hand-painted sign hung crooked on the door: **IVEN LAMPS & REPAIR**.
 
-Lysette stopped the group across the street. "Remember," she said. "Observation." Piers nodded gravely. "I am observing with all my strength."
+Lysette stopped the group across the street. "Remember," she said, "observation." Piers nodded gravely and answered, "I am observing with all my strength."
 
 "Observe quietly," Mira said. They crossed. Up close, the shop looked ordinary.
 
@@ -158,11 +158,11 @@ Too ordinary. The front step had been swept. The window had no break. The lock w
 
 "There's dust," she said. "But not much. Someone wiped the counter." Rowan frowned. "A lamp shop should be dusty." Felix crouched near the step. "And this should be messier. If she closed in a hurry, there'd be something dropped. If she left normal, there'd be a sign."
 
-Eden stood slightly apart, looking not at the door but at the street. Lysette noticed. "What?" she asked.
+Eden stood slightly apart, looking not at the door but at the street, and Lysette noticed. "What?" she asked.
 
 He tilted his head toward the tram line. "People look at shops. They don't look at where the shop worker would throw trash." Piers blinked. "That's because trash is not inspirational." Eden ignored him and walked to the narrow alley beside the tea house.
 
-Lysette followed. "Eden." "Observation," he said. The alley smelled of old tea leaves and damp brick. A drain ran along one wall. At the end sat two bins and a stack of broken crates.
+Lysette followed and called his name, but he only answered, "Observation." The alley smelled of old tea leaves and damp brick, with a drain running along one wall and two bins beside a stack of broken crates at the end.
 
 Eden stopped. Lysette saw it a second later. A dark smear on the crate edge.
 
@@ -170,7 +170,7 @@ Not much. Enough. Clara came in behind them and sucked in a breath. "Is that blo
 
 "Maybe rust," Felix said, but he did not sound convinced. Mira crouched, eyes sharp. "Rust doesn't splash." Lysette's pulse picked up.
 
-She held up a hand. "Nobody touch." Eden had already stopped moving. His hands were in his pockets. Still. Controlled. He looked at the smear, then at the wall above it.
+She held up a hand and said, "Nobody touch." Eden had already stopped moving, his hands in his pockets, still and controlled as he looked at the smear, then at the wall above it.
 
 "There's a mark," he said. Lysette followed his gaze. On the brick, faint under the grime, someone had scratched three short lines and a hooked curve.
 
@@ -178,11 +178,11 @@ The same pattern language as the route paper. Not a word. A direction.
 
 Lysette felt the cold again. This was not a missing shop girl who forgot to open her door. This was a route.
 
-Piers bumped into Tomas behind them. "What are we looking at? Is it a code? I love codes. I am bad at codes." "You're bad at standing," Tomas whispered. Lysette stepped back into the street and pulled the radio from her belt.
+Piers bumped into Tomas behind them. "What are we looking at, is it a code? I love codes, but I am bad at codes." "You're bad at standing," Tomas whispered. Lysette stepped back into the street and pulled the radio from her belt.
 
-She kept her voice steady. "North Lantern desk, this is school observer. We have possible sign of struggle at Sera's shop. Exterior only. Requesting patrol." The radio crackled.
+She kept her voice steady. "North Lantern desk, this is school observer. We have possible sign of struggle at Sera's shop, exterior only, requesting patrol." The radio crackled.
 
-Then the bored officer answered. "Stay clear. Unit will pass when available." When available.
+Then the bored officer answered, "Stay clear, a unit will pass when available." When available.
 
 Lysette looked at the dark shop window. Somewhere behind that glass, a girl had closed up her lamps and not come home. Lysette had followed procedure.
 

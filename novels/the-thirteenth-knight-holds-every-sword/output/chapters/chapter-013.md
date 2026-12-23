@@ -52,7 +52,7 @@ Eden walked over. Lysette hissed, "Eden—" "Question," he said.
 
 He stopped a polite distance from the mother and held up the toy. "Is this yours?" The boy's face lit through tears. "My trolley!"
 
-The mother exhaled. "Oh, thank the saints. Where did you find it?" "By the drain," Eden said as he handed it over. The boy grabbed it like treasure.
+The mother exhaled and said, "Oh, thank the saints, where did you find it?" "By the drain," Eden said as he handed it over. The boy grabbed it like treasure.
 
 The mother smiled. "Thank you, student." Eden nodded, though he should have walked back.
 
@@ -60,7 +60,7 @@ Instead he asked, "Did you come by this street monday night, 10 Nov?" The mother
 
 Lysette came up beside him, silent now. Eden kept his voice easy and asked, "Did you see anyone?" The mother hesitated.
 
-"Just the worker," she said. "Miss Iven. She was locking up. And... a man across the street." Lysette's pen came out. "A man?" "I thought he was waiting for the tram," the mother said. "Dark coat, hood. He had one of those little item vault cards on a chain. He kept touching it."
+"Just the worker," she said. "Miss Iven was locking up, and... a man across the street." Lysette's pen came out. "A man?" "I thought he was waiting for the tram," the mother said. "Dark coat, hood. He had one of those little item vault cards on a chain. He kept touching it."
 
 Eden's eyes narrowed. An item vault card on a chain was common. Half the city wore one that way. It was still a detail.
 
@@ -106,7 +106,7 @@ Felix gave her a look while Mira mouthed, *just in case*. The door above them op
 
 A man came out fast. He was thin, in a dock worker's coat, face slick with sweat. He saw them and froze for one bad second. Then he ran.
 
-Down the stairs. Straight at them. "Stop!" Felix shouted.
+Down the stairs and straight at them. "Stop!" Felix shouted.
 
 The man did not stop. He jumped the last four steps. Felix moved to block.
 
@@ -114,7 +114,7 @@ The man slammed into him shoulder-first. Felix hit the brick wall hard, breath b
 
 The man kicked wild and caught her in the thigh. Mira went down with a curse. Eden stepped in.
 
-No blade. No big move. No spectacle. He shifted his weight, let the man's momentum pass his center, caught the coat at the shoulder and elbow, and turned. The man hit the alley floor on his back.
+No blade, no big move, no spectacle. He shifted his weight, let the man's momentum pass his center, caught the coat at the shoulder and elbow, and turned. The man hit the alley floor on his back.
 
 The impact knocked a gasp out of him. He still had fight. He twisted, pulled a short knife from his sleeve, and slashed up.
 
@@ -138,7 +138,7 @@ The man slipped. Felix tackled him from the side. They went down hard.
 
 The man punched Felix in the ribs. Felix grunted and still held on. Eden dropped to one knee, pinned the man's shoulder, and pressed his forearm across the collarbone. Enough pressure to stop movement. Not enough to crush.
 
-"Stay down," Eden said. The man bucked once. Twice.
+"Stay down," Eden said. The man bucked once, then twice.
 
 Then he went still, chest heaving. Mira kicked the broken bottle farther away. Felix rolled off and sat up, one hand on his ribs. "I hate stairs."
 
@@ -154,35 +154,35 @@ It was a thin, ugly sound. "Too late," he said. Eden felt the words land wrong.
 
 "It said close the lamp," he whispered. "It said make her quiet. It said no one would remember." Clara went still. Sera.
 
-Lysette crouched. "Who said that?" The man blinked. His grin twitched.
+Lysette crouched and asked, "Who said that?" The man blinked, and his grin twitched.
 
 "I don't..." He swallowed. "I don't know." Eden pressed a little harder on his shoulder. "You know." The man's eyes darted around the alley, to the dead lamp, to the oil, to the sky.
 
 "I met him by the depot road," he said quickly. "Paid in coin. Said take the back room and watch the shop. Said if students came, run. Said if patrol came, run. Said if the hooded one came..."
 
-He stopped. Lysette leaned in. "Said what?" The man licked his lips.
+He stopped as Lysette leaned in and asked, "Said what?" The man licked his lips.
 
-Fear moved over his face. "Said run faster," he whispered. Eden's blood cooled.
+Fear moved over his face. "Said run faster," he whispered, and Eden's blood cooled.
 
-The hooded one. It could mean anything. A rumor. A story. A drunk fear. It could also mean him.
+The hooded one. It could mean anything: a rumor, a story, a drunk fear. It could also mean him.
 
 Lysette's gaze flicked to Eden. Just for a second. Then she looked back at the man.
 
-Rowan pulled rope from his pack. "Tie him?" "Yes," Lysette said. "Clara, check Felix and Mira." Clara was already moving. "Felix, breathe slow. Mira, let me see your leg."
+Rowan pulled rope from his pack. "Tie him?" "Yes," Lysette said, "and Clara, check Felix and Mira." Clara was already moving. "Felix, breathe slow. Mira, let me see your leg."
 
 "I'm fine," Mira said. "You're limping angrily," Clara said. "That's still limping." Piers and Tomas arrived at the alley mouth, out of breath.
 
 Piers saw the oil, the tied man, and Eden's soaked collar. He put both hands on his head. "We missed everything," he said.
 
-Tomas looked relieved and disappointed at once. Lysette pulled out her radio. "North Lantern desk," she said. "Hallowcrest observer. We have a suspect in custody behind Iven Lamps & Repair. Attempted assault. Oil hazard. Request immediate patrol."
+Tomas looked relieved and disappointed at once. Lysette pulled out her radio. "North Lantern desk," she said. "Hallowcrest observer with a suspect in custody behind Iven Lamps & Repair. Attempted assault, oil hazard, requesting immediate patrol."
 
 This time the answer came faster. Eden eased his weight back but kept close. The man looked up at him.
 
 For a moment his expression changed. Not fear. Recognition.
 
-Then confusion washed it away. "You..." the man murmured. Eden's heart thudded once.
+Then confusion washed it away as the man murmured, "You..." Eden's heart thudded once.
 
-Lysette heard it too. "What?" The man blinked hard. "Nothing," he said. "I thought... nothing."
+Lysette heard it too. "What?" she asked, but the man only blinked hard. "Nothing," he said, "I thought... nothing."
 
 He looked at Eden's face like it was a word on the tip of his tongue. Then the memory slipped. His shoulders sagged.
 
@@ -194,12 +194,12 @@ It did not take the words. *It said close the lamp. It said make her quiet. It s
 
 A route had touched this place. Sera Iven had been here. And someone had wanted the shop to look empty long after it stopped being safe.
 
-Lysette closed her notebook. "Back to Hallowcrest," she said. Her voice was calm.
+Lysette closed her notebook and said, "Back to Hallowcrest." Her voice was calm.
 
 Her eyes were not.
 
 As they walked to the tram stop, Eden felt the oil drying stiff in his collar. His shoulder ached where the wall had nearly taken him. The mana he had used was small, but the day had taken more than mana.
 
-Behind him, North Lantern kept moving. A bus passed. A bell rang. Someone laughed. The city did normal very well.
+Behind him, North Lantern kept moving. A bus passed, a bell rang, and someone laughed while the city did normal very well.
 
 Eden kept Sera Iven's stopped clock in his mind. 9:17. A time someone had left behind.

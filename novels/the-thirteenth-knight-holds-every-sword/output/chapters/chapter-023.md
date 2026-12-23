@@ -122,9 +122,9 @@ The witness from the clinic was Rhea's sister. She had a name.
 
 Leni. The woman today had asked for Leni. Clara's skin went cold.
 
-"Rowan," she said. He stood immediately. Clara showed him the name.
+"Rowan," she said, and he stood immediately while Clara showed him the name.
 
-Rowan's face hardened. "That's not coincidence." "No," I said.
+Rowan's face hardened as he said, "That's not coincidence." "No," I said.
 
 Mira's voice was flat. "The thing is using names now. Real ones." The clinic room suddenly felt too small. Clara thought of every patient she had touched today.
 
@@ -140,15 +140,15 @@ Rowan looked between them. "I'll carry the files." Clara pointed at his leg and 
 
 "It is today." Piers came back in with three cups and no tray. He dropped one.
 
-It bounced. He caught it on the second bounce and looked shocked by his own success. "See?" he said. "I am helping."
+It bounced, but he caught it on the second bounce and looked shocked by his own success. "See?" he said, "I am helping."
 
-Mira said, "The floor helped." Tomas followed with a stack of clean cloths. "I found these." Clara took them. "Thank you."
+Mira said, "The floor helped." Tomas followed with a stack of clean cloths. "I found these." Clara took them and said, "Thank you."
 
-He smiled, proud. The little things. A cup. A cloth. A stool.
+He smiled, proud of the little things: a cup, a cloth, a stool.
 
 A wall of small kindnesses against something that wanted people to forget each other. A child coughed in the waiting area. A nurse called for clean water. Normal sounds. Clara looked at the red bead drawing.
 
-A little detail. A hook. A stolen thing.
+A little detail, a hook, a stolen thing.
 
 She pressed the folder to her chest. "I'm going to find where they went," she said. Rowan nodded. "We'll go with you."
 
@@ -164,7 +164,7 @@ The laugh was small and tired, but it was real. Rowan smiled like he'd won somet
 
 The panic smell was still in the room. But so was this. People staying.
 
-She could work with that. They worked until the clinic lamps dimmed for evening. Mira built the list on the back desk. Names in one column. District in another. Missing word. Heard voice. Seen face.
+She could work with that. They worked until the clinic lamps dimmed for evening. Mira built the list on the back desk. Names in one column, district in another, missing word, heard voice, seen face.
 
 The page filled too fast. "Cross out duplicates," Clara said. "There are no duplicates," Mira replied.
 
@@ -172,19 +172,19 @@ That was the answer Clara feared. Different people. Different districts.
 
 Same holes. Mira tapped her pencil against the desk. "Look. South Weir, canal road, tram edge. All near water or underpasses. All heard a voice before they forgot." Clara leaned over the list.
 
-"Voice first," she said. "Voice first," Mira agreed. A hook through the ear.
+"Voice first," she said, and Mira agreed, "Voice first." A hook through the ear.
 
-Then the face. Then the name. Clara felt sick.
+Then the face, then the name. Clara felt sick.
 
 She made herself keep writing. If they could name the pattern, they could warn people. If they could warn people, maybe someone would get to keep a sister.
 
 She thought of Rhea's red bead. Small proof. She added a column.
 
-*Object remembered.* The first row was empty. The second.
+*Object remembered.* The first row was empty, and the second was too.
 
 The third. On the fourth she wrote: *red bead*. Her hand stopped.
 
-The room seemed to tilt. "Clara?" Mira asked. Clara swallowed.
+The room seemed to tilt when Mira asked, "Clara?" Clara swallowed.
 
 "I know this one," she said. She told Mira about Rhea. Mira went very still.
 
@@ -210,9 +210,9 @@ His face gave away almost nothing. Almost. "South Weir again," he said.
 
 Eden stepped aside to let her in. Lysette looked exhausted too. Her bandaged arm was hidden under her sleeve, but Clara saw the way she held it. "You're overdue for a dressing change," Clara said.
 
-Lysette opened her mouth. "No," Clara added. Lysette shut her mouth.
+Lysette opened her mouth, but Clara added, "No," and Lysette shut her mouth.
 
-Piers whispered to Tomas, "She can do that to supervisors." Tomas looked awed. Clara pointed at a chair. "Sit."
+Piers whispered to Tomas, "She can do that to supervisors." Tomas looked awed. Clara pointed at a chair and said, "Sit."
 
 Lysette sat. Clara changed the dressing. The cut was clean but angry. She cleaned it, wrapped it, and tied the knot. Lysette watched her hands.
 

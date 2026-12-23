@@ -22,9 +22,9 @@ Felix was somewhere else. His warning from the lane stayed with Eden anyway: *wa
 
 Nerrin was by the fruit crates, counting sacks with a pencil stub. Lysette showed her badge. "We are asking about Sunday night. The exchange runner." Nerrin looked around before answering and said, "I already told patrol."
 
-"Tell us badly," Eden said. Lysette gave him a look. Nerrin swallowed. "There was a man by the lamp post. Corby. He was waiting for someone. I thought it was a delivery. Then the lamp went out."
+"Tell us badly," Eden said. Lysette gave him a look as Nerrin swallowed. "There was a man by the lamp post. Corby. He was waiting for someone. I thought it was a delivery, and then the lamp went out."
 
-"A mana lamp?" Lysette asked. Nerrin nodded. "It flickered. Went dark. Came back. When it came back, the person with Corby looked wrong." Eden's hand tightened around the route slip.
+"A mana lamp?" Lysette asked. Nerrin nodded. "It flickered, went dark, came back. When it came back, the person with Corby looked wrong." Eden's hand tightened around the route slip.
 
 "Wrong how?" Lysette asked. Nerrin's eyes moved to the market lane. "Like the face changed after the light came back. I thought I was tired. I told myself I was tired." The cold under Eden's ribs deepened.
 
@@ -40,7 +40,7 @@ Lysette's voice cut clean: "Squad, move. Civilians first, no hero charges." The 
 
 Rowan moved before anyone else. He ran into the flow and dropped his shield low to block the rush. The crowd hit the shield and split around it. Rowan planted his feet and held, turning his shoulder so the child had a space behind him.
 
-"Here!" he shouted. Clara slid in behind the shield, grabbed the child by the coat, and pulled the small body into her arms. The child cried once, hard and alive. "Got you," Clara said. "Look at me. Breathe."
+"Here!" he shouted. Clara slid in behind the shield, grabbed the child by the coat, and pulled the small body into her arms. The child cried once, hard and alive. "Got you," Clara said. "Look at me and breathe."
 
 A gang man came through the broken stall with the chain. Rowan met him.
 
@@ -80,7 +80,7 @@ But the market did not settle, because more shouting came from the north road. N
 
 A second group of Ember terrorist men was coming down the road, six at least, pushing through civilians as city patrol tried to form a line. This was not a chase anymore. It was a street break.
 
-"War-scale," Mira said, pale. "Small," Lysette snapped. "Small but real. Rowan, shield wall. Tomas, get the side street clear. Piers, with him. Clara, pull the wounded behind the bread stall." Eden saw the shape of it at once. Not a duel. A moving crush.
+"War-scale," Mira said, pale. "Small," Lysette snapped. "Small but real. Rowan, shield wall. Tomas, get the side street clear. Piers, with him. Clara, pull the wounded behind the bread stall." Eden saw the shape of it at once. No duel, just a moving crush.
 
 "Evac first," he said. Lysette nodded. "Evac first." Rowan planted himself at the mouth of the bread lane with Mira beside him. The shield took the first impact as fleeing civilians poured through behind them. Rowan braced, boots grinding against stone.
 
@@ -108,7 +108,7 @@ He slammed the shield into the chain man's chest, drove him off balance, and hoo
 
 "That was useful," Tomas said, ducking. "It was moral support!" Piers shouted. Mira kicked the runner's knife away and pointed at the side street. "Less support, more moving!"
 
-Clara pulled a limping vendor behind the bread stall and tied a cloth around his hand. "Press here," she told him. "Do not be brave." The vendor nodded, shaking. Lysette moved through the edge of the chaos with her notebook still in her coat and her voice doing the work her hands could not. She pointed patrol to gaps, called out runners, and kept the evac lane from closing.
+Clara pulled a limping vendor behind the bread stall and tied a cloth around his hand. "Press here," she told him. "Do not be brave." The vendor nodded, shaking, as Lysette moved through the edge of the chaos with her notebook still in her coat and her voice doing the work her hands could not. She pointed patrol to gaps, called out runners, and kept the evac lane from closing.
 
 "Left side. Two children. Cart now." The patrol officer finally understood. He shoved his baton line left and opened the lane. Rowan held the bread lane until the last child ran through.
 

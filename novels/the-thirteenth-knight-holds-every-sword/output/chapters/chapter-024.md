@@ -2,7 +2,7 @@
 
 Rain came back on Thursday night, thin and mean. Eden Wren stood under the tram overpass with Squad Nine and listened to water hit iron. South Weir was darker after rain. The mana lamps threw broken light over wet stone. The channel below the gate moved fast and black. Every sound echoed twice.
 
-Lysette checked the time. "Patrol window is twenty minutes," she said. "They watch the upper road. We watch the lower gate. No one goes inside." Mira muttered, "Everyone says that before going inside."
+Lysette checked the time. "Patrol window is twenty minutes," she said. "They watch the upper road. We watch the lower gate, and no one goes inside." Mira muttered, "Everyone says that before going inside."
 
 "Not tonight," Lysette said. Eden hoped that was true. He stood one step behind the group, close enough to hear, far enough to move.
 
@@ -30,7 +30,7 @@ Mira looked at the dark yard. "Bad reasons." Eden watched the water.
 
 The river had a voice here. Not words. Just movement. It made it easy to hide other sounds. He let his aura sit low in his body. Mana ready, not burning. In a wet yard with civilians, one wild burst could kill the wrong person.
 
-Lysette looked over the group. "Remember," she said. "We are not heroes tonight. We are eyes. If it turns bad, we protect, we report, we survive." Rowan nodded. "Survive is good."
+Lysette looked over the group. "Remember," she said. "We are not heroes tonight, we are eyes. If it turns bad, we protect, we report, we survive." Rowan nodded. "Survive is good."
 
 Piers gave a weak thumbs up. Clara's voice was calm. "If anyone gets hurt, call my name. Don't be brave and quiet." She looked at Eden when she said it.
 
@@ -38,7 +38,7 @@ He gave a small nod. The squad moved. They went down the service walk.
 
 The gate loomed ahead, wet iron and old teeth. The scratches on the lock looked darker in rain. Eden scanned the yard: crates, crane, channel, walkway, doorway.
 
-Too many shadows. "Something's wrong," he said. Lysette looked at him. "What?"
+Too many shadows. "Something's wrong," he said as Lysette looked at him. "What?"
 
 "No night worker," he said. "No lamp. No maintenance trolley. But the chain is wet above the waterline." Mira cursed softly. "It moved." A scream cut through the rain.
 
@@ -46,7 +46,7 @@ From the lower walkway. A dock worker stumbled into the yard, slipping on wet st
 
 Not smugglers. Masks. Pale borrowed faces over dark coats. Too smooth. Too still.
 
-The dock worker fell. The first shape lunged. "Contact!" Lysette shouted.
+The dock worker fell as the first shape lunged. "Contact!" Lysette shouted.
 
 The yard exploded into movement. Rowan slammed his shield into the first attacker before the claws reached the dock worker. Metal hit flesh and the thing shrieked in a voice that sounded like an old man and a child at once.
 

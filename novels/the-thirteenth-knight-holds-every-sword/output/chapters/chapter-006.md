@@ -8,7 +8,7 @@ The place had the smell of wet cardboard, machine oil, and old rope. Crates were
 
 Eden hated the flicker. Flicker meant shadow. Shadow meant room for a face to change. Eden Wren crouched behind a delivery truck with Lysette Hollen beside him.
 
-Felix had marked the place on a scrap map before they left. *Drop route. Crates moved after dark. No office stamp.* It was the kind of place where a missing route slip could feel at home.
+Felix had marked the place on a scrap map before they left. *Drop route, crates moved after dark, no office stamp.* It was the kind of place where a missing route slip could feel at home.
 
 "Two exits," Lysette whispered. "Gate and side alley." She touched the small Item Vault Card at her belt, a habit before bad work. "I see three," Eden said. "Where?"
 
@@ -36,9 +36,9 @@ Not fully. Just enough. The smile held while the eyes did not. The mouth moved a
 
 Eden knew because she stopped breathing for one count. "That is not a dock worker," she whispered. "No."
 
-The man with the trolley looked around the yard. "You said no students," he said. The woman's smile stayed. "I said no one important." Lysette's jaw tightened.
+The man with the trolley looked around the yard. "You said no students," he said. The woman's smile stayed. "I said no one important," and Lysette's jaw tightened.
 
-Eden touched the folded lance at his side. Not the real one. A plain steel practice shaft, legal, dull, and better than nothing. Lysette looked at him. "We take the paper." "And if she runs?"
+Eden touched the folded lance at his side. Not the real one. A plain steel practice shaft, legal, dull, and better than nothing. Lysette looked at him and asked, "We take the paper? And if she runs?"
 
 "Then we learn where." She stood. The movement was clean and sudden. No hesitation, no speech.
 
@@ -94,7 +94,7 @@ Ash-cold. The same wrongness as the alley. The same wrongness as the card. Lyset
 
 The woman flinched. That was enough. Eden yanked the shaft free and drove the butt into her throat.
 
-Lysette circled left. "Keep her off the alley!" she shouted. Mira's voice came from the street side. "Alley blocked!"
+Lysette circled left and shouted, "Keep her off the alley!" From the street side Mira's voice came back: "Alley blocked!"
 
 Piers and Tomas burst in from the other end, too late and too loud. "Which one?" Piers yelled. "The one with the wrong face!" Tomas shouted.
 
@@ -116,7 +116,7 @@ She looked at Eden, not Lysette.
 
 She hit the side alley at full speed. Mira tried to block her. The woman dropped low, slid under Mira's arm, and vanished into the dark between buildings. Piers threw the crate hook too late.
 
-It clanged against the wall. "Sorry!" he said. Mira stared at him and asked, "Why do you still have that?"
+It clanged against the wall. "Sorry!" he said, while Mira stared at him and asked, "Why do you still have that?"
 
 The yard went quiet except for rainwater dripping from the roof. Eden's shoulder throbbed where the woman had slammed him into the crate. He rolled it once and felt the pain answer. Not broken. Not good.
 
@@ -124,7 +124,7 @@ Lysette checked the yard with quick, practical glances: gate, office door, alley
 
 "She looked at me." Lysette's eyes stayed on the alley. "I know." The two words were heavier than a question.
 
-Piers picked up the dropped crate hook and then thought better of it when Mira looked at him. Tomas pointed at the black blood trail. "Is that... normal?" "No," Lysette said. "Do not touch it."
+Piers picked up the dropped crate hook and then thought better of it when Mira looked at him. Tomas pointed at the black blood trail. "Is that... normal?" "No," Lysette said, "do not touch it."
 
 "Was not planning to," Tomas said quickly. Lysette lowered her gun slowly. Eden stood with the practice shaft in his hands, breathing hard, heart pounding against bruised ribs.
 
@@ -144,7 +144,7 @@ Lysette's expression hardened, but not against him. "Don't thank me. Next time, 
 
 Mira came back from the alley, angry and breathless. "She's gone." Tomas bent over, hands on knees. "I ran very fast." "You ran very loud," Piers said.
 
-Lysette folded the route sketch into an evidence sleeve. "Back to campus," she said. "No one talks about this in the dorm halls." Eden looked once more at the dark alley where the woman had vanished.
+Lysette folded the route sketch into an evidence sleeve. "Back to campus," she said. "No one talks about this in the dorm halls." Eden gave the dark alley one last look.
 
 Lysette looked at the torn cloth on her shoulder and then at Eden's bruised hands. "We have the sketch," she said. "And we have us." The word sat strangely in the cold yard.
 

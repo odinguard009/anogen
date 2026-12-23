@@ -8,7 +8,7 @@ I kept my back to a brick wall and watched the mouth of the alley.
 
 Piers' route sketch had led us here: a line from the depot yard, through a service lane behind the tram stop, then into this narrow cut between a closed tea house and a linen store. On paper it looked simple. In the rain, with footsteps echoing off stone, every doorway looked like a place someone could borrow.
 
-Lysette stood under the lamp nearest the tram line, rain sliding off the edge of her patrol coat. She did not raise her voice because she did not need to. "Positions stay tight," she said into the mana radio clipped at her collar, then gave the orders in one breath: "Rowan, hold the street side. Mira, keep the tram stop clear. Tomas, cordon the back exit. Piers, with me. Felix, eyes up. Clara, stay mobile."
+Lysette stood under the lamp nearest the tram line, rain sliding off the edge of her patrol coat. She did not raise her voice because she did not need to. "Positions stay tight," she said into the mana radio clipped at her collar, then gave the orders in one breath: "Rowan hold the street side, Mira keep the tram stop clear, Tomas cordon the back exit, Piers with me, Felix eyes up, and Clara stay mobile."
 
 Rowan had his shield out from his Armor Vault Card, and Clara's med kit from her Item Vault Card hung under her coat. Felix checked the latch on his rifle case, the weapon he had drawn from his Weapon Vault Card before we moved.
 
@@ -46,7 +46,7 @@ Then the mouth smiled with teeth that sat wrong in the borrowed shape. The figur
 
 But the alley was already narrowing and the tram crowd was spilling toward the crossing, and if we lost him now we lost the only clean line we had. I ran.
 
-The back street behind North Lantern was a throat of wet brick, drainpipes, and hanging cables. Mana lamps were spaced farther apart here, so the light came in broken bands. My boots hit puddles. The figure ahead moved fast, not panicked, cutting left around a stack of linen bins.
+The back street behind North Lantern was a throat of wet brick and hanging cables. Mana lamps were spaced farther apart here, so the light came in broken bands. My boots hit puddles. The figure ahead moved fast, not panicked, cutting left around a stack of linen bins.
 
 I followed.
 
@@ -172,7 +172,7 @@ Piers was already flipping his ruined map, rain-soaked paper tearing at the fold
 
 "Block right!" Lysette ordered. Mira and Tomas were already moving. Mira shoved a laundry trolley into the right-hand cut. Tomas jammed a broom handle through its wheels and braced the trolley with the bench he'd dragged over.
 
-The trolley squealed, tilted, and somehow held. "Controlled!" Mira yelled. Piers stared at it. "I hate that this keeps working."
+The trolley squealed, tilted, and somehow held. "Controlled!" Mira yelled. Piers stared at it and said, "I hate that this keeps working."
 
 The borrowed-face man hit the trolley, bounced off, and went left. Toward the lamp depot road. Toward the darker stretch where the mana lamps thinned and the rain turned every light into a long smear.
 
@@ -192,7 +192,7 @@ Rowan leaned on his shield for a breath, then straightened when another shaken p
 
 We both knew what the route sketch had really pointed to. Not just a back street. A node.
 
-North Lantern's lights, the tram stop, the service stair, the lamp depot road gave him enough doors, enough noise, and enough faces to steal. "He was hurt," I said. Lysette nodded once. "So we can catch him."
+North Lantern's lights, the tram stop, the service stair, the lamp depot road gave him enough doors and enough noise to steal faces in. "He was hurt," I said. Lysette nodded once and said, "So we can catch him."
 
 The rain kept falling, washing blood into the drain grates. My body felt hollowed out, heavy and thin at the same time. I stayed on my feet because Clara's wrap held and because Lysette was still standing.
 

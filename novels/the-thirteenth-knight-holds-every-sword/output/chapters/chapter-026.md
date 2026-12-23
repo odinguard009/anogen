@@ -18,19 +18,19 @@ She gave him a look. "Six," he admitted. Clara wrapped the leg again and tied it
 
 "I don't do solo heroics." "You do solo furniture." "That chair was weak."
 
-A knock came at the infirmary door. Mira stepped in with a folder. "Good, you're both here. Warehouse lane behind South Weir. Patrol found movement. Lysette wants eyes on evac route in case civilians get caught."
+A knock came at the infirmary door. Mira stepped in with a folder. "Good, you're both here. Warehouse lane behind South Weir, patrol found movement. Lysette wants eyes on evac route in case civilians get caught."
 
-Clara stood. "Civilians?" "Market workers. It's delivery day." Rowan was on his feet before he thought.
+Clara was on her feet at once. "Civilians?" "Market workers, and it's delivery day." Rowan was on his feet before he thought.
 
-Clara caught his arm. "No," she said. "People," he said.
+Clara caught his arm before he could move. "No," she said. "People," he said.
 
 She looked at him. The argument lasted one second, then she exhaled hard. "I come with you. You do not run."
 
-"I can jog sadly." "Rowan." "Walk fast. I can walk fast."
+"I can jog sadly," he said. "Walk fast. I can walk fast."
 
 Mira muttered, "This is why I work with maps." At the gate they signed out. The guard saw Rowan's limp and opened his mouth. "Observation," Clara said first.
 
-The guard closed his mouth. Mira showed the committee slip. The guard sighed. "Why is it always you people?"
+The guard closed his mouth as Mira showed the committee slip. He sighed. "Why is it always you people?"
 
 "Bad luck," Mira said. They met Felix and Tomas at the corner. Lysette and Eden were already at the weir road with patrol liaison. Piers had been sent to the committee office to copy reports, which meant he was both safe and offended.
 
@@ -38,11 +38,11 @@ Felix looked at Rowan's leg. "You're supposed to be in bed." "Bed was boring." "
 
 "Pain is loud." Tomas handed Rowan a wrapped bun. "Clara said eat." Rowan looked at Clara.
 
-Clara lifted her chin. "Medic order." He ate. The bun helped more than pride.
+Clara lifted her chin. "Medic order," she said. He ate, and the bun helped more than pride.
 
-The warehouse lane sat two streets above the lower gate. Long brick buildings. Loading doors. Crates stacked high. A mana truck idled at the end, engine humming. Workers were shouting. Not market shouting.
+The warehouse lane sat two streets above the lower gate. Long brick buildings, loading doors, and crates stacked high. A mana truck idled at the end, engine humming. Workers were shouting, not market shouting.
 
-Fear shouting. Mira pointed. "There." Three men with hammers and hooks were pushing through the lane. Behind them, two borrowed-face shapes moved low, wearing dock worker faces that did not fit.
+Fear shouting filled the lane as Mira pointed. "There." Three men with hammers and hooks were pushing through the lane. Behind them, two borrowed-face shapes moved low, wearing dock worker faces that did not fit.
 
 Civilians ran. A little girl tripped near a crate. Rowan moved.
 
@@ -52,37 +52,37 @@ Pain flared in his leg. He pushed aura into it and kept going. The lane smelled 
 
 Rowan jumped over the onions. A worker ran past him carrying a child. Another tripped.
 
-Rowan grabbed the man's coat and hauled him up without stopping. "Go!" he barked. The man went.
+Rowan grabbed the man's coat and hauled him up without stopping. "Go!" he barked, and the man went.
 
-Rowan's lungs burned. Good. Burning meant moving.
+Rowan's lungs burned. Good, because burning meant moving.
 
 The nearest hammer man saw the girl and raised his weapon. Rowan hit him with shoulder and shield. The impact threw the man into a stack of empty boxes.
 
-The girl screamed. Rowan dropped to one knee beside her. "Hey," he said, trying to make his big voice small. "I'm here. Bad day. Very bad. Can you run?"
+The girl screamed. Rowan dropped to one knee beside her. "Hey," he said, trying to make his big voice small. "I'm here. It's a bad day, but can you run?"
 
-The girl stared at his shield. Then at his face. She nodded.
+The girl stared at his shield, then at his face. She nodded.
 
-Clara arrived and scooped the girl up. "Go!" Clara told a warehouse woman. "Take her!" The woman grabbed the child and ran.
+Clara arrived and scooped the girl up. "Go, take her!" Clara told a warehouse woman, and the woman grabbed the child and ran.
 
 Mira pulled Tomas behind a crate. Felix took position at the corner and fired a warning shot into the wall. The mana crack echoed down the lane.
 
-The smugglers flinched. The borrowed faces did not. One turned toward Rowan.
+The smugglers flinched, but the borrowed faces did not. One turned toward Rowan.
 
-Its face was a young man he had never seen. Then the face changed. It became Piers.
+Its face was a young man he had never seen. Then the face changed, and it became Piers.
 
-Rowan froze. Piers's voice came out. "Rowan, help me."
+Rowan froze as Piers's voice came out. "Rowan, help me."
 
-The hammer man on the ground swung at Rowan's leg. Pain exploded. Rowan fell.
+The hammer man on the ground swung at Rowan's leg. Pain exploded, and Rowan fell.
 
-The fake Piers lunged. Clara shouted. Rowan rolled and got his shield up.
+The fake Piers lunged as Clara shouted. Rowan rolled and got his shield up.
 
-Claws scraped metal. The fake Piers smiled. "Wrong one," it said.
+Claws scraped metal as the fake Piers smiled. "Wrong one," it said.
 
-Mira threw a chalk marker into its face. White dust burst. The thing recoiled.
+Mira threw a chalk marker into its face. White dust burst, and the thing recoiled.
 
-Felix shot its shoulder. It stumbled. Rowan forced himself up.
+Felix shot its shoulder, and it stumbled. Rowan forced himself up.
 
-His leg screamed. He stood anyway. "Clara, Mira, Tomas," he said. "Get the workers out. That side lane."
+His leg screamed, but he stood anyway. "Clara, Mira, Tomas," he said. "Get the workers out, that side lane."
 
 Mira looked at the two borrowed faces. "And you?" "I'll hold." "That is a stupid sentence," Mira said.
 
@@ -92,131 +92,131 @@ Her eyes were scared and angry. "Come back," she said. He nodded.
 
 "I will." He turned before he could make it a promise he couldn't keep. The lane narrowed between two warehouse walls. Good.
 
-Narrow meant one wall could matter. Rowan planted his feet. Aevaseed awake. Mana low. Aura tight.
+Narrow meant one wall could matter. Rowan planted his feet. Aevaseed awake, mana low, aura tight.
 
-He tapped the Armor Vault Card again and felt the shield lock to his arm. The first borrowed face came. It hit the shield hard.
+He tapped the Armor Vault Card again and felt the shield lock to his arm. The first borrowed face came and hit the shield hard.
 
-Rowan slid back one inch. He did not fall. The second came from the side.
+Rowan slid back one inch, but he did not fall. The second came from the side.
 
-Rowan swung the shield edge. It caught the thing in the ribs. It hissed.
+Rowan swung the shield edge and caught the thing in the ribs. It hissed.
 
-A smuggler rushed behind it with a hook. Rowan kicked a crate into his path. The man tripped.
+A smuggler rushed behind it with a hook. Rowan kicked a crate into his path, and the man tripped.
 
-Rowan stomped his hook hand. The hook skidded away. The borrowed face clawed over the crate.
+Rowan stomped his hook hand. The hook skidded away as the borrowed face clawed over the crate.
 
-Rowan met it. The fight became close and ugly. No room for heroics.
+Rowan met it, and the fight became close and ugly. No room for heroics.
 
-Just weight and breath and pain. Claw. Shield.
+Just weight and breath and pain. Claw, then shield.
 
-Step. Shove. A crate splintered beside his head.
+Step, then shove. A crate splintered beside his head.
 
-He smelled rot and river water. The borrowed face on his left hissed with a woman's voice. The one on his right used Piers's again.
+He smelled rot and river water. The borrowed face on his left hissed with a woman's voice, while the one on his right used Piers's again.
 
-"Help me, Rowan." Rowan's chest hurt. He knew it wasn't Piers.
+"Help me, Rowan." Rowan's chest hurt, but he knew it wasn't Piers.
 
-The voice still found a hook. He answered with his shield. The impact numbed his arm.
+The voice still found a hook. He answered with his shield, and the impact numbed his arm.
 
-He stepped in. A hammer came for his ribs. He turned.
+He stepped in as a hammer came for his ribs. He turned.
 
-The hammer glanced off the shield edge. He punched the man holding it. His knuckles split.
+The hammer glanced off the shield edge. He punched the man holding it, and his knuckles split.
 
-He didn't care. Another worker screamed down the lane. Rowan risked one glance.
+He didn't care. Another worker screamed down the lane, and Rowan risked one glance.
 
-Mira was dragging a man by the collar. Clara had the girl bundled in one arm and was still shouting orders. Tomas was holding the side door open with his whole body. Good. Still moving.
+Mira was dragging a man by the collar. Clara had the girl bundled in one arm and was still shouting orders. Tomas was holding the side door open with his whole body. Good, they were still moving.
 
-A claw raked Rowan's shoulder plate. He dropped low. The borrowed face overreached.
+A claw raked Rowan's shoulder plate. He dropped low, and the borrowed face overreached.
 
-Rowan drove up and threw it into the wall. The wall shook. The thing slid down.
+Rowan drove up and threw it into the wall. The wall shook, and the thing slid down.
 
-It got up. Of course it got up. Rowan's breath came ragged.
+It got up. Of course it got up, and Rowan's breath came ragged.
 
 His mana was draining fast now, every aura push taking more than it gave. He could feel the tremor in his hands. He made his hands stop.
 
-A shield that shook was still a shield. The hammer man came back with blood on his mouth. He swung.
+A shield that shook was still a shield. The hammer man came back with blood on his mouth and swung.
 
-Rowan blocked. The impact shook his arm. He headbutted the man.
+Rowan blocked, and the impact shook his arm. He headbutted the man.
 
-Both of them reeled. The borrowed face slashed Rowan's shoulder. Plate held.
+Both of them reeled. The borrowed face slashed Rowan's shoulder, but the plate held.
 
-The second claw caught his bad leg. Rowan roared. He slammed his shield down on the claw.
+The second claw caught his bad leg. Rowan roared and slammed his shield down on the claw.
 
-Bone cracked. The thing screamed in three voices. Rowan pushed aura into his leg.
+Bone cracked. The thing screamed in three voices as Rowan pushed aura into his leg.
 
 The cost hit. His vision went white at the edges. Too much.
 
-He pulled back. Not enough. He held.
+He pulled back, not enough, but he held.
 
-Behind him he heard Clara's voice. "Keep moving! This way!" Workers' feet.
+Behind him he heard Clara's voice. "Keep moving, this way!" Then came workers' feet.
 
-Crying. A child. Then quieter.
+Crying, a child, then quieter.
 
-Good. They were getting out. Rowan spat blood.
+Good, they were getting out. Rowan spat blood.
 
-"Just me," he told the monsters. The fake Piers smiled. "Rowan," it said again.
+"Just me," he told the monsters. The fake Piers smiled and said his name again.
 
-Rowan hit it in the face. "Don't," he said. The thing laughed.
+Rowan hit it in the face. "Don't," he said, as the thing laughed.
 
-The hammer man circled. Rowan backed one step to keep the lane. His bad leg buckled.
+The hammer man circled. Rowan backed one step to keep the lane, and his bad leg buckled.
 
-He dropped to one knee. The smuggler saw it. He charged.
+He dropped to one knee as the smuggler saw it and charged.
 
-Rowan waited. One breath. Two.
+Rowan waited. One breath, then two.
 
-Now. He drove the shield up. The rim caught the man under the chin.
+Now he drove the shield up. The rim caught the man under the chin.
 
-The smuggler dropped. The borrowed face leaped over him. Rowan raised the shield.
+The smuggler dropped. The borrowed face leaped over him as Rowan raised the shield.
 
-Claws hit. Weight hit. He went down.
+Claws hit, weight hit, and he went down.
 
-Stone slammed his back. The thing's face hung over him. Piers's face.
+Stone slammed his back. The thing's face hung over him, Piers's face.
 
-Wrong smile. "Hold," it mocked. Rowan grabbed its wrist.
+Wrong smile. "Hold," it mocked, as Rowan grabbed its wrist.
 
 His other hand found a broken chain on the ground. He wrapped it around the thing's neck and pulled. It clawed his chest plate.
 
-Sparks. Rowan pulled harder. His arms shook.
+Sparks flew as Rowan pulled harder. His arms shook.
 
-His leg was fire. His mana was almost gone. "Get," he growled, "off."
+His leg was fire, and his mana was almost gone. "Get," he growled, "off."
 
-A shot cracked. The borrowed face jerked. Felix.
+A shot cracked, and the borrowed face jerked. Felix.
 
-Another shot. The thing fell sideways. Rowan rolled away, gasping.
+Another shot, and the thing fell sideways. Rowan rolled away, gasping.
 
-Mira and Tomas ran in from the side lane. "Clear!" Mira shouted. "Workers are out!" Clara was right behind them.
+Mira and Tomas ran in from the side lane. "Clear, workers are out!" Mira shouted as Clara came in right behind them.
 
-She dropped beside Rowan. "You're alive," she said. "Mostly."
+She dropped beside Rowan. "You're alive," she said, and he managed, "Mostly."
 
 "You idiot." "Yeah." She pressed her hands to his leg.
 
-Warm mana flowed. Rowan closed his eyes. The pain eased.
+Warm mana flowed as Rowan closed his eyes. The pain eased.
 
 The world came back. Felix covered the lane. Mira kicked the smuggler's hammer away. Tomas stood over Rowan with a broken broom like it was a holy sword. Rowan laughed weakly.
 
 "Nice broom," he said. Tomas nodded seriously. "Thank you." Patrol arrived late.
 
-Of course. They took the smugglers. They found no borrowed-face bodies.
+Of course, they took the smugglers. They found no borrowed-face bodies.
 
 Only residue and claw marks. Lysette arrived with Eden and swore under her breath. Clara looked up at her. "He held the lane."
 
-Lysette looked at Rowan. Her expression softened one fraction. "Good wall," she said.
+Lysette looked at Rowan, her expression softening one fraction. "Good wall," she said.
 
-Rowan smiled. Then the little girl from earlier ran back through the crowd. Her mother tried to stop her.
+Rowan smiled. Then the little girl from earlier ran back through the crowd, though her mother tried to stop her.
 
 The girl ducked under and held out a wrapped bun. "For shield man," she said. Rowan took it with both hands.
 
 "Thank you," he said. The girl nodded and ran away. Rowan looked at the bun.
 
-His hands were shaking. He ate anyway. It was warm.
+His hands were shaking, but he ate anyway. It was warm.
 
 He looked at Clara. She was pretending not to cry. Rowan looked back at the lane.
 
 He would hold it again. Every time. On the way back, Clara made him sit in the back of a supply trolley.
 
-Rowan protested once. Clara said his name. He sat.
+Rowan protested once, but Clara said his name. He sat.
 
 Mira walked beside the trolley, writing. Felix watched the roofs. Tomas fell asleep sitting up with the broom. Eden came by and handed Rowan a water flask. "You held," Eden said.
 
-Rowan drank. "You shot." Eden shrugged. Rowan looked at him. "You always know where to be."
+Rowan drank. "You shot," he said, and Eden shrugged. Rowan looked at him. "You always know where to be."
 
 Eden's eyes went still for a moment. "Luck," he said. Rowan grunted.
 
@@ -228,7 +228,7 @@ Rowan leaned his head back and closed his eyes. His leg throbbed. His arms shook
 
 The kid's bun sat warm in his stomach. Worth it. When the trolley hit a bump, Clara steadied him without thinking.
 
-Rowan opened one eye. "Still here," he said. Clara looked at him.
+Rowan opened one eye. "Still here," he said, as Clara looked at him.
 
 "Good," she said. And for once, Rowan let himself rest while someone else kept watch. That night Rowan dreamed of the lane.
 
@@ -242,7 +242,7 @@ A mana lamp glowed low by the sink. Clara sat in the chair beside his cot. Not a
 
 She didn't ask what. She just poured water and handed it to him. He drank.
 
-His hand shook. Clara pretended not to see. "Thank you," he said.
+His hand shook, but Clara pretended not to see. "Thank you," he said.
 
 "For water?" "For staying." Clara looked down at her own bandaged fingers.
 
@@ -280,7 +280,7 @@ In the morning the infirmary smelled like porridge. Piers brought it. That expla
 
 Rowan sat up straighter. Need was good. Need meant he still had a job.
 
-He took the real porridge from Clara. "Where's Eden?" he asked. The room shifted.
+He took the real porridge from Clara. "Where's Eden?" he asked, and the room shifted.
 
 Lysette answered from the hall. "He's with Felix checking the chapel yard." Rowan frowned. Eden again.
 
@@ -304,6 +304,6 @@ Rowan looked at the chalk shield. "Sure," he said. Lysette's mouth tightened.
 
 They filed the note anyway. On the way out, Rowan touched the wall once. He remembered the weight.
 
-The fear. The girl running. He would come back.
+The fear, the girl running. He would come back.
 
 Not because the lane was clean. Because he knew what had been there.

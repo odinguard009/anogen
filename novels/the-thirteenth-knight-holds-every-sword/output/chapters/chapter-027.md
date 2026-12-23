@@ -4,7 +4,7 @@ The report office had no windows. Eden sat on a hard bench outside it and listen
 
 Lysette was inside with the sealed tag, the cloth sample, and three copies of last night's report. Felix sat beside Eden with [Nera]'s case at his feet. Mira paced. Clara had gone to check Rowan. Piers and Tomas were pretending not to eavesdrop from the end of the hall.
 
-They were eavesdropping. Eden looked at his hands. They were clean now.
+They were eavesdropping. Eden looked at his hands, and they were clean now.
 
 They had not been clean in the weir yard. He could still feel the borrowed face's cold wrist. He could still hear Lysette's voice coming from the water.
 
@@ -16,7 +16,7 @@ It was not a question. Eden looked at the opposite wall. "I went for air."
 
 "You're tired," he said. "So are you." Mira stopped pacing. "Both of you shut up. My head hurts."
 
-Piers leaned in from the hall. "Are they fighting quietly?" "Yes," Mira said. "Cool."
+Piers leaned in from the hall. "Are they fighting quietly?" "Yes," Mira said, "they are, but barely." "Cool," Piers whispered.
 
 Tomas pulled Piers back as the office door opened. Lysette came out.
 
@@ -26,9 +26,9 @@ Her face was controlled. That meant bad. "Patrol took the report," she said.
 
 "They'll increase watch on upper roads." "Upper roads," Felix repeated. Lysette's jaw tightened. "They don't have the people for below-gate patrol. Or the stomach."
 
-Eden stood. "The tag?" "Filed." "Filed where?"
+Eden stood and asked, "What about the tag?" "It was filed," she said. "Filed where?"
 
-"Records." Which meant a drawer. Which meant forgotten.
+"Records." Which meant a drawer, which meant forgotten.
 
 Lysette saw his expression. "I know," she said. The words were sharp, but not at him.
 
@@ -38,19 +38,19 @@ Everyone breathed out a little. Piers put a hand on his chest. "My heart did a t
 
 "Disgusting." Lysette gathered them into a tighter circle. "Officially, the case is under observation," she said. "Unofficially, we keep working."
 
-Mira lifted a folder. "I made a copy of the list before they took it." Lysette looked at her. Mira shrugged. "I tripped and copied it."
+Mira lifted a folder. "I made a copy of the list before they took it." Lysette looked at her, and Mira shrugged. "I tripped and copied it."
 
-Felix said, "She's learning." Lysette took the folder. "Good," she said.
+Felix said, "She's learning." Lysette took the folder and said, "Good."
 
 No lecture. Eden felt something ease in his chest. They were all getting used to bending rules.
 
-That should have worried him. It did. It also felt like survival.
+That should have worried him. It did, but it also felt like survival.
 
 The clerk called Lysette back in for signatures. She went. Mira sat down and opened the copied list.
 
-Sera Iven. Leni. Dock worker's brother.
+Sera Iven. Leni, and the dock worker's brother.
 
-Names. Districts. Last seen. Eden looked at Sera's name. He had heard her voice in the canal dark.
+Names, districts, last seen. Eden looked at Sera's name. He had heard her voice in the canal dark.
 
 He had seen a face like hers in the weir yard. He did not know if any part of her was still alive. The not knowing was a blade.
 
@@ -70,21 +70,21 @@ Lysette came out with a stamped copy. She looked tired enough to fall over. She 
 
 She handed the copy to Mira. "Put this somewhere safe." Mira tucked it into her coat.
 
-Lysette looked at Eden. "Walk with me," she said. Eden stood.
+Lysette looked at Eden. "Walk with me," she said, and Eden stood.
 
 Felix's eyes followed them. They walked to the end of the hall where the rain sound was louder. Lysette stopped.
 
 She didn't look at him at first. "When the thing used my voice," she said, "you moved before I did." Eden waited.
 
-"How?" she asked. There it was. No accusation.
+"How?" she asked. There it was, no accusation.
 
 Just the question. Eden chose his words. "I've heard mimic voices before," he said.
 
-"Where?" "Off grounds." "During what?"
+"Where?" "Off grounds," he said. "During what?"
 
 He looked at the wall. "During nights I shouldn't have been out." Lysette was quiet.
 
-The rain filled the space. "You're hiding something," she said. "Yes."
+The rain filled the space. "You're hiding something," she said, and he answered, "Yes."
 
 The honesty surprised both of them. Lysette looked at him now. Her eyes were sharp, but not cruel.
 
@@ -94,27 +94,27 @@ The honesty surprised both of them. Lysette looked at him now. Her eyes were sha
 
 Lysette exhaled. She looked older when she was tired. "Don't make me choose between trusting you and protecting them," she said.
 
-Eden's throat tightened. "I won't." Another lie.
+Eden's throat tightened as he said, "I won't." It was another lie.
 
 Or maybe a promise he would break himself to keep. Lysette nodded once. "Good."
 
 She turned back toward the others. Eden followed. Mira was showing Tomas how to fold the list so it fit inside a book. Piers was trying to balance a pen on his nose. Felix was asleep sitting up.
 
-Clara came back with tea. Normal. For now.
+Clara came back with tea. Normal, for now.
 
-Eden sat down. Lysette handed him a cup. Their fingers touched.
+Eden sat down as Lysette handed him a cup. Their fingers touched.
 
-Just for a second. She pulled back first. "Drink," she said.
+Just for a second. She pulled back first and said, "Drink."
 
-He did. The tea was bad. He drank it anyway.
+He did. The tea was bad, but he drank it anyway.
 
 Outside the office, rain kept falling, and inside the records room, Sera Iven's file sat in a drawer with a fresh stamp. Eden had seen the stamp before Lysette came out.
 
 It was not patrol ink. Not school ink. A red wax mark in the corner.
 
-Seen. No name. No date.
+Seen, with no name and no date.
 
-Just seen. He had not told Lysette. Not yet.
+Just seen. He had not told Lysette, not yet.
 
 The secret sat in his chest like a stone. Another one. He looked at the squad.
 
@@ -148,23 +148,23 @@ Normal city. Mira unfolded the copied list under her coat. "Where now?" she aske
 
 Tomas hugged the book with the hidden list inside it. "I'll guard it." "Guard it by not dropping it in a puddle," Felix said. Tomas looked at the puddles.
 
-He held the book higher. Clara walked close to Eden. "You should sleep," she said.
+He held the book higher as Clara walked close to Eden. "You should sleep," she said.
 
 "You too." "I asked first." Eden looked at her.
 
 Clara's kindness was dangerous in a different way than Lysette's suspicion. It made him want to answer. He gave her half. "I'll try."
 
-Clara sighed. "That means no." Felix snorted. Eden looked at Felix.
+Clara sighed. "That means no." Felix snorted, and Eden looked at him.
 
 Felix shrugged. "I told you I was following you." "Don't." "Try stopping me."
 
-The threat was gentle. It still landed. They took the tram back.
+The threat was gentle, but it still landed. They took the tram back.
 
 The car was half empty. A worker slept with his cap over his eyes. Two students laughed over a magazine while rain ticked on the roof. Eden sat by the window. His reflection looked back.
 
 Hooded at night, student by day. Which one was the lie? Maybe both.
 
-Maybe neither. He watched the river district pass. South Weir.
+Maybe neither. He watched the river district pass, South Weir.
 
 The gate. The water where Lysette's face had looked up at her. He closed his eyes.
 
@@ -174,7 +174,7 @@ Who had stamped it with wax instead of office ink? Why stamp a missing girl's fi
 
 Lysette was watching him from across the tram. He looked away first. At Hallowcrest, the squad split.
 
-Rowan to infirmary. Clara with him. Piers and Tomas to dorms after Lysette threatened them with morning duty. Mira to the committee room. Felix lingered. Eden knew he would.
+Rowan to infirmary, and Clara with him. Piers and Tomas to dorms after Lysette threatened them with morning duty. Mira to the committee room. Felix lingered, and Eden knew he would.
 
 "Say it," Eden said. Felix leaned against the wall. "You're going out again." Eden didn't answer.
 
@@ -182,7 +182,7 @@ Felix nodded once, as if silence was enough. "Then don't die," he said. He pushe
 
 Eden stood alone in the hall. The school hummed around him. He touched the inside pocket where he had written the wax mark's shape from memory.
 
-A circle. A line through it. Not a patrol symbol.
+A circle, a line through it. Not a patrol symbol.
 
 Not one he knew yet. He went to his room.
 
@@ -192,13 +192,13 @@ Eden kept his. The difference was he intended to open his. Before they boarded t
 
 Eden stood far enough not to hear every word, close enough to hear the answer. Lysette hung up harder than necessary.
 
-"No watch increase," she said. Mira cursed. Felix looked unsurprised.
+"No watch increase," she said. Mira cursed, and Felix looked unsurprised.
 
-Clara's shoulders dropped. Piers kicked a puddle. "I hate adults." "We are adults in six months," Mira said.
+Clara's shoulders dropped as Piers kicked a puddle. "I hate adults." "We are adults in six months," Mira said.
 
-"Then I hate future us." Tomas said quietly, "We can still watch." Everyone looked at him.
+"Then I hate future us." Tomas said quietly, "We can still watch," and everyone looked at him.
 
-Tomas went red. "I mean. Not like heroes. Just... watch." Lysette nodded. "That's what we do," she said.
+Tomas went red. "I mean, not like heroes, just... watch." Lysette nodded. "That's what we do," she said.
 
 Eden looked at the little group in the rain. Not soldiers. Not knights.
 
@@ -224,7 +224,7 @@ If secrets killed, he would pay. He put the paper back. Outside, the rain stoppe
 
 The silence after rain was worse. It made room for listening, and morning came grey.
 
-Eden washed his face, hid the paper under the floorboard with the tin, and went to class. Aevum doctrine and field law. Same room. Same chalk. Lysette sat one row ahead.
+Eden washed his face, hid the paper under the floorboard with the tin, and went to class. Aevum doctrine and field law, same room, same chalk. Lysette sat one row ahead.
 
 She turned once. Her eyes asked the question again. Eden looked at his notebook.
 
@@ -234,7 +234,7 @@ He wrote the date. He wrote nothing else. After class, Felix fell into step besi
 
 They walked in silence, and sometimes silence was a kind of mercy. Eden took it.
 
-He would need all the mercy he could get. At lunch Lysette cornered him in the committee room. Not alone. Mira was there. Felix too. That made it worse.
+He would need all the mercy he could get. At lunch Lysette cornered him in the committee room. Not alone. Mira was there, and Felix too. That made it worse.
 
 Lysette put the stamped receipt on the table. "Tell me what you meant by 'not nothing,'" she said. Eden looked at the receipt.
 
@@ -242,25 +242,25 @@ He had to give something. "The access was internal," he said. "Someone inside re
 
 "Yes," Eden said. "But obvious means easy to hide, and nobody looks for obvious." Lysette watched him. "That's all?"
 
-Eden held her gaze. "That's all I can prove." Mira threw a pencil down. "I hate this case."
+Eden held her gaze. "That's all I can prove." Mira threw a pencil down and said, "I hate this case."
 
-Felix picked the pencil up. "Get in line." Lysette took the receipt back. "Then we prove more," she said.
+Felix picked the pencil up. "Get in line." Lysette took the receipt back and said, "Then we prove more."
 
 She said it like an order. Eden nodded. He would prove more.
 
 He would just not prove everything. That afternoon the copied list proved useful. A messenger from the clinic brought a note: a woman matching one of Mira's missing names had been found near the chapel yard, confused and soaked.
 
-Lysette read it and stood. "Felix. Mira. With me." Eden rose too.
+When Lysette read it, she stood. "Felix, Mira, with me." Eden rose and followed too.
 
 Lysette hesitated. Then nodded. At the chapel yard the woman sat wrapped in a blanket, staring at her hands.
 
 Clara was already there. "She says she heard bells," Clara said quietly. Mira opened the map.
 
-Chapel yard. Relief room. Mawgate tunnel line.
+Chapel yard, relief room, Mawgate tunnel line.
 
 The pieces clicked. Eden looked at the old stone drain at the edge of the yard. Scratches.
 
-Three lines and a hook. Lysette saw them too. Her face went hard.
+Three lines and a hook. Lysette saw them too, and her face went hard.
 
 The route was not hiding anymore. It was breathing right under the city. The woman looked up.
 
@@ -272,7 +272,7 @@ But somewhere below, Eden was sure, something had listened. He felt it in his te
 
 A warning. He stepped back from the drain. Lysette saw the movement.
 
-Her eyes asked. Eden gave no answer. Not here.
+Her eyes asked, but Eden gave no answer. Not here.
 
 Not with a shaking survivor and too many ears. But the map in his head changed. Mawgate tunnel was close.
 

@@ -12,11 +12,11 @@ Eden was somewhere. Felix had stopped asking where somewhere was. He just noted 
 
 Felix tapped the bell's coil and a faint vibration answered. "Still active," he said.
 
-Mira looked up. "Can you trigger it?" "Can I make noise? Yes. Can I make the wrong noise and wake the undercity? Also yes." Mira crawled over. "Show me."
+Mira looked up at that. "Can you trigger it?" "I can make noise, yes, but I can also make the wrong noise and wake the undercity." Mira crawled over to see for herself. "Show me."
 
-Felix pointed at the coil housing. "Old signal bells run on paired mana pulses. One long, two short means emergency. Three short means crew. Two long means pressure." Tomas wrote that down. "What means stop?" "None," Felix said.
+Felix pointed at the coil housing. "Old signal bells run on paired mana pulses. One long, two short means emergency, three short means crew, and two long means pressure." Tomas wrote that down and looked up. "What means stop?" "None," Felix said.
 
-Tomas blinked. "That's bad design." "Welcome to old infrastructure." Mira traced the diagram. "So if the borrowed faces used bells, someone taught them the pattern. Or someone rang for them."
+Tomas blinked at that. "That's bad design." "Welcome to old infrastructure," Felix said. Mira traced the diagram. "So if the borrowed faces used bells, someone taught them the pattern, or someone rang for them."
 
 Felix nodded. He didn't like the second option. The first option meant monsters were learning.
 
@@ -28,35 +28,35 @@ The second meant people were helping. Both were bad. He set the bell down.
 
 Tomas sighed. "I'll bring the list so it looks official." Good kid. They carried the bell to the storage basement under the east stair. The same basement where Lysette had found the two logs: dust, glue, paper.
 
-And now, apparently, a bell line junction box. Felix found it behind a shelf. Iron panel. Service label. New screws.
+And now, apparently, a bell line junction box. Felix found it behind a shelf: an iron panel with a service label and new screws.
 
 He called Eden on the way down. Not with a voice line. With habit.
 
 He looked over his shoulder and there Eden was at the stair. Felix didn't jump. He was getting used to it.
 
-That was concerning. "How do you do that?" Felix asked. "Do what?"
+That was concerning in a way he did not like. Felix asked, "How do you do that?" "Do what?"
 
 "Appear." Eden shrugged. "I walk." Mira said, "He materializes like guilt."
 
 Eden ignored that. He looked at the junction box. "New screws," he said.
 
-Felix nodded. Same story every time. Old system. New hands.
+Felix nodded. It was the same story every time: old system and new hands.
 
 Felix opened the panel. Wires ran inside, old copper wrapped in cloth and newer mana-thread tied in badly. Someone had spliced the line.
 
-Tomas leaned in. "Is that supposed to look like that?" "No," Felix said. Mira whistled softly. "That's recent."
+Tomas leaned in. "Is that supposed to look like that?" "No," Felix said, and Mira whistled softly. "That's recent."
 
 Felix touched the mana-thread. A pulse jumped. The bell in Mira's hands rang once.
 
-All of them froze. The sound was small. The echo was not.
+All of them froze. The sound was small, but the echo was not.
 
-It went into the wall. Down. Then came back.
+It went into the wall, down, and then came back.
 
-A second ring. Not from Mira's bell. From somewhere below.
+A second ring came from somewhere below, not from Mira's bell.
 
-Tomas grabbed Felix's sleeve. Mira's face went pale. Eden stared at the wall.
+Tomas grabbed Felix's sleeve. Mira's face went pale while Eden stared at the wall.
 
-The answering ring came late. One beat. Two.
+The answering ring came late, one beat, then two.
 
 Like last time. Felix felt the hair on his arms rise. Mira whispered, "It answered."
 
@@ -64,7 +64,7 @@ Felix forced his hands steady. He had been in bad places. He had heard bad sound
 
 This was worse. This was the city answering back. He closed the panel.
 
-The vibration stopped. Silence. The basement felt smaller.
+The vibration stopped. In the silence, the basement felt smaller.
 
 Piers came down the stairs with two cups and a smile. "I brought tea—" Mira threw a rag at him.
 
@@ -72,21 +72,21 @@ Piers came down the stairs with two cups and a smile. "I brought tea—" Mira th
 
 Piers's smile died. He set the tea down very carefully. "Okay," he said. "I hate this."
 
-Felix took out his notebook. He wrote. *Chapel bell line active. Basement junction spliced. Manual pulse triggered response below. Delay present.*
+Felix took out his notebook and wrote: *Chapel bell line active, basement junction spliced. Manual pulse triggered response below, delay present.*
 
-Mira looked at the words. "Delay means distance," she said. "Or listening," Eden said.
+Mira looked at the words. "Delay means distance," she said. "Or listening," Eden said from behind them.
 
-Felix looked at him. Eden's face was calm. Too calm.
+Felix looked at him. Eden's face was calm, too calm.
 
 Felix remembered the weir. The night Eden had moved before anyone else. The way he knew where to stand.
 
 Felix put the pencil down. "You've heard this before," he said. Eden didn't answer.
 
-The silence was answer enough. Mira looked between them. Piers looked confused.
+The silence was answer enough. Mira looked between them while Piers looked confused.
 
 Tomas looked scared. Felix kept his voice level. "I'm not asking for your life story," he said. "I'm asking if this thing has a pattern."
 
-Eden met his eyes. "Yes," he said. Felix nodded.
+Eden met his eyes and held them. "Yes," he said. Felix nodded.
 
 Good. A pattern could be killed. "Then tell us the pattern," he said.
 
@@ -106,21 +106,21 @@ Felix gave it to her. When he finished, Lysette closed her eyes for one second. 
 
 "No baiting," she said. "No solo trips. No touching lines without me." Mira opened her mouth. Lysette looked at her.
 
-Mira closed her mouth. Eden said, "We should still map them." Lysette nodded. "We map. Together."
+Mira closed her mouth. Eden said, "We should still map them." Lysette nodded. "We map them together."
 
-Felix looked at Eden. Eden nodded. For once, no argument.
+Felix looked at Eden. Eden nodded, and for once there was no argument.
 
-They went back upstairs. The school day went on around them. Bells. Boots. Laughter.
+They went back upstairs. The school day went on around them with bells, boots, and laughter.
 
 Felix sat in class and heard none of it. He kept seeing the junction box. New screws.
 
 New thread. Old bell. Someone had tied the school to the dark below.
 
-After class he found a quiet corner and took out the folded bulletin from his pocket. Seraphine D'Aramond. Southern road patrol. Commended for convoy response. Her name in print.
+After class he found a quiet corner and took out the folded bulletin from his pocket. Seraphine D'Aramond, Southern road patrol, commended for convoy response. Her name in print.
 
-Alive. Loud. Still impossible.
+Alive, loud, and still impossible.
 
-Felix stared at it. He should write. He should say something normal.
+Felix stared at it. He should write, and he should say something normal.
 
 He should not say *the walls answered me today*. He folded the bulletin and put it back. Mira passed by and saw the motion.
 
@@ -132,9 +132,9 @@ He should not say *the walls answered me today*. He folded the bulletin and put 
 
 "I like competent women." "That's worse." He almost laughed.
 
-The laugh died when he remembered the bell answering from below. He stood. "Come on," he said. "We have lines to map."
+The laugh died when he remembered the bell answering from below. He stood. "Come on," he said, "we have lines to map."
 
-Mira picked up her notebook. Tomas followed. Piers followed Tomas.
+Mira picked up her notebook. Tomas followed, and Piers followed Tomas.
 
 Eden fell into step behind Felix. Felix didn't look back. But he was glad.
 
@@ -144,27 +144,27 @@ Felix would get that truth later. First, the lines. He could cut a line.
 
 He could not cut a secret until he found where it was buried. By afternoon they had mapped three junctions. One behind the chapel.
 
-One under the east stair. One near the laundry drain. All spliced.
+One under the east stair, one near the laundry drain, all spliced.
 
 All new thread over old wire. Mira marked each one in red. "The school is wired," she said.
 
-Felix hated the sentence. Rowan cracked his knuckles. "Then we unwire it." "No," Lysette said. "We document it. Then we cut what we can without collapsing the building's systems."
+Felix hated the sentence when Rowan cracked his knuckles and said, "Then we unwire it." "No," Lysette said. "We document it first, then we cut what we can without collapsing the building's systems."
 
-Piers looked disappointed. "No dramatic cutting?" "Controlled dramatic cutting," Felix said. Piers accepted that.
+Piers looked disappointed. "No dramatic cutting?" "Controlled dramatic cutting," Felix said, and Piers accepted that.
 
 They ate in the committee room because no one wanted the canteen. Clara brought soup. Rowan brought bread.
 
 Tomas brought extra cups. Eden brought nothing and still somehow had the seat with the best view of the door. Felix watched him over the rim of his cup.
 
-Eden listened to everything. He gave away nothing. It was useful.
+Eden listened to everything. He gave away nothing, which was useful.
 
 It was maddening. "You're thinking too loud," Mira told Felix. "That's impossible."
 
 "You're doing it." Felix looked at the bell on the table. The coil gleamed dully.
 
-A thing that carried messages. He thought of Seraphine again. He should send a message.
+It was a thing that carried messages, and he thought of Seraphine again. He should send a message.
 
-Not about the bell. Not about the voice in the smoke. Just: *alive. tired. don't do anything stupid.*
+Not about the bell. Not about the voice in the smoke. Just: *alive, tired, don't do anything stupid.*
 
 He smiled faintly. She would do something stupid anyway. Mira saw the smile.
 
@@ -180,7 +180,7 @@ After dark, Lysette locked the bell in the evidence cabinet. Felix stayed behind
 
 *Busy week. Don't be reckless.* He crossed out *don't be reckless*. It was pointless.
 
-He wrote instead: *Busy week. Stay alive.* He signed it F.
+He wrote instead: *Busy week. Stay alive.* Then he signed it with an F.
 
 Then he put the card in his pocket. He would send it tomorrow. If tomorrow stayed normal.
 
@@ -194,7 +194,7 @@ The junction box sat silent now. He still didn't trust it. He tapped the wall wi
 
 No answer. Good. He went upstairs and found the old service manual in the archive drawer. The pages smelled like dust and oil. Diagrams showed the bell lines as simple loops. A clean system for a cleaner city.
 
-Someone had made it dirty. He copied the loop onto his own paper. Three junctions. One master line. One dead branch.
+Someone had made it dirty. He copied the loop onto his own paper. Three junctions, one master line, one dead branch.
 
 The dead branch ran toward South Weir. Felix circled it. "Mawgate," he murmured.
 
@@ -208,13 +208,13 @@ He could ask where Eden went at night. He could ask why his eyes always looked l
 
 Not because he didn't care. Because he knew what it was to carry one thing alone. "Tomorrow we cut the laundry line," Felix said.
 
-Eden nodded. "I'll be there." "Of course you will."
+Eden nodded and said, "I'll be there." "Of course you will."
 
-Felix rolled up the map. "Get sleep." "You first."
+Felix rolled up the map and said, "Get sleep." "You first."
 
 Neither moved. Then Felix snorted and left. At the dorm he set the card for Seraphine by his bag.
 
-*Stay alive.* He lay down. The bell did not ring.
+*Stay alive.* He lay down, and the bell did not ring.
 
 But in his dream it did. And something below rang back. Felix took the bell apart after the others left.
 
@@ -224,15 +224,15 @@ Or closer. He sat back on his heels. A soft ring in a basement would carry down 
 
 That was deliberate. He put the bell back together. Mira came back with two rolls and threw one at his head.
 
-He caught it. "Progress," she said. "I'm talented."
+He caught it. "Progress," she said, as if it were obvious. "I'm talented."
 
 "You're fed. Different thing." She sat across from him and opened the signal chart. "I found a fourth mark," she said.
 
-Felix stopped chewing. "Where?" "Laundry drain. Not a junction box. A hand mark. Same hook as the transfer forms."
+Felix stopped chewing mid-bite. "Where?" "Laundry drain, not a junction box but a hand mark. Same hook as the transfer forms."
 
-Felix swore quietly. The hook again. A human hand.
+Felix swore quietly. The hook again, a human hand.
 
-Mira watched his face. "You okay?" she asked. "Fine."
+Mira watched his face for a moment. "You okay?" "Fine," he said.
 
 "That's your lying voice." Felix looked at her. Mira's deadpan was annoying because it was usually right.
 
@@ -240,11 +240,11 @@ Mira watched his face. "You okay?" she asked. "Fine."
 
 Mira waited. Felix hated this part. "It sounded like someone I know," he said.
 
-Mira's face changed. Not pity. Understanding.
+Mira's face changed. No pity, just understanding.
 
 "The thing does that," she said. "I know." "Doesn't make it less bad."
 
-Felix looked at the bell. "No." Mira tapped the chart.
+Felix looked at the bell. "No." Mira tapped the chart with one finger.
 
 "Then we make it deaf," she said. He snorted. "How?"
 
@@ -254,7 +254,7 @@ Felix looked at the bell. "No." Mira tapped the chart.
 
 She threw a pencil at him. He caught that too. For the first time since the roof, the tight knot in his chest eased.
 
-Not gone. Easier. He stood.
+Not gone, only easier. He stood.
 
 "Come on," he said. "Let's go make garbage." Mira grinned. "Romantic."
 
@@ -266,13 +266,13 @@ Tomas asked if the thing below could learn fake patterns. Felix said, "Good. Let
 
 "One test," she said. "Controlled. With me." Mira saluted. Felix packed the bell.
 
-The school darkened around them. Somewhere below, the lines waited. Felix touched [Nera]'s case.
+The school darkened around them while, somewhere below, the lines waited. Felix touched [Nera]'s case.
 
 Tomorrow they would ring the wrong bell. He hoped the dark hated it. On the way out, Mira paused by the stair.
 
 "Felix," she said. "Yeah?" "If you hear her voice again. The one you know."
 
-He waited. "Tell me," she said. "Don't just shoot the wall." Felix looked at the cracked plaster.
+He waited in silence. "Tell me," she said, "don't just shoot the wall." Felix looked at the cracked plaster.
 
 "I didn't shoot the wall." "You looked like you wanted to." He exhaled.
 
@@ -284,9 +284,9 @@ The bell stayed in the box. The line stayed quiet. He still felt it in his teeth
 
 A listening city. He hated cities that listened. Back in the dorm he took apart [Nera]'s coil housing and cleaned it.
 
-Routine. Oil. Cloth. Check. Refit. The motions calmed him.
+Routine: oil, cloth, check, refit. The motions calmed him.
 
-His hands knew what to do. Shoot. Breathe. Wait. Protect.
+His hands knew what to do: shoot, breathe, wait, protect.
 
 The last one was new. He had come to Hallowcrest to watch Eden and keep his distance. Distance was gone.
 
@@ -294,10 +294,10 @@ Mira was on the roof with him. Piers threw tea. Tomas wrote lists.
 
 Clara patched people. Rowan stood in front of them. Lysette carried the weight and pretended it was light.
 
-And Eden... Eden carried something else. Felix didn't know what.
+And Eden... he carried something else, though Felix didn't know what.
 
 He knew the shape of a secret when he saw one. He set [Nera] down. Tomorrow.
 
-He would watch. He would map. He would cut.
+He would watch. He would map, and he would cut.
 
 And if the dark used Seraphine's voice again, he would shoot the right thing. He hoped.

@@ -6,175 +6,175 @@ The hatch blew up in mud, iron, and dark as a shape rose. Not a body but a mass 
 
 "EVACUATE!" Students ran, teachers shouted, and bells rang as the thing rose, tall and dark, full of too many whispers. *Names. Names. Names.* Eden ran toward it. "Eden!" Lysette screamed, but he didn't stop.
 
-Not to fight. To draw. The mouth turned and saw him. *Eden.* It knew. Of course. Rowan hit the thing from the side. Shield. It was like hitting water. He bounced as Clara dragged students.
+Not to fight, but to draw it. The mouth turned and saw him, *Eden*, and it knew him, of course. Rowan hit the thing from the side with his shield, but it was like hitting water and he bounced as Clara dragged students.
 
-Tomas carried a first-year. Piers threw sand. It did nothing. Felix fired. The shot went in. No effect. Mira saw the circle mark. On the stone. Glowing. "The mark!" she shouted. Lysette saw it. "Eden! The mark!"
+Tomas carried a first-year while Piers threw sand, but it did nothing. Felix fired and the shot went in with no effect. Mira saw the circle mark on the stone, glowing, and shouted, "The mark!" Lysette saw it too and called, "Eden! The mark!"
 
-Eden ran. The mark was on the broken stone. Glowing white. He dropped to his knees. Knife. No. Not enough. He pressed his hand to it. Mana. Aura. Push. The mark burned.
+Eden ran to the mark on the broken stone, glowing white, and dropped to his knees. A knife would not be enough, so he pressed his hand to it and pushed with mana and aura until the mark burned.
 
-His hand burned. He held. The mouth screamed. Voices. Hundreds. Eden screamed too. Lysette ran. She grabbed him. "Together!" Rowan grabbed. Mira grabbed. Clara.
+His hand burned, but he held as the mouth screamed with hundreds of voices and Eden screamed too. Lysette ran and grabbed him, shouting, "Together!" Rowan grabbed, then Mira, then Clara.
 
-Felix. Tomas. Piers. All hands on. Mana. Aura. Push. The mark cracked. The mouth shuddered. The voices broke. A sound like a door slamming. The mass fell.
+Felix, Tomas, and Piers put their hands on too, pushing with mana and aura until the mark cracked. The mouth shuddered, the voices broke with a sound like a door slamming, and the mass fell.
 
-Collapsed. Mud. Stone. Silence. The yard was broken. The squad lay in mud. Eden's hand was burned. Lysette's arms shook. Rowan couldn't stand. Mira cried. Clara bled. Felix's coil was dead.
+It collapsed into mud and stone, and then there was silence. The yard was broken and the squad lay in the mud, with Eden's hand burned, Lysette's arms shaking, and Rowan unable to stand. Mira cried, Clara bled, and Felix's coil was dead.
 
-Tomas shook. Piers laughed. Hysterical. Alive. The captain came. Guards. Too late. As always. The mouth was gone. The mark was cracked. The hatch was a hole. Silent.
+Tomas shook while Piers laughed, hysterical and alive. The captain came with guards, too late as always. The mouth was gone, the mark was cracked, and the hatch was only a silent hole.
 
-Eden looked at his burned hand. Lysette held his wrist. "Idiot." "Yes." "You stayed." "Yes." She cried. Once. Then stopped. Mira sat up. "Is it dead?" Eden felt.
+Eden looked at his burned hand as Lysette held his wrist. "Idiot," she said, and he answered, "Yes." When she added, "You stayed," he only said, "Yes" again. She cried once, then stopped, and Mira sat up to ask, "Is it dead?" Eden felt for it.
 
-The pressure. Gone. Not dead. Gone. "No," he said. "But it's closed." For now. Lysette nodded. "Good enough." The squad lay in the mud. Rain started. Piers said, "I hate this school." Mira laughed.
+The pressure was gone, not dead but gone. "No," he said, "but it's closed, for now." Lysette nodded and called it good enough. The squad lay in the mud as rain started, and Piers said, "I hate this school," which made Mira laugh.
 
-Sera came running, limping. Bran and Lila were with her, Hanna behind them. They saw the squad. Sera dropped to her knees. Mira grabbed her. "Hey. We won." "You're all muddy." "Yes." Sera laughed. Cried. The four rescued stood there.
+Sera came running, limping, with Bran and Lila with her and Hanna behind them. They saw the squad, and Sera dropped to her knees as Mira grabbed her. "Hey, we won," Mira said. "You're all muddy." "Yes," Mira said, and Sera laughed and cried while the four rescued stood there.
 
-Alive. Behind them, guards. Teachers. Students. The yard was ruined. The gate was closed. The names were quiet. Lysette stood. Her legs shook. She stood. "Report," she said. Mira groaned.
+They were alive, and behind them came guards, teachers, and students. The yard was ruined, the gate was closed, and the names were quiet. Lysette stood even as her legs shook and said, "Report." Mira groaned.
 
-"Now?" "Now." Lysette looked at the hole. The cracked mark. The cost. She looked at her squad. Alive. All alive. She breathed. "Now." The cleanup took days. Stone.
+"Now?" "Now." Lysette looked at the hole, the cracked mark, and the cost, then looked at her squad, alive, all alive. She breathed and said, "Now." The cleanup took days of stone and mud.
 
-Mud. Blood. The yard looked like a battlefield. It had been. Mira found Sera's blue thread in the mud. She washed it. Gave it back. Sera cried. Mira pretended not to. Rowan helped the workers. He was bad at it. Too strong.
+There was mud and blood, and the yard looked like a battlefield because it had been one. Mira found Sera's blue thread in the mud, washed it, and gave it back while Sera cried and Mira pretended not to. Rowan helped the workers, but he was bad at it because he was too strong.
 
-He broke two shovels. The workers loved him. Piers told the story of the breach to anyone who listened. It got bigger every time. By day three he had punched the gate. He had not. Tomas corrected him. Piers ignored him. Felix fixed the roof. Clara treated everyone. Eden carried stone. Quiet.
+He broke two shovels, and the workers loved him anyway. Piers told the story of the breach to anyone who listened, and it got bigger every time until by day three he claimed he had punched the gate, which he had not. Tomas corrected him and Piers ignored him, while Felix fixed the roof, Clara treated everyone, and Eden carried stone in quiet.
 
-All day. Lysette filed. Stamped. Argued. The captain came. The captain left. The mayor came. The mayor left. The seal held. Mira sat by the board. Twelve. She wanted more.
+All day Lysette filed, stamped, and argued as the captain came and left and the mayor came and left, while the seal held. Mira sat by the board at twelve names and wanted more.
 
-She also wanted sleep. Clara made her sleep. "Now." "Bossy." "Yes." Mira slept. Eight hours. Record. She woke. The board was the same. The sun was out. The squad was in the yard.
+She also wanted sleep, so Clara made her sleep. "Now." "Bossy." "Yes," Mira said, but she slept for eight hours, a record, and woke to find the board the same, the sun out, and the squad in the yard.
 
-Alive. Eden's hand was bandaged. Lysette was beside him. Talking. Low. Mira watched. Something shifted. Good. She went down. Piers threw sand. At a wall. "Training," he said.
+They were alive, with Eden's hand bandaged and Lysette beside him talking low. Mira watched and felt something shift, something good, then went down to where Piers was throwing sand at a wall. "Training," he said.
 
-"For what?" "Next time." Mira looked at him. Next time. Yes. There would be. She picked up chalk. "Come on," she said. "If you're going to be stupid, be organized." Piers saluted. The squad gathered. Not for war. For lunch.
+"For what?" "Next time." Mira looked at him and knew there would be a next time. She picked up chalk and said, "Come on. If you're going to be stupid, be organized." Piers saluted, and the squad gathered not for war but for lunch.
 
-Bread. Cheese. Bad soup. Sun. Mira sat. Twelve names. All here. The rest... Later. She ate. The captain closed the case. Officially.
+There was bread, cheese, bad soup, and sun. Mira sat with twelve names all here and the rest for later, and she ate. The captain closed the case officially.
 
-Gas collapse. Unauthorized excavation. Missing persons found. Varin Corvine wanted. Mira hated it. But it worked. The city moved. People came home. The school opened. The squad got medals. Piers wore his. To sleep.
+Gas collapse, unauthorized excavation, missing persons found, and Varin Corvine wanted. Mira hated it, but it worked as the city moved, people came home, and the school opened. The squad got medals, and Piers wore his to sleep.
 
-Mira threw hers in a drawer. Then took it out. Put it on the board. Above the names. "For them," she said. Sera nodded. Lysette approved. Eden didn't come to the ceremony. Of course. Mira found him on the roof. "Medal." "No."
+Mira threw hers in a drawer, then took it out and put it on the board above the names. "For them," she said. Sera nodded and Lysette approved. Eden didn't come to the ceremony, of course, so Mira found him on the roof. "Medal." "No."
 
-"Yes." She pinned it to his coat. He sighed. "Happy?" "Very." He looked at the yard. The kids. The squad. "Okay," he said. Mira grinned. Victory. She sat.
+"Yes." She pinned it to his coat and he sighed. "Happy?" "Very." He looked at the yard, at the kids and the squad. "Okay," he said. Mira grinned in victory and sat.
 
-"Next arc?" "What?" "Nothing." She kicked her feet. The wind blew. The medal glinted. Eden touched it. Then left it. Mira watched the yard. Twelve names. A sealed gate. A wanted man.
+"Next arc?" "What?" "Nothing." She kicked her feet as the wind blew and the medal glinted. Eden touched it, then left it, while Mira watched the yard with its twelve names, a sealed gate, and a wanted man.
 
-And a roof. She was good. For now. The repairs finished. The yard was stone. New. The chapel stood. Cracked. But standing. Lysette held a small ceremony. No mayor. No captain.
+And a roof. She was good, for now. The repairs finished and the yard was new stone, while the chapel stood cracked but standing. Lysette held a small ceremony with no mayor and no captain.
 
-Just squad. And survivors. Mira read them out. Sera. Bran. Lila. Hanna. Dalen. Nia. Jori Pell. Maren Doss. Kellan Ro.
+Just the squad and the survivors. Mira read the names out: Sera, Bran, Lila, Hanna, Dalen, Nia, Jori Pell, Maren Doss, and Kellan Ro.
 
-Pia. Ruo. Oren. (unknown) Twelve saved. One remembered. The survivors stood. The squad stood. Silence. Then Piers clapped. Too loud. Everyone clapped. Mira laughed.
+Pia, Ruo, and Oren (unknown), twelve saved and one remembered. The survivors stood and the squad stood in silence, then Piers clapped too loud and everyone clapped as Mira laughed.
 
-Cried. Both. Eden clapped once. Enough. Lysette nodded. "Done." The fire crackled. The names stood. The yard held. Arc 1 closed. Mira felt the weight lift. Not gone.
+She cried too, both at once. Eden clapped once, which was enough, and Lysette nodded. "Done." The fire crackled, the names stood, and the yard held as Arc 1 closed. Mira felt the weight lift, not gone but lighter.
 
-Lighter. She could carry lighter. The squad could carry. Together. Always. She sat by Sera. Sera bumped her. "Not bad." "Shut up." Sera smiled. The fire burned. The night was warm.
+She could carry lighter, and the squad could carry it together, always. She sat by Sera and Sera bumped her. "Not bad." "Shut up." Sera smiled as the fire burned and the night was warm.
 
-The next day was clear. Mira went to the wall. She touched the names. Counted. Twelve. Plus Oren. Thirteen. Still unknown. She added a small mark. *Find him.* Lysette came. "Ready for debrief?"
+The next day was clear. Mira went to the wall, touched the names, and counted twelve plus Oren, thirteen, still unknown. She added a small mark: *Find him.* Lysette came and asked, "Ready for debrief?"
 
-"No." "Too bad." They went. The debrief was long. But done. The case was open. Varin wanted. Gates sealed. Survivors home. The mayor nodded. The captain nodded. Lysette nodded.
+"No." "Too bad." They went, and the debrief was long but done. The case was open, Varin wanted, gates sealed, survivors home, and the mayor, the captain, and Lysette all nodded.
 
-Mira yawned. Piers snored. Woke. Snored. Rowan poked him. Clara apologized. Felix stared. Tomas took notes. Eden stood. Still. After, they got food. Real food.
+Mira yawned while Piers snored, woke, and snored again. Rowan poked him, Clara apologized, Felix stared, Tomas took notes, and Eden stood still. After, they got food, real food.
 
-Not Piers soup. Mira ate. A lot. Rowan ate more. Sera stole his bread. He let her. Clara smiled. The table was loud. The sun was bright. The city moved. Norhaven. Alive.
+Not Piers soup. Mira ate a lot and Rowan ate more, while Sera stole his bread and he let her. Clara smiled as the table grew loud, the sun was bright, and the city moved. Norhaven was alive.
 
-Mira looked at the squad. Arc 1. Done. She felt it. A chapter closed. A breath. Then. "Arc 2," she said. Piers cheered. Lysette glared. Mira grinned. Soon.
+Mira looked at the squad and felt Arc 1 was done, a chapter closed, a breath. Then she said, "Arc 2." Piers cheered, Lysette glared, and Mira grinned. Soon.
 
-But not today. Today was food. The evening meeting was simple. Lysette. "Gate sealed." Mira. "Twelve saved." Felix. "Seven sites closed." Clara. "Survivors stable." Tomas.
+But not today, because today was food. The evening meeting was simple: Lysette said, "Gate sealed," Mira said, "Twelve saved," and Felix said, "Seven sites closed." Clara said, "Survivors stable," and Tomas added, "Records done."
 
-"Records done." Rowan. "Wall fixed. Sort of." Piers. "Sand ready." Eden. "Quiet." Lysette nodded. "Good." They sat. The work was done. For now.
+Rowan said, "Wall fixed. Sort of." Piers said, "Sand ready," and Eden said, "Quiet." Lysette nodded and said, "Good." They sat because the work was done, for now.
 
-Sera raised her cup. "To stupid kids." Rowan raised his. "To stupid walls." Piers raised sand. "No," Clara said. He put it down. Mira raised chalk. "To names." They all raised. "To names." They drank.
+Sera raised her cup and said, "To stupid kids." Rowan raised his and answered, "To stupid walls." Piers raised sand, but Clara said, "No," and he put it down. Mira raised chalk and said, "To names." They all raised and echoed, "To names," then drank.
 
-Bad tea. Piers's pot. Still bad. Still good. Mira laughed. The arc was ending. She felt it. Warm. Heavy. Good. She looked at the wall. The carved names.
+It was bad tea from Piers's pot, still bad but still good. Mira laughed because she felt the arc ending, warm and heavy and good. She looked at the wall and the carved names.
 
-Sun had set. But they were there. She knew. Tomorrow. Last chapter. She was ready. They all were. The report was signed. The mayor left. The captain saluted. Lysette nodded. It was done.
+The sun had set, but the names were there and she knew it. Tomorrow would be the last chapter, and she was ready, and they all were. The report was signed, the mayor left, the captain saluted, and Lysette nodded because it was done.
 
-The squad gathered in the yard. Piers made a speech. Bad. Long. Wrong. They clapped anyway. Rowan lifted Sera. She yelled. He put her down. Clara fixed her hair. Mira laughed. Felix took a photo.
+The squad gathered in the yard and Piers made a speech that was bad, long, and wrong, but they clapped anyway. Rowan lifted Sera and she yelled until he put her down, while Clara fixed her hair, Mira laughed, and Felix took a photo.
 
-Tomas waved. Eden stood. Lysette watched. The sun was warm. The wall was full. Twelve names. Oren. Thirteen. The yard was alive. Kids ran. Guards watched. The chapel stood.
+Tomas waved, Eden stood, and Lysette watched as the sun was warm. The wall was full with twelve names and Oren, thirteen, while the yard was alive with kids running and guards watching as the chapel stood.
 
-Broken. But there. Mira sat. Looked. Felt. Done. Not finished. Done. Arc 1. A breath. She took it. The squad ate.
+Broken, but there. Mira sat and looked and felt it: done, not finished, but done. Arc 1 was a breath, and she took it as the squad ate.
 
-Piers burned bread. Normal. The fire went low. Stars came. The names stayed. Mira slept. Good sleep. No hall. No gate. Just stars. Morning came. Clear.
+Piers burned bread, as normal. The fire went low, stars came, and the names stayed. Mira slept a good sleep with no hall and no gate, just stars, until morning came clear.
 
-Bright. Ready. Lysette did final rounds. Chapel. Sealed. Weir. Sealed. Laundry. Sealed. Mill. Sealed. Bridge.
+Bright and ready. Lysette did final rounds: chapel sealed, weir sealed, laundry sealed, mill sealed, and bridge sealed.
 
-Sealed. Stair. Sealed. Basement. Sealed. Seven. All. She wrote. *All sealed.* Signed. Stamped. Filed.
+Stair sealed and basement sealed, seven in all. She wrote *All sealed,* then signed, stamped, and filed it.
 
-Done. She walked back. The city was evening. Lights. Smoke. People. Normal. She passed the bakery. Red sign. Nia inside. Waving. Lysette waved.
+Done. She walked back through the evening city with lights, smoke, and people, all normal. She passed the bakery with its red sign and Nia inside waving, and Lysette waved back.
 
-Passed the clinic. Hanna. Dalen. Safe. Passed the yard. Squad. Noise. She stopped. Watched. Mira. Eden. Rowan.
+She passed the clinic where Hanna and Dalen were safe, then passed the yard with the squad and its noise. She stopped and watched Mira, Eden, and Rowan.
 
-Clara. Felix. Tomas. Piers. Sera. All. She breathed. Went in. "Tea?" Piers offered. "Real?" "Maybe."
+Clara, Felix, Tomas, Piers, and Sera, all there. She breathed and went in. When Piers offered tea, she asked, "Real?" and he answered, "Maybe."
 
-She took it. Bad. Of course. She drank. Smiled. Arc 1. Sealed. Signed. Alive. The last fire burned low. Sera leaned on Mira. "Asleep?"
+She took it, bad of course, and drank it with a smile. Arc 1 was sealed, signed, and alive. The last fire burned low as Sera leaned on Mira. "Asleep?"
 
-"No." "Liar." Mira was. Almost. The stars moved. The city slept. The gate was stone. The names were stone. The squad was warm. Eden threw a stick in fire. Sparks. Lysette watched.
+"No." "Liar." Mira was, almost. The stars moved while the city slept, the gate was stone, the names were stone, and the squad was warm. Eden threw a stick in the fire and sparks rose as Lysette watched.
 
-Clara slept. Rowan snored. Tomas curled. Piers drooled. Felix sat. Sera breathed. Mira breathed. Alive. All. Arc 1. A long road. A dark hall.
+Clara slept, Rowan snored, Tomas curled, Piers drooled, Felix sat, and Sera and Mira breathed, alive, all of them. Arc 1 had been a long road and a dark hall.
 
-A gate. A wall. Twelve names. Twelve. A squad. Mira closed her eyes. The fire popped. She slept. Warm. Safe. No dreams. Just rest.
+A gate, a wall, twelve names, and a squad. Mira closed her eyes as the fire popped and slept, warm and safe, with no dreams, just rest.
 
-Morning would come. Arc 2 would come. But now. Fire. Stars. Squad. Sleep. She took it. All of it. The next morning the squad cleaned the room. Piers broke a broom. Rowan broke a bucket.
+Morning would come and Arc 2 would come, but now there was fire, stars, squad, and sleep. She took all of it. The next morning the squad cleaned the room, though Piers broke a broom and Rowan broke a bucket.
 
-Tomas fixed. Clara swept. Mira sorted. Lysette filed. Felix moved things. Eden carried. Sera supervised. Badly. Bran helped. Lila sang. Twins played. By noon the room was clean.
+Tomas fixed, Clara swept, Mira sorted, and Lysette filed while Felix moved things and Eden carried. Sera supervised badly as Bran helped, Lila sang, and the twins played, and by noon the room was clean.
 
-Piers ruined it. Sand. Mira yelled. He laughed. Normal. The room was theirs. The board was theirs. The names were theirs. Lysette looked. "Good." Mira nodded. Arc 1.
+Piers ruined it with sand, Mira yelled, and he laughed, normal as ever. The room was theirs, the board was theirs, and the names were theirs. Lysette looked and said, "Good," and Mira nodded. Arc 1.
 
-Packed. Closed. Kept. She touched the board. Twelve. Oren. The wall outside. The stone. The squad. All here. She smiled. "Food?"
+Packed, closed, and kept. She touched the board with its twelve names and Oren, then thought of the wall outside, the stone, and the squad, all here. She smiled. "Food?"
 
-Rowan ran. Yes. They ate. Together. Last meal of arc. Piers stole bread. Mira stole back. Full circle. Good. The mayor sent a letter. Thanks. Lysette filed.
+Rowan ran, yes, and they ate together, the last meal of the arc. Piers stole bread and Mira stole it back, full circle, good. The mayor sent a letter of thanks, and Lysette filed it.
 
-The captain sent guards. Permanent. Lysette approved. The school sent rules. No more drains. Lysette laughed. Then approved. The world moved. Slow. But it moved. Mira watched. Wrote.
+The captain sent guards, permanent, and Lysette approved. The school sent rules, no more drains, and Lysette laughed, then approved. The world moved slowly, but it moved, and Mira watched and wrote.
 
-*System changed. A little.* Good. A little was a start. She looked at the wall. Twelve names. More to come. She would be there. The squad would. Together. She put the pen down. Went to the yard. Piers was stuck in a bucket.
+*System changed. A little.* Good, because a little was a start. She looked at the wall with its twelve names and more to come, and she knew she would be there and the squad would be there together. She put the pen down and went to the yard, where Piers was stuck in a bucket.
 
-How. Rowan was pulling. Tomas was laughing. Clara was done. Felix filmed with his eyes. Eden watched. Lysette sighed. Mira laughed. Normal. Perfect. She helped. Piers came out.
+How. Rowan was pulling, Tomas was laughing, and Clara was done while Felix filmed with his eyes and Eden watched. Lysette sighed and Mira laughed. Normal, perfect. She helped and Piers came out.
 
-Wet. Proud. "Victory." Sure. Mira shook her head. Home. The fire went out. Smoke. Stars. Cold. Mira woke. Blanket.
+Wet and proud, he called it "Victory." Sure, Mira just shook her head and said, "Home." The fire went out to smoke and stars and cold, and Mira woke to a blanket.
 
-Sera. Squad. All there. She smiled. Stood. Stretched. "Morning." Piers groaned. Rowan snored. Clara woke. Lysette woke. Eden awake.
+Sera and the squad were all there. She smiled, stood, and stretched. "Morning." Piers groaned, Rowan snored, Clara woke, Lysette woke, and Eden was already awake.
 
-Always. Felix awake. Tomas woke. The yard. Cold. Bright. The wall. Names. Stone. Real. Mira breathed. "Arc 1," she said.
+Always. Felix was awake and Tomas woke as the yard lay cold and bright, with the wall, the names, the stone, all real. Mira breathed. "Arc 1," she said.
 
-"Done," Sera said. "Done," Lysette said. Eden nodded. The squad stood. Messy. Tired. Alive. Mira laughed. "Breakfast." Rowan ran. Broke nothing. Miracle.
+"Done," Sera said. "Done," Lysette said. Eden nodded as the squad stood messy, tired, and alive. Mira laughed. "Breakfast." Rowan ran and broke nothing, a miracle.
 
-They went. Food. Warmth. Noise. Normal. Arc 1. Closed. The next. Waiting. But breakfast first. Always breakfast. Lysette watched them eat.
+They went to food, warmth, noise, and normal. Arc 1 was closed and the next was waiting, but breakfast first, always breakfast. Lysette watched them eat.
 
-Her squad. Broken. Mended. Still here. She held her cup. Bad tea. Good moment. Eden sat. Quiet. But he ate. Progress. Mira laughed.
+Her squad was broken and mended but still here. She held her cup of bad tea in a good moment while Eden sat quiet, but he ate, and that was progress. Mira laughed.
 
-Sera stole bread. Rowan told stories. Clara fixed. Felix watched. Tomas wrote. Piers performed. All. Lysette breathed. Arc 1. A war. A gate. A wall.
+Sera stole bread, Rowan told stories, Clara fixed, Felix watched, Tomas wrote, and Piers performed, all of them together. Lysette breathed. Arc 1 had been a war, a gate, a wall.
 
-A name. Twelve. Twelve. Oren. Kept. She looked at the board. Later. Now. Breakfast. She drank. Bad. Perfect.
+A name, twelve names, and Oren, kept. She looked at the board later, but now there was breakfast. She drank, bad and perfect.
 
-The squad yelled. Piers fell. Rowan laughed. Mira threw. Sera ducked. Clara sighed. Tomas caught. Felix smiled. Eden ate. Lysette sat. Here. Alive.
+The squad yelled as Piers fell, Rowan laughed, Mira threw, Sera ducked, Clara sighed, Tomas caught, Felix smiled, and Eden ate while Lysette sat. Here, alive.
 
-Done. The arc. Closed. Soft. Good. Morning. Lysette went to the board. One last time. Tonight. She looked. Twelve names. Crossed.
+Done. The arc was closed, soft, and good. In the morning Lysette went to the board one last time, that night, and she looked at the twelve names crossed out.
 
-Seven seals. Done. Varin. Open. Mira's note. Open. She picked up chalk. Wrote. *Arc 1: sealed.* She put it down. Eden came. Read.
+Seven seals were done, while Varin and Mira's note stayed open. She picked up chalk and wrote, *Arc 1: sealed.* She put it down as Eden came, read it, and nodded.
 
-Nodded. "Good." "Yeah." They stood. The room. Quiet. The board. Full. The work. Paused. A breath. Lysette took it.
+"Good," he said, and she answered, "Yeah." They stood in the quiet room with the board full and the work paused, taking a breath together.
 
-Eden took it. Tomorrow. More. Tonight. Done. She turned off lamp. The board glowed. Faint. Then dark. They left. The hall. Quiet.
+Eden took it too. Tomorrow there would be more, but tonight was done. She turned off the lamp, the board glowed faint and then went dark, and they left the quiet hall.
 
-The dorm. Warm. Sleep. Real. Deep. Morning. Sun. Arc 1. Memory. Good. Hard. Theirs.
+The dorm was warm, and sleep came real and deep. Morning brought sun, and Arc 1 was memory now, good and hard and theirs.
 
-They kept it. Sera stayed by the fire. Mira stayed. Eden stayed. Lysette stayed. The others slept. The fire was small. Warm. Sera spoke. "When I was down there, I thought no one would come." Mira looked. "We came."
+They kept it. Sera stayed by the fire with Mira, Eden, and Lysette, while the others slept. The fire was small and warm when Sera spoke. "When I was down there, I thought no one would come." Mira looked at her and said, "We came."
 
-"I know. But I didn't know then." Eden said, "You held." Sera nodded. "I said my name. I said your names. I said the book title." Mira laughed. Wet. "The book." "Stupid book." "Best book." Sera smiled. Lysette poked fire. "You held."
+"I know. But I didn't know then." Eden said, "You held." Sera nodded and said, "I said my name. I said your names. I said the book title." Mira laughed, wet-eyed, and said, "The book." Sera answered, "Stupid book," and Mira said, "Best book." Sera smiled as Lysette poked the fire and said, "You held."
 
-Sera nodded. The fire popped. Stars. Dark. But warm. Mira took Sera's hand. "Next time we come faster." "Next time don't let there be next time." Mira nodded. "Try." Sera laughed. Eden looked at the stars.
+Sera nodded as the fire popped under the stars. It was dark, but warm. Mira took Sera's hand and said, "Next time we come faster." "Next time don't let there be next time," Sera answered. Mira nodded and said, "Try." Sera laughed, and Eden looked at the stars.
 
-Lysette looked at the fire. Mira looked at Sera. Alive. The wall had her name carved. Not scratched. Carved. Kept. Mira breathed. "Sleep." Sera leaned. Slept. Mira stayed.
+Lysette looked at the fire while Mira looked at Sera, alive. The wall had her name carved, not scratched but carved and kept. Mira breathed and said, "Sleep." Sera leaned against her and slept while Mira stayed.
 
-Watched. The fire. The stars. The squad. Arc 1. Almost closed. She held it. Then slept. Lysette said from the dark. "Sleep." Mira said. "Yes."
+She watched the fire, the stars, and the squad as Arc 1 almost closed. She held it, then slept. Lysette said from the dark, "Sleep," and Mira answered, "Yes."
 
-Eden said. "Yes." Sera mumbled. No one moved. The fire died. The stars stayed. Eventually they moved. Slow. Tired. Good tired. Mira carried Sera's blanket. Lysette carried the file.
+Eden said, "Yes." Sera mumbled and no one moved while the fire died and the stars stayed. Eventually they moved, slow and tired, good tired. Mira carried Sera's blanket and Lysette carried the file.
 
-Eden carried nothing. Still watching. Still here. The dorm door. Warm. Beds. Sleep. Mira lay. Thought. Arc 1. Gate. Mouth.
+Eden carried nothing, still watching and still here. At the dorm door there was warmth, beds, and sleep. Mira lay down and thought of Arc 1, the gate, and the mouth.
 
-Names. Wall. Squad. She smiled. Closed eyes. Slept. Morning. Birds. Piers yelling. Normal. Perfect. She woke.
+She thought of names, the wall, and the squad. She smiled, closed her eyes, and slept. Morning brought birds and Piers yelling, normal and perfect, and she woke.
 
-Arc 1. Done. She got up. Ready. The dorm was dark. Mira lay in bed. Sera across. Breathing. Mira thought. Gate. Mouth. Wall.
+Arc 1 was done. She got up ready. In the dark dorm Mira lay in bed with Sera across from her, breathing. Mira thought of the gate, the mouth, and the wall.
 
-Names. Sera. Bran. Lila. Hanna. Dalen. Nia. Jori. Maren. Kellan. Pia. Ruo.
+She thought of the names: Sera, Bran, Lila, Hanna, Dalen, Nia, Jori, Maren, Kellan, Pia, and Ruo.
 
-Oren. Twelve. Counted. Kept. She smiled. Sleep came. Soft. Deep. No voices. No hall. Just breath. Sera's.
+And Oren, twelve, counted and kept. She smiled as sleep came soft and deep, with no voices and no hall, just breath, Sera's, hers and safe.
 
-Hers. Safe. Morning. Light. Sera was up first, already asking for breakfast. Mira followed, dressed, and went down to the yard with her. The squad was there in the usual mess. Rowan waved with a loaf in his hand. Piers yelled about something no one asked for. Clara smiled, Tomas nodded, Felix watched the gate, Lysette read her notes, and Eden sat on the bench with his back to the wall.
+Morning light came as Sera was up first, already asking for breakfast. Mira followed, dressed, and went down to the yard with her. The squad was there in the usual mess. Rowan waved with a loaf in his hand. Piers yelled about something no one asked for. Clara smiled, Tomas nodded, Felix watched the gate, Lysette read her notes, and Eden sat on the bench with his back to the wall.
 
 Mira took a seat and tore the bread. It was warm. The sun was bright on the stone. It was the last quiet morning of Arc 1, and it felt good. She ate, watched her people, and let the ordinary noise settle in her chest.
 

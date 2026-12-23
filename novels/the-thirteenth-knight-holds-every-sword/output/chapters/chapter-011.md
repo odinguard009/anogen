@@ -140,9 +140,9 @@ A shadow soldier sealed the residue in a metal tin. Another lifted the lamp-yard
 
 "What did it ask you to bring?" The handler shook. "Names. Night names. People who close shops late. People nobody watches. The lantern woman. The tram runner. It said names are doors." Sera Iven.
 
-Eden kept his face still. "Who paid you?" The man blinked hard. "I don't— I can't—"
+Eden kept his face still and asked who paid him. The man blinked hard and stammered, "I don't— I can't—"
 
-He grabbed his own head. His eyes rolled. "Cold," he whispered. "His face was... it was..."
+He grabbed his own head, his eyes rolling, and whispered, "Cold. His face was... it was..."
 
 Blood ran from his nose. Vesk swore. Eden caught the man before he hit the stone.
 
@@ -152,13 +152,13 @@ Wiped. Eden lowered him. The old anger came up, quiet and familiar. The kind tha
 
 "Take him to a dry corner where patrol will find him," Eden said. "No marks from us. Leave the pistol far from his hand. Leave him breathing." "And this?" Vesk asked, lifting the tin. "That goes with us."
 
-A patrol whistle sounded far off. Too far to see them. Close enough to matter. Eden looked at the cordon.
+A patrol whistle sounded far off. Too far to see them, close enough to matter. Eden looked at the cordon.
 
 "Clean," he said. The shadow soldiers vanished first. The residue, the badge, the hook pole, the chain. No footprints where they could help it. No black marks except the one the city would blame on oil.
 
 Corvine hopped once on the stone, shook rain from its feathers, and looked at Eden. Eden touched two fingers to the air near its wing. "Go," he said.
 
-Corvine launched upward. The dark took it. Vesk lingered. "You could have let me keep the handler," he said.
+Corvine launched upward and the dark took it. Vesk lingered. "You could have let me keep the handler," he said.
 
 "No." "He is useless." "He is alive."
 
@@ -176,7 +176,7 @@ He climbed the wall, crossed the garden, and slipped through the laundry stair w
 
 He washed the mud from his boots in the service sink, wrapped the cut again, and hid the lamp-yard badge and sealed tin inside the loose floorboard under his bed. The residue could wait for a safer look. The badge could not go to any office.
 
-He lay back on the bed. For a while he only listened to the building breathe. Somewhere below, a student laughed. Somewhere outside, a tram passed. The city kept moving.
+He lay back on the bed. For a while he only listened to the building breathe. Somewhere below, a student laughed. Somewhere outside, a tram passed, and the city kept moving.
 
 Sera Iven was still missing. The thing that took names was still out there. But tonight one route was broken, one handler was alive, and no one had seen Eden Wren.
 

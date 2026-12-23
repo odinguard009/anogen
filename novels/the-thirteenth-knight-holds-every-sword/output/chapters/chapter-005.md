@@ -34,7 +34,7 @@ Not winter cold or rain cold, but a deep, clean cold that sat in the material li
 
 Lysette did not answer immediately. She held the card closer to the lamp, then to the small mana detector mounted on the table. The detector was a school model, old and fussy, used for training. Its needle twitched when active mana passed near it.
 
-The needle moved. Not much, but enough that Lysette pulled her hand back.
+The needle moved. A little, enough that Lysette pulled her hand back.
 
 "Did you feel that?" Eden asked. "Yes." He stepped closer. "Let me."
 
@@ -110,9 +110,9 @@ For a moment she thought he would leave. He had that look from the rooftop, the 
 
 Lysette's anger loosened by one thread. "Clerk, patrol, me," she said. "All gloved after intake." "Good," Eden said, and that was enough for now.
 
-She hated that the word relieved her, but she wrote the incident in the log anyway: *Minor detector spike. Frost formation observed. Alarm buzz, one second. Card isolated.* Then she added a line she did not put in the official copy.
+She hated that the word relieved her, but she wrote the incident in the log anyway: *Minor detector spike. Frost formation observed; alarm buzz, one second; card isolated.* Then she added a line she did not put in the official copy.
 
-*Do not speak name in report.* Eden read it upside down. "Why?" he asked.
+*Do not speak name in report.* Eden read it upside down and asked, "Why?"
 
 Lysette capped her pen. "Because every time someone in this case says too much, the useful part disappears. Witnesses forget faces. Papers go missing. I am not giving this thing a clean label until I know what label it eats."
 
@@ -124,7 +124,7 @@ When she finished, she noticed her hands were shaking. She folded them behind he
 
 "You can be angry and scared in the same minute," he said quietly. "I am not scared." He waited.
 
-Lysette exhaled. "I am angry first." "That sounds like you." She looked at him. "And you?"
+Lysette exhaled and said, "I am angry first." "That sounds like you." She looked at him and asked, "And you?"
 
 Eden glanced at the locked sleeve. "I am tired of cold things pretending to be ordinary," he said. It was the most honest thing he had given her all day.
 
@@ -132,7 +132,7 @@ Lysette picked up the logbook. "Then help me make this ordinary. Report, procedu
 
 Before they left, Lysette made copies the slow way. She traced the route lines onto a fresh form, copied the stamp code, and wrote the card number twice. If the original vanished, the copy would still exist. If the copy vanished, she would remember making it.
 
-It was not much protection, but it was better than trust. Eden watched her work. "You think the card will disappear." "I think things in this case like to disappear," Lysette said.
+It was thin protection, still better than trust. Eden watched her work. "You think the card will disappear." "I think things in this case like to disappear," Lysette said.
 
 "And if someone asks why you copied it?" "Then I will say I am a very annoying student." Eden's mouth moved. "That will be easy to believe."
 

@@ -12,141 +12,125 @@ He held it up as Lysette came in. "That's not maintenance."
 
 She opened it. Inside was a coil tuned to the bell line frequency. And a name tag.
 
-Not a city tag. A private one. *V. Corvine.*
+Not a city tag but a private one: *V. Corvine.*
 
-Felix froze. Eden went still. Lysette saw it.
+Felix froze, Eden went still, and Lysette saw it.
 
-"Corvine," she said. Eden's face gave nothing. Felix watched him.
+"Corvine," she said.
 
-Nothing. Too nothing. "Know it?" Felix asked.
+Eden's face gave nothing as Felix watched him, and there was nothing, too nothing.
 
-"No," Eden said. Lie. Felix knew lies.
+"Know it?" Felix asked.
 
-Lysette knew lies. Mira was too busy with the coil. Tomas said, "Corvine like the old family?"
+"No," Eden said.
 
-Piers said, "Like a bird." Rowan said, "Like a bad feeling." Clara said, "Focus."
+Lie. Felix knew lies, and Lysette knew lies too.
 
-Lysette took the tag. She put it in the file. "We don't know what it means," she said.
+Mira was too busy with the coil. Tomas said, "Corvine like the old family?"
 
-But she looked at Eden. Eden looked at the wall. Felix kept his mouth shut.
+Piers said, "Like a bird," and Rowan said, "Like a bad feeling." Clara told them, "Focus."
 
-For now. Outside, the weir water moved. Dark.
+Lysette took the tag and put it in the file. "We don't know what it means," she said.
 
-Fast. Felix looked at the signal box. A chain.
+But she looked at Eden while Eden looked at the wall, and Felix kept his mouth shut.
 
-Faces. Names. Bells. Wires. Someone had built this. Someone human.
+For now. Outside, the weir water moved, dark and fast. Felix looked at the signal box and saw a chain.
 
-He touched the coil. Cold. He thought of Seraphine.
+Faces, names, bells, and wires. Someone had built this, someone human.
 
-He thought of the borrowed voice. He thought of the tag. Corvine.
+He touched the coil and it was cold. He thought of Seraphine, then of the borrowed voice, then of the tag.
 
-Another name. Another thread. He would follow it.
+Corvine. Another name, another thread, and he would follow it.
 
-Quietly. He looked at Eden. Eden was watching the water.
+Quietly, he looked at Eden, who was watching the water and carrying something as always. Felix turned away.
 
-Carrying something. Always carrying. Felix turned away.
+"Map the relays," he said to Mira.
 
-"Map the relays," he said to Mira. Mira nodded. "On it."
+Mira nodded. "On it."
 
-The chain got longer. But now they had a link. Felix took the relay apart in the committee room.
+The chain got longer, but now they had a link, and Felix took the relay apart in the committee room. Mira watched as Piers tried to touch it and Felix slapped his hand.
 
-Mira watched. Piers tried to touch it. Felix slapped his hand.
+"Ow."
 
-"Ow." "Don't." The coil was tuned to a narrow frequency.
+"Don't."
 
-Not school. Not city. Private.
+The coil was tuned to a narrow frequency, not school, not city, but private.
 
-"Someone paid for this," Felix said. Lysette looked at the tag. V. Corvine.
+"Someone paid for this," Felix said.
 
-"Corvine is a noble name," she said. Tomas blinked. "Old nobility?" "Old."
+Lysette looked at the tag: V. Corvine.
 
-Felix looked at Eden. Eden's face was blank. Too blank.
+"Corvine is a noble name," she said.
 
-Felix filed it. Later. Mira traced the relay's wire.
+Tomas blinked. "Old nobility?"
 
-"It links to the chapel junction. Then down." "To the gate," Clara said. Mira nodded.
+"Old."
 
-Felix packed the pieces. Evidence. He looked at the window.
+Felix looked at Eden, and Eden's face was blank, too blank. Felix filed it for later as Mira traced the relay's wire.
 
-Dark. The weir. The drain.
+"It links to the chapel junction. Then down."
 
-The school. All wired. All claimed.
+"To the gate," Clara said.
 
-He thought of the tag. V. A first initial.
+Mira nodded.
 
-A family. A chain. He wanted to hit something.
+Felix packed the pieces as evidence and looked at the window. Dark, the weir, the drain.
 
-Instead he cleaned [Nera]. Coil. Barrel. Sight. The clicks were steady.
+The school, all wired, all claimed.
 
-His hands were not. Lysette touched his shoulder. "Eat."
+He thought of the tag: V, a first initial. A family, a chain, and he wanted to hit something.
+
+Instead he cleaned [Nera], coil, barrel, and sight, while the clicks were steady. His hands were not steady, but Lysette touched his shoulder and said, "Eat."
 
 "Not hungry." "Eat anyway." He ate.
 
 The bread was dry. He thought of Seraphine. She would have told him to blow the whole line.
 
-He smiled. Bad idea. Good feeling.
+He smiled, which was a bad idea but a good feeling.
 
-Mira sat beside him. "You okay?" "No."
+Mira sat beside him and asked, "You okay?" "No," he said, and she answered, "Same." They sat together, two tired snipers of problems.
 
-"Same." They sat. Two tired snipers of problems.
+Felix looked at her and said, "Don't tell anyone I'm worried." "About who?"
 
-Felix looked at her. "Don't tell anyone I'm worried." "About who?"
-
-He looked away. Mira smirked. "Secret safe."
+He looked away as Mira smirked. "Secret safe."
 
 He hated that she was smart. He was glad too. The relay sat on the table.
 
 A chain. Tomorrow they would pull it. The relay chain led to three more boxes.
 
-One in the weir. One in the laundry. One in the chapel.
+One was in the weir, one in the laundry, and one in the chapel. Felix cut them all while Mira mapped each and Clara logged, and Lysette stamped, Tomas carried, and Piers complained.
 
-Felix cut them all. Mira mapped each. Clara logged.
+Rowan kept watch while Eden listened, and after the third cut the pressure changed.
 
-Lysette stamped. Tomas carried. Piers complained.
+It felt like a breath held, and Mira felt it too. "You feel that?"
 
-Rowan kept watch. Eden listened. After the third cut, the pressure changed.
+Felix nodded. "Quiet," he said, because it was too quiet.
 
-Like a breath held. Mira felt it. "You feel that?"
-
-Felix nodded. "Quiet." Too quiet.
-
-Lysette said, "It noticed." Eden looked at the drain. "Yes."
+Lysette said, "It noticed," and Eden looked at the drain. "Yes."
 
 They moved faster. The fourth box was not in a building. It was under a street grate.
 
-Felix knelt. Opened it. The coil inside was bigger.
-
-Hot. Mira hissed. "Active."
+Felix knelt and opened it, and the coil inside was bigger. It was hot, and Mira hissed, "Active."
 
 "Can you cut it?" "Yes." "Then cut."
 
 Felix cut. The coil sparked. A wave went through the stone.
 
-Mira fell. Eden caught her. Felix swore.
-
-The box went dead. The street went silent. Lysette's radio crackled.
-
-Then died. Good. Felix breathed.
+Mira fell, but Eden caught her as Felix swore. The box went dead and the street went silent, then Lysette's radio crackled, and then it died, which was good, and Felix breathed.
 
 "Done." Mira held her head. "The thing screamed."
 
 "Where?" "Down." They all looked.
 
-The grate. The dark. Far below, something moved.
+They looked to the grate and the dark, and far below something moved. It was not a voice but a groan of stone, and Lysette grabbed the map and said, "It's reacting at the gate."
 
-Not a voice. A groan. Stone.
-
-The gate. Lysette grabbed the map. "It's reacting."
-
-Eden said, "We hurt it." Rowan grinned. "Good."
+Eden said, "We hurt it," and Rowan grinned. "Good."
 
 Clara said, "It will hurt back." Silence. She was right.
 
-Lysette stood. "Then we hit first." Felix looked at [Nera].
+Lysette stood. "Then we hit first." Felix looked at [Nera], already ready in his hands.
 
-Ready. He looked at Eden. Eden nodded.
-
-The chain was cut. The mouth was angry. Midnight would be fun.
+Ready, he looked at Eden, and Eden nodded. The chain was cut and the mouth was angry, so midnight would be fun.
 
 Felix sat with Eden on the chapel steps. The relay pieces lay between them. "Corvine," Felix said.
 
@@ -154,377 +138,319 @@ Eden said nothing. "You know the name." Eden looked at the dark yard.
 
 "Yes." Felix waited. "She's not the enemy," Eden said.
 
-Felix absorbed that. "She?" "Vespera Corvine. A friend."
+Felix absorbed that. "She?" "Vespera Corvine," Eden said, "a friend."
 
 Friend. Felix looked at him. "Your friend builds signal boxes under my school?"
 
-"No. Someone used her name. Or used her work." Felix rubbed his face. "That's a big difference."
+"No. Someone used her name, or used her work." Felix rubbed his face. "That's a big difference."
 
-"I know." "You should have said." Eden was quiet.
+"I know." "You should have said," but Eden was quiet.
 
 "Yes." Felix looked at the tag. V. Corvine.
 
 "Tell Lysette." "I will." "When?"
 
-"Soon." Felix laughed once. No humor.
+"Soon." Felix laughed once, with no humor.
 
-"You're killing me, Wren." "Sorry." Felix stood.
+"You're killing me, Wren." "Sorry," and Felix stood.
 
 He picked up the relay. "Tell her before this thing gets worse." Eden nodded.
 
-Felix walked away. He didn't look back. He wanted to.
+Felix walked away. He didn't look back, though he wanted to.
 
-He didn't. Inside, Mira was mapping. Clara was sleeping.
+He didn't. Inside, Mira was mapping while Clara was sleeping.
 
-Rowan was eating. Tomas was fixing rope. Piers was labeling sand.
+Rowan was eating, Tomas was fixing rope, and Piers was labeling sand. Sera was reading while Lysette was writing, and it was the squad.
 
-Sera was reading. Lysette was writing. The squad.
+Felix looked at them. His squad, and he would keep them alive.
 
-Felix looked at them. His squad. He would keep them alive.
+Even from their own secrets, he set the relay down. "Corvine tag," he said.
 
-Even from their own secrets. He set the relay down. "Corvine tag," he said.
-
-Lysette looked up. Mira looked up. Everyone looked.
-
-Eden stood in the doorway. Felix nodded at him. Your turn.
+Lysette looked up, Mira looked up, and everyone looked as Eden stood in the doorway, and Felix nodded at him. Your turn.
 
 Eden stepped in. "I know that name," he said. Silence.
 
-Lysette waited. Eden spoke. "Not an enemy. A friend. I don't know why her name is on this."
+Lysette waited as Eden spoke. "Not an enemy. A friend, but I don't know why her name is on this."
 
-Lysette stared. Then nodded. "Tell me everything you can."
+Lysette stared, then nodded. "Tell me everything you can."
 
-Eden did. Not everything. Enough.
+Eden did. Not everything, but enough.
 
-Felix watched. The chain moved. Slow.
+Felix watched as the chain moved, slow.
 
-But it moved. The inquiry came three days later. A hall.
+But it moved. The inquiry came three days later in a hall.
 
-A table. Noble crests. Lysette sat.
-
-The captain sat. Mira sat with the file. Eden stood behind.
+There was a table and noble crests as Lysette sat, while the captain sat, Mira sat with the file, and Eden stood behind.
 
 Silent. A man with a silver ring sat across. He smiled.
 
 Thin. Polite. "House Corvine regrets the misuse of old materials," he said.
 
-Materials. Mira's pen snapped. Lysette's face didn't move.
+Materials. Mira's pen snapped, but Lysette's face didn't move.
 
-"People," Lysette said. The man smiled. "Of course."
+"People," Lysette said. The man smiled and said, "Of course."
 
-Vespera Corvine sat beside him. Young. Pale.
+Vespera Corvine sat beside him, young and pale.
 
-Eyes sharp. She looked at Eden. Eden's face changed.
-
-Just a fraction. Mira saw. Vespera said, "I did not authorize the relay."
+Her eyes were sharp as she looked at Eden, and Eden's face changed by just a fraction. Mira saw it, and Vespera said, "I did not authorize the relay."
 
 The man with the ring said, "Cousin." Vespera didn't look at him. "I did not."
 
-Lysette placed the tag. V. Corvine. Vespera looked.
+Lysette placed the tag, V. Corvine, and Vespera looked.
 
 "That's not mine." The man said, "A forgery." Felix, in the back, said, "Tuned to your family frequency."
 
-The room went still. The man looked at him. Felix didn't blink.
+The room went still as the man looked at him, but Felix didn't blink.
 
-Vespera said, "I can prove it." The man touched his ring. Circle.
+Vespera said, "I can prove it." The man touched his ring, a circle.
 
-Line. Mira saw. Her blood went cold.
+A line. Mira saw it, and her blood went cold.
 
-"Eden," she whispered. Eden saw. His hand tightened.
+"Eden," she whispered. Eden saw it, and his hand tightened.
 
-Lysette saw. The room held. Lysette said, "That ring."
+Lysette saw it and the room held as she said, "That ring."
 
 The man smiled. "An old family mark." "Like the mark under the chapel."
 
-Silence. The man stood. "This is speculation."
+There was silence as the man stood. "This is speculation."
 
-He left. Guards followed. Vespera stayed.
+He left, guards followed, and Vespera stayed.
 
-She looked at Eden. "You're hurt." "I'm fine."
+She looked at Eden and said, "You're hurt." "I'm fine," he answered.
 
-"You always say that." Mira blinked. Lysette blinked.
+"You always say that," while Mira blinked and Lysette blinked.
 
-Felix stared. Vespera looked at them. "My cousin uses old gates. I don't. I can help."
+Felix stared as Vespera looked at them. "My cousin uses old gates, but I don't. I can help."
 
-Lysette studied her. "Why?" Vespera looked at the photo.
+Lysette studied her and asked, "Why?" Vespera looked at the photo in silence.
 
 The hall of names. Her face hardened. "Because those are my family's dead too."
 
-The room breathed. A new thread. Dangerous.
+The room breathed, and a new thread formed, dangerous.
 
-Useful. Lysette nodded. "Slowly."
+Useful. Lysette nodded and said, "Slowly."
 
-Vespera nodded. Eden said nothing. But he stayed.
+Vespera nodded, and Eden said nothing, but he stayed.
 
-The chain had a new link. Not clean. Real.
+The chain had a new link. Not clean, but real.
 
-Vespera brought maps. Old ones. Corvine estate lines.
+Vespera brought maps, old ones with Corvine estate lines.
 
-Gate sites. The circle mark. "These were ward points," she said. "Old. Broken. My family forgot them."
+Gate sites and the circle mark. "These were ward points," she said. "Old, broken, and my family forgot them."
 
-"Someone didn't," Lysette said. Vespera nodded. "Varin. He was always quiet. Always reading."
+"Someone didn't," Lysette said. Vespera nodded. "Varin. He was always quiet and always reading."
 
-Eden said, "Where?" Vespera looked at him. "West chapel. Old vault."
+Eden said, "Where?" Vespera looked at him and answered, "West chapel. Old vault."
 
-Mira wrote. Lysette stood. "Tonight?"
+Mira wrote as Lysette stood. "Tonight?"
 
-"No," Vespera said. "He'll run. Give me one day. I can confirm." Lysette didn't like it. "One day."
+"No," Vespera said. "He'll run. Give me one day so I can confirm." Lysette didn't like it. "One day."
 
-Vespera left. Felix watched her go. "Trust her?"
+Vespera left, and Felix watched her go. "Trust her?"
 
-Eden said, "Yes." Felix looked at him. "That's a lot from you."
+Eden said, "Yes," and Felix looked at him. "That's a lot from you."
 
-Eden shrugged. Mira watched them. Boys.
+Eden shrugged, and Mira watched them. Boys.
 
-She went back to the map. West chapel. Old vault.
+She went back to the map, to the west chapel and the old vault. The circle mark and the gate, and a plan formed.
 
-Circle mark. Gate. A plan formed.
+Not clean, but a plan. Rowan sharpened his practice blade.
 
-Not clean. A plan. Rowan sharpened his practice blade.
+Clara packed, Tomas prayed, and Piers packed sand. Felix loaded [Nera], Lysette wrote, and Eden sat.
 
-Clara packed. Tomas prayed. Piers packed sand.
-
-Felix loaded [Nera]. Lysette wrote. Eden sat.
-
-Quiet. Mira looked at him. "You knew her."
+It was quiet as Mira looked at him. "You knew her."
 
 "Yes." "She's important?" Eden didn't answer.
 
-Mira sighed. "Secrets." "Sorry."
+Mira sighed and said, "Secrets." "Sorry," he answered.
 
 "Stop being sorry and be useful." He nodded. "I will."
 
-Tomorrow. One day. Then the vault.
+Tomorrow there would be one day, then the vault, and Mira circled it as the last door, maybe.
 
-Mira circled it. The last door. Maybe.
+She hoped as she drew a small frog by the circle for the kid, for the names, and for luck. The day passed slow.
 
-She hoped. She drew a small frog by the circle. For the kid.
+Vespera's confirmation came at dusk in a note: *West vault. He was there, but he left this morning, and the room is still active.*
 
-For the names. For luck. The day passed slow.
+The room was active, and Lysette stood. "Now."
 
-Vespera's confirmation came at dusk. A note. *West vault. He was there. Left this morning. But the room is active.*
+The squad moved to the west chapel, old stone. Dust and a locked door, which Vespera opened.
 
-Active. Lysette stood. "Now."
+The vault was small, with a table and papers. The circle mark was carved deep, with names and more names.
 
-The squad moved. West chapel. Old stone.
-
-Dust. A locked door. Vespera opened it.
-
-The vault was small. Table. Papers.
-
-Circle mark carved deep. Names. More names.
-
-Mira's stomach dropped. Another list. Varin's writing.
-
-Clean. Neat. Like a ledger.
+Mira's stomach dropped at another list in Varin's writing. It was clean and neat, like a ledger.
 
 "Enough names open the mouth," Vespera read. Her voice shook. Lysette took the paper.
 
-Evidence. Clara found vials. Empty.
+As evidence, Clara found vials, empty.
 
-Smelled like ash. Felix found a relay. Bigger.
+They smelled like ash. Felix found a relay, bigger.
 
-Rowan found a rope going down. A hole. Another way.
+Rowan found a rope going down, a hole, another way. Eden looked down and felt it, faint.
 
-Eden looked down. He felt it. Faint.
+The gate below was not gone. "Close it," Lysette said.
 
-The gate below. Not gone. "Close it," Lysette said.
+The captain's men came with stone and iron.
 
-The captain's men came. Stone. Iron.
+Salt too. They sealed the hole and the rope.
 
-Salt. They sealed the hole. The rope.
+The vault, everything. Varin was gone.
 
-The vault. Everything. Varin was gone.
+But his room was dead, and Lysette held the papers as proof. Mira copied the names, the new ones.
 
-But his room was dead. Lysette held the papers. Proof.
+Not taken, not yet. She burned the copy.
 
-Mira copied. The names. New ones.
-
-Not taken. Yet. She burned the copy.
-
-Kept the original. No more food. Vespera watched.
+She kept the original so there would be no more food for it, and Vespera watched.
 
 "I should have seen." Eden said, "You see now." She nodded.
 
-Outside, rain. The chapel was quiet. The vault sealed.
+Outside, rain. The chapel was quiet and the vault sealed.
 
-Another door closed. Lysette breathed. Eden breathed.
+Another door closed as Lysette breathed and Eden breathed. Mira wrote, *Vault sealed, Varin fled, list secured,* and it was a win.
 
-Mira wrote. *Vault sealed. Varin fled. List secured.* A win.
+It was small but real. Piers said, "Can we go home?"
 
-Small. Real. Piers said, "Can we go home?"
+"Yes," Lysette said. They went, tired.
 
-"Yes," Lysette said. They went. Tired.
+They were alive, and the work went on. The vault room gave them more.
 
-Alive. The work went on. The vault room gave them more.
+Not names but plans. Varin had mapped the city.
 
-Not names. Plans. Varin had mapped the city.
+Old marks at seven sites, and the chapel was one. The weir, the laundry, and the old mill.
 
-Old marks. Seven sites. The chapel was one.
+The bridge, the north stair, and the school basement.
 
-The weir. The laundry. The old mill.
+Seven mouths, and Mira stared. "Seven."
 
-The bridge. The north stair. The school basement.
+Lysette swore, but Felix said, "We sealed one." "Six left," he added.
 
-Seven mouths. Mira stared. "Seven."
+Vespera went pale and said, "I didn't know." Lysette only nodded.
 
-Lysette swore. Felix said, "We sealed one." "Six left."
+"Now we do." She sent the captain to the mill and guards to the bridge.
 
-Vespera went pale. "I didn't know." Lysette nodded.
-
-"Now we do." She sent the captain to the mill. Guards to the bridge.
-
-Felix to the north stair. Rowan to the weir. Eden to the basement.
+Felix went to the north stair, Rowan to the weir, and Eden to the basement.
 
 "With team," Lysette said. Eden nodded. Mira went with Eden.
 
-Basement. Dark. Old.
+The basement was dark and old. The mark was there, faint and cold.
 
-The mark was there. Faint. Cold.
-
-No breathing. No voices. "Empty," Mira said.
+There was no breathing and no voices. "Empty," Mira said.
 
 "Sleeping," Eden said. Worse. They sealed it.
 
-Stone. Salt. Iron.
+With stone, salt, and iron.
 
-Mira marked the map. One sealed. Two.
+Mira marked the map. One sealed, then two.
 
-Three. Reports came in. Mill sealed.
+Then three as reports came in, and the mill was sealed. Bridge sealed, weir sealed, and north stair sealed.
 
-Bridge sealed. Weir sealed. North stair sealed.
+Seven in all, all sealed, and Lysette sat.
 
-Seven. All sealed. Lysette sat.
-
-Breathed. Eden leaned on the wall. "Good."
+She breathed as Eden leaned on the wall. "Good."
 
 "For now." "Yes." Vespera looked at the maps.
 
 "My family did this." "Varin did this." "My family let it rot."
 
-Eden said nothing. No comfort. Just truth.
+Eden said nothing. No comfort, just truth.
 
 Mira looked at the sealed marks. Seven. A number.
 
 Better than one hundred and twelve. She wrote. *7 sites sealed.*
 
-The board grew. The work grew. But they were moving.
+The board grew and the work grew, but they were moving.
 
-Not just reacting. Moving. Piers brought tea.
+Not just reacting, but moving. Piers brought tea.
 
 "Victory tea." It was bad. Everyone drank.
 
-Sera laughed. Bran slept. Lila hummed.
+Sera laughed, Bran slept, and Lila hummed. The twins played, Dalen ate potatoes, and Nia watched the bakery sign.
 
-The twins played. Dalen ate potatoes. Nia watched the bakery sign.
+Hanna went home, with twelve safe and seven sealed.
 
-Hanna went home. Twelve safe. Seven sealed.
+One man was still gone, and Lysette looked at the board. Not enough.
 
-One man gone. Lysette looked at the board. Not enough.
-
-But real. She nodded. "Keep going."
+But it was real, so she nodded. "Keep going."
 
 After the vault was sealed, the squad walked back in rain. Mira's shoes were soaked. Piers offered her a bag to wear on her feet.
 
 "No." "It works." "No."
 
-He wore them. Tomas sighed. Rowan laughed.
-
-Clara shook her head. Eden walked behind. Lysette beside him.
+He wore them, and Tomas sighed while Rowan laughed. Clara shook her head as Eden walked behind with Lysette beside him.
 
 "You knew Vespera," Lysette said. "Yes." "From before Hallowcrest?"
 
 "Yes." "She called you by your name." "She knows it."
 
-Lysette waited. Eden gave a small piece. "We worked together. Once. Before school."
+Lysette waited, and Eden gave a small piece. "We worked together once, before school."
 
-Lysette absorbed. "On what?" "Not this."
+Lysette absorbed that and asked, "On what?" "Not this."
 
-True. Not enough. But true.
+It was true, not enough, but still true.
 
 "She cares about you," Lysette said. Eden looked surprised. "She's a friend."
 
 Mira, ahead, turned. "She looked at you like a friend who wants to hit you." Eden blinked.
 
-Felix snorted. Vespera was not here. But the point landed.
+Felix snorted because Vespera was not here, but the point landed.
 
 Lysette almost smiled. "Good," she said. "More people to hit you when you're stupid." "Great."
 
-The rain fell. The city lights blurred. Mira thought of the seven seals.
+The rain fell and the city lights blurred as Mira thought of the seven seals. Seven, she counted on her fingers: chapel, weir, laundry, mill, bridge, north stair, and basement.
 
-Seven. She counted on her fingers. Chapel.
+All closed and all quiet, but the names on the board were still there. She clenched her hand. "We'll get them," she said.
 
-Weir. Laundry. Mill.
+No one asked who because they knew. Rowan said, "Yeah."
 
-Bridge. North stair. Basement.
+Clara said, "Yes," Tomas said, "One at a time," and Piers said, "With sand." Felix said, "With plans," Lysette said, "Together," and Eden said nothing.
 
-All closed. All quiet. But the names on the board.
+Mira looked at him, and he nodded. Good enough.
 
-Still there. She clenched her hand. "We'll get them," she said.
+The school gate came up with warm light, and the squad went in. They were wet, tired, and alive.
 
-No one asked who. They knew. Rowan said, "Yeah."
+Mira hung her coat and wrote on the board, *7 sealed.* She looked at the number and saw it was a good one, so she added more.
 
-Clara said, "Yes." Tomas said, "One at a time." Piers said, "With sand."
+*14 saved.* Better, and she put the chalk down.
 
-Felix said, "With plans." Lysette said, "Together." Eden said nothing.
+Tomorrow there would be more, always more. But tonight she had dry socks someone had left for her, and it was Tomas.
 
-Mira looked at him. He nodded. Good enough.
+She smiled because it was a good squad. That night Mira couldn't sleep.
 
-The school gate came up. Warm light. The squad went in.
+She went to the yard, where the new stone was pale and the old crater still showed. Eden was there, of course, and he was doing slow forms.
 
-Wet. Tired. Alive.
-
-Mira hung her coat. Wrote on the board. *7 sealed.*
-
-She looked at the number. A good number. She added.
-
-*14 saved.* Better. She put the chalk down.
-
-Tomorrow. More. Always more.
-
-But tonight she had dry socks. Someone had left them. Tomas.
-
-She smiled. Good squad. That night Mira couldn't sleep.
-
-She went to the yard. The new stone was pale. The old crater still showed.
-
-Eden was there. Of course. He was doing slow forms.
-
-No blade. Just hands. Mana.
-
-Aura. Control. Mira watched.
+No blade, just hands, mana, aura, and control. Mira watched.
 
 "You should rest." "This is rest." "It looks like work."
 
 "It is quiet." She sat. Watched.
 
-The movements were clean. Too clean. Soldier clean.
+The movements were clean, too clean, soldier clean.
 
-She filed it. "Where did you learn that?" "Old teacher."
+She filed it and asked, "Where did you learn that?" "Old teacher."
 
 "Name?" He paused. "No."
 
-Mira sighed. "Secrets." "Sorry."
+Mira sighed, "More secrets." "Sorry," he answered.
 
-"Stop saying sorry." He stopped. Finished the form.
+"Stop saying sorry." He stopped and finished the form.
 
-Sat. They looked at the wall. Names in stone.
+He sat, and they looked at the wall where the names were in stone.
 
 "Twelve," she said. "Twelve," he said. "Not enough."
 
-"Not yet." She liked that. Not yet.
+"Not yet." She liked that, because it was not yet.
 
-A promise without a promise. Piers came out. In pajamas.
+It was a promise without a promise when Piers came out in pajamas.
 
-With bread. "Midnight snack?" Mira took bread.
+He had bread with him and asked, "Midnight snack?" Mira took the bread.
 
-Eden took bread. Piers sat. "Can't sleep," he said.
+Eden took bread, and Piers sat down. "Can't sleep," he said.
 
 "Same," Mira said. "Same," Eden said. They ate.
 
-The bread was cold. The stars were out. The wall held the names.
+The bread was cold, the stars were out, and the wall held the names.
 
-Mira leaned on her knees. "Tomorrow we find Varin." "Maybe," Eden said.
+Mira leaned on her knees and said, "Tomorrow we find Varin." "Maybe," Eden said.
 
 "We will." He nodded. Piers yawned.
 
@@ -534,27 +460,19 @@ Mira left the bread crust for the birds. A small thing. A normal thing.
 
 The yard kept it. Before sleep, Mira checked the board. Twelve.
 
-Seven seals. The ring mark. Varin.
+Seven seals, the ring mark, and Varin. A chain, so she added a line: *If the man is human, he can be caught.*
 
-A chain. She added a line. *If the man is human, he can be caught.*
+She liked that because monsters were hard, but men left footprints.
 
-She liked that. Monsters were hard. Men left footprints.
-
-Varin had left a ring. A coat. A smell.
-
-A tune. Footprints. Mira smiled.
+Varin had left a ring, a coat, a smell, a tune, and footprints. Mira smiled.
 
 "Got you," she said. The board didn't answer. But it felt like it did.
 
-She turned off the lamp. Went to bed. Sera was already asleep.
+She turned off the lamp and went to bed, where Sera was already asleep. Breathing, safe, and Mira lay down.
 
-Breathing. Safe. Mira lay down.
+The thread was in her drawer, the book was on the shelf, and the names were on the wall. All in place, and she slept with no hall.
 
-The thread was in her drawer. The book was on the shelf. The names were on the wall.
-
-All in place. She slept. No hall.
-
-No mouth. Just sleep. A gift.
+No mouth, just sleep, and that was a gift.
 
 In the morning she woke to Piers yelling. Normal. She threw a pillow.
 

@@ -4,7 +4,7 @@ The rain did not let up after North Lantern.
 
 The borrowed sound had moved farther down the street, and we went after it before the dark could swallow it whole. It followed us into the lamp depot road in cold sheets, turning the iron grates slick and the mana lamps into blurred halos. The borrowed-face man had left a trail that was not quite blood and not quite water, dark smears on the stone that vanished when the rain hit them hard enough.
 
-Lysette Hollen ran at the front. "Left," she said, voice sharp in the radio, then gave the orders in one breath: "Mira, block the trolley lane. Tomas, keep the cordon moving. Rowan, with the civilians. Clara, stay on Eden." I tried to protest that I could run.
+Lysette Hollen ran at the front. "Left," she said, voice sharp in the radio, then gave the orders in one breath: "Mira block the trolley lane, Tomas keep the cordon moving, Rowan stay with the civilians, and Clara stay on Eden." I tried to protest that I could run.
 
 Clara did not even look at me. "You can limp fast. That is different."
 
@@ -68,7 +68,7 @@ Lysette fired. The shot took the runner in the shoulder. He spun back into the r
 
 "I am alive," he announced. "Unfortunately," Mira said, and hauled him up. The borrowed-face man used the noise to run.
 
-I saw the hood vanish behind the far gate. "Gate!" I shouted. Lysette was already moving.
+I saw the hood vanish behind the far gate. "Gate!" I shouted, but Lysette was already moving.
 
 We ran through rusted frames and hanging chains. The yard opened into a service lane behind the old lamp depot. Puddles reflected broken mana light. The trail of dark smears was clearer here. Lysette slowed at the corner.
 
@@ -102,7 +102,7 @@ He reeled. Lysette aimed. The mana lamp above us flickered.
 
 The man looked up at it. And smiled. He grabbed a hanging chain and yanked.
 
-The chain pulled loose a rack of iron pipes above us. "Move!" Lysette shouted. She threw herself into me.
+The chain pulled loose a rack of iron pipes above us. "Move!" Lysette shouted as she threw herself into me.
 
 The pipes came down in a deafening crash where we had been standing. Iron struck stone, sparks jumped, and the mana lamp shattered. Darkness swallowed the lane. By the time I got my breath back, the man was gone.
 
@@ -116,15 +116,15 @@ Her face did something I had never seen before. The control slipped, just for a 
 
 She covered it fast. "Your shoulder is bleeding again," she said. "So is your cheek."
 
-She touched the blood on her face as if noticing it from far away. "Mine is annoying. Yours is stupid." "That seems unfair." "Life is unfair. Keep pressure on it."
+She touched the blood on her face as if noticing it from far away. "Mine is annoying, yours is stupid." "That seems unfair." "Life is unfair, so keep pressure on it."
 
-Lysette was on her knees beside me, rain dripping from her hair. "Are you hit?" she asked. "No," I lied.
+Lysette was on her knees beside me, rain dripping from her hair. "Are you hit?" she asked, and I lied, "No."
 
 She looked at my leg. The lie died. Her hand went to my arm, then to the torn bandage. Blood had soaked through the cloth and down my wrist.
 
 "You idiot," she said. The word shook. I had never heard her voice shake before.
 
-Mira and Piers reached the corner. Felix came behind them, rifle case in hand, breathing hard. "Gone?" Felix asked. Lysette nodded once.
+Mira and Piers reached the corner. Felix came behind them, rifle case in hand, breathing hard. "Gone?" Felix asked, and Lysette nodded once.
 
 No one spoke for a moment. The rain filled the silence. Lysette pulled a strip of cloth from her pocket. Her hands were not steady now. She wrapped the cloth around my wrist, over the ruined bandage, and tied it tight.
 
@@ -154,7 +154,7 @@ Her face was set. "We keep that to us." I sat in the rain with my back against t
 
 I had fought hard, and it still had not been enough to finish it. That was the lesson. Not failure, not victory, just the cost of being one step behind something that did not get tired in normal ways.
 
-Clara's voice came over the radio, thin with static. "Status." Lysette picked up. "Target escaped. Team alive. Eden injured." A pause.
+Clara's voice came over the radio, thin with static. "Status." Lysette picked up and answered, "Target escaped, team alive, Eden injured." There was a pause.
 
 "Bring him in," Clara said. Lysette looked at me. "Can you walk?" "Yes."
 

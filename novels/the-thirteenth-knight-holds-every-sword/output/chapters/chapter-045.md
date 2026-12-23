@@ -8,19 +8,19 @@ Mira sat in the committee room and stared at the number. One hundred and twelve.
 
 Mira had crossed it out herself. One. Hanna Wess was there, alive.
 
-Still in the clinic. Mira circled her. Kellan. The clerk.
+Still in the clinic, Mira circled her. Kellan, the clerk.
 
 Circled. Maren. A child from the missing poster. Mira's hand shook.
 
-She kept writing. Lysette read over her shoulder. "Any pattern?" Mira nodded.
+She kept writing as Lysette read over her shoulder. "Any pattern?" Mira nodded.
 
 "Oldest names are deepest in the hall. Near the door. Newer names near the entrance. Like layers." Felix said, "Like feeding." Clara flinched. Mira hated him.
 
-He was right. Piers sat on the floor. "How long?" Mira did the math.
+He was right. Piers sat on the floor and asked, "How long?" Mira did the math.
 
 The oldest name she recognized was from a missing case three years ago. Three years. The mouth had been eating for three years. Under a school.
 
-Under a city. Under their feet. Tomas made a small sound. Rowan punched the wall.
+Under a city, under their feet. Tomas made a small sound and Rowan punched the wall.
 
 "Stop," Clara said. Rowan shook his hand. "Sorry." The wall had a dent.
 

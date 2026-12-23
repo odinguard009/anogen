@@ -4,15 +4,15 @@ The smoke test was Mira's idea. That should have been the first warning. Eden st
 
 "It's a controlled test," she said. Rowan coughed. "It's smoke." "Controlled smoke."
 
-Piers held up a bucket. "I brought water." Tomas held up another bucket. "I brought more water." Felix held [Nera] and looked done with life.
+Piers held up a bucket. "I brought water." Tomas held up another bucket and said, "I brought more water." Felix held [Nera] and looked done with life.
 
-Lysette Hollen stood at the front with a hand lamp. "Rules," she said. "We test the vents. We mark airflow. If smoke moves wrong, we leave. No heroics." Eden nodded.
+Lysette Hollen stood at the front with a hand lamp. "Rules," she said. "We test the vents and we mark airflow. If smoke moves wrong, we leave. No heroics." Eden nodded.
 
 He checked the tunnel: stone walls, low ceiling, old drain channels, bell wire overhead. The hatch above was open.
 
 Daylight made a pale square behind them. Good. An exit.
 
-Mira set three chalk markers by the wall. "Green for clean flow," she said. "Red for dead pocket. Yellow for bad." Piers asked, "What's bad?"
+Mira set three chalk markers by the wall. "Green for clean flow," she said. "Red for dead pocket, yellow for bad." Piers asked, "What's bad?"
 
 Mira looked at him. "Bad." Clara checked everyone's cloth masks.
 

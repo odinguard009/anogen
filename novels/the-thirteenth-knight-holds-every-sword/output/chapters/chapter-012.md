@@ -8,7 +8,7 @@ People went missing in the city the way bolts went missing from tram seats: ofte
 
 Sera's name should not have felt different. It did. Lysette read the slip again.
 
-**SERA IVEN.** Lantern shop worker. North Lantern. Nineteen. Last seen closing the shop on monday night, 10 Nov. No family in the district. Report filed by a neighbor who said the lamps had not been lit the next morning.
+**SERA IVEN.** Lantern shop worker, North Lantern, nineteen. Last seen closing the shop on monday night, 10 Nov. No family in the district. Report filed by a neighbor who said the lamps had not been lit the next morning.
 
 The handwriting on the report was neat. Too neat for a frightened neighbor, the kind of neat that came from someone copying details they had been given. Lysette turned the slip over. No witness signature, no patrol seal, just a receiving mark from the outer desk.
 
@@ -46,7 +46,7 @@ He looked like a student who had slept badly and decided to make it everyone els
 
 "Morning," he said. "You're late to not being suspicious," Lysette said. Eden blinked. "Good morning to you too."
 
-Rowan lifted a hand. "We are all here. Clara fixed my tape. Felix bought bread. Piers attacked the floor." "I was ambushed," Piers said. Clara smiled, tired but real. "The floor won."
+Rowan lifted a hand. "We are all here. Clara fixed my tape, Felix bought bread, and Piers attacked the floor." "I was ambushed," Piers said. Clara smiled, tired but real. "The floor won."
 
 Lysette almost smiled back, but she didn't. She held up the copy.
 
@@ -78,7 +78,7 @@ Lysette put Sera's slip beside last night's report.
 
 "Known facts," she said. "Corby admitted taking the duty sheet for coin. He said he met a man by the lamp depot road. He could not remember the face. The exchange logbook has a cutout and a false transfer trail. Clara saw a creature in Tallow Row wearing a borrowed face and voice. The mark on the pavement looked wrong. Last night we captured Corby. This morning this missing slip appears."
 
-Clara nodded. "The creature in Tallow Row copied a face. Not perfectly. The smile was delayed." Rowan frowned. "Like a mask learning a person." Felix tapped the newspaper. "Or a person learning to be a mask."
+Clara nodded. "The creature in Tallow Row copied a face, not perfectly. The smile was delayed." Rowan frowned. "Like a mask learning a person." Felix tapped the newspaper. "Or a person learning to be a mask."
 
 Mira looked at the map. "North Lantern is where Sera worked. Lamp depot road is where Corby handed over the sheet. Tallow Row is where the borrowed face appeared. Three points." Piers leaned in. "It's a triangle."
 

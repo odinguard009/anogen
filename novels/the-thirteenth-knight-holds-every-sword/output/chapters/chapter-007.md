@@ -18,7 +18,7 @@ Clara should have been there too, but she had morning infirmary duty. Lysette ha
 
 The room still carried the faint smell of chalk and wet coats. A kettle sat on the back shelf beside paper cups no one had washed properly. The academy looked normal on the surface, which made the route sketch on the desk feel more obscene.
 
-Rowan put the bag on the desk. "Food." Piers grabbed one immediately. "Debrief bread." "Do not name it," Mira said.
+Rowan put the bag on the desk. "Food." Piers grabbed one immediately. "Debrief bread," he said, and Mira shot back, "Do not name it."
 
 Lysette waited until they were all looking at her. "Last night was not a patrol," she said. "It was not a school exercise. It was an off-grounds encounter with a hostile actor wearing a human face."
 
@@ -26,7 +26,7 @@ Tomas blinked. "When you say it like that, it sounds bad." "It was bad," Lysette
 
 Lysette tapped the route sketch. "We have this, the exchange trail, the card reaction from the evidence room, and Nerrin's witness statement. We do not have Corby, the original duty sheet, or the person who used the registry stamp."
 
-Rowan chewed slowly. "So we have a lot and not enough." "Yes." Mira leaned against a desk. "The woman knew Eden."
+Rowan chewed slowly. "So we have a lot and not enough." "Yes," Mira said, leaning against a desk. "The woman knew Eden."
 
 The room went quiet. Eden's face stayed still. Lysette had spent all night deciding how to hold this.
 
@@ -44,7 +44,7 @@ She had copied the sketch twice before bed. One copy was in her notebook. One wa
 
 "Because front streets have witnesses," Mira said. Tomas traced the line with his finger. "If we come from the tram stop, we can see the lantern row before we enter it. But if someone runs, they can cut through here, here, and here."
 
-He tapped three service alleys. Rowan frowned. "That's a lot of here." "It's a maze," Tomas said. "Mazes are rude."
+He tapped three service alleys as Rowan frowned. "That's a lot of here." "It's a maze," Tomas said, "and mazes are rude."
 
 "North Lantern is crowded at night," Mira said. "Street food, tram stop, workers going home." "That's why it works," Eden said. Everyone looked at him.
 
@@ -52,7 +52,7 @@ He looked down at the sketch. "Crowds make bad witnesses. Lamps make people trus
 
 Rowan rubbed the back of his neck. "So we go at night?" "We go tomorrow before dark," Lysette said. "We watch. We do not chase unless there is no choice. If there is a civilian risk, we pull back and call patrol."
 
-Piers raised his hand. "What if the face-wrong thing chases us?" "Then we stop being polite." Tomas looked pale. "I hate this plan."
+Piers raised his hand. "What if the face-wrong thing chases us?" "Then we stop being polite." Tomas looked pale and said, "I hate this plan."
 
 "Good," Mira said. "That means you understand it." Lysette turned to Eden. "You're hurt," she said.
 
@@ -82,7 +82,7 @@ Lysette took it. "And Eden," Harrow said, and he looked up.
 
 "Try arriving at class before trouble finds you," Harrow said. Eden's voice was dry. "I can try." Harrow walked away.
 
-Lysette closed the door and leaned her forehead against it for one second, then she turned back. "New rule," she said. "No one improvises. No one goes alone. If anything looks wrong, you say it out loud."
+Lysette closed the door and leaned her forehead against it for one second, then she turned back. "New rule," she said. "No one improvises, no one goes alone. If anything looks wrong, you say it out loud."
 
 Piers saluted with the bread roll. "Yes, captain." "I'm not your captain." "You are a little bit our captain," Rowan said.
 
@@ -98,10 +98,7 @@ The answer was unacceptable. Lysette took it anyway, because for now it was the 
 
 They spent the afternoon making the lie look like a report. Lysette sat at the desk with a clean form and wrote in block letters: date, location, reason for presence, public notice reference, civilian risk observed, action taken, withdrawal.
 
-The truth sat beside every line like a shadow. Reason for presence: following a public missing-worker notice, true.
-Hostile actor encountered, true.
-Mana shot fired in self-defense, true.
-The actor's face slipped. Not on paper.
+The truth sat beside every line like a shadow. Reason for presence: following a public missing-worker notice, true. Hostile actor encountered, true. Mana shot fired in self-defense, true. The actor's face slipped. Not on paper.
 
 Piers leaned over her shoulder. "Write that I was brave." Mira pulled him back by the collar. "Write that he was late and loud." "Both can be true," Tomas said.
 
@@ -153,7 +150,7 @@ It was such an ordinary thing to say. It made the room feel less cold. Lysette o
 
 "Tomorrow night," she said. "Tomorrow night." She left him there with the empty cups and the chalk dust and the map they were both pretending was only paper.
 
-outside, the academy bells rang the hour. Students laughed on the stairs. A tram passed beyond the wall, and normal life held, for now.
+Outside, the academy bells rang the hour. Students laughed on the stairs. A tram passed beyond the wall, and normal life held, for now.
 
 Lysette walked the corridor to the council office and handed Harrow the report before evening. He read it standing up. His eyes moved once over the lines, then once over her face.
 

@@ -10,7 +10,7 @@ The officer's pen paused for half a second. Then he closed his notebook. "Keep y
 
 He left the words *we won't* hanging in the air. When the officers moved on to question the watch repair stall owner, Lysette gathered the squad under the tram awning across the street. "Observation only," she said again, but this time it sounded like she was trying to convince the rule itself.
 
-Rowan shifted his shield case on his back. "They didn't even go inside." "They can't without cause," Clara said. She didn't sound happy about it. "No blood confirmed. No witness. No sound." Eden watched the patrol officers' backs.
+Rowan shifted his shield case on his back. "They didn't even go inside." "They can't without cause," Clara said. She didn't sound happy about it. "No blood confirmed, no witness, no sound." Eden watched the patrol officers' backs.
 
 Cause was a funny thing. It always arrived after damage. "The mark means route," he said. "If this was a stop, there's another stop." Lysette looked at him. "That is not permission to chase."
 
@@ -30,7 +30,7 @@ A missing name. The city could call that nothing. He had seen enough nothings be
 
 It fit procedure. Barely. Lysette held his gaze for a moment, then nodded. "Pairs," she said. "Clara and Rowan, tea house side. Felix and Mira, tram stop. Piers and Tomas, watch repair stall. Eden with me."
 
-Piers saluted. "Detective pair." "Victim pair," Mira corrected. They split.
+Piers saluted. "Detective pair." "Victim pair," Mira corrected, and they split.
 
 The street kept moving around them. A bus hissed at the corner. A delivery boy pushed a trolley of bottled milk. Two old women argued about radish prices. The normal life of North Lantern made the dark shop look even more out of place.
 

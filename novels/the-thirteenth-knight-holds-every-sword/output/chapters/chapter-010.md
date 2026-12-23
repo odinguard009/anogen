@@ -58,7 +58,7 @@ Eden felt the cold under the words as Lysette leaned closer. "What name did he g
 
 Mira swore softly as Felix came down the stairs. "Patrol's two streets away, I heard the whistle," which was no surprise.
 
-Lysette looked at Corby. "The registry card, the stamp." Corby flinched and said, "Yes. He gave me the card, said it would open doors, said no one checks the back numbers. The stamp too. I just moved paper."
+Lysette looked at Corby and said, "The registry card, the stamp." Corby flinched and said, "Yes. He gave me the card, said it would open doors, said no one checks the back numbers. The stamp too, I just moved paper."
 
 "You moved people into danger," Clara said from behind Rowan. Corby's face crumpled. "I thought it was smuggling. I thought it was just money." Eden looked at him.
 

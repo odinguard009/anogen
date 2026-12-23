@@ -10,367 +10,367 @@ Students crossing and bells ringing. Sera flinched at every bell, and Rowan felt
 
 He didn't say anything, just held her steadier. "Sorry," Sera said.
 
-"Don't." "I'm heavy." "You're not."
+"Don't. I'm heavy."
 
-"You're lying." "Yes." Sera laughed.
+"You're not."
+
+"You're lying."
+
+"Yes," he said, and Sera laughed.
 
 Mira sat on the bench. "Read," Mira said, and Sera blinked.
 
-"The book?" "You owe me." Sera took it.
+"The book?"
 
-Her hands shook. She read anyway. Rowan sat on the grass.
+"You owe me," Mira said, and Sera took it.
 
-He watched the yard. The drain grate in the distance. The chapel.
+Her hands shook, but she read anyway while Rowan sat on the grass.
 
-The hatch. He hated this place. He hated that Sera had been under it.
+He watched the yard, the drain grate in the distance, the chapel, and the hatch. He hated this place, and he hated that Sera had been under it.
 
-He hated the names. Most of all he hated the feeling. The feeling that he had been too slow.
+He hated the names, but most of all he hated the feeling that he had been too slow.
 
-He clenched his hands. Clara came out. She saw his hands.
+He clenched his hands as Clara came out and saw them.
 
-She sat beside him. "Stop," she said. "Stop what?"
+She sat beside him. "Stop," she said.
 
-"Breaking yourself." Rowan looked at her. "I'm fine."
+"Stop what?"
 
-"You're bleeding." He looked down. His knuckles.
+"Breaking yourself."
 
-Split from the wall. Again. Clara took his hand.
+Rowan looked at her. "I'm fine."
 
-She cleaned it. "Idiot," she said. "Yes."
+"You're bleeding."
 
-"You saved her." "Not enough." Clara pressed the cloth harder.
+He looked down at his knuckles. They were split from the wall again, and Clara took his hand.
 
-He winced. "That was for the not enough," she said. Rowan looked at her.
+She cleaned it. "Idiot," she said.
 
-She was close. Angry. Worried.
+"Yes."
 
-Beautiful. He blinked. Bad time.
+"You saved her."
 
-He looked away. "Sorry." "For what?"
+"Not enough," he said, and Clara pressed the cloth harder.
 
-"Being a wall." Clara's voice softened. "You're a good wall."
+He winced. "That was for the not enough," she said.
 
-Rowan's ears went red. Piers shouted from across the yard, "THEY'RE HOLDING HANDS." Clara dropped Rowan's hand.
+Rowan looked at her. She was close, angry, and worried, and beautiful.
 
-Rowan nearly fell over. Mira threw a book at Piers. Sera laughed.
+He blinked because it was a bad time.
 
-Really laughed. Rowan looked at Clara. Clara covered her face.
+He looked away. "Sorry."
 
-"He's dead," she said. "Probably," Rowan agreed. But he was smiling.
+"For what?"
 
-The laugh died when the bell rang. Sera froze. Mira grabbed her.
+"Being a wall."
 
-"Hey. Here. Me. Book. Stupid hero." Sera breathed. "Stupid hero."
+Clara's voice softened. "You're a good wall." Rowan's ears went red when Piers shouted from across the yard, "THEY'RE HOLDING HANDS." Clara dropped Rowan's hand and Rowan nearly fell over.
 
-"Yes." The moment passed. Rowan stood.
+Mira threw a book at Piers, and Sera laughed, really laughed. Rowan looked at Clara as she covered her face.
 
-He looked at the drain. No more waiting. "Lysette wants to go back," he said.
+"He's dead," she said.
 
-Clara stood. "I know." "You're going?"
+"Probably," Rowan agreed, but he was smiling.
+
+The laugh died when the bell rang, and Sera froze as Mira grabbed her.
+
+"Hey, here, me, book, stupid hero."
+
+Sera breathed. "Stupid hero."
+
+"Yes," Mira said, and the moment passed as Rowan stood.
+
+He looked at the drain and knew there was no more waiting. "Lysette wants to go back," he said.
+
+Clara stood. "I know."
+
+"You're going?"
 
 "Yes." He nodded. "Then I'm in front."
 
-Clara looked at him. "Together." "Together."
+Clara looked at him. "Together."
 
-The word was getting easier. And scarier. Sera looked at them.
+"Together."
 
-"Bring them back," she said. Rowan nodded. "All of them."
+The word was getting easier, and scarier. Sera looked at them.
 
-He meant it. He would break every wall in that hall. One by one.
+"Bring them back," she said.
 
-Until the names stopped. The alarm came at noon. Not a bell.
+Rowan nodded. "All of them."
 
-A scream. From the east yard. Rowan was on his feet before the sound finished.
+He meant it, and he would break every wall in that hall one by one until the names stopped. The alarm came at noon, and it was not a bell.
 
-Clara grabbed her case. Eden ran. The squad followed.
+A scream came from the east yard, and Rowan was on his feet before the sound finished.
 
-Students were running. A teacher shouted. In the yard, two borrowed faces had a first-year by the arms.
+Clara grabbed her case as Eden ran and the squad followed. Students were running and a teacher shouted while, in the yard, two borrowed faces had a first-year by the arms.
 
-The boy kicked. Screamed. Rowan roared.
+The boy kicked and screamed as Rowan roared, "HEY!" The borrowed faces looked up and one smiled.
 
-"HEY!" The borrowed faces looked up. One smiled.
+Rowan hit it full body, shield first. The thing flew, the boy fell, and Clara caught him.
 
-Rowan hit it. Full body. Shield first.
+"Go!" she shouted, and the boy ran as the second borrowed face lunged at Rowan.
 
-The thing flew. The boy fell. Clara caught him.
+Rowan swung and missed as the thing got under his guard. Claws scraped his chest plate and sparks flew when Rowan punched.
 
-"Go!" she shouted. The boy ran. The second borrowed face lunged at Rowan.
+His fist hit cold flesh and the thing grabbed him, so Rowan headbutted it. It reeled as Eden came in from the side, low and fast.
 
-Rowan swung. Missed. The thing got under his guard.
+He kicked the thing's knee and broke it, then Rowan finished with the shield and put it down. The first one got up.
 
-Claws scraped his chest plate. Sparks. Rowan punched.
+Felix fired from the stairs and the shot took its shoulder as it turned. Lysette fired and it dropped while Mira dragged the first-year clear.
 
-His fist hit cold flesh. The thing grabbed him. Rowan headbutted it.
+Piers and Tomas blocked the path as students screamed and the yard fell into chaos. A third borrowed face came from the drain, and Clara saw it.
 
-It reeled. Eden came in from the side. Low.
+"Rowan!"
 
-Fast. He kicked the thing's knee. Broke it.
+Rowan turned, but he was too slow and the thing leaped. Clara threw the med case and it hit the thing in the face, popping the case open.
 
-Rowan finished with the shield. Down. The first one got up.
+Vials flew and one broke as Clara swore. The thing landed, then Rowan tackled it and they rolled.
 
-Felix fired from the stairs. The shot took its shoulder. It turned.
+Clara grabbed a broken vial, glass sharp in her hand. The thing pinned Rowan as he held its wrists.
 
-Lysette fired. It dropped. Mira dragged the first-year clear.
+"Clara!"
 
-Piers and Tomas blocked the path. Students screamed. The yard was chaos.
+Clara stabbed the glass into the thing's neck, black blood spilling as the thing shrieked. Rowan threw it off and Eden stomped until it stopped.
 
-A third borrowed face came from the drain. Clara saw it. "Rowan!"
+Silence broke under crying from students.
 
-Rowan turned. Too slow. The thing leaped.
+Teachers and guards were running late as Rowan lay on his back, breathing. Clara dropped beside him. "Idiot."
 
-Clara threw the med case. It hit the thing in the face. The case opened.
+"You threw the case."
 
-Vials flew. One broke. Clara swore.
+"It worked," he laughed, blood on his lip.
 
-The thing landed. Rowan tackled it. They rolled.
+Clara checked him and found cuts and bruises, but he was alive. "You held," she said.
 
-Clara grabbed a broken vial. Glass. Sharp.
+Rowan looked at her. "So did you."
 
-The thing pinned Rowan. Rowan held its wrists. "Clara!"
+Mira ran up. "Anyone dead?"
 
-Clara stabbed the glass into the thing's neck. Black blood. The thing shrieked.
+"No," Clara said.
 
-Rowan threw it off. Eden stomped. It stopped.
+"Good."
 
-Silence. Broken by crying. Students.
+Mira looked at the broken vials. "Two lost." Clara's chest hurt at the loss of two, but the boy was alive. Lysette barked orders.
 
-Teachers. Guards running late. Rowan lay on his back.
+Guards, perimeter, names, and the school went into lockdown. Eden stood over the drain.
 
-Breathing. Clara dropped beside him. "Idiot."
+The grate was open with fresh scratches, and they were coming up in daylight. Lysette saw it and her face went cold.
 
-"You threw the case." "It worked." He laughed.
+"No more waiting," she said.
 
-Blood on his lip. Clara checked him. Cuts.
+Eden nodded as Rowan and Clara stood, and the squad gathered muddy, bleeding, and ready.
 
-Bruises. Alive. "You held," she said.
+"Tonight," Lysette said.
 
-Rowan looked at her. "So did you." Mira ran up.
+"Tonight," Rowan said.
 
-"Anyone dead?" "No," Clara said. "Good."
+Clara held his hand with one squeeze, and he squeezed back. After the yard fight the school went into lockdown.
 
-Mira looked at the broken vials. "Two lost." Clara's chest hurt.
+Parents came, guards came, and questions came.
 
-Two. But the boy was alive. Lysette barked orders.
+Lysette answered them while Mira stood by Sera and Clara treated the first-year. Rowan sat on a bench with ice on his knuckles as Eden cleaned the drain grate and Felix watched the roofs.
 
-Guards. Perimeter. Names. The school went into lockdown. Eden stood over the drain.
+Piers and Tomas gave statements, bad ones and confused ones, but honest. The captain came back, and this time he looked pale.
 
-The grate was open. Fresh scratches. They were coming up.
+"Three in daylight," he said.
 
-In daylight. Lysette saw it. Her face went cold.
+"Yes," Lysette said.
 
-"No more waiting," she said. Eden nodded. Rowan stood.
+"On school grounds."
 
-Clara stood. The squad gathered. Muddy. Bleeding. Ready.
+"Yes."
 
-"Tonight," Lysette said. "Tonight," Rowan said. Clara held his hand.
+"With witnesses."
 
-One squeeze. He squeezed back. After the yard fight the school went into lockdown.
+"Yes."
 
-Parents came. Guards came. Questions came.
+He looked at the drain, at the black blood on the stone, and at the claw marks. He swallowed. "Tomorrow."
 
-Lysette answered them. Mira stood by Sera. Clara treated the first-year.
-
-Rowan sat on a bench with ice on his knuckles. Eden cleaned the drain grate. Felix watched the roofs.
-
-Piers and Tomas gave statements. Bad ones. Confused ones.
-
-But honest. The captain came back. This time he looked pale.
-
-"Three in daylight," he said. "Yes," Lysette said. "On school grounds."
-
-"Yes." "With witnesses." "Yes."
-
-He looked at the drain. At the black blood on the stone. At the claw marks.
-
-He swallowed. "Tomorrow." "Tonight," Lysette said.
+"Tonight," Lysette said.
 
 He looked at her. "That's not—" "My students are bleeding. My survivor says there are more. There is a door under your school. Tonight."
 
-The captain stared. Eden stood behind Lysette. Quiet.
+The captain stared while Eden stood behind Lysette, quiet and present. The captain broke. "Midnight, small team, just my men."
 
-Present. The captain broke. "Midnight. Small team. My men."
+"With us," Lysette said.
 
-"With us," Lysette said. "That's not procedure." "Neither is a mouth in the ground."
+"That's not procedure."
 
-The captain closed his eyes. "Fine." He left.
+"Neither is a mouth in the ground."
 
-Lysette exhaled. Mira grabbed her arm. "Midnight."
+The captain closed his eyes. "Fine," he said, and left.
 
-"Midnight." Rowan stood. Knuckles bruised.
+Lysette exhaled as Mira grabbed her arm. "Midnight."
 
-Grin tired. "Finally." Clara wrapped his hand.
+"Midnight."
 
-"Don't smile. You're injured." "I'm ready." "Same thing to you."
+Rowan stood with bruised knuckles and a tired grin. "Finally."
 
-He laughed. Sera limped over. "Take the book," she said to Mira.
+Clara wrapped his hand. "Don't smile, you're injured."
 
-Mira took it. "For luck," Sera said. Mira hugged her.
+"I'm ready," he said.
 
-Hard. "Stay here." "I hate here."
+"Same thing to you."
 
-"Stay." Sera nodded. Piers gave Rowan a sandwich.
+He laughed as Sera limped over. "Take the book," she said to Mira.
 
-"For strength." Rowan ate it. Cried.
+Mira took it. "For luck," Sera said, and Mira hugged her hard.
 
-"Why is it spicy?" Piers looked innocent. Tomas said, "I told you not to use that sauce."
+"Stay here."
 
-Felix loaded a fresh coil. Eden checked the rope. Lysette checked the map.
+"I hate here."
 
-Clara checked the case. The squad moved. Night came.
+"Stay."
 
-The chapel yard was dark. The captain's men arrived. Three.
+Sera nodded as Piers gave Rowan a sandwich. "For strength."
 
-Tired. Armed. Better than none.
+Rowan ate it and cried. "Why is it spicy?"
 
-Lysette looked at Eden. "With me." "With you."
+Piers looked innocent while Tomas said, "I told you not to use that sauce."
 
-Mira touched the blue thread. Sera's voice. *Bring them back.*
+Felix loaded a fresh coil, Eden checked the rope, and Lysette checked the map. Clara checked the case as the squad moved and night came.
 
-Mira nodded. "Let's go." The drain opened.
+The chapel yard was dark when the captain's men arrived, three of them, tired and armed but better than none.
 
-The dark waited. Eden went first. This time the whole squad went with him.
+Lysette looked at Eden. "With me."
 
-No one alone. Not anymore. The midnight rescue was harder.
+"With you."
 
-The captain's men were nervous. They should be. The hall was worse at night.
+Mira touched the blue thread and heard Sera's voice. *Bring them back.*
 
-The names whispered louder. Eden felt it in his teeth. A pull.
+Mira nodded. "Let's go."
 
-Like hooks. He kept his aura tight. Mana low.
+The drain opened and the dark waited. Eden went first, but this time the whole squad went with him.
 
-Breath slow. Rowan led. Shield up.
+No one alone, not anymore. The midnight rescue was harder.
 
-The captain followed. Two men. Lysette behind.
+The captain's men were nervous, and they should be, because the hall was worse at night.
 
-Mira marked. Clara ready. Felix on rear.
+The names whispered louder and Eden felt it in his teeth, a pull like hooks. He kept his aura tight, mana low, and breath slow.
 
-Tomas and Piers in middle. The chalk marks from earlier were still there. Mira's arrows.
+Rowan led with his shield up. The captain followed with two men, Lysette behind, Mira marking, Clara ready, and Felix on rear.
 
-Good. They reached the left pillar. Bran's chamber was empty now.
+Tomas and Piers were in the middle. The chalk marks from earlier were still there, Mira's arrows, and that was good.
 
-Good. Another chamber. Mira listened.
+They reached the left pillar and Bran's chamber was empty now, which was good. Another chamber, and Mira listened.
 
-Breathing. "Hello?" she whispered. A woman's voice.
+Breathing.
 
-"Don't." Code. Lysette asked, "What's the first thing you see in the morning?"
+"Hello?" she whispered.
 
-Silence. Then. "The crack in my ceiling. It looks like a rabbit."
+A woman's voice answered, "Don't."
 
-Mira looked at Lysette. Lysette nodded. Real.
+Code. Lysette asked, "What's the first thing you see in the morning?"
 
-"What's your name?" Lysette asked. "Hanna." Mira's heart jumped.
+Silence, then, "The crack in my ceiling. It looks like a rabbit."
 
-Hanna Wess. Alive. On the wall.
+Mira looked at Lysette and Lysette nodded. Real.
 
-Here. "Can you move?" Clara asked. "My ankle."
+"What's your name?" Lysette asked.
 
-Rowan moved in. "Coming." He broke the stone.
+"Hanna."
 
-Careful. Wedges. Eden helped.
+Mira's heart jumped. Hanna Wess, alive, on the wall, here.
 
-The stone gave. Hanna crawled out. Older.
+"Can you move?" Clara asked.
 
-Grey. Alive. She saw them.
+"My ankle."
 
-"Students?" Mira said, "Long story." A whisper hit the hall.
+Rowan moved in. "Coming."
 
-*Hanna.* Hanna screamed. Clara grabbed her.
+He broke the stone with care and wedges as Eden helped. The stone gave and Hanna crawled out, older, grey, and alive.
 
-"We have you." The hall woke. Faces came.
+She saw them. "Students?"
 
-The captain's man panicked. He fired. Too loud.
+Mira said, "Long story," as a whisper hit the hall.
 
-The hall roared. "Out!" Lysette shouted. Rowan carried Hanna.
+*Hanna.*
 
-Eden covered. A face lunged. Eden cut.
+Hanna screamed and Clara grabbed her. "We have you."
 
-Another. Felix shot. A third grabbed Piers.
+The hall woke and faces came. The captain's man panicked and fired, too loud.
 
-Piers screamed. Tomas hit it with the rope coil. "Let go!"
+The hall roared. "Out!" Lysette shouted as Rowan carried Hanna.
 
-The thing let go. Piers ran. "THANK YOU."
+Eden covered as a face lunged and he cut it. Another came and Felix shot, then a third grabbed Piers.
 
-Tomas ran after him. The captain shot wild. Lysette grabbed him.
+Piers screamed as Tomas hit it with the rope coil. "Let go!"
 
-"Save it!" They ran. The crawl.
+The thing let go and Piers ran. "THANK YOU."
 
-The drain. One guard fell. Rowan turned.
+Tomas ran after him while the captain shot wild and Lysette grabbed him. "Save it!"
 
-"No!" Eden grabbed Rowan. "I've got him."
+They ran through the crawl to the drain. One guard fell and Rowan turned.
 
-Eden went back. The guard was on the floor. A face over him.
+"No!"
 
-Eden kicked. Pulled. The guard screamed.
+Eden grabbed Rowan. "I've got him."
 
-Eden dragged. The face grabbed his leg. Eden stabbed.
+Eden went back to the guard on the floor with a face over him. Eden kicked and pulled as the guard screamed.
 
-Black blood. The guard kicked. They moved.
+Eden dragged him while the face grabbed his leg, and Eden stabbed. Black blood spilled as the guard kicked and they moved.
 
-Lysette pulled them. The grate. Light.
+Lysette pulled them to the grate and the light. Hands pulled them out, everyone.
 
-Hands. Out. Everyone.
+Hanna was alive, the guard was alive, and all were out. The grate slammed with a boom, then silence.
 
-Hanna alive. Guard alive. All out.
+Rain fell as the captain stared and counted his men, all there. He looked at Eden, who was bleeding again.
 
-The grate slammed. Boom. Silence.
+The captain said nothing, but he nodded.
 
-Rain. The captain stared. He counted his men.
+Hanna held Clara's hand. "The rabbit," Hanna said.
 
-All there. He looked at Eden. Eden was bleeding.
+Clara blinked. "What?" "My ceiling crack," Hanna said, "and I kept thinking about it, and that's how I stayed."
 
-Again. The captain said nothing. But he nodded.
+Clara smiled through tears. "Good."
 
-Hanna held Clara's hand. "The rabbit," Hanna said. Clara blinked.
+Mira sat in the mud with three names in her head: Sera, Bran, and Hanna.
 
-"What?" "My ceiling crack. I kept thinking about it. That's how I stayed." Clara smiled.
+She laughed, cried, and laughed again.
 
-Tears. "Good." Mira sat in the mud.
+Rowan lay down. "I'm never getting up."
 
-Three. Sera. Bran. Hanna. Three names.
+Piers lay beside him. "Me neither." Tomas sat shaking, but he was there, and Eden stood bleeding.
 
-She laughed. Cried. Laughed.
+Lysette looked at him. "Clinic."
 
-Rowan lay down. "I'm never getting up." Piers lay beside him.
+"Yes."
 
-"Me neither." Tomas sat. Shaking.
+He went, and this time he didn't argue. Mira watched him.
 
-But there. Eden stood. Bleeding.
+He was limping and hiding it badly. She wrote in her notebook, *Eden hurt. Again.* She would tell Clara.
 
-Lysette looked at him. "Clinic." "Yes."
+The squad gathered wet, muddy, and alive, with three names back. The count was changing.
 
-He went. This time he didn't argue. Mira watched him.
+Mira held the book for luck. It was working, a little.
 
-He was limping. He hid it. Badly.
+After Hanna was out, the captain's team sealed the grate.
 
-She wrote in her notebook. *Eden hurt. Again.* She would tell Clara.
+Temporary, with a metal plate and bolts.
 
-The squad gathered. Wet. Muddy. Alive. Three names back.
+Mira watched. "That won't hold."
 
-The count was changing. Mira held the book. For luck.
+The captain heard her. "It will hold tonight." Mira looked at him and said, "You saw the hall."
 
-It was working. A little. After Hanna was out, the captain's team sealed the grate.
-
-Temporary. Metal plate. Bolts.
-
-Mira watched. "That won't hold." The captain heard.
-
-"It will hold tonight." Mira looked at him. "You saw the hall."
-
-He had. He looked away. "It will hold tonight."
+He had, and he looked away. "It will hold tonight."
 
 Mira let it go. She went to Hanna. Hanna was in the clinic with Clara.
 
 The old woman held a cup. Hands shaking. Clara sat close.
 
-"You're safe," Clara said. Hanna nodded. "The rabbit crack."
+"You're safe," Clara said.
 
-"Yes." "I kept seeing it. I told myself if I could see it again, I was alive." Clara's eyes burned.
+Hanna nodded. "The rabbit crack."
 
-"You will." Hanna looked at her. "You're a kind girl."
+"Yes."
 
-Clara laughed. Small. "Sometimes."
+"I kept seeing it. I told myself if I could see it again, I was alive."
 
-Mira sat. "Tell us what you remember." Hanna closed her eyes.
+Clara's eyes burned. "You will."
+
+Hanna looked at her. "You're a kind girl." Clara laughed, small, and said, "Sometimes."
+
+Mira sat down and said, "Tell us what you remember." Hanna closed her eyes.
 
 "Names. Scratching. Singing. A boy saying Lila. A girl crying. Then a man in a coat who came and wrote on paper." Mira froze. "A man?"
 
@@ -378,33 +378,33 @@ Mira sat. "Tell us what you remember." Hanna closed her eyes.
 
 "No. But he had a ring. Silver. With a mark." Eden's head came up. "What mark?"
 
-Hanna drew in the air. A circle. A line through it.
+Hanna drew in the air, a circle with a line through it.
 
-Lysette looked at Eden. Eden's face was still. The circle.
+Lysette looked at Eden, and Eden's face was still as he looked at the circle.
 
-The mark. The gate. The file.
+The mark, the gate, the file.
 
-A human hand. A ring. Mira wrote it down.
+A human hand with a ring, and Mira wrote it down.
 
-*Man. Coat. Ink smell. Silver ring. Circle/line.* Lysette stood. "That's a lead."
+*Man, coat, ink smell, silver ring, circle and line.* Lysette stood. "That's a lead."
 
-Felix said, "That's a noble." Lysette nodded. The room went cold.
+Felix said, "That's a noble." Lysette nodded, and the room went cold.
 
-Nobles. Politics. Danger.
+Nobles, politics, danger.
 
 Mira didn't care. A man with a ring had written names. She wanted his hands.
 
-Sera limped in. She heard. "Coat," she said. "I remember a coat. He said 'enough names soon'."
+Sera limped in and heard. "Coat," she said. "I remember a coat, and he said 'enough names soon'."
 
-Clara went pale. Enough. Mira thought of the list.
+Clara went pale at that word, enough, and Mira thought of the list.
 
-One hundred and twelve. How many was enough? Eden said, "Too many already."
+One hundred and twelve names, so how many was enough? Eden said, "Too many already."
 
-Lysette looked at the board. "Then we stop him." Rowan stood.
+Lysette looked at the board and said, "Then we stop him." Rowan stood up at once.
 
 "Tell us who." Lysette looked at the tag. V. Corvine.
 
-She looked at Eden. Eden met her eyes. "I know Vespera," he said. "I don't think it's her."
+She looked at Eden, and he met her eyes. "I know Vespera," he said. "I don't think it's her."
 
 "Then who?" Eden hesitated. "She has family."
 
@@ -412,87 +412,83 @@ Silence. Felix said, "The relay tag was V. Corvine." "V can be many names."
 
 "Or a lie." Lysette sat. The board was bigger now.
 
-Not just a mouth. A man. A ring.
+Not just a mouth, but a man with a ring.
 
-A system. A house. Mira wrote.
+A system, a house, and Mira wrote it down.
 
-*Corvine lead. Do not accuse. Verify.* Lysette nodded. "Verify."
+*Corvine lead: do not accuse, verify.* Lysette nodded. "Verify."
 
-But the line was there. A name. A house.
+But the line was there, a name, a house.
 
 A mark. The gate was not just hunger. It was owned.
 
 That changed everything. Eden looked at his burned hand. He knew more than he said.
 
-Lysette knew he did. Not tonight. Tonight they had Hanna.
+Lysette knew he did, but not tonight. Tonight they had Hanna.
 
-Three names. A lead. Mira looked at the board.
+Three names and a lead, and Mira looked at the board.
 
-The fight was getting bigger. She drew a new circle. Around the ring mark.
+The fight was getting bigger. She drew a new circle around the ring mark.
 
-Human. Enemy. She capped the marker.
+Human, enemy. She capped the marker.
 
 "We need sleep," Clara said. Nobody slept. They planned.
 
 Until dawn. Hanna stayed in the clinic that night. Mira sat with her.
 
-Sera came too. Three survivors in one room. Mira looked at them.
+Sera came too, so there were three survivors in one room, and Mira looked at them.
 
-Real. Breathing. Hanna held the cup.
+Real and breathing. Hanna held the cup.
 
 Sera held the thread. Bran sat by the door. His eyes kept going to the hall.
 
 "She's coming," Mira said. Bran nodded. He didn't believe it yet.
 
-Mira understood. Belief was hard underground. She took out the book.
+Mira understood because belief was hard underground. She took out the book.
 
 "Read," she told Sera. Sera read. Badly.
 
-Dramatically. Bran laughed. Hanna smiled.
+Dramatically. Bran laughed and Hanna smiled.
 
-The room changed. Not safe. Warmer.
+The room changed, not safe but warmer.
 
-Mira wrote in her notebook. *Names come back with names. Sera brought Bran. Bran brought Lila's song.* A pattern.
+Mira wrote in her notebook: *Names come back with names. Sera brought Bran, and Bran brought Lila's song.* A pattern.
 
-Human. Good. Eden passed the door.
+Human, and good. Eden passed the door.
 
-He saw them. He didn't come in. Mira got up.
+He saw them but didn't come in, so Mira got up.
 
 "Hey." He stopped. "You can sit."
 
 "I'm on watch." "Sit for one minute." He hesitated.
 
-Then sat. Sera read louder. Bad romance.
+Then he sat as Sera read louder, bad romance.
 
-Terrible lines. Eden's mouth twitched. Mira saw it.
+Terrible lines, but Eden's mouth twitched and Mira saw it.
 
-Victory. One minute. He stood.
+Victory for one minute, and then he stood. "That's enough," he said, but she answered, "One more." "No."
 
-"That's enough." "One more." "No."
-
-He left. Mira sat. Still a win.
-
-Lysette came later. She looked at the three survivors. Her face softened.
+He left and Mira sat there, still counting it as a win. Lysette came later, and she looked at the three survivors as her face softened.
 
 "Good work," she said. Mira shook her head. "Not done."
 
 "No. But good." Mira nodded. She took it.
 
-Outside, the rain stopped. The grate was bolted. The hall was quiet.
+Outside, the rain stopped, the grate was bolted, and the hall was quiet.
 
-For now. Mira held the chalk. Tomorrow.
+For now. Mira held the chalk and thought of tomorrow.
 
-More names. More threads. More doors.
+More names, more threads, more doors.
 
 She would keep going. One at a time. The next morning Mira found another mark.
 
-On the chapel stone. Fresh. Not old.
+On the chapel stone, fresh, not old.
 
 Someone had come in the night. She called Eden. He came.
 
-Looked. His jaw tightened. "Same ring mark."
+He looked and his jaw tightened. "Same ring mark."
 
-Mira touched the stone. Cold. "But the gate is sealed."
+Mira touched the stone, cold under her hand. "But the gate is sealed."
 
 "For now." Mira looked at him. "You think he's coming back."
 
@@ -500,7 +496,7 @@ Mira touched the stone. Cold. "But the gate is sealed."
 
 Lysette filed. The captain said, "We'll increase patrols." They had heard that.
 
-But the patrols came. Two guards. Real.
+But the patrols came, two guards, real.
 
 Mira gave them the code rule. They looked confused. She made them learn.
 
@@ -512,23 +508,23 @@ Mira gave them the code rule. They looked confused. She made them learn.
 
 "Someone has to." Clara brought tea. Hanna sat in the sun.
 
-Bran read a book. Sera practiced walking. Lila sang softly.
+Bran read a book, Sera practiced walking, and Lila sang softly.
 
-The yard was broken. The people were healing. Mira watched.
+The yard was broken, but the people were healing as Mira watched.
 
 This was the part worth writing. Not the gate. This.
 
-She drew it. Not the hall. The yard.
+She drew it, not the hall but the yard.
 
-The cup. The song. The sun.
+The cup, the song, the sun.
 
-Eden looked over her shoulder. "That's good." Mira jumped.
+Eden looked over her shoulder. "That's good," he said, and Mira jumped at his voice.
 
 "Stop doing that." "Sorry." "No you're not."
 
 He almost smiled. She kept drawing. The man with the ring was out there.
 
-The gate was sealed. The work was not done. But for this minute.
+The gate was sealed and the work was not done, but for this minute, it was enough.
 
 Sun. Song.
 

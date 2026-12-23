@@ -34,7 +34,7 @@ Vesk stepped from the deepest patch under the bridge. The Ember-Eyed Pillar look
 
 "You are late," Vesk said. "I am on time," Eden said. His voice came out lower under the helm. "You were early." Vesk's mouth twitched. "The living always think that is the same thing."
 
-Eden looked past him to the others. No wasted movement, no noise. Good. "Report," he said. Vesk flicked two fingers. A shadow soldier knelt and unrolled a scrap of route paper on a crate. Not a school map, not a city office copy, but their own marks.
+Eden looked past him to the others. No wasted movement, no noise, which was good. "Report," he said. Vesk flicked two fingers. A shadow soldier knelt and unrolled a scrap of route paper on a crate. Not a school map, not a city office copy, but their own marks.
 
 "Three missing in ten days," Vesk said. "Lantern shop worker, tram-yard runner, night washer. All near North Lantern and canal line. One thing seen twice." "The borrowed face," Eden said. Vesk nodded. "It wears voices. It likes places where people pass fast and look down."
 
@@ -60,7 +60,7 @@ The words were bait. Sera Iven's route. The kind of sentence a tired liar would 
 
 A voice came up through the ribs of iron. "Help me," it said. Eden did not move.
 
-The voice was young. Female. Frayed at the edge. Sera Iven's voice, if Sera Iven had been dragged through cold water and fear. His grip tightened on the lamp.
+The voice was young, female, frayed at the edge. Sera Iven's voice, if Sera Iven had been dragged through cold water and fear. His grip tightened on the lamp.
 
 The bait had teeth. Vesk's signal came from above, a scrape of stone no ordinary ear would catch. *Left bank. One moving.* Eden kept his shoulders loose.
 

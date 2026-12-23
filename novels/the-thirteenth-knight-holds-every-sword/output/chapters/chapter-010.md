@@ -10,15 +10,15 @@ The squad stood around the desk in the empty club room. Rowan had brought bread 
 
 Eden stood a little apart, as always. Lysette looked at him once, at the fresh knot on his wrist that had held through the night, then back to the papers. "Corby ran because he is human," she said. "Humans need places to sleep. They need food. They need someone to be angry at. The thing in the dark may not need that. Corby does."
 
-Piers raised a hand. "Are we sure he needs sleep? He looks like a rat." "Rats sleep," Mira said. "Tragic."
+Piers raised a hand. "Are we sure he needs sleep? He looks like a rat." "Rats sleep," Mira said, "tragic."
 
 Lysette ignored them. "Felix," she said. Felix slid a folded note across the desk. "Tea warehouse manager saw him before dawn. Back room, same cap, limp on the left side. He asked for water and a place to sit."
 
-Eden's eyes narrowed. "Limp?" "Market lane," Mira said. "Maybe from when he ran, maybe from the chaos." "Or maybe someone punished him," Clara said quietly.
+Eden's eyes narrowed at the word. "Limp?" "Market lane," Mira said. "Maybe from when he ran, maybe from the chaos." "Or maybe someone punished him," Clara said quietly.
 
-Lysette nodded. "Which means he is either scared or useful. Maybe both." Rowan cracked his knuckles. "So we bring him in." "We bring him in clean," Lysette said. "No broken bones unless he gives us a reason. No heroics. We need his mouth working."
+Lysette nodded. "Which means he is either scared or useful, maybe both." Rowan cracked his knuckles. "So we bring him in." "We bring him in clean," Lysette said. "No broken bones unless he gives us a reason, no heroics. We need his mouth working."
 
-Piers looked disappointed. "Tomas, route," Lysette said. Tomas pointed to the copy. "If he leaves the tea warehouse, he can go market road, canal lane, or back to the exchange office. Exchange office is stupid, market road is crowded, and canal lane is quiet."
+Piers looked disappointed when Lysette said, "Tomas, route." Tomas pointed to the copy. "If he leaves the tea warehouse, he can go market road, canal lane, or back to the exchange office. Exchange office is stupid, market road is crowded, and canal lane is quiet."
 
 "Quiet is where he goes," Eden said. Lysette looked at him. He had said it without thinking, the way he sometimes did when a room became a map in his head.
 
@@ -42,19 +42,19 @@ He did not charge like a battering ram. He planted himself between Corby and the
 
 Rowan took the knife on the shield rim, trapped the arm, and shoved Corby back into the wall. The impact knocked the breath out of him. Corby kicked. Rowan grunted but held. Piers blew a whistle he definitely should not have had.
 
-The sound echoed down the lane. "Piers!" Mira shouted. "I panicked!"
+The sound echoed down the lane. "Piers!" Mira shouted, and he yelled back, "I panicked!"
 
 Corby tore free and lunged past Rowan. Eden stepped in. The knife came fast. Eden caught Corby's wrist with both hands, turned his body, and drove him down to the stones. The knife skidded away.
 
-Corby thrashed. "Get off me!" he screamed. "I didn't do anything!" "You ran," Eden said.
+Corby thrashed and screamed, "Get off me! I didn't do anything!" "You ran," Eden said.
 
 "That's what people do when they're scared!" Lysette crouched beside him and pinned his other arm with her knee. "Then be scared and talk," she said.
 
-Corby spat rainwater and hate. "You don't know what he is." The lane went very still. Lysette kept her voice level. "Who?"
+Corby spat rainwater and hate. "You don't know what he is." The lane went very still as Lysette kept her voice level. "Who?"
 
 Corby's eyes darted to the water, to the warehouse door, then to Eden. "The one with the nice face," he said. "The one who pays. He came when the lamp went out. Said if I kept the route clean, I got money. Said if I talked, my mother would forget my name."
 
-Eden felt the cold under the words. Lysette leaned closer. "What name did he give you?" Corby laughed, a broken sound. "He didn't. That's the thing. He talked and talked and after he left I couldn't remember his face. Just the voice. Just the cold."
+Eden felt the cold under the words as Lysette leaned closer. "What name did he give you?" Corby laughed, a broken sound. "He didn't. That's the thing. He talked and talked and after he left I couldn't remember his face, just the voice, just the cold."
 
 Mira swore softly as Felix came down the stairs. "Patrol's two streets away. I heard the whistle." Of course he had.
 

@@ -102,7 +102,7 @@ Piers raised his hand. "This is not class," Lysette said. Piers kept the hand up
 
 "It looks like the other lockers." Lysette pressed her fingers to her brow. "Rowan," she said.
 
-Rowan stood immediately. "Yes." "Go with Piers. Find the forms. If he opens the wrong locker and a mop falls on him, leave him there." Rowan considered this. "For how long?"
+Rowan stood immediately. "Yes, go with Piers and find the forms. If he opens the wrong locker and a mop falls on him, leave him there." Rowan considered this. "For how long?"
 
 "Until he learns." Piers clutched his chest. "Cruel." "Efficient," Mira said.
 
@@ -114,7 +114,7 @@ They left, Piers whispering apologies to future mops. The room felt less crowded
 
 "No active restriction," the officer said. "Shop's closed. Patrol looked once. No blood. No forced lock. Family contact none. We'll post a notice." That was it. A missing girl reduced to a notice.
 
-Lysette kept her voice level. "Any witness?" "No witness. Neighbor report only." "Did the neighbor come in person?"
+Lysette kept her voice level. "Any witness?" "No witness, neighbor report only." "Did the neighbor come in person?"
 
 A pause. "Desk says drop slip." Lysette looked at Clara.
 

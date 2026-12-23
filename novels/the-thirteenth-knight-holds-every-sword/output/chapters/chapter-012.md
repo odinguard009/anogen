@@ -80,11 +80,11 @@ Lysette put Sera's slip beside last night's report.
 
 Clara nodded. "The creature in Tallow Row copied a face, not perfectly. The smile was delayed." Rowan frowned. "Like a mask learning a person." Felix tapped the newspaper. "Or a person learning to be a mask."
 
-Mira looked at the map. "North Lantern is where Sera worked. Lamp depot road is where Corby handed over the sheet. Tallow Row is where the borrowed face appeared. Three points." Piers leaned in. "It's a triangle."
+Mira looked at the map. "North Lantern is where Sera worked. Lamp depot road is where Corby handed over the sheet. Tallow Row is where the borrowed face appeared, three points." Piers leaned in and said, "It's a triangle."
 
 "Everything is a triangle if you're bad at maps," Mira said. "It's a route," Eden said. The room went quiet for half a beat.
 
-Lysette asked him to explain. Eden stepped closer to the table. He did not touch the pins. He never touched things first in rooms like this, Lysette had noticed. He looked, measured, then moved. "Not a triangle," he said. "A line that bends. Shop. Handoff road. Alley. Someone moving through places where people don't keep looking."
+Lysette asked him to explain. Eden stepped closer to the table. He did not touch the pins. He never touched things first in rooms like this, Lysette had noticed. He looked, measured, then moved. "Not a triangle," he said. "A line that bends: shop, handoff road, alley. Someone moving through places where people don't keep looking."
 
 Clara's voice softened. "People who work late." "People who close up," Felix said. "People no one waits for," Mira added.
 
@@ -114,7 +114,7 @@ They left, Piers whispering apologies to future mops. The room felt less crowded
 
 "No active restriction," the officer said. "Shop's closed. Patrol looked once. No blood. No forced lock. Family contact none. We'll post a notice." That was it. A missing girl reduced to a notice.
 
-Lysette kept her voice level. "Any witness?" "No witness, neighbor report only. Did the neighbor come in person?"
+Lysette kept her voice level and asked, "Any witness?" "No witness, neighbor report only. Did the neighbor come in person?"
 
 There was a pause. "Desk says drop slip," and Lysette looked at Clara.
 
@@ -132,7 +132,7 @@ She looked at Eden when she said the last part. He nodded once. "Sure," he said.
 
 That was worse than *understood*. The morning classes dragged. Aevum doctrine and field law was supposed to settle Lysette's mind. It usually did. Rules were clean when people were not.
 
-Today the instructor's voice sounded far away. Aevaseed theory. Mana flow. Aura control. Public-safe examples. No old names that made people flinch. No stories that made the city look thinner than it wanted to be.
+Today the instructor's voice sounded far away. Aevaseed theory, mana flow, aura control, public-safe examples. No old names that made people flinch. No stories that made the city look thinner than it wanted to be.
 
 Lysette took notes anyway. *Mana external. Aura internal. Aevaseed is the root. Control before force.* She had written the same words since year three.
 

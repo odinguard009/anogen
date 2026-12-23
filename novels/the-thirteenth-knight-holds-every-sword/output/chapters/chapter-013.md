@@ -52,13 +52,13 @@ Eden walked over. Lysette hissed, "Eden—" "Question," he said.
 
 He stopped a polite distance from the mother and held up the toy. "Is this yours?" The boy's face lit through tears. "My trolley!"
 
-The mother exhaled. "Oh, thank the saints. Where did you find it?" "By the drain," Eden said. He handed it over. The boy grabbed it like treasure.
+The mother exhaled. "Oh, thank the saints. Where did you find it?" "By the drain," Eden said as he handed it over. The boy grabbed it like treasure.
 
 The mother smiled. "Thank you, student." Eden nodded, though he should have walked back.
 
-Instead he asked, "Did you come by this street monday night, 10 Nov?" The mother frowned. "Monday night, 10 Nov? Yes, we passed late. The lamp shop was still open. My boy wanted to look at the blue glass."
+Instead he asked, "Did you come by this street monday night, 10 Nov?" The mother frowned. "Monday night, 10 Nov? Yes, we passed late, and the lamp shop was still open. My boy wanted to look at the blue glass."
 
-Lysette came up beside him, silent now. Eden kept his voice easy. "Did you see anyone?" The mother hesitated.
+Lysette came up beside him, silent now. Eden kept his voice easy and asked, "Did you see anyone?" The mother hesitated.
 
 "Just the worker," she said. "Miss Iven. She was locking up. And... a man across the street." Lysette's pen came out. "A man?" "I thought he was waiting for the tram," the mother said. "Dark coat, hood. He had one of those little item vault cards on a chain. He kept touching it."
 
@@ -98,7 +98,7 @@ They moved. The alley behind the tea house was narrower than the front street, d
 
 He kept his mana low and let aura settle under his skin. Not enough to glow. Just enough to sharpen breath and balance. In a tight place, panic wasted more energy than power did. Felix reached the stair and looked up.
 
-The second-floor door was cracked. A shadow moved behind it. Felix raised two fingers.
+The second-floor door was cracked. A shadow moved behind it, and Felix raised two fingers.
 
 Mira's hand went to the small marker case at her belt. Eden saw the motion and the faint click as she tapped her item vault card. The case snapped into being in her grip, metal dull in the dim alley.
 

@@ -42,7 +42,7 @@ Eden looked at the marks: canal footbridge, lamp depot road, iron yard, back sta
 
 He crouched and touched the route paper with one gloved finger. "Bait at the footbridge. Civilian shape, one voice, one lamp. Cordon on the roofs and both banks. No one moves before I mark. When it comes, we cut the road, not the throat. I want evidence. I want the thing alive if it can be alive. If it can't, I want what it leaves."
 
-A masked knight tilted his head. "And if it brings handlers?" "Then we take the handlers," Eden said. "Quietly." Vesk's grin showed teeth. "You heard him. Quietly, and that means no heroic stupidity."
+A masked knight tilted his head. "And if it brings handlers?" "Then we take the handlers," Eden said, "quietly." Vesk's grin showed teeth. "You heard him. Quietly, and that means no heroic stupidity."
 
 One of the shadow soldiers made an offended sound. "I was looking at you," Vesk said. Eden stood. "Positions."
 
@@ -62,7 +62,7 @@ A voice came up through the ribs of iron. "Help me," it said. Eden did not move.
 
 The voice was young, female, frayed at the edge. Sera Iven's voice, if Sera Iven had been dragged through cold water and fear. His grip tightened on the lamp.
 
-The bait had teeth. Vesk's signal came from above, a scrape of stone no ordinary ear would catch. *Left bank. One moving.* Eden kept his shoulders loose.
+The bait had teeth. Vesk's signal came from above, a scrape of stone no ordinary ear would catch. *Left bank, one moving.* Eden kept his shoulders loose.
 
 "Where are you?" he called. "Under here," the voice said. "Please. He took my face." The words were wrong.
 
@@ -88,7 +88,7 @@ It wore Nerrin's face now. "Watch the apples," it said in Nerrin's market voice.
 
 It folded, but it did not breathe like a man. The sound it made was cloth tearing underwater. It slashed back. Eden stepped inside the cut, let aura harden across his forearm guard, and took the blow on black plate. Pain jumped up his arm. He turned the pain into movement and slammed the lance butt into the thing's jaw.
 
-The jaw broke. The face did not. It smiled wider.
+The jaw broke. The face did not, and it smiled wider.
 
 "Good," Vesk called from above. "It's ugly. I hate when they look normal." Two shadow soldiers closed from the left. The thing spat something dark.
 
@@ -100,7 +100,7 @@ It went over the side of the bridge. Eden was already moving. He dropped to the 
 
 A second figure came from the culvert. Human. A man in a dock coat, face wrapped in scarf, holding a mana pistol with shaking hands.
 
-Handler. "Don't let them take it!" the man screamed. He fired.
+Handler. "Don't let them take it!" the man screamed as he fired.
 
 The shot went wild and cracked against the bridge rib. Eden did not slow. Vesk dropped behind the handler like a bad thought. One knife tapped the man's wrist. The pistol fell. Vesk's other arm hooked the man's throat and pulled him down into shadow.
 
@@ -114,7 +114,7 @@ The air above the road tore. Not loud. Not bright. A black shape dropped through
 
 Wings snapped open once, wide and silent. Corvine hit the road between the borrowed-face thing and the open lane. The raven was larger than any natural bird, black feathers edged in faint shadow, talons biting stone. Its eyes fixed on the thing with an old, cold hate.
 
-The borrowed-face flinched. For the first time, it looked afraid. Eden felt the brief pull in his chest. The bond answered. Not words. Not comfort. Just readiness.
+The borrowed-face flinched. For the first time, it looked afraid. Eden felt the brief pull in his chest. The bond answered. Not words, not comfort, just readiness.
 
 "Cut it off," Eden said. Corvine moved. The borrowed-face lunged.
 
@@ -124,13 +124,13 @@ Eden came in low. He did not go for the kill.
 
 He drove the lance shaft across the thing's legs and swept it down. A shadow soldier slammed a chain over its wrists. Another drove a hooked pole into the road beside its neck, close enough to pin movement without taking the head.
 
-The thing bucked. Corvine's beak struck its shoulder. Dark matter tore.
+The thing bucked as Corvine's beak struck its shoulder. Dark matter tore.
 
 The borrowed-face convulsed. Its stolen face slipped. For one ugly second Eden saw Sera Iven's eyes, then Corby's mouth, then Nerrin's brow, then nothing that belonged to a person at all.
 
 Then the thing went still. Not dead. Not alive in any clean way.
 
-The body sagged into wet cloth and dark residue, leaving behind the coat, a strip of lamp-yard badge, and a smear that smoked faintly on the stone. Eden stepped back. His arm burned. His breath came hard. The mana he had spent sat in his muscles like sand.
+The body sagged into wet cloth and dark residue, leaving behind the coat, a strip of lamp-yard badge, and a smear that smoked faintly on the stone. Eden stepped back. His arm burned and his breath came hard. The mana he had spent sat in his muscles like sand.
 
 Vesk crouched by the residue and poked it with a knife. "Disgusting," he said cheerfully. "Bag it," Eden said.
 

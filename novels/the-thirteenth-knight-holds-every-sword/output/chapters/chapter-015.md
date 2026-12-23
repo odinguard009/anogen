@@ -18,7 +18,7 @@ Mira didn't turn around. "Stop announcing food during investigations." Piers hel
 
 Felix had volunteered for the tram line because it made sense. If someone moved people or papers through North Lantern without being seen, they used noise. Trams were noise. He tapped the map. "The mark from the shop wall. Three lines and a hook. It points down, not north."
 
-Mira frowned. "Drain route?" "Service route." She looked at the grate again. Her annoyance shifted into focus.
+Mira frowned and asked, "Drain route?" "Service route," Felix said. She looked at the grate again, and her annoyance shifted into focus.
 
 "I hate when you're useful," she said. "Rare feeling?" "Very."
 
@@ -36,7 +36,7 @@ The tram line above them shook as another car passed. Felix counted the seconds 
 
 Someone had repaired this panel recently and tried to make it look forgotten. His item vault card hung inside his coat, warm from his body. He had pulled [Nera]'s case out before they came under the line; no point flashing a weapon vault card in public and making patrol curious.
 
-Mira saw the check. "Expecting trouble?" "Always." "That's depressing."
+Mira saw the check and asked, "Expecting trouble?" "Always," he said. "That's depressing."
 
 "It's efficient." A tram roared overhead. The grate rattled.
 
@@ -64,7 +64,7 @@ He moved. The fight turned tight and ugly in the space of a breath. The saboteur
 
 Pain flashed white and Felix tasted blood, but he kept hold.
 
-Mira came in from the side and tried to sweep the man's legs. The man jumped her sweep and kicked her shoulder. Mira hit the puddle hard. "Rude!" she spat.
+Mira came in from the side and tried to sweep the man's legs. The man jumped her sweep and kicked her shoulder. Mira hit the puddle hard and spat, "Rude!"
 
 The saboteur ripped free and ran again. Felix raised [Nera]. The lane was too tight. A tram platform sat beyond the pillars. He could hear children. He could hear a vendor bell.
 
@@ -104,13 +104,13 @@ He had made the right shot. He needed to remember that before the pain made him 
 
 He lowered [Nera] and breathed. The mana drain was small but real. His shoulder ached from the brace. His nose throbbed. He kept his aura tight around the pain so his hands would not shake.
 
-The saboteur spat blood and laughed. It was a wet, scared sound. "You think this is one hole?" he said. "You found a bell. Good job. Ring it and see what comes."
+The saboteur spat blood and laughed, a wet, scared sound. "You think this is one hole?" he said. "You found a bell, so good job. Ring it and see what comes."
 
 Felix looked at the open panel. Cold air came up from below. Not sewer stink.
 
 Something older, damp stone and ash-frost. Mira smelled it too and her face changed. "That's wrong," she said.
 
-The saboteur smiled wider. "Now you're learning." He moved his free hand. Felix saw it too late.
+The saboteur smiled wider. "Now you're learning." He moved his free hand, and Felix saw it too late.
 
 The man slapped a small alarm lever inside the panel. A bell rang under the tram line. Then another.
 
@@ -118,7 +118,7 @@ Then three more down the service route, one after another, fading into distance.
 
 The saboteur's eyes rolled with pain and delight. "Everyone." Up on the street, someone shouted. A tram brake screeched.
 
-Crowd noise rose. Mira looked at Felix. "Patrol will come." "Yes," he said.
+Crowd noise rose, and Mira looked at Felix. "Patrol will come." "Yes," he said.
 
 "And not only patrol." "Yes." The saboteur went limp, either from pain or from deciding he had done enough.
 
@@ -126,13 +126,13 @@ Felix searched his coat quickly. No ID, no house mark. A folded scrap of paper i
 
 A route map in rough lines marked North Lantern, the canal, the lamp depot road, and one name written in cramped ink. **MAWGATE**. Felix's blood went cold.
 
-Mira leaned in. "What is that?" "I don't know," Felix said. He did know it was bad.
+Mira leaned in. "What is that?" "I don't know," Felix said, though he did know it was bad.
 
 He tucked the paper into his own coat. Up on the platform, the crowd noise got worse. A child started crying.
 
 Felix looked through the pillars and saw a small boy frozen near the edge of the tram stop, too close to the yellow line. A woman was pushing through people, calling his name. The next tram bell clanged somewhere down the line.
 
-Too soon. Felix swore and ran. "Eden!" he barked, though Eden was not there yet.
+Too soon, and Felix swore and ran. "Eden!" he barked, though Eden was not there yet.
 
 He hit the stairs up to the platform two at a time. The boy stood still, hands over his ears, eyes shut. The tram's lamp rounded the bend. Felix grabbed the boy by the back of his coat and pulled him hard off the edge.
 
@@ -150,11 +150,11 @@ The mother carried the child away, still crying. Felix looked back down at the l
 
 Footsteps came fast from below. Lysette and Eden rounded the pillar. Lysette took in the scene in one sweep: open panel, bleeding man, Felix's rifle, Mira's scraped knee, Tomas holding Piers back.
 
-Her voice went flat. "Explain." Felix pointed at the panel. "Service route. He came out, fought, rang the bells, and dropped this." He handed her the map.
+Her voice went flat. "Explain." Felix pointed at the panel and said, "Service route. He came out, fought, rang the bells, and dropped this." He handed her the map.
 
-Lysette looked at the word. Mawgate tunnel. Eden looked too.
+Lysette looked at the word. Mawgate tunnel. Eden looked too, and said nothing.
 
-His expression did not change much. But Felix saw the stillness in him, the kind of stillness that meant a word had landed somewhere deep. A shout came from the tram platform. "Kids! Down there! Someone's hurt!"
+His expression did not change much. But Felix saw the stillness in him, the kind of stillness that meant a word had landed somewhere deep. A shout came from the tram platform. "Kids! Down there, someone's hurt!"
 
 Lysette swore under her breath. The saboteur's alarm had done its work. People were coming.
 
@@ -174,7 +174,7 @@ The officers took the saboteur. The saboteur looked at Eden once as they dragged
 
 Then the pain took him and he looked away. Felix saw it. He glanced at Eden.
 
-Eden's expression gave nothing. Lysette questioned the officers, demanded the panel be sealed, and lost the argument in three sentences. Patrol would "inspect later." Later meant paperwork. Paperwork meant time. Time was what the bells had bought.
+Eden's expression gave nothing. Lysette questioned the officers, demanded the panel be sealed, and lost the argument in three sentences. Patrol would "inspect later," which meant paperwork, and paperwork meant time. Time was what the bells had bought.
 
 Mira sat on a cable box while Clara's name came up in Felix's mind and then he remembered Clara was not here. He handed Mira a clean cloth from his pocket instead. "Press your knee," she said to herself, then took it. "You press your face."
 

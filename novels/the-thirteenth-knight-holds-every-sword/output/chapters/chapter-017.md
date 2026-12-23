@@ -2,7 +2,7 @@
 
 By wednesday the rumor had learned to walk faster than the truth. Eden heard it three times before first bell.
 
-A girl from year four said someone had seen a ghost at North Lantern. A boy from the tram club said patrol had found a secret room full of masks. A third student, whispering too loudly near the stair, said Hallowcrest's discipline committee was hiding a missing-body case.
+A girl from year four said someone had seen a ghost at the lantern shop. A boy from the tram club said patrol had found a secret room full of masks. A third student, whispering too loudly near the stair, said the academy's discipline committee was hiding a missing-body case.
 
 None of them had Sera Iven's name right. That was almost worse. Eden kept his tray balanced and followed Rowan Tallis through the canteen line.
 
@@ -14,9 +14,9 @@ He set his bowl down and felt the heat through the ceramic. The canteen mana hea
 
 A Year 3 boy dropped his card. It skittered under a table. Tomas bent, picked it up, and handed it back without making a big deal. The boy mumbled thanks and ran.
 
-Eden watched it happen and thought, absurdly, that this was what a school was supposed to be. Small lost things returned before they became stories. Rowan leaned down. "Bread or rice?" "Bread," Eden said.
+Eden watched it happen and thought, absurdly, that this was what a school was supposed to be. Small lost things returned before they became stories. Rowan leaned down and asked, "Bread or rice?" "Bread," Eden said.
 
-Rowan took four rolls. "For who?" Eden asked. "Us," Rowan said.
+Rowan took four rolls. "For who?" Eden asked, but Rowan only said, "Us."
 
 "There are two of us." Rowan looked at the rolls as if counting them might offend them. "And Piers." Piers appeared on cue, tray already overloaded. "I heard my name and assumed food."
 
@@ -36,11 +36,11 @@ A squad. A real one. The thought was dangerous because it felt warm.
 
 Lysette opened her folder a crack. "Patrol accepted Bram's confirmation," she said quietly. "The fake statement is now officially fake." Piers clapped once.
 
-Lysette pointed a spoon at him. "Quietly." Piers clapped once more, softer. Mira said, "Celebration."
+Lysette pointed a spoon at him. "Quietly." Piers clapped once more, softer, and Mira said, "Celebration."
 
-Felix folded the bulletin. "It only means someone lied on paper. We knew that." "We knew," Lysette said. "Now the city knows." Eden chewed bread and said nothing.
+Felix folded the bulletin. "It only means someone lied on paper. We knew that." "We knew," Lysette said, "but now the city knows." Eden chewed bread and said nothing.
 
-The city knowing and the city acting were different animals. "Any move on Sera?" Clara asked. Lysette's voice dropped. "Patrol posted a notice, no search team, no new witness."
+The city knowing and the city acting were different animals. "Any move on Sera?" Clara asked as Lysette's voice dropped. "Patrol posted a notice, no search team, no new witness."
 
 No urgency. A missing lamp worker did not bend schedules. Eden watched a first-year laugh at the next table and felt the old cold pass through him.
 
@@ -78,9 +78,9 @@ Normal, for now. Eden let himself keep it for one breath. Lysette looked at him.
 
 Piers leaned in. "Can observation include asking around the canteen? Because I am very good at asking around food." "No," Mira said. "Yes," Felix said at the same time.
 
-They looked at each other. Felix shrugged. "Rumors are bad evidence. They're also maps of fear. If people saw something strange, it'll come out crooked here first." Lysette hesitated.
+They looked at each other, and Felix shrugged. "Rumors are bad evidence, but they're also maps of fear. If people saw something strange, it'll come out crooked here first." Lysette hesitated.
 
-Eden saw the calculation on her face: procedure against usefulness. "Fine," she said. "No leading questions. No panic. No telling first-years there's a mask ghost eating people." Felix gave her a small nod. "We ask about sounds, times, places. Not monsters."
+Eden saw the calculation on her face: procedure against usefulness. "Fine," she said. "No leading questions, no panic, and no telling first-years there's a mask ghost eating people." Felix gave her a small nod. "We ask about sounds, times, places. Not monsters."
 
 "Monsters are your word," Lysette said. "It's an efficient word." Clara looked between them. "Just... be gentle. If someone saw something bad, making them repeat it badly hurts twice."
 
@@ -88,13 +88,13 @@ Eden heard that. He remembered Rhea's hand around Clara's, cold and shaking. "I'
 
 "I can!" Piers said. "You can be loud," Mira said. "Loudly gentle."
 
-Tomas patted his shoulder. "Just let Clara talk if it's serious." Piers deflated. "Fine. Piers looked disappointed. "That was my opening."
+Tomas patted his shoulder. "Just let Clara talk if it's serious." Piers deflated. "Fine," he said, then looked disappointed. "That was my opening."
 
 Tomas put a hand over his face. They ate for five minutes like normal students. Then Piers got up for more soup and came back with gossip.
 
 "Year 3 girls say they saw someone near the service gate humming," he said. "Humming?" Clara asked. Piers nodded. "Old Bram tram-song. My aunt used to sing it. The creepy one about lanterns and bones."
 
-Mira stared. "Why do all old songs have bones?" "History was bad," Piers said. Felix's eyes sharpened. "When?"
+Mira stared. "Why do all old songs have bones?" "History was bad," Piers said. Felix's eyes sharpened as he asked, "When?"
 
 "Last night. After curfew." Lysette's spoon stopped. "After curfew means report," she said.
 
@@ -102,7 +102,7 @@ Mira stared. "Why do all old songs have bones?" "History was bad," Piers said. F
 
 A place where sound carried. A place where someone could stand and not be seen. "I'll get water," he said.
 
-Lysette gave him a look. "Water," he repeated. She did not like it. She let him go.
+Lysette gave him a look. "Water," he repeated, but she did not like it and still let him go.
 
 The water barrel stood near the side exit. Eden filled his cup slowly and listened. Two year three students stood by the window, whispering. "—I swear it was her," one said.
 
@@ -112,17 +112,17 @@ The water barrel stood near the side exit. Eden filled his cup slowly and listen
 
 "Her face wasn't right." Eden turned slightly. The girls saw his Hallowcrest pin and went quiet.
 
-He gave them the harmless look he had practiced. Tired student. No threat. "Sorry," he said. "Did you say you saw miss Iven?" The girls hesitated.
+He gave them the harmless look he had practiced, tired student and no threat. "Sorry," he said. "Did you say you saw miss Iven?" The girls hesitated.
 
 Lysette would have made them comfortable with rules. Clara would have made them comfortable with kindness. Eden had neither skill. He tried honesty.
 
 "My squad is helping with the missing report," he said. "If you saw something, it matters." The first girl swallowed. "We were coming back from laundry duty. We heard humming by the back stairs. I thought it was one of the cleaners. Then she turned."
 
-The second girl nodded fast. "It looked like the woman from the lamp shop poster. Same coat. Same hair." Eden's pulse went still. "Saw her clearly?" he asked.
+The second girl nodded fast. "It looked like the woman from the lamp shop poster, same coat and same hair." Eden's pulse went still as he asked, "Saw her clearly?"
 
 "No," the first girl said. "Just for a blink. Then she smiled and it was... wrong. Like her mouth moved after the rest of her." The cup in Eden's hand felt too cold. A borrowed face.
 
-Here. At Hallowcrest. He kept his voice level. "Where did she go?"
+Here, at Hallowcrest. He kept his voice level and asked, "Where did she go?"
 
 "Down the back stairs," the girl said. "We ran." Good. Eden nodded. "Thank you. Tell inspector Hollen, not everyone in the canteen."
 
@@ -144,21 +144,21 @@ He pulled his aura in anyway, a quiet clamp around his ribs. Lysette saw his fac
 
 Piers shouted back, "Emergency!" That did not help. The back stairs were colder than the canteen. The laundry smell gave way to damp stone and old soap. A mana lamp buzzed overhead, weak and yellow.
 
-The stairwell was empty. Lysette checked the corners. Felix looked at the floor. Mira touched the railing and frowned. "Dust is disturbed," she said.
+The stairwell was empty. Lysette checked the corners while Felix looked at the floor. Mira touched the railing and frowned. "Dust is disturbed," she said.
 
 Clara knelt near the bottom step. "Something wet," she said. Eden looked.
 
-A dark drop on stone. Small. Not blood.
+A dark drop on stone. Small, but not blood.
 
-He crouched and smelled it. Oil. Lamp oil. The same smell from North Lantern.
+He crouched and smelled it. Oil, lamp oil, the same smell from North Lantern.
 
-Lysette saw his face. "What?" "Oil," he said. A soft sound came from above.
+Lysette saw his face. "What?" "Oil," he said, and then a soft sound came from above.
 
 All of them looked up. For one blink, Eden saw a shape at the turn of the stairs. A woman in a dark coat.
 
 Sera Iven's face. Her mouth opened. The hum came down the stairwell, thin and wrong.
 
-Then she smiled. The smile arrived late. Eden's hand moved before thought.
+Then she smiled, and the smile arrived late. Eden's hand moved before thought.
 
 He was on the stairs in three steps. "Wait!" Lysette snapped. The shape flinched back from the light.
 
@@ -170,9 +170,9 @@ Lysette came up behind him, pistol not drawn but hand near her coat. "Did you se
 
 "No," he said. The word hurt anyway. Rowan's fists clenched. "It came here."
 
-Felix looked at the service window latch. Scratched. Mira touched the wall and pulled her fingers back. "Cold." Piers hugged his own arms. "I hate this. I want boring soup crimes."
+Felix looked at the service window latch. Scratched. Mira touched the wall and pulled her fingers back. "Cold." Piers hugged his own arms. "I hate this, and I want boring soup crimes."
 
-Tomas nodded hard. "I vote soup crimes." Lysette's face was controlled, but her voice had gone tight. "No one reports this as ghost," she said. "No one spreads panic. We log it. We seal this stair. We tell the committee head."
+Tomas nodded hard. "I vote soup crimes." Lysette's face was controlled, but her voice had gone tight. "No one reports this as ghost," she said. "No one spreads panic. We log it, we seal this stair, and we tell the committee head."
 
 She looked at Eden. "And you don't run up dark stairs alone again." Eden nodded.
 
@@ -188,7 +188,7 @@ Clara touched the cold wall once more, then pulled her hand back. "We should tel
 
 "You looked scared," he said. Eden had no good answer for that. He looked down the empty stairwell.
 
-For one blink he had wanted it to be Sera. Alive. Lost. Human. That wanting had almost made him stupid. "I didn't want it to be her," he said.
+For one blink he had wanted it to be Sera. Alive, lost, human. That wanting had almost made him stupid. "I didn't want it to be her," he said.
 
 That was true. It was not the whole truth. Lysette came back from the landing with her folder pressed to her chest. The hard supervisor look was back on her face. Under it, something else moved.
 
@@ -196,6 +196,6 @@ That was true. It was not the whole truth. Lysette came back from the landing wi
 
 The way she said it made clear she did not believe in normal either. They went back down together. The canteen noise reached them before they reached the hall.
 
-Laughter. Trays. Normal life. Eden looked at his untouched bread on the table. The rumor had been wrong.
+Laughter, trays, normal life. Eden looked at his untouched bread on the table. The rumor had been wrong.
 
 There was no mask room. There was something worse. A borrowed face had learned the way into their school.

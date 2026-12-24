@@ -2,7 +2,7 @@
 
 Clara did not want to go back down. She went anyway. Sera was safe in the clinic with two patrol guards Lysette had finally forced out of the office. Real guards, bored but present. Mira stayed with Sera.
 
-The rest of the squad went to the drain. Not to breach the gate, but to map it and confirm.
+The rest of the squad went to the drain. To map it and confirm, rather than breach the gate.
 
 To make a report no one could ignore. Clara carried the med case. Her hands were steady.
 
@@ -18,7 +18,7 @@ The circle mark on the floor was cracked. But still warm. Clara felt it through 
 
 She knelt by the broken wall. The dark beyond was not a tunnel. It was a hall, wide and low, with pillars made of fused stone.
 
-On the walls, Clara lifted the lamp and saw names. They were scratched, carved, and painted by hundreds of hands, some old and some fresh.
+On the walls, Clara lifted the lamp and saw names. They were scratched and carved, painted by hundreds of hands, some old and some fresh.
 
 Sera Iven had been there. Leni, Maren, and Kellan were there too.
 
@@ -30,9 +30,9 @@ Piers whispered from above, "What? What is it?" No one answered as Clara stepped
 
 "One step." She took one step, and the hall breathed.
 
-Cold air moved over her skin. The names on the wall seemed to shift, not moving, just... watching.
+Cold air moved over her skin. The names on the wall seemed to shift, still, only... watching.
 
-A whisper came. Not one voice, but many.
+A whisper came. Many voices at once.
 
 Mothers, children, men, and women were all saying names, and among them was Clara's name. She froze.
 
@@ -76,7 +76,7 @@ Felix looked at Eden and said, "You saw it." Eden nodded and said, "Yes."
 
 "What was it?" Eden looked at the drain and said, "Not a person."
 
-The answer was not enough, but it was all he had. Clara stood as her legs shook.
+The answer fell short, yet it was all he had. Clara stood as her legs shook.
 
 "I saw names," she said. "All over the walls, hundreds of them." Lysette's face hardened. "Evidence." "Yes," Clara said.
 
@@ -190,7 +190,7 @@ They crawled as the hall screamed and the names screamed.
 
 Clara's own voice screamed back while she crawled and stone tore her knees. She crawled.
 
-Light, the grate, and hands as Piers and Tomas reached in.
+Light, the grate, hands as Piers and Tomas reached in.
 
 They pulled Clara out into rain and she rolled onto her back, alive.
 
@@ -250,7 +250,7 @@ Mira dropped the print and Lysette picked it up. Her hand was steady.
 
 Her face was not. Eden looked at it. The pressure in his teeth returned. He knew.
 
-Not what it was, but what it felt like: hunger.
+What it felt like was hunger.
 
 A system that ate. Lysette put the print in the file. "Evidence," she said.
 
@@ -344,7 +344,7 @@ Mira threw a pillow and it hit Clara's face. "Try."
 
 Clara held the pillow and laughed, small but real.
 
-She slept. In the morning Clara made herself go to the canteen, normal: bread, eggs, and tea.
+She slept. In the morning Clara made herself go to the canteen, normal: bread, eggs, tea.
 
 People were talking and no one knew as she sat with the squad.
 
@@ -390,7 +390,7 @@ Checking ropes, of course. "You should sleep," she said, and he replied, "You sa
 
 "I'll keep saying it." He nodded. "Okay," he said, but he didn't leave.
 
-Neither did she. They worked in silence with ropes, bandages, and knots.
+Neither did she. They worked in silence with ropes, bandages, knots.
 
 The quiet was good as Clara tied a knot. Her hands were steady. Good.
 

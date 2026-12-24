@@ -80,7 +80,7 @@ Stone dust fell, and Lysette made the call: "Up! All up!"
 
 They climbed while the tunnel shook and a bell rang below. One long, then two short, the wrong pattern.
 
-The dark answered with voices, all of theirs, layered together. Screaming, laughing, and calling.
+The dark answered with voices, all of theirs, layered together. Screaming and laughing, calling.
 
 Tomas clapped his hands over his ears. Piers pulled him. Rowan shoved Clara up the stair.
 
@@ -98,7 +98,7 @@ Mira coughed. "Right side is a trap," she said. "Left side is worse." Lysette wi
 
 "Now we know," she said. Eden looked at the hatch. He had heard Sera behind the door.
 
-Maybe real, maybe not, and that uncertainty was torture.
+Maybe real, maybe not. That uncertainty was torture.
 
 Lysette looked at him and said, "We're not done." Eden nodded.
 
@@ -122,7 +122,7 @@ Clara said, "It wasn't her," and Rowan's face twisted as he said, "But it could 
 
 No one answered. That was the cruelest part. Mira wrote *possible survivors behind door*.
 
-The words hurt, hope hurt, and Lysette looked at the team.
+The words hurt, and hope hurt too. Lysette looked at the team.
 
 "Next time we go with a full breach plan," she said. "Wedges, ropes, signal, no split." Piers raised his hand. "And no voices?"
 
@@ -244,7 +244,7 @@ Piers saw it and whispered, "Smart." Mira whispered, "Always." The tunnel groane
 
 Dust fell. They climbed faster. When they came out, the dawn was breaking.
 
-Grey light, clean air, and the smell of rain.
+Grey light and clean air, the smell of rain.
 
 Eden sat on the stone and breathed. Alive. Again.
 
@@ -336,7 +336,7 @@ The hatch stayed chained. Lysette watched it from the steps. Eden joined her.
 
 No words. Just the two of them and the stone. After a while Lysette said, "When I was little, I thought chapels were safe."
 
-Eden looked at the building, with its white stone, old bell, and morning light. "It looks safe," he said.
+Eden looked at the building, with its white stone and old bell, morning light on it. "It looks safe," he said.
 
 "That's the problem." He nodded. Lysette pulled her coat tighter.
 
@@ -378,7 +378,7 @@ He believed her. "Yes," he said. Rowan brought another blanket and dropped it on
 
 "Warm," he said. It landed on their heads. Mira yelled.
 
-Rowan apologized, Clara laughed, and even Lysette's mouth twitched. Eden pulled the blanket off while the room was warm and noisy.
+Rowan apologized. Clara laughed, and even Lysette's mouth twitched. Eden pulled the blanket off while the room was warm and noisy.
 
 Alive. He held that. The tunnel could keep its dark.
 

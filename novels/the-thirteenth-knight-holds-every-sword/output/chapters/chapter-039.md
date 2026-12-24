@@ -50,7 +50,7 @@ He looked at the papers, took the page with the names, and took nothing else. He
 
 Dawn was coming when he pushed the hatch up into grey light. He hauled the man out, then himself, and closed the hatch.
 
-He rechained it badly because there was no time, then dragged the man to the chapel wall and left him where patrol would pass. Anonymous, but alive, and Eden slipped back through the yard.
+He rechained it badly because there was no time, then dragged the man to the chapel wall and left him where patrol would pass. Anonymous, but alive and Eden slipped back through the yard.
 
 At the dorm he washed blood from his face. His reflection looked like a liar. He hid the paper under the floorboard.
 
@@ -176,11 +176,11 @@ Rowan nodded seriously. "I hate walls." Felix said, "You are a wall."
 Rowan considered this. "I hate me?"
 "No," Clara said.
 
-The table laughed, even Eden, and it hurt his jaw.
+The table laughed, even Eden and it hurt his jaw.
 
 He didn't mind. That afternoon, Lysette called them to the yard. "Drill," she said.
 
-No tunnels and no hatches, just rope, signals, and movement.
+No tunnels and no hatches, just rope, signals and movement.
 
 Rowan practiced shield turns. Clara practiced drag carries. Felix practiced low-light aim with spent coils.
 
@@ -356,7 +356,7 @@ Lysette's jaw tightened. "Then someone thinks this city is theirs." Eden looked 
 
 "Yes." She stood and said, "Then we take it back."
 
-Simple, hard, and right.
+Simple, hard and right.
 
 Eden nodded. "Together," he said, and Lysette looked at him.
 

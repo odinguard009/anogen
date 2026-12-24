@@ -37,7 +37,7 @@ Both. Mira wrote it down. She didn't care what it was called. She wanted to know
 She looked at the list: one hundred and twelve names, twenty-five recent, and six survivors.
 Nineteen were missing, Sera was back, and that made one, so she circled the number.
 
-One was not enough, but it was something, and when she thought of Sera's hand on the book her throat tightened.
+One was thin, yet it was something, and when she thought of Sera's hand on the book her throat tightened.
 
 "We go back," she said. Lysette nodded and said, "With patrol." "The patrol won't come."
 
@@ -110,7 +110,7 @@ Sera went still. "I know." "I crossed it out," Mira said, and Sera smiled.
 Real, and Mira felt the fear loosen a little as she stayed until Sera slept.
 
 Then she went back to the board with its one hundred and twelve names and one crossed out, and she knew she would cross out more.
-She picked up the pen, not to write names but to make a plan: bells, drains, gate.
+She picked up the pen and made a plan instead of writing names: bells, drains, gate.
 
 Break the system, free the names. She worked until dawn, and when Eden came in she didn't look up.
 
@@ -130,7 +130,7 @@ The names, and the blur in the door. The captain picked it up and his hand pause
 
 "That's under the chapel?" "Yes." "How many names?" "One hundred and twelve," Mira said.
 
-The captain's mouth opened with no sound, but Mira pressed on. "One is back, Sera Iven, and she's in the clinic. You can talk to her, and the others are still down there."
+The captain's mouth opened with no sound, but Mira pressed on. "One is back: Sera Iven. She's in the clinic. You can talk to her, and the others are still down there."
 
 The captain looked at Lysette, but Lysette said nothing and let him sit in it. The captain put the photo down.
 
@@ -170,7 +170,7 @@ Piers packed sand while Eden packed nothing visible. Lysette watched him and he 
 
 One crossed out. Mira touched the paper and whispered, "Hold on," to all of them.
 
-Mira went back to the hall. She hated it. She went anyway. Lysette, Eden, Rowan, and two patrol guards.
+Mira went back to the hall. She hated it. She went anyway. Lysette, Eden, Rowan, with two patrol guards.
 
 The guards were pale, which was good because they should be, and the hall smelled like wet stone and old breath. The names were still there, but Mira didn't look at them and looked at the map instead, to the left side.
 
@@ -198,7 +198,7 @@ Mira nodded. Real, messy, real.
 
 Lysette nodded. "Promise," Mira said, and though she hated promises she made it.
 
-They marked the spot with chalk, rope, and cloth.
+They marked the spot with chalk, rope, cloth.
 
 Then they left. The hall whispered, but Mira didn't listen and only held the chalk.
 
@@ -220,9 +220,9 @@ Tomas said, "They're just cookies." "Grief cookies." Mira took one and found it 
 
 She ate it anyway. "Terrible," she said. "Thank you," he replied, and Clara checked her over.
 
-No injuries, just shaking, and Clara held her hand while Mira let her.
+No injuries, just shaking. Clara held her hand while Mira let her.
 
-Sera limped in. "Well?" "Bran, left pillar, and he's alive," Mira said, and Sera closed her eyes at that.
+Sera limped in. "Well?" "Bran is by the left pillar, alive," Mira said, and Sera closed her eyes at that.
 
 "Bran. I heard him." "You were right." Sera cried, and Mira cried with her.
 
@@ -233,13 +233,13 @@ Bran. Mira went to the board and wrote: *1. Sera - back.*
 
 She capped the marker. "Tomorrow," she said, and Lysette nodded. "Tomorrow."
 
-Mira slept that night for three hours with no dreams, which felt like a win. Mira kept watch on the board that afternoon, over the names, the circles, and the arrows.
+Mira slept that night for three hours with no dreams, which felt like a win. Mira kept watch on the board that afternoon, over the names, the circles, the arrows.
 
 Her head hurt, but she didn't stop until Eden came with water. "Drink."
 
 She drank, and he looked at the map. "You're missing one thing." "What?"
 
-"Exit." Mira blinked because he was right. They had marked entries, paths, and names.
+"Exit." Mira blinked because he was right. They had marked entries, paths, names.
 
 But there was no exit, and she swore, "Idiot." "Me?" she asked.
 
@@ -253,7 +253,7 @@ Not now. "Thanks," she said, and he nodded as Lysette called a meeting.
 
 The squad came and Sera limped in, so Mira gave her a chair. The plan was simple.
 
-Go in, find Bran, and pull out, with no door.
+Go in, find Bran, pull out, with no door.
 
 No heroics. Rowan frowned and asked, "What about the others?" Mira's chest hurt at that.
 
@@ -305,9 +305,9 @@ Bran nodded as Clara wrapped him and Rowan lifted him. "Out."
 
 The hall whispered Mira's name, but she didn't look and just ran. They got out into rain and air, with Bran alive.
 
-Mira fell on her knees. Two, two names, and she crossed out Bran in her mind.
+Mira fell on her knees. Two. Two names, and she crossed out Bran in her mind.
 
-Not on the wall, but in her mind, and that counted. Bran looked at her.
+In her mind rather than on the wall, and that counted. Bran looked at her.
 
 "Thank you." Mira wiped her face. "Don't thank me. I need you to tell us everything." Bran nodded.
 
@@ -329,7 +329,7 @@ Bran looked at them. "You're students." "Yes," Mira said, "and you're crazy."
 
 *Sings when scared.* A detail, a thread, like the blue thread.
 
-She looked at Sera. Sera nodded. The squad had a way now. Not just force.
+She looked at Sera. Sera nodded. The squad had a way now. More than force.
 
 Find the thread and pull. Clara checked Bran's legs and found them bruised.
 
@@ -349,9 +349,9 @@ Clara glared. "Sit." Eden sat, and Mira stood over him.
 
 "I said I'd try." "Try harder." Clara wrapped the arm. Lysette watched from the door.
 
-Her squad was bleeding, arguing, and alive. She took the report to the captain, and this time she had three names.
+Her squad was bleeding and arguing, but alive. She took the report to the captain, and this time she had three names.
 
-Sera, Bran, and Hanna, three living people.
+Sera, Bran, Hanna, three living people.
 
 Three crossed-out lines. The captain read it and went pale. "Three."
 

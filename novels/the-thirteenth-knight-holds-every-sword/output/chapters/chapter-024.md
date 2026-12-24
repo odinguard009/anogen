@@ -64,9 +64,9 @@ The throat bent wrong, but it kept coming as Lysette fired.
 
 The mana shot hit the thing's shoulder and spun it. "Don't let them near civilians!" she snapped. The third shape ran for the upper walkway toward Piers and Tomas. Tomas froze, and Piers stepped in front of him with nothing but the whistle.
 
-"Rowan!" Eden shouted. Rowan couldn't leave the dock worker. Felix fired from the crane post, and the mana shot took the third thing in the leg. It fell, rolled, and kept crawling on wet stone.
+"Rowan!" Eden shouted. Rowan couldn't leave the dock worker. Felix fired from the crane post, and the mana shot took the third thing in the leg. It fell and rolled, then kept crawling on wet stone.
 
-Tomas screamed and threw the lantern. The lantern shattered, oil splashed, and fire caught on the wet stones. Light burst across the yard. For one second Eden saw everything: four attackers, not three. The fourth was on the walkway above, watching. In the water below, something pale moved under the surface.
+Tomas screamed and threw the lantern. The lantern shattered. Oil splashed, and fire caught on the wet stones. Light burst across the yard. For one second Eden saw everything: four attackers, not three. The fourth was on the walkway above, watching. In the water below, something pale moved under the surface.
 
 Clara saw it too and shouted, "There's more!" Lysette made the call at once: "Cordon, no one falls in! Felix, high, Rowan, hold center, Mira, mark exits, and Eden, with me!"
 
@@ -172,7 +172,7 @@ Lysette froze as the copy smiled and lifted one hand.
 
 Lysette's own voice came from it. "Eden, please." The yard seemed to tilt.
 
-Eden's heart slammed. Not again, he thought, and shouted, "Lysette!"
+Eden's heart slammed at the thought of it happening again. "Lysette!" he shouted.
 
 She blinked. The copy reached for the edge. Lysette raised her pistol.
 
@@ -192,7 +192,7 @@ The fire crackled behind them as rain hissed on it, and Rowan's shield dropped a
 
 Clara caught him while Felix scanned the yard, and there was no more movement.
 
-Only smoke, rain, and the smell of oil. Lysette lowered her pistol. "Count," she said.
+Only smoke and rain, with the smell of oil. Lysette lowered her pistol. "Count," she said.
 
 They counted, and the answers came back in turn: Eden here, Rowan here, Clara here, Felix here, Mira here, Piers present and wet, and Tomas here, all there.
 

@@ -1,6 +1,6 @@
-# Chapter 47: Gate Cost
+# Chapter 47: gate cost
 
-Lysette counted the damage. Not the stone, but the people.
+Lysette counted the damage. The people, not the stone.
 
 Sera: leg wound, infection risk, malnutrition, shock. Rowan: split knuckles, shoulder strain. Eden: cut arm, bruised ribs, exhaustion.
 
@@ -8,7 +8,7 @@ Clara had a hand cut and smoke strain. Felix had a burned palm and spent coils. 
 
 Tomas: bruised shoulder. Piers: bruised everything. Lysette: a headache that felt like a nail.
 
-She wrote it down, the cost, and she hated costs.
+She wrote it down, the cost. She hated costs.
 
 The patrol office finally sent someone. A captain. Two days late.
 
@@ -88,7 +88,7 @@ This was the cost, and the reason, so she stepped in.
 
 "Eat," she said, and Eden ate while the room was loud and alive. She let it be.
 
-The captain returned that evening. He brought two guards, not a team, just two.
+The captain returned that evening. He brought two guards, only two.
 
 Lysette stared at him. "That's it?"
 
@@ -162,7 +162,7 @@ The chapel loomed. "Do you think we can close it?" she asked. Eden thought.
 
 "Sleep. Both of you." She left. Lysette looked at the blanket.
 
-Eden took it, split it, and gave her half.
+Eden took it and split it, then gave her half.
 
 They sat on the chapel step. Not touching. Close.
 
@@ -170,9 +170,9 @@ The night was cold and the city slept, but tomorrow would be bad.
 
 Lysette closed her eyes. "Don't die," she said, and he answered, "You too."
 
-It was not a plan, but it was enough. Morning came.
+It was no plan, yet it was enough. Morning came.
 
-The patrol arrived with helmets, guns, and orders. The captain looked at Lysette.
+The patrol arrived with helmets and guns, with orders. The captain looked at Lysette.
 
 "Students stay back." Lysette smiled. "Of course."
 
@@ -192,9 +192,9 @@ Again. The joint operation went wrong at noon. Not midnight.
 
 Noon, because the captain moved early. Lysette heard the bells.
 
-Not school bells but alarm bells. She ran.
+Alarm bells, not the school kind. She ran.
 
-The squad ran into the chapel yard, where there was chaos, patrol guards, smoke, and screaming.
+The squad ran into the chapel yard, where there was chaos: patrol guards, smoke, screaming.
 
 The captain stumbled out of the drain. Blood on his face. "They took Jori."
 
@@ -204,7 +204,7 @@ Eden was already at the grate. Lysette shouted. "Eden!"
 
 He stopped and looked back, and the look on his face said enough.
 
-Not fear but guilt. "With us," Lysette said, and he nodded as the squad went in, not planned.
+Guilt, not fear. "With us," Lysette said, and he nodded as the squad went in, unplanned.
 
 It was not clean, but it was now, and Rowan went first. Eden, Lysette, Felix.
 
@@ -222,7 +222,7 @@ Rowan lifted him as Jori's leg was mangled and Clara wrapped it.
 
 It was fast work. "Go!" More faces came at them, six, then seven, as the hall breathed.
 
-Names echoed as Lysette fired and Felix fired. Eden cut, Rowan blocked, and Mira dragged Jori's arm.
+Names echoed as Lysette fired and Felix fired. Eden cut. Rowan blocked while Mira dragged Jori's arm.
 
 Clara held the leg, Piers threw sand, and Tomas held rope.
 
@@ -234,9 +234,9 @@ The thing held, but Lysette shot it point blank. It dropped and Eden got up, ble
 
 "Fine," he said. "Not fine!" "Later!"
 
-They ran through the crawl and the drain. Then the grate, then light, and they came out.
+They ran through the crawl and the drain. Then the grate, then light. They came out.
 
-Jori was alive, barely, and the captain was on his knees. Clara was shouting for medics, Rowan was covered in black blood, and Eden was bleeding.
+Jori was alive, barely. The captain was on his knees. Clara was shouting for medics, Rowan was covered in black blood, and Eden was bleeding.
 
 Lysette was shaking, Mira was crying, and Piers was throwing up.
 
@@ -284,7 +284,7 @@ Maybe. Eden walked beside Lysette and said, "He's scared."
 
 "Then we make ours." Eden nodded. They went to the yard.
 
-The crater was still there, stone and mud, with the hatch gone. The gate was sealed and workers were filling it with iron, stone, and salt.
+The crater was still there, stone and mud, with the hatch gone. The gate was sealed and workers were filling it with iron and stone, then salt.
 
 Old methods. Mira asked a worker, "Will that hold?"
 
@@ -304,11 +304,11 @@ But not dead. He knew the difference, and Lysette knew he knew.
 
 She said, "Then we stay ready." Rowan nodded. Clara nodded.
 
-Felix nodded, Mira nodded, and Tomas nodded. Piers nodded, Sera nodded, and Bran and Lila nodded too.
+Felix nodded, then Mira and Tomas did too. Piers and Sera nodded with Bran and Lila.
 
 Hanna, from the bench, nodded. A whole room of survivors and tired students. Lysette looked at them.
 
-Not enough, but still here. Eden touched his burned hand.
+Still here, even if not enough. Eden touched his burned hand.
 
 The mark had cracked because his mana had answered and he had used too much.
 
@@ -350,7 +350,7 @@ A voice said, "I can hear you," and Lysette stopped.
 
 Tomas laughed, sobbing. "I know him, Jori's friend, Dalen."
 
-Dalen, a name, and Mira wrote it down. Rowan broke the wall and a boy came out, sixteen maybe.
+Dalen. Mira wrote the name down. Rowan broke the wall and a boy came out, sixteen maybe.
 
 Bruised, but alive. Dalen collapsed and Clara caught him.
 
@@ -370,7 +370,7 @@ The patrol held with shots and noise. Smoke filled the air as the squad ran with
 
 Nia was out, then the grate. Light and air, and Dalen vomited.
 
-Nia cried, Clara worked, and Lysette counted. All there, two more, and Mira crossed them off.
+Nia cried while Clara worked as Lysette counted. All there. Two more, and Mira crossed them off.
 
 Nine. The captain looked at the kids. He looked at Lysette.
 
@@ -410,7 +410,7 @@ Mira nodded. Progress. Piers said, "I can make a wanted poster."
 
 Sera said, "I can identify his voice." Lysette softened. "From safety."
 
-"From safety." Bran and Lila listened. Lila said, "He hummed."
+"From safety." Bran and Lila listened. Lila said, "He hummed."
 
 Everyone looked. "Hummed what?" Lila hummed for them in answer.
 
@@ -426,7 +426,7 @@ Always, but useful. "Show us," Lysette said.
 
 "Tomorrow." "Tomorrow." The squad broke.
 
-Mira stayed and drew Varin's ring: circle, line. She crossed it. Not yet, but soon.
+Mira stayed and drew Varin's ring: circle, line. She crossed it. Soon, not yet.
 
 She slept on the table. Again. Eden put a coat on her.
 
@@ -454,7 +454,7 @@ He nodded. The patrol grew and the work got faster.
 
 Mira mapped, Felix cut relays, and Clara treated the wounded.
 
-Rowan carried, Tomas logged, and Piers... helped. Eden scouted, always there and always first.
+Rowan carried and Tomas logged while Piers... helped. Eden scouted, always there and always first.
 
 Lysette watched him. He was burning and she could see it.
 
@@ -486,6 +486,6 @@ The school was changing and the city was changing, slowly.
 
 But moving. Lysette looked at the sealed gate. Cracked.
 
-It was quiet, not dead, and she knew it. Eden knew. But today there were thirteen.
+It was quiet, not dead, and she knew it. Eden knew it too. But today there were thirteen.
 
 She took it and kept it close.

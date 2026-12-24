@@ -246,9 +246,9 @@ No one alone, not anymore. The midnight rescue was harder.
 
 The captain's men were nervous, and they should be, because the hall was worse at night.
 
-The names whispered louder and Eden felt it in his teeth, a pull like hooks. He kept his aura tight, mana low, and breath slow.
+The names whispered louder and Eden felt it in his teeth, a pull like hooks. He kept his aura tight, mana low and breath slow.
 
-Rowan led with his shield up. The captain followed with two men, Lysette behind, Mira marking, Clara ready, and Felix on rear.
+Rowan led with his shield up. The captain followed with two men, Lysette behind, Mira marking, Clara ready and Felix on rear.
 
 Tomas and Piers were in the middle. The chalk marks from earlier were still there, Mira's arrows, and that was good.
 
@@ -278,7 +278,7 @@ Mira's heart jumped. Hanna Wess, alive, on the wall, here.
 
 Rowan moved in. "Coming."
 
-He broke the stone with care and wedges as Eden helped. The stone gave and Hanna crawled out, older, grey, and alive.
+He broke the stone with care and wedges as Eden helped. The stone gave and Hanna crawled out, older, grey and alive.
 
 She saw them. "Students?"
 
@@ -324,9 +324,9 @@ Clara blinked. "What?" "My ceiling crack," Hanna said, "and I kept thinking abou
 
 Clara smiled through tears. "Good."
 
-Mira sat in the mud with three names in her head: Sera, Bran, and Hanna.
+Mira sat in the mud with three names in her head: Sera, Bran and Hanna.
 
-She laughed, cried, and laughed again.
+She laughed, cried and laughed again.
 
 Rowan lay down. "I'm never getting up."
 
@@ -340,7 +340,7 @@ He went, and this time he didn't argue. Mira watched him.
 
 He was limping and hiding it badly. She wrote in her notebook, *Eden hurt. Again.* She would tell Clara.
 
-The squad gathered wet, muddy, and alive, with three names back. The count was changing.
+The squad gathered wet, muddy and alive, with three names back. The count was changing.
 
 Mira held the book for luck. It was working, a little.
 
@@ -368,7 +368,7 @@ Hanna nodded. "The rabbit crack."
 
 Clara's eyes burned. "You will."
 
-Hanna looked at her. "You're a kind girl." Clara laughed, small, and said, "Sometimes."
+Hanna looked at her. "You're a kind girl." Clara laughed, small and said, "Sometimes."
 
 Mira sat down and said, "Tell us what you remember." Hanna closed her eyes.
 
@@ -396,7 +396,7 @@ Mira didn't care. A man with a ring had written names. She wanted his hands.
 
 Sera limped in and heard. "Coat," she said. "I remember a coat, and he said 'enough names soon'."
 
-Clara went pale at that word, enough, and Mira thought of the list.
+Clara went pale at that word, enough and Mira thought of the list.
 
 One hundred and twelve names, so how many was enough? Eden said, "Too many already."
 
@@ -412,15 +412,15 @@ Silence. Felix said, "The relay tag was V. Corvine." "V can be many names."
 
 "Or a lie." Lysette sat. The board was bigger now.
 
-Not just a mouth, but a man with a ring.
+Not only a mouth; a man with a ring too.
 
-A system, a house, and Mira wrote it down.
+A system, a house and Mira wrote it down.
 
 *Corvine lead: do not accuse, verify.* Lysette nodded. "Verify."
 
 But the line was there, a name, a house.
 
-A mark. The gate was not just hunger. It was owned.
+A mark. The gate was more than hunger. It was owned.
 
 That changed everything. Eden looked at his burned hand. He knew more than he said.
 
@@ -450,7 +450,7 @@ Mira understood because belief was hard underground. She took out the book.
 
 Dramatically. Bran laughed and Hanna smiled.
 
-The room changed, not safe but warmer.
+The room changed, warmer, if not safe.
 
 Mira wrote in her notebook: *Names come back with names. Sera brought Bran, and Bran brought Lila's song.* A pattern.
 
@@ -514,7 +514,7 @@ The yard was broken, but the people were healing as Mira watched.
 
 This was the part worth writing. Not the gate. This.
 
-She drew it, not the hall but the yard.
+She drew it, the yard rather than the hall.
 
 The cup, the song, the sun.
 
@@ -524,7 +524,7 @@ Eden looked over her shoulder. "That's good," he said, and Mira jumped at his vo
 
 He almost smiled. She kept drawing. The man with the ring was out there.
 
-The gate was sealed and the work was not done, but for this minute, it was enough.
+The gate was sealed and the work was not done; still for this minute, it was enough.
 
 Sun. Song.
 

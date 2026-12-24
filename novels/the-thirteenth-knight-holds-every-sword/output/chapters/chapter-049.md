@@ -60,7 +60,7 @@ Tomas laughed, broken, and the captain looked at Lysette. "Now?" "Now you bring 
 
 One man lost, but Tomas was alive and Sera was alive. The count changed both ways, and she hated the math. She wrote it anyway. After the failed patrol breach, Tomas couldn't stop shaking and sat in the clinic.
 
-There was a blanket, tea, and Piers's socks. Clara watched him and said, "Delayed." "What?" "Fear comes late sometimes." Tomas nodded as he thought of the hall.
+There was a blanket, tea and Piers's socks. Clara watched him and said, "Delayed." "What?" "Fear comes late sometimes." Tomas nodded as he thought of the hall.
 
 The voice, his own face, and the captain's man were still in his head, and the man was gone. "I ran," he said, and Clara answered, "Yes." "I left him." Clara sat beside him and said, "You couldn't carry him."
 
@@ -72,11 +72,11 @@ He sat anyway. Felix leaned on the door while Eden was by the window. Lysette wa
 
 He breathed as the shaking slowed, not gone. It was slower. "Okay," he said, but no one moved. "Okay," he said again, and Piers nodded. "Okay."
 
-Mira nodded, Rowan nodded, and Clara squeezed his shoulder. Tomas picked up the snack, a biscuit, and ate it. It was dry, sweet, and real.
+Mira nodded, Rowan nodded and Clara squeezed his shoulder. Tomas picked up the snack, a biscuit and ate it. It was dry, sweet and real.
 
 He stood. "Let's work," he said, and Lysette looked at him. "You sure?" "No, but I want to." She nodded and said, "Then work." Tomas picked up the rope, and his hands still shook.
 
-He tied a knot, then another, and the knots held. So did he. Eden watched him with a quiet pride. Tomas saw it, looked away, and smiled.
+He tied a knot, then another and the knots held. So did he. Eden watched him with a quiet pride. Tomas saw it, looked away and smiled.
 
 It was small and real, and the voice had not won. Not today. Tomas helped map the next chamber. He didn't want to. He did it anyway. The hall was quieter now and the gate was cracked.
 
@@ -92,7 +92,7 @@ She cried, and Tomas held her carefully. She was like glass as Clara wrapped her
 
 The girl held his shirt and said, "Don't drop me." "I won't," he said. He meant it. They came out into the light. The girl blinked at the sun and cried.
 
-Tomas cried, Piers cried, and everyone cried. It was a mess, but Lysette let it be while the captain took the girl. He was careful and kind as Tomas watched.
+Tomas cried, Piers cried and everyone cried. It was a mess, but Lysette let it be while the captain took the girl. He was careful and kind as Tomas watched.
 
 His hands shook, but he had carried her out. He was alive as Eden clapped his shoulder. "Good." Tomas nodded. He looked at the drain, still dark.
 
@@ -102,17 +102,17 @@ They were holding hands when the patrol found them in a side chamber, alive. Sca
 
 Then she came out and went to work. Tomas carried blankets. The twins hid behind him. He looked terrified, but he stayed. Piers made faces and the twins laughed while Rowan gave them bread.
 
-Clara checked them, Lysette wrote, and Eden watched while Felix stood guard as Mira wrote twelve names. Twelve lives. The board looked different, still full. But it was marked. The squad ate together and the twins sat with Tomas.
+Clara checked them, Lysette wrote and Eden watched while Felix stood guard as Mira wrote twelve names. Twelve lives. The board looked different, still full. But it was marked. The squad ate together and the twins sat with Tomas.
 
 He cut their food, careful, with big hands, gentle. Mira smiled and Sera nudged her. "You're soft." "Shut up," she said, smiling.
 
 The room was warm, with no gate and no hall. Just soup, bad soup, but a good room. Lysette watched. Her choice had cost, but it had given too.
 
-Twelve were back, and she held that while Eden sat by the door. His hand had healed, scarred, and he looked at it. It was a mark of his own, not the gate's.
+Twelve were back, and she held that while Eden sat by the door. His hand had healed, scarred and he looked at it. It was a mark of his own, not the gate's.
 
 Lysette saw and asked, "Still hurts?" "Less," he said. "Good." He nodded as the rain hit the window. It was soft, and the city was quiet for now.
 
-The twins' names were Pia and Ruo. Mira wrote them. Pia liked frogs. Ruo liked bread, simple and real. Tomas learned this. He brought frogs, not real, and they were carved by Piers, badly carved.
+The twins' names were Pia and Ruo. Mira wrote them. Pia liked frogs. Ruo liked bread, simple and real. Tomas learned this. He brought frogs, not real and they were carved by Piers, badly carved.
 
 Pia loved them and Ruo loved the bread while Tomas sat with them. He told them about the rope, how to tie and how to hold. Pia tied a knot wrong, and Tomas fixed it.
 
@@ -124,15 +124,15 @@ It was old and tired. "Still there?" Lysette answered, "Yes," and a man came for
 
 He was thin and grey, but alive. He looked at the sky and cried, and Tomas cried. Rowan carried him out. Thirteen.
 
-Mira crossed thirteen. Maren asked for water. Clara gave it, he drank, and said, "Thank you." Lysette nodded and said, "Rest." The man slept at once.
+Mira crossed thirteen. Maren asked for water. Clara gave it, he drank and said, "Thank you." Lysette nodded and said, "Rest." The man slept at once.
 
 Tomas sat by him on guard, with no fear now. It was just work when Eden passed. "Good." Tomas smiled. "Yeah," he said, and the hall was quieter.
 
 The gate was sealed and the mouths were closed, but names were still there. Tomas would keep going, rope in hand and knots ready. One at a time. That evening Tomas wrote the report. He hated reports.
 
-He wrote it anyway: names and times. Chambers, what worked, and what failed. He wrote about the girl with the stone, how she touched his face and how he carried her.
+He wrote it anyway: names and times. Chambers, what worked and what failed. He wrote about the girl with the stone, how she touched his face and how he carried her.
 
-His hand shook, but he kept writing. Lysette read it and said, "Good." Tomas blinked. "Good?" "Clear, honest, and useful," Lysette said. Tomas sat straighter as Piers looked over.
+His hand shook, but he kept writing. Lysette read it and said, "Good." Tomas blinked. "Good?" "Clear, honest and useful," Lysette said. Tomas sat straighter as Piers looked over.
 
 "You're a writer now." "No." "Author Tomas." "Stop." Mira said, "Let him have it." Tomas smiled. Small. He looked at the report and his name at the bottom.
 
@@ -140,11 +140,11 @@ Tomas Hine. It was real and his. Not a borrowed voice, not a whisper in a hall, 
 
 Tomas breathed as Rowan came in. "Food." They went. The canteen was loud and normal. Tomas sat with the squad. The twins waved and Pia held her frog.
 
-Ruo held bread and Tomas waved back while Eden sat across. Quiet, eating, here. Tomas thought of the hall, the voice, and his own face.
+Ruo held bread and Tomas waved back while Eden sat across. Quiet, eating, here. Tomas thought of the hall, the voice and his own face.
 
 He touched the table. It was solid and real. Piers threw a pea and it hit Felix, so Felix threw bread. Rowan caught it and ate it while Clara yelled.
 
-Lysette sighed, Mira laughed, and Tomas laughed. The fear was there, but smaller, and the table was louder. He ate and the knot held. Pia showed him her knot.
+Lysette sighed, Mira laughed and Tomas laughed. The fear was there, but smaller and the table was louder. He ate and the knot held. Pia showed him her knot.
 
 It was wrong, so he fixed it and she beamed. "Again," she said. He showed her again. The canteen noise washed over them. Normal. Earned. Mira found Tomas in the archive.
 
@@ -152,13 +152,13 @@ He was sorting the new files into neat piles with labels and dates. "You made a 
 
 "Thanks." Piers would have made a joke. Piers was not here. Mira sat and asked, "How's your head?" "Loud," he said. "Mine too." They sat in the dust. The archive smelled like paper.
 
-It was safe, boring, and good. "Do you think he'll come back, Varin?" Tomas asked. "Yes," she said. Mira thought for a moment, then said, "Yes," and Tomas nodded.
+It was safe, boring and good. "Do you think he'll come back, Varin?" Tomas asked. "Yes," she said. Mira thought for a moment, then said, "Yes," and Tomas nodded.
 
 "Me too." "Scared?" "Yes." "Me too." He smiled. "You're always scared." "Rude." "But you go anyway." Mira looked at him.
 
 "You too." Tomas looked at his hands. "I ran." "You ran out, with a kid." He blinked. "Oh." "Yeah. Oh." He smiled, bigger.
 
-Mira stood and said, "Come on. Food." "Coming," he said as he got up. They left. The files sat in neat piles, Tomas's work. It was solid, quiet, and needed.
+Mira stood and said, "Come on. Food." "Coming," he said as he got up. They left. The files sat in neat piles, Tomas's work. It was solid, quiet and needed.
 
 Like him. Mira bumped his shoulder and said, "Good job." He bumped back, small but brave. The hall was bright with no voices, just them.
 
@@ -166,11 +166,11 @@ For now, that was enough. The next morning Tomas found a note in his file: Good 
 
 Tomas folded the note and put it in his pocket, a small thing. A big thing. He went to the yard where the twins were there. Pia ran over calling, "Rope man!" and Tomas laughed.
 
-"Not my name." "It is now." He accepted. Rope man was better than scared boy. He taught them knots. Safe knots, easy ones, and they learned.
+"Not my name." "It is now." He accepted. Rope man was better than scared boy. He taught them knots. Safe knots, easy ones and they learned.
 
 Mira watched and gave a thumbs up, so Tomas stood taller. The yard was loud with kids and sun. There was no gate. He looked at the stone, sealed.
 
-He looked at the sky, open, and he breathed. The fear was still there, but so was this, and he chose this. All day. That afternoon Tomas went with Clara to the clinic. The twins were there.
+He looked at the sky, open and he breathed. The fear was still there, but so was this, and he chose this. All day. That afternoon Tomas went with Clara to the clinic. The twins were there.
 
 Pia had a cold and Ruo had a scraped knee, small things. Normal things. Clara treated while Tomas held the bandage. Pia sneezed. "Sorry," she said, and "Bless you" came back.
 
@@ -182,7 +182,7 @@ Badly, but Pia approved while Tomas watched. This was the after, the part no one
 
 Not with rope, but with this. He took the tray and cleaned up, and Clara nodded. "Thanks." "Yeah." He went out as the sun was low.
 
-The yard was gold. Mira sat on the wall, writing. Lysette was reading, Eden watching, and Felix cleaning. Rowan was eating, Piers singing badly, and Sera smiling.
+The yard was gold. Mira sat on the wall, writing. Lysette was reading, Eden watching and Felix cleaning. Rowan was eating, Piers singing badly, and Sera smiling.
 
 The squad was there as Tomas sat and breathed. It was home for now, and he held that. At dusk Clara found Tomas on the steps. He was watching the twins. "You're good with them," she said.
 
@@ -192,8 +192,8 @@ He shrugged. "They're easy, because they just need someone there." "That's not e
 
 It was just acceptance as she said, "Then we keep going." "Yes," he said. Rowan passed and dropped a sandwich in Tomas's lap. "Eat." Tomas ate, and Piers sat there. "Meeting?"
 
-"No." "Good. I'm tired of meetings." Mira came. Sera came, Lysette came, and Eden came. Felix came, and the steps filled with no plan.
+"No." "Good. I'm tired of meetings." Mira came. Sera came, Lysette came and Eden came. Felix came, and the steps filled with no plan.
 
-No war, just sunset, and the city glowed. The seals held and the names were on the wall as Tomas looked. Twelve. He would add more, one at a time.
+No war, just sunset and the city glowed. The seals held and the names were on the wall as Tomas looked. Twelve. He would add more, one at a time.
 
 He finished the sandwich and stood. "Tomorrow." They nodded because tomorrow would be together. Mira looked over and nodded. Good. The board would wait, but the rope held, and so did they. Tomorrow would bring more work, but for now the canteen was warm and the twins were safe. Tomas kept the note in his pocket and smiled.

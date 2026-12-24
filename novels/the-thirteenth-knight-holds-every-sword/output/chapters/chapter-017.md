@@ -4,7 +4,7 @@ By wednesday the rumor had learned to walk faster than the truth. Eden heard it 
 
 A girl from year four said someone had seen a ghost at the lantern shop. A boy from the tram club said patrol had found a secret room full of masks. A third student, whispering too loudly near the stair, said the academy's discipline committee was hiding a missing-body case.
 
-None of them had Sera Iven's name right. That was almost worse. Eden kept his tray balanced and followed Rowan Tallis through the canteen line.
+None of them had Sera's name right. That was almost worse. Eden kept his tray balanced and followed Rowan Tallis through the canteen line.
 
 The Hallowcrest canteen at noon was a kind of war with spoons. Steam rose from the soup pots. Bread trays vanished under hands. Students shouted over each other about drills, exams, and who had stolen whose seat. A mana heater rattled in the corner, making the windows sweat.
 
@@ -44,7 +44,7 @@ The city knowing and the city acting were different animals. "Any move on Sera?"
 
 No urgency. A missing lamp worker did not bend schedules. Eden watched a first-year laugh at the next table and felt the old cold pass through him.
 
-Sera Iven had laughed somewhere too. Had closed a shop. Had looked at someone she almost recognized. He forced himself to swallow. "Then we keep to observation," he said.
+Sera had laughed somewhere too. Had closed a shop. Had looked at someone she almost recognized. He forced himself to swallow. "Then we keep to observation," he said.
 
 Lysette gave him a long look. "You say that like you mean it." "I do." "Mm."
 
@@ -106,13 +106,13 @@ Lysette gave him a look. "Water," he repeated, but she did not like it and still
 
 The water barrel stood near the side exit. Eden filled his cup slowly and listened. Two year three students stood by the window, whispering. "—I swear it was her," one said.
 
-"Her who?" "The lantern shop lady. miss Iven. The one on the notice." Eden kept his eyes on the cup.
+"Her who?" "The lantern shop lady. Sera. The one on the notice." Eden kept his eyes on the cup.
 
 "She was humming," the first girl said. "And then she looked up." "And?" The girl rubbed her arms.
 
 "Her face wasn't right." Eden turned slightly. The girls saw his Hallowcrest pin and went quiet.
 
-He gave them the harmless look he had practiced, tired student and no threat. "Sorry," he said. "Did you say you saw miss Iven?" The girls hesitated.
+He gave them the harmless look he had practiced, tired student and no threat. "Sorry," he said. "Did you say you saw Sera?" The girls hesitated.
 
 Lysette would have made them comfortable with rules. Clara would have made them comfortable with kindness. Eden had neither skill. He tried honesty.
 
@@ -124,7 +124,7 @@ The second girl nodded fast. "It looked like the woman from the lamp shop poster
 
 Here, at Hallowcrest. He kept his voice level and asked, "Where did she go?"
 
-"Down the back stairs," the girl said. "We ran." Good. Eden nodded. "Thank you. Tell inspector Hollen, not everyone in the canteen."
+"Down the back stairs," the girl said. "We ran." Good. Eden nodded. "Thank you. Tell Lysette, not everyone in the canteen."
 
 The girls hurried away. Eden stood by the water barrel. The canteen noise kept going while someone laughed, a tray fell, and Piers shouted about soup betrayal.
 
@@ -134,7 +134,7 @@ He set the cup down and kept his hand on it for a second so no one would see the
 
 He pulled his aura in anyway, a quiet clamp around his ribs. Lysette saw his face and stood a little straighter. "What?"
 
-"Year 3 students saw a woman by the back stairs last night," he said. "Singing. Looked like Sera Iven." " Clara's hand went to her mouth. Mira's chair scraped. "On campus?"
+"Year 3 students saw a woman by the back stairs last night," he said. "Singing. Looked like Sera." " Clara's hand went to her mouth. Mira's chair scraped. "On campus?"
 
 "Near service stairs," Eden said. Felix was already up. "Show me." Lysette's eyes flashed. "No one goes alone."
 
@@ -150,13 +150,13 @@ Clara knelt near the bottom step. "Something wet," she said. Eden looked.
 
 A dark drop on stone. Small, but not blood.
 
-He crouched and smelled it. Oil, lamp oil, the same smell from North Lantern.
+He crouched and smelled it. Oil, lamp oil, the same smell from the lantern shop.
 
 Lysette saw his face. "What?" "Oil," he said, and then a soft sound came from above.
 
 All of them looked up. For one blink, Eden saw a shape at the turn of the stairs. A woman in a dark coat.
 
-Sera Iven's face. Her mouth opened. The hum came down the stairwell, thin and wrong.
+Sera's face. Her mouth opened. The hum came down the stairwell, thin and wrong.
 
 Then she smiled, and the smile arrived late. Eden's hand moved before thought.
 

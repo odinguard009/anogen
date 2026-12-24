@@ -202,7 +202,7 @@ Clara made him drink water. Tomas kept checking his own voice by humming. Felix 
 
 Lysette wrote the report in a corner. Eden watched the room. Always the room.
 
-When a first-year dropped a spoon, Eden flinched, and Lysette saw it. Not much, just enough to show that he was frayed.
+When a first-year dropped a spoon, Eden flinched. Lysette saw it. Not much, just enough to show that he was frayed.
 
 They all were, and she stood and came over. "Walk," she said.
 
@@ -252,7 +252,7 @@ Mira's stomach turned. "It watched us choose," she said. Felix looked up.
 
 The tunnels. Lysette's jaw tightened. "No more shouting plans in tunnels," she said.
 
-Rowan raised a hand. "How do we talk?" Lysette threw him a chalk stick. "We write, we point, and we learn."
+Rowan raised a hand. "How do we talk?" Lysette threw him a chalk stick. "We write and point. We learn."
 
 Piers took the chalk and wrote BAD on the stone. Mira kicked his foot. "But accurate," Lysette said.
 
@@ -260,7 +260,7 @@ Piers beamed. Clara bandaged the last scrape on Eden's wrist. Her fingers were g
 
 "You keep getting grabbed," she said. "I'm working on it." "Work harder."
 
-He nodded. Mira watched them. The squad was damp, dirty, and still making jokes.
+He nodded. Mira watched them. The squad was damp and dirty, still making jokes.
 
 The horror had not broken that. She turned back to the map. If the thing wanted to learn from them, she would make sure it learned the wrong lesson.
 
@@ -296,7 +296,7 @@ It was sour. "Of course," she said, as Piers shrugged. "I contain multitudes."
 
 Mira looked at the group and saw no patrol, no captain.
 
-No seal, just them, and she hated that.
+No seal, just them. She hated that.
 
 She also believed in them, which was annoying. "Fine," she said. "We do it ourselves."
 

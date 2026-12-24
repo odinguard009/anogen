@@ -1,4 +1,4 @@
-# Chapter 51: Breach Plan
+# Chapter 51: breach plan
 
 The breach plan covered the table. Mira had drawn it three times. The fourth was cleaner.
 
@@ -54,7 +54,7 @@ Mira studied him and said, "Okay." She stood, told him, "Sleep," and he answered
 
 Eden stayed while the hatch was chained and the stone was quiet. He touched the circle mark through the chain, cold and sleeping, but not for long.
 
-He went inside where the squad slept in piles, with Lysette at the table, Rowan on the floor, and Clara by the wall. Felix was by the window, Tomas and Piers in chairs, and Mira on the couch, while Eden took the last corner and closed his eyes, thinking of tomorrow.
+He went inside where the squad slept in piles. Lysette was at the table, Rowan on the floor, Clara by the wall. Felix was by the window. Tomas and Piers took chairs while Mira slept on the couch. Eden took the last corner and closed his eyes, thinking of tomorrow.
 
 0500. He slept, for a while.
 
@@ -66,7 +66,7 @@ Of course. "Ready?" she asked, and he said, "No."
 
 "Good. Let's go." The squad woke and took gear.
 
-Rope, chalk, vials, coil and sand, and then they moved.
+Rope, chalk, vials, coil, sand. Then they moved.
 
 The yard was dark when the hatch opened and the dark breathed. Eden went first. "Left," he said, and they followed.
 
@@ -91,7 +91,7 @@ The hall breathed, and there was a whisper. *Mira.*
 
 Mira froze and Eden grabbed her. "Go."
 
-They ran as faces came, three of them. Felix shot and Rowan blocked while Eden cut, Clara carried Lila, and Mira marked as she ran.
+They ran as faces came, three of them. Felix shot and Rowan blocked while Eden cut. Clara carried Lila as Mira marked while she ran.
 
 Arrows, exit, the crawl, then hands, light, and out.
 
@@ -151,7 +151,7 @@ The work was not over. She knew it, Eden knew it, and Lysette knew it too.
 
 But today the yard had sun. Piers was trying to teach the twins to throw sand, and it was going badly, so Mira laughed, real.
 
-She took it. Lysette reopened the school yard with new stone and new grass, a patch, not the same but there.
+She took it. Lysette reopened the school yard with new stone and new grass, a patch, changed, still there.
 
 The students came, careful, then normal as kids ran and bells rang. There were no cracks and no whispers, and Mira watched.
 
@@ -162,7 +162,7 @@ Clara set up a new clinic corner, brighter, while Sera helped and Bran and Lila 
 Eden watched from the roof when Felix joined him. "Old habit," Felix said.
 "Yeah."
 
-They watched the yard, the kids, and the squad. "Quiet," Felix said.
+They watched the yard, the kids and the squad. "Quiet," Felix said.
 "For now."
 "For now."
 
@@ -171,13 +171,13 @@ Felix looked at Eden. "You going to tell me everything?"
 Eden was silent, then said, "Someday."
 Felix nodded. "Good enough."
 
-They sat as the wind was cold and the sun was warm. Below, Mira waved, and Felix waved back while Eden didn't.
+They sat as the wind was cold and the sun was warm. Below, Mira waved and Felix waved back while Eden didn't.
 
 Mira yelled, "WAVE!" so Eden waved, and Mira laughed.
 Felix snorted. The yard was alive, the gate was sealed, and the work waited, but today there was sun.
 
-Mira opened her notebook to a new page. *Arc 2?*
-She smiled. Not yet, but soon.
+Mira opened her notebook to a new page. *arc 2?*
+She smiled. Soon, not yet.
 
 She closed it and went to eat bread with everyone.
 
@@ -187,7 +187,7 @@ She found a scratch on the wall, small, a name not on her list. She wrote it dow
 
 She told Lysette, Lysette added it, and the count went up. The work went up, but Mira didn't mind, because it was one more name and one more chance.
 
-She sealed the chamber, came out, and breathed. The sun was bright, Piers was chasing a chicken, and no one knew why while Tomas was yelling.
+She sealed the chamber, came out and breathed. The sun was bright, Piers was chasing a chicken, and no one knew why while Tomas was yelling.
 
 The twins were laughing and Rowan was helping the chicken, badly. Mira laughed, because the hall was behind and the yard was here.
 
@@ -197,9 +197,9 @@ Mira capped the chalk, one at a time, as the afternoon brought rain. The squad m
 
 Piers started a game, guess the smell, and it was a terrible game. Rowan guessed bread every time and was sometimes right.
 
-Clara refused while Mira played to win. Felix left, came back, and left again as Tomas kept score.
+Clara refused while Mira played to win. Felix left, came back and left again as Tomas kept score.
 
-Eden watched, Lysette read, and Sera cheated while Bran and Lila laughed and the twins screamed. It was a normal mess.
+Eden watched, Lysette read and Sera cheated while Bran and Lila laughed and the twins screamed. It was a normal mess.
 
 Mira looked around. This was rare, with no plan, no gate, no blood, just bad smells.
 
@@ -209,7 +209,7 @@ Piers held up a sock. "Guess."
 
 Everyone groaned, and Clara opened a window. Rain came in, they closed it, and Rowan broke the handle.
 
-Lysette stared as Rowan fixed it, badly, and then she sighed. The room was loud, warm, and alive.
+Lysette stared as Rowan fixed it, badly and then she sighed. The room was loud, warm and alive.
 
 Mira sat back with the board behind her. Twelve names, tomorrow and tonight, but this moment she took as the rain hit the glass, soft, with no whispers, just rain.
 
@@ -223,9 +223,9 @@ Night came, the game ended, and the twins slept. Sera went to bed, Bran and Lila
 
 Lysette made tea, real tea. Eden took a cup, Mira took a cup, Rowan took three, and Clara took none.
 
-Felix took one, Tomas held his, and Piers drank from the pot. Lysette stared, Piers smiled, and she gave up.
+Felix took one, Tomas held his, and Piers drank from the pot. Lysette stared, Piers smiled and she gave up.
 
-The room was quiet with rain, tea, and warmth. Mira looked at the board and saw twelve.
+The room was quiet with rain, tea and warmth. Mira looked at the board and saw twelve.
 
 She whispered, "Good night." No one heard, and everyone did.
 
@@ -237,19 +237,19 @@ Eden woke once, checked the door, found it locked, then sat and slept again.
 
 Morning came with sun and birds and no screams. Mira woke and smiled, because Arc 1 was closing and she could feel it, a good close, not perfect, but good.
 
-She woke the others, and Piers fell off the chair. Normal. The day began, last days, good days, and they took them.
+She woke the others, and Piers fell off the chair. Normal. The day began, last days, good days and they took them.
 
 The next morning Mira walked the yard.
 
-The new stone, the wall, the names, and she touched Oren, unknown, still.
+The new stone, the wall, the names and she touched Oren, unknown, still.
 
-She would find out, so she went to the office and asked. Old files, dust, and a clerk helped.
+She would find out, so she went to the office and asked. Old files, dust and a clerk helped.
 
 Oren Vale, age 9, missing two years.
 
 No family came, and Mira's chest hurt as she wrote it: *Oren Vale. 9. Two years.* She went to the wall and carved deeper.
 
-Oren Vale. Not unknown, but named.
+Oren Vale. Named now.
 
 Sera found her. "You okay?"
 "No."
@@ -259,21 +259,21 @@ Sera sat. "Me neither." They sat by the wall as the names held and the sun hit s
 "One at a time."
 "One at a time."
 
-Sera held her hand, and Mira let her. The squad came, saw, and understood.
+Sera held her hand, and Mira let her. The squad came, saw and understood.
 
-No jokes. Piers put a flower, small, Tomas bowed, and Rowan stood.
+No jokes. Piers put a flower, small, Tomas bowed and Rowan stood.
 
-Clara touched the stone, Felix nodded, and Eden looked. Lysette wrote, and the name stayed: Oren Vale, remembered.
+Clara touched the stone, Felix nodded and Eden looked. Lysette wrote, and the name stayed: Oren Vale, remembered.
 
 Mira stood. "Okay."
 
 Okay. They went to work, and the arc was ending, but the names were not.
 
-The rain stopped and the squad went to the canteen, full of food, noise, and warmth. Rowan ate six rolls and Clara stopped him at seven while Piers told a story.
+The rain stopped and the squad went to the canteen, full of food, noise and warmth. Rowan ate six rolls and Clara stopped him at seven while Piers told a story.
 
 Lies. Mira corrected, and Tomas laughed.
 
-Felix watched, Sera ate, and Lysette sighed. Eden ate, quiet and present.
+Felix watched, Sera ate and Lysette sighed. Eden ate, quiet and present.
 
 The window showed the yard, wet and clean. The wall stood with names in stone, and the gate was gone, sealed and buried.
 
@@ -281,23 +281,23 @@ Mira looked and felt good, not done, but good. She ate, the bread was warm, Pier
 
 The arc was closing, scene by scene, day by day. She held each one, the squad, the wall, the bread, the rain, all of it.
 
-Hers. She smiled, ate, and lived.
+Hers. She smiled, ate and lived.
 
-The canteen that day was full of students, noise, and normal. Mira sat with the squad as Sera ate slowly and Bran and Lila shared bread.
+The canteen that day was full of students, noise and normal. Mira sat with the squad as Sera ate slowly and Bran and Lila shared bread.
 
-The twins fought over jam. Pia won, Ruo cried, and Piers gave him more jam. Crisis over.
+The twins fought over jam. Pia won, Ruo cried and Piers gave him more jam. Crisis over.
 
-Rowan told a story about the gate, and it was wrong. Felix corrected him, Rowan ignored, and Clara made him drink water.
+Rowan told a story about the gate, and it was wrong. Felix corrected him, Rowan ignored and Clara made him drink water.
 
-Tomas read a list, Mira drew, and Eden watched. Lysette came, sat, and ate.
+Tomas read a list, Mira drew and Eden watched. Lysette came, sat and ate.
 
 The squad was whole. Mira looked, counted twelve, all.
 
-She smiled because the gate was sealed, the wall was carved, and the bread was warm. She ate, Piers stole, and she hit him. Normal.
+She smiled because the gate was sealed, the wall was carved, and the bread was warm. She ate, Piers stole and she hit him. Normal.
 
 The arc was closing and she felt it, like a book at its last pages. She wanted more and she also wanted rest, both true.
 
-She ate with the sun through the window, warm, and the squad loud and alive. It was enough, more than enough, a win, and she took it.
+She ate with the sun through the window, warm and the squad loud and alive. It was enough, more than enough, a win and she took it.
 
 After food Mira went to the board and updated it: twelve saved, seven sealed, Varin wanted, Oren named.
 
@@ -305,10 +305,10 @@ She looked at the list. More, always.
 
 But today she drew a sun, and Piers added sunglasses. Bad, funny, but she left it.
 
-Lysette came, saw it, sighed, and left it. Progress.
+Lysette came, saw it, sighed and left it. Progress.
 
 Eden came and looked. "Tomorrow?"
-"Arc 2."
+"arc 2."
 
 He nodded. "You ready?"
 "No."
@@ -319,7 +319,7 @@ Mira sat in the quiet room with the board full. The arc was closing, and she wro
 
 To who. To all.
 
-She closed the book, went to bed, slept, and dreamed of sun. No gate, no dark, just sun, and names on stone, safe, kept, home.
+She closed the book, went to bed, slept and dreamed of sun. No gate, no dark, just sun and names on stone, safe, kept, home.
 
 Morning. She woke ready, enough.
 
@@ -386,7 +386,7 @@ Mira checked the rope, Tomas checked knots, and Clara checked vials. Felix check
 
 Lysette checked exits, Eden checked the dark, and Sera checked her cane. Bran held Lila's hand while the room was full and the board was full.
 
-The map was marked, and Mira looked at it, at arrows, circles, and names. She touched Lila, soon, then she touched Bran, a promise.
+The map was marked, and Mira looked at it, at arrows, circles and names. She touched Lila, soon, then she touched Bran, a promise.
 
 She touched her own name, crossed, still. She breathed as the gate was quiet, for now.
 
@@ -405,11 +405,11 @@ The squad was behind her: Rowan, Clara, Eden, Lysette, Felix, Tomas, Piers, all 
 
 She marked there, at stone and gap. "Now," she whispered.
 
-Rowan wedged, Eden pulled, and the stone moved. Lila's face, alive.
+Rowan wedged, Eden pulled and the stone moved. Lila's face, alive.
 
-Mira grabbed, pulled, and got her out. "Go," Lysette said.
+Mira grabbed, pulled and got her out. "Go," Lysette said.
 
-They went as the hall woke with voices. Mira ran, marked, and found the exit.
+They went as the hall woke with voices. Mira ran, marked and found the exit.
 
 Light, up, out, then rain and air. Bran and Lila, alive.
 

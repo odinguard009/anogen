@@ -1,6 +1,6 @@
 # Chapter 12: Missing Slip
 
-The discipline committee office smelled like ink, wet wool, and old paper that had survived too many rainy seasons. Lysette Hollen stood at the front desk with a missing-person slip in her hand and tried to look like this was ordinary work.
+The discipline committee office smelled like ink, wet wool, and old paper that had survived too many rainy seasons. Lysette stood at the front desk with a missing-person slip in her hand and tried to look like this was ordinary work.
 
 It was ordinary work. That was the problem.
 
@@ -26,7 +26,7 @@ The school was already awake. year five students passed in uniform coats, books 
 
 Normal school life. Lysette had learned to trust normal school life the way she trusted bridge rails. Useful, until the one day it broke. Piers came around the corner carrying a stack of forms high enough to hide his bad decisions.
 
-"Inspector Hollen!" he said brightly. "I found the complaint file." He immediately tripped over nothing. The forms went up.
+"Inspector!" he said brightly. "I found the complaint file." He immediately tripped over nothing. The forms went up.
 
 Lysette caught the top half before it became weather. The bottom half hit the floor and spread across the corridor like a paper accident. Piers looked down at the mess. "I also found the floor," he said.
 
@@ -110,7 +110,7 @@ They left, Piers whispering apologies to future mops. The room felt less crowded
 
 "Patrol coordination first," she said, and switched the radio on. The mana coil hummed, warming while she waited through static, then gave the school call code and asked for North Lantern desk. A man's voice came back, tired and bored.
 
-"North Lantern. Go ahead." "Discipline committee, the school. Lysette Hollen. We received a missing-person slip for Sera Iven, lantern shop worker. Requesting status and scene restriction." Paper rustled on the other end.
+"North Lantern. Go ahead." "Discipline committee, the school. Lysette speaking. We received a missing-person slip for Sera, lantern shop worker. Requesting status and scene restriction." Paper rustled on the other end.
 
 "No active restriction," the officer said. "Shop's closed, patrol looked once, no blood, no forced lock. No family contact, so we'll post a notice." That was it, a missing girl reduced to a notice.
 

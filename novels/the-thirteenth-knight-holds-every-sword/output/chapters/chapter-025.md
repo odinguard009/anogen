@@ -10,7 +10,7 @@ Just residue and the memory of a face in water. Piers sniffed his sleeve. "I sme
 
 "The fear is inside." Tomas wrung out his hair over a bucket. "My socks are dead." Rowan sat on a bench with his leg wrapped, eating bread like the bread had insulted him personally.
 
-Clara checked his bandage. "Don't flex." "I'm not flexing," he said, but she answered, "You're flexing at the bread."
+Clara checked his bandage and told him, "Don't flex." "I'm not flexing," he said. "You're flexing at the bread," she answered.
 
 Felix sat by the radio with a towel over his bruised nose. He looked like he wanted to sleep for a year and settle one more thing first. Eden stood near the wall with a dry coat now and the same tired eyes.
 
@@ -68,7 +68,7 @@ Lysette came closer. Under where the rat had been sat a small metal tag, round, 
 
 Lysette picked it up with tongs. A number. And a symbol.
 
-Not city patrol and not school, but an old flood-service mark.
+An old flood-service mark, not from city patrol or the school.
 
 Mawgate tunnel line. The room went quiet again, and this time no one screamed.
 
@@ -102,9 +102,9 @@ Lysette looked at him and asked, "What?" Tomas swallowed. "When it came up the w
 
 Piers went pale. Mira's fingers tightened around her cup. Felix looked at the sealed tag.
 
-Eden's face went very still. Lysette felt cold spread through her ribs. Not just her.
+Eden's face went very still. Lysette felt cold spread through her ribs. Not her alone.
 
-Not just the dock worker, but all of them. It was collecting.
+The dock worker too, and all of them. It was collecting.
 
 She set her pen down. "Listen," she said, and they looked at her.
 

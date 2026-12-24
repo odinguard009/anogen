@@ -104,7 +104,7 @@ Lysette grabbed his arm. "Code," she hissed, and Eden swallowed.
 
 Just stone. He ran his hand along the seam. There.
 
-A crack, thin, and Rowan stepped up.
+A crack, thin. Rowan stepped up.
 
 "I can break it."
 "No," Lysette said. "Noise." Felix's voice came from above.
@@ -183,7 +183,7 @@ Twice, but there was no answer, and he looked at Eden.
 
 Eden listened deeper, not with ears but with mana, with the low sense he had learned to trust and hate.
 
-Warmth below, movement, and the faint pull of the circle mark.
+Warmth below, movement. The faint pull of the circle mark.
 
 "Something's there," he said, and Lysette nodded. "Then we do it clean."
 
@@ -313,7 +313,7 @@ The room held for now, but night came fast.
 
 The rain did not stop as Eden checked his gear: knife.
 
-Lamp, rope, and bandage.
+Lamp, rope, bandage.
 
 No Eden armament, not here and not with witnesses. Just enough. He looked at his reflection in the dark window.
 
@@ -421,7 +421,7 @@ He looked at Mira as she held the thread. "Ready?" he asked.
 
 "No," she said. "Go." Eden lifted the grate and the dark opened.
 
-The smell came up: ash, damp, and iron. Somewhere below, something moved.
+The smell came up: ash, damp, iron. Somewhere below, something moved.
 
 Eden went first, and the squad followed one by one.
 

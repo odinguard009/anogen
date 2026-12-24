@@ -1,10 +1,10 @@
 # Chapter 40: Count
 
-Mira Dosh counted the names. That was the only thing left that made sense. The committee room was quiet.
+Mira counted the names. That was the only thing left that made sense. The committee room was quiet.
 
 Too quiet. Piers was asleep on two chairs. Tomas was copying names with shaking hands. Rowan stared at the wall. Clara cleaned a cut on Eden's jaw without asking permission. Lysette stood over the table.
 
-Felix looked at the map while Mira looked at the list: Sera Iven, Leni, Nera Vale, Lysette Hollen, Eden Wren. She circled the last two, and her pencil snapped.
+Felix looked at the map while Mira looked at the list: Sera, Leni, Nera, Lysette, Eden. She circled the last two, and her pencil snapped.
 
 Everyone looked up. "Sorry," she said, though she wasn't.
 
@@ -60,7 +60,7 @@ Okay. Scared together, which was better.
 
 She picked up a new pencil. "Then we count better," she said. Lysette nodded.
 
-"Count everything," she said. "Names, places, times, and who saw what." Mira wrote at the top of a new page: *MAWGATE COUNT.*
+"Count everything," she said. "Names, places, times, who saw what." Mira wrote at the top of a new page: *MAWGATE COUNT.*
 
 She underlined it. Then she wrote Sera's name first, not as a number.
 
@@ -86,7 +86,7 @@ She circled Sera's name. It was still unknown, and Clara sat beside her.
 
 "We'll find her," Clara said, and Mira wanted to believe her, so she nodded.
 
-"Yes." Lysette pointed at the cluster. "Three zones," she said. "Chapel, Weir, and Laundry."
+"Yes." Lysette pointed at the cluster. "Three zones," she said. "Chapel, weir, and laundry."
 
 Mira tapped the map. "All feed to one point," she said. Tunnel Mawgate.
 
@@ -155,7 +155,7 @@ She rearranged them by location, by date.
 
 By last voice heard. A pattern appeared. The ones heard after vanishing were always near bells.
 
-Chapel, weir, laundry.
+Chapel, the weir, the laundry.
 
 The ones who came back empty were near drains. She drew a line: bells to call.
 
@@ -171,18 +171,18 @@ The pattern still held, so she stood and called, "Lysette."
 
 Lysette looked up. "I know how it moves," Mira said as Lysette came over.
 
-Mira showed her the bells, drains, and the gate. Lysette's face hardened.
+Mira showed her the bells, the drains, the gate. Lysette's face hardened.
 
 "That's a system," she said.
 "Yes." Systems could be broken.
 
-Mira felt something close to hope. Small, sharp, and useful.
+Mira felt something close to hope. Small and sharp. Useful.
 
 She gathered the chalk. "Let's break it," she said.
 
 Lysette nodded. "Together," she said as Mira looked at the names.
 
-Sera Iven. Wait for us, she thought as she packed the map.
+Sera. Wait for us, she thought as she packed the map.
 
 The tally was done. The hunt was next. Lysette called the final meeting before midnight.
 
@@ -210,7 +210,7 @@ Tomas looked offended. Eden said, "I'll take point with Rowan." Lysette looked a
 
 The room felt ready, not safe, but ready.
 
-Lysette looked at the names: Sera Iven, Leni, the others. "Tomorrow," she said, "we cut the bells," and everyone nodded.
+Lysette looked at the names: Sera, Leni, the others. "Tomorrow," she said, "we cut the bells," and everyone nodded.
 
 Mira erased one corner of the board and rewrote it cleaner. Clara checked the med kit. Felix checked [Nera].
 
@@ -240,7 +240,7 @@ Lysette's coat. She sat up fast and saw Lysette at the table, writing.
 
 Great. She looked at the board, and the pattern was still there.
 
-Bells, drains, and the gate. "It works," she said, and Lysette nodded.
+Bells, drains, gate. "It works," she said, and Lysette nodded.
 
 "It works." Mira stood. Her legs ached.
 
@@ -284,7 +284,7 @@ Clara handed out cloth masks. "Just in case." Piers took one and put it on his f
 
 Tomas passed out water. The squad looked like a bad parade. Eden almost smiled.
 
-Lysette looked at them, young, tired, and scared, but still here.
+Lysette looked at them, young and tired, scared, but still here.
 
 "Listen," she said, and they listened. "We cut the bells, we don't chase voices, and we come back."
 
@@ -364,7 +364,7 @@ Lysette looked at him. "Done?"
 
 She nodded, said "Back," and they returned to the yard.
 
-Muddy, cold, and alive, they made it back as Mira checked the map. "Three down."
+Muddy and cold, but alive, they made it back as Mira checked the map. "Three down."
 
 "Good," Lysette said, but Eden looked at the hatch, knowing the bell lines were cut.
 
@@ -393,7 +393,7 @@ He let out a breath. Lysette sat beside him. "You told me about the circle," she
 
 Heavy. Eden looked at the squad: Mira arguing with Piers.
 
-Rowan was laughing, Clara was smiling tiredly, and Felix was watching the roof.
+Rowan was laughing. Clara was smiling tiredly, and Felix was watching the roof.
 
 Tomas tying knots. He could say it: the hood.
 
@@ -418,7 +418,7 @@ Clara packed med kits, Felix drew sight lines, and Rowan and Tomas checked rope.
 
 Piers made labels while Eden stood at the edge and watched them.
 
-The circle mark, the door, and the name-count.
+The circle mark, the door, the name-count.
 
 The borrowed voices. The gate below. He did not know what waited past that door.
 
@@ -436,7 +436,7 @@ The tally was rising. So was the squad. Eden picked up a rope coil.
 
 "Let's finish this," he said, and Rowan grinned as Piers cheered.
 
-Mira threw chalk at Piers, Lysette sighed, and Clara smiled.
+Mira threw chalk at Piers. Lysette sighed, and Clara smiled.
 
 Felix checked the coil while Tomas said, "Please don't die," but no one promised.
 

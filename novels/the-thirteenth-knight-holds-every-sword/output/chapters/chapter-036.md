@@ -150,7 +150,7 @@ Felix said, "I still can't believe you brought sand." Piers crossed his arms. "I
 
 A tiny laugh broke, just a little, but it was enough.
 
-Lysette looked at the squad. "Back to school," she said. "Food, rest, and no one alone." Eden lingered.
+Lysette looked at the squad. "Back to school," she said. "Get food and rest, no one alone." Eden lingered.
 
 Lysette saw it and called, "Eden." "I'm coming," he said.
 
@@ -162,7 +162,7 @@ Clara walked beside Rowan, Mira argued with Piers, and Tomas carried the broken 
 
 Felix limped while Lysette kept count and Eden watched the edges.
 
-Still together, still moving, and for now that was victory.
+Still together, still moving. For now that was victory.
 
 That night Clara dreamed of the child, not claws, just a child holding a blanket.
 
@@ -202,7 +202,7 @@ She slept anyway. The patrol debrief took an hour. Lysette answered the same que
 
 Who saw the attackers, how many, and why were students there.
 
-Where did the fire start. Each time she gave the same narrow truth: a stove trap, unknown intruders, and no civilians lost.
+Where did the fire start. Each time she gave the same narrow truth: a stove trap, unknown intruders. No civilians lost.
 
 The officer frowned. "This is the third strange incident near the chapel this month." Lysette kept her face flat.
 
@@ -258,7 +258,7 @@ Piers said, "What if it's a real fake patient?" Mira stared at him while he thou
 
 "I'm confused," he admitted. "Always," Felix said, as they walked back to school.
 
-The city moved around them with bells, voices, and street traffic. Clara held the case close.
+The city moved around them with bells and voices, street traffic around them. Clara held the case close.
 
 Twelve vials, twelve chances, and she would not let the dark turn medicine into bait.
 
@@ -288,7 +288,7 @@ He relaxed. "Good," he said, and she almost smiled.
 
 "Sit down, Rowan. You're swaying." "I'm not swaying," he said, and then he swayed.
 
-Clara pointed at the cot, he sat, and she checked his shoulder.
+Clara pointed at the cot. He sat, and she checked his shoulder.
 
 Burn mark through cloth. "Idiot," she said. "You're one to talk," he said.
 
@@ -322,7 +322,7 @@ She sealed the note, and Rowan offered to deliver it. "Now?"
 
 That was the problem, and the comfort. She lay down.
 
-The infirmary ceiling was familiar, with cracks, a lamp, and shadow. She counted the vials in her mind.
+The infirmary ceiling was familiar, with cracks and a lamp, shadow in the corner. She counted the vials in her mind.
 
 Twelve. Then she counted the squad: eight.
 
@@ -348,7 +348,7 @@ Lysette nodded. That was the best anyone could do when Eden came with a report.
 
 Two more safehouses checked: one clean and one empty.
 
-Too empty, with no dust, no beds, and no rats. Mira swore.
+Too empty, with no dust and no beds. No rats. Mira swore.
 
 "Another stage." Lysette closed her eyes, then opened them.
 
@@ -370,7 +370,7 @@ The squad moved out together, and the red marks could wait.
 
 The people couldn't. The empty safehouse was worse than the burned one. At least the burned one admitted what it was.
 
-This one was clean, too clean, and Mira stood in the doorway without going in.
+This one was clean, too clean. Mira stood in the doorway without going in.
 
 "Same smell," she said. Lysette nodded and said, "Don't enter."
 

@@ -38,6 +38,12 @@ Purpose: Daftar ringkas lock yang wajib dipatuhi agar tidak terlewat/diarang. In
 - Wrought/Convey/Bastion.
 - Veil/Eden secret jangan bocor ke publik sebelum arc yang ditentukan.
 
+## Gates / Release (LOCKED)
+- Sebelum produksi (drafting/preflight) dan sesudah produksi (QA/release): jalankan `python tools/canon_check.py`, `python tools/calendar_check.py`, dan `python tools/validate.py <range>`.
+- `canon_check` dan `calendar_check` wajib 0 error DAN 0 warning/other.
+- `validate` wajib 0 error DAN 0 warning. Jika masih ada warning/error, perbaiki segera sebelum lanjut.
+- Tidak boleh ada warning saat file rilis. Sebelum export/upload release, pastikan semua gate di atas hijau (0 warning).
+
 ## Style/Story locks
 - 2500-4000 kata/chapter. No padding.
 - Battle A/X/Y/Z; progression log per battle; World Slice per chapter.

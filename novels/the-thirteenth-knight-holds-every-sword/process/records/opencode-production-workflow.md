@@ -11,6 +11,7 @@ Scope: Arc 0 production now; reusable for Arc 1-20.
 - Subagents = read-only scout/audit/planner/QA. They return reports; main agent verifies and writes.
 - 1 chapter per cycle. No batch chapter production without explicit owner confirmation.
 - Evidence over claim: gates use real command output.
+- Zero-warning gate: before and after production, `canon_check` + `calendar_check` + `validate` must be 0 error and 0 warning. If any warning remains, fix immediately. No warning is allowed in release files.
 
 ## Roles
 - Orchestrator (Main): order work, lock decisions, final edits, CR.
@@ -75,6 +76,6 @@ F. Release (every 10 chapters / arc, Main)
 ## Fallback
 - If subagents unavailable: main agent runs same steps serially.
 - If a tool/check is noisy from known CH-001 baseline, do not hide it; isolate target-chapter errors.
-- `python tools/canon_check.py` and `python tools/calendar_check.py` must pass with **0 errors AND 0 warnings/other** before continuing/release. Fix immediately; do not silently ignore or leave unresolved.
+- `python tools/canon_check.py` and `python tools/calendar_check.py` must pass with **0 errors AND 0 warnings/other** before continuing/release. `python tools/validate.py <range>` must also be **0 errors AND 0 warnings** before and after production/release. If any warning remains, fix immediately; do not silently ignore or leave unresolved. No warning is allowed when files are released.
 - No-guess canon rule: never invent character facts (age/year/rank/name/title/relation/storage/tech/timeline). Verify from bible/world-lock/records before writing.
 - Locked-rule trace: when a rule is locked/changed, update checklist/cards and show it in prose at a natural scene (not docs-only).

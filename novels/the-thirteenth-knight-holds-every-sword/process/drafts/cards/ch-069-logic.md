@@ -14,7 +14,7 @@ Kind: CARD | Arc: 2 | Chapter: 69
 - B1 (>=400) ward-rescue fight: Eden+Mira support vs remnant ward-breakers. A: rescue captive. X: ward cracks. Y: avoid collapse. Z: unstable mana ward.
 
 ## Ability activation (Eden/others)
-- Eden: Sepiroth calm-gate sensing + defensive Exa wing-block (hold only, static) + precise lance; no overbloom/unbind naming.
+- Eden: Sepiroth calm-gate sensing + defensive Exa wing-block (hold only, static) + precise lance; no forbidden power-name usage; no Aevaseed overdraw naming.
 
 ## Romance progress (all active pairs)
 - ROM-001 Eden/Lysette: 4->4 quiet trust grows; Lysette sees Eden choose control.

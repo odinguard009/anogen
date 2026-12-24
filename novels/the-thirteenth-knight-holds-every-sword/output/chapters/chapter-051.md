@@ -235,7 +235,7 @@ They did, in chairs, on the floor, on the table, bad positions and good sleep.
 
 Eden woke once, checked the door, found it locked, then sat and slept again.
 
-Morning came with sun and birds and no screams. Mira woke and smiled, because Arc 1 was closing and she could feel it, a good close, not perfect, but good.
+Morning came with sun and birds and no screams. Mira woke and smiled, because arc 1 was closing and she could feel it, a good close, not perfect, but good.
 
 She woke the others, and Piers fell off the chair. Normal. The day began, last days, good days and they took them.
 
@@ -245,11 +245,11 @@ The new stone, the wall, the names and she touched Oren, unknown, still.
 
 She would find out, so she went to the office and asked. Old files, dust and a clerk helped.
 
-Oren Vale, age 9, missing two years.
+Oren, age 9, missing two years.
 
-No family came, and Mira's chest hurt as she wrote it: *Oren Vale. 9. Two years.* She went to the wall and carved deeper.
+No family came, and Mira's chest hurt as she wrote it: *Oren. 9. Two years.* She went to the wall and carved deeper.
 
-Oren Vale. Named now.
+Oren. Named now.
 
 Sera found her. "You okay?"
 "No."
@@ -263,7 +263,7 @@ Sera held her hand, and Mira let her. The squad came, saw and understood.
 
 No jokes. Piers put a flower, small, Tomas bowed and Rowan stood.
 
-Clara touched the stone, Felix nodded and Eden looked. Lysette wrote, and the name stayed: Oren Vale, remembered.
+Clara touched the stone, Felix nodded and Eden looked. Lysette wrote, and the name stayed: Oren, remembered.
 
 Mira stood. "Okay."
 
@@ -365,7 +365,7 @@ She stacked the files straight, and it was done.
 
 Lysette nodded. "Good."
 
-Mira sat. "Arc 1."
+Mira sat. "arc 1."
 "Yeah."
 "We did it."
 "We did."

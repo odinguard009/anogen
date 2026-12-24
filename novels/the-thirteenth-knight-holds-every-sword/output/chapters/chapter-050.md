@@ -1,4 +1,4 @@
-# Chapter 50: Lysette's Choice
+# Chapter 50: Lysette's choice
 
 Lysette submitted the report at dawn. Tomorrow had come after the canteen night; the board was still full and the work was not done, but the squad had been fed. She put all of it on the captain's desk: photos, names, Sera's statement, the relay device, and the map. He was not there.
 
@@ -58,7 +58,7 @@ Mira grinned as Tomas looked terrified, but he nodded. Rowan cracked his knuckle
 
 Piers packed sand while Lysette looked at them. "Prohibited," she said.
 
-Piers grinned. "By Opencode," he said, and Mira hit him.
+Piers grinned. "Bad joke," he said, and Mira hit him.
 
 "Wrong thing." But the mood lifted, just a little.
 
@@ -126,7 +126,7 @@ Tomas followed, Mira lay down, and Sera closed her eyes. Rowan leaned back and C
 
 Eden stayed at the wall and Lysette stayed at the table while the lamp burned low.
 
-Outside, Norhaven slept, and under it the mouth breathed. Lysette wrote one more line.
+Outside, the city slept, and under it the mouth breathed. Lysette wrote one more line.
 
 *We are not done.* She underlined it, and then she slept.
 
@@ -244,11 +244,11 @@ At the names, carrying them and she knew.
 
 "Together," she said. He looked at her. "Together."
 
-Mira wrote, *Arc 1 end. 12 back. Not done,* and she underlined it.
+Mira wrote, *arc 1 end. 12 back. Not done,* and she underlined it.
 
 The lamp hummed, the city slept, and the gate was sealed.
 
-The work waited, and they would be there. The final patrol found Kellan Ro.
+The work waited, and they would be there. The final patrol found Kellan.
 
 The clerk was curled in a side chamber, alive.
 
@@ -334,9 +334,9 @@ Earned. The arc was done, and the next would come.
 
 But tonight there would be food, sleep and squad. Mira's laugh, Piers's sand, Tomas's knots, Rowan's chair-breaking, Clara's bandages, Felix's silence, Lysette's lists, and Eden's watch.
 
-All here, all alive. That was Arc 1.
+All here, all alive. That was arc 1.
 
-Lysette held the final meeting, short. "Arc 1 is closed," she said.
+Lysette held the final meeting, short. "arc 1 is closed," she said.
 
 "Closed?" "Closed. Not over." Mira nodded.
 
@@ -362,13 +362,13 @@ Rowan ate the snacks, but Clara took the cards. "Enough."
 
 Groans, but they obeyed. Lysette looked at them.
 
-Her squad, Arc 1 survivors, and she said nothing.
+Her squad, arc 1 survivors, and she said nothing.
 
 She didn't need to. Mira saw and smiled.
 
 The hour ended and they left while Lysette turned off the lamp. The board glowed faint with twelve names crossed.
 
-She touched the frame. Tomorrow, Arc 2.
+She touched the frame. Tomorrow, arc 2.
 
 She locked the door and went to sleep, real sleep.
 
@@ -402,7 +402,7 @@ Mira stayed behind a moment and looked at the board, twelve names.
 
 Seven seals and one ring man. It was a lot.
 
-It was not enough, so she wrote a small note: *Arc 2: find Varin. find the rest.*
+It was not enough, so she wrote a small note: *arc 2: find Varin. find the rest.*
 
 She stuck it to the corner, and Lysette would see it and sigh.
 

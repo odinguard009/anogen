@@ -5,13 +5,63 @@
 - War: city lockdown war-scene (WAR-003 S)
 - Status: planned
 
-## Ringkasan
-(Outline skeleton — detail saat fase Arc 2.)
+Central theme: A name can protect or trap the living, and Eden must keep people safe without letting paper, family, or fear own him.
 
-## Beats wajib
-- Penjelasan spirit beast dimajukan ke Arc 2 (publik/canon-safe): apa itu spirit beast, bond, panggil/biaya umum; tanpa bocor rahasia Corvine/Eden.
-- Solo battle main cast yang belum tuntas sebelum Arc 2 selesai harus ditutup di Arc 2 (cek matrix).
+## Summary
+(Outline skeleton — detail when fase Arc 2.)
+
+## Beats required
+- Penjelasan spirit beast dimajukan to Arc 2 (publik/canon-safe): apa that spirit beast, bond, panggil/biaya umum; without bocor rahasia Corvine/Eden.
+- Solo battle main cast that not yet tuntas before Arc 2 selesai must ditutup in Arc 2 (cek matrix).
 
 ## Guard
 - Ikuti canon v4 (Aevum, Aevaseed/Unbind/Overbloom), world-lock, war registry.
 - Final boss series Arc 19 = Ulmereth/Hollow Sovereign. Melsche bukan villain.
+
+## Chapter outlines (Arc 2)
+Ch 55 | Sun 27 Dec PR 112, early morning | Mira | After the Stamp | battle: none | comedy: Piers misspells official names at records office | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 56 | Sun 27 Dec PR 112, night | Eden | Hooves in Shadow | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 57 | Mon 28 Dec PR 112 | Lysette | The Docket Bell | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 58 | Tue 29 Dec PR 112 | Eden | Names on Paper | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 59 | Wed 30 Dec PR 112, night | Eden | The Vault Hums | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 60 | Thu 31 Dec PR 112 | Lysette | Household Ink | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 61 | Fri 1 Jan PR 113 | Eden | Duke's Shadow | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 62 | Sat 2 Jan PR 113 | Lysette | The Second Stamp | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 63 | Sun 3 Jan PR 113 | Eden | Greta's Bread | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 64 | Mon 4 Jan PR 113 | Eden | The Gate in the Chest | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 65 | Tue 5 Jan PR 113, night | Eden | Old Voice, Young Face | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 66 | Wed 6 Jan PR 113 | Eden | The Quiet Ride | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 67 | Thu 7 Jan PR 113 | Eden | Argentine Steel | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 68 | Fri 8 Jan PR 113 | Eden | The Lesson Below | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 69 | Sat 9 Jan PR 113 | Eden | Sepiroth's Price of Calm | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 70 | Sun 10 Jan PR 113 | Lysette | The Line of Names | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 71 | Mon 11 Jan PR 113 | Mira | Three Ledgers | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 72 | Tue 12 Jan PR 113 | Eden | The Courier's Tooth | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 73 | Wed 13 Jan PR 113 | Lysette | Bloodline Question | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 74 | Thu 14 Jan PR 113 | Piers | Piers Breaks the Line | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 75 | Fri 15 Jan PR 113 | Mira | Mira's Quiet Cut | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 76 | Sat 16 Jan PR 113 | Tomas | Tomas Runs the Dark | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 77 | Sun 17 Jan PR 113 | Eden | The House of Old Knives | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 78 | Mon 18 Jan PR 113 | Eden | Duke at the Gate | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 79 | Tue 19 Jan PR 113, night | Eden | Tutor's Last Warning | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 80 | Wed 20 Jan PR 113 | Lysette | Lockdown Breathes | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 81 | Thu 21 Jan PR 113 | Eden | The Quiet Armory | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 82 | Fri 22 Jan PR 113 | Lysette | Streets That Listen | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 83 | Sat 23 Jan PR 113 | Mira | The Name Stamp | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 84 | Sun 24 Jan PR 113 | Eden | Duke's Door | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 85 | Mon 25 Jan PR 113 | Eden | The Second Lesson in Pain | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 86 | Tue 26 Jan PR 113 | Lysette | War-Sign | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 87 | Wed 27 Jan PR 113 | Eden | The Gate Closes Twice | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 88 | Thu 28 Jan PR 113 | Lysette | Names in Smoke | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 89 | Fri 29 Jan PR 113 | Eden | The Argentine Ledger | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 90 | Sat 30 Jan PR 113 | Clara | After the Sirens | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 91 | Sun 31 Jan PR 113 | Lysette | The Cost of a Name | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 92 | Mon 1 Feb PR 113 | Eden | Family in the Quiet | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 93 | Tue 2 Feb PR 113 | Eden | The Road Back to School | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 94 | Wed 3 Feb PR 113 | Lysette | The Things We Carry | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 95 | Thu 4 Feb PR 113 | Mira | The Ledger Sleeps | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 96 | Fri 5 Feb PR 113 | Eden | A Quiet Door | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 97 | Sat 6 Feb PR 113 | Eden | The Duke's Promise | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 98 | Sun 7 Feb PR 113 | Eden | Back to the Rooftop | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 99 | Mon 8 Feb PR 113 | Lysette | The Open File | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 100 | Tue 9 Feb PR 113 | Eden | Handoff | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine

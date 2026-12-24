@@ -3,17 +3,18 @@ Kind: LEDGER | Owns: world reveal status/guards | Not here: canon facts -> input
 
 Kind: STATE
 Status: active
-Rule: 1 World Slice per chapter. Catat hanya fakta dunia yang sudah *ditunjukkan* di chapter aktif.
+Rule: 1 World Slice per chapter. Catat only fakta dunia that already *ditunjukkan* di chapter aktif.
 
-| CH | Domain | World Slice (ditunjukkan) | Delivery (aksi/objek/prosedur) | Known->New | Catatan canon |
+| CH | Domain | World Slice (ditunjukkan) | Delivery (aksi/objek/prosedur) | Known->New | Note canon |
 |---:|---|---|---|---|---|
 | 001 | Tempat/fisik + prosedur sosial | Tallow Row Norhaven (alley, mana lamp, drainase) + Hallowcrest rooftop/garden + disiplin sekolah/medical exemption | Aksi alley fight; Lysette menegur di rooftop; kelas Aevum Doctrine and Field Law | Known: Norhaven/Hallowcrest. New: Tallow Row, observatory roof garden, prosedur absen/kelas Year 5 | Tech 1980+mana (mana lamp). No Veil label. |
 | 002 | Prosedur sekolah | Aevum Doctrine and Field Law (Year 5) lewat kelas/absen | scene kelas | Known Hallowcrest -> New fungsi kelas publik | shown CH-002 |
 | 003 | Prosedur investigasi | pelacakan exchange duty sheet + Registry staff card | pemeriksaan dokumen/kejaran | Known investigasi -> New alur dokumen kota | shown CH-003 |
-| 004 | Ekonomi/logistik | respons patrol+evakuasi warga saat street clash | WAR-001 S evakuasi | Known patrol -> New respons darurat sipil | shown CH-004 |
+| 004 | Ekonomi/logistik | respons patrol+evakuasi warga when street clash | WAR-001 S evakuasi | Known patrol -> New respons darurat sipil | shown CH-004 |
 | 005 | Teknologi 1980+mana | protokol bukti + ash-frost indicator | ruang bukti | Known mana tech -> New protokol indikator | shown CH-005 |
 | 006 | Tempat kriminal | depot/drop network Norhaven | infiltrasi depot | Known distrik bawah -> New node depot | shown CH-006 |
 | 007 | Institusi/hukum | batas patroli siswa/off-grounds | debrief | Known disiplin -> New konsekuensi prosedural | shown CH-007 |
 | 008 | Infrastruktur kota | North Lantern malam hujan, crowd panic | battle/evakuasi | Known Norhaven -> New node North Lantern | shown CH-008 |
 | 009 | Mistis/ancaman | jejak darah/anomali + penanganan luka lapangan | pursuit + HEART-01 | Known ash-frost -> New penanganan jejak | shown CH-009 |
 | 010 | Institusi/budaya | penutupan kasus manusia vs anomali internal | interogasi/laporan | Known prosedur -> New mekanisme closure | shown CH-010 |
+| 055 | Aftermath administration/city records | closure paperwork + stamp/seal/dispatch flow; inheritance docket enters record tray | filing/seal checklist/dispatch slip handling | Known: closure procedure. New: inheritance docket appears in routine records flow. | shown CH-055 |

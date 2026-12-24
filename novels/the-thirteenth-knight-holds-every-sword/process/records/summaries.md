@@ -3,33 +3,33 @@ Kind: RECORD | Owns: chapter summaries | Not here: chapter prose
 
 ## Ch 1
 - Malam Minggu 1 Nov PR 112, Tallow Row Norhaven: hooded stranger (Eden, identitas rahasia) membunuh makhluk penyamar bentuk gadis; Corby selamat/lari; Eden mengambil exchange duty sheet + Registry staff card.
-- Pagi Senin 2 Nov PR 112, Hallowcrest rooftop: Eden Wren (Year 5, 18) tertangkap bolos oleh Lysette Hollen (Year 5, Student Council/Vice President, 18) lalu dipaksa masuk Aevum Doctrine and Field Law.
-- Fakta aktif: Ashenford, Wystan, Norhaven, mana lamp, winter market, Aevum/Aevaseed disebut publik-safe di kelas; [Exa]/[Inead] tidak muncul.
-world: Tallow Row alley/mana lamp + Hallowcrest roof garden + disiplin/kelas Year 5 | hook: Lysette memaksa Eden masuk Aevum Doctrine and Field Law besok; jejak duty sheet + Registry card + Corby masih terbuka | open: THR-ARC0-VEIL, THR-ARC0-EDEN-SECRET | debts: identitas hooded stranger belum terbongkar; Corby lolos | knows: Lysette tahu Eden bolos/cedera ringan; Eden tahu pola penyamar suara/wajah | first-use: Tallow Row, exchange duty sheet, Registry staff card, Aevum Doctrine and Field Law, Observatory roof garden
+- Pagi Senin 2 Nov PR 112, Hallowcrest rooftop: Eden Wren (Year 5, 18) tertangkap bolos by Lysette Hollen (Year 5, Student Council/Vice President, 18) lalu dipaksa masuk Aevum Doctrine and Field Law.
+- Fakta aktif: Ashenford, Wystan, Norhaven, mana lamp, winter market, Aevum/Aevaseed disebut publik-safe di kelas; [Exa]/[Inead] not muncul.
+world: Tallow Row alley/mana lamp + Hallowcrest roof garden + disiplin/kelas Year 5 | hook: Lysette memaksa Eden masuk Aevum Doctrine and Field Law besok; jejak duty sheet + Registry card + Corby masih terbuka | open: THR-ARC0-VEIL, THR-ARC0-EDEN-SECRET | debts: identitas hooded stranger not yet terbongkar; Corby lolos | knows: Lysette tahu Eden bolos/cedera ringan; Eden tahu pola penyamar suara/wajah | first-use: Tallow Row, exchange duty sheet, Registry staff card, Aevum Doctrine and Field Law, Observatory roof garden
 
 ## Ch 2
-- Selasa 3 Nov PR 112, Hallowcrest: Lysette memaksa Eden masuk kelas Aevum Doctrine and Field Law (Year 5); Eden duduk di kursi jendela yang disimpan Lysette.
-- Sore di yard: Squad Nine latihan kontrol (Rowan, Clara, Piers, Mira, Tomas; Lysette supervisor; Felix hadir di pinggir). Eden menahan diri tapi sekali slip menunjukkan kontrol.
+- Selasa 3 Nov PR 112, Hallowcrest: Lysette memaksa Eden masuk kelas Aevum Doctrine and Field Law (Year 5); Eden duduk di kursi jendela that disimpan Lysette.
+- Sore di yard: Squad Nine latihan kontrol (Rowan, Clara, Piers, Mira, Tomas; Lysette supervisor; Felix hadir di pinggir). Eden menahan diri but sekali slip menunjukkan kontrol.
 - Papan pengumuman memuat kasus orang exchange hilang terkait Tallow Row; Eden menyimpan duty sheet/card rahasia.
-world: prosedur sekolah Aevum Doctrine and Field Law (Year 5) + yard drill Squad Nine | hook: rumor orang exchange hilang di rute Tallow Row mengarah ke kasus berikutnya | open: THR-ARC0-CORBY, THR-ARC0-DUTY-SHEET, THR-ARC0-VEIL, THR-ARC0-EDEN-SECRET | debts: identitas hooded stranger; isi duty sheet/card belum dibaca tuntas | knows: Lysette sadar Eden menahan diri; Felix mencurigai cara Eden menghitung gerak | first-use: Squad Nine yard line, Aevum Doctrine and Field Law class, notice board missing exchange worker
+world: prosedur sekolah Aevum Doctrine and Field Law (Year 5) + yard drill Squad Nine | hook: rumor orang exchange hilang di rute Tallow Row mengarah ke kasus berikutnya | open: THR-ARC0-CORBY, THR-ARC0-DUTY-SHEET, THR-ARC0-VEIL, THR-ARC0-EDEN-SECRET | debts: identitas hooded stranger; isi duty sheet/card not yet dibaca tuntas | knows: Lysette sadar Eden menahan diri; Felix mencurigai cara Eden menghitung gerak | first-use: Squad Nine yard line, Aevum Doctrine and Field Law class, notice board missing exchange worker
 
 ## Ch 3
-- Rabu 4 Nov PR 112, Norhaven: Lysette dan Eden memeriksa exchange office; menemukan duty sheet Tallow Row dengan stempel Registry staff card palsu/tidak sah dan nama Corby.
-- Di lane belakang tea warehouse, Corby kabur; Felix membaca ambush dan men-disable penyerang. Bukti route slip/stamp pad didapat, tapi duty sheet/card dan Corby lolos.
-- Saksi ambush tidak bisa mengingat wajah pemberi perintah.
-world: prosedur investigasi dokumen kota (exchange office, carbon copy, telepon/radio, cap stempel) | hook: route mark mengarah ke North Lantern; Corby masih buron | open: THR-ARC0-CORBY, THR-ARC0-DUTY-SHEET, THR-ARC0-VEIL, THR-ARC0-EDEN-SECRET | debts: Corby lolos; duty sheet/card belum kembali; identitas wajah kosong | knows: Lysette tahu Eden mengenali pola salah itu; Felix curiga | first-use: exchange office procedure, Registry staff card stamp, North Lantern route mark
+- Rabu 4 Nov PR 112, Norhaven: Lysette and Eden memeriksa exchange office; menemukan duty sheet Tallow Row with stempel Registry staff card palsu/not sah and nama Corby.
+- Di lane belakang tea warehouse, Corby kabur; Felix membaca ambush and men-disable penyerang. Bukti route slip/stamp pad didapat, but duty sheet/card and Corby lolos.
+- Saksi ambush not can mengingat wajah pemberi perintah.
+world: prosedur investigasi dokumen kota (exchange office, carbon copy, telepon/radio, cap stempel) | hook: route mark mengarah ke North Lantern; Corby masih buron | open: THR-ARC0-CORBY, THR-ARC0-DUTY-SHEET, THR-ARC0-VEIL, THR-ARC0-EDEN-SECRET | debts: Corby lolos; duty sheet/card not yet kembali; identitas wajah kosong | knows: Lysette tahu Eden mengenali pola salah that; Felix curiga | first-use: exchange office procedure, Registry staff card stamp, North Lantern route mark
 
 ## Ch 4
-- Kamis 5 Nov PR 112, winter market Norhaven: tim mengikuti route Corby dan mewawancarai Nerrin; saksi melihat wajah berubah saat mana lamp flicker.
-- Ember gang bentrok dengan patrol kota (WAR-001 S). B1: Eden melindungi Nerrin. B2: Rowan menahan bread lane, tim evakuasi warga.
+- Kamis 5 Nov PR 112, winter market Norhaven: tim mengikuti route Corby and mewawancarai Nerrin; saksi melihat wajah berubah when mana lamp flicker.
+- Ember gang bentrok with patrol kota (WAR-001 S). B1: Eden melindungi Nerrin. B2: Rowan menahan bread lane, tim evakuasi warga.
 - Pasar rusak, korban selamat; Eden luka kecil.
-world: winter market/logistik kota + respons darurat sipil (WAR-001 S) | hook: saksi konfirmasi wajah berubah saat lampu mati; route menuju North Lantern makin nyata | open: THR-ARC0-CORBY,THR-ARC0-DUTY-SHEET,THR-ARC0-VEIL,THR-ARC0-EDEN-SECRET | debts: Corby belum tertangkap; wajah-kosong belum dijelaskan | knows: Nerrin lihat perubahan wajah; tim lihat pola insiden | first-use: WAR-001 Norhaven street break, winter market evac route
+world: winter market/logistik kota + respons darurat sipil (WAR-001 S) | hook: saksi konfirmasi wajah berubah when lampu mati; route menuju North Lantern makin nyata | open: THR-ARC0-CORBY,THR-ARC0-DUTY-SHEET,THR-ARC0-VEIL,THR-ARC0-EDEN-SECRET | debts: Corby not yet tertangkap; wajah-kosong not yet dijelaskan | knows: Nerrin lihat perubahan wajah; tim lihat pola insiden | first-use: WAR-001 Norhaven street break, winter market evac route
 
 ## Ch 5
-- Jumat 6 Nov PR 112, evidence room Hallowcrest: Lysette dan Eden memeriksa Registry staff card, route slip, stamp pad.
-- Card menunjukkan suhu abnormal/frost tipis dan memicu alarm minor; Lysette mengisolasi bukti dan menyalin data.
-- Lysette mencurigai Eden tahu lebih banyak; mereka sepakat lanjut prosedur.
-world: prosedur evidence room 1980+mana (log, radio/telepon, detektor, isolasi bukti) | hook: card bereaksi dingin; rute North Lantern jadi target berikutnya | open: THR-ARC0-CORBY,THR-ARC0-DUTY-SHEET,THR-ARC0-VEIL,THR-ARC0-EDEN-SECRET | debts: sumber anomali belum diketahui | knows: Lysette punya bukti anomali; Eden sadar bahaya | first-use: evidence room protocol, ash-frost indicator on card
+- Jumat 6 Nov PR 112, evidence room Hallowcrest: Lysette and Eden memeriksa Registry staff card, route slip, stamp pad.
+- Card menunjukkan suhu abnormal/frost tipis and memicu alarm minor; Lysette mengisolasi bukti and menyalin data.
+- Lysette mencurigai Eden tahu more banyak; mereka sepakat lanjut prosedur.
+world: prosedur evidence room 1980+mana (log, radio/telepon, detektor, isolasi bukti) | hook: card bereaksi dingin; rute North Lantern jadi target berikutnya | open: THR-ARC0-CORBY,THR-ARC0-DUTY-SHEET,THR-ARC0-VEIL,THR-ARC0-EDEN-SECRET | debts: sumber anomali not yet diketahui | knows: Lysette punya bukti anomali; Eden sadar bahaya | first-use: evidence room protocol, ash-frost indicator on card
 
 
 ## Ch 6
@@ -38,23 +38,23 @@ world: prosedur evidence room 1980+mana (log, radio/telepon, detektor, isolasi b
 world: depot/drop network Norhaven (yard, loading arm, crate route) | hook: peta lingkari North Lantern back street | open: THR-ARC0-VEIL,THR-ARC0-DUTY-SHEET,THR-ARC0-EDEN-SECRET | debts: penyamar lolos; identitas Eden nyaris terbaca | knows: Lysette melihat wajah slip | first-use: depot drop node, North Lantern route sketch
 
 ## Ch 7
-- Minggu 8 Nov PR 112, Hallowcrest: debrief Squad Nine. Lysette menyusun rencana North Lantern untuk Senin malam; Harrow memberi inquiry notice.
-- Eden menolak buka rahasia; Lysette menuntut kejujuran setelah misi.
-world: batas institusi sekolah/patroli + prosedur inquiry/report | hook: operasi North Lantern besok malam; inquiry sekolah | open: THR-ARC0-VEIL,THR-ARC0-EDEN-SECRET,THR-ARC0-DUTY-SHEET | debts: Eden belum jujur; penyamar masih bebas | knows: tim tahu rencana node North Lantern | first-use: inquiry notice, patrol plan
+- Minggu 8 Nov PR 112, Hallowcrest: debrief Squad Nine. Lysette menyusun rencana North Lantern for Senin malam; Harrow memberi inquiry notice.
+- Eden menolak buka rahasia; Lysette menuntut kejujuran after misi.
+world: batas institusi sekolah/patroli + prosedur inquiry/report | hook: operasi North Lantern besok malam; inquiry sekolah | open: THR-ARC0-VEIL,THR-ARC0-EDEN-SECRET,THR-ARC0-DUTY-SHEET | debts: Eden not yet jujur; penyamar masih bebas | knows: tim tahu rencana node North Lantern | first-use: inquiry notice, patrol plan
 
 ## Ch 8
-- Senin 9 Nov PR 112 malam, North Lantern: umpan suara memancing penyamar wajah-pinjaman. Eden duel sengit; tim masuk saat chaos pecah.
-- Clara menyelamatkan Eden dari shock-stick; Rowan menahan lane; Mira/Tomas/Piers mengendalikan evakuasi; Lysette memimpin. Penyamar kabur ke arah lamp depot road.
-world: North Lantern night infrastructure (mana lamp, tram, radio, crowd control) | hook: penyamar terluka kabur ke lamp depot road | open: THR-ARC0-VEIL,THR-ARC0-EDEN-SECRET | debts: target belum tertangkap | knows: North Lantern node terkonfirmasi | first-use: North Lantern node, sound bait, mana flare
+- Senin 9 Nov PR 112 malam, North Lantern: umpan suara memancing penyamar wajah-pinjaman. Eden duel sengit; tim masuk when chaos pecah.
+- Clara menyelamatkan Eden from shock-stick; Rowan menahan lane; Mira/Tomas/Piers mengendalikan evakuasi; Lysette memimpin. Penyamar kabur ke arah lamp depot road.
+world: North Lantern night infrastructure (mana lamp, tram, radio, crowd control) | hook: penyamar terluka kabur ke lamp depot road | open: THR-ARC0-VEIL,THR-ARC0-EDEN-SECRET | debts: target not yet tertangkap | knows: North Lantern node terkonfirmasi | first-use: North Lantern node, sound bait, mana flare
 
 ## Ch 9
-- Senin 9 Nov PR 112 malam, setelah North Lantern: pengejaran ke iron yard. Lysette memimpin dan bertarung dekat; sisa gang ditangkap/diusir; borrowed-face lolos setelah menjatuhkan rak pipa.
+- Senin 9 Nov PR 112 malam, after North Lantern: pengejaran ke iron yard. Lysette memimpin and bertarung dekat; sisa gang ditangkap/diusir; borrowed-face lolos after menjatuhkan rak pipa.
 - Eden terluka; Lysette mengikat perban (HEART-01). Tim memutuskan tutup sisi manusia besok.
-world: iron yard/lamp depot road + penanganan luka lapangan | hook: target lolos tapi terluka; sisi manusia akan ditutup | open: THR-ARC0-CORBY,THR-ARC0-VEIL,THR-ARC0-EDEN-SECRET | debts: borrowed-face belum tertangkap | knows: tim tahu darah/anomali bukan normal | first-use: iron yard/lamp depot road
+world: iron yard/lamp depot road + penanganan luka lapangan | hook: target lolos but terluka; sisi manusia will ditutup | open: THR-ARC0-CORBY,THR-ARC0-VEIL,THR-ARC0-EDEN-SECRET | debts: borrowed-face not yet tertangkap | knows: tim tahu darah/anomali bukan normal | first-use: iron yard/lamp depot road
 
 ## Ch 10
-- Selasa 10 Nov PR 112: Squad Nine menangkap Corby di canal lane. Corby mengaku dipakai orang berwajah biasa yang tak bisa diingat; kartu/stamp dari orang itu.
-- Laporan resmi menutup sisi manusia. Lysette menemukan nama Sera Iven (North Lantern) di slip missing person. Eden memilih tetap di tim.
+- Selasa 10 Nov PR 112: Squad Nine menangkap Corby di canal lane. Corby mengaku dipakai orang berwajah biasa that tak can diingat; kartu/stamp from orang that.
+- Laporan resmi menutup sisi manusia. Lysette menemukan nama Sera Iven (North Lantern) di slip missing person. Eden memilih still di tim.
 world: prosedur penutupan kasus manusia vs anomali (report/stamp/slip missing person) | hook: Sera Iven hilang -> Arc 1 | open: THR-ARC0-VEIL,THR-ARC0-MISSING,THR-ARC0-EDEN-SECRET | debts: identitas borrowed-face masih misteri | knows: Corby ingat cloak di alley; Lysette curiga | first-use: canal lane arrest, Sera Iven name
 Ch 11 (The Masked Hunt) — date: Wed 11 Nov PR 112 | id: A1-01 | pov: Eden | type: covert-action+war-scene | goal: hunt borrowed-face cell | conflict: mimic cell | turn: Corvine cameo pins target | payoff: cell broken, evidence partial | hook: Sera Iven voice used | htype: threat | open: THR-ARC0-VEIL | thread: THR-ARC0-VEIL | reveal: none | new: 13th Vigil method | stakes: identity leak risk | romance: ROM-001 2->2 | comedy: dry | world: covert night procedure (70/30 Known->New) | card: place=Norhaven canal/off-grounds; foe=borrowed-face cell; stakes=witness+evidence; clock=before dawn; beats=umban>cordon>strike>vanish; new=shadow-soldier cordon | phases=probe>escalate>low>turn>finish>aftermath | cost=mana/aura drain
 Ch 12 (Missing Slip) — date: Thu 12 Nov PR 112 | id: A1-02 | pov: Lysette | type: investigation | goal: file Sera Iven lead | conflict: admin limit | turn: name in two logs | payoff: case thread opened | hook: lantern shop | htype: clue | open: THR-ARC0-MISSING | thread: THR-ARC0-MISSING | reveal: none | new: admin paperwork flow | stakes: authority limit | romance: ROM-001 2->2 | comedy: Piers forms | world: school/city admin (70/30 Known->New)
@@ -100,3 +100,4 @@ Ch 51 (Breach Plan) — date: Fri 1 Jan PR 113 | id: A1-41 | pov: Mira | type: a
 Ch 52 (The Gate Wakes) — date: Sat 2 Jan PR 113 | id: A1-42 | pov: Eden | type: battle/climax | goal: stop mouth | conflict: gate erupts | turn: squad pushes mark | payoff: gate closed | hook: after mouth | htype: threat | open: THR-ARC0-VEIL | thread: THR-ARC0-VEIL | reveal: none | new: mark break | stakes: school | romance: ROM-001 5->5 | comedy: Piers hate school | world: yard rupture (70/30 Known->New) | card: place=chapel yard; foe=mouth mass; stakes=school; clock=eruption; beats=evac>hit>mark>close; new=mark crack | phases=probe>escalate>low>turn>finish>aftermath | cost=burned hand | weekend: ok
 Ch 53 (After the Mouth) — date: Sun 3 Jan PR 113 | id: A1-43 | pov: Clara | type: aftermath | goal: heal/count | conflict: trauma | turn: 7+ saved | payoff: school reopens | hook: names kept | htype: calm | open: THR-ARC0-MISSING | thread: THR-ARC0-MISSING | reveal: none | new: recovery | stakes: trauma | romance: ROM-002 5->5 | comedy: grief soup | world: recovery (70/30 Known->New) | weekend: ok
 Ch 54 (The Names We Keep) — date: Mon 4 Jan PR 113 | id: A1-44 | pov: Mira | type: closure | goal: close arc | conflict: names remain | turn: wall carved | payoff: arc ends | hook: arc2 | htype: hope | open: THR-ARC0-MISSING | thread: THR-ARC0-MISSING | reveal: none | new: name wall | stakes: future work | romance: ROM-001 5->5 | comedy: bread chase | world: school normal (70/30 Known->New)
+Ch 55 (After the Seal) — date: Sun 27 Dec PR 112 | pov: Mira/Eden (scene break) | goal: close Mawgate aftermath records and scan for remnant risk | conflict: fatigue + missing Eden + residual echo | turn: inheritance docket slip appears with Wren name | payoff: survivor names corrected/sealed; Eden confirms drains quiet via secret Corvine scout | hook: inheritance docket reaches Lysette | htype: unease | open: THR-ARC2-DOCKET | thread: THR-ARC2-DOCKET | reveal: none (reader sees Corvine secret use) | new: inheritance docket in city records flow | stakes: name/paper pressure on Eden | romance: ROM-001 3->3 ROM-002 3->3 ROM-003 1->1 ROM-004 dormant | comedy: Piers misspells official names | world: aftermath administration/city records office (70/30 Known->New) | cost: fatigue, mana drain, secrecy strain

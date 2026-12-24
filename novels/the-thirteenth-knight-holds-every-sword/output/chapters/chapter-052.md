@@ -54,7 +54,7 @@ Mira threw hers in a drawer, then took it out and put it on the board above the 
 
 And a roof. She was good, for now. The repairs finished and the yard was new stone, while the chapel stood cracked but standing. Lysette held a small ceremony with no mayor and no captain.
 
-Just the squad and the survivors. Mira read the names out: Sera, then Bran, Lila, Hanna, Dalen, Nia, Jori Pell, Maren Doss and Kellan Ro.
+Just the squad and the survivors. Mira read the names out: Sera, then Lila, Bran, Hanna, Dalen, Nia, Jori Pell, Maren Doss and Kellan Ro.
 
 Pia, Ruo and Oren (unknown), twelve saved and one remembered. The survivors stood and the squad stood in silence, then Piers clapped too loud and everyone clapped as Mira laughed.
 
@@ -170,7 +170,7 @@ She thought of names, the wall and the squad. She smiled, closed her eyes, and s
 
 Arc 1 was done. She got up ready. In the dark dorm Mira lay in bed with Sera across from her, breathing. Mira thought of the gate, the mouth and the wall.
 
-She thought of the names: Sera, Bran, then Lila, Hanna, Dalen, Nia, Jori, Maren, Kellan, Pia and Ruo.
+She thought of the names: Sera, Hanna, then Bran, Lila, Dalen, Nia, Jori, Maren, Kellan, Pia and Ruo.
 
 And Oren, twelve, counted and kept. She smiled as sleep came soft and deep, with no voices and no hall, just breath, Sera's, hers and safe.
 

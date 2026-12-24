@@ -26,7 +26,7 @@ Alive. Lysette stood and said, "Arc 1 is done." Piers threw sand, confetti sand,
 
 Bran and Lila cheered while Eden looked at the board and its twelve lines, thinking of the rest for later. Lysette looked at him and said, "Rest." "Yes." "Promise?" "Try," he said, and she took it as Mira closed the notebook.
 
-Arc 1 was over, but Golden Sword was still together. The Thirteenth Knight holds every sword, not done but started. The squad went to breakfast, where Piers stole bread and Mira stole it back. Rowan ate too much while Clara scolded, Felix watched the door, and Tomas told a bad joke that made everyone laugh.
+Arc 1 was over, but Golden Sword was still together. The Thirteenth Knight holds every sword, not done but started. The squad went to breakfast, where Piers grabbed bread and Mira snatched it back. Rowan ate too much while Clara scolded, Felix watched the door, and Tomas told a bad joke that made everyone laugh.
 
 Sera held the blue thread while Lila sang and Bran smiled. Eden ate and Lysette drank tea, bad tea, perfect. Mira looked at them and thought of twelve back with more to go, but this, this was why.
 

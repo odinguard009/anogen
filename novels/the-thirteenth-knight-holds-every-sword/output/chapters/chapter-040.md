@@ -8,6 +8,8 @@ A dented bucket sat by the table, full of melted snow and ruined cloth strips. T
 
 Felix looked at the map while Mira looked at the list: Sera, Leni, Nera, Lysette, Eden. She circled the last two, and her pencil snapped.
 
+Felix touched the folded note from Seraphine in his coat pocket, then focused again.
+
 Everyone looked up. "Sorry," she said, though she wasn't.
 
 Eden sat still while Clara dabbed his jaw. "Where did you get this?" Mira asked.

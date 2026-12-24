@@ -2,6 +2,8 @@
 
 Felix found the device in the weir office. A signal box. Small.
 
+Felix touched the folded note from Seraphine in his coat pocket, then focused again.
+
 Mana coil, copper wire, new.
 
 He held it up as Lysette came in. "That's not maintenance."

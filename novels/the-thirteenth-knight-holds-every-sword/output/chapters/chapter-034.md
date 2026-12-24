@@ -4,7 +4,9 @@ Lysette Hollen spread the roster sheets across the committee table and hated eve
 
 The borrowed-face case had ruined even that.
 
-Mira stood beside her with ink on her fingers and murder in her eyes. Felix leaned against the wall, bandage on his cheek. Clara sat with the clinic list. Eden watched the door. Rowan and Tomas carried boxes. Piers had been given the harmless job of holding stamps.
+Mira stood beside her with ink on her fingers and murder in her eyes. Felix leaned against the wall, bandage on his cheek.
+
+Felix touched the folded note from Seraphine in his coat pocket and let out a breath. Clara sat with the clinic list. Eden watched the door. Rowan and Tomas carried boxes. Piers had been given the harmless job of holding stamps.
 
 He had already dropped them twice. "Stop touching things," Mira said. "I'm holding things," Piers said.
 

@@ -22,7 +22,11 @@ Piers looked disappointed when Lysette said, "Tomas, route." Tomas pointed to th
 
 "Quiet is where he goes," Eden said. Lysette looked at him. He had said it without thinking, the way he sometimes did when a room became a map in his head.
 
-"Canal lane," she agreed. * * * The canal lane smelled of wet stone and old grain.
+"Canal lane," she agreed.
+
+* * *
+
+The canal lane smelled of wet stone and old grain.
 
 It ran behind a row of storage houses, narrow and low, with a service path on one side and dark water on the other. A mana lamp at the corner buzzed weakly. Morning traffic was distant here. The city had forgotten this lane on purpose.
 
@@ -84,7 +88,9 @@ His eyes went to Eden. "You were there," he said. "In the alley, the hooded one.
 
 Eden kept his face empty. "You're confused," Lysette said to Corby. "It was dark." Corby kept staring.
 
-Then the patrolman pulled him forward and the moment broke. But it did not disappear. * * *
+Then the patrolman pulled him forward and the moment broke. But it did not disappear.
+
+* * *
 
 They went back to Hallowcrest by tram. The car was half full of workers and students with lunch bags. Normal life moved around them. A woman read a folded newspaper. A man tapped his foot to radio music leaking from someone's pocket set. The city went on.
 

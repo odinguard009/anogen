@@ -9,7 +9,7 @@ import re
 import sys
 from pathlib import Path
 
-from common import (chapter_word_range, story_language, STORY, TOOLS, RULES, body_text, canon_tokens, chapter_files, clean_body, heading_issue, BIBLE, STYLE, OUTLINE,
+from common import (chapter_word_range, story_language, STORY, TOOLS, RULES, body_text, load_json, canon_tokens, chapter_files, clean_body, heading_issue, BIBLE, STYLE, OUTLINE,
                      novel_cfg, read, sentences, setting_int, settings, words)
 
 STOP = set("""a an the and or but if then so of to in on at by for with from as is are was were be been being
@@ -310,7 +310,12 @@ def main():
     for g in ngrams(cw, 5):
         seen[g] = seen.get(g, 0) + 1
     reps = [" ".join(g) for g, c in seen.items() if c > 1]
-    if len(reps) > 3:
+    _rg_max = 3
+    try:
+        _rg_max = int((load_json(RULES / "text-guard.json", {}) or {}).get("repeated_5gram_max", 3))
+    except Exception:
+        _rg_max = 3
+    if len(reps) > _rg_max:
         issues.append(f"{len(reps)} repeated 5-grams inside chapter, e.g. '{reps[0]}'")
 
     num = None
@@ -359,8 +364,13 @@ def main():
     if share < 0.25 and wc > 500:
         notes.append(f"WARNING dialogue share {share:.0%} below the 25-40% guide (warning only, owner order 2026-11-26): do not pad; add a real exchange only if the scene needs it")
     names = set(re.findall(r"(?<=[a-z,;:] )[A-Z][a-z]+(?: [A-Z][a-z]+)*", body))
-    if len(names) > 16 and story_language() != "de":   # German capitalizes every noun, so capitals do not mean names there
-        issues.append(f"{len(names)} distinct capitalized names/terms (max 16, target 12): cut background names, see CLARITY AND PICTURE")
+    _nt_max = 16
+    try:
+        _nt_max = int((load_json(RULES / "text-guard.json", {}) or {}).get("name_term_max", 16))
+    except Exception:
+        _nt_max = 16
+    if len(names) > _nt_max and story_language() != "de":   # German capitalizes every noun, so capitals do not mean names there
+        issues.append(f"{len(names)} distinct capitalized names/terms (max {_nt_max}, target 12): cut background names, see CLARITY AND PICTURE")
     glued = re.findall(r"\b[a-z]{2,}[A-Z][a-z]+\b|\b[a-z]{3,}\d+\b", re.sub(r"\*\*\[[^\]]*\]\*\*", "", body))
     if glued:
         issues.append("glued words or typos (missing space?): " + ", ".join(sorted(set(glued))[:6]))

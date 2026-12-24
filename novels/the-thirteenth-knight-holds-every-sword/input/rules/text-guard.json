@@ -370,5 +370,7 @@
       "1": 4
     },
     "card_new_terms_max": 2
-  }
+  },
+  "name_term_max": 30,
+  "repeated_5gram_max": 10
 }

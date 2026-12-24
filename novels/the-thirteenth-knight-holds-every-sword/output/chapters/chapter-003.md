@@ -50,7 +50,9 @@ Eden's face did not change much, and that was the problem. When most people hear
 
 "I don't give addresses to students." "You gave me a name." The clerk's jaw worked. "North side of the market road. Behind the tea warehouse. If he is there, he will lie."
 
-Lysette closed her notebook. "Everyone lies, but some people leave paper." * * *
+Lysette closed her notebook. "Everyone lies, but some people leave paper."
+
+* * *
 
 The tea warehouse behind the market road smelled of wet leaves and old smoke. Rain dripped from the sign and darkened the crates stacked along the wall. The lane beside it was narrow enough that two people could pass only by turning their shoulders.
 
@@ -118,7 +120,9 @@ Felix's mouth twitched. "Then I will need lunch." The small joke did not warm th
 
 They had a name, a route, a stamp that did not belong, and a witness who could not remember a face. It was enough to keep going. It was not enough to be safe.
 
-* * * Patrol took the ambusher and the broken stamp pad under a gray tarp and asked questions Lysette answered with clean omissions. No, they had not planned to chase anyone. Yes, they had followed a public notice. No, they had not seen where Corby went.
+* * *
+
+Patrol took the ambusher and the broken stamp pad under a gray tarp and asked questions Lysette answered with clean omissions. No, they had not planned to chase anyone. Yes, they had followed a public notice. No, they had not seen where Corby went.
 
 The patrolman looked tired enough to accept the version that made his form shorter. When they were finally free, the three of them stood under the tea warehouse eave while the rain softened. Felix wrung water from his sleeve. "Next time your errand has a hook in it, write that on the note."
 

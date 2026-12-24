@@ -94,7 +94,9 @@ She had wanted to be angry with him for hiding things. She still was. But when s
 
 "After this," she said quietly, so only he heard, "you tell me what you actually know." Eden looked at the bread in his hands. "If we all come back," he said.
 
-The answer was unacceptable. Lysette took it anyway, because for now it was the only one he could give. * * *
+The answer was unacceptable. Lysette took it anyway, because for now it was the only one he could give.
+
+* * *
 
 They spent the afternoon making the lie look like a report. Lysette sat at the desk with a clean form and wrote in block letters: date, location, reason for presence, public notice reference, civilian risk observed, action taken, withdrawal.
 

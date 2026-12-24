@@ -2,6 +2,7 @@
 Kind: RULE | Owns: identitas novel aktif | Not here: plot detail (lihat outline/bible)
 Code: INP-001
 - Judul: The Thirteenth Knight Holds Every Sword
+- Keterangan judul: A fantasy serial about Eden Wren, the thirteenth knight of Hallowcrest, who carries every sword and the burden that comes with them.
 - Genre: fantasy, action, adventure, romance, mystery, war, school, comedy, horror
 - Tone: grounded, emotional, tactical, hopeful but costly
 - POV: close third person, past tense, satu POV per adegan

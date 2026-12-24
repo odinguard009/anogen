@@ -52,7 +52,9 @@ The lesson title, the date, the seat by the window. Under it she had added, in s
 
 Outside, a tram bell rang somewhere beyond the academy wall. The sound was ordinary and far away. It made the room feel stranger, as if the city and the class were pretending to belong to the same morning.
 
-* * * The yard after lunch was louder than the classroom.
+* * *
+
+The yard after lunch was louder than the classroom.
 
 Wooden practice lances clacked against shields. Boots scraped on packed dirt. A whistle hung from Harrow's neck now, useless while he shouted over the noise. The first-year students had already gone, leaving Year 5 to the open square behind the equipment shed.
 
@@ -122,7 +124,11 @@ Mira handed him a cup of water. "Everyone who says that bleeds on someone later.
 
 Felix looked at Eden's hands. "You count before you move." Eden drank the water and said, "Everyone counts," but Felix replied, "Not like that."
 
-Lysette stood a little apart with her notebook closed. She had not written during the drill. That, somehow, felt worse than if she had. * * * The notice board by the yard gate was crowded when class ended.
+Lysette stood a little apart with her notebook closed. She had not written during the drill. That, somehow, felt worse than if she had.
+
+* * *
+
+The notice board by the yard gate was crowded when class ended.
 
 Students gathered in front of it in uneven clusters, reading the fresh paper pinned over older notices. A patrol posting. A disciplinary reminder. A missing exchange worker notice from the lower city, stamped and plain.
 

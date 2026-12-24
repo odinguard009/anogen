@@ -62,7 +62,9 @@ The stranger stood over the empty coat and bent to pick up two things from the g
 
 Corby could not see the words, but he saw the stranger's head tilt once. "Fine," the stranger said. The word was flat. It sounded like a man closing a door. The stranger folded the paper sheet once and put it inside his cloak.
 
-Corby let go of the wall. His legs finally remembered how to work. He ran and he did not look back again. * * *
+Corby let go of the wall. His legs finally remembered how to work. He ran and he did not look back again.
+
+* * *
 
 The roof of the old observatory tower was a small garden five floors up, the size of a classroom.
 
@@ -88,7 +90,9 @@ The smoke thinned when she cried. The nearest column leaned and broke, and the b
 
 Eden opened his eyes. It was dark under the coat and it smelled of wool and grass. He breathed in all the way down. It was the first full breath he had taken in three days, and he noticed that, the way he would notice a change in the weather.
 
-The crying was real. * * *
+The crying was real.
+
+* * *
 
 It came from the other side of the telescope, one step away. Someone sat on the low wall of the herb bed with her back to him, trying not to make a sound. He lifted the edge of the coat one finger wide.
 
@@ -158,7 +162,9 @@ She opened her mouth to say something sharp, but nothing sharp came. Her shoulde
 
 "Then your list worked," Eden said. "He forgot the plan, asked about cake, and she said yes. That sounds like it worked." Lysette turned her head and looked at him properly for the first time, without anger. She looked like a person who had been handed the right change after a long wait.
 
-"You are a very strange person," she said. "I have been told." * * *
+"You are a very strange person," she said. "I have been told."
+
+* * *
 
 She took a black notebook from her coat and opened it on her knee. The first thing she wrote was the date, in full. "The second of November, the one hundred and twelfth year of the Pale Reckoning," she said as she wrote.
 

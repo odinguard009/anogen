@@ -1,61 +1,93 @@
 {
   "_kind": "STATE",
   "reset": "2026-12-21",
-  "note": "Arc 0 complete; warnings cleared (canon_check+calendar_check 0). Assets updated 2026-12-22.",
+  "note": "Arc 0-1 complete. 2026-12-24: all Arc 0-1 warnings cleaned (canon_check 0/0, calendar_check 0/0, validate 0 error/0 warning). All cumulative releases rebuilt and reuploaded (2 assets each). Zero-warning gate required before/after production and before release.",
   "releases": [
     {
-      "arc": 0,
-      "chapters": "001-010",
       "tag": "arc-0-ch001-010-by-opencode",
-      "url": "https://github.com/odinguard009/anogen/releases/tag/arc-0-ch001-010-by-opencode",
-      "assets": [
-        "The-Thirteenth-Knight-Holds-Every-Sword_Arc-0_Ch-001-010_By-Opencode.epub",
-        "The-Thirteenth-Knight-Holds-Every-Sword_Arc-0_Ch-001-010_By-Opencode.docx"
-      ],
+      "from": 1,
+      "to": 10,
+      "cumulative": true,
       "by": "Opencode",
-      "date": "2026-12-21",
-      "updated": "2026-12-22",
-      "update_note": "CH-007/010 wordcount top-up; hook continuity; Vault Card prose shown (CH-002/004/008); wrong surnames fixed (CH-002..004). Assets re-uploaded."
+      "assets": [
+        "chapters-1-10.epub",
+        "chapters-1-10.docx"
+      ],
+      "url": "https://github.com/odinguard009/anogen/releases/tag/arc-0-ch001-010-by-opencode"
+    },
+    {
+      "tag": "ch001-010-by-opencode",
+      "from": 1,
+      "to": 10,
+      "cumulative": true,
+      "by": "Opencode",
+      "assets": [
+        "chapters-1-10.epub",
+        "chapters-1-10.docx"
+      ],
+      "url": "https://github.com/odinguard009/anogen/releases/tag/ch001-010-by-opencode"
     },
     {
       "tag": "ch001-020-by-opencode",
       "from": 1,
       "to": 20,
       "cumulative": true,
-      "by": "Opencode"
+      "by": "Opencode",
+      "assets": [
+        "chapters-1-20.epub",
+        "chapters-1-20.docx"
+      ],
+      "url": "https://github.com/odinguard009/anogen/releases/tag/ch001-020-by-opencode"
     },
     {
       "tag": "ch001-030-by-opencode",
       "from": 1,
       "to": 30,
       "cumulative": true,
-      "by": "Opencode"
+      "by": "Opencode",
+      "assets": [
+        "chapters-1-30.epub",
+        "chapters-1-30.docx"
+      ],
+      "url": "https://github.com/odinguard009/anogen/releases/tag/ch001-030-by-opencode"
     },
     {
       "tag": "ch001-040-by-opencode",
       "from": 1,
       "to": 40,
       "cumulative": true,
-      "by": "Opencode"
+      "by": "Opencode",
+      "assets": [
+        "chapters-1-40.epub",
+        "chapters-1-40.docx"
+      ],
+      "url": "https://github.com/odinguard009/anogen/releases/tag/ch001-040-by-opencode"
     },
     {
       "tag": "ch001-050-by-opencode",
       "from": 1,
       "to": 50,
       "cumulative": true,
-      "by": "Opencode"
+      "by": "Opencode",
+      "assets": [
+        "chapters-1-50.epub",
+        "chapters-1-50.docx"
+      ],
+      "url": "https://github.com/odinguard009/anogen/releases/tag/ch001-050-by-opencode"
     },
     {
       "tag": "ch001-054-by-opencode",
       "from": 1,
       "to": 54,
       "cumulative": true,
-      "by": "Opencode"
+      "by": "Opencode",
+      "assets": [
+        "chapters-1-54.epub",
+        "chapters-1-54.docx"
+      ],
+      "url": "https://github.com/odinguard009/anogen/releases/tag/ch001-054-by-opencode"
     }
   ],
-  "latest_tag": "ch001-020-by-opencode",
-  "latest_range": "001-020",
-  "latest_url": "https://github.com/odinguard009/anogen/releases/tag/ch001-020-by-opencode",
   "latest": {
     "tag": "ch001-054-by-opencode",
     "from": 1,

@@ -4,7 +4,11 @@ The gate woke at noon, with a shake, not a sound. The ground under the chapel ya
 
 The hatch blew up in mud, iron, and dark as a shape rose. No body, only a mass of faces, names, and voices, and the mouth came out. Mira screamed and Lysette shouted.
 
-"EVACUATE!" Students ran, teachers shouted, and bells rang as the thing rose, tall and dark, full of too many whispers. *Names. Names. Names.* Eden ran toward it. "Eden!" Lysette screamed, but he didn't stop.
+"EVACUATE!"
+
+Students ran while teachers called out and bells rang as the thing rose, tall and dark, full of too many low voices. *Names, names, names.* Eden ran toward it.
+
+"Eden!" Lysette called, but he didn't stop.
 
 He ran to draw it, not to fight. The mouth turned and saw him, *Eden*, and it knew him, of course. Rowan hit the thing from the side with his shield, but it was like hitting water and he bounced as Clara dragged students.
 

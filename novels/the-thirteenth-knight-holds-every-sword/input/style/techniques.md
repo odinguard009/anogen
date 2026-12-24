@@ -1,9 +1,11 @@
 # Techniques
 Kind: STYLE | Owns: novel-specific writing techniques (first-use description, humor, intrigue) | Not here: story content; fixed rules of the world -> bible/
 
-> V4 align (2026-12-19): istilah lama dipetakan ke Aevum v4 (Aevaseed/Trait; senjata lama Lysette -> [Tollis]). Arc/chapter lama = legacy reference.
+> V4 align (2026-12-19): istilah lama dipetakan ke Aevum v4 (Aevaseed/Trait;
+> senjata lama Lysette -> [Tollis]). Arc/chapter lama = legacy reference.
 
-> POINTER: Master gaya drafting = `style-pack.md`. Jika ada konflik detail, ikuti `style-pack.md` lalu `rules/world-lock.md` untuk fakta dunia.
+> POINTER: Master gaya drafting = `style-pack.md`. Jika ada konflik detail,
+> ikuti `style-pack.md` lalu `rules/world-lock.md` untuk fakta dunia.
 
 ## Techniques
 

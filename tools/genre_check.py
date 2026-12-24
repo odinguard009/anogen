@@ -52,6 +52,12 @@ def summary_open_chapters():
         n = int(parts[i])
         body = parts[i + 1]
         ok[n] = bool(re.search(r"\bopen:", body, re.I)) or bool(re.search(r"\bopen\b", body, re.I))
+    # inline format: "Ch N (...) — ... | open: ... | ..."
+    for m in re.finditer(r"^Ch (\d+)\b.*$", text, flags=re.M):
+        n = int(m.group(1))
+        line = m.group(0)
+        if n not in ok:
+            ok[n] = bool(re.search(r"\bopen\s*:", line, re.I)) or bool(re.search(r"\bthread\s*:", line, re.I)) or bool(re.search(r"\bhook\s*:", line, re.I))
     return ok
 
 

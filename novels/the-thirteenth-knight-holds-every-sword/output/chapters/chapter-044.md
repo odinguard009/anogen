@@ -10,7 +10,7 @@ Her stomach was not. The drain smelled worse in daylight. Like old coins and wet
 
 Eden second, Lysette third, Clara fourth. Felix and Tomas above. Piers held the rope and looked like he regretted every choice in his life. "Deep breaths," Clara told him.
 
-"I'm breathing all of them." "Slowly." "No," he said, and she almost smiled.
+"I'm taking them in, all of them." "Slowly." "No," he said, and she almost smiled.
 
 The side room was ruined. The wall was broken and stone scattered.
 
@@ -314,7 +314,7 @@ She waited. Eden looked at his hands. "It wasn't a monster," he said. Clara frow
 
 "Then what?" "It was like a place that learned to eat." Clara shivered. That was worse.
 
-"A place." "Yes," he said as she thought of the whispers, the names.
+"A place." "Yes," he said as she thought of the faint voices, the names.
 
 The way it said her name. "It knew me," she said, and Eden nodded. "It knows names."
 

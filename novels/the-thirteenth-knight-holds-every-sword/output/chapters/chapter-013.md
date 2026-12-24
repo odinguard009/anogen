@@ -142,7 +142,9 @@ The man punched Felix in the ribs. Felix grunted and still held on. Eden dropped
 
 Then he went still, chest heaving. Mira kicked the broken bottle farther away. Felix rolled off and sat up, one hand on his ribs. "I hate stairs."
 
-"Stairs won," Mira said, breathing hard. Footsteps pounded from the front alley. Lysette came around the corner with Rowan and Clara behind her.
+"Stairs won," Mira said, catching her breath.
+
+Footsteps pounded from the front alley. Lysette came around the corner with Rowan and Clara behind her.
 
 Lysette took in the scene in one look: oil on the wall, Felix bruised, Mira limping, Eden pinning the man. Her eyes went sharp. "I said eyes only."
 

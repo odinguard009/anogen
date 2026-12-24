@@ -350,7 +350,7 @@ She breathed as Eden leaned on the wall. "Good."
 
 "For now." "Yes." Vespera looked at the maps.
 
-"My family did this." "Varin did this." "My family let it rot."
+"My family did this." "Varin did this." "My family let it go bad."
 
 Eden said nothing. No comfort, just truth.
 

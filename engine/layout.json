@@ -937,6 +937,13 @@
       "owns": "project record/plan file",
       "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
     },
+
+    {
+      "path": "process/records/arc-2-beat-sheet.md",
+      "kind": "WORK",
+      "owns": "project record/plan file",
+      "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
     {
       "path": "process/records/canon-check-accepted-warnings.md",
       "kind": "RECORD",

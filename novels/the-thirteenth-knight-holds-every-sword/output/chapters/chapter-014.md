@@ -120,7 +120,13 @@ The woman's grip loosened a little. "Her bead was red," she said again. "I know,
 
 She stayed until the woman could drink tea without spilling it. When Clara stepped out, she closed the exam room door softly. Rowan straightened immediately. "Is she okay?"
 
-"No," Clara said. "But she's breathing." Rowan's face fell. "That's not the answer I wanted." "It's the honest one."
+"No," Clara said. "But she's still alive."
+
+Rowan's face fell.
+
+"That's not the answer I wanted."
+
+"It's the honest one."
 
 He nodded and looked at the door. "Did she see Sera?" "She saw something." Clara held her notebook against her chest. "She remembered a red bead. She remembered Sera's bell. She remembered a man Sera almost recognized."
 

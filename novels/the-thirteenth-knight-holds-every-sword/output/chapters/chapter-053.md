@@ -136,7 +136,9 @@ Mira looked and counted people, here, now, alive. She smiled, took bread, ate, l
 
 Mira helped clean the last plate with Clara and with Tomas. Piers dried, badly, while Lysette checked, nodded, called it done. The room was clean, the table empty, the day over. Mira yawned.
 
-"Bed." "Bed," Clara said. They went to the dorm, quiet, with Sera in bed breathing. Mira climbed in, lay down, looked at the ceiling crack, like Hanna's.
+"Bed." "Bed," Clara said.
+
+They went to the dorm, quiet, with Sera in bed asleep and steady. Mira climbed in, lay down, looked at the ceiling crack, like Hanna's.
 
 A rabbit. She smiled, real, alive, here. She closed her eyes and slept deep, with no gate and no voice, just sleep until morning.
 

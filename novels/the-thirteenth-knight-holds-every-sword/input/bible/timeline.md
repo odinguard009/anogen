@@ -1,7 +1,9 @@
 # Timeline
 Kind: FACT | Owns: calendar rules and fixed dated events | Not here: chapter plans -> outline/; chapter history -> process/records/
 
-> V4 align (2026-12-19): istilah lama "Tenet" dipetakan ke Aevaseed Trait (Aevum v4). [Tesk] retired -> [Tollis]. Cek world-lock/systems untuk aturan final.
+> V4 align (2026-12-19): istilah lama "Tenet" dipetakan ke Aevaseed Trait
+> (Aevum v4). [Tesk] retired -> [Tollis]. Cek world-lock/systems untuk
+> aturan final.
 
 
 Canon note (2026-12-06): Eden is reincarnation of Emperor Melsche and leader of Thirteenth Vigil. Thirteenth Vigil = 1 Eden + 12 Pillars; the 12 Pillars obey Eden/Emperor.

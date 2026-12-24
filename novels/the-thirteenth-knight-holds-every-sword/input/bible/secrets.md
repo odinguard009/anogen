@@ -1,12 +1,17 @@
 # Secrets
 Kind: FACT | Owns: hidden truths (what is true but not yet known) | Not here: who knows what -> process/records/knowledge.md; when it may appear -> rules/reveal-guard.json
 
+> V4 align (2026-12-19): istilah lama "Tenet" dipetakan ke Aevaseed Trait
+> (Aevum v4). [Tesk] retired -> [Tollis]. Cek world-lock/systems untuk
+> aturan final.
+
+
 
 ## Hidden truths
 - COVENANT OF THE LID AND THE HEARTH (owner decided option 1, 2026-12-14; reveal arc 16): Melsche holds the Void as the lid over the Hush's source. Aiwa gives him a mortal hearth, a bloodline that carries his memory of Nexus. In return the Void takes only those who choose to stay (the fallen generals' souls are there by choice), and his help against the Hush is owed. Eden is the hearth Aiwa chose, so the lid needs a living heir: at the end Eden inherits the covenant and passes it to his children (the sequel). Kaurveth: a guardian dragon corrupted by Ulmereth (owner delegated, 2026-12-14). Ulmereth: the Origin Hushborn (name chosen by the owner, 2026-12-14).
 Reveal arcs, plants and mechanisms: input/outline/reveals.md (wins on placement). Guards: rules/reveal-guard.json.
 
-- A middle name links a person to the planet (Aiwa, its mind) and gives one planetary power; Veils cannot speak anyone's middle name | known by: the Dragon, the Tutor, the Mother | reveal: hints arcs 1-6, explicit arc 12 only as a link to 'the planet' (reveal-guard middle_name_planet); the planet's mind and the name Aiwa wait for arc 15 (aiwa_planet); it is a separate gift from the Tenet (owner order 2026-12-14)
+- A middle name links a person to the planet (Aiwa, its mind) and gives one planetary power; Veils cannot speak anyone's middle name | known by: the Dragon, the Tutor, the Mother | reveal: hints arcs 1-6, explicit arc 12 only as a link to 'the planet' (reveal-guard middle_name_planet); the planet's mind and the name Aiwa wait for arc 15 (aiwa_planet); it is a separate gift from the Aevaseed Trait (owner order 2026-12-14)
 - Eden is the hooded stranger of arc 1: the Thirteenth | known by: Eden, the king, Ysolde, the Duke | reveal: the reader in arc 1 (owner order 2026-12-14); Lysette in arc 3; the public in arc 16 (Felix does not learn it from Eden; owner order 2026-12-14: no Felix reveal needed) (reveal-guard eden_thirteenth)
 - A few Vault weapons from the Long Day rest in friends' shadows by Eden's choice ([Shadow Keep]) | known by: Eden | reveal: arc 15 (reveal-guard kept_weapons)
 - Liora's origin is unknown to everyone, Wystan Wren included: she was left as a baby on his workshop step about PR 61 | known by: nobody who can answer | reveal: arc 11 (who left her and why Heaven Gate placed a Valkyrie child with a smith)
@@ -43,7 +48,7 @@ Reveal arcs, plants and mechanisms: input/outline/reveals.md (wins on placement)
 
 #### Where gear and spirits come from: three layers (bible/systems.md)
 - Public: Raiments and relics come from "the Vault"; spirits come from the deep mana veins.
-- Eden believes: the Door and the Gate are a rare twin-Tenet of Argentine blood (bible/systems.md section 15); relics answer him because he learned their names in the dream Vault; spirit beasts are beasts of the deep veins.
+- Eden believes: the Door and the Gate are a rare twin-Aevaseed Trait of Argentine blood (bible/systems.md section 15); relics answer him because he learned their names in the dream Vault; spirit beasts are beasts of the deep veins.
 - True: the Void is the Emperor's boundary; the Gate is Sepiroth's, through Inead; the Stillwater is inside the living planet, Aiwa's body (reveal arcs in input/outline/reveals.md). Never show the true layer before its arc.
 
 
@@ -55,5 +60,5 @@ unused
 - In PR 106, at twelve, Seraphine was taken by Volkhovar's Frost Hand from the Argentine hunting lodge in the north and held for six days. Eleven men came in with the cell. Nine came into the room where she was kept; two stayed out in the snow and were never identified. She still counts nine, because she only ever saw nine in the room. In the dark a figure in black plate with a gold sword broke the cell; she took it for the Black Thirteen of the stories. Afterward Eden, twelve, found her in the snow and carried her to the lamps. The twins never connected the two (timeline.md).
 - Known by: Seraphine (the count, the black figure, the boy in the snow) and Valerius (that Eden was there). The reveal (the two outside men later served the Tailor) is held for arc 3; arc 1 has only her count.
 - The Spinewrights (the Zerphinia smiths) descend from the body of Kaelthos the Forgefather, whose body is the Crownspine | known by: the Dragon, the Tutor (Han Shuzhen holds the will but does not know); the deep Vault's records show it (arc 11 exit), and Eden brings them to the Spinewright elder in arc 12 | reveal: arc 12
-- A Tenet is Aiwa's answer to a held belief, and an Unbind is that belief spoken aloud and remembered by her | known by: the Mother, the Dragon | reveal: arc 15 (reveal-guard aiwa_planet)
-- Eden's own Tenet is [Hearth] (a door-frame that opens both ways only on another's choice); it sleeps unread because Aiwa cannot read the "nothing" around him; it carries Melsche's memory of Nexus | known by: nobody before arc 15; Aiwa reads it inside the Wound | reveal: arc 15 (awakens), arc 16 (used); sequel seed (reveal-guard eden_hearth)
+- A Aevaseed Trait is Aiwa's answer to a held belief, and an Unbind is that belief spoken aloud and remembered by her | known by: the Mother, the Dragon | reveal: arc 15 (reveal-guard aiwa_planet)
+- Eden's own Aevaseed Trait is [Hearth] (a door-frame that opens both ways only on another's choice); it sleeps unread because Aiwa cannot read the "nothing" around him; it carries Melsche's memory of Nexus | known by: nobody before arc 15; Aiwa reads it inside the Wound | reveal: arc 15 (awakens), arc 16 (used); sequel seed (reveal-guard eden_hearth)

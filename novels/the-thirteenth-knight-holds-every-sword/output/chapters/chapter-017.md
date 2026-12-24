@@ -22,6 +22,8 @@ Rowan took four rolls. "For who?" Eden asked, but Rowan only said, "Us."
 
 Mira followed behind him with one cup of tea and no patience. "You assumed correctly and still shamefully." They found a table near the wall. Clara arrived with Tomas and Felix, both carrying extra chairs because the table had six seats and the squad had eight bodies and too many elbows.
 
+Felix checked the folded note from Seraphine in his coat pocket, then put it back like it was nothing.
+
 Lysette Hollen came last. She set her folder down before she sat. Even in the canteen she looked like a report was about to happen. "Eat," Clara told her.
 
 "I am eating," Lysette said. She had not touched her food. Eden tore his bread and listened.

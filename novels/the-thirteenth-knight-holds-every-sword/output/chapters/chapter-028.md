@@ -10,6 +10,8 @@ Mira stood on a bench with a cloth over her nose and stared at the vent. "You're
 
 Lysette had sent them to check the service side after a Year 2 reported a strange smell near the lockers. Official reason: maintenance concern. Real reason: the canteen stair incident and the smell Clara described.
 
+Rowan had brought bread in a paper wrap and forgotten it on a bench.
+
 Ash-frost. Mira had copied the pattern into her notebook three times. Vent, cold, oil, missing names.
 
 The vent above the locker row had a dark smear on the screws. She rubbed it lightly with cloth. The cloth came away grey-black.

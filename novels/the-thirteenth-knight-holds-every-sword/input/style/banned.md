@@ -1,7 +1,9 @@
 # Banned and limited phrases (Managing Editor may append to this list)
 Kind: STYLE | Owns: banned phrases and words | Not here: story content
+Code: STY-004
 
-> POINTER: Master gaya drafting = `style-pack.md`. Jika ada konflik detail, ikuti `style-pack.md` lalu `rules/world-lock.md` untuk fakta dunia.
+> POINTER: Master gaya drafting = `style-pack.md`. Jika ada konflik detail,
+> ikuti `style-pack.md` lalu `rules/world-lock.md` untuk fakta dunia.
 
 ## Phrases
 a testament to

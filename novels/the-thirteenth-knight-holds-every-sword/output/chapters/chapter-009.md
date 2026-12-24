@@ -42,7 +42,9 @@ The first runner got up again. Bad idea. He came at Lysette with the chain raise
 
 The chain hit the rail where her head had been. Lysette drove her elbow into his throat and swept his leg. He went down hard. Before he could roll, she put her boot on his wrist and kicked the chain out of reach.
 
-"Stay," she said. It was the same word Felix had used in the tea lane, but in Lysette's mouth it sounded like a report finding its final line. I kept my blade up and watched the shadows between the rails. My breathing was too loud. My leg wanted to fold.
+"Stay," she said.
+
+It was the same word Felix had used in the tea lane, but in Lysette's mouth it sounded like a report finding its final line. I kept my blade up and watched the shadows between the rails. My breath was too loud. My leg wanted to fold.
 
 "Left side clear," Mira called from the crate line. "Right side still moving," Felix answered over the radio. Lysette looked at me with one quick look, checking.
 
@@ -65,6 +67,8 @@ The runner's grip twitched. "It said easy money," he spat. "It said no one would
 No one would remember. Mira lunged. She hit the runner's knife arm with both hands. Piers dropped like a sack, scrambling away on hands and knees.
 
 Lysette fired. The shot took the runner in the shoulder. He spun back into the rail stack and fell. Piers lay on the wet ground, breathing hard.
+
+Someone had dropped bread near the track wall, and a rat claimed it without shame.
 
 "I am alive," he announced. "Unfortunately," Mira said, and hauled him up. The borrowed-face man used the noise to run.
 

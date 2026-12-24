@@ -48,7 +48,7 @@ Clara made a small sound as Rowan's shield dipped and Eden grabbed Rowan's shoul
 
 "Not her." Rowan nodded, jaw tight. Lysette raised her voice.
 
-"Who is inside?" The breathing stopped into silence.
+"Who is inside?" The sound of breath stopped into silence.
 
 Then scratching inside the door, slow.
 

@@ -49,7 +49,7 @@ Eden said, "I can mark the other survivors, the ones still answering." Mira look
 
 Not now. "Show me," Mira said, and Eden came to the map and pointed.
 
-"Side room, left hall, two small chambers behind the pillars. I heard breathing." Mira marked them with red circles for survivors.
+"Side room, left hall, two small chambers behind the pillars. I heard someone there." Mira marked them with red circles for survivors.
 
 Maybe. Rowan stood and said, "Then we pull them," but Lysette answered, "Not today."
 

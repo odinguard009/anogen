@@ -126,7 +126,11 @@ Lysette checked the yard with quick, practical glances: gate, office door, alley
 
 Piers picked up the dropped crate hook and then thought better of it when Mira looked at him. Tomas pointed at the black blood trail. "Is that... normal?" "No," Lysette said, "do not touch it."
 
-"Was not planning to," Tomas said quickly. Lysette lowered her gun slowly. Eden stood with the practice shaft in his hands, breathing hard, heart pounding against bruised ribs.
+"Was not planning to," Tomas said quickly.
+
+Lysette lowered her gun slowly. Eden stood with the practice shaft in his hands, winded and sore, heart thudding against bruised ribs.
+
+A dented bucket by the wall caught the drips from a loose pipe.
 
 The woman had looked at him. Had known him. Lysette turned to him.
 

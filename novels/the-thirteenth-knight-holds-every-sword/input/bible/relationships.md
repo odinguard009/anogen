@@ -4,7 +4,9 @@ Kind: FACT | Owns: relationship canon | Not here: chapter prose
 > v4 rebuild note (2026-12-19): detail hubungan dipulihkan. Referensi Arc 1-2 lama = legacy; pemetaan aktif ikut Arc 0-20 v4 (ROM IDs tetap).
 Kind: FACT | Owns: bonds that exist at the start: family, history, rivalries | Not here: how bonds develop -> process/records/ and modules/romance
 
-> V4 align (2026-12-19): istilah lama "Tenet" dipetakan ke Aevaseed Trait (Aevum v4). [Tesk] retired -> [Tollis]. Cek world-lock/systems untuk aturan final.
+> V4 align (2026-12-19): istilah lama "Tenet" dipetakan ke Aevaseed Trait
+> (Aevum v4). [Tesk] retired -> [Tollis]. Cek world-lock/systems untuk
+> aturan final.
 
 
 

@@ -77,6 +77,31 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Mern | arc 2 | match judge (pair with Halvek), gray wig, black coat
 - Pellan | arc 2 | Year Six spear student (appearance.md 27)
 - Voss | arc 1 card | Master Voss, a teacher officially dead a year; his signature turns up fresh (not Greta Vos)
+- Mira Dosh | characters.md | Year 5 Squad Nine member, shield bearer (Arc 0-1)
+- Sera Iven | arc 1 | lantern shop worker, North Lantern; missing-person case trigger
+- North Lantern | arc 0-1 | Norhaven district/location name (shop/route/patrol desk)
+- Lantern | arc 0-1 | location token in North Lantern place names
+- Bran | arc 1 | Mawgate survivor (child)
+- Lila | arc 1 | Mawgate survivor (child)
+- Iven | arc 1 | surname in Sera Iven
+- Weir | arc 1 | South Weir gate/location name
+- Varin | arc 1 | Varin Corvine; Mawgate handler/family name in case
+- Nerrin | arc 1 | winter market witness (Arc 1 early)
+- Kellan | arc 1 | Kellan Ro; Mawgate survivor
+- Nia | arc 1 | Mawgate survivor
+- Jori | arc 1 | Jori Pell; Mawgate survivor
+- Dalen | arc 1 | Mawgate survivor
+- Ruo | arc 1 | Mawgate survivor
+- Oren | arc 1 | missing Mawgate victim (named but not found)
+- Leni | arc 1 | survivor/child name in Arc 1 records
+- Vespera | characters/world | Vespera Vane; Vane family member
+- Rhea | arc 1 | survivor/character name in Arc 1
+- Pia | arc 1 | Mawgate survivor
+- Corvine | characters/creatures | Corvine (Okarune Raven), black mechanical horse spirit, Door-bound Eden
+- Aevaseed | systems.md | core Aevum power seed/term (v4)
+- Wess | arc 1 | minor character name in Arc 1
+- Aevum | systems.md | power system name (v4)
+- Hine | characters.md | surname of Tomas Hine
 - Aethra
 - Agnete
 - Agnete Rosk

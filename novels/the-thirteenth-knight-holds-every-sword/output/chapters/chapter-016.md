@@ -4,7 +4,9 @@ The archive room under the school's east stair smelled like dust, glue, and deci
 
 Piers sneezed from somewhere behind a stack of ledger boxes. "The dust started it." Tomas handed him a handkerchief and said, "Please don't lose to dust." It was tuesday morning, second period, and the discipline committee office had been given "temporary archive access" to reconcile patrol paperwork with school incident records. Temporary meant the clerk did not want them upstairs.
 
-Lysette preferred the basement anyway because the basement had records, and records did not pretend. The table in the middle of the room held three things: the missing-person slip for Sera Iven, the map Felix had taken from the saboteur, and the two logbooks that were making Lysette's headache worse. One log came from the school's front gate. One came from North Lantern patrol desk. Both were official. Both were clean.
+Lysette preferred the basement anyway because the basement had records, and records did not pretend. The table in the middle of the room held three things: the missing-person slip for Sera Iven, the map Felix had taken from the saboteur, and the two logbooks that were making Lysette's headache worse.
+
+Felix kept a folded note from Seraphine in his coat pocket and pretended it was just paper. One log came from the school's front gate. One came from North Lantern patrol desk. Both were official. Both were clean.
 
 Both said Sera had been in two places at the same time. Lysette read the lines again. **School gate log, monday night, 10 Nov, nine-twelve:** *S. Iven, lamp shop delivery, exit signed.* **North Lantern patrol log, 9:12 at night, monday, 10 Nov:** *S. Iven reported disturbance near tea house, statement taken.* Same name. Same minute.
 

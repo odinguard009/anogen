@@ -4,7 +4,9 @@ The evidence room at Hallowcrest smelled like metal, paper, and old rain.
 
 Lysette Hollen signed her name on the entry log, then wrote the time in the box beside it. Friday, 6 November PR 112, 16:40. The clerk behind the desk checked her badge, checked Eden's visitor slip, and slid the key across the counter without making conversation.
 
-That was the good thing about evidence rooms. They did not care who you were angry with. Eden followed her inside. His shoulder sat a little lower than yesterday, the place where Clara had tied the bandage. He looked around the room as if counting exits.
+That was the good thing about evidence rooms. They did not care who you were angry with.
+
+A clerk's hat sat forgotten on a filing box by the door. Eden followed her inside. His shoulder sat a little lower than yesterday, the place where Clara had tied the bandage. He looked around the room as if counting exits.
 
 "There are two," Lysette said. "I wasn't counting." "You were."
 

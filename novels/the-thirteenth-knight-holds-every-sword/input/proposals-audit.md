@@ -1,11 +1,13 @@
 # Proposals audit
 Kind: PLAN | Owns: proposals audit | Not here: chapter prose
 
-> V4 align (2026-12-19): istilah lama dipetakan ke Aevum v4 (Aevaseed/Trait; senjata lama Lysette -> [Tollis]). Arc/chapter lama = legacy reference.
+> V4 align (2026-12-19): istilah lama dipetakan ke Aevum v4 (Aevaseed/Trait;
+> senjata lama Lysette -> [Tollis]). Arc/chapter lama = legacy reference.
 
 Kind: PLAN | Owns: conflicts the World Architect found that touch an approved decision, written as proposals; work continues without waiting | Not here: the decisions themselves -> input/proposals.md; world facts -> process/records/world-ledger.json
 
-> ARSIP / NOT FOR ACTIVE DRAFT. Jangan dipakai sebagai canon drafting aktif kecuali diminta owner. Canon aktif ada di bible/rules/decisions.
+> ARSIP / NOT FOR ACTIVE DRAFT. Jangan dipakai sebagai canon drafting aktif
+> kecuali diminta owner. Canon aktif ada di bible/rules/decisions.
 
 Initial run, 2026-12-15 (no chapter is written yet, so nothing here changes canon). None of these touches an approved decision in input/proposals.md; they are listed so a later pass sees how each was settled.
 

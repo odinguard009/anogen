@@ -146,11 +146,17 @@ He grabbed his own head, his eyes rolling, and whispered, "Cold. His face was...
 
 Blood ran from his nose. Vesk swore. Eden caught the man before he hit the stone.
 
-"Enough," Eden said. The handler went limp, breathing but gone somewhere behind his eyes. Not dead.
+"Enough," Eden said.
+
+The handler went limp, still alive but gone somewhere behind his eyes. Not dead.
 
 Wiped. Eden lowered him. The old anger came up, quiet and familiar. The kind that did not make him shout. The kind that made the world very clear.
 
-"Take him to a dry corner where patrol will find him," Eden said. "No marks from us. Leave the pistol far from his hand. Leave him breathing." "And this?" Vesk asked, lifting the tin. "That goes with us."
+"Take him to a dry corner where patrol will find him," Eden said. "No marks from us. Leave the pistol far from his hand. Leave him alive." 
+
+"And this?" Vesk asked, lifting the tin.
+
+"That goes with us."
 
 A patrol whistle sounded far off. Too far to see them, close enough to matter. Eden looked at the cordon.
 
@@ -166,7 +172,9 @@ Vesk rolled his eyes. "That is not the same thing." "Tonight it is." Vesk looked
 
 "Yes, little emperor." "Don't call me that here." Vesk grinned and was gone.
 
-The footbridge was empty again. Only rainwater, canal stink, and a man slumped in a doorway remained. The man would wake to patrol lights and questions. He would remember coin and fear and a face that would not stay.
+The footbridge was empty again. Only rainwater, canal stink, and a man slumped in a doorway remained.
+
+A dented bucket rolled once in the runoff, then settled by the drain. The man would wake to patrol lights and questions. He would remember coin and fear and a face that would not stay.
 
 He would not remember Eden Wren. Eden crossed the canal by the lower walk and did not look back.
 

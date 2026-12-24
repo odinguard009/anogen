@@ -3,7 +3,7 @@ Kind: RECORD | Owns: canon register index | Not here: canon facts -> input/bible
 
 Generated from active canon/rule/outline sources. Every entry has a register ID.
 
-Total entries: 7372
+Total entries: 7374
 
 | ID | Type | Source | Fact |
 |---|---|---|---|
@@ -7380,3 +7380,5 @@ age categories incl. Void/Sepiroth Gate/Stillwater/Heaven Vault box). |
 | CR-7370 | PROCESS | novels/the-thirteenth-knight-holds-every-sword/output/chapters/chapter-054.md | Post-audit fix: normalized survivor count inconsistency (12 kept/saved; Oren Vale named not found), fixed CH-041/053/054 hooks, AI-tell heuristic fix (CH-001 realm) and ai_tells.py run; CH-054 entropy warning remains (non-blocking). |
 | CR-7371 | PROCESS | novels/the-thirteenth-knight-holds-every-sword/process/engine.json | Arc 1 production complete CH-011..CH-054: canon_check 0/0, calendar_check 0/0, wordcount 2500-4000 all chapters, cumulative releases ch001-020/030/040/050/054 By Opencode published. |
 | CR-7372 | PROCESS | novels/the-thirteenth-knight-holds-every-sword/process/records/progress.md | Workflow audit/fix pass CH-001..054: fixed world_check/lang/ai_tell issues, titles/headings, forbidden cart/wagon/Seal usages, outline card schema, reveal-guard Aiwa-spark false positive, hook/wordcount artifacts; canon/calendar/world 0 errors; releases 001-020/030/040/050/054 reuploaded. |
+| CR-7373 | DECISION | chat user (2026-12-24) | Arc 2 prep direction: (1) Corvine mechanical-horse spirit beast (Door-bound Eden) mulai dipakai Eden untuk misi 13th Vigil; (2) cerita berlanjut mulus dari Arc 1 (no hard cut); (3) eksplorasi kemampuan bertarung Eden lebih dalam/bervariasi, hindari monoton; (4) mulai interaksi dengan Sepiroth dan Melsche (Tutor/remnant, sesuai canon); (5) mulai interaksi dengan Duke Argentine dan keluarga Argentine. Semua tetap patuh canon v4/locks/workflow. |
+| CR-7374 | DECISION | agent decision (validate warning fix) | Romance config interim re-pin (Arc 0-1 rebuild): Seraphine not on-page in Arc 0-1; S0 Seraphine->Eden moved to Arc 2 window (55-70), Felix-Seraphine active_from 55, F1 window 55-100. Lysette->Rowan L0 satisfied by subtle tactical tell in ch2. No canon relationship facts invented. |

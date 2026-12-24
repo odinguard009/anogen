@@ -264,7 +264,9 @@ Lysette stepped closer and asked, "What door?" Sera's eyes were unfocused.
 
 Sera gripped harder. "It knows names, it eats names. I heard mine. I kept saying it so it wouldn't take it." Mira pressed the blue thread into Sera's hand.
 
-"Keep it." Sera closed her fingers and her breathing slowed.
+"Keep it."
+
+Sera closed her fingers and her breath eased.
 
 Sleep took her. Mira didn't move. Clara pulled a blanket over them.
 

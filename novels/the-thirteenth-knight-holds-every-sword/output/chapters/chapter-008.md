@@ -178,7 +178,11 @@ The borrowed-face man hit the trolley, bounced off, and went left. Toward the la
 
 I tried to run after him. My leg buckled. Clara caught my arm before I hit the cobbles. Her grip was firm, not gentle.
 
-"Enough," she said. "I can still—" "You can still fall," she said. She looked at my arm, at the blood soaking through the bandage, at the way I was breathing too hard. "You held him long enough."
+"Enough," she said. "I can still—"
+
+"You can still go down," she said.
+
+She looked at my arm, at the blood soaking through the bandage, at the way I was pulling air too hard. "You held him long enough."
 
 Around us, the noise began to settle into orders and groans. Patrol officers reached the street mouth. Rowan kept the lane clear while they moved in. Mira guided the last civilian out from under the awning. Tomas gave a quick report to the patrol sergeant, pointing with sharp, tired motions. Felix climbed down from the crate and handed over the recorder.
 

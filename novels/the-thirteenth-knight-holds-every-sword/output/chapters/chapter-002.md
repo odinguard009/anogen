@@ -74,7 +74,7 @@ Eden stopped at the edge of the line, and Lysette looked at him once. "You are w
 
 "It was a mistake," Felix said. Tomas lifted his hand. "I can map a route for the markers." "No one needs a route for the markers," Mira said.
 
-Lysette closed her eyes for one measured breath. When she opened them, the squad had become a line again, mostly because Rowan stepped into the place where the line should be.
+Lysette closed her eyes for one measured breath. When she opened them, the squad had become a line again, mostly because Rowan stepped into the place where the line should be. Lysette kept Rowan on the inside posts and turned back to the drill.
 
 Harrow pointed his whistle at them and said, "Basic control drill. No heroics, no live techniques, no broken teeth. If you break teeth, I break your schedule." Then he pointed down the line. "Rowan front, Mira support, Lysette command, Wren you move."
 

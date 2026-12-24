@@ -12,7 +12,7 @@ Eden second, Lysette third, Clara fourth. Felix and Tomas above. Piers held the 
 
 "I'm taking them in, all of them." "Slowly." "No," he said, and she almost smiled.
 
-Felix touched the folded note from Seraphine in his coat pocket, then focused again.
+Felix pressed the folded note from Seraphine inside his coat and went back to work.
 
 The side room was ruined. The wall was broken and stone scattered.
 

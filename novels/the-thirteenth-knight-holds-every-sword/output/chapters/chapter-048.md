@@ -2,7 +2,7 @@
 
 Felix found the device in the weir office. A signal box. Small.
 
-Felix touched the folded note from Seraphine in his coat pocket, then focused again.
+Felix felt Seraphine's folded note in his coat and made himself look up.
 
 Mana coil, copper wire, new.
 

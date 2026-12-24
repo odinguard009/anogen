@@ -46,7 +46,7 @@ Spine question: can a world keep the names, debts and duties of its dead and mis
 | Okoru, Hildegard, Ysolde, the Duke, the king | duty in their posts | each trusts the post more than the person | each hands a post on to someone trained |
 
 ## Romance tracks (rules: bible/relationships.md; stages: modules/romance/romance-plan.md)
-Eden-Lysette: rooftop pattern before/through arc 0-1 (Lyss notices Eden ~1 month before Ch1; handkerchief memory), friends with friction arcs 2-6 (rupture in arc 3), trust under pressure arcs 7-10, confession arc 12, engagement arc 13, wedding arc 16. Rowan-Clara: arc 1 Winter Ball proximity/bond, apart in arc 8 (Clara targeted but not taken), back in arc 12, wedding arc 16. Felix-Seraphine: arc 1 slow, lost at sea arc 9, confession arc 10-11, wedding arc 16. Valerius-Ishani: meet arc 3, rivals to partners, wedding arc 16.
+Eden-Lysette: first rooftop meeting in CH1 (mother's handkerchief lent on-page in CH1), friends with friction arcs 2-6 (rupture in arc 3), trust under pressure arcs 7-10, confession arc 12, engagement arc 13, wedding arc 16. Rowan-Clara: arc 1 Winter Ball proximity/bond, apart in arc 8 (Clara targeted but not taken), back in arc 12, wedding arc 16. Felix-Seraphine: arc 1 slow, lost at sea arc 9, confession arc 10-11, wedding arc 16. Valerius-Ishani: meet arc 3, rivals to partners, wedding arc 16.
 
 ## Argentine / family reveal ladder (owner direction 2026-12-17)
 - Arc 0-1: no on-page Argentine family presence; Eden identity as Argentine hidden from reader except canon notes.

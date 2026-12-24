@@ -3,7 +3,7 @@ Kind: RECORD | Owns: per-character power/skill/rule progression evidence by arc/
 
 | Arc | Ch | Character | Baseline | Trigger/event | New capability / tactic | Limit/cost/risk | Proof scene | Status |
 |---:|---:|---|---|---|---|---|---|---|
-| 2 | 66 | Lysette | suspicion + procedure instinct | rooftop handkerchief memory | costly mercy / delayed reporting decision | trust debt later | Ch66 | shown |
+| 2 | 66 | Lysette | suspicion + procedure instinct | CH1 handkerchief callback (no pre-CH1 meeting) | costly mercy / delayed reporting decision | trust debt later | Ch66 | planned (callback only; CH1 first meeting) |
 | 2 | 74 | Felix | support fighter | Thessa loan + Lists bout | uses borrowed shield rule under pressure | clumsy/low stamina | Ch74 | shown |
 | 2 | 75 | Rowan | frontliner | Lists semifinal | accepts honorable loss; reads delay weapon | public blame | Ch75 | shown |
 | 2 | 76 | Eden | hidden superior fighter | final vs Valerius | tactical yield control | trust/debt | Ch76 | shown |

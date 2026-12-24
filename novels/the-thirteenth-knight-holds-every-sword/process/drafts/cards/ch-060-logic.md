@@ -1,62 +1,46 @@
-# Logic Card: A2-60 (ch-060)
-> Planner hands this card to the Writer. Chapter = 60 (Arc 2).
+# CH-060 Household Ink
+Kind: CARD | Arc: 2 | Chapter: 60
 
 ## Meta
-- chapter: 60
-- arc: 2
-- arc_id: A2-60
-- date: Tue 23 Feb PR 113
-- pov: felix
-- type: political
-- htype: question
+- TL: Thu 31 Dec PR 112
+- POV: Lysette
+- Arc: 2 (The Inheritance Docket)
+- Continuity: follows CH-059 (no hard cut)
 
-## Plot (Reader Visible)
-- Goal: Back Corby testimony at Registry hearing
-- Conflict: Clerk tries to seal statement
-- Stakes: clerk tries to seal statement -> statement read into record. Cost/consequence must be visible (testimony preserved).
-- Outcome: Statement read into record
-- Hook: Clerk knows Felix name
+## Plot
+- Duke Argentine household pressure arrives via formal channels (messenger/house seal), not public heir reveal. Lysette mediates between academy rules and household demands.
 
-## Arc / Continuity
-- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
-- Thread: A (Missing Custody/rule).
-- Carry-in / payoff: Corby thread
+## Battle plan
+- none (social/procedural).
 
-## Power Progress
-- Felix gains witness courage
+## Ability activation (Eden/others)
+- Lysette: command presence, no combat. Eden: restraint in silence.
 
-## Battle / Matchup
-- none
+## Romance progress (all active pairs)
+- ROM-001 Eden/Lysette: 3->4 Lysette and Eden share a brief honest look after pressure.
+- ROM-002 Rowan/Clara: 3->3 Clara steadies Rowan's anger.
+- ROM-003 Felix/Seraphine (off-page seed): 1->1 off-page.
+- ROM-004 Valerius/Ishani (dormant): dormant; no scene.
 
-## Romance / Relationship Beat
-- none
+## Comedy beat
+- Piers practices noble etiquette and bows to a coat rack.
 
-## Family / Argentine Presence
-- none
+## Horror / mystery beat
+- The house seal carries a grief-heavy history everyone feels but no one names.
 
-## Scene Block
-- location: Registry/committee office (civic)
-- time_of_day: set in draft (consistent with date Tue 23 Feb)
-- grounds_status: off guarded school grounds
-- on_page_must_show: back Corby testimony at Registry hearing (concrete evidence/rule consequence) + visible cost.
-- on_page_must_not: identity leak; public Veil confirmation; vault-system mystery/lantern plot; off-grounds/grounds contradiction.
+## Heart-touching moment
+- Lysette gives Eden an exit from the room before he snaps.
 
-## Canon Guards
-- No lantern plot. No vault-system mystery. Veil non-public.
-- Eden=Thirteenth reader-known only; characters do not know.
-- No Veil inside guarded school grounds.
-- Reveal guard: felix middle name sensitivity.
+## Aftermath / cost
+- Eden's family tie becomes harder to hide; Lysette suspicion deepens but she chooses trust.
 
-## Must-show facts
-- On-page: back Corby testimony at Registry hearing.
-- Turn/cost: clerk tries to seal statement -> statement read into record.
-- Outcome/payoff: testimony preserved; hook to clerk knows Felix's name.
+## Disclosure level
+- Partial private: household contact seen by few officials. Public: no heir claim.
 
-## Must-not-show
-- No secret identity leak (Eden=Thirteenth/Argentine public confirmation/Void/gear-name linkage).
-- No Veil confirmed publicly; no Veil inside guarded school grounds.
-- No unsupported name/location/rule; no vault-system mystery/lantern plot.
+## Progression log (battle/character)
+- Lysette 5->6 (political shielding); gain: buys Eden time; cost: personal risk.
 
-## Writer Handoff
-- Beats: setup -> pressure -> turn -> consequence -> hook.
-- Keep chronology and continuity with Arc 1 end state.
+## World Slice (1/chapter, 70/30, Known->New)
+- Domain: noble household procedure
+- Delivery (action/object/procedure): house seal, messenger packet, protocol forms
+- Known->New: Known: noble pressure exists. New: Argentine household can exert formal pressure through academy channels.

@@ -3,17 +3,17 @@ Kind: RECORD | Owns: locked-rule trace evidence | Not here: canon facts
 
 Kind: RULE
 Status: active
-Purpose: Melacak rule canon yang dikunci agar muncul di card/record/prose. Mencegah "ada di docs tapi hilang di cerita".
+Purpose: Track locked canon rules so they appear in cards/records/prose. Prevents "exists in docs but missing in story".
 
 ## Status values
-- `locked` = rule aktif, belum dijadwalkan tampil
-- `planned` = dijadwalkan di chapter/scene tertentu
-- `shown` = sudah muncul natural di prose
-- `gap` = seharusnya/sudah sempat ada peluang tapi belum muncul / terlewat (perlu perbaikan)
+- `locked` = active rule, not scheduled to appear yet
+- `planned` = scheduled in a specific chapter/scene
+- `shown` = already appears naturally in prose
+- `gap` = should have appeared / opportunity missed (needs fix)
 
 ## Trace
 
-| Rule ID | Rule (ringkas) | Source | Target/Scope | Status | Evidence / Note |
+| Rule ID | Rule (summary) | Source | Target/Scope | Status | Evidence / Note |
 |---|---|---|---|---|---|
 | LR-001 | Vault Card kategori (Item/Weapon/Armor/Spirit) + Aiwa-spark only; panggil sesuai kategori | world-lock/systems (CR-7343/7344) | Arc 0+ (saat ada ambil/simpan gear/item) | shown (Arc 0) | CH-002: Armor/Item/Weapon Vault Card + penjelasan Aiwa-spark/kategori. CH-003: Item Vault Card. CH-004: Armor+Item. CH-005: Item Vault Card pribadi vs evidence locker. CH-006: Item Vault Card. CH-008: Armor/Item/Weapon. CH-009: biaya mana/aura (konteks pakai). Reader-clarity pass 2026-12-22. |
 | LR-002 | Vacuss Door / Sepiroth Gate eksklusif Eden; bukan Vault Card; Exa/Inead/Corvine/Umra storage eksklusif Eden | world-lock/systems (CR-7343/7344) | Saat Eden pakai storage eksklusif (Arc 1+ / saat relevan) | planned | Jangan tampil sebelum momen natural; jangan salah sebut sebagai Vault Card. |

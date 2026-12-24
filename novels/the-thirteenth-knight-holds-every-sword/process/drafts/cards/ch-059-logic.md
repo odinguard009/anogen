@@ -1,62 +1,46 @@
-# Logic Card: A2-59 (ch-059)
-> Planner hands this card to the Writer. Chapter = 59 (Arc 2).
+# CH-059 The Vault Hums
+Kind: CARD | Arc: 2 | Chapter: 59
 
 ## Meta
-- chapter: 59
-- arc: 2
-- arc_id: A2-59
-- date: Thu 18 Feb PR 113
-- pov: clara
-- type: emotional
-- htype: threat
+- TL: Wed 30 Dec PR 112, night
+- POV: Eden
+- Arc: 2 (The Inheritance Docket)
+- Continuity: follows CH-058 (no hard cut)
 
-## Plot (Reader Visible)
-- Goal: Sit with family after death she cannot heal
-- Conflict: Family wants card back now
-- Stakes: family wants card back -> Clara treats grief. Cost/consequence must be visible (family night held).
-- Outcome: Clara stays through night; grief treated
-- Hook: Card first use since death
+## Plot
+- Eden makes first deliberate Arc-2 contact attempt with Sepiroth through Vault/gate context in a controlled dream-state; receives fragmented warning about inheritance pressure and a coming lockdown.
 
-## Arc / Continuity
-- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
-- Thread: A (Missing Custody/rule).
-- Carry-in / payoff: Case 1 human cost
+## Battle plan
+- none (dream/contact scene, tense).
 
-## Power Progress
-- Clara boundary: treat grief not wound
+## Ability activation (Eden/others)
+- Eden: Sepiroth/Vault-gate contact (limited, canon-safe), aura/mana control to hold connection; no item-copy abuse.
 
-## Battle / Matchup
-- none
+## Romance progress (all active pairs)
+- ROM-001 Eden/Lysette: 3->3 Eden wakes wishing he could report to Lysette.
+- ROM-002 Rowan/Clara: 3->3 Rowan covers Clara's infirmary shift.
+- ROM-003 Felix/Seraphine (off-page seed): 1->1 off-page.
+- ROM-004 Valerius/Ishani (dormant): dormant; no scene.
 
-## Romance / Relationship Beat
-- Rowan-Clara steady support
+## Comedy beat
+- Eden wakes to Corvine licking his boot like a judgmental cat-horse.
 
-## Family / Argentine Presence
-- none
+## Horror / mystery beat
+- Sepiroth's voice echoes from too many directions at once.
 
-## Scene Block
-- location: Solmarch/civic setting (off guarded school grounds unless stated)
-- time_of_day: set in draft (consistent with date Thu 18 Feb)
-- grounds_status: off guarded school grounds
-- on_page_must_show: sit with family after death she cannot heal (concrete evidence/rule consequence) + visible cost.
-- on_page_must_not: identity leak; public Veil confirmation; vault-system mystery/lantern plot; off-grounds/grounds contradiction.
+## Heart-touching moment
+- Sepiroth shows brief fondness, not just command; Eden feels less alone.
 
-## Canon Guards
-- No lantern plot. No vault-system mystery. Veil non-public.
-- Eden=Thirteenth reader-known only; characters do not know.
-- No Veil inside guarded school grounds.
-- Reveal guard: none.
+## Aftermath / cost
+- Sleep debt, headache, cryptic warning only.
 
-## Must-show facts
-- On-page: sit with family after death she cannot heal.
-- Turn/cost: family wants card back -> Clara treats grief.
-- Outcome/payoff: family night held; hook to card's first use since death.
+## Disclosure level
+- Secret: Sepiroth contact. No public leak.
 
-## Must-not-show
-- No secret identity leak (Eden=Thirteenth/Argentine public confirmation/Void/gear-name linkage).
-- No Veil confirmed publicly; no Veil inside guarded school grounds.
-- No unsupported name/location/rule; no vault-system mystery/lantern plot.
+## Progression log (battle/character)
+- Eden 5->6 (controlled contact); gain: warning fragment; cost: exhaustion.
 
-## Writer Handoff
-- Beats: setup -> pressure -> turn -> consequence -> hook.
-- Keep chronology and continuity with Arc 1 end state.
+## World Slice (1/chapter, 70/30, Known->New)
+- Domain: dream/Vault contact space
+- Delivery (action/object/procedure): gate hum, breath-count ritual, anchor object
+- Known->New: Known: Eden has gate burden. New: Sepiroth can give limited active warning when Eden reaches calmly.

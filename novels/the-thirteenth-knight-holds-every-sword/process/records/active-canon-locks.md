@@ -1,57 +1,57 @@
 # Active Canon Locks (READ BEFORE WRITING)
-Kind: RECORD | Owns: project record | Not here: canon facts -> input/bible/; chapter prose -> output/chapters/
+Kind: RECORD | Owns: active lock summary | Not here: canon facts -> input/bible/; chapter prose -> output/chapters/
 
 Kind: RULE
 Status: active
-Purpose: Daftar ringkas lock yang wajib dipatuhi agar tidak terlewat/diarang. Ini bukan pengganti bible/world-lock; ini pintu masuk wajib.
+Purpose: Short list of locks that must be followed so nothing is missed or contradicted. This is not a replacement for bible/world-lock; it is the mandatory entry point.
 
-## Cara pakai (wajib)
-- Sebelum draft chapter: baca file ini + bagian bible/world-lock yang relevan.
-- Jika rule dipakai di chapter: tunjukkan natural di prose (bukan cuma dokumen).
-- Jika rule belum bisa ditunjukkan: catat di `locked-rule-trace.md` sebagai gap, jangan pura-pura sudah muncul.
-- Dilarang menebak fakta. Verifikasi dulu.
+## How to use (required)
+- Before drafting a chapter: read this file + the relevant bible/world-lock sections.
+- If a rule is used in a chapter: show it naturally in prose (not only in documents).
+- If a rule cannot be shown yet: record it in `locked-rule-trace.md` as a gap; do not pretend it appeared.
+- Do not guess facts. Verify first.
 
-## Karakter (jangan diarang)
-- Eden Wystan Wren = Eden Wren, 18, Year 5, Hallowcrest, kerabat Great Family Wren, bukan pewaris utama.
+## Character (do not invent)
+- Eden Wystan Wren = Eden Wren, 18, Year 5, Hallowcrest, relative of Great Family Wren, not the main heir.
 - Lysette Hollen, 18, Year 5 (discipline committee leader / prefect).
-- Rowan Tallis, Clara Belmont, Felix Ashford, Piers Lund, Mira Dosh, Tomas Hine: 18, Year 5 (cek `input/bible/characters.md` untuk role/detail).
-- Jangan ubah umur/year/rank/nama keluarga.
+- Rowan Tallis, Clara Belmont, Felix Ashford, Piers Lund, Mira Dosh, Tomas Hine: 18, Year 5 (check `input/bible/characters.md` for role/detail).
+- Do not renumber age/year/rank/family name.
+- Eden and Lysette first meet/converse on the rooftop in CH1. No pre-CH1 meeting, no pre-CH1 handkerchief-memory flashback. (CR-7375)
 
 ## Storage / Vault (LOCKED)
-- Vault Card = storage system luas; hanya yang punya Aiwa-spark. Kategori: Item / Weapon / Armor / Spirit / dll. Panggil sesuai kategori.
-- Spirit Vault Card: menyimpan jiwa + body (mekanis) spirit bersamaan.
-- Item/Armor/Spirit tidak disimpan sembarangan di luar storage sah.
-- Vacuss Door (Eden Void Door) = pintu ruang hampa eksklusif Eden; bukan Vault Card.
-- Sepiroth Gate (Eden Heaven Vault Ark Gate) = gerbang eksklusif Eden; bukan Vault Card.
-- Exa / Inead / Corvine / Umra tersimpan eksklusif via storage Eden (Vacuss Door/Sepiroth Gate sesuai konteks).
-- Inead via Sepiroth Vault (eksklusif Sepiroth), di dalam Ark Heaven Vault.
-- Stillwater = dimensi spirit; jiwa spirit kontrak bisa pulang ke Stillwater, body mekanik tetap di Heaven Vault.
-- Di prose: saat ada aksi ambil/simpan gear/weapon/armor/spirit/item, tunjukkan sistem storage yang benar.
+- Vault Card = wide storage system; only Aiwa-spark users. Categories: Item / Weapon / Armor / Spirit / etc. Call by category.
+- Spirit Vault Card: can store spirit/soul/body (Eden's case: unique, can be released again). Usually spirit beast cannot be stored in normal vault card.
+- Eden (secret): can store living body in Vault Card; human/spirit beast; functionally unlimited, but use sparingly to avoid repetition.
+- Vacuss Door / Sepiroth Gate = Eden's access to Heaven Vault (Liora built from Sepiroth technology) and the Gate to Sepiroth. Only Eden. Not a Vault Card category.
+- Exa, Inead, Corvine, Umra have Eden-only storage access (do not blur with other characters' access).
+- In Arc 0/1, show Vault Card use naturally at least once when relevant (without lore dump).
+- Name collision note: Eden's spirit beast is [Corvine] (Door-bound, secret). House Corvine / Varin Corvine is a separate antagonist noble line in Arc 1. Keep context explicit in prose to avoid confusion.
 
-## Tech / Era (LOCKED)
-- 1980 + mana engineering: mobil/bus/truk/tram/kereta veinline/pesawat-mana terbatas/kapal/telepon/radio/televisi/mesin tik/elevator/beton-baja/lampu mana/senjata api terbatas.
-- Dilarang: microchip, komputer digital modern, internet, HP, satelit, roket, nuklir, space travel. Mana field fouls powder/fine circuits.
+## Gear / Scene (LOCKED)
+- Eden lance [Exa]: no built-in shield mode. Exa can form wing/guard (defense) but wings are not for flying; wings fold to the back when moving.
+- Eden sword [Inead]: Divine Sepiroth. Main function: copy item that exists in Heaven Vault and manifest 1 copy + 1 effect (law/ability/buff) per manifest; not living/soul. Summon via Vacuss Door/Heaven Vault context, not generic Vault Card.
+- Lysette dual handguns [Rill] + [Tollis].
+- Armor = full body armor (metal/plate) that covers the body (not a modern vest).
 
-## Aevum / Disclosure
-- Aevaseed, mana, aura, Unbind (2 kata), Overbloom (3 kata). No "Tenet". No default permanent price.
-- Disclosure timing: Arc 0 fokus Aevaseed/mana/aura dasar. **Jangan sebut Unbind/Overbloom di Arc 0** (terlalu dini). Mention Unbind/Overbloom nanti di Arc 2 atau 3 sebagai tahapan power berikutnya.
-- Wrought/Convey/Bastion.
-- Veil/Eden secret jangan bocor ke publik sebelum arc yang ditentukan.
+## World / Tech
+- Aevum + 1980+ mana engineering. No microchip, no digital computer, no internet, no mobile phone, no satellite, no rocket, no nuke, no space travel.
+- Do not make other characters a Vessel/other Aevaseed (locked: Eden only).
 
 ## Gates / Release (LOCKED)
-- Sebelum produksi (drafting/preflight) dan sesudah produksi (QA/release): jalankan `python tools/canon_check.py`, `python tools/calendar_check.py`, dan `python tools/validate.py <range>`.
-- `canon_check` dan `calendar_check` wajib 0 error DAN 0 warning/other.
-- `validate` wajib 0 error DAN 0 warning. Jika masih ada warning/error, perbaiki segera sebelum lanjut.
-- Tidak boleh ada warning saat file rilis. Sebelum export/upload release, pastikan semua gate di atas hijau (0 warning).
+- Before production (drafting/preflight) and after production (QA/release): run `python tools/canon_check.py`, `python tools/calendar_check.py`, and `python tools/validate.py <range>`.
+- `canon_check` and `calendar_check` must be 0 errors AND 0 warnings/other.
+- `validate` must be 0 errors AND 0 warnings. If any warning/error remains, fix it immediately before continuing.
+- No warning is allowed in release files. Before export/upload release, ensure all gates above are green (0 warning).
 
 ## Style/Story locks
-- 2500-4000 kata/chapter. No padding.
-- Battle A/X/Y/Z; progression log per battle; World Slice per chapter.
-- Romance all active pairs, comedy, horror/mystery, heart-touching, aftermath/cost, disclosure.
-- No harem, no explicit, consent clear.
+- "Subtle power in daily life" (ch01): power/gear shown through small action, not declaration.
+- "Character cost" (ch01): every important action has a small cost/risk.
+- "No harem / No explicit / Consent clear".
+- Arc 1: Eden carries out 13th Vigil missions (hunt Veil/impersonators); show mission method and fights with Void Pillar/Void Knight team.
+- 11 wars/war-scenes spread across Arc 0-20 (total 21 arcs); WAR-001 S (Arc 0, CH-004), WAR-002 S (Arc 1, CH-011).
+- Final boss Arc 19 = Ulmereth/Hollow Sovereign. Melsche is not a villain.
 
-## Source of truth
-- `input/rules/world-lock.md`
-- `input/bible/systems.md`
-- `input/bible/characters.md`
-- `process/records/locked-rule-trace.md`
+## Quick reference
+- `novels/the-thirteenth-knight-holds-every-sword/input/rules/world-lock.md`
+- `novels/the-thirteenth-knight-holds-every-sword/input/bible/characters.md`
+- `novels/the-thirteenth-knight-holds-every-sword/input/bible/equipment.md`

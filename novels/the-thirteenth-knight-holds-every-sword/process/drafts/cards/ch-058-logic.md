@@ -1,62 +1,46 @@
-# Logic Card: A2-58 (ch-058)
-> Planner hands this card to the Writer. Chapter = 58 (Arc 2).
+# CH-058 Names on Paper
+Kind: CARD | Arc: 2 | Chapter: 58
 
 ## Meta
-- chapter: 58
-- arc: 2
-- arc_id: A2-58
-- date: Tue 16 Feb PR 113
-- pov: rowan
-- type: comic
-- htype: reversal
+- TL: Tue 29 Dec PR 112
+- POV: Eden
+- Arc: 2 (The Inheritance Docket)
+- Continuity: follows CH-057 (no hard cut)
 
-## Plot (Reader Visible)
-- Goal: Settle heirs argument over helm with cut name
-- Conflict: Heirs claim name binds ownership
-- Stakes: heirs claim name binds ownership -> record != ownership. Cost/consequence must be visible (ruling made).
-- Outcome: Ruling: name is record, not ownership
-- Hook: Helm missing from annex
+## Plot
+- Eden reads the fallout of the docket quietly; a family callback arrives through Wren-channel parcel etiquette. He takes Corvine out again for a short Vigil sweep to clear his head and confirm remnant movement.
 
-## Arc / Continuity
-- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
-- Thread: A (Missing Custody/rule).
-- Carry-in / payoff: Case 1 thread
+## Battle plan
+- B1 (>=400) short alley intercept: Eden+Corvine vs two remnant scouts. A: block escape. X: scouts split. Y: no identity leak. Z: oil slick and narrow alley.
 
-## Power Progress
-- Rowan practices principled judgment
+## Ability activation (Eden/others)
+- Eden: Corvine mounted pivot + unarmed restraint/takedown after dismount; minimal Exa presence (no wings).
 
-## Battle / Matchup
-- none
+## Romance progress (all active pairs)
+- ROM-001 Eden/Lysette: 3->3 Eden almost tells Lysette, chooses silence.
+- ROM-002 Rowan/Clara: 3->3 Rowan/Clara share quiet corridor watch.
+- ROM-003 Felix/Seraphine (off-page seed): 1->1 Felix gets off-page news mention of Seraphine.
+- ROM-004 Valerius/Ishani (dormant): dormant; no scene.
 
-## Romance / Relationship Beat
-- Rowan-Clara light banter
+## Comedy beat
+- Corvine sneezes at a perfume seller and ruins Eden's stealth mood.
 
-## Family / Argentine Presence
-- none
+## Horror / mystery beat
+- One scout carries a paper with Eden's public name 'Wren' circled.
 
-## Scene Block
-- location: Solmarch/civic setting (off guarded school grounds unless stated)
-- time_of_day: set in draft (consistent with date Tue 16 Feb)
-- grounds_status: off guarded school grounds
-- on_page_must_show: settle heirs' argument over dead knight helm with name cut inside (concrete evidence/rule consequence) + visible cost.
-- on_page_must_not: identity leak; public Veil confirmation; vault-system mystery/lantern plot; off-grounds/grounds contradiction.
+## Heart-touching moment
+- Eden burns the paper after memorizing it, protecting his squad from panic.
 
-## Canon Guards
-- No lantern plot. No vault-system mystery. Veil non-public.
-- Eden=Thirteenth reader-known only; characters do not know.
-- No Veil inside guarded school grounds.
-- Reveal guard: none.
+## Aftermath / cost
+- Secrecy cost increases; Eden accepts solitude to keep others safe.
 
-## Must-show facts
-- On-page: settle heirs' argument over dead knight helm with name cut inside.
-- Turn/cost: heirs claim name binds ownership -> record != ownership.
-- Outcome/payoff: ruling made; hook to helm missing from annex.
+## Disclosure level
+- Secret: Wren-name watchlist. Public: none.
 
-## Must-not-show
-- No secret identity leak (Eden=Thirteenth/Argentine public confirmation/Void/gear-name linkage).
-- No Veil confirmed publicly; no Veil inside guarded school grounds.
-- No unsupported name/location/rule; no vault-system mystery/lantern plot.
+## Progression log (battle/character)
+- Eden 4->5 (dismount restraint); gain: confirms watchlist; cost: isolation.
 
-## Writer Handoff
-- Beats: setup -> pressure -> turn -> consequence -> hook.
-- Keep chronology and continuity with Arc 1 end state.
+## World Slice (1/chapter, 70/30, Known->New)
+- Domain: urban alley logistics
+- Delivery (action/object/procedure): parcel seal, oil slick, mounted dismount
+- Known->New: Known: remnant scouts. New: Wren-name appears on hostile paperwork.

@@ -1,63 +1,46 @@
-# Logic Card: A2-57 (ch-057)
-> Planner hands this card to the Writer. Chapter = 57 (Arc 2).
+# CH-057 The Docket Bell
+Kind: CARD | Arc: 2 | Chapter: 57
 
 ## Meta
-- chapter: 57
-- arc: 2
-- arc_id: A2-57
-- date: Sat 13 Feb PR 113
-- pov: eden
-- type: calm
-- htype: question
+- TL: Mon 28 Dec PR 112
+- POV: Lysette
+- Arc: 2 (The Inheritance Docket)
+- Continuity: follows CH-056 (no hard cut)
 
-## Plot (Reader Visible)
-- Goal: Inspect dead smith workshop for card
-- Conflict: Vault Card summon/claim fails because wrong bearer cannot satisfy listed-holder + spoken seal-word + free-hand condition (no physical vault door mechanic) at door
-- Stakes: wrong bearer cannot satisfy listed-holder + spoken seal-word + free-hand rule -> contract/refusal shown (ordinary Vault life, no vault-system mystery). Cost/consequence must be visible (ordinary Vault life shown).
-- Outcome: Refusal shown; ordinary Vault life only
-- Hook: Second bearer knocks
+## Plot
+- An inheritance docket notice tied to old Wren/Argentine paperwork surfaces through academy/city channels; Lysette investigates procedure while squad senses pressure returning.
 
-## Arc / Continuity
-- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
-- Thread: A (Missing Custody/rule).
-- Carry-in / payoff: Docket case 1
+## Battle plan
+- none (procedural conflict).
 
-## Power Progress
-- Eden observes contract limits
+## Ability activation (Eden/others)
+- Lysette: aura discipline in tense interview; no combat power display. Eden absent from key filing moment.
 
-## Battle / Matchup
-- none
+## Romance progress (all active pairs)
+- ROM-001 Eden/Lysette: 3->3 Lysette handles pressure alone; wants Eden present.
+- ROM-002 Rowan/Clara: 3->3 Rowan brings Clara tea between interviews.
+- ROM-003 Felix/Seraphine (off-page seed): 1->1 off-page seed.
+- ROM-004 Valerius/Ishani (dormant): dormant; no scene.
 
-## Romance / Relationship Beat
-- none
+## Comedy beat
+- Piers salutes the wrong office clerk and gets a form stamped on his forehead.
 
-## Family / Argentine Presence
-- smith/Wystan craft world clue (subtle)
+## Horror / mystery beat
+- The docket seal uses an old family mark that should not be active.
 
-## Scene Block
-- location: Dead smith workshop (off-grounds)
-- time_of_day: set in draft (consistent with date Sat 13 Feb)
-- grounds_status: off guarded school grounds
-- on_page_must_show: inspect dead smith workshop for disputed card claim (concrete evidence/rule consequence) + visible cost.
-- on_page_must_not: identity leak; public Veil confirmation; vault-system mystery/lantern plot; off-grounds/grounds contradiction.
+## Heart-touching moment
+- Lysette shields younger students from bureaucratic intimidation.
 
-## Canon Guards
-- No lantern plot. No vault-system mystery. Veil non-public.
-- Eden=Thirteenth reader-known only; characters do not know.
-- No Veil inside guarded school grounds.
-- Reveal guard: vault rules.
+## Aftermath / cost
+- Political pressure rises; Lysette has less room to protect Eden.
 
-## Must-show facts
-- Demonstrate Vault Card refusal via normal summon rule (listed holder + spoken seal word + free hand); no physical box/door internals/bypass.
-- On-page: inspect dead smith workshop for disputed card claim.
-- Turn/cost: wrong bearer cannot satisfy listed-holder + spoken seal-word + free-hand rule -> contract/refusal shown (ordinary Vault life, no vault-system mystery).
-- Outcome/payoff: ordinary Vault life shown; hook to second bearer knocks.
+## Disclosure level
+- Public: inheritance docket exists. Secret: Argentine link to Eden not spoken.
 
-## Must-not-show
-- No secret identity leak (Eden=Thirteenth/Argentine public confirmation/Void/gear-name linkage).
-- No Veil confirmed publicly; no Veil inside guarded school grounds.
-- No unsupported name/location/rule; no vault-system mystery/lantern plot.
+## Progression log (battle/character)
+- Lysette 4->5 (procedural defense under pressure); gain: docket copy; cost: scrutiny.
 
-## Writer Handoff
-- Beats: setup -> pressure -> turn -> consequence -> hook.
-- Keep chronology and continuity with Arc 1 end state.
+## World Slice (1/chapter, 70/30, Known->New)
+- Domain: academy/city bureaucracy
+- Delivery (action/object/procedure): docket stamp, filing bell, witness queue
+- Known->New: Known: academy paperwork. New: inheritance docket procedure enters school life.

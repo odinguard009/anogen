@@ -1,62 +1,46 @@
-# Logic Card: A2-55 (ch-055)
-> Planner hands this card to the Writer. Chapter = 55 (Arc 2).
+# CH-055 After the Seal
+Kind: CARD | Arc: 2 | Chapter: 55
 
 ## Meta
-- chapter: 55
-- arc: 2
-- arc_id: A2-55
-- date: Tue 9 Feb PR 113
-- pov: eden
-- type: mystery
-- htype: question
+- TL: Sun 27 Dec PR 112, early morning
+- POV: Mira
+- Arc: 2 (The Inheritance Docket)
+- Continuity: follows CH-054 (no hard cut)
 
-## Plot (Reader Visible)
-- Goal: Sort three Registry files after Arc 1 aftermath
-- Conflict: Dead/missing/vanished-clerk files share pattern; Perrin survival/council-watch limits force
-- Stakes: dead/missing/vanished-clerk files share pattern; Perrin's survival confirmed in records; council-watch note blocks force -> pattern named. Cost/consequence must be visible (3 cases opened).
-- Outcome: Three cases named and dated
-- Hook: Same initials in two files
+## Plot
+- Squad handles Mawgate aftermath paperwork and fatigue; Eden slips away for a quiet 13th Vigil check using Corvine for the first time as a mounted scout. Inheritance docket rumor reaches Lysette's desk.
 
-## Arc / Continuity
-- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
-- Thread: A (Missing Custody/rule).
-- Carry-in / payoff: Perrin aftermath; council watch carry
+## Battle plan
+- none (aftermath tension only); short mounted pursuit avoided by restraint.
 
-## Power Progress
-- Eden uses procedure over force
+## Ability activation (Eden/others)
+- Eden: Corvine summon via shadow (Door-bound, secret) + aura/mana sensing; no public display. Mira: no combat.
 
-## Battle / Matchup
-- none
+## Romance progress (all active pairs)
+- ROM-001 Eden/Lysette: 3->3 post-battle distance; Lysette notes Eden's absence.
+- ROM-002 Rowan/Clara: 3->3 Rowan steadies Clara after long night.
+- ROM-003 Felix/Seraphine (off-page seed): 1->1 off-page seed only.
+- ROM-004 Valerius/Ishani (dormant): dormant; no scene.
 
-## Romance / Relationship Beat
-- none
+## Comedy beat
+- Piers tries to file a heroic report and misspells every official name.
 
-## Family / Argentine Presence
-- Perrin aftermath + council watch pressure on-page
+## Horror / mystery beat
+- Residual whisper echo in a sealed vent makes the room feel not-empty.
 
-## Scene Block
-- location: Registry/committee office (civic)
-- time_of_day: set in draft (consistent with date Tue 9 Feb)
-- grounds_status: off guarded school grounds
-- on_page_must_show: sort 3 Registry files after Arc 1 aftermath (concrete evidence/rule consequence) + visible cost.
-- on_page_must_not: identity leak; public Veil confirmation; vault-system mystery/lantern plot; off-grounds/grounds contradiction.
+## Heart-touching moment
+- Mira makes sure every survivor name is written correctly, not just counted.
 
-## Canon Guards
-- No lantern plot. No vault-system mystery. Veil non-public.
-- Eden=Thirteenth reader-known only; characters do not know.
-- No Veil inside guarded school grounds.
-- Reveal guard: eden_thirteenth (guard).
+## Aftermath / cost
+- Fatigue, minor injuries linger, trust strain from Eden's vanishing.
 
-## Must-show facts
-- On-page: sort 3 Registry files after Arc 1 aftermath.
-- Turn/cost: dead/missing/vanished-clerk files share pattern; Perrin's survival confirmed in records; council-watch note blocks force -> pattern named.
-- Outcome/payoff: 3 cases opened; hook to same initials in two files.
+## Disclosure level
+- Public: closure paperwork. Secret: Corvine mounted scout use (no witness).
 
-## Must-not-show
-- No secret identity leak (Eden=Thirteenth/Argentine public confirmation/Void/gear-name linkage).
-- No Veil confirmed publicly; no Veil inside guarded school grounds.
-- No unsupported name/location/rule; no vault-system mystery/lantern plot.
+## Progression log (battle/character)
+- Eden 2->3 (mounted scout control with Corvine, secret); gain: faster route scan; cost: mana drain + secrecy pressure.
 
-## Writer Handoff
-- Beats: setup -> pressure -> turn -> consequence -> hook.
-- Keep chronology and continuity with Arc 1 end state.
+## World Slice (1/chapter, 70/30, Known->New)
+- Domain: aftermath administration / city records office
+- Delivery (action/object/procedure): paperwork filing, seal checklist, dispatch slip
+- Known->New: Known: closure procedure. New: inheritance docket appears in routine records flow.

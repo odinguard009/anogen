@@ -1,72 +1,72 @@
 # World Lock (Aevum v4 rebuild)
 Kind: RULE | Owns: world lock rules | Not here: story prose
 Code: RUL-001
-Kind: RULE | Single world-rule source. Conflicts: this file wins for locks.
+Single world-rule source. Conflicts: this file wins for locks.
 
 ## 1) Structure
-- Arc 0-20 (21 arc), max 1000 chapter, chapter count mengikuti arc (tidak fixed per arc).
-- Final boss Arc 19: Ulmereth/Hollow Sovereign. Melsche bukan villain.
-- War/war-scene ada di Arc 0-4.
-- Bab-bab lama pra-reset diarsipkan. Rebuild mulai ulang dari Arc 0.
+- Arc 0-20 (21 arcs total), max 1000 chapters; chapter count follows the arc (not fixed per arc).
+- Final boss Arc 19: Ulmereth/Hollow Sovereign. Melsche is not a villain (Melsche bukan villain).
+- War/war-scenes exist in Arc 0-4.
+- Old pre-reset chapters are archived. Rebuild starts again from Arc 0.
 
 ## 2) Aevum Power System
-- Pakai Aevum (TRM/SYS): Aevaseed, mana, aura, Unbind (2 kata), Overbloom (3 kata).
-- Tenet dihapus sebagai istilah; gunakan Trait/manifestasi Aevaseed.
-- Tier publik: Common, Rare, Special, Relic, Legendary, Epic, Mythic, Divine.
-- Semua armor full-body berplate (termasuk cloak/hood/robe), apply 1 beat, proteksi ash-blight.
-- Spirit tetap: 1 orang 1 spirit, base + max 2 mode.
+- Use Aevum (TRM/SYS): Aevaseed, mana, aura, Unbind (2 words), Overbloom (3 words).
+- "Tenet" is removed as a term; use Trait/Aevaseed manifestation.
+- Public tiers: Common, Rare, Special, Relic, Legendary, Epic, Mythic, Divine.
+- All armor is full-body plate (including cloak/hood/robe), 1-beat apply, ash-blight protection.
+- Spirit remains: 1 person 1 spirit, base + max 2 modes.
 
 ## 2b) Tech Lock (Elysmar = 1980 + mana engineering)
-- Teknologi setara Bumi 1980 + mana engineering: ada mobil, bus, truk, tram, kereta veinline, pesawat/mana-aircraft terbatas, kapal, telepon, radio, televisi, mesin tik, elevator, beton/baja, lampu mana, senjata api terbatas.
-- Tidak ada microchip, komputer digital modern, internet/HP/smartphone, satelit, roket antariksa, nuklir, atau space travel.
-- Mana field mengganggu serbuk mesiu/sirkuit halus; senjata api/meriam tidak mengakhiri perang karena aura/wards/Pale/Choir.
+- Technology equivalent to Earth 1980 + mana engineering: cars, buses, trucks, trams, veinline trains, limited planes/mana-aircraft, ships, telephones, radio, television, typewriters, elevators, concrete/steel, mana lamps, limited firearms.
+- No microchip, no modern digital computer, no internet/mobile/smartphone, no satellite, no space rocket, no nuclear weapons, no space travel.
+- Mana fields disturb gunpowder/fine circuits; firearms/cannons do not end wars because of aura/wards/Pale/Choir.
 
 ## 2c) Storage / Vault Lock
-- Vacuss Door (Eden's Void Door) = kekuatan eksklusif Eden. Bukan Vault Card.
-- Sepiroth Gate (Eden's Heaven Vault Ark Gate) = kekuatan eksklusif Eden. Bukan Vault Card.
-- Exa, Inead, Corvine, Umra tersimpan di storage eksklusif Eden (Vacuss Door/Sepiroth Gate sesuai fiturnya).
-- Inead via Sepiroth Vault. Sepiroth Vault = vault khusus eksklusif Sepiroth, berada di dalam Ark Heaven Vault.
-- Stillwater = dimensi spirit. Jiwa spirit yang sudah dikontrak manusia bisa pulang ke Stillwater, tapi tubuh mekanik spirit tetap harus tersimpan di Heaven Vault.
-- Vault Card digunakan untuk akses Heaven Vault. Kategori Vault Card: Item Vault Card, Weapon Vault Card, Armor Vault Card, Spirit Vault Card, dll (sesuai jenis isi/akses).
-- Spirit Vault Card: memanggil jiwa spirit dari Stillwater + tubuh mekanik spirit dari Heaven Vault secara bersamaan.
-- Item/Weapon/Armor/Spirit tidak disimpan sembarangan di luar sistem storage yang sah (Vault Card/Heaven Vault atau storage eksklusif Eden yang tercatat).
+- Vacuss Door (Eden's Void Door) = Eden-exclusive power. Not a Vault Card.
+- Sepiroth Gate (Eden's Heaven Vault Ark Gate) = Eden-exclusive power. Not a Vault Card.
+- Exa, Inead, Corvine, Umra are stored in Eden-exclusive storage (Vacuss Door/Sepiroth Gate per function).
+- Inead via Sepiroth Vault. Sepiroth Vault = Sepiroth-exclusive vault inside Ark Heaven Vault.
+- Stillwater = spirit dimension. A spirit soul already contracted to a human may return to Stillwater, but the spirit's mechanical body must remain stored in Heaven Vault.
+- Vault Card is used for Heaven Vault access. Vault Card categories: Item Vault Card, Weapon Vault Card, Armor Vault Card, Spirit Vault Card, etc. (by content/access type).
+- Spirit Vault Card: summons the spirit soul from Stillwater + the spirit's mechanical body from Heaven Vault at the same time.
+- Item/Weapon/Armor/Spirit must not be stored outside the valid storage system (Vault Card/Heaven Vault or recorded Eden-exclusive storage).
 
 ## 3) Eden
-- 3 Aevaseed: Noctyrr (B, Melsche legacy), Arkheva (C, Sepiroth), Corvalis (W, Eden).
-- [Exa] Divine relic: Wing Guard block/hold only; tidak bisa bergerak bebas saat wing keluar; fold ke lance untuk bergerak.
-- [Inead] Divine relic Sepiroth conduit: copy item ada di Heaven Vault + manifest 1 copy + 1 efek; tidak copy makhluk hidup/jiwa; copy sementara.
-- Vault Card hanya manusia ber-Aiwa-spark; Veil/Hushborn gagal -> ash-frost.
-- Noctyrr radius mulai 1 km, bisa bertambah per arc (cap 30 km), butuh shadow; clean light ganggu.
+- 3 Aevaseeds: Noctyrr (B, Melsche legacy), Arkheva (C, Sepiroth), Corvalis (W, Eden).
+- [Exa] Divine relic: Wing Guard block/hold only; cannot move freely while wings are out; fold to lance to move.
+- [Inead] Divine relic Sepiroth conduit: copy an item that exists in Heaven Vault + manifest 1 copy + 1 effect; cannot copy living beings/souls; copy is temporary.
+- Vault Card only for humans with Aiwa-spark; Veil/Hushborn fail -> ash-frost.
+- Noctyrr radius starts at 1 km, can grow per arc (cap 30 km), needs shadow; clean light disrupts.
 
 ## 4) Battle/Chapter Rules
-- Chapter min 2500 kata, max 4000 (no padding).
-- Battle scene min 400 kata, tanpa max.
-- 1 chapter boleh multi-battle.
-- Setiap card wajib: plot, battle plan, ability activation, romance progress, comedy beat, horror/mystery beat, heart-touching moment, aftermath/cost, disclosure level, progression log (battle/karakter).
-- Worldbuilding per chapter: 1 World Slice wajib (domain, slice, delivery, Known->New). 70/30 aksi vs detail dunia. Rotasi domain; jangan ulang fakta yang sudah terbayar. Staged reveal (tunjukkan dulu, jelaskan belakangan).
-- Clarity: tiap battle punya momen A aktif, efek X, limit Y, musuh balas Z.
-- Victory valid: kill/retreat/rescue/secure evidence/delay/seal.
-- Progression log wajib: setiap adegan battle mencatat level/state kekuatan karakter yang terlibat (sebelum->sesudah), gain/peningkatan, dan cost/limit. Tidak ada battle yang nihil progres.
+- Chapter min 2500 words, max 4000 (no padding).
+- Battle scene min 400 words, no max.
+- 1 chapter may contain multiple battles.
+- Every card must include: plot, battle plan, ability activation, romance progress, comedy beat, horror/mystery beat, heart-touching moment, aftermath/cost, disclosure level, progression log (battle/character).
+- Worldbuilding per chapter: 1 required World Slice (domain, slice, delivery, Known->New). 70/30 action vs world detail. Rotate domains; do not repeat already-paid facts. Staged reveal (show first, explain later).
+- Clarity: each battle has active A moment, effect X, limit Y, enemy counters Z.
+- Valid victory: kill/retreat/rescue/secure evidence/delay/seal.
+- Progression log required: every battle scene records power level/state of involved characters (before->after), gain/improvement, and cost/limit. No battle with zero progress.
 
 ## 5) Story Rules
-- Close 3rd past, satu POV per adegan.
+- Close 3rd past, one POV per scene.
 - No harem, no explicit, consent clear.
-- Romance semua pair utama punya progress card.
-- Comedy/horror/character development wajib seimbang (bukan battle-only).
-- Heart-touching moment wajib per arc.
+- All main pairs have romance progress card.
+- Comedy/horror/character development must stay balanced (not battle-only).
+- Heart-touching moment required per arc.
 
 ## 6) Safety/Canon Locks
-- Veil non-public; no Veil inside guarded school grounds (kecuali nanti didefinisikan ulang eksplisit).
-- Jangan expose rahasia Thirteenth/identitas lebih awal dari reveal ladder.
-- Melsche bukan villain.
-- Register ID wajib untuk input/plan/canon baru (CR).
+- Veil non-public; no Veil inside guarded school grounds (unless explicitly redefined later).
+- Do not expose Thirteenth/identity secrets earlier than reveal ladder.
+- Melsche is not a villain (Melsche bukan villain).
+- Register ID required for new input/plan/canon (CR).
 
 ## 7) Migration
-- Eksekusi MIG-001..010 (lihat aevum-plan/story-arc-overhaul-v4-execution-prep.md) sebelum drafting.
-- Detail lengkap: process/records/aevum-plan/*.
+- Execute MIG-001..010 (see aevum-plan/story-arc-overhaul-v4-execution-prep.md) before drafting.
+- Full details: process/records/aevum-plan/*.
 
 ## 24. Canon Status Register
-- Sumber status canon: `process/records/canon-register.jsonl` (append-only CR) + `process/records/canon-register.md` (ringkasan).
-- Setiap input/record baru wajib punya CR (`tools/register_input.py`).
-- Jika ada konflik status, catatan CR terbaru yang `active` + file canon/bible/rules aktif menang; record arsip tidak boleh menimpa canon aktif.
-- CR yang sudah tidak berlaku harus ditandai superseded oleh CR baru (jangan hapus riwayat).
+- Canon status source: `process/records/canon-register.jsonl` (append-only CR) + `process/records/canon-register.md` (summary).
+- Every new input/record must have a CR (`tools/register_input.py`).
+- If status conflicts, the latest active CR note + active canon/bible/rules files win; archive records must not override active canon.
+- A CR that is no longer valid must be marked superseded by a new CR (do not delete history).

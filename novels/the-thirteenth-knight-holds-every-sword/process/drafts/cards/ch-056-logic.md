@@ -1,62 +1,46 @@
-# Logic Card: A2-56 (ch-056)
-> Planner hands this card to the Writer. Chapter = 56 (Arc 2).
+# CH-056 Hooves in Shadow
+Kind: CARD | Arc: 2 | Chapter: 56
 
 ## Meta
-- chapter: 56
-- arc: 2
-- arc_id: A2-56
-- date: Thu 11 Feb PR 113
-- pov: lysette
-- type: political
-- htype: threat
+- TL: Sun 27 Dec PR 112, night
+- POV: Eden
+- Arc: 2 (The Inheritance Docket)
+- Continuity: follows CH-055 (no hard cut)
 
-## Plot (Reader Visible)
-- Goal: Draft Missing Custody rule
-- Conflict: Committee vs Crown Police over signer; quiet-process pressure
-- Stakes: committee vs Crown Police signer; Ysolde/Committee pressure for quiet process -> two-signer draft. Cost/consequence must be visible (rule draft exists).
-- Outcome: First draft with two signers
-- Hook: Signature not hers
+## Plot
+- Eden runs a 13th Vigil mission on Corvine through back routes to track a remnant courier; uses mounted mobility and lance restraint, no lethal public trace.
 
-## Arc / Continuity
-- Arc question: Who owns a stolen name, a missing owner's tools, and a dead knight's oath when the living proof is gone?
-- Thread: A (Missing Custody/rule).
-- Carry-in / payoff: Missing Custody plant
+## Battle plan
+- B1 (>=400) mounted skirmish: Eden+Corvine vs remnant courier pair. A: intercept and capture evidence. X: courier splits route. Y: keep secret/no civilian harm. Z: smoke bomb + mana-lamp blackout.
 
-## Power Progress
-- Lysette gains rulecraft leverage
+## Ability activation (Eden/others)
+- Eden: Corvine mounted mobility/strike (new routine use), Exa lance control (non-lethal), shadow pathing; no Inead/Vault reveal.
 
-## Battle / Matchup
-- none
+## Romance progress (all active pairs)
+- ROM-001 Eden/Lysette: 3->3 Lysette waits up; Eden returns with half-answer.
+- ROM-002 Rowan/Clara: 3->3 Clara treats Rowan's scraped knuckles.
+- ROM-003 Felix/Seraphine (off-page seed): 1->1 Felix thinks of off-page letter/news.
+- ROM-004 Valerius/Ishani (dormant): dormant; no scene.
 
-## Romance / Relationship Beat
-- none
+## Comedy beat
+- Corvine stops to stare at a street vendor cart like a warhorse judging soup.
 
-## Family / Argentine Presence
-- none
+## Horror / mystery beat
+- Courier's borrowed-voice charm whispers a dead name before breaking.
 
-## Scene Block
-- location: Registry/committee office (civic)
-- time_of_day: set in draft (consistent with date Thu 11 Feb)
-- grounds_status: off guarded school grounds
-- on_page_must_show: draft Missing Custody rule (concrete evidence/rule consequence) + visible cost.
-- on_page_must_not: identity leak; public Veil confirmation; vault-system mystery/lantern plot; off-grounds/grounds contradiction.
+## Heart-touching moment
+- Eden chooses capture over speed so a bystander is not hit.
 
-## Canon Guards
-- No lantern plot. No vault-system mystery. Veil non-public.
-- Eden=Thirteenth reader-known only; characters do not know.
-- No Veil inside guarded school grounds.
-- Reveal guard: eden_thirteenth.
+## Aftermath / cost
+- Mana/aura drain, Corvine strain, courier escapes one rider but evidence bag recovered.
 
-## Must-show facts
-- On-page: draft Missing Custody rule.
-- Turn/cost: committee vs Crown Police signer; Ysolde/Committee pressure for quiet process -> two-signer draft.
-- Outcome/payoff: rule draft exists; hook to signature not hers.
+## Disclosure level
+- Secret mission fully hidden; public sees only broken lamp and rumor.
 
-## Must-not-show
-- No secret identity leak (Eden=Thirteenth/Argentine public confirmation/Void/gear-name linkage).
-- No Veil confirmed publicly; no Veil inside guarded school grounds.
-- No unsupported name/location/rule; no vault-system mystery/lantern plot.
+## Progression log (battle/character)
+- Eden 3->4 (mounted intercept timing); gain: evidence route; cost: fatigue/secrecy.
 
-## Writer Handoff
-- Beats: setup -> pressure -> turn -> consequence -> hook.
-- Keep chronology and continuity with Arc 1 end state.
+## World Slice (1/chapter, 70/30, Known->New)
+- Domain: covert transit / night streets
+- Delivery (action/object/procedure): mounted route, lamp blackout procedure, evidence pouch
+- Known->New: Known: back routes. New: mounted covert patrol rhythm in Norhaven night grid.

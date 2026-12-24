@@ -45,7 +45,7 @@ Canon: Aevum v4 (world-lock.md, systems.md, characters.md)
 - POV: Lysette.
 - Plot: Investigasi Norhaven: exchange duty sheet + Registry staff card trail. Jejak ke Corby/drop route.
 - Battle: B1 kejar-tangkap runner/contact (off-grounds, >=400).
-- Solo beat: Felix solo action (main-cast): membaca ambush dan menjatuhkan/men-disable runner dengan keputusan sendiri.
+- Solo beat: Felix solo action (main-cast): membaca ambush dan menjatuhkan/men-disable runner with keputusan sendiri.
 - Comedy: salah pintu/identitas.
 - Horror: saksi sulit ingat wajah.
 - Heart: Lysette/Eden saling baca risiko tanpa pujian.
@@ -54,7 +54,7 @@ Canon: Aevum v4 (world-lock.md, systems.md, characters.md)
 ## CH-004 - Corby's Route
 - TL: Kamis 5 Nov PR 112.
 - POV: Eden.
-- Plot: Lindungi saksi, kejar Corby route; Ember network bentrok dengan patrol.
+- Plot: Lindungi saksi, kejar Corby route; Ember network bentrok with patrol.
 - Battle: B1 skirmish lindungi saksi. B2 WAR-001 S (Norhaven street break: gang Ember vs patrol kota + evakuasi warga) off-grounds.
 - Solo beat: Rowan solo hold-line [Sunward] melindungi warga/saksi.
 - Comedy: Piers salah tangkap (non-main-cast).
@@ -69,7 +69,7 @@ Canon: Aevum v4 (world-lock.md, systems.md, characters.md)
 - Battle: none.
 - Comedy: Tomas "Evidence C".
 - Horror: bau besi dingin, metal bereaksi salah.
-- Heart: Lysette menahan kepanikan tim dengan prosedur.
+- Heart: Lysette menahan kepanikan tim with prosedur.
 - Cost: info ditahan, frustrasi.
 
 ## CH-006 - The Wrong Face
@@ -138,10 +138,10 @@ Canon: Aevum v4 (world-lock.md, systems.md, characters.md)
 - Full-team battle: CH-008.
 
 ## Global Guards
-- World Slice wajib per chapter: 1 slice dunia baru yang ditunjukkan lewat aksi/objek/prosedur (bukan kuliah lore). Catat Domain, Slice, Delivery, Known->New.
+- World Slice wajib per chapter: 1 slice dunia baru yang dishow lewat action/object/prosedur (bukan kuliah lore). Catat Domain, Slice, Delivery, Known->New.
 - Rotasi domain: tempat/fisik, prosedur/sosial, teknologi 1980+mana, ekonomi/logistik, institusi/hukum, mistis/ancaman, budaya sehari-hari. Jangan 2 chapter beruntun memakai domain yang sama kecuali ada alasan plot.
 - Rule 70/30: 70% aksi/konflik/karakter, 30% detail dunia menempel pada adegan.
-- Staged reveal: tunjukkan dulu, jelaskan belakangan (Corvine sebelum Arc 2; penjelasan spirit beast Arc 2; Vault/Stillwater bertahap).
+- Staged reveal: show dulu, jelaskan belakangan (Corvine sebelum Arc 2; penjelasan spirit beast Arc 2; Vault/Stillwater bertahap).
 - Progression log wajib per battle: catat level/state karakter sebelum->sesudah, gain, cost/limit (semua karakter yang bertarung).
 - Semua battle off-grounds (Norhaven/lower districts). Hallowcrest = aman.
 - War-scale terdaftar: WAR-001 S (Arc 0). WAR-002..011 lihat war registry.
@@ -183,7 +183,7 @@ Hooded stranger (Eden) membunuh makhluk penyamar di Tallow Row dan mengambil exc
 - Makhluk menyamar gadis; senyum delay; wajah robek; suara banyak; abu abu.
 
 ## Heart-Touching Moment
-- Lysette mengembalikan saputangan ibu Eden dengan hati-hati.
+- Lysette mengembalikan saputangan ibu Eden with hati-hati.
 
 ## Aftermath / Cost
 - Corby lolos dan trauma. Eden membawa duty sheet + Registry staff card diam-diam. Invisibility Eden di sekolah mulai retak.
@@ -211,7 +211,7 @@ Hooded stranger (Eden) membunuh makhluk penyamar di Tallow Row dan mengambil exc
 Lysette menyeret Eden ke Aevum Doctrine and Field Law. Squad Nine terbentuk jelas. Laporan insiden Tallow Row/orang exchange hilang masuk jalur disiplin/patrol.
 
 ## Battle Plan
-- B1 (yard): spar latihan Squad Nine, non-lethal. Tujuan: establish peran tim dan kontrol Eden.
+- B1 (yard): spar latihan Squad Nine, non-lethal. Purpose: establish peran tim dan kontrol Eden.
 
 ## Ability Activation
 - Eden: hanya skill dasar lance/footwork, menahan diri.
@@ -298,7 +298,7 @@ Squad Nine menyelidiki exchange duty sheet + Registry staff card trail. Jejak me
 - POV: Eden
 
 ## Plot
-Squad Nine melindungi saksi dan mengejar route Corby. Ember gang bentrok dengan patrol kota.
+Squad Nine melindungi saksi dan mengejar route Corby. Ember gang bentrok with patrol kota.
 
 ## Battle Plan
 - B1: skirmish lindungi saksi (>=400).
@@ -362,17 +362,17 @@ Bukti diuji: ash-frost indicator muncul pada benda terkait (unknown). Ditemukan 
 - Bau besi dingin; metal bereaksi salah; ash-frost hanya indikator.
 
 ## Heart-Touching Moment
-- Lysette menahan kepanikan tim dengan prosedur.
+- Lysette menahan kepanikan tim with prosedur.
 
 ## Aftermath / Cost
 - Info ditahan; tim frustrasi.
 
 ## Disclosure Level
-- Internal/terbatas. Jangan sebut Veil.
+- Internal/terbatas. Do not mention Veil.
 
 ## World Slice
 - Domain: Teknologi 1980+mana / prosedur bukti
-- Slice: prosedur pemeriksaan bukti dengan alat/teknik era 1980+mana; ash-frost indicator sebagai pembacaan risiko.
+- Slice: prosedur pemeriksaan bukti with alat/teknik era 1980+mana; ash-frost indicator sebagai pembacaan risiko.
 - Delivery: ruang bukti, label Evidence C, hasil uji.
 - Known->New: Known mana lamp/basic tech. New: protokol bukti/indikator ash-frost.
 - Rule 70/30: tension investigasi; world lewat prosedur.
@@ -474,7 +474,7 @@ Debrief. Saksi/korban tidak ingat wajah. Lysette menyusun patroli North Lantern.
 - POV: Eden
 
 ## Plot
-Patroli North Lantern: umpan suara minta tolong memancing tim. Duel dengan penyamar dan chaos gang/patrol/warga.
+Patroli North Lantern: umpan suara minta tolong memancing tim. Duel with penyamar dan chaos gang/patrol/warga.
 
 ## Battle Plan
 - B1: duel Eden vs penyamar (off-grounds).
@@ -583,7 +583,7 @@ Corby ditangkap; human knot (drop/route) ditutup. Kasus resmi jadi gang ring. Ed
 - Corby: pelanggan "tidak berkedip benar"; tidak ingat wajah. Slip Sera Iven (North Lantern).
 
 ## Heart-Touching Moment
-- Eden memilih tetap dengan Squad Nine.
+- Eden memilih tetap with Squad Nine.
 
 ## Aftermath / Cost
 - Kasus manusia tertutup; ancaman besar lolos. Eden menyimpan rahasia.

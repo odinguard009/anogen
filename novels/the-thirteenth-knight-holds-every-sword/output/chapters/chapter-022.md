@@ -18,7 +18,9 @@ Rowan nodded. He liked plans. Plans meant he knew where to put his body when thi
 
 "Yes, medic," Rowan said. Clara gave him a small look. He looked away first, because looking at Clara too long made his brain forget what words were.
 
-Felix and Mira took the left side. Eden and Lysette went right. Rowan, Clara, Piers, and Tomas moved toward the front where the control wheel sat. The wheel was taller than Piers. Piers stared up at it. "I could turn that."
+Felix and Mira took the left side. Eden and Lysette went right. Rowan, Clara, Piers, and Tomas moved toward the front where the control wheel sat. The wheel was taller than Piers.
+
+Felix touched the folded note from Seraphine in his coat pocket, then kept his eyes on the room. Piers stared up at it. "I could turn that."
 
 "No," Tomas said. "I have spirit." "You have arms like noodles."
 

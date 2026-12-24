@@ -6,7 +6,7 @@ Eden Wren left Hallowcrest after evening roll call through the service stair beh
 
 Tonight he did not let it. Tomorrow had teeth, and he would not face it alone.
 
-He crossed the back garden, climbed the wall where the ivy made a ladder, and dropped into the service lane with his coat pulled close. A tram bell rang somewhere beyond the hill. A radio in a downstairs room murmured weather and road closures. Normal sounds. Useful cover.
+He crossed the back garden, climbed the wall where the ivy made a ladder, and dropped into the service lane with his coat pulled close. Trams clanged somewhere beyond the hill. A radio in a downstairs room murmured weather and road closures. Normal sounds. Useful cover.
 
 He did not go toward North Lantern as Eden Wren.
 

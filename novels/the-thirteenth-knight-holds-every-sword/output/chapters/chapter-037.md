@@ -1,6 +1,6 @@
 # Chapter 37: Split Routes
 
-Lysette Hollen hated split routes. She hated them because maps made them look clean: two lines, two teams, simple. After the service route mess, every little bit of help mattered, and that made the choice harder.
+Lysette Hollen hated split routes. She hated them because maps made them look clean: two lines, two teams, simple. After the service route mess, every little bit of help mattered, and no speech could make the choice easier.
 
 Real streets were not lines. They were corners, crowds, bad lights, and people who panicked at the wrong time. The committee room was full of bad options.
 

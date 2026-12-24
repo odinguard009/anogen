@@ -138,7 +138,7 @@ Eden said nothing. "You know the name." Eden looked at the dark yard.
 
 "Yes." Felix waited. "She's not the enemy," Eden said.
 
-Felix absorbed that. "She?" "Vespera Corvine," Eden said, "a friend."
+Felix absorbed that. "She?" "Vespera," Eden said, "a friend."
 
 Friend. Felix looked at him. "Your friend builds signal boxes under my school?"
 
@@ -190,13 +190,13 @@ Materials. Mira's pen snapped, but Lysette's face didn't move.
 
 "People," Lysette said. The man smiled and said, "Of course."
 
-Vespera Corvine sat beside him, young and pale.
+Vespera sat beside him, young and pale.
 
 Her eyes were sharp as she looked at Eden, and Eden's face changed by just a fraction. Mira saw it, and Vespera said, "I did not authorize the relay."
 
 The man with the ring said, "Cousin." Vespera didn't look at him. "I did not."
 
-Lysette placed the tag, V. Corvine, and Vespera looked.
+Lysette placed the tag, and Vespera looked.
 
 "That's not mine." The man said, "A forgery." Felix, in the back, said, "Tuned to your family frequency."
 
@@ -234,13 +234,13 @@ Vespera nodded, and Eden said nothing, but he stayed.
 
 The chain had a new link. Real, if not clean.
 
-Vespera brought maps, old ones with Corvine estate lines.
+Vespera brought maps, older ones with Corvine estate lines.
 
 Gate sites and the circle mark. "These were ward points," she said. "Old and broken. My family forgot them."
 
 "Someone didn't," Lysette said. Vespera nodded. "Varin. He was always quiet and always reading."
 
-Eden said, "Where?" Vespera looked at him and answered, "West chapel. Old vault."
+Eden said, "Where?" Vespera looked at him and answered, "The west chapel. An old vault."
 
 Mira wrote as Lysette stood. "Tonight?"
 
@@ -252,7 +252,7 @@ Eden said, "Yes," and Felix looked at him. "That's a lot from you."
 
 Eden shrugged, and Mira watched them. Boys.
 
-She went back to the map, to the west chapel and the old vault. The circle mark and the gate, and a plan formed.
+She went back to the map, to the west chapel and that old vault. The circle mark and the gate, and a plan formed.
 
 A plan, if not a clean one. Rowan sharpened his practice blade.
 
@@ -270,7 +270,7 @@ Tomorrow there would be one day, then the vault, and Mira circled it as the last
 
 She hoped as she drew a small frog by the circle for the kid, for the names, and for luck. The day passed slow.
 
-Vespera's confirmation came at dusk in a note: *West vault. He was there, but he left this morning, and the room is still active.*
+Vespera's confirmation came at dusk in a note: *The west vault. He was there, but he left this morning, and the room is still active.*
 
 The room was active, and Lysette stood. "Now."
 

@@ -11,10 +11,10 @@ Kind: CARD | Arc: 2 | Chapter: 88
 - WAR-003 S aftermath day: survivors are counted, names verified, and inheritance-docket thieves try to exploit chaos.
 
 ## Battle plan
-- B1 (>=400) records-escort skirmish: Lysette+Mira+Eden+Clara+Rowan vs looters. A: protect survivor/name rolls. X: fire spread. Y: no record loss. Z: smoke-filled hall.
+- B1 (>=400) records-escort skirmish: Lysette+Mira+Clara+Rowan vs looters. A: protect survivor/name rolls. X: fire spread. Y: no record loss. Z: smoke-filled hall.
 
 ## Ability activation (Eden/others)
-- Lysette: pistol/command. Eden: close-quarters disarm. Mira: route/read. Clara: smoke triage and defensive knife/pistol guard for wounded. Rowan: shield carry to move survivors through falling debris.
+- Lysette: pistol/command. Mira: route/read. Clara: smoke triage and defensive knife/pistol guard for wounded. Rowan: shield carry to move survivors through falling debris. Felix: relay warning from outside (brief).
 
 ## Romance progress (all active pairs)
 - ROM-001 Eden/Lysette: 4->5 Lysette sees Eden protect names, not glory.
@@ -38,7 +38,7 @@ Kind: CARD | Arc: 2 | Chapter: 88
 - Public aftermath.
 
 ## Progression log (battle/character)
-- Lysette 8->9 (crisis command); gain: rolls saved; cost: smoke injury.
+- Lysette 10->11 (crisis command); gain: rolls saved; cost: smoke injury. Rowan 5->6 (debris carry); cost: back strain. Clara 4->5 (smoke triage defense); cost: burns.
 
 ## World Slice (1/chapter, 70/30, Known->New)
 - Domain: emergency records protection

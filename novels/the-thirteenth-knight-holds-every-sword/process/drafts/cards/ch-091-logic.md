@@ -8,13 +8,13 @@ Kind: CARD | Arc: 2 | Chapter: 91
 - Continuity: follows CH-090 (no hard cut)
 
 ## Plot
-- Inheritance docket hearing resumes under emergency law; Lysette uses war evidence to block a false claim.
+- Inheritance docket hearing resumes under emergency law; Lysette uses war evidence to block a false claim while Valerius enforces procedure and resists faction pressure.
 
 ## Battle plan
 - none (legal battle).
 
 ## Ability activation (Eden/others)
-- Lysette: procedural combat (rules/evidence); Eden: restraint.
+- Lysette: procedural combat (rules/evidence). Valerius: lawful ruling/authority. Eden: restraint and witness discipline.
 
 ## Romance progress (all active pairs)
 - ROM-001 Eden/Lysette: 5->5 trust holds; shared burden.
@@ -38,7 +38,7 @@ Kind: CARD | Arc: 2 | Chapter: 91
 - Public legal outcome partial; no heir reveal.
 
 ## Progression log (battle/character)
-- Lysette 9->10 (legal counterstrike); gain: false claim blocked; cost: marked by enemies.
+- Lysette 9->10 (legal counterstrike); gain: false claim blocked; cost: marked by enemies. Valerius 7->8 (lawful resilience); gain: emergency order held; cost: political isolation.
 
 ## World Slice (1/chapter, 70/30, Known->New)
 - Domain: emergency legal procedure

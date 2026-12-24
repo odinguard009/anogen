@@ -11,10 +11,10 @@ Kind: CARD | Arc: 2 | Chapter: 63
 - Household warmth beat: Greta Vos sends food/support through discreet channel; Eden feels family care while still hiding. A small remnant probe tests school perimeter.
 
 ## Battle plan
-- B1 (>=400) perimeter skirmish: Eden (+Corvine brief) vs remnant probe. A: repel quietly. X: probe feints. Y: protect dorms. Z: icy wall and narrow stairs.
+- B1 (>=400) perimeter skirmish: Rowan + Clara vs remnant probe. A: repel quietly. X: probe feints. Y: protect dorms. Z: icy wall and narrow stairs.
 
 ## Ability activation (Eden/others)
-- Eden: aura/mana sensing + Exa lance thrusts (precise), Corvine short shadow assist then withdraw; no wings.
+- Rowan: shield brace/spear control on icy stairs. Clara: sidearm/knife defense and triage. Eden: off-field aura/mana sensing only (no combat engagement), relays warning.
 
 ## Romance progress (all active pairs)
 - ROM-001 Eden/Lysette: 3->4 Lysette notices Eden softened by home food.
@@ -38,7 +38,7 @@ Kind: CARD | Arc: 2 | Chapter: 63
 - Secret: Corvine assist and Exa use. Public: 'stray intruder' rumor.
 
 ## Progression log (battle/character)
-- Eden 7->7 (perimeter defense); gain: pattern confirmed; cost: pattern exposed.
+- Rowan 4->5 (icy perimeter hold); gain: dorm protected; cost: shoulder bruise. Clara 3->4 (combat triage); gain: fast response; cost: shaken nerves. Eden 7->7 (sensing relay); cost: pattern exposed.
 
 ## World Slice (1/chapter, 70/30, Known->New)
 - Domain: dorm perimeter security

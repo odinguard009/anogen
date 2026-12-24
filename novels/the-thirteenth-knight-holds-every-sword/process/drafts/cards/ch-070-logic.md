@@ -11,10 +11,10 @@ Kind: CARD | Arc: 2 | Chapter: 70
 - Inheritance docket escalates: names and seals link Wren records to noble lines. Lysette blocks a public inquiry from exposing Eden.
 
 ## Battle plan
-- B1 (>=400) archive scuffle when intruders steal files: Lysette+Eden+Tomas vs thieves. A: protect docket. X: fire risk. Y: protect records. Z: archive aisles.
+- B1 (>=400) archive scuffle when intruders steal files: Lysette+Mira+Tomas vs thieves. A: protect docket. X: fire risk. Y: protect records. Z: archive aisles.
 
 ## Ability activation (Eden/others)
-- Eden: shadow/Vacuss short step (secret), unarmed disarm; Lysette: pistol discipline.
+- Lysette: pistol discipline/command. Mira: route reading and evidence grab. Tomas: runner/blocker in aisle, diversion. Eden: arrives after, not in fight.
 
 ## Romance progress (all active pairs)
 - ROM-001 Eden/Lysette: 4->4 Lysette shields Eden's name; Eden grateful.
@@ -38,7 +38,7 @@ Kind: CARD | Arc: 2 | Chapter: 70
 - Public: theft attempt. Secret: Vacuss step unseen.
 
 ## Progression log (battle/character)
-- Lysette 6->7 (protective counter-politics); gain: dossier saved; cost: suspicion.
+- Lysette 6->7 (protective counter-politics); gain: dossier saved; cost: suspicion. Mira 4->5 (evidence grab under fire); cost: smoke cough. Tomas 3->4 (aisle block); cost: sprained wrist.
 
 ## World Slice (1/chapter, 70/30, Known->New)
 - Domain: archive records

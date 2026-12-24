@@ -8,13 +8,13 @@ Kind: CARD | Arc: 2 | Chapter: 80
 - Continuity: follows CH-079 (no hard cut)
 
 ## Plot
-- City lockdown fully closes (WAR-003 window opens). Squad receives legal roles; Eden secretly positions Corvine and 13th Vigil assets.
+- City lockdown fully closes (WAR-003 window opens). Lysette and Valerius coordinate legal roles; squad receives assignments. Eden secretly positions Corvine and 13th Vigil assets.
 
 ## Battle plan
 - small skirmishes (setup), no full war yet.
 
 ## Ability activation (Eden/others)
-- Eden: Corvine pre-positioning + shadow scouting; Lysette: command assignments.
+- Eden: Corvine pre-positioning + shadow scouting (secret). Lysette: command assignments. Valerius: council authority, route law, and friction with improvised plans.
 
 ## Romance progress (all active pairs)
 - ROM-001 Eden/Lysette: 4->5 Lysette/Eden share one practical truth and plan.
@@ -38,7 +38,7 @@ Kind: CARD | Arc: 2 | Chapter: 80
 - Public lockdown. Secret Vigil positioning.
 
 ## Progression log (battle/character)
-- Squad cohesion +1; cost: options reduced.
+- Squad cohesion +1; cost: options reduced. Valerius 6->7 (command burden); gain: legal order; cost: trust strain.
 
 ## World Slice (1/chapter, 70/30, Known->New)
 - Domain: city lockdown command

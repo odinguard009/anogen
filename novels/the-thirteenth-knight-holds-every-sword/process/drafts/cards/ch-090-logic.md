@@ -11,10 +11,10 @@ Kind: CARD | Arc: 2 | Chapter: 90
 - The city counts costs after WAR-003 S. Clara and Rowan run triage while Eden hunts one last saboteur cell.
 
 ## Battle plan
-- B1 (>=400) final cleanup skirmish: Eden+Rowan vs saboteur remnants while Clara defends triage point. A: capture saboteur lead / protect wounded. X: collapsing tunnel. Y: no more civilian loss. Z: unstable debris.
+- B1 (>=400) final cleanup skirmish: Rowan leads capture team while Clara defends triage point vs saboteur remnants. A: capture saboteur lead / protect wounded. X: collapsing tunnel. Y: no more civilian loss. Z: unstable debris.
 
 ## Ability activation (Eden/others)
-- Eden: shadow movement + lance leverage. Rowan: shield brace/hold. Clara: triage command + close defensive shot/knife block at triage point.
+- Rowan: shield brace/hold and lead capture. Clara: triage command + close defensive shot/knife block at triage point. Piers/Tomas: support cordon. Eden: not present (on separate sweep).
 
 ## Romance progress (all active pairs)
 - ROM-001 Eden/Lysette: 4->5 Eden returns to Lysette instead of vanishing.
@@ -38,7 +38,7 @@ Kind: CARD | Arc: 2 | Chapter: 90
 - Public cleanup; secret identities intact.
 
 ## Progression log (battle/character)
-- Rowan 4->5 (collapse hold); gain: lead captured; cost: shoulder injury.
+- Rowan 6->7 (collapse hold/lead capture); gain: lead captured; cost: shoulder injury. Clara 5->6 (triage defense); gain: wounded protected; cost: exhaustion.
 
 ## World Slice (1/chapter, 70/30, Known->New)
 - Domain: post-war triage

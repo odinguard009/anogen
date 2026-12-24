@@ -67,6 +67,14 @@ Rotate combat/problem-solving modes; do not repeat the same solution pattern in 
 - CH-081-090: WAR-003 S city lockdown war-scene window + immediate fallout.
 - CH-091-100: resolution/aftermath, debt/trust shift, handoff to Arc 3 (no final resolution of series arc).
 
+## Main-cast progress balance (Arc 2, locked)
+- Reduce Eden battle share to avoid monotony (target ~14 Eden battle cards; other mains lead the rest).
+- Mandatory spotlights: Felix solo (CH-083), Piers solo (CH-074), Mira solo (CH-075), Tomas solo (CH-076), Rowan lead hold/capture (CH-063/090), Clara defense/triage-under-fire (CH-088/090/093), Lysette command raids/war (CH-070/082/085/086/088), Eden selected 13th Vigil/war beats (CH-056/058/062/066/069/072/077/084/086/087/093).
+- Full-team war scene: CH-086 (WAR-003 S opening).
+- Valerius on-page in Arc 2 (council/lawful pressure): CH-073/080/091.
+- Seraphine small on-page bridge in Arc 2: CH-094 (civic visit/supply); no confession.
+- Ishani / Ren / Sigrun / Irina: foreshadow/off-page only in Arc 2 (Ren/Sigrun/Irina enter 1 Sep PR 113; Ishani meets Arc 3). No on-page appearance before canon window.
+
 ## Required Chapter-Card Fields (per chapter, before drafting)
 - TL/POV/goal.
 - Plot (cause -> action -> result).

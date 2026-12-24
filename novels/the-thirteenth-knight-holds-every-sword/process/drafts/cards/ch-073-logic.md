@@ -8,13 +8,13 @@ Kind: CARD | Arc: 2 | Chapter: 73
 - Continuity: follows CH-072 (no hard cut)
 
 ## Plot
-- Docket hearing probes Wren bloodline; Duke Argentine's name enters room. Lysette and Eden must keep composure without lying outright.
+- Docket hearing probes Wren bloodline; Duke Argentine's name enters room. Valerius presides as council president and presses for lawful procedure. Lysette and Eden must keep composure without lying outright.
 
 ## Battle plan
 - none (tense hearing).
 
 ## Ability activation (Eden/others)
-- Lysette: verbal defense. Eden: emotional control/aura suppression.
+- Lysette: verbal defense. Eden: emotional control/aura suppression. Valerius: procedural authority/composure under council pressure.
 
 ## Romance progress (all active pairs)
 - ROM-001 Eden/Lysette: 4->4 Lysette shields Eden publicly.
@@ -38,7 +38,7 @@ Kind: CARD | Arc: 2 | Chapter: 73
 - Public: Wren file questioned. Secret: Eden is Argentine heir still hidden.
 
 ## Progression log (battle/character)
-- Lysette 7->8 (public shielding); gain: delay; cost: enemy attention.
+- Lysette 7->8 (public shielding); gain: delay; cost: enemy attention. Valerius 5->6 (lawful procedure under pressure); gain: order held; cost: political friction with Eden side.
 
 ## World Slice (1/chapter, 70/30, Known->New)
 - Domain: hearing procedure

@@ -14,7 +14,7 @@ Kind: CARD | Arc: 2 | Chapter: 65
 - B1 (>=400) training spar turns real when remnant-tainted dummy trap triggers. A: protect trainees. X: trap bursts. Y: no injuries. Z: confined hall.
 
 ## Ability activation (Eden/others)
-- Eden: unarmed restraint/takedown + aura reading (Tutor lesson applied), no sword spam.
+- Eden: unarmed restraint/takedown + aura reading (Tutor lesson applied), no sword spam. Lysette: evacuation command. Rowan/Clara: shield/medic support in aftermath.
 
 ## Romance progress (all active pairs)
 - ROM-001 Eden/Lysette: 3->4 Lysette watches Eden fight differently and trusts growth.

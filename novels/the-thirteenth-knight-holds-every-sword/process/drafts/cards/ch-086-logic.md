@@ -11,10 +11,10 @@ Kind: CARD | Arc: 2 | Chapter: 86
 - Lockdown hardens into open war condition. WAR-003 S begins as remnant-led saboteurs and compelled crowds hit city nodes.
 
 ## Battle plan
-- B1 (>=400) WAR-003 S opening: Lysette-led defense squad + Eden (masked moments) vs saboteur waves. A: hold evacuation route. X: multi-node fires. Y: protect civilians. Z: smoke, sirens, broken barricades.
+- B1 (>=400) WAR-003 S opening (full-team): Lysette-led defense squad (Rowan, Clara, Felix, Piers, Mira, Tomas) + Eden (masked moments, secret) vs saboteur waves. A: hold evacuation route. X: multi-node fires. Y: protect civilians. Z: smoke, sirens, broken barricades.
 
 ## Ability activation (Eden/others)
-- Lysette: command/pistol suppression; Eden: Corvine mounted relay, Exa lance, shadow reposition; Rowan shield wall; Clara triage.
+- Lysette: command/pistol suppression. Eden: Corvine mounted relay, [Exa] lance, shadow reposition (secret). Rowan: shield wall/brace. Clara: triage + defensive sidearm when line breaks. Felix: aimed cover shots/callouts. Piers: spear hold at chokepoint. Mira: route/supply calls. Tomas: runner/flare signal.
 
 ## Romance progress (all active pairs)
 - ROM-001 Eden/Lysette: 4->5 shared command trust in chaos.

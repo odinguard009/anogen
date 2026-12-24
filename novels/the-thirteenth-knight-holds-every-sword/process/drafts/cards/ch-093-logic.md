@@ -11,10 +11,10 @@ Kind: CARD | Arc: 2 | Chapter: 93
 - Return to Hallowcrest under watch; Eden uses Corvine one last time in Arc 2 for a quiet perimeter sweep before stand-down.
 
 ## Battle plan
-- B1 (>=400) perimeter sweep: Eden+Corvine vs straggler ambushers. A: secure return route. X: ambush from culvert. Y: protect returning students. Z: muddy road, low light.
+- B1 (>=400) perimeter sweep: Eden+Corvine with Rowan/Clara escort team vs straggler ambushers. A: secure return route. X: ambush from culvert. Y: protect returning students. Z: muddy road, low light.
 
 ## Ability activation (Eden/others)
-- Eden: Corvine mounted sweep + dismount takedown + aura sensing; no flashy reveal.
+- Eden: Corvine mounted sweep + dismount takedown + aura sensing; no flashy reveal. Rowan: shield escort line. Clara: field triage/cover for students.
 
 ## Romance progress (all active pairs)
 - ROM-001 Eden/Lysette: 5->5 Lysette waits at gate; relief without confession.

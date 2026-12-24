@@ -11,10 +11,10 @@ Kind: CARD | Arc: 2 | Chapter: 83
 - Mira proves a forged inheritance stamp uses old Argentine-adjacent tooling; the political noose tightens around Eden's family name.
 
 ## Battle plan
-- none (investigation/procedure).
+- B1 (>=400) evidence chase: Felix solo vs stamp thief in records annex. A: recover forged-stamp fragment. X: thief uses smoke pellet and crowd. Y: no civilian harm. Z: narrow archive stairs and wet floor.
 
 ## Ability activation (Eden/others)
-- Mira: document analysis; Eden: controlled reaction/aura suppression.
+- Felix: [Nera] not used (too public); close-range rifle-butt/sidearm discipline, route prediction, controlled footwork. Mira: document analysis. Eden: controlled reaction/aura suppression off-field.
 
 ## Romance progress (all active pairs)
 - ROM-001 Eden/Lysette: 4->5 Eden trusts Lysette with the fact of pressure, not identity.
@@ -38,7 +38,7 @@ Kind: CARD | Arc: 2 | Chapter: 83
 - Private discovery; public still unaware of Eden heir link.
 
 ## Progression log (battle/character)
-- Mira 5->6 (forensic proof); gain: stamp origin clue; cost: political danger.
+- Felix 3->4 (solo capture under restraint); gain: stamp fragment; cost: bruised ribs. Mira 5->6 (forensic proof); gain: stamp origin clue; cost: political danger.
 
 ## World Slice (1/chapter, 70/30, Known->New)
 - Domain: forgery forensics

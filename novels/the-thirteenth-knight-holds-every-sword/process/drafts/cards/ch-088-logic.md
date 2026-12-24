@@ -11,10 +11,10 @@ Kind: CARD | Arc: 2 | Chapter: 88
 - WAR-003 S aftermath day: survivors are counted, names verified, and inheritance-docket thieves try to exploit chaos.
 
 ## Battle plan
-- B1 (>=400) records-escort skirmish: Lysette+Mira+Eden vs looters. A: protect survivor/name rolls. X: fire spread. Y: no record loss. Z: smoke-filled hall.
+- B1 (>=400) records-escort skirmish: Lysette+Mira+Eden+Clara+Rowan vs looters. A: protect survivor/name rolls. X: fire spread. Y: no record loss. Z: smoke-filled hall.
 
 ## Ability activation (Eden/others)
-- Lysette: pistol/command; Eden: close-quarters disarm; Mira: route/read.
+- Lysette: pistol/command. Eden: close-quarters disarm. Mira: route/read. Clara: smoke triage and defensive knife/pistol guard for wounded. Rowan: shield carry to move survivors through falling debris.
 
 ## Romance progress (all active pairs)
 - ROM-001 Eden/Lysette: 4->5 Lysette sees Eden protect names, not glory.

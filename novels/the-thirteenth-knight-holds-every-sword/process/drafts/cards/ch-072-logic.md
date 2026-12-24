@@ -11,10 +11,10 @@ Kind: CARD | Arc: 2 | Chapter: 72
 - Eden tracks courier network with Corvine and captures a message capsule hidden in a tooth-casing charm.
 
 ## Battle plan
-- B1 (>=400) night chase: Eden+Corvine vs courier ring. A: capture capsule. X: ring splits. Y: no civilian harm. Z: market stalls closed.
+- B1 (>=400) night chase: Eden+Corvine vs courier ring, Felix covers escape lane. A: capture capsule. X: ring splits. Y: no civilian harm. Z: market stalls closed.
 
 ## Ability activation (Eden/others)
-- Eden: Corvine mounted chase + lance hook disarm (non-lethal) + shadow cut-off.
+- Eden: Corvine mounted chase + lance hook disarm (non-lethal) + shadow cut-off. Felix: rooftop cover lane, warning shot/callout to block runner escape (no public sniper reveal).
 
 ## Romance progress (all active pairs)
 - ROM-001 Eden/Lysette: 4->4 Lysette angry at risk but accepts capsule.

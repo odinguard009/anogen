@@ -78,7 +78,7 @@ Together. The gate was sealed, the names were kept, and the squad was intact as 
 
 It was the end of arc 1, but not the end. She stood, stretched and looked at the board, the wall, the window and the sun. She smiled, and behind her was Sera.
 
-"Ready?" "Yeah." "Good," Sera said, and they left. The squad waited: Lysette, Eden, Rowan, Clara, Felix, Tomas and Piers, all ready. Mira nodded and said, "Go." They went out into sun, into noise, into what came next, with arc 1 closed and Arc 2 waiting. The squad walked together, intact and alive, and the story went on. They walked to class, normal and strange at once, which felt good, while Mira carried her book.
+"Ready?" "Yeah." "Good," Sera said, and they left. The squad waited: Lysette, Eden, Clara, Rowan, Tomas, Felix and Piers, all ready. Mira nodded and said, "Go." They went out into sun, into noise, into what came next, with arc 1 closed and Arc 2 waiting. The squad walked together, intact and alive, and the story went on. They walked to class, normal and strange at once, which felt good, while Mira carried her book.
 
 Sera carried hers and Lysette carried files, while Rowan carried nothing because he forgot. Clara carried a case, Felix carried [Nera] case, and Tomas carried rope for some reason. Piers carried sand, of course and Eden carried nothing as he watched.
 

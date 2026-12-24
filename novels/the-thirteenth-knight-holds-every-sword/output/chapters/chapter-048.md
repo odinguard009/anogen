@@ -138,7 +138,7 @@ Eden said nothing. "You know the name." Eden looked at the dark yard.
 
 "Yes." Felix waited. "She's not the enemy," Eden said.
 
-Felix absorbed that. "She?" "Vespera," Eden said, "a friend."
+Felix absorbed that and asked, "She?" "Vespera," Eden said, "a friend."
 
 Friend. Felix looked at him. "Your friend builds signal boxes under my school?"
 

@@ -56,7 +56,7 @@ The mother exhaled and said, "Oh, thank the saints, where did you find it?" "By 
 
 The mother smiled. "Thank you, student." Eden nodded, though he should have walked back.
 
-Instead he asked, "Did you come by this street monday night, 10 Nov?" The mother frowned. "Monday night, 10 Nov? Yes, we passed late, and the lamp shop was still open. My boy wanted to look at the blue glass."
+Instead he asked, "Did you come by this street the night of 10 Nov?" The mother frowned. "The night of 10 Nov? Yes, we passed late, and the lamp shop was still open. My boy wanted to look at the blue glass."
 
 Lysette came up beside him, silent now. Eden kept his voice easy and asked, "Did you see anyone?" The mother hesitated.
 

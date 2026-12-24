@@ -2,7 +2,7 @@
 
 Mira counted the names. That was the only thing left that made sense. The committee room was quiet.
 
-Too quiet. Piers was asleep on two chairs. Tomas was copying names with shaking hands. Rowan stared at the wall. Clara cleaned a cut on Eden's jaw without asking permission. Lysette stood over the table.
+Too quiet. Eden had slept at last, and Piers had kept the cereal for emergencies before collapsing on two chairs. Tomas was copying names with shaking hands. Rowan stared at the wall. Clara cleaned a cut on Eden's jaw without asking permission. Lysette stood over the table.
 
 Felix looked at the map while Mira looked at the list: Sera, Leni, Nera, Lysette, Eden. She circled the last two, and her pencil snapped.
 

@@ -4,7 +4,7 @@
 
 Eden Wren left Hallowcrest after evening roll call through the service stair behind the laundry room, the one with the broken lamp and the loose window latch. He had learned its habits in his first week. The school had learned his absence only when he let it.
 
-Tonight he did not let it.
+Tonight he did not let it. Tomorrow had teeth, and he would not face it alone.
 
 He crossed the back garden, climbed the wall where the ivy made a ladder, and dropped into the service lane with his coat pulled close. A tram bell rang somewhere beyond the hill. A radio in a downstairs room murmured weather and road closures. Normal sounds. Useful cover.
 

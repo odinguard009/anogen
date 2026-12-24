@@ -1,6 +1,6 @@
 # Chapter 46: Sera's Grip
 
-That morning, Rowan carried Sera to the yard for air. The healer said sun would help. Sera said the healer was bossy.
+That morning, Rowan carried Sera to the yard for air. The name list from the night before still waited on the table, and Eden had slept in the chair under Clara's blanket. The healer said sun would help. Sera said the healer was bossy.
 
 Clara, from the window, said, "I heard that." Sera grinned. Mira walked beside them, book in hand.
 

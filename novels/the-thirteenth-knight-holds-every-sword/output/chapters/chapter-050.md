@@ -1,6 +1,6 @@
 # Chapter 50: Lysette's Choice
 
-Lysette submitted the report at dawn, all of it: photos, names, Sera's statement, the relay device, and the map. She put it on the captain's desk, but he was not there.
+Lysette submitted the report at dawn. Tomorrow had come; the board was still full and the work was not done, but the squad had been fed. She put all of it on the captain's desk: photos, names, Sera's statement, the relay device, and the map. He was not there.
 
 She waited an hour, then two. When he came, he read it, and his face changed.
 

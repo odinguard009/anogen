@@ -32,7 +32,7 @@ The duty sheets were carbon copies, some blurred by damp. Dates, routes, signatu
 
 "It was," she admitted.
 
-She found the sheet by the third pass. Exchange duty sheet, lower city route, Sunday night into Monday morning. The signature at the bottom was half-smeared, but the route mark was clear: Tallow Row, then North Lantern, then back to the office.
+She found the sheet by the third pass. Exchange duty sheet, lower city route, late night into early morning. The signature at the bottom was half-smeared, but the route mark was clear: Tallow Row, then North Lantern, then back to the office.
 
 Lysette tapped the corner with one gloved finger. "Last route before he vanished," she said. Eden's gaze stayed on the paper. "Who signed it out?"
 
@@ -42,7 +42,7 @@ There was a stamp in the box where a staff mark should have been. Not the office
 
 The clerk came around the counter, slower now. She looked at the stamp and her face changed by a small, honest fraction. "That's not ours," she said. "Can staff borrow registry cards?"
 
-"No." The answer came too fast. Then she added, "Not unless they want to lose their job and their teeth." Eden's eyes moved to the back hall. "Who was on desk Sunday night?" The clerk hesitated.
+"No." The answer came too fast. Then she added, "Not unless they want to lose their job and their teeth." Eden's eyes moved to the back hall. "Who was on desk that night?" The clerk hesitated.
 
 Lysette waited. Silence was a tool when used gently. "Corby brought parcels sometimes," the clerk said at last. "Not staff. He ran errands. He knew which doors were left open when it rained." The name landed between them.
 

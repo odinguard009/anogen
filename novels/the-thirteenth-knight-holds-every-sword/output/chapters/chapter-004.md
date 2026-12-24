@@ -20,7 +20,7 @@ Piers carried a crate hook he was not supposed to be carrying. "Put that down," 
 
 Felix was somewhere else. His warning from the lane stayed with Eden anyway: *watch the shadow before the face.* Eden found himself doing it. The witness they were looking for was a market porter named Nerrin. The exchange clerk had given Lysette the name after patrol left, quietly, with the face of someone who wanted to be brave only once.
 
-Nerrin was by the fruit crates, counting sacks with a pencil stub. Lysette showed her badge. "We are asking about Sunday night. The exchange runner." Nerrin looked around before answering and said, "I already told patrol."
+Nerrin was by the fruit crates, counting sacks with a pencil stub. Lysette showed her badge. "We are asking about that night. The exchange runner." Nerrin looked around before answering and said, "I already told patrol."
 
 "Tell us badly," Eden said. Lysette gave him a look as Nerrin swallowed. "There was a man by the lamp post. Corby. He was waiting for someone. I thought it was a delivery, and then the lamp went out."
 

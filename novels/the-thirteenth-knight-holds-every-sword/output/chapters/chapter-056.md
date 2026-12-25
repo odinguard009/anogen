@@ -1,6 +1,8 @@
 # Chapter 56: Hooves in Shadow
 
-The city at night was quieter after the Mawgate, which only made every remaining sound feel guilty. The paper war could wait until morning; the dark one would not, and the inheritance docket would still be there when the sun came back. Eden waited on the roof of a laundry house two streets from the old canal road and listened to Norhaven settle. A tram passed below with a tired rattle, then the sound faded into wet stone and distant dogs. Mana lamps burned along the main road in white pools, but the back routes between warehouses were darker, broken by blind corners and hanging cloth lines. He had mapped those gaps by foot for years, and tonight he was going to map them from a saddle.
+The city at night was quieter after the Mawgate, which only made every remaining sound feel guilty. The paper war could wait until morning; the dark one would not, and the inheritance docket would still be there when the sun came back. Eden waited on the roof of a laundry house two streets from the old canal road and listened to Norhaven settle.
+
+A tram passed below with a tired rattle, then the sound faded into wet stone and distant dogs. Mana lamps burned along the main road in white pools, but the back routes between warehouses were darker, broken by blind corners and hanging cloth lines. He had mapped those gaps by foot for years, and tonight he was going to map them from a saddle.
 
 The message from Vesk had come through the usual channel: no seal, no name, only a chalk mark on the underside of a bridge rail. One courier moving east before midnight. Two if the first one got spooked. Evidence pouch, not a kill.
 

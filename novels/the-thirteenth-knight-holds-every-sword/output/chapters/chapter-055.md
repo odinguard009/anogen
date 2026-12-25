@@ -1,6 +1,6 @@
 # Chapter 55: After the Stamp
 
-The records office smelled of wet paper and stamp ink, with boiled tea gone cold. Mira sat at the long table nearest the window and copied names from one sheet to another because the first sheet had been written in a hurry by someone with shaking hands. The window was cracked open for the smoke. Morning air came through it anyway, still carrying ash from the yard. A clerk had set a mana lamp on the counter to dry the damp forms, and its white light made every crease in the paper look like a cut.
+The records office smelled of wet paper and stamp ink, with boiled tea gone cold. Mira sat at the long table nearest the window and copied names from one sheet to another because the first sheet had been written in a hurry by someone with shaking hands. The window was cracked open for the smoke. Morning air came through it anyway, still carrying ash from the yard. They had gone out together into the cold after class ended the day before, but the cold had not stayed outside. A clerk had set a mana lamp on the counter to dry the damp forms, and its white light made every crease in the paper look like a cut.
 
 "Next," the clerk said.
 

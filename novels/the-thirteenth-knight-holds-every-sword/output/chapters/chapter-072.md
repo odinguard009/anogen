@@ -254,6 +254,8 @@ Felix looked at him.
 
 Felix huffed once and checked the lane one more time.
 
+Felix tucked Seraphine's note into his sleeve before he climbed back to the roof.
+
 "Go," he said. "Before someone asks why a black horse is standing in an onion market."
 
 Corvine stomped as if insulted by the description. He was, objectively, standing in an onion market. Eden mounted. The cut on Corvine's leg would need cleaning.

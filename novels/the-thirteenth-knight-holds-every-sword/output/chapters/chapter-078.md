@@ -138,7 +138,7 @@ The duke looked him up and down.
 
 Lysette stepped in.
 
-"Your Grace," she said.
+"Duke Aldous," she said.
 
 The duke turned the full force of his attention to her; he blinked; then he smiled.
 
@@ -146,7 +146,7 @@ The duke turned the full force of his attention to her; he blinked; then he smil
 
 Lysette did not miss a beat.
 
-"No, Your Grace."
+"No, Duke Aldous."
 
 The duke looked wounded.
 

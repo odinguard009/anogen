@@ -10,9 +10,9 @@ The man turned. Duke Aldous Argentine was broad in the shoulders and fair-haired
 
 Eden stopped inside the door. He kept his face plain, Wren face, school face.
 
-"Your Grace," he said.
+"Duke," he said.
 
-The Duke winced, and "No and no, with that makes me feel old. Sit and eat. If you call me Your Grace again I may cry into the soup."
+The Duke winced, and "No and no, with that makes me feel old. Sit and eat. If you call me by title again I may cry into the soup."
 
 A maid near the side table tried not to smile, and failed. Eden sat because refusing would make more noise than obeying. He had left the academy through the service gate with Lysette's written pass in his pocket and Rowan walking him as far as the bridge. Rowan had not liked it.
 

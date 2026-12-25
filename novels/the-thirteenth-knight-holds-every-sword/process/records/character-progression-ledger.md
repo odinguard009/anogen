@@ -77,3 +77,4 @@ Rule: update after setiap battle/adegan aksi signifikan. Format: before -> sesud
 - CH-063 (Clara, combat triage): 3->4 | gain: fast defense/triage | cost: shin hit, shaken nerves
 - CH-063 (Eden, sensing relay): 7->7 | gain: early warning | cost: pattern exposed, restraint strain
 - CH-064 (Eden, sensing discipline): 7->8 | gain: lockdown omen/city-jaw route shape | cost: headache, mental fatigue
+- CH-065 (Eden, restraint/read): 8->9 | gain: safer control, intent reading in crisis | cost: bruised ribs, shoulder cut

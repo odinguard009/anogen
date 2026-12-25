@@ -1,6 +1,6 @@
 # Chapter 35: Smoke Test
 
-The smoke test was Mira's idea. That should have been the first warning. Eden stood in the service tunnel under the chapel yard with a cloth over his mouth and listened to Mira explain why filling a confined space with smoke was "controlled."
+The smoke test was Mira's idea. That should have been the first warning. Above them, chapel-yard street life had already gone back to normal. Eden stood in the service tunnel under the chapel yard with a cloth over his mouth and listened to Mira explain why filling a confined space with smoke was "controlled."
 
 "It's a controlled test," she said. Rowan coughed.
 

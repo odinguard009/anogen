@@ -1,6 +1,6 @@
 # Chapter 72: Courier Tooth
 
-The message did not move through the post. That was the first useful thing Eden Wren learned after the ledgers. Real post left stamps, then real stamps left clerks, then clerks could panic and talk. This line used runners.
+Lysette had the pattern on paper and no culprit yet. The next line was on the street. The message did not move through the post. That was the first useful thing Eden Wren learned after the ledgers. Real post left stamps, then real stamps left clerks, then clerks could panic and talk. This line used runners.
 
 Runners used market mouths, and market mouths used charm sellers. And one charm seller on the south market row had sold the same ugly tooth-casing to three different boys in one week. Mira called that a pattern.
 

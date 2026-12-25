@@ -1,6 +1,6 @@
 # Chapter 73: Bloodline Question
 
-The hearing room was built to make people feel small. Lysette Hollen had always known that. The high desk, and the narrow benches. The recorder's seat placed just far enough to make every answer feel late.
+The capsule was in the records room, and the next move was already coming. Lysette Hollen carried that weight into the hearing room. The hearing room was built to make people feel small. Lysette Hollen had always known that. The high desk, and the narrow benches. The recorder's seat placed just far enough to make every answer feel late.
 
 Today it felt personal. She had spent the morning reading her own notes until the words stopped sounding like words. File chain, and archive smoke. Witness order, and no names in open room. She had made the list to keep Eden safe. Now the list sat in her pocket like a thin blade.
 

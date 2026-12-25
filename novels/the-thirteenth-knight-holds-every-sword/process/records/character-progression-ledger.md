@@ -89,3 +89,4 @@ Rule: update after setiap battle/adegan aksi signifikan. Format: before -> sesud
 - CH-072 (Eden, capture precision): 13->14 | gain: capsule captured | cost: Corvine minor cut, network alerted
 - CH-073 (Lysette, public shielding): 7->8 | gain: delay won | cost: enemy attention, scrutiny
 - CH-073 (Valerius, lawful procedure): 5->6 | gain: order held | cost: political friction with Eden side
+- CH-074 (Piers, solo hold): 2->3 | gain: civilians saved, bridge held | cost: cracked ribs, exhaustion

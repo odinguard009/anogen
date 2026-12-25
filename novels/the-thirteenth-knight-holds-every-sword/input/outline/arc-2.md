@@ -36,7 +36,7 @@ Ch 68 | Fri 8 Jan PR 113 | Eden | Lesson Below | battle: yes | comedy: Vesk comp
 Ch 69 | Sat 9 Jan PR 113 | Eden | Calm Price | battle: yes | comedy: Mira whispers 'do not explode' like a prayer and a threat | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 70 | Sun 10 Jan PR 113 | Lysette | Name Line | battle: yes | comedy: Tomas labels thieves by height category mid-fight | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 71 | Mon 11 Jan PR 113 | Mira | Three Ledgers | battle: none | comedy: Piers uses two rulers and still draws a crooked line | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
-Ch 72 | Tue 12 Jan PR 113 | Eden | The Courier's Tooth | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 72 | Tue 12 Jan PR 113 | Eden | Courier Tooth | battle: yes | comedy: Corvine bites a sack of onions and regrets everything | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 73 | Wed 13 Jan PR 113 | Lysette | Bloodline Question | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 74 | Thu 14 Jan PR 113 | Piers | Piers Breaks the Line | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 75 | Fri 15 Jan PR 113 | Mira | Mira's Quiet Cut | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine

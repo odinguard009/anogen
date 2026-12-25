@@ -24,7 +24,7 @@ import card_check
 JSON_FILES = ["engine.json", "records/variety-log.json", "cache/ctx-cache.json"]
 COMMON_CAPS = set("""Monday Tuesday Wednesday Thursday Friday Saturday Sunday January February March April May June July August
 September October November December I I'm I'll I've I'd Mr Mrs Sir Lady Lord Duke Count Archduke Captain Master Mother Father
-One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve Chapter Bell Bells Door Gate Raiment Aura Mana Tenet Unbind Unbound Hush Husk Veil Stalker Choir""".split())
+One Two Three Four Five Six Seven Eight Nine Ten Eleven Twelve Chapter Bell Bells Door Gate Raiment Aura Mana Tenet Unbind Unbound Hush Husk Veil Stalker Choir Weapon Armor Item Spirit Card Vault""".split())
 
 
 def chapter_numbers():

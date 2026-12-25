@@ -98,3 +98,5 @@ Rule: update after setiap battle/adegan aksi signifikan. Format: before -> sesud
 - CH-080 (Valerius, command burden): 6->7 | gain: legal order | cost: trust strain
 - CH-080 (Squad, cohesion): 5->6 | gain: assignments/caches ready | cost: options reduced
 - CH-081 (Eden, route prep): 16->16 | gain: route plan, hidden mark | cost: exhaustion, sleep loss
+- CH-082 (Lysette, field command): 8->9 | gain: device recovered | cost: rising scrutiny, minor wound
+- CH-082 (Felix, street intercept lead): 4->5 | gain: signal-device recovery | cost: bruised shoulder

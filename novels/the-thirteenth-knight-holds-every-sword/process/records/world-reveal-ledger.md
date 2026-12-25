@@ -44,3 +44,4 @@ Rule: 1 World Slice per chapter. Catat only fakta dunia that already *ditunjukka
 | 079 | Dream lesson space | Tutor echo teaches command ethics through ash-frost classroom lesson | ash-frost chalk, memory anchor, spoken rule | Known: Tutor exists. New: Tutor teaches command ethics before crisis. | shown CH-079 |
 | 080 | City lockdown command | full lockdown changes movement law and opens war window | sirens, pass lists, kit labels | Known: drills. New: full lockdown changes movement law. | shown CH-080 |
 | 081 | Armory logistics | emergency ledger line erased and rewritten before lockdown | sandbag labels, kit count, erased ledger line | Known: armory stock. New: someone altered emergency ledger before lockdown. | shown CH-081 |
+| 082 | Lockdown barricades | signal-runner cell uses dead-man rhythm device at tram barricade | tram-line crossing, barricade hooks, signal clicks | Known: barricades. New: remnant signals mimic human rhythms. | shown CH-082 |

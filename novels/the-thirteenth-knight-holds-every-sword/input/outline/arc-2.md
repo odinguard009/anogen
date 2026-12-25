@@ -44,7 +44,7 @@ Ch 76 | Sat 16 Jan PR 113 | Tomas | Dark Run | battle: yes | comedy: Tomas narra
 Ch 77 | Sun 17 Jan PR 113 | Eden | Old Knives | battle: yes | comedy: Lysette counts broken furniture costs while fighting | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 78 | Mon 18 Jan PR 113 | Eden | Gate Noise | battle: none | comedy: Duke argues with a checkpoint officer about sandwich rights | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 79 | Tue 19 Jan PR 113, night | Eden | Ash Lesson | battle: none | comedy: Eden complains the Tutor speaks in riddles; the Tutor calls him lazy | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
-Ch 80 | Wed 20 Jan PR 113 | Lysette | Lockdown Breathes | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 80 | Wed 20 Jan PR 113 | Lysette | Lockdown Breath | battle: yes (small skirmishes/setup) | comedy: Piers labels emergency kits with dramatic names | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 81 | Thu 21 Jan PR 113 | Eden | The Quiet Armory | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 82 | Fri 22 Jan PR 113 | Lysette | Streets That Listen | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 83 | Sat 23 Jan PR 113 | Mira | The Name Stamp | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine

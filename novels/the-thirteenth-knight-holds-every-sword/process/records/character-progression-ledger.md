@@ -95,3 +95,5 @@ Rule: update after setiap battle/adegan aksi signifikan. Format: before -> sesud
 - CH-077 (Eden, non-lethal control): 14->15 | gain: crest evidence | cost: moral burden
 - CH-078 (Eden, social pressure): 15->16 | gain: family contact, warning | cost: rumor risk
 - CH-079 (Eden, mental readiness): 15->16 | gain: clarity, command ethic | cost: dread, sleep loss
+- CH-080 (Valerius, command burden): 6->7 | gain: legal order | cost: trust strain
+- CH-080 (Squad, cohesion): 5->6 | gain: assignments/caches ready | cost: options reduced

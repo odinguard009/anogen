@@ -1,10 +1,12 @@
 # Chapter 7: Debrief
 
-Sunday morning made the academy look innocent. Bells rang for breakfast. Students crossed the courtyard with bread in paper wraps and coffee in tin cups. A groundsman swept wet leaves from the path as if the city had not almost broken open two nights ago.
+Sunday morning made the academy look innocent. Bells rang for breakfast. Students crossed the courtyard with bread in paper wraps and coffee in tin cups. A groundsman swept wet leaves from the path as if the north route had not almost broken open two nights ago, as if the truth could settle that easily.
 
 Lysette Hollen hated it a little. She sat in the empty classroom with the windows cracked open and the route sketch spread on the desk. The black blood was gone from her sleeve. The tear remained.
 
-Eden came in without knocking. "You look like a report," he said. "I am a report."
+Lysette pushed a cup of tea toward Eden as he came in.
+
+"You look like a report," Eden said. "I am a report."
 
 He shut the door behind him. He looked worse in daylight. The bruise under his jaw had deepened. He moved his left shoulder carefully, the way people did when they wanted no one to notice.
 

@@ -67,3 +67,5 @@ Rule: update after setiap battle/adegan aksi signifikan. Format: before -> sesud
 - CH-057 (Lysette, procedural defense): 4->5 | gain: docket copy/receipt, delay on naming | cost: political scrutiny, less room to shield Eden
 - CH-058 (Eden, alley intercept): 4->5 | gain: confirms Wren watchlist, cleaner dismount control | cost: isolation, mana drain, hip ache
 - CH-059 (Eden, Vault contact): 5->6 | gain: controlled Sepiroth contact, lockdown warning fragment | cost: headache, sleep debt, fragmented intel
+- CH-060 (Lysette, political shielding): 5->6 | gain: buys Eden time, controls channel | cost: name tied to Wren file, personal risk
+- CH-060 (Eden): hold | gain: room to breathe | cost: dependence/trust burden

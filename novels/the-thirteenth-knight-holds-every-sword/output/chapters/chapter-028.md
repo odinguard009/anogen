@@ -2,7 +2,7 @@
 
 Mira Dosh found the first ash mark in the boys' locker row. That was insulting on several levels. The locker room under Hallowcrest's training hall smelled like metal, sweat, and old soap. Benches lined the middle. Hooks held practice coats. The mana vents above the ceiling grate hummed when the building's heating coils kicked in.
 
-Mira stood on a bench with a cloth over her nose and stared at the vent. "You're going to fall," Tomas said. "I'm going to solve something," Mira replied.
+Mira stood on a bench with a cloth over her nose and stared at the vent. The ash looked wrong in the same way the Mawgate tunnel had looked wrong to a survivor. "You're going to fall," Tomas said. "I'm going to solve something," Mira replied.
 
 "Can you solve it from the floor?" "No." Piers held the bench with both hands. "I am stabilizing this investigation."
 

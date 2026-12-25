@@ -24,7 +24,7 @@ Ch 56 | Sun 27 Dec PR 112, night | Eden | Hooves in Shadow | battle: yes | comed
 Ch 57 | Mon 28 Dec PR 112 | Lysette | Docket Bell | battle: none | comedy: Piers salutes wrong office clerk and gets a form stamped on his forehead | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 58 | Tue 29 Dec PR 112 | Eden | Names on Paper | battle: yes | comedy: Corvine sneezes into a perfume-seller ribbon display mid-fight | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 59 | Wed 30 Dec PR 112, night | Eden | Vault Hum | battle: none | comedy: Eden wakes to Corvine licking his boot like a judgmental cat-horse | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
-Ch 60 | Thu 31 Dec PR 112 | Lysette | Household Ink | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 60 | Thu 31 Dec PR 112 | Lysette | Household Ink | battle: none | comedy: Piers practices noble etiquette and bows to a coat rack | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 61 | Fri 1 Jan PR 113 | Eden | Duke's Shadow | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 62 | Sat 2 Jan PR 113 | Lysette | The Second Stamp | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 63 | Sun 3 Jan PR 113 | Eden | Greta's Bread | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine

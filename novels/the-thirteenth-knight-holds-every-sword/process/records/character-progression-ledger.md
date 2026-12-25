@@ -65,3 +65,4 @@ Rule: update after setiap battle/adegan aksi signifikan. Format: before -> sesud
 - CH-056 (Eden, mounted skirmish): 3->3 | gain: Corvine lane-control + nonlethal capture routine | cost: mana drain, shoulder strain, escaped couriers
 - CH-056 (Lysette): hold | gain: evidence/tags in hand | cost: trust strain from half-answer
 - CH-057 (Lysette, procedural defense): 4->5 | gain: docket copy/receipt, delay on naming | cost: political scrutiny, less room to shield Eden
+- CH-058 (Eden, alley intercept): 4->5 | gain: confirms Wren watchlist, cleaner dismount control | cost: isolation, mana drain, hip ache

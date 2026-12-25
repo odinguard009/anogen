@@ -376,7 +376,11 @@ A president shutting down a bloodline question tied to House Argentine would fee
 
 The hearing ended without a verdict. That was the best bad outcome. People stood, then benches scraped, then papers gathered. The clerk stacked the oath forms too neatly.
 
-His smile came back. Lysette wanted to wipe it off with the folder. She did not, and Valerius tucked Ishani's last note back into his coat, then closed the transcript book.
+His smile came back. Lysette wanted to wipe it off with the folder.
+
+She did not.
+
+Valerius tucked Ishani's last note back into his coat, then closed the transcript book.
 
 "Cadet Hollen," he said.
 

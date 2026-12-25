@@ -37,3 +37,4 @@ Rule: 1 World Slice per chapter. Catat only fakta dunia that already *ditunjukka
 | 072 | Courier contraband | tooth-casing charm carries hidden message capsule | tooth-casing charm, market stalls, hook disarm | Known: couriers. New: messages hidden in charm-casings. | shown CH-072 |
 | 073 | Hearing procedure | bloodline question used as political weapon in docket hearing | name roll, oath form, sealed transcript | Known: hearings. New: bloodline questions can be used as political weapons. | shown CH-073 |
 | 074 | Bridge convoy defense | hearing convoy attacked on narrow bridge by borrowed-face saboteurs | bridge railing, convoy bell, spear brace | Known: convoy routes. New: hearing convoys become physical targets. | shown CH-074 |
+| 075 | Market stall combat | Mira captures funding slip in tight market duel | stall curtains, coin box, shield-edge | Known: market. New: funding moves through stall fronts. | shown CH-075 |

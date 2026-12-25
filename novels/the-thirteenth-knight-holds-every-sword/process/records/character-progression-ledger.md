@@ -90,3 +90,4 @@ Rule: update after setiap battle/adegan aksi signifikan. Format: before -> sesud
 - CH-073 (Lysette, public shielding): 7->8 | gain: delay won | cost: enemy attention, scrutiny
 - CH-073 (Valerius, lawful procedure): 5->6 | gain: order held | cost: political friction with Eden side
 - CH-074 (Piers, solo hold): 2->3 | gain: civilians saved, bridge held | cost: cracked ribs, exhaustion
+- CH-075 (Mira, solo duel): 4->5 | gain: ledger slip | cost: cut arm, bruises

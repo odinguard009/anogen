@@ -122,7 +122,8 @@ def check(lo=None, hi=None):
         if not beats or last is None:
             continue
         start = min(beats)
-        for k in range(start, last - 8):
+        end_at = min(hi, last) if hi is not None else last
+        for k in range(start, end_at - 8):
             if not any(k <= c < k + 10 for c in beats):
                 out.append(("WARNING", f"ch {k}-{k + 9}", f"no beat for {pname} in ten chapters"))
                 break

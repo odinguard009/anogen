@@ -39,3 +39,4 @@ Rule: 1 World Slice per chapter. Catat only fakta dunia that already *ditunjukka
 | 074 | Bridge convoy defense | hearing convoy attacked on narrow bridge by borrowed-face saboteurs | bridge railing, convoy bell, spear brace | Known: convoy routes. New: hearing convoys become physical targets. | shown CH-074 |
 | 075 | Market stall combat | Mira captures funding slip in tight market duel | stall curtains, coin box, shield-edge | Known: market. New: funding moves through stall fronts. | shown CH-075 |
 | 076 | Blackout street navigation | Tomas delivers warning through dead-lamp route under chase | dead lamps, route chalk, flare distraction | Known: streets. New: blackout route memory becomes survival skill. | shown CH-076 |
+| 077 | Noble safehouse | compelled household guards protect crest-box forgery safehouse | crest box, oil lamps, compulsion marks | Known: safehouses. New: compulsion used on household guards. | shown CH-077 |

@@ -92,3 +92,4 @@ Rule: update after setiap battle/adegan aksi signifikan. Format: before -> sesud
 - CH-074 (Piers, solo hold): 2->3 | gain: civilians saved, bridge held | cost: cracked ribs, exhaustion
 - CH-075 (Mira, solo duel): 4->5 | gain: ledger slip | cost: cut arm, bruises
 - CH-076 (Tomas, solo courier under hunt): 2->3 | gain: squad saved | cost: fear, exhaustion
+- CH-077 (Eden, non-lethal control): 14->15 | gain: crest evidence | cost: moral burden

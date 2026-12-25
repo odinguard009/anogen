@@ -87,3 +87,5 @@ Rule: update after setiap battle/adegan aksi signifikan. Format: before -> sesud
 - CH-070 (Tomas, aisle block): 3->4 | gain: fire can delayed | cost: sprained wrist
 - CH-071 (Mira, pattern confidence): 3->4 | gain: mismatch map, dead-hand proof | cost: mental fatigue, obsession risk
 - CH-072 (Eden, capture precision): 13->14 | gain: capsule captured | cost: Corvine minor cut, network alerted
+- CH-073 (Lysette, public shielding): 7->8 | gain: delay won | cost: enemy attention, scrutiny
+- CH-073 (Valerius, lawful procedure): 5->6 | gain: order held | cost: political friction with Eden side

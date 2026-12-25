@@ -35,3 +35,4 @@ Rule: 1 World Slice per chapter. Catat only fakta dunia that already *ditunjukka
 | 070 | Archive records | inheritance docket targeted by theft/fire in archive | file trolleys, seal ribbons, smoke shutters | Known: archive files. New: inheritance docket can be weaponized by theft. | shown CH-070 |
 | 071 | Forensic paperwork | dead-hand ledger entries expose engineered docket | ink residue, ledger columns, stamp overlap | Known: ledgers. New: dead-hand entries indicate engineered docket. | shown CH-071 |
 | 072 | Courier contraband | tooth-casing charm carries hidden message capsule | tooth-casing charm, market stalls, hook disarm | Known: couriers. New: messages hidden in charm-casings. | shown CH-072 |
+| 073 | Hearing procedure | bloodline question used as political weapon in docket hearing | name roll, oath form, sealed transcript | Known: hearings. New: bloodline questions can be used as political weapons. | shown CH-073 |

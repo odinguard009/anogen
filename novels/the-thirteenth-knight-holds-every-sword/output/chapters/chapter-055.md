@@ -342,7 +342,7 @@ The office master nodded. Lysette turned away, and her expression was composed. 
 
 Mira still saw the change. Lysette's fingers stayed closed after letting go of the paper, as if the name on it had left heat behind. Outside, the morning had brightened. Students crossed the yard in loose groups. A bell rang somewhere near the east hall. Normal life was trying to put itself back on.
 
-Mira walked beside Sera and looked at the squad around her. Rowan was telling Piers that if he misspelled his own name again he would be buried under it while Clara checked Tomas's bandage and pretended not to. Felix had appeared from somewhere with a folded map under his arm and eyes that looked like he had not slept either, and Eden walked a half step behind Lysette, close enough to be present and far enough to be alone.
+Mira walked beside Sera and looked at the squad around her. Rowan was telling Piers that if he misspelled his own name again he would be buried under it while Clara checked Tomas's bandage and pretended not to, her hand lingering a moment on his sleeve. Felix had appeared from somewhere with a folded map under his arm and eyes that looked like he had not slept either; a creased patrol bulletin with Seraphine's name sat in his pocket, and he did not take it out. Eden walked a half step behind Lysette, close enough to be present and far enough to be alone, and when her loose strand of hair fell again he almost reached to fix it before stopping himself.
 
 Lysette did not look back at him. That, somehow, was worse than if she had. Mira touched the pen in her pocket. The gate was closed. The survivors had been counted, and the names were right.
 

@@ -2,7 +2,7 @@
 
 Rain made Norhaven honest.
 
-Eden had kept walking after the hall trap, but the next answer would not come from walls. It washed perfume out of the air and left tar, wet stone, and rust. It drove people under awnings. It turned rooftops into slick maps where one bad step could end an argument faster than any blade.
+Eden kept walking after the academy hall trap, the borrowed whisper still in his ear, and he made himself listen before he moved. The next answer would not come from walls. Rain washed perfume out of the air and left tar, wet stone, and rust. It drove people under awnings. It turned rooftops into slick maps where one bad step could end an argument faster than any blade.
 
 Eden liked rain for one reason. It gave cover when he needed it. He stood in the stable lane behind the old tram depot with his collar up and his breath shallow. The city lights blurred in the wet. Patrol bells sounded duller through water.
 

@@ -62,3 +62,5 @@ Rule: update after setiap battle/adegan aksi signifikan. Format: before -> sesud
 - CH-055 (Eden, secret mounted scout): 2->3 | gain: Corvine mounted route scan/control | cost: mana drain, secrecy pressure, fatigue
 - CH-055 (Mira, aftermath admin): 2->3 | gain: survivor-record discipline under pressure | cost: exhaustion
 - CH-055 (Lysette, admin/command): 8->8 (hold) | gain: closure stamps secured | cost: new docket pressure/suspicion
+- CH-056 (Eden, mounted skirmish): 3->3 | gain: Corvine lane-control + nonlethal capture routine | cost: mana drain, shoulder strain, escaped couriers
+- CH-056 (Lysette): hold | gain: evidence/tags in hand | cost: trust strain from half-answer

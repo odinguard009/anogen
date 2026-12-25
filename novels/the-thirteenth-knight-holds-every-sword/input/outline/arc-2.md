@@ -20,7 +20,7 @@ Central theme: A name can protect or trap the living, and Eden must keep people 
 
 ## Chapter outlines (Arc 2)
 Ch 55 | Sun 27 Dec PR 112, early morning | Mira | After the Stamp | battle: none | comedy: Piers misspells official names at records office | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
-Ch 56 | Sun 27 Dec PR 112, night | Eden | Hooves in Shadow | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 56 | Sun 27 Dec PR 112, night | Eden | Hooves in Shadow | battle: yes | comedy: Corvine stops to judge a street-vendor soup pot mid-patrol | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 57 | Mon 28 Dec PR 112 | Lysette | The Docket Bell | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 58 | Tue 29 Dec PR 112 | Eden | Names on Paper | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 59 | Wed 30 Dec PR 112, night | Eden | The Vault Hums | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine

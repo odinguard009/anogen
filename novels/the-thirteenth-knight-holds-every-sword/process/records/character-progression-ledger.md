@@ -73,3 +73,6 @@ Rule: update after setiap battle/adegan aksi signifikan. Format: before -> sesud
 - CH-061 (Lysette): hold | gain: trust deepened by cover | cost: risk remains
 - CH-062 (Eden, crowd chase control): 6->7 | gain: forged stamp recovered | cost: knee bruise, cut sleeve, mana drain, near exposure
 - CH-062 (Lysette): hold | gain: evidence secured | cost: false report burden
+- CH-063 (Rowan, icy perimeter hold): 4->5 | gain: dorm protected, captured runner | cost: shoulder bruise
+- CH-063 (Clara, combat triage): 3->4 | gain: fast defense/triage | cost: shin hit, shaken nerves
+- CH-063 (Eden, sensing relay): 7->7 | gain: early warning | cost: pattern exposed, restraint strain

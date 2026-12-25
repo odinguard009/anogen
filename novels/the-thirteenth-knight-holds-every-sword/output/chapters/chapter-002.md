@@ -6,7 +6,9 @@ He had tried to arrive late enough to be ordinary and early enough not to be not
 
 "You came," she said.
 
-"You said you would see to it personally." "I did."
+"You said you would see to it personally."
+
+"I did."
 
 She looked at his shirt collar, at the place where the bandage under it made the cloth sit wrong, and then at his face.
 
@@ -38,7 +40,9 @@ Harrow tapped the board once.
 
 He drew four lines in chalk.
 
-"Aevum," he said, "the power system of the living world. It is not a blessing you can spend like pocket money, but structure, burden, and contact."
+"Aevum," he said,
+
+"the power system of the living world. It is not a blessing you can spend like pocket money, but structure, burden, and contact."
 
 He wrote the words Aevaseed, mana, aura, then the older name for the source beneath them.
 
@@ -54,7 +58,9 @@ Harrow went on, plain and exact.
 
 A student in the front row raised a hand.
 
-"is mana the same as aura?" "Mana is the fuel," Harrow said.
+"is mana the same as aura?"
+
+"Mana is the fuel," Harrow said.
 
 "Aura is how you force your body to carry it. mix them up and you either burn out or break your own bones. The names are simple. The mistakes are not."
 
@@ -86,7 +92,9 @@ The class gave the tired laugh of students who had survived enough family dinner
 
 "I am in class," Eden replied.
 
-"That was not the question." "It is the answer I have."
+"That was not the question."
+
+"It is the answer I have."
 
 Her eyes dropped to his hand, to the way he held the pen too carefully. She did not ask about the bandage. She looked back to her own notes, but she shifted her book half an inch so he could see the heading she had written.
 
@@ -114,7 +122,9 @@ Felix leaned on the fence just outside the line, close enough to be part of the 
 
 Eden stopped at the edge of the line, and Lysette looked at him once.
 
-"You are with us." "Since when?"
+"You are with us."
+
+"Since when?"
 
 "Since your name was put on paper," she said.
 
@@ -122,15 +132,21 @@ Eden stopped at the edge of the line, and Lysette looked at him once.
 
 Rowan grinned.
 
-"The roof ghost is real." "I am not a ghost," Eden said.
+"The roof ghost is real."
+
+"I am not a ghost," Eden said.
 
 "That is exactly what a ghost would say," Piers said, dropping the markers. They scattered across the dirt. Mira kicked one back toward him.
 
-"Pick them up before they become a formation." "That was a formation," Piers said.
+"Pick them up before they become a formation."
+
+"That was a formation," Piers said.
 
 "It was a mistake," Felix said. Tomas lifted his hand.
 
-"I can map a route for the markers." "No one needs a route for the markers," Mira said.
+"I can map a route for the markers."
+
+"No one needs a route for the markers," Mira said.
 
 Lysette closed her eyes for one measured breath. When she opened them, the squad had become a line again, mostly because Rowan stepped into the place where the line should be. Lysette kept Rowan on the inside posts and turned back to the drill.
 
@@ -162,7 +178,9 @@ He could have broken through. He saw the gap under Mira's guard, the place where
 
 He let Rowan recover. He let Mira push him back two steps. He turned the lance and made the next move small enough to look like effort instead of choice. Lysette saw it. He knew she did because her voice changed.
 
-"Rowan, hold. Mira, press. Eden, stop giving away ground you do not need to give away." "I need to give it away," Eden said, catching Rowan's next hit.
+"Rowan, hold. Mira, press. Eden, stop giving away ground you do not need to give away."
+
+"I need to give it away," Eden said, catching Rowan's next hit.
 
 "That is a lie," Lysette said.
 
@@ -178,7 +196,9 @@ Piers yelled, because of course it was his.
 
 Piers froze.
 
-"I can carry my own splint." "You cannot carry a marker," Mira said. The distraction opened a seam.
+"I can carry my own splint."
+
+"You cannot carry a marker," Mira said. The distraction opened a seam.
 
 Eden moved before he could make himself slower. He hooked Mira's practice blade aside, stepped inside Rowan's shield arc, and set the wooden lance point against the strap at Rowan's chest. The touch was light. It would have been enough.
 
@@ -208,15 +228,21 @@ The squad broke apart, breathing hard.
 
 Rowan dropped his shield and laughed.
 
-"You really do exist," Rowan added, and Eden said, "unfortunately."
+"You really do exist," Rowan added, and Eden said,
+
+"unfortunately."
 
 Clara came over and looked at Eden's shoulder, not touching him.
 
 "You moved stiff on the left."
 
-"Old habit." "Bad habit," she said.
+"Old habit."
 
-"If it tears, come to the infirmary before it becomes my problem in a hallway." "It is not a problem."
+"Bad habit," she said.
+
+"If it tears, come to the infirmary before it becomes my problem in a hallway."
+
+"It is not a problem."
 
 Mira handed him a cup of water.
 
@@ -228,7 +254,9 @@ Felix looked at Eden's hands.
 
 "You count before you move."
 
-Eden drank the water and said, "Everyone counts," but Felix replied, "Not like that."
+Eden drank the water and said, "Everyone counts," but Felix replied,
+
+"Not like that."
 
 Lysette stood a little apart with her notebook closed. She had not written during the drill. That, somehow, felt worse than if she had.
 
@@ -242,11 +270,15 @@ Eden stopped behind the crowd. He did not need to push forward because he could 
 
 It said missing. Tomas leaned in, squinting.
 
-"That is near the winter market road, right?" "Near enough," Mira said.
+"That is near the winter market road, right?"
+
+"Near enough," Mira said.
 
 Piers made a face.
 
-"My uncle says lower-city papers always say missing when they mean trouble." "Your uncle says many things," Felix said. Clara's voice was quieter.
+"My uncle says lower-city papers always say missing when they mean trouble."
+
+"Your uncle says many things," Felix said. Clara's voice was quieter.
 
 "Someone still has to look."
 
@@ -262,9 +294,13 @@ He said nothing. Lysette turned from the board and found him in the crowd. For a
 
 Lysette held his gaze. The bell rang somewhere above the yard, late and metallic. She looked like she wanted to ask another question and had decided, carefully, not to.
 
-"Tomorrow," she said instead, "you come to class before the bell."
+"Tomorrow," she said instead,
 
-"That depends." "On what?" "On whether you keep standing by the door like a tax."
+"you come to class before the bell."
+
+"That depends."
+
+"On what?" "On whether you keep standing by the door like a tax."
 
 The words came out before he could smooth them down. Lysette blinked. Then, to Eden's surprise, the corner of her mouth moved.
 

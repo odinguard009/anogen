@@ -30,11 +30,15 @@ Transfer request, night class, signed and approved. Name: Nera Vale. She looked 
 
 Felix's face went still.
 
-"That's not funny," he said. Mira's voice was flat as she said, "It's in the file."
+"That's not funny," he said. Mira's voice was flat as she said,
+
+"It's in the file."
 
 Lysette felt cold. The enemy was not just taking names. It was using names close to them.
 
-Eden stepped closer and asked, "Recent?" "Yesterday," Mira said.
+Eden stepped closer and asked, "Recent?"
+
+"Yesterday," Mira said.
 
 Yesterday, after the hatch, after the bell.
 
@@ -44,7 +48,9 @@ After the roof, Lysette forced her breath steady.
 
 "We treat this as identity contamination. No panic, no rumors. We verify every name against class, dorm, and clinic."
 
-Piers held up a stamp and said, "I can stamp VERIFIED." "No," everyone said. Tomas asked, "How do you verify a person?"
+Piers held up a stamp and said, "I can stamp VERIFIED."
+
+"No," everyone said. Tomas asked, "How do you verify a person?"
 
 Clara's voice was soft.
 
@@ -112,7 +118,9 @@ Lysette's stomach dropped, not him too. Felix stepped forward and said, "Look at
 
 "Kellan," the clerk said.
 
-"Good. Where are you?" "South Weir office."
+"Good. Where are you?"
+
+"South Weir office."
 
 "Good. Who brought these forms?"
 
@@ -132,7 +140,9 @@ She felt rage. Clean and hot. Someone was using this office like a mouth.
 
 She took the remaining forms.
 
-"Felix," she said, "we go."
+"Felix," she said,
+
+"we go."
 
 Back at Hallowcrest, Clara treated Kellan's nosebleed after patrol brought him in. Mira compared the forms. Rowan guarded the door because Lysette asked and because he needed a job.
 
@@ -144,7 +154,9 @@ Now borrowed entries. The enemy was building a fake city inside the real one. Sh
 
 For once, she stamped something: *CONTAMINATED.* The red ink looked right.
 
-Piers whispered, "That was satisfying." "Yes," Lysette said, and it was.
+Piers whispered, "That was satisfying."
+
+"Yes," Lysette said, and it was.
 
 It was also not enough. She looked at Eden. He was staring at the name Nera Vale.
 
@@ -202,7 +214,9 @@ That meant a human could be found. Lysette held onto that.
 
 "He said 'she was' before the bleed."
 
-Mira looked up and asked, "A woman?" "Maybe."
+Mira looked up and asked, "A woman?"
+
+"Maybe."
 
 Clara frowned.
 
@@ -218,7 +232,9 @@ Eden stood by the window.
 
 "You're looking for a handler," he said. Lysette looked at him.
 
-"Yes." "Handlers keep distance," he said.
+"Yes."
+
+"Handlers keep distance," he said.
 
 "They use people like Kellan. They don't stand in front."
 
@@ -240,7 +256,9 @@ Piers perked up.
 
 "Like secret agent words?"
 
-"Like practical words," Lysette said. Rowan said, "My code word can be bread." "No," everyone said.
+"Like practical words," Lysette said. Rowan said,
+
+"My code word can be bread." "No," everyone said.
 
 Clara smiled despite herself. Lysette wrote on the board. *Verification: ask for a memory, not a name.*
 
@@ -272,7 +290,9 @@ Lysette gathered the files.
 
 "And Kellan?" Clara asked.
 
-"I'll go to the clinic." Eden said, "He won't remember."
+"I'll go to the clinic." Eden said,
+
+"He won't remember."
 
 Lysette met his eyes.
 
@@ -292,7 +312,9 @@ Kellan frowned and said, "The inspector? From the office?"
 
 He touched his nose.
 
-"I fell?" "You bled."
+"I fell?"
+
+"You bled."
 
 He looked embarrassed.
 
@@ -302,7 +324,9 @@ Clara stood behind him and gave Lysette a tiny shake of the head. No memory.
 
 Lysette kept her voice gentle.
 
-"The forms," she said, "the transfer forms. A woman brought them?"
+"The forms," she said,
+
+"the transfer forms. A woman brought them?"
 
 Kellan's eyes went distant.
 
@@ -350,7 +374,9 @@ The work went on. That afternoon they ran the code-word drill. It should have be
 
 It was, for five minutes. Piers failed first. Mira asked, "What's my least favorite thing?"
 
-Piers said, "When I breathe?" "Correct," and Tomas laughed.
+Piers said, "When I breathe?"
+
+"Correct," and Tomas laughed.
 
 Then Mira asked again, serious this time. A practice runner came around the corner wearing a committee armband.
 
@@ -360,7 +386,9 @@ Mira lifted her hand and asked, "What's the detail?"
 
 The runner blinked.
 
-"What?" "The detail."
+"What?"
+
+"The detail."
 
 The runner looked confused.
 
@@ -438,9 +466,13 @@ Mira said, "One more."
 
 She said it six times. On the seventh, Eden took the pencil from her hand.
 
-Mira glared at him and said, "Give it back." "Tomorrow."
+Mira glared at him and said, "Give it back."
 
-"I can finish." "You can sleep."
+"Tomorrow."
+
+"I can finish."
+
+"You can sleep."
 
 Mira hated that he was calm.
 
@@ -458,7 +490,9 @@ Mira looked at him.
 
 "You don't know that."
 
-"No." "Then why say it?"
+"No."
+
+"Then why say it?"
 
 Eden was quiet.
 
@@ -482,7 +516,9 @@ Felix made his two fingers pointing. Lysette made hers a flat palm. Eden made hi
 
 Mira made hers a circle. They practiced in the yard. It looked like a strange dance.
 
-A first-year watched from the stairs and asked, "Are they doing theater?" "Yes," Piers said, "tragedy."
+A first-year watched from the stairs and asked, "Are they doing theater?"
+
+"Yes," Piers said, "tragedy."
 
 Mira kicked him. But the signs worked. In the hall, Lysette raised a flat palm.
 
@@ -532,7 +568,9 @@ Mira put the form down. Her eyes were dry.
 
 Clara sat beside her.
 
-"Yes." "How are we supposed to fight something that already wrote us down?"
+"Yes."
+
+"How are we supposed to fight something that already wrote us down?"
 
 Clara thought. She didn't have a big answer. She had a small one.
 
@@ -542,7 +580,9 @@ Clara thought. She didn't have a big answer. She had a small one.
 
 Mira looked at the book; her handwriting; messy, sharp, hers. She nodded and said, "Yeah." Piers stuck his head in.
 
-"Are we having a sad meeting?" "No," Mira said.
+"Are we having a sad meeting?"
+
+"No," Mira said.
 
 "Good. I brought biscuits."
 
@@ -561,3 +601,5 @@ Mira wiped her eyes with her sleeve.
 They went back to work.
 
 The names were still there. But so were they.
+
+Someone nearby dropped a bread roll and cursed softly.

@@ -240,7 +240,9 @@ He looked at the drain, at the black blood on the stone, and at the claw marks. 
 
 He looked at her.
 
-"That's not—" "My students are bleeding. My survivor says there are more. There is a door under your school. Tonight."
+"That's not—"
+
+"My students are bleeding. My survivor says there are more. There is a door under your school. Tonight."
 
 The captain stared while Eden stood behind Lysette, quiet and present. The captain broke.
 
@@ -414,7 +416,9 @@ Hanna held Clara's hand.
 
 Clara blinked.
 
-"What?" "My ceiling crack," Hanna said, "and I kept thinking about it, and that's how I stayed."
+"What?"
+
+"My ceiling crack," Hanna said, "and I kept thinking about it, and that's how I stayed."
 
 Clara smiled through tears.
 
@@ -522,7 +526,9 @@ A human hand with a ring, and Mira wrote it down.
 
 *Man, coat, ink smell, silver ring, circle and line.* Lysette stood.
 
-"That's a lead." Felix said, "That's a noble."
+"That's a lead." Felix said,
+
+"That's a noble."
 
 Lysette nodded, and the room went cold.
 
@@ -560,7 +566,9 @@ Eden hesitated.
 
 "She has family."
 
-Silence. Felix said, "The relay tag was V. Corvine." "V can be many names."
+Silence. Felix said, "The relay tag was V. Corvine."
+
+"V can be many names."
 
 "Or a lie."
 
@@ -620,7 +628,9 @@ He stopped.
 
 "You can sit."
 
-"I'm on watch." "Sit for one minute."
+"I'm on watch."
+
+"Sit for one minute."
 
 He hesitated.
 
@@ -630,7 +640,9 @@ Terrible lines, but Eden's mouth twitched and Mira saw it.
 
 Victory for one minute, and then he stood.
 
-"That's enough," he said, but she answered, "One more." "No."
+"That's enough," he said, but she answered,
+
+"One more." "No."
 
 He left and Mira sat there, still counting it as a win. Lysette came later, and she looked at the three survivors as her face softened.
 
@@ -676,7 +688,9 @@ The captain said, "We'll increase patrols." They had heard that. But the patrols
 
 Mira gave them the code rule. They looked confused. She made them learn.
 
-"What's the question?" "Favorite food." "What's the wrong answer?"
+"What's the question?"
+
+"Favorite food." "What's the wrong answer?"
 
 "Anything the dark says."
 
@@ -706,7 +720,9 @@ Eden looked over her shoulder.
 
 "That's good," he said, and Mira jumped at his voice.
 
-"Stop doing that." "Sorry." "No you're not."
+"Stop doing that."
+
+"Sorry." "No you're not."
 
 He almost smiled. She kept drawing. The man with the ring was out there.
 

@@ -20,7 +20,9 @@ Felix tapped the bell's coil and a faint vibration answered.
 
 Mira looked up at that.
 
-"Can you trigger it?" "I can make noise, yes, but I can also make the wrong noise and wake the undercity."
+"Can you trigger it?"
+
+"I can make noise, yes, but I can also make the wrong noise and wake the undercity."
 
 Mira crawled over to see for herself.
 
@@ -32,11 +34,15 @@ Felix pointed at the coil housing.
 
 Tomas wrote that down and looked up.
 
-"What means stop?" "None," Felix said.
+"What means stop?"
+
+"None," Felix said.
 
 Tomas blinked at that.
 
-"That's bad design." "Welcome to old infrastructure," Felix said. Mira traced the diagram.
+"That's bad design."
+
+"Welcome to old infrastructure," Felix said. Mira traced the diagram.
 
 "So if the borrowed faces used bells, someone taught them the pattern, or someone rang for them."
 
@@ -46,7 +52,9 @@ The second meant people were helping. Both were bad. He set the bell down.
 
 "Let's test range," he said. Mira grinned.
 
-"Field trip." "Basement. Not field," Felix said.
+"Field trip."
+
+"Basement. Not field," Felix said.
 
 "Basement field trip."
 
@@ -68,13 +76,17 @@ He called Eden on the way down. Not with a voice line. With habit.
 
 He looked over his shoulder and there Eden was at the stair. Felix didn't jump. He was getting used to it.
 
-That was concerning in a way he did not like. Felix asked, "How do you do that?" "Do what?"
+That was concerning in a way he did not like. Felix asked, "How do you do that?"
+
+"Do what?"
 
 "Appear."
 
 Eden shrugged.
 
-"I walk." Mira said, "He materializes like guilt."
+"I walk." Mira said,
+
+"He materializes like guilt."
 
 Eden ignored that. He looked at the junction box.
 
@@ -86,7 +98,9 @@ Felix opened the panel. Wires ran inside, old copper wrapped in cloth and newer 
 
 Tomas leaned in.
 
-"Is that supposed to look like that?" "No," Felix said, and Mira whistled softly.
+"Is that supposed to look like that?"
+
+"No," Felix said, and Mira whistled softly.
 
 "That's recent."
 
@@ -234,13 +248,17 @@ She smirked. Felix looked at her.
 
 Felix looked away.
 
-"I like competent women." "That's worse."
+"I like competent women."
+
+"That's worse."
 
 He almost laughed.
 
 The laugh died when he remembered the bell answering from below. He stood.
 
-"Come on," he said, "we have lines to map."
+"Come on," he said,
+
+"we have lines to map."
 
 Mira picked up her notebook. Tomas followed, and Piers followed Tomas.
 
@@ -258,13 +276,17 @@ All new thread over old wire. Mira marked each one in red.
 
 "The school is wired," she said.
 
-Felix hated the sentence when Rowan cracked his knuckles and said, "Then we unwire it." "No," Lysette said.
+Felix hated the sentence when Rowan cracked his knuckles and said, "Then we unwire it."
+
+"No," Lysette said.
 
 "We document it first, then we cut what we can without collapsing the building's systems."
 
 Piers looked disappointed.
 
-"No dramatic cutting?" "Controlled dramatic cutting," Felix said, and Piers accepted that.
+"No dramatic cutting?"
+
+"Controlled dramatic cutting," Felix said, and Piers accepted that.
 
 They ate in the committee room because no one wanted the canteen. Clara brought soup. Rowan brought bread.
 
@@ -290,7 +312,9 @@ He smiled faintly. She would do something stupid anyway. Mira saw the smile.
 
 "Write to her," she said. Felix choked on tea.
 
-"What?" "The convoy girl."
+"What?"
+
+"The convoy girl."
 
 "How do you know it's a girl?"
 
@@ -334,7 +358,9 @@ Eden appeared at the door. Felix didn't flinch this time.
 
 "You need to stop doing that," he said.
 
-"Doing what?" "Being a ghost."
+"Doing what?"
+
+"Being a ghost."
 
 Eden looked at the map.
 
@@ -350,9 +376,13 @@ Not because he didn't care. Because he knew what it was to carry one thing alone
 
 "Tomorrow we cut the laundry line," Felix said.
 
-Eden nodded and said, "I'll be there." "Of course you will."
+Eden nodded and said, "I'll be there."
 
-Felix rolled up the map and said, "Get sleep." "You first."
+"Of course you will."
+
+Felix rolled up the map and said, "Get sleep."
+
+"You first."
 
 Neither moved. Then Felix snorted and left. At the dorm he set the card for Seraphine by his bag.
 
@@ -380,13 +410,17 @@ She sat across from him and opened the signal chart.
 
 Felix stopped chewing mid-bite.
 
-"Where?" "Laundry drain, not a junction box but a hand mark. Same hook as the transfer forms."
+"Where?"
+
+"Laundry drain, not a junction box but a hand mark. Same hook as the transfer forms."
 
 Felix swore quietly. The hook again, a human hand.
 
 Mira watched his face for a moment.
 
-"You okay?" "Fine," he said.
+"You okay?"
+
+"Fine," he said.
 
 "That's your lying voice."
 
@@ -394,7 +428,9 @@ Felix looked at her. Mira's deadpan was annoying because it was usually right.
 
 "I heard something under the yard," he said.
 
-"The answer ring." "No; before that; when it was quiet."
+"The answer ring."
+
+"No; before that; when it was quiet."
 
 Mira waited. Felix hated this part.
 
@@ -404,7 +440,9 @@ Mira's face changed. No pity, just understanding.
 
 "The thing does that," she said.
 
-"I know." "Doesn't make it less bad."
+"I know."
+
+"Doesn't make it less bad."
 
 Felix looked at the bell.
 
@@ -422,7 +460,9 @@ Felix looked at her. That was actually good.
 
 "You're scary," he said.
 
-"Efficient." "Same thing."
+"Efficient."
+
+"Same thing."
 
 She threw a pencil at him. He caught that too. For the first time since the roof, the tight knot in his chest eased.
 
@@ -458,15 +498,21 @@ Tomorrow they would ring the wrong bell. He hoped the dark hated it. On the way 
 
 "Felix," she said.
 
-"Yeah?" "If you hear her voice again. The one you know."
+"Yeah?"
+
+"If you hear her voice again. The one you know."
 
 He waited in silence.
 
-"Tell me," she said, "don't just shoot the wall."
+"Tell me," she said,
+
+"don't just shoot the wall."
 
 Felix looked at the cracked plaster.
 
-"I didn't shoot the wall." "You looked like you wanted to."
+"I didn't shoot the wall."
+
+"You looked like you wanted to."
 
 He exhaled.
 

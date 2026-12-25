@@ -314,7 +314,9 @@ Eden looked at the map instead, and no word from Valerius. No word from Ishani. 
 
 That was a mercy and a problem. Rowan sat back down and tapped the map with one finger.
 
-"Next time they call it courtesy," he said, "we go with four people."
+"Next time they call it courtesy," he said,
+
+"we go with four people."
 
 Lysette looked at Eden. Eden nodded.
 
@@ -338,7 +340,9 @@ Eden looked at her. It was gentle.
 
 She touched the side of his face where the wood had grazed him. Her fingers were careful. Eden went still.
 
-"Next time," Lysette said, "you let me make it boring before it becomes a yard full of lances."
+"Next time," Lysette said,
+
+"you let me make it boring before it becomes a yard full of lances."
 
 "I'll try."
 

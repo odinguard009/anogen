@@ -16,7 +16,9 @@ The officer gave her the flat stare adults reserved for students who were techni
 
 Lysette's jaw tightened.
 
-"The missing-person report and this mark are connected." "Maybe," the officer said.
+"The missing-person report and this mark are connected."
+
+"Maybe," the officer said.
 
 "Maybe it's kids."
 
@@ -36,7 +38,9 @@ He left the words *we won't* hanging in the air. When the officers moved on to q
 
 Rowan shifted his shield case on his back.
 
-"They didn't even go inside." "They can't without cause," Clara said. She didn't sound happy about it.
+"They didn't even go inside."
+
+"They can't without cause," Clara said. She didn't sound happy about it.
 
 "No blood confirmed, no witness, no sound."
 
@@ -68,7 +72,9 @@ They all looked.
 
 Behind the dusty glass, above the counter, hung a cheap wall clock with a brass rim. Its hands had stopped at 9:17. Clara frowned.
 
-"Shops close at nine." "Maybe the spring broke," Rowan offered.
+"Shops close at nine."
+
+"Maybe the spring broke," Rowan offered.
 
 Felix shook his head.
 
@@ -82,7 +88,9 @@ A missing name. The city could call that nothing. He had seen enough nothings be
 
 "Lysette," he said. She heard the change in his voice and her eyes sharpened.
 
-"What?" "Let us ask the neighbors. Just questions, public street, no entry."
+"What?"
+
+"Let us ask the neighbors. Just questions, public street, no entry."
 
 It fit procedure. Barely. Lysette held his gaze for a moment, then nodded.
 
@@ -92,7 +100,9 @@ It fit procedure. Barely. Lysette held his gaze for a moment, then nodded.
 
 Piers saluted.
 
-"Detective pair." "Victim pair," Mira corrected, and they split.
+"Detective pair."
+
+"Victim pair," Mira corrected, and they split.
 
 The street kept moving around them. A bus hissed at the corner. A delivery boy pushed a trolley of bottled milk. Two old women argued about radish prices. The normal life of North Lantern made the dark shop look even more out of place.
 
@@ -102,7 +112,9 @@ Eden crouched. The ground here was stone, hard to read. But stone still kept sto
 
 He touched the air above it, not the dust itself.
 
-"Oil ash," he said. Lysette crouched beside him and asked, "From a lamp?"
+"Oil ash," he said. Lysette crouched beside him and asked,
+
+"From a lamp?"
 
 "From a mana lamp when the coil burns wrong."
 
@@ -118,7 +130,9 @@ He pulled it free carefully. The wheel was broken. Lysette looked at it and aske
 
 Eden stood and looked toward the road. A little boy stood near the tram stop with his mother, crying in the angry, heartbroken way children cried when the world had committed a serious injustice. The mother was rummaging through a bag.
 
-Eden walked over. Lysette hissed, "Eden—" "Question," he said.
+Eden walked over. Lysette hissed, "Eden—"
+
+"Question," he said.
 
 He stopped a polite distance from the mother and held up the toy.
 
@@ -128,7 +142,9 @@ The boy's face lit through tears.
 
 "My trolley!"
 
-The mother exhaled and said, "Oh, thank the saints, where did you find it?" "By the drain," Eden said as he handed it over. The boy grabbed it like treasure.
+The mother exhaled and said, "Oh, thank the saints, where did you find it?"
+
+"By the drain," Eden said as he handed it over. The boy grabbed it like treasure.
 
 The mother smiled.
 
@@ -152,7 +168,9 @@ The mother hesitated.
 
 Lysette's pen came out.
 
-"A man?" "I thought he was waiting for the tram," the mother said.
+"A man?"
+
+"I thought he was waiting for the tram," the mother said.
 
 "Dark coat, hood. He had one of those little item vault cards on a chain. He kept touching it."
 
@@ -208,7 +226,9 @@ Lysette and Eden crossed. Felix stood by the tram stop with Mira. Tomas and Pier
 
 Piers froze.
 
-"A man sold them." "That is what buying is," Mira said. Felix ignored them.
+"A man sold them."
+
+"That is what buying is," Mira said. Felix ignored them.
 
 "Back room window, second floor, above the tea house."
 
@@ -222,7 +242,9 @@ Mira nodded.
 
 Lysette's hand went to her belt.
 
-"Could be tenant." "Could be," Felix said.
+"Could be tenant."
+
+"Could be," Felix said.
 
 "Could also be why the shop looks too clean."
 
@@ -236,7 +258,9 @@ Piers looked offended.
 
 "Then yell intelligently," Lysette said. Tomas raised his hand.
 
-"What is intelligent yelling?" "Go," Lysette snapped.
+"What is intelligent yelling?"
+
+"Go," Lysette snapped.
 
 They moved. The alley behind the tea house was narrower than the front street, damp and boxed in by brick. A service stair climbed to the second floor. The mana-lamp above it was dead. Felix went first, quiet for a boy with [Nera] strapped under his coat. Mira followed, boots light. Eden took the rear.
 
@@ -348,7 +372,9 @@ Lysette's gaze flicked to Eden. Just for a second. Then she looked back at the m
 
 Rowan pulled rope from his pack.
 
-"Tie him?" "Yes," Lysette said, "and Clara, check Felix and Mira."
+"Tie him?"
+
+"Yes," Lysette said, "and Clara, check Felix and Mira."
 
 Clara was already moving.
 
@@ -384,7 +410,9 @@ Lysette heard it too.
 
 "What?" she asked, but the man only blinked hard.
 
-"Nothing," he said, "I thought... nothing."
+"Nothing," he said,
+
+"I thought... nothing."
 
 He looked at Eden's face like it was a word on the tip of his tongue. Then the memory slipped. His shoulders sagged.
 

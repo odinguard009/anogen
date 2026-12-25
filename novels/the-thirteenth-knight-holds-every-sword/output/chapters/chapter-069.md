@@ -242,7 +242,9 @@ Eden looked at Lysette. Lysette looked back.
 
 No one believed him. That was fair too. Mira sat on the step below them and rubbed her hands together until the shaking eased.
 
-"Next time," she said, "I am bringing a bigger sign that says do not explode."
+"Next time," she said,
+
+"I am bringing a bigger sign that says do not explode."
 
 Rowan gave a tired huff. Clara did not laugh. She finished the knot and said, "Next time bring a person who listens."
 

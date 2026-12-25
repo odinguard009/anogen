@@ -16,9 +16,13 @@ Lysette had given them one job: track the route from the lantern shop to the dep
 
 It was, technically, a forbidden hole. Mira followed his gaze.
 
-"No." "You said the map was wrong," Felix said.
+"No."
 
-"I said wrong. Not illegal." "It can be both."
+"You said the map was wrong," Felix said.
+
+"I said wrong. Not illegal."
+
+"It can be both."
 
 Piers's voice came from the lane behind them.
 
@@ -34,11 +38,15 @@ Felix had volunteered for the tram line because it made sense. If someone moved 
 
 "The mark from the shop wall. Three lines and a hook. It points down, not north."
 
-Mira frowned and asked, "Drain route?" "Service route," Felix said. She looked at the grate again, and her annoyance shifted into focus.
+Mira frowned and asked, "Drain route?"
+
+"Service route," Felix said. She looked at the grate again, and her annoyance shifted into focus.
 
 "I hate when you're useful," she said.
 
-"Rare feeling?" "Very."
+"Rare feeling?"
+
+"Very."
 
 Felix smiled a little.
 
@@ -48,7 +56,9 @@ A folded notice sat in his coat pocket beside a strip of cleaning cloth. Seraphi
 
 Mira had caught him.
 
-"Fan club?" she had asked, and he had said, "Public information."
+"Fan club?" she had asked, and he had said,
+
+"Public information."
 
 Mira had not believed him, and she was right not to. He pushed the thought down. Work first, because feelings were bad at aiming.
 
@@ -56,7 +66,9 @@ The tram line above them shook as another car passed. Felix counted the seconds 
 
 Someone had repaired this panel recently and tried to make it look forgotten. His item vault card hung inside his coat, warm from his body. He had pulled [Nera]'s case out before they came under the line; no point flashing a weapon vault card in public and making patrol curious.
 
-Mira saw the check and asked, "Expecting trouble?" "Always," he said.
+Mira saw the check and asked, "Expecting trouble?"
+
+"Always," he said.
 
 "That's depressing."
 
@@ -164,7 +176,9 @@ He had made the right shot. He needed to remember that before the pain made him 
 
 Piers arrived with the chestnuts, looked at the bleeding man, and almost dropped the bag.
 
-"I missed everything again. Also are we allowed to do that?" "No one is allowed to miss with my nose," Felix said.
+"I missed everything again. Also are we allowed to do that?"
+
+"No one is allowed to miss with my nose," Felix said.
 
 He lowered [Nera] and breathed. The mana drain was small but real. His shoulder ached from the brace. His nose throbbed. He kept his aura tight around the pain so his hands would not shake.
 
@@ -200,9 +214,13 @@ Up on the street, someone shouted. A tram brake screeched.
 
 Crowd noise rose, and Mira looked at Felix.
 
-"Patrol will come." "Yes," he said.
+"Patrol will come."
 
-"And not only patrol." "Yes."
+"Yes," he said.
+
+"And not only patrol."
+
+"Yes."
 
 The saboteur went limp, either from pain or from deciding he had done enough.
 
@@ -212,7 +230,9 @@ A route map in rough lines marked North Lantern, the canal, the lamp depot road,
 
 Mira leaned in.
 
-"What is that?" "I don't know," Felix said, though he did know it was bad.
+"What is that?"
+
+"I don't know," Felix said, though he did know it was bad.
 
 He tucked the paper into his own coat. Up on the platform, the crowd noise got worse. A child started crying.
 
@@ -282,7 +302,9 @@ Cold air touched his face. He closed the panel halfway, not fully.
 
 "Felix," he said.
 
-"Yeah?" "Good shot."
+"Yeah?"
+
+"Good shot."
 
 Felix wiped blood from his nose again.
 
@@ -314,7 +336,9 @@ Mira sat on a cable box while Clara's name came up in Felix's mind and then he r
 
 "My face is pressing itself," Felix said. Tomas hovered nearby.
 
-"Should we report to Clara?" "After we report to not dying," Mira said.
+"Should we report to Clara?"
+
+"After we report to not dying," Mira said.
 
 Piers offered everyone chestnuts. No one took one. Felix looked at the sealed panel one last time as patrol taped it off.
 

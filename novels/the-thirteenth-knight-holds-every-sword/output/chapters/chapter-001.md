@@ -20,7 +20,9 @@ The nervous one rolled his eyes.
 
 "Can we take the bag before you marry it?" he said.
 
-Corby stepped in and said, "Give it," but the woman only looked at him with wet eyes and said, "Please. I just finished my shift."
+Corby stepped in and said, "Give it," but the woman only looked at him with wet eyes and said,
+
+"Please. I just finished my shift."
 
 The big one laughed. He was bald and smiling like this was a game.
 
@@ -52,7 +54,9 @@ The hooded man did not move.
 
 "The dangerous one in this lane is not you," he said. The grinning one laughed.
 
-"That so?" "It is her," the stranger said, and for one second nobody spoke. Then the temperature dropped.
+"That so?"
+
+"It is her," the stranger said, and for one second nobody spoke. Then the temperature dropped.
 
 Then the woman's smile widened, one beat late, and she laughed, too loud for the narrow alley.
 
@@ -164,19 +168,27 @@ Eden sat up and pulled the coat on. Leaves fell out of his dark hair. He kept th
 
 "Who are you?" she said.
 
-"Good morning." "It is nine fifty-two."
+"Good morning."
+
+"It is nine fifty-two."
 
 She checked a small watch on her wrist as if it might be wrong.
 
-"Name." "Eden Wren."
+"Name."
+
+"Eden Wren."
 
 It took her one breath to find him in her head.
 
-"You are on the absence list. Sixty-one times this term. In that class alone." "I have a paper," he said.
+"You are on the absence list. Sixty-one times this term. In that class alone."
+
+"I have a paper," he said.
 
 "A medical exemption does not cover a roof."
 
-"It does not say where." "What is the illness?" "Sleep," Eden said.
+"It does not say where."
+
+"What is the illness?" "Sleep," Eden said.
 
 "I cannot do it anywhere else."
 
@@ -190,11 +202,15 @@ She made a small sound that was nearly a laugh, then stopped it, and her face we
 
 "I water this garden every morning at six," she said.
 
-"For three years. I have never seen anyone up here." "I come at nine." "At nine I am in class."
+"For three years. I have never seen anyone up here."
+
+"I come at nine." "At nine I am in class."
 
 A red mark came up on each cheek.
 
-"I am always in class." "Not today," Eden said.
+"I am always in class."
+
+"Not today," Eden said.
 
 "No."
 
@@ -206,7 +222,9 @@ She put the trowel in her coat pocket carefully, as if it could still go off by 
 
 "I was not crying."
 
-"Your face is wet." "It is pollen." "It is November."
+"Your face is wet."
+
+"It is pollen." "It is November."
 
 "There is pollen in November. On the apple tree."
 
@@ -216,13 +234,17 @@ Eden looked at the apple tree. It had four brown leaves.
 
 "Yes," Eden said, because arguing with her would take longer than agreeing. He held out the handkerchief again. This time she took it and pressed it to one eye, then the other, fast. Then she looked down at the corner in her hand, and her fingers stopped on the silver feather.
 
-"Where did you get this?" "It was my mother's. She made it." "It is very fine work."
+"Where did you get this?"
+
+"It was my mother's. She made it." "It is very fine work."
 
 Her voice had changed. It was low and careful now. She folded the cloth into a neat square with the feather on top.
 
 "I will wash it."
 
-"You do not have to." "It is wet. I will wash it."
+"You do not have to."
+
+"It is wet. I will wash it."
 
 It was not a request. She buttoned it into the pocket over her heart.
 
@@ -250,15 +272,23 @@ That was a lot of work. Eden thought about what to say to a girl who had rehears
 
 "Did he panic?" he asked. Lysette blinked.
 
-"What?" "Rowan. Did he panic?"
+"What?"
 
-She opened her mouth to say something sharp, but nothing sharp came. Her shoulders dropped as she said, "For a moment." "He forgot the first line. Then he asked if she liked honey cakes, and Clara laughed, and somehow that was enough."
+"Rowan. Did he panic?"
 
-"Honey cakes are hard to argue with." "It was not in the plan." "Plans are like that."
+She opened her mouth to say something sharp, but nothing sharp came. Her shoulders dropped as she said, "For a moment."
+
+"He forgot the first line. Then he asked if she liked honey cakes, and Clara laughed, and somehow that was enough."
+
+"Honey cakes are hard to argue with."
+
+"It was not in the plan." "Plans are like that."
 
 "I do," she said softly.
 
-"That is the problem with me." "What did Clara say?" "She said yes before he finished talking."
+"That is the problem with me."
+
+"What did Clara say?" "She said yes before he finished talking."
 
 Lysette gave a small, wet breath.
 
@@ -280,7 +310,9 @@ She took a black notebook from her coat and opened it on her knee. The first thi
 
 "The second of November, the one hundred and twelfth year of the Pale Reckoning," she said as she wrote.
 
-"You write the whole year." "A report without a date is only a story."
+"You write the whole year."
+
+"A report without a date is only a story."
 
 That was how they counted years in the Pale Reckoning, one hundred and twelve years since the count began.
 
@@ -300,7 +332,9 @@ The corner of her mouth moved. Then she closed the book and stood up and brushed
 
 "I was not here this morning," she said.
 
-"I was asleep." "Good."
+"I was asleep."
+
+"Good."
 
 She looked at the telescope, the apple tree and the green grass, as if she were counting them. Then she looked at him.
 

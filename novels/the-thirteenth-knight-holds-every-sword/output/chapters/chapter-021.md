@@ -20,13 +20,17 @@ The stamp fragment Eden had brought back from the night route had been enough to
 
 Felix leaned over the map.
 
-"And patrol doesn't watch it." "Nobody watches it," Mira said.
+"And patrol doesn't watch it."
+
+"Nobody watches it," Mira said.
 
 "It's ugly."
 
 Piers looked offended.
 
-"I could watch ugly things." "You are an ugly thing," Mira said.
+"I could watch ugly things."
+
+"You are an ugly thing," Mira said.
 
 "Rude."
 
@@ -102,7 +106,9 @@ The woman snorted.
 
 "Night? People come at night when they shouldn't. I've heard the chain move."
 
-Clara asked, "The gate chain?" "Not this one, lower one, near the old service walk."
+Clara asked, "The gate chain?"
+
+"Not this one, lower one, near the old service walk."
 
 The woman shifted the bucket.
 
@@ -130,7 +136,9 @@ Mira hated water she couldn't see through. She kept one hand on the rail. Piers 
 
 "You're not dying in a ditch," Mira said.
 
-"It's a channel." "A wet ditch."
+"It's a channel."
+
+"A wet ditch."
 
 Tomas held the form box tighter.
 
@@ -144,7 +152,9 @@ It was bigger than Mira expected: two iron doors set into stone, chains thick as
 
 A city worker sat on a crate nearby eating bread. Lysette showed her badge and said, "Discipline committee. Routine follow-up. Has this gate been serviced recently?"
 
-The worker squinted and said, "No. That thing's been dead since before my kid was born." "Anyone come by at night?"
+The worker squinted and said, "No. That thing's been dead since before my kid was born."
+
+"Anyone come by at night?"
 
 The worker chewed, then said, "Kids. Drunks. Once a man asking about old bell lines."
 
@@ -156,7 +166,9 @@ Mira's pen paused. Normal, again.
 
 "Coat?" she asked.
 
-"Dark." "Face?"
+"Dark."
+
+"Face?"
 
 The worker frowned, annoyed now at his own memory.
 
@@ -184,7 +196,9 @@ Eden nodded as Clara came over with a small packet.
 
 Mira blinked and asked, "What is it?"
 
-"Crackers. You get mean when you're hungry." "I get precise." "Precisely mean," Clara said.
+"Crackers. You get mean when you're hungry."
+
+"I get precise." "Precisely mean," Clara said.
 
 Mira took a cracker. It tasted like paper and salt. She ate it anyway.
 
@@ -202,7 +216,9 @@ Easy to forget. That was how cities killed people without calling it murder. Pie
 
 "Good news," Piers said.
 
-"No one suspects us." "Bad news," Tomas added.
+"No one suspects us."
+
+"Bad news," Tomas added.
 
 "There are missing posters."
 
@@ -222,7 +238,9 @@ Mira touched the edge lightly.
 
 "Someone took the contact slips," she said. A city worker came by with a paste brush and a roll of new posters under his arm.
 
-Lysette stepped aside and asked, "These are new?" "Every week," the worker said. He slapped paste on the board and pressed a fresh sheet over an older one.
+Lysette stepped aside and asked, "These are new?"
+
+"Every week," the worker said. He slapped paste on the board and pressed a fresh sheet over an older one.
 
 "More lately."
 
@@ -252,7 +270,9 @@ Checking which names stayed up. Which ones got replaced. Which faces the city wa
 
 "System," she said. Lysette looked at her.
 
-"What?" "Not just a route," Mira said.
+"What?"
+
+"Not just a route," Mira said.
 
 "A system. They watch the city response."
 
@@ -260,7 +280,9 @@ Eden's expression darkened.
 
 "Then they know when we're close," he said. The thought settled over all of them like cold river mist from below.
 
-Felix leaned in and said, "Or marked them." "Or counted them," Eden said, and Mira looked at him.
+Felix leaned in and said, "Or marked them."
+
+"Or counted them," Eden said, and Mira looked at him.
 
 His eyes were on the torn corners. He looked like someone counting graves. A cold line went down Mira's back.
 
@@ -276,7 +298,9 @@ She looked up. He was holding out a cup of hot water from the pump station. Not 
 
 "You're pale," he said.
 
-"I'm always pale." "More pale."
+"I'm always pale."
+
+"More pale."
 
 Mira took the cup.
 
@@ -290,7 +314,9 @@ That was why she could stand him. Lysette gathered them by the channel rail.
 
 "The route points here. We don't touch the gate, we don't go in, and we report and request patrol watch."
 
-Piers saluted and said, "Boring and alive." "Correct," Lysette said. They spent another hour on the edge of the district.
+Piers saluted and said, "Boring and alive."
+
+"Correct," Lysette said. They spent another hour on the edge of the district.
 
 Felix asked a crane operator about night bells. The operator said he heard one, thought he was tired, and went home. Clara asked a tea stall owner if anyone had come in confused, wet, or bleeding. The owner said two people in the last week. One had cried about a mother who wasn't there. One had forgotten where they lived.
 
@@ -316,7 +342,9 @@ He had gone closer to the water than any of them, of course he had.
 
 "Did you see anyone?" she asked.
 
-"No." "Did anyone see you?"
+"No."
+
+"Did anyone see you?"
 
 Eden paused.
 
@@ -342,7 +370,9 @@ Her voice came out before she could make it dry.
 
 Mira hated the silence immediately.
 
-"I mean," she added, "statistically, this is bad."
+"I mean," she added,
+
+"statistically, this is bad."
 
 Clara stepped closer and bumped her shoulder gently.
 
@@ -354,7 +384,9 @@ Mira stared at the water.
 
 "Scared makes you careful," he said. Mira snorted.
 
-"When did you become wise?" "Bad hobbies," he said.
+"When did you become wise?"
+
+"Bad hobbies," he said.
 
 Felix's mouth twitched as Lysette closed her notebook.
 
@@ -372,13 +404,17 @@ Because if she stopped drawing, she would start seeing the faces. Lysette sat ac
 
 "You did good work," Lysette said.
 
-Mira shrugged and said, "I drew lines." "You found a pattern."
+Mira shrugged and said, "I drew lines."
+
+"You found a pattern."
 
 Mira looked down at the page.
 
 The lines made a shape now. Neither a fish nor a snake, but a throat. She closed the notebook.
 
-"Next time," she said, "I want to be wrong."
+"Next time," she said,
+
+"I want to be wrong."
 
 Lysette's voice was quiet.
 

@@ -18,7 +18,9 @@ He stayed where he was.
 
 Clara asked gently, and the woman flinched at her own name.
 
-"Yes?" "I'm Clara Belmont. year five medical track, attached to discipline committee observation. Can I sit with you?"
+"Yes?"
+
+"I'm Clara Belmont. year five medical track, attached to discipline committee observation. Can I sit with you?"
 
 The woman looked at Clara's apron, then at the Hallowcrest crest, then at Rowan.
 
@@ -36,7 +38,9 @@ The woman nodded. Clara opened the exam room door. The room was small: cot, chai
 
 "I brought tea," he announced. Rowan looked at the cups.
 
-"Why are there three?" "One for the witness, one for Clara, one for emotional support."
+"Why are there three?"
+
+"One for the witness, one for Clara, one for emotional support."
 
 "You're not in this interview," Clara said. Piers looked at the third cup.
 
@@ -48,7 +52,9 @@ Clara looked down at it and saw it was onion soup.
 
 "Piers," she said flatly.
 
-"Yes?" "This is soup."
+"Yes?"
+
+"This is soup."
 
 He blinked.
 
@@ -78,7 +84,9 @@ The woman nodded as her fingers tightened around the paper cup until it bent.
 
 Clara kept her voice soft.
 
-"When did you last see her?" "monday evening, 10 Nov. I heard her close the shop. The bell above her door has a bad ring. Everyone on the street knows it."
+"When did you last see her?"
+
+"monday evening, 10 Nov. I heard her close the shop. The bell above her door has a bad ring. Everyone on the street knows it."
 
 Clara wrote *bell / monday evening, 10 Nov*.
 
@@ -102,7 +110,9 @@ The woman frowned hard.
 
 Clara's pulse ticked up.
 
-"She knew him?" "I think so, because she said a name."
+"She knew him?"
+
+"I think so, because she said a name."
 
 The room seemed to narrow around them.
 
@@ -246,13 +256,17 @@ When the woman's breathing slowed, Clara asked, "Can I ask one more thing? Just 
 
 The woman wiped her face with her sleeve.
 
-"Okay." "The man across the street. You said Sera looked like she knew him, before the name and before everything got hard. What did it feel like?"
+"Okay."
+
+"The man across the street. You said Sera looked like she knew him, before the name and before everything got hard. What did it feel like?"
 
 The woman closed her eyes, and Clara waited.
 
 "Wrong," the woman whispered.
 
-"Wrong how?" "He stood like someone who had practiced standing there."
+"Wrong how?"
+
+"He stood like someone who had practiced standing there."
 
 Her fingers tightened around Clara's.
 
@@ -294,7 +308,9 @@ Rowan's face fell.
 
 He nodded and looked at the door.
 
-"Did she see Sera?" "She saw something."
+"Did she see Sera?"
+
+"She saw something."
 
 Clara held her notebook against her chest.
 
@@ -304,7 +320,9 @@ Rowan waited.
 
 "She forgot her own sister's name while saying it," Clara finished. Rowan went very still.
 
-The hallway noise went on around them: footsteps, coughing, a nurse calling for clean water. Rowan's voice came low when he asked, "Forgot... her own sister?" "Mid-sentence," Clara answered.
+The hallway noise went on around them: footsteps, coughing, a nurse calling for clean water. Rowan's voice came low when he asked, "Forgot... her own sister?"
+
+"Mid-sentence," Clara answered.
 
 Rowan looked at the floor, then at the wall, then at nothing. When he got angry, he usually got quiet first.
 
@@ -330,7 +348,9 @@ Rowan nodded.
 
 "I'll carry the report."
 
-"It's paper." "I can carry paper angrily."
+"It's paper."
+
+"I can carry paper angrily."
 
 That got a tiny smile out of her.
 
@@ -384,19 +404,25 @@ Paper never did. Lysette slid a second form under the first, carbon sheet betwee
 
 Piers looked offended.
 
-"Why is everyone looking at me?" "History," Mira said. Lysette ignored him.
+"Why is everyone looking at me?"
+
+"History," Mira said. Lysette ignored him.
 
 "Clara, sign as attending student medic. I'll sign as committee supervisor. Felix, you were not present, so don't touch it."
 
 Felix, who had been leaning in to read upside down, leaned back.
 
-"I was reading with my eyes." "That's still touching," Lysette said. Clara signed. Her hand ached from writing and from holding Rhea's cold fingers. She noticed only when the pen paused.
+"I was reading with my eyes."
+
+"That's still touching," Lysette said. Clara signed. Her hand ached from writing and from holding Rhea's cold fingers. She noticed only when the pen paused.
 
 Lysette saw the pause. She didn't make a speech of it. She just pushed the tea tray an inch toward Clara.
 
 "Drink," she said.
 
-"Then finish your shift. No hero collapse in my office." "Yes, supervisor," Clara said.
+"Then finish your shift. No hero collapse in my office."
+
+"Yes, supervisor," Clara said.
 
 It was almost normal. Almost. When the meeting broke, Clara went back to the clinic. She checked the boy with the burn. She changed the bandage. She told the nosebleed juniors to stop competing.
 

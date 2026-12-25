@@ -112,7 +112,9 @@ Rowan shoved Piers, Tomas fell out, and Felix came last.
 
 Lysette counted.
 
-"All?" she asked, and Rowan answered, "All!"
+"All?" she asked, and Rowan answered,
+
+"All!"
 
 The room behind them hissed as the stove trap flared and fire licked the blankets.
 
@@ -124,7 +126,9 @@ The case was still in her arms. Rowan dropped beside her.
 
 "Hand," she said.
 
-"Only hand?" "Yes, only my hand," she told him.
+"Only hand?"
+
+"Yes, only my hand," she told him.
 
 He laughed once, and it sounded broken as Mira sat down hard.
 
@@ -164,11 +168,15 @@ She had come out carrying proof. The case was safe. The people had never been re
 
 That hurt more than the cut. Rowan wrapped her hand with cloth. His fingers were gentle.
 
-"Next time," he said, "I go first."
+"Next time," he said,
+
+"I go first."
 
 Clara looked at him.
 
-"Next time," she said, "we go together."
+"Next time," she said,
+
+"we go together."
 
 He nodded as the safehouse burned behind them, a fake home.
 
@@ -192,7 +200,9 @@ Lysette finally spoke.
 
 "We don't blame ourselves for helping," she said. Clara looked up.
 
-"That's what they want," Lysette said, "and they want us to hesitate."
+"That's what they want," Lysette said,
+
+"and they want us to hesitate."
 
 Clara swallowed and said, "I hesitated."
 
@@ -202,7 +212,9 @@ Clara swallowed and said, "I hesitated."
 
 "You moved, you got the case, and you got out."
 
-Clara's eyes burned as she said, "She looked real." "I know," he said.
+Clara's eyes burned as she said, "She looked real."
+
+"I know," he said.
 
 Eden's voice was quiet.
 
@@ -236,7 +248,9 @@ Felix said, "I still can't believe you brought sand."
 
 Piers crossed his arms.
 
-"I bring what speaks to me." "Don't let sand speak to you," Mira said.
+"I bring what speaks to me."
+
+"Don't let sand speak to you," Mira said.
 
 A tiny laugh broke, just a little, but it was enough.
 
@@ -248,7 +262,9 @@ Lysette looked at the squad.
 
 Eden lingered.
 
-Lysette saw it and called, "Eden." "I'm coming," he said.
+Lysette saw it and called, "Eden."
+
+"I'm coming," he said.
 
 He looked once more at the safehouse, a fake home and a lesson.
 
@@ -272,7 +288,9 @@ Still there. She breathed as the door creaked.
 
 Eden stood there.
 
-"Sorry," he said, "can't sleep?"
+"Sorry," he said,
+
+"can't sleep?"
 
 He shook his head, and Clara nodded to the chair. He sat.
 
@@ -280,7 +298,9 @@ For a while neither spoke. Then Eden said, "You did right."
 
 Clara looked at him.
 
-"It was a trap," she said, and he said, "Yes." "I still went in."
+"It was a trap," she said, and he said,
+
+"Yes." "I still went in."
 
 "Yes."
 
@@ -326,7 +346,9 @@ Lysette kept her face flat.
 
 "Yes," she said.
 
-"You students should stay away from there." "Yes," she said again.
+"You students should stay away from there."
+
+"Yes," she said again.
 
 He left. Mira waited until he was gone, then said, "He means no."
 
@@ -354,13 +376,19 @@ Normal was useful. Mira spread her sketch of the safehouse on the bench.
 
 Clara felt sick.
 
-"For us?" "Or for anyone kind enough to walk in," Mira said.
+"For us?"
 
-That was worse. Rowan said, "So we stop being kind?" "No," Clara said.
+"Or for anyone kind enough to walk in," Mira said.
+
+That was worse. Rowan said, "So we stop being kind?"
+
+"No," Clara said.
 
 The word came out hard as everyone looked at her. Clara held the case.
 
-"We get smarter," she said, "not colder."
+"We get smarter," she said,
+
+"not colder."
 
 Lysette nodded and said, "Smarter."
 
@@ -418,7 +446,9 @@ She looked at the clean water. It ran pink as Mira sat on the next cot, legs swi
 
 "You did the right thing," Mira said.
 
-"You don't know that." "I know the case is here," Clara said, and that had to count.
+"You don't know that."
+
+"I know the case is here," Clara said, and that had to count.
 
 Clara looked at the antidote case. Twelve vials, safe.
 
@@ -442,13 +472,17 @@ He had soot on his face.
 
 He lingered and asked, "You're mad?"
 
-"Yes." "At me?" "No, not at you," she said.
+"Yes."
+
+"At me?" "No, not at you," she said.
 
 He relaxed.
 
 "Good," he said, and she almost smiled.
 
-"Sit down, Rowan. You're swaying." "I'm not swaying," he said, and then he swayed.
+"Sit down, Rowan. You're swaying."
+
+"I'm not swaying," he said, and then he swayed.
 
 Clara pointed at the cot. He sat, and she checked his shoulder.
 
@@ -514,7 +548,9 @@ The safehouse burned in memory, but she let it burn and then she slept.
 
 The next morning Lysette burned the staged photos. She did it behind the committee room in a metal tin while Mira watched.
 
-"Evidence," Mira said, but Lysette replied, "Poison," and Mira understood.
+"Evidence," Mira said, but Lysette replied,
+
+"Poison," and Mira understood.
 
 Some things didn't need to be kept. The fire curled the paper and the fake family smiled up.
 
@@ -526,7 +562,9 @@ Her hand was bandaged and her face was calm.
 
 Lysette looked at her.
 
-"You okay?" "No, but I'm working," Clara said.
+"You okay?"
+
+"No, but I'm working," Clara said.
 
 Lysette nodded. That was the best anyone could do when Eden came with a report.
 
@@ -564,11 +602,15 @@ The people couldn't. The empty safehouse was worse than the burned one. At least
 
 This one was clean, too clean. Mira stood in the doorway without going in.
 
-"Same smell," she said. Lysette nodded and said, "Don't enter."
+"Same smell," she said. Lysette nodded and said,
+
+"Don't enter."
 
 Felix checked the window from outside. No movement. Eden listened.
 
-Nothing. Rowan stayed back with Clara while Piers whispered, "I hate clean houses." Tomas whispered, "Me too now."
+Nothing. Rowan stayed back with Clara while Piers whispered, "I hate clean houses." Tomas whispered,
+
+"Me too now."
 
 Mira marked the door with red chalk, a small X.
 
@@ -598,7 +640,9 @@ The day had already taken enough. At school, Clara put the med case away and cou
 
 Twelve. She wrote the number and underlined it.
 
-Mira came in and asked, "You okay?" "No," Clara said.
+Mira came in and asked, "You okay?"
+
+"No," Clara said.
 
 Mira nodded.
 

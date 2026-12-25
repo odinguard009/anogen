@@ -36,7 +36,9 @@ Tomas nodded, because he was. Barely, but he was there as Lysette stood over him
 
 "Did it touch you?"
 
-"No." "Good."
+"No."
+
+"Good."
 
 Clara came down to them. She checked him, pupils and pulse.
 
@@ -50,7 +52,9 @@ Rowan blocked the stair while Felix aimed and Mira wrote. Tomas breathed as Eden
 
 "I froze."
 
-"Everyone freezes." "You don't."
+"Everyone freezes."
+
+"You don't."
 
 Eden was quiet for a moment.
 
@@ -80,17 +84,25 @@ Nobody left, and Tomas's throat tightened.
 
 "Thank you," he said. Piers bumped his shoulder.
 
-"Team," he said, and Tomas nodded. Team. He looked at Eden and asked, "How did you know?"
+"Team," he said, and Tomas nodded. Team. He looked at Eden and asked,
+
+"How did you know?"
 
 Eden looked up.
 
-"Know what?" "That it wasn't me," Tomas said. Eden paused before answering.
+"Know what?"
+
+"That it wasn't me," Tomas said. Eden paused before answering.
 
 "You walk differently," he said, and Tomas blinked.
 
-"That's it?" "Yes," he said, and Tomas laughed at that.
+"That's it?"
 
-It shook, but it was a laugh. Rowan said, "I walk heroically." "You walk loudly," Mira said. Clara said, "You walk into furniture."
+"Yes," he said, and Tomas laughed at that.
+
+It shook, but it was a laugh. Rowan said, "I walk heroically."
+
+"You walk loudly," Mira said. Clara said, "You walk into furniture."
 
 Sera, from the couch, said, "He does."
 
@@ -140,35 +152,51 @@ They hit the crawl, then out to the drain. Grate, then air, but one patrol man w
 
 "That was..."
 
-"Yes," Lysette said. Tomas sat in the mud, crying. Alive. Eden knelt and said, "You ran."
+"Yes," Lysette said. Tomas sat in the mud, crying. Alive. Eden knelt and said,
+
+"You ran."
 
 Tomas nodded.
 
-"I ran." "Good," Eden said, and meant it.
+"I ran."
+
+"Good," Eden said, and meant it.
 
 Tomas laughed, broken, and the captain looked at Lysette.
 
-"Now?" "Now you bring everyone," Lysette said, and the captain nodded. There was no argument because he had seen. Mira looked at the grate.
+"Now?"
+
+"Now you bring everyone," Lysette said, and the captain nodded. There was no argument because he had seen. Mira looked at the grate.
 
 One man lost, but Tomas was alive and Sera was alive. The count changed both ways, and she hated the math. She wrote it anyway. After the failed patrol breach, Tomas couldn't stop shaking and sat in the clinic.
 
-There was a blanket, tea and Piers's socks. Clara watched him and said, "Delayed." "What?" "Fear comes late sometimes."
+There was a blanket, tea and Piers's socks. Clara watched him and said, "Delayed."
+
+"What?" "Fear comes late sometimes."
 
 Tomas nodded as he thought of the hall.
 
 The voice, his own face, and the captain's man were still in his head, and the man was gone.
 
-"I ran," he said, and Clara answered, "Yes." "I left him."
+"I ran," he said, and Clara answered,
+
+"Yes." "I left him."
 
 Clara sat beside him and said, "You couldn't carry him."
 
-"I could have tried." "Then you'd be gone too."
+"I could have tried."
+
+"Then you'd be gone too."
 
 Tomas looked at his hands. They were empty.
 
-"I hate this," he said, and she answered, "Me too."
+"I hate this," he said, and she answered,
 
-Piers came in and asked, "Snack?" "No," Tomas said.
+"Me too."
+
+Piers came in and asked, "Snack?"
+
+"No," Tomas said.
 
 Piers sat, put the snack down, and stayed. Mira came and sat on the floor with no notebook. She just sat. Rowan came, too big for the room.
 
@@ -188,7 +216,9 @@ He stood.
 
 "Let's work," he said, and Lysette looked at him.
 
-"You sure?" "No, but I want to."
+"You sure?"
+
+"No, but I want to."
 
 She nodded and said, "Then work."
 
@@ -212,7 +242,9 @@ They moved on, and the chamber was empty. There was another voice.
 
 It was small, a child's, and Tomas's heart broke.
 
-"Code. What animal do you like?" "Frogs."
+"Code. What animal do you like?"
+
+"Frogs."
 
 Real. Tomas smiled.
 
@@ -224,11 +256,15 @@ Tomas knelt.
 
 "I hope so."
 
-She touched his face and said, "Warm." "Yes," he answered.
+She touched his face and said, "Warm."
+
+"Yes," he answered.
 
 She cried, and Tomas held her carefully. She was like glass as Clara wrapped her and Mira marked. *Child, age 6, alive.* Tomas carried her out, and the tunnel was long.
 
-The girl held his shirt and said, "Don't drop me." "I won't," he said. He meant it. They came out into the light. The girl blinked at the sun and cried.
+The girl held his shirt and said, "Don't drop me."
+
+"I won't," he said. He meant it. They came out into the light. The girl blinked at the sun and cried.
 
 Tomas cried, Piers cried and everyone cried. It was a mess, but Lysette let it be while the captain took the girl. He was careful and kind as Tomas watched.
 
@@ -248,13 +284,17 @@ Clara checked them, Lysette wrote and Eden watched while Felix stood guard as Mi
 
 He cut their food, careful, with big hands, gentle. Mira smiled and Sera nudged her.
 
-"You're soft." "Shut up," she said, smiling.
+"You're soft."
+
+"Shut up," she said, smiling.
 
 The room was warm, with no gate and no hall. Just soup, bad soup, but a good room. Lysette watched. Her choice had cost, but it had given too.
 
 Twelve were back, and she held that while Eden sat by the door. His hand had healed, scarred and he looked at it. It was a mark of his own, not the gate's.
 
-Lysette saw and asked, "Still hurts?" "Less," he said.
+Lysette saw and asked, "Still hurts?"
+
+"Less," he said.
 
 "Good."
 
@@ -300,9 +340,15 @@ His hand shook, but he kept writing. Lysette read it and said, "Good."
 
 Tomas blinked.
 
-"Good?" "Clear, honest and useful," Lysette said. Tomas sat straighter as Piers looked over.
+"Good?"
 
-"You're a writer now." "No." "Author Tomas." "Stop." Mira said, "Let him have it."
+"Clear, honest and useful," Lysette said. Tomas sat straighter as Piers looked over.
+
+"You're a writer now."
+
+"No." "Author Tomas."
+
+"Stop." Mira said, "Let him have it."
 
 Tomas smiled. Small. He looked at the report and his name at the bottom.
 
@@ -328,11 +374,15 @@ He was sorting the new files into neat piles with labels and dates.
 
 "You made a system," she said. Tomas jumped.
 
-"Yes." "It's good," she said, and he blushed at that.
+"Yes."
+
+"It's good," she said, and he blushed at that.
 
 "Thanks."
 
-Piers would have made a joke. Piers was not here. Mira sat and asked, "How's your head?" "Loud," he said.
+Piers would have made a joke. Piers was not here. Mira sat and asked, "How's your head?"
+
+"Loud," he said.
 
 "Mine too."
 
@@ -342,13 +392,21 @@ It was safe, boring and good.
 
 "Do you think he'll come back, Varin?" Tomas asked.
 
-"Yes," she said. Mira thought for a moment, then said, "Yes," and Tomas nodded.
+"Yes," she said. Mira thought for a moment, then said,
 
-"Me too." "Scared?" "Yes." "Me too."
+"Yes," and Tomas nodded.
+
+"Me too."
+
+"Scared?" "Yes."
+
+"Me too."
 
 He smiled.
 
-"You're always scared." "Rude." "But you go anyway."
+"You're always scared."
+
+"Rude." "But you go anyway."
 
 Mira looked at him.
 
@@ -356,15 +414,21 @@ Mira looked at him.
 
 Tomas looked at his hands.
 
-"I ran." "You ran out, with a kid."
+"I ran."
+
+"You ran out, with a kid."
 
 He blinked.
 
-"Oh." "Yeah. Oh."
+"Oh."
+
+"Yeah. Oh."
 
 He smiled, bigger.
 
-Mira stood and said, "Come on. Food." "Coming," he said as he got up. They left. The files sat in neat piles, Tomas's work. It was solid, quiet and needed.
+Mira stood and said, "Come on. Food."
+
+"Coming," he said as he got up. They left. The files sat in neat piles, Tomas's work. It was solid, quiet and needed.
 
 Like him. Mira bumped his shoulder and said, "Good job."
 
@@ -372,11 +436,15 @@ He bumped back, small but brave. The hall was bright with no voices, just them.
 
 For now, that was enough. The next morning Tomas found a note in his file: Good work. - L. It was Lysette. He stared, and Piers saw it.
 
-"Ooooh." "Shut up," Tomas said, but Piers grinned.
+"Ooooh."
+
+"Shut up," Tomas said, but Piers grinned.
 
 Tomas folded the note and put it in his pocket, a small thing. A big thing. He went to the yard where the twins were there. Pia ran over calling, "Rope man!" and Tomas laughed.
 
-"Not my name." "It is now."
+"Not my name."
+
+"It is now."
 
 He accepted. Rope man was better than scared boy. He taught them knots. Safe knots, easy ones and they learned.
 
@@ -386,7 +454,9 @@ He looked at the sky, open and he breathed. The fear was still there, but so was
 
 Pia had a cold and Ruo had a scraped knee, small things. Normal things. Clara treated while Tomas held the bandage. Pia sneezed.
 
-"Sorry," she said, and "Bless you" came back.
+"Sorry," she said, and
+
+"Bless you" came back.
 
 She sneezed again. Piers, from the door, yelled "BLESS YOU" loud enough to scare a cat. The twins laughed. Clara threw a roll at Piers. Piers dodged. Hit Rowan. Rowan didn't notice, and Tomas laughed as the room was chaos.
 
@@ -402,7 +472,9 @@ Badly, but Pia approved while Tomas watched. This was the after, the part no one
 
 Not with rope, but with this. He took the tray and cleaned up, and Clara nodded.
 
-"Thanks." "Yeah."
+"Thanks."
+
+"Yeah."
 
 He went out as the sun was low.
 
@@ -414,13 +486,19 @@ The squad was there as Tomas sat and breathed. It was home for now, and he held 
 
 He shrugged.
 
-"They're easy, because they just need someone there." "That's not easy."
+"They're easy, because they just need someone there."
+
+"That's not easy."
 
 Tomas thought about it.
 
-"Maybe not," he said, and Clara sat. The wind was cool as she asked, "How are you?" "Better," he said.
+"Maybe not," he said, and Clara sat. The wind was cool as she asked,
 
-"Truth?" "Better. Still scared, but better."
+"How are you?" "Better," he said.
+
+"Truth?"
+
+"Better. Still scared, but better."
 
 She nodded.
 
@@ -428,11 +506,15 @@ She nodded.
 
 He looked at the sealed gate.
 
-"Do you think there are more?" "Yes."
+"Do you think there are more?"
+
+"Yes."
 
 He nodded, with no panic.
 
-It was just acceptance as she said, "Then we keep going." "Yes," he said. Rowan passed and dropped a sandwich in Tomas's lap.
+It was just acceptance as she said, "Then we keep going."
+
+"Yes," he said. Rowan passed and dropped a sandwich in Tomas's lap.
 
 "Eat."
 
@@ -440,7 +522,9 @@ Tomas ate, and Piers sat there.
 
 "Meeting?"
 
-"No." "Good. I'm tired of meetings."
+"No."
+
+"Good. I'm tired of meetings."
 
 Mira came. Sera came, Lysette came and Eden came. Felix came, and the steps filled with no plan.
 

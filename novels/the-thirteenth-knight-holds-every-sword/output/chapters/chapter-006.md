@@ -178,7 +178,9 @@ Smoke rose from the dock coat. The impact shook the metal frame. A hanging chain
 
 "That was different," she shot back.
 
-"How?" "I had a plan."
+"How?"
+
+"I had a plan."
 
 Eden almost laughed. It came out as a breath instead.
 
@@ -192,7 +194,9 @@ She hit the side alley at full speed. Mira tried to block her. The woman dropped
 
 It clanged against the wall.
 
-"Sorry!" he said, while Mira stared at him and asked, "Why do you still have that?"
+"Sorry!" he said, while Mira stared at him and asked,
+
+"Why do you still have that?"
 
 The yard went quiet except for rainwater dripping from the roof. Eden's shoulder throbbed where the woman had slammed him into the crate. He rolled it once and felt the pain answer. Not broken. Not good.
 
@@ -212,7 +216,9 @@ The two words were heavier than a question.
 
 Piers picked up the dropped crate hook and then thought better of it when Mira looked at him. Tomas pointed at the black blood trail.
 
-"Is that... normal?" "No," Lysette said, "do not touch it."
+"Is that... normal?"
+
+"No," Lysette said, "do not touch it."
 
 "Was not planning to," Tomas said quickly.
 
@@ -244,7 +250,9 @@ The trust in that sentence was dangerous. It was also warm.
 
 Lysette's expression hardened, but not against him.
 
-"Don't thank me. Next time, we bring more people." "Next time she might bring more faces," Eden said. That silenced both of them.
+"Don't thank me. Next time, we bring more people."
+
+"Next time she might bring more faces," Eden said. That silenced both of them.
 
 Mira came back from the alley, angry and breathless.
 
@@ -252,7 +260,9 @@ Mira came back from the alley, angry and breathless.
 
 Tomas bent over, hands on knees.
 
-"I ran very fast." "You ran very loud," Piers said.
+"I ran very fast."
+
+"You ran very loud," Piers said.
 
 Lysette folded the route sketch into an evidence sleeve.
 
@@ -276,7 +286,9 @@ Eden wanted to argue with it. Us meant being seen. Us meant questions. But the y
 
 "Yes," Lysette said. Piers winced.
 
-"Can we get in trouble after we sleep?" "No."
+"Can we get in trouble after we sleep?"
+
+"No."
 
 Mira handed Lysette a strip of cloth for the shoulder cut. Tomas raised a hand to vote for sleep and got a look that ended democracy. Mira swore once under her breath. Tomas bent over, still catching up. Piers pretended the missed crate hook had been a tactical choice. No one believed him, which was also normal.
 
@@ -284,7 +296,9 @@ Eden looked once more at the dark alley where the woman had vanished. Rainwater 
 
 Lysette watched him do it.
 
-"You're used to this." "I'm used to bad nights," Eden said. It was not enough. But it was something.
+"You're used to this."
+
+"I'm used to bad nights," Eden said. It was not enough. But it was something.
 
 The mana lamp above the gate flickered once more and steadied. For a moment everything looked normal: crates, chain, rainwater, students where students should not be. Then Eden saw the wet tracks leading to the alley and remembered the smile arriving late.
 

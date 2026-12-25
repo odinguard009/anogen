@@ -10,7 +10,9 @@ A clerk's hat sat forgotten on a filing box by the door. Eden followed her insid
 
 "There are two," Lysette said.
 
-"I wasn't counting." "You were."
+"I wasn't counting."
+
+"You were."
 
 He did not argue.
 
@@ -26,7 +28,9 @@ The route slips from the tea warehouse lay inside, damp at the edges but readabl
 
 Lysette had asked for it through the proper channel. She had used the right form, the right signature, and the right amount of patience. Eden watched the pouch.
 
-"They gave it to you." "I asked before someone forgot why it mattered," Lysette said.
+"They gave it to you."
+
+"I asked before someone forgot why it mattered," Lysette said.
 
 She put on gloves and laid the items in a row: route slip, stamp pad, staff card. Three ordinary objects, enough to ruin a person if read correctly.
 
@@ -60,7 +64,9 @@ The word came out sharper than she meant. Eden stopped.
 
 Lysette took a breath.
 
-"I meant no because procedure says one handler. Not because I think you will steal it." "I was not going to steal it." "I know."
+"I meant no because procedure says one handler. Not because I think you will steal it."
+
+"I was not going to steal it." "I know."
 
 That was the lie. She did not know what Eden would do if cornered. She only knew he had not lied to her when it mattered. She picked up the evidence tag and wrote: *Registry staff card, recovered exchange tray. Surface temperature abnormal. Minor mana response.*
 
@@ -82,7 +88,9 @@ The mark came out clean. Too clean for a tool that should have been missing in r
 
 "Or someone wanted it found," Eden said. Lysette looked at him.
 
-"You think this is planted." "I think easy evidence makes me nervous."
+"You think this is planted."
+
+"I think easy evidence makes me nervous."
 
 She hated that he was right. She set the test mark beside the copied route slip and compared the ovals. Same size. Same broken line on the left edge. Same pressure point where the stamp had rocked.
 
@@ -92,7 +100,9 @@ It was a simple public loop, the kind of route no one questioned because it look
 
 "Why North Lantern?" Eden asked.
 
-"It's bright," Lysette said, "crowded, and close to the market road. If you wanted to move someone through a place without being remembered, you would pick a place where everyone thinks they remember everything."
+"It's bright," Lysette said,
+
+"crowded, and close to the market road. If you wanted to move someone through a place without being remembered, you would pick a place where everyone thinks they remember everything."
 
 Eden's eyes narrowed slightly.
 
@@ -120,7 +130,9 @@ That sounded like something he knew too well.
 
 Lysette glanced at him.
 
-"You sound old when you say that." "I had a long week." "It is only Friday."
+"You sound old when you say that."
+
+"I had a long week." "It is only Friday."
 
 "Then it has been a very long week."
 
@@ -144,9 +156,13 @@ The clerk looked at the sleeve, then at the dead alarm box. He had the face of a
 
 "Log it," he said.
 
-"If it spikes again, I call maintenance and dorm office." "It won't spike again," Lysette said. Eden said nothing until the door closed.
+"If it spikes again, I call maintenance and dorm office."
 
-Then he asked, "You don't know that." "No," Lysette admitted.
+"It won't spike again," Lysette said. Eden said nothing until the door closed.
+
+Then he asked, "You don't know that."
+
+"No," Lysette admitted.
 
 "But I know I don't want a room full of people touching it."
 
@@ -172,7 +188,9 @@ Cold. She put the glove back on.
 
 Eden looked at her.
 
-"And what do you think?" "I think if I write what I think, someone will make me cross it out." "That is still not an answer."
+"And what do you think?"
+
+"I think if I write what I think, someone will make me cross it out." "That is still not an answer."
 
 Lysette closed the logbook harder than needed.
 
@@ -184,7 +202,9 @@ The words hung between them. Eden's jaw tightened. He looked at the isolation sl
 
 "I know enough to be careful," he said.
 
-"That is not enough for me." "It has to be." "No," Lysette said.
+"That is not enough for me."
+
+"It has to be." "No," Lysette said.
 
 "It does not."
 
@@ -196,7 +216,9 @@ Lysette's anger loosened by one thread.
 
 "Clerk, patrol, me," she said.
 
-"All gloved after intake." "Good," Eden said, and that was enough for now.
+"All gloved after intake."
+
+"Good," Eden said, and that was enough for now.
 
 She hated that the word relieved her, but she wrote the incident in the log anyway: *Minor detector spike. Frost formation observed; alarm buzz, one second; card isolated.* Then she added a line she did not put in the official copy.
 
@@ -222,7 +244,9 @@ When she finished, she noticed her hands were shaking. She folded them behind he
 
 He waited.
 
-Lysette exhaled and said, "I am angry first." "That sounds like you."
+Lysette exhaled and said, "I am angry first."
+
+"That sounds like you."
 
 She looked at him and asked, "And you?"
 
@@ -240,9 +264,13 @@ Before they left, Lysette made copies the slow way. She traced the route lines o
 
 It was thin protection, still better than trust. Eden watched her work.
 
-"You think the card will disappear." "I think things in this case like to disappear," Lysette said.
+"You think the card will disappear."
 
-"And if someone asks why you copied it?" "Then I will say I am a very annoying student."
+"I think things in this case like to disappear," Lysette said.
+
+"And if someone asks why you copied it?"
+
+"Then I will say I am a very annoying student."
 
 Eden's mouth moved.
 
@@ -300,7 +328,9 @@ That was how this thing survived. Not by roaring. By making careful people doubt
 
 He made a face that was almost offended.
 
-"You are impossible." "Good," she said.
+"You are impossible."
+
+"Good," she said.
 
 "That means I am still here."
 

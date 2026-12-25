@@ -8,7 +8,9 @@ In the center, inside a sealed tin, lay the strip of dark cloth Eden had brought
 
 Just residue and the memory of a face in water. Piers sniffed his sleeve.
 
-"I smell like river and fear." "You smell like river," Mira said.
+"I smell like river and fear."
+
+"You smell like river," Mira said.
 
 "The fear is inside."
 
@@ -18,7 +20,9 @@ Tomas wrung out his hair over a bucket.
 
 Rowan sat on a bench with his leg wrapped, eating bread like the bread had insulted him personally.
 
-Clara checked his bandage and told him, "Don't flex." "I'm not flexing," he said.
+Clara checked his bandage and told him, "Don't flex."
+
+"I'm not flexing," he said.
 
 "You're flexing at the bread," she answered.
 
@@ -34,11 +38,15 @@ She set three lamps on, warmed the evidence lens, and laid out dry tags. The roo
 
 "Boots off the bench," she told Piers. Piers looked down at his muddy boots on the bench.
 
-"They were resting." "The bench is not for boots."
+"They were resting."
+
+"The bench is not for boots."
 
 Rowan lifted Piers's feet by the ankles and moved them.
 
-"Hey!" Piers said, and Rowan answered, "Procedure."
+"Hey!" Piers said, and Rowan answered,
+
+"Procedure."
 
 Mira snorted. Clara hung wet coats near the heater, far enough not to burn. Felix checked the radio battery and wrote the time. Eden stood where he could see the door and the table at once.
 
@@ -72,7 +80,9 @@ Clara pulled on gloves and tapped her Item Vault Card. A small evidence kit came
 
 She opened the tin. The cloth inside was black, damp, and wrong. The edges looked burned, but the burn did not follow fire. It curled inward like paper touched by cold. The room leaned in.
 
-Piers whispered, "I hate it." "Useful contribution," Mira said. Clara lifted the cloth with tongs.
+Piers whispered, "I hate it."
+
+"Useful contribution," Mira said. Clara lifted the cloth with tongs.
 
 Something moved under it, and Piers screamed, then Tomas screamed because Piers screamed.
 
@@ -158,7 +168,9 @@ The adrenaline had gone. What was left was bruise and shake. Clara handed out te
 
 "No," Mira said. Rowan drank and winced.
 
-"My leg hates stairs," he said, and Clara replied, "Then don't fight three monsters on stairs-adjacent terrain."
+"My leg hates stairs," he said, and Clara replied,
+
+"Then don't fight three monsters on stairs-adjacent terrain."
 
 "I'll try," he said. Tomas stared into his cup.
 
@@ -190,11 +202,15 @@ She paused.
 
 Piers blinked.
 
-"Is that an emotional speech?" "It's an order," she said.
+"Is that an emotional speech?"
+
+"It's an order," she said.
 
 Rowan nodded.
 
-"Good order," he said, as Clara's eyes softened. Mira looked away and muttered, "Fine."
+"Good order," he said, as Clara's eyes softened. Mira looked away and muttered,
+
+"Fine."
 
 Felix gave a small nod, Tomas wiped his face, and Eden said nothing.
 
@@ -206,7 +222,9 @@ But he stayed as Lysette gathered the sealed evidence.
 
 Piers stood.
 
-"I will sleep heroically." "Sleep quietly," Mira said as they filed out.
+"I will sleep heroically."
+
+"Sleep quietly," Mira said as they filed out.
 
 At the door, Eden paused.
 
@@ -280,7 +298,9 @@ A pause.
 
 "I am," Eden's voice came, and she knew he was lying.
 
-"Try harder," she said. There was another pause, then, "Yes, supervisor."
+"Try harder," she said. There was another pause, then,
+
+"Yes, supervisor."
 
 Lysette stood there one second longer. Then she walked back to her own room. The evidence was locked.
 
@@ -316,7 +336,9 @@ Both helped. Clara changed her dressing in silence.
 
 "How's Rowan?" Lysette asked.
 
-"Stubborn. Healing. He tried to stand on his bad leg to get water." "Of course he did." "I told him if he did it again I'd tie him to the cot."
+"Stubborn. Healing. He tried to stand on his bad leg to get water."
+
+"Of course he did." "I told him if he did it again I'd tie him to the cot."
 
 Lysette nodded.
 
@@ -354,7 +376,9 @@ Then again. The room was too quiet as Felix set his cup down.
 
 Clara closed her eyes for a moment.
 
-"I need to go to the clinic." "Go," Lysette said.
+"I need to go to the clinic."
+
+"Go," Lysette said.
 
 "Take Piers and Tomas, and no one goes alone."
 
@@ -380,7 +404,9 @@ Clara said, "I will tie him down."
 
 From the hall, Rowan's voice came:
 
-"I heard that!" "Good!" Clara shouted back.
+"I heard that!"
+
+"Good!" Clara shouted back.
 
 The normal shout almost broke Lysette. Almost. She picked up the file.
 

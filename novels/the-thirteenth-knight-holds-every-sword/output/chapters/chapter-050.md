@@ -4,13 +4,19 @@ Lysette submitted the report at dawn. Tomorrow had come after the canteen night;
 
 She waited an hour, then two. When he came, he read it, and his face changed.
 
-"This is..." "Evidence," Lysette said. He nodded.
+"This is..."
 
-"I'll escalate." "Now." "Now."
+"Evidence," Lysette said. He nodded.
+
+"I'll escalate."
+
+"Now." "Now."
 
 He picked up the phone and Lysette left. Outside, the squad waited.
 
-Mira stood and asked, "Well?" "He escalated," Lysette said.
+Mira stood and asked, "Well?"
+
+"He escalated," Lysette said.
 
 Piers cheered, but Mira kicked him.
 
@@ -60,7 +66,9 @@ She laughed as Mira looked over.
 
 Piers said, "So we're going at 0500." Lysette looked at him. Piers froze.
 
-"That was a joke." "It was a plan," Felix said.
+"That was a joke."
+
+"It was a plan," Felix said.
 
 Lysette folded the letter. The patrol would come, which was good.
 
@@ -72,7 +80,9 @@ Sera's words were still there: *Some don't answer anymore.* Lysette made her cho
 
 Eden nodded.
 
-"Before the patrol," he said, and she answered, "Yes."
+"Before the patrol," he said, and she answered,
+
+"Yes."
 
 Mira grinned as Tomas looked terrified, but he nodded. Rowan cracked his knuckles, Clara checked her case, and Felix loaded [Nera].
 
@@ -104,7 +114,9 @@ At 0500 there would be no permission and no waiting. She turned and saw Eden the
 
 They stood.
 
-The chapel was quiet when he said, "Thank you." "For what?" she asked.
+The chapel was quiet when he said, "Thank you."
+
+"For what?" she asked.
 
 "For not giving up."
 
@@ -134,7 +146,9 @@ The worst kind, and Lysette closed her eyes because she had chosen to go.
 
 She had known, and it still hurt. Eden said, "He followed us."
 
-"Yes." "That's on them." "And on me."
+"Yes."
+
+"That's on them." "And on me."
 
 Eden looked at her.
 
@@ -208,11 +222,15 @@ Tomas held rope.
 
 Lysette nodded. Eden said, "I can reach the door."
 
-"No." "I can mark it."
+"No."
+
+"I can mark it."
 
 Lysette stared.
 
-"Mark. Not touch." "Mark."
+"Mark. Not touch."
+
+"Mark."
 
 She hated this.
 
@@ -288,7 +306,9 @@ Lysette gathered the squad.
 
 "Good work," she said, and Piers waited.
 
-"That's it?" "Yes." "Disappointing."
+"That's it?"
+
+"Yes." "Disappointing."
 
 Rowan laughed, Clara smiled and Felix gave a small nod. Tomas exhaled, Mira rolled her eyes, and Eden looked at the board.
 
@@ -360,13 +380,17 @@ He was muttering when Clara came.
 
 He looked.
 
-"Did I fall?" "Yes," Clara said, "but we got you."
+"Did I fall?"
+
+"Yes," Clara said, "but we got you."
 
 He cried and she held him while Mira crossed the name off. Twelve, Kellan, the man who bled.
 
 The man who forgot was back, and Clara treated him.
 
-She was gentle when he whispered, "Paper smell." "What?"
+She was gentle when he whispered, "Paper smell."
+
+"What?"
 
 "She smelled like paper."
 
@@ -388,7 +412,9 @@ He felt the city, quiet, with the pressure gone.
 
 The gates were sealed and the man was running. Good.
 
-Lysette came and asked, "You're still here?" "Yeah," he said.
+Lysette came and asked, "You're still here?"
+
+"Yeah," he said.
 
 "Good."
 
@@ -424,7 +450,9 @@ Done, unfinished, still done. Sera came with her cane and crossed the last name 
 
 She remembered him, the clerk, because he had given her water once before. Mira watched as Sera put the marker down.
 
-"That's all I can do." "That's enough," Mira said. Sera nodded.
+"That's all I can do."
+
+"That's enough," Mira said. Sera nodded.
 
 Bran and Lila brought flowers for the board, stupid but sweet. Mira put them in a cup and the twins brought drawings.
 
@@ -462,7 +490,9 @@ Lysette held the final meeting, short.
 
 "arc 1 is closed," she said.
 
-"Closed?" "Closed. Not over."
+"Closed?"
+
+"Closed. Not over."
 
 Mira nodded.
 
@@ -526,7 +556,9 @@ The wall held, the names held, and the city slept. Arc 1 ended, and Mira felt it
 
 A chapter, not the gate. She looked at Eden.
 
-"Ready?" "For what?" "Next."
+"Ready?"
+
+"For what?" "Next."
 
 He looked at the wall, the stars and the squad.
 
@@ -594,7 +626,9 @@ Of course she was, and Lysette smiled.
 
 "Eat."
 
-"After." "Now."
+"After."
+
+"Now."
 
 Mira ate.
 

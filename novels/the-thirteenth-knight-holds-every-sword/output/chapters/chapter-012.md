@@ -20,7 +20,9 @@ The clerk, a narrow woman with spectacles and a ribbon tired of holding her hair
 
 "Morning drop. Before first bell."
 
-"Name?" "No name. Said it was from North Lantern watch."
+"Name?"
+
+"No name. Said it was from North Lantern watch."
 
 Lysette kept her face still.
 
@@ -32,7 +34,9 @@ The clerk hesitated.
 
 "A coat, hood, rain on the shoulders. I thought it was one of the dock boys."
 
-"Man or woman?" "I..."
+"Man or woman?"
+
+"I..."
 
 The clerk's eyes moved, searching for a memory that should have been easy.
 
@@ -72,11 +76,15 @@ Lysette handed him the stack she had saved.
 
 "Piers."
 
-"Yes?" "If you make me file one more form because of a form, I will assign you to stair duty until graduation."
+"Yes?"
+
+"If you make me file one more form because of a form, I will assign you to stair duty until graduation."
 
 Piers saluted with the papers.
 
-"Understood. I will become one with the stairs." Tomas whispered, "Please don't salute paperwork."
+"Understood. I will become one with the stairs." Tomas whispered,
+
+"Please don't salute paperwork."
 
 Lysette looked past them.
 
@@ -94,7 +102,9 @@ He looked like a student who had slept badly and decided to make it everyone els
 
 Rowan lifted a hand.
 
-"We are all here. Clara fixed my tape, Felix bought bread, and Piers attacked the floor." "I was ambushed," Piers said. Clara smiled, tired but real, and said, "The floor won."
+"We are all here. Clara fixed my tape, Felix bought bread, and Piers attacked the floor."
+
+"I was ambushed," Piers said. Clara smiled, tired but real, and said, "The floor won."
 
 Lysette almost smiled back, but she didn't. She held up the copy.
 
@@ -112,7 +122,9 @@ Eden's face gave away nothing. That was his best trick. It was also why Lysette 
 
 Felix's eyes narrowed.
 
-"That sounds like a bad joke." "It's not funny," Mira said.
+"That sounds like a bad joke."
+
+"It's not funny," Mira said.
 
 Piers opened his mouth, saw Lysette's look, and closed it. Lysette tapped the slip against her palm.
 
@@ -120,13 +132,17 @@ Piers opened his mouth, saw Lysette's look, and closed it. Lysette tapped the sl
 
 Tomas frowned.
 
-"But we found the route paper." "We found a trail," Lysette corrected.
+"But we found the route paper."
+
+"We found a trail," Lysette corrected.
 
 "Corby is in custody. The handoff happened off grounds. The school can justify observation, witness follow-up, and written coordination. It cannot justify the squad running around the city like bored heroes."
 
 Piers looked wounded.
 
-"I can be a bored hero very responsibly." "No," Lysette and Mira said together. Rowan rubbed the back of his neck.
+"I can be a bored hero very responsibly."
+
+"No," Lysette and Mira said together. Rowan rubbed the back of his neck.
 
 "So what do we do?"
 
@@ -186,7 +202,9 @@ Lysette asked him to explain. Eden stepped closer to the table. He did not touch
 
 Clara's voice softened.
 
-"People who work late." "People who close up," Felix said.
+"People who work late."
+
+"People who close up," Felix said.
 
 "People no one waits for," Mira added.
 
@@ -208,7 +226,9 @@ Piers raised his hand.
 
 "What if I have class-related anxiety?"
 
-"What?" "I forgot which locker has the blank patrol forms and now I'm scared."
+"What?"
+
+"I forgot which locker has the blank patrol forms and now I'm scared."
 
 Mira stared at him.
 
@@ -232,13 +252,17 @@ Rowan considered this.
 
 Piers clutched his chest.
 
-"Cruel." "Efficient," Mira said.
+"Cruel."
+
+"Efficient," Mira said.
 
 They left, Piers whispering apologies to future mops. The room felt less crowded and somehow worse. Lysette turned back to the radio.
 
 "Patrol coordination first," she said, and switched the radio on. The mana coil hummed, warming while she waited through static, then gave the school call code and asked for North Lantern desk. A man's voice came back, tired and bored.
 
-"North Lantern. Go ahead." "Discipline committee, the school. Lysette speaking. We received a missing-person slip for Sera, lantern shop worker. Requesting status and scene restriction."
+"North Lantern. Go ahead."
+
+"Discipline committee, the school. Lysette speaking. We received a missing-person slip for Sera, lantern shop worker. Requesting status and scene restriction."
 
 Paper rustled on the other end.
 
@@ -248,7 +272,9 @@ Paper rustled on the other end.
 
 That was it, a missing girl reduced to a notice.
 
-Lysette kept her voice level and asked, "Any witness?" "No witness, neighbor report only. Did the neighbor come in person?"
+Lysette kept her voice level and asked, "Any witness?"
+
+"No witness, neighbor report only. Did the neighbor come in person?"
 
 There was a pause.
 
@@ -258,7 +284,9 @@ Clara looked back, worry plain in her face.
 
 "Understood," Lysette said into the radio.
 
-"If school observers visit the exterior, any objection?" "Keep students out of trouble," the officer said.
+"If school observers visit the exterior, any objection?"
+
+"Keep students out of trouble," the officer said.
 
 "And keep them out of my paperwork."
 
@@ -306,7 +334,9 @@ Cost. After class, they signed out at the gate. The guard gave them the tired lo
 
 "Observation only," Lysette told him. The guard looked at the eight of them.
 
-"That is a lot of observing." "Blame the curriculum," Felix said.
+"That is a lot of observing."
+
+"Blame the curriculum," Felix said.
 
 The guard snorted and waved them through. North Lantern was busier by day. Tram wires hummed overhead. A bread trolley argued with a bus. Schoolchildren ran past with satchels bouncing. The mana lamps along the street were dull in daylight, glass bulbs waiting for evening.
 
@@ -314,7 +344,9 @@ The lantern shop sat between a watch repair stall and a closed tea house. Its fr
 
 Lysette stopped the group across the street.
 
-"Remember," she said, "observation."
+"Remember," she said,
+
+"observation."
 
 Piers nodded gravely and answered, "I am observing with all my strength."
 
@@ -376,7 +408,9 @@ Lysette felt the cold again. This was not a missing shop girl who forgot to open
 
 Piers bumped into Tomas behind them.
 
-"What are we looking at, is it a code? I love codes, but I am bad at codes." "You're bad at standing," Tomas whispered. Lysette stepped back into the street and pulled the radio from her belt.
+"What are we looking at, is it a code? I love codes, but I am bad at codes."
+
+"You're bad at standing," Tomas whispered. Lysette stepped back into the street and pulled the radio from her belt.
 
 She kept her voice steady.
 

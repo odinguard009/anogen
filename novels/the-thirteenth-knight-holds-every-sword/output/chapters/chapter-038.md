@@ -60,7 +60,9 @@ Lysette's lamp shook once.
 
 They reached a stone door with an iron ring and an old flood mark. The Mawgate symbol made Eden's chest tighten as Lysette touched the ring.
 
-It was cold, and Clara whispered, "Do not open." "I know," Lysette said.
+It was cold, and Clara whispered, "Do not open."
+
+"I know," Lysette said.
 
 A sound came from behind the door. Breathing, many breaths.
 
@@ -162,9 +164,13 @@ Lysette said, "Or they wanted us to open left."
 
 Eden looked at the map.
 
-"Both," he said. Lysette hated that he was right. Rowan said, "I heard Sera."
+"Both," he said. Lysette hated that he was right. Rowan said,
 
-Clara said, "It wasn't her," and Rowan's face twisted as he said, "But it could be."
+"I heard Sera."
+
+Clara said, "It wasn't her," and Rowan's face twisted as he said,
+
+"But it could be."
 
 No one answered. That was the cruelest part. Mira wrote *possible survivors behind door*.
 
@@ -180,7 +186,9 @@ Piers raised his hand.
 
 "We will hear voices," Lysette said.
 
-"We ignore them unless verified." Tomas asked, "How?"
+"We ignore them unless verified." Tomas asked,
+
+"How?"
 
 Lysette looked at him.
 
@@ -192,7 +200,9 @@ Tomas blinked.
 
 "Good," Lysette said.
 
-"Mine is that I hate Piers's form piles." "Hey," Piers said, but it was weak.
+"Mine is that I hate Piers's form piles."
+
+"Hey," Piers said, but it was weak.
 
 But it worked. Tomas breathed as Eden stood by the wall.
 
@@ -212,17 +222,23 @@ It had a door, it had voices, and it had breath.
 
 "Rest," she said; no one moved at first; then Rowan stood.
 
-"I'll carry Tomas." "I can walk," Tomas said. Rowan carried him anyway.
+"I'll carry Tomas."
+
+"I can walk," Tomas said. Rowan carried him anyway.
 
 Piers followed with one shoe while Mira gathered the markers and Clara packed the kit. Felix checked the hatch key while Eden stayed last, and Lysette waited.
 
-"Next time," she said, "we bring them out."
+"Next time," she said,
+
+"we bring them out."
 
 Eden nodded.
 
 "If they're there," he said.
 
-Lysette looked at him and said, "Yes." "If."
+Lysette looked at him and said, "Yes."
+
+"If."
 
 The if hurt.
 
@@ -230,7 +246,9 @@ But it was better than a lie. Later, Mira found Eden on the chapel steps. He was
 
 "Where were you?" she asked.
 
-"Tunnel." "We all were."
+"Tunnel."
+
+"We all were."
 
 "After," she said. Mira sat down.
 
@@ -238,7 +256,9 @@ But it was better than a lie. Later, Mira found Eden on the chapel steps. He was
 
 Eden didn't look at her.
 
-"Doing what?" "The thing where you think we won't notice."
+"Doing what?"
+
+"The thing where you think we won't notice."
 
 Mira pulled out her notebook and flipped to a page to show a sketch: the hatch, the chain, and a small mark: *cut?*
 
@@ -246,9 +266,13 @@ Eden went still as Mira looked at him and said, "I'm not Lysette. I'm not going 
 
 Eden said nothing. Mira closed the notebook.
 
-"But if you die alone," she said, "I'm going to be furious."
+"But if you die alone," she said,
 
-Eden's mouth twitched as he said, "Noted." "Good."
+"I'm going to be furious."
+
+Eden's mouth twitched as he said, "Noted."
+
+"Good."
 
 She stood and said, "Come inside. Clara's doing soup."
 
@@ -264,19 +288,31 @@ Not in the case file but in her own notebook: *Still together.*
 
 She underlined it. Before the descent, Lysette made them line up in the yard. It looked ridiculous.
 
-It also made sense when she said, "Names." "Mira."
+It also made sense when she said, "Names."
 
-"Mira." "Code." "You hate being wrong," she said.
+"Mira."
+
+"Mira."
+
+"Code." "You hate being wrong," she said.
 
 Mira scowled and said, "Correct."
 
-Then Lysette called, "Rowan," and he answered, "Rowan. I broke the chair."
+Then Lysette called, "Rowan," and he answered,
 
-"Clara." "Clara. I count vials twice," she said, and then came, "Felix."
+"Rowan. I broke the chair."
 
-"Felix. I hate rooftops," he said, while Mira muttered, "Liar." "Piers," Lysette called.
+"Clara."
 
-"Piers. I cried over a sandwich," he said, looking proud. Then came, "Tomas."
+"Clara. I count vials twice," she said, and then came, "Felix."
+
+"Felix. I hate rooftops," he said, while Mira muttered,
+
+"Liar." "Piers," Lysette called.
+
+"Piers. I cried over a sandwich," he said, looking proud. Then came,
+
+"Tomas."
 
 Tomas swallowed and said, "Tomas. I hate tunnels."
 
@@ -284,7 +320,9 @@ His voice shook, and Lysette nodded.
 
 "Eden."
 
-Eden paused, then said, "Nothing for breakfast." Lysette held his gaze and said, "Good." Then she turned.
+Eden paused, then said, "Nothing for breakfast." Lysette held his gaze and said,
+
+"Good." Then she turned.
 
 "Lysette. I hate Piers's form piles."
 
@@ -294,7 +332,9 @@ Everyone checked rope. Everyone checked the person beside them. Clara touched Ed
 
 "Again," she said.
 
-"I know." "Try not to."
+"I know."
+
+"Try not to."
 
 "I'll try."
 
@@ -340,7 +380,9 @@ It felt wrong and right. On the way up, Mira marked the wall with a new chalk li
 
 For anyone who came after. A small arrow: UP.
 
-Piers saw it and whispered, "Smart." Mira whispered, "Always."
+Piers saw it and whispered, "Smart." Mira whispered,
+
+"Always."
 
 The tunnel groaned again.
 
@@ -390,7 +432,9 @@ She wrote: *Door confirmed, breathing heard, right tunnel unstable, voice mimic 
 
 It was too short. Too much was still unknown. Felix said, "We need better air. And better light."
 
-Mira nodded and said, "And no split." "No split," Lysette agreed.
+Mira nodded and said, "And no split."
+
+"No split," Lysette agreed.
 
 Eden sat in the corner with his arm cut, and Clara had wrapped it.
 
@@ -408,7 +452,9 @@ Sera's voice, saying please, it's dark, and it could be a trick.
 
 It could be her. Both possibilities were knives. Lysette sat down across from him.
 
-"If she's alive," she said, "we bring her up." "And if it's bait?"
+"If she's alive," she said,
+
+"we bring her up." "And if it's bait?"
 
 Lysette's face was tired.
 
@@ -444,7 +490,9 @@ He had earned the doubt, and that hurt, but it was fair.
 
 Rowan clapped his back.
 
-"Next time we kick the door." "Maybe don't kick doors underground," Clara said.
+"Next time we kick the door."
+
+"Maybe don't kick doors underground," Clara said.
 
 Rowan considered it and said, "Kick carefully."
 
@@ -484,7 +532,9 @@ Eden looked at her.
 
 "Before Sera?"
 
-"Years before. They said she ran away." "Did she?"
+"Years before. They said she ran away."
+
+"Did she?"
 
 Lysette's face was hard.
 
@@ -508,7 +558,9 @@ They stood until the bell rang for class.
 
 A normal bell with no delay, and Lysette breathed. Eden did too while the yard stayed quiet and the hatch stayed shut. For now, Clara made Eden drink water, then soup, and then she gave him more water and he obeyed because it was easier than arguing.
 
-Mira watched him and said, "You're being obedient." "Tired," he answered.
+Mira watched him and said, "You're being obedient."
+
+"Tired," he answered.
 
 "Same thing."
 
@@ -516,13 +568,17 @@ She sat beside him. Her knee bounced.
 
 "Did you see the drain marks on the right tunnel?" she asked.
 
-"Yes." "Three lines and hook. Same as the yard."
+"Yes."
+
+"Three lines and hook. Same as the yard."
 
 Eden nodded and said, "Same hand."
 
 Mira swallowed.
 
-"A person made this." "Yes."
+"A person made this."
+
+"Yes."
 
 She hated that.
 
@@ -532,7 +588,9 @@ Monsters were simple, but people were worse, and Mira leaned her head back.
 
 "Me too."
 
-"But it's not." "No."
+"But it's not."
+
+"No."
 
 She closed her eyes.
 

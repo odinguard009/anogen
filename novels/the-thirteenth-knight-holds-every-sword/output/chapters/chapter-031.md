@@ -10,7 +10,9 @@ They did not look useful. They looked scared, and that was fair.
 
 Lysette touched the iron wheel.
 
-"This is observation only," she said. Mira said, "We've said that before."
+"This is observation only," she said. Mira said,
+
+"We've said that before."
 
 "This time I mean it."
 
@@ -54,7 +56,9 @@ He went second. The steps were slick and the walls sweated while the bell line r
 
 The sound of their boots came back late. Eden stopped.
 
-Lysette felt him stop and whispered, "What?" "Echo," he said.
+Lysette felt him stop and whispered, "What?"
+
+"Echo," he said.
 
 Mira froze as they listened, and a bootstep sounded below.
 
@@ -226,13 +230,19 @@ Mira took her boots off.
 
 Piers had scraped palms, Tomas had a bruised elbow, and Rowan's shoulder was swelling. Eden's ankle bled through the cloth. Clara worked in silence, and her hands shook once.
 
-She pressed them flat on her knees, breathed, and kept going. Rowan watched her and asked, "You okay?" "I should be asking that."
+She pressed them flat on her knees, breathed, and kept going. Rowan watched her and asked, "You okay?"
 
-"Ask it anyway." "I'm okay," Clara said, but she wasn't.
+"I should be asking that."
+
+"Ask it anyway."
+
+"I'm okay," Clara said, but she wasn't.
 
 No one was. But the answer kept them moving. Lysette walked the yard perimeter.
 
-Felix went with her. When they came back, Felix said, "No witnesses. Street's empty." "Good," Lysette said.
+Felix went with her. When they came back, Felix said, "No witnesses. Street's empty."
+
+"Good," Lysette said.
 
 She looked at the hatch, where the iron wheel sat still and looked harmless.
 
@@ -244,7 +254,9 @@ It had almost eaten them. Mira was sketching with angry lines.
 
 Piers leaned over.
 
-"Can you draw me winning?" "I can draw you crying," Mira said.
+"Can you draw me winning?"
+
+"I can draw you crying," Mira said.
 
 "Accurate."
 
@@ -292,7 +304,9 @@ Eden flexed his foot. The pain was manageable.
 
 "You felt it too," Lysette said to him quietly. Eden looked up.
 
-"The pressure," she said, "before it came up."
+"The pressure," she said,
+
+"before it came up."
 
 He nodded.
 
@@ -302,11 +316,15 @@ She hated this, and he did too. Not the danger.
 
 The helplessness. They had opened the hatch and learned one thing: the enemy below was ready. Mira closed her notebook.
 
-"Next time," she said, "we bring bells of our own."
+"Next time," she said,
+
+"we bring bells of our own."
 
 Felix raised an eyebrow.
 
-"Bells?" "Sound traps. If echoes answer late, we know."
+"Bells?"
+
+"Sound traps. If echoes answer late, we know."
 
 Lysette nodded.
 
@@ -394,7 +412,9 @@ Her hands were firm, with no drama.
 
 "Stupid," she said.
 
-"Probably." "You could have lost the foot." "I didn't."
+"Probably."
+
+"You could have lost the foot." "I didn't."
 
 "That's not the point."
 
@@ -402,9 +422,13 @@ Eden looked at her. In the lamplight she looked less like a supervisor than a ti
 
 "You opened it with us," he said.
 
-"I'm in charge." "That's not the same thing."
+"I'm in charge."
 
-She tied the bandage and said, "Don't do that." "What?"
+"That's not the same thing."
+
+She tied the bandage and said, "Don't do that."
+
+"What?"
 
 "Make it sound like I had a choice."
 
@@ -418,7 +442,9 @@ She paused at the door.
 
 "Tomorrow we plan," she said.
 
-"Properly." "Together?"
+"Properly."
+
+"Together?"
 
 Her eyes met his.
 

@@ -4,7 +4,9 @@ The archive smelled of dust, old glue, and paper that had survived people.
 
 After a night of broken wards and hard choices, she wanted everyone to get to go home, if they were lucky. Lysette wanted this room to hold. Lysette Hollen liked that smell on normal days. Today it felt like a warning. Mira pushed a file trolley down the aisle with both hands. Tomas walked ahead of them, reading shelf marks under his breath.
 
-"South row," Tomas said, and "Docket, and wren. Argentine cross-reference."
+"South row," Tomas said, and
+
+"Docket, and wren. Argentine cross-reference."
 
 Lysette kept her voice low.
 
@@ -136,7 +138,9 @@ The blade sliced her sleeve and kissed skin. She hissed. Mira grabbed a shelf ro
 
 He dropped the knife. Lysette kicked it under the trolley. The tall man recovered and reached for the tray lock. Lysette stepped in close and pressed the pistol to his chest.
 
-"Open it," she said, "and I will ruin your day."
+"Open it," she said,
+
+"and I will ruin your day."
 
 He froze, and for one second the aisle held. Smoke. Dust.
 

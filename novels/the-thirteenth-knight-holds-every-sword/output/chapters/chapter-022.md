@@ -26,7 +26,9 @@ Lysette gathered them behind a pump house. The weir gate loomed ahead, iron and 
 
 "No entry. No touching active mechanisms. If anyone sees us, we are school observers with paperwork."
 
-She looked at Piers, who lifted the form box and said, "Boring and alive." "Good," Lysette said.
+She looked at Piers, who lifted the form box and said, "Boring and alive."
+
+"Good," Lysette said.
 
 Rowan nodded. He liked plans. Plans meant he knew where to put his body when things went bad. Clara checked the strap on her med kit.
 
@@ -42,7 +44,9 @@ Felix touched the folded note from Seraphine in his coat pocket, then kept his e
 
 "No," Tomas said.
 
-"I have spirit." "You have arms like noodles."
+"I have spirit."
+
+"You have arms like noodles."
 
 "Mean."
 
@@ -68,7 +72,9 @@ Lysette came over with Eden. She saw the scratches and her jaw tightened.
 
 Mira was already sketching. Piers leaned in too.
 
-"Why would someone scratch a face into a lock?" "Because they're bad at hobbies," Mira said.
+"Why would someone scratch a face into a lock?"
+
+"Because they're bad at hobbies," Mira said.
 
 No one laughed. A chain clinked, and Rowan stood.
 
@@ -184,7 +190,9 @@ Rowan moved. He threw himself across the gap. The hook slammed into his shield.
 
 The force drove him to one knee. Metal screamed. Clara stared at him.
 
-"Rowan!" "I'm fine!" he said. He was not fine.
+"Rowan!"
+
+"I'm fine!" he said. He was not fine.
 
 His arm shook. The hammer man came again, and Rowan rose into him.
 
@@ -194,7 +202,9 @@ Again. Each blow sent shock through his arm and into his teeth. He held anyway.
 
 That was the job. He was the wall. Behind him, Clara dragged Felix back. Mira kicked the rope man in the wrist and pinned him. Lysette and Eden had the pry-bar man between them.
 
-The hammer man snarled, "Move, you big ox!" "Make me," Rowan said. Bad idea.
+The hammer man snarled, "Move, you big ox!"
+
+"Make me," Rowan said. Bad idea.
 
 The man feinted left. Rowan shifted. The man went right and swung low.
 
@@ -236,7 +246,9 @@ Piers pointed at the channel.
 
 "I fell in."
 
-Mira said, "He stepped backward into shallow water while yelling." "It was tactical," Piers said. Tomas helped him sit on a crate.
+Mira said, "He stepped backward into shallow water while yelling."
+
+"It was tactical," Piers said. Tomas helped him sit on a crate.
 
 Rowan reached out and pulled Piers by the sleeve away from the edge.
 
@@ -244,7 +256,9 @@ Rowan reached out and pulled Piers by the sleeve away from the edge.
 
 Gently. Piers looked at him.
 
-"You saved me from drowning in embarrassment." "You were in water."
+"You saved me from drowning in embarrassment."
+
+"You were in water."
 
 "Embarrassing water."
 
@@ -252,7 +266,9 @@ Rowan laughed once. It hurt his ribs.
 
 Worth it. Lysette had the three smugglers on their knees. Felix sat up, holding his head. Mira had a split knuckle. Eden looked untouched, which Rowan did not believe.
 
-Clara kept pressure on Rowan's thigh. Lysette asked, "How bad?" "Bruised deep," Clara said.
+Clara kept pressure on Rowan's thigh. Lysette asked, "How bad?"
+
+"Bruised deep," Clara said.
 
 "Not broken, and he needs to stop being a wall for ten minutes."
 
@@ -268,11 +284,17 @@ Clara gave him a look.
 
 Piers wrung water out of his coat.
 
-"I would like to report that the river attacked me." "The river was minding its business," Mira said. Tomas handed Piers a dry cloth from the form box.
+"I would like to report that the river attacked me."
+
+"The river was minding its business," Mira said. Tomas handed Piers a dry cloth from the form box.
 
 Piers took it like a holy gift.
 
-"You packed towels." "I packed forms," Tomas said, "but the towel was an accident." "Best accident today."
+"You packed towels."
+
+"I packed forms," Tomas said, "but the towel was an accident."
+
+"Best accident today."
 
 Rowan smiled. Then he looked at the smugglers. The hammer man was bleeding from the nose. The pry-bar man kept looking at the gate lock.
 
@@ -314,7 +336,9 @@ Lysette looked at the gate.
 
 The shield went back into the Armor Vault Card with a tap. The weight vanished from his arm. The ache did not. Clara noticed his wince and said, "Sit."
 
-"I can walk." "Sit for one minute."
+"I can walk."
+
+"Sit for one minute."
 
 Rowan sat on a crate.
 
@@ -340,7 +364,9 @@ Piers came over with a dripping form box.
 
 Mira stared.
 
-"Why is that what you saved?" "It was my responsibility." "You fell in a river."
+"Why is that what you saved?"
+
+"It was my responsibility." "You fell in a river."
 
 "A shallow river!"
 
@@ -362,7 +388,9 @@ Eden came back from the gate wheel. He had chalk on his fingers.
 
 Lysette wrote it down.
 
-"So this gate has been used before." "Used or tested," Eden said. Rowan looked at the iron doors.
+"So this gate has been used before."
+
+"Used or tested," Eden said. Rowan looked at the iron doors.
 
 The idea of something testing a gate from the other side made his skin crawl. He stood again, slower this time. Clara didn't stop him.
 
@@ -378,7 +406,9 @@ Lysette looked at Rowan.
 
 That was enough. He looked at the weir gate. The face-like scratches on the lock seemed to watch the yard.
 
-Rowan looked away, but Clara followed his gaze and asked, "Did you see something?" "Just scratches," he said.
+Rowan looked away, but Clara followed his gaze and asked, "Did you see something?"
+
+"Just scratches," he said.
 
 He did not tell her the scratches looked like they had moved. Maybe they hadn't. Maybe he was tired.
 

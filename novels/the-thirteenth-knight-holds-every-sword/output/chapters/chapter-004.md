@@ -24,7 +24,9 @@ Piers carried a crate hook he was not supposed to be carrying.
 
 "It is useful," Piers said.
 
-"It is stolen from a fish stall." "I'm borrowing it from the economy."
+"It is stolen from a fish stall."
+
+"I'm borrowing it from the economy."
 
 Mira took the hook from him and handed it back to the vendor without breaking stride. The vendor stared. Mira nodded as if this happened every day.
 
@@ -56,7 +58,9 @@ The cold under Eden's ribs deepened.
 
 Tomas leaned in.
 
-"Did you see where they went?" "North road," Nerrin said.
+"Did you see where they went?"
+
+"North road," Nerrin said.
 
 "Toward the lanterns. Then there was shouting and I ran."
 
@@ -170,7 +174,9 @@ Another man threw a crate. It shattered near Clara. Eden stepped in front of her
 
 Clara looked up.
 
-"You're bleeding." "Later," Eden said, as Lysette fired no shot because she had no gun in her hand, only command. She used it like one.
+"You're bleeding."
+
+"Later," Eden said, as Lysette fired no shot because she had no gun in her hand, only command. She used it like one.
 
 "Patrol left!" she shouted to the officers.
 
@@ -226,7 +232,9 @@ The child hiccupped and nodded. Lysette stood in the middle of the ruined lane, 
 
 "You got them out," Mira said.
 
-"I counted five as seven." "Then seven got out," Piers said.
+"I counted five as seven."
+
+"Then seven got out," Piers said.
 
 "Math helped."
 
@@ -244,7 +252,9 @@ Nerrin stood by a broken fruit stall, shaking.
 
 Lysette closed her notebook.
 
-"Tomorrow," she said quietly, "we stop treating this like missing paper."
+"Tomorrow," she said quietly,
+
+"we stop treating this like missing paper."
 
 Eden touched the cut on his shoulder and felt blood warm under his fingers. The pain was small, but it was useful. It meant he was still here, still ordinary enough to bleed in a market like everyone else.
 

@@ -10,7 +10,9 @@ Clara appeared in the doorway as if summoned by bad decisions.
 
 "I'm just checking the hall."
 
-"You're limping in the hall." "It's a walking limp."
+"You're limping in the hall."
+
+"It's a walking limp."
 
 She pointed at the cot.
 
@@ -20,7 +22,9 @@ She knelt, checked the bandage, and pressed around the bruise. Rowan hissed.
 
 "Scale of one to ten," she said.
 
-"Two." "Rowan." "Five."
+"Two."
+
+"Rowan." "Five."
 
 She gave him a look.
 
@@ -28,7 +32,9 @@ She gave him a look.
 
 "No solo heroics."
 
-"I don't do solo heroics." "You do solo furniture." "That chair was weak."
+"I don't do solo heroics."
+
+"You do solo furniture." "That chair was weak."
 
 A knock came at the infirmary door. Mira stepped in with a folder.
 
@@ -36,7 +42,9 @@ A knock came at the infirmary door. Mira stepped in with a folder.
 
 Clara was on her feet at once.
 
-"Civilians?" "Market workers, and it's delivery day."
+"Civilians?"
+
+"Market workers, and it's delivery day."
 
 Rowan was on his feet before he thought.
 
@@ -68,7 +76,9 @@ The guard closed his mouth as Mira showed the committee slip. He sighed.
 
 Felix looked at Rowan's leg.
 
-"You're supposed to be in bed." "Bed was boring." "Pain is also boring."
+"You're supposed to be in bed."
+
+"Bed was boring." "Pain is also boring."
 
 "Pain is loud."
 
@@ -150,7 +160,9 @@ His leg screamed, but he stood anyway.
 
 Mira looked at the two borrowed faces.
 
-"And you?" "I'll hold." "That is a stupid sentence," Mira said.
+"And you?"
+
+"I'll hold." "That is a stupid sentence," Mira said.
 
 "Go."
 
@@ -260,7 +272,9 @@ Sparks flew as Rowan pulled harder. His arms shook.
 
 His leg was fire, and his mana was almost gone.
 
-"Get," he growled, "off."
+"Get," he growled,
+
+"off."
 
 A shot cracked, and the borrowed face jerked. Felix.
 
@@ -274,9 +288,13 @@ Mira shouted as Clara came in right behind them.
 
 She dropped beside Rowan.
 
-"You're alive," she said, and he managed, "Mostly."
+"You're alive," she said, and he managed,
 
-"You idiot." "Yeah."
+"Mostly."
+
+"You idiot."
+
+"Yeah."
 
 She pressed her hands to his leg.
 
@@ -360,7 +378,9 @@ His hand shook, but Clara pretended not to see.
 
 "Thank you," he said.
 
-"For water?" "For staying."
+"For water?"
+
+"For staying."
 
 Clara looked down at her own bandaged fingers.
 
@@ -372,7 +392,9 @@ Rowan set the cup down.
 
 "We got some out today."
 
-"I know." "It matters."
+"I know."
+
+"It matters."
 
 Clara nodded.
 
@@ -382,11 +404,15 @@ He held out his hand instead. Clara took it. Her fingers were cold.
 
 His were rough. They fit anyway.
 
-"Next time," she said, "don't do the wall thing alone."
+"Next time," she said,
+
+"don't do the wall thing alone."
 
 Rowan smiled tiredly.
 
-"Next time bring a bigger wall." "Rowan."
+"Next time bring a bigger wall."
+
+"Rowan."
 
 "I'll try."
 
@@ -404,7 +430,9 @@ In the morning the infirmary smelled like porridge. Piers brought it. That expla
 
 "Eat," he said proudly. Rowan looked at the bowl.
 
-"What is it?" "Food."
+"What is it?"
+
+"Food."
 
 "That's not an answer."
 
@@ -456,7 +484,9 @@ The city erased fast. Rowan hated that. A kid's chalk drawing sat near the wall.
 
 A stick figure with a big shield. Rowan stopped. Felix saw it too.
 
-"Famous," Felix said. Rowan rubbed his neck. The patrol officer said, "No signs of disturbance."
+"Famous," Felix said. Rowan rubbed his neck. The patrol officer said,
+
+"No signs of disturbance."
 
 Rowan looked at the chalk shield.
 

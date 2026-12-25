@@ -140,7 +140,9 @@ Her face was furious.
 
 "Yeah."
 
-"Alone." "Yeah." "That was stupid."
+"Alone."
+
+"Yeah." "That was stupid."
 
 "Yeah."
 
@@ -182,11 +184,15 @@ He nodded. Lysette exhaled.
 
 Or signal it, or feed it. Felix's hands tightened.
 
-"Next time," he said, "I take the roof again."
+"Next time," he said,
+
+"I take the roof again."
 
 Lysette stared. Then she nodded once.
 
-"Next time," she said, "you take a radio partner."
+"Next time," she said,
+
+"you take a radio partner."
 
 Felix looked at Mira. Mira scowled.
 
@@ -224,7 +230,9 @@ The rifle looked wrong in the clean clinic light. Too honest.
 
 "Coil's spent," she said.
 
-"I know." "You'll need to recharge before you can fire again." "I know."
+"I know."
+
+"You'll need to recharge before you can fire again." "I know."
 
 Lysette looked at his hands. They were still shaking, and Felix curled them into fists.
 
@@ -242,7 +250,9 @@ Not much, only a little. He asked, "How do you not freeze?"
 
 Lysette thought for a moment.
 
-"I freeze," she said, "then I move anyway."
+"I freeze," she said,
+
+"then I move anyway."
 
 Felix nodded.
 
@@ -252,11 +262,15 @@ She was pretending to read a poster.
 
 "Thanks," he said. Mira didn't look at him.
 
-"For what?" "Not letting me lie here."
+"For what?"
+
+"Not letting me lie here."
 
 Mira shrugged.
 
-"You'd do it for me." "Yeah."
+"You'd do it for me."
+
+"Yeah."
 
 She looked at him then.
 
@@ -298,9 +312,13 @@ One shot. Not enough for comfort, still enough for one choice.
 
 He dressed and went to the yard. Lysette was there. Of course.
 
-She looked at his face and asked, "Sleep?" "Some."
+She looked at his face and asked, "Sleep?"
 
-"Liar." "Yeah."
+"Some."
+
+"Liar."
+
+"Yeah."
 
 She handed him a mug.
 
@@ -310,7 +328,9 @@ Tea, terrible. He drank it.
 
 "No jumping today."
 
-"Wasn't planning to." "Also liar."
+"Wasn't planning to."
+
+"Also liar."
 
 Felix almost smiled.
 
@@ -366,9 +386,13 @@ Felix knew better.
 
 Mira asked while he kept his eye on the yard.
 
-"Student was there." "You could have shot again." "Coil was cycling."
+"Student was there."
 
-"You could have called." "No time."
+"You could have shot again." "Coil was cycling."
+
+"You could have called."
+
+"No time."
 
 Mira was quiet.
 
@@ -386,7 +410,9 @@ He didn't know what to do with that.
 
 Mira threw a dried fruit at him.
 
-"Don't get emotional." "I'm not."
+"Don't get emotional."
+
+"I'm not."
 
 "You sound emotional."
 
@@ -394,7 +420,9 @@ He almost laughed. Below, a cat crossed the yard.
 
 Mira tensed. Felix didn't, and said, "Cat."
 
-"How do you know?" "Tail."
+"How do you know?"
+
+"Tail."
 
 Mira watched the cat.
 
@@ -432,7 +460,9 @@ When the watch ended, he climbed down first and offered Mira a hand. She took it
 
 "Still stupid," she said.
 
-"Still here." "Both can be true."
+"Still here."
+
+"Both can be true."
 
 They walked back across the yard.
 
@@ -454,7 +484,9 @@ He stared at the words. Lysette read over his shoulder.
 
 "No," Felix said.
 
-"It matters?" "It matters."
+"It matters?"
+
+"It matters."
 
 She nodded. He left it in, and Clara changed his bandage.
 
@@ -464,7 +496,9 @@ Eden stood by the window, awake, watching the yard. Felix joined him.
 
 "The cat was right," Felix said.
 
-Eden nodded and said, "Animals notice first." "Do you notice first?"
+Eden nodded and said, "Animals notice first."
+
+"Do you notice first?"
 
 Eden didn't answer. Felix looked at him and said, "Yeah, you do."
 
@@ -492,9 +526,13 @@ He crossed the second line out. Then he put the card in an envelope. The envelop
 
 He would find one. Mira would probably steal the post office if he asked. He put the envelope in his coat.
 
-Lysette came back in and said, "You're still here." "Observant."
+Lysette came back in and said, "You're still here."
 
-"Go sleep." "In a minute."
+"Observant."
+
+"Go sleep."
+
+"In a minute."
 
 She looked at the envelope.
 
@@ -528,7 +566,9 @@ Felix sighed.
 
 The boy smiled and ran off.
 
-Mira grinned and said, "Character growth." "Shut up."
+Mira grinned and said, "Character growth."
+
+"Shut up."
 
 But he watched the boy go. Alive. That was the point.
 

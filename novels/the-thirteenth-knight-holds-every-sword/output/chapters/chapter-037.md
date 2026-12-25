@@ -6,7 +6,9 @@ Real streets were not lines. They were corners, crowds, bad lights, and people w
 
 Mira had marked three possible mouths to Mawgate: chapel hatch, weir service walk, and the old laundry drain.
 
-"All active," Mira said, "all too far apart."
+"All active," Mira said,
+
+"all too far apart."
 
 Felix pointed at the chapel hatch.
 
@@ -32,7 +34,9 @@ She expected him to argue. He didn't, and that worried her.
 
 Piers saluted.
 
-"team B for brilliant." Mira said, "team B for babysitting."
+"team B for brilliant." Mira said,
+
+"team B for babysitting."
 
 Eden said nothing. Lysette looked at him.
 
@@ -44,7 +48,9 @@ Eden said nothing. Lysette looked at him.
 
 Lysette gave him the spare radio.
 
-"Use it." "Yes."
+"Use it."
+
+"Yes."
 
 She didn't trust that, but she trusted the squad. That had to be enough.
 
@@ -100,7 +106,9 @@ But Eden had not spoken. She looked at the water as a ripple moved under the gat
 
 A pale shape, then gone.
 
-"team A," she said, "pull back from the rail."
+"team A," she said,
+
+"pull back from the rail."
 
 Rowan moved instantly, grabbing Tomas and Clara, and they stepped away.
 
@@ -124,7 +132,9 @@ Then came Tomas's voice saying, "Help me." Tomas stood beside her. Alive and pal
 
 Lysette's blood ran cold. The thing had learned the line, not just voices.
 
-"team B," she said into the radios, "radios off, use runners. Repeat, radios off."
+"team B," she said into the radios,
+
+"radios off, use runners. Repeat, radios off."
 
 Then came static.
 
@@ -150,7 +160,9 @@ Eden looked... still, and Lysette walked straight to him.
 
 "Did you touch the radio after the first check?" she asked.
 
-"No," he said; mira said, "He didn't; i was beside him."
+"No," he said; mira said,
+
+"He didn't; i was beside him."
 
 Lysette believed her. That made it worse. The thing could throw voices into wires.
 
@@ -168,7 +180,9 @@ Split routes had taught them one thing. The enemy could touch both places at onc
 
 Piers raised a hand.
 
-"Can we also agree radios are haunted?" "Yes," Mira said.
+"Can we also agree radios are haunted?"
+
+"Yes," Mira said.
 
 Lysette sat down. Her hands were steady, but her insides were not.
 
@@ -216,7 +230,9 @@ Felix said, "Mine is that I hate rooftops."
 
 Mira stared.
 
-"You love rooftops." "That's the joke," Felix said, and Lysette looked at Eden.
+"You love rooftops."
+
+"That's the joke," Felix said, and Lysette looked at Eden.
 
 "Yours?" she asked. Eden thought for a moment.
 
@@ -224,7 +240,9 @@ Mira stared.
 
 Mira frowned.
 
-"What did you have?" "Nothing," Eden said, and Piers said, "That's depressing."
+"What did you have?"
+
+"Nothing," Eden said, and Piers said, "That's depressing."
 
 Lysette nodded.
 
@@ -246,7 +264,9 @@ Mira nodded, Felix nodded, and Piers and Tomas nodded too.
 
 Eden nodded last, and Lysette held his gaze as she said, "No disappearing."
 
-He didn't answer until she said, "Eden." "Yes," he said at last.
+He didn't answer until she said, "Eden."
+
+"Yes," he said at last.
 
 The word came too easy. Lysette wrote one line in her notebook. *Do not trust easy answers.*
 
@@ -274,7 +294,9 @@ No tea, no jokes, just the map.
 
 "The radios were real," he said.
 
-"Yes." "That means wires are not safe."
+"Yes."
+
+"That means wires are not safe."
 
 "Yes."
 
@@ -324,7 +346,9 @@ Lysette stood in the yard with the report in one hand and the clinic note in the
 
 "Don't do it," Mira said.
 
-"I didn't say anything." "You're thinking split," Mira said.
+"I didn't say anything."
+
+"You're thinking split," Mira said.
 
 Lysette looked at the squad: Rowan ready, Clara worried, Felix already checking his coil, Tomas pale, Piers bouncing, and Eden still.
 
@@ -336,9 +360,13 @@ No one argued. That felt like growth as they moved to the clinic together.
 
 The patient was an old woman with river mud on her shoes. She sat on the cot holding a cup with both hands. Clara spoke softly.
 
-"Can you tell me your name?" "Hanna," the woman said, and that was good.
+"Can you tell me your name?"
 
-"Do you know where you are?" "Clinic, it smells like mint."
+"Hanna," the woman said, and that was good.
+
+"Do you know where you are?"
+
+"Clinic, it smells like mint."
 
 That was good too.
 
@@ -354,9 +382,13 @@ Eden went very still.
 
 Mira leaned in.
 
-"Did you see her?" "No, I just heard it, and scratching."
+"Did you see her?"
 
-Clara's fingers tightened as Lysette asked, "When?" "Before dawn," she answered, "I went to wash clothes, and the drain spoke."
+"No, I just heard it, and scratching."
+
+Clara's fingers tightened as Lysette asked, "When?"
+
+"Before dawn," she answered, "I went to wash clothes, and the drain spoke."
 
 Rowan swallowed. The drain, the laundry line.
 
@@ -376,9 +408,13 @@ Outside, Lysette looked at the map. Laundry drain, scratches.
 
 A voice, Sera's name, and it all pointed.
 
-Eden said, "Tonight," but Lysette looked at him and said, "No."
+Eden said, "Tonight," but Lysette looked at him and said,
 
-"She may be alive." "She may be bait," Lysette said, and Eden's jaw tightened.
+"No."
+
+"She may be alive."
+
+"She may be bait," Lysette said, and Eden's jaw tightened.
 
 Mira stepped between them.
 
@@ -430,19 +466,25 @@ He knew where it led. Lysette's voice came from behind him.
 
 "No."
 
-He didn't turn as he said, "I didn't say anything," but she answered, "You think loudly."
+He didn't turn as he said, "I didn't say anything," but she answered,
+
+"You think loudly."
 
 Mira's phrase. He almost smiled as Lysette stepped beside him.
 
 "We go together," she said.
 
-"Sera might not have time." "Then we move fast together."
+"Sera might not have time."
+
+"Then we move fast together."
 
 Eden looked at the drain mark and nodded.
 
 "Okay."
 
-Lysette watched him and asked, "Okay?" "Okay," he said.
+Lysette watched him and asked, "Okay?"
+
+"Okay," he said.
 
 She didn't trust it. He didn't blame her, but he stayed in the room.
 
@@ -514,7 +556,9 @@ He sighed.
 
 "Yes."
 
-Mira nodded and said, "Thank you." "For what?"
+Mira nodded and said, "Thank you."
+
+"For what?"
 
 "For not lying badly."
 
@@ -522,7 +566,9 @@ She sat on the table.
 
 "You're not the only one who's scared, you know."
 
-"I know." "Sera was my friend too."
+"I know."
+
+"Sera was my friend too."
 
 Eden looked at her.
 
@@ -540,7 +586,9 @@ Mira's voice cracked.
 
 Eden swallowed and said, "Yes," while Mira wiped her face fast.
 
-"Tell anyone and I'll kill you." "Okay."
+"Tell anyone and I'll kill you."
+
+"Okay."
 
 She jumped off the table.
 
@@ -564,7 +612,9 @@ In the hall, Eden waited.
 
 "She said the name," Clara whispered. Eden nodded.
 
-"I heard." "Do you think she's alive?"
+"I heard."
+
+"Do you think she's alive?"
 
 Eden looked at the floor.
 
@@ -576,9 +626,13 @@ He thought of the door, the breathing, the list.
 
 That was the answer she needed. Rowan came with tea. He saw their faces.
 
-"Bad news?" "Maybe hope," Clara said. Rowan blinked.
+"Bad news?"
 
-"Is that bad?" "Sometimes," Clara said. Rowan thought about it.
+"Maybe hope," Clara said. Rowan blinked.
+
+"Is that bad?"
+
+"Sometimes," Clara said. Rowan thought about it.
 
 "Still better than no hope."
 
@@ -597,3 +651,4 @@ Tomas had covered him with a coat. Eden stood in the doorway. The squad.
 His problem and his reason, so he sat down.
 
 Tomorrow would be hard. He stayed anyway.
+

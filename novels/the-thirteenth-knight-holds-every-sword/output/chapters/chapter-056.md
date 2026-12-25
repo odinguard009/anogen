@@ -188,7 +188,9 @@ Lysette wrapped the cloth around his hand with quick, careful movements. The clo
 
 Lysette's eyes narrowed at the problem, and that was easier to bear than having them fixed on him. It meant the pouch mattered enough to pull her forward.
 
-"Next time," she said, "wake me."
+"Next time," she said,
+
+"wake me."
 
 Eden looked at the table, at the pouch, at the tea gone cold.
 

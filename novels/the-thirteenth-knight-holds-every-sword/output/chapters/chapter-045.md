@@ -18,7 +18,9 @@ She kept writing as Lysette read over her shoulder.
 
 Mira nodded.
 
-"Oldest names are deepest in the hall. Near the door. Newer names near the entrance. Like layers." Felix said, "Like feeding."
+"Oldest names are deepest in the hall. Near the door. Newer names near the entrance. Like layers." Felix said,
+
+"Like feeding."
 
 Clara flinched. Mira hated him.
 
@@ -56,7 +58,9 @@ Bells, drains, gate, calling, carrying, keeping.
 
 Lysette nodded.
 
-"A machine." "A mouth," Clara said.
+"A machine."
+
+"A mouth," Clara said.
 
 Both. Mira wrote it down. She didn't care what it was called. She wanted to know how to break it.
 
@@ -65,7 +69,9 @@ Nineteen were missing, Sera was back, and that made one, so she circled the numb
 
 One was thin, yet it was something, and when she thought of Sera's hand on the book her throat tightened.
 
-"We go back," she said. Lysette nodded and said, "With patrol." "The patrol won't come."
+"We go back," she said. Lysette nodded and said,
+
+"With patrol." "The patrol won't come."
 
 "I'll make them."
 
@@ -89,7 +95,9 @@ Not now.
 
 Mira marked them with red circles for survivors.
 
-Maybe. Rowan stood and said, "Then we pull them," but Lysette answered, "Not today."
+Maybe. Rowan stood and said, "Then we pull them," but Lysette answered,
+
+"Not today."
 
 Rowan's fists clenched.
 
@@ -97,7 +105,9 @@ Rowan's fists clenched.
 
 It was pleading enough, so he sat.
 
-"Tomorrow." "Tomorrow," Lysette agreed.
+"Tomorrow."
+
+"Tomorrow," Lysette agreed.
 
 Mira kept copying names as her hand cramped, but she didn't stop, because every name was a person.
 
@@ -113,9 +123,13 @@ Waiting. Her hand shook, but she made a fist and said, "Good."
 
 Her voice came out thin.
 
-"Good?" "Now I know it's personal," she said, and Eden looked at her, steady despite the fear.
+"Good?"
 
-"You're scared." "Yes." "Good."
+"Now I know it's personal," she said, and Eden looked at her, steady despite the fear.
+
+"You're scared."
+
+"Yes." "Good."
 
 Mira laughed at that.
 
@@ -139,7 +153,9 @@ Good. Lysette picked up the notebook.
 
 "Because I went down," Mira said.
 
-"Yes." "So it reacts. It learns."
+"Yes."
+
+"So it reacts. It learns."
 
 Eden nodded.
 
@@ -157,7 +173,9 @@ She looked at the map.
 
 Piers raised a hand.
 
-"Can my code be sandwiches?" "No," Lysette said, but Tomas offered, "We can use numbers."
+"Can my code be sandwiches?"
+
+"No," Lysette said, but Tomas offered, "We can use numbers."
 
 Mira nodded.
 
@@ -179,7 +197,9 @@ Sera was awake.
 
 Sera went still.
 
-"I know." "I crossed it out," Mira said, and Sera smiled.
+"I know."
+
+"I crossed it out," Mira said, and Sera smiled.
 
 "That's very you."
 
@@ -189,7 +209,9 @@ Mira gave her the book.
 
 Sera laughed.
 
-"Like Rowan." "Exactly like Rowan."
+"Like Rowan."
+
+"Exactly like Rowan."
 
 They laughed, quiet and real.
 
@@ -202,11 +224,15 @@ Break the system, free the names. She worked until dawn, and when Eden came in s
 
 "Found another pattern," she said.
 
-"What?" "The fresh names are all near the school."
+"What?"
+
+"The fresh names are all near the school."
 
 Eden's face went still at that.
 
-"Inside the bell line." "Yes."
+"Inside the bell line."
+
+"Yes."
 
 Mira looked at him and said, "It's closing around us."
 
@@ -218,7 +244,9 @@ The next morning Lysette brought the patrol captain to the committee room, and M
 
 She put her own name on top, crossed out. The captain looked at it and said, "That's your name."
 
-"Yes." "Why is it on this list?" "Because I went underground and something wrote it."
+"Yes."
+
+"Why is it on this list?" "Because I went underground and something wrote it."
 
 The captain stared.
 
@@ -226,7 +254,11 @@ Mira stared back because she was tired of being polite. Felix put the photo besi
 
 The names, and the blur in the door. The captain picked it up and his hand paused.
 
-"That's under the chapel?" "Yes." "How many names?" "One hundred and twelve," Mira said.
+"That's under the chapel?"
+
+"Yes." "How many names?"
+
+"One hundred and twelve," Mira said.
 
 The captain's mouth opened with no sound, but Mira pressed on.
 
@@ -234,7 +266,9 @@ The captain's mouth opened with no sound, but Mira pressed on.
 
 The captain looked at Lysette, but Lysette said nothing and let him sit in it. The captain put the photo down.
 
-"I need to make calls." "Make them."
+"I need to make calls."
+
+"Make them."
 
 He left, and Mira sat down.
 
@@ -244,11 +278,15 @@ Her hands were shaking, but Lysette put a cup of tea in front of her.
 
 It was bad tea, Piers's.
 
-"Disgusting," she said, and Lysette answered, "Yes."
+"Disgusting," she said, and Lysette answered,
+
+"Yes."
 
 Mira drank it anyway when Rowan came in.
 
-"Did he look scared?" "He looked sick," Mira said.
+"Did he look scared?"
+
+"He looked sick," Mira said.
 
 "Good."
 
@@ -272,7 +310,9 @@ Mira's pen hovered.
 
 Eden stepped forward.
 
-"Alive?" "Last time I heard him. Yes."
+"Alive?"
+
+"Last time I heard him. Yes."
 
 Mira marked the map on the left side by the second pillar with a red circle, a maybe. A person. Sera sat down as her leg shook, and Mira knelt.
 
@@ -292,7 +332,9 @@ Lysette rolled the map.
 
 "We go tomorrow. Small team first, confirm, then full breach with patrol or without."
 
-Rowan said, "Without," and Lysette admitted, "Probably without."
+Rowan said, "Without," and Lysette admitted,
+
+"Probably without."
 
 Felix checked [Nera], Clara packed the case, Mira packed chalk, and Tomas packed rope.
 
@@ -324,7 +366,9 @@ Mira's eyes burned.
 
 Mira swallowed.
 
-"Code question, what's your sister's name?" "I just said it," he answered, and Eden looked at her.
+"Code question, what's your sister's name?"
+
+"I just said it," he answered, and Eden looked at her.
 
 Mira nodded. Real, messy, real.
 
@@ -334,7 +378,9 @@ Mira nodded. Real, messy, real.
 
 Rowan stepped forward.
 
-"Where?" "Behind the stone, left. There's a gap."
+"Where?"
+
+"Behind the stone, left. There's a gap."
 
 Mira marked it and Lysette nodded.
 
@@ -366,7 +412,9 @@ Sera and Bran, two. Mira wrote it down.
 
 *BRAN, LEFT PILLAR, ALIVE.* She underlined it as Eden looked at the drain and said, "More voices."
 
-"I know." "Next time bigger team." "Next time."
+"I know."
+
+"Next time bigger team." "Next time."
 
 Mira looked at her crossed-out name.
 
@@ -374,11 +422,15 @@ Then at Bran's, and she knew she would make another line and keep making lines u
 
 Piers met them at the gate.
 
-"Did you die?" "No," Mira said.
+"Did you die?"
+
+"No," Mira said.
 
 "Disappointing, but I made grief cookies."
 
-Tomas said, "They're just cookies." "Grief cookies." Mira took one and found it was burnt. She ate it anyway.
+Tomas said, "They're just cookies."
+
+"Grief cookies." Mira took one and found it was burnt. She ate it anyway.
 
 "Terrible," she said.
 
@@ -388,9 +440,13 @@ No injuries, just shaking. Clara held her hand while Mira let her.
 
 Sera limped in.
 
-"Well?" "Bran is by the left pillar, alive," Mira said, and Sera closed her eyes at that.
+"Well?"
 
-"Bran. I heard him." "You were right."
+"Bran is by the left pillar, alive," Mira said, and Sera closed her eyes at that.
+
+"Bran. I heard him."
+
+"You were right."
 
 Sera cried, and Mira cried with her.
 
@@ -413,13 +469,17 @@ Her head hurt, but she didn't stop until Eden came with water.
 
 She drank, and he looked at the map.
 
-"You're missing one thing." "What?"
+"You're missing one thing."
+
+"What?"
 
 "Exit."
 
 Mira blinked because he was right. They had marked entries, paths, names.
 
-But there was no exit, and she swore, "Idiot." "Me?" she asked.
+But there was no exit, and she swore, "Idiot."
+
+"Me?" she asked.
 
 "Me."
 
@@ -453,7 +513,9 @@ Mira's chest hurt at that.
 
 Rowan didn't like it; he nodded; clara said, "Medical priority. Bran, anyone injured, then out."
 
-Felix said, "I can give you twenty seconds at the grate." "Make it thirty," Lysette said.
+Felix said, "I can give you twenty seconds at the grate."
+
+"Make it thirty," Lysette said.
 
 "I can give twenty," he answered, and she settled it:
 
@@ -481,7 +543,9 @@ For luck. Sera saw and smiled, but Mira looked away.
 
 "Don't die," Sera said.
 
-"Don't boss me." "Don't die."
+"Don't boss me."
+
+"Don't die."
 
 Mira nodded.
 
@@ -497,13 +561,19 @@ It was cold, with ash in the air, and the hall breathed as Mira marked the wall.
 
 An arrow and a number, and then Bran's voice came.
 
-"My sister's name is Lila." Mira whispered, "We're here."
+"My sister's name is Lila." Mira whispered,
+
+"We're here."
 
 This time they had tools, and Rowan wedged the stone.
 
 Eden pulled, Lysette covered, Felix watched the dark, and Clara held the med bag. Mira reached in and found a hand, small and cold.
 
-"Bran?" "Yes." "I'm Mira." "I don't know you."
+"Bran?"
+
+"Yes." "I'm Mira."
+
+"I don't know you."
 
 "That's fair. I know your sister's name."
 
@@ -557,13 +627,17 @@ After Bran was out, the clinic was loud as Clara cleaned him, Mira asked questio
 
 Bran looked at them.
 
-"You're students." "Yes," Mira said, "and you're crazy."
+"You're students."
+
+"Yes," Mira said, "and you're crazy."
 
 "Also yes."
 
 Bran laughed; then cried; sera held his hand.
 
-"You're out." "Lila?"
+"You're out."
+
+"Lila?"
 
 Sera looked at Mira. Mira nodded.
 
@@ -611,11 +685,15 @@ Clara glared.
 
 Eden sat, and Mira stood over him.
 
-"Stop doing that." "Getting cut?" "Getting cut and not saying."
+"Stop doing that."
+
+"Getting cut?" "Getting cut and not saying."
 
 Eden looked at her.
 
-"I said I'd try." "Try harder."
+"I said I'd try."
+
+"Try harder."
 
 Clara wrapped the arm. Lysette watched from the door.
 

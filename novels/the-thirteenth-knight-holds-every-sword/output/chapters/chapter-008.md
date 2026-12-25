@@ -170,7 +170,9 @@ Apples and a loaf flew through the rain. The runner cursed and slipped on the br
 
 "I meant to do that!" Mira shouted.
 
-Piers, crouched behind a crate with his soaked map plastered to one hand, yelled back, "You absolutely did not!" "It worked!" "It is still chaos!"
+Piers, crouched behind a crate with his soaked map plastered to one hand, yelled back, "You absolutely did not!"
+
+"It worked!" "It is still chaos!"
 
 "Controlled chaos!"
 
@@ -282,7 +284,9 @@ We both knew what the route sketch had really pointed to. Not just a back street
 
 North Lantern's lights, the tram stop, the service stair, the lamp depot road gave him enough doors and enough noise to steal faces in.
 
-"He was hurt," I said. Lysette nodded once and said, "So we can catch him."
+"He was hurt," I said. Lysette nodded once and said,
+
+"So we can catch him."
 
 The rain kept falling, washing blood into the drain grates. My body felt hollowed out, heavy and thin at the same time. I stayed on my feet because Clara's wrap held and because Lysette was still standing.
 

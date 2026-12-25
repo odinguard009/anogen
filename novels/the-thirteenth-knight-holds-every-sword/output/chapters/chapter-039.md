@@ -86,7 +86,9 @@ So he avoided both. At breakfast he kept his head down. Mira dropped a roll on h
 
 "Eat," she said; he ate; felix watched him.
 
-"Rough night?" "Didn't sleep."
+"Rough night?"
+
+"Didn't sleep."
 
 Felix nodded.
 
@@ -105,7 +107,9 @@ Her eyes went to Eden and then to the bruise. He saw it, and she saw him see it.
 In the hall, she stopped and asked, "Where were you?"
 
 He said, "Walking."
-"Before dawn," she pressed, and he answered, "Couldn't sleep."
+"Before dawn," she pressed, and he answered,
+
+"Couldn't sleep."
 
 Lysette stared at his jaw.
 
@@ -146,13 +150,17 @@ She folded the paper.
 
 "Thank you," she said, and the words were tight because she wanted to shout and he could tell.
 
-"Next time," she said, "you wake me."
+"Next time," she said,
+
+"you wake me."
 
 Eden nodded. Another maybe.
 
 Lysette stepped closer.
 
-"If your name is on this thing," she said, "you don't get to carry it alone."
+"If your name is on this thing," she said,
+
+"you don't get to carry it alone."
 
 Eden looked at her.
 
@@ -202,7 +210,9 @@ Mira only shrugged.
 
 Lysette wanted to be angry, and she was, at Eden, at the gate, at herself.
 
-"Next time," she said, "we chain him to Rowan."
+"Next time," she said,
+
+"we chain him to Rowan."
 
 Mira smiled.
 
@@ -216,7 +226,9 @@ She stood and said, "Call the squad. We plan."
 
 Mira stood too.
 
-"For once," she said, "a plan before disaster."
+"For once," she said,
+
+"a plan before disaster."
 
 Lysette almost smiled.
 
@@ -256,19 +268,27 @@ But she put a cold wrap on his jaw.
 
 He held it there.
 
-"Thank you." "Stop getting hurt in stupid ways."
+"Thank you."
 
-"I'll try for smart ways." "Not what I meant."
+"Stop getting hurt in stupid ways."
+
+"I'll try for smart ways."
+
+"Not what I meant."
 
 Rowan sat down with a tray.
 
-"Who are we fighting?" "No one," Clara said.
+"Who are we fighting?"
+
+"No one," Clara said.
 
 "That wall," Piers offered.
 
 Rowan nodded seriously.
 
-"I hate walls." Felix said, "You are a wall."
+"I hate walls." Felix said,
+
+"You are a wall."
 
 Rowan considered this.
 
@@ -402,7 +422,9 @@ Both, and he hated both, when a knock came at the door.
 
 "How did you know?"
 
-"I know," she said. He almost laughed and answered, "Yes."
+"I know," she said. He almost laughed and answered,
+
+"Yes."
 
 "Good night."
 "Good night."

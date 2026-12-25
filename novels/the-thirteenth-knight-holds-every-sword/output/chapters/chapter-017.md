@@ -14,7 +14,9 @@ He set his bowl down and felt the heat through the ceramic. The canteen mana hea
 
 A Year 3 boy dropped his card. It skittered under a table. Tomas bent, picked it up, and handed it back without making a big deal. The boy mumbled thanks and ran.
 
-Eden watched it happen and thought, absurdly, that this was what a school was supposed to be. Small lost things returned before they became stories. Rowan leaned down and asked, "Bread or rice?" "Bread," Eden said.
+Eden watched it happen and thought, absurdly, that this was what a school was supposed to be. Small lost things returned before they became stories. Rowan leaned down and asked, "Bread or rice?"
+
+"Bread," Eden said.
 
 Rowan took four rolls.
 
@@ -70,7 +72,9 @@ Piers clapped once more, softer, and Mira said, "Celebration."
 
 Felix folded the bulletin.
 
-"It only means someone lied on paper. We knew that." "We knew," Lysette said, "but now the city knows."
+"It only means someone lied on paper. We knew that."
+
+"We knew," Lysette said, "but now the city knows."
 
 Eden chewed bread and said nothing.
 
@@ -88,7 +92,9 @@ Sera had laughed somewhere too. Had closed a shop. Had looked at someone she alm
 
 Lysette gave him a long look.
 
-"You say that like you mean it." "I do." "Mm."
+"You say that like you mean it."
+
+"I do." "Mm."
 
 Mira leaned across the table.
 
@@ -96,7 +102,9 @@ Mira leaned across the table.
 
 Piers nodded.
 
-"I've heard more convincing lies from myself." "That's not the support you think it is," Tomas said.
+"I've heard more convincing lies from myself."
+
+"That's not the support you think it is," Tomas said.
 
 Clara's smile came back for a second.
 
@@ -106,9 +114,13 @@ Eden looked down at his bread. He ate.
 
 The bread was still warm. The butter was too much. Rowan had probably put it there. After lunch they had a short field-law drill on the yard. No live blades, no heroics, just year five pairs moving through response forms while Harrow called mistakes by surname.
 
-"Eden, eyes up." "Yes, sir." "Tallis, stop trying to shield the whole province."
+"Eden, eyes up."
 
-"Yes, sir." "Hollen, if you glare at the dummy it will not confess."
+"Yes, sir." "Tallis, stop trying to shield the whole province."
+
+"Yes, sir."
+
+"Hollen, if you glare at the dummy it will not confess."
 
 Lysette's jaw tightened.
 
@@ -122,7 +134,9 @@ It was also the first hour all day where Eden's shoulders dropped. When the dril
 
 Eden touched his lip. A small split from yesterday, reopened.
 
-"It's nothing." "That's your favorite sentence," she said.
+"It's nothing."
+
+"That's your favorite sentence," she said.
 
 "Because it's often true."
 
@@ -140,11 +154,15 @@ Normal, for now. Eden let himself keep it for one breath. Lysette looked at him.
 
 "That's what I said," she replied.
 
-"I know." "Good."
+"I know."
+
+"Good."
 
 Piers leaned in.
 
-"Can observation include asking around the canteen? Because I am very good at asking around food." "No," Mira said.
+"Can observation include asking around the canteen? Because I am very good at asking around food."
+
+"No," Mira said.
 
 "Yes," Felix said at the same time.
 
@@ -202,7 +220,9 @@ Tomas put a hand over his face. They ate for five minutes like normal students. 
 
 Mira stared.
 
-"Why do all old songs have bones?" "History was bad," Piers said. Felix's eyes sharpened as he asked, "When?"
+"Why do all old songs have bones?"
+
+"History was bad," Piers said. Felix's eyes sharpened as he asked, "When?"
 
 "Last night. After curfew."
 
@@ -228,13 +248,17 @@ The water barrel stood near the side exit. Eden filled his cup slowly and listen
 
 "—I swear it was her," one said.
 
-"Her who?" "The lantern shop lady. Sera. The one on the notice."
+"Her who?"
+
+"The lantern shop lady. Sera. The one on the notice."
 
 Eden kept his eyes on the cup.
 
 "She was humming," the first girl said.
 
-"And then she looked up." "And?"
+"And then she looked up."
+
+"And?"
 
 The girl rubbed her arms.
 
@@ -334,7 +358,9 @@ He crouched and smelled it. Oil, lamp oil, the same smell from the lantern shop.
 
 Lysette saw his face.
 
-"What?" "Oil," he said, and then a soft sound came from above.
+"What?"
+
+"Oil," he said, and then a soft sound came from above.
 
 All of them looked up. For one blink, Eden saw a shape at the turn of the stairs. A woman in a dark coat.
 

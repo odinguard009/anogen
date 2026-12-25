@@ -8,13 +8,17 @@ Mira stood on a bench with a cloth over her nose and stared at the vent. The ash
 
 "I'm going to solve something," Mira replied.
 
-"Can you solve it from the floor?" "No."
+"Can you solve it from the floor?"
+
+"No."
 
 Piers held the bench with both hands.
 
 "I am stabilizing this investigation."
 
-"You're shaking it." "I'm stabilizing emotionally."
+"You're shaking it."
+
+"I'm stabilizing emotionally."
 
 Eden stood by the doorway, watching the hall.
 
@@ -30,7 +34,9 @@ Cold. She hissed and pulled her fingers back. Eden was there immediately.
 
 "Don't touch it," he said.
 
-"I touched it with cloth." "Don't touch it with cloth either."
+"I touched it with cloth."
+
+"Don't touch it with cloth either."
 
 "Do you want to climb up here and do science?"
 
@@ -74,7 +80,9 @@ Mira had it. Of course she had it.
 
 She opened the folder.
 
-"Row C, Year 4 boys mostly. Two Year 3 and one equipment locker." "Equipment locker for what?" Lysette asked.
+"Row C, Year 4 boys mostly. Two Year 3 and one equipment locker."
+
+"Equipment locker for what?" Lysette asked.
 
 Mira read.
 
@@ -96,7 +104,9 @@ Year 5. Mira's stomach dropped, and Tomas made a small sound.
 
 Clara stepped forward.
 
-"Is there blood?" "No," Eden said, as he reached in carefully and pulled the coat out by the collar.
+"Is there blood?"
+
+"No," Eden said, as he reached in carefully and pulled the coat out by the collar.
 
 The inside lining was marked with dark fingerprints. Too many. Like someone had grabbed it again and again, trying to remember how to wear it.
 
@@ -190,7 +200,9 @@ The boy gave a tiny, terrified laugh.
 
 Mira laughed too, but it came out wrong. Clara touched her shoulder.
 
-"You okay?" "No," Mira said. Honest.
+"You okay?"
+
+"No," Mira said. Honest.
 
 Clara nodded.
 
@@ -324,7 +336,9 @@ Clara brought a blanket. Rowan brought a chair and then realized she was on the 
 
 Eden brought nothing. He sat across from her and started sorting locker tags by row. Mira looked at him.
 
-"You're helping." "Don't tell anyone." "Too late."
+"You're helping."
+
+"Don't tell anyone." "Too late."
 
 They worked in silence. It was a good silence. The kind where nobody asked if you were okay every minute.
 
@@ -404,7 +418,9 @@ Mira closed the locker.
 
 "Everyone freezes."
 
-"Did you?" "Yes."
+"Did you?"
+
+"Yes."
 
 He looked relieved.
 

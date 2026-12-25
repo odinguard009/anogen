@@ -48,7 +48,9 @@ Eden looked past him to the others. No wasted movement, no noise, which was good
 
 "Three missing in ten days," Vesk said.
 
-"Lantern shop worker, tram-yard runner, night washer. All near North Lantern and canal line. One thing seen twice." "The borrowed face," Eden said. Vesk nodded.
+"Lantern shop worker, tram-yard runner, night washer. All near North Lantern and canal line. One thing seen twice."
+
+"The borrowed face," Eden said. Vesk nodded.
 
 "It wears voices. It likes places where people pass fast and look down."
 
@@ -62,7 +64,9 @@ He crouched and touched the route paper with one gloved finger.
 
 A masked knight tilted his head.
 
-"And if it brings handlers?" "Then we take the handlers," Eden said, "quietly."
+"And if it brings handlers?"
+
+"Then we take the handlers," Eden said, "quietly."
 
 Vesk's grin showed teeth.
 
@@ -252,15 +256,21 @@ Corvine launched upward and the dark took it. Vesk lingered.
 
 "You could have let me keep the handler," he said.
 
-"No." "He is useless." "He is alive."
+"No."
+
+"He is useless." "He is alive."
 
 Vesk rolled his eyes.
 
-"That is not the same thing." "Tonight it is."
+"That is not the same thing."
+
+"Tonight it is."
 
 Vesk looked at him for a moment, then gave a small, mocking bow.
 
-"Yes, little emperor." "Don't call me that here."
+"Yes, little emperor."
+
+"Don't call me that here."
 
 Vesk grinned and was gone.
 

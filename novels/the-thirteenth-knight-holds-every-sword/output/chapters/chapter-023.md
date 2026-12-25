@@ -10,7 +10,9 @@ Clara had read about surge response in class. In class it was a chart. In real l
 
 "Name, district, what they saw, what they remember. No rumors in the chart."
 
-The second-year nodded, pale and said, "Yes." "Water station by the wall. If anyone faints, call me," I told him.
+The second-year nodded, pale and said, "Yes."
+
+"Water station by the wall. If anyone faints, call me," I told him.
 
 "Yes."
 
@@ -20,7 +22,9 @@ Clara tied her sleeves and kept moving.
 
 "You can sit," Clara told him.
 
-"I'm guarding." "You're blocking air."
+"I'm guarding."
+
+"You're blocking air."
 
 "I'm guarding air."
 
@@ -36,7 +40,9 @@ Piers grinned and said, "Told you."
 
 Rowan stood up very slowly.
 
-"The chair is weak." "The chair is innocent," Clara said.
+"The chair is weak."
+
+"The chair is innocent," Clara said.
 
 The next patient came in. A woman from South Weir district, coat damp, eyes red. She held a child against her side. Clara softened her voice.
 
@@ -48,7 +54,9 @@ The woman swallowed.
 
 Clara's stomach tightened.
 
-"Did he hurt her?" "No. He just..."
+"Did he hurt her?"
+
+"No. He just..."
 
 The woman shook her head.
 
@@ -126,7 +134,9 @@ The second-year nurse came back with empty cups.
 
 She had three bottles left.
 
-"Use water for anyone who can drink. Tonic for shaking and nausea only." "What about the ones crying?"
+"Use water for anyone who can drink. Tonic for shaking and nausea only."
+
+"What about the ones crying?"
 
 Clara looked at the waiting room. Crying was not on the form.
 
@@ -152,7 +162,9 @@ Not now.
 
 "I have two more," she said.
 
-"You have two minutes." "Rowan."
+"You have two minutes."
+
+"Rowan."
 
 He came in and set a stool behind her knees.
 
@@ -170,7 +182,9 @@ But it had edges again.
 
 The words landed warm. Clara looked at him. He looked embarrassed by his own sentence.
 
-She smiled and said, "That was very wise." "Don't tell anyone," I said, and she answered, "I will tell everyone."
+She smiled and said, "That was very wise."
+
+"Don't tell anyone," I said, and she answered, "I will tell everyone."
 
 He groaned. By evening her mana was low and her back ached. She stepped into the supply room and closed the door for one breath.
 
@@ -186,7 +200,9 @@ He had found a stool somehow.
 
 "Drink," he said. He held out a cup.
 
-Clara blinked and asked, "Where did you get that?" "Kitchen. I asked nicely." Piers said, "He intimidated the kettle."
+Clara blinked and asked, "Where did you get that?"
+
+"Kitchen. I asked nicely." Piers said, "He intimidated the kettle."
 
 "I did not intimidate a kettle."
 
@@ -200,7 +216,9 @@ Mira came in with a folder of posters.
 
 "Two more names," she said. Clara's stomach dropped.
 
-"From where?" "South Weir and canal road."
+"From where?"
+
+"South Weir and canal road."
 
 Clara set the cup down.
 
@@ -214,7 +232,9 @@ Leni. The woman today had asked for Leni. Clara's skin went cold.
 
 "Rowan," she said, and he stood immediately while Clara showed him the name.
 
-Rowan's face hardened as he said, "That's not coincidence." "No," I said.
+Rowan's face hardened as he said, "That's not coincidence."
+
+"No," I said.
 
 Mira's voice was flat.
 
@@ -232,9 +252,13 @@ Dozens. The city would see paperwork. She saw a pattern eating people.
 
 Mira nodded.
 
-"I can build it." "Tonight," Clara said.
+"I can build it."
 
-Mira's eyebrows rose and said, "You should sleep." "So should you."
+"Tonight," Clara said.
+
+Mira's eyebrows rose and said, "You should sleep."
+
+"So should you."
 
 Mira's mouth twitched and said, "Bad argument."
 
@@ -242,7 +266,9 @@ Rowan looked between them.
 
 "I'll carry the files."
 
-Clara pointed at his leg and said, "You'll sit and carry the files." "That is not how carrying works."
+Clara pointed at his leg and said, "You'll sit and carry the files."
+
+"That is not how carrying works."
 
 "It is today."
 
@@ -250,7 +276,9 @@ Piers came back in with three cups and no tray. He dropped one.
 
 It bounced, but he caught it on the second bounce and looked shocked by his own success.
 
-"See?" he said, "I am helping." Mira said, "The floor helped."
+"See?" he said,
+
+"I am helping." Mira said, "The floor helped."
 
 Tomas followed with a stack of clean cloths.
 
@@ -306,7 +334,9 @@ Same holes. Mira tapped her pencil against the desk.
 
 Clara leaned over the list.
 
-"Voice first," she said, and Mira agreed, "Voice first."
+"Voice first," she said, and Mira agreed,
+
+"Voice first."
 
 A hook through the ear.
 
@@ -386,7 +416,9 @@ Lysette sat. Clara changed the dressing. The cut was clean but angry. She cleane
 
 "You're good at this," she said. Clara kept wrapping.
 
-"I had practice." "On who?"
+"I had practice."
+
+"On who?"
 
 "Everyone."
 

@@ -4,7 +4,9 @@ The private room at the Silver Finch Inn smelled of stew and wet wool, with lemo
 
 The man turned. Duke Aldous Argentine was broad in the shoulders and fair-haired, with built like a storybook knight who had been allowed to age into comfort. His cloak was pinned with a silver crest and his boots were muddy. His smile arrived before the rest of him did.
 
-"There you are," the Duke said, and "My boy. Look at you. Still alive. Very rude of Norhaven to keep trying otherwise."
+"There you are," the Duke said, and
+
+"My boy. Look at you. Still alive. Very rude of Norhaven to keep trying otherwise."
 
 Eden stopped inside the door. He kept his face plain, Wren face, school face.
 
@@ -162,7 +164,9 @@ The Duke nodded once. The movement was immediate, almost military.
 
 It should have sounded like a joke. It sounded like care wearing a stupid hat. The Duke slid a small wrapped bundle across the table. Eden did not touch it.
 
-"Food," the Duke said quickly, and "And a note. No crest on the outside, and no guards. No announcement. If you throw it in the river, I will only cry a little."
+"Food," the Duke said quickly, and
+
+"And a note. No crest on the outside, and no guards. No announcement. If you throw it in the river, I will only cry a little."
 
 "You'd cry a lot."
 

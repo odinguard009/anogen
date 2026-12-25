@@ -84,7 +84,9 @@ She looked at him.
 
 Lysette looked at the hatch.
 
-"Yes," she said, "that was stupid."
+"Yes," she said,
+
+"that was stupid."
 
 He nodded and she sighed.
 
@@ -144,7 +146,9 @@ Silence.
 
 Sera spoke.
 
-"Take me with you." "No," everyone said at once, and that was the end of it.
+"Take me with you."
+
+"No," everyone said at once, and that was the end of it.
 
 Sera glared.
 
@@ -170,7 +174,9 @@ It was too quiet.
 
 "Eden," she said, and he looked at her.
 
-"Stay with us." "Yes." "Mean it."
+"Stay with us."
+
+"Yes." "Mean it."
 
 He held her gaze.
 
@@ -192,13 +198,17 @@ She knew. The night before the joint operation, Lysette couldn't rest. She walke
 
 The guards were smoking and bored, and she envied them.
 
-Eden came out and said, "You're counting again." "How do you know?" she asked him, though she already knew the answer.
+Eden came out and said, "You're counting again."
+
+"How do you know?" she asked him, though she already knew the answer.
 
 "Your lips move."
 
 She stopped. Annoying.
 
-"Go to bed." "You first."
+"Go to bed."
+
+"You first."
 
 They stood.
 
@@ -206,9 +216,13 @@ The chapel loomed.
 
 "Do you think we can close it?" she asked. Eden thought.
 
-"The gate?" "Yes." "I think we can hurt it."
+"The gate?"
 
-"Not the same." "No."
+"Yes." "I think we can hurt it."
+
+"Not the same."
+
+"No."
 
 Lysette looked at the hatch.
 
@@ -216,7 +230,9 @@ Lysette looked at the hatch.
 
 Eden nodded. Mira came out with a blanket.
 
-"You two look tragic." "Thanks," Lysette said. Mira threw the blanket at them.
+"You two look tragic."
+
+"Thanks," Lysette said. Mira threw the blanket at them.
 
 "Sleep. Both of you."
 
@@ -230,7 +246,9 @@ The night was cold and the city slept, but tomorrow would be bad.
 
 Lysette closed her eyes.
 
-"Don't die," she said, and he answered, "You too."
+"Don't die," she said, and he answered,
+
+"You too."
 
 It was no plan, yet it was enough. Morning came.
 
@@ -268,7 +286,9 @@ The captain stumbled out of the drain. Blood on his face.
 
 Lysette grabbed him.
 
-"Who?" "My man," he said, "and the hall, it pulled him."
+"Who?"
+
+"My man," he said, "and the hall, it pulled him."
 
 Eden was already at the grate. Lysette shouted.
 
@@ -292,7 +312,9 @@ Rowan hit with his shield and the thing broke as Jori screamed.
 
 Clara dropped to him.
 
-"Alive!" she called, and someone shouted, "Move him!"
+"Alive!" she called, and someone shouted,
+
+"Move him!"
 
 Rowan lifted him as Jori's leg was mangled and Clara wrapped it.
 
@@ -314,7 +336,9 @@ The thing held, but Lysette shot it point blank. It dropped and Eden got up, ble
 
 "Fine," he said.
 
-"Not fine!" "Later!"
+"Not fine!"
+
+"Later!"
 
 They ran through the crawl and the drain. Then the grate, then light. They came out.
 
@@ -350,7 +374,9 @@ The names, the ring, the relay.
 
 "That's dangerous."
 
-"Yes." "Politically."
+"Yes."
+
+"Politically."
 
 Lysette stared.
 
@@ -360,11 +386,15 @@ The captain winced. He picked up the photo.
 
 The hall and the names. He put it down.
 
-"I'll take it up." "Today." "Today."
+"I'll take it up."
+
+"Today." "Today."
 
 Lysette left, and outside the squad waited while Mira asked.
 
-"Today?" "Today."
+"Today?"
+
+"Today."
 
 No one cheered.
 
@@ -372,7 +402,9 @@ They had heard today before. But the captain had seen the hall. That changed him
 
 Maybe. Eden walked beside Lysette and said, "He's scared."
 
-"Good." "Scared people make bad moves."
+"Good."
+
+"Scared people make bad moves."
 
 Lysette looked at him.
 
@@ -480,7 +512,9 @@ They moved. Another voice.
 
 Mira's heart. Another.
 
-"Name?" "Nia." "Code. What do you see?"
+"Name?"
+
+"Nia." "Code. What do you see?"
 
 "Dark. I see dark. But I remember the bakery sign. Red."
 
@@ -516,7 +550,9 @@ Clara gave him potatoes and he cried, while Nia asked for a window.
 
 Mira opened it. The bakery sign was red across the street. Nia stared.
 
-"It's real." "It's real," Mira said. Nia cried.
+"It's real."
+
+"It's real," Mira said. Nia cried.
 
 Mira sat with her with no words, just there.
 
@@ -532,11 +568,17 @@ Varin.
 
 The name, the ring man, and Mira wrote it down.
 
-*Varin Corvine, ring, ink smell, gate mark.* Felix said, "I'll track the relay purchases," and Clara said, "I'll watch for memory cases."
+*Varin Corvine, ring, ink smell, gate mark.* Felix said, "I'll track the relay purchases," and Clara said,
 
-Rowan said, "I'll hit him." "No," Lysette said, and then added, "Lightly."
+"I'll watch for memory cases."
 
-"No." Eden said, "I'll find him."
+Rowan said, "I'll hit him."
+
+"No," Lysette said, and then added, "Lightly."
+
+"No." Eden said,
+
+"I'll find him."
 
 Lysette looked at him.
 
@@ -550,7 +592,9 @@ Mira nodded. Progress. Piers said, "I can make a wanted poster."
 
 "Absolutely not."
 
-Tomas said, "I can file reports." "Yes." Sera said, "I can identify his voice." Lysette softened.
+Tomas said, "I can file reports."
+
+"Yes." Sera said, "I can identify his voice." Lysette softened.
 
 "From safety."
 
@@ -568,7 +612,9 @@ Low and old, a chapel tune. Mira's skin went cold at the word chapel, and Lysett
 
 *Chapel tune, access to chapel.* The circle got smaller, and Eden stood up.
 
-"I know the chapel." "Everyone knows the chapel." "I know the back rooms."
+"I know the chapel."
+
+"Everyone knows the chapel." "I know the back rooms."
 
 Lysette looked at him and he looked away. Secrets.
 
@@ -576,7 +622,9 @@ Always, but useful.
 
 "Show us," Lysette said.
 
-"Tomorrow." "Tomorrow."
+"Tomorrow."
+
+"Tomorrow."
 
 The squad broke.
 
@@ -596,11 +644,15 @@ The captain got more men, Lysette got a meeting, and she brought the board.
 
 Twelve names, crossed out. The mayor looked.
 
-"Children?" "Yes."
+"Children?"
+
+"Yes."
 
 He sat.
 
-"How long?" "Years."
+"How long?"
+
+"Years."
 
 He closed his eyes.
 
@@ -622,7 +674,9 @@ The way he moved, the way he didn't sleep.
 
 "Eden."
 
-"Yeah." "Rest." "After."
+"Yeah."
+
+"Rest." "After."
 
 "Now."
 
@@ -630,7 +684,9 @@ He looked at her. Tired.
 
 Really tired.
 
-"One hour," he said, but she answered, "Two."
+"One hour," he said, but she answered,
+
+"Two."
 
 "One."
 

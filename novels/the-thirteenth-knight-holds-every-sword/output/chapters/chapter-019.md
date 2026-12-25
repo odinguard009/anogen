@@ -18,7 +18,9 @@ Rowan leaned in, squinting.
 
 "Looks like a fish."
 
-Mira turned the map and said, "Now it looks like a dead fish." "Still fish," Rowan said.
+Mira turned the map and said, "Now it looks like a dead fish."
+
+"Still fish," Rowan said.
 
 Clara tapped a point near the river wall.
 
@@ -40,7 +42,9 @@ Lysette spread two more papers beside the map. One was the runner's stamp. One w
 
 Piers frowned.
 
-"So it's a door for water?" "It was," Lysette said. Eden looked at the old drawing.
+"So it's a door for water?"
+
+"It was," Lysette said. Eden looked at the old drawing.
 
 A gate in stone, iron teeth, a channel below. A place made to hold something back. He felt the chill in the back of his neck.
 
@@ -52,7 +56,9 @@ Lysette turned the maintenance index so everyone could see.
 
 Felix frowned.
 
-"So if someone rings them now..." "Either they know the system," Lysette said, "or they learned it from someone who did."
+"So if someone rings them now..."
+
+"Either they know the system," Lysette said, "or they learned it from someone who did."
 
 Mira pointed at the map.
 
@@ -60,17 +66,23 @@ Mira pointed at the map.
 
 She tapped a little square symbol.
 
-"That means power," she said, "or old cable. Something still runs through there."
+"That means power," she said,
+
+"or old cable. Something still runs through there."
 
 Clara hugged her folder.
 
 "People go missing near places everyone stopped looking at."
 
-Rowan said, "Like under bridges." "Like under paperwork," Piers added. Rowan came back before sunset with Tomas and a paper bag of roasted chestnuts.
+Rowan said, "Like under bridges."
+
+"Like under paperwork," Piers added. Rowan came back before sunset with Tomas and a paper bag of roasted chestnuts.
 
 Lysette looked at the bag.
 
-"Observation?" "Food," Rowan said, "and also observation."
+"Observation?"
+
+"Food," Rowan said, "and also observation."
 
 Tomas nodded quickly.
 
@@ -78,7 +90,9 @@ Tomas nodded quickly.
 
 Felix looked up.
 
-"Wet shoes?" "River wet," Tomas said, "not rain wet, just muddy."
+"Wet shoes?"
+
+"River wet," Tomas said, "not rain wet, just muddy."
 
 Mira wrote it down and asked, "Time?"
 
@@ -108,7 +122,9 @@ It felt like standing closer to an open mouth. Eden looked at the boxed words an
 
 Everyone looked at him and Piers blinked.
 
-"What? Sometimes I say good things," he said, and Mira answered, "It happens."
+"What? Sometimes I say good things," he said, and Mira answered,
+
+"It happens."
 
 "Who uses a flood gate for a route?" Mira asked.
 
@@ -128,13 +144,17 @@ Eden looked up. The room waited. He chose the safe edge of truth.
 
 "I know old gates like that have service pockets," he said.
 
-"If it's still standing, there are side tunnels. Maintenance, drainage, storage. Enough room for people." "How do you know?" Piers asked. Eden shrugged.
+"If it's still standing, there are side tunnels. Maintenance, drainage, storage. Enough room for people."
+
+"How do you know?" Piers asked. Eden shrugged.
 
 "I read."
 
 Mira stared at him.
 
-"You read flood infrastructure manuals for fun?" "Sometimes," he said, and Felix snorted.
+"You read flood infrastructure manuals for fun?"
+
+"Sometimes," he said, and Felix snorted.
 
 "Of course you do."
 
@@ -146,21 +166,29 @@ Lysette did not look convinced. She looked interested, which was worse.
 
 Rowan nodded.
 
-"So we ask around." "Carefully," Lysette said.
+"So we ask around."
+
+"Carefully," Lysette said.
 
 Clara raised a hand.
 
-"The clinic gets old workers from that district. Some still come for cough medicine. I can ask." "I can ask tram maintenance," Felix said. Mira tapped her notebook.
+"The clinic gets old workers from that district. Some still come for cough medicine. I can ask."
+
+"I can ask tram maintenance," Felix said. Mira tapped her notebook.
 
 "I can check old route permits."
 
-Piers said, "I can ask people dramatically." "No," everyone said, as Tomas lifted his own hand.
+Piers said, "I can ask people dramatically."
+
+"No," everyone said, as Tomas lifted his own hand.
 
 "I can listen."
 
 Lysette paused.
 
-"Yes," she said, "Tomas can listen."
+"Yes," she said,
+
+"Tomas can listen."
 
 Tomas looked shocked by his own success.
 
@@ -180,7 +208,9 @@ Tomas looked pleased and terrified. Eden gathered the old district names.
 
 Lysette glanced at him.
 
-"From here." "From here," he agreed, and he meant the first hour.
+"From here."
+
+"From here," he agreed, and he meant the first hour.
 
 He took the old flood record and copied the street names by hand. The archive room was busy, so he sat in the corner of the committee office with a pencil and a ruler. The work was simple.
 
@@ -208,9 +238,13 @@ Eden took it. The tea was too hot and too sweet. Piers's doing, probably.
 
 Lysette watched him over her own cup.
 
-"You missed lunch." "I ate bread," he said, and she replied, "That is not lunch."
+"You missed lunch."
 
-"It was bread-shaped." "That is worse."
+"I ate bread," he said, and she replied, "That is not lunch."
+
+"It was bread-shaped."
+
+"That is worse."
 
 He drank to end the argument.
 
@@ -220,13 +254,19 @@ The sweetness sat on his tongue. The warmth reached his hands. He had not notice
 
 Eden nodded.
 
-"Bell lines run on maintenance mana. They don't ring by themselves." "Everything in this case rings by itself," Lysette muttered.
+"Bell lines run on maintenance mana. They don't ring by themselves."
+
+"Everything in this case rings by itself," Lysette muttered.
 
 "That's why it's bad."
 
-She looked at him and said, "You're calm." "No," he answered.
+She looked at him and said, "You're calm."
 
-"You look calm." "That's different."
+"No," he answered.
+
+"You look calm."
+
+"That's different."
 
 Lysette's mouth twitched. Not quite a smile.
 
@@ -250,7 +290,9 @@ Eden listened to the radio murmur from the next room, the scratch of Lysette's p
 
 "You're doing it again," Lysette said. He blinked.
 
-"What?" "That thing where you look calm and your shoulders get tighter."
+"What?"
+
+"That thing where you look calm and your shoulders get tighter."
 
 Eden looked at his shoulders. They were tight, so he forced them down.
 
@@ -276,13 +318,17 @@ She went back to writing. He did not know whether that was mercy or postponement
 
 Felix looked up.
 
-"When?" "Two months ago," Clara said, and Mira frowned.
+"When?"
+
+"Two months ago," Clara said, and Mira frowned.
 
 "Around the first missing report?"
 
 Clara nodded. Rowan rubbed his arms.
 
-"Bells under the ground is bad." Piers whispered, "Bad door."
+"Bells under the ground is bad." Piers whispered,
+
+"Bad door."
 
 Lysette gave him a look as Piers lifted both hands.
 
@@ -300,7 +346,9 @@ Or the city had taught it. He stood, and Lysette asked, "Where are you going?"
 
 "Walk," Eden said.
 
-"Observation?" "Fresh air."
+"Observation?"
+
+"Fresh air."
 
 Lysette's eyes narrowed. Eden added, "I'll stay on grounds."
 

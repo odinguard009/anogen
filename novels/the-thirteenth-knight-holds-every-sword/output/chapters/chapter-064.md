@@ -68,7 +68,9 @@ The line hit because it was true. Eden swallowed.
 
 "Then what do I do?"
 
-"Count," the echo said, and "Breathe, and listen before you cut. Keep your people close. When the jaw closes, do not be alone in its teeth."
+"Count," the echo said, and
+
+"Breathe, and listen before you cut. Keep your people close. When the jaw closes, do not be alone in its teeth."
 
 "That's still not a map."
 
@@ -128,7 +130,9 @@ It was an order, and it was also cover. Eden took the slip.
 
 Lysette's eyes stayed on him.
 
-"Next time," she said quietly, "wake me."
+"Next time," she said quietly,
+
+"wake me."
 
 He nodded. He did not promise. Down the hall, Rowan passed Clara a cup of water as she checked the bandage supply list. No fuss, no speech. Just a cup placed where her hand would find it.
 
@@ -208,7 +212,9 @@ Eden had to give her something.
 
 It was true. It was also less than he knew. Lysette held his gaze for a moment.
 
-"Felix," she said, "work a staggered route. Mira, ask the clerk for bell timing. No one announces it as a change."
+"Felix," she said,
+
+"work a staggered route. Mira, ask the clerk for bell timing. No one announces it as a change."
 
 Mira nodded and left, and felix bent over the map again. Eden watched the black circles. He could feel the headache behind his eyes building as he tried to match dream-lines to real streets. The effort was like holding two pictures over each other and waiting for them to fit.
 

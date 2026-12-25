@@ -75,4 +75,7 @@ Single world-rule source. Conflicts: this file wins for locks.
 - Every sentence/line that starts with dialogue (`"..."`) must be its own paragraph line.
 - Do not mix narration and dialogue in the same paragraph when the dialogue starts a new sentence.
 - Narration after dialogue goes on a new paragraph line.
+- If two or more dialogue sentences/turns appear back-to-back in the same block (e.g. `"..." "..."` or `"..." "..." "..."`), split every dialogue sentence onto its own paragraph line. Three in a row = three separate lines.
+- If a dialogue line ends with ellipsis and is immediately followed by another dialogue line, the next dialogue line must still be on its own paragraph line.
+- Scene break symbol `* * *` must stand alone on its own line (centered in export/render; keep as `* * *` in markdown source).
 - Applies to all chapters, including revised older chapters.

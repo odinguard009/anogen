@@ -10,7 +10,9 @@ MAWGATE. Piers held a piece of toast in his mouth and stared at the map.
 
 "It's a throat," Mira said. Rowan leaned in.
 
-"A fish throat?" "Stop helping," Mira snapped.
+"A fish throat?"
+
+"Stop helping," Mira snapped.
 
 Eden stood by the window, quiet. He had been quieter since Clara's attack. Clara sat with her bandaged arm in a sling she kept trying to remove.
 
@@ -38,7 +40,9 @@ Lantern shop, canal, tram underpass, service stairs, South Weir, relief room. Al
 
 Rowan rubbed his arms.
 
-"Why would anyone build that?" "Flood control," Felix said, "then something else."
+"Why would anyone build that?"
+
+"Flood control," Felix said, "then something else."
 
 Clara's voice was small.
 
@@ -68,9 +72,13 @@ The answer hung there. Then we go anyway. No one said it out loud.
 
 Everyone heard it. Piers broke the silence. He picked up a marker and wrote under the blacked-out section.
 
-*BAD DOOR.* Mira grabbed the marker and snapped, "Stop." "It's accurate."
+*BAD DOOR.* Mira grabbed the marker and snapped, "Stop."
 
-"It's not official." "It should be."
+"It's accurate."
+
+"It's not official."
+
+"It should be."
 
 Clara laughed once, then winced and held her arm.
 
@@ -92,7 +100,9 @@ Mira remembered the way he moved in fights. The way he knew where to stand. The 
 
 She also knew pushing him wrong would make him vanish. So she pushed the map instead.
 
-"If the bell line still runs," she said, "there's a service hatch here. Old iron. Manual wheel. If it opens, it opens loud."
+"If the bell line still runs," she said,
+
+"there's a service hatch here. Old iron. Manual wheel. If it opens, it opens loud."
 
 Felix pointed.
 
@@ -100,9 +110,13 @@ Felix pointed.
 
 Clara pointed and added, "And if anyone comes out hurt, they come out here, closest to the street."
 
-Rowan nodded and said, "I can carry from there." Tomas said, "I can run messages."
+Rowan nodded and said, "I can carry from there." Tomas said,
 
-Piers said, "I can scream," and Mira answered, "Yes, you can."
+"I can run messages."
+
+Piers said, "I can scream," and Mira answered,
+
+"Yes, you can."
 
 Piers looked proud. Lysette gathered the papers.
 
@@ -132,7 +146,9 @@ The blacked-out section sat under three things: the weir, a closed chapel yard, 
 
 Lysette nodded.
 
-"We block civilians from all three if this goes bad." "If," Mira said, but Lysette's eyes were hard.
+"We block civilians from all three if this goes bad."
+
+"If," Mira said, but Lysette's eyes were hard.
 
 "When."
 
@@ -154,7 +170,9 @@ Insane was honest. A knock came at the door. Everyone froze.
 
 Lysette opened it. It was only a prefect with a delivery slip. Mira let out a breath.
 
-The prefect left. Piers whispered, "I thought it was a monster." "That's because your brain is soup," Mira said.
+The prefect left. Piers whispered, "I thought it was a monster."
+
+"That's because your brain is soup," Mira said.
 
 "My brain is stew. More complex."
 
@@ -176,9 +194,13 @@ Mira circled it.
 
 "Then the door breathes both ways," she said. That made it worse. It also made it a plan.
 
-Piers raised his hand, and Lysette said, "Yes?" "If we die, I want it written that I was brave," he said.
+Piers raised his hand, and Lysette said, "Yes?"
 
-Mira said, "I'll write that you were loud." "Also acceptable."
+"If we die, I want it written that I was brave," he said.
+
+Mira said, "I'll write that you were loud."
+
+"Also acceptable."
 
 Rowan gave a weak grin.
 
@@ -220,7 +242,9 @@ Felix nodded.
 
 "No solo roof heroics," Lysette said. Felix looked offended.
 
-"I don't do heroics." Mira said, "You do dramatic silence."
+"I don't do heroics." Mira said,
+
+"You do dramatic silence."
 
 "That's different."
 
@@ -236,7 +260,9 @@ Mira marked it. Eden leaned over the map and said, "Bell line. If it's live, the
 
 Lysette looked at him.
 
-"Can you cut a mana bell line?" "Yes."
+"Can you cut a mana bell line?"
+
+"Yes."
 
 Too fast.
 
@@ -264,7 +290,9 @@ It was a good question, and Mira hated that. Clara answered first.
 
 Rowan nodded.
 
-"Like Piers breaking the chair." "I did not break it. I weakened it."
+"Like Piers breaking the chair."
+
+"I did not break it. I weakened it."
 
 "Like that," Clara said. Mira wrote: *voice check = personal detail*. Eden looked at the words.
 
@@ -276,7 +304,9 @@ His face was unreadable. Lysette touched her bandaged arm.
 
 Tomas lifted his notebook.
 
-"I can make a list." "Good," Lysette said, and Piers saluted.
+"I can make a list."
+
+"Good," Lysette said, and Piers saluted.
 
 "I can carry the list."
 
@@ -284,7 +314,9 @@ Tomas lifted his notebook.
 
 Mira looked at the old flood chart again. The blacked-out section seemed larger every time she looked.
 
-"Why would they black it out?" she asked. Felix said, "Bad engineering." Lysette said, "Bad records."
+"Why would they black it out?" she asked. Felix said,
+
+"Bad engineering." Lysette said, "Bad records."
 
 Eden said, "Something they didn't want mapped."
 
@@ -294,11 +326,15 @@ Mira felt the cold again. A city could bury a mistake. A city could also bury a 
 
 She rolled the chart carefully.
 
-"Whatever it is," she said, "it has a shape now."
+"Whatever it is," she said,
+
+"it has a shape now."
 
 Rowan nodded.
 
-"Shapes can be hit." Clara said, "Shapes can be treated." Felix said, "Shapes can be shot."
+"Shapes can be hit." Clara said,
+
+"Shapes can be treated." Felix said, "Shapes can be shot."
 
 Piers said, "Shapes can be screamed at."
 
@@ -314,7 +350,9 @@ Mira stayed, and Eden stayed too. She pretended not to notice.
 
 She rechecked the pins. He rechecked the exits. After a while she said, "You're not sleeping."
 
-"Neither are you." "That's because I'm useful."
+"Neither are you."
+
+"That's because I'm useful."
 
 Eden's mouth moved slightly.
 
@@ -322,7 +360,9 @@ Eden's mouth moved slightly.
 
 Mira capped her pen.
 
-"If you go without us," she said, "I will map your stupidity."
+"If you go without us," she said,
+
+"I will map your stupidity."
 
 Eden looked at the board.
 
@@ -338,7 +378,9 @@ Mira slung the case over her shoulder.
 
 "Come on," she said.
 
-"If we die tomorrow, I want sleep first." "We're not dying tomorrow," Eden said.
+"If we die tomorrow, I want sleep first."
+
+"We're not dying tomorrow," Eden said.
 
 "That's exactly what people say before bad maps happen."
 
@@ -406,7 +448,9 @@ She smelled river mud and something else, old iron.
 
 "Service hatch is close," she said.
 
-"Yes." "You know where."
+"Yes."
+
+"You know where."
 
 Eden was silent, and Mira stood.
 
@@ -414,7 +458,9 @@ Eden was silent, and Mira stood.
 
 "Don't," he said.
 
-"Don't what?" "Don't follow me."
+"Don't what?"
+
+"Don't follow me."
 
 Mira laughed once, sharp.
 

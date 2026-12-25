@@ -268,7 +268,9 @@ Mira watched Lysette's eyes move over him. Not accusing. Measuring.
 
 The word was simple. It did not explain anything. Lysette held his gaze for a moment. Mira could almost see the argument she chose not to have.
 
-"Next time," Lysette said, "tell someone before you vanish."
+"Next time," Lysette said,
+
+"tell someone before you vanish."
 
 Eden nodded once.
 

@@ -14,7 +14,9 @@ He held it up as Lysette came in.
 
 Mira took it. Her eyes lit.
 
-"Relay." "Can you read it?" "Maybe."
+"Relay."
+
+"Can you read it?" "Maybe."
 
 She opened it. Inside was a coil tuned to the bell line frequency. And a name tag.
 
@@ -34,7 +36,9 @@ Lie. Felix knew lies, and Lysette knew lies too.
 
 Mira was too busy with the coil. Tomas said, "Corvine like the old family?"
 
-Piers said, "Like a bird," and Rowan said, "Like a bad feeling." Clara told them, "Focus."
+Piers said, "Like a bird," and Rowan said,
+
+"Like a bad feeling." Clara told them, "Focus."
 
 Lysette took the tag and put it in the file.
 
@@ -94,7 +98,9 @@ He thought of the tag: V, a first initial. A family, a chain. He wanted to hit s
 
 Instead he cleaned [Nera], the coil, the barrel, the sight, while the clicks were steady. His hands were unsteady. Lysette touched his shoulder and said, "Eat."
 
-"Not hungry." "Eat anyway."
+"Not hungry."
+
+"Eat anyway."
 
 He ate.
 
@@ -102,11 +108,15 @@ The bread was dry. He thought of Seraphine. She would have told him to blow the 
 
 He smiled, which was a bad idea but a good feeling.
 
-Mira sat beside him and asked, "You okay?" "No," he said, and she answered, "Same."
+Mira sat beside him and asked, "You okay?"
+
+"No," he said, and she answered, "Same."
 
 They sat together, two tired snipers of problems.
 
-Felix looked at her and said, "Don't tell anyone I'm worried." "About who?"
+Felix looked at her and said, "Don't tell anyone I'm worried."
+
+"About who?"
 
 He looked away as Mira smirked.
 
@@ -136,7 +146,9 @@ They moved faster. The fourth box was not in a building. It was under a street g
 
 Felix knelt and opened it, and the coil inside was bigger. It was hot, and Mira hissed, "Active."
 
-"Can you cut it?" "Yes." "Then cut."
+"Can you cut it?"
+
+"Yes." "Then cut."
 
 Felix cut. The coil sparked. A wave went through the stone.
 
@@ -148,7 +160,9 @@ Mira held her head.
 
 "The thing screamed."
 
-"Where?" "Down."
+"Where?"
+
+"Down."
 
 They all looked.
 
@@ -156,7 +170,9 @@ They looked to the grate and the dark, and far below something moved. It was a g
 
 Eden said, "We hurt it," and Rowan grinned.
 
-"Good." Clara said, "It will hurt back."
+"Good." Clara said,
+
+"It will hurt back."
 
 Silence. She was right.
 
@@ -184,7 +200,9 @@ Felix waited.
 
 "She's not the enemy," Eden said.
 
-Felix absorbed that and asked, "She?" "Vespera," Eden said, "a friend."
+Felix absorbed that and asked, "She?"
+
+"Vespera," Eden said, "a friend."
 
 Friend. Felix looked at him.
 
@@ -196,19 +214,25 @@ Felix rubbed his face.
 
 "That's a big difference."
 
-"I know." "You should have said," but Eden was quiet.
+"I know."
+
+"You should have said," but Eden was quiet.
 
 "Yes."
 
 Felix looked at the tag; v; corvine.
 
-"Tell Lysette." "I will." "When?"
+"Tell Lysette."
+
+"I will." "When?"
 
 "Soon."
 
 Felix laughed once, with no humor.
 
-"You're killing me, Wren." "Sorry," and Felix stood.
+"You're killing me, Wren."
+
+"Sorry," and Felix stood.
 
 He picked up the relay.
 
@@ -258,7 +282,9 @@ Thin. Polite.
 
 Materials. Mira's pen snapped, but Lysette's face didn't move.
 
-"People," Lysette said. The man smiled and said, "Of course."
+"People," Lysette said. The man smiled and said,
+
+"Of course."
 
 Vespera sat beside him, young and pale.
 
@@ -292,7 +318,9 @@ Lysette saw it and the room held as she said, "That ring."
 
 The man smiled.
 
-"An old family mark." "Like the mark under the chapel."
+"An old family mark."
+
+"Like the mark under the chapel."
 
 There was silence as the man stood.
 
@@ -300,7 +328,9 @@ There was silence as the man stood.
 
 He left with guards behind him. Vespera stayed.
 
-She looked at Eden and said, "You're hurt." "I'm fine," he answered.
+She looked at Eden and said, "You're hurt."
+
+"I'm fine," he answered.
 
 "You always say that," while Mira blinked and Lysette blinked.
 
@@ -330,7 +360,9 @@ Gate sites and the circle mark.
 
 "Someone didn't," Lysette said. Vespera nodded.
 
-"Varin. He was always quiet and always reading." Eden said, "Where?"
+"Varin. He was always quiet and always reading." Eden said,
+
+"Where?"
 
 Vespera looked at him and answered, "The west chapel. An old vault."
 
@@ -366,11 +398,15 @@ It was quiet as Mira looked at him.
 
 "You knew her."
 
-"Yes." "She's important?"
+"Yes."
+
+"She's important?"
 
 Eden didn't answer.
 
-Mira sighed and said, "Secrets." "Sorry," he answered.
+Mira sighed and said, "Secrets."
+
+"Sorry," he answered.
 
 "Stop being sorry and be useful."
 
@@ -418,7 +454,9 @@ Not taken, not yet. She burned the copy.
 
 She kept the original so there would be no more food for it, and Vespera watched.
 
-"I should have seen." Eden said, "You see now."
+"I should have seen." Eden said,
+
+"You see now."
 
 She nodded.
 
@@ -442,7 +480,9 @@ Seven mouths, and Mira stared.
 
 "Seven."
 
-Lysette swore, but Felix said, "We sealed one." "Six left," he added.
+Lysette swore, but Felix said, "We sealed one."
+
+"Six left," he added.
 
 Vespera went pale and said, "I didn't know."
 
@@ -476,11 +516,15 @@ She breathed as Eden leaned on the wall.
 
 "Good."
 
-"For now." "Yes."
+"For now."
+
+"Yes."
 
 Vespera looked at the maps.
 
-"My family did this." "Varin did this." "My family let it go bad."
+"My family did this."
+
+"Varin did this." "My family let it go bad."
 
 Eden said nothing. No comfort, just truth.
 
@@ -508,21 +552,29 @@ But it was real, so she nodded.
 
 After the vault was sealed, the squad walked back in rain. Mira's shoes were soaked. Piers offered her a bag to wear on her feet.
 
-"No." "It works." "No."
+"No."
+
+"It works." "No."
 
 He wore them, and Tomas sighed while Rowan laughed. Clara shook her head as Eden walked behind with Lysette beside him.
 
 "You knew Vespera," Lysette said.
 
-"Yes." "From before Hallowcrest?"
+"Yes."
 
-"Yes." "She called you by your name." "She knows it."
+"From before Hallowcrest?"
+
+"Yes."
+
+"She called you by your name." "She knows it."
 
 Lysette waited, and Eden gave a small piece.
 
 "We worked together once, before school."
 
-Lysette absorbed that and asked, "On what?" "Not this."
+Lysette absorbed that and asked, "On what?"
+
+"Not this."
 
 It was true. Not enough, yet still true.
 
@@ -542,7 +594,9 @@ Lysette almost smiled.
 
 "Good," she said.
 
-"More people to hit you when you're stupid." "Great."
+"More people to hit you when you're stupid."
+
+"Great."
 
 The rain fell and the city lights blurred as Mira thought of the seven seals. Seven, she counted on her fingers: chapel, weir, laundry, mill, bridge, north stair, basement.
 
@@ -552,9 +606,13 @@ All closed and all quiet, but the names on the board were still there. She clenc
 
 No one asked who because they knew. Rowan said, "Yeah."
 
-Clara said, "Yes," Tomas said, "One at a time," and Piers said, "With sand."
+Clara said, "Yes," Tomas said,
 
-Felix said, "With plans," Lysette said, "Together," and Eden said nothing.
+"One at a time," and Piers said, "With sand."
+
+Felix said, "With plans," Lysette said,
+
+"Together," and Eden said nothing.
 
 Mira looked at him, and he nodded. Good enough.
 
@@ -572,7 +630,9 @@ She went to the yard, where the new stone was pale and the old crater still show
 
 No blade, just hands, mana, aura, control. Mira watched.
 
-"You should rest." "This is rest." "It looks like work."
+"You should rest."
+
+"This is rest." "It looks like work."
 
 "It is quiet."
 
@@ -580,7 +640,9 @@ She sat. Watched.
 
 The movements were clean, too clean, soldier clean.
 
-She filed it and asked, "Where did you learn that?" "Old teacher."
+She filed it and asked, "Where did you learn that?"
+
+"Old teacher."
 
 "Name?"
 
@@ -588,7 +650,9 @@ He paused.
 
 "No."
 
-Mira sighed, "More secrets." "Sorry," he answered.
+Mira sighed, "More secrets."
+
+"Sorry," he answered.
 
 "Stop saying sorry."
 
@@ -622,13 +686,17 @@ Eden took bread, and Piers sat down.
 
 The bread was cold, the stars were out, and the wall held the names.
 
-Mira leaned on her knees and said, "Tomorrow we find Varin." "Maybe," Eden said.
+Mira leaned on her knees and said, "Tomorrow we find Varin."
+
+"Maybe," Eden said.
 
 "We will."
 
 He nodded. Piers yawned.
 
-"After sleep." "Yes," Mira said. They went in.
+"After sleep."
+
+"Yes," Mira said. They went in.
 
 Mira left the bread crust for the birds. A small thing. A normal thing.
 

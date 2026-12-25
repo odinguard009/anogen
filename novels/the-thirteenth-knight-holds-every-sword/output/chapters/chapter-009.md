@@ -20,9 +20,13 @@ She was right. My leg burned every time my boot hit stone. The wrapped cut on my
 
 Piers came up beside us with the ruined map clutched under his coat.
 
-"Lamp depot road splits ahead. One goes to the canal stairs, one goes to the old iron yard." "Which one has cover?" Lysette asked.
+"Lamp depot road splits ahead. One goes to the canal stairs, one goes to the old iron yard."
 
-"Both." "Useless answer." "Accurate answer!"
+"Which one has cover?" Lysette asked.
+
+"Both."
+
+"Useless answer." "Accurate answer!"
 
 Felix's voice came over the radio from somewhere behind us.
 
@@ -42,7 +46,9 @@ Rain drummed on sheet metal somewhere deeper in the yard. A loose panel banged i
 
 "Good," Lysette said. Piers bent over his knees.
 
-"If we survive this, I want a dry job. Like paperwork. I would be beautiful at paperwork." "You're bad at paper," Mira said.
+"If we survive this, I want a dry job. Like paperwork. I would be beautiful at paperwork."
+
+"You're bad at paper," Mira said.
 
 "I would be emotionally beautiful at it."
 
@@ -80,13 +86,17 @@ I had seen her command. I had seen her shoot. I had not seen her fight this clos
 
 "Back!" he shouted, dragging Piers toward the rail stack with a knife at his throat. Piers froze, eyes wide.
 
-"I would like to register a complaint." "Shut up," the man hissed.
+"I would like to register a complaint."
+
+"Shut up," the man hissed.
 
 Lysette's pistol came up and the yard went still. Rain tapped iron as the mana lamp above the gate flickered.
 
 Lysette's voice changed, not louder, lower.
 
-"Let him go," she said, but the runner laughed and answered, "Shoot and I cut."
+"Let him go," she said, but the runner laughed and answered,
+
+"Shoot and I cut."
 
 Piers made a small sound.
 
@@ -130,7 +140,9 @@ We ran through rusted frames and hanging chains. The yard opened into a service 
 
 "You're doing the thing where you go first," I said.
 
-"Someone has to." "That is not an answer." "It is tonight."
+"Someone has to."
+
+"That is not an answer." "It is tonight."
 
 She went around the corner. The borrowed-face man was there.
 
@@ -178,7 +190,9 @@ Only the broken lamp, the blood trail, and the fading sound of running feet rema
 
 "Slow."
 
-"I can—" "Slow."
+"I can—"
+
+"Slow."
 
 This time I listened.
 
@@ -194,11 +208,15 @@ She covered it fast.
 
 She touched the blood on her face as if noticing it from far away.
 
-"Mine is annoying, yours is stupid." "That seems unfair." "Life is unfair, so keep pressure on it."
+"Mine is annoying, yours is stupid."
+
+"That seems unfair." "Life is unfair, so keep pressure on it."
 
 Lysette was on her knees beside me, rain dripping from her hair.
 
-"Are you hit?" she asked, and I lied, "No."
+"Are you hit?" she asked, and I lied,
+
+"No."
 
 She looked at my leg. The lie died. Her hand went to my arm, then to the torn bandage. Blood had soaked through the cloth and down my wrist.
 
@@ -220,7 +238,9 @@ When she finished the knot, she did not let go immediately. Her thumb pressed ag
 
 "Do not make me do that again," she said.
 
-"I'll try." "Try harder."
+"I'll try."
+
+"Try harder."
 
 Felix crouched by the blood smear on the stone. He touched the edge with a gloved finger and looked at the way it thinned in the rain.
 
@@ -260,7 +280,9 @@ Lysette heard it too. I saw the corner of her mouth move and then settle. She tu
 
 "Tomorrow we close the human side," she said.
 
-"Corby, the route, the office stamp. We give the school something it can understand." "And the other side?"
+"Corby, the route, the office stamp. We give the school something it can understand."
+
+"And the other side?"
 
 Mira asked. Lysette looked at the dark lane where the borrowed-face man had vanished.
 
@@ -282,7 +304,9 @@ There was a pause.
 
 "Bring him in," Clara said. Lysette looked at me.
 
-"Can you walk?" "Yes."
+"Can you walk?"
+
+"Yes."
 
 She did not believe me. She still helped me up. The walk back through the wet lanes was slow. The city had gone quieter. A tram rattled somewhere far away. A patrol whistle sounded once and did not sound again.
 
@@ -302,7 +326,9 @@ It was a soldier's knot. It was also, somehow, a promise to keep me from bleedin
 
 "Don't make me do that again," she said.
 
-"I'll try." "Try harder."
+"I'll try."
+
+"Try harder."
 
 I nodded.
 

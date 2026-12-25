@@ -12,7 +12,9 @@ Eden second, Lysette third, Clara fourth. Felix and Tomas above. Piers held the 
 
 "Deep breaths," Clara told him.
 
-"I'm taking them in, all of them." "Slowly." "No," he said, and she almost smiled.
+"I'm taking them in, all of them."
+
+"Slowly." "No," he said, and she almost smiled.
 
 Felix pressed the folded note from Seraphine inside his coat and went back to work.
 
@@ -58,7 +60,9 @@ She stepped back.
 
 The whispers faded and her heart hammered. Lysette grabbed her arm.
 
-"Don't do that again." "I had to see." "Now you've seen," Lysette said, and Clara nodded.
+"Don't do that again."
+
+"I had to see." "Now you've seen," Lysette said, and Clara nodded.
 
 She had. The hall was full of names, and the names were still speaking.
 
@@ -122,7 +126,9 @@ The answer fell short, yet it was all he had. Clara stood as her legs shook.
 
 Lysette's face hardened.
 
-"Evidence." "Yes," Clara said.
+"Evidence."
+
+"Yes," Clara said.
 
 Clara looked at her own hands. They were dirty. She scrubbed them on her coat.
 
@@ -134,7 +140,9 @@ She pressed her hands over her ears as Eden touched her wrist.
 
 "Here," she said as Rowan wiped his mouth.
 
-"Never again." Lysette said, "Again, with more proof."
+"Never again." Lysette said,
+
+"Again, with more proof."
 
 Rowan groaned, but he nodded.
 
@@ -158,7 +166,9 @@ She would not let them. She went to the sink and washed her hands. The water ran
 
 And again. Mira looked up.
 
-"Hey," she said, and Clara answered, "Hey."
+"Hey," she said, and Clara answered,
+
+"Hey."
 
 "You okay?"
 
@@ -288,13 +298,17 @@ The med case was gone. She still had the vials in her coat. Three. She laughed.
 
 It hurt as Rowan sat up.
 
-"Everyone?" "Here," Lysette said.
+"Everyone?"
+
+"Here," Lysette said.
 
 "Here," Eden said.
 
 "Here," Clara said.
 
-"Here," Felix said, and "Here," Tomas said.
+"Here," Felix said, and
+
+"Here," Tomas said.
 
 Piers raised a hand.
 
@@ -332,7 +346,9 @@ Dozens of them, and a name she recognized: *Hanna Wess.*
 
 The old woman from the clinic. Alive. But her name was on the wall. Mira's stomach turned.
 
-"She's not missing." "Yet," Felix said, but Lysette shot him a look and he shut up.
+"She's not missing."
+
+"Yet," Felix said, but Lysette shot him a look and he shut up.
 
 The third print showed the door, open.
 
@@ -440,17 +456,23 @@ Eden appeared at the door with no sound, of course.
 
 "You too," she answered, and he sat across from her, not close.
 
-He was just there when Clara asked, "Did you see it? The door?" "Yes," he said.
+He was just there when Clara asked, "Did you see it? The door?"
+
+"Yes," he said.
 
 She waited. Eden looked at his hands.
 
 "It wasn't a monster," he said. Clara frowned.
 
-"Then what?" "It was like a place that learned to eat."
+"Then what?"
+
+"It was like a place that learned to eat."
 
 Clara shivered. That was worse.
 
-"A place." "Yes," he said as she thought of the faint voices, the names.
+"A place."
+
+"Yes," he said as she thought of the faint voices, the names.
 
 The way it said her name.
 
@@ -490,7 +512,9 @@ But he left. Clara lay down on the spare cot. The ceiling was blank. No names.
 
 She closed her eyes and the whispers came, so she opened them to Mira's sleepy voice.
 
-"Clara?" "Yeah." "Stop thinking," Mira said.
+"Clara?"
+
+"Yeah." "Stop thinking," Mira said.
 
 "I can't," Clara said.
 
@@ -520,7 +544,9 @@ Rowan asked. She looked at him and saw egg on his face.
 
 He nodded and went back to eating. Simple, but it helped.
 
-Mira leaned over and said, "We got proof." "Yes," Clara said, "that's good."
+Mira leaned over and said, "We got proof."
+
+"Yes," Clara said, "that's good."
 
 "Yes."
 
@@ -530,7 +556,9 @@ Mira's eyes were tired.
 
 Clara almost smiled.
 
-"Because it was bad." "Yeah."
+"Because it was bad."
+
+"Yeah."
 
 Clara pushed her bread over and said, "Eat."
 
@@ -546,7 +574,9 @@ Clara held onto it. After breakfast she went to Sera. Sera was reading.
 
 Clara sat down.
 
-"How do you do that?" "Do what?" Sera asked.
+"How do you do that?"
+
+"Do what?" Sera asked.
 
 "Come back."
 
@@ -558,7 +588,9 @@ Clara laughed.
 
 "That sounds right," Clara said, and Sera smiled.
 
-"She owes me a book." "She brought it."
+"She owes me a book."
+
+"She brought it."
 
 Sera held the book.
 
@@ -566,7 +598,9 @@ Sera held the book.
 
 Hurt but alive.
 
-"Rest," Clara said, and Sera answered, "Bossy."
+"Rest," Clara said, and Sera answered,
+
+"Bossy."
 
 "Yes."
 
@@ -576,7 +610,9 @@ Bandages, lists, prep, war. She went to the supply room and Eden was there.
 
 Checking ropes, of course.
 
-"You should sleep," she said, and he replied, "You said that."
+"You should sleep," she said, and he replied,
+
+"You said that."
 
 "I'll keep saying it."
 

@@ -194,7 +194,9 @@ Lysette did not pretend not to understand.
 
 Lysette looked at the rain on the window.
 
-"No public claim," she said, and "No names in halls. No one corners him."
+"No public claim," she said, and
+
+"No names in halls. No one corners him."
 
 Mira nodded.
 

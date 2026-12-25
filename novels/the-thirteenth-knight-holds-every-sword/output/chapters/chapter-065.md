@@ -42,7 +42,9 @@ She let him go and stepped back. Eden rolled to his feet and rubbed his elbow.
 
 "Listening to what? You don't make noise."
 
-"Everyone makes noise," she said, and "Breath, and weight, and intention. Fear. The body speaks before the hand does."
+"Everyone makes noise," she said, and
+
+"Breath, and weight, and intention. Fear. The body speaks before the hand does."
 
 She pointed two fingers at his chest.
 
@@ -132,7 +134,9 @@ Eden took a place near the side. His body still felt the dream lesson in strange
 
 Lysette glanced at him. He gave her a small nod. She looked at his face a second longer, then turned back to the board.
 
-"Pairs," she called, and "Warm hands first. No hero swings. If you crack a rib, I will make you write your apology."
+"Pairs," she called, and
+
+"Warm hands first. No hero swings. If you crack a rib, I will make you write your apology."
 
 Piers saluted, and that got him a look. The hall settled into movement, and wood tapped wood. Feet slid on mat lines. Someone laughed when a practice blade flew from sweaty fingers and clattered into the wall.
 
@@ -216,19 +220,25 @@ Eden froze. The voice was wrong, borrowed, stretched over wood and wire. It said
 
 The whisper died, and clara's face had gone pale. Lysette was already moving.
 
-"Windows open," she said, and "Injured to the left wall. Mira, count heads, and Felix, block that door. No one touches the dummy."
+"Windows open," she said, and
+
+"Injured to the left wall. Mira, count heads, and Felix, block that door. No one touches the dummy."
 
 Her voice made the hall a room again. Eden sat back on his heels, and his ribs burned. His shoulder cloth was torn.
 
 The boy he had taken down crawled over.
 
-"I, I'm sorry," he said, and "I went for the blade. I didn't think."
+"I, I'm sorry," he said, and
+
+"I went for the blade. I didn't think."
 
 Eden looked at him. He could have snapped. The fear in the room wanted somewhere to go. He remembered the old-young voice.
 
 Spare the one you can spare.
 
-"You thought fast," Eden said, and "Just in the wrong direction. Next time move your feet first."
+"You thought fast," Eden said, and
+
+"Just in the wrong direction. Next time move your feet first."
 
 The boy blinked. Then nodded hard. Rowan came in from the side and checked the younger trainees by the wall, one hand on his shield strap. Clara moved with him, eyes on hands and faces, looking for blood before people had words for it.
 
@@ -284,7 +294,9 @@ Piers nodded.
 
 Mira threw a rag at him. Clara taped Eden's ribs with quick, practical hands.
 
-"Bruised," she said, and "Maybe cracked. Don't be brave."
+"Bruised," she said, and
+
+"Maybe cracked. Don't be brave."
 
 "I wasn't."
 

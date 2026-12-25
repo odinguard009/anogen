@@ -30,7 +30,11 @@ Mira stopped pacing.
 
 Piers leaned in from the hall.
 
-"Are they fighting quietly?" "Yes," Mira said, "they are, but barely." "Cool," Piers whispered.
+"Are they fighting quietly?"
+
+"Yes," Mira said, "they are, but barely."
+
+"Cool," Piers whispered.
 
 Tomas pulled Piers back as the office door opened. Lysette came out.
 
@@ -46,11 +50,15 @@ Mira stared.
 
 "That's it?"
 
-"They'll increase watch on upper roads." "Upper roads," Felix repeated. Lysette's jaw tightened.
+"They'll increase watch on upper roads."
+
+"Upper roads," Felix repeated. Lysette's jaw tightened.
 
 "They don't have the people for below-gate patrol. Or the stomach."
 
-Eden stood and asked, "What about the tag?" "It was filed," she said.
+Eden stood and asked, "What about the tag?"
+
+"It was filed," she said.
 
 "Filed where?"
 
@@ -70,7 +78,9 @@ At the room, at the city, at all of it. Clara came down the hall then, coat damp
 
 Everyone breathed out a little. Piers put a hand on his chest.
 
-"My heart did a thing." "That's called caring," Tomas said.
+"My heart did a thing."
+
+"That's called caring," Tomas said.
 
 "Disgusting."
 
@@ -86,7 +96,9 @@ Mira lifted a folder.
 
 Lysette looked at her, and Mira shrugged.
 
-"I tripped and copied it." Felix said, "She's learning."
+"I tripped and copied it." Felix said,
+
+"She's learning."
 
 Lysette took the folder and said, "Good."
 
@@ -124,7 +136,9 @@ Eden's mouth went dry.
 
 "Bad idea."
 
-"I have bad ideas professionally." Mira said, "He really does."
+"I have bad ideas professionally." Mira said,
+
+"He really does."
 
 Piers raised his hand from down the hall.
 
@@ -152,7 +166,9 @@ Felix's eyes followed them. They walked to the end of the hall where the rain so
 
 She didn't look at him at first.
 
-"When the thing used my voice," she said, "you moved before I did."
+"When the thing used my voice," she said,
+
+"you moved before I did."
 
 Eden waited.
 
@@ -162,7 +178,9 @@ Just the question. Eden chose his words.
 
 "I've heard mimic voices before," he said.
 
-"Where?" "Off grounds," he said.
+"Where?"
+
+"Off grounds," he said.
 
 "During what?"
 
@@ -174,7 +192,9 @@ Lysette was quiet.
 
 The rain filled the space.
 
-"You're hiding something," she said, and he answered, "Yes."
+"You're hiding something," she said, and he answered,
+
+"Yes."
 
 The honesty surprised both of them. Lysette looked at him now. Her eyes were sharp, but not cruel.
 
@@ -184,7 +204,9 @@ Eden thought of the hood; the dark; the Void soldiers. The gate under Norhaven. 
 
 "Not if I can help it," he said.
 
-"That's not comforting." "I know."
+"That's not comforting."
+
+"I know."
 
 Lysette exhaled. She looked older when she was tired.
 
@@ -226,7 +248,9 @@ The clerk stamped it. The stamp sounded too loud. He slid a receipt copy across 
 
 "Keep this for your committee," he said. Lysette took it.
 
-"We need confirmation the file was logged." "It was logged."
+"We need confirmation the file was logged."
+
+"It was logged."
 
 "By who?"
 
@@ -242,7 +266,9 @@ Mira smiled sweetly.
 
 "We're very internal."
 
-The clerk did not smile back. Piers leaned toward Tomas and whispered, "This is how villains are made." Tomas whispered, "By paperwork?" "Yes."
+The clerk did not smile back. Piers leaned toward Tomas and whispered, "This is how villains are made." Tomas whispered,
+
+"By paperwork?" "Yes."
 
 Lysette came back with the receipt and a tighter jaw.
 
@@ -270,17 +296,23 @@ Normal city. Mira unfolded the copied list under her coat.
 
 Piers looked around.
 
-"I am naturally suspicious." "Yes," Mira said.
+"I am naturally suspicious."
+
+"Yes," Mira said.
 
 Tomas hugged the book with the hidden list inside it.
 
-"I'll guard it." "Guard it by not dropping it in a puddle," Felix said. Tomas looked at the puddles.
+"I'll guard it."
+
+"Guard it by not dropping it in a puddle," Felix said. Tomas looked at the puddles.
 
 He held the book higher as Clara walked close to Eden.
 
 "You should sleep," she said.
 
-"You too." "I asked first."
+"You too."
+
+"I asked first."
 
 Eden looked at her.
 
@@ -296,7 +328,9 @@ Felix snorted, and Eden looked at him.
 
 Felix shrugged.
 
-"I told you I was following you." "Don't." "Try stopping me."
+"I told you I was following you."
+
+"Don't." "Try stopping me."
 
 The threat was gentle, but it still landed. They took the tram back.
 
@@ -342,7 +376,9 @@ Eden stood far enough not to hear every word, close enough to hear the answer. L
 
 Clara's shoulders dropped as Piers kicked a puddle.
 
-"I hate adults." "We are adults in six months," Mira said.
+"I hate adults."
+
+"We are adults in six months," Mira said.
 
 "Then I hate future us."
 
@@ -388,7 +424,9 @@ He wrote the date. He wrote nothing else. After class, Felix fell into step besi
 
 "Sleep?" Felix asked.
 
-"No." "Figures."
+"No."
+
+"Figures."
 
 They walked in silence, and sometimes silence was a kind of mercy. Eden took it.
 

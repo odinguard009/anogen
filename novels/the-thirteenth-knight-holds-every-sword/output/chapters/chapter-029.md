@@ -166,7 +166,9 @@ The breath came out shaky as Eden looked at her.
 
 "You're hurt," he said.
 
-"I know." "Sit."
+"I know."
+
+"Sit."
 
 She sat on the supply step.
 
@@ -174,7 +176,9 @@ Rowan knelt in front of her. He didn't touch the wound. He just looked at her li
 
 "You were alone," he said.
 
-"Yes." "You fought."
+"Yes."
+
+"You fought."
 
 "Yes."
 
@@ -222,7 +226,9 @@ Mira dabbed antiseptic, and this time it hurt as Clara hissed.
 
 Rowan flinched.
 
-"Sorry." "It's not your arm," Mira said.
+"Sorry."
+
+"It's not your arm," Mira said.
 
 "I know, I just feel sorry."
 
@@ -258,7 +264,9 @@ Clara looked at her hands, clean now, but they still shook.
 
 Clara blinked.
 
-"How?" "Next time it uses my voice," he said, voice rough, "I'll say something only I would say."
+"How?"
+
+"Next time it uses my voice," he said, voice rough, "I'll say something only I would say."
 
 Mira raised an eyebrow.
 
@@ -340,7 +348,9 @@ Clara drank anyway. Rowan stared at the floor.
 
 "I should have been there," he said.
 
-"You were there after." "After is late."
+"You were there after."
+
+"After is late."
 
 Clara looked at him.
 
@@ -362,9 +372,13 @@ Rowan noticed her shift and adjusted the pillow behind her without asking. The s
 
 She hated that, and Rowan panicked.
 
-"Did I hurt you?" "No."
+"Did I hurt you?"
 
-"Then why—" "Because you're kind," she said, and Rowan went red.
+"No."
+
+"Then why—"
+
+"Because you're kind," she said, and Rowan went red.
 
 "Oh."
 
@@ -372,7 +386,9 @@ Clara laughed through tears.
 
 "You're impossible."
 
-"Sorry." "Don't be."
+"Sorry."
+
+"Don't be."
 
 She leaned her head on his shoulder.
 
@@ -388,7 +404,9 @@ When Clara finally lay down, she kept the staff within reach, not because she th
 
 The next day Lysette posted two committee students outside the infirmary corridor. Clara thanked them. Then she thanked Rowan.
 
-Then she told Piers to stop telling people she had "murdered a man with a mop handle." "It was a staff," Piers said.
+Then she told Piers to stop telling people she had "murdered a man with a mop handle."
+
+"It was a staff," Piers said.
 
 "It was defensive," Clara corrected.
 
@@ -418,7 +436,9 @@ Her hands remembered the staff as Lysette watched her.
 
 Clara shook her head.
 
-"Second thoughts mean I shouldn't have fought." "And?"
+"Second thoughts mean I shouldn't have fought."
+
+"And?"
 
 "I should have fought sooner."
 

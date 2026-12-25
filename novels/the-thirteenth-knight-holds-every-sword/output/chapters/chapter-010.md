@@ -18,7 +18,9 @@ Eden stood a little apart, as always. Lysette looked at him once, at the fresh k
 
 Piers raised a hand.
 
-"Are we sure he needs sleep? He looks like a rat." "Rats sleep," Mira said, "tragic."
+"Are we sure he needs sleep? He looks like a rat."
+
+"Rats sleep," Mira said, "tragic."
 
 Lysette ignored them.
 
@@ -28,9 +30,13 @@ Lysette ignored them.
 
 Eden's eyes narrowed at the word.
 
-"Limp?" "Market lane," Mira said.
+"Limp?"
 
-"Maybe from when he ran, maybe from the chaos." "Or maybe someone punished him," Clara said quietly.
+"Market lane," Mira said.
+
+"Maybe from when he ran, maybe from the chaos."
+
+"Or maybe someone punished him," Clara said quietly.
 
 Lysette nodded.
 
@@ -38,7 +44,9 @@ Lysette nodded.
 
 Rowan cracked his knuckles.
 
-"So we bring him in." "We bring him in clean," Lysette said.
+"So we bring him in."
+
+"We bring him in clean," Lysette said.
 
 "No broken bones unless he gives us a reason, no heroics. We need his mouth working."
 
@@ -86,7 +94,9 @@ Mira shouted, and he yelled back, "I panicked!"
 
 Corby tore free and lunged past Rowan. Eden stepped in. The knife came fast. Eden caught Corby's wrist with both hands, turned his body, and drove him down to the stones. The knife skidded away.
 
-Corby thrashed and screamed, "Get off me! I didn't do anything!" "You ran," Eden said.
+Corby thrashed and screamed, "Get off me! I didn't do anything!"
+
+"You ran," Eden said.
 
 "That's what people do when they're scared!"
 
@@ -142,19 +152,25 @@ Corby went down to one knee again.
 
 Tomas said, and Mira added, "That worked."
 
-"It was not a plan!" "Plans are overrated," Piers said. Felix came down the stair with [Nera] still on his back.
+"It was not a plan!"
+
+"Plans are overrated," Piers said. Felix came down the stair with [Nera] still on his back.
 
 "Can we stop improvising in front of the criminal?"
 
 Piers picked up the fallen knife like it was a dead fish.
 
-"I am helping." "You're holding evidence badly," Felix said.
+"I am helping."
+
+"You're holding evidence badly," Felix said.
 
 "I am holding it bravely."
 
 Mira tied Corby's hands with cord from her belt. Clara checked Rowan's knuckles where the knife had hit the shield rim.
 
-"You'll bruise." "I've had worse from doors," Rowan said.
+"You'll bruise."
+
+"I've had worse from doors," Rowan said.
 
 Clara gave him a look.
 
@@ -206,13 +222,17 @@ He thought of Corby's shaking hands. Of the child in the market. Of Clara steppi
 
 "The rest is dangerous," he said. Piers snorted.
 
-"Everything is dangerous. Have you seen Tomas run?" "Hey," Tomas said.
+"Everything is dangerous. Have you seen Tomas run?"
+
+"Hey," Tomas said.
 
 Eden's mouth moved, almost a smile.
 
 "I'll stay," he said. Lysette's eyes held his.
 
-"Good," she said, "because I still have questions." "I know."
+"Good," she said,
+
+"because I still have questions." "I know."
 
 The tram bell rang.
 

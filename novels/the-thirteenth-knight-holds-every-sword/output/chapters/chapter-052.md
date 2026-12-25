@@ -34,15 +34,21 @@ Tomas shook while Piers laughed, hysterical and alive. The captain came with gua
 
 Eden looked at his burned hand as Lysette held his wrist.
 
-"Idiot," she said, and he answered, "Yes."
+"Idiot," she said, and he answered,
 
-When she added, "You stayed," he only said, "Yes" again. She cried once, then stopped and Mira sat up to ask, "Is it dead?"
+"Yes."
+
+When she added, "You stayed," he only said,
+
+"Yes" again. She cried once, then stopped and Mira sat up to ask, "Is it dead?"
 
 Eden felt for it.
 
 The pressure was gone, though not dead.
 
-"No," he said, "but it's closed, for now."
+"No," he said,
+
+"but it's closed, for now."
 
 Lysette nodded and called it good enough. The squad lay there in the mud as rain started, and Piers said, "I hate this school," which made Mira laugh.
 
@@ -50,13 +56,17 @@ Sera came running, limping, with Bran and Lila with her and Hanna behind them. T
 
 "Hey, we won," Mira said.
 
-"You're all muddy." "Yes," Mira said, and Sera laughed and cried while the four rescued stood there.
+"You're all muddy."
+
+"Yes," Mira said, and Sera laughed and cried while the four rescued stood there.
 
 They were alive, and behind them came guards, teachers and students. The yard was ruined, the gate was closed, and the names were quiet. Lysette stood even as her legs shook and said, "Report."
 
 Mira groaned.
 
-"Now?" "Now."
+"Now?"
+
+"Now."
 
 Lysette looked at the hole, the cracked mark, and the cost, then looked at her squad, alive, all alive. She breathed and said, "Now."
 
@@ -70,13 +80,17 @@ All day Lysette filed, stamped and argued as the captain came and left and the m
 
 She also wanted sleep, so Clara made her sleep.
 
-"Now." "Bossy." "Yes," Mira said, but she slept for eight hours, a record and woke to find the board the same, the sun out, and the squad in the yard.
+"Now."
+
+"Bossy." "Yes," Mira said, but she slept for eight hours, a record and woke to find the board the same, the sun out, and the squad in the yard.
 
 They were alive, with Eden's hand bandaged and Lysette beside him talking low. Mira watched and felt something shift, something good, then went down to where Piers was throwing sand at a wall.
 
 "Training," he said.
 
-"For what?" "Next time."
+"For what?"
+
+"Next time."
 
 Mira looked at him and knew there would be a next time. She picked up chalk and said, "Come on. If you're going to be stupid, be organized."
 
@@ -90,19 +104,25 @@ Mira threw hers in a drawer, then took it out and put it on the board above the 
 
 "For them," she said. Sera nodded and Lysette approved. Eden didn't come to the ceremony, of course, so Mira found him on the roof.
 
-"Medal." "No."
+"Medal."
+
+"No."
 
 "Yes."
 
 She pinned it to his coat and he sighed.
 
-"Happy?" "Very."
+"Happy?"
+
+"Very."
 
 He looked at the yard, at the kids and the squad.
 
 "Okay," he said. Mira grinned in victory and sat.
 
-"Next arc?" "What?" "Nothing."
+"Next arc?"
+
+"What?" "Nothing."
 
 She kicked her feet as the wind blew and the medal glinted. Eden touched it, then left it, while Mira watched the yard with its twelve names, a sealed gate, and a wanted man.
 
@@ -120,13 +140,17 @@ The fire crackled, the names stood, and the yard held as Arc 1 closed. Mira felt
 
 She could carry lighter, and the squad could carry it together, always. She sat by Sera and Sera bumped her.
 
-"Not bad." "Shut up."
+"Not bad."
+
+"Shut up."
 
 Sera smiled as the fire burned and the night was warm.
 
 The next day was clear. Mira went to the wall, touched the names, and counted twelve plus Oren, thirteen, still unknown. She added a small mark: *Find him.* Lysette came and asked, "Ready for debrief?"
 
-"No." "Too bad."
+"No."
+
+"Too bad."
 
 They went, and the debrief was long but done. The case was open, Varin wanted, gates sealed, survivors home and the mayor, the captain and Lysette all nodded.
 
@@ -138,11 +162,17 @@ Mira looked at the squad and felt Arc 1 was done, a chapter closed, a breath. Th
 
 Piers cheered, Lysette glared and Mira grinned. Soon.
 
-But not today, because today was food. The evening meeting was simple: Lysette said, "Gate sealed," Mira said, "Twelve saved," and Felix said, "Seven sites closed."
+But not today, because today was food. The evening meeting was simple: Lysette said, "Gate sealed," Mira said,
 
-Clara said, "Survivors stable," and Tomas added, "Records done." Rowan said, "Wall fixed. Sort of."
+"Twelve saved," and Felix said, "Seven sites closed."
 
-Piers said, "Sand ready," and Eden said, "Quiet."
+Clara said, "Survivors stable," and Tomas added,
+
+"Records done." Rowan said, "Wall fixed. Sort of."
+
+Piers said, "Sand ready," and Eden said,
+
+"Quiet."
 
 Lysette nodded and said, "Good."
 
@@ -152,7 +182,9 @@ Sera raised her cup and said, "To stupid kids."
 
 Rowan raised his and answered, "To stupid walls."
 
-Piers raised sand, but Clara said, "No," and he put it down. Mira raised chalk and said, "To names."
+Piers raised sand, but Clara said, "No," and he put it down. Mira raised chalk and said,
+
+"To names."
 
 They all raised and echoed, "To names," then drank.
 
@@ -176,13 +208,17 @@ Done. She walked back through the evening city with lights, smoke and people, al
 
 She passed the clinic where Hanna and Dalen were safe, then passed the yard with the squad and its noise. She stopped and watched Mira, Eden and Rowan.
 
-Clara, Felix, Tomas, Piers and Sera, all there. She breathed and went in. When Piers offered tea, she asked, "Real?" and he answered, "Maybe."
+Clara, Felix, Tomas, Piers and Sera, all there. She breathed and went in. When Piers offered tea, she asked, "Real?" and he answered,
+
+"Maybe."
 
 She took it, bad of course, and drank it with a smile. Arc 1 was sealed, signed and alive. The last fire burned low as Sera leaned on Mira.
 
 "Asleep?"
 
-"No." "Liar."
+"No."
+
+"Liar."
 
 Mira was, almost. The stars moved while the city slept, the gate was stone, the names were stone, and the squad was warm. Eden threw a stick in the fire and sparks rose as Lysette watched.
 
@@ -246,7 +282,9 @@ Done. The arc was closed, soft and good. In the morning Lysette went to the boar
 
 Seven seals were done, while Varin and Mira's note stayed open. She picked up the chalk, then wrote, *Arc 1: sealed.* She put it down as Eden came, read it and nodded.
 
-"Good," he said, and she answered, "Yeah."
+"Good," he said, and she answered,
+
+"Yeah."
 
 They stood in the quiet room with the board full and the work paused, taking a breath together.
 
@@ -260,17 +298,23 @@ They kept it. Sera stayed by the fire with Mira, Eden and Lysette, while the oth
 
 Mira looked at her and said, "We came."
 
-"I know. But I didn't know then." Eden said, "You held."
+"I know. But I didn't know then." Eden said,
+
+"You held."
 
 Sera nodded and said, "I said my name. I said your names. I said the book title."
 
 Mira laughed, wet-eyed, and said, "The book."
 
-Sera answered, "Stupid book," and Mira said, "Best book."
+Sera answered, "Stupid book," and Mira said,
+
+"Best book."
 
 Sera smiled as Lysette poked the fire and said, "You held."
 
-Sera nodded as the fire popped under the stars. It was dark, but warm. Mira took Sera's hand and said, "Next time we come faster." "Next time don't let there be next time," Sera answered. Mira nodded and said, "Try."
+Sera nodded as the fire popped under the stars. It was dark, but warm. Mira took Sera's hand and said, "Next time we come faster."
+
+"Next time don't let there be next time," Sera answered. Mira nodded and said, "Try."
 
 Sera laughed, and Eden looked at the stars.
 
@@ -278,7 +322,9 @@ Lysette looked at the fire while Mira looked at Sera, alive. The wall had her na
 
 Sera leaned against her and slept while Mira stayed.
 
-She watched the fire, the stars and the squad as Arc 1 almost closed. She held it, then slept. Lysette said from the dark, "Sleep," and Mira answered, "Yes." Eden said, "Yes."
+She watched the fire, the stars and the squad as Arc 1 almost closed. She held it, then slept. Lysette said from the dark, "Sleep," and Mira answered,
+
+"Yes." Eden said, "Yes."
 
 Sera mumbled and no one moved while the fire died and the stars stayed. Eventually they moved, slow and tired, good tired. Mira carried Sera's blanket and Lysette carried the file.
 

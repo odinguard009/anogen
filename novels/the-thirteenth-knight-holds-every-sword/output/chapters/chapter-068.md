@@ -56,7 +56,9 @@ The real tunnel smelled worse. Vesk waited at the undercity grate with two scout
 
 Eden looked at him. Vesk lifted his lamp toward the sewer mouth.
 
-"Listen to it," Vesk said, and "The drip. The stink. The tragic wind from the gods' own backside. A masterpiece."
+"Listen to it," Vesk said, and
+
+"The drip. The stink. The tragic wind from the gods' own backside. A masterpiece."
 
 One of the scouts coughed into his sleeve. Eden almost smiled.
 
@@ -232,7 +234,9 @@ The scout swallowed.
 
 The scout nodded. Vesk bent over, hands on knees, and laughed once.
 
-"I hate this city," he said, and "I hate its tunnels. I hate its smells. I hate that the rats have better manners than whatever that was."
+"I hate this city," he said, and
+
+"I hate its tunnels. I hate its smells. I hate that the rats have better manners than whatever that was."
 
 The scout with the torn palm wheezed.
 
@@ -276,7 +280,9 @@ Valerius and Ishani remained far from all of this, silent in other places where 
 
 He nodded. Later was good. Later meant everyone was still here to have it. Clara found the scout scrapes later in the side room and treated them with sharp efficiency.
 
-"Tunnel rash," she muttered, and "Burns, and stupid boys. No."
+"Tunnel rash," she muttered, and
+
+"Burns, and stupid boys. No."
 
 Rowan held the lamp while she worked. When she reached for a bandage roll and missed, he put it in her hand without looking. Clara took it and kept going. Eden sat on the bench with his coat open and coughed into his sleeve.
 
@@ -292,7 +298,9 @@ Not the claws. The theft. If the remnants could copy a voice, they could pull pe
 
 More clicks. Less shouting. Vesk dropped onto the bench beside him and handed over a bruised flask.
 
-"Water," Vesk said, and "Don't celebrate. It tastes like pipe."
+"Water," Vesk said, and
+
+"Don't celebrate. It tastes like pipe."
 
 Eden drank, and it did taste like pipe. He drank anyway.
 

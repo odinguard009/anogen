@@ -204,7 +204,9 @@ Felix had been carrying that kind of face more often lately, the one that looked
 
 Far to the west, far enough to be another life, Valerius and Ishani had their own wars and weather. No word came from them, so on days like this Lysette counted that silence as mercy. Lysette did not smile. She waited until the room had used up its foolishness and then turned back to the clerk.
 
-"The notice stays here," she said, and "No announcement. No hallway questions. No names spoken outside this room."
+"The notice stays here," she said, and
+
+"No announcement. No hallway questions. No names spoken outside this room."
 
 The clerk rubbed his temple.
 

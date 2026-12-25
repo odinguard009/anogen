@@ -26,7 +26,9 @@ No speech. That was their version of trust now. Before he left the yard, he pass
 
 "Sit still," she said.
 
-"I slipped once," Rowan said, and "The floor slipped first. No."
+"I slipped once," Rowan said, and
+
+"The floor slipped first. No."
 
 "No. The floor did not slip first."
 
@@ -50,7 +52,7 @@ Eden kept to the dark ridge and watched the line Lysette had marked. Three rooft
 
 The horse hated the rain. He hated stillness less. Eden crouched and touched the wet stone. He sent mana out in a thin thread.
 
-Not a flare. A listen. The city came back in pieces: tram cable hum, rain in gutters, a rat under a crate, then two heartbeats above the next roofline. He pulled the thread back before it could ache.
+Not a flare. A listen. The city came back in pieces: tram cable hum, rain in gutters, a rat under a crate stealing bread crumbs, then two heartbeats above the next roofline. He pulled the thread back before it could ache.
 
 Two. He moved.
 

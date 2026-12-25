@@ -10,13 +10,19 @@ The committee room was silent until Piers raised a hand.
 
 "Yes?" Lysette said.
 
-"What if the door looks cool?" "No." "Okay."
+"What if the door looks cool?"
+
+"No." "Okay."
 
 Mira slammed her notebook down.
 
-"She's alive, she answered the code. She's alive." "I know," Lysette said.
+"She's alive, she answered the code. She's alive."
 
-"Then we go." "We go tonight."
+"I know," Lysette said.
+
+"Then we go."
+
+"We go tonight."
 
 Mira's hands shook. She gripped the blue thread and said, "Tonight." Lysette laid the plan out.
 
@@ -64,11 +70,15 @@ Mira drew the breach map three times. Piers filled buckets with sand. No one sto
 
 Eden sharpened a plain knife. Not Eden's armament, just steel.
 
-Lysette noticed and asked, "Where did you get that?" "Kitchen."
+Lysette noticed and asked, "Where did you get that?"
+
+"Kitchen."
 
 She stared at him for a beat.
 
-"Legal kitchen borrowing?" "Sure."
+"Legal kitchen borrowing?"
+
+"Sure."
 
 She let it go. At dusk they gathered in the chapel yard. Rain misted the stone.
 
@@ -144,7 +154,9 @@ Eden shouted as Rowan grabbed the hand.
 
 Eden braced the stone while Mira grabbed Rowan's belt.
 
-"On three," Lysette said, then counted, "One."
+"On three," Lysette said, then counted,
+
+"One."
 
 The wall shook around them.
 
@@ -172,7 +184,9 @@ No one pretended otherwise. Mira drew the side room and the crack.
 
 The crawl, the drain, the yard, then the street. Too many choke points, and Felix marked sight lines.
 
-"Top cover here. Here. If they come out of the drain, I can hold for maybe twenty seconds." "Twenty?" Rowan asked.
+"Top cover here. Here. If they come out of the drain, I can hold for maybe twenty seconds."
+
+"Twenty?" Rowan asked.
 
 "Against that many? Yes."
 
@@ -196,7 +210,9 @@ Rowan frowned.
 
 "Yes."
 
-Piers said, "He only has one speed. Hero speed." "Today he has careful speed," Clara said. Rowan saluted.
+Piers said, "He only has one speed. Hero speed."
+
+"Today he has careful speed," Clara said. Rowan saluted.
 
 Clara hit his arm.
 
@@ -216,13 +232,17 @@ The question was what else would give with it. He said, "The circle mark is warm
 
 Lysette looked at him.
 
-"Tied how?" "I don't know."
+"Tied how?"
+
+"I don't know."
 
 Honest.
 
 Mira frowned.
 
-"Bad," she said. "Like a mana line. Or a trigger."
+"Bad," she said.
+
+"Like a mana line. Or a trigger."
 
 "Or a lock," Felix said.
 
@@ -232,15 +252,21 @@ Mira frowned.
 
 Everyone looked at him.
 
-"Still accurate," Tomas said. Lysette rubbed her eyes and said, "Assume trigger. Fast in, fast out."
+"Still accurate," Tomas said. Lysette rubbed her eyes and said,
+
+"Assume trigger. Fast in, fast out."
 
 Eden looked at the map and thought fast, because Sera was behind stone. Fast could break her, but slow could bury them, and there was no good answer.
 
 He hated no-good-answer rooms.
 
-"I'll go first," he said, but Lysette said, "No."
+"I'll go first," he said, but Lysette said,
 
-"Rowan can't fit the crawl first." "Then Rowan goes second and I go third." "And Sera?"
+"No."
+
+"Rowan can't fit the crawl first."
+
+"Then Rowan goes second and I go third." "And Sera?"
 
 Lysette stopped and waited, then looked at the map.
 
@@ -256,13 +282,19 @@ He looked away as Clara checked Sera's likely condition.
 
 Mira gripped the thread.
 
-"She trusted the code." "She trusted your voice," Clara said.
+"She trusted the code."
+
+"She trusted your voice," Clara said.
 
 "The dark also uses voices."
 
 The room went cold, but Mira nodded.
 
-"I'll ask the code again." Tomas said, "And I'll ask mine." Piers said, "And I'll be annoying." Felix said, "So normal."
+"I'll ask the code again." Tomas said,
+
+"And I'll ask mine." Piers said, "And I'll be annoying." Felix said,
+
+"So normal."
 
 A small laugh broke out, and Lysette held onto it. At dusk, before they left, she made them eat.
 
@@ -288,11 +320,15 @@ Lysette stood.
 
 They looked at her.
 
-"If someone is taken," she said, voice hard, "we do not trade ourselves for a voice. We come back with a plan."
+"If someone is taken," she said, voice hard,
+
+"we do not trade ourselves for a voice. We come back with a plan."
 
 No one spoke.
 
-"Say it," Lysette said. Rowan said, "Yes." Clara said, "Yes."
+"Say it," Lysette said. Rowan said,
+
+"Yes." Clara said, "Yes."
 
 Mira hesitated, then said, "Yes." Eden said nothing.
 
@@ -360,7 +396,9 @@ A breath came back.
 
 Mira's knees almost gave.
 
-"Code." "Being wrong," Sera whispered. Mira laughed, wet and broken.
+"Code."
+
+"Being wrong," Sera whispered. Mira laughed, wet and broken.
 
 "Yes."
 
@@ -408,7 +446,9 @@ Stone tore as Sera came through, and the dark behind her came too.
 
 The side room shook and dust fell while the circle mark flared and dimmed. Eden held Sera's wrist, Rowan held her arm, and Mira pulled the rope.
 
-Sera screamed as the stone scraped her leg. Clara shouted, "Slow!" but Eden shouted back, "We don't have slow!"
+Sera screamed as the stone scraped her leg. Clara shouted, "Slow!" but Eden shouted back,
+
+"We don't have slow!"
 
 The voices in the dark got louder, calling names: Sera, Mira, Lysette, Eden. His own name hit him like a hand, but he ignored it because the borrowed voices could have it.
 
@@ -488,7 +528,11 @@ Breathing, Sera's sob, Mira's laugh. Clara's orders, Rowan's prayer, Piers's hic
 
 Tomas's quiet "we're alive," Felix's long breath, then Lysette's count.
 
-Lysette called out, "Eden?" and he answered, "Here," then "Lysette?" and she said back, "Here."
+Lysette called out, "Eden?" and he answered,
+
+"Here," then "Lysette?" and she said back,
+
+"Here."
 
 She laughed once, broken but real.
 
@@ -514,7 +558,9 @@ He turned away. Not tonight.
 
 Tonight they had won something back. Before they left the yard, Mira went back and Lysette grabbed her.
 
-"Where are you going?" "The book." "What?"
+"Where are you going?"
+
+"The book." "What?"
 
 "The book. In my bag. I said I'd bring it."
 
@@ -551,4 +597,3 @@ He followed the squad. Mira's voice carried back, soft, annoying, alive.
 Sera's thread was on her wrist. The book was in Sera's hands, one small promise kept.
 
 Eden held that. It mattered.
-

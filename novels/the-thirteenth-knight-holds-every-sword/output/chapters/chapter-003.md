@@ -8,7 +8,9 @@ Eden stood beside her, too quiet for a boy who had turned up late to class the d
 
 "You said you had a morning errand," he said.
 
-"This is a morning errand." "The exchange office is not a school errand."
+"This is a morning errand."
+
+"The exchange office is not a school errand."
 
 Lysette opened her notebook.
 
@@ -18,7 +20,9 @@ Eden looked at the office door. The glass panel had a crack in one corner, mende
 
 "You could have brought a patrol," Eden said.
 
-"I brought you." "That is worse." "It is cheaper," Lysette said, and stepped inside before he could make another argument, the folded notice already in her hand from her Item Vault Card.
+"I brought you."
+
+"That is worse." "It is cheaper," Lysette said, and stepped inside before he could make another argument, the folded notice already in her hand from her Item Vault Card.
 
 The exchange office smelled of paper, damp coats, and old metal. A counter ran the length of the room, scarred by keys and stamped forms. Behind it, shelves held boxes labeled by district and week. The place was built for small trust: wages, duty sheets, route slips, names written by tired hands.
 
@@ -30,7 +34,9 @@ The clerk at the counter was a woman with gray hair tucked under a cap. She look
 
 "We are following the missing-worker notice."
 
-The clerk's mouth tightened and said, "Then you are late. Patrol already came yesterday." "Patrol asked the wrong question," Lysette said, and Eden gave her a look that told her she could not know that.
+The clerk's mouth tightened and said, "Then you are late. Patrol already came yesterday."
+
+"Patrol asked the wrong question," Lysette said, and Eden gave her a look that told her she could not know that.
 
 Lysette ignored it. She did not know, and she was guessing, but good guesses still needed paper. The clerk slid a tray across the counter.
 
@@ -52,7 +58,9 @@ Eden leaned over the table, careful not to touch.
 
 "You're looking for Tallow Row," he said. Lysette did not look up.
 
-"You say that as if everyone says Tallow Row before breakfast." "It was on the notice."
+"You say that as if everyone says Tallow Row before breakfast."
+
+"It was on the notice."
 
 "It was," she admitted.
 
@@ -102,7 +110,9 @@ Eden's face did not change much, and that was the problem. When most people hear
 
 "Address?" she asked.
 
-"I don't give addresses to students." "You gave me a name."
+"I don't give addresses to students."
+
+"You gave me a name."
 
 The clerk's jaw worked.
 
@@ -224,7 +234,9 @@ That was not an answer. It was worse.
 
 Felix eased the pressure on the man's back but did not let him go.
 
-"That's not a face." "I know it's not a face!" the man snapped, suddenly angry at his own empty memory.
+"That's not a face."
+
+"I know it's not a face!" the man snapped, suddenly angry at his own empty memory.
 
 "It was there. It was right there."
 
@@ -240,7 +252,9 @@ Not there. Not in front of Felix and a bleeding man in the rain.
 
 Felix looked down at the man.
 
-"I can hold him until he gets bored of being stupid." "That may be a long time," Eden said.
+"I can hold him until he gets bored of being stupid."
+
+"That may be a long time," Eden said.
 
 Felix's mouth twitched.
 
@@ -280,7 +294,9 @@ She took the slips and felt the damp paper through the cloth. Evidence always fe
 
 Felix looked at Eden.
 
-"You didn't jump when the hook came out." "I was behind you." "That's not what I said."
+"You didn't jump when the hook came out."
+
+"I was behind you." "That's not what I said."
 
 Eden met his eyes for a moment, then looked away.
 

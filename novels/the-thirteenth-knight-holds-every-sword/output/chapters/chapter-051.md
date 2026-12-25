@@ -4,7 +4,9 @@ The breach plan covered the table. Mira had drawn it three times. The fourth was
 
 The fifth had Piers's sand drawn as little dots.
 
-"Why dots?" Felix asked, and Piers said, "Texture."
+"Why dots?" Felix asked, and Piers said,
+
+"Texture."
 
 Lysette removed the dots. Piers added them back, and Tomas sighed.
 
@@ -36,7 +38,9 @@ Tomas held rope and said, "Line," while Piers held sand.
 
 "Sand."
 
-Mira held chalk and said, "Map." Lysette held the key and said, "Lead." Eden held nothing.
+Mira held chalk and said, "Map." Lysette held the key and said,
+
+"Lead." Eden held nothing.
 
 "Point," when they looked at him, and Eden shrugged.
 
@@ -60,30 +64,36 @@ Mira nodded and said, "I will."
 
 Bran looked up.
 
-"Please," he said. Mira touched his shoulder and answered, "Promise to try."
+"Please," he said. Mira touched his shoulder and answered,
+
+"Promise to try."
 
 Bran nodded, and Mira went into the cold night.
 
 Eden was on the step.
 
-"You're always here," Mira said, and he answered, "Good spot."
+"You're always here," Mira said, and he answered,
+
+"Good spot."
 
 She sat and asked, "Scared?"
 
-When he said, "Yes," she admitted, "Me too," and they sat while the chapel was dark.
+When he said, "Yes," she admitted,
+
+"Me too," and they sat while the chapel was dark.
 
 "Tomorrow we go deep," Mira said.
 
-"Yes," he answered, but she added, "You better not run off."
+"Yes," he answered, but she added,
+
+"You better not run off."
 
 Eden looked at her and said, "I won't."
 "Promise?"
 
-He hesitated, then said, "Yes."
+He hesitated, then said, "Yes." Mira studied him and said, "Okay." She stood, told him, "Sleep," and he answered,
 
-Mira studied him and said, "Okay."
-
-She stood, told him, "Sleep," and he answered, "You too," before she went.
+"You too," before she went.
 
 Eden stayed while the hatch was chained and the stone was quiet. He touched the circle mark through the chain, cold and sleeping, but not for long.
 
@@ -97,7 +107,9 @@ He woke to grey light, because it was time. He stood and Lysette was awake.
 
 Of course.
 
-"Ready?" she asked, and he said, "No."
+"Ready?" she asked, and he said,
+
+"No."
 
 "Good. Let's go."
 
@@ -180,7 +192,9 @@ Maybe not. Mira kept the chalk as Bran and Lila went to class.
 
 Lila jumped at bells, so Bran held her hand and Mira sat with them.
 
-"Stupid bells," Mira said, and Lila nodded, "Stupid."
+"Stupid bells," Mira said, and Lila nodded,
+
+"Stupid."
 
 Bran smiled. Sera came back to committee work with a cane.
 
@@ -519,3 +533,4 @@ Mira fell and laughed. Four, another name, another line.
 She would draw it tomorrow, on the board, in stone, kept. Alive.
 
 She held Lila's hand and did not let go until the road turned.
+

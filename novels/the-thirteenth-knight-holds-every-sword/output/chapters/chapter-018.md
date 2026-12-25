@@ -16,7 +16,9 @@ Lysette folded the receipt into her notebook.
 
 Eden looked up from the map.
 
-"We?" "Committee observation," Lysette said, "public street, no trespass."
+"We?"
+
+"Committee observation," Lysette said, "public street, no trespass."
 
 Rowan, sitting with a bowl of nuts he was not supposed to be eating in the office, raised his hand.
 
@@ -42,13 +44,17 @@ Clara nodded.
 
 "Be careful."
 
-Piers saluted and said, "Bring back evidence and no new trauma." "No promises," Lysette said.
+Piers saluted and said, "Bring back evidence and no new trauma."
+
+"No promises," Lysette said.
 
 They left Hallowcrest through the front gate and signed out properly. The guard looked at the four of them and sighed.
 
 "Observation," Lysette said.
 
-"Every time you say that," the guard muttered, "something becomes an incident."
+"Every time you say that," the guard muttered,
+
+"something becomes an incident."
 
 "That's slander," Lysette said. The guard waved them through.
 
@@ -64,7 +70,9 @@ He looked like he was waiting for a bus. He looked like he was memorizing exits.
 
 "Two clerks left," Mira murmured.
 
-"One binder boy. No one used the stair." "Yet," Felix said.
+"One binder boy. No one used the stair."
+
+"Yet," Felix said.
 
 A delivery trolley rattled past. The smell of ink and wet paper drifted from the binder shop. Lysette's fingers stayed near her Vault Card. The pistol inside was registered, legal, and still felt heavier when she thought about using it in a stair full of echoes.
 
@@ -86,7 +94,11 @@ Eden looked up and added, "Three, roof ladder." Lysette followed his gaze. He wa
 
 Eden's eyes narrowed.
 
-"Alone?" "It's a stair, not a war." "Last time it was a stair," he said, "a borrowed face came down it."
+"Alone?"
+
+"It's a stair, not a war." "Last time it was a stair," he said,
+
+"a borrowed face came down it."
 
 The memory of the canteen stair flashed in her mind, the smell of oil and the wrong smile. Lysette kept her face hard.
 
@@ -96,7 +108,9 @@ Eden did not like it. She could see that in the small stillness he got before ar
 
 "Call if it turns," he said.
 
-"I know how to work." "I know."
+"I know how to work."
+
+"I know."
 
 The words should have sounded normal.
 
@@ -222,7 +236,9 @@ Eden tore a strip from his own sleeve.
 
 Lysette blinked.
 
-"Don't." "Too late," he said as he tied the cloth around her arm. His hands were quick and careful, not gentle in a soft way. Gentle in a practical way.
+"Don't."
+
+"Too late," he said as he tied the cloth around her arm. His hands were quick and careful, not gentle in a soft way. Gentle in a practical way.
 
 The knot was ugly, but it held. Lysette looked at it.
 
@@ -268,7 +284,9 @@ Eden looked at the stamp. His face went very still. Lysette stood, pulling the m
 
 "Can you walk?" she asked him. He spat on the floor.
 
-"Can you listen?" "I am listening."
+"Can you listen?"
+
+"I am listening."
 
 He leaned close, eyes wild.
 
@@ -296,19 +314,25 @@ Not at him. At whatever kept taking pieces out of people. She handed the stamped
 
 "You should get Clara to see that," he said.
 
-"It's a scratch." "It's a cut."
+"It's a scratch."
+
+"It's a cut."
 
 Lysette met his eyes. Worry sat there, plain and inconvenient.
 
 "Fine," she said.
 
-Eden's shoulders eased by a fraction. Mira made a gagging sound and asked, "Are we done?" "No," Lysette said.
+Eden's shoulders eased by a fraction. Mira made a gagging sound and asked, "Are we done?"
+
+"No," Lysette said.
 
 "Now we report."
 
 Piers came up the stairs at last, red-faced.
 
-"Did I miss the fight?" "Yes," Tomas said behind him.
+"Did I miss the fight?"
+
+"Yes," Tomas said behind him.
 
 Piers bent over, hands on knees.
 
@@ -352,7 +376,9 @@ She needed one. The paper shook once in her hand before she forced it still. She
 
 Eden stood by the railing, watching the street below through the slat.
 
-"Patrol?" he asked, and Felix said, "Two minutes. I hear boots."
+"Patrol?" he asked, and Felix said,
+
+"Two minutes. I hear boots."
 
 Lysette nodded.
 
@@ -366,7 +392,9 @@ Lysette looked at her.
 
 Mira shrugged.
 
-"You looked busy getting stabbed." "Lightly stabbed," Lysette said, but Mira answered, "Still stabbed."
+"You looked busy getting stabbed."
+
+"Lightly stabbed," Lysette said, but Mira answered, "Still stabbed."
 
 Tomas came up last, carrying Piers's dropped chestnuts for some reason.
 
@@ -394,7 +422,9 @@ He was gone. Lysette watched Eden. He did not look after the runner. He looked a
 
 "Clinic," he said.
 
-"I said fine." "You're still bleeding through my bad knot."
+"I said fine."
+
+"You're still bleeding through my bad knot."
 
 Lysette looked down and saw he was right. She sighed.
 

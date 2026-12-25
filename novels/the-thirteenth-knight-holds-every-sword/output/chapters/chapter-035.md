@@ -4,7 +4,9 @@ The smoke test was Mira's idea. That should have been the first warning. Eden st
 
 "It's a controlled test," she said. Rowan coughed.
 
-"It's smoke." "Controlled smoke," she insisted.
+"It's smoke."
+
+"Controlled smoke," she insisted.
 
 Piers held up a bucket.
 
@@ -30,7 +32,9 @@ Mira set three chalk markers by the wall.
 
 "Green for clean flow," she said.
 
-"Red for dead pocket, yellow for bad." Piers asked, "What's bad?"
+"Red for dead pocket, yellow for bad." Piers asked,
+
+"What's bad?"
 
 Mira looked at him.
 
@@ -38,7 +42,9 @@ Mira looked at him.
 
 "Pull it up," she told Eden. He pulled it up. She tied it tighter.
 
-Her fingers brushed his jaw as she said, "Don't breathe deep." "Yes, medic," he answered.
+Her fingers brushed his jaw as she said, "Don't breathe deep."
+
+"Yes, medic," he answered.
 
 Lysette lit the smoke tin. The tin hissed as grey smoke curled out.
 
@@ -84,7 +90,9 @@ Smoke shook as Felix fired once, and the shot hit stone.
 
 Lysette barked as the tunnel filled with grey. Eden grabbed Mira's coat.
 
-"This way!" "I can see the markers!" "See with your feet!" he snapped.
+"This way!"
+
+"I can see the markers!" "See with your feet!" he snapped.
 
 A claw cut through smoke as Eden pulled Mira down, and the claw missed her head.
 
@@ -124,7 +132,9 @@ The smoke made them everywhere. Mira shouted, "Vent's pulling left, dead pocket 
 
 Eden trusted her.
 
-"Right!" he shouted. Lysette heard and echoed, "Right!"
+"Right!" he shouted. Lysette heard and echoed,
+
+"Right!"
 
 They moved as Felix covered with one shot.
 
@@ -136,7 +146,9 @@ Rowan blocked a claw and the shield rang.
 
 "Clara, get out!"
 
-"I'm not leaving you!" "Go!"
+"I'm not leaving you!"
+
+"Go!"
 
 Piers shouted as he grabbed Clara and pulled.
 
@@ -178,7 +190,9 @@ Smoke leaked from the hatch seams. Then thinned. Gone.
 
 Mira rolled onto her back.
 
-"Controlled test," she said. Felix coughed and said, "Never speak again."
+"Controlled test," she said. Felix coughed and said,
+
+"Never speak again."
 
 Piers was crying and laughing.
 
@@ -190,7 +204,9 @@ Tomas patted him.
 
 It was bruised.
 
-"Can you move it?" she asked, and he said, "Yes."
+"Can you move it?" she asked, and he said,
+
+"Yes."
 
 "Good. Don't," she said as Lysette sat up. Her face was pale.
 
@@ -220,7 +236,9 @@ Clara made Eden sit on the chapel step after. He sat. Mostly because his legs we
 
 Mira lay flat on her back and stared at the sky.
 
-"Never again," she said. Lysette said, "Never again." Felix said, "Never again."
+"Never again," she said. Lysette said,
+
+"Never again." Felix said, "Never again."
 
 Piers said, "I would do the water again." Everyone looked at him. Piers shrugged.
 
@@ -252,7 +270,9 @@ He had used keys all his life. Lysette sat beside him.
 
 "You're quiet," she said.
 
-"I'm often quiet." "More than usual."
+"I'm often quiet."
+
+"More than usual."
 
 Eden looked at the hatch.
 
@@ -280,7 +300,9 @@ Mira sat up.
 
 Felix nodded and said, "Or something."
 
-Mira rubbed her face and said, "I need a better map." "You need sleep," Clara said.
+Mira rubbed her face and said, "I need a better map."
+
+"You need sleep," Clara said.
 
 "I need both."
 
@@ -288,7 +310,9 @@ Rowan stood.
 
 "I need food."
 
-Piers said, "I can help with food." Tomas said, "I can help with carrying food." Lysette stood.
+Piers said, "I can help with food." Tomas said,
+
+"I can help with carrying food." Lysette stood.
 
 "Everyone eats; then we report; no one goes underground today."
 
@@ -300,13 +324,17 @@ As they walked back, he looked once at the chapel hatch. The seam still smoked f
 
 He turned away. Mira fell into step beside him.
 
-"Next time," she said, "if I say smoke test, stop me."
+"Next time," she said,
+
+"if I say smoke test, stop me."
 
 Eden looked at her.
 
 "Okay," he said, and she squinted.
 
-"You won't." "No."
+"You won't."
+
+"No."
 
 Mira sighed.
 
@@ -316,7 +344,9 @@ He almost smiled. Honest was a strange word for him.
 
 But sometimes he could afford it. The squad sat in the canteen after, smelling like smoke. People stared.
 
-Piers announced, "Science experiment." Mira announced, "Shut up." Rowan ate three bowls of soup.
+Piers announced, "Science experiment." Mira announced,
+
+"Shut up." Rowan ate three bowls of soup.
 
 Clara made him drink water. Tomas kept checking his own voice by humming. Felix cleaned his spent coil with a cloth.
 
@@ -364,7 +394,9 @@ Lysette's chest tightened.
 
 She looked at him.
 
-"Next time you hear me and it isn't me..." "I know."
+"Next time you hear me and it isn't me..."
+
+"I know."
 
 "No," she said.
 
@@ -444,7 +476,9 @@ Piers beamed. Clara bandaged the last scrape on Eden's wrist. Her fingers were g
 
 "You keep getting grabbed," she said.
 
-"I'm working on it." "Work harder."
+"I'm working on it."
+
+"Work harder."
 
 He nodded. Mira watched them. The squad was damp and dirty, still making jokes.
 
@@ -470,7 +504,9 @@ The report went badly. The officer in charge read Lysette's notes and frowned.
 
 "Unauthorized discovery," Mira muttered; lysette stepped on her foot; the officer sighed.
 
-"Miss Hollen, you are a school supervisor, not a patrol captain." "Then send a patrol captain," Lysette said. The officer looked away.
+"Miss Hollen, you are a school supervisor, not a patrol captain."
+
+"Then send a patrol captain," Lysette said. The officer looked away.
 
 No captain, no patrol, and no budget.
 
@@ -484,13 +520,17 @@ Review. The word meant nothing. Lysette left the office with a smile that could 
 
 Mira followed.
 
-"That went well," she said, but Lysette told her, "Shut up, Mira."
+"That went well," she said, but Lysette told her,
+
+"Shut up, Mira."
 
 "Yes, supervisor."
 
 Outside, Rowan punched a wall. Clara grabbed his hand.
 
-"Don't break yourself." "It deserves it." "The wall?"
+"Don't break yourself."
+
+"It deserves it." "The wall?"
 
 "Everything."
 
@@ -516,7 +556,9 @@ She also believed in them, which was annoying.
 
 Lysette nodded.
 
-"Carefully," she said, and the answer was, "Sure."
+"Carefully," she said, and the answer was,
+
+"Sure."
 
 No one believed the carefully. But they believed the together. That night the yard was quiet.
 
@@ -524,7 +566,9 @@ Eden sat on the step with the bandage on his wrist. Lysette came out with two cu
 
 He took one.
 
-"Still bad," he said, and she answered, "Always."
+"Still bad," he said, and she answered,
+
+"Always."
 
 They drank. The hatch sat a few meters away. A square of iron in stone.
 
@@ -532,7 +576,9 @@ Ordinary. Eden knew better.
 
 "You trusted Mira's call," Lysette said.
 
-"In the tunnel." "She saw the flow." "You still trusted it."
+"In the tunnel."
+
+"She saw the flow." "You still trusted it."
 
 Eden looked at the cup and said, "Yes," while Lysette nodded.
 
@@ -544,9 +590,13 @@ Eden had spent so long making choices alone. Trust was harder than fighting. Lys
 
 "Tomorrow we cut the laundry line," she said.
 
-"With Felix." "Yes."
+"With Felix."
 
-"And no tunnels." "No tunnels," he agreed. This time he meant it.
+"Yes."
+
+"And no tunnels."
+
+"No tunnels," he agreed. This time he meant it.
 
 Lysette looked at him and told him, "Sleep," and he nodded.
 
@@ -564,15 +614,21 @@ Good enough. He went to the yard. Rowan was there, running laps with a shield on
 
 Of course.
 
-"Morning," Rowan panted, and Eden said, "You're insane."
+"Morning," Rowan panted, and Eden said,
 
-"Training." "You were in a smoke tunnel yesterday." "Exactly. Need to be better."
+"You're insane."
+
+"Training."
+
+"You were in a smoke tunnel yesterday." "Exactly. Need to be better."
 
 Eden watched him. The big idiot would break himself for anyone. Eden understood.
 
 That was the problem.
 
-"Rest day exists," Eden said, but Rowan answered, "After we win."
+"Rest day exists," Eden said, but Rowan answered,
+
+"After we win."
 
 Eden shook his head. He picked up a practice sword.
 
@@ -586,7 +642,9 @@ Rowan caught him once on the shoulder. Eden swept his leg. Rowan fell.
 
 The ground shook.
 
-"Sorry," Rowan said, and Eden asked, "For what?"
+"Sorry," Rowan said, and Eden asked,
+
+"For what?"
 
 "Being heavy."
 
@@ -620,7 +678,9 @@ Clara made him open his hand. Burn mark.
 
 "Felix."
 
-"It was the flare." "Why didn't you say?" "Because you were busy."
+"It was the flare."
+
+"Why didn't you say?" "Because you were busy."
 
 She glared and told him, "Sit," and he sat.
 
@@ -636,7 +696,9 @@ Felix threw a gauze roll at her. Mira caught it.
 
 Clara wrapped his hand, and the burn was small, but the habit was not.
 
-"Next time," Clara said, "you tell me."
+"Next time," Clara said,
+
+"you tell me."
 
 Felix nodded. He would probably forget.
 
@@ -650,7 +712,9 @@ No one was surprised when Lysette crumpled the paper.
 
 Mira grinned.
 
-"Illegal," she said, and Lysette answered, "Creative."
+"Illegal," she said, and Lysette answered,
+
+"Creative."
 
 "Same thing."
 
@@ -660,13 +724,17 @@ Eden stood.
 
 Lysette looked at him.
 
-"Legally." "I can rig the chain badly in a legal-looking way."
+"Legally."
+
+"I can rig the chain badly in a legal-looking way."
 
 Lysette rubbed her temple.
 
 "Fine," she said, as Rowan lifted the chain.
 
-"Where?" "Chapel yard," Lysette said. They went together.
+"Where?"
+
+"Chapel yard," Lysette said. They went together.
 
 The hatch looked innocent, but it wasn't, and Rowan wrapped the chain.
 

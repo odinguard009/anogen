@@ -46,7 +46,9 @@ Clara touched his shoulder.
 
 Mira kept going.
 
-"If this is a count," she said, "then it's not random. It's a list, and someone is collecting." Eden said, "Or feeding."
+"If this is a count," she said,
+
+"then it's not random. It's a list, and someone is collecting." Eden said, "Or feeding."
 
 The word made Piers wake up.
 
@@ -79,7 +81,9 @@ She put the pencil down.
 
 Rowan nodded.
 
-"Me too," he said, and Clara whispered, "Me too."
+"Me too," he said, and Clara whispered,
+
+"Me too."
 
 Tomas nodded hard and Piers raised a hand.
 
@@ -142,7 +146,9 @@ The bad door. Rowan said, "Then we go to the door."
 
 Lysette said, "We go with a plan."
 
-Felix said, "We need to cut the bells." Clara said, "We need med stations." Piers said, "We need snacks."
+Felix said, "We need to cut the bells." Clara said,
+
+"We need med stations." Piers said, "We need snacks."
 
 Mira said, "We need to not die."
 
@@ -158,7 +164,9 @@ He was staring at the map. At the chapel side. At the place he had gone alone.
 
 Mira leaned close.
 
-"Next time," she whispered, "I map your route before you sneak out."
+"Next time," she whispered,
+
+"I map your route before you sneak out."
 
 Eden looked at her.
 
@@ -346,7 +354,9 @@ The room felt ready, not safe, but ready.
 
 Lysette looked at the names: Sera, Leni, the others.
 
-"Tomorrow," she said, "we cut the bells," and everyone nodded.
+"Tomorrow," she said,
+
+"we cut the bells," and everyone nodded.
 
 Mira erased one corner of the board and rewrote it cleaner. Clara checked the med kit. Felix checked [Nera].
 

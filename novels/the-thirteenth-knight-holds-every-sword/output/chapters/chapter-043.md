@@ -64,7 +64,9 @@ Mira held Sera's face.
 
 Sera laughed through blood and pain.
 
-"You're annoying," Mira sobbed, but the word that mattered was "Real."
+"You're annoying," Mira sobbed, but the word that mattered was
+
+"Real."
 
 The hatch above was open. Night air and rain hit them as they reached the hatch.
 
@@ -130,7 +132,9 @@ Tomas froze.
 
 Piers grabbed him and said, "That's you. You're not stuck, you're annoying," and Tomas made a broken sound.
 
-"I am me." "Yes," Piers answered, and they crawled.
+"I am me."
+
+"Yes," Piers answered, and they crawled.
 
 Eden and Lysette came out of the crack last. The side room behind them was full of movement, hands and faces, a wet sound.
 
@@ -158,7 +162,9 @@ Felix pulled her, Eden came after, and Mira was counting.
 
 "Eight!" Lysette shouted.
 
-"Where's—" but Rowan roared, "All here!"
+"Where's—" but Rowan roared,
+
+"All here!"
 
 Sera was in his arms, Sera was real, and Mira touched her face. Mud, blood, tears, real. Sera looked at her.
 
@@ -172,7 +178,9 @@ Sera laughed, and it turned into a sob. Clara pressed a cloth to Sera's leg.
 
 The wound was bad, deep, dirty, but not bone-deep.
 
-"She can move," Clara said, "but she shouldn't."
+"She can move," Clara said,
+
+"but she shouldn't."
 
 Even so, Rowan lifted her.
 
@@ -180,7 +188,9 @@ Even so, Rowan lifted her.
 
 Sera grabbed his coat and said, "Don't drop me."
 
-"I never drop people." "That's false," Piers said. Rowan barked, "Now is not the time!"
+"I never drop people."
+
+"That's false," Piers said. Rowan barked, "Now is not the time!"
 
 Felix fired once into the drain. The mana round flashed. A borrowed face fell back.
 
@@ -260,7 +270,9 @@ Bruised and cut, swollen, but there. Sera was there.
 
 Alive. Mira laughed and sobbed, "You smell awful."
 
-Sera laughed and said, "You smell worse." Piers said, "She's back."
+Sera laughed and said, "You smell worse." Piers said,
+
+"She's back."
 
 Tomas nodded, crying, while Rowan sat on the floor and just sat.
 
@@ -282,9 +294,13 @@ He had almost lost her and his stomach turned as he sat on the step.
 
 Lysette came out and sat beside him without speaking.
 
-Rain fell. After a while she said, "You used a knife." "Yes."
+Rain fell. After a while she said, "You used a knife."
 
-"Kitchen knife." "Yes." "You fight well with a kitchen knife."
+"Yes."
+
+"Kitchen knife."
+
+"Yes." "You fight well with a kitchen knife."
 
 Eden looked at the rain.
 
@@ -296,7 +312,9 @@ Rowan had taught him to hold a line. The rest came from darker places. Lysette d
 
 "Thank you," she said.
 
-"For what?" he asked, and she answered, "Not letting go."
+"For what?" he asked, and she answered,
+
+"Not letting go."
 
 Eden looked at her torn sleeve and the mud on her cheek.
 
@@ -344,7 +362,9 @@ Clara gave up. She cleaned Sera's leg. Sera bit a cloth and screamed.
 
 Mira held her and kept saying, "It's okay, it's okay, I've got you," while Sera sobbed.
 
-"Don't leave." "I won't," Mira said as Clara wrapped the leg.
+"Don't leave."
+
+"I won't," Mira said as Clara wrapped the leg.
 
 Badly torn rather than broken, with infected risk.
 
@@ -388,7 +408,9 @@ She opened her eyes.
 
 "Tomorrow we report," she said, and Mira looked up.
 
-"Report? They won't do anything." "Then we make them," Lysette said. Eden looked at Sera.
+"Report? They won't do anything."
+
+"Then we make them," Lysette said. Eden looked at Sera.
 
 Alive, with Mira beside her and the squad in the hall.
 
@@ -412,7 +434,9 @@ The city smelled clean, a lie, but Eden followed.
 
 "I didn't," he said as she looked at him.
 
-"You saw the door." "Yes," he said.
+"You saw the door."
+
+"Yes," he said.
 
 "Before the others," she said.
 
@@ -438,7 +462,9 @@ He nodded.
 
 "Why?" he asked, and Eden chose the words.
 
-"Because I thought I could move faster." "And?" "And I was wrong."
+"Because I thought I could move faster."
+
+"And?" "And I was wrong."
 
 Lysette stared. That was not what she expected. He gave her more.
 
@@ -460,11 +486,15 @@ Mira, the others.
 
 Silence. Lysette pressed her hand to her forehead.
 
-"I want to scream." "Me too," he said, and she laughed.
+"I want to scream."
+
+"Me too," he said, and she laughed.
 
 One sharp breath.
 
-"Don't tell anyone I said that." "Okay."
+"Don't tell anyone I said that."
+
+"Okay."
 
 She looked at him, at the bruise and the knife.
 
@@ -472,7 +502,9 @@ The secrets.
 
 "You're still hiding things," she said. Eden didn't deny it.
 
-"Yes." "Will it hurt the squad?" he asked, and he answered, "No."
+"Yes."
+
+"Will it hurt the squad?" he asked, and he answered, "No."
 
 "Will it hurt you?"
 
@@ -480,7 +512,9 @@ He paused, then said, "Maybe."
 
 Lysette's voice softened.
 
-"Idiot," she said, and he answered, "Probably."
+"Idiot," she said, and he answered,
+
+"Probably."
 
 She went back inside while Eden stayed as the moon came out.
 
@@ -518,9 +552,13 @@ At that, Mira burst into tears.
 
 Sera blinked.
 
-"You're crying," she said, and Mira snapped, "Shut up."
+"You're crying," she said, and Mira snapped,
 
-"You cried before too." "Shut up forever," Mira shot back, and Sera smiled.
+"Shut up."
+
+"You cried before too."
+
+"Shut up forever," Mira shot back, and Sera smiled.
 
 It was weak, but real, as Clara came in.
 
@@ -528,7 +566,9 @@ She checked the leg and changed the bandage.
 
 "Pain?"
 
-"Yes." "Good. You can feel it," Clara said.
+"Yes."
+
+"Good. You can feel it," Clara said.
 
 "That's your logic?" Sera asked.
 
@@ -556,7 +596,9 @@ Eden stood in the doorway and Sera saw him.
 
 Eden nodded.
 
-"Me," he said, and she answered, "You came down."
+"Me," he said, and she answered,
+
+"You came down."
 
 "Yes."
 

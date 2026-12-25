@@ -24,7 +24,9 @@ Both said Sera had been in two places at the same time. Lysette read the lines a
 
 Different places. Mira leaned over the table.
 
-"Maybe there are two Sera Iven." "With the same job?" Lysette asked.
+"Maybe there are two Sera Iven."
+
+"With the same job?" Lysette asked.
 
 "Norhaven is disappointing in many ways."
 
@@ -40,7 +42,9 @@ He pointed with a pencil, not touching the ink.
 
 "No blot, no correction. Patrol desk is messy, and even when they lie, they lie messily."
 
-Piers raised a hand and said, "I also lie messily." "Not now," Lysette said.
+Piers raised a hand and said, "I also lie messily."
+
+"Not now," Lysette said.
 
 Eden stood by the wall map, quiet. He had been quiet since they came down. He looked at the logs, then at the route map, then at the dates on the archive boxes like he was listening to something under the paper. Lysette hated that she had started relying on that silence.
 
@@ -70,7 +74,9 @@ She ignored him and bent over the signature. The lines were smooth. No hesitatio
 
 Felix leaned forward.
 
-"To make it look like she left normally." "Or to make it look like she was somewhere else," Eden said. Lysette looked at him. He pointed at the patrol copy.
+"To make it look like she left normally."
+
+"Or to make it look like she was somewhere else," Eden said. Lysette looked at him. He pointed at the patrol copy.
 
 "If patrol log says she gave a statement near tea house at 9:12, and gate log says she exited the school at 9:12, then no one can place her at the lantern shop."
 
@@ -80,7 +86,9 @@ No place, no time, no person. A missing girl turned into paperwork fog. Mira let
 
 Piers frowned, for once not joking.
 
-"So somebody made her harder to look for." "Yes," Lysette said. The word tasted bad. She pulled a blank form and started a cross-reference sheet. Sera Iven's missing slip, the gate log, the patrol copy, the saboteur map, and the witness memory loss all sat on the same line. The connections looked like wet thread. Tomas peered at the sheet.
+"So somebody made her harder to look for."
+
+"Yes," Lysette said. The word tasted bad. She pulled a blank form and started a cross-reference sheet. Sera Iven's missing slip, the gate log, the patrol copy, the saboteur map, and the witness memory loss all sat on the same line. The connections looked like wet thread. Tomas peered at the sheet.
 
 "Why would they fake a patrol statement too?"
 
@@ -98,13 +106,21 @@ She found Old Bram's entry: Bram, desk officer, North Lantern night rotation. Th
 
 "Different," she said when Mira leaned in.
 
-"How different?" "The B. Bram makes his B like a boot, but this one makes it like a bell." "That's very specific," Piers said, but Lysette answered, "That's handwriting."
+"How different?"
+
+"The B. Bram makes his B like a boot, but this one makes it like a bell." "That's very specific," Piers said, but Lysette answered,
+
+"That's handwriting."
 
 She checked the paper too. Patrol copies used a blue carbon sheet from city supply. This one was blacker, the lines sharper: private carbon. Easy to buy, easy to hide. The archive lamp above the table flickered once. Lysette tapped it with her knuckle and fed a thread of mana into the coil. The light steadied.
 
 Mira watched her.
 
-"You hate that lamp?" "I hate bad light," Lysette said, "and bad light makes bad reading." "And bad reading makes bad reports," Felix said.
+"You hate that lamp?"
+
+"I hate bad light," Lysette said, "and bad light makes bad reading."
+
+"And bad reading makes bad reports," Felix said.
 
 "And bad reports make missing girls disappear," Lysette finished, and nobody joked after that. She reached for the radio on the archive table and stopped. No, not from here, because basement walls ate signal.
 
@@ -122,7 +138,9 @@ Lysette held.
 
 Piers whispered to Tomas, "What if the radio eats us?"
 
-Tomas whispered back, "Why would it do that?" "It sounds hungry."
+Tomas whispered back, "Why would it do that?"
+
+"It sounds hungry."
 
 Mira kicked Piers's shoe lightly, and the radio crackled.
 
@@ -140,19 +158,25 @@ Paper shuffled on the other end.
 
 "I didn't take that," Bram said. Lysette's fingers tightened around the receiver.
 
-"Your name is on it." "Then someone used my name," Bram said. His tired boredom was gone now.
+"Your name is on it."
+
+"Then someone used my name," Bram said. His tired boredom was gone now.
 
 "I was on south call at nine. Truck hit a post. I wasn't at the desk."
 
 Mira and Felix exchanged a look.
 
-Lysette kept her voice controlled and asked, "Can you confirm in writing?" "Come get it," Bram said, "and bring that copy. Because if my name is walking around without me, I want to know where it's going."
+Lysette kept her voice controlled and asked, "Can you confirm in writing?"
+
+"Come get it," Bram said, "and bring that copy. Because if my name is walking around without me, I want to know where it's going."
 
 The line clicked off as Lysette set the receiver down.
 
 "After class," she said. Felix nodded, but Mira was already reaching for her coat. Piers looked between them.
 
-"We're going now, aren't we?" "After class means after class," Lysette said.
+"We're going now, aren't we?"
+
+"After class means after class," Lysette said.
 
 They lasted until the bell. North Lantern patrol desk sat inside a brick box of a building beside the tram office. The front counter was scarred by keys, wet stamps, and years of elbows. A radio behind it hissed under a constable's hand. A board on the wall listed open calls in chalk. Bram was younger than his voice sounded, with dark circles and a uniform collar that had given up. He read the copied log once. His face hardened.
 
@@ -170,7 +194,9 @@ He tapped the page.
 
 Felix leaned in.
 
-"Can someone insert a page?" "No."
+"Can someone insert a page?"
+
+"No."
 
 Bram lifted the binding.
 
@@ -202,7 +228,9 @@ Lysette tucked Bram's confirmation into the folder, another paper, but at least 
 
 Mira stared at him.
 
-"Profound," she said, and he answered, "I help."
+"Profound," she said, and he answered,
+
+"I help."
 
 Lysette looked at the two logs: two official records, one forged signature, one borrowed officer name, and no Sera.
 
@@ -226,11 +254,15 @@ It was not a dramatic sentence. It was worse; it was true; lysette gathered the 
 
 Felix nodded.
 
-"That gets attention." "Maybe," Lysette said, but maybe was the best the city ever gave. She sat to write the report. The others found reasons to stay. Mira reorganized the archive labels by district while pretending she was not doing it. Tomas made tea and forgot where he put the cups. Piers tried to help and put a missing-person form in the drawer marked *stapler complaints*.
+"That gets attention."
+
+"Maybe," Lysette said, but maybe was the best the city ever gave. She sat to write the report. The others found reasons to stay. Mira reorganized the archive labels by district while pretending she was not doing it. Tomas made tea and forgot where he put the cups. Piers tried to help and put a missing-person form in the drawer marked *stapler complaints*.
 
 "Piers," Lysette said.
 
-"Yes?" "Why is Sera Iven filed under staplers?"
+"Yes?"
+
+"Why is Sera Iven filed under staplers?"
 
 Piers looked stricken.
 
@@ -238,7 +270,9 @@ Piers looked stricken.
 
 Mira took the form from the drawer.
 
-"How do you panic into staplers?" "It was the nearest emotion."
+"How do you panic into staplers?"
+
+"It was the nearest emotion."
 
 Felix snorted. Even Eden's mouth moved, just slightly. Lysette looked back at the page. For a moment the room felt like a normal committee office. Tired students; bad tea; paperwork. Then she saw the forged signature again. Normal was thin.
 
@@ -246,7 +280,9 @@ She wrote until her hand cramped. When she finished, she signed her name: Lysett
 
 "Felix, Mira," she said.
 
-"Take this to patrol with me after class. Piers, Tomas, return the archive boxes. Eden-" "I'll put the logs back," Eden said. Lysette paused. He had said it too quickly.
+"Take this to patrol with me after class. Piers, Tomas, return the archive boxes. Eden-"
+
+"I'll put the logs back," Eden said. Lysette paused. He had said it too quickly.
 
 He also looked like the person least likely to drop them.
 
@@ -260,7 +296,11 @@ The forged gate signature had no drifting dot. A small thing. A human thing. Lys
 
 Eden noticed from the door.
 
-"You should rest," he said. Lysette gave him a look and said, "You should stop appearing in doorways." "Hallways have doors." "That's not an answer."
+"You should rest," he said. Lysette gave him a look and said,
+
+"You should stop appearing in doorways." "Hallways have doors."
+
+"That's not an answer."
 
 He almost smiled, and it made him look younger, but it also made the question in Lysette's chest worse. How could someone look that tired and that ordinary and still be in every wrong place at the right time? She picked up the files.
 
@@ -270,14 +310,20 @@ He almost smiled, and it made him look younger, but it also made the question in
 
 Piers groaned.
 
-"Can we deliver something else?; like bread?" "No," Lysette said; rowan would have said yes. That was why Rowan was not in charge of forms. When they returned the ledger to the shelf, the room was darker. The archive lamp had faded again. Lysette fed it one more touch of mana. The coil caught, glowed, and held.
+"Can we deliver something else?; like bread?"
+
+"No," Lysette said; rowan would have said yes. That was why Rowan was not in charge of forms. When they returned the ledger to the shelf, the room was darker. The archive lamp had faded again. Lysette fed it one more touch of mana. The coil caught, glowed, and held.
 
 She hated this place. She also trusted it. Paper remembered what people tried to smooth over.
 
 "Lock the box," she told Piers. Piers locked it, then checked it, then checked it again.
 
-"For once," Mira said, "your anxiety is useful."
+"For once," Mira said,
+
+"your anxiety is useful."
 
 Piers looked proud and insulted. Lysette took the folder to her chest and climbed the stairs. The day outside the basement looked normal. Students crossed the yard. A tram bell rang in the distance. Someone laughed near the canteen. Lysette kept walking.
 
 She hoped she was wrong. She did not believe it.
+
+Someone nearby dropped a bread roll and cursed softly.

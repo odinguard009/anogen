@@ -374,9 +374,13 @@ The yard smelled like wet stone. Mira stood in the rain and held the thread.
 
 Hard.
 
-"Ow." "That's for finding her and for not breaking the wall."
+"Ow."
 
-"That is contradictory." "I contain multitudes," Mira shot back. Piers sniffed.
+"That's for finding her and for not breaking the wall."
+
+"That is contradictory."
+
+"I contain multitudes," Mira shot back. Piers sniffed.
 
 "She stole my line."
 
@@ -392,9 +396,13 @@ He nodded. Tonight. On the way back to school, Mira would not let go of the thre
 
 Clara walked beside her.
 
-"You're shaking," Clara said, and Mira answered, "It's adrenaline."
+"You're shaking," Clara said, and Mira answered,
 
-"And?" "And fear," Clara said, and she nodded.
+"It's adrenaline."
+
+"And?"
+
+"And fear," Clara said, and she nodded.
 
 "Yes."
 
@@ -408,7 +416,9 @@ Mira huffed.
 
 "Good, I hate brave people."
 
-Rowan, ahead of them, said, "Hey." "You're not brave," Mira said.
+Rowan, ahead of them, said, "Hey."
+
+"You're not brave," Mira said.
 
 "You're a wall."
 
@@ -424,7 +434,9 @@ He kept looking behind, and Lysette noticed.
 
 "Nothing followed," she said.
 
-"You don't know that." "I know we chained the grate," she said, but Eden looked at the chain anyway.
+"You don't know that."
+
+"I know we chained the grate," she said, but Eden looked at the chain anyway.
 
 He had checked it twice. He still wanted to check it again. Lysette touched his sleeve.
 
@@ -466,7 +478,9 @@ Mud on his collar, a cut on his arm, and tired eyes.
 
 A normal boy. He almost laughed when Lysette knocked once.
 
-"Ready?" "Yes," he said, and she paused.
+"Ready?"
+
+"Yes," he said, and she paused.
 
 "Eat."
 
@@ -474,7 +488,9 @@ He had, but she told him, "Eat more."
 
 He took the bread she handed him.
 
-"Bossy." "Yes."
+"Bossy."
+
+"Yes."
 
 She left, and Eden ate. The bread was dry.
 
@@ -510,15 +526,23 @@ She hoped it was enough as Rowan came in and sat.
 
 "Tell me what to carry."
 
-"Everything." "Good," he said, because he liked simple jobs.
+"Everything."
 
-Clara looked at him and called, "Rowan?" "Yeah?"
+"Good," he said, because he liked simple jobs.
 
-"If it goes bad..." "It won't." "If it does, you grab Sera and you don't wait."
+Clara looked at him and called, "Rowan?"
+
+"Yeah?"
+
+"If it goes bad..."
+
+"It won't." "If it does, you grab Sera and you don't wait."
 
 Rowan frowned.
 
-"What about you?" "I'll be behind you," she said.
+"What about you?"
+
+"I'll be behind you," she said.
 
 "Promise?"
 
@@ -540,13 +564,17 @@ He pushed it down. Mira climbed up with a blanket.
 
 "You're going to freeze."
 
-"I'm fine." "You're dramatic," he said, and she answered, "You're annoying."
+"I'm fine."
+
+"You're dramatic," he said, and she answered, "You're annoying."
 
 She sat beside him and they watched the yard.
 
 "She's alive," Mira said.
 
-"Yeah." "We're going to get her," he said.
+"Yeah."
+
+"We're going to get her," he said.
 
 "Yeah."
 
@@ -560,13 +588,17 @@ A real one. No radio. The runner came back with a note.
 
 *No units available, maintain watch, do not engage.* Lysette read it twice, then folded it and put it in her pocket.
 
-Mira saw her face and asked, "Nothing?" "Nothing," Lysette answered.
+Mira saw her face and asked, "Nothing?"
+
+"Nothing," Lysette answered.
 
 Rowan swore. Felix said, "Expected."
 
 Clara said, "Then we set triage like they are coming."
 
-Piers said, "Who?" "Us," Clara said, and Piers nodded.
+Piers said, "Who?"
+
+"Us," Clara said, and Piers nodded.
 
 "Right. Us."
 

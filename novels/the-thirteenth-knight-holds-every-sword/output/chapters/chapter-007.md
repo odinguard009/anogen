@@ -34,7 +34,9 @@ Rowan put the bag on the desk.
 
 Piers grabbed one immediately.
 
-"Debrief bread," he said, and Mira shot back, "Do not name it."
+"Debrief bread," he said, and Mira shot back,
+
+"Do not name it."
 
 Lysette waited until they were all looking at her.
 
@@ -44,7 +46,9 @@ Lysette waited until they were all looking at her.
 
 Tomas blinked.
 
-"When you say it like that, it sounds bad." "It was bad," Lysette said. Eden said nothing.
+"When you say it like that, it sounds bad."
+
+"It was bad," Lysette said. Eden said nothing.
 
 Lysette tapped the route sketch.
 
@@ -52,7 +56,9 @@ Lysette tapped the route sketch.
 
 Rowan chewed slowly.
 
-"So we have a lot and not enough." "Yes," Mira said, leaning against a desk.
+"So we have a lot and not enough."
+
+"Yes," Mira said, leaning against a desk.
 
 "The woman knew Eden."
 
@@ -70,7 +76,9 @@ He understood what she was doing. He did not thank her. Piers broke the tension 
 
 "You are bad at everything quiet," Tomas said.
 
-"That is not true. I can sleep." "You snore."
+"That is not true. I can sleep."
+
+"You snore."
 
 Lysette closed her eyes for one second.
 
@@ -88,11 +96,15 @@ She had copied the sketch twice before bed. One copy was in her notebook. One wa
 
 He tapped three service alleys as Rowan frowned.
 
-"That's a lot of here." "It's a maze," Tomas said, "and mazes are rude."
+"That's a lot of here."
+
+"It's a maze," Tomas said, "and mazes are rude."
 
 "North Lantern is crowded at night," Mira said.
 
-"Street food, tram stop, workers going home." "That's why it works," Eden said. Everyone looked at him.
+"Street food, tram stop, workers going home."
+
+"That's why it works," Eden said. Everyone looked at him.
 
 He looked down at the sketch.
 
@@ -104,13 +116,17 @@ Lysette felt the cold recognition again.
 
 Rowan rubbed the back of his neck.
 
-"So we go at night?" "We go tomorrow before dark," Lysette said.
+"So we go at night?"
+
+"We go tomorrow before dark," Lysette said.
 
 "We watch. We do not chase unless there is no choice. If there is a civilian risk, we pull back and call patrol."
 
 Piers raised his hand.
 
-"What if the face-wrong thing chases us?" "Then we stop being polite."
+"What if the face-wrong thing chases us?"
+
+"Then we stop being polite."
 
 Tomas looked pale and said, "I hate this plan."
 
@@ -122,7 +138,9 @@ Lysette turned to Eden.
 
 "You're hurt," she said.
 
-"It's not bad." "That is what people say before it becomes bad."
+"It's not bad."
+
+"That is what people say before it becomes bad."
 
 He met her eyes.
 
@@ -138,7 +156,9 @@ She believed him. She also believed he would say the same thing with a broken ri
 
 Rowan swallowed his bread.
 
-"She's scary when she uses that voice." "I am always using this voice," Lysette said.
+"She's scary when she uses that voice."
+
+"I am always using this voice," Lysette said.
 
 "That's true," Piers muttered. The room loosened by a fraction. It did not last.
 
@@ -194,7 +214,9 @@ Lysette closed the door and leaned her forehead against it for one second, then 
 
 Piers saluted with the bread roll.
 
-"Yes, captain." "I'm not your captain." "You are a little bit our captain," Rowan said.
+"Yes, captain."
+
+"I'm not your captain." "You are a little bit our captain," Rowan said.
 
 Lysette looked at the route sketch. North Lantern. Tomorrow night. The case was moving faster than school rules.
 
@@ -206,7 +228,9 @@ Eden picked up a bread roll and did not eat it. Lysette watched him and thought 
 
 She had wanted to be angry with him for hiding things. She still was. But when she imagined the alley without him there, the anger had nowhere useful to go.
 
-"After this," she said quietly, so only he heard, "you tell me what you actually know."
+"After this," she said quietly, so only he heard,
+
+"you tell me what you actually know."
 
 Eden looked at the bread in his hands.
 
@@ -226,7 +250,9 @@ Piers leaned over her shoulder.
 
 Mira pulled him back by the collar.
 
-"Write that he was late and loud." "Both can be true," Tomas said.
+"Write that he was late and loud."
+
+"Both can be true," Tomas said.
 
 Rowan sat on the bench by the wall, shield beside him, eating the second bread roll slowly.
 
@@ -246,7 +272,9 @@ Clara peeled back Eden's collar and checked the bruise and the cut under the old
 
 "Briefly."
 
-"You bled again." "Also briefly."
+"You bled again."
+
+"Also briefly."
 
 Clara wrapped the shoulder with clean cloth and tied it off.
 
@@ -272,7 +300,9 @@ It was thin and safe, but it would survive the office. Eden stood by the window,
 
 "Do you think they believe it?" he asked.
 
-"The office?" "The city."
+"The office?"
+
+"The city."
 
 Lysette capped her pen.
 
@@ -300,7 +330,9 @@ He hesitated.
 
 "That is the rule," she said.
 
-"I know." "Say yes."
+"I know."
+
+"Say yes."
 
 He looked at her, tired and stubborn and carrying something she could not name.
 

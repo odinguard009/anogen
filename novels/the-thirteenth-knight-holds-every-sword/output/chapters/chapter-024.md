@@ -42,7 +42,9 @@ Rowan lifted his shield and settled his stance. Clara tapped her Item Vault Card
 
 "Don't drop it," Mira said.
 
-"I won't." "Don't throw it unless I say throw it."
+"I won't."
+
+"Don't throw it unless I say throw it."
 
 Tomas paused.
 
@@ -184,9 +186,13 @@ Felix fired over Rowan's shoulder, and the mana shot hit the burning thing's hea
 
 Clara was there instantly.
 
-"Burns?" she asked, and Rowan said, "Armor took it."
+"Burns?" she asked, and Rowan said,
 
-"Your leg?" she pressed, and he said, "Also armor." "Rowan."
+"Armor took it."
+
+"Your leg?" she pressed, and he said,
+
+"Also armor." "Rowan."
 
 "...A little leg."
 
@@ -212,15 +218,21 @@ The pale hand below grabbed it. Both vanished. Mira stood at the rail, breathing
 
 Tomas stared at her.
 
-"You kicked it into the river." "Yes."
+"You kicked it into the river."
 
-"That was amazing," Tomas said, but Mira snapped, "Shut up and move."
+"Yes."
+
+"That was amazing," Tomas said, but Mira snapped,
+
+"Shut up and move."
 
 Tomas moved.
 
 Piers wiped rain from his face.
 
-"I want to go home." "Later," Mira said. She grabbed his sleeve and dragged both boys down to the yard.
+"I want to go home."
+
+"Later," Mira said. She grabbed his sleeve and dragged both boys down to the yard.
 
 Felix dropped to one knee and fired at the crawler before it reached the boys. The shot punched through its shoulder. It screeched and tumbled into a crate stack, then scrambled up again. Felix fired a second shot that shattered the crate beside it and forced it back. Piers grabbed Tomas and hauled him down the walkway.
 
@@ -248,7 +260,9 @@ Pain burned. He punched the thing in the jaw. The jaw moved under the skin.
 
 Wrong. He punched again. The thing laughed in Sera's voice.
 
-"Come below." "No."
+"Come below."
+
+"No."
 
 He slammed its head into the stone.
 
@@ -262,11 +276,15 @@ Clara dragged the dock worker farther back, one hand pressed to the man's bleedi
 
 "Rowan, left!" she called, and Rowan shifted left.
 
-The hammer-claw hit shield instead of Clara, and Rowan yelled, "Thank you!" "Stop thanking me and hold!" she shot back.
+The hammer-claw hit shield instead of Clara, and Rowan yelled, "Thank you!"
+
+"Stop thanking me and hold!" she shot back.
 
 Mira ran along the edge, dropping markers, mapping the yard with chalk and breath.
 
-"Exit one blocked and exit two open, but don't go to exit two!" she called, and Piers shouted, "Why not?"
+"Exit one blocked and exit two open, but don't go to exit two!" she called, and Piers shouted,
+
+"Why not?"
 
 Mira pointed. A pale hand reached up from the water by exit two. Piers screamed.
 
@@ -334,7 +352,9 @@ The man nodded, shaking.
 
 Clara checked his head wound.
 
-"Deep cut, not skull, but he needs stitches." "I can walk," the man said.
+"Deep cut, not skull, but he needs stitches."
+
+"I can walk," the man said.
 
 "You can lean," Rowan corrected, and put the man's arm over his shoulder.
 
@@ -398,11 +418,15 @@ Eden's throat tightened.
 
 Mira hugged her own arms.
 
-"Hate that," she said, and Eden answered, "Yeah."
+"Hate that," she said, and Eden answered,
+
+"Yeah."
 
 She exhaled hard and said, "If I panic, slap me."
 
-"I'm not slapping you." "Good, bad plan anyway."
+"I'm not slapping you."
+
+"Good, bad plan anyway."
 
 She walked away before he could answer.
 

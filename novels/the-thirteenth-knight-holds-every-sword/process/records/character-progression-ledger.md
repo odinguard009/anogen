@@ -71,3 +71,5 @@ Rule: update after setiap battle/adegan aksi signifikan. Format: before -> sesud
 - CH-060 (Eden): hold | gain: room to breathe | cost: dependence/trust burden
 - CH-061 (Eden, emotional control): 6->6 | gain: private family warmth/support | cost: renewed grief, tighter double life
 - CH-061 (Lysette): hold | gain: trust deepened by cover | cost: risk remains
+- CH-062 (Eden, crowd chase control): 6->7 | gain: forged stamp recovered | cost: knee bruise, cut sleeve, mana drain, near exposure
+- CH-062 (Lysette): hold | gain: evidence secured | cost: false report burden

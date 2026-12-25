@@ -1,6 +1,8 @@
 # Chapter 66: Quiet Ride
 
-Rain made Norhaven honest. It washed perfume out of the air and left tar, wet stone, and rust. It drove people under awnings. It turned rooftops into slick maps where one bad step could end an argument faster than any blade.
+Rain made Norhaven honest.
+
+Eden had kept walking after the hall trap, but the next answer would not come from walls. It washed perfume out of the air and left tar, wet stone, and rust. It drove people under awnings. It turned rooftops into slick maps where one bad step could end an argument faster than any blade.
 
 Eden liked rain for one reason. It gave cover when he needed it. He stood in the stable lane behind the old tram depot with his collar up and his breath shallow. The city lights blurred in the wet. Patrol bells sounded duller through water.
 
@@ -30,7 +32,7 @@ Clara wrapped the cloth around his scraped palm anyway. Her movements were quick
 
 "That makes it worse," Clara said.
 
-Felix gave a tired look and kept walking. A folded sea note stuck from his pocket, the distant kind that carried Seraphine's name in the margin and no time to answer it. Valerius and Ishani were farther still, somewhere beyond roads Eden could ride tonight. No help would come from there tonight.
+Felix gave a tired look and kept walking. A folded sea note stuck from his pocket from Seraphine, the distant kind with no time to answer. Felix smiled at her handwriting despite himself, then tucked it away. Valerius and Ishani were farther still, somewhere beyond roads Eden could ride tonight. No help would come from there tonight.
 
 The work here was small, wet, and close. It still needed doing. Eden stepped back into the rain.
 

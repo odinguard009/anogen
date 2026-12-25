@@ -1,6 +1,8 @@
 # Chapter 70: Name Line
 
-The archive smelled of dust, old glue, and paper that had survived people. Lysette Hollen liked that smell on normal days. Today it felt like a warning. Mira pushed a file trolley down the aisle with both hands. Tomas walked ahead of them, reading shelf marks under his breath.
+The archive smelled of dust, old glue, and paper that had survived people.
+
+After a night of broken wards and hard choices, Lysette wanted this room to hold so everyone could get home. Lysette Hollen liked that smell on normal days. Today it felt like a warning. Mira pushed a file trolley down the aisle with both hands. Tomas walked ahead of them, reading shelf marks under his breath.
 
 "South row," Tomas said, and "Docket, and wren. Argentine cross-reference."
 

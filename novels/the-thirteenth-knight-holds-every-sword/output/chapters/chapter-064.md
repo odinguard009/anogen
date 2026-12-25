@@ -1,6 +1,6 @@
 # Chapter 64: City Jaw
 
-Eden woke before the bell after thin sleep in the bunk, chalk dust still in his thoughts and the city already tight in his chest. The dorm room was still dark. Tomas breathed softly in the other bunk. Someone turned over and muttered in sleep.
+Eden woke before the bell after thin sleep in the bunk, the ceiling crack still in his mind, and the city already tight in his chest. The dorm room was still dark. Tomas breathed softly in the other bunk. Someone turned over and muttered in sleep.
 
 Eden sat up and pressed both feet to the floor. The warning from the Vault hum had not left him: first bell, city lock, many mouths. He needed more than fragments. He hated that he needed it.
 

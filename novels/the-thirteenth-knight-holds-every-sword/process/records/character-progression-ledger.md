@@ -80,3 +80,4 @@ Rule: update after setiap battle/adegan aksi signifikan. Format: before -> sesud
 - CH-065 (Eden, restraint/read): 8->9 | gain: safer control, intent reading in crisis | cost: bruised ribs, shoulder cut
 - CH-066 (Eden, mode switching): 9->10 | gain: watch line map/timing piece | cost: cold, mana drain, ankle twist, hand cut
 - CH-067 (Eden, restraint under provocation): 10->11 | gain: boundary set, household respect | cost: bruised knuckles, cut mouth, sharper political pressure
+- CH-068 (Eden, command restraint): 11->12 | gain: sewer route map, voice-mimic counter-signal | cost: gas cough, minor burns, raw throat

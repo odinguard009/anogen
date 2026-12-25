@@ -30,7 +30,9 @@ Eden stared up at the false light.
 
 He got up, and they went again. She came in the same way. He tried to read the shoulder this time. He caught the line and shifted, but still ended up on the mat with his own arm trapped under him.
 
-"Better," she said. "Still late."
+"Better," she said.
+
+"Still late."
 
 "How am I late when I saw it?"
 
@@ -58,7 +60,9 @@ The shift of weight. He moved with it, not against it. His palm touched her fore
 
 "Dead," she said.
 
-Eden laughed once, breathless. "That felt better."
+Eden laughed once, breathless.
+
+"That felt better."
 
 "It was better. You still died."
 
@@ -68,17 +72,23 @@ Eden laughed once, breathless. "That felt better."
 
 She stepped back, and the hall dimmed at the edges. The lesson was ending. Eden felt it and hated it.
 
-"Wait," he said. "The city is closing. People are getting hurt. I need more than this."
+"Wait," he said.
+
+"The city is closing; people are getting hurt; i need more than this."
 
 Her old-young face softened by the smallest degree.
 
-"Then spare the one you can spare," she said. "Restraint is not weakness. It is choosing where the harm stops."
+"Then spare the one you can spare," she said.
+
+"Restraint is not weakness. It is choosing where the harm stops."
 
 The mat lines blurred as the lesson slipped away.
 
 "Who are you?" Eden asked.
 
-The echo smiled sadly. "You already know the wrong name for me."
+The echo smiled sadly.
+
+"You already know the wrong name for me."
 
 Then the hall broke.
 
@@ -96,7 +106,9 @@ Piers was already there. He squared up to a dummy twice his size, bowed to it wi
 
 "Ow."
 
-Rowan looked over from the rack. "Did you just bow to a dummy?"
+Rowan looked over from the rack.
+
+"Did you just bow to a dummy?"
 
 "It deserved respect," Piers said.
 
@@ -104,7 +116,13 @@ Rowan looked over from the rack. "Did you just bow to a dummy?"
 
 "Respectfully."
 
-Clara passed behind them with a bundle of bandage rolls. "If you break your hand on a dummy, I am writing stupid on the report." Piers cradled his fingers. "Write brave."
+Clara passed behind them with a bundle of bandage rolls.
+
+"If you break your hand on a dummy, I am writing stupid on the report."
+
+Piers cradled his fingers.
+
+"Write brave."
 
 "No," Clara said.
 
@@ -158,7 +176,9 @@ The boy stared up, white-faced.
 
 The boy moved, and eden was already up. The dummy base was still jerking. The coil inside it had not finished. Another hook lashed toward the center of the hall where two trainees were stuck against each other, shoulders locked in panic, each trying to pull a different way.
 
-"Down!" Eden shouted. One dropped but the other didn't. Eden had no time to be gentle with both before he ran.
+"Down!"
+
+Eden shouted. One dropped but the other didn't. Eden had no time to be gentle with both before he ran.
 
 Eden ran. He slid under the hook, felt it tear cloth at his shoulder, and hit the dummy base with both hands. It bucked. He jammed his knee against the side and reached for the coil.
 
@@ -218,7 +238,9 @@ She crouched, eyes on Eden's torn shoulder and the blood at his ribs.
 
 "How bad?"
 
-"Ugly," Eden said. "Still mine."
+"Ugly," Eden said.
+
+"Still mine."
 
 "That is not an answer."
 
@@ -226,7 +248,9 @@ She crouched, eyes on Eden's torn shoulder and the blood at his ribs.
 
 Her jaw tightened, and she wanted to scold him. He could see it. Instead she looked at the trainees behind her, at the fear still hanging in the hall, and made the choice.
 
-"Sit," she said. "Clara will look at it."
+"Sit," she said.
+
+"Clara will look at it."
 
 Eden sat. Lysette stayed there a second longer than the order needed.
 
@@ -254,7 +278,11 @@ Rowan stared at him.
 
 "It tried to kill us."
 
-Piers nodded. "A difficult day for everyone." Mira threw a rag at him. Clara taped Eden's ribs with quick, practical hands.
+Piers nodded.
+
+"A difficult day for everyone."
+
+Mira threw a rag at him. Clara taped Eden's ribs with quick, practical hands.
 
 "Bruised," she said, and "Maybe cracked. Don't be brave."
 
@@ -266,7 +294,9 @@ Felix took one look and went pale.
 
 "I checked that row yesterday," he said.
 
-"I know," Lysette said. Her voice was flat in the way that meant anger later. "That means yesterday wasn't enough."
+"I know," Lysette said. Her voice was flat in the way that meant anger later.
+
+"That means yesterday wasn't enough."
 
 Far away, Valerius and Ishani would hear none of this. Their silence stayed where it was, distant and unhelpful. Seraphine was only a name in Felix's papers for now, a neat line from somewhere else.
 

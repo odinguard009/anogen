@@ -10,7 +10,9 @@ Aevaseed calm, mana steady, aura close. The lessons had been drilled into them s
 
 A man stood there. Not a student. He wore maintenance grey, but the boots were wrong: clean, new, no dust.
 
-Clara stopped and asked, "Can I help you?" The man only smiled.
+Clara stopped and asked, "Can I help you?"
+
+The man only smiled.
 The smile came late and Clara's blood went cold. She stepped back.
 
 The man moved fast, pulling a short blade from under his coat and coming straight at her.
@@ -45,9 +47,13 @@ She didn't care. She put the shelf between them. Her sleeve was wet.
 
 It was blood, but not deep, and she could still move. The man wiped tonic from his eyes. His smile came back. Late.
 
-It was wrong. "Clara Belmont," he said, and Clara froze.
+It was wrong.
 
-He knew her name. "You're tired," he said in a softer voice. A borrowed voice.
+"Clara Belmont," he said, and Clara froze.
+
+He knew her name.
+
+"You're tired," he said in a softer voice. A borrowed voice.
 
 It was Rowan's voice, and Clara's chest clenched as the man saw it. He stepped left. Clara threw a roll of bandages at his face. He swatted it away.
 
@@ -95,9 +101,13 @@ The man looked up at her. Blood ran from his nose. He smiled.
 
 "Good," he said, and it was not Rowan's voice, not anyone's.
 
-Just his. Then his eyes went unfocused. "The door is open," he whispered.
+Just his. Then his eyes went unfocused.
 
-Clara's grip tightened as she asked, "What door?" He blinked.
+"The door is open," he whispered.
+
+Clara's grip tightened as she asked, "What door?"
+
+He blinked.
 
 Confusion washed his face as he said, "I... I was cleaning," and Clara's stomach turned.
 
@@ -107,22 +117,32 @@ With her other hand she tapped her Item Vault Card. The case latch clicked. She 
 
 All there. She pulled the clinic alarm cord by the shelf. The bell rang through the corridor.
 
-Footsteps came fast. "Clara!"
+Footsteps came fast.
+
+"Clara!"
 
 Rowan. The door burst open. Rowan filled the doorway with shield up.
 
 Lysette came behind him. Eden behind Lysette. Rowan saw Clara standing over the man with a staff.
 
 He stopped, his eyes wide as Clara's arms were shaking.
-Blood ran down her sleeve, but she was still standing. "Don't come closer," she said. "Glass."
+Blood ran down her sleeve, but she was still standing.
+
+"Don't come closer," she said.
+
+"Glass."
 
 Rowan froze. Lysette moved around him carefully. She saw the knife in the wall.
 
 She saw the broken vials, the case, and the man on the floor.
 
-"Clara," Lysette said. Clara swallowed. "He wanted the case," she said.
+"Clara," Lysette said. Clara swallowed.
 
-Lysette nodded and said, "Good work." The words almost broke her.
+"He wanted the case," she said.
+
+Lysette nodded and said, "Good work."
+
+The words almost broke her.
 
 Clara nodded once. Then her knees shook harder. Rowan dropped his shield and came in anyway.
 
@@ -130,21 +150,37 @@ He stepped over the glass and took the staff gently from her hands. Clara let hi
 
 They hurt. Rowan looked at the cut on her arm. His face went dark.
 
-"He did that?" Clara gave a tiny laugh. "I did worse."
+"He did that?"
+
+Clara gave a tiny laugh.
+
+"I did worse."
 
 Rowan looked at the man on the floor. The man was still blinking in confusion. Lysette cuffed him.
 
-Eden picked up the fallen case and checked the latch. "All there," he said. Clara exhaled.
+Eden picked up the fallen case and checked the latch.
 
-The breath came out shaky as Eden looked at her. "You're hurt," he said.
+"All there," he said. Clara exhaled.
 
-"I know." "Sit." She sat on the supply step.
+The breath came out shaky as Eden looked at her.
+
+"You're hurt," he said.
+
+"I know." "Sit."
+
+She sat on the supply step.
 
 Rowan knelt in front of her. He didn't touch the wound. He just looked at her like the world had come too close.
 
-"You were alone," he said. "Yes." "You fought."
+"You were alone," he said.
 
-"Yes." His voice roughened. "You won."
+"Yes." "You fought."
+
+"Yes."
+
+His voice roughened.
+
+"You won."
 
 Clara looked at him. The fear was still there. But under it was something else.
 
@@ -152,19 +188,31 @@ It was pride, not loud but solid.
 
 "Yes," she said. Rowan let out a breath and smiled, helpless and relieved. Clara smiled back.
 
-Then she winced and said, "Ow," which made Rowan panic. "What, where, Clara?"
+Then she winced and said, "Ow," which made Rowan panic.
 
-"It's my arm, not my soul." Lysette looked at the man. He was mumbling about cleaning supplies.
+"What, where, Clara?"
+
+"It's my arm, not my soul."
+
+Lysette looked at the man. He was mumbling about cleaning supplies.
 
 No memory. No answers. Just a borrowed voice and a knife.
 
-She looked at Clara. "You stood your ground," Lysette said. Clara nodded.
+She looked at Clara.
+
+"You stood your ground," Lysette said. Clara nodded.
 
 She had, and her hands were still shaking, but she had stood.
 
-The infirmary was too bright. Clara sat on the cot while Mira cleaned the cut on her arm. "Ow," Clara said.
+The infirmary was too bright. Clara sat on the cot while Mira cleaned the cut on her arm.
 
-"I haven't touched it yet," Mira said. "Ow in advance." Mira snorted.
+"Ow," Clara said.
+
+"I haven't touched it yet," Mira said.
+
+"Ow in advance."
+
+Mira snorted.
 
 Lysette stood by the wall with her arms crossed. Rowan stood too close to the cot, trying not to hover and failing. Eden leaned by the door. The case of antidote vials sat on the table, untouched.
 
@@ -172,27 +220,53 @@ Twelve. All there. Clara kept counting them with her eyes.
 
 Mira dabbed antiseptic, and this time it hurt as Clara hissed.
 
-Rowan flinched. "Sorry." "It's not your arm," Mira said. "I know, I just feel sorry."
+Rowan flinched.
+
+"Sorry." "It's not your arm," Mira said.
+
+"I know, I just feel sorry."
 
 Clara looked at him and knew he meant it. Of course he meant it.
 
-She softened. "I'm okay." Rowan's jaw tightened as he said, "He knew your name." The room went quiet.
+She softened.
 
-Clara nodded. "He used your voice too," she said. Rowan went still.
+"I'm okay."
 
-Lysette's eyes sharpened as she asked, "What did it say?" Clara swallowed before answering her.
+Rowan's jaw tightened as he said, "He knew your name."
 
-"It said I was tired." Mira's cloth paused. That was such a small thing.
+The room went quiet.
+
+Clara nodded.
+
+"He used your voice too," she said. Rowan went still.
+
+Lysette's eyes sharpened as she asked, "What did it say?"
+
+Clara swallowed before answering her.
+
+"It said I was tired."
+
+Mira's cloth paused. That was such a small thing.
 
 Such a real thing. Rowan had said that to her a hundred times. The borrowed thing had stolen it.
 
 Clara looked at her hands, clean now, but they still shook.
 
-"I hate that," she said. Rowan knelt in front of her. "Then we make it useless," he said.
+"I hate that," she said. Rowan knelt in front of her.
 
-Clara blinked. "How?" "Next time it uses my voice," he said, voice rough, "I'll say something only I would say." Mira raised an eyebrow. "Like what?"
+"Then we make it useless," he said.
 
-Rowan thought for a moment and said, "Like... sorry I broke your chair." Despite everything, Clara laughed.
+Clara blinked.
+
+"How?" "Next time it uses my voice," he said, voice rough, "I'll say something only I would say."
+
+Mira raised an eyebrow.
+
+"Like what?"
+
+Rowan thought for a moment and said, "Like... sorry I broke your chair."
+
+Despite everything, Clara laughed.
 
 It hurt, but she laughed anyway as Lysette's mouth twitched.
 
@@ -202,9 +276,17 @@ The boots. The late smile. The way he went for the case.
 
 The voice, the confusion after. Mira wrote it down.
 
-Felix, when he arrived, checked the corridor and came back with the knife in a cloth. "No prints worth keeping," he said. "Handle wiped." Lysette swore quietly.
+Felix, when he arrived, checked the corridor and came back with the knife in a cloth.
 
-Eden looked at Clara. "You could have given him the case," he said. Clara met his eyes.
+"No prints worth keeping," he said.
+
+"Handle wiped."
+
+Lysette swore quietly.
+
+Eden looked at Clara.
+
+"You could have given him the case," he said. Clara met his eyes.
 
 "No," she said. The answer was simple because the case was medicine.
 
@@ -218,9 +300,19 @@ Her legs wobbled as Rowan reached out, and Clara took his hand.
 
 Just for balance, she let go after, but not too fast.
 
-Lysette picked up the case. "I'll transfer it with two escorts," she said. "Three," Rowan said.
+Lysette picked up the case.
 
-"Two and you is three," Lysette said. Rowan blinked. "Oh, yes." Mira patted his shoulder. "Math is hard after fear."
+"I'll transfer it with two escorts," she said.
+
+"Three," Rowan said.
+
+"Two and you is three," Lysette said. Rowan blinked.
+
+"Oh, yes."
+
+Mira patted his shoulder.
+
+"Math is hard after fear."
 
 Clara looked at the corridor through the infirmary window. A normal hall with lamps and doors. A student laughing somewhere.
 
@@ -234,31 +326,55 @@ Every time she closed her eyes she saw the late smile. She got up, checked the m
 
 Still twelve. She touched each seal and her hands steadied.
 
-The infirmary door opened. Rowan stood there with two cups. "I couldn't sleep," he said.
+The infirmary door opened. Rowan stood there with two cups.
 
-"Me neither." He came in and they sat on the bench.
+"I couldn't sleep," he said.
+
+"Me neither."
+
+He came in and they sat on the bench.
 
 He gave her tea, too sweet because Piers had definitely made it.
 
-Clara drank anyway. Rowan stared at the floor. "I should have been there," he said.
+Clara drank anyway. Rowan stared at the floor.
 
-"You were there after." "After is late." Clara looked at him.
+"I should have been there," he said.
 
-"Rowan." He looked up. "You can't stand in every corridor."
+"You were there after." "After is late."
 
-He frowned. "I can try." She smiled and said, "I know."
+Clara looked at him.
+
+"Rowan."
+
+He looked up.
+
+"You can't stand in every corridor."
+
+He frowned.
+
+"I can try."
+
+She smiled and said, "I know."
 
 They sat in silence as the clock ticked and Clara's shoulder ached.
 
 Rowan noticed her shift and adjusted the pillow behind her without asking. The small care undid her. Tears came.
 
-She hated that, and Rowan panicked. "Did I hurt you?" "No."
+She hated that, and Rowan panicked.
+
+"Did I hurt you?" "No."
 
 "Then why—" "Because you're kind," she said, and Rowan went red.
 
-"Oh." Clara laughed through tears. "You're impossible."
+"Oh."
 
-"Sorry." "Don't be." She leaned her head on his shoulder.
+Clara laughed through tears.
+
+"You're impossible."
+
+"Sorry." "Don't be."
+
+She leaned her head on his shoulder.
 
 Just for a moment, Rowan went very still, then he relaxed.
 
@@ -272,7 +388,9 @@ When Clara finally lay down, she kept the staff within reach, not because she th
 
 The next day Lysette posted two committee students outside the infirmary corridor. Clara thanked them. Then she thanked Rowan.
 
-Then she told Piers to stop telling people she had "murdered a man with a mop handle." "It was a staff," Piers said. "It was defensive," Clara corrected.
+Then she told Piers to stop telling people she had "murdered a man with a mop handle." "It was a staff," Piers said.
+
+"It was defensive," Clara corrected.
 
 "It was awesome," Mira said. Clara covered her face as Rowan laughed.
 
@@ -294,17 +412,27 @@ Both could walk with her. On the way out of the corridor, Clara saw the scratch 
 
 The mark remained as she touched the stone, and her shoulder hurt.
 
-Her hands remembered the staff as Lysette watched her. "Second thoughts?" Lysette asked.
+Her hands remembered the staff as Lysette watched her.
 
-Clara shook her head. "Second thoughts mean I shouldn't have fought." "And?"
+"Second thoughts?" Lysette asked.
 
-"I should have fought sooner." Lysette's expression softened. "Good," she said.
+Clara shook her head.
+
+"Second thoughts mean I shouldn't have fought." "And?"
+
+"I should have fought sooner."
+
+Lysette's expression softened.
+
+"Good," she said.
 
 They walked on as Rowan matched her pace, and he didn't speak.
 
 He didn't need to. At the clinic door, Clara paused. Inside were bandages, tonic, vials, people.
 
-The things she knew how to protect. She stepped in. "Back to work," she told herself.
+The things she knew how to protect. She stepped in.
+
+"Back to work," she told herself.
 
 The fear came with her, and so did the strength. She could carry both.
 

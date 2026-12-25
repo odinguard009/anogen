@@ -6,21 +6,39 @@ Lysette was already moving. She came down the east corridor with a folder under 
 
 The office door stood open. A city clerk in a gray coat stood at the counter beside the academy registrar, with a stack of forms beside a stamp box and a narrow strip of paper with a red wax edge. Mira was there too, holding a tray of corrected attendance sheets. Her eyes went to Lysette the moment she entered.
 
-"Committee representative," the registrar said, relieved and annoyed at the same time. "Good. They say this cannot wait."
+"Committee representative," the registrar said, relieved and annoyed at the same time.
 
-The city clerk lifted the strip of paper. "Inheritance docket notice. Preliminary verification."
+"Good. They say this cannot wait."
 
-The words made the room feel colder. Lysette kept her face still. "For whom?" The clerk turned the paper so she could read it.
+The city clerk lifted the strip of paper.
+
+"Inheritance docket notice. Preliminary verification."
+
+The words made the room feel colder. Lysette kept her face still.
+
+"For whom?"
+
+The clerk turned the paper so she could read it.
 
 *Wren.*
 
 Not Eden's full name. Not yet. Just the family name in black ink, written with the kind of confidence that assumed doors would open.
 
-Lysette took the folder from under her arm and set it on the counter without giving the clerk the satisfaction of a quick reaction. "Show me the chain," she said, keeping her voice level. The clerk blinked at her. "The what?"
+Lysette took the folder from under her arm and set it on the counter without giving the clerk the satisfaction of a quick reaction.
 
-"The chain," Lysette said. "Who filed it, who accepted it, which office stamped it, and why it came to this school before it went to a civil desk."
+"Show me the chain," she said, keeping her voice level. The clerk blinked at her.
 
-The registrar cleared his throat. "It came through both," he said, and that was worse. Lysette held out her hand. "The notice."
+"The what?"
+
+"The chain," Lysette said.
+
+"Who filed it, who accepted it, which office stamped it, and why it came to this school before it went to a civil desk."
+
+The registrar cleared his throat.
+
+"It came through both," he said, and that was worse. Lysette held out her hand.
+
+"The notice."
 
 The clerk hesitated, then passed it over. The paper was ordinary city stock. The ink was fresh. The mark at the corner was not.
 
@@ -30,29 +48,47 @@ It should not have been active. She kept her thumb over the mark so Mira would n
 
 "Where did this come from?" Lysette asked.
 
-The city clerk tapped the top form. "Central archive intake. It surfaced during post-incident reconciliation, missing persons and estate traces. Standard sweep."
+The city clerk tapped the top form.
+
+"Central archive intake. It surfaced during post-incident reconciliation, missing persons and estate traces. Standard sweep."
 
 Standard sweep. The words were tidy enough to hide a blade. Lysette looked at the queue behind the clerk. Two junior students stood there with transfer slips in their hands, a boy from first year and a girl clutching a book to her chest. They were watching the adults with the stiff fear of children who had learned that official voices could ruin a day.
 
-The boy swallowed. "Ma'am, are we in trouble?"
+The boy swallowed.
+
+"Ma'am, are we in trouble?"
 
 "No," Lysette said.
 
-The registrar started to speak. "They were told to wait because—"
+The registrar started to speak.
 
-"Because the office is busy," Lysette cut in, her voice calm. "Not because they did something wrong."
+"They were told to wait because—"
 
-She looked at the two students and softened the edge of it. "Put your slips on the side table and go to class. If anyone needs you, they will call through your hall prefect."
+"Because the office is busy," Lysette cut in, her voice calm.
 
-The girl hesitated. "But the man said—"
+"Not because they did something wrong."
+
+She looked at the two students and softened the edge of it.
+
+"Put your slips on the side table and go to class. If anyone needs you, they will call through your hall prefect."
+
+The girl hesitated.
+
+"But the man said—"
 
 "I am saying go to class," Lysette said.
 
-The city clerk frowned. "I did not threaten them."
+The city clerk frowned.
+
+"I did not threaten them."
 
 "You did not have to," Lysette said.
 
-The students left quickly, relief making them young again. Mira set the attendance tray down and moved closer to Lysette's side. "Do you want me to get Eden?" Lysette's hand tightened once on the notice.
+The students left quickly, relief making them young again. Mira set the attendance tray down and moved closer to Lysette's side.
+
+"Do you want me to get Eden?"
+
+Lysette's hand tightened once on the notice.
 
 She did. She also saw the room: the registrar, the city clerk, the stamp box, the open door, the hall where anyone could pass. Eden's name was not on the paper. Pulling him into this room would put it there.
 
@@ -70,23 +106,35 @@ Requested by whom? The line was blank.
 
 "Who requested verification?" Lysette asked.
 
-The clerk pointed to the stamp. "The archive office opened it."
+The clerk pointed to the stamp.
+
+"The archive office opened it."
 
 "Archives do not request interviews by themselves."
 
-The registrar made a weak sound. "It may be automatic."
+The registrar made a weak sound.
+
+"It may be automatic."
 
 "Then show me the automatic rule," Lysette said.
 
 The clerk opened a binder, flipped through pages, and stopped at nothing useful. His finger hovered over a paragraph that did not match. Lysette waited. She had learned that silence, held properly, was a kind of pressure. Not the loud kind, but the kind that made people hear themselves.
 
-The clerk shut the binder. "I can send a query back."
+The clerk shut the binder.
 
-"Do," Lysette said. "And copy the committee."
+"I can send a query back."
 
-The registrar looked pained. "That will create a paper trail."
+"Do," Lysette said.
 
-"Yes," Lysette said. "That is the point."
+"And copy the committee."
+
+The registrar looked pained.
+
+"That will create a paper trail."
+
+"Yes," Lysette said.
+
+"That is the point."
 
 She took a blank witness form from the tray and wrote the time and the desk, with the names of everyone in the room. Procedure was a shield when it was used before the knife came down. It was also slow, and slowness had its own cost. Every minute spent here was a minute she was not in class and not with the younger students, and not watching the hall where Eden might decide to move alone.
 
@@ -100,9 +148,13 @@ He cleared his throat and did it badly at first, then better when he realized sh
 
 "Yes."
 
-That meant the mark had not been added by this office. It had come up from below, from old paper that should have stayed buried. Lysette kept her voice even. "Then the source copy comes here. Not a summary or a clerk's note. The source."
+That meant the mark had not been added by this office. It had come up from below, from old paper that should have stayed buried. Lysette kept her voice even.
 
-The registrar shifted his weight. "That may take days."
+"Then the source copy comes here. Not a summary or a clerk's note. The source."
+
+The registrar shifted his weight.
+
+"That may take days."
 
 "Then we have days of paper instead of days of rumors," Lysette said.
 
@@ -116,11 +168,19 @@ A shadow moved at the office door. Piers Lund stood there in his uniform jacket,
 
 The clerk was not an officer. He was also holding a stamp. The stamp came down on reflex, more habit than malice, and caught Piers directly on the forehead. There was a perfect red square above his eyebrows.
 
-Mira made a sound that was almost a cough, hiding a brief smile behind it that did not last. Piers blinked at the red mark on his forehead and asked, "Was I approved?" while the clerk stared at him. "You were in the way."
+Mira made a sound that was almost a cough, hiding a brief smile behind it that did not last. Piers blinked at the red mark on his forehead and asked, "Was I approved?" while the clerk stared at him.
 
-Rowan appeared behind Piers, took one look at his forehead, and bit the inside of his cheek. "Congratulations," he said. "You're official."
+"You were in the way."
 
-"Sit down before you salute a wall!" Clara said as she came in with a folded cloth. Piers sat while Clara dabbed at the red stamp mark. Rowan set two cups of tea on the corner of the desk, one for Clara and one for himself, then pushed Clara's cup closer when she tried to ignore it.
+Rowan appeared behind Piers, took one look at his forehead, and bit the inside of his cheek.
+
+"Congratulations," he said.
+
+"You're official."
+
+"Sit down before you salute a wall!"
+
+Clara said as she came in with a folded cloth. Piers sat while Clara dabbed at the red stamp mark. Rowan set two cups of tea on the corner of the desk, one for Clara and one for himself, then pushed Clara's cup closer when she tried to ignore it.
 
 "Drink," he said.
 
@@ -128,23 +188,37 @@ Rowan appeared behind Piers, took one look at his forehead, and bit the inside o
 
 "You are also forgetting to be a person," Rowan said.
 
-Clara took the cup with a look that said she would deny gratitude later. Rowan glanced at the papers on the counter. "Felix still in the map room?" Mira nodded. "He got another folded note from the port desk. Sea mail, I think. He read it twice and put it away."
+Clara took the cup with a look that said she would deny gratitude later. Rowan glanced at the papers on the counter.
+
+"Felix still in the map room?"
+
+Mira nodded.
+
+"He got another folded note from the port desk. Sea mail, I think. He read it twice and put it away."
 
 Rowan smiled, tired and small.
 
-"That explains the face." Felix had been carrying that kind of face more often lately, the one that looked like bad news and hope had arrived in the same envelope. Lysette did not ask. Some letters were not hers to open.
+"That explains the face."
+
+Felix had been carrying that kind of face more often lately, the one that looked like bad news and hope had arrived in the same envelope. Lysette did not ask. Some letters were not hers to open.
 
 Far to the west, far enough to be another life, Valerius and Ishani had their own wars and weather. No word came from them, so on days like this Lysette counted that silence as mercy. Lysette did not smile. She waited until the room had used up its foolishness and then turned back to the clerk.
 
 "The notice stays here," she said, and "No announcement. No hallway questions. No names spoken outside this room."
 
-The clerk rubbed his temple. "You are not my superior."
+The clerk rubbed his temple.
 
-"No," Lysette said. "But if you turn a post-incident archive sweep into a public hunt, I will make sure the academy board knows which desk rang the bell."
+"You are not my superior."
+
+"No," Lysette said.
+
+"But if you turn a post-incident archive sweep into a public hunt, I will make sure the academy board knows which desk rang the bell."
 
 Her aura stayed inside her skin. That was the discipline of it. A Dominion aura could fill a room if she let it. It could make chairs feel heavier, make voices catch, make weaker wills look down before they knew why. She could have used it now.
 
-She did not. She let the pressure come from procedure instead: paper and names, with consequence behind them. The clerk looked at her for a breath and then nodded once. "No announcement."
+She did not. She let the pressure come from procedure instead: paper and names, with consequence behind them. The clerk looked at her for a breath and then nodded once.
+
+"No announcement."
 
 "Good," Lysette said.
 
@@ -152,11 +226,17 @@ She did not. She let the pressure come from procedure instead: paper and names, 
 
 By midday the notice had been copied, stamped, and locked in the registrar's drawer. The copy for Lysette's folder was thinner and less dangerous, but it still felt heavy. She found Eden in the back corridor after drills, near the notice board where maintenance requests were pinned. He was reading nothing. Just standing where he could see both ends of the hall.
 
-Of course. He saw her and straightened a little. "You missed breakfast."
+Of course. He saw her and straightened a little.
+
+"You missed breakfast."
 
 "You vanished before dinner last night," Lysette said.
 
-Eden accepted that with a small nod. "Fair." She looked at him. The bruise under his collar had darkened. His hand was wrapped in the cloth she had given him. He looked tired in the controlled way that meant he would deny being tired if asked.
+Eden accepted that with a small nod.
+
+"Fair."
+
+She looked at him. The bruise under his collar had darkened. His hand was wrapped in the cloth she had given him. He looked tired in the controlled way that meant he would deny being tired if asked.
 
 Mira was right. Lysette had wanted him there. She hated that the wanting had become complicated.
 
@@ -166,7 +246,11 @@ Eden went still, and not dramatically. Just enough.
 
 "For who?" he asked.
 
-Lysette held his gaze. "Wren." The hall noise went on around them as a younger student ran past with a book hugged to his chest.
+Lysette held his gaze.
+
+"Wren."
+
+The hall noise went on around them as a younger student ran past with a book hugged to his chest.
 
 Eden's face gave her almost nothing.
 
@@ -178,7 +262,11 @@ Eden's face gave her almost nothing.
 
 "Your family name is."
 
-He looked away first, down the corridor toward the light from the yard. "Then it is old paperwork." Lysette wanted to shake him. She also wanted to stand in front of him and make the whole city forget the word Wren.
+He looked away first, down the corridor toward the light from the yard.
+
+"Then it is old paperwork."
+
+Lysette wanted to shake him. She also wanted to stand in front of him and make the whole city forget the word Wren.
 
 She did neither.
 
@@ -188,15 +276,21 @@ She did neither.
 
 "Make yourself small so the problem looks smaller too."
 
-Eden's jaw tightened. "I'm not making myself small."
+Eden's jaw tightened.
+
+"I'm not making myself small."
 
 "You're making yourself absent."
 
-That landed. He breathed in once through his nose. "Did anyone else see it?"
+That landed. He breathed in once through his nose.
+
+"Did anyone else see it?"
 
 "Mira, and the registrar, and a city clerk. Piers, unfortunately."
 
-Eden blinked. "Piers?"
+Eden blinked.
+
+"Piers?"
 
 "He saluted the clerk and got stamped on the forehead."
 
@@ -212,17 +306,23 @@ He did not ask the question. He folded the paper once, carefully, and gave it ba
 
 "Good."
 
-The answer was too quick, and lysette stepped closer, lowering her voice. "I can block the procedure. I can slow it. I can make them explain every stamp. But I need to know when you are going to disappear."
+The answer was too quick, and lysette stepped closer, lowering her voice.
+
+"I can block the procedure. I can slow it. I can make them explain every stamp. But I need to know when you are going to disappear."
 
 Eden looked at the floor between them.
 
 "I don't disappear," he said.
 
-Lysette waited, and he corrected himself, barely. "I move."
+Lysette waited, and he corrected himself, barely.
+
+"I move."
 
 "Then tell me before you move."
 
-The request was simple. It was also the hardest thing she could have asked him. Eden's fingers closed around the wrapped cloth on his hand. "I'll try."
+The request was simple. It was also the hardest thing she could have asked him. Eden's fingers closed around the wrapped cloth on his hand.
+
+"I'll try."
 
 The same words as last night left too much room around them. They were still not enough. Lysette nodded anyway because there was no better answer to take in a school corridor with people passing by.
 
@@ -238,7 +338,9 @@ Then Rowan's voice came from down the hall.
 
 "Lysette! The clerk is asking if your forehead-stamp counts as committee authorization!"
 
-Piers shouted after him, "It was a legal accident!" Lysette closed her eyes for one breath and almost smiled despite herself. When she opened them, Eden was already stepping back into motion.
+Piers shouted after him, "It was a legal accident!"
+
+Lysette closed her eyes for one breath and almost smiled despite herself. When she opened them, Eden was already stepping back into motion.
 
 "Go," he said.
 
@@ -248,4 +350,4 @@ She hated more how much she wanted him to come back.
 
 * * *
 
-In the office, the filing bell rang again. Lysette took the docket copy from her folder and looked once at the old wax mark. A dead line should not ring. And yet it had, and Lysette was already braced for the next ring.
+In the office, a clerk passed with a bucket of sand for the stove, and the filing bell rang again. Lysette took the docket copy from her folder and looked once at the old wax mark. A dead line should not ring. And yet it had, and Lysette was already braced for the next ring.

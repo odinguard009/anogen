@@ -14,7 +14,9 @@ Corvine stepped deliberately into the nearest puddle and water splashed Eden's b
 
 "You're doing that on purpose," Eden said.
 
-Corvine stepped into the next puddle. Eden wiped rain from his face, and "Fine. Be noble about it." He mounted.
+Corvine stepped into the next puddle. Eden wiped rain from his face, and "Fine. Be noble about it."
+
+He mounted.
 
 Corvine moved out into the lane with silent hooves and visible resentment, choosing every puddle as if the route had been designed for spite. The comedy would have been better if Eden's ankle had not already felt tight from yesterday's hall trap. He kept his weight light and his knees close. Tonight was not a charge.
 
@@ -28,7 +30,9 @@ No speech. That was their version of trust now. Before he left the yard, he pass
 
 "No. The floor did not slip first."
 
-Clara wrapped the cloth around his scraped palm anyway. Her movements were quick and annoyed in the way that meant she had been worried. Rowan let her. Felix came through with a map tube under his arm and rain on his shoulders. "If anyone asks, I was never here," he said.
+Clara wrapped the cloth around his scraped palm anyway. Her movements were quick and annoyed in the way that meant she had been worried. Rowan let her. Felix came through with a map tube under his arm and rain on his shoulders.
+
+"If anyone asks, I was never here," he said.
 
 "That makes it worse," Clara said.
 
@@ -104,7 +108,9 @@ The boy ran. Of course he ran. Eden swore and looked at the roof gap. It was too
 
 Corvine came in from the side. Rain flew from his hooves as he hit the roof. Eden grabbed the saddle and swung up. The motion pulled his ankle.
 
-He stayed on. "Go," he breathed, and Corvine jumped. The tram cable sang above them as they crossed the gap. For one bad second Eden saw the street below through rain, a merchant rig below, a lamp, a blur of water. Then hooves hit stone.
+He stayed on.
+
+"Go," he breathed, and Corvine jumped. The tram cable sang above them as they crossed the gap. For one bad second Eden saw the street below through rain, a merchant rig below, a lamp, a blur of water. Then hooves hit stone.
 
 The younger spotter slipped at the far roof edge. He went down hard, chalk board skidding. Eden dismounted before Corvine fully stopped. He slid, caught the roof lip with his boot, and felt his ankle twist.
 

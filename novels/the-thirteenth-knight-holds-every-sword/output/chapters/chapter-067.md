@@ -22,39 +22,65 @@ Lysette's pen paused.
 
 "A courtesy review of what?" she asked.
 
-Pell's smile held, and "Household concerns." That meant nothing. That meant pressure.
+Pell's smile held. "Household concerns."
 
-Eden kept his face flat. "I'm in class schedule."
+That meant nothing, and it meant pressure. Eden kept his face flat.
+
+"I'm in class schedule."
 
 "The Duke's household keeps its own schedule," Pell said.
 
 Old Hammond came out of the inn door with a bucket and the expression of a man who had survived three wars and chosen inconvenience as his retirement. He set the bucket down between Pell and the yard. Water sloshed. Pell stepped back from the splash.
 
-Hammond squinted at him. "Eh?"
+Hammond squinted at him.
 
-Pell lifted his voice, sharper now. "I said the Duke's household keeps its own schedule."
+"Eh?"
 
-Hammond cupped one ear. "The soup is cold?"
+Pell lifted his voice, sharper now.
+
+"I said the Duke's household keeps its own schedule."
+
+Hammond cupped one ear.
+
+"The soup is cold?"
 
 "No. Schedule."
 
-Hammond nodded gravely. "Terrible. I'll tell the cook," he said.
+Hammond nodded gravely.
+
+"Terrible. I'll tell the cook," he said.
 
 Pell's smile twitched.
 
 "I said schedule," he repeated, louder.
 
-Hammond blinked at him with deep, sincere confusion. "You want to buy a kettle?" Lysette looked down at her notes. Her shoulders shook once.
+Hammond blinked at him with deep, sincere confusion.
+
+"You want to buy a kettle?"
+
+Lysette looked down at her notes. Her shoulders shook once.
 
 Pell inhaled through his nose. Eden took pity on the bucket.
 
 "He's asking me to go to the Argentine yard," Eden said to Hammond.
 
-Hammond looked at Eden, then at Pell. "Why didn't he say so?" He picked up the bucket and walked away. Pell's face recovered its polish.
+Hammond looked at Eden, then at Pell.
+
+"Why didn't he say so?"
+
+He picked up the bucket and walked away. Pell's face recovered its polish.
 
 "The Duke is waiting," he said.
 
-Eden stood and Lysette stood too, and pell's eyes flicked to her. "The courtesy is for the boy." Lysette's voice was mild. "Then you won't mind a witness from the academy committee." Pell did mind. He smiled anyway.
+Eden stood and Lysette stood too, and pell's eyes flicked to her.
+
+"The courtesy is for the boy."
+
+Lysette's voice was mild.
+
+"Then you won't mind a witness from the academy committee."
+
+Pell did mind. He smiled anyway.
 
 "Of course."
 
@@ -70,9 +96,13 @@ He was older than Eden, broad through the chest, with a scar under one eye and t
 
 His bow was correct. His eyes were not.
 
-"the household captain," Pell said. "A courtesy measure. The household wishes to understand the boy's discipline."
+"the household captain," Pell said.
 
-Lysette's voice stayed even. "By making him stand in a yard with a lance?"
+"A courtesy measure. The household wishes to understand the boy's discipline."
+
+Lysette's voice stayed even.
+
+"By making him stand in a yard with a lance?"
 
 "By observing," Pell said.
 
@@ -80,13 +110,19 @@ The captain offered Eden the practice lance. Wood shaft, blunted head, honest we
 
 Pell opened the ledger.
 
-"Boundary lines are stone," the captain said. "Touch outside the square and the point is mine. Blood stops the bout. Yield is honored."
+"Boundary lines are stone," the captain said.
+
+"Touch outside the square and the point is mine. Blood stops the bout. Yield is honored."
 
 Eden nodded.
 
 "No live steel?" Lysette asked.
 
-The captain looked almost offended at that. "This is a courtesy." The courtesy hid teeth. Eden felt it in the way the captain stood, in the way Pell watched, in the way the yard had been arranged so every guard could see.
+The captain looked almost offended at that.
+
+"This is a courtesy."
+
+The courtesy hid teeth. Eden felt it in the way the captain stood, in the way Pell watched, in the way the yard had been arranged so every guard could see.
 
 This was not training, and it was a question. How much are you? Who taught you?
 
@@ -150,7 +186,11 @@ Pell's pen stopped. The captain's mouth tightened.
 
 It was not a request.
 
-Pell smiled. "If the boy is willing." Eden's knuckles ached around the shaft as he looked back.
+Pell smiled.
+
+"If the boy is willing."
+
+Eden's knuckles ached around the shaft as he looked back.
 
 Lysette's eyes met his. She gave the smallest shake of her head. He could stop. He should stop.
 
@@ -192,11 +232,15 @@ The word made Eden want to laugh. The captain stood and offered a short bow. Thi
 
 The captain's eyes flicked to Pell, then back.
 
-"A courtesy," the captain said quietly. "The docket brings many kinds of hunger. Some wear clean gloves."
+"A courtesy," the captain said quietly.
+
+"The docket brings many kinds of hunger. Some wear clean gloves."
 
 It was the first honest thing anyone in the yard had said. Then the courtesy mask came back. The captain stepped away. Pell smiled as if nothing had happened.
 
-"The Duke values discipline," Pell said. "He will be pleased you did not embarrass his household."
+"The Duke values discipline," Pell said.
+
+"He will be pleased you did not embarrass his household."
 
 Eden wiped blood from the corner of his mouth with his thumb. The anger came up hot, and he could have said plenty. He could have made it ugly.
 
@@ -212,7 +256,9 @@ It was still the right choice. Lysette stepped to Eden's side.
 
 It was not a question. Pell looked at her, then at Eden's bruised knuckles.
 
-"Of course," he said. "A courtesy only."
+"Of course," he said.
+
+"A courtesy only."
 
 He left with his ledger. The yard felt larger when he was gone.
 
@@ -228,7 +274,11 @@ It had also cost. At the inn, Rowan was at the table with a bowl of stew and a m
 
 "Courtesy," Eden said.
 
-Rowan looked at Lysette. Lysette set the folded receipt Pell had given her on the table. "A courtesy with lances." Rowan's jaw tightened. He looked at Eden's knuckles, then at the mark on his cheek.
+Rowan looked at Lysette. Lysette set the folded receipt Pell had given her on the table.
+
+"A courtesy with lances."
+
+Rowan's jaw tightened. He looked at Eden's knuckles, then at the mark on his cheek.
 
 "Did you hit back?"
 
@@ -240,17 +290,25 @@ Rowan held his eyes for a moment. Then he nodded once.
 
 It was not praise for violence. It was respect for the stop. Clara came in from the back room with a small kit. She took Eden's hand without asking and turned it under the light.
 
-"Bruised," she said. "You keep picking fights with people carrying titles."
+"Bruised," she said.
+
+"You keep picking fights with people carrying titles."
 
 "The title picked me."
 
 Clara snorted and wrapped the knuckle. Felix appeared in the doorway with a satchel and rain still on his coat.
 
-"House Argentine clerk was asking at the north desk," he said. "I made myself boring until he left."
+"House Argentine clerk was asking at the north desk," he said.
+
+"I made myself boring until he left."
 
 "Thank you," Lysette said.
 
-Felix shrugged. "I am excellent at boring." He dropped a folded sea-mail note onto the table and pushed it under his map before anyone could read the name on the corner. Seraphine's hand, probably. The distance in it was its own kind of patience.
+Felix shrugged.
+
+"I am excellent at boring."
+
+He dropped a folded sea-mail note onto the table and pushed it under his map before anyone could read the name on the corner. Seraphine's hand, probably. The distance in it was its own kind of patience.
 
 Eden looked at the map instead, and no word from Valerius. No word from Ishani. Far roads stayed far.
 

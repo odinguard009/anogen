@@ -2,13 +2,17 @@
 
 That morning, Rowan carried Sera to the yard for air. The name list from the night before still waited on the table, costly and long, and Eden had slept in the chair under Clara's blanket. The healer said sun would help. Sera said the healer was bossy.
 
-Clara, from the window, said, "I heard that." Sera grinned. Mira walked beside them, book in hand.
+Clara, from the window, said, "I heard that."
+
+Sera grinned. Mira walked beside them, book in hand.
 
 The blue thread was still around Sera's wrist. The yard was bright. Normal.
 
 Students crossing and bells ringing. Sera flinched at every bell, and Rowan felt it.
 
-He didn't say anything, just held her steadier. "Sorry," Sera said.
+He didn't say anything, just held her steadier.
+
+"Sorry," Sera said.
 
 "Don't. I'm heavy."
 
@@ -18,7 +22,9 @@ He didn't say anything, just held her steadier. "Sorry," Sera said.
 
 "Yes," he said, and Sera laughed.
 
-Mira sat on the bench. "Read," Mira said, and Sera blinked.
+Mira sat on the bench.
+
+"Read," Mira said, and Sera blinked.
 
 "The book?"
 
@@ -32,19 +38,25 @@ He hated the names, but most of all he hated the feeling that he had been too sl
 
 He clenched his hands as Clara came out and saw them.
 
-She sat beside him. "Stop," she said.
+She sat beside him.
+
+"Stop," she said.
 
 "Stop what?"
 
 "Breaking yourself."
 
-Rowan looked at her. "I'm fine."
+Rowan looked at her.
+
+"I'm fine."
 
 "You're bleeding."
 
 He looked down at his knuckles. They were split from the wall again, and Clara took his hand.
 
-She cleaned it. "Idiot," she said.
+She cleaned it.
+
+"Idiot," she said.
 
 "Yes."
 
@@ -52,19 +64,29 @@ She cleaned it. "Idiot," she said.
 
 "Not enough," he said, and Clara pressed the cloth harder.
 
-He winced. "That was for the not enough," she said.
+He winced.
+
+"That was for the not enough," she said.
 
 Rowan looked at her. She was close, angry, and worried, and beautiful.
 
 He blinked because it was a bad time.
 
-He looked away. "Sorry."
+He looked away.
+
+"Sorry."
 
 "For what?"
 
 "Being a wall."
 
-Clara's voice softened. "You're a good wall." Rowan's ears went red when Piers shouted from across the yard, "THEY'RE HOLDING HANDS." Clara dropped Rowan's hand and Rowan nearly fell over.
+Clara's voice softened.
+
+"You're a good wall."
+
+Rowan's ears went red when Piers shouted from across the yard, "THEY'RE HOLDING HANDS."
+
+Clara dropped Rowan's hand and Rowan nearly fell over.
 
 Mira threw a book at Piers, and Sera laughed, really laughed. Rowan looked at Clara as she covered her face.
 
@@ -74,21 +96,31 @@ Mira threw a book at Piers, and Sera laughed, really laughed. Rowan looked at Cl
 
 The laugh died when the bell rang, and Sera froze as Mira grabbed her.
 
-"Hey, here, me, book, stupid hero."
+"Hey, here, me, book, stupid hero." Sera breathed.
 
-Sera breathed. "Stupid hero."
+"Stupid hero."
 
 "Yes," Mira said, and the moment passed as Rowan stood.
 
-He looked at the drain and knew there was no more waiting. "Lysette wants to go back," he said.
+He looked at the drain and knew there was no more waiting.
 
-Clara stood. "I know."
+"Lysette wants to go back," he said.
+
+Clara stood.
+
+"I know."
 
 "You're going?"
 
-"Yes." He nodded. "Then I'm in front."
+"Yes."
 
-Clara looked at him. "Together."
+He nodded.
+
+"Then I'm in front."
+
+Clara looked at him.
+
+"Together."
 
 "Together."
 
@@ -96,7 +128,9 @@ The word was getting easier, and scarier. Sera looked at them.
 
 "Bring them back," she said.
 
-Rowan nodded. "All of them."
+Rowan nodded.
+
+"All of them."
 
 He meant it, and he would break every wall in that hall one by one until the names stopped. The alarm came at noon, and it was not a bell.
 
@@ -104,7 +138,9 @@ A scream came from the east yard, and Rowan was on his feet before the sound fin
 
 Clara grabbed her case as Eden ran and the squad followed. Students were running and a teacher shouted while, in the yard, two borrowed faces had a first-year by the arms.
 
-The boy kicked and screamed as Rowan roared, "HEY!" The borrowed faces looked up and one smiled.
+The boy kicked and screamed as Rowan roared, "HEY!"
+
+The borrowed faces looked up and one smiled.
 
 Rowan hit it full body, shield first. The thing flew, the boy fell, and Clara caught him.
 
@@ -134,23 +170,35 @@ Clara stabbed the glass into the thing's neck, black blood spilling as the thing
 
 Silence broke under crying from students.
 
-Teachers and guards were running late as Rowan lay on his back, breathing. Clara dropped beside him. "Idiot."
+Teachers and guards were running late as Rowan lay on his back, breathing. Clara dropped beside him.
+
+"Idiot."
 
 "You threw the case."
 
 "It worked," he laughed, blood on his lip.
 
-Clara checked him and found cuts and bruises, but he was alive. "You held," she said.
+Clara checked him and found cuts and bruises, but he was alive.
 
-Rowan looked at her. "So did you."
+"You held," she said.
 
-Mira ran up. "Anyone dead?"
+Rowan looked at her.
+
+"So did you."
+
+Mira ran up.
+
+"Anyone dead?"
 
 "No," Clara said.
 
 "Good."
 
-Mira looked at the broken vials. "Two lost." Clara's chest hurt at the loss of two, but the boy was alive. Lysette barked orders.
+Mira looked at the broken vials.
+
+"Two lost."
+
+Clara's chest hurt at the loss of two, but the boy was alive. Lysette barked orders.
 
 Guards, perimeter, names, and the school went into lockdown. Eden stood over the drain.
 
@@ -184,13 +232,19 @@ Piers and Tomas gave statements, bad ones and confused ones, but honest. The cap
 
 "Yes."
 
-He looked at the drain, at the black blood on the stone, and at the claw marks. He swallowed. "Tomorrow."
+He looked at the drain, at the black blood on the stone, and at the claw marks. He swallowed.
+
+"Tomorrow."
 
 "Tonight," Lysette said.
 
-He looked at her. "That's not—" "My students are bleeding. My survivor says there are more. There is a door under your school. Tonight."
+He looked at her.
 
-The captain stared while Eden stood behind Lysette, quiet and present. The captain broke. "Midnight, small team, just my men."
+"That's not—" "My students are bleeding. My survivor says there are more. There is a door under your school. Tonight."
+
+The captain stared while Eden stood behind Lysette, quiet and present. The captain broke.
+
+"Midnight, small team, just my men."
 
 "With us," Lysette said.
 
@@ -198,23 +252,35 @@ The captain stared while Eden stood behind Lysette, quiet and present. The capta
 
 "Neither is a mouth in the ground."
 
-The captain closed his eyes. "Fine," he said, and left.
+The captain closed his eyes.
 
-Lysette exhaled as Mira grabbed her arm. "Midnight."
+"Fine," he said, and left.
+
+Lysette exhaled as Mira grabbed her arm.
 
 "Midnight."
 
-Rowan stood with bruised knuckles and a tired grin. "Finally."
+"Midnight."
 
-Clara wrapped his hand. "Don't smile, you're injured."
+Rowan stood with bruised knuckles and a tired grin.
+
+"Finally."
+
+Clara wrapped his hand.
+
+"Don't smile, you're injured."
 
 "I'm ready," he said.
 
 "Same thing to you."
 
-He laughed as Sera limped over. "Take the book," she said to Mira.
+He laughed as Sera limped over.
 
-Mira took it. "For luck," Sera said, and Mira hugged her hard.
+"Take the book," she said to Mira.
+
+Mira took it.
+
+"For luck," Sera said, and Mira hugged her hard.
 
 "Stay here."
 
@@ -222,9 +288,13 @@ Mira took it. "For luck," Sera said, and Mira hugged her hard.
 
 "Stay."
 
-Sera nodded as Piers gave Rowan a sandwich. "For strength."
+Sera nodded as Piers gave Rowan a sandwich.
 
-Rowan ate it and cried. "Why is it spicy?"
+"For strength."
+
+Rowan ate it and cried.
+
+"Why is it spicy?"
 
 Piers looked innocent while Tomas said, "I told you not to use that sauce."
 
@@ -232,13 +302,17 @@ Felix loaded a fresh coil, Eden checked the rope, and Lysette checked the map. C
 
 The chapel yard was dark when the captain's men arrived, three of them, tired and armed but better than none.
 
-Lysette looked at Eden. "With me."
+Lysette looked at Eden.
+
+"With me."
 
 "With you."
 
 Mira touched the blue thread and heard Sera's voice. *Bring them back.*
 
-Mira nodded. "Let's go."
+Mira nodded.
+
+"Let's go."
 
 The drain opened and the dark waited. Eden went first, but this time the whole squad went with him.
 
@@ -276,35 +350,51 @@ Mira's heart jumped. Hanna Wess, alive, on the wall, here.
 
 "My ankle."
 
-Rowan moved in. "Coming."
+Rowan moved in.
+
+"Coming."
 
 He broke the stone with care and wedges as Eden helped. The stone gave and Hanna crawled out, older, grey and alive.
 
-She saw them. "Students?"
+She saw them.
+
+"Students?"
 
 Mira said, "Long story," as a whisper hit the hall.
 
 *Hanna.*
 
-Hanna screamed and Clara grabbed her. "We have you."
+Hanna screamed and Clara grabbed her.
+
+"We have you."
 
 The hall woke and faces came. The captain's man panicked and fired, too loud.
 
-The hall roared. "Out!" Lysette shouted as Rowan carried Hanna.
+The hall roared.
+
+"Out!" Lysette shouted as Rowan carried Hanna.
 
 Eden covered as a face lunged and he cut it. Another came and Felix shot, then a third grabbed Piers.
 
-Piers screamed as Tomas hit it with the rope coil. "Let go!"
+Piers screamed as Tomas hit it with the rope coil.
 
-The thing let go and Piers ran. "THANK YOU."
+"Let go!"
 
-Tomas ran after him while the captain shot wild and Lysette grabbed him. "Save it!"
+The thing let go and Piers ran.
+
+"THANK YOU."
+
+Tomas ran after him while the captain shot wild and Lysette grabbed him.
+
+"Save it!"
 
 They ran through the crawl to the drain. One guard fell and Rowan turned.
 
 "No!"
 
-Eden grabbed Rowan. "I've got him."
+Eden grabbed Rowan.
+
+"I've got him."
 
 Eden went back to the guard on the floor with a face over him. Eden kicked and pulled as the guard screamed.
 
@@ -318,21 +408,35 @@ Rain fell as the captain stared and counted his men, all there. He looked at Ede
 
 The captain said nothing, but he nodded.
 
-Hanna held Clara's hand. "The rabbit," Hanna said.
+Hanna held Clara's hand.
 
-Clara blinked. "What?" "My ceiling crack," Hanna said, "and I kept thinking about it, and that's how I stayed."
+"The rabbit," Hanna said.
 
-Clara smiled through tears. "Good."
+Clara blinked.
+
+"What?" "My ceiling crack," Hanna said, "and I kept thinking about it, and that's how I stayed."
+
+Clara smiled through tears.
+
+"Good."
 
 Mira sat in the mud with three names in her head: Sera, Bran and Hanna.
 
 She laughed, cried and laughed again.
 
-Rowan lay down. "I'm never getting up."
+Rowan lay down.
 
-Piers lay beside him. "Me neither." Tomas sat shaking, but he was there, and Eden stood bleeding.
+"I'm never getting up."
 
-Lysette looked at him. "Clinic."
+Piers lay beside him.
+
+"Me neither."
+
+Tomas sat shaking, but he was there, and Eden stood bleeding.
+
+Lysette looked at him.
+
+"Clinic."
 
 "Yes."
 
@@ -348,11 +452,19 @@ After Hanna was out, the captain's team sealed the grate.
 
 Temporary, with a metal plate and bolts.
 
-Mira watched. "That won't hold."
+Mira watched.
 
-The captain heard her. "It will hold tonight." Mira looked at him and said, "You saw the hall."
+"That won't hold."
 
-He had, and he looked away. "It will hold tonight."
+The captain heard her.
+
+"It will hold tonight."
+
+Mira looked at him and said, "You saw the hall."
+
+He had, and he looked away.
+
+"It will hold tonight."
 
 Mira let it go. She went to Hanna. Hanna was in the clinic with Clara.
 
@@ -360,23 +472,45 @@ The old woman held a cup. Hands shaking. Clara sat close.
 
 "You're safe," Clara said.
 
-Hanna nodded. "The rabbit crack."
+Hanna nodded.
+
+"The rabbit crack."
 
 "Yes."
 
 "I kept seeing it. I told myself if I could see it again, I was alive."
 
-Clara's eyes burned. "You will."
+Clara's eyes burned.
 
-Hanna looked at her. "You're a kind girl." Clara laughed, small and said, "Sometimes."
+"You will."
 
-Mira sat down and said, "Tell us what you remember." Hanna closed her eyes.
+Hanna looked at her.
 
-"Names. Scratching. Singing. A boy saying Lila. A girl crying. Then a man in a coat who came and wrote on paper." Mira froze. "A man?"
+"You're a kind girl."
 
-"Not like the faces. A man. Shoes. Coat. He smelled like ink." Lysette leaned in. "Did you see his face?"
+Clara laughed, small and said, "Sometimes."
 
-"No. But he had a ring. Silver. With a mark." Eden's head came up. "What mark?"
+Mira sat down and said, "Tell us what you remember."
+
+Hanna closed her eyes.
+
+"Names; scratching; singing. A boy saying Lila. A girl crying. Then a man in a coat who came and wrote on paper."
+
+Mira froze.
+
+"A man?"
+
+"Not like the faces; a man; shoes. Coat. He smelled like ink."
+
+Lysette leaned in.
+
+"Did you see his face?"
+
+"No; but he had a ring; silver. With a mark."
+
+Eden's head came up.
+
+"What mark?"
 
 Hanna drew in the air, a circle with a line through it.
 
@@ -386,37 +520,59 @@ The mark, the gate, the file.
 
 A human hand with a ring, and Mira wrote it down.
 
-*Man, coat, ink smell, silver ring, circle and line.* Lysette stood. "That's a lead."
+*Man, coat, ink smell, silver ring, circle and line.* Lysette stood.
 
-Felix said, "That's a noble." Lysette nodded, and the room went cold.
+"That's a lead." Felix said, "That's a noble."
+
+Lysette nodded, and the room went cold.
 
 Nobles, politics, danger.
 
 Mira didn't care. A man with a ring had written names. She wanted his hands.
 
-Sera limped in and heard. "Coat," she said. "I remember a coat, and he said 'enough names soon'."
+Sera limped in and heard.
+
+"Coat," she said.
+
+"I remember a coat, and he said 'enough names soon'."
 
 Clara went pale at that word, enough and Mira thought of the list.
 
 One hundred and twelve names, so how many was enough? Eden said, "Too many already."
 
-Lysette looked at the board and said, "Then we stop him." Rowan stood up at once.
+Lysette looked at the board and said, "Then we stop him."
 
-"Tell us who." Lysette looked at the tag. V. Corvine.
+Rowan stood up at once.
 
-She looked at Eden, and he met her eyes. "I know Vespera," he said. "I don't think it's her."
+"Tell us who."
 
-"Then who?" Eden hesitated. "She has family."
+Lysette looked at the tag; v; corvine.
+
+She looked at Eden, and he met her eyes.
+
+"I know Vespera," he said.
+
+"I don't think it's her."
+
+"Then who?"
+
+Eden hesitated.
+
+"She has family."
 
 Silence. Felix said, "The relay tag was V. Corvine." "V can be many names."
 
-"Or a lie." Lysette sat. The board was bigger now.
+"Or a lie."
+
+Lysette sat. The board was bigger now.
 
 Not only a mouth; a man with a ring too.
 
 A system, a house and Mira wrote it down.
 
-*Corvine lead: do not accuse, verify.* Lysette nodded. "Verify."
+*Corvine lead: do not accuse, verify.* Lysette nodded.
+
+"Verify."
 
 But the line was there, a name, a house.
 
@@ -432,7 +588,7 @@ The fight was getting bigger. She drew a new circle around the ring mark.
 
 Human, enemy. She capped the marker.
 
-"We need sleep," Clara said. Nobody slept. They planned.
+"We need sleep," Clara said; nobody slept; they planned.
 
 Until dawn. Hanna stayed in the clinic that night. Mira sat with her.
 
@@ -446,7 +602,7 @@ Sera held the thread. Bran sat by the door. His eyes kept going to the hall.
 
 Mira understood because belief was hard underground. She took out the book.
 
-"Read," she told Sera. Sera read. Badly.
+"Read," she told Sera; sera read; badly.
 
 Dramatically. Bran laughed and Hanna smiled.
 
@@ -458,21 +614,33 @@ Human, and good. Eden passed the door.
 
 He saw them but didn't come in, so Mira got up.
 
-"Hey." He stopped. "You can sit."
+"Hey."
 
-"I'm on watch." "Sit for one minute." He hesitated.
+He stopped.
+
+"You can sit."
+
+"I'm on watch." "Sit for one minute."
+
+He hesitated.
 
 Then he sat as Sera read louder, bad romance.
 
 Terrible lines, but Eden's mouth twitched and Mira saw it.
 
-Victory for one minute, and then he stood. "That's enough," he said, but she answered, "One more." "No."
+Victory for one minute, and then he stood.
+
+"That's enough," he said, but she answered, "One more." "No."
 
 He left and Mira sat there, still counting it as a win. Lysette came later, and she looked at the three survivors as her face softened.
 
-"Good work," she said. Mira shook her head. "Not done."
+"Good work," she said. Mira shook her head.
 
-"No. But good." Mira nodded. She took it.
+"Not done."
+
+"No. But good."
+
+Mira nodded. She took it.
 
 Outside, the rain stopped, the grate was bolted, and the hall was quiet.
 
@@ -486,27 +654,43 @@ On the chapel stone, fresh, not old.
 
 Someone had come in the night. She called Eden. He came.
 
-He looked and his jaw tightened. "Same ring mark."
+He looked and his jaw tightened.
 
-Mira touched the stone, cold under her hand. "But the gate is sealed."
+"Same ring mark."
 
-"For now." Mira looked at him. "You think he's coming back."
+Mira touched the stone, cold under her hand.
 
-"I think men like him don't stop." Mira wrote it. Felix photographed.
+"But the gate is sealed."
 
-Lysette filed. The captain said, "We'll increase patrols." They had heard that.
+"For now."
 
-But the patrols came, two guards, real.
+Mira looked at him.
+
+"You think he's coming back."
+
+"I think men like him don't stop."
+
+Mira wrote it down, Felix photographed it, and Lysette filed it.
+
+The captain said, "We'll increase patrols." They had heard that. But the patrols came, two guards, real.
 
 Mira gave them the code rule. They looked confused. She made them learn.
 
 "What's the question?" "Favorite food." "What's the wrong answer?"
 
-"Anything the dark says." The guards blinked. Mira nodded.
+"Anything the dark says."
 
-"Good." Rowan laughed. "She's training soldiers."
+The guards blinked. Mira nodded.
 
-"Someone has to." Clara brought tea. Hanna sat in the sun.
+"Good."
+
+Rowan laughed.
+
+"She's training soldiers."
+
+"Someone has to."
+
+Clara brought tea. Hanna sat in the sun.
 
 Bran read a book, Sera practiced walking, and Lila sang softly.
 
@@ -518,7 +702,9 @@ She drew it, the yard rather than the hall.
 
 The cup, the song, the sun.
 
-Eden looked over her shoulder. "That's good," he said, and Mira jumped at his voice.
+Eden looked over her shoulder.
+
+"That's good," he said, and Mira jumped at his voice.
 
 "Stop doing that." "Sorry." "No you're not."
 
@@ -529,3 +715,4 @@ The gate was sealed and the work was not done; still for this minute, it was eno
 Sun. Song.
 
 Tea. Mira took it.
+

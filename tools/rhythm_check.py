@@ -43,14 +43,30 @@ def check_chapter(n, text, c):
     wc = word_count(text)
     if not ps:
         return out
-    short = sum(1 for p in ps if len(p.split()) <= int(r.get("short_para_words", 6)))
-    ratio = short / len(ps)
+    dialog_ps = [p for p in ps if p[:1] in '"\u201c\u201d\'\u2018\u2019']
+    narr_ps = [p for p in ps if p[:1] not in '"\u201c\u201d\'\u2018\u2019']
+    short_base = narr_ps if narr_ps else ps
+    short = sum(1 for p in short_base if len(p.split()) <= int(r.get("short_para_words", 6)))
+    ratio = short / len(short_base)
     if ratio > float(r.get("short_para_ratio_max", 0.55)):
-        out.append((f"short paragraphs: {short}/{len(ps)} = {ratio:.0%} have <= {r.get('short_para_words', 6)} words (max {float(r.get('short_para_ratio_max', 0.55)):.0%}); join beats into paragraphs of 2-4 sentences", 0))
+        out.append((f"short paragraphs: {short}/{len(short_base)} = {ratio:.0%} have <= {r.get('short_para_words', 6)} words (max {float(r.get('short_para_ratio_max', 0.55)):.0%}); join beats into paragraphs of 2-4 sentences", 0))
     # staccato, second layer (owner order 2026-12-15): narration must be built from connected paragraphs, not one-line drips
-    narr = [(i, p) for i, p in pn if p[:1] not in "\"“”'‘’-—#" and not p.startswith("* * *")]
+    is_dialog = lambda p: p[:1] in "\"“”'‘’" or p.startswith("* * *") or p.startswith("#")
+    narr = [(i, p) for i, p in pn if not is_dialog(p)]
     if len(narr) >= 8:
-        one = [(i, p) for i, p in narr if len([x for x in SENT.split(p) if x.strip()]) <= 1]
+        # exempt one-sentence narration paragraphs adjacent to dialog (dialog-own-line rule)
+        one = []
+        for idx, (i, p) in enumerate(narr):
+            if len([x for x in SENT.split(p) if x.strip()]) > 1:
+                continue
+            # check adjacency to dialog in original pn
+            pos = next((k for k,(pi,_) in enumerate(pn) if pi==i), None)
+            adj_dialog = False
+            if pos is not None:
+                if pos > 0 and is_dialog(pn[pos-1][1]): adj_dialog = True
+                if pos < len(pn)-1 and is_dialog(pn[pos+1][1]): adj_dialog = True
+            if not adj_dialog:
+                one.append((i,p))
         sr = len(one) / len(narr)
         lim = float(r.get("single_sentence_narration_max", 0.25))
         if sr > lim:
@@ -67,10 +83,15 @@ def check_chapter(n, text, c):
                 break
     pw = int(r.get("tiny_narration_words", 8))
     prun = 0
+    prev_i = None
     for i, p in narr:
+        # reset run if there was a non-narration (dialog) paragraph between
+        if prev_i is not None and i != prev_i + 1:
+            prun = 0
         prun = prun + 1 if len(p.split()) <= pw else 0
         if prun == int(r.get("tiny_narration_run", 3)):
             hits.append((f"staccato: {prun} narration paragraphs in a row of {pw} words or fewer (ending at paragraph {i}); join the beats", i))
+        prev_i = i
     out.extend(hits[:4])
     if len(hits) > 4:
         out.append((f"staccato: {len(hits) - 4} more places like these; the whole chapter drips, rewrite its paragraphs", hits[4][1]))

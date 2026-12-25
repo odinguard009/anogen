@@ -12,13 +12,17 @@ The training hall returned. The old-young teacher stood beside a chalk circle th
 
 Eden looked down at the circle. It was a map drawn in rough lines: a tunnel, three side mouths, a mark where a floor would collapse.
 
-"Command is not swinging harder," she said. "It is knowing who does not come back if you are wrong."
+"Command is not swinging harder," she said.
+
+"It is knowing who does not come back if you are wrong."
 
 The words landed heavier than a strike. Eden swallowed.
 
 "Sometimes there is no clean choice," he said.
 
-"No," she agreed. "There is only the one you can carry."
+"No," she agreed.
+
+"There is only the one you can carry."
 
 She pointed at the map.
 
@@ -28,7 +32,9 @@ Eden looked at the three side mouths.
 
 "Which one is the trap?"
 
-"All of them can be," she said. "That's why command exists, and not to make you brave. To make everyone else less dead."
+"All of them can be," she said.
+
+"That's why command exists, and not to make you brave. To make everyone else less dead."
 
 He looked up. Her face was still old-young, still tired in a way no age could explain.
 
@@ -68,7 +74,9 @@ The chalk map from Vesk's pocket matched so far. Vesk pointed at a side mark on 
 
 "Runner sign?" one scout whispered.
 
-"Old," Vesk said. "Maybe."
+"Old," Vesk said.
+
+"Maybe."
 
 The maybe did not comfort anyone. They moved deeper. The tunnel narrowed until their shoulders brushed damp brick. The water rose over boot soles and then to the ankle. Something brushed Eden's calf and was gone before he could look down.
 
@@ -104,7 +112,9 @@ A third dragged a broken chain that scraped sparks from the brick. There were si
 
 If Eden swung big, he would hit stone, lamp, or one of his own. If he called too much power, the vent could catch and turn the whole run into a lung full of fire. He had to think smaller. Eden lifted his hand.
 
-"Left wall," he said. "Do not chase past the vent."
+"Left wall," he said.
+
+"Do not chase past the vent."
 
 The first remnant lunged. Eden met it with [Exa]'s short thrust, no flourish, just a hard line through the shoulder that drove it back into the water. The spark flashed and died. He did not follow.
 
@@ -116,7 +126,9 @@ The scout slipped. A remnant jumped for the opening. Eden caught the scout by th
 
 The scout hit the wall and stayed there. Vesk drove his spear into another remnant's knee and pinned it to the brick.
 
-"Ugly!" Vesk shouted.
+"Ugly!"
+
+Vesk shouted.
 
 "Good ugly," Eden said.
 
@@ -132,7 +144,9 @@ The old signal. Move by sound, not words. Vesk answered with two heel taps on st
 
 That small discipline held the line for a breath. Then the youngest scout flinched toward a side passage.
 
-"Vesk!" Eden barked.
+"Vesk!"
+
+Eden barked.
 
 Vesk saw it, and he slammed his lamp shutter twice. The signal meant stop. The scout stopped.
 
@@ -208,17 +222,25 @@ The youngest one sat down hard on the stone and stared at nothing. Eden crouched
 
 "You held the line," Eden said.
 
-The scout swallowed. "It sounded like you."
+The scout swallowed.
 
-"I know," Eden said. "Next time listen to the signal, not the voice."
+"It sounded like you."
+
+"I know," Eden said.
+
+"Next time listen to the signal, not the voice."
 
 The scout nodded. Vesk bent over, hands on knees, and laughed once.
 
 "I hate this city," he said, and "I hate its tunnels. I hate its smells. I hate that the rats have better manners than whatever that was."
 
-The scout with the torn palm wheezed. "You love it."
+The scout with the torn palm wheezed.
 
-Vesk pointed at him. "Never repeat that."
+"You love it."
+
+Vesk pointed at him.
+
+"Never repeat that."
 
 Eden leaned against the wall and breathed through the burn in his chest. He had wanted to go deeper. The route back had mattered more. The chalk map in his pocket was damp but readable.
 
@@ -232,7 +254,9 @@ Lysette was waiting in the upper corridor when he came in. She took one look at 
 
 Eden handed her the damp map.
 
-"Route holds to the second bend," he said. "Gas vent after. The pack mimics voices."
+"Route holds to the second bend," he said.
+
+"Gas vent after. The pack mimics voices."
 
 Lysette's fingers tightened on the map. She did not ask why he had gone. She asked the useful question.
 
@@ -282,11 +306,17 @@ They were shaking now that the work was done. He curled them once and let the sh
 
 Vesk stood up fast.
 
-"Right," he said. "If anyone asks, I was brave and poetic."
+"Right," he said.
+
+"If anyone asks, I was brave and poetic."
 
 "You were loud and useful," Eden said.
 
-Vesk pointed at him. "I'll take it." He limped off down the corridor. Eden stayed on the bench until the coughing eased.
+Vesk pointed at him.
+
+"I'll take it."
+
+He limped off down the corridor. Eden stayed on the bench until the coughing eased.
 
 Tonight, everyone had come back, and he could carry that. The cough would fade. The lesson would not, not after a night like this.
 

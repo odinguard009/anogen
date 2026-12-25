@@ -12,11 +12,17 @@ He picked up the phone and Lysette left. Outside, the squad waited.
 
 Mira stood and asked, "Well?" "He escalated," Lysette said.
 
-Piers cheered, but Mira kicked him. "Not a victory."
+Piers cheered, but Mira kicked him.
 
-"Small victory." Lysette looked at them, tired, dirty, and hopeful.
+"Not a victory."
 
-She made a choice. "We keep going," she said, and Eden nodded.
+"Small victory."
+
+Lysette looked at them, tired, dirty, and hopeful.
+
+She made a choice.
+
+"We keep going," she said, and Eden nodded.
 
 Rowan gave a nod, Clara did too, and Felix followed. Mira lifted her chin, and Tomas and Piers agreed.
 
@@ -24,11 +30,19 @@ There were eight of them, and Sera would be nine when she healed, as Lysette loo
 
 "We don't wait for them to save us," she said. No one argued, because they never did.
 
-Lysette turned. "Rest today. Tomorrow we plan the next breach." Eden looked at the hatch.
+Lysette turned.
 
-Lysette followed his gaze. "Together," she said, and Eden nodded.
+"Rest today. Tomorrow we plan the next breach."
 
-"Together." The squad walked back as the sun came up.
+Eden looked at the hatch.
+
+Lysette followed his gaze.
+
+"Together," she said, and Eden nodded.
+
+"Together."
+
+The squad walked back as the sun came up.
 
 Norhaven woke, and under it the mouth waited while Lysette held the file copy: names, one hundred and twelve, and one crossed out.
 
@@ -38,11 +52,15 @@ The captain's escalation came by noon as a sealed letter, and Lysette opened it.
 
 *Joint patrol tomorrow at 0600. Restricted access, student involvement prohibited.* She read it, then read it again.
 
-She laughed as Mira looked over. "Prohibited?" she asked.
+She laughed as Mira looked over.
 
-"Prohibited." Piers said, "So we're going at 0500." Lysette looked at him.
+"Prohibited?" she asked.
 
-Piers froze. "That was a joke." "It was a plan," Felix said.
+"Prohibited."
+
+Piers said, "So we're going at 0500." Lysette looked at him. Piers froze.
+
+"That was a joke." "It was a plan," Felix said.
 
 Lysette folded the letter. The patrol would come, which was good.
 
@@ -52,31 +70,51 @@ Sera's words were still there: *Some don't answer anymore.* Lysette made her cho
 
 "0500," she said. The squad looked at her, and no one argued.
 
-Eden nodded. "Before the patrol," he said, and she answered, "Yes."
+Eden nodded.
+
+"Before the patrol," he said, and she answered, "Yes."
 
 Mira grinned as Tomas looked terrified, but he nodded. Rowan cracked his knuckles, Clara checked her case, and Felix loaded [Nera].
 
-Piers packed sand while Lysette looked at them. "Prohibited," she said.
+Piers packed sand while Lysette looked at them.
 
-Piers grinned. "Bad joke," he said, and Mira hit him.
+"Prohibited," she said.
 
-"Wrong thing." But the mood lifted, just a little.
+Piers grinned.
+
+"Bad joke," he said, and Mira hit him.
+
+"Wrong thing."
+
+But the mood lifted, just a little.
 
 Lysette took it and went to the chapel, where the hatch was chained. The guards were bored as she looked at the stone under it.
 
 Names. Sera had come back, but others were still there.
 
-Lysette touched the chain. "Hold," she said, thinking of tomorrow.
+Lysette touched the chain.
+
+"Hold," she said, thinking of tomorrow.
 
 At 0500 there would be no permission and no waiting. She turned and saw Eden there, of course.
 
-"You should sleep," she said. "You too." They stood.
+"You should sleep," she said.
+
+"You too."
+
+They stood.
 
 The chapel was quiet when he said, "Thank you." "For what?" she asked.
 
-"For not giving up." Lysette looked at him. "I don't know how."
+"For not giving up."
 
-Eden nodded. "Me neither," and they went back.
+Lysette looked at him.
+
+"I don't know how."
+
+Eden nodded.
+
+"Me neither," and they went back.
 
 The squad was asleep in the committee room, with Piers on the floor and Tomas on a chair. Mira was on the table, Rowan sitting up, and Clara by Sera.
 
@@ -98,7 +136,9 @@ She had known, and it still hurt. Eden said, "He followed us."
 
 "Yes." "That's on them." "And on me."
 
-Eden looked at her. "On the mouth," he said, and Lysette nodded.
+Eden looked at her.
+
+"On the mouth," he said, and Lysette nodded.
 
 The mouth, the system, the names.
 
@@ -108,19 +148,27 @@ Human hands. She wrote, *Escalate to noble house inquiry.*
 
 It was a dangerous line, but she wrote it. Mira looked up.
 
-"Corvine?" Lysette nodded. Eden's face didn't move.
+"Corvine?"
+
+Lysette nodded. Eden's face didn't move.
 
 Mira saw it and Felix saw it, but no one pushed.
 
-Not tonight, so Lysette closed the file. "Tomorrow we rest."
+Not tonight, so Lysette closed the file.
+
+"Tomorrow we rest."
 
 Lies. They all knew that tomorrow they would plan.
 
 The day after they would go, and the mouth would keep eating until they broke it.
 
-Lysette looked at her squad, tired, hurt, and still here. "Go to bed," she said, but no one moved.
+Lysette looked at her squad, tired, hurt, and still here.
 
-She sighed. "Fine. Sleep here," she said, though Piers was already asleep.
+"Go to bed," she said, but no one moved.
+
+She sighed.
+
+"Fine. Sleep here," she said, though Piers was already asleep.
 
 Tomas followed, Mira lay down, and Sera closed her eyes. Rowan leaned back and Clara covered them while Felix stayed at the window.
 
@@ -134,29 +182,59 @@ For one hour, and it was enough. Lysette made the final plan at midnight.
 
 The squad was around the table, Sera too, with the map, the hall, the door, and the names.
 
-"Patrol goes at 0600," she said. "We go at 0500. We get Bran. We get anyone else we can. We get out before the gate wakes." Mira pointed. "Left pillar. Bran. Second chamber behind it. Maybe two more."
+"Patrol goes at 0600," she said.
 
-Rowan cracked his knuckles. "Front," he said, while Clara checked the case.
+"We go at 0500. We get Bran. We get anyone else we can. We get out before the gate wakes."
 
-"Behind front." Felix tapped [Nera]. "Roof to grate. Then down."
+Mira pointed.
 
-Tomas held rope. "Anchor," he said, and Piers held sand.
+"Left pillar; bran; second chamber behind it. Maybe two more."
 
-"Sand." Lysette nodded. Eden said, "I can reach the door."
+Rowan cracked his knuckles.
 
-"No." "I can mark it." Lysette stared.
+"Front," he said, while Clara checked the case.
 
-"Mark. Not touch." "Mark." She hated this.
+"Behind front."
 
-"Fine." Sera raised her hand. "I stay."
+Felix tapped [Nera].
 
-"Yes." Sera nodded, and she hated it too.
+"Roof to grate. Then down."
+
+Tomas held rope.
+
+"Anchor," he said, and Piers held sand.
+
+"Sand."
+
+Lysette nodded. Eden said, "I can reach the door."
+
+"No." "I can mark it."
+
+Lysette stared.
+
+"Mark. Not touch." "Mark."
+
+She hated this.
+
+"Fine."
+
+Sera raised her hand.
+
+"I stay."
+
+"Yes."
+
+Sera nodded, and she hated it too.
 
 Lysette looked at the map, one more breach, maybe the last.
 
-She looked at her squad. "Sleep," she said, but no one moved.
+She looked at her squad.
 
-"Try." Piers lay down and Tomas lay down.
+"Sleep," she said, but no one moved.
+
+"Try."
+
+Piers lay down and Tomas lay down.
 
 Mira curled up, Rowan sat and Clara checked supplies. Felix closed his eyes, Eden watched the window, and Lysette watched them.
 
@@ -182,9 +260,15 @@ He stayed, and that was new. Vespera came once with guards and brought a file.
 
 It held old Corvine records, gate marks, circle and line. Lysette read, Mira copied and Eden watched Vespera.
 
-She watched back. "You're still doing it," she said. "Doing what?"
+She watched back.
 
-"Carrying everything." Eden looked away, and Mira pretended not to listen.
+"You're still doing it," she said.
+
+"Doing what?"
+
+"Carrying everything."
+
+Eden looked away, and Mira pretended not to listen.
 
 She failed. Vespera left, but the file stayed.
 
@@ -200,7 +284,9 @@ Mira capped the marker. Arc 1 was ending, the gate was closed.
 
 The mouth was quiet, the man was gone, and the names remained.
 
-Lysette gathered the squad. "Good work," she said, and Piers waited.
+Lysette gathered the squad.
+
+"Good work," she said, and Piers waited.
 
 "That's it?" "Yes." "Disappointing."
 
@@ -210,13 +296,19 @@ Seven names, then nine, then twelve.
 
 Mira kept crossing, and the count changed. That was the point.
 
-Lysette stood. "Rest. Real rest," and this time maybe.
+Lysette stood.
+
+"Rest. Real rest," and this time maybe.
 
 They left, but Eden stayed and Lysette stayed. The board glowed in lamplight, names and lines.
 
-Hope. "One at a time," Lysette said. Eden nodded.
+Hope.
 
-"One at a time." They turned off the lamp and the room went dark.
+"One at a time," Lysette said. Eden nodded.
+
+"One at a time."
+
+They turned off the lamp and the room went dark.
 
 The board stayed, tomorrow would come, and the work would wait.
 
@@ -224,25 +316,35 @@ They would be there. On the last day of the arc, Lysette gathered the squad with
 
 Twelve names crossed, more to go, and Varin gone.
 
-The gate was sealed and the mouth was quiet. "We did not finish it," she said.
+The gate was sealed and the mouth was quiet.
 
-Mira nodded. "But we broke it," and that was also true.
+"We did not finish it," she said.
+
+Mira nodded.
+
+"But we broke it," and that was also true.
 
 Sera stood with her leg, with Bran and Lila beside her. Hanna was by the window and the twins were holding Tomas's hands, survivors.
 
-Real. Lysette looked at them. "This is what we got back."
+Real. Lysette looked at them.
+
+"This is what we got back."
 
 Silence, good silence and then Rowan clapped. Piers whooped, Mira threw chalk, and Felix smiled, while Clara cried, Tomas stood tall, and Eden nodded.
 
 Lysette let it happen for one minute. Then.
 
-"Back to work." Groans, but they moved.
+"Back to work."
+
+Groans, but they moved.
 
 The squad was still here and still working. Lysette looked at Eden, and he looked at the board, not at her.
 
 At the names, carrying them and she knew.
 
-"Together," she said. He looked at her. "Together."
+"Together," she said. He looked at her.
+
+"Together."
 
 Mira wrote, *arc 1 end. 12 back. Not done,* and she underlined it.
 
@@ -252,9 +354,13 @@ The work waited, and they would be there. The final patrol found Kellan.
 
 The clerk was curled in a side chamber, alive.
 
-He was muttering when Clara came. "Kellan."
+He was muttering when Clara came.
 
-He looked. "Did I fall?" "Yes," Clara said, "but we got you."
+"Kellan."
+
+He looked.
+
+"Did I fall?" "Yes," Clara said, "but we got you."
 
 He cried and she held him while Mira crossed the name off. Twelve, Kellan, the man who bled.
 
@@ -262,9 +368,17 @@ The man who forgot was back, and Clara treated him.
 
 She was gentle when he whispered, "Paper smell." "What?"
 
-"She smelled like paper." Lysette heard. "Varin?"
+"She smelled like paper."
 
-Kellan flinched. "I don't know, coat, ring, paper." Yes, it was him.
+Lysette heard.
+
+"Varin?"
+
+Kellan flinched.
+
+"I don't know, coat, ring, paper."
+
+Yes, it was him.
 
 Him. Lysette filed it, and the net tightened.
 
@@ -276,11 +390,15 @@ The gates were sealed and the man was running. Good.
 
 Lysette came and asked, "You're still here?" "Yeah," he said.
 
-"Good." She stood beside him at the board.
+"Good."
+
+She stood beside him at the board.
 
 Twelve, so many left, but twelve.
 
-"We did this," she said. Eden looked. "Yes."
+"We did this," she said. Eden looked.
+
+"Yes."
 
 She touched his hand, the burned one, careful. Eden didn't pull away, and Mira saw it and smiled.
 
@@ -318,9 +436,13 @@ For the record, for them, not for the captain. Eden stood in the back with Felix
 
 Clara was sitting, Piers posing and Tomas smiling. Sera stood tall with Mira in front, the squad.
 
-Arc 1 was there, and Lysette looked at the photo. "Good."
+Arc 1 was there, and Lysette looked at the photo.
 
-Mira nodded. "Good," and they left the room.
+"Good."
+
+Mira nodded.
+
+"Good," and they left the room.
 
 The board stayed with twelve flowers, two drawings, twelve lines, one medal and a lot of chalk. And the names were still there, waiting.
 
@@ -336,15 +458,23 @@ But tonight there would be food, sleep and squad. Mira's laugh, Piers's sand, To
 
 All here, all alive. That was arc 1.
 
-Lysette held the final meeting, short. "arc 1 is closed," she said.
+Lysette held the final meeting, short.
 
-"Closed?" "Closed. Not over." Mira nodded.
+"arc 1 is closed," she said.
+
+"Closed?" "Closed. Not over."
+
+Mira nodded.
 
 Rowan stretched, Clara packed and Felix cleaned. Tomas filed, Piers yawned and Eden watched.
 
-Sera stood. "We're still here," Sera said, and Lysette nodded.
+Sera stood.
 
-"Yes." That was the point, because twelve were saved.
+"We're still here," Sera said, and Lysette nodded.
+
+"Yes."
+
+That was the point, because twelve were saved.
 
 The gate was sealed, the ring man named, and the sites closed.
 
@@ -358,7 +488,9 @@ The room was warm with no maps and no blood.
 
 Just cards. Piers accused Mira and Mira accused Piers.
 
-Rowan ate the snacks, but Clara took the cards. "Enough."
+Rowan ate the snacks, but Clara took the cards.
+
+"Enough."
 
 Groans, but they obeyed. Lysette looked at them.
 
@@ -384,7 +516,11 @@ Felix fixed it, Rowan nodded and Clara touched the stone.
 
 Eden stood back and Lysette came last. She read.
 
-Nodded. "Yes." The squad stood in the dark yard.
+Nodded.
+
+"Yes."
+
+The squad stood in the dark yard.
 
 The wall held, the names held, and the city slept. Arc 1 ended, and Mira felt it like a door closing.
 
@@ -394,7 +530,11 @@ A chapter, not the gate. She looked at Eden.
 
 He looked at the wall, the stars and the squad.
 
-"Yes." Mira smiled. "Good."
+"Yes."
+
+Mira smiled.
+
+"Good."
 
 They went in with lights off and doors locked. The wall stayed, names in stone, alive.
 
@@ -406,13 +546,25 @@ It was not enough, so she wrote a small note: *arc 2: find Varin. find the rest.
 
 She stuck it to the corner, and Lysette would see it and sigh.
 
-Mira smiled when Sera came back. "Forgot my cane."
+Mira smiled when Sera came back.
 
-She grabbed it and looked at the board. "Nice."
+"Forgot my cane."
 
-"Yeah." Sera bumped her shoulder. "You did good."
+She grabbed it and looked at the board.
 
-"We did." Sera nodded. "Yeah."
+"Nice."
+
+"Yeah."
+
+Sera bumped her shoulder.
+
+"You did good."
+
+"We did."
+
+Sera nodded.
+
+"Yeah."
 
 They left, the room was dark, and the board stayed. Outside, the rain stopped, clouds broke and there was a little moon.
 
@@ -438,9 +590,13 @@ But tonight the gate was closed, the kids were safe, and the squad was alive. Ly
 
 Morning came with sun, and Mira was already at the board.
 
-Of course she was, and Lysette smiled. "Eat."
+Of course she was, and Lysette smiled.
 
-"After." "Now." Mira ate.
+"Eat."
+
+"After." "Now."
+
+Mira ate.
 
 Lysette drank as the day began. Arc 1 was done.
 

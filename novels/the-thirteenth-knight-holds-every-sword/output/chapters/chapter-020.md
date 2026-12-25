@@ -32,21 +32,31 @@ Eden stood and stepped into the shadow beside the maintenance door. A figure pas
 
 The figure moved like someone listening to the street. It stopped. Turned.
 
-It looked right at Eden's shadow. "You're late," the figure said in Lysette's voice.
+It looked right at Eden's shadow.
+
+"You're late," the figure said in Lysette's voice.
 
 Eden's blood went cold when the figure smiled, and the smile came late.
 
 Not Lysette. The borrowed-face scout tilted its head, Lysette's face sitting wrong on it. In the dim lamp it almost passed. Up close the eyes were too still. The blink came after the smile, not before.
 
-Eden stepped out. "That's not yours," he said. The thing wearing Lysette's face laughed.
+Eden stepped out.
+
+"That's not yours," he said. The thing wearing Lysette's face laughed.
 
 "She says your name when she's angry," it said. Eden's hands tightened. It had listened.
 
 It had been close. The anger came hot and clean. He pushed it down.
 
-Anger made noise, but he needed control. "Who sent you?" he asked.
+Anger made noise, but he needed control.
 
-The scout's smile widened. "The gate is hungry." Not an answer, just a hook.
+"Who sent you?" he asked.
+
+The scout's smile widened.
+
+"The gate is hungry."
+
+Not an answer, just a hook.
 
 Eden took one step left, putting his back away from the river drop and the open lane behind the scout. He needed the narrowest line and no witnesses. The scout moved with him, its feet making no right sound on stone.
 
@@ -72,7 +82,9 @@ The scout pressed in with left claw, right claw, then a snap at his throat. Eden
 
 On the third step he planted his boot on the wall seam and shoved himself forward. His shoulder hit the scout's chest. They crashed into the opposite wall.
 
-The scout's head snapped back against stone. It did not stop smiling. "She'll cry when they find you," it said in Lysette's voice.
+The scout's head snapped back against stone. It did not stop smiling.
+
+"She'll cry when they find you," it said in Lysette's voice.
 
 Eden's fist hit its jaw, and the jaw shifted under skin. He hit again.
 
@@ -90,9 +102,13 @@ Pain flashed hot. Eden hissed and forced aura to the leg. Not healing, just hold
 
 He had minutes, not hours. Eden swore under his breath. The scout clawed at his face.
 
-He caught both wrists this time and pinned them to the door. Up close, Lysette's borrowed eyes stared at him. "Help me," it said in Lysette's voice.
+He caught both wrists this time and pinned them to the door. Up close, Lysette's borrowed eyes stared at him.
 
-The words hit a place he hated. He tightened his grip. "No."
+"Help me," it said in Lysette's voice.
+
+The words hit a place he hated. He tightened his grip.
+
+"No."
 
 The scout's mouth tore wider, then it headbutted him. Pain burst across Eden's nose.
 
@@ -124,7 +140,9 @@ Eden followed. The thing lashed out with both hands. He jumped back. One claw ri
 
 He kicked the claw hand into the wall. Kicked again. Bone broke.
 
-The scout laughed through pain. "She'll look for you," it said in Eden's own voice now. Eden froze for half a beat.
+The scout laughed through pain.
+
+"She'll look for you," it said in Eden's own voice now. Eden froze for half a beat.
 
 His own voice came from its mouth, and the scout used the beat.
 
@@ -142,13 +160,19 @@ His vision narrowed at the edges. His mana dropped like water through a crack. O
 
 The scout crouched by the maintenance door, breathing in wet rattles. It looked at him. It smiled with Sera Iven's mouth.
 
-"Come to the gate," Sera's voice said. "Please." Eden's chest hurt. He took one step.
+"Come to the gate," Sera's voice said.
+
+"Please."
+
+Eden's chest hurt. He took one step.
 
 The scout tensed to run. It was baiting him, not to kill.
 
 To pull. To make him chase. To make him follow into dark where it wanted him.
 
-Eden stopped, and the hardest move was stillness. "No," he said.
+Eden stopped, and the hardest move was stillness.
+
+"No," he said.
 
 The scout's smile twitched. For the first time it looked confused. Eden picked up the loose brick again.
 

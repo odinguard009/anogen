@@ -42,7 +42,9 @@ The third held a small tin can with a rag stuffed in the top. Fire, and in a roo
 
 The man with the satchel smiled.
 
-"Committee girl," he said. "Give us the Wren file."
+"Committee girl," he said.
+
+"Give us the Wren file."
 
 So they knew the name. Lysette slid the file behind her.
 
@@ -72,7 +74,9 @@ Lysette blinked.
 
 "What?"
 
-"Short one on the left!" Tomas said. "Tall stupid in the middle! Medium fire idiot behind!"
+"Short one on the left!" Tomas said.
+
+"Tall stupid in the middle! Medium fire idiot behind!"
 
 Mira made a strangled sound. It might have been a laugh. The tall man with the satchel lunged for the trolley. Lysette stepped into his path.
 
@@ -174,9 +178,15 @@ The clerk's eyes went to the trolley.
 
 Lysette stepped in front of the tray.
 
-"Archive matter," she said. "Under committee hold."
+"Archive matter," she said.
 
-The clerk frowned. "I need the name for the incident record." Mira moved beside Lysette. Tomas, still holding his wrist, shifted his foot in front of the trolley wheel.
+"Under committee hold."
+
+The clerk frowned.
+
+"I need the name for the incident record."
+
+Mira moved beside Lysette. Tomas, still holding his wrist, shifted his foot in front of the trolley wheel.
 
 A small wall. The clerk reached for the tray. Lysette opened the file just enough to see the line. *Wren / Service / 108.* Her thumb covered the second line.
 
@@ -224,15 +234,23 @@ Eden's throat moved. He did not touch it.
 
 Lysette shook her head.
 
-"Not yet," she said. "They came for it."
+"Not yet," she said.
+
+"They came for it."
 
 That was the point. The name was no longer only in old ink. It was in someone else's hand. Mira sat on the trolley and rubbed smoke from her eyes.
 
-Tomas lifted his good hand. "I named them," he said.
+Tomas lifted his good hand.
+
+"I named them," he said.
 
 Eden looked at him.
 
-Tomas nodded gravely. "Tall stupid, medium fire idiot, short," he said.
+Tomas nodded gravely.
+
+"Tall stupid, medium fire idiot, short," he said.
+
+"Fine. No bread for thieves," Rowan muttered.
 
 Despite everything, Eden's mouth twitched. Lysette closed the file and held it against her chest. The archive smelled of smoke now. Paper could burn.
 
@@ -240,7 +258,9 @@ Names could too. Mira slid off the trolley and looked at Lysette.
 
 "You covered the line," she said.
 
-Lysette nodded, and her hand still hurt. Mira's eyes softened. "He owes you."
+Lysette nodded, and her hand still hurt. Mira's eyes softened.
+
+"He owes you."
 
 "He owes me nothing," Lysette said.
 
@@ -264,13 +284,17 @@ Felix nodded. Rowan helped Tomas stand. Clara tied a cleaner bandage around Mira
 
 "Next time duck," Clara said.
 
-"No." Clara said when Mira tried to pull away.
+"No."
+
+Clara said when Mira tried to pull away.
 
 "I did duck," Mira said.
 
 "Later."
 
-Mira gave a weak grin. Rowan looked at the smoke-blackened shelves and shook his head. "They would have burned the whole room for one file."
+Mira gave a weak grin. Rowan looked at the smoke-blackened shelves and shook his head.
+
+"They would have burned the whole room for one file."
 
 "Yes," Lysette said.
 
@@ -284,7 +308,9 @@ It looked like a place that had almost said too much. Valerius and Ishani were f
 
 Lysette looked at Eden. He looked back. The gratitude in his eyes was hard to watch. She held the file tighter.
 
-"Go," she said quietly. "Before someone asks you to explain why you care."
+"Go," she said quietly.
+
+"Before someone asks you to explain why you care."
 
 Eden nodded, and he left first, and that was the right move. It still hurt. Lysette turned back to the clerk.
 

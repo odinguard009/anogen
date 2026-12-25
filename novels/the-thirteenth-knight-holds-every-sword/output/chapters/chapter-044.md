@@ -8,7 +8,9 @@ To make a report no one could ignore. Clara carried the med case. Her hands were
 
 Her stomach was not. The drain smelled worse in daylight. Like old coins and wet cloth. Rowan went first.
 
-Eden second, Lysette third, Clara fourth. Felix and Tomas above. Piers held the rope and looked like he regretted every choice in his life. "Deep breaths," Clara told him.
+Eden second, Lysette third, Clara fourth. Felix and Tomas above. Piers held the rope and looked like he regretted every choice in his life.
+
+"Deep breaths," Clara told him.
 
 "I'm taking them in, all of them." "Slowly." "No," he said, and she almost smiled.
 
@@ -28,9 +30,15 @@ There were names she knew and names she didn't. Clara's throat closed.
 
 Eden stood beside her, his face stone, as Lysette came up. She saw the names and her breath left her. Rowan said, "Gods."
 
-Piers whispered from above, "What? What is it?" No one answered as Clara stepped into the hall. "Clara," Lysette said.
+Piers whispered from above, "What? What is it?"
 
-"One step." She took one step, and the hall breathed.
+No one answered as Clara stepped into the hall.
+
+"Clara," Lysette said.
+
+"One step."
+
+She took one step, and the hall breathed.
 
 Cold air moved over her skin. The names on the wall seemed to shift, still, only... watching.
 
@@ -38,9 +46,15 @@ A whisper came. Many voices at once.
 
 Mothers, children, men, and women were all saying names, and among them was Clara's name. She froze.
 
-The whisper grew, *Clara, Clara, Clara.* Then a hand touched her shoulder and she flinched. It was Eden. "Code," he said, and Clara swallowed.
+The whisper grew, *Clara, Clara, Clara.* Then a hand touched her shoulder and she flinched. It was Eden.
 
-"Rowan broke the chair." Eden nodded and said, "Come back." She stepped back.
+"Code," he said, and Clara swallowed.
+
+"Rowan broke the chair."
+
+Eden nodded and said, "Come back."
+
+She stepped back.
 
 The whispers faded and her heart hammered. Lysette grabbed her arm.
 
@@ -60,43 +74,79 @@ The flash died and darkness came back. The afterimage burned, a shape with too m
 
 Eden had seen it too. He didn't speak.
 
-Rowan pulled Clara back. "Out." They moved while the hall whispered names, softer and angrier.
+Rowan pulled Clara back.
 
-The circle mark on the floor cracked again as Lysette pushed Rowan. "Go!" They climbed.
+"Out."
+
+They moved while the hall whispered names, softer and angrier.
+
+The circle mark on the floor cracked again as Lysette pushed Rowan.
+
+"Go!"
+
+They climbed.
 
 The crawl, the drain, the grate, then light. Air and rain. They came out gasping.
 
 Clara fell to her knees while Rowan vomited in the grass. Eden stood very still.
 
-Lysette held the camera box as Tomas pulled it up. "Did it work?" Lysette opened it.
+Lysette held the camera box as Tomas pulled it up.
 
-The film was inside, maybe, maybe not. Piers looked at Clara and asked, "Are you okay?" Clara laughed at that.
+"Did it work?"
 
-It came out wrong. "No," she said, and Piers nodded. "Same."
+Lysette opened it.
 
-Felix looked at Eden and said, "You saw it." Eden nodded and said, "Yes."
+The film was inside, maybe, maybe not. Piers looked at Clara and asked, "Are you okay?"
 
-"What was it?" Eden looked at the drain and said, "Not a person."
+Clara laughed at that.
+
+It came out wrong.
+
+"No," she said, and Piers nodded.
+
+"Same."
+
+Felix looked at Eden and said, "You saw it."
+
+Eden nodded and said, "Yes."
+
+"What was it?"
+
+Eden looked at the drain and said, "Not a person."
 
 The answer fell short, yet it was all he had. Clara stood as her legs shook.
 
-"I saw names," she said. "All over the walls, hundreds of them." Lysette's face hardened. "Evidence." "Yes," Clara said.
+"I saw names," she said.
+
+"All over the walls, hundreds of them."
+
+Lysette's face hardened.
+
+"Evidence." "Yes," Clara said.
 
 Clara looked at her own hands. They were dirty. She scrubbed them on her coat.
 
 The names felt stuck, and she could still hear hers: *Clara. Clara. Clara.*
 
-She pressed her hands over her ears as Eden touched her wrist. "You're here," he said. She nodded.
+She pressed her hands over her ears as Eden touched her wrist.
 
-"Here," she said as Rowan wiped his mouth. "Never again."
+"You're here," he said. She nodded.
 
-Lysette said, "Again, with more proof." Rowan groaned, but he nodded.
+"Here," she said as Rowan wiped his mouth.
+
+"Never again." Lysette said, "Again, with more proof."
+
+Rowan groaned, but he nodded.
 
 They always went back because that was the squad, stupid and brave.
 
-Together. Clara picked up the med case. "I need to check Sera," she said.
+Together. Clara picked up the med case.
 
-It was an excuse, but it was also true. Lysette nodded. "Go."
+"I need to check Sera," she said.
+
+It was an excuse, but it was also true. Lysette nodded.
+
+"Go."
 
 Clara walked fast to the clinic, which smelled like mint, and Sera was asleep.
 
@@ -106,11 +156,19 @@ Clara stood in the doorway. This. This was what the names wanted to take.
 
 She would not let them. She went to the sink and washed her hands. The water ran clear. She washed again.
 
-And again. Mira looked up. "Hey," she said, and Clara answered, "Hey."
+And again. Mira looked up.
 
-"You okay?" Clara looked at her and said, "No. But I brought proof." At that, Mira's eyes sharpened.
+"Hey," she said, and Clara answered, "Hey."
 
-"Good." Clara sat down as the room felt warm.
+"You okay?"
+
+Clara looked at her and said, "No. But I brought proof."
+
+At that, Mira's eyes sharpened.
+
+"Good."
+
+Clara sat down as the room felt warm.
 
 The whispers were far. For now. The way out was not clear.
 
@@ -120,7 +178,13 @@ A borrowed face pulled itself from behind a pillar, then another. Three. No.
 
 Four. Lysette swore and shouted, "Back to the crawl!"
 
-Rowan planted his shield. "Go first!" Clara grabbed Tomas's camera line and yanked. "Pull it!"
+Rowan planted his shield.
+
+"Go first!"
+
+Clara grabbed Tomas's camera line and yanked.
+
+"Pull it!"
 
 The box scraped stone. The first borrowed face lunged. Rowan hit it with the shield.
 
@@ -128,7 +192,9 @@ The impact rang through the hall. Names whispered louder. Clara stumbled.
 
 The whispers were in her teeth. *Clara. Clara.* She pressed her hands to her ears.
 
-Eden grabbed her arm. "Move!" as a second face came low.
+Eden grabbed her arm.
+
+"Move!" as a second face came low.
 
 It went for Clara's legs, and when Clara saw it she dropped the lamp, letting it roll.
 
@@ -138,7 +204,11 @@ Her boot hit something soft and wrong. It hissed. Lysette fired.
 
 The mana shot cracked. Stone chips flew. The third face climbed a pillar. Too fast.
 
-It dropped toward Rowan. "Above!" Clara shouted, but Rowan looked up too late.
+It dropped toward Rowan.
+
+"Above!"
+
+Clara shouted, but Rowan looked up too late.
 
 Eden was already there, jumping to catch the thing in midair.
 
@@ -154,9 +224,13 @@ Nothing down here seemed dead. Clara grabbed the vials: one, two, three, all the
 
 She shoved them into her coat while Rowan backed up with two faces on his shield and he slid.
 
-"Rowan!" Clara yelled as Lysette fired again and one face fell.
+"Rowan!"
 
-The other climbed the shield and its mouth opened as Clara's voice came out. "Help me."
+Clara yelled as Lysette fired again and one face fell.
+
+The other climbed the shield and its mouth opened as Clara's voice came out.
+
+"Help me."
 
 Clara froze at her own voice coming from that thing.
 
@@ -166,7 +240,9 @@ Fire caught on the oil in a small flame, and the face screamed as it fell back.
 
 Rowan shoved. The thing tumbled into the dark. The fire went out. Smoke rose.
 
-The hall hated smoke and the whispers turned to shrieks as Clara covered her ears. "Go!"
+The hall hated smoke and the whispers turned to shrieks as Clara covered her ears.
+
+"Go!"
 
 Rowan turned, grabbed Clara, lifted her, and ran.
 
@@ -178,7 +254,11 @@ The names on the wall shook. A crack ran through stone. The door at the far end 
 
 Something pushed from inside and the pressure hit Clara's chest so she couldn't breathe. Rowan ran.
 
-Eden shoved Lysette into the crawl. "Up!" Lysette climbed and Clara climbed.
+Eden shoved Lysette into the crawl.
+
+"Up!"
+
+Lysette climbed and Clara climbed.
 
 Rowan pushed while Eden came last, but a hand grabbed his boot and Clara turned.
 
@@ -206,21 +286,33 @@ Clara lay in the rain with her chest heaving and her hands shaking.
 
 The med case was gone. She still had the vials in her coat. Three. She laughed.
 
-It hurt as Rowan sat up. "Everyone?" "Here," Lysette said.
+It hurt as Rowan sat up.
 
-"Here," Eden said. "Here," Clara said. "Here," Felix said, and "Here," Tomas said.
+"Everyone?" "Here," Lysette said.
 
-Piers raised a hand. "Traumatized," he said, and Clara laughed again as tears came.
+"Here," Eden said.
+
+"Here," Clara said.
+
+"Here," Felix said, and "Here," Tomas said.
+
+Piers raised a hand.
+
+"Traumatized," he said, and Clara laughed again as tears came.
 
 She let them, because the whispers were gone and the rain was real. She sat up.
 
-Lysette was holding the camera box. "It better have worked," Lysette said. Clara nodded.
+Lysette was holding the camera box.
+
+"It better have worked," Lysette said. Clara nodded.
 
 She had seen it: the wall of names, the door, the mouth.
 
 It would stay in her. But now it was in the camera too. Proof. She stood.
 
-Her knees bled, but she didn't care. "Let's go," she said, and they went.
+Her knees bled, but she didn't care.
+
+"Let's go," she said, and they went.
 
 Behind them the grate hummed once, then stopped.
 
@@ -232,7 +324,9 @@ Tomas told him to stop as the first print came out, grey and blurry.
 
 Pillars, maybe. The second showed names on stone.
 
-Clearer. Mira grabbed it. "Look," she said, at the scratches.
+Clearer. Mira grabbed it.
+
+"Look," she said, at the scratches.
 
 Dozens of them, and a name she recognized: *Hanna Wess.*
 
@@ -254,33 +348,63 @@ Her face was not. Eden looked at it. The pressure in his teeth returned. He knew
 
 What it felt like was hunger.
 
-A system that ate. Lysette put the print in the file. "Evidence," she said.
+A system that ate. Lysette put the print in the file.
 
-"Of what?" Piers asked, but no one answered. How do you report a mouth?
+"Evidence," she said.
 
-How do you report names on a wall? Lysette closed the file. "Of trespass, of unlawful confinement, of missing persons." Those were human words.
+"Of what?"
+
+Piers asked, but no one answered. How do you report a mouth?
+
+How do you report names on a wall? Lysette closed the file.
+
+"Of trespass, of unlawful confinement, of missing persons."
+
+Those were human words.
 
 Safe words. Mira understood. You couldn't hand a monster to the city.
 
 You could hand them a crime. Clara came in. She looked at the prints.
 
-Her face went pale. "That's what I saw." Lysette nodded and said, "We have it."
+Her face went pale.
 
-Clara sat down. "Good," she said, and she looked exhausted.
+"That's what I saw."
 
-Mira handed her the bad tea and Clara drank it. "We're going back," Clara said. Not a question.
+Lysette nodded and said, "We have it."
 
-Lysette nodded. "Yes." Eden said, "We need to close it."
+Clara sat down.
 
-Everyone looked at him. "The door," he said, and Lysette's eyes sharpened.
+"Good," she said, and she looked exhausted.
 
-"Can it be closed?" Eden thought of the circle mark. The names. The count.
+Mira handed her the bad tea and Clara drank it.
 
-"I don't know." It was honest, but Lysette nodded. "Then we learn."
+"We're going back," Clara said. Not a question.
+
+Lysette nodded.
+
+"Yes."
+
+Eden said, "We need to close it."
+
+Everyone looked at him.
+
+"The door," he said, and Lysette's eyes sharpened.
+
+"Can it be closed?"
+
+Eden thought of the circle mark. The names. The count.
+
+"I don't know."
+
+It was honest, but Lysette nodded.
+
+"Then we learn."
 
 Mira picked up the print of the names. Hanna Wess. Still alive.
 
-Still on the wall. "We learn fast," Mira said as the red light hummed and the prints dried.
+Still on the wall.
+
+"We learn fast," Mira said as the red light hummed and the prints dried.
 
 The mouth in the picture stared at nothing. Mira turned it face down. She had seen enough.
 
@@ -290,9 +414,13 @@ Eden noticed. He didn't say anything. He just stayed by the door. Watching.
 
 Guarding. The way he always did. Mira looked at the blue thread on her wrist. One name back.
 
-Hundreds still on the wall. She touched the thread. "Tomorrow," she said, and Lysette nodded.
+Hundreds still on the wall. She touched the thread.
 
-"Tomorrow." The squad left the dark room one by one. The prints stayed in the file.
+"Tomorrow," she said, and Lysette nodded.
+
+"Tomorrow."
+
+The squad left the dark room one by one. The prints stayed in the file.
 
 The mouth stayed in the dark. But now they had seen it. And it had seen them.
 
@@ -308,23 +436,41 @@ Real, with no names carved in it, and she breathed.
 
 Eden appeared at the door with no sound, of course.
 
-"You should sleep," he said. "You too," she answered, and he sat across from her, not close.
+"You should sleep," he said.
+
+"You too," she answered, and he sat across from her, not close.
 
 He was just there when Clara asked, "Did you see it? The door?" "Yes," he said.
 
-She waited. Eden looked at his hands. "It wasn't a monster," he said. Clara frowned.
+She waited. Eden looked at his hands.
 
-"Then what?" "It was like a place that learned to eat." Clara shivered. That was worse.
+"It wasn't a monster," he said. Clara frowned.
+
+"Then what?" "It was like a place that learned to eat."
+
+Clara shivered. That was worse.
 
 "A place." "Yes," he said as she thought of the faint voices, the names.
 
-The way it said her name. "It knew me," she said, and Eden nodded. "It knows names."
+The way it said her name.
 
-Clara pulled her knees up. "How do we fight a place?" Eden was quiet. Then.
+"It knew me," she said, and Eden nodded.
 
-"We take what it took." Clara looked at him, then at Sera, asleep.
+"It knows names."
 
-Breathing. "Yes," she said, and they sat in silence.
+Clara pulled her knees up.
+
+"How do we fight a place?"
+
+Eden was quiet. Then.
+
+"We take what it took."
+
+Clara looked at him, then at Sera, asleep.
+
+Breathing.
+
+"Yes," she said, and they sat in silence.
 
 The clinic lamp hummed while Mira muttered in her sleep and Sera turned. Clara stood.
 
@@ -334,15 +480,23 @@ She would go back down and she knew it. The thought terrified her.
 
 She would go anyway. Eden stood and said, "Get some sleep."
 
-"Only if you do." He almost smiled. "Later," he said, but he was lying.
+"Only if you do."
+
+He almost smiled.
+
+"Later," he said, but he was lying.
 
 But he left. Clara lay down on the spare cot. The ceiling was blank. No names.
 
 She closed her eyes and the whispers came, so she opened them to Mira's sleepy voice.
 
-"Clara?" "Yeah." "Stop thinking," Mira said. "I can't," Clara said.
+"Clara?" "Yeah." "Stop thinking," Mira said.
 
-Mira threw a pillow and it hit Clara's face. "Try."
+"I can't," Clara said.
+
+Mira threw a pillow and it hit Clara's face.
+
+"Try."
 
 Clara held the pillow and laughed, small but real.
 
@@ -358,39 +512,77 @@ Normal. Clara held her cup and the tea was warm.
 
 Her hands remembered the glass, the stab, the black blood.
 
-"You okay?" Rowan asked. She looked at him and saw egg on his face. "Yes," she said.
+"You okay?"
+
+Rowan asked. She looked at him and saw egg on his face.
+
+"Yes," she said.
 
 He nodded and went back to eating. Simple, but it helped.
 
 Mira leaned over and said, "We got proof." "Yes," Clara said, "that's good."
 
-"Yes." Mira's eyes were tired. "Then why do I feel like throwing up?" Clara almost smiled.
+"Yes."
 
-"Because it was bad." "Yeah." Clara pushed her bread over and said, "Eat."
+Mira's eyes were tired.
+
+"Then why do I feel like throwing up?"
+
+Clara almost smiled.
+
+"Because it was bad." "Yeah."
+
+Clara pushed her bread over and said, "Eat."
 
 Mira ate while they sat in the loud canteen, full of life.
 
 Clara held onto it. After breakfast she went to Sera. Sera was reading.
 
-"You're loud in your head," Sera said. Clara blinked. "What?"
+"You're loud in your head," Sera said. Clara blinked.
 
-"I can tell. You get quiet when you're loud inside." Clara sat down. "How do you do that?" "Do what?" Sera asked.
+"What?"
 
-"Come back." Sera looked at the blue thread. "I held my name. And I heard Mira yelling in my head." Clara laughed.
+"I can tell. You get quiet when you're loud inside."
 
-"That sounds right," Clara said, and Sera smiled. "She owes me a book." "She brought it."
+Clara sat down.
 
-Sera held the book. "I know," she said as Clara looked at her, alive.
+"How do you do that?" "Do what?" Sera asked.
 
-Hurt but alive. "Rest," Clara said, and Sera answered, "Bossy."
+"Come back."
 
-"Yes." Sera lay back as Clara stood because she had work.
+Sera looked at the blue thread.
+
+"I held my name. And I heard Mira yelling in my head."
+
+Clara laughed.
+
+"That sounds right," Clara said, and Sera smiled.
+
+"She owes me a book." "She brought it."
+
+Sera held the book.
+
+"I know," she said as Clara looked at her, alive.
+
+Hurt but alive.
+
+"Rest," Clara said, and Sera answered, "Bossy."
+
+"Yes."
+
+Sera lay back as Clara stood because she had work.
 
 Bandages, lists, prep, war. She went to the supply room and Eden was there.
 
-Checking ropes, of course. "You should sleep," she said, and he replied, "You said that."
+Checking ropes, of course.
 
-"I'll keep saying it." He nodded. "Okay," he said, but he didn't leave.
+"You should sleep," she said, and he replied, "You said that."
+
+"I'll keep saying it."
+
+He nodded.
+
+"Okay," he said, but he didn't leave.
 
 Neither did she. They worked in silence with ropes, bandages, knots.
 

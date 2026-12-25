@@ -34,7 +34,9 @@ The dark shifted. The pale lines on the floor brightened, then bent into shapes.
 
 Eden stared and asked, "Can you show me?"
 
-"I can show you what your own sense can hold," the echo said. "No more."
+"I can show you what your own sense can hold," the echo said.
+
+"No more."
 
 The lines moved, and a gate in the west closed. Then one in the south. Then the academy road narrowed between them like a throat.
 
@@ -58,21 +60,31 @@ The words were dry, almost annoyed. Eden almost laughed. It broke out of him as 
 
 Then the harshness returned.
 
-"If you pull more than you can hold, you will lose the thread and your head with it," the gate voice said. "You are not a god. You are a tired boy with a gate in his chest."
+"If you pull more than you can hold, you will lose the thread and your head with it," the gate voice said.
 
-The line hit because it was true. Eden swallowed. "Then what do I do?"
+"You are not a god. You are a tired boy with a gate in his chest."
+
+The line hit because it was true. Eden swallowed.
+
+"Then what do I do?"
 
 "Count," the echo said, and "Breathe, and listen before you cut. Keep your people close. When the jaw closes, do not be alone in its teeth."
 
 "That's still not a map."
 
-"No," the echo said. "It is how you survive without one."
+"No," the echo said.
+
+"It is how you survive without one."
 
 The lines dimmed. Eden tried to hold them. He saw one more thing before they broke: a bright point near the academy, not a gate, not a crowd. A person standing still while everything moved.
 
 He tried to focus on it, and the point blurred. Was it Lysette?, and a clerk? A trap?
 
-The harder he pushed, the less he saw. The echo's warning came from far away. "Count." Eden counted.
+The harder he pushed, the less he saw. The echo's warning came from far away.
+
+"Count."
+
+Eden counted.
 
 The point vanished anyway, and then the pain sharpened. He let go. The dark tore away from him in strips.
 
@@ -96,7 +108,9 @@ That was the lie he needed. He pressed his thumb against the washer mark in his 
 
 Eden said nothing. Lysette stepped closer and lowered her voice.
 
-"You're pale," she said. "If you fall over in front of a clerk, I'm going to have to invent a boring illness for you."
+"You're pale," she said.
+
+"If you fall over in front of a clerk, I'm going to have to invent a boring illness for you."
 
 "That sounds humiliating."
 
@@ -104,7 +118,9 @@ Eden said nothing. Lysette stepped closer and lowered her voice.
 
 The tired corner of his mouth moved. Lysette held out one of the slips.
 
-"Take this to Mira," she said. "Then sit down before you fall down."
+"Take this to Mira," she said.
+
+"Then sit down before you fall down."
 
 It was an order, and it was also cover. Eden took the slip.
 
@@ -168,17 +184,27 @@ Eden went. The map on the table showed the academy district and the streets arou
 
 "Patrol gaps," Felix said when Eden arrived.
 
-Mira tapped one circle with a pencil. "This one opens when the tram bell hits and the gate line backs up." Eden felt the vision echo in his head. South gate, and crowd pressure. Jaw.
+Mira tapped one circle with a pencil.
+
+"This one opens when the tram bell hits and the gate line backs up."
+
+Eden felt the vision echo in his head. South gate, and crowd pressure. Jaw.
 
 He kept his face still.
 
 "Can you move the gap?" he asked.
 
-Felix looked at him, and "Maybe. If we stagger the drill time." Lysette's eyes narrowed slightly. "Why?"
+Felix looked at him, and "Maybe. If we stagger the drill time."
+
+Lysette's eyes narrowed slightly.
+
+"Why?"
 
 Eden had to give her something.
 
-"The crowd gets ugly when it stacks," he said. "If they close two gates at once, people will push inward."
+"The crowd gets ugly when it stacks," he said.
+
+"If they close two gates at once, people will push inward."
 
 It was true. It was also less than he knew. Lysette held his gaze for a moment.
 
@@ -202,25 +228,35 @@ He looked at her.
 
 She slid a cup of water toward him the way she had slid the patrol slip. Cover and care at once. Eden drank. The water was cold and tasted like iron from the yard pump. It helped anyway, enough to clear the edge of the ache.
 
-Felix glanced up. "If they do lock the south road, the academy yard becomes a bottle."
+Felix glanced up.
+
+"If they do lock the south road, the academy yard becomes a bottle."
 
 "Then we don't let people bunch here," Lysette said.
 
 Eden nodded. That was a plan made of paper and chalk, and it was still better than nothing. It was better than panic, and better than waiting blind. Mira came back with the bell timing sheet.
 
-"Every six minutes during drill," she said. "The clerk says it is fixed."
+"Every six minutes during drill," she said.
+
+"The clerk says it is fixed."
 
 She set the paper down hard enough to make the pins jump.
 
 "Fixed until someone wants it broken," she added.
 
-Felix tapped the edge of the map. "Everything in this city is fixed until then." No one argued with that, because no one in the yard could honestly deny it right now.
+Felix tapped the edge of the map.
+
+"Everything in this city is fixed until then."
+
+No one argued with that, because no one in the yard could honestly deny it right now.
 
 "Clerks always say fixed," Felix muttered.
 
 Mira gave him a look.
 
-"I like clerks," Felix added. "When they are not wrong."
+"I like clerks," Felix added.
+
+"When they are not wrong."
 
 Lysette marked the sheet. Eden watched her hand move. There was comfort in that too, and a problem becoming lines. Lines becoming choices.
 
@@ -230,7 +266,9 @@ He kept the thought behind his teeth. The echo had said keep your people close. 
 
 Enough truth to keep them alive.
 
-"Stagger the east line by two minutes," Lysette said. "If anyone complains, tell them it was my order."
+"Stagger the east line by two minutes," Lysette said.
+
+"If anyone complains, tell them it was my order."
 
 Felix nodded. Mira wrote it down. Eden looked at the map one more time. The hidden vein under the academy knot bothered him.
 
@@ -238,25 +276,39 @@ A service route, and a drain line. An old passage. Mawgate had taught him how mu
 
 "I'll walk the south lane," he said.
 
-Lysette's eyes lifted. "Not alone."
+Lysette's eyes lifted.
+
+"Not alone."
 
 "I'm not going to fight anything."
 
 "That's what people say before they fight something."
 
-Rowan appeared behind him with the spear straps over his shoulder. "I'll go."
+Rowan appeared behind him with the spear straps over his shoulder.
 
-Clara followed, already annoyed. "Then I'm going, because both of you think caution is a decoration."
+"I'll go."
 
-Felix raised a hand. "I can watch from the bell tower."
+Clara followed, already annoyed.
+
+"Then I'm going, because both of you think caution is a decoration."
+
+Felix raised a hand.
+
+"I can watch from the bell tower."
 
 Lysette looked at all of them. For a moment Eden saw the bright still point from the vision again, not a trap but a center, with Lysette in the middle of moving pieces.
 
-"Fine," she said. "Walk. Look. Come back. No heroics."
+"Fine," she said.
 
-Rowan nodded. "No heroics."
+"Walk; look; come back. No heroics."
 
-Clara snorted. "Nope."
+Rowan nodded.
+
+"No heroics."
+
+Clara snorted.
+
+"Nope."
 
 Eden said nothing as Lysette pointed at him with her pen.
 
@@ -264,11 +316,15 @@ Eden said nothing as Lysette pointed at him with her pen.
 
 "Especially me," Eden said.
 
-The pen lowered. "Good," she said.
+The pen lowered.
+
+"Good," she said.
 
 Eden pushed off the rack.
 
-"Come on," he said to Rowan. "Before Clara makes you carry that with your teeth."
+"Come on," he said to Rowan.
+
+"Before Clara makes you carry that with your teeth."
 
 "She would," Rowan said.
 

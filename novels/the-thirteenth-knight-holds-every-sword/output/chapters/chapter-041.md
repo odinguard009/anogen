@@ -8,17 +8,25 @@ He froze. Sera had worn a blue scarf, and Mira had complained about it every wee
 
 It was damp and old, but real.
 
-He closed his hand around it. "Lysette," he said into the dark. She was behind him with the lamp.
+He closed his hand around it.
+
+"Lysette," he said into the dark. She was behind him with the lamp.
 
 She saw the thread and her face changed. No words.
 
 Just the sharp breath of someone trying not to hope too hard. Mira came next and saw the blue.
 
-Her hand went to her mouth. "That's hers," she whispered. Eden nodded.
+Her hand went to her mouth.
 
-He gave it to Mira. Mira held it like it might break. "It is," she said.
+"That's hers," she whispered. Eden nodded.
 
-Her voice cracked, and she cleared her throat hard. "Evidence," she added.
+He gave it to Mira. Mira held it like it might break.
+
+"It is," she said.
+
+Her voice cracked, and she cleared her throat hard.
+
+"Evidence," she added.
 
 "Yes," Lysette said. But her eyes were wet. Rowan stood guard at the drain mouth.
 
@@ -26,15 +34,29 @@ Clara knelt by the grate. Felix watched the street. Piers and Tomas held the rop
 
 The whole squad. All here. Because a thread was not enough to send one person down.
 
-Not anymore. Mira tied the blue thread around her wrist. "Marker," she said.
+Not anymore. Mira tied the blue thread around her wrist.
+
+"Marker," she said.
 
 Eden looked at it and saw a knot like Lysette's bandage knot.
 
-Like a promise. "Okay," he said. Lysette pointed her lamp into the drain.
+Like a promise.
 
-Iron rungs, wet stone, dark below. "Map says this drops to the side room," Mira said. "The one you found." Eden nodded.
+"Okay," he said. Lysette pointed her lamp into the drain.
 
-He didn't mention the circle mark again because they all knew. "The plan," Lysette said. "We don't breach the gate. We confirm, we look for survivors, and we come back."
+Iron rungs, wet stone, dark below.
+
+"Map says this drops to the side room," Mira said.
+
+"The one you found."
+
+Eden nodded.
+
+He didn't mention the circle mark again because they all knew.
+
+"The plan," Lysette said.
+
+"We don't breach the gate. We confirm, we look for survivors, and we come back."
 
 Rowan tapped his shield, Clara checked the med case, and Felix loaded [Nera].
 
@@ -86,56 +108,107 @@ Too messy, too broken. Eden moved to the wall.
 
 "Hello?" he said, but the sob stopped and there was silence.
 
-Then a voice came, weak. "Please… don't let it hear."
+Then a voice came, weak.
+
+"Please… don't let it hear."
 
 Eden's chest tightened. Sera, maybe.
 
-Lysette grabbed his arm. "Code," she hissed, and Eden swallowed.
+Lysette grabbed his arm.
 
-"What's Mira's least favorite thing?" A pause. The voice came back.
+"Code," she hissed, and Eden swallowed.
 
-"Being... wrong." Mira made a sound, half laugh, half sob.
+"What's Mira's least favorite thing?"
 
-"That's her," she said, and Lysette closed her eyes. "Where are you?" she asked.
+A pause. The voice came back.
 
-"Behind the wall," Sera whispered. "There's a crawl. They put me there when I scream." Clara pressed her hand to the stone. "Are you hurt?"
+"Being... wrong."
 
-"My leg. I can't run." Eden looked at the wall. No door.
+Mira made a sound, half laugh, half sob.
+
+"That's her," she said, and Lysette closed her eyes.
+
+"Where are you?" she asked.
+
+"Behind the wall," Sera whispered.
+
+"There's a crawl. They put me there when I scream."
+
+Clara pressed her hand to the stone.
+
+"Are you hurt?"
+
+"My leg. I can't run."
+
+Eden looked at the wall. No door.
 
 Just stone. He ran his hand along the seam. There.
 
 A crack, thin. Rowan stepped up.
 
 "I can break it."
-"No," Lysette said. "Noise." Felix's voice came from above.
+"No," Lysette said.
 
-"Movement on street, two men watching the drain." Lysette cursed. Clock.
+"Noise."
+
+Felix's voice came from above.
+
+"Movement on street, two men watching the drain."
+
+Lysette cursed. Clock.
 
 Eden looked at the crack, thinking he could pull it open.
 
-He could risk it, and then Sera's voice came again. "Please."
+He could risk it, and then Sera's voice came again.
+
+"Please."
 
 Eden looked at Lysette. Lysette looked at the warm circle mark, at the names.
 
-She looked at the crack. "Not today," she said, as Mira grabbed her.
+She looked at the crack.
+
+"Not today," she said, as Mira grabbed her.
 
 "She's right there!"
-"I know." Lysette's voice broke.
+"I know."
 
-"I know. But if we break this wall now, we bring the whole place down on us. We need the full breach, with rope, wedges, and a way out." Sera sobbed as Eden pressed his hand to the stone.
+Lysette's voice broke.
 
-"Sera," he said. "We're coming back, I swear."
-There was a pause. "Promise?"
+"I know. But if we break this wall now, we bring the whole place down on us. We need the full breach, with rope, wedges, and a way out."
 
-Eden closed his eyes. "Yes." The blue thread on Mira's wrist shook.
+Sera sobbed as Eden pressed his hand to the stone.
 
-Mira leaned to the crack. "Sera, it's Mira. You still owe me a book." A weak sound came back.
+"Sera," he said.
 
-A laugh came, broken. "You're still… annoying."
+"We're coming back, I swear."
 
-Mira laughed through tears. "Yeah," she said as Lysette touched the stone.
+There was a pause.
 
-"We come back with everyone," she said. "Tonight, full breach."
+"Promise?"
+
+Eden closed his eyes.
+
+"Yes."
+
+The blue thread on Mira's wrist shook.
+
+Mira leaned to the crack.
+
+"Sera, it's Mira. You still owe me a book."
+
+A weak sound came back.
+
+A laugh came, broken.
+
+"You're still… annoying."
+
+Mira laughed through tears.
+
+"Yeah," she said as Lysette touched the stone.
+
+"We come back with everyone," she said.
+
+"Tonight, full breach."
 "Tonight," Sera whispered, and Eden stepped back.
 
 It hurt, leaving again.
@@ -144,11 +217,17 @@ But this time he had a direction, a voice, a code.
 
 A thread was enough, so he climbed up and the others followed.
 
-Mira came last. She looked back at the wall. "I'll bring the book," she whispered.
+Mira came last. She looked back at the wall.
+
+"I'll bring the book," she whispered.
 
 No one answered as they sealed the drain and Felix marked the street watchers.
 
-Lysette made the call. "Tonight, full team, we breach." Eden looked at the blue thread on Mira's wrist.
+Lysette made the call.
+
+"Tonight, full team, we breach."
+
+Eden looked at the blue thread on Mira's wrist.
 
 Sera was alive. For now, he would make it enough.
 
@@ -158,12 +237,18 @@ Pain meant he had work to do. The walk to the laundry drain had been quiet, too 
 
 Eden had felt it in his teeth the whole way. The pressure. The listening. Since the bell lines were cut the pressure had changed, less hum, more attention, like something had noticed the silence and turned its head.
 
-Mira walked beside him with the blue thread wrapped around her wrist. She kept touching it. "She used to pull it when she was nervous," Mira said.
+Mira walked beside him with the blue thread wrapped around her wrist. She kept touching it.
 
-Eden looked at her. "The scarf."
+"She used to pull it when she was nervous," Mira said.
+
+Eden looked at her.
+
+"The scarf."
 "Yeah, in class and during exams she'd twist it and pretend she wasn't scared."
 
-Mira swallowed. "She was always scared. She still came to committee every day." Eden said nothing.
+Mira swallowed.
+
+"She was always scared. She still came to committee every day." Eden said nothing.
 
 He knew that kind of courage: small, stubborn, not loud. The kind people missed.
 
@@ -175,7 +260,9 @@ Piers carried rope. Tomas carried chalk and a lamp. The squad moved through the 
 
 A woman hanging sheets looked at them. Piers waved. The woman did not wave back.
 
-"Friendly place," Piers muttered. "Shut up," Mira said, but her voice was thin.
+"Friendly place," Piers muttered.
+
+"Shut up," Mira said, but her voice was thin.
 
 At the grate, Felix knelt and listened, then tapped the iron once.
 
@@ -185,7 +272,9 @@ Eden listened deeper, not with ears but with mana, with the low sense he had lea
 
 Warmth below, movement. The faint pull of the circle mark.
 
-"Something's there," he said, and Lysette nodded. "Then we do it clean."
+"Something's there," he said, and Lysette nodded.
+
+"Then we do it clean."
 
 They lifted the grate and the smell hit them: ash, damp cloth, and old blood.
 
@@ -207,19 +296,25 @@ His own name looked wrong on paper. Too plain. Like it belonged to someone else.
 
 Lysette came down, saw the list, and her face went very still.
 
-"That's everyone," she said. "Yes," he answered as Mira dropped beside them.
+"That's everyone," she said.
+
+"Yes," he answered as Mira dropped beside them.
 
 She saw her name, then Clara's, then Sera's old name scratched in the corner.
 
-She made a sound as Eden caught her arm. "Breathe."
+She made a sound as Eden caught her arm.
 
-Mira breathed. "I'm fine," but it was a lie.
+"Breathe." Mira breathed.
+
+"I'm fine," but it was a lie.
 
 A useful lie, and then Sera's sob came, soft.
 
 It was real, and Eden's whole body went cold as he went to the wall.
 
-"Sera?" For a moment there was silence, then the sob.
+"Sera?"
+
+For a moment there was silence, then the sob.
 
 He asked the code question, and when Sera answered, Mira broke. Not loud.
 
@@ -227,17 +322,33 @@ Just a crack in the face. A hand over mouth. Tears.
 
 Eden felt it too: hope, terrible and sharp.
 
-He pressed his forehead to the stone. "We're here," he said. Sera's voice came through.
+He pressed his forehead to the stone.
 
-"I tried to stay awake. They say names in the dark. I kept saying mine." Mira sobbed. "Good, keep saying it."
+"We're here," he said. Sera's voice came through.
 
-"I said yours too," Sera whispered. Mira laughed and cried. "Of course you did."
+"I tried to stay awake. They say names in the dark. I kept saying mine."
 
-Lysette touched the wall and asked, "How many others?" There was a pause.
+Mira sobbed.
 
-"I hear them. Sometimes. Not always people." Clara closed her eyes. Rowan's grip tightened on the shield.
+"Good, keep saying it."
 
-Felix's voice came from above. "Street watchers still there, one is moving." Clock.
+"I said yours too," Sera whispered. Mira laughed and cried.
+
+"Of course you did."
+
+Lysette touched the wall and asked, "How many others?"
+
+There was a pause.
+
+"I hear them; sometimes; not always people."
+
+Clara closed her eyes. Rowan's grip tightened on the shield.
+
+Felix's voice came from above.
+
+"Street watchers still there, one is moving."
+
+Clock.
 
 Always a clock. Lysette made the hard choice, and Eden hated her for it.
 
@@ -249,39 +360,69 @@ It would be a rescue and a burial. Lysette said tonight. Full breach.
 
 Full team. Eden made himself believe it as Sera whispered, "Don't forget."
 
-Mira pressed the blue thread to the crack. "I won't." When they climbed out, the rain had started.
+Mira pressed the blue thread to the crack.
 
-The yard smelled like wet stone. Mira stood in the rain and held the thread. "She's alive," she said.
+"I won't."
+
+When they climbed out, the rain had started.
+
+The yard smelled like wet stone. Mira stood in the rain and held the thread.
+
+"She's alive," she said.
 
 "Yes," Lysette said, and Mira nodded. Then she punched Eden's arm.
 
-Hard. "Ow." "That's for finding her and for not breaking the wall."
+Hard.
 
-"That is contradictory." "I contain multitudes," Mira shot back. Piers sniffed. "She stole my line."
+"Ow." "That's for finding her and for not breaking the wall."
+
+"That is contradictory." "I contain multitudes," Mira shot back. Piers sniffed.
+
+"She stole my line."
 
 Mira kicked him, and the small chaos helped. Not enough.
 
-But it was enough to move. Lysette looked at the drain. "Tonight," she said.
+But it was enough to move. Lysette looked at the drain.
+
+"Tonight," she said.
 
 Eden looked at the thread on Mira's wrist. Blue. Real.
 
 He nodded. Tonight. On the way back to school, Mira would not let go of the thread.
 
-Clara walked beside her. "You're shaking," Clara said, and Mira answered, "It's adrenaline."
+Clara walked beside her.
+
+"You're shaking," Clara said, and Mira answered, "It's adrenaline."
 
 "And?" "And fear," Clara said, and she nodded.
 
-"Yes." Mira looked at her. "You're not going to say 'don't be afraid'?"
+"Yes."
 
-"No, I am afraid." Mira huffed. "Good, I hate brave people."
+Mira looked at her.
 
-Rowan, ahead of them, said, "Hey." "You're not brave," Mira said. "You're a wall." Rowan considered that for a moment.
+"You're not going to say 'don't be afraid'?"
 
-"Thank you?" Piers laughed. Felix said, "Don't encourage him."
+"No, I am afraid."
+
+Mira huffed.
+
+"Good, I hate brave people."
+
+Rowan, ahead of them, said, "Hey." "You're not brave," Mira said.
+
+"You're a wall."
+
+Rowan considered that for a moment.
+
+"Thank you?"
+
+Piers laughed. Felix said, "Don't encourage him."
 
 The sound of them helped, a little, as Eden walked at the back.
 
-He kept looking behind, and Lysette noticed. "Nothing followed," she said.
+He kept looking behind, and Lysette noticed.
+
+"Nothing followed," she said.
 
 "You don't know that." "I know we chained the grate," she said, but Eden looked at the chain anyway.
 
@@ -303,11 +444,15 @@ He remembered the way it had felt, awake. He would go back.
 
 He would take Sera. And he would see what that door was. Lysette looked at him.
 
-"No heroics," she said. He gave her the only answer he could. "I'll come back."
+"No heroics," she said. He gave her the only answer he could.
+
+"I'll come back."
 
 Not the same thing, but close enough. Mira threw a chalk at him.
 
-"Bring rope, idiot." He caught it and said, "Yes."
+"Bring rope, idiot."
+
+He caught it and said, "Yes."
 
 The room held for now, but night came fast.
 
@@ -323,9 +468,13 @@ A normal boy. He almost laughed when Lysette knocked once.
 
 "Ready?" "Yes," he said, and she paused.
 
-"Eat." He had, but she told him, "Eat more."
+"Eat."
 
-He took the bread she handed him. "Bossy." "Yes."
+He had, but she told him, "Eat more."
+
+He took the bread she handed him.
+
+"Bossy." "Yes."
 
 She left, and Eden ate. The bread was dry.
 
@@ -357,7 +506,9 @@ She liked it better that way. Down in the clinic, Clara prepared the triage kit 
 
 She checked the vials. Twelve, and enough.
 
-She hoped it was enough as Rowan came in and sat. "Tell me what to carry."
+She hoped it was enough as Rowan came in and sat.
+
+"Tell me what to carry."
 
 "Everything." "Good," he said, because he liked simple jobs.
 
@@ -365,11 +516,17 @@ Clara looked at him and called, "Rowan?" "Yeah?"
 
 "If it goes bad..." "It won't." "If it does, you grab Sera and you don't wait."
 
-Rowan frowned. "What about you?" "I'll be behind you," she said.
+Rowan frowned.
 
-"Promise?" Clara hesitated, then nodded.
+"What about you?" "I'll be behind you," she said.
 
-"Promise." It was a small lie, maybe.
+"Promise?"
+
+Clara hesitated, then nodded.
+
+"Promise."
+
+It was a small lie, maybe.
 
 She would try. Felix sat on the roof and watched the rain. The chapel yard below was a dark square.
 
@@ -379,13 +536,19 @@ He thought of Seraphine. *Stay alive.* He should have sent the card.
 
 Tomorrow, if there was a tomorrow. He hated that thought.
 
-He pushed it down. Mira climbed up with a blanket. "You're going to freeze."
+He pushed it down. Mira climbed up with a blanket.
+
+"You're going to freeze."
 
 "I'm fine." "You're dramatic," he said, and she answered, "You're annoying."
 
-She sat beside him and they watched the yard. "She's alive," Mira said.
+She sat beside him and they watched the yard.
 
-"Yeah." "We're going to get her," he said. "Yeah."
+"She's alive," Mira said.
+
+"Yeah." "We're going to get her," he said.
+
+"Yeah."
 
 Mira pulled the blanket over both of them. Felix didn't complain. Below, the hatch waited.
 
@@ -399,17 +562,23 @@ A real one. No radio. The runner came back with a note.
 
 Mira saw her face and asked, "Nothing?" "Nothing," Lysette answered.
 
-Rowan swore. Felix said, "Expected." Clara said, "Then we set triage like they are coming."
+Rowan swore. Felix said, "Expected."
+
+Clara said, "Then we set triage like they are coming."
 
 Piers said, "Who?" "Us," Clara said, and Piers nodded.
 
-"Right. Us." Eden looked at the map and saw no patrol.
+"Right. Us."
+
+Eden looked at the map and saw no patrol.
 
 No seal, no help, just Squad Nine and a blue thread.
 
 He had expected it, but it still made him cold as he looked at Lysette.
 
-"We're enough," he said, and Lysette met his eyes. "Yes."
+"We're enough," he said, and Lysette met his eyes.
+
+"Yes."
 
 She did not sound sure. She sounded decided, and that was better.
 
@@ -417,9 +586,15 @@ They went out at midnight while the city was asleep and the laundry yard was dar
 
 The grate waited, and Eden touched the iron. Cold.
 
-He looked at Mira as she held the thread. "Ready?" he asked.
+He looked at Mira as she held the thread.
 
-"No," she said. "Go." Eden lifted the grate and the dark opened.
+"Ready?" he asked.
+
+"No," she said.
+
+"Go."
+
+Eden lifted the grate and the dark opened.
 
 The smell came up: ash, damp, iron. Somewhere below, something moved.
 

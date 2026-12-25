@@ -6,37 +6,69 @@ South Weir was not one of those places.
 
 The lower gate yard was all corners and stacked lumber, chain reels and rusted cranes. The river made noise under everything. The mana lamps along the service walk buzzed with tired light. Even the air felt wet enough to hold footprints.
 
-Rowan rolled his shoulders and adjusted the shield case on his back. "Stop looming," Mira said. "I'm standing," Rowan said.
+Rowan rolled his shoulders and adjusted the shield case on his back.
 
-"You're looming while standing." Piers peered around a crate. "He can't help it. He's built like a worried building." Rowan chose to take that as a compliment.
+"Stop looming," Mira said.
 
-Lysette gathered them behind a pump house. The weir gate loomed ahead, iron and stone and old chains. "We check the lock scratches Eden reported," she said. "No entry. No touching active mechanisms. If anyone sees us, we are school observers with paperwork."
+"I'm standing," Rowan said.
+
+"You're looming while standing."
+
+Piers peered around a crate.
+
+"He can't help it. He's built like a worried building."
+
+Rowan chose to take that as a compliment.
+
+Lysette gathered them behind a pump house. The weir gate loomed ahead, iron and stone and old chains.
+
+"We check the lock scratches Eden reported," she said.
+
+"No entry. No touching active mechanisms. If anyone sees us, we are school observers with paperwork."
 
 She looked at Piers, who lifted the form box and said, "Boring and alive." "Good," Lysette said.
 
-Rowan nodded. He liked plans. Plans meant he knew where to put his body when things went bad. Clara checked the strap on her med kit. "If the chain moves, everyone steps back. Old iron doesn't warn twice."
+Rowan nodded. He liked plans. Plans meant he knew where to put his body when things went bad. Clara checked the strap on her med kit.
+
+"If the chain moves, everyone steps back. Old iron doesn't warn twice."
 
 "Yes, medic," Rowan said. Clara gave him a small look. He looked away first, because looking at Clara too long made his brain forget what words were.
 
 Felix and Mira took the left side. Eden and Lysette went right. Rowan, Clara, Piers, and Tomas moved toward the front where the control wheel sat. The wheel was taller than Piers.
 
-Felix touched the folded note from Seraphine in his coat pocket, then kept his eyes on the room. Piers stared up at it. "I could turn that."
+Felix touched the folded note from Seraphine in his coat pocket, then kept his eyes on the room. Piers stared up at it.
 
-"No," Tomas said. "I have spirit." "You have arms like noodles."
+"I could turn that."
 
-"Mean." Rowan crouched by the lock housing. Eden had been right.
+"No," Tomas said.
+
+"I have spirit." "You have arms like noodles."
+
+"Mean."
+
+Rowan crouched by the lock housing. Eden had been right.
 
 Scratch marks ran around the old key plate. Not rust, not age, but tool marks. Someone had worked this lock again and again. He touched the stone beside it, careful not to touch the mechanism.
 
-"Clara," he said. She came close as Rowan pointed. "There."
+"Clara," he said. She came close as Rowan pointed.
 
-Clara leaned in and said, "Those are new." The scratches curved in places, not random. Rowan's stomach went cold.
+"There."
 
-They made the shape of a face if you looked too long. He stopped looking. "Lysette," he called low.
+Clara leaned in and said, "Those are new."
 
-Lysette came over with Eden. She saw the scratches and her jaw tightened. "Copy it," she said.
+The scratches curved in places, not random. Rowan's stomach went cold.
 
-Mira was already sketching. Piers leaned in too. "Why would someone scratch a face into a lock?" "Because they're bad at hobbies," Mira said.
+They made the shape of a face if you looked too long. He stopped looking.
+
+"Lysette," he called low.
+
+Lysette came over with Eden. She saw the scratches and her jaw tightened.
+
+"Copy it," she said.
+
+Mira was already sketching. Piers leaned in too.
+
+"Why would someone scratch a face into a lock?" "Because they're bad at hobbies," Mira said.
 
 No one laughed. A chain clinked, and Rowan stood.
 
@@ -56,13 +88,25 @@ The second had a hammer. The third held a coil of rope and looked annoyed to be 
 
 Human trouble. Rowan almost felt relieved. Then the man with the hammer saw Clara's med kit and grinned.
 
-"School kids," he said. "Wrong place." Lysette showed her badge. "Discipline committee. Step away from the gate." The hammer man laughed.
+"School kids," he said.
 
-"Step away from my gate." He swung. The fight broke fast.
+"Wrong place."
+
+Lysette showed her badge.
+
+"Discipline committee. Step away from the gate."
+
+The hammer man laughed.
+
+"Step away from my gate."
+
+He swung. The fight broke fast.
 
 Rowan moved before fear could catch up. He tapped the Armor Vault Card on his bracer. Aiwa-spark answered.
 
-His shield snapped into existence on his arm, full metal, heavy and familiar. The weight grounded him as he shouted, "Back!" The hammer came down.
+His shield snapped into existence on his arm, full metal, heavy and familiar. The weight grounded him as he shouted, "Back!"
+
+The hammer came down.
 
 Rowan met it with the shield. The impact rang through his bones. Pain flashed up his arm.
 
@@ -72,7 +116,9 @@ The man stumbled back into a crate. The crate cracked. The hammer man came right
 
 He swung low this time. Rowan dropped the shield rim and caught the handle. The shock tore at his shoulder.
 
-He twisted and drove his boot into the man's knee. The man grunted but stayed up. "Big bastard," the man spat.
+He twisted and drove his boot into the man's knee. The man grunted but stayed up.
+
+"Big bastard," the man spat.
 
 Rowan had been called worse by better people. He pushed forward, shield first, forcing the man back step by step. The yard was bad footing, wet grit over stone. Rowan set his feet like Harrow had drilled them: wide, heavy, no dancing.
 
@@ -80,7 +126,9 @@ The hammer man tried to circle. Rowan cut him off. A wall did not need to chase.
 
 A wall needed to be where it mattered. The pry-bar man rushed Lysette. Lysette stepped aside and fired a warning shot into the dirt.
 
-The mana crack snapped through the yard. "Last warning!" she said, and the rope man flinched.
+The mana crack snapped through the yard.
+
+"Last warning!" she said, and the rope man flinched.
 
 The pry-bar man did not. He swung at Lysette's head, but Eden moved.
 
@@ -114,11 +162,19 @@ The post rang. Rowan stood over him, breathing hard. His vision blurred at the e
 
 Too much aura, too fast. He pulled it back in to keep enough to stand.
 
-Keep enough to protect. The hammer man coughed and laughed. "You'll break," he said.
+Keep enough to protect. The hammer man coughed and laughed.
 
-Rowan spat blood from his lip. "Later." He couldn't keep flaring like that.
+"You'll break," he said.
 
-He planted his feet. "Stay behind me!" he told Tomas, and Tomas nodded, terrified.
+Rowan spat blood from his lip.
+
+"Later."
+
+He couldn't keep flaring like that.
+
+He planted his feet.
+
+"Stay behind me!" he told Tomas, and Tomas nodded, terrified.
 
 The pry-bar man broke from Eden and grabbed a hook from the chain reel. He threw it. Not at Eden.
 
@@ -152,39 +208,71 @@ The hammer rose again. Rowan lifted the shield anyway, but the hammer stopped.
 
 Eden was there. He had the man's wrist. Lysette was there too, pistol pressed under the man's chin.
 
-"Drop it," Lysette said. The hammer fell. Eden kicked it away.
+"Drop it," Lysette said; the hammer fell; eden kicked it away.
 
 The yard went still with breathing, groaning, and water. No one dead.
 
-Rowan sat back on his heels and let out a breath that shook. Clara was in front of him immediately. "Don't move," she said.
+Rowan sat back on his heels and let out a breath that shook. Clara was in front of him immediately.
 
-"I moved already," Rowan said. "That's why you're stupid." She pressed her hands around his thigh.
+"Don't move," she said.
 
-Warm mana moved from her palms, gentle and controlled. Not a full heal. Just enough to keep the swelling down. Rowan hissed. "Sorry," Clara said.
+"I moved already," Rowan said.
 
-"It's okay." It wasn't. But she was touching him and he would have rather fought the hammer again than make her worry more.
+"That's why you're stupid."
 
-Piers limped over, soaked to the knees. Rowan blinked and asked, "Why are you wet?" Piers pointed at the channel. "I fell in."
+She pressed her hands around his thigh.
+
+Warm mana moved from her palms, gentle and controlled. Not a full heal. Just enough to keep the swelling down. Rowan hissed.
+
+"Sorry," Clara said.
+
+"It's okay."
+
+It wasn't. But she was touching him and he would have rather fought the hammer again than make her worry more.
+
+Piers limped over, soaked to the knees. Rowan blinked and asked, "Why are you wet?"
+
+Piers pointed at the channel.
+
+"I fell in."
 
 Mira said, "He stepped backward into shallow water while yelling." "It was tactical," Piers said. Tomas helped him sit on a crate.
 
-Rowan reached out and pulled Piers by the sleeve away from the edge. "Gently," Clara warned. Rowan adjusted his grip.
+Rowan reached out and pulled Piers by the sleeve away from the edge.
 
-Gently. Piers looked at him. "You saved me from drowning in embarrassment." "You were in water."
+"Gently," Clara warned. Rowan adjusted his grip.
 
-"Embarrassing water." Rowan laughed once. It hurt his ribs.
+Gently. Piers looked at him.
+
+"You saved me from drowning in embarrassment." "You were in water."
+
+"Embarrassing water."
+
+Rowan laughed once. It hurt his ribs.
 
 Worth it. Lysette had the three smugglers on their knees. Felix sat up, holding his head. Mira had a split knuckle. Eden looked untouched, which Rowan did not believe.
 
-Clara kept pressure on Rowan's thigh. Lysette asked, "How bad?" "Bruised deep," Clara said. "Not broken, and he needs to stop being a wall for ten minutes."
+Clara kept pressure on Rowan's thigh. Lysette asked, "How bad?" "Bruised deep," Clara said.
 
-"Ten minutes is long," Rowan said. "Five," Clara bargained. "Three."
+"Not broken, and he needs to stop being a wall for ten minutes."
 
-Clara gave him a look. "Five," Rowan said, and she nodded.
+"Ten minutes is long," Rowan said.
 
-Piers wrung water out of his coat. "I would like to report that the river attacked me." "The river was minding its business," Mira said. Tomas handed Piers a dry cloth from the form box.
+"Five," Clara bargained.
 
-Piers took it like a holy gift. "You packed towels." "I packed forms," Tomas said, "but the towel was an accident." "Best accident today."
+"Three."
+
+Clara gave him a look.
+
+"Five," Rowan said, and she nodded.
+
+Piers wrung water out of his coat.
+
+"I would like to report that the river attacked me." "The river was minding its business," Mira said. Tomas handed Piers a dry cloth from the form box.
+
+Piers took it like a holy gift.
+
+"You packed towels." "I packed forms," Tomas said, "but the towel was an accident." "Best accident today."
 
 Rowan smiled. Then he looked at the smugglers. The hammer man was bleeding from the nose. The pry-bar man kept looking at the gate lock.
 
@@ -196,35 +284,85 @@ No. Same scratches. Just his tired brain making patterns.
 
 He hoped. Patrol whistles sounded from the upper road. Late. But coming.
 
-The officers took statements, took the smugglers, and took exactly no interest in the scratches. "Old iron gets weird," one officer said. Lysette stared at him. "That's your conclusion?"
+The officers took statements, took the smugglers, and took exactly no interest in the scratches.
+
+"Old iron gets weird," one officer said. Lysette stared at him.
+
+"That's your conclusion?"
 
 The officer shrugged, and Lysette's smile was dangerous. Rowan touched her sleeve lightly.
 
-Not now. She breathed out through her nose. "Fine," she said to the officer. "We'll send our copy."
+Not now. She breathed out through her nose.
+
+"Fine," she said to the officer.
+
+"We'll send our copy."
 
 After patrol left, the yard went quiet again. The gate stood there, wet and huge and uncaring. Rowan pushed himself up.
 
 His leg screamed. Clara caught his arm and said, "I've got you."
 
-Rowan's ears went warm. "Thanks," he managed. Mira looked at the lock one last time. "We're coming back, aren't we?"
+Rowan's ears went warm.
 
-Lysette looked at the gate. "Yes," she said. Rowan adjusted his shield case when Clara finally let him stand on his own.
+"Thanks," he managed. Mira looked at the lock one last time.
+
+"We're coming back, aren't we?"
+
+Lysette looked at the gate.
+
+"Yes," she said. Rowan adjusted his shield case when Clara finally let him stand on his own.
 
 The shield went back into the Armor Vault Card with a tap. The weight vanished from his arm. The ache did not. Clara noticed his wince and said, "Sit."
 
-"I can walk." "Sit for one minute." Rowan sat on a crate.
+"I can walk." "Sit for one minute."
 
-Clara knelt and checked his leg again. Her hands were steady, but he could see the tired line between her brows. "You used too much aura," she said. "I needed to stand."
+Rowan sat on a crate.
 
-"I know." She pressed a little harder than necessary. "Still stupid." He smiled. "Yes, medic." Piers came over with a dripping form box. "The paperwork survived."
+Clara knelt and checked his leg again. Her hands were steady, but he could see the tired line between her brows.
 
-Mira stared. "Why is that what you saved?" "It was my responsibility." "You fell in a river."
+"You used too much aura," she said.
 
-"A shallow river!" Tomas wrung out his own sleeves. "My socks are wet." Felix handed him a dry cloth. "Stop standing in puddles."
+"I needed to stand."
 
-"I'm not standing in a puddle. The puddle found me." Eden came back from the gate wheel. He had chalk on his fingers. "More marks on the inner side," he said. "Same pattern. Older."
+"I know."
 
-Lysette wrote it down. "So this gate has been used before." "Used or tested," Eden said. Rowan looked at the iron doors.
+She pressed a little harder than necessary.
+
+"Still stupid."
+
+He smiled.
+
+"Yes, medic."
+
+Piers came over with a dripping form box.
+
+"The paperwork survived."
+
+Mira stared.
+
+"Why is that what you saved?" "It was my responsibility." "You fell in a river."
+
+"A shallow river!"
+
+Tomas wrung out his own sleeves.
+
+"My socks are wet."
+
+Felix handed him a dry cloth.
+
+"Stop standing in puddles."
+
+"I'm not standing in a puddle. The puddle found me."
+
+Eden came back from the gate wheel. He had chalk on his fingers.
+
+"More marks on the inner side," he said.
+
+"Same pattern. Older."
+
+Lysette wrote it down.
+
+"So this gate has been used before." "Used or tested," Eden said. Rowan looked at the iron doors.
 
 The idea of something testing a gate from the other side made his skin crawl. He stood again, slower this time. Clara didn't stop him.
 
@@ -234,7 +372,9 @@ He could work with that. They left the yard in pairs, the same way they came. At
 
 The weir gate sat in the grey water light, chained and silent. It looked shut. Rowan knew better than to trust shut doors now.
 
-Lysette looked at Rowan. "You held," she said, and Rowan nodded.
+Lysette looked at Rowan.
+
+"You held," she said, and Rowan nodded.
 
 That was enough. He looked at the weir gate. The face-like scratches on the lock seemed to watch the yard.
 
@@ -255,7 +395,13 @@ Either answer was bad. Lysette called for a count and said, "Eden?"
 "Also wet."
 "Clara?"
 "Here."
-"Rowan?" Rowan pushed himself straighter. "Here." Lysette nodded once.
+"Rowan?"
+
+Rowan pushed himself straighter.
+
+"Here."
+
+Lysette nodded once.
 
 The count was simple. It still made his chest loosen. Everyone here. Everyone still breathing.
 
@@ -263,11 +409,17 @@ That was the only score that mattered. On the walk up from the yard, a small kid
 
 Rowan tried to look less scary. It probably did not work. The kid stepped forward anyway and held out the bun.
 
-"For you," he said. "You hit the bad man." Rowan blinked. His throat went tight.
+"For you," he said.
+
+"You hit the bad man."
+
+Rowan blinked. His throat went tight.
 
 "Thanks," he said, taking it carefully. The kid ran back to his mother. Rowan looked at the bun.
 
-Clara smiled and said, "Eat." He did. It was sweet and a little stale.
+Clara smiled and said, "Eat."
+
+He did. It was sweet and a little stale.
 
 Best thing he'd had all day. He would stand in front of worse for that, every single time, no matter what came out of that dark old gate. He was good at holding lines.
 

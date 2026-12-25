@@ -8,19 +8,57 @@ It was the night of the first of November, and the rain had left the stone wet a
 
 Corby was thirty-two, with a thin beard, a cracked tooth, and a knife he liked too much. He and his three friends had the woman against the crates. She wore an exchange operator's coat, dark blue with a metal clip at the collar. Her hands were up. Her shoulders shook. Her bag hung from one wrist, close and easy.
 
-The grinning one nudged the big one. "I saw it first," he said. "You saw nothing first," the big one said. "I saw her turn in." The nervous one rolled his eyes. "Can we take the bag before you marry it?" he said.
+The grinning one nudged the big one.
 
-Corby stepped in and said, "Give it," but the woman only looked at him with wet eyes and said, "Please. I just finished my shift." The big one laughed. He was bald and smiling like this was a game.
+"I saw it first," he said.
 
-"Shift's over," he said. "Bag too." The other two moved in from the sides. One had the grin. One had the nerves. "Easy," the nervous one said. "Just take it and go."
+"You saw nothing first," the big one said.
 
-Corby reached for the bag when someone spoke from the edge of the lamp light: "Leave her. Walk away." Corby jumped. A man stood under the bracket where the lamp's light ended. He wore a long dark cloak with the hood up. The light touched the cloak and stopped there. Corby's eyes could not find a face.
+"I saw her turn in."
 
-The woman turned toward the hooded man and said, "Please." Her voice was soft, and it made Corby's skin itch. The big one pointed his knife at the stranger. "Four of us," the big one said. "One of you. You walk away."
+The nervous one rolled his eyes.
 
-The hooded man did not move. "The dangerous one in this lane is not you," he said. The grinning one laughed. "That so?" "It is her," the stranger said, and for one second nobody spoke. Then the temperature dropped.
+"Can we take the bag before you marry it?" he said.
 
-Then the woman's smile widened, one beat late, and she laughed, too loud for the narrow alley. "How rude..." she said. "I almost had my dinner party," Corby felt the words in his teeth as the woman's face split at the seams like wet paper and her shadow lifted off the stones in ribbons.
+Corby stepped in and said, "Give it," but the woman only looked at him with wet eyes and said, "Please. I just finished my shift."
+
+The big one laughed. He was bald and smiling like this was a game.
+
+"Shift's over," he said.
+
+"Bag too."
+
+The other two moved in from the sides. One had the grin. One had the nerves.
+
+"Easy," the nervous one said.
+
+"Just take it and go."
+
+Corby reached for the bag when someone spoke from the edge of the lamp light:
+
+"Leave her. Walk away."
+
+Corby jumped. A man stood under the bracket where the lamp's light ended. He wore a long dark cloak with the hood up. The light touched the cloak and stopped there. Corby's eyes could not find a face.
+
+The woman turned toward the hooded man and said, "Please."
+
+Her voice was soft, and it made Corby's skin itch. The big one pointed his knife at the stranger.
+
+"Four of us," the big one said.
+
+"One of you. You walk away."
+
+The hooded man did not move.
+
+"The dangerous one in this lane is not you," he said. The grinning one laughed.
+
+"That so?" "It is her," the stranger said, and for one second nobody spoke. Then the temperature dropped.
+
+Then the woman's smile widened, one beat late, and she laughed, too loud for the narrow alley.
+
+"How rude..." she said.
+
+"I almost had my dinner party," Corby felt the words in his teeth as the woman's face split at the seams like wet paper and her shadow lifted off the stones in ribbons.
 
 Her fingers bent the wrong way. Extra joints pushed out with small clicking sounds. The nervous one made a sound like a kicked dog. The grinning one ran first, and the big one swore and ran after him.
 
@@ -60,7 +98,9 @@ Corby did not know what that meant, but he knew he wanted to be far away. He ran
 
 The stranger stood over the empty coat and bent to pick up two things from the gray dust by the empty operator coat: a folded exchange duty sheet and a registry staff card. He held the sheet under the lamp and read it.
 
-Corby could not see the words, but he saw the stranger's head tilt once. "Fine," the stranger said. The word was flat. It sounded like a man closing a door. The stranger folded the paper sheet once and put it inside his cloak.
+Corby could not see the words, but he saw the stranger's head tilt once.
+
+"Fine," the stranger said. The word was flat. It sounded like a man closing a door. The stranger folded the paper sheet once and put it inside his cloak.
 
 Corby let go of the wall. His legs finally remembered how to work. He ran and he did not look back again.
 
@@ -108,35 +148,83 @@ He took his mother's handkerchief out of his pocket. It was old and soft, and a 
 
 Nothing happened for one second. Then the wall scraped, and Lysette went from sitting to a crouch in one move, a garden trowel in her fist, point down along her forearm, the way a soldier holds a knife.
 
-Good reflexes, Eden thought. Better than most of the guards he knew. "It's clean," he said from under the coat. "Come out." Her eyes were red and her voice was flat. "Slowly. Hands where I can see them."
+Good reflexes, Eden thought. Better than most of the guards he knew.
+
+"It's clean," he said from under the coat.
+
+"Come out."
+
+Her eyes were red and her voice was flat.
+
+"Slowly. Hands where I can see them."
 
 * * *
 
-Eden sat up and pulled the coat on. Leaves fell out of his dark hair. He kept the handkerchief out, because putting it away now would look like hiding something. "Who are you?" she said.
+Eden sat up and pulled the coat on. Leaves fell out of his dark hair. He kept the handkerchief out, because putting it away now would look like hiding something.
 
-"Good morning." "It is nine fifty-two." She checked a small watch on her wrist as if it might be wrong. "Name." "Eden Wren."
+"Who are you?" she said.
 
-It took her one breath to find him in her head. "You are on the absence list. Sixty-one times this term. In that class alone." "I have a paper," he said. "A medical exemption does not cover a roof."
+"Good morning." "It is nine fifty-two."
 
-"It does not say where." "What is the illness?" "Sleep," Eden said. "I cannot do it anywhere else."
+She checked a small watch on her wrist as if it might be wrong.
 
-That was true, and he said it the way he said the time. The trowel came down a little. "That is not written on the paper," she said. "It is a short paper."
+"Name." "Eden Wren."
+
+It took her one breath to find him in her head.
+
+"You are on the absence list. Sixty-one times this term. In that class alone." "I have a paper," he said.
+
+"A medical exemption does not cover a roof."
+
+"It does not say where." "What is the illness?" "Sleep," Eden said.
+
+"I cannot do it anywhere else."
+
+That was true, and he said it the way he said the time. The trowel came down a little.
+
+"That is not written on the paper," she said.
+
+"It is a short paper."
 
 She made a small sound that was nearly a laugh, then stopped it, and her face went hard again. She was embarrassed, Eden saw, and angry about being embarrassed. He decided not to look at her wet face. People who are crying hate to be looked at more than they hate to be seen.
 
-"I water this garden every morning at six," she said. "For three years. I have never seen anyone up here." "I come at nine." "At nine I am in class." A red mark came up on each cheek. "I am always in class." "Not today," Eden said.
+"I water this garden every morning at six," she said.
 
-"No." She looked at the empty watering can by the wall. "Not today." She put the trowel in her coat pocket carefully, as if it could still go off by itself. Then she crossed her arms. "I was not crying."
+"For three years. I have never seen anyone up here." "I come at nine." "At nine I am in class."
+
+A red mark came up on each cheek.
+
+"I am always in class." "Not today," Eden said.
+
+"No."
+
+She looked at the empty watering can by the wall.
+
+"Not today."
+
+She put the trowel in her coat pocket carefully, as if it could still go off by itself. Then she crossed her arms.
+
+"I was not crying."
 
 "Your face is wet." "It is pollen." "It is November."
 
-"There is pollen in November. On the apple tree." Eden looked at the apple tree. It had four brown leaves. "Some trees are late," Lysette said.
+"There is pollen in November. On the apple tree."
+
+Eden looked at the apple tree. It had four brown leaves.
+
+"Some trees are late," Lysette said.
 
 "Yes," Eden said, because arguing with her would take longer than agreeing. He held out the handkerchief again. This time she took it and pressed it to one eye, then the other, fast. Then she looked down at the corner in her hand, and her fingers stopped on the silver feather.
 
-"Where did you get this?" "It was my mother's. She made it." "It is very fine work." Her voice had changed. It was low and careful now. She folded the cloth into a neat square with the feather on top. "I will wash it."
+"Where did you get this?" "It was my mother's. She made it." "It is very fine work."
 
-"You do not have to." "It is wet. I will wash it." It was not a request. She buttoned it into the pocket over her heart.
+Her voice had changed. It was low and careful now. She folded the cloth into a neat square with the feather on top.
+
+"I will wash it."
+
+"You do not have to." "It is wet. I will wash it."
+
+It was not a request. She buttoned it into the pocket over her heart.
 
 Eden let it go. He did not like letting it go. It was one of three things he owned that had been his mother's, and his mother had been dead for ten years. But a girl who washed things before she gave them back was a girl who would give them back.
 
@@ -148,38 +236,88 @@ A bell rang in the yard below and a hundred feet began to move on the stones. Cl
 
 Eden knew Rowan by sight: the tall boy with the sun-browned face who was always hungry and always kind. He knew Clara too, the healer girl with the warm laugh, though only by sight. And he knew, from the way Lysette said Rowan's name, why she was on a roof at ten in the morning instead of in class.
 
-"He thanked me at breakfast," she said. "Twice. He said I was the best friend a person could have." Her voice dropped on the word friend, the way a lamp dims when the power goes. Eden filed that away and did not say anything about it.
+"He thanked me at breakfast," she said.
 
-"I helped him practice what to say," she went on. "All week. I wrote it down. I even made him a list of questions so he would not panic and talk about bread." That was a lot of work. Eden thought about what to say to a girl who had rehearsed another boy's courage for him. Most answers would be wrong. He found the only question he actually wanted to know.
+"Twice. He said I was the best friend a person could have."
 
-"Did he panic?" he asked. Lysette blinked. "What?" "Rowan. Did he panic?"
+Her voice dropped on the word friend, the way a lamp dims when the power goes. Eden filed that away and did not say anything about it.
+
+"I helped him practice what to say," she went on.
+
+"All week. I wrote it down. I even made him a list of questions so he would not panic and talk about bread."
+
+That was a lot of work. Eden thought about what to say to a girl who had rehearsed another boy's courage for him. Most answers would be wrong. He found the only question he actually wanted to know.
+
+"Did he panic?" he asked. Lysette blinked.
+
+"What?" "Rowan. Did he panic?"
 
 She opened her mouth to say something sharp, but nothing sharp came. Her shoulders dropped as she said, "For a moment." "He forgot the first line. Then he asked if she liked honey cakes, and Clara laughed, and somehow that was enough."
 
 "Honey cakes are hard to argue with." "It was not in the plan." "Plans are like that."
 
-"I do," she said softly. "That is the problem with me." "What did Clara say?" "She said yes before he finished talking." Lysette gave a small, wet breath. "It was a very good yes. I watched from behind a pillar."
+"I do," she said softly.
 
-"Then your list worked," Eden said. "He forgot the plan, asked about cake, and she said yes. That sounds like it worked." Lysette turned her head and looked at him properly for the first time, without anger. She looked like a person who had been handed the right change after a long wait.
+"That is the problem with me." "What did Clara say?" "She said yes before he finished talking."
 
-"You are a very strange person," she said. "I have been told."
+Lysette gave a small, wet breath.
+
+"It was a very good yes. I watched from behind a pillar."
+
+"Then your list worked," Eden said.
+
+"He forgot the plan, asked about cake, and she said yes. That sounds like it worked."
+
+Lysette turned her head and looked at him properly for the first time, without anger. She looked like a person who had been handed the right change after a long wait.
+
+"You are a very strange person," she said.
+
+"I have been told."
 
 * * *
 
-She took a black notebook from her coat and opened it on her knee. The first thing she wrote was the date, in full. "The second of November, the one hundred and twelfth year of the Pale Reckoning," she said as she wrote.
+She took a black notebook from her coat and opened it on her knee. The first thing she wrote was the date, in full.
 
-"You write the whole year." "A report without a date is only a story." That was how they counted years in the Pale Reckoning, one hundred and twelve years since the count began.
+"The second of November, the one hundred and twelfth year of the Pale Reckoning," she said as she wrote.
 
-"Were you asleep?" she asked, without looking up. "Yes." She wrote it down and read it back under her breath as a fact. "Asleep. Yes."
+"You write the whole year." "A report without a date is only a story."
+
+That was how they counted years in the Pale Reckoning, one hundred and twelve years since the count began.
+
+"Were you asleep?" she asked, without looking up.
+
+"Yes."
+
+She wrote it down and read it back under her breath as a fact.
+
+"Asleep. Yes."
 
 "That is the whole report?"
 
-"It is a short report." The corner of her mouth moved. Then she closed the book and stood up and brushed the grass from her skirt, and while she did it, something in her went back into its place. She was the vice-chair again.
+"It is a short report."
 
-"I was not here this morning," she said. "I was asleep." "Good." She looked at the telescope, the apple tree and the green grass, as if she were counting them. Then she looked at him. "Next point. The sign on the door. You have broken it sixty-one times."
+The corner of her mouth moved. Then she closed the book and stood up and brushed the grass from her skirt, and while she did it, something in her went back into its place. She was the vice-chair again.
+
+"I was not here this morning," she said.
+
+"I was asleep." "Good."
+
+She looked at the telescope, the apple tree and the green grass, as if she were counting them. Then she looked at him.
+
+"Next point. The sign on the door. You have broken it sixty-one times."
 
 "Sixty-two, with today."
 
-"I will not write it down." She went to the roof door and opened it. The stairs behind her were cool and dark. "But your paper does not cover Aevum Doctrine and Field Law. A person who sleeps in a garden for six hours is in excellent health. The lesson is at nine. Third row, by the window. I will keep the seat."
+"I will not write it down."
 
-"I do not need the seat." So much for being invisible, Eden thought. One morning, and the most careful girl in the school had his name, his face and his mother's handkerchief. "Tomorrow you attend class," Lysette said. "I will see to it personally."
+She went to the roof door and opened it. The stairs behind her were cool and dark.
+
+"But your paper does not cover Aevum Doctrine and Field Law. A person who sleeps in a garden for six hours is in excellent health. The lesson is at nine; third row, by the window; i will keep the seat."
+
+"I do not need the seat."
+
+So much for being invisible, Eden thought. One morning, and the most careful girl in the school had his name, his face and his mother's handkerchief.
+
+"Tomorrow you attend class," Lysette said.
+
+"I will see to it personally."

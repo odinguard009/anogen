@@ -70,3 +70,9 @@ Single world-rule source. Conflicts: this file wins for locks.
 - Every new input/record must have a CR (`tools/register_input.py`).
 - If status conflicts, the latest active CR note + active canon/bible/rules files win; archive records must not override active canon.
 - A CR that is no longer valid must be marked superseded by a new CR (do not delete history).
+
+## Dialogue formatting
+- Every sentence/line that starts with dialogue (`"..."`) must be its own paragraph line.
+- Do not mix narration and dialogue in the same paragraph when the dialogue starts a new sentence.
+- Narration after dialogue goes on a new paragraph line.
+- Applies to all chapters, including revised older chapters.

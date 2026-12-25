@@ -14,7 +14,9 @@ Piers stepped closer, eyes wide, and "That is not bread. That is a national trea
 
 "It's bread."
 
-Piers saluted the loaf, and eden moved it out of reach. Piers clutched his chest. "Cruel."
+Piers saluted the loaf, and eden moved it out of reach. Piers clutched his chest.
+
+"Cruel."
 
 "Go away."
 
@@ -28,7 +30,9 @@ He swallowed around the ache in his throat, and then he wrapped the second loaf 
 
 * * *
 
-He found Lysette in the stairwell outside the records room. She looked at the cloth bundle in his hands. "That is not academy bread."
+He found Lysette in the stairwell outside the records room. She looked at the cloth bundle in his hands.
+
+"That is not academy bread."
 
 "No."
 
@@ -38,7 +42,9 @@ Her eyes stayed on him for a second longer than usual.
 
 "High praise."
 
-A corner of her mouth moved. He held the bundle out, and "For the room. Clara and Rowan missed dinner." Lysette took it.
+A corner of her mouth moved. He held the bundle out, and "For the room. Clara and Rowan missed dinner."
+
+Lysette took it.
 
 Her fingers brushed the warm cloth.
 
@@ -76,7 +82,9 @@ Relay only. It felt like biting his own tongue.
 
 Rowan saw the chalk mark first. A child's mark, white on the lower step: three lines and a hook. Mawgate remnant sign. His stomach went cold.
 
-Clara saw his face. "What?"
+Clara saw his face.
+
+"What?"
 
 "Mark," he said.
 
@@ -138,7 +146,9 @@ They dropped to one knee. Clara came in low, knife in hand, and pressed the blad
 
 The runner froze. For a breath nobody moved, and the icy stair creaked. The mana lamp hummed. Somewhere in the dorm a window shut.
 
-Then the runner's shoulders sagged. The first attacker scrambled up, looked at the knife, looked at the door, and ran into the dark. Rowan almost went after him, and clara's voice cut low. "No."
+Then the runner's shoulders sagged. The first attacker scrambled up, looked at the knife, looked at the door, and ran into the dark. Rowan almost went after him, and clara's voice cut low.
+
+"No."
 
 He stopped. The dorm door mattered more than a chase on ice. Gone. Clara kept her blade where it was.
 
@@ -148,7 +158,9 @@ Rowan breathed hard through his teeth.
 
 "Yes," he said.
 
-The runner spat on the step, but Clara's expression did not change. "Bad choice," she said, and kicked his knife away.
+The runner spat on the step, but Clara's expression did not change.
+
+"Bad choice," she said, and kicked his knife away.
 
 Rowan tied the man's wrists with the cord from his own cloak. His shoulder throbbed. Clara saw it.
 
@@ -160,9 +172,13 @@ Rowan tied the man's wrists with the cord from his own cloak. His shoulder throb
 
 Rowan sat. Clara checked his shoulder with quick hands.
 
-"Bruise," she said. "Deep."
+"Bruise," she said.
 
-"Good," Rowan said. "I was worried it was my pride."
+"Deep."
+
+"Good," Rowan said.
+
+"I was worried it was my pride."
 
 Clara let out one breath that was almost a laugh. She wiped grit from her eye with the back of her wrist and blinked hard. Her shin was already swelling under the trouser leg.
 
@@ -182,7 +198,9 @@ One runner gone, and one captured. The chalk mark still white on the step. He wa
 
 He waited until Rowan and Clara had the prisoner moving. Then he took the side stair, not the main one, and reached the yard after the noise had already become procedure. Mira arrived with a lantern, and a prefect followed with rope. Someone asked too many questions.
 
-The lantern light made the yard look smaller than it felt during the fight. Just stone, ice, a rail, a door, and mira counted heads first. "Anyone dead?" she asked.
+The lantern light made the yard look smaller than it felt during the fight. Just stone, ice, a rail, a door, and mira counted heads first.
+
+"Anyone dead?" she asked.
 
 "No," Clara said.
 
@@ -194,7 +212,9 @@ The lantern light made the yard look smaller than it felt during the fight. Just
 
 Mira nodded, already writing in her head before the details could slip.
 
-"Good," she said. "I hate writing worse words."
+"Good," she said.
+
+"I hate writing worse words."
 
 Rowan gave short answers. Clara gave shorter ones. Eden stood back near the wall and said nothing. A city patrolman arrived late, asked for names, and wrote down the wrong time. Mira corrected him, and he did not like being corrected. Mira did not care.
 
@@ -218,9 +238,13 @@ Lysette came in, saw Rowan's wrapped shoulder and the tied runner report on the 
 
 "Good work," she said to Rowan and Clara.
 
-Rowan lifted the bread. "Credit to the national treasure," he said, and Clara shook her head even as she took another piece.
+Rowan lifted the bread.
 
-Lysette sat down across from Eden and pushed the cloth bundle toward him. "You too."
+"Credit to the national treasure," he said, and Clara shook her head even as she took another piece.
+
+Lysette sat down across from Eden and pushed the cloth bundle toward him.
+
+"You too."
 
 "I already ate."
 

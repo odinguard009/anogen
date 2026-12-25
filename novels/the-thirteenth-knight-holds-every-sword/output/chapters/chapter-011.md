@@ -32,19 +32,47 @@ Three figures came out of them in silence. They wore dark coats over armor plate
 
 Vesk stepped from the deepest patch under the bridge. The Ember-Eyed Pillar looked human only when he wanted to. Tonight he wanted to less. His eyes caught the weak lamp and held it like a coal.
 
-"You are late," Vesk said. "I am on time," Eden said. His voice came out lower under the helm. "You were early." Vesk's mouth twitched. "The living always think that is the same thing."
+"You are late," Vesk said.
 
-Eden looked past him to the others. No wasted movement, no noise, which was good. "Report," he said. Vesk flicked two fingers. A shadow soldier knelt and unrolled a scrap of route paper on a crate. Not a school map, not a city office copy, but their own marks.
+"I am on time," Eden said. His voice came out lower under the helm.
 
-"Three missing in ten days," Vesk said. "Lantern shop worker, tram-yard runner, night washer. All near North Lantern and canal line. One thing seen twice." "The borrowed face," Eden said. Vesk nodded. "It wears voices. It likes places where people pass fast and look down."
+"You were early."
 
-Eden looked at the marks: canal footbridge, lamp depot road, iron yard, back stair near the tea warehouse. The route made a jaw. "Tonight we use the jaw," Eden said.
+Vesk's mouth twitched.
 
-He crouched and touched the route paper with one gloved finger. "Bait at the footbridge. Civilian shape, one voice, one lamp. Cordon on the roofs and both banks. No one moves before I mark. When it comes, we cut the road, not the throat. I want evidence. I want the thing alive if it can be alive. If it can't, I want what it leaves."
+"The living always think that is the same thing."
 
-A masked knight tilted his head. "And if it brings handlers?" "Then we take the handlers," Eden said, "quietly." Vesk's grin showed teeth. "You heard him. Quietly, and that means no heroic stupidity."
+Eden looked past him to the others. No wasted movement, no noise, which was good.
 
-One of the shadow soldiers made an offended sound. "I was looking at you," Vesk said. Eden stood. "Positions."
+"Report," he said. Vesk flicked two fingers. A shadow soldier knelt and unrolled a scrap of route paper on a crate. Not a school map, not a city office copy, but their own marks.
+
+"Three missing in ten days," Vesk said.
+
+"Lantern shop worker, tram-yard runner, night washer. All near North Lantern and canal line. One thing seen twice." "The borrowed face," Eden said. Vesk nodded.
+
+"It wears voices. It likes places where people pass fast and look down."
+
+Eden looked at the marks: canal footbridge, lamp depot road, iron yard, back stair near the tea warehouse. The route made a jaw.
+
+"Tonight we use the jaw," Eden said.
+
+He crouched and touched the route paper with one gloved finger.
+
+"Bait at the footbridge. Civilian shape, one voice, one lamp. Cordon on the roofs and both banks. No one moves before I mark. When it comes, we cut the road, not the throat. I want evidence. I want the thing alive if it can be alive. If it can't, I want what it leaves."
+
+A masked knight tilted his head.
+
+"And if it brings handlers?" "Then we take the handlers," Eden said, "quietly."
+
+Vesk's grin showed teeth.
+
+"You heard him. Quietly, and that means no heroic stupidity."
+
+One of the shadow soldiers made an offended sound.
+
+"I was looking at you," Vesk said. Eden stood.
+
+"Positions."
 
 The dark moved. That was the method. No speeches in the open, no charging in blind. Find the pattern, build the lie, make the city hold still for one breath, then break the enemy's route.
 
@@ -54,23 +82,41 @@ As a tired dock worker with a bad shoulder and a cheap coat over armor, hood up,
 
 A borrowed-face thing hunted by sound and habit, so he gave it both. He crossed the footbridge once, then again.
 
-On the third pass he stopped and spoke into the dark, low and rough. "South dock," he said, as if answering someone no one else could hear. "I saw her. She went under the bridge."
+On the third pass he stopped and spoke into the dark, low and rough.
+
+"South dock," he said, as if answering someone no one else could hear.
+
+"I saw her. She went under the bridge."
 
 The words were bait. Sera Iven's route. The kind of sentence a tired liar would carry for coin. The canal answered with water and metal. Then something answered from under the bridge.
 
-A voice came up through the ribs of iron. "Help me," it said. Eden did not move.
+A voice came up through the ribs of iron.
+
+"Help me," it said. Eden did not move.
 
 The voice was young, female, frayed at the edge. Sera Iven's voice, if Sera Iven had been dragged through cold water and fear. His grip tightened on the lamp.
 
 The bait had teeth. Vesk's signal came from above, a scrape of stone no ordinary ear would catch. *Left bank, one moving.* Eden kept his shoulders loose.
 
-"Where are you?" he called. "Under here," the voice said. "Please. He took my face." The words were wrong.
+"Where are you?" he called.
 
-Sera Iven might say help. She might say please. She would not know to say *took my face*. Eden lifted the lamp a little. "Come to the light," he said.
+"Under here," the voice said.
+
+"Please. He took my face."
+
+The words were wrong.
+
+Sera Iven might say help. She might say please. She would not know to say *took my face*. Eden lifted the lamp a little.
+
+"Come to the light," he said.
 
 The thing under the bridge laughed. The laugh came out in Corby's voice. Then it changed again.
 
-"Press here," it said in Clara's gentle tone. "Do not be brave." Eden's blood went cold. He gave the mark.
+"Press here," it said in Clara's gentle tone.
+
+"Do not be brave."
+
+Eden's blood went cold. He gave the mark.
 
 The lamp in his hand flared once, bright and hard, then died. Darkness snapped shut over the footbridge. The cordon moved.
 
@@ -84,15 +130,25 @@ Eden moved. He hit the bridge stones at speed, mana pushed through his legs, aur
 
 He took the thing's wrist with the shaft and turned the lunge aside. The claws cut sparks from iron. The borrowed face snapped toward him.
 
-It wore Nerrin's face now. "Watch the apples," it said in Nerrin's market voice. Eden drove his knee into its stomach.
+It wore Nerrin's face now.
+
+"Watch the apples," it said in Nerrin's market voice. Eden drove his knee into its stomach.
 
 It folded, but it did not breathe like a man. The sound it made was cloth tearing underwater. It slashed back. Eden stepped inside the cut, let aura harden across his forearm guard, and took the blow on black plate. Pain jumped up his arm. He turned the pain into movement and slammed the lance butt into the thing's jaw.
 
 The jaw broke. The face did not, and it smiled wider.
 
-"Good," Vesk called from above. "It's ugly. I hate when they look normal." Two shadow soldiers closed from the left. The thing spat something dark.
+"Good," Vesk called from above.
 
-Not blood. Not smoke. A wet black thread hit the stone and smoked where it landed. "Back!" Eden barked.
+"It's ugly. I hate when they look normal."
+
+Two shadow soldiers closed from the left. The thing spat something dark.
+
+Not blood. Not smoke. A wet black thread hit the stone and smoked where it landed.
+
+"Back!"
+
+Eden barked.
 
 The soldiers jumped clear. The thread ate a shallow mark into the bridge stone and died. Evidence. Dangerous evidence. The thing used the gap to run.
 
@@ -100,15 +156,25 @@ It went over the side of the bridge. Eden was already moving. He dropped to the 
 
 A second figure came from the culvert. Human. A man in a dock coat, face wrapped in scarf, holding a mana pistol with shaking hands.
 
-Handler. "Don't let them take it!" the man screamed as he fired.
+Handler.
+
+"Don't let them take it!" the man screamed as he fired.
 
 The shot went wild and cracked against the bridge rib. Eden did not slow. Vesk dropped behind the handler like a bad thought. One knife tapped the man's wrist. The pistol fell. Vesk's other arm hooked the man's throat and pulled him down into shadow.
 
-"Alive," Eden said. "I know," Vesk hissed. "I'm being gentle." The handler sobbed.
+"Alive," Eden said.
+
+"I know," Vesk hissed.
+
+"I'm being gentle."
+
+The handler sobbed.
 
 The borrowed-face thing reached the road. It had nowhere left to go. The cordon had closed. Three masked knights stood in the rain-dark lane. Two more on the roof. Eden behind it.
 
-The thing looked left, right, up. Then it smiled with Sera Iven's stolen mouth. "She is still calling," it said.
+The thing looked left, right, up. Then it smiled with Sera Iven's stolen mouth.
+
+"She is still calling," it said.
 
 The air above the road tore. Not loud. Not bright. A black shape dropped through the dark like a blade falling point-first.
 
@@ -116,7 +182,7 @@ Wings snapped open once, wide and silent. Corvine hit the road between the borro
 
 The borrowed-face flinched. For the first time, it looked afraid. Eden felt the brief pull in his chest. The bond answered. Not words, not comfort, just readiness.
 
-"Cut it off," Eden said. Corvine moved. The borrowed-face lunged.
+"Cut it off," Eden said; corvine moved; the borrowed-face lunged.
 
 Corvine met it in the air above the stones. Wings beat once, hard enough to throw dirty water from the canal edge. Talons raked across the thing's shoulder and pinned the claw arm down. The thing screamed in a dozen stolen voices at once.
 
@@ -132,13 +198,25 @@ Then the thing went still. Not dead. Not alive in any clean way.
 
 The body sagged into wet cloth and dark residue, leaving behind the coat, a strip of lamp-yard badge, and a smear that smoked faintly on the stone. Eden stepped back. His arm burned and his breath came hard. The mana he had spent sat in his muscles like sand.
 
-Vesk crouched by the residue and poked it with a knife. "Disgusting," he said cheerfully. "Bag it," Eden said.
+Vesk crouched by the residue and poked it with a knife.
+
+"Disgusting," he said cheerfully.
+
+"Bag it," Eden said.
 
 A shadow soldier sealed the residue in a metal tin. Another lifted the lamp-yard badge with tongs. Eden looked at the handler. The man was crying now, eyes wide, snot and rain on his face.
 
-"I didn't know," he babbled. "It said easy money. It said nobody would remember. It said—" Eden crouched in front of him. The helm made his voice flat.
+"I didn't know," he babbled.
 
-"What did it ask you to bring?" The handler shook. "Names. Night names. People who close shops late. People nobody watches. The lantern woman. The tram runner. It said names are doors." Sera Iven.
+"It said easy money. It said nobody would remember. It said—" Eden crouched in front of him. The helm made his voice flat.
+
+"What did it ask you to bring?"
+
+The handler shook.
+
+"Names; night names; people who close shops late. People nobody watches; the lantern woman; the tram runner. It said names are doors."
+
+Sera Iven.
 
 Eden kept his face still and asked who paid him. The man blinked hard and stammered, "I don't— I can't—"
 
@@ -152,9 +230,13 @@ The handler went limp, still alive but gone somewhere behind his eyes. Not dead.
 
 Wiped. Eden lowered him. The old anger came up, quiet and familiar. The kind that did not make him shout. The kind that made the world very clear.
 
-"Take him to a dry corner where patrol will find him," Eden said. "No marks from us. Leave the pistol far from his hand. Leave him alive." 
+"Take him to a dry corner where patrol will find him," Eden said.
 
-"And this?" Vesk asked, lifting the tin.
+"No marks from us. Leave the pistol far from his hand. Leave him alive."
+
+"And this?"
+
+Vesk asked, lifting the tin.
 
 "That goes with us."
 
@@ -162,15 +244,25 @@ A patrol whistle sounded far off. Too far to see them, close enough to matter. E
 
 "Clean," he said. The shadow soldiers vanished first. The residue, the badge, the hook pole, the chain. No footprints where they could help it. No black marks except the one the city would blame on oil.
 
-Corvine hopped once on the stone, shook rain from its feathers, and looked at Eden. Eden touched two fingers to the air near its wing. "Go," he said.
+Corvine hopped once on the stone, shook rain from its feathers, and looked at Eden. Eden touched two fingers to the air near its wing.
 
-Corvine launched upward and the dark took it. Vesk lingered. "You could have let me keep the handler," he said.
+"Go," he said.
+
+Corvine launched upward and the dark took it. Vesk lingered.
+
+"You could have let me keep the handler," he said.
 
 "No." "He is useless." "He is alive."
 
-Vesk rolled his eyes. "That is not the same thing." "Tonight it is." Vesk looked at him for a moment, then gave a small, mocking bow.
+Vesk rolled his eyes.
 
-"Yes, little emperor." "Don't call me that here." Vesk grinned and was gone.
+"That is not the same thing." "Tonight it is."
+
+Vesk looked at him for a moment, then gave a small, mocking bow.
+
+"Yes, little emperor." "Don't call me that here."
+
+Vesk grinned and was gone.
 
 The footbridge was empty again. Only rainwater, canal stink, and a man slumped in a doorway remained.
 

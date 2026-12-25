@@ -10,7 +10,9 @@ Felix stood by the window at the corridor end, reading a folded note from the po
 
 "News?" Eden asked.
 
-Felix hesitated, then gave the smallest nod. "Sea mail. Someone in Marisport heard Seraphine handled a hard case cleanly. No details."
+Felix hesitated, then gave the smallest nod.
+
+"Sea mail. Someone in Marisport heard Seraphine handled a hard case cleanly. No details."
 
 That was all. No drama, no confession, just a distant thread pulled once and tucked away.
 
@@ -98,9 +100,17 @@ It was a route note, rough and quick: three marks, a time, a canal symbol. And i
 
 The name sat on the paper like a finger pressed to the back of his neck. No full truth, no Eden, just enough to point. Eden read it again, slower. The circle was fresh. The ink had smeared slightly where a thumb had touched it.
 
-So this was not old archive dust. Someone had looked for this name recently. The hooked scout groaned. "You're dead," he muttered.
+So this was not old archive dust. Someone had looked for this name recently. The hooked scout groaned.
 
-Eden crouched beside him. "Who gave you this?" The man spat blood and smiled with broken teeth. "Papers find everyone."
+"You're dead," he muttered.
+
+Eden crouched beside him.
+
+"Who gave you this?"
+
+The man spat blood and smiled with broken teeth.
+
+"Papers find everyone."
 
 That was not an answer. Eden could hit him. He could drag him to Vesk. He could do a lot of things that would feel good for one minute and make noise for ten days.
 
@@ -108,7 +118,9 @@ He looked at the paper again. If he brought this in whole, more people would rea
 
 He memorized the marks: canal stair, spice storehouse, second bell.
 
-Then he held the paper over the oil-slick stone and tore it in half. The scout laughed. "That won't erase it."
+Then he held the paper over the oil-slick stone and tore it in half. The scout laughed.
+
+"That won't erase it."
 
 "I know," Eden said.
 
@@ -120,7 +132,9 @@ He looked at the two men.
 
 They blinked.
 
-"You can crawl to the watch post two streets over and tell them you got robbed," Eden said. "Or you can stay here and explain why you were carrying this."
+"You can crawl to the watch post two streets over and tell them you got robbed," Eden said.
+
+"Or you can stay here and explain why you were carrying this."
 
 He let the silence do the rest. The scouts looked at each other. Then they ran, one limping, one still coughing flower dust. Eden watched them go.
 
@@ -170,11 +184,17 @@ That was exactly why he didn't.
 
 "It's handled," he said.
 
-Lysette's mouth tightened, just slightly. "That is not the same as safe."
+Lysette's mouth tightened, just slightly.
+
+"That is not the same as safe."
 
 "I know."
 
-He stood there, wanting to say more and choosing not to. Lysette looked at him for one more second, then nodded toward the kettle. "At least drink something warm before you vanish again." He knew forgiveness was not on the table, and he had not earned it anyway.
+He stood there, wanting to say more and choosing not to. Lysette looked at him for one more second, then nodded toward the kettle.
+
+"At least drink something warm before you vanish again."
+
+He knew forgiveness was not on the table, and he had not earned it anyway.
 
 It was not surrender either. Eden sat down. The chair felt too small for the things he was not saying. Across the table, Lysette turned a page in her forms and did not look at him. He knew she was looking anyway.
 
@@ -184,4 +204,8 @@ He chose the lie by silence.
 
 "Long walk," he said.
 
-Lysette's pen paused. "Try a shorter one next time." He nodded and said nothing else. The paper in his coat still felt colder than the cup in his hands.
+Lysette's pen paused.
+
+"Try a shorter one next time."
+
+He nodded and said nothing else. The paper in his coat still felt colder than the cup in his hands.

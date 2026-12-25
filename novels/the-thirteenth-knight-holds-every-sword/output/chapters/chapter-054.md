@@ -6,15 +6,27 @@ One hundred and twelve names, and then she crossed out seven: Sera, then Bran, t
 
 Sera came in with no limp, almost. She looked at her name, crossed out, and touched it. Mira gave her the marker, and Sera crossed out Bran, then Lila, then Hanna. Her hand shook, but she did it.
 
-Bran came in with Lila, and they saw the board. He crossed out his own name, and she crossed out hers while the room went quiet. Then the others came in behind Clara and Rowan, with Felix and Tomas, then Piers, Eden, and Lysette. Mira looked at them and said, "One hundred and five left." For a moment there was silence, then Rowan said, "Then we get one hundred and five."
+Bran came in with Lila, and they saw the board. He crossed out his own name, and she crossed out hers while the room went quiet. Then the others came in behind Clara and Rowan, with Felix and Tomas, then Piers, Eden, and Lysette. Mira looked at them and said, "One hundred and five left."
 
-Mira laughed and called it stupid, and Eden said, "Yes. One at a time." Lysette nodded and repeated, "One at a time." Mira capped the marker and looked at the board. The gate was closed, the school was broken, and the city was pretending, but seven people were alive.
+For a moment there was silence, then Rowan said, "Then we get one hundred and five."
+
+Mira laughed and called it stupid, and Eden said, "Yes. One at a time."
+
+Lysette nodded and repeated, "One at a time."
+
+Mira capped the marker and looked at the board. The gate was closed, the school was broken, and the city was pretending, but seven people were alive.
 
 And the squad was still here when she wrote one last thing: *ARC 1. We came back.* Piers added a smiley face, and Mira let it stay. Lysette picked up the report, because tomorrow they would face the captain, the board, the questions, and the lies. Tonight they sat while Clara brought tea.
 
 Real tea, not Piers's, and they drank while Rowan told a bad joke. Sera laughed, and Bran and Lila slept because Hanna had gone home. The lamp hummed while Eden sat by the wall, Lysette sat by the table, and Mira sat by the board, with the names still there.
 
-But so were they. Mira looked at Eden and said, "Don't disappear." Eden looked at her and said, "I'll try," but Lysette said, "He won't." Mira nodded and said, "Good." The rain fell outside while the chapel was dark and the drain was sealed, and under it something was quiet.
+But so were they. Mira looked at Eden and said, "Don't disappear."
+
+Eden looked at her and said, "I'll try," but Lysette said, "He won't."
+
+Mira nodded and said, "Good."
+
+The rain fell outside while the chapel was dark and the drain was sealed, and under it something was quiet.
 
 Not gone, only quiet, and Eden felt it as a faint pressure, far away and waiting. He touched his burned hand, knowing he would be ready and not alone. Mira looked at the board and saw seven lines, with one hundred and five to go.
 
@@ -22,7 +34,9 @@ She picked up the chalk for tomorrow. The door was closed, but the work was not,
 
 Mira woke early and went to the board, where twelve names waited. She touched each one: Sera, Bran, Lila, Hanna, Dalen, Nia, Jori, Maren, Kellan, and the twins, Pia and Ruo. Twelve names, and she smiled as the squad came in one by one: Lysette, Eden, then Clara and Rowan, then Felix, Tomas and Piers, followed by Sera with Bran and Lila. The room was full and noisy.
 
-Alive. Lysette stood and said, "arc 1 is done." Piers threw sand, confetti sand, for no reason at all, but Mira didn't care. Rowan laughed, Clara shook her head, Felix almost smiled, Tomas clapped and Sera whistled.
+Alive. Lysette stood and said, "arc 1 is done."
+
+Piers threw sand, confetti sand, for no reason at all, but Mira didn't care. Rowan laughed, Clara shook her head, Felix almost smiled, Tomas clapped and Sera whistled.
 
 Bran and Lila cheered while Eden looked at the board and its twelve lines, thinking of the rest for later. Lysette looked at him and said, "Rest." "Yes." "Promise?" "Try," he said, and she took it as Mira closed the notebook.
 
@@ -36,25 +50,47 @@ She picked up her pen: tomorrow would be Arc 2, but today was breakfast. She ate
 
 Seven sites sealed and the squad alive. She paused on that word, alive, because it mattered, and she wrote, *All squad alive.* When Lysette came in and asked whether she was still here, Mira said, "Always," as Lysette sat and looked at the board.
 
-"Good work," Lysette said, and Mira answered, "You too." After a silence, Lysette added her thanks. Mira blinked and asked what for, and Lysette said, "For not giving up." Mira looked at the board at Sera's name, then Bran and Lila.
+"Good work," Lysette said, and Mira answered, "You too."
 
-"I couldn't." "I know." Eden came in, of course and saw them. "Meeting?" "No," Mira said, "go away." He sat anyway, Mira groaned and Lysette smiled, small, as the room felt warm.
+After a silence, Lysette added her thanks. Mira blinked and asked what for, and Lysette said, "For not giving up."
 
-The board was full, twelve lines drawn and a hundred and five not, but twelve was something. Mira capped the pen and said, "Arc 2." Lysette nodded, and Eden nodded. "Tomorrow," Lysette said, and they echoed it as they sat while the lamp burned.
+Mira looked at the board at Sera's name, then Bran and Lila.
+
+"I couldn't." "I know."
+
+Eden came in, of course and saw them.
+
+"Meeting?" "No," Mira said, "go away."
+
+He sat anyway, Mira groaned and Lysette smiled, small, as the room felt warm.
+
+The board was full, twelve lines drawn and a hundred and five not, but twelve was something. Mira capped the pen and said, "Arc 2."
+
+Lysette nodded, and Eden nodded.
+
+"Tomorrow," Lysette said, and they echoed it as they sat while the lamp burned.
 
 Outside, the city slept with no mouths, no whispers, just rain. Mira closed her eyes for one minute, thinking the squad was alive, the board had lines, and the work would come. She slept while Lysette covered her and Eden watched the door.
 
 The arc was done, but the story was not. On the last page of Mira's notebook she wrote, *arc 1: The Gate closed with twelve saved or kept, seven sealed, one enemy named, one patrol lost, and the squad alive.* She drew a line and wrote, *Arc 2: next,* then closed it. Sera came and asked if she was done, Mira said she was, and Sera told her to get some sleep.
 
-"Bossy." "Yes." Mira laughed, and Sera limped as Mira walked with her. The dorm was quiet, the wall was outside with names in stone, safe and the board was in the room with names in chalk, waiting.
+"Bossy." "Yes."
+
+Mira laughed, and Sera limped as Mira walked with her. The dorm was quiet, the wall was outside with names in stone, safe and the board was in the room with names in chalk, waiting.
 
 Both were real. Mira slept and dreamed of bread, with no halls and no mouths, just bread. She woke smiling because arc 1 was over and the squad was alive. Eden was downstairs, Lysette was making tea, and Rowan was breaking something.
 
-Piers was yelling, Clara was scolding, Felix was silent, Tomas was filing, and Sera was laughing. Mira got up and called, "Coming!" The day started and the story continued, one at a time. It was the last scene of arc 1, morning.
+Piers was yelling, Clara was scolding, Felix was silent, Tomas was filing, and Sera was laughing. Mira got up and called, "Coming!"
 
-In the yard with the squad, Rowan carried a table and broke it. "Sorry," he said, and Clara sighed while Piers laughed. Tomas fixed it and Felix watched as Sera sat in the sun, Bran and Lila played, and the twins chased Piers.
+The day started and the story continued, one at a time. It was the last scene of arc 1, morning.
 
-Mira drew while Lysette read and Eden stood, quiet and present. The wall held twelve names, the board held twelve lines, and the city held. Mira closed her book and said, "Done." Lysette looked and said, "Done."
+In the yard with the squad, Rowan carried a table and broke it.
+
+"Sorry," he said, and Clara sighed while Piers laughed. Tomas fixed it and Felix watched as Sera sat in the sun, Bran and Lila played, and the twins chased Piers.
+
+Mira drew while Lysette read and Eden stood, quiet and present. The wall held twelve names, the board held twelve lines, and the city held. Mira closed her book and said, "Done."
+
+Lysette looked and said, "Done."
 
 The squad looked and Piers cheered, too loud, as always. Mira laughed because arc 1 was over, the gate was sealed, the people were back, and the squad was alive. The next arc waited, but not here, because here was sun.
 
@@ -62,9 +98,13 @@ Here was noise, here was bread, and here was home. Eden sat, Lysette sat, Mira s
 
 Twelve names, and Oren made thirteen, named but not found. She marked Pia and Ruo clearly, twelve there, done. Sera smiled, Bran nodded, Lila touched the stone, and Piers saluted, wrong.
 
-Tomas bowed and Rowan patted the wall too hard, making Clara wince. Felix stood, Eden stood and Lysette stood as Mira turned and said, "Okay." "Okay?" Piers asked, and she answered, "arc 1 is done," which made him cheer.
+Tomas bowed and Rowan patted the wall too hard, making Clara wince. Felix stood, Eden stood and Lysette stood as Mira turned and said, "Okay." "Okay?"
 
-Mira let him. The yard was bright, the school stood, the gate was gone, the names were stone, and the squad was whole. Mira took a breath and said, "Let's go." "Where?" Rowan asked. "Forward," she said, but Piers ran the wrong way.
+Piers asked, and she answered, "arc 1 is done," which made him cheer.
+
+Mira let him. The yard was bright, the school stood, the gate was gone, the names were stone, and the squad was whole. Mira took a breath and said, "Let's go." "Where?" Rowan asked.
+
+"Forward," she said, but Piers ran the wrong way.
 
 Tomas chased him while Mira laughed, Lysette sighed and Eden followed. The squad moved, noisy, alive, intact, as arc 1 ended and the story kept walking. Mira looked back once at the wall.
 
@@ -72,13 +112,19 @@ The board, the room, all there, the names, the lines, the chalk. She smiled, tur
 
 Alive. Piers was telling a story that Rowan believed and Clara didn't. Tomas laughed, Felix ignored it, Sera hit Piers, Bran smiled, Lila sang, Lysette sighed and Eden walked while Mira ran.
 
-She caught up and called, "Wait." They waited while she stood with them in the yard, in the sun, by the wall. Arc 1 was complete and Arc 2 was waiting, but Mira smiled and said, "Okay." Then they walked.
+She caught up and called, "Wait."
+
+They waited while she stood with them in the yard, in the sun, by the wall. Arc 1 was complete and Arc 2 was waiting, but Mira smiled and said, "Okay."
+
+Then they walked.
 
 Together. The gate was sealed, the names were kept, and the squad was intact as the story went on. Mira held her pen, ready, always, one at a time. She wrote the last line, *We keep the names. We keep going,* and closed the book.
 
 It was the end of arc 1, but not the end. She stood, stretched and looked at the board, the wall, the window and the sun. She smiled, and behind her was Sera.
 
-"Ready?" "Yeah." "Good," Sera said, and they left. The squad waited: Lysette, Eden, Clara, Rowan, Tomas, Felix and Piers, all ready. Mira nodded and said, "Go." They went out into sun, into noise, into what came next, with arc 1 closed and Arc 2 waiting. The squad walked together, intact and alive, and the story went on. They walked to class, normal and strange at once, which felt good, while Mira carried her book.
+"Ready?" "Yeah." "Good," Sera said, and they left. The squad waited: Lysette, Eden, Clara, Rowan, Tomas, Felix and Piers, all ready. Mira nodded and said, "Go."
+
+They went out into sun, into noise, into what came next, with arc 1 closed and Arc 2 waiting. The squad walked together, intact and alive, and the story went on. They walked to class, normal and strange at once, which felt good, while Mira carried her book.
 
 Sera carried hers and Lysette carried files, while Rowan carried nothing because he forgot. Clara carried a case, Felix carried [Nera] case, and Tomas carried rope for some reason. Piers carried sand, of course and Eden carried nothing as he watched.
 
@@ -106,13 +152,21 @@ Gold light lay over the yard and the wall where the squad gathered. Mira sat wit
 
 Piers was there too, all of them quiet for once, with just sun. Mira thought of arc 1: the gate, the dark, the names, the rescue, the wall.
 
-The squad, alive. She smiled and said, "Good." No one asked because they knew. Piers nodded, Rowan nodded, Tomas nodded, Clara smiled, Felix breathed and Eden nodded.
+The squad, alive. She smiled and said, "Good."
+
+No one asked because they knew. Piers nodded, Rowan nodded, Tomas nodded, Clara smiled, Felix breathed and Eden nodded.
 
 Lysette nodded and Sera squeezed her hand as the sun went down. Stars came out, cool and calm. Arc 1 was done, the book closed, the wall stood, and the squad stayed together.
 
-Mira stood and said, "Inside." They went home as the arc closed behind them. Mira stopped at the door and looked back at the room, the board, the chalk, the cup and the wall outside.
+Mira stood and said, "Inside."
 
-She smiled. "Coming," Sera called. "Yeah," Mira answered, and she ran to catch up. The squad walked through the school, bright, loud and alive with students and bells.
+They went home as the arc closed behind them. Mira stopped at the door and looked back at the room, the board, the chalk, the cup and the wall outside.
+
+She smiled.
+
+"Coming," Sera called.
+
+"Yeah," Mira answered, and she ran to catch up. The squad walked through the school, bright, loud and alive with students and bells.
 
 No cracks, no whispers, just day. Mira breathed, and it was good. Eden was beside her, Lysette ahead, Rowan loud, Clara calm, Felix quiet, Tomas ready and Piers bad.
 
@@ -146,13 +200,19 @@ The squad ran and the story moved forward, together, always, now that arc 1 was 
 
 Piers and Sera were there too, alive and intact. Arc 1 was complete. She breathed, knowing the gate was shut, the names were kept, and the next was coming, but this moment was this.
 
-She held it: sun, breath, friends, wall, home. "Okay," she said. "Okay," Sera said. They walked to the door, the hall and the light.
+She held it: sun, breath, friends, wall, home.
+
+"Okay," she said.
+
+"Okay," Sera said. They walked to the door, the hall and the light.
 
 Arc 1 was behind them, and a beginning, always. The door closed behind them into the cool, quiet hall with steps and far voices. Mira walked with Sera beside her.
 
 The squad was around her as she thought: arc 1 done, gate gone, wall, stone, names kept, squad.
 
-Whole. She smiled when Lysette spoke. "Good work," Lysette said, and Piers cheered. Mira laughed, Eden nodded, Rowan grinned, Clara smiled, Felix stayed quiet, Tomas looked proud, and Sera was warm beside her.
+Whole. She smiled when Lysette spoke.
+
+"Good work," Lysette said, and Piers cheered. Mira laughed, Eden nodded, Rowan grinned, Clara smiled, Felix stayed quiet, Tomas looked proud, and Sera was warm beside her.
 
 All of them were here, now. Mira breathed in, then out. Sun behind them, hall ahead, life moving on. Arc 1 was over. Arc 2 would come soon, but for this moment there was only the next step and the people beside her. She touched the pen in her pocket. The wall, the board, the squad, the morning light—all of it felt earned. When Piers tripped over nothing and blamed the air, laughter broke first; Rowan hauled him up, Clara scolded, Tomas laughed, Felix shook his head, Lysette sighed and Eden kept watching the doors the way he always did.
 

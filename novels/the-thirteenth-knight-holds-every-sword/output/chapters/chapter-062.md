@@ -22,7 +22,9 @@ The turnstile clacked. The drill was supposed to make fear feel useful. In pract
 
 Lysette watched hands, not faces. Hands showed who was reaching for a card and who was reaching for an exit.
 
-"Keep the line moving," she told the nearest prefect. "No bunching at the rail."
+"Keep the line moving," she told the nearest prefect.
+
+"No bunching at the rail."
 
 "Yes, Captain."
 
@@ -52,9 +54,15 @@ Mira turned it over.
 
 Piers pushed the turnstile with confidence. The turnstile did not push back. He tried again, harder. The metal arm caught his belt loop. Piers yelped, twisted, and ended up stuck half in and half out of the checkpoint, one leg raised like a confused flamingo.
 
-"I am trapped by bureaucracy!" Piers announced. Rowan's mouth twitched. "No. You're trapped by a chair," Rowan said.
+"I am trapped by bureaucracy!"
 
-Rowan covered his mouth, but Clara did not. "Stop moving," she said. When the crowd surged around the stuck turnstile, Rowan put an arm across Clara's back and pulled her out of the press while Clara's hand caught his sleeve, quick and tight.
+Piers announced. Rowan's mouth twitched.
+
+"No. You're trapped by a chair," Rowan said.
+
+Rowan covered his mouth, but Clara did not.
+
+"Stop moving," she said. When the crowd surged around the stuck turnstile, Rowan put an arm across Clara's back and pulled her out of the press while Clara's hand caught his sleeve, quick and tight.
 
 "I'm fine," she said.
 
@@ -62,7 +70,11 @@ Rowan covered his mouth, but Clara did not. "Stop moving," she said. When the cr
 
 "It is moving me."
 
-Mira stamped a slip and leaned over the table. "You are the only person who can lose a fight to furniture." The line of younger students laughed. The laugh broke the tension for one breath.
+Mira stamped a slip and leaned over the table.
+
+"You are the only person who can lose a fight to furniture."
+
+The line of younger students laughed. The laugh broke the tension for one breath.
 
 Lysette let it. Then she saw the city runner at the edge of the yard. He was carrying a red case and moving too fast for drill work.
 
@@ -76,9 +88,13 @@ She straightened.
 
 "Where was this recovered?" she asked.
 
-The runner swallowed. "Courier drop near tram line two. He ran when the patrol asked for his receipt."
+The runner swallowed.
 
-Mira's eyes sharpened. "Ran where?"
+"Courier drop near tram line two. He ran when the patrol asked for his receipt."
+
+Mira's eyes sharpened.
+
+"Ran where?"
 
 "South lanes."
 
@@ -86,11 +102,17 @@ Lysette looked at the map on the wall. South lanes meant crowd, tram bells, mark
 
 No knock came before Lysette picked it up and found one line in Eden's handwriting. *South tram bell. Two runners. Don't close the yard gate yet.*
 
-Lysette stared at the paper as Mira saw her face. "Eden?" she asked, and Lysette folded the note once.
+Lysette stared at the paper as Mira saw her face.
 
-"Keep the drill moving," she said. "Do not lock the outer gate."
+"Eden?" she asked, and Lysette folded the note once.
 
-Mira frowned. "That's against the new instruction."
+"Keep the drill moving," she said.
+
+"Do not lock the outer gate."
+
+Mira frowned.
+
+"That's against the new instruction."
 
 "I know."
 
@@ -166,7 +188,9 @@ Corvine stood over them, breathing hard, red eyes low. The courier was gone, but
 
 The city noise came back in pieces: tram bell, shouting, a crate wheel, someone laughing too hard from relief. He had the stamp. He had almost lost the whole street doing it. If the knife had gone in a hand higher, if Corvine had hit the wrong crate, if a patrol had turned sooner, the story would have changed. He could see all the wrong versions at once.
 
-That was the part no one counted after, except the person who had to carry the almost and keep moving anyway. That was the trade. Control bought in small coins, paid in pain and luck. He touched Corvine's shoulder once. "Back."
+That was the part no one counted after, except the person who had to carry the almost and keep moving anyway. That was the trade. Control bought in small coins, paid in pain and luck. He touched Corvine's shoulder once.
+
+"Back."
 
 The horse slipped into shadow behind the crates as voices closed in. By the time a patrolman rounded the stall, there was only a battered runner on the ground and a boy in a plain coat holding a red case like he had just picked it up and wanted no praise for it.
 
@@ -176,7 +200,9 @@ Lysette got the case at the committee room door. Eden stood in the corridor shad
 
 "Stamp's inside," he said.
 
-Lysette took it. She looked at the cut on his sleeve. "You're hurt."
+Lysette took it. She looked at the cut on his sleeve.
+
+"You're hurt."
 
 "It's cloth."
 
@@ -190,19 +216,31 @@ Lysette made the choice. She took the case and did not ask where he had been. Ed
 
 It was barely a sound. Lysette nodded.
 
-"Go get that sleeve looked at," she said. "And next time, leave me more than one line."
+"Go get that sleeve looked at," she said.
 
-A corner of his mouth moved. "I'll try." He was gone before she could answer. Lysette looked down at the case in her hands.
+"And next time, leave me more than one line."
+
+A corner of his mouth moved.
+
+"I'll try."
+
+He was gone before she could answer. Lysette looked down at the case in her hands.
 
 The ash-frost smell rose from the mark inside it. A forged stamp, a drill, a crowd, a city learning how to close itself. Lockdown was no longer a warning spoken in offices. It was rehearsing, and everyone in the yard was being taught the steps.
 
 Lysette set the case on the table and opened it with care. The brass stamp inside looked ordinary enough to ruin lives. She used tweezers to lift it and turned it under the lamp.
 
-The ash-frost smell was stronger now, cold and bitter at the back of her throat. Mira came in and shut the door. "Crowd incident at tram line two. No deaths. One runner unconscious behind a fruit stall. Patrol says a student recovered the case."
+The ash-frost smell was stronger now, cold and bitter at the back of her throat. Mira came in and shut the door.
+
+"Crowd incident at tram line two. No deaths. One runner unconscious behind a fruit stall. Patrol says a student recovered the case."
 
 "A student," Lysette said.
 
-Mira's mouth flattened. "A plain-coated nobody who vanished before names." Lysette looked at the cut wax edge on the stamp. The words on the report would be clean. The truth under them was not, and she would have to live with that gap.
+Mira's mouth flattened.
+
+"A plain-coated nobody who vanished before names."
+
+Lysette looked at the cut wax edge on the stamp. The words on the report would be clean. The truth under them was not, and she would have to live with that gap.
 
 She thought of Eden's sleeve, cut and dark at the edge. She thought of the one-line note. She thought of all the ways this could have gone wrong in public.
 
@@ -212,7 +250,9 @@ None of those had happened. Because he had moved first. Because she had left the
 
 "Write recovered by patrol," she said.
 
-Mira hesitated. "Lysette..."
+Mira hesitated.
+
+"Lysette..."
 
 "Write recovered by patrol."
 

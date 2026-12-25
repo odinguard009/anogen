@@ -10,7 +10,9 @@ It sounded like a prayer and a threat. Eden almost smiled.
 
 "That is your plan?" he asked.
 
-"My plan is to leave with all my organs," Mira said. "Your plan is to not make that difficult."
+"My plan is to leave with all my organs," Mira said.
+
+"Your plan is to not make that difficult."
 
 "Fair."
 
@@ -26,11 +28,15 @@ They were trying to make it fail loud. One hammered a chisel into an anchor seam
 
 Mira grabbed Eden's sleeve.
 
-"That one," she breathed. "If the square drops wrong, the whole hall caves."
+"That one," she breathed.
+
+"If the square drops wrong, the whole hall caves."
 
 Eden nodded, and no overpull, no bright answer. He looked at the room. Pillar, bench, a loose chain on the floor, two exits. The anchors were the real danger. He touched Mira's wrist.
 
-"Left," he said. "Get the clerk when I break their line. Do not touch the anchors."
+"Left," he said.
+
+"Get the clerk when I break their line. Do not touch the anchors."
 
 Mira swallowed.
 
@@ -212,7 +218,9 @@ Felix brought dry cloth and route notes from the lower office. He said little. T
 
 Rowan and Clara arrived after. Rowan took one look at Eden's posture and swore under his breath. Clara made him sit on the chapel steps. She cut the back of his shirt and hissed.
 
-"Burn line," she said. "Deep."
+"Burn line," she said.
+
+"Deep."
 
 Eden looked at the rain on the street. The ward hum was gone, and the clerk was alive. Mira was alive.
 
@@ -236,7 +244,9 @@ No one believed him. That was fair too. Mira sat on the step below them and rubb
 
 "Next time," she said, "I am bringing a bigger sign that says do not explode."
 
-Rowan gave a tired huff. Clara did not laugh. She finished the knot and said, "Next time bring a person who listens." Mira pointed at Eden.
+Rowan gave a tired huff. Clara did not laugh. She finished the knot and said, "Next time bring a person who listens."
+
+Mira pointed at Eden.
 
 "See?"
 
@@ -256,11 +266,15 @@ Valerius and Ishani were far away, beyond this rain and this broken hall. Their 
 
 Lysette's head turned, and eden kept his face still. Mira frowned, searching for words.
 
-"Not like a spell I know," she said. "Just... a shape, and for a second. Then dust."
+"Not like a spell I know," she said.
+
+"Just... a shape, and for a second. Then dust."
 
 The chaos had blurred it, and good. Lysette did not press. She looked at Eden for one long moment, then let it go.
 
-"Clerk is alive," she said. "That's the report."
+"Clerk is alive," she said.
+
+"That's the report."
 
 Mira nodded, and eden breathed out slowly. Eden stood when Clara let him. His back screamed.
 

@@ -22,7 +22,9 @@ They went down by the service stair and into the back lanes. Eden kept them off 
 
 That was the new rhythm. Fast where the city opened, invisible where it narrowed. A street vendor was packing up near the fish market corner, lantern already dimmed, stall shutters down except for a pot left to cool on a crate. Corvine slowed as they passed.
 
-Then the horse stopped, and Eden leaned forward in the saddle. "Not now," he whispered, but Corvine kept staring at the pot.
+Then the horse stopped, and Eden leaned forward in the saddle.
+
+"Not now," he whispered, but Corvine kept staring at the pot.
 
 Steam curled from it in a thin onion-smelling ribbon. The warhorse of a dead gate, summoned through shadow and built for violence, stood in a dark alley judging soup. Eden pressed his lips together.
 
@@ -128,7 +130,11 @@ Eden looked at the empty street, then at the horse.
 
 "You are impossible," he said.
 
-Corvine leaned one inch closer to the pot. Eden pulled the rein gently. "No." The horse gave a long, offended breath and walked on.
+Corvine leaned one inch closer to the pot. Eden pulled the rein gently.
+
+"No."
+
+The horse gave a long, offended breath and walked on.
 
 Eden shook his head once. If Vesk ever asked why the patrol took an extra minute, he was not going to explain soup. Back at the dormitory lane, Eden dismounted in the shadow behind the old fence. He dismissed [Exa] first, letting the lance sink back into dark. Then he touched Corvine's neck.
 
@@ -142,7 +148,9 @@ She looked up when he entered. Eden stopped.
 
 "You vanished," Lysette replied.
 
-The words were quiet. They still hit. He took the pouch from his coat and set it on the table. "Canal road. Two runners. One charm with a borrowed voice. I got this."
+The words were quiet. They still hit. He took the pouch from his coat and set it on the table.
+
+"Canal road. Two runners. One charm with a borrowed voice. I got this."
 
 Lysette did not touch the pouch at first. She looked at his sleeve, at the soot on his collar, at the cut reopened on his hand.
 
@@ -174,7 +182,9 @@ Lysette wrapped the cloth around his hand with quick, careful movements. The clo
 
 "Route slips?" she asked.
 
-"Three tags too," he said. "Marked by hand."
+"Three tags too," he said.
+
+"Marked by hand."
 
 Lysette's eyes narrowed at the problem, and that was easier to bear than having them fixed on him. It meant the pouch mattered enough to pull her forward.
 

@@ -12,7 +12,9 @@ The clerk looked up with the tired patience of a man who had been awake since be
 
 The original sheet said *Dalen Or* and then a smear where rain or blood had dragged the ink under someone's thumb.
 
-"It is Orr," Mira said. "Two r. He was in the third chamber."
+"It is Orr," Mira said.
+
+"Two r. He was in the third chamber."
 
 The clerk leaned over and squinted, with made a small annoyed sound that meant she was right. He scratched the line and wrote it again, with pushed the form back. Mira took it. She had slept four hours on a bench outside the infirmary, woken with her neck stiff and Tomas's coat over her boots, and come here before breakfast because the dead and the rescued deserved the same thing from paper: to be named correctly.
 
@@ -24,17 +26,27 @@ Sera Iven sat beside her with a blanket around her shoulders and a cup of tea he
 
 "Making that face."
 
-Mira paused with the pen above the page. "What face?"
+Mira paused with the pen above the page.
+
+"What face?"
 
 "The one you make when numbers lie."
 
 The clerk heard that and looked offended on behalf of numbers. Mira dipped the pen and kept writing. Across the room, Lysette stood at the counter with a stack of closure notices pinned under one arm. Her discipline-committee coat was clean, but the hem was still dark from yesterday's water. She had tied her hair back in a hurry and missed one loose strand, and it kept falling into her eyes while she spoke to the office master.
 
-"This one needs the stamp before noon," Lysette said. "This one goes to the watch desk. This one stays here. No copies leave this room without a name and receipt."
+"This one needs the stamp before noon," Lysette said.
 
-The office master, a thin woman with ink on her knuckles, tapped a box of metal stamps. "Committee authority does not outrank city procedure." Lysette set the papers down one by one. Her movements were calm. That was worse than anger.
+"This one goes to the watch desk. This one stays here. No copies leave this room without a name and receipt."
 
-"City procedure left a gate under a school," Lysette said. "I am asking for a stamp, not a crown."
+The office master, a thin woman with ink on her knuckles, tapped a box of metal stamps.
+
+"Committee authority does not outrank city procedure."
+
+Lysette set the papers down one by one. Her movements were calm. That was worse than anger.
+
+"City procedure left a gate under a school," Lysette said.
+
+"I am asking for a stamp, not a crown."
 
 Sera made a sound into her tea that might have been a laugh. Mira wrote *Kellan Roe* and checked the spelling twice. Piers Lund occupied the bench by the wall like a wounded hero from a bad play. He had a bandage around his head that was mostly for drama and one around his hand that was not. A folded report lay on his knee. Every few breaths he groaned loud enough to remind the room he had survived.
 
@@ -46,23 +58,41 @@ Rowan sat beside him with a sack of bread rolls between his boots. Clara stood o
 
 "I know your name. Why does the report say Piers *Lung*?"
 
-Piers looked down at the page. "That is a strong spelling."
+Piers looked down at the page.
+
+"That is a strong spelling."
 
 "It is a lung," Clara said.
 
-Rowan bit into a roll to hide his grin and failed, but Mira kept writing without looking up. "Keep reading." Clara turned the page. "Captain Halden is written as Captain *Hail*. Tomas is *Thomas*. Felix is *Fenix*, and mira is..."
+Rowan bit into a roll to hide his grin and failed, but Mira kept writing without looking up.
 
-She stopped, and Mira lifted her eyes as Clara's mouth twitched. "Mira is *Mirror*."
+"Keep reading."
+
+Clara turned the page.
+
+"Captain Halden is written as Captain *Hail*. Tomas is *Thomas*. Felix is *Fenix*, and mira is..."
+
+She stopped, and Mira lifted her eyes as Clara's mouth twitched.
+
+"Mira is *Mirror*."
 
 Sera laughed first. Then Rowan. Then Tomas, who had been quietly sorting dispatch slips at the side table and pretending to be above all of this.
 
-Piers snatched the report back. "In my defense, I was brave."
+Piers snatched the report back.
+
+"In my defense, I was brave."
 
 "In your defense, you were unconscious for part of it," Mira said.
 
 "I was brave before that."
 
-Lysette did not turn around. "Piers, if you submit a report that calls Captain Halden 'Captain Hail,' I will make you file every weather complaint in Norhaven for a month." Piers considered this. "Would that come with a badge?"
+Lysette did not turn around.
+
+"Piers, if you submit a report that calls Captain Halden 'Captain Hail,' I will make you file every weather complaint in Norhaven for a month."
+
+Piers considered this.
+
+"Would that come with a badge?"
 
 "No."
 
@@ -74,11 +104,17 @@ She looked toward the hall and found no Eden there, then looked toward the count
 
 Lysette noticed at the same moment. Mira saw it in the small pause of her hand over the stamp. The pause lasted less than a breath. Then Lysette pressed the stamp down and hard, with took the next paper.
 
-Rowan followed Mira's glance. "He stepped out," he said.
+Rowan followed Mira's glance.
+
+"He stepped out," he said.
 
 "When?" Mira asked.
 
-Rowan shrugged, but his eyes went to the door too as he answered, "A bit ago." Clara lowered Piers's report. "He said he needed air."
+Rowan shrugged, but his eyes went to the door too as he answered, "A bit ago."
+
+Clara lowered Piers's report.
+
+"He said he needed air."
 
 That sounded like Eden, but it also sounded like a lie shaped to be kind. Mira set her pen down. Sera touched her wrist, and "He does that."
 
@@ -158,9 +194,13 @@ The whisper slid through it. Not words, and not quite. More like breath trying t
 
 The hairs on Mira's arms rose. Lysette was still at the counter. Rowan was mid-bite. Clara was pointing at Piers's spelling with murderous calm. None of them had heard it.
 
-Mira stood. Her chair leg scraped stone, and lysette looked over immediately. "Mira?"
+Mira stood. Her chair leg scraped stone, and lysette looked over immediately.
 
-Mira kept her voice level. "Did you hear that?"
+"Mira?"
+
+Mira kept her voice level.
+
+"Did you hear that?"
 
 "Hear what?"
 
@@ -170,7 +210,9 @@ Clara's hand went to the Item Vault Card at her belt. Lysette was already moving
 
 "That vent goes where?"
 
-The office master blinked. "Storage crawl, and it was closed this morning."
+The office master blinked.
+
+"Storage crawl, and it was closed this morning."
 
 "Closed because?" Lysette asked.
 
@@ -178,7 +220,9 @@ The woman hesitated. Mira saw the answer before she said it.
 
 "Because of the noise," the office master admitted.
 
-Sera's fingers tightened around Mira's sleeve. Lysette's voice stayed flat. "Open the outer panel, and not the wire."
+Sera's fingers tightened around Mira's sleeve. Lysette's voice stayed flat.
+
+"Open the outer panel, and not the wire."
 
 The clerk brought a stool and a screwdriver. His hands shook badly enough that Mira almost took the tool from him. Lysette loosened the panel herself. The metal cover came away.
 
@@ -186,7 +230,9 @@ Cold air breathed out of the shaft. It smelled of damp stone with old ash. Mira 
 
 Only a strip of black residue along the lower edge, like frost burned by smoke. The whisper did not come again. The silence it left behind was worse. Lysette stared into the dark for one more second, then screwed the panel back into place.
 
-"Wire stays," she said. "Record it as residual echo. No one works in this room alone."
+"Wire stays," she said.
+
+"Record it as residual echo. No one works in this room alone."
 
 The office master nodded too quickly. Mira let out a breath she had not meant to hold. Sera whispered, "It sounded like the hall."
 
@@ -204,11 +250,15 @@ Lysette saw him too. She did not rush. She finished signing the form in front of
 
 "Air?" she asked.
 
-Eden looked at the crate lid, then at her. "I found this."
+Eden looked at the crate lid, then at her.
+
+"I found this."
 
 "Congratulations," Lysette said.
 
-Rowan coughed into his bread. Eden set the lid against the wall. "The side lane is clear. Watch posts are up, and the drain closure is holding."
+Rowan coughed into his bread. Eden set the lid against the wall.
+
+"The side lane is clear. Watch posts are up, and the drain closure is holding."
 
 Mira watched Lysette's eyes move over him. Not accusing. Measuring.
 
@@ -220,9 +270,17 @@ The word was simple. It did not explain anything. Lysette held his gaze for a mo
 
 "Next time," Lysette said, "tell someone before you vanish."
 
-Eden nodded once. "All right." Mira heard no apology in it, and no refusal either.
+Eden nodded once.
 
-Lysette took it anyway, because morning after a disaster was made of compromises. She turned back to the counter. "Mira, bring the survivor list." Mira gathered the pages.
+"All right."
+
+Mira heard no apology in it, and no refusal either.
+
+Lysette took it anyway, because morning after a disaster was made of compromises. She turned back to the counter.
+
+"Mira, bring the survivor list."
+
+Mira gathered the pages.
 
 As she passed Eden, she smelled cold stone on him. Not office dust. Not tea. Stone and wet metal, like the old city under the streets.
 
@@ -230,7 +288,11 @@ She looked at his hand. The cut on his palm had reopened.
 
 "You should let Clara see that," she said.
 
-Eden looked down as if the hand belonged to someone else. "Later." Mira wanted to press. She also wanted to finish the names.
+Eden looked down as if the hand belonged to someone else.
+
+"Later."
+
+Mira wanted to press. She also wanted to finish the names.
 
 She chose the names. At the counter, the office master stamped the last closure sheet. The metal stamp came down with a heavy final sound.
 
@@ -260,9 +322,13 @@ Below it, smaller: *Wren.* Mira stopped. Lysette saw her stop and followed her g
 
 "Routine record," the woman said.
 
-Lysette's face did not change. "For who?"
+Lysette's face did not change.
 
-"City archive matter," the office master said. "Not committee business."
+"For who?"
+
+"City archive matter," the office master said.
+
+"Not committee business."
 
 Lysette held out her hand. The woman hesitated, then gave her the slip with the reluctance of someone surrendering a knife by the blade. Lysette read it once. Mira saw only the top of the page, and that was enough: a stamped date and an old family mark in the corner, beside the neat sharp writing of a clerk who had no idea what kind of weight names could carry.
 

@@ -1,16 +1,24 @@
 # Chapter 42: Door Return
 
-Lysette Hollen had made bad plans before. This one was at least honest. "Full team," she said. "We breach the wall, we take Sera, we get out. If the door opens, we do not go through it."
+Lysette Hollen had made bad plans before. This one was at least honest.
 
-The committee room was silent until Piers raised a hand. "Yes?" Lysette said.
+"Full team," she said.
+
+"We breach the wall, we take Sera, we get out. If the door opens, we do not go through it."
+
+The committee room was silent until Piers raised a hand.
+
+"Yes?" Lysette said.
 
 "What if the door looks cool?" "No." "Okay."
 
-Mira slammed her notebook down. "She's alive, she answered the code. She's alive." "I know," Lysette said.
+Mira slammed her notebook down.
 
-"Then we go." "We go tonight." Mira's hands shook.
+"She's alive, she answered the code. She's alive." "I know," Lysette said.
 
-She gripped the blue thread and said, "Tonight." Lysette laid the plan out.
+"Then we go." "We go tonight."
+
+Mira's hands shook. She gripped the blue thread and said, "Tonight." Lysette laid the plan out.
 
 Felix would cut the remaining bell lines at dusk. Rowan and Eden would take the breach point. Clara would set triage in the chapel yard.
 
@@ -24,21 +32,29 @@ He nodded while Lysette watched him. He had promised Sera.
 
 He had promised her too, after too many promises already, but this one she wanted.
 
-"Question," Felix said. Lysette looked at him. "The door. The one in the tunnel. If it opens?"
+"Question," Felix said. Lysette looked at him.
+
+"The door; the one in the tunnel; if it opens?"
 
 Lysette looked at the map, at the Mawgate mark, the circle with a line.
 
-"We don't fight a door," she said. "We fight what's in front of it. We take Sera. We leave." Rowan nodded. Simple.
+"We don't fight a door," she said.
 
-Clara asked, "What if there are others?" Lysette's chest tightened at the thought. Others.
+"We fight what's in front of it. We take Sera. We leave."
+
+Rowan nodded. Simple. Clara asked, "What if there are others?" Lysette's chest tightened at the thought. Others.
 
 The count: twenty-five names. She looked at Mira.
 
-Mira's face was hard. "We take who we can," Mira said. The room went quiet.
+Mira's face was hard.
+
+"We take who we can," Mira said. The room went quiet.
 
 It was the right answer, and it was ugly. Lysette nodded.
 
-"Who we can." She hated it. But she would not promise what she couldn't carry.
+"Who we can."
+
+She hated it. But she would not promise what she couldn't carry.
 
 Not anymore. They prepared all afternoon. Clara packed bandages, tonic, splints, antidotes.
 
@@ -50,7 +66,9 @@ Eden sharpened a plain knife. Not Eden's armament, just steel.
 
 Lysette noticed and asked, "Where did you get that?" "Kitchen."
 
-She stared at him for a beat. "Legal kitchen borrowing?" "Sure."
+She stared at him for a beat.
+
+"Legal kitchen borrowing?" "Sure."
 
 She let it go. At dusk they gathered in the chapel yard. Rain misted the stone.
 
@@ -58,7 +76,9 @@ The hatch was already chained open for access. The air below smelled wrong. Lyse
 
 Eight tired students with armor, rifles, a med case, rope, chalk, and sand.
 
-She almost laughed, but she didn't. "Code check," she said.
+She almost laughed, but she didn't.
+
+"Code check," she said.
 
 They went down the line, names and details.
 
@@ -72,99 +92,177 @@ The crawl opened into the side room. Same table. Same chains.
 
 Same circle mark, warm. Lysette felt it.
 
-The whole room felt awake as Mira went to the wall. "Sera?" she whispered.
+The whole room felt awake as Mira went to the wall.
 
-A pause, then. "Mira?"
+"Sera?" she whispered.
 
-Mira pressed her forehead to the stone. "We're here." Sera sobbed.
+A pause, then.
 
-"Don't let it hear." Too late. The circle mark on the wall glowed.
+"Mira?"
+
+Mira pressed her forehead to the stone.
+
+"We're here."
+
+Sera sobbed.
+
+"Don't let it hear."
+
+Too late. The circle mark on the wall glowed.
 
 Faint and pale, like breath on glass.
 
-Lysette's blood went cold. "Eden," she said, but he was already moving.
+Lysette's blood went cold.
 
-"Back from the wall," he said. Mira didn't move. "Sera is there."
+"Eden," she said, but he was already moving.
 
-"We know. Back." Rowan pulled Mira gently. Mira fought.
+"Back from the wall," he said. Mira didn't move.
+
+"Sera is there."
+
+"We know. Back."
+
+Rowan pulled Mira gently. Mira fought.
 
 Then she heard it, scratching, from above, not from behind the wall, from the crawl, from everywhere.
 
 The room breathed as the circle mark flared and the stone wall cracked. From Sera's side, not Rowan's, as something was breaking through.
 
-Lysette drew her pistol and called, "Positions!" Rowan raised his shield.
+Lysette drew her pistol and called, "Positions!"
+
+Rowan raised his shield.
 
 Eden moved to the crack while Clara pulled Mira behind her and Felix aimed at the crawl. Piers and Tomas held the rope as the crack widened and a hand came through.
 
 Human, thin, bloody.
 
-Sera. "Pull!" Eden shouted as Rowan grabbed the hand.
+Sera.
 
-Eden braced the stone while Mira grabbed Rowan's belt. "On three," Lysette said, then counted, "One." The wall shook around them. "Two."
+"Pull!"
 
-A scream came from the dark behind Sera, not hers but something else. "Three!" They pulled, and the stone gave.
+Eden shouted as Rowan grabbed the hand.
 
-Sera came through, small, dirty, bleeding, but alive.
+Eden braced the stone while Mira grabbed Rowan's belt.
 
-Clara caught her as Sera clutched her coat. "Run," she gasped.
+"On three," Lysette said, then counted, "One."
+
+The wall shook around them.
+
+"Two."
+
+A scream came from the dark behind Sera, not hers but something else.
+
+"Three!"
+
+They pulled, and the stone gave. Sera came through, small, dirty, bleeding, but alive. Clara caught her as Sera clutched her coat.
+
+"Run," she gasped.
 
 Behind her, in the dark gap, something moved. Many somethings. Borrowed faces.
 
 Pale hands and a voice like a crowd, calling names.
 
-Lysette fired into the gap. "GO!" The planning had been ugly from the start.
+Lysette fired into the gap.
+
+"GO!"
+
+The planning had been ugly from the start.
 
 No one pretended otherwise. Mira drew the side room and the crack.
 
 The crawl, the drain, the yard, then the street. Too many choke points, and Felix marked sight lines.
 
-"Top cover here. Here. If they come out of the drain, I can hold for maybe twenty seconds." "Twenty?" Rowan asked. "Against that many? Yes."
+"Top cover here. Here. If they come out of the drain, I can hold for maybe twenty seconds." "Twenty?" Rowan asked.
+
+"Against that many? Yes."
 
 Piers swallowed. Tomas wrote twenty and underlined it. Clara set the triage point.
 
-"Yard wall. Behind the chapel steps. I need light, water, bandages, splints. If she has a break, I need to set it before we move her far." Rowan nodded. "I'll carry."
+"Yard wall. Behind the chapel steps. I need light, water, bandages, splints. If she has a break, I need to set it before we move her far."
 
-"Slow carry," Clara said. "I can do slow." Mira looked at him.
+Rowan nodded.
 
-"Can you?" Rowan frowned. "Yes."
+"I'll carry."
+
+"Slow carry," Clara said.
+
+"I can do slow."
+
+Mira looked at him.
+
+"Can you?"
+
+Rowan frowned.
+
+"Yes."
 
 Piers said, "He only has one speed. Hero speed." "Today he has careful speed," Clara said. Rowan saluted.
 
-Clara hit his arm. "Don't salute, save your shoulder." Lysette watched them and let the moment pass.
+Clara hit his arm.
+
+"Don't salute, save your shoulder."
+
+Lysette watched them and let the moment pass.
 
 The banter was thin. But it meant they were still here. She turned to Eden.
 
-"You and Rowan breach the wall. Wedges, not hammer. I want controlled break. Mira marks the weak points." Eden nodded. He had looked at the crack.
+"You and Rowan breach the wall. Wedges, not hammer; i want controlled break; mira marks the weak points."
+
+Eden nodded. He had looked at the crack.
 
 The stone around it was old. Wet. It would give.
 
-The question was what else would give with it. He said, "The circle mark is warm. It's tied to something." Lysette looked at him.
+The question was what else would give with it. He said, "The circle mark is warm. It's tied to something."
 
-"Tied how?" "I don't know." Honest.
+Lysette looked at him.
 
-Bad. Mira said, "Like a mana line. Or a trigger." Felix said, "Or a lock."
+"Tied how?" "I don't know."
 
-Clara said, "Or a ward." Piers said, "Or a bad thing." Everyone looked at him.
+Honest.
+
+Mira frowned.
+
+"Bad," she said. "Like a mana line. Or a trigger."
+
+"Or a lock," Felix said.
+
+"Or a ward," Clara said.
+
+"Or a bad thing," Piers said.
+
+Everyone looked at him.
 
 "Still accurate," Tomas said. Lysette rubbed her eyes and said, "Assume trigger. Fast in, fast out."
 
 Eden looked at the map and thought fast, because Sera was behind stone. Fast could break her, but slow could bury them, and there was no good answer.
 
-He hated no-good-answer rooms. "I'll go first," he said, but Lysette said, "No."
+He hated no-good-answer rooms.
+
+"I'll go first," he said, but Lysette said, "No."
 
 "Rowan can't fit the crawl first." "Then Rowan goes second and I go third." "And Sera?"
 
-Lysette stopped and waited, then looked at the map. "I go third," she said again. "That's final."
+Lysette stopped and waited, then looked at the map.
+
+"I go third," she said again.
+
+"That's final."
 
 Eden nodded. He would take it for now, and when Mira caught his eye, she knew.
 
-He looked away as Clara checked Sera's likely condition. "Dehydration, leg injury, shock, maybe infection. If she's been down there since vanishing, she may not trust what she sees."
+He looked away as Clara checked Sera's likely condition.
 
-Mira gripped the thread. "She trusted the code." "She trusted your voice," Clara said. "The dark also uses voices."
+"Dehydration, leg injury, shock, maybe infection. If she's been down there since vanishing, she may not trust what she sees."
 
-The room went cold, but Mira nodded. "I'll ask the code again."
+Mira gripped the thread.
 
-Tomas said, "And I'll ask mine." Piers said, "And I'll be annoying." Felix said, "So normal."
+"She trusted the code." "She trusted your voice," Clara said.
+
+"The dark also uses voices."
+
+The room went cold, but Mira nodded.
+
+"I'll ask the code again." Tomas said, "And I'll ask mine." Piers said, "And I'll be annoying." Felix said, "So normal."
 
 A small laugh broke out, and Lysette held onto it. At dusk, before they left, she made them eat.
 
@@ -174,19 +272,35 @@ It tasted like dust, but he ate it while Rowan ate too much.
 
 Clara allowed it. Mira couldn't eat, so she held the bread, then gave it to Tomas, who ate it quietly while Felix checked [Nera] one more time.
 
-The coil clicked as he looked at Eden. "Roof or ground?"
+The coil clicked as he looked at Eden.
 
-"Ground," Eden said. "We need you on the top." Felix nodded. He didn't like it, but he did it.
+"Roof or ground?"
 
-Lysette stood. "Last thing," she said.
+"Ground," Eden said.
 
-They looked at her. "If someone is taken," she said, voice hard, "we do not trade ourselves for a voice. We come back with a plan." No one spoke.
+"We need you on the top."
+
+Felix nodded. He didn't like it, but he did it.
+
+Lysette stood.
+
+"Last thing," she said.
+
+They looked at her.
+
+"If someone is taken," she said, voice hard, "we do not trade ourselves for a voice. We come back with a plan."
+
+No one spoke.
 
 "Say it," Lysette said. Rowan said, "Yes." Clara said, "Yes."
 
 Mira hesitated, then said, "Yes." Eden said nothing.
 
-Lysette looked at him. "Eden." He met her eyes and said, "Yes."
+Lysette looked at him.
+
+"Eden."
+
+He met her eyes and said, "Yes."
 
 The lie tasted worse than bread, but he said it. They went into the rain as the chapel yard waited and the hatch sat dark.
 
@@ -202,17 +316,33 @@ Old-school. Felix gave a thumbs up, and Mira gave him a flat palm.
 
 He rolled his eyes. Piers whispered, "They're flirting." Mira whispered, "I will bury you."
 
-Lysette pinched the bridge of her nose. "Focus." They focused.
+Lysette pinched the bridge of her nose.
+
+"Focus."
+
+They focused.
 
 Rowan tested the drain grate. It came up easy, too easy.
 
-Eden noticed it and said, "Someone used this recently." Lysette nodded.
+Eden noticed it and said, "Someone used this recently."
 
-"Or left it for us." Mira's face tightened. "Bait."
+Lysette nodded.
 
-"Maybe." Sera's voice from memory. *Please don't forget.*
+"Or left it for us."
 
-Lysette made the call. "We go." Then Eden went down into the dark.
+Mira's face tightened.
+
+"Bait."
+
+"Maybe."
+
+Sera's voice from memory. *Please don't forget.*
+
+Lysette made the call.
+
+"We go."
+
+Then Eden went down into the dark.
 
 The crawl was worse in rain, with water running cold along the stone. He moved by touch while the lamp showed only mud and rust until the side room came.
 
@@ -220,29 +350,45 @@ Empty but for the table and chains, and the circle mark gave a warm glow he hate
 
 Lysette came down with Rowan and Clara, then Mira, as the rope line went taut and Tomas and Piers held above. Felix was a shadow on the roof, all in place, and Mira went to the wall.
 
-She pressed the blue thread to the stone. "Sera?" A breath came back.
+She pressed the blue thread to the stone.
 
-Then, "Mira." Mira's knees almost gave.
+"Sera?"
+
+A breath came back.
+
+"Mira."
+
+Mira's knees almost gave.
 
 "Code." "Being wrong," Sera whispered. Mira laughed, wet and broken.
 
-"Yes." Eden touched the crack, wider than before, the stone around it damp, and he looked at Rowan.
+"Yes."
+
+Eden touched the crack, wider than before, the stone around it damp, and he looked at Rowan.
 
 Rowan nodded. Wedges, slow.
 
 Eden slid the first wedge in with a small tap. The stone clicked, and Sera gasped.
 
-"It's okay," Clara said. "We're here."
+"It's okay," Clara said.
+
+"We're here."
 
 Eden tapped again as the crack widened and a finger came through. Mira grabbed it, and Sera's finger squeezed, real.
 
-Mira sobbed. "I've got you." Then Eden tapped the third wedge.
+Mira sobbed.
+
+"I've got you."
+
+Then Eden tapped the third wedge.
 
 The wall trembled and the circle mark flared. Lysette said, "Hurry."
 
 Eden hit the wedge once, hard, and the stone broke. The gap opened, and Sera's face appeared, thin, dirty, eyes too big.
 
-She was alive. "Pull," Eden said as the room woke.
+She was alive.
+
+"Pull," Eden said as the room woke.
 
 The circle mark burned white, the chains on the table rattled, and the drain water rose. And the screaming started from everywhere, not one voice.
 
@@ -250,9 +396,13 @@ Many names. Eden heard his.
 
 He heard Lysette's and Mira's, and then Sera screamed.
 
-"Go!" No. Not without her.
+"Go!"
 
-Eden reached into the crack while Rowan reached and Mira held the rope. Lysette aimed as Clara shouted, "Now!" They pulled.
+No. Not without her.
+
+Eden reached into the crack while Rowan reached and Mira held the rope. Lysette aimed as Clara shouted, "Now!"
+
+They pulled.
 
 Stone tore as Sera came through, and the dark behind her came too.
 
@@ -270,7 +420,9 @@ The muzzle flash lit the room, and Eden saw the door at the back of the side roo
 
 Dark, and a breath came from it, cold, old, and wrong. Eden felt the pressure in his teeth.
 
-"Lysette," he said. She saw it too. "Go," she said.
+"Lysette," he said. She saw it too.
+
+"Go," she said.
 
 Mira was already in the crawl, Rowan pushed Sera in, and Clara followed. Piers and Tomas pulled from above while Eden backed to the crawl and Lysette backed with him.
 
@@ -278,17 +430,25 @@ The stone door opened wider. Something looked out, no face, only a shape with to
 
 Eden slammed a stone wedge into the ground. It wouldn't stop anything, but it made him feel less helpless.
 
-Lysette fired again and shouted, "Move!" They dove into the crawl.
+Lysette fired again and shouted, "Move!"
+
+They dove into the crawl.
 
 The dark behind them roared, not sound but pressure. The circle mark burned, and Eden felt it in his bones as he crawled.
 
-Lysette was behind him as the drain shook and water rose. "Faster!" Mira's voice called, and Eden crawled faster.
+Lysette was behind him as the drain shook and water rose.
+
+"Faster!"
+
+Mira's voice called, and Eden crawled faster.
 
 His knee hit stone, pain flaring, but he kept going. The hatch light was above, small and far.
 
 He reached, and Rowan grabbed him and pulled. Eden came out into rain, Lysette came after, and Felix fired into the drain.
 
-"Chain!" Rowan threw it. The hatch slammed.
+"Chain!"
+
+Rowan threw it. The hatch slammed.
 
 The lock clicked, and the yard went silent. Then Sera coughed.
 
@@ -300,7 +460,9 @@ A gate, a real one, a Mawgate tunnel. The name fit: a mouth.
 
 He sat up. Lysette was staring at the hatch because she had seen it too. No one spoke.
 
-Clara said, "Clinic. Now." They moved, and the question stayed.
+Clara said, "Clinic. Now."
+
+They moved, and the question stayed.
 
 What had they opened? The yard was chaos as Felix fired down the drain.
 
@@ -308,11 +470,17 @@ One shot, then two. The coil whined.
 
 "Last!" he shouted. Rowan held the chain while Tomas pulled with him.
 
-Piers threw sand into the drain, and it vanished into dark. "Why sand?" Felix shouted.
+Piers threw sand into the drain, and it vanished into dark.
 
-"TRADITION!" Piers screamed. Lysette would have laughed, but she was too busy dragging Eden from the hatch.
+"Why sand?" Felix shouted.
 
-"Move!" Eden rolled as the hatch slammed. The chain locked, and a boom hit from below so mud jumped.
+"TRADITION!"
+
+Piers screamed. Lysette would have laughed, but she was too busy dragging Eden from the hatch.
+
+"Move!"
+
+Eden rolled as the hatch slammed. The chain locked, and a boom hit from below so mud jumped.
 
 The hatch held. Silence and rain.
 
@@ -332,7 +500,9 @@ And it had tasted them. He sat up because Sera was alive.
 
 Mira held her while Clara wrapped the leg. That was the win.
 
-He stood up. "Clinic," he said, and Lysette nodded.
+He stood up.
+
+"Clinic," he said, and Lysette nodded.
 
 They carried Sera through the rain while Norhaven slept. No one saw.
 
@@ -346,19 +516,29 @@ Tonight they had won something back. Before they left the yard, Mira went back a
 
 "Where are you going?" "The book." "What?"
 
-"The book. In my bag. I said I'd bring it." Lysette stared. Mira's face was wild.
+"The book. In my bag. I said I'd bring it."
 
-She needed this, something small, something promised. Lysette let go and said, "Make it fast." Then Mira ran.
+Lysette stared. Mira's face was wild.
+
+She needed this, something small, something promised. Lysette let go and said, "Make it fast."
+
+Then Mira ran.
 
 She came back with the book wrapped in cloth. She tucked it into Sera's blanket, and Sera's fingers touched it in sleep.
 
 Mira smiled, broke, then smiled again.
 
-Rowan wiped his eyes. "Something in the rain," he said. "Sure," Felix said.
+Rowan wiped his eyes.
+
+"Something in the rain," he said.
+
+"Sure," Felix said.
 
 Piers sniffed loudly. Tomas handed him another cloth. The squad stood in the rain around Sera.
 
-No victory parade, not clean, still real. Lysette looked at them. "Move," she said softly, and they moved.
+No victory parade, not clean, still real. Lysette looked at them.
+
+"Move," she said softly, and they moved.
 
 Eden took the rear. He kept his aura tight and his mana low, no sign, no trail.
 
@@ -371,3 +551,4 @@ He followed the squad. Mira's voice carried back, soft, annoying, alive.
 Sera's thread was on her wrist. The book was in Sera's hands, one small promise kept.
 
 Eden held that. It mattered.
+

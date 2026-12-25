@@ -20,15 +20,21 @@ A maid near the side table tried not to smile, and failed. Eden sat because refu
 
 "I can stand outside."
 
-"That is worse," Eden said. "You look like a guard."
+"That is worse," Eden said.
+
+"You look like a guard."
 
 Rowan had scowled, then stopped when Clara touched his hand. Clara's fingers stayed over Rowan's knuckles for a small moment, steady and warm in the cold.
 
-"Come back," she told Eden. "That is the only useful plan."
+"Come back," she told Eden.
+
+"That is the only useful plan."
 
 Rowan had nodded once. His hand turned under Clara's and held on for a breath before letting go. Now Eden sat in the inn room with stew steam in his face and tried to deserve that simple faith. On the way here he had passed Felix in the courtyard with a port ledger and a sea-mail slip tucked inside it. Felix had only lifted two fingers in a silent question. Eden had answered with the smallest shake of his head. No details. Not now. Far away, Valerius and Ishani were still carrying their own burdens in silence, and Eden was grateful no new trouble had come from that distance.
 
-The Duke watched him settle. "You came," he said, as if that fact still surprised him. The table held bread and stew, with sliced fruit and a pot of tea that had no business being this fragrant in a cheap inn. The Duke had brought his own comfort with him. He always did and Eden guessed, with some men carried swords. Aldous Argentine carried dinner.
+The Duke watched him settle.
+
+"You came," he said, as if that fact still surprised him. The table held bread and stew, with sliced fruit and a pot of tea that had no business being this fragrant in a cheap inn. The Duke had brought his own comfort with him. He always did and Eden guessed, with some men carried swords. Aldous Argentine carried dinner.
 
 The Duke dropped into the chair opposite him and caught his boot on the table leg. He lurched. The cloak swung. For one noble second Duke Aldous Argentine looked ready to recover with grace.
 
@@ -38,7 +44,9 @@ Then he tripped over his own cloak hem and sat down hard enough to make the spoo
 
 "Of course," Eden said.
 
-The Duke pointed a spoon at him. "Good. You understand court manners."
+The Duke pointed a spoon at him.
+
+"Good. You understand court manners."
 
 It was such a stupid thing to say that Eden almost laughed. The almost hurt more than it should have.
 
@@ -50,7 +58,9 @@ The maid left them with the food and closed the door. Silence settled in the roo
 
 "I'm not hungry."
 
-"That was also a lie when you were nine," the Duke said. "Eat."
+"That was also a lie when you were nine," the Duke said.
+
+"Eat."
 
 Eden took the bread. The Duke watched him with open relief, then tried to hide it by drinking tea too fast and burning his tongue.
 
@@ -60,15 +70,23 @@ Eden bit the bread so he would not answer. The Duke set the cup down and shook h
 
 "You look like her when you're angry," Aldous said.
 
-The words landed in Eden's chest like cold iron dropped straight down. He kept chewing and said nothing. The Duke's eyes softened in a way that made the room smaller. "And when you're pretending not to be angry. That too."
+The words landed in Eden's chest like cold iron dropped straight down. He kept chewing and said nothing. The Duke's eyes softened in a way that made the room smaller.
 
-Eden swallowed. "You shouldn't say things like that."
+"And when you're pretending not to be angry. That too."
+
+Eden swallowed.
+
+"You shouldn't say things like that."
 
 "I know."
 
 "Then don't."
 
-The Duke nodded, then said it anyway, quieter. "Silverfell was too quiet after." Eden's fingers tightened around the bread.
+The Duke nodded, then said it anyway, quieter.
+
+"Silverfell was too quiet after."
+
+Eden's fingers tightened around the bread.
 
 Snow on stone, and a hall with too many windows. A laugh in a corridor. The smell of metal polish and winter flowers.
 
@@ -78,7 +96,9 @@ Liora's keepsakes in a drawer no one opened anymore. He forced the memories back
 
 The Duke flinched. It was small. Most people would have missed it. Eden did not miss it.
 
-"Yes," Aldous said after a moment. "In this room, if that is what keeps you safe, you are Wren."
+"Yes," Aldous said after a moment.
+
+"In this room, if that is what keeps you safe, you are Wren."
 
 The kindness in it was worse than anger. Eden looked down at the stew. The room had been arranged like a small private household brought on the road. A folded travel coat lay over the second chair, and a silver tea strainer sat beside the pot. The maid had placed a clean cloth by Eden's bowl before leaving, the way old houses did for children who came in wet from snow.
 
@@ -86,19 +106,31 @@ It was all wrong for Norhaven. It was all painfully familiar.
 
 "Why now?" he asked.
 
-The Duke leaned back, cloak rustling. "Because paper started moving. Because I heard your name in places that should not be saying it. Because I am old and foolish and tired of waiting for permission to make sure a boy is eating."
+The Duke leaned back, cloak rustling.
+
+"Because paper started moving. Because I heard your name in places that should not be saying it. Because I am old and foolish and tired of waiting for permission to make sure a boy is eating."
 
 "That's not an answer."
 
-Aldous smiled sadly. "It is the one I can give without turning your life into a parade." Eden hated that answer. He also understood it.
+Aldous smiled sadly.
+
+"It is the one I can give without turning your life into a parade."
+
+Eden hated that answer. He also understood it.
 
 The Duke reached into his cloak and brought out a folded travel paper, then thought better of it and put it back. Even that movement was careful, and private room. No seal on the table. No crest shown to the inn.
 
 Aldous was trying. That somehow made it harder.
 
-"I heard the household office moved," the Duke said. "Not by my hand. When old papers wake, they wake hungry."
+"I heard the household office moved," the Duke said.
 
-Eden kept his face still. "The academy received an inquiry." The Duke's mouth tightened, and "I know. I was told after. Which is insulting, because I am very loud and difficult to ignore."
+"Not by my hand. When old papers wake, they wake hungry."
+
+Eden kept his face still.
+
+"The academy received an inquiry."
+
+The Duke's mouth tightened, and "I know. I was told after. Which is insulting, because I am very loud and difficult to ignore."
 
 Despite himself, Eden believed that. The Duke looked down at his own hands. They were big hands, scarred at the knuckles, not as soft as people expected from a noble. He turned his cup once on the saucer.
 
@@ -106,13 +138,17 @@ Despite himself, Eden believed that. The Duke looked down at his own hands. They
 
 "You shouldn't have come at all," Eden said.
 
-"Yes," Aldous agreed. "That would have been safer."
+"Yes," Aldous agreed.
+
+"That would have been safer."
 
 He said it without anger. That was the trouble with him. He could be foolish and loud and still land on the true thing without meaning to.
 
 "I don't need a Duke," Eden said.
 
-"No," Aldous said. "You need supper and a person who knows your name and does not make you perform for it."
+"No," Aldous said.
+
+"You need supper and a person who knows your name and does not make you perform for it."
 
 The words hit too close, because they were kind in the exact place he kept guarded. Eden looked at the window. Rain ran down the glass in thin lines.
 
@@ -120,7 +156,9 @@ The words hit too close, because they were kind in the exact place he kept guard
 
 The Duke nodded once. The movement was immediate, almost military.
 
-"All right," he said. "Then I will sit here and bother Wren."
+"All right," he said.
+
+"Then I will sit here and bother Wren."
 
 It should have sounded like a joke. It sounded like care wearing a stupid hat. The Duke slid a small wrapped bundle across the table. Eden did not touch it.
 
@@ -134,21 +172,29 @@ The honesty made Eden's throat tighten. He took the bundle. Inside was travel br
 
 The Duke watched him not open it and seemed to understand that too.
 
-"Good," he said softly. "Careful is good."
+"Good," he said softly.
+
+"Careful is good."
 
 He reached under the table and brought up a second thing, a cloth-wrapped case the size of a book. Eden tensed.
 
-"Not a weapon," Aldous said quickly. "I have learned my lesson about giving dramatic gifts in public. This is a book, and boring. Very safe."
+"Not a weapon," Aldous said quickly.
+
+"I have learned my lesson about giving dramatic gifts in public. This is a book, and boring. Very safe."
 
 He unwrapped it. It was a book of old road maps. Eden blinked.
 
 "You hate maps," he said.
 
-"I hate being lost," the Duke corrected. "Different thing."
+"I hate being lost," the Duke corrected.
+
+"Different thing."
 
 He pushed the book across the table.
 
-"For school," he said. "For streets. For anywhere you need to know where you are."
+"For school," he said.
+
+"For streets. For anywhere you need to know where you are."
 
 It was practical. It was thoughtful. It was also dangerous if anyone asked where it came from.
 
@@ -176,21 +222,31 @@ He laughed once, under his breath, when the Duke described falling into a decora
 
 "Still alive in there," he said.
 
-Eden looked away. "Don't." Aldous raised both hands, and "No speeches. I promised myself no speeches."
+Eden looked away.
+
+"Don't."
+
+Aldous raised both hands, and "No speeches. I promised myself no speeches."
 
 He lasted three breaths.
 
-"I asked the kitchen for stew because you used to eat it when you were upset," the Duke said, then winced. "That was almost a speech. It doesn't count if it's about stew."
+"I asked the kitchen for stew because you used to eat it when you were upset," the Duke said, then winced.
+
+"That was almost a speech. It doesn't count if it's about stew."
 
 "It counts," Eden said.
 
 "Terrible."
 
-The Duke took a piece of fruit and pushed the plate closer anyway. "There is also this, and fruit, and very neutral. No memories attached."
+The Duke took a piece of fruit and pushed the plate closer anyway.
+
+"There is also this, and fruit, and very neutral. No memories attached."
 
 Eden took a slice. It was sweet and cold, and he hated that it helped. The maid's footsteps passed outside the door and faded. The inn below creaked with evening traffic. Someone laughed in the common room while plates clinked.
 
-A private room in a cheap inn was still a fragile thing. Any wall could listen. Eden lowered his voice. "If anyone sees this, it becomes a claim."
+A private room in a cheap inn was still a fragile thing. Any wall could listen. Eden lowered his voice.
+
+"If anyone sees this, it becomes a claim."
 
 "I know," the Duke said.
 
@@ -202,7 +258,11 @@ Aldous looked at him. The grief came back into his face, plain and unguarded.
 
 Eden had no answer for that. He picked up his spoon and ate another mouthful of stew so he would not have to make one. The stew tasted of pepper and onion, with something sweet beneath it. It tasted like a kitchen that remembered him. That was dangerous too. Comfort could open doors inside a person.
 
-"I just..." He stopped, rubbed his thumb over the edge of his cup, and tried again. "If you need a door, there is one. If you need money, there is money. If you need a name, there is one I would give you loudly and badly."
+"I just..."
+
+He stopped, rubbed his thumb over the edge of his cup, and tried again.
+
+"If you need a door, there is one. If you need money, there is money. If you need a name, there is one I would give you loudly and badly."
 
 Eden's chest ached.
 
@@ -210,7 +270,9 @@ Eden's chest ached.
 
 The Duke's smile faded.
 
-"Yes," he said. "I know."
+"Yes," he said.
+
+"I know."
 
 Rain tapped the inn window. For a moment Eden let himself see the man across the table not as a Duke, not as a danger, not as a walking banner that could ruin everything. Just as someone who had lost too much and still showed up with soup. It made the grief worse.
 
@@ -220,9 +282,13 @@ It made it warmer too. The Duke stood when the tea was gone. He reached out, the
 
 Eden nodded once. Aldous clapped his shoulder, clumsy and gentle.
 
-"Be safe," he said. "Or at least be difficult to catch."
+"Be safe," he said.
 
-Eden's mouth twitched. "I can do that."
+"Or at least be difficult to catch."
+
+Eden's mouth twitched.
+
+"I can do that."
 
 "I know," the Duke said, and this time the pride in it was unmistakable.
 

@@ -10,27 +10,47 @@ Felix looked at the map while Mira looked at the list: Sera, Leni, Nera, Lysette
 
 Felix touched the folded note from Seraphine in his coat pocket, then focused again.
 
-Everyone looked up. "Sorry," she said, though she wasn't.
+Everyone looked up.
 
-Eden sat still while Clara dabbed his jaw. "Where did you get this?" Mira asked.
+"Sorry," she said, though she wasn't.
+
+Eden sat still while Clara dabbed his jaw.
+
+"Where did you get this?" Mira asked.
+
 "Near the hatch," Eden said.
 
-Lysette's eyes narrowed. "Near."
+Lysette's eyes narrowed.
+
+"Near."
 "Yes."
 
-Mira wanted to scream. Instead she counted. "Sixteen names on the old list," she said. "Nine new. Twenty-five."
+Mira wanted to scream. Instead she counted.
 
-Clara's hand paused. "Twenty-five missing?"
+"Sixteen names on the old list," she said.
+
+"Nine new. Twenty-five."
+
+Clara's hand paused.
+
+"Twenty-five missing?"
 "Missing, targeted, or used," Mira said.
 
-The room felt smaller. Rowan's voice was low. "Sera's on it," and Mira nodded.
+The room felt smaller. Rowan's voice was low.
 
-She hated that nod. Tomas whispered, "My name was in the tunnel." Clara touched his shoulder.
+"Sera's on it," and Mira nodded.
 
-Mira kept going. "If this is a count," she said, "then it's not random. It's a list, and someone is collecting."
-Eden said, "Or feeding."
+She hated that nod. Tomas whispered, "My name was in the tunnel."
 
-The word made Piers wake up. "What?"
+Clara touched his shoulder.
+
+Mira kept going.
+
+"If this is a count," she said, "then it's not random. It's a list, and someone is collecting." Eden said, "Or feeding."
+
+The word made Piers wake up.
+
+"What?"
 "Nothing," Lysette said.
 
 Too late, as Piers sat up with his face pale.
@@ -41,7 +61,9 @@ Too late, as Piers sat up with his face pale.
 
 Rowan clenched his fists. Clara went very still. Lysette said, "So we stop giving it names."
 
-Mira laughed once, with no humor. "It's already got them."
+Mira laughed once, with no humor.
+
+"It's already got them."
 
 Silence. Mira looked down at the list. She had always liked numbers.
 
@@ -51,24 +73,38 @@ Too many. She felt fear then, real fear.
 
 Not jump-scare fear. The slow kind. The kind that made the map feel bigger than them.
 
-She put the pencil down. "I'm scared," she said, and no one made a joke.
+She put the pencil down.
 
-Rowan nodded. "Me too," he said, and Clara whispered, "Me too."
+"I'm scared," she said, and no one made a joke.
 
-Tomas nodded hard and Piers raised a hand. "Terrified," he said.
+Rowan nodded.
+
+"Me too," he said, and Clara whispered, "Me too."
+
+Tomas nodded hard and Piers raised a hand.
+
+"Terrified," he said.
 Felix said, "Yeah."
 
 Lysette looked at Eden. Eden said, "Yes," and Mira breathed.
 
 Okay. Scared together, which was better.
 
-She picked up a new pencil. "Then we count better," she said. Lysette nodded.
+She picked up a new pencil.
 
-"Count everything," she said. "Names, places, times, who saw what." Mira wrote at the top of a new page: *MAWGATE COUNT.*
+"Then we count better," she said. Lysette nodded.
+
+"Count everything," she said.
+
+"Names, places, times, who saw what."
+
+Mira wrote at the top of a new page: *MAWGATE COUNT.*
 
 She underlined it. Then she wrote Sera's name first, not as a number.
 
-As a person. "We get her back," Mira said, and no one corrected her.
+As a person.
+
+"We get her back," Mira said, and no one corrected her.
 
 Not even Eden, and Mira held on to that as the count took all day.
 
@@ -90,26 +126,46 @@ She circled Sera's name. It was still unknown, and Clara sat beside her.
 
 "We'll find her," Clara said, and Mira wanted to believe her, so she nodded.
 
-"Yes." Lysette pointed at the cluster. "Three zones," she said. "Chapel, weir, and laundry."
+"Yes."
 
-Mira tapped the map. "All feed to one point," she said. Tunnel Mawgate.
+Lysette pointed at the cluster.
 
-The bad door. Rowan said, "Then we go to the door." Lysette said, "We go with a plan."
+"Three zones," she said.
+
+"Chapel, weir, and laundry."
+
+Mira tapped the map.
+
+"All feed to one point," she said. Tunnel Mawgate.
+
+The bad door. Rowan said, "Then we go to the door."
+
+Lysette said, "We go with a plan."
 
 Felix said, "We need to cut the bells." Clara said, "We need med stations." Piers said, "We need snacks."
 
-Mira said, "We need to not die." Everyone looked at her. She shrugged.
+Mira said, "We need to not die."
 
-"It should be on the list." Tomas wrote *snacks* and *not die* on a scrap paper. Piers nodded seriously.
+Everyone looked at her. She shrugged.
+
+"It should be on the list."
+
+Tomas wrote *snacks* and *not die* on a scrap paper. Piers nodded seriously.
 
 Mira almost laughed, almost, as she looked at Eden.
 
 He was staring at the map. At the chapel side. At the place he had gone alone.
 
-Mira leaned close. "Next time," she whispered, "I map your route before you sneak out." Eden looked at her.
+Mira leaned close.
+
+"Next time," she whispered, "I map your route before you sneak out."
+
+Eden looked at her.
 
 "How did you—"
-"I'm not stupid." He closed his mouth.
+"I'm not stupid."
+
+He closed his mouth.
 
 Mira nodded, and that was good. She wrote one more line down.
 
@@ -117,39 +173,82 @@ Mira nodded, and that was good. She wrote one more line down.
 
 The board was ugly and the plan would be ugly, but it was theirs.
 
-Mira capped the pencil. "Okay," she said. "Now we know how big it is." Lysette nodded.
+Mira capped the pencil.
 
-"Now we make it smaller." Mira looked at Sera's name. "One person at a time," she said.
+"Okay," she said.
+
+"Now we know how big it is."
+
+Lysette nodded.
+
+"Now we make it smaller."
+
+Mira looked at Sera's name.
+
+"One person at a time," she said.
 
 The room held, and for now that was enough as night came.
 
 The board stayed lit. Mira finally put the pencil down. Her fingers were cramped.
 
-Clara made her open and close her hands. "You're not a machine," Clara said. "Machines don't panic."
+Clara made her open and close her hands.
 
-"Yes they do. They smoke." Piers pointed. "Like us." Mira threw a cloth at him.
+"You're not a machine," Clara said.
 
-Lysette rolled the map. "Enough for today," she said, but no one moved.
+"Machines don't panic."
+
+"Yes they do. They smoke."
+
+Piers pointed.
+
+"Like us."
+
+Mira threw a cloth at him.
+
+Lysette rolled the map.
+
+"Enough for today," she said, but no one moved.
 
 The board was too heavy: twenty-five names, Sera, Leni, their own. Rowan broke the silence.
 
-"We'll bring them back." Mira looked at him. "How?"
+"We'll bring them back."
 
-Rowan shrugged. "We go in, we hold, we pull them out."
-Simple and impossible, but Mira nodded. "Okay," she said.
+Mira looked at him.
 
-Felix stood. "I'll map the roof lines," he said as Clara stood.
+"How?"
 
-"I'll prep med kits." Tomas stood. "I'll carry."
+Rowan shrugged.
 
-Piers stood. "I'll... also carry," he said, and Eden stood.
+"We go in, we hold, we pull them out."
+
+Simple and impossible, but Mira nodded.
+
+"Okay," she said.
+
+Felix stood.
+
+"I'll map the roof lines," he said as Clara stood.
+
+"I'll prep med kits."
+
+Tomas stood.
+
+"I'll carry."
+
+Piers stood.
+
+"I'll... also carry," he said, and Eden stood.
 
 "I'll scout the hatch."
 "No," Lysette and Mira said together. Eden blinked.
 
-Lysette said, "You'll scout with us." He paused, then nodded.
+Lysette said, "You'll scout with us."
 
-"With us." Mira wrote one last thing. *Team goes in together.*
+He paused, then nodded.
+
+"With us."
+
+Mira wrote one last thing. *Team goes in together.*
 
 She circled it. The tally was done, and now came the hard part.
 
@@ -173,18 +272,27 @@ For once. Mira sat up, and the board was still there.
 
 The pattern still held, so she stood and called, "Lysette."
 
-Lysette looked up. "I know how it moves," Mira said as Lysette came over.
+Lysette looked up.
+
+"I know how it moves," Mira said as Lysette came over.
 
 Mira showed her the bells, the drains, the gate. Lysette's face hardened.
 
 "That's a system," she said.
-"Yes." Systems could be broken.
+
+"Yes."
+
+Systems could be broken.
 
 Mira felt something close to hope. Small and sharp. Useful.
 
-She gathered the chalk. "Let's break it," she said.
+She gathered the chalk.
 
-Lysette nodded. "Together," she said as Mira looked at the names.
+"Let's break it," she said.
+
+Lysette nodded.
+
+"Together," she said as Mira looked at the names.
 
 Sera. Wait for us, she thought as she packed the map.
 
@@ -196,25 +304,49 @@ Bells, drains, gate.
 
 Twenty-five names and six likely survivors. Lysette pointed.
 
-"We don't break everything at once. We break the bell line first. No calls. No lures. Then we go in." Felix nodded. "I can cut the junctions."
+"We don't break everything at once. We break the bell line first. No calls; no lures; then we go in."
+
+Felix nodded.
+
+"I can cut the junctions."
 "With me," Lysette said.
 
-Mira tapped the drain line. "I mark the route. If it loops, I catch it." Rowan raised his shield hand.
+Mira tapped the drain line.
 
-"Front." Clara lifted the med case. "Behind front."
+"I mark the route. If it loops, I catch it."
 
-Tomas swallowed. "I'll carry rope." Piers said, "I'll carry Tomas if needed."
+Rowan raised his shield hand.
 
-Tomas looked offended. Eden said, "I'll take point with Rowan." Lysette looked at him.
+"Front."
+
+Clara lifted the med case.
+
+"Behind front."
+
+Tomas swallowed.
+
+"I'll carry rope."
+
+Piers said, "I'll carry Tomas if needed."
+
+Tomas looked offended. Eden said, "I'll take point with Rowan."
+
+Lysette looked at him.
 
 "No solo."
-"With Rowan." Rowan grinned.
+"With Rowan."
 
-"Big and bigger." Eden sighed. Mira smirked.
+Rowan grinned.
+
+"Big and bigger."
+
+Eden sighed. Mira smirked.
 
 The room felt ready, not safe, but ready.
 
-Lysette looked at the names: Sera, Leni, the others. "Tomorrow," she said, "we cut the bells," and everyone nodded.
+Lysette looked at the names: Sera, Leni, the others.
+
+"Tomorrow," she said, "we cut the bells," and everyone nodded.
 
 Mira erased one corner of the board and rewrote it cleaner. Clara checked the med kit. Felix checked [Nera].
 
@@ -226,9 +358,13 @@ He had not told them. He would, soon.
 
 When it mattered. For now, the squad had a plan. He put his hand on the table.
 
-"Together," he said, and Lysette nodded. "Together."
+"Together," he said, and Lysette nodded.
 
-Mira capped her marker. Piers whispered, "Team B for brave." Mira didn't kick him.
+"Together."
+
+Mira capped her marker. Piers whispered, "Team B for brave."
+
+Mira didn't kick him.
 
 Progress. The lamp burned low, and the board waited.
 
@@ -237,24 +373,37 @@ Tomorrow the bells would stop. And Mawgate tunnel would hear them anyway. Mira w
 Lysette's coat. She sat up fast and saw Lysette at the table, writing.
 
 "You should have woken me," Mira said.
+
 "You were dead."
 "Rude."
 
-"Accurate." Mira rubbed her face and found ink.
+"Accurate."
+
+Mira rubbed her face and found ink.
 
 Great. She looked at the board, and the pattern was still there.
 
-Bells, drains, gate. "It works," she said, and Lysette nodded.
+Bells, drains, gate.
 
-"It works." Mira stood. Her legs ached.
+"It works," she said, and Lysette nodded.
 
-Her head ached. She felt good. "We can break it," she said.
+"It works."
 
-Lysette looked at her. "Yes," she said, with no maybe.
+Mira stood. Her legs ached.
+
+Her head ached. She felt good.
+
+"We can break it," she said.
+
+Lysette looked at her.
+
+"Yes," she said, with no maybe.
 
 Mira smiled as Piers came in with tea and saw her face.
 
-"Why is there writing on your face?" Mira froze while Lysette sipped her tea.
+"Why is there writing on your face?"
+
+Mira froze while Lysette sipped her tea.
 
 Piers grinned. Mira chased him out of the room. Lysette let herself smile.
 
@@ -266,7 +415,9 @@ One by one, and no one alone. The squad gathered at dawn.
 
 No one was late. That alone felt like a miracle. Piers yawned.
 
-Mira hit him with a folder. "Awake?"
+Mira hit him with a folder.
+
+"Awake?"
 "Painfully."
 
 Rowan bounced on his heels while Clara checked his bandage and Felix checked [Nera].
@@ -277,12 +428,24 @@ Old habits. He caught Mira watching him, and she raised an eyebrow.
 
 He stopped, she nodded, and that was progress.
 
-Lysette rolled up the map. "Bell line first," she said. "Felix, Eden, with me, while the rest hold the yard and keep civilians away." Rowan frowned.
+Lysette rolled up the map.
+
+"Bell line first," she said.
+
+"Felix, Eden, with me, while the rest hold the yard and keep civilians away."
+
+Rowan frowned.
 
 "I want in."
-"You are in. You're the wall." Rowan accepted this.
+"You are in. You're the wall."
 
-Clara handed out cloth masks. "Just in case." Piers took one and put it on his forehead.
+Rowan accepted this.
+
+Clara handed out cloth masks.
+
+"Just in case."
+
+Piers took one and put it on his forehead.
 
 "No," Clara said. He moved it as Mira passed out chalk.
 
@@ -290,11 +453,17 @@ Tomas passed out water. The squad looked like a bad parade. Eden almost smiled.
 
 Lysette looked at them, young and tired, scared, but still here.
 
-"Listen," she said, and they listened. "We cut the bells, we don't chase voices, and we come back."
+"Listen," she said, and they listened.
 
-Simple. Mira said, "Then we go down." Lysette gave her a look.
+"We cut the bells, we don't chase voices, and we come back."
 
-"Then we plan to go down." Mira grinned. Same thing.
+Simple. Mira said, "Then we go down."
+
+Lysette gave her a look.
+
+"Then we plan to go down."
+
+Mira grinned. Same thing.
 
 Eden looked at the chapel, the hatch, the drain.
 
@@ -308,30 +477,50 @@ For now, Eden counted the sound: one, two, three, with no delay.
 
 He held onto that. The dark could wait one more hour. The squad was coming.
 
-Before they moved, Clara pulled Eden aside. "Your arm," she said.
+Before they moved, Clara pulled Eden aside.
+
+"Your arm," she said.
+
 "It's fine."
 
 She unwrapped it. Not fine, red, swollen.
 
 "Idiot," she said.
+
 "Efficient idiot."
 "That's not a thing."
 
-She cleaned it, and he hissed. "Good," she said. "Pain means you feel it."
+She cleaned it, and he hissed.
+
+"Good," she said.
+
+"Pain means you feel it."
 
 "I'd prefer less feeling."
-"Then stop getting cut." He nodded.
+"Then stop getting cut."
 
-She wrapped it again, tighter. "Thank you," he said.
+He nodded.
 
-Clara looked at him. "Come back," she said, and he paused.
+She wrapped it again, tighter.
+
+"Thank you," he said.
+
+Clara looked at him.
+
+"Come back," she said, and he paused.
 
 "I'm just cutting a bell line."
-"Come back anyway." Eden nodded.
+"Come back anyway."
 
-"Okay." Mira called from the yard. "Move, lovebirds!"
+Eden nodded.
 
-Clara went red and Eden choked. "We are not—" Clara began.
+"Okay." Mira called from the yard.
+
+"Move, lovebirds!"
+
+Clara went red and Eden choked.
+
+"We are not—" Clara began.
 
 Mira was already gone when Lysette shouted, "Focus!" and Eden pulled his coat on.
 
@@ -341,7 +530,9 @@ He could live with that as he stepped into the yard, and Rowan bumped his should
 
 Felix handed him a coil cutter. Tomas gave him rope. Piers gave him sand.
 
-"Why?" Eden asked, but Piers only shrugged. "Sand is versatile."
+"Why?" Eden asked, but Piers only shrugged.
+
+"Sand is versatile."
 
 Eden took the sand. Lysette looked at the sky, grey and cold.
 
@@ -363,12 +554,16 @@ Cut. Three. The city went a little quieter.
 
 No one else would notice. Eden did. The pressure in his teeth eased.
 
-Lysette looked at him. "Done?"
+Lysette looked at him.
+
+"Done?"
 "For now."
 
 She nodded, said "Back," and they returned to the yard.
 
-Muddy and cold, but alive, they made it back as Mira checked the map. "Three down."
+Muddy and cold, but alive, they made it back as Mira checked the map.
+
+"Three down."
 
 "Good," Lysette said, but Eden looked at the hatch, knowing the bell lines were cut.
 
@@ -390,10 +585,14 @@ Piers lay in the grass while Eden looked at the chapel, where the hatch was stil
 
 The stone was quiet, with no hum and no bell.
 
-He let out a breath. Lysette sat beside him. "You told me about the circle," she said.
+He let out a breath. Lysette sat beside him.
+
+"You told me about the circle," she said.
 
 "Yes."
-"Anything else?" The question was soft.
+"Anything else?"
+
+The question was soft.
 
 Heavy. Eden looked at the squad: Mira arguing with Piers.
 
@@ -406,15 +605,23 @@ The other nights, and the names he carried. He almost did.
 "Not now," he said. Lysette's jaw tightened, but she nodded.
 
 "Later."
-"Later." She stood.
+"Later."
 
-"Everyone inside. We plan the next descent." Mira groaned. "Planning again?"
+She stood.
+
+"Everyone inside. We plan the next descent."
+
+Mira groaned.
+
+"Planning again?"
 
 "Planning keeps you alive."
 "Debatable."
 "Mira."
 
-"Fine." They went in. The committee room was warm.
+"Fine."
+
+They went in. The committee room was warm.
 
 The board was full as Mira added the three X's and Lysette wrote the next steps.
 
@@ -428,9 +635,17 @@ The borrowed voices. The gate below. He did not know what waited past that door.
 
 He knew who would go with him. That changed the math. Lysette looked up.
 
-"Eden." He met her eyes. "Together," she said.
+"Eden."
 
-He nodded. "Together." Mira wrote it on the board.
+He met her eyes.
+
+"Together," she said.
+
+He nodded.
+
+"Together."
+
+Mira wrote it on the board.
 
 TOGETHER, underlined twice.
 

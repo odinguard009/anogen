@@ -10,37 +10,81 @@ The market smelled of bread, fish, coal smoke, and wet wool. Delivery trucks idl
 
 Eden kept to the edge of the crowd with the route slip in his pocket. Lysette had marked the route in her notebook: exchange office, tea warehouse lane, winter market, North Lantern road. On paper it looked clean. In the street it looked like too many places for a man to disappear.
 
-"Eyes on the stall line," Lysette said through the noise. "I have eyes," Eden said. "Use both."
+"Eyes on the stall line," Lysette said through the noise.
+
+"I have eyes," Eden said.
+
+"Use both."
 
 Rowan walked ahead of them with a round shield on his back and a folded spear in his hand, both pulled from his Armor Vault Card before they left campus. He looked like he belonged in a field, not between bread stalls and fish crates. Clara Belmont kept close to the side, medical bag under her coat. Tomas Hine checked the route map once, then again, then frowned at it as if the paper had moved.
 
-Piers carried a crate hook he was not supposed to be carrying. "Put that down," Mira said. "It is useful," Piers said.
+Piers carried a crate hook he was not supposed to be carrying.
 
-"It is stolen from a fish stall." "I'm borrowing it from the economy." Mira took the hook from him and handed it back to the vendor without breaking stride. The vendor stared. Mira nodded as if this happened every day.
+"Put that down," Mira said.
+
+"It is useful," Piers said.
+
+"It is stolen from a fish stall." "I'm borrowing it from the economy."
+
+Mira took the hook from him and handed it back to the vendor without breaking stride. The vendor stared. Mira nodded as if this happened every day.
 
 Felix was somewhere else. His warning from the lane stayed with Eden anyway: *watch the shadow before the face.* Eden found himself doing it. The witness they were looking for was a market porter named Nerrin. The exchange clerk had given Lysette the name after patrol left, quietly, with the face of someone who wanted to be brave only once.
 
-Nerrin was by the fruit crates, counting sacks with a pencil stub. Lysette showed her badge. "We are asking about that night. The exchange runner." Nerrin looked around before answering and said, "I already told patrol."
+Nerrin was by the fruit crates, counting sacks with a pencil stub. Lysette showed her badge.
 
-"Tell us badly," Eden said. Lysette gave him a look as Nerrin swallowed. "There was a man by the lamp post. Corby. He was waiting for someone. I thought it was a delivery, and then the lamp went out."
+"We are asking about that night. The exchange runner."
 
-"A mana lamp?" Lysette asked. Nerrin nodded. "It flickered, went dark, came back. When it came back, the person with Corby looked wrong." Eden's hand tightened around the route slip.
+Nerrin looked around before answering and said, "I already told patrol."
 
-"Wrong how?" Lysette asked. Nerrin's eyes moved to the market lane. "Like the face changed after the light came back. I thought I was tired. I told myself I was tired." The cold under Eden's ribs deepened.
+"Tell us badly," Eden said. Lysette gave him a look as Nerrin swallowed.
 
-Tomas leaned in. "Did you see where they went?" "North road," Nerrin said. "Toward the lanterns. Then there was shouting and I ran." Lysette wrote it down. "Shouting from who?"
+"There was a man by the lamp post. Corby. He was waiting for someone. I thought it was a delivery, and then the lamp went out."
+
+"A mana lamp?" Lysette asked. Nerrin nodded.
+
+"It flickered, went dark, came back. When it came back, the person with Corby looked wrong."
+
+Eden's hand tightened around the route slip.
+
+"Wrong how?"
+
+Lysette asked. Nerrin's eyes moved to the market lane.
+
+"Like the face changed after the light came back. I thought I was tired. I told myself I was tired."
+
+The cold under Eden's ribs deepened.
+
+Tomas leaned in.
+
+"Did you see where they went?" "North road," Nerrin said.
+
+"Toward the lanterns. Then there was shouting and I ran."
+
+Lysette wrote it down.
+
+"Shouting from who?"
 
 Before Nerrin could answer, the shouting came from the market itself. Not one voice. Many.
 
 A crate fell. Someone screamed. The crowd at the far end of the winter market broke apart as three men shoved through the stalls. They wore dark coats and red cloth tied around their arms. One had a chain. Another had a short blade. The third dragged a sack that left a line through the spilled grain.
 
-Behind them came city patrol, two officers in dark coats with batons and one with a mana-rifle slung tight to his chest. The red-arm gang turned into the market instead of away from it. "Ember terrorist," Rowan said.
+Behind them came city patrol, two officers in dark coats with batons and one with a mana-rifle slung tight to his chest. The red-arm gang turned into the market instead of away from it.
 
-Lysette's voice cut clean: "Squad, move. Civilians first, no hero charges." The market became noise. People ran into each other as a stall collapsed and apples rolled under boots. A child fell near the bread table and vanished under the moving crowd.
+"Ember terrorist," Rowan said.
+
+Lysette's voice cut clean:
+
+"Squad, move. Civilians first, no hero charges."
+
+The market became noise. People ran into each other as a stall collapsed and apples rolled under boots. A child fell near the bread table and vanished under the moving crowd.
 
 Rowan moved before anyone else. He ran into the flow and dropped his shield low to block the rush. The crowd hit the shield and split around it. Rowan planted his feet and held, turning his shoulder so the child had a space behind him.
 
-"Here!" he shouted. Clara slid in behind the shield, grabbed the child by the coat, and pulled the small body into her arms. The child cried once, hard and alive. "Got you," Clara said. "Look at me and breathe."
+"Here!" he shouted. Clara slid in behind the shield, grabbed the child by the coat, and pulled the small body into her arms. The child cried once, hard and alive.
+
+"Got you," Clara said.
+
+"Look at me and breathe."
 
 A gang man came through the broken stall with the chain. Rowan met him.
 
@@ -48,7 +92,9 @@ The chain came down hard. Rowan raised the shield and took the blow. He let aura
 
 The gang man swung again. Rowan shoved forward, shield first, and drove the man into a crate stack. Apples burst under their boots. Eden moved to the left. Nerrin was still by the fruit stall, frozen with the pencil in his hand.
 
-Eden grabbed his coat and pulled him down behind an overturned table as a baton skidded across the stones where Nerrin's head had been. "Run when I say," Eden said. Nerrin nodded, eyes wide.
+Eden grabbed his coat and pulled him down behind an overturned table as a baton skidded across the stones where Nerrin's head had been.
+
+"Run when I say," Eden said. Nerrin nodded, eyes wide.
 
 The third gang man cut toward them, blade low, sack dragging behind him. He was not aiming for Nerrin. He was aiming through Nerrin. Eden stepped in.
 
@@ -60,15 +106,25 @@ Eden caught the first grab, felt cloth tear at his shoulder, and used the man's 
 
 The man came back with a wild punch. Eden blocked with his forearm, took the pain, and answered with a short strike to the ribs that made the man fold. He did not follow with more. He needed Nerrin moving, not a body on the stones.
 
-"Now," Eden told Nerrin. Nerrin ran, stumbling once over a cabbage crate before disappearing behind a bread stall. Lysette's voice came from the right. "Piers, get that trolley out of the lane. Tomas, stop counting and move people."
+"Now," Eden told Nerrin. Nerrin ran, stumbling once over a cabbage crate before disappearing behind a bread stall. Lysette's voice came from the right.
 
-"I am counting exits!" Tomas said. "Count faster!" Piers and Tomas shoved a market trolley sideways, opening a path for two women and an old man to run. Mira grabbed a fallen crate and threw it into the path of a fleeing gang runner, sending him stumbling.
+"Piers, get that trolley out of the lane. Tomas, stop counting and move people."
+
+"I am counting exits!" Tomas said.
+
+"Count faster!"
+
+Piers and Tomas shoved a market trolley sideways, opening a path for two women and an old man to run. Mira grabbed a fallen crate and threw it into the path of a fleeing gang runner, sending him stumbling.
 
 A patrol whistle blew twice. Somewhere farther up the road a truck horn answered. The city system was waking up late, as it always did, and until then the lane belonged to whoever kept their head.
 
 The patrol officer with the mana-rifle fired a warning shot into the air. The sound cracked across the market and made everything worse. The crowd panicked harder. Lysette swore under her breath, sharp and clean.
 
-"Rowan, hold the line!" she called. "Do not let them push into the bread side. Clara, keep the children moving. Eden, with me." Rowan took another chain hit on the shield. The rim bent. He grunted and stayed up.
+"Rowan, hold the line!" she called.
+
+"Do not let them push into the bread side. Clara, keep the children moving. Eden, with me."
+
+Rowan took another chain hit on the shield. The rim bent. He grunted and stayed up.
 
 "I can hold!" he said. A second gang man slammed into him from the side. Rowan's boots slid. For a moment the line bowed. Eden ran in.
 
@@ -80,23 +136,47 @@ But the market did not settle, because more shouting came from the north road. N
 
 A second group of Ember terrorist men was coming down the road, six at least, pushing through civilians as city patrol tried to form a line. This was not a chase anymore. It was a street break.
 
-"War-scale," Mira said, pale. "Small," Lysette snapped. "Small but real. Rowan, shield wall. Tomas, get the side street clear. Piers, with him. Clara, pull the wounded behind the bread stall." Eden saw the shape of it at once. No duel, just a moving crush.
+"War-scale," Mira said, pale.
 
-"Evac first," he said. Lysette nodded. "Evac first." Rowan planted himself at the mouth of the bread lane with Mira beside him. The shield took the first impact as fleeing civilians poured through behind them. Rowan braced, boots grinding against stone.
+"Small," Lysette snapped.
+
+"Small but real. Rowan, shield wall. Tomas, get the side street clear. Piers, with him. Clara, pull the wounded behind the bread stall."
+
+Eden saw the shape of it at once. No duel, just a moving crush.
+
+"Evac first," he said. Lysette nodded.
+
+"Evac first."
+
+Rowan planted himself at the mouth of the bread lane with Mira beside him. The shield took the first impact as fleeing civilians poured through behind them. Rowan braced, boots grinding against stone.
 
 A woman dropped a bag of flour as a man tried to pull a trolley back into the crush. Tomas shoved the trolley forward instead and nearly lost his own footing when Lysette shouted, "Leave it! People first!"
 
-The trolley wheel snapped against the curb. The man swore, then saw the children behind him and ran. "Go, go, go!" Rowan shouted. Clara dragged a woman with a cut arm behind the stall. Tomas waved people into the side street, counting badly and loudly.
+The trolley wheel snapped against the curb. The man swore, then saw the children behind him and ran.
 
-"Three, five, no, seven, keep moving!" he yelled. "That was four," Piers said. "Then be four!"
+"Go, go, go!"
+
+Rowan shouted. Clara dragged a woman with a cut arm behind the stall. Tomas waved people into the side street, counting badly and loudly.
+
+"Three, five, no, seven, keep moving!" he yelled.
+
+"That was four," Piers said.
+
+"Then be four!"
 
 A gang runner tried to cut through the evac line with a knife. Rowan hit him with the shield edge, not enough to kill, enough to stop. The runner fell. Mira kicked the knife away.
 
 Another man threw a crate. It shattered near Clara. Eden stepped in front of her without thinking. The crate edge scraped his shoulder and ripped cloth. He felt skin tear. He stayed on his feet.
 
-Clara looked up. "You're bleeding." "Later," Eden said, as Lysette fired no shot because she had no gun in her hand, only command. She used it like one.
+Clara looked up.
 
-"Patrol left!" she shouted to the officers. "Push them to the trolleys, not into the crowd!" The patrol officer heard her, hesitated, then moved. For a few hard minutes the street became a narrow battle of bodies, shields, batons, and panic. No magic lights. No clean lines. Just people trying not to be crushed.
+"You're bleeding." "Later," Eden said, as Lysette fired no shot because she had no gun in her hand, only command. She used it like one.
+
+"Patrol left!" she shouted to the officers.
+
+"Push them to the trolleys, not into the crowd!"
+
+The patrol officer heard her, hesitated, then moved. For a few hard minutes the street became a narrow battle of bodies, shields, batons, and panic. No magic lights. No clean lines. Just people trying not to be crushed.
 
 An Ember terrorist man with a chain rushed the bread lane. Rowan took the hit on the shield and felt his knees dip. Mira braced behind him, shoulder to his back, boots scraping. The second hit came harder. Rowan's arm went numb.
 
@@ -106,27 +186,67 @@ He slammed the shield into the chain man's chest, drove him off balance, and hoo
 
 "Stay down," Rowan said. Another runner came from the side. Eden caught him by the coat and threw him into a stack of empty baskets. Piers swung a broom handle he had grabbed from somewhere and missed by a full arm's length.
 
-"That was useful," Tomas said, ducking. "It was moral support!" Piers shouted. Mira kicked the runner's knife away and pointed at the side street. "Less support, more moving!"
+"That was useful," Tomas said, ducking.
 
-Clara pulled a limping vendor behind the bread stall and tied a cloth around his hand. "Press here," she told him. "Do not be brave." The vendor nodded, shaking, as Lysette moved through the edge of the chaos with her notebook still in her coat and her voice doing the work her hands could not. She pointed patrol to gaps, called out runners, and kept the evac lane from closing.
+"It was moral support!"
 
-"Left side. Two children. Cart now." The patrol officer finally understood. He shoved his baton line left and opened the lane. Rowan held the bread lane until the last child ran through.
+Piers shouted. Mira kicked the runner's knife away and pointed at the side street.
+
+"Less support, more moving!"
+
+Clara pulled a limping vendor behind the bread stall and tied a cloth around his hand.
+
+"Press here," she told him.
+
+"Do not be brave."
+
+The vendor nodded, shaking, as Lysette moved through the edge of the chaos with her notebook still in her coat and her voice doing the work her hands could not. She pointed patrol to gaps, called out runners, and kept the evac lane from closing.
+
+"Left side; two children; trolley now."
+
+The patrol officer finally understood. He shoved his baton line left and opened the lane. Rowan held the bread lane until the last child ran through.
 
 When the evac flow thinned, the Ember terrorist line broke under patrol pressure and scattered into side alleys. The noise fell away in pieces. The winter market was wrecked: grain on stone, broken crates, a lost shoe. A mana lamp flickered above a stall, trying to steady itself.
 
-Rowan lowered his shield and breathed hard. His knuckles were raw. Clara checked the child, then the woman with the cut arm, then Eden's shoulder. Her hands were gentle and fast. "Idiot," she said to Eden.
+Rowan lowered his shield and breathed hard. His knuckles were raw. Clara checked the child, then the woman with the cut arm, then Eden's shoulder. Her hands were gentle and fast.
 
-"He was in front of you," Eden said. "That is still idiot." Rowan looked at the crying child now held by a vendor and gave a tired smile. "You did good, little man. You ran when it mattered."
+"Idiot," she said to Eden.
 
-The child hiccupped and nodded. Lysette stood in the middle of the ruined lane, writing. Her face was controlled, but Eden saw the strain in her jaw. Tomas came over, pale. "I counted wrong."
+"He was in front of you," Eden said.
 
-"You got them out," Mira said. "I counted five as seven." "Then seven got out," Piers said. "Math helped."
+"That is still idiot."
 
-Tomas stared at him. "That is not how math works." Eden looked down the north road where the Ember terrorist men had vanished. The rain had not started yet, but the stones already looked dark anyway, and Eden knew the city would remember this corner by its bruise.
+Rowan looked at the crying child now held by a vendor and gave a tired smile.
 
-Nerrin stood by a broken fruit stall, shaking. "The face," he said again. "When the lamp went out, it changed." Lysette closed her notebook.
+"You did good, little man. You ran when it mattered."
 
-"Tomorrow," she said quietly, "we stop treating this like missing paper." Eden touched the cut on his shoulder and felt blood warm under his fingers. The pain was small, but it was useful. It meant he was still here, still ordinary enough to bleed in a market like everyone else.
+The child hiccupped and nodded. Lysette stood in the middle of the ruined lane, writing. Her face was controlled, but Eden saw the strain in her jaw. Tomas came over, pale.
+
+"I counted wrong."
+
+"You got them out," Mira said.
+
+"I counted five as seven." "Then seven got out," Piers said.
+
+"Math helped."
+
+Tomas stared at him.
+
+"That is not how math works."
+
+Eden looked down the north road where the Ember terrorist men had vanished. The rain had not started yet, but the stones already looked dark anyway, and Eden knew the city would remember this corner by its bruise.
+
+Nerrin stood by a broken fruit stall, shaking.
+
+"The face," he said again.
+
+"When the lamp went out, it changed."
+
+Lysette closed her notebook.
+
+"Tomorrow," she said quietly, "we stop treating this like missing paper."
+
+Eden touched the cut on his shoulder and felt blood warm under his fingers. The pain was small, but it was useful. It meant he was still here, still ordinary enough to bleed in a market like everyone else.
 
 Rowan lifted the crying child back toward the vendor when the street calmed. The child held his shield strap for one second before letting go. Rowan pretended not to notice and failed. Clara saw it and said nothing. She only tightened the strap on her medical bag and looked back at the lane, already counting who might come back hurt.
 

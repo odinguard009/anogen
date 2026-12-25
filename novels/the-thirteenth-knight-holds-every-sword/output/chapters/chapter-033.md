@@ -26,7 +26,13 @@ The man carried a coil case. He walked like he knew where to go. He stopped by t
 
 He looked around and then knelt. Felix keyed the radio once.
 
-"Contact. Chapel hatch. One male. Maintenance coat." Lysette's voice came back. "Hold. Observe." The man took a tool from the case.
+"Contact; chapel hatch; one male. Maintenance coat."
+
+Lysette's voice came back.
+
+"Hold. Observe."
+
+The man took a tool from the case.
 
 A hook pry, not maintenance. Felix's pulse sharpened.
 
@@ -44,9 +50,11 @@ Distance short. The man moved, and Felix fired.
 
 The mana round cracked. It hit the man's shoulder. The flare tube spun from his hand.
 
-The man fell, and Felix exhaled. "Down, non-lethal. Flare on ground," he said into radio.
+The man fell, and Felix exhaled.
 
-"Moving," Lysette answered. The man rolled. He got up.
+"Down, non-lethal. Flare on ground," he said into radio.
+
+"Moving," Lysette answered; the man rolled; he got up.
 
 Shoulder bleeding, still moving, and tough.
 
@@ -92,7 +100,7 @@ Gone. The borrowed clerk-face came down on him. Felix grabbed its wrists.
 
 Cold and strong. Its smile twitched.
 
-"Felix," it said. His own name. In Seraphine's voice.
+"Felix," it said; his own name; in Seraphine's voice.
 
 Felix's heart punched. For one second he saw her: laughing, alive, impossible.
 
@@ -120,21 +128,37 @@ Felix lay on his back, gasping. Smoke thinned. He heard boots.
 
 Lysette, Eden, and Rowan were there.
 
-"Felix!" Mira shouted. He coughed. "Here." Mira dropped beside him.
+"Felix!" Mira shouted. He coughed.
 
-Her face was furious. "You jumped off a roof," she said. "Yeah."
+"Here."
+
+Mira dropped beside him.
+
+Her face was furious.
+
+"You jumped off a roof," she said.
+
+"Yeah."
 
 "Alone." "Yeah." "That was stupid."
 
-"Yeah." She punched his shoulder. Then grabbed his sleeve.
+"Yeah."
 
-"Don't do it again." Felix blinked. "Okay."
+She punched his shoulder. Then grabbed his sleeve.
+
+"Don't do it again."
+
+Felix blinked.
+
+"Okay."
 
 Lysette secured the wounded man. Clara treated the student. Rowan put out the flare embers.
 
 Eden looked at Felix. He saw the cut on Felix's cheek. He saw the look in his eyes.
 
-"You heard her," Eden said quietly. Felix didn't ask how he knew. "Yeah."
+"You heard her," Eden said quietly. Felix didn't ask how he knew.
+
+"Yeah."
 
 Eden nodded. No pity, just understanding.
 
@@ -146,19 +170,31 @@ The coil was spent. He had one more shot in him, maybe. He had used it.
 
 He looked at the students being led away. Alive. Worth it.
 
-Lysette crouched in front of him. "You disobeyed watch protocol," she said. Felix nodded.
+Lysette crouched in front of him.
 
-"You also stopped a panic." He nodded. Lysette exhaled.
+"You disobeyed watch protocol," she said. Felix nodded.
+
+"You also stopped a panic."
+
+He nodded. Lysette exhaled.
 
 "Clinic," she said. Felix looked at the hatch. The man had been trying to open it.
 
 Or signal it, or feed it. Felix's hands tightened.
 
-"Next time," he said, "I take the roof again." Lysette stared. Then she nodded once.
+"Next time," he said, "I take the roof again."
 
-"Next time," she said, "you take a radio partner." Felix looked at Mira. Mira scowled.
+Lysette stared. Then she nodded once.
 
-"Fine," she said. "But if you jump, I'm pushing you first." Felix almost smiled. His cheek hurt too much.
+"Next time," she said, "you take a radio partner."
+
+Felix looked at Mira. Mira scowled.
+
+"Fine," she said.
+
+"But if you jump, I'm pushing you first."
+
+Felix almost smiled. His cheek hurt too much.
 
 He stood. The yard smelled like smoke and ash-frost. Under it, he could still hear Seraphine's borrowed voice.
 
@@ -166,43 +202,67 @@ He loaded that anger into the quiet part of himself. The part that waited. The p
 
 Next time he would not miss. Clara cleaned the cut on his cheek in the clinic. It stung.
 
-Felix sat still. "You're lucky," she said. "I got hit in the face."
+Felix sat still.
 
-"Lucky it was your face." Mira snorted from the doorway. Felix glared at both of them.
+"You're lucky," she said.
+
+"I got hit in the face."
+
+"Lucky it was your face."
+
+Mira snorted from the doorway. Felix glared at both of them.
 
 Rowan brought him water. Tomas brought him his coat. Piers brought him a sweet bun and said, "For the hero."
 
-"Don't," Felix said. Piers's face fell. Felix sighed.
+"Don't," Felix said; piers's face fell; felix sighed.
 
-"Thanks," he said. Piers lit up again. Annoying.
+"Thanks," he said; piers lit up again; annoying.
 
 Warm. Lysette came in last. She set [Nera] on the table.
 
-The rifle looked wrong in the clean clinic light. Too honest. "Coil's spent," she said.
+The rifle looked wrong in the clean clinic light. Too honest.
+
+"Coil's spent," she said.
 
 "I know." "You'll need to recharge before you can fire again." "I know."
 
 Lysette looked at his hands. They were still shaking, and Felix curled them into fists.
 
-"I heard her voice," he said. Lysette didn't pretend not to understand. "The thing?"
+"I heard her voice," he said. Lysette didn't pretend not to understand.
 
-"Yes." It was easier than saying Seraphine. Lysette nodded.
+"The thing?"
+
+"Yes."
+
+It was easier than saying Seraphine. Lysette nodded.
 
 "It used mine too," she said. Felix looked up. That helped.
 
 Not much, only a little. He asked, "How do you not freeze?"
 
-Lysette thought for a moment. "I freeze," she said, "then I move anyway." Felix nodded.
+Lysette thought for a moment.
+
+"I freeze," she said, "then I move anyway."
+
+Felix nodded.
 
 He could do that. He had done that before, and he looked at Mira.
 
-She was pretending to read a poster. "Thanks," he said. Mira didn't look at him.
+She was pretending to read a poster.
 
-"For what?" "Not letting me lie here." Mira shrugged.
+"Thanks," he said. Mira didn't look at him.
 
-"You'd do it for me." "Yeah." She looked at him then.
+"For what?" "Not letting me lie here."
 
-"Don't make me prove it." Felix smiled. His cheek hurt.
+Mira shrugged.
+
+"You'd do it for me." "Yeah."
+
+She looked at him then.
+
+"Don't make me prove it."
+
+Felix smiled. His cheek hurt.
 
 After they left, he sat alone with the rifle. He took the coil out. Set it to charge.
 
@@ -216,9 +276,11 @@ His mana was low. His mind kept replaying Seraphine's borrowed voice. *Missed me
 
 He closed his eyes. The real Seraphine would have called him an idiot. Then she would have asked if he hit the shot.
 
-He opened his eyes. "Yeah," he said to the empty room. He had.
+He opened his eyes.
 
-Next time he would hit faster. He picked up the rifle case. The clinic lamp hummed.
+"Yeah," he said to the empty room. He had.
+
+Next time he would hit faster. He picked up [Nera]. The clinic lamp hummed.
 
 Outside, rain started as Felix stood. Roof again tomorrow.
 
@@ -238,21 +300,35 @@ He dressed and went to the yard. Lysette was there. Of course.
 
 She looked at his face and asked, "Sleep?" "Some."
 
-"Liar." "Yeah." She handed him a mug.
+"Liar." "Yeah."
+
+She handed him a mug.
 
 Tea, terrible. He drank it.
 
-"Thank you," he said. Lysette nodded toward the chapel roof. "No jumping today."
+"Thank you," he said. Lysette nodded toward the chapel roof.
 
-"Wasn't planning to." "Also liar." Felix almost smiled.
+"No jumping today."
 
-Mira arrived with a bandaged elbow and a stolen muffin. She broke it in half and gave him the bigger piece. "Don't die," she said.
+"Wasn't planning to." "Also liar."
 
-"Noted." Piers arrived and asked if Felix could teach him to shoot. "No," Felix and Lysette said together.
+Felix almost smiled.
+
+Mira arrived with a bandaged elbow and a stolen muffin. She broke it in half and gave him the bigger piece.
+
+"Don't die," she said.
+
+"Noted."
+
+Piers arrived and asked if Felix could teach him to shoot.
+
+"No," Felix and Lysette said together.
 
 Tomas asked if Felix was okay. Felix said yes. That one was half true.
 
-Rowan clapped his shoulder too hard. Felix winced. "Sorry," Rowan said.
+Rowan clapped his shoulder too hard. Felix winced.
+
+"Sorry," Rowan said.
 
 Clara checked his cheek again. Eden stood at the edge of the yard, watching. The squad.
 
@@ -260,63 +336,109 @@ Noisy. Alive. Felix looked at them and felt the tight thing in his chest loosen.
 
 The borrowed voice had used Seraphine to hurt him. It had failed. Not because he was strong.
 
-Because there were people behind him. He picked up [Nera]. "Alright," he said. "Who wants to map a line?"
+Because there were people behind him. He picked up [Nera].
+
+"Alright," he said.
+
+"Who wants to map a line?"
 
 Mira raised her hand. Tomas raised his hand, and Piers raised both.
 
-Felix sighed. "Not you," he told Piers. Piers lowered one hand at once.
+Felix sighed.
+
+"Not you," he told Piers. Piers lowered one hand at once.
 
 Progress. The watch that night was quiet. Too quiet.
 
 Felix lay on the roof again, Mira beside him with a notebook and a blanket. She was supposed to be radio partner. She was mostly eating dried fruit.
 
-"Can you chew quieter?" he asked. "No." He sighed.
+"Can you chew quieter?" he asked.
+
+"No."
+
+He sighed.
 
 The chapel yard below was empty. Moonlight on stone. The hatch looked like a normal drain cover.
 
-Felix knew better. "Why did you jump?" Mira asked while he kept his eye on the yard.
+Felix knew better.
+
+"Why did you jump?"
+
+Mira asked while he kept his eye on the yard.
 
 "Student was there." "You could have shot again." "Coil was cycling."
 
-"You could have called." "No time." Mira was quiet.
+"You could have called." "No time."
 
-Then: "Okay." Felix looked at her and said, "Okay?"
+Mira was quiet.
 
-"Yeah. Bad math. Right choice." He didn't know what to do with that. "Thanks," he said.
+Then:
 
-Mira threw a dried fruit at him. "Don't get emotional." "I'm not."
+"Okay."
 
-"You sound emotional." He almost laughed. Below, a cat crossed the yard.
+Felix looked at her and said, "Okay?"
+
+"Yeah; bad math; right choice."
+
+He didn't know what to do with that.
+
+"Thanks," he said.
+
+Mira threw a dried fruit at him.
+
+"Don't get emotional." "I'm not."
+
+"You sound emotional."
+
+He almost laughed. Below, a cat crossed the yard.
 
 Mira tensed. Felix didn't, and said, "Cat."
 
-"How do you know?" "Tail." Mira watched the cat.
+"How do you know?" "Tail."
+
+Mira watched the cat.
 
 The cat sat on the hatch. Licked its paw. Then froze.
 
 Its ears went back. It hissed at the stone, then ran.
 
-Felix's blood cooled as Mira sat up. "You saw that."
+Felix's blood cooled as Mira sat up.
 
-"Yeah." The hatch did not move. Nothing came out.
+"You saw that."
+
+"Yeah."
+
+The hatch did not move. Nothing came out.
 
 But the cat had heard something. Or felt something. Felix keyed the radio.
 
-"Movement under hatch. No visual. Cat reaction." Lysette's voice came back. "Copy. Hold." They held.
+"Movement under hatch; no visual; cat reaction."
+
+Lysette's voice came back.
+
+"Copy. Hold."
+
+They held.
 
 Ten minutes, then twenty. Nothing.
 
 Mira wrote in her notebook: *Cat hissed at hatch, no visible movement.* She underlined it.
 
-"Even the cat knows," she said. Felix packed the coil. "Yeah."
+"Even the cat knows," she said. Felix packed the coil.
 
-When the watch ended, he climbed down first and offered Mira a hand. She took it. "Still stupid," she said.
+"Yeah."
 
-"Still here." "Both can be true." They walked back across the yard.
+When the watch ended, he climbed down first and offered Mira a hand. She took it.
+
+"Still stupid," she said.
+
+"Still here." "Both can be true."
+
+They walked back across the yard.
 
 Felix looked at the hatch once more. The cat had been right. Something was down there.
 
-Waiting, listening. He touched the rifle case.
+Waiting, listening. He touched [Nera]'s stock.
 
 Let it listen. Next time he would not jump alone. Next time he would bring the whole roof down on it.
 
@@ -326,15 +448,21 @@ Lysette crossed out the drawing. Piers drew another one smaller, and Lysette gav
 
 Felix wrote the facts. *Flare trap, two contacts, civilian present, no fatality. Enemy used known voice.* Known voice.
 
-He stared at the words. Lysette read over his shoulder. "You can leave that line out," she said.
+He stared at the words. Lysette read over his shoulder.
 
-"No," Felix said. "It matters?" "It matters."
+"You can leave that line out," she said.
+
+"No," Felix said.
+
+"It matters?" "It matters."
 
 She nodded. He left it in, and Clara changed his bandage.
 
 Rowan brought breakfast. Tomas checked the roof access log. Mira slept with her face on the table.
 
-Eden stood by the window, awake, watching the yard. Felix joined him. "The cat was right," Felix said.
+Eden stood by the window, awake, watching the yard. Felix joined him.
+
+"The cat was right," Felix said.
 
 Eden nodded and said, "Animals notice first." "Do you notice first?"
 
@@ -348,7 +476,9 @@ The coil was charged. The day was starting, and the hatch was still there.
 
 He would be on the roof when it mattered. Not alone. He glanced at Mira.
 
-She was drooling on her notebook. "Radio partner," he muttered. Mira, asleep, gave him a thumbs up.
+She was drooling on her notebook.
+
+"Radio partner," he muttered. Mira, asleep, gave him a thumbs up.
 
 Felix shook his head. But he stayed. The clinic window rattled in the wind.
 
@@ -364,9 +494,13 @@ He would find one. Mira would probably steal the post office if he asked. He put
 
 Lysette came back in and said, "You're still here." "Observant."
 
-"Go sleep." "In a minute." She looked at the envelope.
+"Go sleep." "In a minute."
 
-She didn't ask. "Minute," she said, and then she left.
+She looked at the envelope.
+
+She didn't ask.
+
+"Minute," she said, and then she left.
 
 Felix leaned his head back. The roof, the smoke, the voice. He let the anger sit.
 
@@ -380,11 +514,19 @@ Tomorrow he would tell Mira to bring extra chalk. And maybe fruit. He smiled onc
 
 Then he went to sleep. Before he left the clinic, Felix looked at the student he had tackled. A first-year boy with a scraped knee and wide eyes.
 
-"Thank you," the boy said. Felix didn't know what to do with that. "Watch where you run," he said.
+"Thank you," the boy said. Felix didn't know what to do with that.
 
-The boy nodded hard as Mira smacked Felix's arm. "Say you're welcome."
+"Watch where you run," he said.
 
-Felix sighed. "You're welcome." The boy smiled and ran off.
+The boy nodded hard as Mira smacked Felix's arm.
+
+"Say you're welcome."
+
+Felix sighed.
+
+"You're welcome."
+
+The boy smiled and ran off.
 
 Mira grinned and said, "Character growth." "Shut up."
 

@@ -50,9 +50,13 @@ The guardian echo. His eyes opened. They were the color of old gold under water.
 
 "You reached too hard last time," the echo said.
 
-The voice was one voice now. Eden let out a breath he had not meant to hold. "You were watching?"
+The voice was one voice now. Eden let out a breath he had not meant to hold.
 
-"I am always near the door," the echo said. "That is not the same as watching."
+"You were watching?"
+
+"I am always near the door," the echo said.
+
+"That is not the same as watching."
 
 It was the kind of answer Eden hated. It also sounded like him.
 
@@ -64,25 +68,43 @@ The gold eyes sharpened.
 
 "How much do you know?"
 
-The echo tilted its head. The broken light behind him shifted. "Enough to know paper can cut deeper than knives when men want it to."
+The echo tilted its head. The broken light behind him shifted.
+
+"Enough to know paper can cut deeper than knives when men want it to."
 
 Eden felt the hum under his feet change when he said the next word.
 
-"My name is moving," he said. "On office paper. On street paper too."
+"My name is moving," he said.
 
-"Names move before blades do," the echo said. "That is why cowards like them."
+"On office paper. On street paper too."
+
+"Names move before blades do," the echo said.
+
+"That is why cowards like them."
 
 The words should have sounded cold. They didn't. There was anger in them, old and controlled.
 
-Eden swallowed. "Can you see who started it?" The arches above them flickered once, like a lamp losing oil.
+Eden swallowed.
 
-"I can see pressure," the echo said. "I can see doors being touched. I cannot see every hand from here."
+"Can you see who started it?"
+
+The arches above them flickered once, like a lamp losing oil.
+
+"I can see pressure," the echo said.
+
+"I can see doors being touched. I cannot see every hand from here."
 
 Eden waited. The echo looked at him for a breath that was not quite a breath at all.
 
-"The old line is stirring," he said. "Not by accident. Someone wants your name to walk into a room before you do."
+"The old line is stirring," he said.
 
-Eden's stomach tightened. "Argentine?" The name made the dark hum. The echo did not confirm it. He did not deny it either.
+"Not by accident. Someone wants your name to walk into a room before you do."
+
+Eden's stomach tightened.
+
+"Argentine?"
+
+The name made the dark hum. The echo did not confirm it. He did not deny it either.
 
 "Be careful which doors you open when they hand you a key," he said.
 
@@ -90,13 +112,17 @@ Eden's stomach tightened. "Argentine?" The name made the dark hum. The echo did 
 
 "It is the one I can give."
 
-Eden clenched his jaw. "People around me are getting pulled in."
+Eden clenched his jaw.
+
+"People around me are getting pulled in."
 
 "I know."
 
 The answer came softer than Eden expected. He looked up. The echo's face had changed by a fraction. Less command. Less distance.
 
-"You were always stubborn," the echo said. "Even when you were small and stealing bread from the wrong table."
+"You were always stubborn," the echo said.
+
+"Even when you were small and stealing bread from the wrong table."
 
 Eden blinked. The image rose before he could stop it: a younger hand, a hard loaf, a voice scolding him and then sliding the bread back anyway when no one was looking. He had not thought of that in years.
 
@@ -112,7 +138,9 @@ Eden dug his thumb into his palm and used the pain to keep the edge sharp.
 
 The echo's gaze moved past him, toward something Eden could not see.
 
-"I am," he said. "Listen. A lock is coming. Not iron. Not stone. A city lock. When it closes, men will use order as cover."
+"I am," he said.
+
+"Listen; a lock is coming; not iron. Not stone. A city lock. When it closes, men will use order as cover."
 
 "A lockdown?"
 
@@ -122,21 +150,31 @@ The word made the arches shiver. Eden thought of filing bells, stamp boxes, and 
 
 The echo's outline flickered.
 
-"Many mouths," he said. "One hunger."
+"Many mouths," he said.
+
+"One hunger."
 
 That was worse than one name. Eden forced his breathing to stay slow and the dark steadied around the count. He could feel the effort now, like holding a door open against wind. His mana was not moving in spells or steel. It was moving as attention, as control, as the thin thread that kept him here.
 
 "How long do I have?" he asked.
 
-"Shorter than you want," the echo said. "Longer than panic."
+"Shorter than you want," the echo said.
+
+"Longer than panic."
 
 Eden almost swore. The almost was habit. He looked at the broken outline and tried to memorize what he could. The warning. The tone. The way the dark had reacted to the words *lock* and *name*.
 
 This was not a lesson. It was a handful of splinters. Still, splinters were better than blindness.
 
-"Do not trust the first bell," the echo said. "And do not stand where they can name you."
+"Do not trust the first bell," the echo said.
 
-The dark began to thin as Eden stepped forward. "Wait," he said. "The name on the paper, who circled it?"
+"And do not stand where they can name you."
+
+The dark began to thin as Eden stepped forward.
+
+"Wait," he said.
+
+"The name on the paper, who circled it?"
 
 The echo's outline broke at the edges.
 
@@ -150,7 +188,9 @@ A faint smile touched the shadowed face.
 
 For a moment the command in him eased, and what remained looked almost like worry. It made Eden feel younger and less alone in the same breath.
 
-"Come back when your head is quiet," the echo said. "Not when your guilt is loud."
+"Come back when your head is quiet," the echo said.
+
+"Not when your guilt is loud."
 
 The light behind him folded inward and the hum rose while Eden tried to hold the connection, reaching for the breath-count, for the anchor, for the one clear thread of that voice.
 
@@ -174,7 +214,9 @@ Eden stared. Corvine licked the boot again.
 
 The shadow horse gave a low huff, as if the answer was obvious and disappointing. Eden rubbed his face with both hands and let out a tired breath that was almost a laugh.
 
-"Fine," he said. "I'm awake."
+"Fine," he said.
+
+"I'm awake."
 
 Corvine's red eyes blinked once and sank back into the shadow under the bed. The room was ordinary again, bunk wood and cold water and dust in the light. The warning was not, and he knew it would follow him into daylight. Eden stood, rolled his shoulders, and felt the headache answer. He drank from the water jug by the window and waited for the nausea to pass. It did not pass all the way. He dressed anyway.
 
@@ -190,13 +232,17 @@ Eden washed his face in cold water and went down early. The infirmary corridor w
 
 "And you took the one before that."
 
-Clara looked at him over the chart. "I am less likely to fall asleep standing."
+Clara looked at him over the chart.
+
+"I am less likely to fall asleep standing."
 
 "That is rude," Rowan said.
 
 "It is also true."
 
-Rowan took the chart from her anyway and set a cup of tea beside it. "Go sit down. Twenty minutes."
+Rowan took the chart from her anyway and set a cup of tea beside it.
+
+"Go sit down. Twenty minutes."
 
 Clara hesitated, then sat. She wrapped both hands around the cup as if the warmth had surprised her. Rowan pretended to study the chart, but he stayed close enough to catch the chair if she swayed. Eden saw it and looked away before the moment could become something he had no right to watch.
 

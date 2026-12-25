@@ -16,7 +16,7 @@ Eden kept to the edge of the crowd with the route slip in his pocket. Lysette ha
 
 "Use both."
 
-Rowan walked ahead of them with a round shield on his back and a folded spear in his hand, both pulled from his Armor Vault Card before they left campus. He looked like he belonged in a field, not between bread stalls and fish crates. Clara Belmont kept close to the side, medical bag under her coat. Tomas Hine checked the route map once, then again, then frowned at it as if the paper had moved.
+Rowan walked ahead of them with his Armor Vault Card and Weapon Vault Card under his coat. No visible steel in the market crowd. He still looked like he belonged in a field, not between bread stalls and fish crates. Clara Belmont kept close to the side, medical bag under her coat. Tomas Hine checked the route map once, then again, then frowned at it as if the paper had moved.
 
 Piers carried a crate hook he was not supposed to be carrying.
 
@@ -72,7 +72,7 @@ Before Nerrin could answer, the shouting came from the market itself. Not one vo
 
 A crate fell. Someone screamed. The crowd at the far end of the winter market broke apart as three men shoved through the stalls. They wore dark coats and red cloth tied around their arms. One had a chain. Another had a short blade. The third dragged a sack that left a line through the spilled grain.
 
-Behind them came city patrol, two officers in dark coats with batons and one with a mana-rifle slung tight to his chest. The red-arm gang turned into the market instead of away from it.
+Behind them came city patrol, two officers in dark coats with batons and one with a mana-rifle in his hands. The red-arm gang turned into the market instead of away from it.
 
 "Ember terrorist," Rowan said.
 
@@ -92,7 +92,7 @@ Rowan moved before anyone else. He ran into the flow and dropped his shield low 
 
 A gang man came through the broken stall with the chain. Rowan met him.
 
-The chain came down hard. Rowan raised the shield and took the blow. He let aura tighten through his shoulders and legs and drew just enough mana to keep his feet under him. The impact rattled through the wood and metal rim. He slid back one step in the spilled grain, then held, breath burning.
+He spoke the seal word and called his round shield from his Armor Vault Card. The chain came down hard. Rowan raised the shield and took the blow. He let aura tighten through his shoulders and legs and drew just enough mana to keep his feet under him. The impact rattled through the wood and metal rim. He slid back one step in the spilled grain, then held, breath burning.
 
 The gang man swung again. Rowan shoved forward, shield first, and drove the man into a crate stack. Apples burst under their boots. Eden moved to the left. Nerrin was still by the fruit stall, frozen with the pencil in his hand.
 
@@ -102,7 +102,7 @@ Eden grabbed his coat and pulled him down behind an overturned table as a baton 
 
 The third gang man cut toward them, blade low, sack dragging behind him. He was not aiming for Nerrin. He was aiming through Nerrin. Eden stepped in.
 
-He had no lance, only the short practice baton from his belt and the route slip in his pocket. He caught the blade on the baton, felt the shock run up his arm, and turned the strike aside. The man was heavier. The force pushed Eden back into the table.
+He had no lance, only the short practice baton he called from his Weapon Vault Card and the route slip in his pocket. He caught the blade on the baton, felt the shock run up his arm, and turned the strike aside. The man was heavier. The force pushed Eden back into the table.
 
 The man swung again. Eden dropped under it, swept the man's leg with his own, and hit his wrist before he could recover. The blade clattered to stone. Eden kicked it under the table. The man lunged with bare hands.
 

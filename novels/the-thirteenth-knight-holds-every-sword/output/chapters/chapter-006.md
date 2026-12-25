@@ -78,7 +78,7 @@ She stood. The movement was clean and sudden. No hesitation, no speech.
 
 The man bolted. The woman turned.
 
-Her smile widened in a way no human smile should. Lysette moved first. She crossed the yard in three fast steps and fired a warning shot from the small mana pistol at her belt into the crate beside the woman. The shot cracked wood and sent splinters into the air.
+Her smile widened in a way no human smile should. Lysette moved first. She crossed the yard in three fast steps, breathed the seal word, and called a small mana pistol from her Weapon Vault Card. She fired a warning shot into the crate beside the woman. The shot cracked wood and sent splinters into the air.
 
 "Paper down!"
 

@@ -194,7 +194,7 @@ The door burst open. Eden came through from the walkway, coat flying, eyes takin
 
 No exit, so he turned back, but Lysette was already moving.
 
-She holstered the pistol with a snap, dropped low, and swept his injured foot. The man fell hard on the landing. The papers flew.
+She snapped the pistol back to her Weapon Vault Card and dropped low, sweeping his injured foot. The man fell hard on the landing. The papers flew.
 
 He scrambled for the knife. Lysette kicked it away. The man lunged at her face with bare hands.
 

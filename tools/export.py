@@ -1,4 +1,4 @@
-#!/usr/bin/env python3
+﻿#!/usr/bin/env python3
 """Build the output formats a novel ordered (output_formats in input/modules.json settings; change with `novel.py set`).
 
 Formats: epub, txt, md, html, rtf, docx (standard library only); odt, doc, pdf (need LibreOffice `soffice`; pdf falls back to
@@ -182,7 +182,7 @@ def build_docx(chs, title, author, path):
             if b[0] == "p":
                 body.append(d_para("Normal", d_runs(b[1])))
             elif b[0] == "brk":
-                body.append(d_para("SceneBreak", d_runs([("* * *", False, False)])))
+                body.append(d_para("SceneBreak", d_runs([("* * *", False, False)]), "<w:jc w:val=\"center\"/>"))
             elif b[0] == "h2":
                 body.append(d_para("Heading2", d_runs([(b[1], False, False)])))
             else:

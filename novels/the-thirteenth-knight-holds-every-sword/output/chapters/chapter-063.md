@@ -74,7 +74,7 @@ He pushed his mana out in a thin thread, careful not to flare. There, and by the
 
 He tapped the window frame twice, then once, and rowan heard it. He stopped. Clara stopped with him.
 
-Eden pointed down. Rowan nodded and shifted his grip on the practice spear. Clara's hand went to the sidearm at her belt. Eden stayed at the window, teeth clenched. Off-field, no dash down the stairs, no blade, no shadow horse in a dorm yard.
+Eden pointed down. Rowan nodded, breathed the seal word, and called his practice spear from the Weapon Vault Card. Clara touched her own Weapon Vault Card and kept her hand free. Eden stayed at the window, teeth clenched. Off-field, no dash down the stairs, no blade, no shadow horse in a dorm yard.
 
 Relay only. It felt like biting his own tongue.
 

@@ -36,7 +36,7 @@ He left the words *we won't* hanging in the air. When the officers moved on to q
 
 "Observation only," she said again, but this time it sounded like she was trying to convince the rule itself.
 
-Rowan shifted his shield case on his back.
+Rowan touched the Armor Vault Card under his coat.
 
 "They didn't even go inside."
 
@@ -130,7 +130,7 @@ He pulled it free carefully. The wheel was broken. Lysette looked at it and aske
 
 Eden stood and looked toward the road. A little boy stood near the tram stop with his mother, crying in the angry, heartbroken way children cried when the world had committed a serious injustice. The mother was rummaging through a bag.
 
-Eden walked over. Lysette hissed, "Eden—"
+Eden walked over. Lysette hissed, "Edenâ€”"
 
 "Question," he said.
 
@@ -262,13 +262,13 @@ Piers looked offended.
 
 "Go," Lysette snapped.
 
-They moved. The alley behind the tea house was narrower than the front street, damp and boxed in by brick. A service stair climbed to the second floor. The mana-lamp above it was dead. Felix went first, quiet for a boy with [Nera] strapped under his coat. Mira followed, boots light. Eden took the rear.
+They moved. The alley behind the tea house was narrower than the front street, damp and boxed in by brick. A service stair climbed to the second floor. The mana-lamp above it was dead. Felix went first, quiet for a boy with [Nera] held under his coat, summoned from his Weapon Vault Card before they moved. Mira followed, boots light. Eden took the rear.
 
 He kept his mana low and let aura settle under his skin. Not enough to glow. Just enough to sharpen breath and balance. In a tight place, panic wasted more energy than power did. Felix reached the stair and looked up.
 
 The second-floor door was cracked. A shadow moved behind it, and Felix raised two fingers.
 
-Mira's hand went to the small marker case at her belt. Eden saw the motion and the faint click as she tapped her item vault card. The case snapped into being in her grip, metal dull in the dim alley.
+Mira's hand went to the Item Vault Card at her belt. Eden saw the motion and the faint click as she tapped it and spoke the seal word. A small marker case snapped into being in her grip, metal dull in the dim alley.
 
 Felix gave her a look while Mira mouthed, *just in case*. The door above them opened.
 

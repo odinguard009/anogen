@@ -79,3 +79,10 @@ Single world-rule source. Conflicts: this file wins for locks.
 - If a dialogue line ends with ellipsis and is immediately followed by another dialogue line, the next dialogue line must still be on its own paragraph line.
 - Scene break symbol `* * *` must stand alone on its own line (centered in export/render; keep as `* * *` in markdown source).
 - Applies to all chapters, including revised older chapters.
+
+## Vault Card / weapon carry (no public idle carry)
+- Weapons, shields, armor, and combat gear are stored in Heaven Vault via typed Vault Cards (Item/Weapon/Armor/Spirit). Do not mix card types (shield = Armor Vault Card, spear/rifle/pistol/knife = Weapon Vault Card, supplies/tools = Item Vault Card).
+- Do not show characters carrying weapons/armor visibly in public or normal campus/city scenes when not in active use. They should summon via Vault Card (seal word + one free hand) when needed and return after use when appropriate.
+- Never write physical storage language that conflicts with vault dimension (no locker/rack/case as storage source). A carried case/bag is only for mundane non-vault items.
+- Exception only when canon states it explicitly (e.g. Felix carries [Nera] on his back on night watch). Do not generalize exceptions.
+

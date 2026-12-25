@@ -6,7 +6,7 @@ South Weir was not one of those places.
 
 The lower gate yard was all corners and stacked lumber, chain reels and rusted cranes. The river made noise under everything. The mana lamps along the service walk buzzed with tired light. Even the air felt wet enough to hold footprints.
 
-Rowan rolled his shoulders and adjusted the shield case on his back.
+Rowan rolled his shoulders and checked the Armor Vault Card under his coat.
 
 "Stop looming," Mira said.
 
@@ -332,7 +332,7 @@ Rowan's ears went warm.
 
 Lysette looked at the gate.
 
-"Yes," she said. Rowan adjusted his shield case when Clara finally let him stand on his own.
+"Yes," she said. Rowan rolled his sore shoulder when Clara finally let him stand on his own.
 
 The shield went back into the Armor Vault Card with a tap. The weight vanished from his arm. The ache did not. Clara noticed his wince and said, "Sit."
 
@@ -435,7 +435,7 @@ Lysette nodded once.
 
 The count was simple. It still made his chest loosen. Everyone here. Everyone still breathing.
 
-That was the only score that mattered. On the walk up from the yard, a small kid stood by the pump station holding a wrapped bun. He stared at Rowan's bruised face and shield case.
+That was the only score that mattered. On the walk up from the yard, a small kid stood by the pump station holding a wrapped bun. He stared at Rowan's bruised face and the bandage on his arm.
 
 Rowan tried to look less scary. It probably did not work. The kid stepped forward anyway and held out the bun.
 

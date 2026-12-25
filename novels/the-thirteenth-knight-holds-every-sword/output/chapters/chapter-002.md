@@ -114,7 +114,7 @@ Wooden practice lances clacked against shields. Boots scraped on packed dirt. A 
 
 Lysette was already there. Year 5, the squad, and the discipline committee badge on her coat made her presence feel inevitable.
 
-Rowan stood beside her with a round shield strapped to his arm and a practice spear resting against his shoulder. He was broad in the way doors were broad, simple and hard to move. Clara waited behind him with a kit bag and rolled sleeves, watching the yard the way medics watched roads before accidents happened.
+Rowan stood beside her with a round practice shield on his arm, called from his Armor Vault Card, and a practice spear in hand, called from his Weapon Vault Card. He was broad in the way doors were broad, simple and hard to move. Clara waited behind him with a kit bag and rolled sleeves, watching the yard the way medics watched roads before accidents happened.
 
 Piers and Mira were arguing over a bundle of practice markers Mira had pulled from her item vault card. Only students with an Aiwa-spark could use one, and every card answered to its own category. Tomas sat on the bench tying and retying the strap on his guard, missing the same loop twice.
 

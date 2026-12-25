@@ -68,7 +68,7 @@ A hand formed, and Piers screamed into his cloth as Tomas grabbed his bucket.
 
 The smoke hand opened, then vanished. Clara's voice shook.
 
-"Did everyone see—"
+"Did everyone seeâ€”"
 
 "Yes," Lysette said. Eden felt the pressure in his teeth. Listening.
 
@@ -610,7 +610,7 @@ The squad was alive and the map was better, so for now, that was enough.
 
 Eden woke before dawn with a stiff wrist, and he flexed it.
 
-Good enough. He went to the yard. Rowan was there, running laps with a shield on his back.
+Good enough. He went to the yard. Rowan was there, running laps with a practice shield called from his Armor Vault Card for the drill.
 
 Of course.
 

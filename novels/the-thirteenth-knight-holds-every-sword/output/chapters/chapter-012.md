@@ -88,7 +88,7 @@ Piers saluted with the papers.
 
 Lysette looked past them.
 
-Rowan and Clara were coming from the infirmary corridor. Rowan had a training shield case on his back, the strap too small for his shoulders, and Clara carried a little box of wrapped wrist tape. Behind them, Felix walked with his hands in his coat pockets and a folded newspaper under one arm. Eden was last, as usual, half a step behind everyone else.
+Rowan and Clara were coming from the infirmary corridor. Rowan rolled a sore shoulder from morning drill, and Clara carried a little box of wrapped wrist tape. Behind them, Felix walked with his hands in his coat pockets and a folded newspaper under one arm. Eden was last, as usual, half a step behind everyone else.
 
 He looked normal. That was also becoming a problem.
 

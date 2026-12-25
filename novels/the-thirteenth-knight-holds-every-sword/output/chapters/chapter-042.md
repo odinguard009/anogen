@@ -340,7 +340,7 @@ He met her eyes and said, "Yes."
 
 The lie tasted worse than bread, but he said it. They went into the rain as the chapel yard waited and the hatch sat dark.
 
-The circle mark below was warm. Eden touched the knife at his belt. Sera.
+The circle mark below was warm. Eden touched the knife he had called from his Weapon Vault Card. Sera.
 
 Hold on. He went down. The rain got heavier as they moved.
 

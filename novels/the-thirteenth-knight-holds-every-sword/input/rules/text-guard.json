@@ -103,7 +103,12 @@
     "Pell",
     "Ro",
     "Vespera",
-    "Mouth"
+    "Mouth",
+    "Armor",
+    "Weapon",
+    "Item",
+    "Spirit",
+    "Card"
   ],
   "forbidden": [
     {

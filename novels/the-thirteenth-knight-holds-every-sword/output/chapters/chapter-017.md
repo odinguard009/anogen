@@ -1,6 +1,6 @@
 # Chapter 17: Canteen Noise
 
-By wednesday the rumor had learned to walk faster than the truth. Eden heard it three times before first bell.
+By wednesday the rumor had learned to walk faster than the truth. The yard below still sounded normal, someone cursing over a dropped bread roll and all. Eden heard it three times before first bell.
 
 A girl from year four said someone had seen a ghost at the lantern shop. A boy from the tram club said patrol had found a secret room full of masks. A third student, whispering too loudly near the stair, said the academy's discipline committee was hiding a missing-body case.
 

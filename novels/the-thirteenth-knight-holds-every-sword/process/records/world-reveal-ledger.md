@@ -43,3 +43,4 @@ Rule: 1 World Slice per chapter. Catat only fakta dunia that already *ditunjukka
 | 078 | Lockdown gate politics | Duke uses loud bluster as cover at checkpoint | checkpoint line, siren, pass stamp | Known: Duke loud. New: Duke uses bluster as cover near lockdown gates. | shown CH-078 |
 | 079 | Dream lesson space | Tutor echo teaches command ethics through ash-frost classroom lesson | ash-frost chalk, memory anchor, spoken rule | Known: Tutor exists. New: Tutor teaches command ethics before crisis. | shown CH-079 |
 | 080 | City lockdown command | full lockdown changes movement law and opens war window | sirens, pass lists, kit labels | Known: drills. New: full lockdown changes movement law. | shown CH-080 |
+| 081 | Armory logistics | emergency ledger line erased and rewritten before lockdown | sandbag labels, kit count, erased ledger line | Known: armory stock. New: someone altered emergency ledger before lockdown. | shown CH-081 |

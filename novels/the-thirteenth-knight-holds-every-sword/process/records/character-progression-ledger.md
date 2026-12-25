@@ -97,3 +97,4 @@ Rule: update after setiap battle/adegan aksi signifikan. Format: before -> sesud
 - CH-079 (Eden, mental readiness): 15->16 | gain: clarity, command ethic | cost: dread, sleep loss
 - CH-080 (Valerius, command burden): 6->7 | gain: legal order | cost: trust strain
 - CH-080 (Squad, cohesion): 5->6 | gain: assignments/caches ready | cost: options reduced
+- CH-081 (Eden, route prep): 16->16 | gain: route plan, hidden mark | cost: exhaustion, sleep loss

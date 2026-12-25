@@ -1,6 +1,6 @@
 # Chapter 61: Duke's Shadow
 
-The private room at the Silver Finch Inn smelled of stew and wet wool, with lemon oil. After the household ink dried in a darker room and normal life kept moving, this was the kind of answer Lysette could not write for him. Eden noticed the lemon oil first because it meant someone had tried to make the room respectable in a hurry. The second thing he noticed was the man standing by the window with his back turned, wearing a travel cloak too grand for the weather and humming badly.
+The private room at the Silver Finch Inn smelled of stew and wet wool, with lemon oil. Normal life kept moving, unaware of the ink drying in a darker room, and this was the kind of answer Lysette could not write for him. Eden noticed the lemon oil first because it meant someone had tried to make the room respectable in a hurry. The second thing he noticed was the man standing by the window with his back turned, wearing a travel cloak too grand for the weather and humming badly.
 
 The man turned. Duke Aldous Argentine was broad in the shoulders and fair-haired, with built like a storybook knight who had been allowed to age into comfort. His cloak was pinned with a silver crest and his boots were muddy. His smile arrived before the rest of him did.
 

@@ -2,7 +2,7 @@
 
 The archive smelled of dust, old glue, and paper that had survived people.
 
-After a night of broken wards and hard choices, she wanted everyone to get to go home. Lysette wanted this room to hold. Lysette Hollen liked that smell on normal days. Today it felt like a warning. Mira pushed a file trolley down the aisle with both hands. Tomas walked ahead of them, reading shelf marks under his breath.
+After a night of broken wards and hard choices, she wanted everyone to get to go home, if they were lucky. Lysette wanted this room to hold. Lysette Hollen liked that smell on normal days. Today it felt like a warning. Mira pushed a file trolley down the aisle with both hands. Tomas walked ahead of them, reading shelf marks under his breath.
 
 "South row," Tomas said, and "Docket, and wren. Argentine cross-reference."
 

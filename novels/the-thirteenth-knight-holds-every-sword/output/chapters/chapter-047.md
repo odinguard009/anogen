@@ -454,7 +454,7 @@ Of course.
 
 "Rest," she said, and he nodded.
 
-He didn't. He watched the workers and the stone.
+He didn't. He watched the workers and the stone, his Aevaseed quiet, reading the room.
 
 The closure, the dark below, closed.
 

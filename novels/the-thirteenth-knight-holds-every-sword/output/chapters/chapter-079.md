@@ -298,6 +298,6 @@ Not pride; so he kept the rest behind his teeth; lysette looked up once.
 
 "No," Eden said.
 
-She gave him a flat look. He took it as permission to stay, and for now that was enough. The siren sounded again outside; far; long. The city breathed in; eden touched the red mark on his palm; protect names, not pride. He would hate this, and he would do it anyway.
+She gave him a flat look. He took it as permission to stay, and for now that was enough. The siren sounded again outside; far; long. The city breathed in, Aevaseed steady; eden touched the red mark on his palm; protect names, not pride. He would hate this, and he would do it anyway.
 
 The lesson stayed with him; harsh; caring, and heavy, and he hated that it made sense.

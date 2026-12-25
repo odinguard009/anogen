@@ -82,7 +82,7 @@ The dark moved. That was the method. No speeches in the open, no charging in bli
 
 He took the bait position himself. Not as Eden Wren.
 
-As a tired dock worker with a bad shoulder and a cheap coat over armor, hood up, lamp hanging from his hand. He let his steps drag. He let the lamp swing. He let his mana stay low and tight around his body, just enough aura to keep his breath steady and his feet silent when they needed to be.
+As a tired dock worker with a bad shoulder and a cheap coat over armor, hood up, lamp hanging from his hand. He let his steps drag. He let the lamp swing. He let his Aevaseed settle, his mana stay low and tight around his body, just enough aura to keep his breath steady and his feet silent when they needed to be.
 
 A borrowed-face thing hunted by sound and habit, so he gave it both. He crossed the footbridge once, then again.
 

@@ -84,7 +84,7 @@ He did not charge like a battering ram. He planted himself between Corby and the
 
 "Stop," Rowan said. Corby slashed wild with a folding knife.
 
-Rowan took the knife on the shield rim, trapped the arm, and shoved Corby back into the wall. The impact knocked the breath out of him. Corby kicked. Rowan grunted but held. Piers blew a whistle he definitely should not have had.
+Rowan took the knife on the shield rim, trapped the arm, and shoved Corby back into the wall. The impact knocked the breath out of him. Corby kicked. Rowan grunted but held, Aevaseed braced, mana tight in his arms and aura hard over his shoulders. Piers blew a whistle he definitely should not have had.
 
 The sound echoed down the lane.
 

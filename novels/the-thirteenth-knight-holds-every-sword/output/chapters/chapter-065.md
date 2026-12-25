@@ -346,4 +346,4 @@ Some lessons came from teachers. Some came from traps. The hard part was knowing
 
 The hall behind them smelled of split leather and oil. Ahead, the academy went on with its day. That was the strangest part. A trap could whisper in a borrowed voice and still be gone before noon, leaving everyone to carry on as if the floor had not tried to bite them.
 
-Eden kept walking, and he would not answer noise with noise. He would listen.
+Eden kept his Aevaseed quiet as he walked, and he would not answer noise with noise. He would listen.

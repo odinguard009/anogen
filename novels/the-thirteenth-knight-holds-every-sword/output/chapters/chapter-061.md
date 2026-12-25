@@ -220,7 +220,7 @@ He told a story about a council meeting where he had brought the wrong speech an
 
 Under every joke, the Duke kept looking at him as if counting pieces. Hands, and face, and voice, and breathing, and here. Alive.
 
-It made Eden want to snap and hide at the same time. He kept his aura tight and his face still. Control, not coldness. If he let the grief move, it would take the whole room with it.
+It made Eden want to snap and hide at the same time. He kept his Aevaseed steady, his aura tight and his face still. Control, not coldness. If he let the grief move, it would take the whole room with it.
 
 He laughed once, under his breath, when the Duke described falling into a decorative fountain during a charity inspection. The Duke looked triumphantly pleased.
 

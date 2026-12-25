@@ -1,6 +1,6 @@
 # Chapter 78: Gate Noise
 
-Rain had washed the blood from his knuckle, but not the sound from the safehouse. The lockdown line had turned the market road into a throat; barricades; rope. Checkpoint lamps, and guards with tired eyes and stamp pads. People stood in clumps with papers in their hands and anger in their mouths. Eden Wren stood on the academy side with Lysette Hollen and watched the line move one person at a time. The crest box was gone to Valerius; the stamps were gone; the tag marks on his palm were still there.
+Rain had washed the blood from his knuckle, but not the sound from the safehouse. Eden kept his Aevaseed quiet as he watched the checkpoint road. The lockdown line had turned the market road into a throat; barricades; rope. Checkpoint lamps, and guards with tired eyes and stamp pads. People stood in clumps with papers in their hands and anger in their mouths. Eden Wren stood on the academy side with Lysette Hollen and watched the room, Aevaseed quiet, and saw the line move one person at a time. The crest box was gone to Valerius; the stamps were gone; the tag marks on his palm were still there.
 
 He kept his hands in his coat pockets, and lysette stood beside him with a folder against her chest.
 

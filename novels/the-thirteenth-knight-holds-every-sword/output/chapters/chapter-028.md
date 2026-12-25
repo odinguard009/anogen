@@ -178,7 +178,7 @@ Residue, cloth, and a locker key. The locker room went silent. Mira stood over i
 
 The broken mop handle fell from her hands. Eden breathed hard. Lysette lowered her pistol.
 
-Felix kept the rifle up until the residue stopped moving. Clara crawled out from behind the bench with the first-year.
+Felix kept his Aevaseed steady and held the rifle up until the residue stopped moving. Clara crawled out from behind the bench with the first-year.
 
 "Are you hurt?" Clara asked him.
 

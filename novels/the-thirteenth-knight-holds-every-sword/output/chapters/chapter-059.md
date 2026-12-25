@@ -16,7 +16,7 @@ Darkness opened. Not the dormitory dark. A wider dark, clean and cold, with line
 
 The Vault-gate space did not look like a room. It looked like the idea of a room that had forgotten how to finish itself. Far above, arches hung in the black. Far below, something turned slowly, too large to see. Pale lines crossed the dark like old map marks, some bright, some broken.
 
-He kept his breathing steady and held the image of the iron washer in his mind. Small and round and real. The hum answered the count. When he breathed in, the pale lines brightened. When he breathed out, they settled. It was not magic the way school drills taught magic. No chant, no circle, no clean formula. Just pressure, breath, and will.
+He kept his breathing, Aevaseed steady, steady and held the image of the iron washer in his mind. Small and round and real. The hum answered the count. When he breathed in, the pale lines brightened. When he breathed out, they settled. It was not magic the way school drills taught magic. No chant, no circle, no clean formula. Just pressure, breath, and will.
 
 He understood why most people would never touch this place on purpose.
 

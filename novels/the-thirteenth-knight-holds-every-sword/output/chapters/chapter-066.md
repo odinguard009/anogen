@@ -48,7 +48,7 @@ The first roof came easy. Corvine took the service ramp behind the depot, then t
 
 From above, the city looked different. The streets were veins. The tram cables were black threads above them. Lantern light pooled in broken circles.
 
-Eden kept to the dark ridge and watched the line Lysette had marked. Three rooftops, two chimney stacks, one bell tower. A watch line if someone wanted to see patrol routes without standing in them. He dismounted on the second roof and let Corvine hold still in the shadow of a water tank.
+Eden kept his Aevaseed quiet and moved to the dark ridge and watched the line Lysette had marked. Three rooftops, two chimney stacks, one bell tower. A watch line if someone wanted to see patrol routes without standing in them. He dismounted on the second roof and let Corvine hold still in the shadow of a water tank.
 
 The horse hated the rain. He hated stillness less. Eden crouched and touched the wet stone. He sent mana out in a thin thread.
 

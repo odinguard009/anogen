@@ -240,7 +240,7 @@ Whole. She smiled when Lysette spoke.
 
 "Good work," Lysette said, and Piers cheered. Mira laughed, Eden nodded, Rowan grinned, Clara smiled, Felix stayed quiet, Tomas looked proud, and Sera was warm beside her.
 
-All of them were here, now. Mira breathed in, then out. Sun behind them, hall ahead, life moving on. Arc 1 was over. Arc 2 would come soon, but for this moment there was only the next step and the people beside her. She touched the pen in her pocket. The wall, the board, the squad, the morning light—all of it felt earned. When Piers tripped over nothing and blamed the air, laughter broke first; Rowan hauled him up, Clara scolded, Tomas laughed, Felix shook his head, Lysette sighed and Eden kept watching the doors the way he always did.
+All of them were here, now. Mira breathed in, then out. Sun behind them, hall ahead, life moving on. Arc 1 was over. Arc 2 would come soon, but for this moment there was only the next step and the people beside her. She touched the pen in her pocket. The wall, the board, the squad, the morning light—all of it felt earned. When Piers tripped over nothing and blamed the air, laughter broke first; Rowan hauled him up, Clara scolded, Tomas laughed, Felix shook his head, Lysette sighed and Eden kept his Aevaseed quiet as he watched the doors the way he always did.
 
 The hall was loud and normal, and Mira held that in her chest while twelve names stood on stone, twelve lives were kept, and the squad was still here. In class, the teacher called the room to order. Mira opened her notebook while Sera leaned over and drew a tiny star; Mira drew one back. Outside, the yard stayed quiet and the stone wall held its names in the sun. Inside, the squad sat in rows, tired and safe.
 

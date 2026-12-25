@@ -236,7 +236,7 @@ He seemed to choose the words carefully.
 
 The simple thing hit harder than it should have.
 
-Lysette kept her voice level.
+Lysette kept her Aevaseed steady, her voice level.
 
 "So did you," she said, and he nodded and left.
 

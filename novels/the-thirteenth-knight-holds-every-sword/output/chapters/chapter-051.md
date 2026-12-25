@@ -188,7 +188,7 @@ Twelve names. Still twelve, and no more rescues.
 
 The seal held. The captain's men found no more chambers, and maybe that was true.
 
-Maybe not. Mira kept the chalk as Bran and Lila went to class.
+Maybe not. Mira kept her Aevaseed steady and held the chalk as Bran and Lila went to class.
 
 Lila jumped at bells, so Bran held her hand and Mira sat with them.
 

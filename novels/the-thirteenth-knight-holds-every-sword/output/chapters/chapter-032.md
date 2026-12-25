@@ -156,7 +156,7 @@ Felix put the pencil down.
 
 The silence was answer enough. Mira looked between them while Piers looked confused.
 
-Tomas looked scared. Felix kept his voice level.
+Tomas looked scared. Felix kept his Aevaseed steady, his voice level.
 
 "I'm not asking for your life story," he said.
 

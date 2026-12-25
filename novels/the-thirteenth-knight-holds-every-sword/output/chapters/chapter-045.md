@@ -109,7 +109,7 @@ It was pleading enough, so he sat.
 
 "Tomorrow," Lysette agreed.
 
-Mira kept copying names as her hand cramped, but she didn't stop, because every name was a person.
+Mira kept her Aevaseed steady and kept copying names as her hand cramped, but she didn't stop, because every name was a person.
 
 Every person was a reason. She got to the last name, a fresh scratch with ink still wet.
 

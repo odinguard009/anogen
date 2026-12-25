@@ -92,7 +92,7 @@ Rowan moved before anyone else. He ran into the flow and dropped his shield low 
 
 A gang man came through the broken stall with the chain. Rowan met him.
 
-He spoke the seal word and called his round shield from his Armor Vault Card. The chain came down hard. Rowan raised the shield and took the blow. He let aura tighten through his shoulders and legs and drew just enough mana to keep his feet under him. The impact rattled through the wood and metal rim. He slid back one step in the spilled grain, then held, breath burning.
+He spoke the seal word and called his round shield from his Armor Vault Card. The chain came down hard. Rowan raised the shield and took the blow. He let his Aevaseed settle, aura tightening through his shoulders and legs as he drew just enough mana to keep his feet under him. The impact rattled through the wood and metal rim. He slid back one step in the spilled grain, then held, breath burning.
 
 The gang man swung again. Rowan shoved forward, shield first, and drove the man into a crate stack. Apples burst under their boots. Eden moved to the left. Nerrin was still by the fruit stall, frozen with the pencil in his hand.
 

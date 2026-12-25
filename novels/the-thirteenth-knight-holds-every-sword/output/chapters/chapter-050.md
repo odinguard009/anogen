@@ -314,7 +314,7 @@ Rowan laughed, Clara smiled and Felix gave a small nod. Tomas exhaled, Mira roll
 
 Seven names, then nine, then twelve.
 
-Mira kept crossing, and the count changed. That was the point.
+Mira kept her Aevaseed steady as she made the crossing, and the count changed. That was the point.
 
 Lysette stood.
 

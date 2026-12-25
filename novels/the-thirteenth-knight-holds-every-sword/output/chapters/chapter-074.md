@@ -62,7 +62,7 @@ He could not look. If he looked, he would lose the line. The hook blade scraped 
 
 Bad angle; good enough; the man stumbled. Piers used the moment to reset his grip.
 
-His palms were wet. The wind pulled at his coat. The canal below made a low black sound. He pushed mana into his legs.
+His palms were wet. The wind pulled at his coat. The canal below made a low black sound. He pushed mana through his Aevaseed into his legs.
 
 Not much, and he did not have much. Just enough to lock his knees and keep the next hit from taking the bridge out from under him. The reinforcement came rough.
 

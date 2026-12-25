@@ -52,7 +52,7 @@ The bell wire ran overhead. Water dripped as Eden touched the wall.
 
 Scratch marks and faces, not carved well.
 
-Like someone had tried to remember a face with a knife. Clara's breath shook. Rowan kept his shield up.
+Like someone had tried to remember a face with a knife. Clara's breath shook. Rowan kept his Aevaseed braced, his shield up.
 
 Lysette's lamp shook once.
 

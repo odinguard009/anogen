@@ -586,7 +586,7 @@ No victory parade, not clean, still real. Lysette looked at them.
 
 "Move," she said softly, and they moved.
 
-Eden took the rear. He kept his aura tight and his mana low, no sign, no trail.
+Eden took the rear. He kept his Aevaseed steady, his aura tight and his mana low, no sign, no trail.
 
 The city did not need to know what had walked under it. He looked at the hatch one last time.
 

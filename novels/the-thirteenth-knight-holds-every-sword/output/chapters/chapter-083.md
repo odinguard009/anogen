@@ -50,7 +50,7 @@ Mira did not answer at once. She moved the lens to the mark at the handle base, 
 
 "Close enough to hurt," Mira said.
 
-Lysette's face did not change, so that meant she understood. A hostile clerk passed the open door and his eyes lingered on the table. Lysette moved, no rush, no drama. She slid the file box over the questioned sheet and closed the lid. Her hand stayed on it while the clerk looked away. Lysette kept her voice flat.
+Lysette's face did not change, so that meant she understood. A hostile clerk passed the open door and his eyes lingered on the table. Lysette moved, no rush, no drama. She slid the file box over the questioned sheet and closed the lid. Her hand stayed on it while the clerk looked away. Lysette kept her Aevaseed steady, her voice flat.
 
 "Meeting room three," she said.
 

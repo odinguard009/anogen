@@ -30,7 +30,7 @@ Her voice cracked, and she cleared her throat hard.
 
 "Yes," Lysette said. But her eyes were wet. Rowan stood guard at the drain mouth.
 
-Clara knelt by the grate. Felix watched the street. Piers and Tomas held the rope.
+Clara knelt by the grate. Felix watched the street, his Aevaseed quiet and his focus narrow. Piers and Tomas held the rope.
 
 The whole squad. All here. Because a thread was not enough to send one person down.
 

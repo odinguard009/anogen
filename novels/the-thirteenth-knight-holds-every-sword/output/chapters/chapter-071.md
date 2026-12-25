@@ -384,7 +384,7 @@ He had hidden things, and he still hid things. But he had also pulled a clerk fr
 
 Her chair scraped, everyone looked at her, and she almost sat down again. No.
 
-She walked to the window, and eden glanced at her. Mira kept her eyes on the rain.
+She walked to the window, and eden glanced at her. Mira kept her Aevaseed steady, her eyes on the rain.
 
 "I doubted your silence," she said.
 

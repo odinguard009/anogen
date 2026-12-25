@@ -534,4 +534,4 @@ He finished the sandwich and stood.
 
 "Tomorrow."
 
-They nodded because tomorrow would be together. Mira looked over and nodded. Good. The board would wait, but the rope held, and so did they. Tomorrow would bring more work, but for now the canteen was warm and the twins were safe. Tomas kept the note in his pocket and smiled.
+They nodded because tomorrow would be together. Mira looked over and nodded. Good. The board would wait, but the rope held, and so did they. Tomorrow would bring more work, but for now the canteen was warm and the twins were safe. Tomas kept his Aevaseed steady and kept the note in his pocket and smiled.

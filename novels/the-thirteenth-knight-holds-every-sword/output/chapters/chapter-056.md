@@ -6,7 +6,7 @@ A tram passed below with a tired rattle, then the sound faded into wet stone and
 
 The message from Vesk had come through the usual channel: no seal, no name, only a chalk mark on the underside of a bridge rail. One courier moving east before midnight. Two if the first one got spooked. Evidence pouch, not a kill.
 
-Eden touched the cut on his palm and found it closed enough to hold a rein. The war in the dark had paused, but the paper war from Lysette's desk had followed him into the night, and that was reason enough to move. He stepped back from the roof edge into the narrow shadow beside a chimney stack. The dark there was deep enough to carry weight. He kept his breathing slow and let the call move through him without force.
+Eden touched the cut on his palm and found it closed enough to hold a rein. The war in the dark had paused, but the paper war from Lysette's desk had followed him into the night, and that was reason enough to move. He stepped back from the roof edge into the narrow shadow beside a chimney stack. The dark there was deep enough to carry weight. He kept his breathing, Aevaseed steady, slow and let the call move through him without force.
 
 "Corvine," he said.
 

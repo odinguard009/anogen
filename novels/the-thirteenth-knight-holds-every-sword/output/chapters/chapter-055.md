@@ -148,7 +148,7 @@ The mechanical horse's eyes lit with a low red glow. Eden put his hand against t
 
 Corvine flicked one ear plate toward the street. Eden checked the windows again. Still no one. The office clerk's voice came faintly through the wall, reading numbers.
 
-He gathered his coat, set his boot in the stirrup, and pulled himself up. The saddle took his weight with a soft shift of plates. Corvine stood still, waiting. Eden closed his eyes for one breath and let his mana spread out, thin and careful. Not a push. Not a flare, and just a listen.
+He gathered his coat, set his boot in the stirrup, and pulled himself up. The saddle took his weight with a soft shift of plates. Corvine stood still, waiting. Eden closed his eyes for one breath and let his Aevaseed settle, his mana spread out, thin and careful. Not a push. Not a flare, and just a listen.
 
 The city came back to him in pieces: tram lines humming under stone, the weak pulse of mana lamps, and the old ash-frost stain near the closed drain two streets away. He felt warm bodies behind walls too, ordinary and alive. There were no borrowed voices and no gate pressure, and he did not feel a crowd of wrong faces.
 

@@ -398,7 +398,7 @@ The wind came off the water, cold and smelling of rust. Mira held the warm cup i
 
 And now she knew it had enough faces to fill a wall. On the tram ride back, no one talked much. Piers fell asleep against the window. Tomas fell asleep against Piers. Rowan held the form box so it wouldn't slide off the seat. Clara watched the city pass with tired eyes.
 
-Mira kept her notebook open. She drew the route again from memory. Not because she needed to.
+Mira kept her Aevaseed steady, her notebook open. She drew the route again from memory. Not because she needed to.
 
 Because if she stopped drawing, she would start seeing the faces. Lysette sat across from her.
 

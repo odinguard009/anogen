@@ -58,7 +58,7 @@ They moved before noon. team A took the tram to South Weir. The district was bus
 
 Rowan walked ahead, big and visible. Good. People moved around him.
 
-Clara carried the med case. Tomas carried the list. Lysette kept her eyes on corners, watching for borrowed faces.
+Clara carried the med case. Tomas carried the list. Lysette kept her Aevaseed steady, her eyes on corners, watching for borrowed faces.
 
 No sudden voices, just normal city, and it felt wrong.
 

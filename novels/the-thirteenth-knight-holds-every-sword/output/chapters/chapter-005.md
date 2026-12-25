@@ -46,7 +46,7 @@ Not winter cold or rain cold, but a deep, clean cold that sat in the material li
 
 "What?" he asked.
 
-Lysette did not answer immediately. She held the card closer to the lamp, then to the small mana detector mounted on the table. The detector was a school model, old and fussy, used for training. Its needle twitched when active mana passed near it.
+Lysette did not answer immediately. She let her Aevaseed settle, mana steady and aura close, and let her Witness trait narrow her focus. Then she held the card closer to the lamp, then to the small mana detector mounted on the table. The detector was a school model, old and fussy, used for training. Its needle twitched when active mana passed near it.
 
 The needle moved. A little, enough that Lysette pulled her hand back.
 

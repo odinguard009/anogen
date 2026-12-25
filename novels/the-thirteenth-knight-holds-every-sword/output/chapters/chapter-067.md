@@ -134,7 +134,7 @@ The lance came fast for a courtesy bout, low and straight, aimed at Eden's thigh
 
 Eden blocked with the shaft and slid back one step. The stone line was behind him, and he felt it without looking. The captain pressed.
 
-He was good. Not flashy and not cruel, just heavy clean pressure, the kind meant to make younger fighters panic and overreach. Eden gave him nothing. He kept his breathing even.
+He was good. Not flashy and not cruel, just heavy clean pressure, the kind meant to make younger fighters panic and overreach. Eden gave him nothing. He kept his breathing, Aevaseed steady, even.
 
 He let his feet do small work. When the captain thrust, Eden angled. When the captain cut high, Eden dipped and let the strike pass over his shoulder. When the captain tried to trap his shaft, Eden loosened his grip for a heartbeat and rolled free.
 

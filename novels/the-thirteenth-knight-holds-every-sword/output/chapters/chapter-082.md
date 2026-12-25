@@ -44,7 +44,7 @@ Clara's voice behind him.
 
 "Too quiet."
 
-Lysette agreed. Too quiet meant the noise had moved somewhere else. She hated patrol days like this. The city looked normal from one corner, and then you turned and found a wire. Or a runner. Or a hole in an order. She kept her hand near the pistol. Not on it, and near. The street gave her little to read. A shutter moved. A pigeon dropped from a roof. A tram cable hummed with no tram, and all normal.
+Lysette agreed. Too quiet meant the noise had moved somewhere else. She hated patrol days like this. The city looked normal from one corner, and then you turned and found a wire. Or a runner. Or a hole in an order. She kept her hand near the pistol, her Aevaseed steady and aura tight. Not on it, and near. The street gave her little to read. A shutter moved. A pigeon dropped from a roof. A tram cable hummed with no tram, and all normal.
 
 All wrong, and Felix tilted his head.
 
@@ -82,7 +82,7 @@ Felix muttered.
 
 "That's close."
 
-Lysette scanned the barricade while hook chains on the left. A kiosk on the right. Tram rails down the middle, and a narrow service gap behind the mail box. Too many exits. Too many civilians behind the north boards. She touched the chain hook, so loose, and bad. She tightened it one turn, and Felix watched the tram bend.
+Lysette scanned the barricade while hook chains on the left. A kiosk on the right. Tram rails down the middle, and a narrow service gap behind the mail box. Too many exits. Too many civilians behind the north boards. She touched the chain hook, so loose, and bad. She tightened it one turn, and Felix watched the room, Aevaseed quiet, and saw the tram bend.
 
 "Visual," he said.
 

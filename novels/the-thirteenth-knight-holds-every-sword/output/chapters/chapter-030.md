@@ -84,7 +84,7 @@ Clara laughed once, then winced and held her arm.
 
 Rowan looked ready to catch the pain. Mira watched them. The squad was bruised and scared and still making stupid jokes.
 
-It was annoying. It was also why they were still here. Mira took a breath.
+It was annoying. It was also why they were still here. Mira took a breath, keeping her Aevaseed steady.
 
 "I can map the descent points," she said. Lysette nodded.
 

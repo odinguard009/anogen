@@ -112,7 +112,7 @@ She found Old Bram's entry: Bram, desk officer, North Lantern night rotation. Th
 
 "That's handwriting."
 
-She checked the paper too. Patrol copies used a blue carbon sheet from city supply. This one was blacker, the lines sharper: private carbon. Easy to buy, easy to hide. The archive lamp above the table flickered once. Lysette tapped it with her knuckle and fed a thread of mana into the coil. The light steadied.
+She checked the paper too. Patrol copies used a blue carbon sheet from city supply. This one was blacker, the lines sharper: private carbon. Easy to buy, easy to hide. The archive lamp above the table flickered once. Lysette tapped it with her knuckle and fed a thread of mana from her Aevaseed into the coil. The light steadied.
 
 Mira watched her.
 

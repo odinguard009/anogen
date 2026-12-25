@@ -348,7 +348,7 @@ Piers announced, "Science experiment." Mira announced,
 
 "Shut up." Rowan ate three bowls of soup.
 
-Clara made him drink water. Tomas kept checking his own voice by humming. Felix cleaned his spent coil with a cloth.
+Clara made him drink water. Tomas kept his Aevaseed steady and checked his own voice by humming. Felix cleaned his spent coil with a cloth.
 
 Lysette wrote the report in a corner. Eden watched the room. Always the room.
 

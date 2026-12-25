@@ -278,7 +278,7 @@ The chaos had blurred it, and good. Lysette did not press. She looked at Eden fo
 
 "That's the report."
 
-Mira nodded, and eden breathed out slowly. Eden stood when Clara let him. His back screamed.
+Mira nodded, and Eden breathed out slowly, his Aevaseed settling. He stood when Clara let him. His back screamed.
 
 The pain was clean. It meant the room had not fallen. He could carry that price. The price was his.
 

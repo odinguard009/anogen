@@ -118,7 +118,7 @@ Felix watched him.
 
 "You know more than you're saying," Felix said quietly. Mira looked up.
 
-Eden kept his eyes on the list.
+Eden kept his Aevaseed quiet, his eyes on the list.
 
 "Everyone does," he said.
 

@@ -296,7 +296,7 @@ Harrow's inquiry was not just school trouble. It was a boundary. Students were n
 
 The system wanted them inside the lines. The thing in North Lantern did not care about lines. When the report was done, Lysette read it once, then again.
 
-It was thin and safe, but it would survive the office. Eden stood by the window, looking out at the courtyard where younger students crossed in groups.
+It was thin and safe, but it would survive the office. Eden stood by the window, looking out at the courtyard where younger students crossed in groups. He kept his Aevaseed quiet, mana low, aura tucked in. Year 5 habit. Useful when adults were looking for the wrong thing.
 
 "Do you think they believe it?" he asked.
 

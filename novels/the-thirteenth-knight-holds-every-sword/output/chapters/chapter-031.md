@@ -34,7 +34,7 @@ The metal groaned. Eden felt the vibration through the stone. Something below mo
 
 Not water. A shift, a listening.
 
-He touched his mana and held his aura close.
+He touched his mana and held his Aevaseed steady, his aura close.
 
 "Slow," he said. Rowan turned the wheel another inch.
 

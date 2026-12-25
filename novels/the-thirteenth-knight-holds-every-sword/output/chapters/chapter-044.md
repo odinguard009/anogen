@@ -440,7 +440,7 @@ The squad left the dark room one by one. The prints stayed in the file.
 
 The mouth stayed in the dark. But now they had seen it. And it had seen them.
 
-Clara couldn't sleep after that. Every time she closed her eyes she saw the wall. Names. Hundreds.
+Clara couldn't sleep after that. Every time she closed her eyes, Aevaseed tight with strain, she saw the wall. Names. Hundreds.
 
 Her own voice coming out of a wrong mouth. She got up and went to the clinic. Sera was asleep.
 

@@ -118,7 +118,7 @@ They did. That was the problem. Somewhere between the alley and the canteen and 
 
 Work. She took the back stair.
 
-The stairwell was tight and smelled of damp paper and old ink. Light came through slits in the wall, thin bars across the steps. Her boots made no sound. She kept her mana low, aura close to her skin, the way Year 5 field law drilled into them. A loud aura was a warning. A tight one was a tool.
+The stairwell was tight and smelled of damp paper and old ink. Light came through slits in the wall, thin bars across the steps. Her boots made no sound. She kept her Aevaseed steady, her mana low, aura close to her skin, the way Year 5 field law drilled into them. A loud aura was a warning. A tight one was a tool.
 
 She had learned that lesson the hard way in third year, when she burned through half her mana on a simple barrier and spent the rest of the exercise shaking. Not today. She went up.
 

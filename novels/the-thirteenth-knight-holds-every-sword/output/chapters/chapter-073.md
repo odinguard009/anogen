@@ -420,7 +420,7 @@ Piers muttered and followed, and lysette watched them go. Then she looked back a
 
 The words were in the room now. People would carry them out in their pockets like coins. She touched the cut on her arm through the bandage. Public scrutiny had a shape.
 
-It felt like this, then she had bought delay, then only delay. But delay was time. And time, for now, was enough to keep breathing. On the way down the hall, Rowan walked close to Clara without making it obvious. Clara kept her eyes forward.
+It felt like this, then she had bought delay, then only delay. But delay was time. And time, for now, was enough to keep breathing. On the way down the hall, Rowan walked close to Clara without making it obvious. Clara kept her Aevaseed steady, her eyes forward.
 
 "Do you think they believed him?" Rowan asked.
 

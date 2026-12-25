@@ -6,7 +6,7 @@ The chapel yard was empty. The hatch wheel was chained now. Lysette's chain. Goo
 
 He cut the chain, and the sound was soft, too soft. He froze, but no one came, so he opened the hatch one hand-width. Cold air and no voices met him as he slipped in.
 
-The tunnel smelled like ash and wet stone. He carried no lamp and let his mana sit low and his aura tight. Darkness was not new, so he counted his steps, and at the split he went left.
+The tunnel smelled like ash and wet stone. He carried no lamp and let his Aevaseed settle, his mana sit low and his aura tight. Darkness was not new, so he counted his steps, and at the split he went left.
 
 To the side drain where the borrowed face had come from, not the stone door, a narrow crawl. He fit, barely, and the drain opened into a service room.
 

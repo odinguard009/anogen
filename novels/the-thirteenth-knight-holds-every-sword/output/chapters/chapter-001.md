@@ -134,6 +134,8 @@ The smoke thinned when she cried. The nearest column leaned and broke, and the b
 
 Eden opened his eyes. It was dark under the coat and it smelled of wool and grass. He breathed in all the way down. It was the first full breath he had taken in three days, and he noticed that, the way he would notice a change in the weather.
 
+He let the Year 5 habit settle in: Aevaseed quiet, mana low, aura close to the skin. The basics were old, but they still worked.
+
 The crying was real.
 
 * * *

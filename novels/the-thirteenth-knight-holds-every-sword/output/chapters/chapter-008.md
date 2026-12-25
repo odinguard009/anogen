@@ -18,7 +18,7 @@ Rowan had his shield out from his Armor Vault Card, and Clara's med kit from her
 
 The radio crackled and gave back a row of short confirmations.
 
-I touched the wrapped hilt at my side and felt the ache under the bandage on my left forearm. The cut from the depot ambush had closed enough to stop bleeding, but it pulled every time I tightened my grip. I kept my breathing slow and counted the exits the way Lysette had drilled into us: front street, back alley, service stair, roof lip, drain gap.
+I touched the wrapped hilt at my side and felt the ache under the bandage on my left forearm. The cut from the depot ambush had closed enough to stop bleeding, but it pulled every time I tightened my grip. I kept my breathing slow, Aevaseed settled, mana low, aura close to the skin. Then I counted the exits the way Lysette had drilled into us: front street, back alley, service stair, roof lip, drain gap.
 
 "Sound bait ready," Piers whispered.
 

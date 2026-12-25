@@ -138,7 +138,7 @@ Rowan said, jaw tight. Clara's fingers tightened once on his arm.
 
 "Shouting in the hall helps no one."
 
-Rowan breathed out hard through his nose. The anger stayed, but it stopped trying to become motion. He gave one short nod. Clara kept her hand on his arm for one more second, then let go when she felt him choose control. It was a small thing. It kept the morning from cracking.
+Rowan breathed out hard through his nose. The anger stayed, but it stopped trying to become motion. He gave one short nod. Clara kept her Aevaseed steady, her hand on his arm for one more second, then let go when she felt him choose control. It was a small thing. It kept the morning from cracking.
 
 Felix lifted the folder slightly.
 

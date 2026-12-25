@@ -180,7 +180,7 @@ Piers arrived with the chestnuts, looked at the bleeding man, and almost dropped
 
 "No one is allowed to miss with my nose," Felix said.
 
-He lowered [Nera] and breathed. The mana drain was small but real. His shoulder ached from the brace. His nose throbbed. He kept his aura tight around the pain so his hands would not shake.
+He lowered [Nera] and breathed. The mana drain was small but real. His shoulder ached from the brace. His nose throbbed. He kept his Aevaseed steady, his aura tight around the pain so his hands would not shake.
 
 The saboteur spat blood and laughed, a wet, scared sound.
 

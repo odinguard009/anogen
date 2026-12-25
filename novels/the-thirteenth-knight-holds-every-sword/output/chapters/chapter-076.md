@@ -20,7 +20,7 @@ No one answered; good; a window opened above him. Someone hissed.
 
 "Blackout! Get inside!"
 
-Tomas did not answer; inside was slow; inside was doors. Inside was being trapped when the wrong people knew your route. He kept moving. The next corner had a dead mana lamp hanging by one chain. It swung a little in the wind; the sound was tiny; in the dark, tiny sounds felt huge. Tomas went under it and touched the chalk mark on the wall.
+Tomas did not answer; inside was slow; inside was doors. Inside was being trapped when the wrong people knew your route. He kept moving, Aevaseed tight. The next corner had a dead mana lamp hanging by one chain. It swung a little in the wind; the sound was tiny; in the dark, tiny sounds felt huge. Tomas went under it and touched the chalk mark on the wall.
 
 Arrow; he followed the arrow; the route chalk marks were still there. Mira's marks, and small white scratches at knee height. Arrow; cross; circle, and circle meant wait, and cross meant dead. Arrow meant go; he followed the arrow; the lane opened to a service road. Dark, and he slowed at the edge and listened.
 

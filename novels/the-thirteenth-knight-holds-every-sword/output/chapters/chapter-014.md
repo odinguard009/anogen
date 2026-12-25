@@ -160,7 +160,7 @@ She poured a measured sip of mint tonic into a clean cup.
 
 Rhea took the cup with both hands.
 
-Clara kept her own aura settled while she worked. She had learned in Year 3 that healing hands were useless if the rest of you came in loud. Mana was for tools and tonics; aura was for the room. If she let hers fray, patients felt it before they understood it.
+Clara kept her Aevaseed steady and her own aura settled while she worked. She had learned in Year 3 that healing hands were useless if the rest of you came in loud. Mana was for tools and tonics; aura was for the room. If she let hers fray, patients felt it before they understood it.
 
 It took effort today, and her own mana was thin after a morning of burn dressings and nosebleeds.
 

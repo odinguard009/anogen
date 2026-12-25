@@ -110,7 +110,7 @@ Mira went first, and Clara followed.
 
 Rowan shoved Piers, Tomas fell out, and Felix came last.
 
-Lysette counted.
+Lysette looked them over.
 
 "All?" she asked, and Rowan answered,
 
@@ -272,7 +272,7 @@ The enemy knew their hearts. That meant the next trap would be worse, so he turn
 
 Clara walked beside Rowan, Mira argued with Piers, and Tomas carried the broken med kit.
 
-Felix limped while Lysette kept count and Eden watched the edges.
+Felix limped while Lysette kept her Aevaseed steady as she counted and Eden watched the edges.
 
 Still together, still moving. For now that was victory.
 

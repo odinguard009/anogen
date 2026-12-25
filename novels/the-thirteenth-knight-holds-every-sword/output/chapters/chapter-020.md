@@ -16,7 +16,7 @@ The old flood wall rose on one side, black stone slick with moisture. The servic
 
 Eden walked it once like a student cutting home late. Then he walked it again like someone hunting. He checked corners, door seams, drain mouths, loose stone. The places where a person could hide and where a thing that was not a person could hide better.
 
-His shoulder still ached from the last fight. His mana was full enough, but full did not mean careless. He kept aura tight around his ribs and ankles, enough to move quietly, not enough to burn.
+His shoulder still ached from the last fight. His mana was full enough, but full did not mean careless. He kept Aevaseed braced, aura tight around his ribs and ankles, enough to move quietly, not enough to burn.
 
 If Lysette knew he was here, she would drag him back by the collar. The thought almost made him turn around. Almost.
 

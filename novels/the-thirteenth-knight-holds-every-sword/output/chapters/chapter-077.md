@@ -154,7 +154,7 @@ Eden looked at the crying guard on the floor.
 
 "Yes."
 
-The guard's collar was dark with sweat; a small metal tag was pinned under the cloth; eden pulled it free carefully. The tag was warm, and still active. He crushed it between two fingers; the guard's body shuddered once; then softened. The crying stopped, and only breathing. Eden closed his eyes for a second. Lysette set the crest box on the desk and opened the paper packet beside it. Delivery slips; warehouse names; a list of guard rotations.
+The guard's collar was dark with sweat and a small metal tag was pinned under the cloth. Eden pulled it free carefully. The tag was warm and still active. He crushed it between two fingers. The guard's body shuddered once, then softened. The crying stopped, leaving only breathing. Eden closed his eyes for a second, his Aevaseed tight. Lysette set the crest box on the desk and opened the paper packet beside it. Delivery slips, warehouse names, a list of guard rotations.
 
 Someone had planned this like inventory; she read one line; her mouth tightened.
 

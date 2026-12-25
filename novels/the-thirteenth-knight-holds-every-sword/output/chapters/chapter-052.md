@@ -124,7 +124,7 @@ He looked at the yard, at the kids and the squad.
 
 "What?" "Nothing."
 
-She kicked her feet as the wind blew and the medal glinted. Eden touched it, then left it, while Mira watched the yard with its twelve names, a sealed gate, and a wanted man.
+She kicked her feet as the wind blew and the medal glinted. Eden touched it, then left it, while Mira watched the yard with her Aevaseed steady, taking in twelve names, a sealed gate, and a wanted man.
 
 And a roof. She was good, for now. The repairs finished and the yard was new stone, while the chapel stood cracked but standing. Lysette held a small ceremony with no mayor and no captain.
 

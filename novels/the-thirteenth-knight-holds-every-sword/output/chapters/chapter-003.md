@@ -162,7 +162,7 @@ The lane was slick and crowded with crates, puddles, hanging laundry lines, and 
 
 Eden ran too, but Lysette saw the way he held himself back, measuring the lane before each step. He did not sprint blind. He looked at corners, at crate gaps, at the space where a person could step out with a knife.
 
-"Left," Felix called. Corby darted left, toward a side passage between the warehouse and a closed tea shop. Lysette followed, boots slipping on wet stone. Her breath burned in her throat. Rain got into her collar.
+"Left," Felix called. Corby darted left, toward a side passage between the warehouse and a closed tea shop. Lysette followed, boots slipping on wet stone. She kept her Aevaseed steady, pulled mana into her legs, and held her aura tight. Her breath still burned in her throat. Rain got into her collar.
 
 The side passage narrowed. A line of laundry hung above it, dripping water onto the stones. The smell of tea leaves mixed with rust and old oil from a delivery trolley. Lysette saw Corby's shoulder flash past the hanging sheets and then vanish behind another stack.
 

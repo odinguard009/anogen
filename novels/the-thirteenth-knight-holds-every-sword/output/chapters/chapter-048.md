@@ -128,7 +128,7 @@ A chain. Tomorrow they would pull it. The relay chain led to three more boxes.
 
 One was in the weir, one in the laundry, and one in the chapel. Felix cut them all while Mira mapped each while Clara logged and Lysette stamped. Tomas carried. Piers complained.
 
-Rowan kept watch while Eden listened, and after the third cut the pressure changed.
+Rowan kept his Aevaseed braced and kept watch while Eden listened, and after the third cut the pressure changed.
 
 It felt like a breath held, and Mira felt it too.
 

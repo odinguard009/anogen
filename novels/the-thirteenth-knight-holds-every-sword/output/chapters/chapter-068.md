@@ -94,7 +94,7 @@ The tunnel got darker, and eden's skin prickled. Dark was better than fire here.
 
 The hope was thin, but thin was enough to move on. One wrong spark in here would turn fear into fire. That was why the small choices mattered. The loud ones were easier. The small ones kept people alive, and that was the whole job tonight again here.
 
-He kept his breathing shallow and steady. The vent stink clung to the back of his throat and made every swallow rough. Then the tunnel made a sound it should not have made.
+He kept his breathing, Aevaseed steady, shallow and steady. The vent stink clung to the back of his throat and made every swallow rough. Then the tunnel made a sound it should not have made.
 
 "Route first," said Eden's own voice from ahead.
 

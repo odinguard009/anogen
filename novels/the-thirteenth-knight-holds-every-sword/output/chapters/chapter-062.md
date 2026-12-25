@@ -134,7 +134,7 @@ It scared her too, because people who knew too much too early usually paid for i
 
 Eden saw the courier from Corvine's back. He had taken the mounted route the moment he saw the red case change hands near the tram stop. No time to ask. No time to be seen asking.
 
-Corvine moved through the back lane behind the bakery, hooves quiet on wet stone. Eden kept low, coat collar up, eyes on the crowd ahead. The courier was young, fast, and stupid in the way frightened people were stupid. He shoved through a knot of students near the checkpoint line, knocking a satchel loose.
+Corvine moved through the back lane behind the bakery, hooves quiet on wet stone. Eden kept his Aevaseed quiet and stayed low, coat collar up, eyes on the crowd ahead. The courier was young, fast, and stupid in the way frightened people were stupid. He shoved through a knot of students near the checkpoint line, knocking a satchel loose.
 
 "Sorry!" someone yelled.
 

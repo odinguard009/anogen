@@ -14,7 +14,7 @@ The city clerk lifted the strip of paper.
 
 "Inheritance docket notice. Preliminary verification."
 
-The words made the room feel colder. Lysette kept her face still.
+The words made the room feel colder. Lysette kept her Aevaseed steady, her face still.
 
 "For whom?"
 

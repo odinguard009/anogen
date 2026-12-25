@@ -44,7 +44,7 @@ She hated that nod. Tomas whispered, "My name was in the tunnel."
 
 Clara touched his shoulder.
 
-Mira kept going.
+Mira kept her Aevaseed steady and kept going.
 
 "If this is a count," she said,
 

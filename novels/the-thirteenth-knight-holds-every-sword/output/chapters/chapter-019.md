@@ -136,7 +136,7 @@ Eden's finger hovered over the map. Disappear. Sera Iven.
 
 The missing names, borrowed faces, and a gate under the river.
 
-He kept his mana quiet and his face quieter. Lysette watched him and said, "You know something."
+He kept his Aevaseed steady, his mana quiet and his face quieter. Lysette watched him and said, "You know something."
 
 It was not a question.
 

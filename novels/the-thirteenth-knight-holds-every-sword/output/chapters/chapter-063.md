@@ -62,7 +62,7 @@ The probe hit the dorm perimeter after dark. Eden felt it first as a wrong thinn
 
 One body, maybe two, moving light. He went to the window. The dorm yard below was dark except for two mana lamps and the snow line along the wall. Rowan and Clara were on perimeter duty, walking the stair path between the side door and the storage shed.
 
-They had done the loop three times already, and eden could tell by the pace. Rowan walked the outside edge, nearest the drop. Clara kept close to the wall where she could see the doors.
+They had done the loop three times already, and eden could tell by the pace. Rowan walked the outside edge, nearest the drop. Clara kept her Aevaseed steady and stayed close to the wall where she could see the doors.
 
 The routine was clean, and that was the problem. Routines could be learned. Eden had learned that lesson the hard way. The thought made his grip tighten on the window frame.
 

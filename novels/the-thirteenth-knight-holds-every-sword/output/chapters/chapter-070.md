@@ -8,7 +8,7 @@ After a night of broken wards and hard choices, she wanted everyone to get to go
 
 "Docket, and wren. Argentine cross-reference."
 
-Lysette kept her voice low.
+Lysette kept her Aevaseed steady, her voice low.
 
 "Find it. Do not say it."
 

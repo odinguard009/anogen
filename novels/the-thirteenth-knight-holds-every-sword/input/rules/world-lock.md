@@ -86,3 +86,10 @@ Single world-rule source. Conflicts: this file wins for locks.
 - Never write physical storage language that conflicts with vault dimension (no locker/rack/case as storage source). A carried case/bag is only for mundane non-vault items.
 - Exception only when canon states it explicitly (e.g. Felix carries [Nera] on his back on night watch). Do not generalize exceptions.
 
+## Aevum v4 on-page clarity (Arc 0+)
+- Use Aevum v4 terms on page: Aevaseed, mana, aura, Wrought, Convey, Bastion, Unbind (2 words), Overbloom (3 words). Do not use "Tenet" on page.
+- Aevaseed = the inner seed/root in a person. Trait = how that Aevaseed manifests in behavior/use (not a decorative title). Mana = fuel projected outward. Aura = inward pressure/control.
+- Before Arc 3, readers must understand this system from shown scenes (not lore dump): include clear Aevaseed+trait beats in early arcs and repeat naturally in action/training/medical/command scenes.
+- Main-cast Year 5 characters may be skilled with mana/aura and their known trait basics, but Unbind/Overbloom remain rare earned breakthroughs (not default). Do not stage Unbind/Overbloom before canon window.
+- When showing a trait use, make cause/effect visible (what the character does, what changes, what it costs). Name only canon-established trait labels; do not invent new trait names.
+

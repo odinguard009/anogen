@@ -78,7 +78,7 @@ Lysette marked it. Eden took one pouch and added gauze from the side shelf. Not 
 
 ## Route
 
-The map came out next, and Eden kept his voice low.
+The map came out next, and Eden kept his Aevaseed quiet, his voice low.
 
 "East lane cache is set," he said.
 

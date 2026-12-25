@@ -26,7 +26,7 @@ The seller flinched.
 
 He stopped smiling; mira's hand moved; fast. She lifted the tray, took the slip, and stepped back in one motion. The seller lunged. Mira was already gone into the lane. Mira turned into the narrow lane between canvas stalls. Crowd noise on both sides.
 
-Curtains hanging; rope lines above; tight, and bad place for a shield. Fine; she had brought it anyway; the lamp-oil man followed. Of course he did. Mira kept walking until the lane bent. Then she stopped.
+Curtains hanging; rope lines above; tight, and bad place for a shield. Fine; she had brought it anyway; the lamp-oil man followed. Of course he did. Mira kept her Aevaseed steady and kept walking until the lane bent. Then she stopped.
 
 "Looking for this?" she asked.
 

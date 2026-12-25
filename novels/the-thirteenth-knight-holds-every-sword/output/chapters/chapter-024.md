@@ -254,7 +254,7 @@ Lysette heard it and looked up. Her face went white. Eden forced himself to move
 
 "It's bait!" he shouted as the thing jumped, and Eden met it mid-landing.
 
-They hit the wet stone hard. Claws scraped his coat. Eden got his forearm up, aura tight, and took the hit.
+They hit the wet stone hard. Claws scraped his coat. Eden got his forearm up, Aevaseed braced, aura tight, and took the hit.
 
 Pain burned. He punched the thing in the jaw. The jaw moved under the skin.
 

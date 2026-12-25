@@ -322,7 +322,7 @@ No one alone, not anymore. The midnight rescue was harder.
 
 The captain's men were nervous, and they should be, because the hall was worse at night.
 
-The names whispered louder and Eden felt it in his teeth, a pull like hooks. He kept his aura tight, mana low and breath slow.
+The names whispered louder and Eden felt it in his teeth, a pull like hooks. He kept his Aevaseed steady, his aura tight, mana low and breath slow.
 
 Rowan led with his shield up. The captain followed with two men, Lysette behind, Mira marking, Clara ready and Felix on rear.
 

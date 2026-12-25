@@ -264,7 +264,7 @@ Piers looked offended.
 
 They moved. The alley behind the tea house was narrower than the front street, damp and boxed in by brick. A service stair climbed to the second floor. The mana-lamp above it was dead. Felix went first, quiet for a boy with [Nera] held under his coat, summoned from his Weapon Vault Card before they moved. Mira followed, boots light. Eden took the rear.
 
-He kept his mana low and let aura settle under his skin. Not enough to glow. Just enough to sharpen breath and balance. In a tight place, panic wasted more energy than power did. Felix reached the stair and looked up.
+He kept his Aevaseed steady, his mana low and let aura settle under his skin. Not enough to glow. Just enough to sharpen breath and balance. In a tight place, panic wasted more energy than power did. Felix reached the stair and looked up.
 
 The second-floor door was cracked. A shadow moved behind it, and Felix raised two fingers.
 

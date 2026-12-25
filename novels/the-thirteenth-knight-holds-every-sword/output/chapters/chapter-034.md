@@ -322,7 +322,7 @@ He looked embarrassed.
 
 Clara stood behind him and gave Lysette a tiny shake of the head. No memory.
 
-Lysette kept her voice gentle.
+Lysette kept her Aevaseed steady, her voice gentle.
 
 "The forms," she said,
 

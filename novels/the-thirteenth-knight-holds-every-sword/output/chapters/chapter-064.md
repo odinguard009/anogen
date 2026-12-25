@@ -220,7 +220,7 @@ Mira nodded and left, and felix bent over the map again. Eden watched the black 
 
 The echo had called it sense rather than sight. That meant he had to trust pressure and pattern more than pictures. He tried it now, small. Breath in.
 
-Hold. Breath out. He let his mana loosen just enough to feel the yard. Warm bodies. Metal racks. The low hum of a lamp post. The turnstile's folded hinge.
+Hold. Breath out. He let his Aevaseed settle, his mana loosen just enough to feel the yard. Warm bodies. Metal racks. The low hum of a lamp post. The turnstile's folded hinge.
 
 And under it, faint as a wire, pressure at the south road. He stopped before it hurt. The pressure remained in his mind, a quiet warning with no words and no easy answer. Lysette noticed his stillness.
 

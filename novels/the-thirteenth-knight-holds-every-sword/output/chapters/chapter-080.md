@@ -28,7 +28,7 @@ Valerius looked at her, and a small pause.
 
 "Ten minutes at a time," he said. "By request only."
 
-Lysette kept her face still. East side, Eden, one practical truth. She nodded.
+Lysette kept her Aevaseed steady, her face still. East side, Eden, one practical truth. She nodded.
 
 "Good."
 

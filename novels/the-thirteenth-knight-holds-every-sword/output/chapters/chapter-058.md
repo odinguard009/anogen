@@ -20,7 +20,7 @@ Felix set Seraphine's note beside his tea and folded it with care.
 
 "Good," Eden said.
 
-Felix put the note inside his coat like it mattered more than he wanted to show. Farther south and west, Valerius and Ishani were still beyond reach, silent in their own duties. On nights like this, silence from far places was easier to carry than bad news. Eden kept walking.
+Felix put the note inside his coat like it mattered more than he wanted to show. Farther south and west, Valerius and Ishani were still beyond reach, silent in their own duties. On nights like this, silence from far places was easier to carry than bad news. Eden kept his Aevaseed quiet as he kept walking.
 
 He took the long way to the laundry yard because the long way had walls. The yard was empty except for two lines of shirts and a cat sleeping on a crate. Eden sat on the crate beside the cat, untied the string, and opened the paper. Inside was a short note from the Wren household clerk. Polite words. Winter health. A reminder that old records were being "regularized" and that any family member in Norhaven should keep personal papers in order.
 

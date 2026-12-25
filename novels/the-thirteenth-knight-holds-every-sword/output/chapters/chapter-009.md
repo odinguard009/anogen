@@ -16,7 +16,7 @@ Clara did not even look at me.
 
 "You can limp fast. That is different."
 
-She was right. My leg burned every time my boot hit stone. The wrapped cut on my arm had soaked through again. The only reason I was still moving was that stopping felt worse. I kept my aura tight around the bad leg and spent mana I did not have.
+She was right. My leg burned every time my boot hit stone. The wrapped cut on my arm had soaked through again. The only reason I was still moving was that stopping felt worse. I kept my Aevaseed steady, held my aura tight around the bad leg, and spent mana I did not have. The trait was simple: keep moving, understand the damage, do not make it loud.
 
 Piers came up beside us with the ruined map clutched under his coat.
 

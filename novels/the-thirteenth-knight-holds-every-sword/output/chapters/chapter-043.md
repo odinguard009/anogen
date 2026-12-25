@@ -36,7 +36,7 @@ The third grabbed her arm. Eden cut it free. They moved back to the crawl.
 
 "Now," Lysette said. Eden went first this time with Lysette behind him. A hand caught Lysette's boot and she kicked, but the hand held. Eden turned in the tight crawl, grabbed Lysette's wrist, and pulled while the hand below dragged the other way.
 
-He forced mana into his arms and held his aura tight as his shoulder burned.
+He forced mana into his arms and held his Aevaseed steady, his aura tight as his shoulder burned.
 
 "Let go!" he snarled, then kicked down hard. His heel struck bone, the grip broke, and he dragged Lysette forward by the wrist.
 

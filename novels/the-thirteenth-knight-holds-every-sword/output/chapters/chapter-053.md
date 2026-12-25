@@ -128,7 +128,7 @@ He was watching and guarding until Lysette touched his arm and said, "Come."
 
 He came into the room and into the noise, standing awkward as Mira handed him bread. He ate, which was progress. The room was warm.
 
-It was full and alive, twelve plus family plus squad, a crowd. Mira smiled because this was the win, not the seal, this. She took a breath, held it.
+It was full and alive, twelve plus family plus squad, a crowd. Mira smiled because this was the win, not the seal, this. She took a breath, settling her Aevaseed, held it.
 
 Then she let it go, and that was good. Mira visited the chapel alone. The crack was there, repaired but visible. She touched it, and the gate below was sealed, seven seals. She felt nothing, which was good.
 

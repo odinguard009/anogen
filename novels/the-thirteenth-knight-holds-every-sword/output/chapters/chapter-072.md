@@ -48,7 +48,7 @@ The streetlamp at the lane mouth was weak, old, and tired. Enough. Eden touched 
 
 A cut. A dark strip where the alley mouth should have looked open. The boy ran toward it, saw nothing but black and moving cloth, and flinched. That flinch cost him one step.
 
-Eden took it back. Eden kept low over the saddle, one hand on the rein strap, the other near [Exa]'s shaft. No lance point out, and not yet.
+Eden took it back. Eden kept his Aevaseed quiet and stayed low over the saddle, one hand on the rein strap, the other near [Exa]'s shaft. No lance point out, and not yet.
 
 The crowd, the narrow lane, the bad angles all argued against a clean strike. He took the first turn wide and let Corvine's body block the open side so the boy could not double back into the tram road.
 

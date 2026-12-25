@@ -94,3 +94,4 @@ Rule: update after setiap battle/adegan aksi signifikan. Format: before -> sesud
 - CH-076 (Tomas, solo courier under hunt): 2->3 | gain: squad saved | cost: fear, exhaustion
 - CH-077 (Eden, non-lethal control): 14->15 | gain: crest evidence | cost: moral burden
 - CH-078 (Eden, social pressure): 15->16 | gain: family contact, warning | cost: rumor risk
+- CH-079 (Eden, mental readiness): 15->16 | gain: clarity, command ethic | cost: dread, sleep loss

@@ -396,7 +396,7 @@ In her room, Mira unrolled the map one last time. The pins were gone, but she co
 
 At breakfast the next day, the squad pretended to be normal. Piers stole Tomas's bread. Mira stole it back.
 
-Rowan ate three bowls. Clara told him to slow down. Felix read the bulletin board.
+Rowan ate three bowls. Clara told him to slow down. Felix read the bulletin board while [Nera]'s case rested by his boot.
 
 Lysette reviewed a form. Eden drank tea and watched the room. Mira watched him watching.
 

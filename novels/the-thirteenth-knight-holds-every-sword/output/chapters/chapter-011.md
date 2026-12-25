@@ -130,7 +130,7 @@ The thing under the bridge shrieked and ran. It came out fast, low, wearing a do
 
 "Alive if possible," Eden said. The thing did not care what was possible. It lunged for the nearest shadow soldier and raked claws across the mask. The mask held. The soldier's head snapped back.
 
-Eden moved. He hit the bridge stones at speed, mana pushed through his legs, aura tight around his ribs. The lance came to his hand from the dark in one clean motion. No flourish. No name spoken loud.
+Eden moved. He hit the bridge stones at speed, mana pushed through his legs, aura tight around his ribs. [Umra]'s black plate settled over him from shadow, full-body and silent. [Exa] came to his hand from the dark in one clean motion. No flourish. No name spoken loud.
 
 He took the thing's wrist with the shaft and turned the lunge aside. The claws cut sparks from iron. The borrowed face snapped toward him.
 
@@ -138,7 +138,17 @@ It wore Nerrin's face now.
 
 "Watch the apples," it said in Nerrin's market voice. Eden drove his knee into its stomach.
 
-It folded, but it did not breathe like a man. The sound it made was cloth tearing underwater. It slashed back. Eden stepped inside the cut, let aura harden across his forearm guard, and took the blow on black plate. Pain jumped up his arm. He turned the pain into movement and slammed the lance butt into the thing's jaw.
+It folded, but it did not breathe like a man. The sound it made was cloth tearing underwater. It slashed back. Eden stepped inside the cut, let aura harden across his forearm guard, and took the blow on black plate. Pain jumped up his arm. He turned the pain into movement and slammed [Exa]'s butt into the thing's jaw.
+
+The opening was small.
+
+He took it.
+
+A line of gold light formed beside his free hand and became [Inead]. The blade's glow made him visible, which he hated, but the cut mattered more. He crossed lance and sword for one breath, [Exa] holding the line while [Inead] took the thing's reaching wrist.
+
+Black blood hit the stone and hissed.
+
+Not a beast from a storybook. A Hushborn. The kind that wore routes and people.
 
 The jaw broke. The face did not, and it smiled wider.
 

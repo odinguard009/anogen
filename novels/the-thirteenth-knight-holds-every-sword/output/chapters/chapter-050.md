@@ -84,7 +84,7 @@ Eden nodded.
 
 "Yes."
 
-Mira grinned as Tomas looked terrified, but he nodded. Rowan cracked his knuckles, Clara checked her case, and Felix loaded [Nera].
+Mira grinned as Tomas looked terrified, but he nodded. Rowan cracked his knuckles, Clara checked her case and [Mora], and Felix loaded [Nera].
 
 Piers packed sand while Lysette looked at them.
 

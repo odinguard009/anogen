@@ -50,7 +50,7 @@ Mira frowned and asked, "Drain route?"
 
 Felix smiled a little.
 
-He took the compact mana-lock sniper rifle from the case at his back. [Nera] came apart into pieces for carry, but he kept it assembled in the under-tram shadows where no one sensible looked. The metal was dull, built for work, not parade. He checked the coil with a thumb. Full enough.
+He took the compact mana-lock sniper rifle [Nera] from the case at his back. It came apart into pieces for carry, but he kept it assembled in the under-tram shadows where no one sensible looked. The metal was dull mana-steel, built for work, not parade. He checked the coil with a thumb. Full enough.
 
 A folded notice sat in his coat pocket beside a strip of cleaning cloth. Seraphine's name was on the notice, printed under a city bulletin about southern road patrol rotations. She was still out there somewhere doing loud, impossible work and making it look easy. Felix had read the line three times that morning before folding it away.
 

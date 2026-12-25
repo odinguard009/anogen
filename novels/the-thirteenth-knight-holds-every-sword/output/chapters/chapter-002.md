@@ -62,7 +62,13 @@ A student in the front row raised a hand.
 
 "Mana is the fuel," Harrow said.
 
-"Aura is how you force your body to carry it. mix them up and you either burn out or break your own bones. The names are simple. The mistakes are not."
+"Aura is how you force your body to carry it. mix them up and you either burn out or break your own bones. The names are simple. The mistakes are not.
+
+"Mana runs the city too," he added, because one boy in the back looked bored. "Mana lamps, mana batteries, trams on the veinline, radios, lifts, locks. Same fuel, different tools. If you can only think of power as fire in your hands, you will miss the switch under your feet."
+
+He let that sit.
+
+"And because this is the world you live in, remember this. Bullets are real. So are mana wards. A good ward can stop a bullet. That is why knights still carry steel, lances, shields, and blades. Close work still kills Hushborn when guns fail or the lane is too tight."
 
 He tapped the board once.
 
@@ -310,4 +316,4 @@ The words came out before he could smooth them down. Lysette blinked. Then, to E
 
 She stepped past him toward the stairs. Eden stayed by the notice board until the crowd thinned. The missing-person paper fluttered once in the wind from the open gate. The stamp at the bottom had dried badly, the ink slightly blurred.
 
-He looked at it long enough to remember the other paper in his room. Then he turned back toward the dormitories, carrying the wooden practice lance in one hand and his invisibility in pieces behind him.
+He looked at it long enough to remember the other paper in his room. Then he turned back toward the dormitories, carrying the issued gray academy lance in one hand and his invisibility in pieces behind him.

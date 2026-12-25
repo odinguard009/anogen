@@ -78,7 +78,7 @@ She stood. The movement was clean and sudden. No hesitation, no speech.
 
 The man bolted. The woman turned.
 
-Her smile widened in a way no human smile should. Lysette moved first. She let her Aevaseed steady her, mana ready and aura tight around her hands. She crossed the yard in three fast steps, breathed the seal word, and called a small mana pistol from her Weapon Vault Card. She fired a warning shot into the crate beside the woman. The shot cracked wood and sent splinters into the air.
+Her smile widened in a way no human smile should. Lysette moved first. She let her Aevaseed steady her, mana ready and aura tight around her hands. She crossed the yard in three fast steps, breathed the seal word, and called [Rill], her left mana pistol, from her Weapon Vault Card. She fired a warning shot into the crate beside the woman. The shot cracked wood and sent splinters into the air.
 
 "Paper down!"
 
@@ -222,7 +222,7 @@ Piers picked up the dropped crate hook and then thought better of it when Mira l
 
 "Was not planning to," Tomas said quickly.
 
-Lysette lowered her gun slowly. Eden stood with the practice shaft in his hands, winded and sore, heart thudding against bruised ribs.
+Lysette lowered [Rill] slowly. Eden stood with the practice shaft in his hands, winded and sore, heart thudding against bruised ribs.
 
 A dented bucket by the wall caught the drips from a loose pipe.
 
@@ -302,6 +302,6 @@ Lysette watched him do it.
 
 The mana lamp above the gate flickered once more and steadied. For a moment everything looked normal: crates, chain, rainwater, students where students should not be. Then Eden saw the wet tracks leading to the alley and remembered the smile arriving late.
 
-Normal was a thin coat over the wrong thing, and now Eden knew the route under it led to North Lantern where more faces could be borrowed. The next mistake would cost more than a torn sleeve. Eden felt that truth settle in his bruised ribs as he followed Lysette out of the yard.
+Normal was a thin coat over the wrong thing. Eden knew the name for it in private: a Hushborn Veil, a thing that stole a face and wore it badly when you knew where to look. In public that word would only start panic, and panic would do the enemy's work. The route under it led to North Lantern, where more faces could be borrowed. The next mistake would cost more than a torn sleeve. Eden felt that truth settle in his bruised ribs as he followed Lysette out of the yard.
 
 The wrong face was gone. The route was not.

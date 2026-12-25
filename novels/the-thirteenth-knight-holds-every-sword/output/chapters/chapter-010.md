@@ -240,7 +240,7 @@ They got off near the academy gate and walked back through the late-morning crow
 
 The words sounded too neat for what it had cost. A boy with a knife in a canal lane. A market route. A fake stamp. A runner paid by someone he could not remember. It all fit into the report.
 
-The cold card did not. The borrowed voice did not. The face that slipped under mana light did not. Lysette knew it. Eden knew it. The others knew enough to stay quiet. That was the second knot, the one no clerk could stamp.
+The cold card did not. The borrowed voice did not. The face that slipped under mana light did not. Lysette knew it. Eden knew it. In the old rules, a stolen face could copy a lot of things, but not a true middle name. That was a dangerous test, and not for a public room. The others knew enough to stay quiet. That was the second knot, the one no clerk could stamp.
 
 On the way out, a junior runner bumped into Lysette in the hall and dropped a stack of copied notices.
 

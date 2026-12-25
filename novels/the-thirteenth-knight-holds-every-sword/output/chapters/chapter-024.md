@@ -14,7 +14,7 @@ Mira muttered, "Everyone says that before going inside."
 
 The stamp fragment from the night watch burned in his pocket. *Night watch confirmed.* This was the place.
 
-Rowan rolled his shoulders and tapped his Armor Vault Card. His shield came out in a clean snap. Clara checked her med kit. Felix held [Nera] low under his coat. Mira had chalk markers and a rope. Piers held a signal whistle like it was a sacred weapon.
+Rowan rolled his shoulders and tapped his Armor Vault Card. [Sunward] came out in a clean snap, broad and solid. Clara checked her med kit and touched the Item Vault Card that held [Mora]. Felix held [Nera] low under his coat. Mira had chalk markers and a rope. Piers held a signal whistle like it was a sacred weapon.
 
 Tomas clutched the lantern.
 
@@ -36,7 +36,7 @@ And he would have to lie. He pushed the thought down.
 
 They checked gear one last time.
 
-Rowan lifted his shield and settled his stance. Clara tapped her Item Vault Card and made sure the med kit would answer fast. Felix checked [Nera]'s coil and counted rounds by touch. Mira tied chalk markers to her belt where she could reach them without looking. Piers tested the whistle, winced at the sound, and got glared at by everyone.
+Rowan lifted [Sunward] and settled his stance. Clara tapped her Item Vault Card and made sure the med kit and [Mora] would answer fast. Felix checked [Nera]'s coil and counted rounds by touch. Mira tied chalk markers to her belt where she could reach them without looking. Piers tested the whistle, winced at the sound, and got glared at by everyone.
 
 "Sorry," he whispered. Tomas held the lantern with both hands.
 

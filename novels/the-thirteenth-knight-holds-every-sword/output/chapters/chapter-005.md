@@ -280,6 +280,14 @@ Eden's mouth moved.
 
 She slid one copied sheet into her notebook and the other into the evidence envelope. Two places. Two chances. Then she checked the isolation sleeve one last time. The frost was gone. The card looked ordinary again.
 
+"One more thing," she said. "If this ever points to a borrowed face, we do not shout names in a hall. We check what can be checked. Shadow wrong. Face wrong in clean light. No true middle name. Then a sealed report."
+
+Eden looked at her.
+
+"That is a hard thing to test."
+
+"That is why we test it carefully," Lysette said.
+
 That was the worst part. A monster in a story stayed a monster. This thing kept putting its ordinary face back on. They left the evidence room together. Lysette locked the door and pulled the key free.
 
 The hallway outside was warm and loud with normal school life. Someone ran past with a stack of papers. Someone else laughed too hard at a bad joke. Lysette held the key in her gloved hand.

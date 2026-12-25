@@ -276,7 +276,7 @@ Sera laughed and said, "You smell worse." Piers said,
 
 Tomas nodded, crying, while Rowan sat on the floor and just sat.
 
-Felix came in soaked, put [Nera] down, and leaned on the wall while Lysette stood at the door.
+Felix came in soaked, put [Nera] down, and leaned on the wall while Lysette stood at the door, [Rill] and [Tollis] still in their Vault Cards.
 
 Watching the hall, counting, always counting.
 

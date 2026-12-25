@@ -1,6 +1,6 @@
 # Chapter 18: Backstairs
 
-The lead came from a laundry receipt. Lysette Hollen stared at it in the discipline committee office and wondered when her life had become a fight against paper. After the lantern shop there had been no mask room, only something worse, and the rumor of worse would not leave her. The receipt was from a service shop two streets behind Hallowcrest. One dark coat, one hood, rush cleaning, paid in cash. Dropped off after curfew and picked up before dawn.
+The lead came from a laundry receipt. Lysette Hollen stared at it in the discipline committee office and wondered when her life had become a fight against paper. After the lantern shop there had been no mask room, only something worse, and the rumor of worse would not leave her. The receipt was from a service shop two streets behind Hallowcrest. One dark coat, one hood, rush cleaning, paid in cash. Dropped off after curfew and picked up before dawn. The kind of thing a person left behind. Or a Hushborn borrowing a person.
 
 The clerk remembered the coat. He did not remember the face.
 

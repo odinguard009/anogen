@@ -64,7 +64,7 @@ She hated it. But she would not promise what she couldn't carry.
 
 Not anymore. They prepared all afternoon. Clara packed bandages, tonic, splints, antidotes.
 
-Tomas coiled rope. Rowan checked his shield. Felix cleaned [Nera] and packed two coils.
+Tomas coiled rope. Rowan checked [Sunward]. Felix cleaned [Nera] and packed two coils.
 
 Mira drew the breach map three times. Piers filled buckets with sand. No one stopped him.
 
@@ -172,7 +172,7 @@ They pulled, and the stone gave. Sera came through, small, dirty, bleeding, but 
 
 Behind her, in the dark gap, something moved. Many somethings. Borrowed faces.
 
-Pale hands and a voice like a crowd, calling names.
+Pale hands and a voice like a crowd, calling names. Hushborn. Not one body, not one voice.
 
 Lysette fired into the gap.
 
@@ -454,7 +454,7 @@ The voices in the dark got louder, calling names: Sera, Mira, Lysette, Eden. His
 
 The real Sera was in his hands. He pulled and stone broke. Sera came free, Rowan caught her, and the crawl behind the wall exploded with movement.
 
-Pale hands, too many. Lysette fired.
+Pale hands, too many. Lysette fired [Rill], then [Tollis], one shot at a time.
 
 The muzzle flash lit the room, and Eden saw the door at the back of the side room, the stone door, the one with the circle mark. It was opening, slow.
 

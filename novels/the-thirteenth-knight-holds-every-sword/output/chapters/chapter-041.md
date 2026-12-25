@@ -58,7 +58,7 @@ He didn't mention the circle mark again because they all knew.
 
 "We don't breach the gate. We confirm, we look for survivors, and we come back."
 
-Rowan tapped his shield, Clara checked the med case, and Felix loaded [Nera].
+Rowan tapped [Sunward], Clara checked the med case and [Mora]'s Item Vault Card, and Felix loaded [Nera].
 
 Mira chalked the wall. Piers whispered, "I hate this."
 "Noted," Tomas said.

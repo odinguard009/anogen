@@ -316,7 +316,7 @@ She took a black notebook from her coat and opened it on her knee. The first thi
 
 "A report without a date is only a story."
 
-That was how they counted years in the Pale Reckoning, one hundred and twelve years since the count began.
+That was how they counted years in the Pale Reckoning, one hundred and twelve years since the count began after the Hushborn came and the Pale began eating the world's edges. People still said the year out loud when they wanted a fact to stay a fact.
 
 "Were you asleep?" she asked, without looking up.
 

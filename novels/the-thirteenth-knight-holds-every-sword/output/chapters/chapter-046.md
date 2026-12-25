@@ -162,7 +162,7 @@ Rowan turned, but he was too slow and the thing leaped. Clara threw the med case
 
 Vials flew and one broke as Clara swore. The thing landed, then Rowan tackled it and they rolled.
 
-Clara grabbed a broken vial, glass sharp in her hand. The thing pinned Rowan as he held its wrists.
+Clara grabbed a broken vial, glass sharp in her hand. The Hushborn thing pinned Rowan as he held its wrists with [Sunward] braced between them.
 
 "Clara!"
 

@@ -35,7 +35,7 @@ Ch 67 | Thu 7 Jan PR 113 | Eden | Argentine Steel | battle: yes | comedy: Old Ha
 Ch 68 | Fri 8 Jan PR 113 | Eden | Lesson Below | battle: yes | comedy: Vesk complains about sewer smell with poetic bitterness | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 69 | Sat 9 Jan PR 113 | Eden | Calm Price | battle: yes | comedy: Mira whispers 'do not explode' like a prayer and a threat | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 70 | Sun 10 Jan PR 113 | Lysette | Name Line | battle: yes | comedy: Tomas labels thieves by height category mid-fight | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
-Ch 71 | Mon 11 Jan PR 113 | Mira | Three Ledgers | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 71 | Mon 11 Jan PR 113 | Mira | Three Ledgers | battle: none | comedy: Piers uses two rulers and still draws a crooked line | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 72 | Tue 12 Jan PR 113 | Eden | The Courier's Tooth | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 73 | Wed 13 Jan PR 113 | Lysette | Bloodline Question | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 74 | Thu 14 Jan PR 113 | Piers | Piers Breaks the Line | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine

@@ -85,3 +85,4 @@ Rule: update after setiap battle/adegan aksi signifikan. Format: before -> sesud
 - CH-070 (Lysette, protective counter-politics): 6->7 | gain: dossier saved, name shielded | cost: suspicion, cut arm
 - CH-070 (Mira, evidence grab under fire): 4->5 | gain: file secured | cost: smoke cough, cut arm
 - CH-070 (Tomas, aisle block): 3->4 | gain: fire can delayed | cost: sprained wrist
+- CH-071 (Mira, pattern confidence): 3->4 | gain: mismatch map, dead-hand proof | cost: mental fatigue, obsession risk

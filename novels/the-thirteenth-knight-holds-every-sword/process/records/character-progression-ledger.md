@@ -82,3 +82,6 @@ Rule: update after setiap battle/adegan aksi signifikan. Format: before -> sesud
 - CH-067 (Eden, restraint under provocation): 10->11 | gain: boundary set, household respect | cost: bruised knuckles, cut mouth, sharper political pressure
 - CH-068 (Eden, command restraint): 11->12 | gain: sewer route map, voice-mimic counter-signal | cost: gas cough, minor burns, raw throat
 - CH-069 (Eden, calm under ward stress): 12->13 | gain: captive saved, controlled ward redirect | cost: backlash pain, mana burn, wing strain
+- CH-070 (Lysette, protective counter-politics): 6->7 | gain: dossier saved, name shielded | cost: suspicion, cut arm
+- CH-070 (Mira, evidence grab under fire): 4->5 | gain: file secured | cost: smoke cough, cut arm
+- CH-070 (Tomas, aisle block): 3->4 | gain: fire can delayed | cost: sprained wrist

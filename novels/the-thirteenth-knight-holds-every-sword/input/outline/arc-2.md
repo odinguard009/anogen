@@ -28,7 +28,7 @@ Ch 60 | Thu 31 Dec PR 112 | Lysette | Household Ink | battle: none | comedy: Pie
 Ch 61 | Fri 1 Jan PR 113 | Eden | Duke's Shadow | battle: none | comedy: Duke Aldous offers heroic advice and trips over his own cloak | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 62 | Sat 2 Jan PR 113 | Lysette | Second Stamp | battle: yes | comedy: Piers gets stuck in a checkpoint turnstile during drill | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 63 | Sun 3 Jan PR 113 | Eden | Greta's Bread | battle: yes | comedy: Piers declares Greta's bread a national treasure and salutes it | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
-Ch 64 | Mon 4 Jan PR 113 | Eden | The Gate in the Chest | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 64 | Mon 4 Jan PR 113 | Eden | City Jaw | battle: none | comedy: the gate echo calls Eden 'small noisy heir' and he nearly laughs | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 65 | Tue 5 Jan PR 113, night | Eden | Old Voice, Young Face | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 66 | Wed 6 Jan PR 113 | Eden | The Quiet Ride | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 67 | Thu 7 Jan PR 113 | Eden | Argentine Steel | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine

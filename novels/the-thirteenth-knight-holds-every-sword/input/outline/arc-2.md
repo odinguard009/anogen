@@ -31,7 +31,7 @@ Ch 63 | Sun 3 Jan PR 113 | Eden | Greta's Bread | battle: yes | comedy: Piers de
 Ch 64 | Mon 4 Jan PR 113 | Eden | City Jaw | battle: none | comedy: the gate echo calls Eden 'small noisy heir' and he nearly laughs | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 65 | Tue 5 Jan PR 113, night | Eden | Borrowed Voice | battle: yes | comedy: Piers apologizes to a dummy he punched too hard | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 66 | Wed 6 Jan PR 113 | Eden | Quiet Ride | battle: yes | comedy: Corvine hates rain and expresses it by stepping in every puddle | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
-Ch 67 | Thu 7 Jan PR 113 | Eden | Argentine Steel | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 67 | Thu 7 Jan PR 113 | Eden | Argentine Steel | battle: yes | comedy: Old Hammond fails to hear the aide's rude instruction three times | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 68 | Fri 8 Jan PR 113 | Eden | The Lesson Below | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 69 | Sat 9 Jan PR 113 | Eden | vault echo's Price of Calm | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 70 | Sun 10 Jan PR 113 | Lysette | The Line of Names | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine

@@ -79,3 +79,4 @@ Rule: update after setiap battle/adegan aksi signifikan. Format: before -> sesud
 - CH-064 (Eden, sensing discipline): 7->8 | gain: lockdown omen/city-jaw route shape | cost: headache, mental fatigue
 - CH-065 (Eden, restraint/read): 8->9 | gain: safer control, intent reading in crisis | cost: bruised ribs, shoulder cut
 - CH-066 (Eden, mode switching): 9->10 | gain: watch line map/timing piece | cost: cold, mana drain, ankle twist, hand cut
+- CH-067 (Eden, restraint under provocation): 10->11 | gain: boundary set, household respect | cost: bruised knuckles, cut mouth, sharper political pressure

@@ -45,3 +45,4 @@ Rule: 1 World Slice per chapter. Catat only fakta dunia that already *ditunjukka
 | 080 | City lockdown command | full lockdown changes movement law and opens war window | sirens, pass lists, kit labels | Known: drills. New: full lockdown changes movement law. | shown CH-080 |
 | 081 | Armory logistics | emergency ledger line erased and rewritten before lockdown | sandbag labels, kit count, erased ledger line | Known: armory stock. New: someone altered emergency ledger before lockdown. | shown CH-081 |
 | 082 | Lockdown barricades | signal-runner cell uses dead-man rhythm device at tram barricade | tram-line crossing, barricade hooks, signal clicks | Known: barricades. New: remnant signals mimic human rhythms. | shown CH-082 |
+| 083 | Stamp-house routines | forged inheritance stamp uses old Argentine-adjacent tooling and chapel-ash ink | stamp room, ash smell, annex stairs | Known: stamps. New: old Argentine-adjacent tooling used for forged stamp. | shown CH-083 |

@@ -47,7 +47,7 @@ Ch 79 | Tue 19 Jan PR 113, night | Eden | Ash Lesson | battle: none | comedy: Ed
 Ch 80 | Wed 20 Jan PR 113 | Lysette | Lockdown Breath | battle: yes (small skirmishes/setup) | comedy: Piers labels emergency kits with dramatic names | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 81 | Thu 21 Jan PR 113 | Eden | Quiet Armory | battle: none | comedy: Piers names emergency sandbags like pets | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 82 | Fri 22 Jan PR 113 | Lysette | Listening Streets | battle: yes | comedy: Corvine refuses to cross a painted line like it is a holy boundary | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
-Ch 83 | Sat 23 Jan PR 113 | Mira | The Name Stamp | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 83 | Sat 23 Jan PR 113 | Mira | Ink and Ash | battle: yes | comedy: Piers tries to help with stamps and inks his own face | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 84 | Sun 24 Jan PR 113 | Eden | Duke's Door | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 85 | Mon 25 Jan PR 113 | Eden | The Second Lesson in Pain | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 86 | Tue 26 Jan PR 113 | Lysette | War-Sign | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine

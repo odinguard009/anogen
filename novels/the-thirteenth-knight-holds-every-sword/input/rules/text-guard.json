@@ -108,7 +108,8 @@
     "Weapon",
     "Item",
     "Spirit",
-    "Card"
+    "Card",
+    "The"
   ],
   "forbidden": [
     {

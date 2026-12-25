@@ -100,3 +100,6 @@ Rule: update after setiap battle/adegan aksi signifikan. Format: before -> sesud
 - CH-081 (Eden, route prep): 16->16 | gain: route plan, hidden mark | cost: exhaustion, sleep loss
 - CH-082 (Lysette, field command): 8->9 | gain: device recovered | cost: rising scrutiny, minor wound
 - CH-082 (Felix, street intercept lead): 4->5 | gain: signal-device recovery | cost: bruised shoulder
+- CH-083 (Mira, proof work): 4->5 | gain: stamp-channel proof | cost: family-link risk exposure
+- CH-083 (Felix, annex chase): 5->6 | gain: recovered forged-stamp fragments | cost: bruised ribs
+- CH-083 (Eden, pressure control): 16->16 | gain: trusted Lysette with pressure | cost: Argentine family-link risk

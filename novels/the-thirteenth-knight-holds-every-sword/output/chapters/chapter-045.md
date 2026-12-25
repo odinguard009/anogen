@@ -54,7 +54,7 @@ Bells, drains, gate, calling, carrying, keeping.
 
 "It's a system," she said.
 
-"The bells call; the borrowed faces take; the drain carries. The gate keeps."
+"The bells call; the borrowed faces take; the drain carries. The gate keeps. Borrowed faces meant Hushborn Veils, and Veils meant sealed reports, not panic."
 
 Lysette nodded.
 
@@ -537,7 +537,7 @@ A boy saying his sister's name in the dark. She touched the map and said, "We're
 
 They moved; mira packed chalk; rope.
 
-A lamp, the blue thread, and the book. She put the book in her bag.
+A mana lamp, the blue thread, and the book. She put the book in her bag.
 
 For luck. Sera saw and smiled, but Mira looked away.
 

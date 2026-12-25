@@ -78,11 +78,11 @@ The bell wire above them trembled as Mira stepped back.
 
 Too late.
 
-Something moved in the smoke. A borrowed face came out of it. Then another.
+Something moved in the smoke. A Hushborn wearing a borrowed face came out of it. Then another.
 
 No, three of them. Lysette shouted, "Back to hatch!"
 
-The first thing lunged. Rowan slammed his shield into it. The impact echoed.
+The first thing lunged and Rowan slammed [Sunward] into it, the impact echoing through the tunnel.
 
 Smoke shook as Felix fired once, and the shot hit stone.
 
@@ -110,11 +110,11 @@ He missed and soaked Felix. Felix wiped his face.
 
 "I will remember this," he said.
 
-Lysette fired at the tunnel floor. The mana shot cracked stone and forced one shape back.
+Lysette fired [Rill] at the tunnel floor. The mana shot cracked stone and forced one shape back.
 
 "Move!"
 
-Clara dragged Piers by the collar. Rowan backed up, shield up. A borrowed face climbed over his shield.
+Clara dragged Piers by the collar. Rowan backed up, [Sunward] up. A Hushborn climbed over the shield.
 
 Eden surged forward. He hit it with both hands. Mana into arms.
 

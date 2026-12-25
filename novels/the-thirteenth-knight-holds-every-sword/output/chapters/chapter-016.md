@@ -178,7 +178,7 @@ The line clicked off as Lysette set the receiver down.
 
 "After class means after class," Lysette said.
 
-They lasted until the bell. North Lantern patrol desk sat inside a brick box of a building beside the tram office. The front counter was scarred by keys, wet stamps, and years of elbows. A radio behind it hissed under a constable's hand. A board on the wall listed open calls in chalk. Bram was younger than his voice sounded, with dark circles and a uniform collar that had given up. He read the copied log once. His face hardened.
+They lasted until the bell. North Lantern patrol desk sat inside a brick box of a building beside the tram office. The front counter was scarred by keys, wet stamps, and years of elbows. A mana radio behind it hissed under a constable's hand. A board on the wall listed open calls in chalk under a mana lamp. Bram was younger than his voice sounded, with dark circles and a uniform collar that had given up. He read the copied log once. His face hardened.
 
 "That's not mine," he said. Lysette placed the staff index signature sample beside it.
 

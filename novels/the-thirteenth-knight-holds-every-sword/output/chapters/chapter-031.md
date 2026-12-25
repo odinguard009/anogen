@@ -28,7 +28,7 @@ She made the call.
 
 Rowan stepped forward and said, "I turn it."
 
-"Slow," Clara said. Rowan nodded. He tapped his Armor Vault Card and brought out his gloves, then gripped the wheel.
+"Slow," Clara said. Rowan nodded. He tapped his Armor Vault Card and brought out his gloves in a typed summon, then gripped the wheel.
 
 The metal groaned. Eden felt the vibration through the stone. Something below moved.
 
@@ -72,13 +72,13 @@ Lysette lifted a hand for silence.
 
 The echo came again, one step and then a pause.
 
-Then a step that matched no one. Clara's fingers tightened around the med kit. Rowan shifted his shield.
+Then a step that matched no one. Clara's fingers tightened around the med kit. Rowan shifted [Sunward], his broad ward-glass shield.
 
 Eden looked down into the dark. The lamp light reached only so far. Beyond it, something moved.
 
 A shape climbed the steps, human-sized but moving at the wrong pace.
 
-Lysette raised her pistol and called, "Stop." The thing stopped. Then it spoke in Tomas's voice.
+Lysette raised [Rill] and called, "Stop." The thing stopped. Then it spoke in Tomas's voice.
 
 "Help me."
 
@@ -88,7 +88,7 @@ Tomas made a strangled sound behind them.
 
 "Obviously," Mira hissed.
 
-The thing climbed one more step. The light caught it. A borrowed face.
+The thing climbed one more step. The light caught it. A Hushborn wearing a borrowed face.
 
 It was a boy's face, Tomas's face, and Tomas went pale.
 
@@ -104,15 +104,15 @@ Eden kicked its knee and it hissed as another shape moved below.
 
 Then another came as Mira shouted, "More!"
 
-Felix fired from above.
+Felix fired [Nera] from above.
 
 The mana shot cracked in the tunnel. The sound was brutal. The first thing fell back.
 
-The second came up fast. Rowan shoved past Piers and planted his shield on the narrow stair.
+The second came up fast. Rowan shoved past Piers and planted [Sunward] on the narrow stair.
 
 "Get behind!" he roared.
 
-The second thing hit the shield and Rowan slid down one step.
+The second thing hit [Sunward] and Rowan slid down one step.
 
 "Rowan!"
 
@@ -120,15 +120,15 @@ Clara cried.
 
 "I'm good!"
 
-He wasn't. Eden grabbed the shield rim and braced.
+He wasn't. Eden grabbed the rim of [Sunward] and braced.
 
-Lysette fired past them. The shot hit the tunnel wall and threw sparks. Too tight.
+Lysette fired [Rill] past them. The shot hit the tunnel wall and threw sparks. Too tight.
 
 "Can't shoot clean!" Felix called.
 
 "Then we climb!"
 
-Lysette said. The borrowed Tomas-face thing grabbed Eden's ankle.
+Lysette said. The Hushborn wearing Tomas's face grabbed Eden's ankle.
 
 Eden stabbed down with the heel of his boot. Bone cracked. The thing laughed in Tomas's voice.
 

@@ -156,7 +156,7 @@ Mira smiled at the small, new thing and kept going. The sun went down and they s
 
 They walked back. It was a small moment, a good one. Mira wrote it down: *learned basics. Eden taught.* She smiled because arc 1 gave her that and arc 2 would need it. She was ready, almost. Mira stayed up late, writing.
 
-They worked on the arc report with Lysette helping, two pens at one table under the lamp.
+They worked on the arc report with Lysette helping, two pens at one table under the mana lamp.
 
 "Twelve names," Mira said.
 

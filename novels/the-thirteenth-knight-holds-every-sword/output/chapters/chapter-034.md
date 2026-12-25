@@ -164,7 +164,7 @@ It was also not enough. She looked at Eden. He was staring at the name Nera Vale
 
 "My rifle," Felix said.
 
-"It's named Nera."
+"It's [Nera]."
 
 The room went colder. The thing below was listening.
 
@@ -298,7 +298,7 @@ Lysette met his eyes.
 
 "Then we remind him gently."
 
-It was the only kindness she had left for the night. She turned off the lamp.
+It was the only kindness she had left for the night. She turned off the mana lamp.
 
 The red CONTAMINATED stamp glowed faint in the dark. A warning. A promise.
 

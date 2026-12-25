@@ -184,11 +184,11 @@ The whispers were far. For now. The way out was not clear.
 
 A sound came from the side of the hall. A scrape. Clara turned.
 
-A borrowed face pulled itself from behind a pillar, then another. Three. No.
+A Hushborn wearing a borrowed face pulled itself from behind a pillar, then another. Three. No. Veil work, Eden thought, the kind that stole a shadow and wore it. Not a name to say aloud.
 
 Four. Lysette swore and shouted, "Back to the crawl!"
 
-Rowan planted his shield.
+Rowan planted [Sunward].
 
 "Go first!"
 
@@ -196,7 +196,7 @@ Clara grabbed Tomas's camera line and yanked.
 
 "Pull it!"
 
-The box scraped stone. The first borrowed face lunged. Rowan hit it with the shield.
+The box scraped stone as the first Hushborn lunged. Rowan hit it with [Sunward] and drove it back.
 
 The impact rang through the hall. Names whispered louder. Clara stumbled.
 
@@ -206,7 +206,7 @@ Eden grabbed her arm.
 
 "Move!" as a second face came low.
 
-It went for Clara's legs, and when Clara saw it she dropped the lamp, letting it roll.
+It went for Clara's legs, and when Clara saw it she dropped the mana lamp, letting it roll.
 
 Light swung wild and the face flinched as Clara kicked it, hard.
 
@@ -232,11 +232,11 @@ Eden drove his knee into it. It went still. Not dead.
 
 Nothing down here seemed dead. Clara grabbed the vials: one, two, three, all there.
 
-She shoved them into her coat while Rowan backed up with two faces on his shield and he slid.
+She shoved them into her coat while Rowan backed up with two Hushborn on [Sunward] and he slid.
 
 "Rowan!"
 
-Clara yelled as Lysette fired again and one face fell.
+Clara yelled as Lysette fired [Rill] again and one face fell.
 
 The other climbed the shield and its mouth opened as Clara's voice came out.
 

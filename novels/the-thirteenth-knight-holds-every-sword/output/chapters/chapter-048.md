@@ -152,7 +152,7 @@ Felix knelt and opened it, and the coil inside was bigger. It was hot, and Mira 
 
 Felix cut. The coil sparked. A wave went through the stone.
 
-Mira fell, but Eden caught her as Felix swore. The box went dead and the street went silent, then Lysette's radio crackled, and then it died, which was good, and Felix breathed.
+Mira fell, but Eden caught her as Felix swore. The box went dead and the street went silent, then Lysette's mana radio crackled, and then it died, which was good, and Felix breathed.
 
 "Done."
 
@@ -628,7 +628,7 @@ She smiled because it was a good squad. That night Mira couldn't sleep.
 
 She went to the yard, where the new stone was pale and the old crater still showed. Eden was there, of course. He was doing slow forms.
 
-No blade, just hands, mana, aura, control. Mira watched.
+No blade, just hands, mana as fuel and aura held close for control. Mira watched.
 
 "You should rest."
 

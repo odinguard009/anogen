@@ -314,7 +314,7 @@ Felix took one, Tomas held his, and Piers drank from the pot. Lysette stared, Pi
 
 The room was quiet with rain, tea and warmth. Mira looked at the board and saw twelve.
 
-She whispered, "Good night." No one heard, and everyone did. Lysette turned the lamp low.
+She whispered, "Good night." No one heard, and everyone did. Lysette turned the mana lamp low.
 
 "Sleep."
 
@@ -488,7 +488,7 @@ Arc 1 ended, soft and real. Mira walked forward, together, always.
 
 The end of the beginning. The plan was set.
 
-Mira checked the rope, Tomas checked knots, and Clara checked vials. Felix checked coil, Rowan checked shield, and Piers checked sand.
+Mira checked the rope, Tomas checked knots, and Clara checked vials. Felix checked [Nera]'s coil, Rowan checked [Sunward], and Piers checked sand.
 
 Lysette checked exits, Eden checked the dark, and Sera checked her cane. Bran held Lila's hand while the room was full and the board was full.
 
@@ -508,7 +508,7 @@ Lysette nodded.
 
 The squad moved, one by one, into the dark, into the hall, into the work. Arc 1 was still going.
 
-Mira held the line and did not let go. The hall smelled like stone and old water, and Mira's lamp shook until she steadied it.
+Mira held the line and did not let go. The hall smelled like stone and old water, and Mira's mana lamp shook until she steadied it.
 
 Breathe, count, mark, arrow, step.
 

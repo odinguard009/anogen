@@ -4,7 +4,7 @@ The second descent was worse because they knew what was down there. Eden stood a
 
 Piers tried once. Mira told him to save it for after survival. He agreed.
 
-Lysette checked the line: rope, chalk, lamp, radio off, signal clicks only.
+Lysette checked the line: rope, chalk, mana lamp, mana radio off, signal clicks only. Each thing had a place.
 
 "Two teams inside," she said.
 
@@ -52,9 +52,9 @@ The bell wire ran overhead. Water dripped as Eden touched the wall.
 
 Scratch marks and faces, not carved well.
 
-Like someone had tried to remember a face with a knife. Clara's breath shook. Rowan kept his Aevaseed braced, his shield up.
+Like someone had tried to remember a face with a knife. Clara's breath shook. Rowan kept his Aevaseed braced, [Sunward] up.
 
-Lysette's lamp shook once.
+Lysette's mana lamp shook once.
 
 "Steady," she said to herself.
 
@@ -82,15 +82,15 @@ The sound of breath stopped into silence. Then scratching inside the door, slow.
 
 The scratching got faster as something hit the door, and Lysette stumbled.
 
-The lamp swung. Shadows jumped. A borrowed face crawled from a side drain.
+The lamp swung. Shadows jumped. A Hushborn wearing a borrowed face crawled from a side drain.
 
 Small and fast, it went for Clara.
 
 Eden moved. He caught it mid-leap and they hit the wall.
 
-Claws scraped his arm as Rowan slammed the shield down. The thing shrieked.
+Claws scraped his arm as Rowan slammed [Sunward] down. The thing shrieked.
 
-Another came from the drain. Lysette fired. The shot lit the tunnel white.
+Another came from the drain. Lysette fired [Rill]. The shot lit the tunnel white.
 
 The second thing fell as the first twisted under Eden. It bit his sleeve.
 

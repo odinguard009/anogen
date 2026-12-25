@@ -46,7 +46,7 @@ Eden said nothing. Lysette looked at him.
 
 "Stay in contact," he said. His voice was calm, too calm.
 
-Lysette gave him the spare radio.
+Lysette gave him the spare mana radio, its battery warm from her coat.
 
 "Use it."
 
@@ -54,11 +54,11 @@ Lysette gave him the spare radio.
 
 She didn't trust that, but she trusted the squad. That had to be enough.
 
-They moved before noon. team A took the tram to South Weir. The district was busy, too busy, with workers, trolleys, kids, and market noise.
+They moved before noon. team A took the veinline tram to South Weir. The district was busy, too busy, with workers, trolleys, kids, and market noise.
 
 Rowan walked ahead, big and visible. Good. People moved around him.
 
-Clara carried the med case. Tomas carried the list. Lysette kept her Aevaseed steady, her eyes on corners, watching for borrowed faces.
+Clara carried the med case. Tomas carried the list. Lysette kept her Aevaseed steady, her eyes on corners, watching for Hushborn wearing borrowed faces.
 
 No sudden voices, just normal city, and it felt wrong.
 
@@ -66,7 +66,7 @@ At the weir, Rowan spoke to a dock worker. Clara checked the clinic board. Tomas
 
 Lysette walked the upper rail. The water moved below, dark and fast.
 
-Her radio crackled with Felix's voice.
+Her mana radio crackled with Felix's voice.
 
 "team B; chapel line quiet; laundry line has fresh scratches."
 

@@ -8,7 +8,7 @@ He cut the chain, and the sound was soft, too soft. He froze, but no one came, s
 
 The tunnel smelled like ash and wet stone. He carried no lamp and let his Aevaseed settle, his mana sit low and his aura tight. Darkness was not new, so he counted his steps, and at the split he went left.
 
-To the side drain where the borrowed face had come from, not the stone door, a narrow crawl. He fit, barely, and the drain opened into a service room.
+To the side drain where the borrowed Hushborn face had come from, not the stone door, a narrow crawl. He fit, barely, and the drain opened into a service room.
 
 Old tools, rusted chains, and a wall map half eaten by damp filled it. Eden lit a small mana spark in his palm, keeping it low.
 
@@ -303,7 +303,7 @@ He didn't mind. That afternoon, Lysette called them to the yard.
 
 No tunnels and no hatches, just rope, signals and movement.
 
-Rowan practiced shield turns. Clara practiced drag carries. Felix practiced low-light aim with spent coils.
+Rowan practiced [Sunward] turns. Clara practiced drag carries. Felix practiced low-light aim with [Nera] and spent coils.
 
 Mira practiced chalk marks at speed. Piers and Tomas practiced hauling. Eden practiced listening.
 

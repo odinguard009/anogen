@@ -8,13 +8,13 @@ I kept my back to a brick wall and watched the mouth of the alley.
 
 Piers' route sketch had led us here: a line from the depot yard, through a service lane behind the tram stop, then into this narrow cut between a closed tea house and a linen store. On paper it looked simple. In the rain, with footsteps echoing off stone, every doorway looked like a place someone could borrow.
 
-Lysette stood under the lamp nearest the tram line, rain sliding off the edge of her patrol coat. She did not raise her voice because she did not need to.
+Lysette stood under the lamp nearest the tram line, rain sliding off the edge of her [Sablerune Coat]. She did not raise her voice because she did not need to.
 
 "Positions stay tight," she said into the mana radio clipped at her collar, then gave the orders in one breath:
 
 "Rowan hold the street side, Mira keep the tram stop clear, Tomas cordon the back exit, Piers with me, Felix eyes up, and Clara stay mobile."
 
-Rowan had his shield out from his Armor Vault Card, and Clara's med kit from her Item Vault Card hung under her coat. Felix checked [Nera]'s latch after drawing the rifle from his Weapon Vault Card before we moved.
+Rowan had [Sunward], his ward-glass shield, out from his Armor Vault Card, and Clara's med kit from her Item Vault Card hung under her coat. Felix checked [Nera]'s latch after drawing the rifle from his Weapon Vault Card before we moved.
 
 The radio crackled and gave back a row of short confirmations.
 
@@ -84,11 +84,13 @@ It was a man I did not know now, older, with a patrol scar on his chin. He held 
 
 "Officer waiting," he said in Nerrin's voice. The sound came from his throat, but it did not belong there. I did not answer. I moved in.
 
-He swung the baton first, a quick low arc aimed at my knee. I stepped off the line and caught the strike on the flat of my blade. The impact rang up my arms. He followed with the hook blade, aiming for my ribs. I twisted, felt the tip tear cloth instead of skin, and cut back at his wrist.
+He swung the baton first, a quick low arc aimed at my knee. I stepped off the line and caught the strike on the flat of my blade. The impact rang up my arms. He followed with the hook blade, aiming for my ribs. I twisted, felt the tip tear cloth instead of skin, and cut back at his wrist with the plain academy blade.
 
 He pulled away before the edge could bite.
 
 The rain made every step dangerous. Water ran down the cobbles toward the drain grate between us. The mana lamp above the gate flickered once, brightening the alley in a hard white flash. In that flash his face slipped again, not fully changing, just loosening around the eyes like wet paper.
+
+A Hushborn Veil, then, borrowing a face over something hollow. The thought was private and useless in the rain, but it fit the wrongness.
 
 He saw me looking. He lunged.
 

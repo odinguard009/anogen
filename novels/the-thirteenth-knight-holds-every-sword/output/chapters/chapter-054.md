@@ -20,7 +20,7 @@ Mira capped the marker and looked at the board. The gate was closed, the school 
 
 And the squad was still here when she wrote one last thing: *ARC 1. We came back.* Piers added a smiley face, and Mira let it stay. Lysette picked up the report, because tomorrow they would face the captain, the board, the questions, and the lies. Tonight they sat while Clara brought tea.
 
-Real tea, not Piers's, and they drank while Rowan told a bad joke. Sera laughed, and Bran and Lila slept because Hanna had gone home. The lamp hummed while Eden sat by the wall, Lysette sat by the table, and Mira sat by the board, with the names still there.
+Real tea, not Piers's, and they drank while Rowan told a bad joke. Sera laughed, and Bran and Lila slept because Hanna had gone home. The mana lamp hummed while Eden sat by the wall, Lysette sat by the table, and Mira sat by the board, with the names still there.
 
 But so were they. Mira looked at Eden and said, "Don't disappear."
 
@@ -48,7 +48,7 @@ Bran and Lila cheered while Eden looked at the board and its twelve lines, think
 
 "Try," he said, and she took it as Mira closed the notebook.
 
-Arc 1 was over, but golden sword was still together. The thirteenth knight holds every sword, not done but started. The squad went to breakfast, where Piers grabbed bread and Mira snatched it back. Rowan ate too much while Clara scolded, Felix watched the door, and Tomas told a bad joke that made everyone laugh.
+Arc 1 was over, but the squad was still together. The work was not done, but it had started. They went to breakfast, where Piers grabbed bread and Mira snatched it back. Rowan ate too much while Clara scolded, Felix watched the door, and Tomas told a bad joke that made everyone laugh.
 
 Sera held the blue thread while Lila sang and Bran smiled. Eden ate and Lysette drank tea, bad tea, perfect. Mira looked at them and thought of twelve back with more to go, but this, this was why.
 
@@ -82,7 +82,7 @@ The board was full, twelve lines drawn and a hundred and five not, but twelve wa
 
 Lysette nodded, and Eden nodded.
 
-"Tomorrow," Lysette said, and they echoed it as they sat while the lamp burned.
+"Tomorrow," Lysette said, and they echoed it as they sat while the mana lamp burned.
 
 Outside, the city slept with no mouths, no whispers, just rain. Mira closed her eyes for one minute, thinking the squad was alive, the board had lines, and the work would come. She slept while Lysette covered her and Eden watched the door.
 

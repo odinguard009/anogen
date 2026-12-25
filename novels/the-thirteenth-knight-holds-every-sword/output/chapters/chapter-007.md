@@ -26,7 +26,7 @@ Piers and Tomas arrived next, arguing about whether a crate hook counted as a we
 
 Clara should have been there too, but she had morning infirmary duty. Lysette had left her a note.
 
-The room still carried the faint smell of chalk and wet coats. A kettle sat on the back shelf beside paper cups no one had washed properly. The academy looked normal on the surface, which made the route sketch on the desk feel more obscene.
+The room still carried the faint smell of chalk and wet coats. A mana kettle sat on the back shelf beside paper cups no one had washed properly, its heat coil clicking softly. The academy looked normal on the surface, which made the route sketch on the desk feel more obscene.
 
 Rowan put the bag on the desk.
 

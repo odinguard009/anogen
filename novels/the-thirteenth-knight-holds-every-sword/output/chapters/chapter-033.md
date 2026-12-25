@@ -24,7 +24,7 @@ A man in maintenance grey crossed toward the chapel yard. Felix's finger rested 
 
 The man carried a coil case. He walked like he knew where to go. He stopped by the hatch.
 
-He looked around and then knelt. Felix keyed the radio once.
+He looked around and then knelt. Felix keyed the mana radio once.
 
 "Contact; chapel hatch; one male. Maintenance coat."
 
@@ -40,7 +40,7 @@ The man looked up. Not at the hatch, but at the roofs.
 
 At Felix. Felix went still as the man smiled.
 
-Late. Borrowed. Then he pulled something from his coat.
+The smile came late and borrowed, a Hushborn tell worn badly. Then he pulled something from his coat.
 
 A flare tube. He pointed it at the chapel windows. If he fired, the yard would fill with smoke and panic: students, clerks, civilians.
 
@@ -78,7 +78,7 @@ Close. He dropped low. A blade cut through smoke where his neck had been.
 
 Felix rolled. He came up with [Nera] as a club. The rifle stock hit something.
 
-A grunt. The borrowed-face man swung again. Felix blocked with the rifle body.
+A grunt came as the borrowed-face Hushborn swung again, and Felix blocked with [Nera]'s body.
 
 Metal rang. His arms shook. The man was stronger than he looked.
 
@@ -94,7 +94,7 @@ The student dropped. The second shape behind the student was not a student. It w
 
 It reached for the kid. Felix threw himself forward. He tackled the student out of the way.
 
-Claws scraped his coat. He hit stone hard, and the rifle slid.
+Claws scraped his coat. He hit stone hard, and [Nera] slid.
 
 Gone. The borrowed clerk-face came down on him. Felix grabbed its wrists.
 

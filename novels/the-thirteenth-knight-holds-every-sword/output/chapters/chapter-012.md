@@ -170,7 +170,7 @@ Lysette put Sera's slip beside last night's report.
 
 "Known facts," she said.
 
-"Corby admitted taking the duty sheet for coin. He said he met a man by the lamp depot road. He could not remember the face. The exchange logbook has a cutout and a false transfer trail. Clara saw a creature in Tallow Row wearing a borrowed face and voice. The mark on the pavement looked wrong. Last night we captured Corby. This morning this missing slip appears."
+"Corby admitted taking the duty sheet for coin. He said he met a man by the lamp depot road. He could not remember the face. The exchange logbook has a cutout and a false transfer trail. Clara saw a Hushborn in Tallow Row wearing a borrowed face and voice. The mark on the pavement looked wrong. Last night we captured Corby. This morning this missing slip appears."
 
 Clara nodded.
 
@@ -316,7 +316,7 @@ That was worse than *understood*. The morning classes dragged. Aevum doctrine an
 
 Today the instructor's voice sounded far away. Aevaseed theory, mana flow, aura control, public-safe examples. No old names that made people flinch. No stories that made the city look thinner than it wanted to be.
 
-Lysette took notes anyway, writing the same words she had written since year three: *Mana external, aura internal; Aevaseed is the root, and control before force.*
+Lysette took notes anyway, writing the same words she had written since year three: *Mana external, aura internal; Aevaseed is the root, trait the behavior it shows, and control before force.*
 
 Across the room, Eden sat by the window with his chin on his hand. He looked half-asleep. His pen moved when no one expected it to. When the instructor asked what made a bad field decision worse, Eden answered without looking up.
 

@@ -460,4 +460,4 @@ The way she said it made clear she did not believe in normal either. They went b
 
 Laughter, trays, normal life. Eden looked at his untouched bread on the table. The rumor had been wrong.
 
-There was no mask room. There was something worse. A borrowed face had learned the way into their school.
+There was no mask room. There was something worse. A Hushborn with a borrowed face had learned the way into their school.

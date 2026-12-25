@@ -394,6 +394,8 @@ The thing was close. It knew his name. Or it knew how to steal the right one.
 
 He forced his breathing to slow. In, four steps, then out, four steps. The way he did before a fight.
 
+A Hushborn Veil borrowing a voice, not a ghost. The wrongness was in how clean it sounded.
+
 His aura had gone tight without permission. Good for survival. Bad if he wanted to look like a normal student when he walked back inside. He loosened it by degrees. The cold helped.
 
 He scanned the garden again: stone wall, ivy, bare trees. The laundry wing window, then the path back to the yard. No movement, no borrowed face.

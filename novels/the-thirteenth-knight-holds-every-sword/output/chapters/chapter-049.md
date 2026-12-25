@@ -130,7 +130,7 @@ Tomas's voice came from the dark.
 
 "Help me."
 
-The captain turned as a borrowed face lunged from a pillar, and the captain fired. The shot was loud and wrong, and the hall woke. Faces came from the walls, hands from the floor, and names screamed.
+The captain turned as a Hushborn wearing a borrowed face lunged from a pillar, and the captain fired. The shot was loud and wrong, and the hall woke. Faces came from the walls, hands from the floor, and names screamed.
 
 "Back!"
 
@@ -144,9 +144,9 @@ The captain fired at empty air while Eden grabbed Tomas.
 
 "Run!"
 
-They ran as the hall collapsed into chaos. There were borrowed faces, whispers, and stone cracking.
+They ran as the hall collapsed into chaos. There were Hushborn, borrowed faces, whispers, and stone cracking.
 
-Felix fired, Lysette fired, and Rowan swung. Clara dragged the captain, Mira marked, and Piers threw sand. Tomas ran with his fear running with him, but he ran.
+Felix fired [Nera], Lysette fired [Rill], and Rowan swung [Sunward]. Clara dragged the captain, Mira marked, and Piers threw sand. Tomas ran with his fear running with him, but he ran.
 
 They hit the crawl, then out to the drain. Grate, then air, but one patrol man was missing. The captain was on his knees, pale.
 

@@ -121,7 +121,7 @@ Footsteps came fast.
 
 "Clara!"
 
-Rowan. The door burst open. Rowan filled the doorway with shield up.
+Rowan. The door burst open. Rowan filled the doorway with [Sunward], his broad ward-glass shield, up.
 
 Lysette came behind him. Eden behind Lysette. Rowan saw Clara standing over the man with a staff.
 
@@ -200,7 +200,7 @@ Then she winced and said, "Ow," which made Rowan panic.
 
 Lysette looked at the man. He was mumbling about cleaning supplies.
 
-No memory. No answers. Just a borrowed voice and a knife.
+No memory. No answers. Just a Hushborn's borrowed voice and a knife.
 
 She looked at Clara.
 
@@ -418,7 +418,7 @@ Normal was good. Normal was what they were fighting for. She picked up the trans
 
 Lysette walked with her, Rowan on the other side and Mira behind.
 
-Felix ahead. Eden at the rear. A whole squad for twelve vials.
+Felix ahead with [Nera] cased at his shoulder. Eden at the rear. A whole squad for twelve vials.
 
 It should have felt excessive, but it felt right as Clara walked the corridor.
 

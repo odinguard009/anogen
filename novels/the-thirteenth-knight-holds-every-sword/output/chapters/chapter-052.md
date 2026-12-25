@@ -14,7 +14,7 @@ Students ran while teachers called out and bells rang as the thing rose, tall an
 
 "Eden!" Lysette called, but he didn't stop.
 
-He ran to draw it, not to fight. The mouth turned and saw him, *Eden*, and it knew him, of course. Rowan hit the thing from the side with his shield, but it was like hitting water and he bounced as Clara dragged students.
+He ran to draw it, not to fight. The mouth turned and saw him, *Eden*, and it knew him, of course. Rowan hit the thing from the side with [Sunward], but it was like hitting water and he bounced as Clara dragged students.
 
 Tomas carried a first-year while Piers threw sand, but it did nothing. Felix fired and the shot went in with no effect. Mira saw the circle mark on the stone, glowing, and shouted, "The mark!"
 
@@ -288,7 +288,7 @@ Seven seals were done, while Varin and Mira's note stayed open. She picked up th
 
 They stood in the quiet room with the board full and the work paused, taking a breath together.
 
-Eden took it too. Tomorrow there would be more, but tonight was done. She turned off the lamp, the board glowed faint and then went dark, and they left the quiet hall.
+Eden took it too. Tomorrow there would be more, but tonight was done. She turned off the mana lamp, the board glowed faint and then went dark, and they left the quiet hall.
 
 The dorm was warm, and sleep came real and deep. Morning brought sun, and Arc 1 was memory now, good and hard and theirs.
 

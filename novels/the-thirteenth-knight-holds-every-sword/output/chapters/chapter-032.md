@@ -14,7 +14,7 @@ Mira sat cross-legged on the floor with three old maintenance diagrams around he
 
 Eden was somewhere. Felix had stopped asking where somewhere was. He just noted the pattern. The room smelled like dust and tea. A mana lamp hummed above the table.
 
-Felix tapped the bell's coil and a faint vibration answered.
+Felix tapped the bell's coil and a faint vibration answered, mana still sitting in the old metal like heat in a stove.
 
 "Still active," he said.
 
@@ -44,7 +44,7 @@ Tomas blinked at that.
 
 "Welcome to old infrastructure," Felix said. Mira traced the diagram.
 
-"So if the borrowed faces used bells, someone taught them the pattern, or someone rang for them."
+"So if the Hushborn used bells, someone taught them the pattern, or someone rang for them."
 
 Felix nodded. He didn't like the second option. The first option meant monsters were learning.
 
@@ -532,7 +532,7 @@ The last one was new. He had come to Hallowcrest to watch Eden and keep his dist
 
 Mira was on the roof with him. Piers threw tea. Tomas wrote lists.
 
-Clara patched people. Rowan stood in front of them. Lysette carried the weight and pretended it was light.
+Clara patched people. Rowan stood in front of them with [Sunward] never far from his hand. Lysette carried the weight and pretended it was light.
 
 And Eden... he carried something else, though Felix didn't know what.
 

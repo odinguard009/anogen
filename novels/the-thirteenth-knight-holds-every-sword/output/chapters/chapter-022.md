@@ -108,9 +108,9 @@ The hammer man laughed.
 
 He swung. The fight broke fast.
 
-Rowan moved before fear could catch up. He tapped the Armor Vault Card on his bracer. Aiwa-spark answered.
+Rowan moved before fear could catch up. He tapped his Armor Vault Card on his bracer with one free hand and breathed the seal word. Aiwa-spark answered.
 
-His shield snapped into existence on his arm, full metal, heavy and familiar. The weight grounded him as he shouted, "Back!"
+[Sunward], his broad ward-glass shield, snapped into existence on his arm, full metal and familiar. The weight grounded him as he shouted, "Back!"
 
 The hammer came down.
 
@@ -130,7 +130,7 @@ Rowan had been called worse by better people. He pushed forward, shield first, f
 
 The hammer man tried to circle. Rowan cut him off. A wall did not need to chase.
 
-A wall needed to be where it mattered. The pry-bar man rushed Lysette. Lysette stepped aside and fired a warning shot into the dirt.
+A wall needed to be where it mattered. The pry-bar man rushed Lysette. Lysette stepped aside and fired a warning shot from [Rill] into the dirt.
 
 The mana crack snapped through the yard.
 

@@ -6,7 +6,7 @@ Lysette was inside with the sealed tag, the cloth sample, and three copies of la
 
 They were eavesdropping. Eden looked at his hands, and they were clean now.
 
-They had not been clean in the weir yard. He could still feel the borrowed face's cold wrist. He could still hear Lysette's voice coming from the water.
+They had not been clean in the weir yard. He could still feel the borrowed Hushborn Veil's cold wrist. He could still hear Lysette's voice coming from the water.
 
 He kept his face still. Felix spoke without looking at him.
 

@@ -38,7 +38,7 @@ It looked right at Eden's shadow.
 
 Eden's blood went cold when the figure smiled, and the smile came late.
 
-Not Lysette. The borrowed-face scout tilted its head, Lysette's face sitting wrong on it. In the dim lamp it almost passed. Up close the eyes were too still. The blink came after the smile, not before.
+Not Lysette. A Hushborn Veil, borrowing a face by sound and habit. Lysette's face sat wrong on it in the dim lamp. Up close the eyes were too still, and the blink came after the smile, not before.
 
 Eden stepped out.
 

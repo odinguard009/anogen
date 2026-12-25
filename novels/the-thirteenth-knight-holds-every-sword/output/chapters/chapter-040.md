@@ -323,7 +323,7 @@ Mira tapped the drain line.
 
 "I mark the route. If it loops, I catch it."
 
-Rowan raised his shield hand.
+Rowan raised [Sunward], his ward-glass shield, and let his Aevaseed brace his stance behind the mana ward in the glass.
 
 "Front."
 
@@ -548,7 +548,7 @@ Eden took the sand. Lysette looked at the sky, grey and cold.
 
 "Go," she said. They went. The bell line junction under the chapel stairs was dark and dusty.
 
-Felix opened the panel while Eden held the lamp and Lysette watched the door.
+Felix opened the panel while Eden held the mana lamp and Lysette watched the door.
 
 The wires were there, old copper and new thread.
 
@@ -556,7 +556,7 @@ Felix cut the thread, and the line went dead. One.
 
 They moved to the second and cut it. Two.
 
-The third was near the laundry drain. Mira marked the path. Rowan guarded.
+The third was near the laundry drain. Mira marked the path. Rowan guarded with [Sunward] braced.
 
 Clara watched the street. Tomas and Piers carried the tools. Eden knelt at the box.
 

@@ -42,7 +42,7 @@ Lysette ignored it. She did not know, and she was guessing, but good guesses sti
 
 "Duty records for public review are on this side. No back room. No names I did not already give the patrol."
 
-Lysette put on cotton gloves from her pocket. She had brought them because paper remembered fingers. She took the tray and moved to the side table by the window.
+Lysette tapped her Item Vault Card with one free hand, breathed the seal word, and drew a pair of cotton gloves from the small case that came out. She had brought them because paper remembered fingers. She took the tray and moved to the side table by the window.
 
 The table had a stamped ledger book, a date ruler, and a tray for carbon copies. A telephone sat on the counter behind the clerk, black and heavy, beside a radio that muttered weather and road closures. Nothing in the room was fast. That was the point. The office survived on routine: write, stamp, file, call, confirm.
 
@@ -126,7 +126,7 @@ Lysette closed her notebook.
 
 The tea warehouse behind the market road smelled of wet leaves and old smoke. Rain dripped from the sign and darkened the crates stacked along the wall. The lane beside it was narrow enough that two people could pass only by turning their shoulders.
 
-Felix Ashgrove was already there, standing under the warehouse eave as if rain had personally offended him.
+Felix Ashgrove was already there, standing under the warehouse eave as if rain had personally offended him, [Nera] in its travel wrap on his back after the mana-lock sniper rifle had come out of his Weapon Vault Card.
 
 "You said office errand," he told Lysette.
 
@@ -178,7 +178,7 @@ The ambusher kicked out. His boot caught Felix in the thigh and sent him sideway
 
 The ambusher tried to rise with a box cutter in his other hand. Lysette saw the blade late. Felix saw it in time.
 
-He knocked the man's elbow with the rifle stock, stepped inside the wild swing, and drove his forearm into the man's throat. Not enough to crush it. Enough to steal the breath. When the man folded, Felix hooked the wrist, turned, and pinned him face down on the wet stone.
+He knocked the man's elbow with [Nera]'s stock, stepped inside the wild swing, and drove his forearm into the man's throat. Not enough to crush it. Enough to steal the breath. When the man folded, Felix hooked the wrist, turned, and pinned him face down on the wet stone.
 
 "Stay," Felix said, as if speaking to a dog that had embarrassed itself. Lysette's heart hammered against her ribs. The whole fight had taken less than a minute, but her hands felt as if they had been holding a door shut for an hour.
 

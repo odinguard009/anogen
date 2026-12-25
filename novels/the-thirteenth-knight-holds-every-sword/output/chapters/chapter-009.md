@@ -58,7 +58,7 @@ I saw movement first. A figure slipped between two rail stacks, hood up, one sho
 
 "Stay behind me," she said. Then she went in anyway. The first man came out from behind a sign frame before we reached the rail stacks. Not the borrowed face. A gang runner with a chain and a bad grin.
 
-He swung at Lysette's head. Lysette ducked under the chain, stepped inside his reach, and drove the butt of her pistol into his jaw. He stumbled. She kicked his knee sideways and put him down on the wet iron.
+He swung at Lysette's head. Lysette ducked under the chain, stepped inside his reach, and drove the butt of [Rill], one of her paired pistols, into his jaw. He stumbled. She kicked his knee sideways and put him down on the wet iron.
 
 A second runner rushed from the left. I moved to intercept, but Lysette was already there.
 

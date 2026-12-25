@@ -98,7 +98,7 @@ Fear shouting filled the lane as Mira pointed.
 
 "There."
 
-Three men with hammers and hooks were pushing through the lane. Behind them, two borrowed-face shapes moved low, wearing dock worker faces that did not fit.
+Three men with hammers and hooks were pushing through the lane. Behind them, two borrowed-face Hushborn shapes moved low, wearing dock worker faces that did not fit.
 
 Civilians ran. A little girl tripped near a crate. Rowan moved.
 
@@ -182,7 +182,7 @@ He turned before he could make it a promise he couldn't keep. The lane narrowed 
 
 Narrow meant one wall could matter. Rowan planted his feet. Aevaseed awake, mana low, aura tight.
 
-He tapped the Armor Vault Card again and felt the shield lock to his arm. The first borrowed face came and hit the shield hard.
+He tapped his Armor Vault Card again with one free hand, gave the seal word, and felt [Sunward] lock to his arm. The first borrowed face came and hit the ward-glass shield hard.
 
 Rowan slid back one inch, but he did not fall. The second came from the side.
 

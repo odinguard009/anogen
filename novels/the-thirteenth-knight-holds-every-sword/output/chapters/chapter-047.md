@@ -188,7 +188,7 @@ She would not pay more if she could help it. She looked at the map. The mouth.
 
 The names, the door. Tomorrow the city might help.
 
-Tonight it was them. Lysette picked up her pistol and said, "Check gear."
+Tonight it was them. Lysette picked up [Rill] and said, "Check gear."
 
 The squad moved. A machine made of tired kids and bad jokes. She loved them.
 
@@ -260,7 +260,7 @@ Lysette smiled.
 
 "Of course."
 
-Mira, behind her, had her bag. Clara had her case. Rowan had his shield.
+Mira, behind her, had her bag. Clara had her case. Rowan had [Sunward].
 
 Felix had [Nera], Tomas had rope, and Piers had sand.
 
@@ -306,9 +306,9 @@ Mira, Clara, Tomas.
 
 Piers last. The hall was awake, with voices everywhere.
 
-The patrol man, Jori, was on the ground. A borrowed face over him. Rowan hit it.
+The patrol man, Jori, was on the ground. A Hushborn over him, wearing a borrowed face. Rowan hit it.
 
-Rowan hit with his shield and the thing broke as Jori screamed.
+Rowan hit with [Sunward] and the thing broke as Jori screamed.
 
 Clara dropped to him.
 

@@ -16,7 +16,7 @@ The stamp fragment Eden had brought back from the night route had been enough to
 
 "Three points," Mira said.
 
-"Lantern shop, tram underpass, embankment lane. Fourth point is South Weir gate. Same service marks, same old bell line."
+"Lantern shop, tram underpass on the veinline, embankment lane. Fourth point is South Weir gate. Same service marks, same old bell line. Hushborn don't need maps, but their people do."
 
 Felix leaned over the map.
 

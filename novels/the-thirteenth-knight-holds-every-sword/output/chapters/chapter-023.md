@@ -238,7 +238,7 @@ Rowan's face hardened as he said, "That's not coincidence."
 
 Mira's voice was flat.
 
-"The thing is using names now. Real ones."
+"The Hushborn thing is using names now. Real ones."
 
 The clinic room suddenly felt too small. Clara thought of every patient she had touched today.
 

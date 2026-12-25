@@ -2,13 +2,15 @@
 
 The ward screamed before it broke. Eden heard it as soon as he stepped into the old chapel hall, a thin mana pitch under the stone like glass rubbed the wrong way. The anchors along the walls glowed dull blue. One of them flickered.
 
-Mira stood at the side door with a stolen key in one hand and fear in her eyes. She had chalk on her fingers and a city map rolled under her arm.
+Mira stood at the side door with a stolen key in one hand and fear in her eyes, brown ponytail pulled tight, quick tan-skinned fingers chalked white. She had a city map rolled under her arm.
 
 "Do not explode," she whispered.
 
 It sounded like a prayer and a threat. Eden almost smiled.
 
 "That is your plan?" he asked.
+
+He kept his voice low, hair shadowing the gold in his eyes as he watched the ward line.
 
 "My plan is to leave with all my organs," Mira said.
 

@@ -1,8 +1,8 @@
 # Chapter 80: Lockdown Breath
 
-The sirens woke the city before dawn, and Lysette Hollen was already awake. She stood in the command room with a mug of cold tea in one hand and a pass list in the other. The first siren had been a test, and this one was not. It rolled over Harrowick like a long held note. One, so then another. Then the answer from the south gate, and the city breathed in.
+The sirens woke the city before dawn, and Lysette Hollen was already awake. She stood in the command room with a mug of cold tea in one hand and a pass list in the other, pale hair pulled back hard, dark eyes tired but clear. The first siren had been a test, and this one was not. It rolled over Harrowick like a long held note. One, so then another. Then the answer from the south gate, and the city breathed in.
 
-And did not breathe out. Crown Prince Valerius Aurenmark entered the room with his coat buttoned and his face already set.
+And did not breathe out. Crown Prince Valerius Aurenmark entered the room with his coat buttoned and his face already set, blond hair immaculate, sharp keen eyes steady under the mana lamp glow.
 
 "No panic," he said.
 

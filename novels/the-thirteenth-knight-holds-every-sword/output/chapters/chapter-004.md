@@ -8,19 +8,19 @@ The winter market on the lower road had not opened fully yet. Stalls were still 
 
 The market smelled of bread, fish, coal smoke, and wet wool. Delivery trucks idled at the curb while workers dragged crates down by hand. A public telephone booth stood near the crossing, its glass fogged from the cold, and a paper sign beside it listed emergency numbers in black ink. Everything here moved by habit. People knew where to stand, where to push, where to leave room for trolleys.
 
-Eden kept to the edge of the crowd with the route slip in his pocket. Lysette had marked the route in her notebook: exchange office, tea warehouse lane, winter market, North Lantern road. On paper it looked clean. In the street it looked like too many places for a man to disappear.
+Eden kept to the edge of the crowd with the route slip in his pocket, plain coat buttoned, face calm. Lysette had marked the route in her notebook: exchange office, tea warehouse lane, winter market, North Lantern road. On paper it looked clean. In the street it looked like too many places for a man to disappear.
 
-"Eyes on the stall line," Lysette said through the noise.
+"Eyes on the stall line," Lysette said through the noise, her braid catching on the white collar of her dark academy coat.
 
 "I have eyes," Eden said.
 
 "Use both."
 
-Rowan walked ahead of them with his Armor Vault Card and Weapon Vault Card under his coat. No visible steel in the market crowd. He still looked like he belonged in a field, not between bread stalls and fish crates. Clara Belmont kept close to the side, medical bag under her coat. Tomas Hine checked the route map once, then again, then frowned at it as if the paper had moved.
+Rowan walked ahead of them with his Armor Vault Card and Weapon Vault Card under his coat, big and broad enough to part the crowd without trying. No visible steel in the market crowd. He still looked like he belonged in a field, not between bread stalls and fish crates. Clara Belmont kept close to the side, small and careful with her medical bag under her coat, dark-brown braid over one shoulder. Tomas Hine checked the route map once, then again, then frowned at it as if the paper had moved, curly dark hair falling into his eyes while his notebook stayed tucked under his arm.
 
-Piers carried a crate hook he was not supposed to be carrying.
+Piers carried a crate hook he was not supposed to be carrying, sandy hair falling into his eyes and the bandage on his wrist catching on the handle.
 
-"Put that down," Mira said.
+"Put that down," Mira said, short and wiry beside him, her ponytail flicking as she reached.
 
 "It is useful," Piers said.
 

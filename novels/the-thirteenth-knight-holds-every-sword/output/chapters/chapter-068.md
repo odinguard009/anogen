@@ -1,6 +1,6 @@
 # Chapter 68: Lesson Below
 
-The second lesson came with the smell of old stone. Eden closed his eyes in the inn room and found the dark waiting for him. The washer lay in his palm. His breath went in on four, held, went out on four.
+The second lesson came with the smell of old stone. Eden closed his eyes in the inn room and found the dark waiting for him, a mana lamp turned low beside the bed. The washer lay in his palm. His breath went in on four, held, went out on four.
 
 The training hall returned. The old-young teacher stood beside a chalk circle this time, hands behind her back.
 

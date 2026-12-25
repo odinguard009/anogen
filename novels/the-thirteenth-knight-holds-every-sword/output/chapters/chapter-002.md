@@ -2,7 +2,7 @@
 
 The bell for the first lesson rang while Eden was still on the stairs. Lysette had told him to attend class tomorrow. She had meant it.
 
-He had tried to arrive late enough to be ordinary and early enough not to be noticed. The plan failed at the classroom door. Lysette Hollen stood beside it with her black notebook against her chest, as if she had been there long enough to become part of the frame.
+He had tried to arrive late enough to be ordinary and early enough not to be noticed. The plan failed at the classroom door. Lysette Hollen stood beside it with her black notebook against her chest, slim and upright in her dark academy coat with the white collar, as if she had been there long enough to become part of the frame.
 
 "You came," she said.
 
@@ -16,7 +16,7 @@ She looked at his shirt collar, at the place where the bandage under it made the
 
 The room smelled of chalk and wet wool, with the faint oil used on training weapons, and morning light came through the tall panes and lay in pale squares across the desks. A mana lamp above the board was still on, though the day outside was bright enough without it, because someone had forgotten to switch it off or no one had wanted to touch it in front of the instructor.
 
-Eden took the seat by the window because Lysette was still watching him.
+Eden took the seat by the window because Lysette was still watching him, his plain school coat buttoned neat at the cuffs, his face calm enough to pass for bored.
 
 She sat one row ahead and to the left, close enough to see him if she turned her head, far enough to pretend she was not doing it, while around them, year 5 students settled into the noise of chairs and low talk. A few looked at Eden the way people looked at a chair that had been empty for a long time and was now suddenly occupied.
 
@@ -120,11 +120,11 @@ Wooden practice lances clacked against shields. Boots scraped on packed dirt. A 
 
 Lysette was already there. Year 5, the squad, and the discipline committee badge on her coat made her presence feel inevitable.
 
-Rowan stood beside her with a round practice shield on his arm, called from his Armor Vault Card, and a practice spear in hand, called from his Weapon Vault Card. He was broad in the way doors were broad, simple and hard to move. Clara waited behind him with a kit bag and rolled sleeves, watching the yard the way medics watched roads before accidents happened.
+Rowan Tallis stood beside her, a head taller than most of the line at one hundred and ninety-four centimeters, broad-shouldered with very short black hair and a round friendly face. He had a round practice shield on his arm, called from his Armor Vault Card, and a practice spear in hand, called from his Weapon Vault Card with one free hand and a short seal word. Clara Belmont waited behind him, small beside his bulk, dark-brown hair tied back low and a soft face, her careful hands checking the kit bag at her side.
 
-Piers and Mira were arguing over a bundle of practice markers Mira had pulled from her item vault card. Only students with an Aiwa-spark could use one, and every card answered to its own category. Tomas sat on the bench tying and retying the strap on his guard, missing the same loop twice.
+Piers Lund and Mira Dosh were arguing over a bundle of practice markers Mira had pulled from her Item Vault Card with a quick seal word. Piers, sandy-haired with an easy grin and a bandage wrapped around one wrist, kept trying to take them. Mira, short and wiry with tan skin and brown hair in a ponytail, slapped his hand away with quick hands. Only students with an Aiwa-spark could use one, and every card answered to its own category. Tomas Hine sat on the bench tying and retying the strap on his guard, tall and thin, light-brown skin and curly dark hair falling over his forehead, a notebook tucked close to his knee.
 
-Felix leaned on the fence just outside the line, close enough to be part of the noise and far enough to pretend he was not. He had a wooden training rifle and the expression of someone who had counted every mistake in the yard before anyone else noticed it.
+Felix Ashgrove leaned on the fence just outside the line, close enough to be part of the noise and far enough to pretend he was not. Very pale skin, short messy black hair, and gray eyes made his stillness look sharper than it was. He had a wooden training rifle and the expression of someone who had counted every mistake in the yard before anyone else noticed it.
 
 Eden stopped at the edge of the line, and Lysette looked at him once.
 

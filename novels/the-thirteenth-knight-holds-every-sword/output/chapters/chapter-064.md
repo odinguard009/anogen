@@ -1,6 +1,6 @@
 # Chapter 64: City Jaw
 
-Eden woke before the bell after thin sleep in the bunk, the ceiling crack still in his mind, and the city already tight in his chest. The dorm room was still dark. Tomas breathed softly in the other bunk. Someone turned over and muttered in sleep.
+Eden woke before the bell after thin sleep in the bunk, the ceiling crack still in his mind, and the city already tight in his chest. The dorm room was still dark except for the faint mana lamp in the corridor. Tomas breathed softly in the other bunk, tall and thin under the blanket, curly hair mashed against the pillow. Someone turned over and muttered in sleep.
 
 Eden sat up and pressed both feet to the floor. The warning from the Vault hum had not left him: first bell, city lock, many mouths. He needed more than fragments. He hated that he needed it.
 
@@ -100,7 +100,7 @@ He woke with his hand clenched around the washer. His head throbbed. Sweat had c
 
 Tomas snored. The bell outside had not rung yet. Eden stood, washed his face in cold water, and looked at himself in the small mirror above the basin. He looked normal.
 
-That was the lie he needed. He pressed his thumb against the washer mark in his palm until the pain grounded him, then went downstairs. Lysette was in the corridor with a stack of patrol slips. She took one look at him and stopped.
+That was the lie he needed. He pressed his thumb against the washer mark in his palm until the pain grounded him, then went downstairs. Lysette was in the corridor with a stack of patrol slips, pale hair pinned back hard, dark eyes sharp from too little sleep. She took one look at him and stopped.
 
 "Did you sleep?" she asked.
 
@@ -134,9 +134,9 @@ Lysette's eyes stayed on him.
 
 "wake me."
 
-He nodded. He did not promise. Down the hall, Rowan passed Clara a cup of water as she checked the bandage supply list. No fuss, no speech. Just a cup placed where her hand would find it.
+He nodded. He did not promise. Down the hall, Rowan passed Clara a cup of water as she checked the bandage supply list. No fuss, no speech. Just a cup placed where her hand would find it by the big, weathered boy with the very short black hair.
 
-Clara took it and kept working. Felix came up the stairs with a folded map and a tired look. A strip of sea-mail paper stuck out of his pocket again. He pushed it back in before anyone asked.
+Clara, small and braid-haired, took it and kept working. Felix came up the stairs with a folded map and a tired look, very pale under his messy black hair, gray eyes narrowed at the page. A strip of sea-mail paper stuck out of his pocket again. He pushed it back in before anyone asked.
 
 Far away, Valerius and Ishani were still out of reach, silent as distant weather. Eden counted the silence and kept moving.
 
@@ -180,7 +180,7 @@ He tried to fit the vision over it. West gate, and south gate, and academy knot.
 
 Nothing lined up cleanly. He rubbed his thumb over the washer in his pocket. Count, and breathe. Listen.
 
-The echo had been right about one thing. If the city closed, being alone in the teeth would be the worst place to stand. He looked across the yard. Lysette was at the committee table with Mira, pointing at a map. Felix stood behind them, tracing a route with one finger. Rowan and Clara were arguing softly about spear straps.
+The echo had been right about one thing. If the city closed, being alone in the teeth would be the worst place to stand. He looked across the yard. Lysette was at the committee table with Mira, pointing at a map while Mira's brown ponytail bobbed over the notes. Felix stood behind them, tracing a route with one finger. Rowan and Clara were arguing softly about spear straps.
 
 His people, and not safe. Still here. Lysette looked up and beckoned him over.
 

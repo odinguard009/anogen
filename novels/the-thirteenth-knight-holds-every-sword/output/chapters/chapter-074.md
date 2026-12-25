@@ -1,16 +1,16 @@
 # Chapter 74: Bridge Hold
 
-Piers Lund knew he was not the one people looked at first. That was fine; most days; rowan was the wall.
+Piers Lund knew he was not the one people looked at first. That was fine; most days; Rowan was the wall.
 
-Lysette was the voice, and eden was the quiet problem. Mira was the one who saw the knife before the knife knew it was there. Piers was the one who carried forms, counted heads, and tripped over good intentions.
+Lysette was the voice, and Eden was the quiet problem. Mira was the one who saw the knife before the knife knew it was there. Piers was the one who carried forms, counted heads, and tripped over good intentions.
 
 He knew what people thought; useful; nice. Sometimes in the way.
 
 He had heard worse in kinder voices. Today the convoy needed someone on the bridge. Today nobody else could take it. So the bridge was his.
 
-The hearing had ended an hour ago, but the people had not. Clerks, witnesses, junior aides, two old record keepers, and one boy carrying a box of stamped transcripts moved in a line toward the south tram station. The wind came hard over the canal. The bridge rails rattled.
+The hearing had ended an hour ago, but the people had not. Clerks, witnesses, junior aides, two old record keepers, and one boy carrying a box of stamped transcripts moved in a line toward the south veinline tram station. The wind came hard over the canal. The bridge rails rattled.
 
-Piers walked backward at the front of the line, holding up his spear like a traffic sign.
+Piers walked backward at the front of the line, holding up his spear like a traffic sign, sandy hair blown flat by the wind and a bandage peeking from his wrist.
 
 "Keep moving," he said. "No stopping. No looking dramatic. Looking dramatic is my job."
 
@@ -26,7 +26,7 @@ Piers turned. Three people were coming onto the bridge from the north side. Coat
 
 Faces almost right, and the middle one smiled. The smile slipped at the edge, like wet paint. Piers felt his stomach go cold.
 
-Borrowed faces, and he lifted his spear.
+Hushborn borrowed faces, and he lifted his spear.
 
 "Bridge closed," he said.
 

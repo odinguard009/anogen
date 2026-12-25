@@ -142,9 +142,9 @@ The crying was real.
 
 It came from the other side of the telescope, one step away. Someone sat on the low wall of the herb bed with her back to him, trying not to make a sound. He lifted the edge of the coat one finger wide.
 
-He knew the hair before he saw the face, and so did everyone at Hallowcrest. Long silver hair to the middle of her back, with one thin braid across the top like a crown. It belonged to Lysette Hollen, vice-chair of the discipline committee, in his own year. In four years she had written up half the school. He had never spoken to her.
+He knew the hair before he saw the face, and so did everyone at Hallowcrest. Long silver hair to the middle of her back, loose except for one thin braid across the top like a crown from her left temple to the back, with a loose strand over her forehead. It belonged to Lysette Maren Hollen, vice-chair of the discipline committee, in his own year. In four years she had written up half the school. He had never spoken to her.
 
-Her shoulders shook. She held the back of her hand against her mouth.
+Her shoulders shook. She held the back of her hand against her mouth, and the small gold hoop in her left ear caught the light when she moved.
 
 Eden thought it through, quickly, the way he thought through a room at night. One door, behind her. One roof edge, five floors of air. One of his boots stuck out past the telescope, and she had not seen it yet. If she found the boot by accident, it would look like he had been spying. If he showed himself on purpose, it would look like a choice.
 
@@ -160,13 +160,13 @@ Good reflexes, Eden thought. Better than most of the guards he knew.
 
 "Come out."
 
-Her eyes were red and her voice was flat.
+Her deep blue-violet eyes were red at the rims and shadowed at the lower lids, the color stark against her washed-out skin. Her voice was flat.
 
 "Slowly. Hands where I can see them."
 
 * * *
 
-Eden sat up and pulled the coat on. Leaves fell out of his dark hair. He kept the handkerchief out, because putting it away now would look like hiding something.
+Eden sat up and pulled his plain school coat on, cuffs still buttoned, one glove off and tucked in his pocket. Leaves fell out of his dark black-brown hair, and the morning light caught the gold in his eyes. He looked slim in the coat, but when he sat upright the line of his shoulders showed compact strength under it, old scars hidden by cloth and habit. He kept the handkerchief out, because putting it away now would look like hiding something.
 
 "Who are you?" she said.
 

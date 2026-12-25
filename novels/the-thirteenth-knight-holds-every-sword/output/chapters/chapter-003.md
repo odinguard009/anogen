@@ -2,9 +2,9 @@
 
 The rain on Wednesday came in a thin, steady line that made Norhaven look honest. Eden Wren had gone back to the dormitories the day before with his invisibility in pieces and the notice-board crowd still in his head. By morning, the only useful thing left to do was follow the paper.
 
-Lysette Hollen stood under the awning of the exchange office and watched the water run off the roof edge into the drain. The city always looked cleaner in rain. It was a lie she understood. Rain washed mud from stone, but it never washed ink from paper.
+Lysette Hollen stood under the awning of the exchange office and watched the water run off the roof edge into the drain, rain darkening the loose pale hair at her shoulders. The city always looked cleaner in rain. It was a lie she understood. Rain washed mud from stone, but it never washed ink from paper.
 
-Eden stood beside her, too quiet for a boy who had turned up late to class the day before and somehow made a whole yard watch him.
+Eden stood beside her in his plain school coat, too quiet for a boy who had turned up late to class the day before and somehow made a whole yard watch him, his gaze following the water instead of her face.
 
 "You said you had a morning errand," he said.
 
@@ -126,7 +126,7 @@ Lysette closed her notebook.
 
 The tea warehouse behind the market road smelled of wet leaves and old smoke. Rain dripped from the sign and darkened the crates stacked along the wall. The lane beside it was narrow enough that two people could pass only by turning their shoulders.
 
-Felix Ashgrove was already there, standing under the warehouse eave as if rain had personally offended him, [Nera] in its travel wrap on his back after the mana-lock sniper rifle had come out of his Weapon Vault Card.
+Felix Ashgrove was already there, standing under the warehouse eave as if rain had personally offended him, very pale in the gray light, short messy black hair plastered down by drizzle. [Nera] sat in its travel wrap on his back after the mana-lock sniper rifle had come out of his Weapon Vault Card with one free hand and a seal word.
 
 "You said office errand," he told Lysette.
 

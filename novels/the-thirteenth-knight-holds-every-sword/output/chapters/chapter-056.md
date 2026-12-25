@@ -1,6 +1,6 @@
 # Chapter 56: Hooves in Shadow
 
-The city at night was quieter after the Mawgate, which only made every remaining sound feel guilty. The paper war could wait until morning; the dark one would not, and the inheritance docket would still be there when the sun came back. Eden waited on the roof of a laundry house two streets from the old canal road and listened to Norhaven settle.
+The city at night was quieter after the Mawgate, which only made every remaining sound feel guilty. The paper war could wait until morning; the dark one would not, and the inheritance docket would still be there when the sun came back. Eden waited on the roof of a laundry house two streets from the old canal road and listened to Norhaven settle, his plain dark coat buttoned close and the wind lifting the hair from his forehead while his steady eyes tracked the lanes below.
 
 A tram passed below with a tired rattle, then the sound faded into wet stone and distant dogs. Mana lamps burned along the main road in white pools, but the back routes between warehouses were darker, broken by blind corners and hanging cloth lines. He had mapped those gaps by foot for years, and tonight he was going to map them from a saddle.
 
@@ -8,7 +8,7 @@ The message from Vesk had come through the usual channel: no seal, no name, only
 
 Eden touched the cut on his palm and found it closed enough to hold a rein. The war in the dark had paused, but the paper war from Lysette's desk had followed him into the night, and that was reason enough to move. He stepped back from the roof edge into the narrow shadow beside a chimney stack. The dark there was deep enough to carry weight. He kept his breathing, Aevaseed steady, slow and let the call move through him without force.
 
-"Corvine," he said.
+"Corvine," he said, one free hand brushing the Spirit Vault Card at his wrist.
 
 The shadow thickened, then opened. Corvine rose from it in plates and quiet joints, black metal horse and bound spirit in one shape. The red light in its eyes stayed low as Eden swung up into the saddle. He kept one hand near the neck plate and let the other rest against the wrapped shaft of [Exa], still ring-form at his wrist for now. No wings, no bright display, no noise.
 
@@ -54,7 +54,7 @@ Corvine took the turn so tight Eden's knee brushed brick. The saddle plates shif
 
 "Split," Eden said under his breath.
 
-He chose the bag. Corvine surged. The canal wind hit Eden's face, cold and wet. He called [Exa] by name into the shadow at his side, and the ring answered. The lance came up into his hand in a rush of dark metal, long and plain, no wings opening.
+He chose the bag. Corvine surged. The canal wind hit Eden's face, cold and wet. He called [Exa] by name into the shadow at his side, free hand empty as the Weapon Vault Card answered, and the lance came up in a rush of dark metal, long and plain, no wings opening.
 
 The courier grabbed something from his coat and threw it back. A smoke bomb cracked on the stones. Black smoke rolled low, thick with mana grit. It swallowed the path and bit at Eden's eyes. The nearest lamp coughed and went dark.
 
@@ -140,7 +140,7 @@ Eden shook his head once. If Vesk ever asked why the patrol took an extra minute
 
 "Rest."
 
-The horse folded into shadow and was gone. Eden stood alone with the evidence pouch in his coat and the smell of smoke still in his hair. He went in through the side stair. The common room lamp was turned low. Lysette sat at the table with a book open and unread in front of her. A cup of tea sat by her hand, cold.
+The horse folded into shadow and was gone. Eden stood alone with the evidence pouch in his coat and the smell of smoke still in his hair. He went in through the side stair. The common room lamp was turned low. Lysette sat at the table with a book open and unread in front of her, pale hair falling over one shoulder of her dark coat and the lamplight catching the tired shadow under her dark eyes. A cup of tea sat by her hand, cold.
 
 She looked up when he entered. Eden stopped.
 

@@ -2,7 +2,7 @@
 
 Sleep did not come so much as thin out, and the cold weight of the name on paper followed Eden into the bunk. Eden lay on his back in the dormitory bunk with one arm over his eyes and the torn paper pieces gone from his coat. He had burned them in the washhouse furnace an hour ago, one strip at a time, until the name Wren became ash and smell. The smell still clung to him anyway.
 
-The room was quiet. Tomas snored once, turned over, and went still. Somewhere below, a night watch bell rang softly and faded.
+The room was quiet except for the low hum of a mana lamp in the hall. Tomas, tall and thin even in sleep, snored once, turned over so his curly hair stuck up from the pillow, and went still. Somewhere below, a night watch bell rang softly and faded.
 
 Eden counted his breaths. He had learned the habit from old training and from worse nights. The body settled first, and the mind lied about settling later. Tonight he needed the mind awake in a different way.
 
@@ -62,7 +62,7 @@ It was the kind of answer Eden hated. It also sounded like him.
 
 "The docket," Eden said.
 
-The gold eyes sharpened.
+The steady eyes sharpened.
 
 "Yes."
 
@@ -224,7 +224,7 @@ On the bunk beside his, Tomas muttered something about bread in his sleep and ro
 
 * * *
 
-Eden washed his face in cold water and went down early. The infirmary corridor was already busy. Rowan stood at the desk with a stack of folded blankets, hair sticking up on one side, while Clara checked a chart under the lamp.
+Eden washed his face in cold water and went down early. The infirmary corridor was already busy. Rowan stood at the desk with a stack of folded blankets, his very short black hair sticking up on one side and his broad weathered frame making the desk look borrowed, while Clara checked a chart under the mana lamp.
 
 "I can take the next shift," Rowan said.
 
@@ -232,7 +232,7 @@ Eden washed his face in cold water and went down early. The infirmary corridor w
 
 "And you took the one before that."
 
-Clara looked at him over the chart.
+Clara looked at him over the chart, small and warm brown-skinned in the lamplight, her dark-brown braid slipping over one shoulder.
 
 "I am less likely to fall asleep standing."
 
@@ -248,7 +248,7 @@ Clara hesitated, then sat. She wrapped both hands around the cup as if the warmt
 
 Eden passed them without speaking. The normalness of it scraped and soothed at the same time. On the notice board by the stairs, a fresh port schedule had been pinned up. Felix's handwriting was in the corner, neat and small. Beside it was a folded strip of sea-mail paper with no name on the outside.
 
-Eden did not touch it. Some news belonged to the people waiting for it. He thought of Felix reading sea-mail by lamplight, of Seraphine somewhere on a harder road sending no easy answers back. He thought of Valerius and Ishani farther still, silent as closed weather. Everyone he cared about was carrying something. The only difference was how far away they had to do it.
+Eden did not touch it. Some news belonged to the people waiting for it. He thought of Felix reading sea-mail by lamplight, pale and still with those gray eyes, of Seraphine somewhere on a harder road sending no easy answers back. He thought of Valerius and Ishani farther still, silent as closed weather. Everyone he cared about was carrying something. The only difference was how far away they had to do it.
 
 He stepped out into the yard. The morning was pale and cold. Students crossed in lines toward class. A bell rang somewhere in the east hall.
 
@@ -258,9 +258,9 @@ It was not enough to act on, but it was too much to ignore. Eden rubbed his thum
 
 Eden stood with his hands in his coat pockets and felt the iron washer through the cloth. A lock is coming. He wanted to go to Lysette. He wanted to put the warning on the table in front of her and let her turn it into procedure and plans.
 
-He could almost see it: her eyes narrowing, her pen moving, her voice making room for the danger. He also saw the other thing. The more she knew, the more she would stand in front of it. Eden looked across the yard and found her by the office steps, speaking to Mira with a folder under her arm. Lysette's face was calm. Her shoulders were not.
+He could almost see it: her eyes narrowing, her pen moving, her voice making room for the danger. He also saw the other thing. The more she knew, the more she would stand in front of it. Eden looked across the yard and found her by the office steps, speaking to Mira with a folder under her arm. Lysette's face was calm, pale hair braided back like a worn crown above her dark eyes. Her shoulders were not.
 
-Mira said something and pointed at a page. Lysette nodded, wrote a note, and handed the folder back. Even from here she looked like she had not slept enough. Even from here she made the work look ordered.
+Mira said something and pointed at a page, quick brown ponytail bobbing as she shifted her weight. Lysette nodded, wrote a note, and handed the folder back. Even from here she looked like she had not slept enough. Even from here she made the work look ordered.
 
 He could cross the yard. He could say there is a lock coming. He could say the gate voice warned me.
 

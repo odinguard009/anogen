@@ -12,25 +12,25 @@ She waited an hour, then two. When he came, he read it, and his face changed.
 
 "Now." "Now."
 
-He picked up the phone and Lysette left. Outside, the squad waited.
+He picked up the phone and Lysette left. Outside, under a buzzing mana lamp by the office door, the squad waited.
 
 Mira stood and asked, "Well?"
 
 "He escalated," Lysette said.
 
-Piers cheered, but Mira kicked him.
+Piers cheered, sandy hair sticking up, but Mira kicked him with quick, wiry impatience.
 
 "Not a victory."
 
 "Small victory."
 
-Lysette looked at them, tired, dirty, and hopeful.
+Lysette looked at them, tired, dirty, and hopeful, pale hair coming loose from its braid.
 
 She made a choice.
 
-"We keep going," she said, and Eden nodded.
+"We keep going," she said, and Eden nodded, calm in his tired face.
 
-Rowan gave a nod, Clara did too, and Felix followed. Mira lifted her chin, and Tomas and Piers agreed.
+Rowan gave a nod, broad shoulders filling the doorway, Clara did too with careful hands folded at her waist, and Felix followed, gray eyes unreadable. Mira lifted her chin, and Tomas and Piers agreed, Tomas's notebook already back under his arm.
 
 There were eight of them, and Sera would be nine when she healed, as Lysette looked at the school: the chapel, the hatch, and the mouth below.
 

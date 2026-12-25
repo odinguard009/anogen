@@ -1,10 +1,10 @@
 # Chapter 63: Greta's Bread
 
-The bread arrived in a cloth bundle with no crest and too much care to be from the academy kitchen. Eden found it on his bunk after the drill day, still warm through the cloth. A folded note sat under the twine, and *Eat before it goes cold. G.*
+The bread arrived in a cloth bundle with no crest and too much care to be from the academy kitchen. Eden found it on his bunk after the drill day, still warm through the cloth, his plain school coat hung by the door and his hair falling into tired steady eyes. A folded note sat under the twine, and *Eat before it goes cold. G.*
 
 He stood there for a moment with the bundle in his hands. Greta Vos did not write long letters, and she did not need to. The handwriting was enough.
 
-He untied the cloth. Inside were two loaves, dark-crusted and split at the top, the kind Greta made when she wanted someone to stop pretending they were fine. The smell filled the small dorm room: yeast, salt, a little honey. Piers appeared in the doorway like a starving prophet.
+He untied the cloth. Inside were two loaves, dark-crusted and split at the top, the kind Greta made when she wanted someone to stop pretending they were fine. The smell filled the small dorm room: yeast, salt, a little honey. Piers appeared in the doorway like a starving prophet, sandy hair sticking up, one bandage still crooked on his hand.
 
 "What is that?" he asked.
 
@@ -30,7 +30,7 @@ He swallowed around the ache in his throat, and then he wrapped the second loaf 
 
 * * *
 
-He found Lysette in the stairwell outside the records room. She looked at the cloth bundle in his hands.
+He found Lysette in the stairwell outside the records room. She looked at the cloth bundle in his hands, pale hair braided back neatly, the shadow under her dark eyes deeper than she would admit.
 
 "That is not academy bread."
 
@@ -60,7 +60,7 @@ Lysette nodded once, and she did not force the name. That was its own kind of me
 
 The probe hit the dorm perimeter after dark. Eden felt it first as a wrong thinness in the air, the way a room felt when a door was open somewhere it shouldn't be. He was on the lower landing with his coat still on when the sensation brushed the back of his neck. Not a crowd. Not a gate.
 
-One body, maybe two, moving light. He went to the window. The dorm yard below was dark except for two mana lamps and the snow line along the wall. Rowan and Clara were on perimeter duty, walking the stair path between the side door and the storage shed.
+One body, maybe two, moving light. He went to the window. The dorm yard below was dark except for two mana lamps and the snow line along the wall. Rowan and Clara were on perimeter duty, walking the stair path between the side door and the storage shed, his broad 194-centimeter frame easy to see in lamplight while she moved small and sure beside him, dark-brown braid tucked under her collar.
 
 They had done the loop three times already, and eden could tell by the pace. Rowan walked the outside edge, nearest the drop. Clara kept her Aevaseed steady and stayed close to the wall where she could see the doors.
 
@@ -196,9 +196,9 @@ Rowan noticed. He didn't say anything. He just held the bread-warm memory of the
 
 One runner gone, and one captured. The chalk mark still white on the step. He wanted to go down and wipe it away himself.
 
-He waited until Rowan and Clara had the prisoner moving. Then he took the side stair, not the main one, and reached the yard after the noise had already become procedure. Mira arrived with a lantern, and a prefect followed with rope. Someone asked too many questions.
+He waited until Rowan and Clara had the prisoner moving. Then he took the side stair, not the main one, and reached the yard after the noise had already become procedure. Mira arrived with a lantern, brown ponytail swinging, quick hands already reaching for her notes as a prefect followed with rope. Someone asked too many questions.
 
-The lantern light made the yard look smaller than it felt during the fight. Just stone, ice, a rail, a door, and mira counted heads first.
+The lantern light made the yard look smaller than it felt during the fight. Just stone, ice, a rail, a door, and Mira counted heads first.
 
 "Anyone dead?" she asked.
 

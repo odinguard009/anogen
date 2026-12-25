@@ -1,10 +1,12 @@
 # Chapter 77: Old Knives
 
-The safehouse did not look noble, and that was the point. It sat between a paper warehouse and a closed tea shop, all gray brick and narrow windows, with rain stains running down the wall like old tears. Lysette stood across the street with her coat collar up.
+The safehouse did not look noble, and that was the point. It sat between a paper warehouse and a closed tea shop, all gray brick and narrow windows, with rain stains running down the wall like old tears. Lysette stood across the street with her coat collar up, pale hair hidden under the hood and dark eyes measuring the door.
 
 "It looks cheap," she said.
 
 "Good," Eden Wren said.
+
+He looked slim in his plain dark coat, hair tucked back, the calm on his steady-eyed face giving nothing away.
 
 "Cheap means hidden?"
 
@@ -16,7 +18,7 @@ Lysette gave him a look.
 
 "I have moments."
 
-They crossed when the tram noise covered their steps; the side door lock was new; too new for the rest of the building. Eden touched the metal, and clean oil. Recent use. Lysette pulled two thin pins from her sleeve kit.
+They crossed when the veinline tram noise covered their steps; the side door mana-lock was new; too new for the rest of the building. Eden touched the metal, and clean oil. Recent use. Lysette pulled two thin pins from her sleeve kit.
 
 "Costs extra if I break this," she murmured.
 
@@ -102,7 +104,7 @@ Eden nodded; he hated the sound most; not the fighting. The crying. Compulsion s
 
 Eden wiped blood from his forearm with a cloth; not deep; just a line. He took one breath, and then another. Lysette was already checking the next door; the hall beyond the kitchen bent left; narrower. A stair going up, and a closet under it. Eden heard breath from the closet; he touched Lysette's wrist; she stopped. He called [Exa] to his hand, and the Vault Card answered at his wrist.
 
-[Exa] came into his grip in one clean pull; not the point; he kept the long head angled back. Shaft-first, and tight hall. He slid the closet door open with the shaft; a guard burst out; spear tip first. Eden turned the spear aside with [Exa]'s shaft. Wood cracked against wood.
+With one free hand to his Weapon Vault Card, Eden called [Exa] by seal. It came into his grip in one clean pull; not the point; he kept the long head angled back. Shaft-first, and tight hall. He slid the closet door open with the shaft; a guard burst out; spear tip first. Eden turned the spear aside with [Exa]'s shaft. Wood cracked against wood.
 
 He stepped inside the man's reach, and too close for a spear. He hooked the spear shaft down with [Exa], trapped it against the floor, and drove his shoulder into the guard's chest. The guard hit the stair post, and the spear dropped. The man swung fists; crying; always crying; eden caught one wrist; pinned the other with [Exa]'s shaft across the chest.
 

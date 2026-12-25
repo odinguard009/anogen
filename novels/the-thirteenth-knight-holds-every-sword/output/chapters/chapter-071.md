@@ -1,8 +1,8 @@
 # Chapter 71: Three Ledgers
 
-The committee room smelled of ink, wet wool and old paper that had been handled by too many hands. Mira Vale had slept three hours and counted every one of them. The file from the archive sat in the middle of the table under a cloth weight. Around it lay the three ledgers they were not supposed to have on the same desk at the same time: the academy service record, the city copy from the north office, and the household copy that Felix had borrowed through a channel he refused to explain.
+The committee room smelled of ink, wet wool and old paper that had been handled by too many hands. Mira Vale had slept three hours and counted every one of them. A mana lamp hummed over the table, bleaching the ink stains on her quick hands. The file from the archive sat in the middle of the table under a cloth weight. Around it lay the three ledgers they were not supposed to have on the same desk at the same time: the academy service record, the city copy from the north office, and the household copy that Felix had borrowed through a channel he refused to explain.
 
-Lysette Hollen stood by the window with her cut arm in a fresh bandage. Eden Wren sat at the far end of the table, quiet, hands flat on his knees. Rowan Tallis leaned against the wall beside Clara Belmont, both of them still carrying the tired look from the archive smoke. Piers Lund had brought two rulers.
+Lysette Hollen stood by the window with her cut arm in a fresh bandage, pale hair loose around her pale face and dark eyes shadowed. Eden Wren sat at the far end of the table, quiet, hands flat on his knees, plain coat buttoned, hair neat above calm steady eyes. Rowan Tallis leaned against the wall beside Clara Belmont, his broad weathered frame making the room smaller while small, braid-haired Clara kept close with careful hands. Piers Lund had brought two rulers, sandy hair a mess and an easy grin trying to survive the hour.
 
 No one had asked him to bring two rulers. Mira looked at the table, then at Piers.
 

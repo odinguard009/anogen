@@ -4,9 +4,11 @@ The parcel came through the Wren channel before breakfast, which meant it was me
 
 He stood there longer than he needed to. The hallway behind him smelled of bread and soap. Someone laughed upstairs. A chair scraped in the common room. Normal sounds, ordinary life, all of it still moving while the docket bell from yesterday sat in his chest like a stone.
 
-Lysette had told him enough: *Wren.* The full name was missing, and that was enough. Eden slid the parcel into his coat and walked out through the side door before Mira could see him and ask a good question. He passed the east corridor on the way. Rowan and Clara were there on quiet watch duty, sitting on the bench outside the infirmary door with a blanket between them and two cups of tea going cold. They were quiet. They did not need to talk. Rowan's shoulder leaned slightly toward Clara's, and Clara let it stay there while she watched the hall.
+Lysette had told him enough: *Wren.* The full name was missing, and that was enough. Eden slid the parcel into his coat and walked out through the side door before Mira could see him and ask a good question. In the hall mirror he looked like any plain schoolboy in a buttoned coat, hair neat, steady eyes calm, slim enough to pass for harmless if no one looked under the cloth.
 
-Felix stood by the window at the corridor end, reading a folded note from the port desk. He looked up when Eden passed.
+He passed the east corridor on the way. Rowan and Clara were there on quiet watch duty, sitting on the bench outside the infirmary door with a blanket between them and two cups of tea going cold. They were quiet. They did not need to talk. Rowan's broad, weathered frame took most of the bench, his very short black hair still rumpled from sleep, while Clara sat small beside him with her dark-brown braid over one shoulder, letting his shoulder lean slightly toward hers as she watched the hall with careful eyes.
+
+Felix stood by the window at the corridor end, reading a folded note from the port desk. He looked up when Eden passed, gray eyes sharp in his very pale face, short messy black hair falling over his brow.
 
 "News?" Eden asked.
 
@@ -48,7 +50,7 @@ He called low.
 
 "Corvine."
 
-Shadow gathered under the rain barrel and rose into plates and red-eyed silence. The horse took shape without sound, big enough to fill the alley and quiet enough to make that fact feel wrong. Eden mounted.
+With one free hand at his Spirit Vault Card, he let the seal answer. Shadow gathered under the rain barrel and rose into plates and red-eyed silence. The horse took shape without sound, big enough to fill the alley and quiet enough to make that fact feel wrong. Eden mounted.
 
 "Short run," he said.
 
@@ -168,9 +170,9 @@ The paper pieces pressed against his chest inside his coat, light as trash and h
 
 A public name. A family name. A name that should have been common enough to hide behind.
 
-It wasn't hiding anymore. He went inside. The common room was mostly empty. A lamp burned low over the table. Lysette sat there with a stack of committee forms and a cup gone cold beside her hand.
+It wasn't hiding anymore. He went inside. The common room was mostly empty. A mana lamp burned low over the table. Lysette sat there with a stack of committee forms and a cup gone cold beside her hand, pale hair loose around her shoulders and the small earring in her left ear catching the light.
 
-She looked up when he came in. Her eyes went to his shoulder first, then to the flower dust on his sleeve.
+She looked up when he came in. Her dark eyes went to his shoulder first, then to the flower dust on his sleeve.
 
 "Do I want to know?" she asked.
 

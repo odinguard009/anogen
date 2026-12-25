@@ -1,20 +1,20 @@
 # Chapter 61: Duke's Shadow
 
-The private room at the Silver Finch Inn smelled of stew and wet wool, with lemon oil. Normal life kept moving, unaware of the ink drying in a darker room, and this was the kind of answer Lysette could not write for him. Eden noticed the lemon oil first because it meant someone had tried to make the room respectable in a hurry. The second thing he noticed was the man standing by the window with his back turned, wearing a travel cloak too grand for the weather and humming badly.
+The private room at the Silver Finch Inn smelled of stew and wet wool, with lemon oil. Normal life kept moving, unaware of the ink drying in a darker room, and this was the kind of answer Lysette could not write for him. Eden noticed the lemon oil first because it meant someone had tried to make the room respectable in a hurry. A mana lamp on the wall burned low and steady, making the room feel too domestic for the kind of meeting this was. The second thing he noticed was the man standing by the window with his back turned, wearing a travel cloak too grand for the weather and humming badly.
 
-The man turned. Duke Aldous Argentine was broad in the shoulders and fair-haired, with built like a storybook knight who had been allowed to age into comfort. His cloak was pinned with a silver crest and his boots were muddy. His smile arrived before the rest of him did.
+The man turned. Duke Aldous Argentine was tall and broad in the shoulders, iron-gray hair swept back from a hard face, a short beard framing the deep scar that ran from his left jaw to the corner of his mouth. His gray eyes softened before the rest of him did. His cloak was pinned with a silver crest and his boots were muddy. His smile arrived late, but it arrived.
 
 "There you are," the Duke said, and
 
 "My boy. Look at you. Still alive. Very rude of Norhaven to keep trying otherwise."
 
-Eden stopped inside the door. He kept his face plain, Wren face, school face.
+Eden stopped inside the door. He kept his face plain, Wren face, school face, hair neat, steady eyes lowered, plain coat buttoned to make himself look slimmer and younger than the scarred body under it.
 
 "Duke," he said.
 
 The Duke winced, and "No and no, with that makes me feel old. Sit and eat. If you call me by title again I may cry into the soup."
 
-A maid near the side table tried not to smile, and failed. Eden sat because refusing would make more noise than obeying. He had left the academy through the service gate with Lysette's written pass in his pocket and Rowan walking him as far as the bridge. Rowan had not liked it.
+A maid near the side table tried not to smile, and failed. Eden sat because refusing would make more noise than obeying. He had left the academy through the service gate with Lysette's written pass in his pocket and Rowan walking him as far as the bridge. Rowan, broad as a gatepost at one hundred and ninety-four centimeters, had not liked it.
 
 "I can come in," Rowan had said.
 
@@ -26,13 +26,13 @@ A maid near the side table tried not to smile, and failed. Eden sat because refu
 
 "You look like a guard."
 
-Rowan had scowled, then stopped when Clara touched his hand. Clara's fingers stayed over Rowan's knuckles for a small moment, steady and warm in the cold.
+Rowan had scowled, then stopped when Clara touched his hand. Clara's small, careful fingers stayed over Rowan's knuckles for a small moment, steady and warm in the cold, her dark-brown braid slipping forward.
 
 "Come back," she told Eden.
 
 "That is the only useful plan."
 
-Rowan had nodded once. His hand turned under Clara's and held on for a breath before letting go. Now Eden sat in the inn room with stew steam in his face and tried to deserve that simple faith. On the way here he had passed Felix in the courtyard with a port ledger and a sea-mail slip tucked inside it. Felix had only lifted two fingers in a silent question. Eden had answered with the smallest shake of his head. No details. Not now. Far away, Valerius and Ishani were still carrying their own burdens in silence, and Eden was grateful no new trouble had come from that distance.
+Rowan had nodded once. His hand turned under Clara's and held on for a breath before letting go. Now Eden sat in the inn room with stew steam in his face and tried to deserve that simple faith. On the way here he had passed Felix in the courtyard with a port ledger and a sea-mail slip tucked inside it, pale face and gray eyes giving nothing away. Felix had only lifted two fingers in a silent question. Eden had answered with the smallest shake of his head. No details. Not now. Far away, Valerius and Ishani were still carrying their own burdens in silence, and Eden was grateful no new trouble had come from that distance.
 
 The Duke watched him settle.
 
@@ -304,11 +304,11 @@ It held only four words in the Duke's uneven hand. *Still your family. Always.* 
 
 He breathed out slowly. The warmth from the room was already fading from his coat. What stayed was heavier: the Duke's voice, Silverfell in one word, the old grief that never needed much help to rise. He had held himself together. No outburst, no slip of the name.
 
-It still cost him. The old name sat behind his teeth all the way back to the lane. He folded the note small, tucked it away, and put Wren's face back on before he went inside. Lysette was in the common room with Mira and a stack of forms. She looked up when he entered, and the question in her eyes was quiet enough to let him choose.
+It still cost him. The old name sat behind his teeth all the way back to the lane. He folded the note small, tucked it away, and put Wren's face back on before he went inside. Lysette was in the common room with Mira and a stack of forms. She looked up when he entered, pale hair loosened from its braid-crown, the question in her dark eyes quiet enough to let him choose.
 
 Her eyes asked the question, and Eden gave a small nod. Not everything. Just enough.
 
-Lysette's shoulders lowered. Eden sat at the far end of the table and let the warmth of the room reach him slowly. Lysette did not ask questions. She slid a form across the table so he would have something ordinary to look at. Mira poured water into a cup and set it near his hand, then went back to her own papers as if this was normal.
+Lysette's shoulders lowered. Eden sat at the far end of the table and let the warmth of the room reach him slowly. Lysette did not ask questions. She slid a form across the table so he would have something ordinary to look at. Mira, quick-handed and tan-skinned with her brown ponytail pulled tight, poured water into a cup and set it near his hand, then went back to her own papers as if this was normal.
 
 The ordinary kindness almost undid him more than the Duke had. It asked nothing from him and still stayed. He wrapped his fingers around the cup and held on. The grief was still there, sitting where it always sat.
 

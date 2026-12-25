@@ -1,14 +1,16 @@
 # Chapter 73: Bloodline Question
 
-The capsule was in the records room, and the next move was already coming. Lysette Hollen carried that weight into the hearing room. The hearing room was built to make people feel small. Lysette Hollen had always known that. The high desk, and the narrow benches. The recorder's seat placed just far enough to make every answer feel late.
+The capsule was in the records room, and the next move was already coming. Lysette Hollen carried that weight into the hearing room. The hearing room was built to make people feel small. Lysette Hollen had always known that. The high desk, and the narrow benches. The recorder's seat placed just far enough to make every answer feel late. A mana lamp above the desk gave the wood a hard white shine.
 
 Today it felt personal. She had spent the morning reading her own notes until the words stopped sounding like words. File chain, and archive smoke. Witness order, and no names in open room. She had made the list to keep Eden safe. Now the list sat in her pocket like a thin blade.
 
 The benches were polished. The brass name plates were polished. The clerk's smile was polished too, which was worse, because the news he carried was not. Eden Wren sat two rows behind her with Rowan Tallis and Clara Belmont.
 
-Not beside her. That had been Lysette's choice. A shield worked better when it did not look like a shield. Crown Prince Valerius Aurenmark sat at the upper desk in the president's chair, dark coat plain, papers squared, face unreadable in the way that made older councilors annoyed and younger students nervous.
+Not beside her. That had been Lysette's choice. A shield worked better when it did not look like a shield. Eden kept still in his plain coat, hair neat, steady eyes lowered; Rowan's broad weathered frame took too much bench beside Clara's small dark-brown-braided one.
 
-Piers Lund sat at the end of Lysette's bench with a folder hugged to his chest and the expression of a man trying to remember how chairs worked. Mira Vale was not in the room. Felix Ashgrove was not in the room. That was also deliberate.
+Crown Prince Valerius Aurenmark sat at the upper desk in the president's chair, blond hair neat, sharp keen eyes and noble posture making the plain dark coat look ceremonial anyway.
+
+Piers Lund sat at the end of Lysette's bench with a folder hugged to his chest, sandy-haired and trying not to grin, the expression of a man trying to remember how chairs worked. Mira Vale was not in the room. Felix Ashgrove was not in the room. That was also deliberate.
 
 Too many familiar faces made one target easier to draw. The clerk struck the bell.
 

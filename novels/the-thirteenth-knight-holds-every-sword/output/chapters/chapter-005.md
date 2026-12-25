@@ -6,7 +6,7 @@ Lysette Hollen signed her name on the entry log, then wrote the time in the box 
 
 That was the good thing about evidence rooms. They did not care who you were angry with.
 
-A clerk's hat sat forgotten on a filing box by the door. Eden followed her inside. His shoulder sat a little lower than yesterday, the place where Clara had tied the bandage. He looked around the room as if counting exits.
+A clerk's hat sat forgotten on a filing box by the door. Eden followed her inside, calm-faced in his plain school coat, one glove off. His shoulder sat a little lower than yesterday, the place where Clara had tied the bandage. He looked around the room as if counting exits.
 
 "There are two," Lysette said.
 
@@ -46,7 +46,7 @@ Not winter cold or rain cold, but a deep, clean cold that sat in the material li
 
 "What?" he asked.
 
-Lysette did not answer immediately. She let her Aevaseed settle, mana steady and aura close, and let her Witness trait narrow her focus. Then she held the card closer to the lamp, then to the small mana detector mounted on the table. The detector was a school model, old and fussy, used for training. Its needle twitched when active mana passed near it.
+Lysette did not answer immediately. She let her Aevaseed settle, mana steady and aura close, and let her Witness trait narrow her focus, the braid across her hair slipping forward as she leaned in. Then she held the card closer to the lamp, then to the small mana detector mounted on the table. The detector was a school model, old and fussy, used for training. Its needle twitched when active mana passed near it.
 
 The needle moved. A little, enough that Lysette pulled her hand back.
 

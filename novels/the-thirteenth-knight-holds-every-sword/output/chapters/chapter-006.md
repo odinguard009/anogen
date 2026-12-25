@@ -6,7 +6,7 @@ The place sat behind a row of shuttered shops, a box of concrete and iron with a
 
 The place had the smell of wet cardboard, machine oil, and old rope. Crates were stacked in uneven towers along the walls. A chain hung from a loading arm above the office door. Somewhere inside the building, a generator hummed and then coughed, making the lamp flicker again.
 
-Eden hated the flicker. Flicker meant shadow. Shadow meant room for a face to change. Eden Wren crouched behind a delivery truck with Lysette Hollen beside him.
+Eden hated the flicker. Flicker meant shadow. Shadow meant room for a face to change. Eden Wren crouched behind a delivery truck with Lysette Hollen beside him, his dark coat pulled close and her pale hair tucked back under the white collar of her academy coat.
 
 Felix had marked the place on a scrap map before they left. *Drop route, crates moved after dark, no office stamp.* It was the kind of place where a missing route slip could feel at home.
 
@@ -26,7 +26,7 @@ He pointed with two fingers.
 
 Lysette looked. The window was dark and narrow, but a person who did not care about shoulders could fit. She made a note in her head, not on paper. Paper made noise.
 
-Across the yard, Piers and Tomas waited by the side alley. Mira stood farther back near the street, ready to block anyone from running into civilians. Clara was not there; Lysette had sent her to the infirmary desk with a fake question so no one asked why a medical student was out after dark.
+Across the yard, Piers and Tomas waited by the side alley, Piers shifting on his feet with a bandage still around his wrist, Tomas thin and still with his notebook folded in his pocket. Mira stood farther back near the street, wiry and quick in a dark jacket, brown ponytail pulled tight, ready to block anyone from running into civilians. Clara was not there; Lysette had sent her to the infirmary desk with a fake question so no one asked why a medical student was out after dark.
 
 It was not a perfect plan. It was a small one. The gate opened. A man came out pushing a handcart. He wore a dock coat and cap, ordinary in every way except one. He walked like he had practiced being ordinary.
 
@@ -42,7 +42,11 @@ It was in the delay. The way her eyes found the man a fraction too late. The way
 
 "What?" she whispered.
 
-"Her face is wrong," Eden said. Lysette's grip tightened on his sleeve.
+"Her face is wrong," Eden said.
+
+A borrowed face, he thought. A Hushborn Veil wearing a person badly.
+
+Lysette's grip tightened on his sleeve.
 
 "Wrong how?"
 

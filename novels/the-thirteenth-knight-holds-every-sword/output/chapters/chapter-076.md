@@ -1,6 +1,6 @@
 # Chapter 76: Dark Run
 
-The city went dark in pieces. Mira had said it first from the market lane, that the mana lamps were coughing before they died. Tomas Vale had laughed then because laughing was easier than counting failures. He was not laughing now. The south row lamp went out while he was under it.
+The city went dark in pieces. Mira had said it first from the market lane, that the mana lamps were coughing before they died. Tomas Hine had laughed then because laughing was easier than counting failures. He was not laughing now, tall and thin in the dark, curly hair damp with mist. The south row lamp went out while he was under it.
 
 Then the next, and then the whole street. Darkness dropped over the tram line like a lid. People shouted, and a trolley wheel hit stone. Someone dropped glass and swore in the same breath. Tomas stood with the warning slip in his hand and felt his own heartbeat in his teeth. The slip was small; the words on it were not; aM BUS H, SOUTH BRIDGE, CUT THE LINE. Felix had copied it from a seized runner before the runner swallowed the rest.
 
@@ -14,7 +14,7 @@ Short steps; breath in through nose; out through teeth. He kept one hand on the 
 
 His foot landed clean.
 
-"Okay, Vale," he muttered. "Beautiful start. Ten out of ten. No one saw that."
+"Okay, Hine," he muttered. "Beautiful start. Ten out of ten. No one saw that."
 
 No one answered; good; a window opened above him. Someone hissed.
 

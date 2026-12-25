@@ -1,6 +1,6 @@
 # Chapter 79: Ash Lesson
 
-Eden Wren did not mean to sleep; sleep found him anyway; the chair in the records room was hard. The desk was harder, and his hand was still marked from the crushed tag. Lysette's folder sat across from him; the city outside had gone too quiet after the siren; quiet was not peace. Quiet was the city holding its breath, and his eyes closed. The dream did not wait.
+Eden Wren did not mean to sleep; sleep found him anyway; the chair in the records room was hard. The desk was harder, and his hand was still marked from the crushed tag. A mana lamp hummed low beside Lysette's folder across from him, throwing pale light over his hair and the tired line of his face. The city outside had gone too quiet after the siren; quiet was not peace. Quiet was the city holding its breath, and his eyes closed. The dream did not wait.
 
 ## Classroom
 

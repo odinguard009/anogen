@@ -1,6 +1,6 @@
 # Chapter 55: After the Stamp
 
-The records office smelled of wet paper and stamp ink, with boiled tea gone cold. Mira sat at the long table nearest the window and copied names from one sheet to another because the first sheet had been written in a hurry by someone with shaking hands. The window was cracked open for the smoke. Morning air came through it anyway, still carrying ash from the yard. They had gone out together into the cold after class ended the day before, but the cold had not stayed outside. A clerk had set a mana lamp on the counter to dry the damp forms, and its white light made every crease in the paper look like a cut.
+The records office smelled of wet paper and stamp ink, with boiled tea gone cold. Mira sat at the long table nearest the window and copied names from one sheet to another because the first sheet had been written in a hurry by someone with shaking hands. Her brown hair was still tied back in a ponytail, and her quick, wiry hands moved before the clerk could sigh twice. The window was cracked open for the smoke. Morning air came through it anyway, still carrying ash from the yard. They had gone out together into the cold after class ended the day before, but the cold had not stayed outside. A clerk had set a mana lamp on the counter to dry the damp forms, and its white light made every crease in the paper look like a cut.
 
 "Next," the clerk said.
 
@@ -32,7 +32,7 @@ Mira paused with the pen above the page.
 
 "The one you make when numbers lie."
 
-The clerk heard that and looked offended on behalf of numbers. Mira dipped the pen and kept writing. Across the room, Lysette stood at the counter with a stack of closure notices pinned under one arm. Her discipline-committee coat was clean, but the hem was still dark from yesterday's water. She had tied her hair back in a hurry and missed one loose strand, and it kept falling into her eyes while she spoke to the office master.
+The clerk heard that and looked offended on behalf of numbers. Mira dipped the pen and kept writing. Across the room, Lysette stood at the counter with a stack of closure notices pinned under one arm. Her long pale hair, loose but for one small braid pinned across the top of her head like a crown, had slipped out of its hurry-made knot and left a pale strand falling into her deep dark eyes. Her discipline-committee coat was clean, but the hem was still dark from yesterday's water.
 
 "This one needs the stamp before noon," Lysette said.
 
@@ -48,9 +48,9 @@ Lysette set the papers down one by one. Her movements were calm. That was worse 
 
 "I am asking for a stamp, not a crown."
 
-Sera made a sound into her tea that might have been a laugh. Mira wrote *Kellan Roe* and checked the spelling twice. Piers Lund occupied the bench by the wall like a wounded hero from a bad play. He had a bandage around his head that was mostly for drama and one around his hand that was not. A folded report lay on his knee. Every few breaths he groaned loud enough to remind the room he had survived.
+Sera made a sound into her tea that might have been a laugh. Mira wrote *Kellan Roe* and checked the spelling twice. Piers Lund occupied the bench by the wall like a wounded hero from a bad play. He was medium height and sandy-haired, with an easy grin that even pain could not fully ruin, and he had a bandage around his head that was mostly for drama and one around his hand that was not. A folded report lay on his knee. Every few breaths he groaned loud enough to remind the room he had survived.
 
-Rowan sat beside him with a sack of bread rolls between his boots. Clara stood over both of them, reading Piers's report with the expression she usually saved for infected wounds.
+Rowan sat beside him with a sack of bread rolls between his boots, all one hundred and ninety-four centimeters of him taking up the bench like a friendly wall, his weathered skin warm against the gray room and his very short black hair still damp from the morning wash. Clara stood over both of them, small and warm brown-skinned with her dark-brown hair in a braid, reading Piers's report with the careful hands and soft open face she usually saved for infected wounds.
 
 "Name," Clara said.
 
@@ -76,7 +76,7 @@ She stopped, and Mira lifted her eyes as Clara's mouth twitched.
 
 "Mira is *Mirror*."
 
-Sera laughed first. Then Rowan. Then Tomas, who had been quietly sorting dispatch slips at the side table and pretending to be above all of this.
+Sera laughed first. Then Rowan. Then Tomas, who had been quietly sorting dispatch slips at the side table and pretending to be above all of this, tall and thin with light-brown skin and curly hair falling over the notebook he always kept near his hand.
 
 Piers snatched the report back.
 
@@ -342,7 +342,9 @@ The office master nodded. Lysette turned away, and her expression was composed. 
 
 Mira still saw the change. Lysette's fingers stayed closed after letting go of the paper, as if the name on it had left heat behind. Outside, the morning had brightened. Students crossed the yard in loose groups. A bell rang somewhere near the east hall. Normal life was trying to put itself back on.
 
-Mira walked beside Sera and looked at the squad around her. Rowan was telling Piers that if he misspelled his own name again he would be buried under it while Clara checked Tomas's bandage and pretended not to, her hand lingering a moment on his sleeve. Felix had appeared from somewhere with a folded map under his arm and eyes that looked like he had not slept either; a creased patrol bulletin with Seraphine's name sat in his pocket, and he did not take it out. Eden walked a half step behind Lysette, close enough to be present and far enough to be alone, and when her loose strand of hair fell again he almost reached to fix it before stopping himself.
+Mira walked beside Sera and looked at the squad around her. Rowan was telling Piers that if he misspelled his own name again he would be buried under it while Clara checked Tomas's bandage and pretended not to, her hand lingering a moment on his sleeve. Felix had appeared from somewhere with a folded map under his arm, very pale in the morning light, his short messy black hair sticking up and his gray eyes looking like he had not slept either.
+
+Felix touched the creased patrol bulletin in his pocket and thought of Seraphine's impossible grin. He smiled at her name on the fold, then put it away before anyone saw. Eden walked a half step behind Lysette, close enough to be present and far enough to be alone. Even in his plain school coat with the cuffs buttoned he looked slim more than strong, though the way he held himself upright made the calm on his tired, composed face feel deliberate, the old Argentine mark in his gaze the one thing he never could hide. When her loose strand of pale hair fell again he almost reached to fix it before stopping himself.
 
 Lysette did not look back at him. That, somehow, was worse than if she had. Mira touched the pen in her pocket. The gate was closed. The survivors had been counted, and the names were right.
 

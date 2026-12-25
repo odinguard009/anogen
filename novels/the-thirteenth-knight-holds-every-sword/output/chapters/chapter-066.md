@@ -4,7 +4,7 @@ Rain made Norhaven honest.
 
 Eden kept walking after the academy hall trap, the borrowed whisper still in his ear, and he made himself listen before he moved. The next answer would not come from walls. Rain washed perfume out of the air and left tar, wet stone, and rust. It drove people under awnings. It turned rooftops into slick maps where one bad step could end an argument faster than any blade.
 
-Eden liked rain for one reason. It gave cover when he needed it. He stood in the stable lane behind the old tram depot with his collar up and his breath shallow. The city lights blurred in the wet. Patrol bells sounded duller through water.
+Eden liked rain for one reason. It gave cover when he needed it. He stood in the stable lane behind the old veinline tram depot with his collar up and his breath shallow, hair plastered to his forehead and steady eyes narrowed against the wet. The mana lamps blurred in the rain. Patrol bells sounded duller through water.
 
 Corvine waited under the lean-to roof, black coat darkened by rain, red eyes narrowed with offense. Eden touched the saddle strap.
 
@@ -20,9 +20,9 @@ He mounted.
 
 Corvine moved out into the lane with silent hooves and visible resentment, choosing every puddle as if the route had been designed for spite. The comedy would have been better if Eden's ankle had not already felt tight from yesterday's hall trap. He kept his weight light and his knees close. Tonight was not a charge.
 
-It was a line on a map. Lysette had given him one thing before he left: a time window and two fingers tapped against her own wrist. Back before the bell. He had nodded.
+It was a line on a map. Lysette had given him one thing before he left: a time window and two fingers tapped against her own wrist, pale hair tucked behind one ear where the small earring showed. Back before the bell. He had nodded.
 
-No speech. That was their version of trust now. Before he left the yard, he passed the side hall where Rowan was wringing water from his cloak. Clara stood over him with a strip of cloth.
+No speech. That was their version of trust now. Before he left the yard, he passed the side hall where Rowan was wringing water from his cloak, broad shoulders filling the doorway. Clara stood over him with a strip of cloth, small and dark-brown-braided, her careful hands already moving.
 
 "Sit still," she said.
 
@@ -32,7 +32,7 @@ No speech. That was their version of trust now. Before he left the yard, he pass
 
 "No. The floor did not slip first."
 
-Clara wrapped the cloth around his scraped palm anyway. Her movements were quick and annoyed in the way that meant she had been worried. Rowan let her. Felix came through with a map tube under his arm and rain on his shoulders.
+Clara wrapped the cloth around his scraped palm anyway. Her movements were quick and annoyed in the way that meant she had been worried. Rowan let her. Felix came through with a map tube under his arm and rain on his shoulders, pale face and gray eyes tired under messy black hair.
 
 "If anyone asks, I was never here," he said.
 

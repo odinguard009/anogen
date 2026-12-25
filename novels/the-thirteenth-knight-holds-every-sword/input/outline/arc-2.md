@@ -40,7 +40,7 @@ Ch 72 | Tue 12 Jan PR 113 | Eden | Courier Tooth | battle: yes | comedy: Corvine
 Ch 73 | Wed 13 Jan PR 113 | Lysette | Bloodline Question | battle: none | comedy: Piers drops his chair when the Duke's name is read | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 74 | Thu 14 Jan PR 113 | Piers | Bridge Hold | battle: yes | comedy: Piers yells heroic lines he clearly rehearsed | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 75 | Fri 15 Jan PR 113 | Mira | Quiet Cut | battle: yes | comedy: Mira complains about blood on her favorite sleeve all through the fight | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
-Ch 76 | Sat 16 Jan PR 113 | Tomas | Tomas Runs the Dark | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 76 | Sat 16 Jan PR 113 | Tomas | Dark Run | battle: yes | comedy: Tomas narrates his own escape under breath like sports commentary | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 77 | Sun 17 Jan PR 113 | Eden | The House of Old Knives | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 78 | Mon 18 Jan PR 113 | Eden | Duke at the Gate | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 79 | Tue 19 Jan PR 113, night | Eden | Tutor's Last Warning | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine

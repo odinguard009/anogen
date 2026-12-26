@@ -172,7 +172,11 @@ Eden waited one count. Two, and no movement. No breath that did not belong.
 
 He let the horse pass. The drain grate by the canal was closed with iron bands and fresh wax. Eden dismounted, touched the wax with two fingers, and pushed a thread of mana into it. The closure held. The stone beneath it was cold and dead.
 
-No echo. No pull, and he remounted. By the time he turned **[Corvine]** back toward the office row, sweat had gathered at the base of his neck despite the winter air. The summoning had been short. The ride had been shorter, and it still took something. His mana sat lower in his chest now, thin and scraped, and the familiar pressure behind his eyes warned him not to be clever twice.
+He kept his Aevaseed tight and his aura close, then called **[Exa]** into the shadow by his boot. The black lance rose without sound. He slid its point into the drain shadow and used **[Shadow Reach]**, letting the tip emerge from the darker shadow beyond the grate to tap the stone once. No hollow. No hidden tunnel mouth.
+
+He drew **[Exa]** back, dismissed it, and called **[Inead]** in its place. A thin line of gold light became a sword in his hand. He aimed at the far canal wall where no windows faced and fired **[Gold Bolt]**. The gold lightning cracked into wet stone, brief and sharp, then faded. The range was good, but the drain on his mana was real.
+
+No echo. No pull. He remounted and let **[Inead]** sink back into dark. By the time he turned **[Corvine]** back toward the office row, sweat had gathered at the base of his neck despite the winter air. The summoning and the two calls had been short, but they still took something. His mana sat lower in his chest now, thin and scraped at the edges, and the pressure behind his eyes warned him not to be clever twice.
 
 "Enough," he murmured.
 

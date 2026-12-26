@@ -90,7 +90,7 @@ A prefect passed the far end of the hall carrying a stack of exam slips. Lysette
 
 Mira went first with Aldous and Seraphine, and aldous pulled his coat straight, lifted his chin, and became a duke again in three steps. It would have been impressive if Eden did not know how much fear was under it. Felix followed with Clara and Rowan, talking too loudly about infirmary forms. It was bad acting, and it was perfect cover. Then they were gone, and eden and Lysette stood alone in the laundry corridor.
 
-The quiet warmth of the room was gone with them. Lysette looked at him, "Can you run?", and "No," Eden said. "Can you walk fast and be annoying about it?" "Yes." "Good." They moved, and the service stair was narrow and dark. Lysette went one step ahead and kept one hand back toward him. Eden climbed with his bad leg dragging and his teeth clenched. Halfway up, he had to stop, and lysette stopped too.
+The quiet warmth of the room was gone with them. Lysette looked at him, "Can you run?", and "No," Eden said. "Can you walk fast and be annoying about it?" "Yes." "Good." They moved, and the service stair was narrow and dark. Lysette went one step ahead and kept one hand back toward him. Eden climbed with his bad leg dragging and his teeth clenched, keeping his Aevaseed steady and his aura tight around the torn muscle to hold the pain down. Halfway up, he had to stop, and lysette stopped too.
 
 She did not tell him to hurry, and she just stood there with him in the dim stairwell, breathing in the same damp air. Eden looked at her, and the file pressed against his chest.
 

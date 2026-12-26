@@ -26,7 +26,7 @@ The boy closed his fist and walked. Eden touched **[Corvine]**'s neck.
 
 **[Corvine]** dropped from the low roof to the delivery ramp in one clean landing. The impact went up through Eden's legs and into his spine. He stayed low. The boy heard the hooves and ran.
 
-The market lane split around him. A woman pulled a child back. A man cursed and dropped a basket. Eden saw the gaps, not the people.
+The market lane split around him. A loose basket rolled from a stack and hit the stones. Eden saw the gaps, not the clutter.
 
 Do not hit them. Do not scare them into the tram road. Do not lose the hand. The boy cut left through hanging tarps.
 
@@ -38,7 +38,7 @@ The runner jumped a crate, and **[Corvine]** went around it. Eden leaned in and 
 
 "I see him."
 
-The boy burst into a fish row. Ice water, then scales, then rope. Bad footing. Eden pulled **[Corvine]** half a step wide so a fishmonger could stumble back out of the way.
+The boy burst into a fish row. Ice water, then scales, then rope. Bad footing. Eden pulled **[Corvine]** half a step wide around a fallen crate so he did not break the horse's line.
 
 The boy used that mercy and gained distance. Fine, but distance was not escape. Eden lowered his voice.
 
@@ -50,7 +50,7 @@ A cut. A dark strip where the alley mouth should have looked open. The boy ran t
 
 Eden took it back. Eden kept his Aevaseed quiet and stayed low over the saddle, one hand on the rein strap, the other near **[Exa]**'s shaft. No lance point out, and not yet.
 
-The crowd, the narrow lane, the bad angles all argued against a clean strike. He took the first turn wide and let **[Corvine]**'s body block the open side so the boy could not double back into the tram road.
+The tight lane, the bad angles, and the hanging tarps all argued against a clean strike. He took the first turn wide and let **[Corvine]**'s body block the open side so the boy could not double back into the tram road.
 
 The boy saw it and swore. He ducked under a line of drying cloth and vanished into the onion lane. **[Corvine]** hated the onion lane, and the smell hit first.
 

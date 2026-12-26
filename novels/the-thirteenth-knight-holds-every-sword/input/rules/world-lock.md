@@ -105,3 +105,5 @@ Single world-rule source. Conflicts: this file wins for locks.
 - Do not put two chant sentences on the same line. Do not put chant inline with narration on the same paragraph line.
 - Use markdown `**_..._**` (bold+italic) for chant lines.
 
+## Academy teaching limit
+- An academy teacher may teach at most 2 subjects, and those subjects must be related (same domain). No teacher teaches many unrelated subjects.

@@ -838,3 +838,6 @@ Sepiroth teaches Eden in the dream Vault, one lesson per floor he is allowed to 
 - **[Gilt Spark]** (taught on Vault floor 3, arc 7): a short, quick lightning that breaks a ward-seal in one touch; it does not hit people. Used against wards and locks, which is why Eden uses it in the Vault and never in a fight.
 - **[Vault Beacon]** (taught on Vault floor 4, arc 11, the first arc that opens floors 4-6): Eden stores one charge of Inead's lightning in a Vault item (a lamp or a shield) that a trusted person can call; the charge is returned to Inead after the item is spent.
 Limits: every lightning is a loan from Inead's will (systems 15g). Inead gives a charge only when Eden's conviction matches the relic's; a refused charge fizzles. The Gate lends Inead's lightning only to a relic met, named and accepted, and never to a private or state Vault Card.
+
+### Academy / teaching rule
+- An academy teacher may teach at most 2 subjects, and the subjects must be related (same domain). No teacher teaches many unrelated subjects.

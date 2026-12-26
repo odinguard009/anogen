@@ -126,7 +126,7 @@ He twisted and drove his boot into the man's knee. The man grunted but stayed up
 
 "Big bastard," the man spat.
 
-Rowan had been called worse by better people. He pushed forward, shield first, forcing the man back step by step. The yard was bad footing, wet grit over stone. Rowan set his feet like Harrow had drilled them: wide, heavy, no dancing.
+Rowan had been called worse by better people. He pushed forward, shield first, forcing the man back step by step. The yard was bad footing, wet grit over stone. Rowan set his feet like Okoru had drilled them: wide, heavy, no dancing.
 
 The hammer man tried to circle. Rowan cut him off. A wall did not need to chase.
 

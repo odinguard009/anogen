@@ -112,7 +112,7 @@ Clara's smile came back for a second.
 
 Eden looked down at his bread. He ate.
 
-The bread was still warm. The butter was too much. Rowan had probably put it there. After lunch they had a short field-law drill on the yard. No live blades, no heroics, just year five pairs moving through response forms while Harrow called mistakes by surname.
+The bread was still warm. The butter was too much. Rowan had probably put it there. After lunch they had a short field-law drill on the yard. No live blades, no heroics, just year five pairs moving through response forms while Okoru called mistakes by surname.
 
 "Eden, eyes up."
 
@@ -126,7 +126,7 @@ Lysette's jaw tightened.
 
 "Yes, sir."
 
-Piers laughed, caught Harrow's look, and died inside. It should have been annoying. It was, a little.
+Piers laughed, caught Okoru's look, and died inside. It should have been annoying. It was, a little.
 
 It was also the first hour all day where Eden's shoulders dropped. When the drill ended, Lysette passed him a canteen towel without looking.
 

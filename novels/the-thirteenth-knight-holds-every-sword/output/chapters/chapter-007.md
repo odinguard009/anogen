@@ -164,7 +164,7 @@ Rowan swallowed his bread.
 
 A knock came at the door. Every one of them went still. Lysette stood, smoothed her skirt, and opened it.
 
-Instructor Harrow stood in the hall with chalk on his cuffs and a folded paper in his hand.
+Instructor Okoru stood in the hall with chalk on his cuffs and a folded paper in his hand.
 
 "Miss Hollen," he said.
 
@@ -176,19 +176,19 @@ Piers made a sound that died immediately. Lysette's mind moved fast.
 
 "A missing exchange worker. We found a route sketch and turned it in."
 
-Harrow looked at her, then at the room behind her: Rowan with bread, Tomas pale, Piers guilty, Mira defiant, Eden too still.
+Okoru looked at her, then at the room behind her: Rowan with bread, Tomas pale, Piers guilty, Mira defiant, Eden too still.
 
-"The office also received a report of a mana shot near the depot," Harrow said.
+"The office also received a report of a mana shot near the depot," Okoru said.
 
 Lysette did not blink.
 
 "There was a hostile actor. We defended ourselves and withdrew, and no civilians were harmed."
 
-Harrow held her gaze for a moment. He had taught Aevum doctrine and field law long enough to know how much of a report was missing.
+Okoru held her gaze for a moment. He had taught Aevum doctrine and field law long enough to know how much of a report was missing.
 
 "The office likes complete stories," he said.
 
-"The office likes safe stories," Lysette replied. Harrow's mouth twitched, almost a smile and not quite.
+"The office likes safe stories," Lysette replied. Okoru's mouth twitched, almost a smile and not quite.
 
 "Write your complete story," he said.
 
@@ -198,13 +198,13 @@ He handed her the folded paper. A formal inquiry notice.
 
 Lysette took it.
 
-"And Eden," Harrow said, and he looked up.
+"And Eden," Okoru said, and he looked up.
 
-"Try arriving at class before trouble finds you," Harrow said. Eden's voice was dry.
+"Try arriving at class before trouble finds you," Okoru said. Eden's voice was dry.
 
 "I can try."
 
-Harrow walked away.
+Okoru walked away.
 
 Lysette closed the door and leaned her forehead against it for one second, then she turned back.
 
@@ -292,7 +292,7 @@ Clara threw a roll of gauze at his head without looking.
 
 Then she went back to the form.
 
-Harrow's inquiry was not just school trouble. It was a boundary. Students were not supposed to chase monsters through depots. Students were not supposed to fire mana shots off campus. Students were not supposed to know there was anything worse than gangs in the dark.
+Okoru's inquiry was not just school trouble. It was a boundary. Students were not supposed to chase monsters through depots. Students were not supposed to fire mana shots off campus. Students were not supposed to know there was anything worse than gangs in the dark.
 
 The system wanted them inside the lines. The thing in North Lantern did not care about lines. When the report was done, Lysette read it once, then again.
 
@@ -360,19 +360,19 @@ She left him there with the empty cups and the chalk dust and the map they were 
 
 Outside, the academy bells rang the hour. Students laughed on the stairs. A tram passed beyond the wall, and normal life held, for now.
 
-Lysette walked the corridor to the council office and handed Harrow the report before evening. He read it standing up. His eyes moved once over the lines, then once over her face.
+Lysette walked the corridor to the council office and handed Okoru the report before evening. He read it standing up. His eyes moved once over the lines, then once over her face.
 
 "This is the safe version," he said.
 
 "It is the version I can prove."
 
-Harrow tapped the paper.
+Okoru tapped the paper.
 
 "The missing exchange worker is real. The route sketch is real; the patrol memo is real; you did not imagine this."
 
 Lysette held still.
 
-"Be careful," Harrow said.
+"Be careful," Okoru said.
 
 "Boring cases become dangerous when someone wants them to stay boring."
 

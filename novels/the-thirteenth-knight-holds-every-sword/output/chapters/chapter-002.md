@@ -24,7 +24,7 @@ She sat one row ahead and to the left, close enough to see him if she turned her
 
 "He exists," another voice said. Eden kept his eyes on the desk.
 
-At the front, Harrow set a stack of papers down and waited until the room remembered it was a class. He was a thin man with chalk on his cuffs and a voice that did not need to rise to be obeyed.
+At the front, Instructor Tesfane Okoru set a stack of papers down with his one good hand and waited until the room remembered it was a class. He was tall and hard-muscled, dark skin marked by old work, cropped black hair, and scarred knuckles that made the chalk look too small. His voice did not need to rise to be obeyed.
 
 "Aevum doctrine and field law," he said.
 
@@ -32,7 +32,7 @@ At the front, Harrow set a stack of papers down and waited until the room rememb
 
 A few students laughed. Lysette did not. She wrote the lesson title in her notebook as if the board might be wrong.
 
-Harrow tapped the board once.
+Okoru tapped the board once.
 
 "public doctrine first," he said.
 
@@ -52,7 +52,7 @@ He wrote the words Aevaseed, mana, aura, then the older name for the source bene
 
 Eden looked down at his hands on the desk. They looked like ordinary hands. He kept them still.
 
-Harrow went on, plain and exact.
+Okoru went on, plain and exact.
 
 "An Aevaseed manifests through a trait. The trait is not a title. It is a behavior. You do not tell your power what it is by giving it a pretty name. You learn what it does and what it costs, and where it fails."
 
@@ -60,7 +60,7 @@ A student in the front row raised a hand.
 
 "is mana the same as aura?"
 
-"Mana is the fuel," Harrow said.
+"Mana is the fuel," Okoru said.
 
 "Aura is how you force your body to carry it. Mix them up and you either burn out or break your own bones. The names are simple. The mistakes are not.
 
@@ -76,7 +76,7 @@ He tapped the board once.
 
 Lysette's pen moved in quick, neat strokes. Eden could tell without looking that her notes would be cleaner than the board.
 
-Harrow's chalk moved to another corner.
+Okoru's chalk moved to another corner.
 
 "Field law. Aevum incidents are not only combat incidents. They are evidence incidents. If there is a body, a witness, a broken street lamp, or a mana-trace, your first job is not to look heroic. Your first job is to keep the scene from getting worse."
 
@@ -88,11 +88,11 @@ He looked over the class.
 
 The mention of a crowd made Eden think of Tallow Row. Wet stone. A lamp's white circle. The wrong face turning after it should have stayed dead. He kept his eyes on the chalk.
 
-Harrow finished with the board and picked up his papers.
+Okoru finished with the board and picked up his papers.
 
 "This term you will learn public procedure: threat identification, civilian distance, evidence preservation, report language. You will not learn family myths. If your family has myths, keep them at dinner."
 
-The class gave the tired laugh of students who had survived enough family dinners to understand. When Harrow told them to copy the board, Lysette finally turned her head.
+The class gave the tired laugh of students who had survived enough family dinners to understand. When Okoru told them to copy the board, Lysette finally turned her head.
 
 "You are pale," she said quietly.
 
@@ -112,9 +112,9 @@ Outside, a tram bell rang somewhere beyond the academy wall. The sound was ordin
 
 The yard after lunch was louder than the classroom.
 
-Wooden practice lances clacked against shields. Boots scraped on packed dirt. A whistle hung from Harrow's neck now, useless while he shouted over the noise. The first-year students had already gone, leaving Year 5 to the open square behind the equipment shed.
+Wooden practice lances clacked against shields. Boots scraped on packed dirt. A whistle hung from Okoru's neck now, useless while he shouted over the noise. The first-year students had already gone, leaving Year 5 to the open square behind the equipment shed.
 
-"the squad," Harrow called.
+"the squad," Okoru called.
 
 "West line. You are late to being useful."
 
@@ -156,7 +156,7 @@ Rowan grinned.
 
 Lysette closed her eyes for one measured breath. When she opened them, the squad had become a line again, mostly because Rowan stepped into the place where the line should be. Lysette kept Rowan on the inside posts and turned back to the drill.
 
-Harrow pointed his whistle at them and said, "Basic control drill. No heroics, no live techniques, no broken teeth. If you break teeth, I break your schedule."
+Okoru pointed his whistle at them and said, "Basic control drill. No heroics, no live techniques, no broken teeth. If you break teeth, I break your schedule."
 
 Then he pointed down the line.
 
@@ -168,7 +168,7 @@ The drill was simple on paper. Rowan held the center with shield and spear, stil
 
 Eden was given a wooden lance and told to test the line. He would have liked to refuse. Refusal would make a different kind of noise.
 
-"Begin," Harrow said.
+"Begin," Okoru said.
 
 Rowan came first.
 
@@ -228,7 +228,7 @@ Rowan drove him back with shield pressure. Mira clipped his sleeve. Felix called
 
 Sweat ran down his back and made the bandage itch. His lungs burned. The restraint cost more than winning would have.
 
-"Enough," Harrow said at last.
+"Enough," Okoru said at last.
 
 The squad broke apart, breathing hard.
 

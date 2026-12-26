@@ -316,4 +316,4 @@ The words came out before he could smooth them down. Lysette blinked. Then, to E
 
 She stepped past him toward the stairs. Eden stayed by the notice board until the crowd thinned. The missing-person paper fluttered once in the wind from the open gate. The stamp at the bottom had dried badly, the ink slightly blurred.
 
-He looked at it long enough to remember the other paper in his room. Then he turned back toward the dormitories, carrying the issued gray academy lance in one hand and his invisibility in pieces behind him.
+He looked at it long enough to remember the other paper in his room. Then he returned the issued gray academy lance to the drill rack and turned back toward the dormitories, the plain mana-steel short sword at his hip, common as any guard's, his invisibility in pieces behind him.

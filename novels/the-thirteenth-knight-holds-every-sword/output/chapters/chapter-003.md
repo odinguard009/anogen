@@ -160,7 +160,7 @@ Corby looked older in daylight than Lysette had expected. Thin face, quick eyes,
 
 The lane was slick and crowded with crates, puddles, hanging laundry lines, and a boy who dropped his bread and kept running. Corby went through it like a rat that knew every hole. Felix went after him with less noise than Lysette expected from someone carrying a training rifle strapped across his back.
 
-Eden ran too, but Lysette saw the way he held himself back, measuring the lane before each step. He did not sprint blind. He looked at corners, at crate gaps, at the space where a person could step out with a knife.
+Eden ran too, but Lysette saw the way he held himself back, measuring the lane before each step. The common mana-steel short sword at his hip stayed sheathed; he did not sprint blind. He looked at corners, at crate gaps, at the space where a person could step out with a knife.
 
 "Left," Felix called. Corby darted left, toward a side passage between the warehouse and a closed tea shop. Lysette followed, boots slipping on wet stone. She kept her Aevaseed steady, pulled mana into her legs, and held her aura tight. Her breath still burned in her throat. Rain got into her collar.
 

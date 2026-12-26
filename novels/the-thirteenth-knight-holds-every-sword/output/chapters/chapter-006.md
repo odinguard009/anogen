@@ -70,7 +70,7 @@ The man with the trolley looked around the yard.
 
 "I said no one important," and Lysette's jaw tightened.
 
-Eden touched the folded lance at his side. Not the real one. A plain steel practice shaft, legal, dull, and better than nothing. Lysette looked at him and asked, "We take the paper? And if she runs?"
+Eden touched the short sword at his hip. Common mana-steel, plain guard, the kind every guard and escort in Norhaven carried. Low profile, legal, and better than nothing. Lysette looked at him and asked, "We take the paper? And if she runs?"
 
 "Then we learn where."
 
@@ -92,7 +92,7 @@ She came at Lysette with a speed that did not match the dock coat or the plain s
 
 Eden ran in. The woman slashed with a thin blade pulled from under her coat. Lysette blocked with her forearm guard and felt the impact rattle through bone. She stepped in, close, too close for a clean shot.
 
-Eden hit the woman's wrist with the practice shaft. The blade flew. The woman hissed and grabbed Lysette by the collar.
+Eden hit the woman's wrist with the flat of the short sword. The blade flew. The woman hissed and grabbed Lysette by the collar.
 
 Lysette drove her knee into the woman's stomach and shoved her back. The woman slid on wet stone but did not fall. Her head tilted, listening to something no one else could hear. The trolley rolled between them. Lysette used it. She kicked the trolley hard into the woman's legs and forced her to stumble back into a crate stack.
 
@@ -104,7 +104,7 @@ The woman smiled.
 
 "No."
 
-She jumped from the crate stack with the blade's broken handle in her hand, stabbing down. Lysette twisted aside and felt the point tear cloth at her shoulder. Eden swung the shaft into the woman's side. The impact should have dropped her.
+She jumped from the crate stack with the blade's broken handle in her hand, stabbing down. Lysette twisted aside and felt the point tear cloth at her shoulder. Eden swung the flat of the sword into the woman's side. The impact should have dropped her.
 
 She only bent and turned. The blow came back at Eden fast. He blocked, but the force numbed his hands. The woman was stronger than the body she wore. Every hit felt like striking a person wrapped around stone.
 
@@ -132,19 +132,19 @@ The woman lunged.
 
 Eden met her.
 
-He drove the practice shaft into her ribs, felt it crack against something too hard, and shoved her away from Lysette. The woman clawed at his face. He ducked, swept her legs, and slammed the shaft down across her arm when she tried to rise.
+He drove the short sword's pommel into her ribs, felt it crack against something too hard, and shoved her away from Lysette. The woman clawed at his face. He ducked, swept her legs, and slammed the flat down across her arm when she tried to rise.
 
 She moved like pain was only information. Eden hit her again, once to the shoulder and once to the knee. The knee bent and snapped back, but it should have ended the fight.
 
-The woman looked down at her own leg, then back at Eden, and smiled as if the pain belonged to someone else. She rushed him before Eden barely got the shaft up in time. The impact drove him back into a crate. Wood cracked behind his shoulders, his wounded back screamed, and he tasted copper.
+The woman looked down at her own leg, then back at Eden, and smiled as if the pain belonged to someone else. She rushed him before Eden barely got the short sword up in time. The impact drove him back into a crate, the common mana-steel guard armor under his coat taking the worst of it. Wood cracked behind his shoulders, his wounded back screamed, and he tasted copper.
 
-Lysette fired. The shot grazed the woman's arm and tore another strip from the dock coat. The woman did not stop. She grabbed the shaft and yanked. Eden held on and let the pull move him forward instead of back. He slammed his forehead into her face.
+Lysette fired. The shot grazed the woman's arm and tore another strip from the dock coat. The woman did not stop. She grabbed the sword and yanked. Eden held on and let the pull move him forward instead of back. He slammed his forehead into her face.
 
 The pain flashed white behind his eyes as the woman's nose bent. Black blood ran from it, and she laughed.
 
 "Good," she said in a voice that sounded borrowed from three throats at once. Lysette came in from the side and kicked the woman's knee hard. This time the joint folded the right way. The woman dropped to one knee.
 
-Eden swung the shaft across her back. The woman caught it. For a second they struggled there, human breath against something that did not breathe right. Eden felt the cold coming off her skin through the wood.
+Eden swung the sword across her back. The woman caught his arm. For a second they struggled there, human breath against something that did not breathe right. Eden felt the cold coming off her skin through the steel and leather.
 
 Ash-cold. The same wrongness as the alley. The same wrongness as the card. Lysette saw his face.
 
@@ -152,9 +152,9 @@ Ash-cold. The same wrongness as the alley. The same wrongness as the card. Lyset
 
 "I'm not."
 
-The woman twisted the shaft and nearly ripped it from his hands. Lysette fired into the ground beside her head. Stone chips burst up.
+The woman twisted the blade and nearly ripped it from his hands. Lysette fired into the ground beside her head. Stone chips burst up.
 
-The woman flinched. That was enough. Eden yanked the shaft free and drove the butt into her throat.
+The woman flinched. That was enough. Eden yanked the sword free and drove the pommel into her throat.
 
 Lysette circled left and shouted, "Keep her off the alley!"
 
@@ -174,7 +174,7 @@ The woman turned toward the sound. Eden saw the opening.
 
 Lysette took it. She stepped in, pressed the mana pistol to the woman's chest, and fired at point-blank range. The shot threw the woman into the office door.
 
-Smoke rose from the dock coat. The impact shook the metal frame. A hanging chain clanged somewhere above them. Lysette kept the pistol up, both hands steady. Eden moved to her flank with the shaft ready.
+Smoke rose from the dock coat. The impact shook the metal frame. A hanging chain clanged somewhere above them. Lysette kept the pistol up, both hands steady. Eden moved to her flank with the sword ready.
 
 "Stay behind me," she said.
 
@@ -226,7 +226,7 @@ Piers picked up the dropped crate hook and then thought better of it when Mira l
 
 "Was not planning to," Tomas said quickly.
 
-Lysette lowered [Rill] slowly. Eden stood with the practice shaft in his hands, winded and sore, heart thudding against bruised ribs.
+Lysette lowered [Rill] slowly. Eden stood with the common short sword in his hands, winded and sore, heart thudding against bruised ribs.
 
 A dented bucket by the wall caught the drips from a loose pipe.
 
@@ -242,7 +242,7 @@ She held it up.
 
 "North Lantern," she said, and Eden nodded.
 
-His hands were still shaking. He curled them around the shaft until they stopped. Lysette looked at him for a moment.
+His hands were still shaking. He curled them around the hilt until they stopped. Lysette looked at him for a moment.
 
 "I saw the face slip," she said.
 

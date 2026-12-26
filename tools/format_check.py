@@ -11,6 +11,19 @@ from common import CHAPTERS
 CUT = re.compile(r"[a-z][.!?] [a-z]{2,}")
 # Named weapons/items/armor/spirits/techniques/magic/Aevaseed/Unbind/Overbloom must be **[Name]**
 UNBOLD_BRACKET = re.compile(r"(?<!\*\*)\[([A-Z][A-Za-z0-9' :\-]+)\](?!\*\*)(?!\()")
+# Special named terms/glossary must be capitalized when used as named concepts.
+CAP_TERMS = [
+    (re.compile(r"\baevum doctrine\b"), "Aevum Doctrine"),
+    (re.compile(r"\bfield law\b"), "Field Law"),
+    (re.compile(r"\bvault cards?\b"), "Vault Card(s)"),
+    (re.compile(r"\bitem vault cards?\b"), "Item Vault Card(s)"),
+    (re.compile(r"\bweapon vault cards?\b"), "Weapon Vault Card(s)"),
+    (re.compile(r"\barmor vault cards?\b"), "Armor Vault Card(s)"),
+    (re.compile(r"\bspirit vault cards?\b"), "Spirit Vault Card(s)"),
+    (re.compile(r"\bvault gate\b"), "Vault Gate"),
+    (re.compile(r"\bvacuss door\b"), "Vacuss Door"),
+    (re.compile(r"\bsepiroth gate\b"), "Sepiroth Gate"),
+]
 
 
 def check(n):
@@ -29,6 +42,11 @@ def check(n):
             name = m2.group(1)
             if name in ("n",): continue
             out.append(f"ch {n} line {i}: named item/skill/spirit/magic/Aevaseed/Unbind/Overbloom must be bold+bracketed **[Name]**: [{name}]")
+        if not l.startswith(">"):
+            for rx, label in CAP_TERMS:
+                m3 = rx.search(l)
+                if m3:
+                    out.append(f"ch {n} line {i}: special term must be capitalized as named concept ({label}): ...{l[max(0,m3.start()-15):m3.end()+20]}...")
     if len(lines) > 1 and lines[1].strip():
         out.append(f"ch {n}: no blank line after the heading")
     return out

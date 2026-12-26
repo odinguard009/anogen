@@ -28,6 +28,7 @@ Purpose: Short list of locks that must be followed so nothing is missed or contr
 - Name collision note: Eden's spirit beast is [Corvine] (Door-bound, secret). House Corvine / Varin Corvine is a separate antagonist noble line in Arc 1. Keep context explicit in prose to avoid confusion.
 
 ## Gear / Scene (LOCKED)
+- Naming format (LOCKED): nama pillar/karakter/dewa JANGAN pakai bracket `**[Name]**`. Bracket `**[Name]**` hanya untuk named weapon/item/armor/spirit-beast/technique/jurus/magic/Aevaseed/Unbind/Overbloom. Vesk/Gorrath/Mirelle/Nihl = Pillar/karakter (bukan spirit beast), jadi tanpa bracket. Corvine = spirit beast Eden (pakai bracket saat dipanggil/nama gear-spirit).
 - Eden lance [Exa]: no built-in shield mode. Exa can form wing/guard (defense) but wings are not for flying; wings fold to the back when moving.
 - Eden sword [Inead]: Divine Sepiroth. Main function: copy item that exists in Heaven Vault and manifest 1 copy + 1 effect (law/ability/buff) per manifest; not living/soul. Summon via Vacuss Door/Heaven Vault context, not generic Vault Card.
 - Lysette dual handguns [Rill] + [Tollis].

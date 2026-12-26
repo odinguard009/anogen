@@ -4,7 +4,7 @@ The city at night was quieter after the Mawgate, which only made every remaining
 
 A tram passed below with a tired rattle, then the sound faded into wet stone and distant dogs. Mana lamps burned along the main road in white pools, but the back routes between warehouses were darker, broken by blind corners and hanging cloth lines. He had mapped those gaps by foot for years, and tonight he was going to map them from a saddle.
 
-The message from **[Vesk]** had come through the usual channel: no seal, no name, only a chalk mark on the underside of a bridge rail. One courier moving east before midnight. Two if the first one got spooked. Evidence pouch, not a kill.
+The message from Vesk had come through the usual channel: no seal, no name, only a chalk mark on the underside of a bridge rail. One courier moving east before midnight. Two if the first one got spooked. Evidence pouch, not a kill.
 
 Eden touched the cut on his palm and found it closed enough to hold a rein. The war in the dark had paused, but the paper war from Lysette's desk had followed him into the night, and that was reason enough to move. The courier window was short and the distance was not walkable before midnight; spending mana on a spirit summon was worth it only for that. He stepped back from the roof edge into the narrow shadow beside a chimney stack. The dark there was deep enough to carry weight. He kept his breathing, Aevaseed steady, slow and let the call move through him without force.
 
@@ -136,7 +136,7 @@ Eden looked at the empty street, then at the horse.
 
 The horse gave a long, offended breath and walked on.
 
-Eden shook his head once. If **[Vesk]** ever asked why the patrol took an extra minute, he was not going to explain soup. Back at the dormitory lane, Eden dismounted in the shadow behind the old fence. He dismissed **[Exa]** first, letting the lance sink back into dark. Then he touched **[Corvine]**'s neck.
+Eden shook his head once. If Vesk ever asked why the patrol took an extra minute, he was not going to explain soup. Back at the dormitory lane, Eden dismounted in the shadow behind the old fence. He dismissed **[Exa]** first, letting the lance sink back into dark. Then he touched **[Corvine]**'s neck.
 
 "Rest."
 

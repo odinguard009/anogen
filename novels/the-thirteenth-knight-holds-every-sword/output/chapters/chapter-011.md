@@ -30,27 +30,27 @@ He was not alone. The shadows along the bridge supports thickened first. Then th
 
 Three figures came out of them in silence. They wore dark coats over armor plates, faces hidden behind plain masks with no crest, no house mark, no name. Void Knights, called and bound to the work. Behind them the street-dark stretched and moved again as more shapes took position along the roofs and the far bank. A cordon, not a crowd.
 
-**[Vesk]** stepped from the deepest patch under the bridge. The Ember-Eyed Pillar looked human only when he wanted to. Tonight he wanted to less. His eyes caught the weak lamp and held it like a coal.
+Vesk stepped from the deepest patch under the bridge. The Ember-Eyed Pillar looked human only when he wanted to. Tonight he wanted to less. His eyes caught the weak lamp and held it like a coal.
 
-"You are late," **[Vesk]** said.
+"You are late," Vesk said.
 
 "I am on time," Eden said. His voice came out lower under the helm.
 
 "You were early."
 
-**[Vesk]**'s mouth twitched.
+Vesk's mouth twitched.
 
 "The living always think that is the same thing."
 
 Eden looked past him to the others. No wasted movement, no noise, which was good.
 
-"Report," he said. **[Vesk]** flicked two fingers. A shadow soldier knelt and unrolled a scrap of route paper on a crate. Not a school map, not a city office copy, but their own marks.
+"Report," he said. Vesk flicked two fingers. A shadow soldier knelt and unrolled a scrap of route paper on a crate. Not a school map, not a city office copy, but their own marks.
 
-"Three missing in ten days," **[Vesk]** said.
+"Three missing in ten days," Vesk said.
 
 "Lantern shop worker, tram-yard runner, night washer. All near North Lantern and canal line. One thing seen twice."
 
-"The borrowed face," Eden said. **[Vesk]** nodded.
+"The borrowed face," Eden said. Vesk nodded.
 
 "It wears voices. It likes places where people pass fast and look down."
 
@@ -68,13 +68,13 @@ A masked knight tilted his head.
 
 "Then we take the handlers," Eden said, "quietly."
 
-**[Vesk]**'s grin showed teeth.
+Vesk's grin showed teeth.
 
 "You heard him. Quietly, and that means no heroic stupidity."
 
 One of the shadow soldiers made an offended sound.
 
-"I was looking at you," **[Vesk]** said. Eden stood.
+"I was looking at you," Vesk said. Eden stood.
 
 "Positions."
 
@@ -100,7 +100,7 @@ A voice came up through the ribs of iron.
 
 The voice was young, female, frayed at the edge. Sera Iven's voice, if Sera Iven had been dragged through cold water and fear. His grip tightened on the lamp.
 
-The bait had teeth. **[Vesk]**'s signal came from above, a scrape of stone no ordinary ear would catch. *Left bank, one moving.* Eden kept his shoulders loose.
+The bait had teeth. Vesk's signal came from above, a scrape of stone no ordinary ear would catch. *Left bank, one moving.* Eden kept his shoulders loose.
 
 "Where are you?" he called.
 
@@ -124,7 +124,7 @@ Eden's blood went cold. He gave the mark.
 
 The lamp in his hand flared once, bright and hard, then died. Darkness snapped shut over the footbridge. The cordon moved.
 
-Shadow soldiers dropped from the roofline to the far bank. Two more hit the near stones and cut the road back toward the market. **[Vesk]** landed on the iron rib above the bridge like a crow made of knives.
+Shadow soldiers dropped from the roofline to the far bank. Two more hit the near stones and cut the road back toward the market. Vesk landed on the iron rib above the bridge like a crow made of knives.
 
 The thing under the bridge shrieked and ran. It came out fast, low, wearing a dock worker's face over the wrong smile. Its coat flapped wet around its legs. Its hands were too long in the fingers.
 
@@ -152,7 +152,7 @@ Not a beast from a storybook. A Hushborn. The kind that wore routes and people.
 
 The jaw broke. The face did not, and it smiled wider.
 
-"Good," **[Vesk]** called from above.
+"Good," Vesk called from above.
 
 "It's ugly. I hate when they look normal."
 
@@ -174,11 +174,11 @@ Handler.
 
 "Don't let them take it!" the man screamed as he fired.
 
-The shot went wild and cracked against the bridge rib. Eden did not slow. **[Vesk]** dropped behind the handler like a bad thought. One knife tapped the man's wrist. The pistol fell. **[Vesk]**'s other arm hooked the man's throat and pulled him down into shadow.
+The shot went wild and cracked against the bridge rib. Eden did not slow. Vesk dropped behind the handler like a bad thought. One knife tapped the man's wrist. The pistol fell. Vesk's other arm hooked the man's throat and pulled him down into shadow.
 
 "Alive," Eden said.
 
-"I know," **[Vesk]** hissed.
+"I know," Vesk hissed.
 
 "I'm being gentle."
 
@@ -214,7 +214,7 @@ Then the thing went still. Not dead. Not alive in any clean way.
 
 The body sagged into wet cloth and dark residue, leaving behind the coat, a strip of lamp-yard badge, and a smear that smoked faintly on the stone. Eden stepped back. His arm burned and his breath came hard. The mana he had spent sat in his muscles like sand.
 
-**[Vesk]** crouched by the residue and poked it with a knife.
+Vesk crouched by the residue and poked it with a knife.
 
 "Disgusting," he said cheerfully.
 
@@ -238,7 +238,7 @@ Eden kept his face still and asked who paid him. The man blinked hard and stamme
 
 He grabbed his own head, his eyes rolling, and whispered, "Cold. His face was... it was..."
 
-Blood ran from his nose. **[Vesk]** swore. Eden caught the man before he hit the stone.
+Blood ran from his nose. Vesk swore. Eden caught the man before he hit the stone.
 
 "Enough," Eden said.
 
@@ -252,7 +252,7 @@ Wiped. Eden lowered him. The old anger came up, quiet and familiar. The kind tha
 
 "And this?"
 
-**[Vesk]** asked, lifting the tin.
+Vesk asked, lifting the tin.
 
 "That goes with us."
 
@@ -264,7 +264,7 @@ A patrol whistle sounded far off. Too far to see them, close enough to matter. E
 
 "Go," he said.
 
-**[Corvine]** launched upward and the dark took it. **[Vesk]** lingered.
+**[Corvine]** launched upward and the dark took it. Vesk lingered.
 
 "You could have let me keep the handler," he said.
 
@@ -272,19 +272,19 @@ A patrol whistle sounded far off. Too far to see them, close enough to matter. E
 
 "He is useless." "He is alive."
 
-**[Vesk]** rolled his eyes.
+Vesk rolled his eyes.
 
 "That is not the same thing."
 
 "Tonight it is."
 
-**[Vesk]** looked at him for a moment, then gave a small, mocking bow.
+Vesk looked at him for a moment, then gave a small, mocking bow.
 
 "Yes, little emperor."
 
 "Don't call me that here."
 
-**[Vesk]** grinned and was gone.
+Vesk grinned and was gone.
 
 The footbridge was empty again. Only rainwater, canal stink, and a man slumped in a doorway remained.
 

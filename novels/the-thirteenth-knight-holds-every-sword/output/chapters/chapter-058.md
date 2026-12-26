@@ -40,7 +40,7 @@ Or he could move.
 
 * * *
 
-He found **[Corvine]** after dark. The alley behind the perfume seller's lane smelled of crushed flowers and drain water, a bad combination that made Eden's eyes sting. He chose it because no one lingered there and because the roofline gave him three exits. **[Vesk]**'s latest chalk mark had been short.
+He found **[Corvine]** after dark. The alley behind the perfume seller's lane smelled of crushed flowers and drain water, a bad combination that made Eden's eyes sting. He chose it because no one lingered there and because the roofline gave him three exits. Vesk's latest chalk mark had been short.
 
 *Two watchers, same lane, before second bell.*
 
@@ -114,7 +114,7 @@ The man spat blood and smiled with broken teeth.
 
 "Papers find everyone."
 
-That was not an answer. Eden could hit him. He could drag him to **[Vesk]**. He could do a lot of things that would feel good for one minute and make noise for ten days.
+That was not an answer. Eden could hit him. He could drag him to Vesk. He could do a lot of things that would feel good for one minute and make noise for ten days.
 
 He looked at the paper again. If he brought this in whole, more people would read it. More eyes. More mouths. More chances for the wrong person to connect Wren to Eden Wren.
 

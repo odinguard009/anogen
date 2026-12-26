@@ -50,13 +50,13 @@ The chalk lines faded. The old stone smell stayed.
 
 * * *
 
-The real tunnel smelled worse. **[Vesk]** waited at the undercity grate with two scouts and a face full of offense.
+The real tunnel smelled worse. Vesk waited at the undercity grate with two scouts and a face full of offense.
 
-"You brought me to poetry," **[Vesk]** said.
+"You brought me to poetry," Vesk said.
 
-Eden looked at him. **[Vesk]** lifted his lamp toward the sewer mouth.
+Eden looked at him. Vesk lifted his lamp toward the sewer mouth.
 
-"Listen to it," **[Vesk]** said, and
+"Listen to it," Vesk said, and
 
 "The drip. The stink. The tragic wind from the gods' own backside. A masterpiece."
 
@@ -64,7 +64,7 @@ One of the scouts coughed into his sleeve. Eden almost smiled.
 
 "Route first," Eden said.
 
-**[Vesk]**'s complaining stopped at the edge of duty.
+Vesk's complaining stopped at the edge of duty.
 
 "Route first," he agreed.
 
@@ -72,11 +72,11 @@ The four of them went down. The undercity took sound and changed it. Water dripp
 
 Eden kept one hand near the wall and counted steps. Left turn, and narrow run. Low arch.
 
-The chalk map from **[Vesk]**'s pocket matched so far. **[Vesk]** pointed at a side mark on the brick. A smear of old white wax.
+The chalk map from Vesk's pocket matched so far. Vesk pointed at a side mark on the brick. A smear of old white wax.
 
 "Runner sign?" one scout whispered.
 
-"Old," **[Vesk]** said.
+"Old," Vesk said.
 
 "Maybe."
 
@@ -88,7 +88,7 @@ The gas vent ahead breathed a pale stink that made the lamp flame shiver. Eden r
 
 Drip, and drip. Breath that was not theirs. He held up two fingers, then pointed to the vent.
 
-**[Vesk]** understood. No spark, no flame. The scouts shaded their lamps with practiced hands.
+Vesk understood. No spark, no flame. The scouts shaded their lamps with practiced hands.
 
 The tunnel got darker, and eden's skin prickled. Dark was better than fire here. He hoped. A loose bucket rattled somewhere in the upper drain, absurdly domestic in the stink.
 
@@ -98,13 +98,13 @@ He kept his breathing, Aevaseed steady, shallow and steady. The vent stink clung
 
 "Route first," said Eden's own voice from ahead.
 
-Eden froze, and **[Vesk]**'s eyes cut to him. The scouts went still. Eden had not spoken.
+Eden froze, and Vesk's eyes cut to him. The scouts went still. Eden had not spoken.
 
 The voice came again, closer, from the right-hand channel.
 
 "Route first."
 
-It sounded like him. The shape of it was wrong. The words had his rhythm but no weight behind them, like a memory copied by something that had never owned a throat. **[Vesk]** mouthed a curse.
+It sounded like him. The shape of it was wrong. The words had his rhythm but no weight behind them, like a memory copied by something that had never owned a throat. Vesk mouthed a curse.
 
 Eden tapped two fingers against his lamp hood. Signal. Hold. The pack came out of the side channel in a rush.
 
@@ -126,11 +126,11 @@ The scout slipped. A remnant jumped for the opening. Eden caught the scout by th
 
 "Wall," Eden said.
 
-The scout hit the wall and stayed there. **[Vesk]** drove his spear into another remnant's knee and pinned it to the brick.
+The scout hit the wall and stayed there. Vesk drove his spear into another remnant's knee and pinned it to the brick.
 
 "Ugly!"
 
-**[Vesk]** shouted.
+Vesk shouted.
 
 "Good ugly," Eden said.
 
@@ -138,23 +138,23 @@ The tunnel filled with noise. The worst of it was the voices. The pack mimicked 
 
 "Left wall," one hissed in Eden's voice.
 
-"Ugly," another crooned in **[Vesk]**'s.
+"Ugly," another crooned in Vesk's.
 
 A third used the scout's cough, wet and close. The sound came from the wrong places, bouncing off brick and water. It made the tunnel feel full of people who were not there. Eden clicked his tongue twice, then once.
 
-The old signal. Move by sound, not words. **[Vesk]** answered with two heel taps on stone. The scouts followed the taps.
+The old signal. Move by sound, not words. Vesk answered with two heel taps on stone. The scouts followed the taps.
 
 That small discipline held the line for a breath. Then the youngest scout flinched toward a side passage.
 
-"**[Vesk]**!"
+"Vesk!"
 
 Eden barked.
 
-**[Vesk]** saw it, and he slammed his lamp shutter twice. The signal meant stop. The scout stopped.
+Vesk saw it, and he slammed his lamp shutter twice. The signal meant stop. The scout stopped.
 
-A remnant burst from that side passage a heartbeat later, jaws wide. **[Vesk]**'s spear took it in the mouth. The impact drove **[Vesk]** back a step. Eden moved to his shoulder.
+A remnant burst from that side passage a heartbeat later, jaws wide. Vesk's spear took it in the mouth. The impact drove Vesk back a step. Eden moved to his shoulder.
 
-He put one hand on **[Vesk]**'s back to keep him from sliding into the water and used the other to shove the spear shaft deeper. The remnant thrashed. Black water splashed up. The gas vent above them hissed again.
+He put one hand on Vesk's back to keep him from sliding into the water and used the other to shove the spear shaft deeper. The remnant thrashed. Black water splashed up. The gas vent above them hissed again.
 
 "Keep it low," Eden said.
 
@@ -164,13 +164,13 @@ He looked at the map in his head. Gas vent ahead. Low arch. If they pushed too f
 
 "Collapse the line," Eden said.
 
-**[Vesk]** looked at him, and trust flickered. Then **[Vesk]** nodded.
+Vesk looked at him, and trust flickered. Then Vesk nodded.
 
-"Back by two," **[Vesk]** ordered.
+"Back by two," Vesk ordered.
 
 The scouts obeyed, and eden held the center. A remnant leapt. He used **[Exa]** in a short thrust again, bright enough to burn, small enough to keep the tunnel from waking. The thing fell back shrieking.
 
-Another came low, and eden kicked it in the face. A third grabbed his coat. He slammed his elbow down, tore free, and stepped back into the line **[Vesk]** had made.
+Another came low, and eden kicked it in the face. A third grabbed his coat. He slammed his elbow down, tore free, and stepped back into the line Vesk had made.
 
 The bad air made Eden's eyes water. The vent hissed louder. He could feel the scrape in his lungs now. Every breath came with a little burn.
 
@@ -188,9 +188,9 @@ Just voices stolen from living mouths and thrown back like hooks. The remnant wi
 
 The spark jumped, and the remnant convulsed and slid back. Another came over it at once. Eden met the rush with his shoulder and turned it into the wall. The impact shook his teeth. He drove his knee up, felt something break, and shoved the thing down into the water.
 
-**[Vesk]** stabbed over Eden's shoulder and caught another by the throat.
+Vesk stabbed over Eden's shoulder and caught another by the throat.
 
-"Still ugly," **[Vesk]** said.
+"Still ugly," Vesk said.
 
 "Still working," Eden answered.
 
@@ -200,7 +200,7 @@ If they ran wrong, the pack would follow. He needed one move and no heroics.
 
 "Now," Eden said.
 
-**[Vesk]** threw a flare bead into the side channel. The light popped white. The pack recoiled from it, shrieking in borrowed voices. That was the opening.
+Vesk threw a flare bead into the side channel. The light popped white. The pack recoiled from it, shrieking in borrowed voices. That was the opening.
 
 Not to chase. To leave.
 
@@ -208,7 +208,7 @@ Not to chase. To leave.
 
 They moved back through the narrow run, boots in water, lamps shaking. Eden kept last. He counted heads by sound.
 
-One, two, three, then **[Vesk]** made four. He did not speed up until the count stayed four. The urge to run was there. Running was how people got lost in tunnels.
+One, two, three, then Vesk made four. He did not speed up until the count stayed four. The urge to run was there. Running was how people got lost in tunnels.
 
 He kept the pace hard and controlled, one hand brushing the wall so the map stayed true in his body. The pack hit the flare smoke and stopped. The tunnel held. Behind them the borrowed voices faded into the wet dark.
 
@@ -232,7 +232,7 @@ The scout swallowed.
 
 "Next time listen to the signal, not the voice."
 
-The scout nodded. **[Vesk]** bent over, hands on knees, and laughed once.
+The scout nodded. Vesk bent over, hands on knees, and laughed once.
 
 "I hate this city," he said, and
 
@@ -242,7 +242,7 @@ The scout with the torn palm wheezed.
 
 "You love it."
 
-**[Vesk]** pointed at him.
+Vesk pointed at him.
 
 "Never repeat that."
 
@@ -296,23 +296,23 @@ That was the trade. A bad smell, a raw throat, a living route home. He could sti
 
 Not the claws. The theft. If the remnants could copy a voice, they could pull people out of line with one word. He would have to change signals again.
 
-More clicks. Less shouting. **[Vesk]** dropped onto the bench beside him and handed over a bruised flask.
+More clicks. Less shouting. Vesk dropped onto the bench beside him and handed over a bruised flask.
 
-"Water," **[Vesk]** said, and
+"Water," Vesk said, and
 
 "Don't celebrate. It tastes like pipe."
 
 Eden drank, and it did taste like pipe. He drank anyway.
 
-"Good call," **[Vesk]** said after a moment.
+"Good call," Vesk said after a moment.
 
-Eden looked at him. **[Vesk]** shrugged, uncomfortable with sincerity, and "I wanted the last one. You wanted the door. The door was better," he said.
+Eden looked at him. Vesk shrugged, uncomfortable with sincerity, and "I wanted the last one. You wanted the door. The door was better," he said.
 
 Eden nodded, and the praise sat awkwardly between them. Eden let out a rough breath. He looked down at his own hands.
 
 They were shaking now that the work was done. He curled them once and let the shake pass. Command was not the clean thing people imagined. It was counting heads in the dark and choosing which bad thing to accept.
 
-**[Vesk]** stood up fast.
+Vesk stood up fast.
 
 "Right," he said.
 
@@ -320,7 +320,7 @@ They were shaking now that the work was done. He curled them once and let the sh
 
 "You were loud and useful," Eden said.
 
-**[Vesk]** pointed at him.
+Vesk pointed at him.
 
 "I'll take it."
 

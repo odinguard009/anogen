@@ -68,7 +68,7 @@ Lysette looked at the order sheet again. Four changes, so a moving click. A spli
 
 ## Painted Line
 
-They moved along the tram cut. The rails ran under the barricade and out the other side like metal ribs. A painted white line crossed the stone, fresh and thick, a city marker: do not pass without stamp. A black draft horse stood on the far side of it, loose from some delivery wagon and refusing to move.
+They moved along the tram cut. The rails ran under the barricade and out the other side like metal ribs. A painted white line crossed the stone, fresh and thick, a city marker: do not pass without stamp. A black draft horse stood on the far side of it, loose from a delivery line and refusing to move.
 
 "Runner cell. Three. Maybe four. Coming from tram side."
 

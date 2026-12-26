@@ -4,7 +4,7 @@ The rain did not let up after North Lantern.
 
 The borrowed sound had moved farther down the street, and we went after it before the dark could swallow it whole. It followed us into the lamp depot road in cold sheets, turning the iron grates slick and the mana lamps into blurred halos. The borrowed-face man had left a trail that was not quite blood and not quite water, dark smears on the stone that vanished when the rain hit them hard enough.
 
-Lysette Hollen ran at the front, her braid tight against the white collar of her academy coat.
+Lysette Hollen ran at the front, her academy coat snapping behind her.
 
 "Left," she said, voice sharp in the radio, then gave the orders in one breath:
 

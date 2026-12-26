@@ -126,7 +126,7 @@ Lysette closed her notebook.
 
 The tea warehouse behind the market road smelled of wet leaves and old smoke. Rain dripped from the sign and darkened the crates stacked along the wall. The lane beside it was narrow enough that two people could pass only by turning their shoulders.
 
-Felix Ashgrove was already there, standing under the warehouse eave as if rain had personally offended him, very pale in the gray light, short messy black hair plastered down by drizzle. [Nera] sat in its travel wrap on his back after the mana-lock sniper rifle had come out of his Weapon Vault Card with one free hand and a seal word.
+Felix Ashgrove was already there, standing under the warehouse eave as if rain had personally offended him. [Nera] sat in its travel wrap on his back after the mana-lock sniper rifle had come out of his Weapon Vault Card with one free hand and a seal word.
 
 "You said office errand," he told Lysette.
 

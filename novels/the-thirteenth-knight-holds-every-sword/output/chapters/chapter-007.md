@@ -22,7 +22,7 @@ Lysette noticed the way he held his shoulder.
 
 Eden sat.
 
-Piers and Tomas arrived next, arguing about whether a crate hook counted as a weapon if you never successfully hit anyone with it, Piers grinning under his sandy hair, Tomas hugging his notebook to his chest. Mira came in after them, short and wiry with her ponytail swinging, and told them to shut up before they made the whole dorm curious. Rowan filled the doorway last, broad and wide-shouldered, carrying a paper bag of bread rolls like a peace offering.
+Piers and Tomas arrived next, arguing about whether a crate hook counted as a weapon if you never successfully hit anyone with it, Piers grinning, Tomas hugging his notebook to his chest. Mira came in after them and told them to shut up before they made the whole dorm curious. Rowan filled the doorway last, carrying a paper bag of bread rolls like a peace offering.
 
 Clara should have been there too, but she had morning infirmary duty. Lysette had left her a note.
 

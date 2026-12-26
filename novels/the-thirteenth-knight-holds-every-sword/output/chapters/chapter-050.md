@@ -18,19 +18,19 @@ Mira stood and asked, "Well?"
 
 "He escalated," Lysette said.
 
-Piers cheered, sandy hair sticking up, but Mira kicked him with quick, wiry impatience.
+Piers cheered, but Mira kicked him with quick, wiry impatience.
 
 "Not a victory."
 
 "Small victory."
 
-Lysette looked at them, tired, dirty, and hopeful, pale hair coming loose from its braid.
+Lysette looked at them, tired, dirty, and hopeful.
 
 She made a choice.
 
 "We keep going," she said, and Eden nodded, calm in his tired face.
 
-Rowan gave a nod, broad shoulders filling the doorway, Clara did too with careful hands folded at her waist, and Felix followed, gray eyes unreadable. Mira lifted her chin, and Tomas and Piers agreed, Tomas's notebook already back under his arm.
+Rowan gave a nod from the doorway, Clara did too, and Felix followed with an unreadable look. Mira lifted her chin, and Tomas and Piers agreed, Tomas's notebook already back under his arm.
 
 There were eight of them, and Sera would be nine when she healed, as Lysette looked at the school: the chapel, the hatch, and the mouth below.
 

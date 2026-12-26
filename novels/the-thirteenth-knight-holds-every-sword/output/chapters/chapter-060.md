@@ -1,8 +1,8 @@
 # Chapter 60: Household Ink
 
-The messenger arrived with rain on his shoulders and a black case in both hands. Lysette Hollen saw him from the office steps before the case was opened. That was enough. Men from noble households carried paper the way soldiers carried blades: carefully, and with the belief that everyone else should step aside when they entered a room. Rain darkened the pale braid across the top of her hair, and she kept her dark eyes on the case instead of the man.
+The messenger arrived with rain on his shoulders and a black case in both hands. Lysette Hollen saw him from the office steps before the case was opened. That was enough. Men from noble households carried paper the way soldiers carried blades: carefully, and with the belief that everyone else should step aside when they entered a room. Rain darkened the braid across the top of her hair, and she kept her eyes on the case instead of the man.
 
-The warning Eden had carried alone in the yard that morning had not reached her in words. Even so, the day already felt arranged, and the stubborn weight of his choice hung in it. Mira stood beside her with a folder pressed to her chest, short brown ponytail damp at the ends, quick hands already tightening on the paper.
+The warning Eden had carried alone in the yard that morning had not reached her in words. Even so, the day already felt arranged, and the stubborn weight of his choice hung in it. Mira stood beside her with a folder pressed to her chest, hands already tightening on the paper.
 
 "Academy office or committee room?"
 
@@ -126,7 +126,7 @@ Clara's voice followed, lower.
 
 "Lower your voice."
 
-Lysette opened the door. Rowan stood in the hall with rain on his sleeves and his fists clenched at his sides, broad and weathered, his round friendly face gone hard. Clara was beside him, small with her dark-brown braid and careful hand on his forearm, not restraining him so much as anchoring him. Felix hovered behind them with a folder of route maps, very pale under his messy black hair, gray eyes flicking from the black case to Lysette's face. He looked like he had come to deliver something and walked into a storm.
+Lysette opened the door. Rowan stood in the hall with rain on his sleeves and his fists clenched at his sides, his face gone hard. Clara was beside him, one hand on his forearm, not restraining him so much as anchoring him. Felix hovered behind them with a folder of route maps, eyes flicking from the black case to Lysette's face. He looked like he had come to deliver something and walked into a storm.
 
 "It's done," Lysette said.
 
@@ -158,7 +158,7 @@ This room was what they had right now.
 
 * * *
 
-Piers chose that moment to open the door. He had clearly come looking for Mira and found nobility instead, sandy hair still damp and a crooked bandage peeking from under his collar. His eyes went wide. He looked at the black case, the messenger, the wax mark, and made the worst possible decision.
+Piers chose that moment to open the door. He had clearly come looking for Mira and found nobility instead, a crooked bandage peeking from under his collar. His eyes went wide. He looked at the black case, the messenger, the wax mark, and made the worst possible decision.
 
 He bowed. Not a normal bow. A deep, sweeping, practice bow, the kind he had probably copied from a bad stage play. As he came up, he turned too far and bowed again, this time directly to the coat rack by the wall.
 
@@ -206,7 +206,7 @@ Mira nodded.
 
 * * *
 
-She found Eden behind the equipment shed, where the rain hit the tin roof hard enough to hide voices. He was checking the strap on a practice bag that did not need checking. Rain darkened his hair and the shoulders of his plain school coat with the cuffs still buttoned. He looked up when she came around the corner, steady eyes tired for a second before he put it away.
+She found Eden behind the equipment shed, where the rain hit the tin roof hard enough to hide voices. He was checking the strap on a practice bag that did not need checking. Rain darkened his hair and the shoulders of his plain school coat with the cuffs still buttoned. He looked up when she came around the corner, tired for a second before he put it away.
 
 "You're wet," he said.
 

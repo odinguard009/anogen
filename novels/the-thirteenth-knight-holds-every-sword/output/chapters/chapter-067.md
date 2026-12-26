@@ -2,13 +2,13 @@
 
 The aide arrived with polished boots and a smile that had never done honest work. Eden saw him from the inn yard gate and knew the morning was ruined. The man carried a folded ledger under one arm and wore Argentine blue like a permission slip. Two household guards stood behind him in plain plate, helms under their arms, rain still drying on their shoulders. A mana lamp over the inn door clicked and steadied as the morning line came alive.
 
-Lysette was beside Eden at the yard table with the route notes from the night before, pale braid-crown neat despite the early hour, dark eyes gone cold at the sight of the blue. She saw the blue too.
+Lysette was beside Eden at the yard table with the route notes from the night before, her expression gone cold at the sight of the blue. She saw the blue too.
 
 "Do you want me to stay?" she asked.
 
 "Yes," Eden said.
 
-He kept his voice level, hair still damp from the rain and steady eyes fixed on the aide's hands rather than his smile.
+He kept his voice level, hair still damp from the rain and eyes fixed on the aide's hands rather than his smile.
 
 The answer came out before pride could dress it up. Lysette sat back down. The aide stopped at the chalk line that marked the inn yard's delivery edge. He did not cross it.
 

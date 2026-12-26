@@ -62,7 +62,7 @@ It was the kind of answer Eden hated. It also sounded like him.
 
 "The docket," Eden said.
 
-The steady eyes sharpened.
+His eyes sharpened.
 
 "Yes."
 
@@ -224,7 +224,7 @@ On the bunk beside his, Tomas muttered something about bread in his sleep and ro
 
 * * *
 
-Eden washed his face in cold water and went down early. The infirmary corridor was already busy. Rowan stood at the desk with a stack of folded blankets, his very short black hair sticking up on one side and his broad weathered frame making the desk look borrowed, while Clara checked a chart under the mana lamp.
+Eden washed his face in cold water and went down early. The infirmary corridor was already busy. Rowan stood at the desk with a stack of folded blankets, making the desk look borrowed, while Clara checked a chart under the mana lamp.
 
 "I can take the next shift," Rowan said.
 
@@ -232,7 +232,7 @@ Eden washed his face in cold water and went down early. The infirmary corridor w
 
 "And you took the one before that."
 
-Clara looked at him over the chart, small and warm brown-skinned in the lamplight, her dark-brown braid slipping over one shoulder.
+Clara looked at him over the chart, her braid slipping over one shoulder.
 
 "I am less likely to fall asleep standing."
 
@@ -248,7 +248,7 @@ Clara hesitated, then sat. She wrapped both hands around the cup as if the warmt
 
 Eden passed them without speaking. The normalness of it scraped and soothed at the same time. On the notice board by the stairs, a fresh port schedule had been pinned up. Felix's handwriting was in the corner, neat and small. Beside it was a folded strip of sea-mail paper with no name on the outside.
 
-Eden did not touch it. Some news belonged to the people waiting for it. He thought of Felix reading sea-mail by lamplight, pale and still with those gray eyes, of Seraphine somewhere on a harder road sending no easy answers back. He thought of Valerius and Ishani farther still, silent as closed weather. Everyone he cared about was carrying something. The only difference was how far away they had to do it.
+Eden did not touch it. Some news belonged to the people waiting for it. He thought of Felix reading sea-mail by lamplight, of Seraphine somewhere on a harder road sending no easy answers back. He thought of Valerius and Ishani farther still, silent as closed weather. Everyone he cared about was carrying something. The only difference was how far away they had to do it.
 
 He stepped out into the yard. The morning was pale and cold. Students crossed in lines toward class. A bell rang somewhere in the east hall.
 
@@ -258,9 +258,9 @@ It was not enough to act on, but it was too much to ignore. Eden rubbed his thum
 
 Eden stood with his hands in his coat pockets and felt the iron washer through the cloth. A lock is coming. He wanted to go to Lysette. He wanted to put the warning on the table in front of her and let her turn it into procedure and plans.
 
-He could almost see it: her eyes narrowing, her pen moving, her voice making room for the danger. He also saw the other thing. The more she knew, the more she would stand in front of it. Eden looked across the yard and found her by the office steps, speaking to Mira with a folder under her arm. Lysette's face was calm, pale hair braided back like a worn crown above her dark eyes. Her shoulders were not.
+He could almost see it: her eyes narrowing, her pen moving, her voice making room for the danger. He also saw the other thing. The more she knew, the more she would stand in front of it. Eden looked across the yard and found her by the office steps, speaking to Mira with a folder under her arm. Lysette's face was calm. Her shoulders were not.
 
-Mira said something and pointed at a page, quick brown ponytail bobbing as she shifted her weight. Lysette nodded, wrote a note, and handed the folder back. Even from here she looked like she had not slept enough. Even from here she made the work look ordered.
+Mira said something and pointed at a page as she shifted her weight. Lysette nodded, wrote a note, and handed the folder back. Even from here she looked like she had not slept enough. Even from here she made the work look ordered.
 
 He could cross the yard. He could say there is a lock coming. He could say the gate voice warned me.
 

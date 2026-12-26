@@ -6,11 +6,11 @@ Today it felt personal. She had spent the morning reading her own notes until th
 
 The benches were polished. The brass name plates were polished. The clerk's smile was polished too, which was worse, because the news he carried was not. Eden Wren sat two rows behind her with Rowan Tallis and Clara Belmont.
 
-Not beside her. That had been Lysette's choice. A shield worked better when it did not look like a shield. Eden kept still in his plain coat, hair neat, steady eyes lowered; Rowan's broad weathered frame took too much bench beside Clara's small dark-brown-braided one.
+Not beside her. That had been Lysette's choice. A shield worked better when it did not look like a shield. Eden kept still in his plain coat, eyes lowered; Rowan took too much bench beside Clara.
 
 Crown Prince Valerius Aurenmark sat at the upper desk in the president's chair, blond hair neat, sharp keen eyes and noble posture making the plain dark coat look ceremonial anyway.
 
-Piers Lund sat at the end of Lysette's bench with a folder hugged to his chest, sandy-haired and trying not to grin, the expression of a man trying to remember how chairs worked. Mira Vale was not in the room. Felix Ashgrove was not in the room. That was also deliberate.
+Piers Lund sat at the end of Lysette's bench with a folder hugged to his chest, trying not to grin, the expression of a man trying to remember how chairs worked. Mira Vale was not in the room. Felix Ashgrove was not in the room. That was also deliberate.
 
 Too many familiar faces made one target easier to draw. The clerk struck the bell.
 

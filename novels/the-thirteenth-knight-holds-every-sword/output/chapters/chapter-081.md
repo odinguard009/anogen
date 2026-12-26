@@ -164,7 +164,7 @@ Corvine blinked slowly, and not impressed.
 
 "Intercept if needed."
 
-A flick of the ear while better. Eden checked the strap, so checked the bundle. Checked the small knife at the saddle for cut rope, not flesh. He rested his forehead against the black mane for one breath. The city above was quiet, so the wrong kind. He went back up, and he checked the yard once more before dawn. Corvine stood in the dark shed, black against black. Only the eye gave him away. Eden checked the hooves. The strap, and the kit bag knots.
+A flick of the ear while better. Eden checked the strap, so checked the bundle. Checked the small knife at the saddle for cut rope, not flesh. He rested his forehead against the black mane for one breath. The city above was quiet, so the wrong kind. He went back up, and he checked the yard once more before dawn. Corvine stood in the dark shed, black against black. Only the eye gave him away. Eden checked the hooves. The strap, and the kit bag knots. He did not call the horse for small errands; a spirit summoning took mana, and tomorrow would take more.
 
 He added one more thing. A small water skin tied where he could reach it from the saddle. Courier work meant distance while distance meant thirst. Simple. He stood back while corvine looked ready. Eden did not feel ready. He felt tired and tight and awake in the wrong places. That would have to do. He walked Corvine out once, slow, along the back wall. No saddle creak, so no metal tap. He had wrapped the loose buckle in cloth, and the city would hear enough tomorrow.
 

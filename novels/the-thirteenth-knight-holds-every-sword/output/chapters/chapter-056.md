@@ -1,6 +1,6 @@
 # Chapter 56: Hooves in Shadow
 
-The city at night was quieter after the Mawgate, which only made every remaining sound feel guilty. The paper war could wait until morning; the dark one would not, and the inheritance docket would still be there when the sun came back. Eden waited on the roof of a laundry house two streets from the old canal road and listened to Norhaven settle, his plain dark coat buttoned close and the wind lifting the hair from his forehead while his steady eyes tracked the lanes below.
+The city at night was quieter after the Mawgate, which only made every remaining sound feel guilty. The paper war could wait until morning; the dark one would not, and the inheritance docket would still be there when the sun came back. Eden waited on the roof of a laundry house two streets from the old canal road and listened to Norhaven settle, his plain dark coat buttoned close and the wind lifting the hair from his forehead while his eyes tracked the lanes below.
 
 A tram passed below with a tired rattle, then the sound faded into wet stone and distant dogs. Mana lamps burned along the main road in white pools, but the back routes between warehouses were darker, broken by blind corners and hanging cloth lines. He had mapped those gaps by foot for years, and tonight he was going to map them from a saddle.
 
@@ -140,7 +140,7 @@ Eden shook his head once. If Vesk ever asked why the patrol took an extra minute
 
 "Rest."
 
-The horse folded into shadow and was gone. Eden stood alone with the evidence pouch in his coat and the smell of smoke still in his hair. He went in through the side stair. The common room lamp was turned low. Lysette sat at the table with a book open and unread in front of her, pale hair falling over one shoulder of her dark coat and the lamplight catching the tired shadow under her dark eyes. A cup of tea sat by her hand, cold.
+The horse folded into shadow and was gone. Eden stood alone with the evidence pouch in his coat and the smell of smoke still in his hair. He went in through the side stair. The common room lamp was turned low. Lysette sat at the table with a book open and unread in front of her, the lamplight catching the tired shadow under her eyes. A cup of tea sat by her hand, cold.
 
 She looked up when he entered. Eden stopped.
 

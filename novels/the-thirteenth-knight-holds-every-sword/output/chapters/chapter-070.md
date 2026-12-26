@@ -2,13 +2,13 @@
 
 The archive smelled of dust, old glue, and paper that had survived people.
 
-After a night of broken wards and hard choices, she wanted everyone to get to go home, if they were lucky. Lysette wanted this room to hold. Lysette Hollen liked that smell on normal days. Today it felt like a warning. A mana lamp buzzed above the stacks, making the dust look alive. Mira pushed a file trolley down the aisle with both hands, brown ponytail swinging behind her. Tomas walked ahead of them, reading shelf marks under his breath, tall and thin with curly hair falling over his notebook.
+After a night of broken wards and hard choices, she wanted everyone to get to go home, if they were lucky. Lysette wanted this room to hold. Lysette Hollen liked that smell on normal days. Today it felt like a warning. A mana lamp buzzed above the stacks, making the dust look alive. Mira pushed a file trolley down the aisle with both hands. Tomas walked ahead of them, reading shelf marks under his breath.
 
 "South row," Tomas said, and
 
 "Docket, and wren. Argentine cross-reference."
 
-Lysette kept her Aevaseed steady, her voice low, pale hair pulled back tight and dark eyes hard in the lamp light.
+Lysette kept her Aevaseed steady, her voice low, eyes hard in the lamp light.
 
 "Find it. Do not say it."
 

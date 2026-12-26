@@ -6,7 +6,7 @@ Runners used market mouths, and market mouths used charm sellers. And one charm 
 
 Eden called it a trail. He had spent the day reading roofs and back lanes instead of ledgers. Roofs were simpler, and a bad tile slipped.
 
-A bad man ran. Both gave you warning if you watched closely enough. He watched the stall from the roofline with Corvine's weight low under him and the city wind cutting through the gap in his coat, hair flattened by the wind, steady eyes fixed on the market below. Below him the city did its evening work.
+A bad man ran. Both gave you warning if you watched closely enough. He watched the stall from the roofline with Corvine's weight low under him and the city wind cutting through the gap in his coat, hair flattened by the wind, eyes fixed on the market below. Below him the city did its evening work.
 
 A veinline tram bell, and a shutter chain. Someone laughing too loud outside a soup stall. Normal life. The kind of life the paper in a tooth-casing was trying to rot from underneath.
 
@@ -82,7 +82,7 @@ Three now. Felix's voice clicked in Eden's ear through the small borrowed comm b
 
 Felix moved along the roofline above them. No shot, and just angle and eyes. The best cover was the one no one noticed.
 
-Eden angled Corvine right, and the chain-runner swung first. The chain snapped through air where Eden's head had been a breath before. Eden dropped low, hooked [Exa]'s shaft under the chain, and twisted.
+Eden angled Corvine right, and the chain-runner swung first. The chain snapped through air where Eden's head had been a breath before. Eden dropped low, hooked [Exa]'s shaft under the chain, and twisted. For one tight breath he flashed [Inead] in his free hand, a short gold blade warning the other runners back, then let it fade before the light could linger.
 
 He kept it non-lethal, no throat and no chest, then yanked the chain down and pinned it under Corvine's hoof.
 

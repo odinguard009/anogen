@@ -1,10 +1,10 @@
 # Chapter 63: Greta's Bread
 
-The bread arrived in a cloth bundle with no crest and too much care to be from the academy kitchen. Eden found it on his bunk after the drill day, still warm through the cloth, his plain school coat hung by the door and his hair falling into tired steady eyes. A folded note sat under the twine, and *Eat before it goes cold. G.*
+The bread arrived in a cloth bundle with no crest and too much care to be from the academy kitchen. Eden found it on his bunk after the drill day, still warm through the cloth, his plain school coat hung by the door. A folded note sat under the twine, and *Eat before it goes cold. G.*
 
 He stood there for a moment with the bundle in his hands. Greta Vos did not write long letters, and she did not need to. The handwriting was enough.
 
-He untied the cloth. Inside were two loaves, dark-crusted and split at the top, the kind Greta made when she wanted someone to stop pretending they were fine. The smell filled the small dorm room: yeast, salt, a little honey. Piers appeared in the doorway like a starving prophet, sandy hair sticking up, one bandage still crooked on his hand.
+He untied the cloth. Inside were two loaves, dark-crusted and split at the top, the kind Greta made when she wanted someone to stop pretending they were fine. The smell filled the small dorm room: yeast, salt, a little honey. Piers appeared in the doorway like a starving prophet, one bandage still crooked on his hand.
 
 "What is that?" he asked.
 
@@ -30,7 +30,7 @@ He swallowed around the ache in his throat, and then he wrapped the second loaf 
 
 * * *
 
-He found Lysette in the stairwell outside the records room. She looked at the cloth bundle in his hands, pale hair braided back neatly, the shadow under her dark eyes deeper than she would admit.
+He found Lysette in the stairwell outside the records room. She looked at the cloth bundle in his hands, the shadow under her eyes deeper than she would admit.
 
 "That is not academy bread."
 
@@ -196,7 +196,7 @@ Rowan noticed. He didn't say anything. He just held the bread-warm memory of the
 
 One runner gone, and one captured. The chalk mark still white on the step. He wanted to go down and wipe it away himself.
 
-He waited until Rowan and Clara had the prisoner moving. Then he took the side stair, not the main one, and reached the yard after the noise had already become procedure. Mira arrived with a lantern, brown ponytail swinging, quick hands already reaching for her notes as a prefect followed with rope. Someone asked too many questions.
+He waited until Rowan and Clara had the prisoner moving. Then he took the side stair, not the main one, and reached the yard after the noise had already become procedure. Mira arrived with a lantern, already reaching for her notes as a prefect followed with rope. Someone asked too many questions.
 
 The lantern light made the yard look smaller than it felt during the fight. Just stone, ice, a rail, a door, and Mira counted heads first.
 

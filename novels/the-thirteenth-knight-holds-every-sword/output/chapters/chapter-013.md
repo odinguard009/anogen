@@ -32,7 +32,7 @@ The officer's pen paused for half a second. Then he closed his notebook.
 
 "If we need academy help, we'll ask."
 
-He left the words *we won't* hanging in the air. When the officers moved on to question the watch repair stall owner, Lysette gathered the squad under the tram awning across the street, rain beading on the braid at her collar.
+He left the words *we won't* hanging in the air. When the officers moved on to question the watch repair stall owner, Lysette gathered the squad under the tram awning across the street, rain beading at her collar.
 
 "Observation only," she said again, but this time it sounded like she was trying to convince the rule itself.
 
@@ -40,7 +40,7 @@ Rowan touched the Armor Vault Card under his coat, big shoulders hunched against
 
 "They didn't even go inside."
 
-"They can't without cause," Clara said, small and steady in her damp braid. She didn't sound happy about it.
+"They can't without cause," Clara said, steady. She didn't sound happy about it.
 
 "No blood confirmed, no witness, no sound."
 

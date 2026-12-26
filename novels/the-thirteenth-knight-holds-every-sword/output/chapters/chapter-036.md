@@ -146,7 +146,7 @@ That was it. They had used victims as bait. They had used Clara's instinct to he
 
 She hated them as Lysette stood, her face ash-pale.
 
-"Nobody enters a room alone again," she said. No one argued, but Piers raised a sandy hand.
+"Nobody enters a room alone again," she said. No one argued, but Piers raised a hand.
 
 "I helped."
 

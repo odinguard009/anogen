@@ -16,11 +16,11 @@ Eden kept to the edge of the crowd with the route slip in his pocket, plain coat
 
 "Use both."
 
-Rowan walked ahead of them with his Armor Vault Card and Weapon Vault Card under his coat, big and broad enough to part the crowd without trying. No visible steel in the market crowd. He still looked like he belonged in a field, not between bread stalls and fish crates. Clara Belmont kept close to the side, small and careful with her medical bag under her coat, dark-brown braid over one shoulder. Tomas Hine checked the route map once, then again, then frowned at it as if the paper had moved, curly dark hair falling into his eyes while his notebook stayed tucked under his arm.
+Rowan walked ahead of them with his Armor Vault Card and Weapon Vault Card under his coat, parting the crowd without trying. No visible steel in the market crowd. He still looked like he belonged in a field, not between bread stalls and fish crates. Clara Belmont kept close to the side with her medical bag under her coat, careful and quiet. Tomas Hine checked the route map once, then again, then frowned at it as if the paper had moved, his notebook tucked under his arm.
 
-Piers carried a crate hook he was not supposed to be carrying, sandy hair falling into his eyes and the bandage on his wrist catching on the handle.
+Piers carried a crate hook he was not supposed to be carrying and kept swinging it like it belonged to him.
 
-"Put that down," Mira said, short and wiry beside him, her ponytail flicking as she reached.
+"Put that down," Mira said beside him, reaching for the hook.
 
 "It is useful," Piers said.
 

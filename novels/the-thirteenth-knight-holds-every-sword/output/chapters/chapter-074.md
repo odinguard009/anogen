@@ -10,7 +10,7 @@ He had heard worse in kinder voices. Today the convoy needed someone on the brid
 
 The hearing had ended an hour ago, but the people had not. Clerks, witnesses, junior aides, two old record keepers, and one boy carrying a box of stamped transcripts moved in a line toward the south veinline tram station. The wind came hard over the canal. The bridge rails rattled.
 
-Piers walked backward at the front of the line, holding up his spear like a traffic sign, sandy hair blown flat by the wind and a bandage peeking from his wrist.
+Piers walked backward at the front of the line, holding up his spear like a traffic sign, a bandage peeking from his wrist.
 
 "Keep moving," he said. "No stopping. No looking dramatic. Looking dramatic is my job."
 

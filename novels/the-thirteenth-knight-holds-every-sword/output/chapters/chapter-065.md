@@ -104,11 +104,11 @@ He lay still for one breath, then sat up. Smallest true thing. He washed, dresse
 
 The academy training hall smelled of old wood and oil, with sweat under it. Mat lines crossed the floor in chalk. Mana lamps burned along the high beams, humming over the early noise. Practice dummies stood along the wall in a row, leather bodies patched and repatched, wooden arms hanging loose.
 
-Piers was already there, sandy hair falling into his eyes and an easy grin on his face despite the bandage on his hand. He squared up to a dummy twice his size, bowed to it with grave respect, then punched it in the chest. The dummy rocked back and Piers shook his hand.
+Piers was already there, grinning despite the bandage on his hand. He squared up to a dummy twice his size, bowed to it with grave respect, then punched it in the chest. The dummy rocked back and Piers shook his hand.
 
 "Ow."
 
-Rowan looked over from the rack, all broad weathered muscle and very short black hair, the practice spears making him look even bigger.
+Rowan looked over from the rack, the practice spears making him look even bigger.
 
 "Did you just bow to a dummy?"
 
@@ -118,7 +118,7 @@ Rowan looked over from the rack, all broad weathered muscle and very short black
 
 "Respectfully."
 
-Clara passed behind them with a bundle of bandage rolls, small and warm brown-skinned, her dark-brown braid swinging as she moved.
+Clara passed behind them with a bundle of bandage rolls.
 
 "If you break your hand on a dummy, I am writing stupid on the report."
 
@@ -128,9 +128,9 @@ Piers cradled his fingers.
 
 "No," Clara said.
 
-Lysette stood by the wall board with Mira, checking the drill list, pale hair braided like a crown above her dark eyes. Mira's brown ponytail bobbed as she counted names with quick hands. Felix was marking mat spaces with chalk, very pale and gray-eyed, short messy black hair falling over his forehead. Younger trainees came in by twos and threes, yawning as they carried practice blades.
+Lysette stood by the wall board with Mira, checking the drill list. Mira counted names beside her. Felix was marking mat spaces with chalk. Younger trainees came in by twos and threes, yawning as they carried practice blades.
 
-Eden took a place near the side, plain school coat buttoned, hair neat and steady eyes quiet. His body still felt the dream lesson in strange ways. Not pain. A map.
+Eden took a place near the side, plain school coat buttoned. His body still felt the dream lesson in strange ways. Not pain. A map.
 
 Lysette glanced at him. He gave her a small nod. She looked at his face a second longer, then turned back to the board.
 

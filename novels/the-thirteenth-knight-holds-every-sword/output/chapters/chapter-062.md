@@ -1,6 +1,6 @@
 # Chapter 62: Second Stamp
 
-The checkpoint turnstile clicked like a bad tooth. Lysette Hollen stood beside it with a clipboard and watched the drill line move through the academy gate, pale hair pinned back in a tight braid-crown, dark eyes tracking every hand at the rail. Students stepped in one by one, showed cards, answered name, year, hall, then pushed through the metal arms. The turnstile counted them with a dull clack that was meant to sound orderly.
+The checkpoint turnstile clicked like a bad tooth. Lysette Hollen stood beside it with a clipboard and watched the drill line move through the academy gate. Students stepped in one by one, showed cards, answered name, year, hall, then pushed through the metal arms. The turnstile counted them with a dull clack that was meant to sound orderly.
 
 It sounded like a city practicing for a cage. A city notice had arrived at dawn: forged docket marks found in three offices, temporary checks, increased patrols. No panic. No panic was the kind of instruction people wrote when panic was already in the room.
 
@@ -30,7 +30,7 @@ Lysette watched hands, not faces. Hands showed who was reaching for a card and w
 
 The title still caught her off guard when it came from students. She let it pass. A bell rang from the veinline tram beyond the wall. Normal city sound. Today it made shoulders jump.
 
-Mira worked the other side of the table, stamping drill slips with quick tan-skinned hands, her brown ponytail jerking each time the stamp came down. Rowan and Clara stood near the crowd line, guiding younger students away from the bottleneck, his broad weathered frame easy to spot and her small dark-brown-braided figure moving where hands needed calming. Felix tracked the movement from the steps with a route board under his arm, pale and gray-eyed under his messy black hair. He had a port schedule tucked under the board, another distant note from sea-mail routes he had not mentioned. Seraphine's name was nowhere in the yard and still managed to hang around him anyway.
+Mira worked the other side of the table, stamping drill slips with quick hands. Rowan and Clara stood near the crowd line, guiding younger students away from the bottleneck, Rowan easy to spot and Clara moving where hands needed calming. Felix tracked the movement from the steps with a route board under his arm. He had a port schedule tucked under the board, another distant note from sea-mail routes he had not mentioned. Seraphine's name was nowhere in the yard and still managed to hang around him anyway.
 
 Valerius and Ishani were far from this drill, silent in other cities. Lysette was glad for that silence. Eden was not at the table. Lysette had seen him ten minutes ago. Now there was only space where he had been.
 
@@ -38,7 +38,7 @@ She did not look for him with her face. She kept stamping.
 
 "Next," she said.
 
-Piers came through the line with heroic posture and no card ready, sandy hair askew and that easy grin already asking for trouble.
+Piers came through the line with heroic posture and no card ready, already asking for trouble.
 
 "Name?" Mira asked.
 
@@ -196,7 +196,7 @@ The horse slipped into shadow behind the crates as voices closed in. By the time
 
 * * *
 
-Lysette got the case at the committee room door. Eden stood in the corridor shadow, hood up, sleeve cut, knuckles scraped, hair hidden and steady eyes lowered so no one looked twice. He held the case out without stepping into the light.
+Lysette got the case at the committee room door. Eden stood in the corridor shadow, hood up, sleeve cut, knuckles scraped, eyes lowered so no one looked twice. He held the case out without stepping into the light.
 
 "Stamp's inside," he said.
 

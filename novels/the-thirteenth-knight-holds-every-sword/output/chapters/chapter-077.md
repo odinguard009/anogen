@@ -1,12 +1,12 @@
 # Chapter 77: Old Knives
 
-The safehouse did not look noble, and that was the point. It sat between a paper warehouse and a closed tea shop, all gray brick and narrow windows, with rain stains running down the wall like old tears. Lysette stood across the street with her coat collar up, pale hair hidden under the hood and dark eyes measuring the door.
+The safehouse did not look noble, and that was the point. It sat between a paper warehouse and a closed tea shop, all gray brick and narrow windows, with rain stains running down the wall like old tears. Lysette stood across the street with her coat collar up, hair hidden under the hood, measuring the door.
 
 "It looks cheap," she said.
 
 "Good," Eden Wren said.
 
-He looked slim in his plain dark coat, hair tucked back, the calm on his steady-eyed face giving nothing away.
+He looked unremarkable in his plain dark coat, the calm on his face giving nothing away.
 
 "Cheap means hidden?"
 

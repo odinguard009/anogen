@@ -1,6 +1,6 @@
 # Chapter 75: Quiet Cut
 
-The bridge fight made the city loud. Mira Vale preferred loud. Loud meant people were looking at the wrong thing. She moved through the south market with a cloth bag on her shoulder and a list in her head, brown ponytail tight, short wiry frame slipping through the crowd on quick feet. Stall fronts; coin boxes; supply slips, and funding did not wear armor.
+The bridge fight made the city loud. Mira Vale preferred loud. Loud meant people were looking at the wrong thing. She moved through the south market with a cloth bag on her shoulder and a list in her head, slipping through the crowd on quick feet. Stall fronts; coin boxes; supply slips, and funding did not wear armor.
 
 It wore aprons; that was why people missed it; knives were obvious. Coin routes were boring. Boring things killed slower. Mira had learned that the hard way. The stall row smelled of spice, oil, and wet canvas. Canvas flapped in the wind under a humming mana lamp strung between posts.
 

@@ -4,11 +4,11 @@ The parcel came through the Wren channel before breakfast, which meant it was me
 
 He stood there longer than he needed to. The hallway behind him smelled of bread and soap. Someone laughed upstairs. A chair scraped in the common room. Normal sounds, ordinary life, all of it still moving while the docket bell from yesterday sat in his chest like a stone.
 
-Lysette had told him enough: *Wren.* The full name was missing, and that was enough. Eden slid the parcel into his coat and walked out through the side door before Mira could see him and ask a good question. In the hall mirror he looked like any plain schoolboy in a buttoned coat, hair neat, steady eyes calm, slim enough to pass for harmless if no one looked under the cloth.
+Lysette had told him enough: *Wren.* The full name was missing, and that was enough. Eden slid the parcel into his coat and walked out through the side door before Mira could see him and ask a good question. In the hall mirror he looked like any plain schoolboy in a buttoned coat, slim enough to pass for harmless if no one looked under the cloth.
 
-He passed the east corridor on the way. Rowan and Clara were there on quiet watch duty, sitting on the bench outside the infirmary door with a blanket between them and two cups of tea going cold. They were quiet. They did not need to talk. Rowan's broad, weathered frame took most of the bench, his very short black hair still rumpled from sleep, while Clara sat small beside him with her dark-brown braid over one shoulder, letting his shoulder lean slightly toward hers as she watched the hall with careful eyes.
+He passed the east corridor on the way. Rowan and Clara were there on quiet watch duty, sitting on the bench outside the infirmary door with a blanket between them and two cups of tea going cold. They were quiet. They did not need to talk. Rowan took most of the bench, still rumpled from sleep, while Clara sat beside him and let his shoulder lean slightly toward hers as she watched the hall.
 
-Felix stood by the window at the corridor end, reading a folded note from the port desk. He looked up when Eden passed, gray eyes sharp in his very pale face, short messy black hair falling over his brow.
+Felix stood by the window at the corridor end, reading a folded note from the port desk. He looked up when Eden passed, eyes sharp.
 
 "News?" Eden asked.
 
@@ -62,7 +62,7 @@ Eden pulled Corvine into a side passage and dismounted.
 
 "Stay," he murmured.
 
-Corvine's eyes dimmed. Eden took the alley on foot. He did not draw [Exa]. No lance in a tight lane unless he had no choice. The ring stayed on his wrist, heavy and quiet.
+Corvine's eyes dimmed. Eden took the alley on foot. He did not draw [Exa]. No lance in a tight lane unless he had no choice. The ring stayed on his wrist, heavy and quiet. In a space this narrow, [Inead]'s short blade would be the cleaner answer if the lane turned ugly.
 
 The plan was simple. Block the lane, take the paper, keep his name out of it. If they ran, he would let one go before he let the whole street wake up.
 
@@ -170,9 +170,9 @@ The paper pieces pressed against his chest inside his coat, light as trash and h
 
 A public name. A family name. A name that should have been common enough to hide behind.
 
-It wasn't hiding anymore. He went inside. The common room was mostly empty. A mana lamp burned low over the table. Lysette sat there with a stack of committee forms and a cup gone cold beside her hand, pale hair loose around her shoulders and the small earring in her left ear catching the light.
+It wasn't hiding anymore. He went inside. The common room was mostly empty. A mana lamp burned low over the table. Lysette sat there with a stack of committee forms and a cup gone cold beside her hand, the small earring in her left ear catching the light.
 
-She looked up when he came in. Her dark eyes went to his shoulder first, then to the flower dust on his sleeve.
+She looked up when he came in. Her eyes went to his shoulder first, then to the flower dust on his sleeve.
 
 "Do I want to know?" she asked.
 

@@ -1,8 +1,8 @@
 # Chapter 80: Lockdown Breath
 
-The sirens woke the city before dawn, and Lysette Hollen was already awake. She stood in the command room with a mug of cold tea in one hand and a pass list in the other, pale hair pulled back hard, dark eyes tired but clear. The first siren had been a test, and this one was not. It rolled over Harrowick like a long held note. One, so then another. Then the answer from the south gate, and the city breathed in.
+The sirens woke the city before dawn, and Lysette Hollen was already awake. She stood in the command room with a mug of cold tea in one hand and a pass list in the other, looking tired but clear. The first siren had been a test, and this one was not. It rolled over Harrowick like a long held note. One, so then another. Then the answer from the south gate, and the city breathed in.
 
-And did not breathe out. Crown Prince Valerius Aurenmark entered the room with his coat buttoned and his face already set, blond hair immaculate, sharp keen eyes steady under the mana lamp glow.
+And did not breathe out. Crown Prince Valerius Aurenmark entered the room with his coat buttoned and his face already set, steady under the mana lamp glow.
 
 "No panic," he said.
 
@@ -264,7 +264,7 @@ The guard pushed one runner back. The other ran while a city patrol arrived. Noi
 
 Her hands shook while the city was not burning. It was tightening. That could be worse, and tight things snapped. Eden watched from the dark until the patrol moved on. Then he rode. Every closed road made the next choice narrower. That was what lockdown did, and it turned a city into a board. And someone else thought they were moving the pieces. He took the roof line back. From above he saw the city in lockdown. Sirens, and pass points.
 
-Rope lines, so kits moving. People standing still, and the whole city held its breath. He reached the old signal tower and tied Corvine in the dark below it. The horse bumped his shoulder, and Eden rested his forehead against Corvine's mane.
+Rope lines, so kits moving. People standing still, and the whole city held its breath. He reached the old signal tower and tied Corvine in the dark below it. The horse bumped his shoulder, and Eden rested his forehead against Corvine's mane. The summon and the ride had shaved his mana down again; he would not call Corvine for anything less than this.
 
 "Stay," he said.
 

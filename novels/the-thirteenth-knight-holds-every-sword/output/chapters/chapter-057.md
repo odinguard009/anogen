@@ -2,9 +2,9 @@
 
 The filing bell rang at the academy office before the first class bell did, and Lysette Hollen knew from the sound alone that the day was going to be ugly. The class bell was brass and familiar. It told students where to go. The filing bell was smaller, sharper, and used only when the office wanted adults to move.
 
-Lysette was already moving. She came down the east corridor with a folder under her arm, the copied route slips from last night hidden inside a plain records sleeve. The dormitory hallway still smelled of soap and wet wool, and a mana lamp by the stair hummed softly where someone had left it on all night. Younger students passed her in pairs, carrying books and laughing too loudly for morning as they tried to make the school feel normal again after the Mawgate. Lysette let them have that, her pale hair caught back in its loose braid-crown, one strand over her forehead as she passed.
+Lysette was already moving. She came down the east corridor with a folder under her arm, the copied route slips from last night hidden inside a plain records sleeve. The dormitory hallway still smelled of soap and wet wool, and a mana lamp by the stair hummed softly where someone had left it on all night. Younger students passed her in pairs, carrying books and laughing too loudly for morning as they tried to make the school feel normal again after the Mawgate. Lysette let them have that.
 
-The office door stood open. A city clerk in a gray coat stood at the counter beside the academy registrar, with a stack of forms beside a stamp box and a narrow strip of paper with a red wax edge. Mira was there too, holding a tray of corrected attendance sheets, her brown ponytail swinging as she shifted the tray in her quick, tan-skinned hands. Her eyes went to Lysette the moment she entered.
+The office door stood open. A city clerk in a gray coat stood at the counter beside the academy registrar, with a stack of forms beside a stamp box and a narrow strip of paper with a red wax edge. Mira was there too, holding a tray of corrected attendance sheets. Her eyes went to Lysette the moment she entered.
 
 "Committee representative," the registrar said, relieved and annoyed at the same time.
 
@@ -162,7 +162,7 @@ She could feel the pressure settling on her shoulders as she spoke. Not from aur
 
 This was the kind of fight no one saw. There was no blood, no blade, and no clean winner, only a room, a bell, and a line of ink that could open a life. By the time the noon filing bell rang, her tea was untouched and the witness queue outside had grown by three names. Lysette signed the copy request, took the receipt, and understood the cost plainly: she had bought Eden time, and spent some of her own room to move in the process.
 
-A shadow moved at the office door. Piers Lund stood there in his uniform jacket, sandy hair still wet from hurried washing, easy grin already loaded with the confidence of a man arriving to help where no help had been requested. He saw the city clerk, straightened, and snapped a salute.
+A shadow moved at the office door. Piers Lund stood there in his uniform jacket, still wet from hurried washing and already loaded with the confidence of a man arriving to help where no help had been requested. He saw the city clerk, straightened, and snapped a salute.
 
 "Good morning, officer," Piers declared.
 
@@ -172,7 +172,7 @@ Mira made a sound that was almost a cough, hiding a brief smile behind it that d
 
 "You were in the way."
 
-Rowan appeared behind Piers, broad enough to fill the doorway, took one look at his forehead, and bit the inside of his cheek.
+Rowan appeared behind Piers, took one look at his forehead, and bit the inside of his cheek.
 
 "Congratulations," he said.
 
@@ -180,7 +180,7 @@ Rowan appeared behind Piers, broad enough to fill the doorway, took one look at 
 
 "Sit down before you salute a wall!"
 
-Clara said as she came in with a folded cloth. She was small beside Rowan's big frame, her dark-brown hair in a braid and her soft open face already set in work mode as she dabbed at the red stamp mark with careful hands. Rowan set two cups of tea on the corner of the desk, one for Clara and one for himself, then pushed Clara's cup closer when she tried to ignore it.
+Clara said as she came in with a folded cloth. She dabbed at the red stamp mark, already in work mode. Rowan set two cups of tea on the corner of the desk, one for Clara and one for himself, then pushed Clara's cup closer when she tried to ignore it.
 
 "Drink," he said.
 
@@ -200,7 +200,7 @@ Rowan smiled, tired and small.
 
 "That explains the face."
 
-Felix had been carrying that kind of face more often lately, the pale, gray-eyed one that looked like bad news and hope had arrived in the same envelope under his messy black hair. Lysette did not ask. Some letters were not hers to open.
+Felix had been carrying that kind of face more often lately, the kind that looked like bad news and hope had arrived in the same envelope. Lysette did not ask. Some letters were not hers to open.
 
 Far to the west, far enough to be another life, Valerius and Ishani had their own wars and weather. No word came from them, so on days like this Lysette counted that silence as mercy. Lysette did not smile. She waited until the room had used up its foolishness and then turned back to the clerk.
 

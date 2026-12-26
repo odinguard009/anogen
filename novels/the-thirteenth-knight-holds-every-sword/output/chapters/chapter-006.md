@@ -26,7 +26,7 @@ He pointed with two fingers.
 
 Lysette looked. The window was dark and narrow, but a person who did not care about shoulders could fit. She made a note in her head, not on paper. Paper made noise.
 
-Across the yard, Piers and Tomas waited by the side alley, Piers shifting on his feet with a bandage still around his wrist, Tomas thin and still with his notebook folded in his pocket. Mira stood farther back near the street, wiry and quick in a dark jacket, brown ponytail pulled tight, ready to block anyone from running into civilians. Clara was not there; Lysette had sent her to the infirmary desk with a fake question so no one asked why a medical student was out after dark.
+Across the yard, Piers and Tomas waited by the side alley, Piers shifting on his feet, Tomas still with his notebook folded in his pocket. Mira stood farther back near the street in a dark jacket, ready to block anyone from running into civilians. Clara was not there; Lysette had sent her to the infirmary desk with a fake question so no one asked why a medical student was out after dark.
 
 It was not a perfect plan. It was a small one. The gate opened. A man came out pushing a handcart. He wore a dock coat and cap, ordinary in every way except one. He walked like he had practiced being ordinary.
 

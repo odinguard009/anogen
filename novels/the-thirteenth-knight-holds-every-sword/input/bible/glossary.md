@@ -8,6 +8,7 @@ Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home
 > - Detail/definisi exists in file home masing-masing (systems/characters/world/equipment).
 
 ## Names
+- Wendelin Pike - Hall Officer in academy records wing; linked to stamp/route cover (arc 2).
 - Harrowick - capital city where the academy and main events take place.
 - Aevum Doctrine - named academy/world doctrine term (capitalized).
 - Field Law - named academy/world term (capitalized).

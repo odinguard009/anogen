@@ -8,6 +8,7 @@ Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home
 > - Detail/definisi exists in file home masing-masing (systems/characters/world/equipment).
 
 ## Names
+- Instructor Tesfane Okoru - academy instructor for field doctrine/law (arc 1-2).
 - Brother Nils - chapel keeper at academy chapel archive (arc 2).
 - Nils - chapel keeper (Brother Nils), academy chapel archive (arc 2).
 - Wendelin Pike - Hall Officer in academy records wing; linked to stamp/route cover (arc 2).

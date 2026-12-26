@@ -96,7 +96,7 @@ The thing smiled late and then lunged.
 
 "Back!" Lysette shouted.
 
-Eden met it. He slammed his forearm into its chest and drove it down one step. Claws scraped stone.
+Eden met it. He slammed his forearm into its chest and drove it down one step, Aevaseed braced and aura tight around his ribs so the impact did not fold him. Claws scraped stone.
 
 The thing grabbed his coat, cold and heavy.
 

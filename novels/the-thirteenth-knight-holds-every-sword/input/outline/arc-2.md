@@ -62,6 +62,6 @@ Ch 94 | Wed 3 Feb PR 113 | Lysette | Things We Carry | battle: yes | comedy: Fel
 Ch 95 | Thu 4 Feb PR 113 | Mira | Ledger Sleeps | battle: yes | comedy: Felix asks to register a complaint with the school | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 96 | Fri 5 Feb PR 113 | Eden | Quiet Door | battle: none | comedy: Brother Nils scolds Pike and Felix in the same archive | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 97 | Sat 6 Feb PR 113 | Eden | Duke's Promise | battle: none | comedy: Aldous gives a sensible plan when Eden expects a speech | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
-Ch 98 | Sun 7 Feb PR 113 | Eden | Back to the Rooftop | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 98 | Sun 7 Feb PR 113 | Eden | Back to Rooftop | battle: none | comedy: Felix says he's not light, he's emotionally heavy | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 99 | Mon 8 Feb PR 113 | Lysette | The Open File | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 100 | Tue 9 Feb PR 113 | Eden | Handoff | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine

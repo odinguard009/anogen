@@ -2,7 +2,7 @@
 
 Sunday morning made the academy look innocent. Bells rang for breakfast. Students crossed the courtyard with bread in paper wraps and coffee in tin cups. A groundsman swept wet leaves from the path as if the north route had not almost broken open two nights ago, as if the truth could settle that easily.
 
-The wrong face from the yard was gone, but the route was not, and Lysette Hollen carried that thought and the memory of the lantern-lit thing that wore a stolen face, the torn dark, and bruised knuckles into the quiet. She hated the calm a little. She sat in the empty classroom with the windows cracked open and the route sketch spread on the desk. The black blood was gone from her sleeve. The tear remained.
+The wrong face from the yard was gone, but the route was not, and Lysette Hollen carried that thought and the memory of the thing that stole a face in lantern light into the quiet. She hated the calm a little. She sat in the empty classroom with the windows cracked open and the route sketch spread on the desk. The black blood was gone from her sleeve. The tear remained.
 
 Lysette pushed a cup of tea toward Eden as he came in, pale hair loose over the white collar of her academy coat.
 

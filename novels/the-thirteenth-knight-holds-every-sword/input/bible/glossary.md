@@ -8,6 +8,7 @@ Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home
 > - Detail/definisi exists in file home masing-masing (systems/characters/world/equipment).
 
 ## Names
+- Harrowick - capital city where the academy and main events take place.
 - Aevum Doctrine - named academy/world doctrine term (capitalized).
 - Field Law - named academy/world term (capitalized).
 - Spinewright — a craft of smiths who bond spirits and whose palms show a fine grain from years of work.

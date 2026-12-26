@@ -55,7 +55,7 @@ Ch 87 | Wed 27 Jan PR 113 | Eden | Gate Closes Twice | battle: yes | comedy: Cla
 Ch 88 | Thu 28 Jan PR 113 | Lysette | Names in Smoke | battle: yes | comedy: none (tense chapter, dry aside after the danger only) | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 89 | Fri 29 Jan PR 113 | Eden | Argentine Ledger | battle: yes | comedy: Oren fails to fix his satchel strap and apologizes to it | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 90 | Sat 30 Jan PR 113 | Clara | After Sirens | battle: yes | comedy: Oren pulls a cabinet drawer onto his own foot while trying to help | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
-Ch 91 | Sun 31 Jan PR 113 | Lysette | The Cost of a Name | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 91 | Sun 31 Jan PR 113 | Lysette | Cost of Name | battle: none | comedy: Felix saluted a flour-covered baker thinking he was an inspector | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 92 | Mon 1 Feb PR 113 | Eden | Family in the Quiet | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 93 | Tue 2 Feb PR 113 | Eden | The Road Back to School | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 94 | Wed 3 Feb PR 113 | Lysette | The Things We Carry | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine

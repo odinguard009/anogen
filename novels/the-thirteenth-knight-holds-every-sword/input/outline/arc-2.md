@@ -64,4 +64,4 @@ Ch 96 | Fri 5 Feb PR 113 | Eden | Quiet Door | battle: none | comedy: Brother Ni
 Ch 97 | Sat 6 Feb PR 113 | Eden | Duke's Promise | battle: none | comedy: Aldous gives a sensible plan when Eden expects a speech | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 98 | Sun 7 Feb PR 113 | Eden | Back to Rooftop | battle: none | comedy: Felix says he's not light, he's emotionally heavy | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 99 | Mon 8 Feb PR 113 | Lysette | Open File | battle: yes | comedy: Aldous expects deference and gets strategy lessons from tired girls | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
-Ch 100 | Tue 9 Feb PR 113 | Eden | Handoff | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 100 | Tue 9 Feb PR 113 | Eden | Handoff | battle: none | comedy: none (quiet end) | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine

@@ -2,7 +2,7 @@
 
 *Archive Access Notice: Chapel records may be opened only in the presence of a keeper, with name, purpose, and seal entered in the witness book.*
 
-Eden Wren read the notice twice and felt lonelier the second time. The chapel passage ended at a low oak door with iron bands and a fresh wax strip across the seam. The wax was unbroken. That should have meant safety. It only meant no one had used the door in front of them. Mira held the lamp low. Lysette kept one hand near Eden's elbow as he stood on the last step. Aldous breathed hard behind them, one palm on the wall. Felix and Seraphine filled the narrow stair, both too quiet.
+Eden Wren read the notice twice and felt lonelier the second time. The chapel passage ended at a low oak door with iron bands and a fresh wax strip across the seam. The wax was unbroken. That should have meant safety. It only meant no one had used the door in front of them. Mira held the lamp low, the copied proof still pressed inside her coat like a hot stone. Lysette kept one hand near Eden's elbow as he stood on the last step. Aldous breathed hard behind them, one palm on the wall. Felix and Seraphine filled the narrow stair, both too quiet.
 
 Eden wanted the file behind the door. He wanted it so badly that the wanting made him careful. He had wanted things before. Food when there was none. Sleep when the cot was too cold. A day where no one looked at him and saw a question. Wanting had never made the world kinder. It only made the next mistake easier to justify. The door in front of him was not kind either. It was just a door with old iron and clean wax, and behind it might be a paper that told him what he already knew.
 
@@ -102,7 +102,11 @@ Brother Nils gave her a look that could have peeled paint. "I gave him tea. I do
 
 Brother Nils turned his cloudy eyes toward him. "So was raising men who think paper belongs to them."
 
-Aldous had no answer. Felix leaned toward Seraphine and whispered, "I like him." Brother Nils pointed a finger at Felix without looking. "Do not whisper in archives."
+Aldous had no answer. Felix leaned toward Seraphine and whispered, "I like him."
+
+"Nope." Seraphine muttered, though her eyes stayed on the door.
+
+Brother Nils pointed a finger at Felix without looking. "Do not whisper in archives."
 
 Felix sat up straight.
 

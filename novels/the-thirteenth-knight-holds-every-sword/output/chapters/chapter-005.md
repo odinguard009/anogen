@@ -2,7 +2,7 @@
 
 The evidence room at Hallowcrest smelled like metal, paper, and old rain.
 
-Lysette Hollen signed her name on the entry log, then wrote the time in the box beside it. Friday, 6 November PR 112, 16:40. The clerk behind the desk checked her badge, checked Eden's visitor slip, and slid the key across the counter without making conversation.
+Lysette Hollen signed her name on the entry log, then wrote the time in the box beside it. The route from the market was still in her head, a line through the city that someone else was using, and her notebook had not made it any safer than the vendor street had been. Friday, 6 November PR 112, 16:40. The clerk behind the desk checked her badge, checked Eden's visitor slip, and slid the key across the counter without making conversation.
 
 That was the good thing about evidence rooms. They did not care who you were angry with.
 

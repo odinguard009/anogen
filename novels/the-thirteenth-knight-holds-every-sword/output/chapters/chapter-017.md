@@ -112,7 +112,7 @@ Clara's smile came back for a second.
 
 Eden looked down at his bread. He ate.
 
-The bread was still warm. The butter was too much. Rowan had probably put it there. After lunch they had a short field-law drill on the yard. No live blades, no heroics, just year five pairs moving through response forms while Okoru called mistakes by surname.
+The bread was still warm. The butter was too much. Rowan had probably put it there. After lunch they had a short field-law drill on the yard. No live blades, no heroics, just year five pairs moving through response forms while Tesfane Okoru called mistakes by surname.
 
 "Eden, eyes up."
 

@@ -176,7 +176,7 @@ Eden looked at the torn corner.
 
 A stamp mark showed on it, nicked in the same ring.
 
-He had the stamp case in his coat, but the page with the route was gone, and now the person who took it knew exactly how close they were. That meant the room had never been safe. It had only felt safe because it had a table and a lamp.
+He had the stamp case in his coat, but the page with the route was gone, and now the person who took it knew exactly how close they were. That meant the room had never been safe. It had only felt safe because it had a table and a lamp. The lesson was ugly and simple.
 
 Lysette checked the cabinet door, then the corridor, then the lock. "He came through the file side," she said. "He knew this room." She said it quietly, but the meaning was loud enough: the leak had been sitting inside their walls, not chasing from behind.
 
@@ -184,7 +184,7 @@ Aldous sat down hard on the crate Oren had abandoned. For a moment he looked eve
 
 Mira closed the ledger carefully, as if rough hands would make the loss worse. "Then we stop treating this as one family's shame," she said. Her voice was steadier now, but the anger in it had changed shape. It was no longer aimed at Aldous alone.
 
-Eden wanted to answer. He wanted to say they would get the page back, that the torn corner was enough, that the stamp case in his coat would finish the line. He did not say any of that because he did not know if it was true.
+Eden wanted to answer. He wanted to say they would get the page back, that the torn corner was enough, that the stamp case in his coat would finish the line. He did not say any of that because he did not know if it was true, and he would not make a promise he could not carry.
 
 Clara said, "Eden?"
 

@@ -164,7 +164,7 @@ Rowan swallowed his bread.
 
 A knock came at the door. Every one of them went still. Lysette stood, smoothed her skirt, and opened it.
 
-Instructor Okoru stood in the hall with chalk on his cuffs and a folded paper in his hand.
+Instructor Tesfane Okoru stood in the hall with chalk on his cuffs and a folded paper in his hand.
 
 "Miss Hollen," he said.
 

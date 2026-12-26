@@ -121,7 +121,7 @@ def check(lo=None, hi=None):
     for pname, beats in partner_beats.items():
         if not beats or last is None:
             continue
-        start = min(beats)
+        start = max(min(beats), int(active.get(pname, 1)))
         end_at = min(hi, last) if hi is not None else last
         for k in range(start, end_at - 8):
             if not any(k <= c < k + 10 for c in beats):

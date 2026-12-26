@@ -6,7 +6,7 @@ Clara Lamm did not like that sound. It made the room feel like a throat waiting 
 
 Clara wanted one simple thing: keep them alive long enough to move. That meant clean wounds, dry cloth, and no one fainting in a hallway while the city hunted names.
 
-She had learned this kind of work in quieter rooms, with clean tables and enough light. Tonight she had a drain-side records room, one stolen lantern, and people who kept trying to be brave at the wrong time. The siren outside made every shadow feel late. Clara tied her hair back with a strip of cloth, set out the bandages she had left, and made herself look calm because panic spread faster than blood.
+She had learned this kind of work in quieter rooms, with clean tables and enough light from training that had felt boring at the time. Tonight she had a drain-side records room, one stolen lantern, and people who kept trying to be brave at the wrong time. The siren outside made every shadow feel late. Clara tied her hair back with a strip of cloth, set out the bandages she had left, and made herself look calm because panic spread faster than blood.
 
 She knelt by Rowan first because he was the worst liar. "Shirt up," she said.
 
@@ -194,7 +194,7 @@ Rowan looked at her with open awe and then ruined it by saying, "You were very c
 
 Eden's voice came low beside her. "Thank you."
 
-The thanks hit harder than the fall. Clara looked away first because there were too many people in the street and too many things in her chest. She picked up the satchel strap and made her hands busy again. Busy was easier, and it also kept her from shaking where they could see it.
+The thanks hit harder than the fall. Clara looked away first because there were too many people in the street and too many things in her chest. She picked up the satchel strap and made her hands busy again. Busy was easier, and it also kept her from shaking where they could see it. She would have to be stronger than her fear for a little longer.
 
 * * *
 

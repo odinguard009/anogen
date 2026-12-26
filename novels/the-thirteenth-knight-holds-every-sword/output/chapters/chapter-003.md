@@ -46,7 +46,7 @@ Lysette tapped her Item Vault Card with one free hand, breathed the seal word, a
 
 The table had a stamped ledger book, a date ruler, and a tray for carbon copies. A telephone sat on the counter behind the clerk, black and heavy, beside a radio that muttered weather and road closures. Nothing in the room was fast. That was the point. The office survived on routine: write, stamp, file, call, confirm.
 
-The duty sheets were carbon copies, some blurred by damp. Dates, routes, signatures, stamp boxes. Most were boring in the way useful things were boring. Lysette read them the way Okoru taught them to read incident scenes: not for the dramatic line, but for the line that should have been there and was not.
+The duty sheets were carbon copies, some blurred by damp. Dates, routes, signatures, stamp boxes. Most were boring in the way useful things were boring. Lysette read them the way Tesfane Okoru taught them to read incident scenes: not for the dramatic line, but for the line that should have been there and was not.
 
 "You're checking every page," Eden said.
 

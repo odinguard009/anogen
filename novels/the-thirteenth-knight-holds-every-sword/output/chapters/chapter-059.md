@@ -206,7 +206,7 @@ His head ached behind the eyes, the price of reaching too far into a place that 
 
 He hated dream knowledge. It never came with a clean map. He sat up slowly. Something warm and rough touched his boot.
 
-Eden looked down. **[Corvine]**'s shadow-form had pushed partway out from under the bunk, not full horse, not full spirit. Just enough to exist. The beast's muzzle pressed against his boot and licked once, slow and judgmental.
+Eden looked down. Tomas was still snoring, face to the wall. Under the bunk, **[Corvine]**'s shadow-form had pushed partway out, no full shape, no sound. Just enough to exist. The beast's muzzle pressed against his boot and licked once, slow and judgmental.
 
 Eden stared. **[Corvine]** licked the boot again.
 

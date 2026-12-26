@@ -144,29 +144,27 @@ Eden touched **[Corvine]**'s neck.
 
 "Front one," he murmured.
 
-**[Corvine]** cut left. The tram bell rang at the crossing ahead, loud and bright. The sound scattered pigeons and made the crowd flinch. The courier used it, slipping between two delivery stalls as the warning gate came down.
+**[Corvine]** cut left. The tram bell rang at the crossing ahead, loud and bright in the empty service lane. The sound scattered pigeons. The courier used it, slipping between two closed delivery stalls as the warning gate came down.
 
 Eden swore under his breath. Crowd on the right, tram gate ahead, narrow lane left. He took the lane. The chase narrowed into choices. If he pushed through the tram gate, he would spill people. If he stayed wide, the courier would vanish into market mouths. The only line left was the ugly one, close brick, bad footing, and no room to recover if **[Corvine]** slipped.
 
 **[Corvine]** did not slip. The horse drove through the lane with brutal control, shoulders brushing hanging cloth, hooves finding stone between puddles. Eden kept his knees tight and his body low. He watched the courier's head bob above the crowd and timed the turn by the sound of the tram bell instead of sight.
 
-The bell rang again. The courier flinched toward the fruit stall. That gave Eden the angle. **[Corvine]** hit the turn hard. Eden leaned with it, shoulder brushing brick. The lane spat them out beside a fruit stall and a line of hanging coats.
+The bell rang again. The courier flinched toward a closed fruit stall. That gave Eden the angle. **[Corvine]** hit the turn hard. Eden leaned with it, shoulder brushing brick. The lane spat them out beside the shuttered stall and a line of hanging coats.
 
 The courier was there. Eden dropped from the saddle before **[Corvine]** fully stopped. The landing jarred his knees. He ran.
 
-The courier looked back, saw him, and threw the red case. Eden caught it against his chest. The impact knocked breath from him, but he held on. The courier darted into the crowd.
+The courier looked back, saw him, and threw the red case. Eden caught it against his chest. The impact knocked breath from him, but he held on. The courier darted into a side passage.
 
 The second runner moved then. He had been waiting for that exact moment. Not the courier. The handoff.
 
-That meant the case mattered more than the man. Eden planted his feet as people swerved around him. A woman shouted. A boy dropped a tray of apples. The tram bell clanged again, too close, too loud, shaking through the stone and the ribs in his chest.
-
-"Move!" someone yelled.
+That meant the case mattered more than the man. Eden planted his feet in the empty lane. A cat bolted from a crate. The tram bell clanged again, too close, too loud, shaking through the stone and the ribs in his chest.
 
 Eden could not move. If he ran now, the hook would find his back or the case would hit stone. He turned his body and made himself the wall. The runner came out of the side lane with a hook knife low in his hand, not aiming for Eden's body. Aiming for the case.
 
-He wanted it broken or lost. Eden twisted. The knife cut his coat sleeve and missed the case by inches. **[Corvine]** slammed into the runner's shoulder and drove him into a stack of empty crates.
+He wanted it broken or lost. Eden twisted. The knife cut his coat sleeve and missed the case by inches. **[Corvine]** slammed into the runner's shoulder and drove him into a stack of empty crates, out of any street view.
 
-Crates broke and people shouted as the noise swelled. Eden dropped his weight, pinned the runner's knife wrist, and slammed it once against the stone until the blade fell.
+Crates broke. The noise stayed inside the lane. Eden dropped his weight, pinned the runner's knife wrist, and slammed it once against the stone until the blade fell.
 
 The runner kicked at his knee. Eden took the kick, hissed, and hooked the man's ankle. They went down together. The runner was stronger than he looked.
 

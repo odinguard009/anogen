@@ -7,7 +7,7 @@ Rule: Every entity gets an ID. Aevaseed is the main power axis; gear/spirit/armo
 
 | ID | Name | Role/Group | Aevaseed (1-word, draft/locked) | Type (W/C/B) | Unbind (2-word) | Arc | Notes |
 |---|---|---|---|---:|---|---:|---|
-| CHR-001 | Eden Aster Argentine (public: Eden Wren) | MC / Knight-Lancer / Squad 9 | Evrin | W/C | Evrin Veythrun | 11 | Secret: Void Heir, 13th Vigil; no-witness gear only. |
+| CHR-001 | Eden Aster Argentine (public: Eden Wren) | MC / Knight-Lancer / Squad 9 | Noctyrr / Arkheva / Corvalis (3 Aevaseeds) | B / C / W | Evrin Veythrun (Noctyrr) / Seraphar Vaultwind (Arkheva) / Corven Asterlock (Corvalis) | 11 (locked window) | Secret: Void Heir, 13th Vigil; no-witness gear only. Aevaseed trait (Corvalis): "I protect by understanding. I do not need to be seen." |
 | CHR-002 | Lysette Maren Hollen | MC / Inspector / Squad 9 | Auda | C/B | Auda Serenith | 3 | Crown Police family. |
 | CHR-003 | Rowan Tallis | MC / Shield / Squad 9 | Tirra | B/W | Tirra Eldrune | 4 | Dawn Bastion. |
 | CHR-004 | Clara Belmont | MC / Medic / Squad 9 | Ressa | B | Ressa Mirenne | 4 | No revive dead. |
@@ -59,6 +59,15 @@ Rule: Every entity gets an ID. Aevaseed is the main power axis; gear/spirit/armo
 | CHR-050 | Ulmereth / Hollow Sovereign | Final boss | Hollow (draft) | W/C/B | none | Arc 19 | Final boss; not Melsche. |
 | CHR-051 | Melsche | God/echo tutor | TBD sacred | TBD | none | - | Not villain. |
 | CHR-052 | Sepiroth / White Keeper | God/keeper | TBD sacred | TBD | none | - | Reveal-locked name/dragon context. |
+
+
+## EDEN-AE — Eden 3 Aevaseeds (special case)
+
+| ID | Aevaseed (1 word) | Type | Origin | Function | Unbind (2 words) | Overbloom (3 unique words) | Gear conduit |
+|---|---|---:|---|---|---|---|---|
+| EDEN-AE-001 | Noctyrr (The Nocturne Citadel) | B | Melsche legacy (not villain) | Void territory; shadow radius 1 km (grows per arc, cap 30 km) becomes door; summon bound Void Knight/Pillar | Evrin Veythrun | Veythrun Noctyra Solveth | [Exa], [Umra], [Corvine], shadow route |
+| EDEN-AE-002 | Arkheva (The Heaven-Vault Ark) | C | Sepiroth | Ark storage/record dimension; Heaven Vault access; [Inead] vault conduit | Seraphar Vaultwind | Seraphar Caelvoss Arkmir | [Inead], [Vacuss Door], Vault Card context |
+| EDEN-AE-003 | Corvalis (The Heart Lock-Key) | W | Eden | Key/permission/sync for the two seeds; lawful seal/unseal | Corven Asterlock | Corven Latchyr Aevrone | [Exa], [Inead], sync role |
 
 ## GEAR — Weapons/Armor/Items/Spirits (named, bracketed)
 
@@ -129,7 +138,7 @@ Rule: Every entity gets an ID. Aevaseed is the main power axis; gear/spirit/armo
 |---|---|---|
 | RULE-001 | Aevaseed is main power axis; gear/spirit/armor/item are support conduits. | owner direction + aevum-plan |
 | RULE-002 | 3 Aevaseed types: Wrought (W), Convey (C), Bastion (B). | aevum-plan/readme |
-| RULE-003 | Aevaseed = 1 unique word; Unbind = 2 unique words; Overbloom = 3 unique words. | aevum-plan/readme |
+| RULE-003 | Aevaseed = 1 unique word; Unbind = 2 unique words; Overbloom = 3 unique words (3 unique name-words, no generic English tail). | aevum-plan/readme + archive systems.md |
 | RULE-004 | Call name shown in serious action (Bleach-like). | owner direction |
 | RULE-005 | Unbind arc-locked per character. | kits.md |
 | RULE-006 | Overbloom locked/not on-page CH 1-100 until window+cost+sign locked. | owner decision (safe) |
@@ -170,8 +179,8 @@ Rule: Every entity gets an ID. Aevaseed is the main power axis; gear/spirit/armo
 
 | ID | Item | Question | Default draft |
 |---|---|---|---|
-| OPEN-001 | Aevaseed 1-word for existing Unbind users | Use first word of Unbind as Aevaseed call/seed name? | Yes (Evrin/Auda/Ressa/Tirra/Vant/Vael/Esk/Ilm/Durn/Orrin/Cathra/Hesk/Mirren/Osen/Ulva/Frenna) |
-| OPEN-002 | Overbloom use window | Keep locked (no CH 1-100)? | Yes, locked |
+| OPEN-001 | Aevaseed 1-word for existing Unbind users | Use first word of Unbind as Aevaseed call/seed name? (Eden exception: 3 Aevaseeds Noctyrr/Arkheva/Corvalis already canon) | Yes for non-Eden |
+| OPEN-002 | Overbloom format/window | 3 unique words; keep locked (no CH 1-100)? | Yes, locked |
 | OPEN-003 | Squad 9 names (Piers/Mira/Tomas/Sera/Oren) | Approve draft Pip/Myn/Bram/Lio/Joss? | Draft only |
-| OPEN-004 | Pillar/antagonist Aevaseed names | Finalize unique names; fix Gorrath/Bastion collision | Draft only |
-| OPEN-005 | Melsche/Sepiroth Aevaseed naming | Sacred/reveal-locked naming | TBD, keep locked |
+| OPEN-004 | Non-Eden Overbloom names | Finalize 3 unique words (no English tail) for all non-Eden | Draft only |
+| OPEN-005 | Melsche/Sepiroth/Eden Aevaseed sacred names | Noctyrr/Arkheva/Corvalis + Unbind/Overbloom already recorded; reveal/use still locked | keep locked |

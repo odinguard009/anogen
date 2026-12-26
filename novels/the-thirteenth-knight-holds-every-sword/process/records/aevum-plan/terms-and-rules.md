@@ -11,7 +11,7 @@ Status: DRAFT RECONSTRUCTION (rebuild after missing detail files). Source anchor
 | TRM-003 | Aura | Visible/felt pressure/will/sign of Aevaseed. | Shows control, intent, burden. |
 | TRM-004 | Aevaseed Call | Calling the Aevaseed name to activate base effect. | Bleach-like call; required for serious action. |
 | TRM-005 | Unbind | Full true-name release of Aevaseed (peak awakening). | 2 unique words; arc-locked; chant + aura. |
-| TRM-006 | Overbloom | Evolution/overdrive above Unbind. | 3 unique words; **LOCKED: not on-page CH 1-100** until canon window is locked. |
+| TRM-006 | Overbloom | Evolution/overdrive above Unbind. | 3 unique name-words (no generic English tail); **LOCKED: not on-page CH 1-100** until canon window is locked. |
 | TRM-007 | Wrought (W) | Manifest/shape/forge type. | One of 3 types. |
 | TRM-008 | Convey (C) | Flow/move/send/shift-position/trace type. | One of 3 types. |
 | TRM-009 | Bastion (B) | Hold/close/steady/seal/stabilize type. | One of 3 types. |
@@ -31,7 +31,7 @@ Status: DRAFT RECONSTRUCTION (rebuild after missing detail files). Source anchor
 | SYS-003 | Call before serious use | Serious action shows Aevaseed name call + aura sign + effect + cost. |
 | SYS-004 | Gear support only | Weapon=shape/direction channel; Armor=stabilizer/guard; Spirit beast=mobility/sense/partner conduit; Item=utility/storage. |
 | SYS-005 | Unbind lock | Unbind only at existing arc trigger (kits.md). Chant 1-3 lines + name. No permanent per-use price; normal fatigue/drain/risk. |
-| SYS-006 | Overbloom lock | Overbloom exists as design layer, but **forbidden on-page CH 1-100**. Needs window+cost+sign locked. |
+| SYS-006 | Overbloom lock | Overbloom exists as design layer, but **forbidden on-page CH 1-100**. Needs window+cost+sign locked. 3 unique name-words per Overbloom. |
 | SYS-007 | No filler explanation | Explain effect/cost through action/consequence, not lore dump. |
 | SYS-008 | Secret/no-witness | Eden secret gear (Exa/Inead/Umra/Corvine/Vault/true reading/13th Vigil) hanya private/Vigil/no-witness. |
 | SYS-009 | Bracket format | Named weapon/item/armor/spirit-beast/technique/move/magic/Aevaseed/Unbind/Overbloom use `**[Name]**`. Characters/pillars/deities do not. |
@@ -40,6 +40,9 @@ Status: DRAFT RECONSTRUCTION (rebuild after missing detail files). Source anchor
 | SYS-012 | Exa rule | [Exa] wings block/hold only, not flight/movement; must fold to lance to move. |
 | SYS-013 | Inead rule | [Inead] connected to Sepiroth: copy item from Heaven Vault + manifest 1 copy + 1 effect (per readme lock). |
 | SYS-014 | Vault Card rule | Humans only (Aiwa-spark). Veil fails -> ash-frost. |
+
+| SYS-015 | Eden 3-Aevaseed anomaly | Eden has 3 Aevaseeds (different types/origins): Noctyrr (B, Melsche legacy), Arkheva (C, Sepiroth), Corvalis (W, Eden). Each has own Unbind/Overbloom. |
+| SYS-016 | Corvalis trait | Corvalis main trait: "I protect by understanding. I do not need to be seen." |
 
 ## TIER — Power/Item Tiers
 

@@ -156,7 +156,7 @@ Eden looked at her.
 
 The mouth, the system, the names.
 
-She opened the file: V. **[Corvine]**, relay, circle mark, gate, a chain.
+She opened the file: V. Corvine, relay, circle mark, gate, a chain.
 
 Human hands. She wrote, *Escalate to noble house inquiry.*
 
@@ -274,9 +274,9 @@ Eden sat by the window, watching, always.
 
 But he answered when called. He ate, he slept, sometimes.
 
-He stayed, and that was new. **[Vesper]**a came once with guards and brought a file.
+He stayed, and that was new. Vespera came once with guards and brought a file.
 
-It held old **[Corvine]** records, gate marks, circle and line. Lysette read, Mira copied and Eden watched **[Vesper]**a.
+It held old Corvine records, gate marks, circle and line. Lysette read, Mira copied and Eden watched Vespera.
 
 She watched back.
 
@@ -288,7 +288,7 @@ She watched back.
 
 Eden looked away, and Mira pretended not to listen.
 
-She failed. **[Vesper]**a left, but the file stayed.
+She failed. Vespera left, but the file stayed.
 
 It was a weapon made of paper, and Lysette liked paper. The captain's investigation moved, slow but moving.
 

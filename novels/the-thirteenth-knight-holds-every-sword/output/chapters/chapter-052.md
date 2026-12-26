@@ -98,7 +98,7 @@ Piers saluted, and the squad gathered for lunch, not for war.
 
 There was bread, cheese, bad soup and sun. Mira sat with twelve names all here and the rest for later, and she ate. The captain closed the case officially.
 
-Gas collapse, unauthorized excavation, missing persons found, and Varin **[Corvine]** wanted. Mira hated it, but it worked as the city moved, people came home, and the school opened. The squad got medals, and Piers wore his to sleep.
+Gas collapse, unauthorized excavation, missing persons found, and Varin Corvine wanted. Mira hated it, but it worked as the city moved, people came home, and the school opened. The squad got medals, and Piers wore his to sleep.
 
 Mira threw hers in a drawer, then took it out and put it on the board above the names.
 

@@ -20,11 +20,11 @@ Mira took it. Her eyes lit.
 
 She opened it. Inside was a coil tuned to the bell line frequency. And a name tag.
 
-A private one, not a city tag: *V. **[Corvine]**.*
+A private one, not a city tag: *V. Corvine.*
 
 Felix froze, Eden went still, and Lysette saw it.
 
-"**[Corvine]**," she said.
+"Corvine," she said.
 
 Eden's face gave nothing as Felix watched him, and there was nothing, too nothing.
 
@@ -34,7 +34,7 @@ Eden's face gave nothing as Felix watched him, and there was nothing, too nothin
 
 Lie. Felix knew lies, and Lysette knew lies too.
 
-Mira was too busy with the coil. Tomas said, "**[Corvine]** like the old family?"
+Mira was too busy with the coil. Tomas said, "Corvine like the old family?"
 
 Piers said, "Like a bird," and Rowan said,
 
@@ -52,7 +52,7 @@ Faces, names, bells, wires. Someone had built this, someone human.
 
 He touched the coil and it was cold. He thought of Seraphine, then of the borrowed voice, then of the tag.
 
-**[Corvine]**. It was another name and another thread to follow.
+Corvine. It was another name and another thread to follow.
 
 Quietly, he looked at Eden, who was watching the water and carrying something as always. Felix turned away.
 
@@ -72,9 +72,9 @@ The coil was tuned to a narrow frequency, private, neither school nor city.
 
 "Someone paid for this," Felix said.
 
-Lysette looked at the tag: V. **[Corvine]**.
+Lysette looked at the tag: V. Corvine.
 
-"**[Corvine]** is a noble name," she said.
+"Corvine is a noble name," she said.
 
 Tomas blinked.
 
@@ -186,7 +186,7 @@ Ready, he looked at Eden, and Eden nodded. The chain was cut and the mouth was a
 
 Felix sat with Eden on the chapel steps. The relay pieces lay between them.
 
-"**[Corvine]**," Felix said.
+"Corvine," Felix said.
 
 Eden said nothing.
 
@@ -202,7 +202,7 @@ Felix waited.
 
 Felix absorbed that and asked, "She?"
 
-"**[Vesper]**a," Eden said, "a friend."
+"Vespera," Eden said, "a friend."
 
 Friend. Felix looked at him.
 
@@ -220,7 +220,7 @@ Felix rubbed his face.
 
 "Yes."
 
-Felix looked at the tag; v; corvine.
+Felix looked at the tag: V. Corvine.
 
 "Tell Lysette."
 
@@ -250,7 +250,7 @@ Felix looked at them. His squad, and he would keep them alive.
 
 Even from their own secrets, he set the relay down.
 
-"**[Corvine]** tag," he said.
+"Corvine tag," he said.
 
 Lysette looked up, Mira looked up, and everyone looked as Eden stood in the doorway, and Felix nodded at him. Your turn.
 
@@ -278,7 +278,7 @@ Silent. A man with a silver ring sat across. He smiled.
 
 Thin. Polite.
 
-"House **[Corvine]** regrets the misuse of old materials," he said.
+"House Corvine regrets the misuse of old materials," he said.
 
 Materials. Mira's pen snapped, but Lysette's face didn't move.
 
@@ -286,17 +286,17 @@ Materials. Mira's pen snapped, but Lysette's face didn't move.
 
 "Of course."
 
-**[Vesper]**a sat beside him, young and pale.
+Vespera sat beside him, young and pale.
 
-Her eyes were sharp as she looked at Eden, and Eden's face changed by just a fraction. Mira saw it, and **[Vesper]**a said, "I did not authorize the relay."
+Her eyes were sharp as she looked at Eden, and Eden's face changed by just a fraction. Mira saw it, and Vespera said, "I did not authorize the relay."
 
 The man with the ring said, "Cousin."
 
-**[Vesper]**a didn't look at him.
+Vespera didn't look at him.
 
 "I did not."
 
-Lysette placed the tag, and **[Vesper]**a looked.
+Lysette placed the tag, and Vespera looked.
 
 "That's not mine."
 
@@ -306,7 +306,7 @@ Felix, in the back, said, "Tuned to your family frequency."
 
 The room went still as the man looked at him, but Felix didn't blink.
 
-**[Vesper]**a said, "I can prove it."
+Vespera said, "I can prove it."
 
 The man touched his ring, a circle.
 
@@ -326,7 +326,7 @@ There was silence as the man stood.
 
 "This is speculation."
 
-He left with guards behind him. **[Vesper]**a stayed.
+He left with guards behind him. Vespera stayed.
 
 She looked at Eden and said, "You're hurt."
 
@@ -334,11 +334,11 @@ She looked at Eden and said, "You're hurt."
 
 "You always say that," while Mira blinked and Lysette blinked.
 
-Felix stared as **[Vesper]**a looked at them.
+Felix stared as Vespera looked at them.
 
 "My cousin uses old gates, but I don't. I can help."
 
-Lysette studied her and asked, "Why?" **[Vesper]**a looked at the photo in silence. The hall of names. Her face hardened.
+Lysette studied her and asked, "Why?" Vespera looked at the photo in silence. The hall of names. Her face hardened.
 
 "Because those are my family's dead too."
 
@@ -346,11 +346,11 @@ The room breathed, and a new thread formed, dangerous.
 
 Useful. Lysette nodded and said, "Slowly."
 
-**[Vesper]**a nodded, and Eden said nothing, but he stayed.
+Vespera nodded, and Eden said nothing, but he stayed.
 
 The chain had a new link. Real, if not clean.
 
-**[Vesper]**a brought maps, older ones with **[Corvine]** estate lines.
+Vespera brought maps, older ones with Corvine estate lines.
 
 Gate sites and the circle mark.
 
@@ -358,19 +358,19 @@ Gate sites and the circle mark.
 
 "Old and broken. My family forgot them."
 
-"Someone didn't," Lysette said. **[Vesper]**a nodded.
+"Someone didn't," Lysette said. Vespera nodded.
 
 "Varin. He was always quiet and always reading." Eden said,
 
 "Where?"
 
-**[Vesper]**a looked at him and answered, "The west chapel. An old vault."
+Vespera looked at him and answered, "The west chapel. An old vault."
 
 Mira wrote as Lysette stood.
 
 "Tonight?"
 
-"No," **[Vesper]**a said.
+"No," Vespera said.
 
 "He'll run. Give me one day so I can confirm."
 
@@ -378,7 +378,7 @@ Lysette didn't like it.
 
 "One day."
 
-**[Vesper]**a left, and Felix watched her go.
+Vespera left, and Felix watched her go.
 
 "Trust her?"
 
@@ -418,19 +418,19 @@ Tomorrow there would be one day, then the vault, and Mira circled it as the last
 
 She hoped as she drew a small frog by the circle for the kid, for the names, and for luck. The day passed slow.
 
-**[Vesper]**a's confirmation came at dusk in a note: *The west vault. He was there, but he left this morning, and the room is still active.*
+Vespera's confirmation came at dusk in a note: *The west vault. He was there, but he left this morning, and the room is still active.*
 
 The room was active, and Lysette stood.
 
 "Now."
 
-The squad moved to the west chapel, old stone. Dust and a locked door, which **[Vesper]**a opened.
+The squad moved to the west chapel, old stone. Dust and a locked door, which Vespera opened.
 
 The vault was small, with a table and papers. The circle mark was carved deep, with names and more names.
 
 Mira's stomach dropped at another list in Varin's writing. It was clean and neat, like a ledger.
 
-"Enough names open the mouth," **[Vesper]**a read. Her voice shook. Lysette took the paper.
+"Enough names open the mouth," Vespera read. Her voice shook. Lysette took the paper.
 
 As evidence, Clara found vials, empty.
 
@@ -452,7 +452,7 @@ But his room was dead, and Lysette held the papers as proof. Mira copied the nam
 
 Not taken, not yet. She burned the copy.
 
-She kept the original so there would be no more food for it, and **[Vesper]**a watched.
+She kept the original so there would be no more food for it, and Vespera watched.
 
 "I should have seen." Eden said,
 
@@ -484,7 +484,7 @@ Lysette swore, but Felix said, "We sealed one."
 
 "Six left," he added.
 
-**[Vesper]**a went pale and said, "I didn't know."
+Vespera went pale and said, "I didn't know."
 
 Lysette only nodded.
 
@@ -520,7 +520,7 @@ She breathed as Eden leaned on the wall.
 
 "Yes."
 
-**[Vesper]**a looked at the maps.
+Vespera looked at the maps.
 
 "My family did this."
 
@@ -558,7 +558,7 @@ After the vault was sealed, the squad walked back in rain. Mira's shoes were soa
 
 He wore them, and Tomas sighed while Rowan laughed. Clara shook her head as Eden walked behind with Lysette beside him.
 
-"You knew **[Vesper]**a," Lysette said.
+"You knew Vespera," Lysette said.
 
 "Yes."
 
@@ -588,7 +588,7 @@ Mira, ahead, turned.
 
 Eden blinked.
 
-Felix snorted because **[Vesper]**a was away, and the point landed anyway.
+Felix snorted because Vespera was away, and the point landed anyway.
 
 Lysette almost smiled.
 

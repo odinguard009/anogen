@@ -370,7 +370,7 @@ But he was there. The captain looked at everything: the gate.
 
 The names, the ring, the relay.
 
-"**[Corvine]**," he said. Lysette nodded.
+"Corvine," he said. Lysette nodded.
 
 "That's dangerous."
 
@@ -562,13 +562,13 @@ That night the squad met with Lysette.
 
 No one thought they were.
 
-"Gate is sealed and patrol is in, but the man with the ring is out there. **[Vesper]**a says her cousin Varin is missing."
+"Gate is sealed and patrol is in, but the man with the ring is out there. Vespera says her cousin Varin is missing."
 
 Varin.
 
 The name, the ring man, and Mira wrote it down.
 
-*Varin **[Corvine]**, ring, ink smell, gate mark.* Felix said, "I'll track the relay purchases," and Clara said,
+*Varin Corvine, ring, ink smell, gate mark.* Felix said, "I'll track the relay purchases," and Clara said,
 
 "I'll watch for memory cases."
 

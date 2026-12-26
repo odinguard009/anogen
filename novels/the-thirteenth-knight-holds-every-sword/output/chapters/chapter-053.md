@@ -70,7 +70,7 @@ Tomas was laughing, Piers was spilling soup, Clara was yelling, Lysette was in t
 
 The debrief was long. Lysette spoke, Mira showed photos, Clara showed reports, Felix showed the relay, and Eden said little, but when he spoke people listened. The captain wrote, the mayor frowned, and the noble clerk paled as Varin's name was on paper now, wanted.
 
-Missing, hunted, good. **[Vesper]**a testified, quiet, clear, brave. Eden watched her with pride while Mira noticed. After, the squad sat on the steps.
+Missing, hunted, good. Vespera testified, quiet, clear, brave. Eden watched her with pride while Mira noticed. After, the squad sat on the steps.
 
 They were done and tired when Rowan said, "I hate meetings."
 
@@ -88,7 +88,7 @@ Just sat, with Eden beside her, near enough. Clara saw and smiled, Felix saw and
 
 The squad went home one by one, with Eden last and Lysette last. They walked together, and he asked, "Tomorrow?"
 
-"Tomorrow," she said. The gate was closed and the war still waited, yet tonight was done when **[Vesper]**a left a letter.
+"Tomorrow," she said. The gate was closed and the war still waited, yet tonight was done when Vespera left a letter.
 
 It was for Eden. He read it and burned it, and of course Mira saw.
 

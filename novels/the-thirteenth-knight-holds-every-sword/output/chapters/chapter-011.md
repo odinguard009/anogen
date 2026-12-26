@@ -196,7 +196,9 @@ Wings snapped open once, wide and silent. **[Corvine]** hit the road between the
 
 The borrowed-face flinched. For the first time, it looked afraid. Eden felt the brief pull in his chest. The bond answered. Not words, not comfort, just readiness.
 
-"Cut it off," Eden said; corvine moved; the borrowed-face lunged.
+"Cut it off," Eden said.
+
+**[Corvine]** moved as the borrowed-face lunged.
 
 **[Corvine]** met it in the air above the stones. Wings beat once, hard enough to throw dirty water from the canal edge. Talons raked across the thing's shoulder and pinned the claw arm down. The thing screamed in a dozen stolen voices at once.
 

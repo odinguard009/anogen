@@ -91,7 +91,7 @@
     {
       "id": "eden_hearth",
       "secret": "Eden has his own Aevaseed Trait, [Hearth], a door-frame that opens both ways only on another's choice; it sleeps unread because Aiwa cannot read the nothing around him",
-      "first_allowed": 755,
+      "first_allowed": 951,
       "patterns": [
         "\\[Hearth\\]",
         "Eden's (own|real|true) Aevaseed Trait[^\\n]{0,80}Hearth"
@@ -100,8 +100,8 @@
     },
     {
       "id": "aiwa_planet",
-      "secret": "The planet is alive: Aiwa (the planet's mind; arc 15). Arc 12 may say a middle name links a person to 'the planet' and that Myrrhen is 'her eldest', but never the planet's mind or the name Aiwa.",
-      "first_allowed": 755,
+      "secret": "The planet is alive: Aiwa (the planet's mind; arc 20). Arc 12 may say a middle name links a person to 'the planet' and that Myrrhen is 'her eldest', but never the planet's mind or the name Aiwa.",
+      "first_allowed": 951,
       "patterns": [
         "\\bAiwa\\b(?!-spark)",
         "mind of the planet",
@@ -285,8 +285,8 @@
     },
     {
       "id": "melsche_nexus",
-      "secret": "Melsche, the Emperor of Void, came from Nexus and was exiled into the void before Elysmar existed (owner order 2026-12-14; reveal arc 16). Not on the page before the reveal.",
-      "first_allowed": 800,
+      "secret": "Melsche, the Emperor of Void, came from Nexus and was exiled into the void before Elysmar existed (owner order 2026-12-14; reveal arc 20). Not on the page before the reveal.",
+      "first_allowed": 951,
       "patterns": [
         "Nexus[^\\n]{0,120}Melsche",
         "Melsche[^\\n]{0,120}Nexus",
@@ -318,5 +318,6 @@
   ],
   "_note_2026_12_13": "Rebuild v5: reveals are placed by arc. Arc 1 has chapter numbers (1-44). From 2026-12-15 every first_allowed above 44 sits inside its reveal arc in the 800-chapter plan (outline/series.md: arc 2 starts at 45, arc 3 at 91, arc 4 at 143, arc 5 at 191, arc 6 at 241, arc 7 at 291, arc 8 at 335, arc 9 at 385, arc 10 at 439, arc 11 at 491, arc 12 at 539, arc 13 at 591, arc 14 at 641, arc 15 at 699, arc 16 at 759); they are refined when each arc gets cards (input/proposals.md R6).",
   "_note_2026_12_17": "Arc 0 occupies novel chapters 1-10. Arc 1 occupies novel chapters 11-54 (A1-11..A1-54). 2026-12-17 owner order: technique/item names allowed from ch2 (exa_first_use + eden_secret_gear_names first_allowed=2); eden identity statement remains first_allowed 18.",
-  "_note_2026_12_17_renumber": "2026-12-17 renumber: Arc 0=Ch1-10, Arc 1=Ch11-54, Arc 2=Ch55-100, Arc 3=Ch101-152, Arc 4=153-200, Arc 5=201-250, Arc 6=251-300, Arc 7=301-344, Arc 8=345-394, Arc 9=395-448, Arc 10=449-500, Arc 11=501-548, Arc 12=549-600, Arc 13=601-650, Arc 14=651-708, Arc 15=709-768, Arc 16=769-810 (provisional). Existing guards >54 shifted +10 except Argentine reader reveal relaxed per owner direction (clues early; explicit reader confirmation from Ch92 Silverfell visit; public declaration at Arc 3 graduation beat)."
+  "_note_2026_12_17_renumber": "2026-12-17 renumber: Arc 0=Ch1-10, Arc 1=Ch11-54, Arc 2=Ch55-100, Arc 3=Ch101-152, Arc 4=153-200, Arc 5=201-250, Arc 6=251-300, Arc 7=301-344, Arc 8=345-394, Arc 9=395-448, Arc 10=449-500, Arc 11=501-548, Arc 12=549-600, Arc 13=601-650, Arc 14=651-708, Arc 15=709-768, Arc 16=769-810 (provisional). Existing guards >54 shifted +10 except Argentine reader reveal relaxed per owner direction (clues early; explicit reader confirmation from Ch92 Silverfell visit; public declaration at Arc 3 graduation beat).",
+  "_note_2026_12_26": "Owner direction 2026-12-26: melsche_nexus/eden_hearth/aiwa_planet reveal locks moved to Arc 20 (1000-ch plan, Arc 20 starts ch 951). Previous 800-ch mapping note kept for history."
 }

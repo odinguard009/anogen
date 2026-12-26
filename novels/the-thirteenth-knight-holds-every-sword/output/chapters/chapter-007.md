@@ -184,7 +184,7 @@ Lysette did not blink.
 
 "There was a hostile actor. We defended ourselves and withdrew, and no civilians were harmed."
 
-Okoru held her gaze for a moment. He had taught Aevum doctrine and field law long enough to know how much of a report was missing.
+Okoru held her gaze for a moment. He had taught Aevum Doctrine and Field Law long enough to know how much of a report was missing.
 
 "The office likes complete stories," he said.
 

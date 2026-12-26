@@ -49,7 +49,7 @@ Ch 81 | Thu 21 Jan PR 113 | Eden | Quiet Armory | battle: none | comedy: Piers n
 Ch 82 | Fri 22 Jan PR 113 | Lysette | Listening Streets | battle: yes | comedy: Corvine refuses to cross a painted line like it is a holy boundary | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 83 | Sat 23 Jan PR 113 | Mira | Ink and Ash | battle: yes | comedy: Piers tries to help with stamps and inks his own face | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 84 | Sun 24 Jan PR 113 | Eden | Duke's Door | battle: yes | comedy: Felix says Eden's tea-time ambush is terrible tea service and Clara threatens him with the basin | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
-Ch 85 | Mon 25 Jan PR 113 | Eden | The Second Lesson in Pain | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 85 | Mon 25 Jan PR 113 | Eden | Lesson in Pain | battle: yes | comedy: Felix makes a tea-saucer pond and Piers attacks a Hushborn crawler with sweet rolls | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 86 | Tue 26 Jan PR 113 | Lysette | War-Sign | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 87 | Wed 27 Jan PR 113 | Eden | The Gate Closes Twice | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 88 | Thu 28 Jan PR 113 | Lysette | Names in Smoke | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine

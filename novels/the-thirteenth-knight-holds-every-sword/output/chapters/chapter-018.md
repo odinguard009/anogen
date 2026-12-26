@@ -76,7 +76,7 @@ He looked like he was waiting for a bus. He looked like he was memorizing exits.
 
 A delivery trolley rattled past. The smell of ink and wet paper drifted from the binder shop. Lysette's fingers stayed near her Vault Card. The pistol inside was registered, legal, and still felt heavier when she thought about using it in a stair full of echoes.
 
-She had drilled this. Year 5 field law, close-space restraint, warning first when possible. The receipt in her pocket said *after curfew*. The borrowed face in the school stair said warning was not always enough.
+She had drilled this. Year 5 Field Law, close-space restraint, warning first when possible. The receipt in her pocket said *after curfew*. The borrowed face in the school stair said warning was not always enough.
 
 Her aura stayed tight. Her mana stayed ready.
 
@@ -118,7 +118,7 @@ They did. That was the problem. Somewhere between the alley and the canteen and 
 
 Work. She took the back stair.
 
-The stairwell was tight and smelled of damp paper and old ink. Light came through slits in the wall, thin bars across the steps. Her boots made no sound. She kept her Aevaseed steady, her mana low, aura close to her skin, the way Year 5 field law drilled into them. A loud aura was a warning. A tight one was a tool.
+The stairwell was tight and smelled of damp paper and old ink. Light came through slits in the wall, thin bars across the steps. Her boots made no sound. She kept her Aevaseed steady, her mana low, aura close to her skin, the way Year 5 Field Law drilled into them. A loud aura was a warning. A tight one was a tool.
 
 She had learned that lesson the hard way in third year, when she burned through half her mana on a simple barrier and spent the rest of the exercise shaking. Not today. She went up.
 

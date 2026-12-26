@@ -64,7 +64,7 @@ Mira had not believed him, and she was right not to. He pushed the thought down.
 
 The tram line above them shook as another car passed. Felix counted the seconds between wheel clatter and line spark. Six minutes by schedule. Four by Norhaven habit. The maintenance boards on the pillar were old, painted over twice. Old cable, new lock. New lock, old screws.
 
-Someone had repaired this panel recently and tried to make it look forgotten. His item vault card hung inside his coat, warm from his body. He had pulled **[Nera]**'s case out before they came under the line; no point flashing a weapon vault card in public and making patrol curious.
+Someone had repaired this panel recently and tried to make it look forgotten. His item Vault Card hung inside his coat, warm from his body. He had pulled **[Nera]**'s case out before they came under the line; no point flashing a weapon Vault Card in public and making patrol curious.
 
 Mira saw the check and asked, "Expecting trouble?"
 

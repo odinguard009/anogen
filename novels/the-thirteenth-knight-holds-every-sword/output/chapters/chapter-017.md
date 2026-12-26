@@ -10,7 +10,7 @@ The Hallowcrest canteen at noon was a kind of war with spoons. Steam rose from t
 
 Normal. He had missed normal enough to know how much work it took.
 
-He set his bowl down and felt the heat through the ceramic. The canteen mana heater made the air dry, but the floor near the door still held winter from outside. Students came in with red ears and wet hems, tapped item vault cards at the side counter, and pulled out lunch tokens, spare gloves, handkerchiefs. The little clicks of spark were so common no one looked up.
+He set his bowl down and felt the heat through the ceramic. The canteen mana heater made the air dry, but the floor near the door still held winter from outside. Students came in with red ears and wet hems, tapped item Vault Cards at the side counter, and pulled out lunch tokens, spare gloves, handkerchiefs. The little clicks of spark were so common no one looked up.
 
 A Year 3 boy dropped his card. It skittered under a table. Tomas bent, picked it up, and handed it back without making a big deal. The boy mumbled thanks and ran.
 

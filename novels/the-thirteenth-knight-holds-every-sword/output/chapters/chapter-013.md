@@ -172,9 +172,9 @@ Lysette's pen came out.
 
 "I thought he was waiting for the tram," the mother said.
 
-"Dark coat, hood. He had one of those little item vault cards on a chain. He kept touching it."
+"Dark coat, hood. He had one of those little item Vault Cards on a chain. He kept touching it."
 
-Eden's eyes narrowed. An item vault card on a chain was common. Half the city wore one that way. It was still a detail.
+Eden's eyes narrowed. An item Vault Card on a chain was common. Half the city wore one that way. It was still a detail.
 
 "What did he look like?"
 

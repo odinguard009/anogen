@@ -416,7 +416,7 @@ If secrets killed, he would pay. He put the paper back. Outside, the rain stoppe
 
 The silence after rain was worse. It made room for listening, and morning came grey.
 
-Eden washed his face, hid the paper under the floorboard with the tin, and went to class. Aevum doctrine and field law, same room, same chalk. Lysette sat one row ahead.
+Eden washed his face, hid the paper under the floorboard with the tin, and went to class. Aevum Doctrine and Field Law, same room, same chalk. Lysette sat one row ahead.
 
 She turned once. Her eyes asked the question again. Eden looked at his notebook.
 

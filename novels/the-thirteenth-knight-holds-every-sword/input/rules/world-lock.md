@@ -107,3 +107,8 @@ Single world-rule source. Conflicts: this file wins for locks.
 
 ## Academy teaching limit
 - An academy teacher may teach at most 2 subjects, and those subjects must be related (same domain). No teacher teaches many unrelated subjects.
+
+## Capitalization of special terms/glossary
+- Capitalize special Anogen/world terms and glossary concepts when used as named terms: **Aevaseed**, **Trait** (when referring to Aevaseed Trait), **Aevum Doctrine**, **Field Law**, **Unbind**, **Overbloom**, **Wrought**, **Convey**, **Bastion**, **Vault Card**, **Item/Weapon/Armor/Spirit Vault Card**, **Vault Gate**, **Vacuss Door**, **Sepiroth Gate**. 
+- Do not leave these as lowercase (`aevum doctrine`, `field law`, `vault card`) when they refer to the named concept.
+- Keep ordinary common nouns lowercase unless they are a named term.

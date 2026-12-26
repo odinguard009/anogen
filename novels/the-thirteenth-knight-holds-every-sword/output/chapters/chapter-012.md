@@ -46,7 +46,7 @@ Lysette felt the small cold at the back of her neck.
 
 A person brought a slip to a public desk in daylight and left no face behind in memory. She thanked the clerk, took a copy, and stepped into the corridor.
 
-The school was already awake. Year five students passed in uniform coats, books under arms, vault cards clipped to belts or collars depending on habit. The item vault cards were the common ones, matte little plates that looked harmless until someone tapped one with a spark and pulled out a pen case or med kit. Weapon and armor cards were rarer in the halls, and spirit vault cards rarer still. At this hour most of them were just part of getting dressed.
+The school was already awake. Year five students passed in uniform coats, books under arms, Vault Cards clipped to belts or collars depending on habit. The item Vault Cards were the common ones, matte little plates that looked harmless until someone tapped one with a spark and pulled out a pen case or med kit. Weapon and armor cards were rarer in the halls, and spirit Vault Cards rarer still. At this hour most of them were just part of getting dressed.
 
 Normal school life. Lysette had learned to trust normal school life the way she trusted bridge rails. Useful, until the one day it broke. Piers came around the corner carrying a stack of forms high enough to hide his bad decisions.
 
@@ -312,7 +312,7 @@ She looked at Eden when she said the last part. He nodded once.
 
 "Sure," he said.
 
-That was worse than *understood*. The morning classes dragged. Aevum doctrine and field law was supposed to settle Lysette's mind. It usually did. Rules were clean when people were not.
+That was worse than *understood*. The morning classes dragged. Aevum Doctrine and Field Law was supposed to settle Lysette's mind. It usually did. Rules were clean when people were not.
 
 Today the instructor's voice sounded far away. Aevaseed theory, mana flow, aura control, public-safe examples. No old names that made people flinch. No stories that made the city look thinner than it wanted to be.
 

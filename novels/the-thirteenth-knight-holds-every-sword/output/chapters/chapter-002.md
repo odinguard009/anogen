@@ -26,7 +26,7 @@ She sat one row ahead and to the left, close enough to see him if she turned her
 
 At the front, Instructor Tesfane Okoru set a stack of papers down with his one good hand and waited until the room remembered it was a class. He was tall and hard-muscled, dark skin marked by old work, cropped black hair, and scarred knuckles that made the chalk look too small. His voice did not need to rise to be obeyed.
 
-"Aevum doctrine and field law," he said.
+"Aevum Doctrine and Field Law," he said.
 
 "Year 5. If you are here to sleep, do it somewhere I do not have to write your name."
 
@@ -78,7 +78,7 @@ Lysette's pen moved in quick, neat strokes. Eden could tell without looking that
 
 Okoru's chalk moved to another corner.
 
-"Field law. Aevum incidents are not only combat incidents. They are evidence incidents. If there is a body, a witness, a broken street lamp, or a mana-trace, your first job is not to look heroic. Your first job is to keep the scene from getting worse."
+"Field Law. Aevum incidents are not only combat incidents. They are evidence incidents. If there is a body, a witness, a broken street lamp, or a mana-trace, your first job is not to look heroic. Your first job is to keep the scene from getting worse."
 
 He looked over the class.
 

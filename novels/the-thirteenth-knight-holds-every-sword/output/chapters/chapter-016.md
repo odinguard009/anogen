@@ -56,7 +56,7 @@ Mira flipped the patrol copy over.
 
 "No receiving stamp from our office. Someone walked this in."
 
-"Like the missing slip," Tomas said. The room got colder. Lysette pulled the gate log closer. The signature beside Sera's name was small, quick, practiced. She had seen Sera's signature on maintenance requests before. It looked right. Too right. She took a magnifier from the drawer. The magnifier's handle was cracked, so she tapped her item vault card and pulled out her own from the small case she kept for inspections. The card clicked, the case opened, and Piers flinched.
+"Like the missing slip," Tomas said. The room got colder. Lysette pulled the gate log closer. The signature beside Sera's name was small, quick, practiced. She had seen Sera's signature on maintenance requests before. It looked right. Too right. She took a magnifier from the drawer. The magnifier's handle was cracked, so she tapped her item Vault Card and pulled out her own from the small case she kept for inspections. The card clicked, the case opened, and Piers flinched.
 
 "Every time that happens I think a weapon is coming out," he said.
 

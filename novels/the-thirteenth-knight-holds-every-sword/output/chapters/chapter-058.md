@@ -86,7 +86,15 @@ The hooked scout scrambled for his fallen weapon. Eden released the runner, step
 
 The runner tried to crawl. **[Corvine]** lowered its head over him and breathed one hot, offended breath through ribbon and flower dust. The runner froze where he was. Eden kept still for one count and listened. No doors opened. No shout from the street mouth. No running feet except his own pulse in his ears.
 
-The lane had held, and no one had seen his face. Eden stood over them, chest heaving. No wings. No bright skill-light. No witnesses in the lane mouth. Just oil, baskets, two idiots, and a warhorse that smelled like a gift shop.
+A third shadow moved at the dead end toward the back drain, away from the street. Small. Fast. A lookout with a whistle cord in his hand.
+
+Eden had no room for a loud chase. He kept his Aevaseed tight and let mana run down his arm, then called **[Exa]** into the oil-dark beside his boot. The black lance rose only a handspan before he dropped its point into shadow and used **[Shadow Reach]**. The tip came out of the shadow under the lookout's own feet and hooked the whistle cord, yanking it out of his grip.
+
+The lookout turned to run.
+
+Eden dismissed **[Exa]** and called **[Inead]**. The gold sword flashed once in the narrow lane as he fired **[Gold Bolt]** low into the brick beside the lookout's knee. The lightning cracked stone and heat. The lookout yelped, fell, and stayed down with both hands up.
+
+The lane had held, and no one had seen his face. Eden stood over them, chest heaving. No wings. No bright skill-light. No witnesses in the lane mouth. Just oil, baskets, three idiots, and a warhorse that smelled like a gift shop.
 
 "Good," Eden told **[Corvine]**.
 
@@ -94,7 +102,7 @@ The lane had held, and no one had seen his face. Eden stood over them, chest hea
 
 * * *
 
-He tied both scouts with twine from the basket stack and checked their pockets fast. The first had coins, a cheap charm, and nothing else. The second had a folded paper. Eden opened it.
+He tied the three scouts with twine from the basket stack and checked their pockets fast. The first two had coins, a cheap charm, and nothing worth keeping. The third had a folded paper. Eden opened it.
 
 It was a route note, rough and quick: three marks, a time, a canal symbol. And in the middle, circled twice in darker ink:
 

@@ -172,7 +172,13 @@ It did not need to hear him tonight. At the wall corner he stopped. Listened whi
 
 Timing needed a route with no surprises. He tested the turn, so tested the stop. Tested the short run to the gate shadow, and **[Corvine]** answered each one. He brought **[Corvine]** back around and tested the stop once more on loose stone. No slip, and no panic. The horse trusted the route faster than people did, and tonight Eden needed that. Eden dismounted.
 
-He left a chalk mark under the loose brick. Small while low, so for him. Then he rubbed dirt over it until only he would know where to look. He checked the shed beam. If he had to leave fast, the saddle would hang here. If he had to leave faster, he would go bare. He hated bare, and bare meant no kit.
+He left a chalk mark under the loose brick. Small while low, so for him. Then he rubbed dirt over it until only he would know where to look. Before he put the saddle away, he used the empty yard once more. He kept his Aevaseed tight and his aura close, then called **[Exa]** from shadow. The black lance rose silent in his hand. He dropped the point into the shed's dark and used **[Shadow Reach]**, sending it out through the wall shadow to tap the gate post. The angle held.
+
+He drew **[Exa]** back, dismissed it, and called **[Inead]**. The gold sword came bright for one breath. Eden aimed at the old bucket behind the feed bin and fired **[Gold Bolt]**. The lightning snapped into the metal with a dull crack and left the air smelling of rain and burned tin. Good range. Real cost. His mana dipped and the ache behind his eyes warned him to stop there.
+
+He let **[Inead]** fade.
+
+He checked the shed beam. If he had to leave fast, the saddle would hang here. If he had to leave faster, he would go bare. He hated bare, and bare meant no kit.
 
 He hung the saddle. He hid the kit bag behind the feed bin. He tied the tarp down. Everything in place, and nothing proud. Just ready enough. He stood with **[Corvine]** one more moment. The horse's breath was warm in the cold yard. A small living thing in a city turning into paper and sirens. Eden rested his hand on the neck.
 

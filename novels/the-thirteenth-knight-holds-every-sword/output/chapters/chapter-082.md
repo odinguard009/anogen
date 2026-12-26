@@ -90,7 +90,7 @@ The first runner appeared at the far tram bend. Then a second, so third. The fou
 
 "Take the rails," Lysette said.
 
-Felix was already moving, so lysette went for the gap. The lead runner slammed into the hook chain and bounced back. He swore, and Lysette hit him with the pistol grip, not the muzzle. No shot in a crowded barricade. The man dropped to one knee. He came up again fast. Lysette caught his collar and drove him into the wood post. The post rattled.
+Felix was already moving, so lysette went for the gap. The lead runner slammed into the hook chain and bounced back. He swore, and Lysette hit him with **[Rill]**'s pistol grip, not the muzzle. No shot in a crowded barricade. She kept her Aevaseed steady and her aura tight in her arms for control, not force. The man dropped to one knee. He came up again fast. Lysette caught his collar and drove him into the wood post. The post rattled.
 
 He clawed at her sleeve. She twisted his wrist and pinned it. The second swung a metal bar. Lysette stepped inside it, and close. Ugly. She trapped the bar against her forearm and drove her knee into his thigh. He folded. She shoved him into the barricade frame. The frame shook, so a hook chain fell loose.
 

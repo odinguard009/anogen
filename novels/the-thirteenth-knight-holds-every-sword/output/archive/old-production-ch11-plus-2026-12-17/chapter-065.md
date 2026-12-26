@@ -22,7 +22,7 @@ Hanne dipped her hands. The water in her bowl did not ripple.
 
 * * *
 
-Rowan moved first. He always moved first. Okoru had told him once that a boy who waited for his enemy would wait his whole life.
+Rowan moved first. He always moved first. Harrow had told him once that a boy who waited for his enemy would wait his whole life.
 
 He charged. He came in low behind the shield with the spear at his hip. He drove three long strides across the sand, and the sand sprayed under his boots.
 
@@ -74,7 +74,7 @@ In the third exchange he made his own mistake. He swept wide with the spear and 
 
 Rowan stood at the north end of the ring with his breath coming hard. He counted. He had one touch against him, and she had none. He had seen her take the first step to the side, and the second, and he knew what a third would cost her.
 
-Clara stood up on the bench. She did not say his name. She lifted her hand, flat, palm out, the way Okoru taught the squad to signal a breath.
+Clara stood up on the bench. She did not say his name. She lifted her hand, flat, palm out, the way Harrow taught the squad to signal a breath.
 
 She came at him again with the staff held short, like a club. He turned it with the shield. The staff rapped the rim and slid off. He thrust over her guard. The point touched the iron band at the top of the staff, and the staff rang like a bell.
 

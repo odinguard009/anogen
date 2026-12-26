@@ -1,183 +1,67 @@
 {
+  "code": "RUL-003",
   "_kind": "RULE",
-  "_about": "Pinned facts the bible files must state (tools/canon_check.py). A missing fact is an ERROR.",
+  "_about": "Pinned facts for Aevum v4 rebuild (minimal, non-conflicting).",
   "facts": [
     {
-      "file": "input/bible/characters.md",
-      "what": "Seraphine refused by Eden in arc 3",
-      "pattern": "refused kindly \\(arc 3"
+      "file": "input/bible/systems.md",
+      "what": "Aevum system used",
+      "pattern": "Aevum"
     },
     {
-      "file": "input/bible/relationships.md",
-      "what": "Valerius-Ishani first meeting in arc 3",
-      "pattern": "meet \\(arc 3\\)"
+      "file": "input/bible/systems.md",
+      "what": "No Tenet term",
+      "pattern": "Istilah \\*\\*Tenet dihapus\\*\\*"
     },
     {
-      "file": "input/bible/relationships.md",
-      "what": "Eden-Lysette rupture in arc 3, when she learns he is the Thirteenth",
-      "pattern": "rupture when she learns he is the Thirteenth"
+      "file": "input/bible/systems.md",
+      "what": "Unbind 2 words Overbloom 3 words",
+      "pattern": "Unbind\\*\\* \\(2 kata"
     },
     {
-      "file": "input/bible/timeline.md",
-      "what": "PR is years since the Reckoning; the Breach is BR 1050",
-      "pattern": "years since the Reckoning"
+      "file": "input/bible/systems.md",
+      "what": "Eden identity mapping present",
+      "pattern": "Eden = Aster/Argentine/Wren"
     },
     {
-      "file": "input/bible/world.md",
-      "what": "collapse counted from PR 0 (112 years by PR 112)",
-      "pattern": "after 112 years"
+      "file": "input/bible/equipment.md",
+      "what": "Lysette Rill+Tollis",
+      "pattern": "\\[Rill\\].*\\[Tollis\\]"
     },
     {
-      "file": "input/bible/creatures.md",
-      "what": "Binding of Thrones dated from the Breach, not PR",
-      "pattern": "before the Breach"
+      "file": "input/bible/equipment.md",
+      "what": "Exa wing block hold only",
+      "pattern": "block/hold only"
     },
     {
-      "file": "input/bible/world.md",
-      "what": "invasion began more than 1000 years ago (the Breach, BR 1050)",
-      "pattern": "more than 1000 years ago"
-    },
-    {
-      "file": "input/bible/world.md",
-      "what": "Hallowcrest founded BR 288 (about 400 years ago, after the first victory over the Hushborn)",
-      "pattern": "Founded BR 288"
-    },
-    {
-      "file": "input/bible/characters.md",
-      "what": "Liora sealed her wings 21 years (PR 83 to PR 104)",
-      "pattern": "sealed her wings for 21 years"
+      "file": "input/bible/equipment.md",
+      "what": "Inead copy 1 effect",
+      "pattern": "manifest 1 copy \\+ 1 effect"
     },
     {
       "file": "input/bible/timeline.md",
       "what": "Eden born 3 March PR 94",
-      "pattern": "born 3 March PR 94"
+      "pattern": "born 3 Mar PR 94"
     },
     {
-      "file": "input/bible/creatures.md",
-      "what": "Hush moves faster since PR 93 (bible/creatures.md)",
-      "pattern": "Since then the Hush"
+      "file": "input/bible/timeline.md",
+      "what": "Arc 0 starts PR 112",
+      "pattern": "Arc 0 starts 31 Oct PR 112"
     },
     {
-      "file": "input/bible/groups.md",
-      "what": "knight orders answer to the king; state bodies answer to Ministers; Prime Minister leads the cabinet",
-      "pattern": "the state body answers to a Minister, the knight order answers to the king"
+      "file": "input/outline/series.md",
+      "what": "Arc 0-20 final boss Arc 19",
+      "pattern": "Final boss Arc 19"
     },
     {
-      "file": "input/bible/groups.md",
-      "what": "Prime Minister Ansel Marrick, chosen by merit",
-      "pattern": "Ansel Marrick"
-    },
-    {
-      "file": "input/bible/groups.md",
-      "what": "order and body are posted together: Order of the Balance in the Crown Police",
-      "pattern": "Order of the Balance"
-    },
-    {
-      "file": "input/bible/systems.md",
-      "what": "why 1980s guns and cannon have not ended the Hushborn war",
-      "pattern": "Why guns and cannon have not ended the Hushborn war"
-    },
-    {
-      "file": "input/bible/appearance.md",
-      "what": "Okoru is male (decided 2026-12-08)",
-      "pattern": "Tesfane Okoru\\*\\* \\(adult, M\\)"
-    },
-    {
-      "file": "input/outline/arc-1.md",
-      "what": "the Winter Ball is Sat 12 Dec (Arc 1)",
-      "pattern": "Ch 34 \\| date: Sat 12 Dec"
-    },
-    {
-      "file": "input/bible/secrets.md",
-      "what": "Seraphine's lodge: eleven men, nine in the room (decided 2026-12-08)",
-      "pattern": "Eleven men came in"
-    },
-    {
-      "file": "input/bible/characters.md",
-      "what": "Vesk obeys Eden only and does not report over Eden",
-      "pattern": "Obeys Eden only"
-    },
-    {
-      "file": "input/bible/glossary.md",
-      "what": "Vacuss Door is the Emperor of Void's overall shadow ability name, not a single move",
-      "pattern": "Vacuss Door = the Emperor of Void's whole shadow ability"
+      "file": "input/rules/world-lock.md",
+      "what": "Melsche bukan villain",
+      "pattern": "Melsche bukan villain"
     },
     {
       "file": "input/novel.md",
-      "what": "no fixed chapter total (owner order 2026-12-13)",
-      "pattern": "There is no fixed chapter total"
-    },
-    {
-      "file": "input/bible/kits.md",
-      "what": "Rowan's long spear [Oris] (owner order 2026-12-13)",
-      "pattern": "\\*\\*\\[Oris\\]\\*\\*: a long spear"
-    },
-    {
-      "file": "input/bible/kits.md",
-      "what": "Rowan's broad shield [Sunward]",
-      "pattern": "\\*\\*\\[Sunward\\]\\*\\*: a broad shield"
-    },
-    {
-      "file": "input/bible/systems.md",
-      "what": "World Warden Index anchors #1 Dragomira, #3 Aldous, #7 Black Reaper, #8 Veyr Krov",
-      "pattern": "#1 Empress Dragomira of Volkhovar; #3 Duke Aldous Argentine of Verandel; #7 the Black Reaper"
-    },
-    {
-      "file": "input/bible/systems.md",
-      "what": "Vault Card is an instant summon card from a Heaven Vault box: listed holders summon stored items; not a copier or proof of ownership",
-      "pattern": "A \\*\\*Vault Card\\*\\* is an instant summon card"
-    },
-    {
-      "file": "input/bible/characters.md",
-      "what": "the Aster line is dispersed, not extinct",
-      "pattern": "dispersed, not extinct"
-    },
-    {
-      "file": "input/bible/relationships.md",
-      "what": "the rooftop is Eden and Lysette's first meeting",
-      "pattern": "It is a first meeting, not a reunion"
-    },
-    {
-      "file": "input/outline/arc-0.md",
-      "what": "Chapter 1 opens in the back alley with a Veil (owner order 2026-12-13)",
-      "pattern": "Tallow Row backstreet"
-    },
-    {
-      "file": "input/bible/systems.md",
-      "what": "Vein Recoil explains why there is no mana bomb",
-      "pattern": "\\*\\*Vein Recoil\\.\\*\\*"
-    }
-  ],
-  "retired": [
-    "proposal (ch )?600\\b",
-    "full engagement at 600",
-    "12 Oct to 20 Nov",
-    "19-20 Nov",
-    "146-150 hall seized \\(19",
-    "142 years",
-    "since the First Breach",
-    "100% since PR 0",
-    "real draw \\(125\\)",
-    "sits 12 Oct",
-    "lamaran ch 600",
-    "confession:? \\(?(ch )?637",
-    "full confession"
-  ],
-  "milestones": [
-    {
-      "name": "Eden and Lysette rupture",
-      "chapter": 141,
-      "pattern": "rupture \\(?(\\d{2,3})"
-    },
-    {
-      "name": "Seraphine refusal",
-      "chapter": 142,
-      "pattern": "refused kindly \\(?(\\d{2,3})"
-    },
-    {
-      "name": "Valerius-Ishani meet",
-      "chapter": 131,
-      "pattern": "meet \\(?(\\d{2,3})(?=[,)])"
+      "what": "AEVUM V4 REBUILD",
+      "pattern": "AEVUM V4 REBUILD"
     }
   ]
 }

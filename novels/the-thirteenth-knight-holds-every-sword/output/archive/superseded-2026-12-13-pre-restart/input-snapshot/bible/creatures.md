@@ -15,7 +15,7 @@ There are three enemy layers. They work together, but the reader must never mix 
 | Halvard Strent / the Tailor | "A thin man in a gray coat apologised to everyone and kept his hands in the dark." | He is inside the school. He signs orders and knows the roster before the circle does. | He avoids full lamps; his voice and lullaby are a tell; he cannot say a victim's middle name | ch 8, 14, 48, 50; truth ch 185 |
 | Count Lucan Merrow / the Regent | "An old man in a dark coat asked which hall the lanterns hung in, and wrote the answer down." | Law, money and polite orders. Four hundred people become hostages without a public threat. | He needs a public legal reason; he never shows his face in a hall he has seized | ch 20, 25; truth ch 150 |
 | Ilsabet Rorke, Crown of Kaldmark | "A tall woman with a gray arm raised an ice axe; white lines ran under her skin." | A graft that hits harder than a student can block; forty throats at the Ball. | Each use spreads gray up her neck; Eden cuts the wrist and spares her | ch 25 |
-| Desmond Harrow, Crown of Gallowmarch | "A man in a burnt coat swelled his right arm until the seam split." | A crushing grab in the middle of a fire; a knife at a boy's throat. | Each use grays him more; a Door can trap the arm; no seam, no Seam Cut cut | ch 48-50 |
+| Desmond Okoru, Crown of Gallowmarch | "A man in a burnt coat swelled his right arm until the seam split." | A crushing grab in the middle of a fire; a knife at a boy's throat. | Each use grays him more; a Door can trap the arm; no seam, no Seam Cut cut | ch 48-50 |
 | The Embers and Cinders | "A black card with a broken crown lay on the lunch tray." | Cells in the lower city, safehouses, grafted soldiers, hostages who must not be hurt. | They need secrecy and a supply of grafts; Vesk wears their shadows and gives false orders | ch 7, 22, 45 |
 | Court figures (Halberg, Belozerov, Dragomira) | One line each in their first scene, never a list | Votes, trade rules and hostage law in later arcs | Each needs the Assembly to stay lawful | arc 3+ |
 
@@ -118,7 +118,7 @@ Spirit beasts rest in the Stillwater between calls (bible/systems.md). A bonded 
 
 #### Origin plot
 
-Reveal: the beasts are fragments of a spirit that is the planet's mind. Public and Eden: beasts of the deep veins. True link revealed at ch 770 (bible/characters.md). Bonds are introduced in arc 1 (Okoru's brass mark, Felix's panther) and grow through arcs 2 to 18. Mechanical nature is shown early, so the reveal of the great spirit feels earned.
+Reveal: the beasts are fragments of a spirit that is the planet's mind. Public and Eden: beasts of the deep veins. True link revealed at ch 770 (bible/characters.md). Bonds are introduced in arc 1 (Harrow's brass mark, Felix's panther) and grow through arcs 2 to 18. Mechanical nature is shown early, so the reveal of the great spirit feels earned.
 
 #### Canon check (owner order 2026-11-29)
 

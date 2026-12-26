@@ -110,9 +110,9 @@ Then a second shadow came down the corridor behind it.
 
 It was tall and broad, and it wore a long dark coat scorched brown along one side. Felix knew the coat. He knew the walk. He knew the pale, flat eyes that found him in the gloom and stayed there, without anger, without any kind of feeling at all.
 
-The fire marshal, a man named Desmond Harrow, stepped over the bodies on the floor. His gloved hands were loose at his sides. His shoulders swelled under the coat as he came, very slowly, as if something beneath his skin had begun to grow.
+The fire marshal, a man named Desmond Okoru, stepped over the bodies on the floor. His gloved hands were loose at his sides. His shoulders swelled under the coat as he came, very slowly, as if something beneath his skin had begun to grow.
 
-"Good work, Corporal," signed Desmond Harrow, slowly and neatly, his fingers calm and pleasant and utterly without warmth. "Forty out. Very neat."
+"Good work, Corporal," signed Desmond Okoru, slowly and neatly, his fingers calm and pleasant and utterly without warmth. "Forty out. Very neat."
 
 The Choir was still silent. Felix could not answer him, and he did not look away from the shield's rim. He could only hold the shield up with both hands and wait for the next blow, and watch the coat split along the seam of the swelling shoulder.
 

@@ -64,26 +64,26 @@ This file is the ONE power file: rules for everyone (sections 1-14, 16-19), Eden
 11. Every power gets a first-use description (look, use, effect, limit). Signature attacks are written **[Name]** when they happen (max 1-2 per chapter). The peak awakening is UNBIND: rare, costly, not a rank (see section 14).
 12. 'Door' and 'Gate' are only names. Eden's real powers: (a) command of millions of shadow knights (the Sleeping Legion, the Void Emperor's power), (b) summoning any weapon in the Vault (the Dragon's power). See section 15.
 13. Armor is made against the Invaders (the Hush) so the wearer avoids their side effects: poison blood, silence, memory fog, cold. Armor applies at once, Garo-style, with a time limit (Tolls). See section 16.
-#### Ringkasan untuk Odin
+#### Summary for Odin
 1. Ada empat lapis, selalu urutannya sama: MANA -> AURA -> TENET -> CLASS/JOB.
-2. MANA = bahan bakar. Disimpan di "inti" di belakang tulang dada. Mana orb hanya mengukur besar tangki, bukan kekuatan, bukan peringkat.
-3. AURA = lapisan tekanan tak terlihat di sekitar tubuh ksatria terlatih. Menepis yang cepat dan ringan (peluru), tetapi tembus oleh yang lambat dan berat (baut busur silang, kapak, peluru meriam).
-4. Aura juga menahan rasa panik dan dingin Hush, dan bisa dirasakan orang lain. Orang biasa hampir tidak punya, karena butuh latihan bertahun-tahun.
-5. TENET = satu kekuatan unik per orang, lahir dari keyakinan terdalam (Witness Lysette, Verdict Valerius). Bukan level.
-6. CLASS/JOB = peran yang "dibaca" planet saat orang mendaftar sebagai calon ksatria. Class = jenis petarung; Job = peran yang sedang dijalani. Job memberi nama pada skill yang dilatih. Bukan level.
-7. Bacaan class/job hanya terlihat oleh pemiliknya (dan pembaca). Arsip kerajaan hanya mencatat job yang didaftarkan.
-8. Eden terdaftar sebagai Black Lancer dan White Swordsman (tombak Exa, pedang Inead). Saat menjadi Ksatria Hitam, bacaannya berubah menjadi Void Heir.
-9. Mantra (ward, bolt, sigil) = pola mana yang dipelajari; masuk ke dalam skill sebuah job.
-10. Relik dan Raiment = perlengkapan pinjaman dengan kemauan sendiri dan harga sendiri (Tolls). Kekuatan dewa (Door, Gate, Throne) berada di luar tumpukan.
-11. Tidak ada tabel level. Pertarungan diputuskan oleh pasangan lawan, medan, persiapan, harga, dan kecerdikan.
-12. Senjata api ada, tetapi medan mana merusak mesiu dan pemicu, dan aura menepis peluru. Jadi ksatria tetap penting (lihat bible/systems.md).
+2. MANA = bahan bakar. Disimpan di "inti" di belakang tulang dada. Mana orb only mengukur besar tangki, bukan kekuatan, bukan peringkat.
+3. AURA = lapisan tekanan tak terlihat di sekitar tubuh ksatria terlatih. Menepis that cepat and ringan (peluru), tetapi tembus by that lambat and berat (baut busur silang, kapak, peluru meriam).
+4. Aura also menahan rasa panik and dingin Hush, and can dirasakan orang lain. Orang biasa hampir not punya, because butuh latihan bertahun-tahun.
+5. TENET = satu kekuatan unik per orang, lahir from keyakinan terdalam (Witness Lysette, Verdict Valerius). Not level.
+6. CLASS/JOB = peran that "dibaca" planet when orang mendaftar sebagai calon ksatria. Class = jenis petarung; Job = peran that sedang dijalani. Job memberi nama on skill that dilatih. Not level.
+7. Bacaan class/job only terlihat by pemiliknya (and pembaca). Arsip kerajaan only mencatat job that didaftarkan.
+8. Eden terdaftar sebagai Black Lancer and White Swordsman (tombak Exa, pedang Inead). When menjadi Ksatria Hitam, bacaannya berubah menjadi Void Heir.
+9. Mantra (ward, bolt, sigil) = pola mana that dipelajari; masuk ke in skill sebuah job.
+10. Relik and Raiment = perlengkapan pinjaman with kemauan sendiri and harga sendiri (Tolls). Kekuatan dewa (Door, Gate, Throne) berada di luar tumpukan.
+11. Tidak exists tabel level. Pertarungan diputuskan by pasangan lawan, medan, persiapan, harga, and kecerdikan.
+12. Senjata api exists, tetapi medan mana merusak mesiu and pemicu, and aura menepis peluru. Jadi ksatria still penting (lihat bible/systems.md).
 13. Planet punya kesadaran: Aiwa, ibu semua makhluk, termasuk Sepuluh Dewa. Registri adalah dia. Ini rahasia besar; terungkap jauh nanti.
-14. Penulis wajib memakai 10 aturan pertarungan dan daftar cek 6 butir di bawah.
-15. Setiap kekuatan yang muncul pertama kali wajib dijelaskan (rupa, cara pakai, efek, batas).
-16. Serangan khas tiap tokoh ditulis sebagai label tebal **[Nama]** saat serangan terjadi (bagian 13). Maksimal 1-2 per bab.
-17. Kebangkitan puncak bernama UNBIND (bagian 14): langka, mahal, bukan peringkat. Dipicu keyakinan yang dipilih lagi dengan harga nyata, lalu menyebut nama tengahnya sendiri dengan keras. Contoh: Eden = Evrin (bab 330, owner order 2026-12-01), Lysette = Auda (bab 214), Valerius = Esk (bab 262). Daftar lengkap: bible/kits.md.
-18. "Door" dan "Gate" hanya nama. Kekuatan Eden yang sebenarnya: (a) memerintah jutaan ksatria bayangan (Legiun Tidur, kekuatan Kaisar Void, mirip pasukan bayangan Solo Leveling), (b) memanggil senjata apa pun di Vault (kekuatan sang Naga). Lihat bagian 15.
-19. Armor dibuat untuk melawan Invader (Hush) supaya pemakainya tidak terkena efek sampingnya: darah beracun, bisu, kabut ingatan, dingin. Memakai armor adegan besar seperti Garo: panggil, plat menutup, helm terakhir, ada batas waktu (Tolls). Lihat bagian 16.
+14. Penulis required memakai 10 aturan pertarungan and daftar cek 6 butir di bawah.
+15. Every kekuatan that muncul pertama kali required dijelaskan (rupa, cara pakai, efek, batas).
+16. Serangan khas tiap tokoh ditulis sebagai label tebal **[Nama]** when serangan terjadi (bagian 13). Maksimal 1-2 per bab.
+17. Kebangkitan puncak bernama UNBIND (bagian 14): langka, mahal, bukan peringkat. Dipicu keyakinan that dipilih lagi with harga nyata, lalu menyebut nama tengahnya sendiri with keras. Contoh: Eden = Evrin (bab 330, owner order 2026-12-01), Lysette = Auda (bab 214), Valerius = Esk (bab 262). Daftar lengkap: bible/kits.md.
+18. "Door" and "Gate" only nama. Kekuatan Eden that sebenarnya: (a) memerintah jutaan ksatria bayangan (Legiun Tidur, kekuatan Kaisar Void, mirip pasukan bayangan Solo Leveling), (b) memanggil senjata apa pun di Vault (kekuatan sang Naga). Lihat bagian 15.
+19. Armor dibuat for melawan Invader (Hush) supaya pemakainya not terkena efek sampingnya: darah beracun, bisu, kabut ingatan, dingin. Memakai armor adegan besar seperti Garo: panggil, plat menutup, helm terakhir, exists batas waktu (Tolls). Lihat bagian 16.
 
 #### The stack (one line each)
 MANA (fuel) -> AURA (body field) -> TENET (one unique power) -> CLASS/JOB (registered role that names learned skills).
@@ -190,7 +190,7 @@ Who wins is never settled by this list. A small tank used well is better than a 
 | Trail (Felix) | Tenet | a thin washed-out line of light shows where boots passed and stone was dragged | needs quiet; crowds blur it; fades where tracks are swept |
 | Verdict (Valerius) | Tenet | a spoken ruling becomes a washed-out barrier of force | one breath per ruling; can be baited into ruling too much |
 | Mischief (Seraphine) | Tenet | small illusions; swaps places with someone within about ten steps | small tank; fails in honest light |
-| Stitch (Okoru) | Tenet | he feels a knot in any wound he touches and sees through acts; threads from his iron arm bind a wound, a rope or a limb | needs touch or a rope; one arm; he sees a wound but cannot heal it |
+| Stitch (Harrow) | Tenet | he feels a knot in any wound he touches and sees through acts; threads from his iron arm bind a wound, a rope or a limb | needs touch or a rope; one arm; he sees a wound but cannot heal it |
 | Clara's healing | Tenet (unnamed) | closes cuts; wilted things revive near her | she feels each wound she heals |
 
 #### 9. The Hush and its creatures
@@ -223,7 +223,7 @@ Who wins is never settled by this list. A small tank used well is better than a 
 | Valerius | Knight: Duelist, Commander | same |
 | Seraphine | Duelist: Fencer, Trickster | same |
 | Clara | Mender: Field Healer | same; a hidden line wakes at ch 480 |
-| Okoru | Knight: Grappler, Instructor | same |
+| Harrow | Knight: Grappler, Instructor | same |
 | Vesk (X) | none (not born of Elysmar) | Eden reads him as Scout, Infiltrator |
 | Gorrath (IX) | none | Warden, Bulwark |
 | Mirelle (VIII) | none | Duelist, Silent Blade |
@@ -273,12 +273,12 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 | Valerius | [Writ of Binding] (technique) | a ruling written in light along [Kest] | the named man cannot lift his weapon above the line for three breaths | he must name the man aloud | ch 63 |
 | Seraphine | [Thread Tie] (technique) | the red thread leaves [Liss]'s grip in one throw | ties a wrist to a door handle, a rail or a boot | one thread, one knot | ch 146 |
 | Ishani | [Dream Ink] (technique) | the stylus draws violet lines in the air | the line turns solid for one minute: rope, bar, ladder | needs a sleeper in sight | ch 132 |
-| Okoru | [Thread Line] (technique) | threads span from the iron fingers | a cable up to twenty steps long carries ten men for a minute | one end stays anchored to his arm | ch 34 |
+| Harrow | [Thread Line] (technique) | threads span from the iron fingers | a cable up to twenty steps long carries ten men for a minute | one end stays anchored to his arm | ch 34 |
 | Felix | [Osk] | kneels, eyes shut, one rifle shot down the path he hears | hits around a corner in the dark | one shot, total quiet | ch 44 |
 | Valerius | [Injunction] (legal joke) | sword drags a line; "This line is not crossed." | a washed-out wall rises from the line | one breath per wall | ch 16 |
 | Seraphine | [Switcheroo] (her joke) | a snap of the fingers, a wink | swaps her place with someone within ten steps | small tank; fails in honest light | ch 35 |
 | Clara | [Wyl] | staff touches the ground; a green line runs out | Husks cannot cross the line | she feels each blow on it | ch 46 |
-| Okoru | [Tavu] | one hand flicks; threads of force | binds a limb, a rope, a wound | needs touch or a rope | ch 32 |
+| Harrow | [Tavu] | one hand flicks; threads of force | binds a limb, a rope, a wound | needs touch or a rope | ch 32 |
 | Duke Aldous | [Ninth Bell] | names targets and a deadline, then goes still | his blade will not miss before the deadline | a missed deadline costs him for days | ch 193 |
 | Vesk | [Mott] | steps into an enemy's shadow and wears it | gives false orders in their voice | breaks if the real one speaks | ch 22 |
 | Gorrath | [Brunn] | tower shield set on stone, body behind it | nothing passes for one push | does not move while holding | ch 22 |
@@ -291,7 +291,7 @@ The registry cannot read beings it did not birth. Eden sees the Pillars' roles o
 | Oriane | [Vire] | banner-spear planted, a count | one order reaches every Pillar | a count of ten, no less | ch 412 |
 | Nihl | [Vorn] | Eden's Roof Cut, mirrored and darker | a cut that leaves no shadow | breaks the Emperor's law | ch 398 |
 | Ilsabet Rorke | [Hrak] | ice-axe overhead, frost bursts from the veins | a blow that freezes what it hits | speeds her graft | ch 25 |
-| Desmond Harrow | [Grask] | grafted arm swells gray | a crushing grab | each use grays him more | ch 48 |
+| Desmond Okoru | [Grask] | grafted arm swells gray | a crushing grab | each use grays him more | ch 48 |
 | The Tailor | [Ourl] | gray threads from the fingertips | steals a face or a skill for a minute | fails in honest light | ch 195 |
 | Merrow | [Tisk] | hidden stiletto from the sleeve | one quiet stab | only at arm's reach, unseen | ch 150 |
 | Dragomira | [Yrre] | a pull of the hand at nothing | a thread of fate pulls: a bridge cracks at the right time | ages her a season | ch 530 |
@@ -595,7 +595,7 @@ Reference: Garo's Makai armor. Makai armor is kept in another realm, called by a
 | **The Vault** (Sepiroth's Gate) | Holy relics and Raiments: [Inead] (a will of gold light), [Thessa], [Aster], [Rhael], and every relic from the Night the Relics Vanished | Eden calls the relic by the NAME he learned in the dream Vault (bible/systems.md section 15). The Dragon opens the Gate. A borrower taps the ring three times and answers with their OWN middle name, spoken low, to the relic alone; nothing wakes. | Inead opens as a line of gold light beside his hand. Aster covers his body in one beat, with a silver line at each joint. | Raiments (Aster, Rhael): Tolls; the seventh keeps the wearer. Relics (Thessa for a borrower): mana drains each second while held; Inead costs Eden nothing. | Tolls plus the relic's will; a relic can refuse | Eden by the Gate; a borrower by the ring taps and own middle name |
 | **Stillwater** (new; where great-spirit beasts rest between calls) | Spirit beasts: [Corvine], [Vesper], [Helio], [Murk], [Gallow], [Rusk], [Nocte], [Brann], [Grisk], [Eilen], [Sensu], [Thalin] | A bonded knight speaks the bond word or touches the bond mark. A rift of light or shadow opens in a circle, and the beast comes through. | a circle of light or dark, one hum, the beast steps out and the rift closes | the beast stays while the bond holds mana; it goes back when the knight stops the call | the bond's mana (the memory the knight gave was paid ONCE, at bonding) | only bonded knights |
 | **Tenet storage** (no realm) | The user's own Tenet holds the gear: Clara's staff in stone, Valerius's [Kest] in the line he draws, Seraphine's [Liss] in the Mischief swap | Normal use of the Tenet (its own one limit applies) | the staff sinks into the floor; the sword goes into the line; the gun goes into the hatbox | the Tenet's limit | the Tenet's limit | the user only |
-| **Physical** (no realm) | Lysette's [Rill] in holsters inside her coat; Rowan's riot shield in a sleeve on his back and [Oris] on his belt; Ysolde's card case; Okoru's iron gauntlet; the Duke's hook; Hildegard's cabinet; Ishani's stone; Theodric's scabbard | Ordinary hands and places | a holster click, a hook, a drawer | none | none | anyone |
+| **Physical** (no realm) | Lysette's [Rill] in holsters inside her coat; Rowan's riot shield in a sleeve on his back and [Oris] on his belt; Ysolde's card case; Harrow's iron gauntlet; the Duke's hook; Hildegard's cabinet; Ishani's stone; Theodric's scabbard | Ordinary hands and places | a holster click, a hook, a drawer | none | none | anyone |
 
 #### The carry-call (Stillwater)
 A bonded knight may also send a small item through Stillwater without calling the beast. A touch opens a small rift, and only the carried item comes up; the beast stays where it rests. Felix's [Nera] is drawn this way: he puts two fingers on the floor, and the rifle comes up from his panther's shadow. The panther does not appear.

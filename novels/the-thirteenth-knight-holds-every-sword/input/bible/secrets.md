@@ -1,8 +1,8 @@
 # Secrets
 Kind: FACT | Owns: hidden truths (what is true but not yet known) | Not here: who knows what -> process/records/knowledge.md; when it may appear -> rules/reveal-guard.json
 
-> V4 align (2026-12-19): istilah lama "Tenet" dipetakan ke Aevaseed Trait
-> (Aevum v4). [Tesk] retired -> [Tollis]. Cek world-lock/systems untuk
+> V4 align (2026-12-19): istilah old "Tenet" dipetakan to Aevaseed Trait
+> (Aevum v4). [Tesk] retired -> [Tollis]. Cek world-lock/systems for
 > aturan final.
 
 

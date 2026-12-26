@@ -3,9 +3,9 @@ Kind: FACT | Owns: registry of names and terms: spelling, one-line meaning, home
 
 
 > **CORE (read first):**
-> - Gunakan glossary untuk ejaan/nama/istilah kanonik.
-> - Istilah penting (cek sebelum tulis): Heaven Vault / Vault Card, Veil, Form 13-B, Lineday, Tenet, Unbind, [Exa], [Umra], Corvine/Okarune Raven, Winter Ball.
-> - Detail/definisi ada di file home masing-masing (systems/characters/world/equipment).
+> - Gunakan glossary for ejaan/nama/istilah kanonik.
+> - Istilah penting (cek before tulis): Heaven Vault / Vault Card, Veil, Form 13-B, Lineday, Tenet, Unbind, [Exa], [Umra], Corvine/Okarune Raven, Winter Ball.
+> - Detail/definisi exists in file home masing-masing (systems/characters/world/equipment).
 
 ## Names
 - Spinewright — a craft of smiths who bond spirits and whose palms show a fine grain from years of work.

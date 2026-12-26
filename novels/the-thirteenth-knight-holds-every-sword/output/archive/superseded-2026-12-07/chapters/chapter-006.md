@@ -1,6 +1,6 @@
 # Chapter 6: Quiet Squad
 
-> "A group is a tool. Choose the edges before you choose the names." - Okoru
+> "A group is a tool. Choose the edges before you choose the names." - Harrow
 
 The group list went up after breakfast.
 
@@ -12,7 +12,7 @@ Eden wanted the quietest one. He had wanted that since the lists were first ment
 
 He had put his name on the quiet list in his first week. It had been taken down. He put it back the next year. By the fifth year he no longer bothered.
 
-Okoru, the one-armed arms teacher, had written five names in a straight chalk line.
+Harrow, the one-armed arms teacher, had written five names in a straight chalk line.
 
 Lysette. Rowan. Clara. Eden. Felix.
 
@@ -22,7 +22,7 @@ Lysette read the list twice. "We are the strongest mix on paper."
 
 "We are?" Rowan looked at the names as if they might change. "What does that mean?"
 
-"It means Okoru built this on purpose."
+"It means Harrow built this on purpose."
 
 Felix, lean with dark messy hair, looked at his own name. "I am number nineteen."
 
@@ -180,9 +180,9 @@ Felix leaned against the wall. "He does this every time."
 
 Rowan was easy to like. Eden watched him from the side. Rowan gave his attention like he gave away bread, with both hands and no count of what it cost. People turned when he laughed. They did not turn when Eden walked past. That was the difference between them.
 
-He had given Felix half his bread at lunch without being asked. He had asked Clara about her flowers and listened to the answer. Lysette had tried to correct him twice and stopped. Eden watched all of it and understood why Okoru had put them together.
+He had given Felix half his bread at lunch without being asked. He had asked Clara about her flowers and listened to the answer. Lysette had tried to correct him twice and stopped. Eden watched all of it and understood why Harrow had put them together.
 
-Okoru, tall and one-armed with cropped black hair, came down the corridor with a clipboard.
+Harrow, tall and one-armed with cropped black hair, came down the corridor with a clipboard.
 
 "Squad Nine," she said. "Report."
 
@@ -190,11 +190,11 @@ They lined up.
 
 Lysette gave the numbers. "Four, two, three, eight, nineteen."
 
-"Again," Okoru said.
+"Again," Harrow said.
 
 "Lysette four, Rowan two, Clara three, Eden eight, Felix nineteen."
 
-Okoru wrote something on her clipboard. "That is the strongest paper mix in the year. Do not waste it."
+Harrow wrote something on her clipboard. "That is the strongest paper mix in the year. Do not waste it."
 
 "Yes," Lysette said.
 
@@ -210,7 +210,7 @@ Clara touched Rowan's sleeve. "It is a good group."
 
 "It is the best group," Rowan said. "I can feel it."
 
-Okoru's eyes moved to Eden.
+Harrow's eyes moved to Eden.
 
 He had known she would ask. She had looked at him four times since the drill. Each look had lasted one beat too long. "Eden. You checked the requisition records yesterday."
 
@@ -234,7 +234,7 @@ Lysette looked up from her book. "You checked all of them?"
 
 "He would not," Lysette said. "Not for a part that does not exist in drill spec."
 
-Okoru did not move.
+Harrow did not move.
 
 Rowan frowned. "What is a doubled plate?"
 
@@ -246,11 +246,11 @@ Clara looked at the flower. "And the limiter?"
 
 Felix stopped leaning on the wall. "Someone signed for a part that should not exist."
 
-Okoru turned a page on the clipboard. "The second slip is filed under a name."
+Harrow turned a page on the clipboard. "The second slip is filed under a name."
 
 "Whose?" Lysette asked.
 
-Okoru looked at Eden.
+Harrow looked at Eden.
 
 Eden said it. "Master Voss."
 
@@ -264,11 +264,11 @@ A bell rang in the main hall. It was the signal for the next class, but no one m
 
 A dead master had signed for a live part. Either the record was wrong, or someone had used his name. Both were problems. Neither was a school problem.
 
-Okoru closed the clipboard. "The records are old. People make mistakes."
+Harrow closed the clipboard. "The records are old. People make mistakes."
 
 "With a dead name?" Felix said.
 
-Okoru's mouth shut for half a beat. "The academy keeps records for a hundred years. Names repeat."
+Harrow's mouth shut for half a beat. "The academy keeps records for a hundred years. Names repeat."
 
 Lysette did not look at her book. "My family records do not repeat names."
 
@@ -276,11 +276,11 @@ Rowan looked between them. "What does that mean?"
 
 "It means she is lying," Felix said.
 
-Eden said nothing. He counted the windows in the corridor. Seven. He had counted them when he came in. Okoru had walked past all seven. She had not once looked at the fresco. She had looked at Eden every time. He counted those too. Seven windows. Four looks.
+Eden said nothing. He counted the windows in the corridor. Seven. He had counted them when he came in. Harrow had walked past all seven. She had not once looked at the fresco. She had looked at Eden every time. He counted those too. Seven windows. Four looks.
 
 "With doubled cores?" Felix said.
 
-Okoru looked at him. "Squad Nine will train at the normal spec from now on. That is all."
+Harrow looked at him. "Squad Nine will train at the normal spec from now on. That is all."
 
 She walked back up the corridor.
 

@@ -212,19 +212,19 @@ That made two of them.
 
 The afternoon arms class was in the stone yard behind the hall.
 
-The rain had stopped, but the stones were still wet, and the air smelled of sand. Eden stood with the other Year 5 students while Master Okoru walked down the line with his hands behind his back.
+The rain had stopped, but the stones were still wet, and the air smelled of sand. Eden stood with the other Year 5 students while Master Harrow walked down the line with his hands behind his back.
 
-Okoru was a dark-skinned man with white at his temples and a thick white mustache. His long coat was clean. Brass marks sat on its collar in a neat row.
+Harrow was a dark-skinned man with white at his temples and a thick white mustache. His long coat was clean. Brass marks sat on its collar in a neat row.
 
 He stopped in front of Rowan.
 
 Rowan grinned like a boy waiting to be praised for breathing.
 
-"Shield," Okoru said.
+"Shield," Harrow said.
 
 Rowan lifted his left arm. His glass shield, called **[Sunward]**, came up from the band on his wrist and opened into a clear curve. Light slid across it and broke into soft colors.
 
-"Good," Okoru said. "Blade."
+"Good," Harrow said. "Blade."
 
 Rowan drew the short blade at his side. It was plain and clean. He looked very pleased with himself.
 
@@ -242,7 +242,7 @@ For a moment the yard felt normal. A shield. A spear. A dumb joke. Wet stone und
 
 He wanted more mornings like this. The problem was that normal mornings did not come with names circled on dead people's lists.
 
-Seraphine stepped forward when Okoru called her.
+Seraphine stepped forward when Harrow called her.
 
 She set the red hatbox on the bench, untied the ribbon, and lifted out a black compact gun with both hands.
 
@@ -250,15 +250,15 @@ She set the red hatbox on the bench, untied the ribbon, and lifted out a black c
 
 **[Liss]**, the compact submachine gun, had a short cluster of barrels and a red thread wound round its grip. She opened it once. The red cloth snapped wide, sharp and clean, and folded back down when she turned her wrist.
 
-Okoru gave her a small nod. "Control," he said.
+Harrow gave her a small nod. "Control," he said.
 
 "I always have control," Seraphine said.
 
-Felix coughed into his hand behind Eden. It sounded like a laugh. Okoru's eyes moved to him.
+Felix coughed into his hand behind Eden. It sounded like a laugh. Harrow's eyes moved to him.
 
 Felix stood very straight.
 
-"Again," Okoru said.
+"Again," Harrow said.
 
 Seraphine checked the gun twice more, quick and neat. The red thread flicked as she turned her wrist.
 
@@ -272,7 +272,7 @@ Lysette stood at the edge of the yard with her black notebook under her arm. The
 
 She looked as if she were watching the class. Eden knew she was watching him.
 
-He watched Okoru's coat as the master turned. One brass mark near the collar caught the light. A lion's head.
+He watched Harrow's coat as the master turned. One brass mark near the collar caught the light. A lion's head.
 
 Eden had seen that mark before. He just did not know where to put it yet.
 
@@ -280,7 +280,7 @@ That bothered him more than he wanted. Small things in this school kept joining 
 
 If he kept watching, the shape might show itself before someone else got hurt.
 
-The class ended with wooden practice swings and sore shoulders. By the time Okoru dismissed them, the yard was loud again.
+The class ended with wooden practice swings and sore shoulders. By the time Harrow dismissed them, the yard was loud again.
 
 Lysette found Eden by the water barrel. She had the register under her arm and the look of a person who had counted something too many times.
 

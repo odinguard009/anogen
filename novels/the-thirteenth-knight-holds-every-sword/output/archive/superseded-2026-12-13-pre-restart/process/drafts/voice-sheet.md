@@ -11,7 +11,7 @@ Source read in full: chapter-001.md, chapter-002.md, chapter-003.md (gated canon
 ## Sentence rhythm
 - Short declaratives. One concrete image/action per beat.
 - Mix very short lines for impact ("Yes." "No." "Clean." "Not tonight.").
-- Dry literal humour comes from facts/counting, not jokes explained: Lysette counts/report language, "Asleep. Yes." written as fact; Felix "Eaten today?" / "Technically."; Rowan's loud warmth; Seraphine/Rowan easy energy; Okoru/Vesk plain one-line orders.
+- Dry literal humour comes from facts/counting, not jokes explained: Lysette counts/report language, "Asleep. Yes." written as fact; Felix "Eaten today?" / "Technically."; Rowan's loud warmth; Seraphine/Rowan easy energy; Harrow/Vesk plain one-line orders.
 
 ## Silence and precision
 - No crowds/chases as noise filler. One quiet room/space per job or scene.

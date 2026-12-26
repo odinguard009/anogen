@@ -102,7 +102,7 @@ Eden stood on his line with the lance held easy in both hands. His breath was ev
 
 Rowan met his eyes.
 
-Eden lifted one hand from the lance, very slightly, the way Okoru had taught the squad to signal a breath. It was not a question. It was an answer.
+Eden lifted one hand from the lance, very slightly, the way Harrow had taught the squad to signal a breath. It was not a question. It was an answer.
 
 Rowan's throat went tight. He nodded once.
 

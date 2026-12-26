@@ -1,6 +1,6 @@
 # Chapter 6: Quiet Squad
 
-> "A group is a tool. Choose the edges before you choose the names." - Master Okoru
+> "A group is a tool. Choose the edges before you choose the names." - Master Harrow
 
 The group list went up after breakfast.
 
@@ -12,7 +12,7 @@ Eden wanted the quietest one.
 
 He had wanted that since the lists were first mentioned. He had even put his name on a quiet list in his first week. It had been taken down. He put it back the next year. By the fifth year he no longer bothered.
 
-Okoru had written five names in a straight line.
+Harrow had written five names in a straight line.
 
 Lysette. Rowan. Clara. Eden. Felix.
 
@@ -22,7 +22,7 @@ Lysette read the list twice. "We are the strongest mix on paper."
 
 "We are?" Rowan looked at the names as if they might change. "What does that mean?"
 
-"It means Okoru built this on purpose."
+"It means Harrow built this on purpose."
 
 Felix looked at his own name. "I am number nineteen."
 

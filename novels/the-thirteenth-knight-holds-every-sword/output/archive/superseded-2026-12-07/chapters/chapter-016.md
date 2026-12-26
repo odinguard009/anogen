@@ -18,7 +18,7 @@ That was not a reason. It was a fact with a prince behind it. Eden had looked at
 
 Now, at four, the yard had that fact and nothing else. The wind moved the chalk powder across the stone.
 
-Eden, upright and quiet, dark-brown hair still damp, stood five steps south of the chalk line. Valerius stood five steps north. The judges sat on a raised bench beyond him. Okoru stood at the west wall with her clipboard against her chest. She was chewing something. Eden had seen her chew through three whole duels without tasting any of it.
+Eden, upright and quiet, dark-brown hair still damp, stood five steps south of the chalk line. Valerius stood five steps north. The judges sat on a raised bench beyond him. Harrow stood at the west wall with her clipboard against her chest. She was chewing something. Eden had seen her chew through three whole duels without tasting any of it.
 
 This was the fight card. The yard was a square of worn stone with a chalk line across the middle. Valerius had a blade at his side and a court manner that made the space around him feel arranged. Eden had a practice lance in his hand. The stakes were simple. Eden had to lose without losing badly. The judges' bell was the clock, and it would ring when a point was clear.
 
@@ -26,7 +26,7 @@ Valerius had asked for the duel at lunch. He had said it was before the year end
 
 The senior students stood along the wall. Lysette was among them with her book shut. Felix was beside her. Rowan was trying to see over both of them.
 
-"Remember," Okoru said from the west wall. "A Ladder duel is not a brawl. Stop when the bell rings."
+"Remember," Harrow said from the west wall. "A Ladder duel is not a brawl. Stop when the bell rings."
 
 Valerius drew his blade.
 
@@ -142,7 +142,7 @@ The head judge wrote a line. The clerk with the cough looked at his own paper as
 
 The yard went still.
 
-Okoru, tall and one-armed with cropped black hair, had stopped chewing. Her clipboard was flat against her coat. The west wall of the yard held her attention and would not give it back.
+Harrow, tall and one-armed with cropped black hair, had stopped chewing. Her clipboard was flat against her coat. The west wall of the yard held her attention and would not give it back.
 
 "Point to Valerius," the head judge said. "Narrow."
 
@@ -176,7 +176,7 @@ She took his hand anyway. Her fingers were firm. She looked at the red line, the
 
 He said nothing. He looked at the chalk line. Valerius's three washed-out walls had faded.
 
-The judges left the bench. One of them stopped to speak with Okoru. Okoru listened without nodding. Her eyes went once to Eden, then to his cracked weapon, then away.
+The judges left the bench. One of them stopped to speak with Harrow. Harrow listened without nodding. Her eyes went once to Eden, then to his cracked weapon, then away.
  The yard was plain stone again. Only the two sets of boot marks showed where the duel had been.
 
 Felix came up behind Lysette. "The clerk coughed and got a point."
@@ -193,7 +193,7 @@ Rowan, tall and sun-brown with his coat half open, looked at the blade on the gr
 
 Eden looked at Valerius. The prince was still standing where the bell had caught him. His face was not angry. It was worse than angry. It was the face of someone who had been shown an answer and refused to read it.
 
-Okoru walked past them. She did not look at Eden. She picked up Valerius's blade and handed it to him.
+Harrow walked past them. She did not look at Eden. She picked up Valerius's blade and handed it to him.
 
 "Clean your steel," she said.
 

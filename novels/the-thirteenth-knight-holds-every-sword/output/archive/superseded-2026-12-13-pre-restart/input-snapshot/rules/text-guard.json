@@ -142,7 +142,7 @@
   },
   {
    "id": "okoru",
-   "names": "Okoru",
+   "names": "Harrow",
    "look": "cropped black hair|dark skin|scarred (?:brow|knuckles)",
    "first_max": 3
   },
@@ -238,7 +238,7 @@
   {
    "wrong": "Minister Harrow",
    "right": "Minister Dorran",
-   "why": "Harrow is the canon Ashen leader Desmond Harrow"
+   "why": "Harrow is the canon Ashen leader Desmond Okoru"
   },
   {
    "wrong": "Minister Pellor",

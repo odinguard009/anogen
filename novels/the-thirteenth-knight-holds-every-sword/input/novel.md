@@ -8,6 +8,6 @@ Code: INP-001
 - POV: close third person, past tense, satu POV per adegan
 - Struktur: Arc 0-20 (21 arc), max 1000 chapter, fleksibel per arc
 - Chapter: min 2500 kata, max 4000, no padding
-- Status: AEVUM V4 REBUILD (2026-12-19). Chapter lama diarsipkan.
+- Status: AEVUM V4 REBUILD (2026-12-19). Chapter old diarsipkan.
 - Final boss: Arc 19 Ulmereth/Hollow Sovereign. Melsche bukan villain.
 - Power system: Aevum (lihat BIB-003 / process/records/aevum-plan/*)

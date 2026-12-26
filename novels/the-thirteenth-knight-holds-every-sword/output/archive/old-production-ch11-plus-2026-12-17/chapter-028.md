@@ -102,7 +102,7 @@ Eden kept his hands still on the tin.
 
 "Thank you," said Eden, very quietly.
 
-"Do not thank me. I am very bad at secrets, as you know. I have been bad at them since the first week of term, when I tried to keep a pair of socks from Okoru's office." Felix gave a small, tired laugh. "I am just tired of pretending I did not see."
+"Do not thank me. I am very bad at secrets, as you know. I have been bad at them since the first week of term, when I tried to keep a pair of socks from Harrow's office." Felix gave a small, tired laugh. "I am just tired of pretending I did not see."
 
 They sat together in the cold for a while after that, not speaking, with the wind pulling at their coats, until the frost had crept all the way up the telescope's brass leg and the moon had moved behind the chimneys. Eden held the knife in his lap, its hilt warm now from his hand, and he did not look at the stamp on its tang, because he knew exactly what it said.
 

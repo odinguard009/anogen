@@ -1,6 +1,6 @@
 # Chapter 4: Arms Class
 
-> "In arms class, a student learns what the body can do before the mouth explains it." - Master Okoru
+> "In arms class, a student learns what the body can do before the mouth explains it." - Master Harrow
 
 The dining hall was still full when Eden came in at noon.
 
@@ -114,9 +114,9 @@ The arms hall was a long stone room with a high ceiling. Nora lamps hung in rows
 
 The left square was marked with chalk. The right square was marked with the same chalk, but the line had been walked over so often it was faint. Eden had stood in that square for three years. He knew which floorboard clicked and which one did not.
 
-Master Okoru stood at the front, the arms teacher Eden knew from three years of quiet corrections. She was broad and gray-haired, with a scar on one hand. She did not raise her voice. The room was quiet before she spoke.
+Master Harrow stood at the front, the arms teacher Eden knew from three years of quiet corrections. She was broad and gray-haired, with a scar on one hand. She did not raise her voice. The room was quiet before she spoke.
 
-"Pairs," Okoru said. "By the list."
+"Pairs," Harrow said. "By the list."
 
 She read the list from a paper in her hand.
 
@@ -146,9 +146,9 @@ Rowan's shield was heavy. He set it with both hands. Eden's practice blade was l
 
 Clara, with her dark braid over one shoulder, stood at the side with **[Mora]**, the staff Eden knew from drill, planted in the floor. The green staff stayed upright by itself. A small green print began to grow in the stone at its base. Her other weapon, **[Renn]**, sat in her hip holster and did not come out.
 
-Okoru checked the spinning barrels of [Liss] with one look. Seraphine held the red box shut until the bell. She winked at Felix. Felix looked at the bread. Lysette kept [Rill] low and [Tesk] higher, the way her drill book said. Clara planted [Mora] and left her hands open. Eden watched all of it because Okoru had once said that a pair began before the first strike.
+Harrow checked the spinning barrels of [Liss] with one look. Seraphine held the red box shut until the bell. She winked at Felix. Felix looked at the bread. Lysette kept [Rill] low and [Tesk] higher, the way her drill book said. Clara planted [Mora] and left her hands open. Eden watched all of it because Harrow had once said that a pair began before the first strike.
 
-Okoru tapped the bell.
+Harrow tapped the bell.
 
 Lysette moved first.
 
@@ -176,11 +176,11 @@ The second [Rill] shot went through the space where Seraphine had been. Seraphin
 
 "Caught," Seraphine said. "Not dead."
 
-Okoru, tall and one-armed with cropped black hair, rang the bell.
+Harrow, tall and one-armed with cropped black hair, rang the bell.
 
 Lysette's face stayed flat. Seraphine's did not. She liked being caught, because it meant the other person had been paying attention. Eden knew that much about her without needing to be told.
 
-"Both," Okoru said. "Again later."
+"Both," Harrow said. "Again later."
 
 In the next square, Rowan attacked.
 
@@ -194,7 +194,7 @@ Rowan grinned. "You are good at that."
 
 Eden blocked again.
 
-Rowan struck high. Eden met it. Rowan struck low. Eden met that too. The practice blade rang three times in four breaths. Rowan's boots scraped. Eden's boots did not move. Okoru made a note on her paper. The scratch on the floor was still there.
+Rowan struck high. Eden met it. Rowan struck low. Eden met that too. The practice blade rang three times in four breaths. Rowan's boots scraped. Eden's boots did not move. Harrow made a note on her paper. The scratch on the floor was still there.
 
 "You are reading my swing," Rowan said.
 
@@ -216,7 +216,7 @@ Rowan lowered the shield. "That is strange."
 
 "Probably."
 
-Okoru's eyes were on them. Eden could feel it without looking.
+Harrow's eyes were on them. Eden could feel it without looking.
 
 Then Rowan slipped.
 
@@ -240,21 +240,21 @@ Lysette looked at her shoulder, then at him. "No."
 
 "Half a second late. To everything." Her mouth shut. "Except danger."
 
-Okoru rang the bell twice.
+Harrow rang the bell twice.
 
-The other pairs stopped. Clara kept [Mora] where it stood. The green print in the stone had grown three small flowers. Okoru walked past it without looking. She had seen a thousand green prints. This one was not why she had stopped the hall.
+The other pairs stopped. Clara kept [Mora] where it stood. The green print in the stone had grown three small flowers. Harrow walked past it without looking. She had seen a thousand green prints. This one was not why she had stopped the hall.
 
-Okoru walked over and looked at the practice blade, then at Lysette's shoulder, then at Eden. She did not speak for a moment.
+Harrow walked over and looked at the practice blade, then at Lysette's shoulder, then at Eden. She did not speak for a moment.
 
 "That was a stray tip," she said. "Not a strike."
 
-Okoru looked at Rowan. "You brought your boot into my floor. Fix it."
+Harrow looked at Rowan. "You brought your boot into my floor. Fix it."
 
 Rowan looked down. A long scratch ran from his boot to the chalk line. He crouched and rubbed it with his sleeve. It did not come out.
 
 "Yes," Eden said.
 
-"Again," Okoru said to Rowan. "Slower. Feel the floor."
+"Again," Harrow said to Rowan. "Slower. Feel the floor."
 
 Rowan nodded, his face red.
 
@@ -272,7 +272,7 @@ Clara looked at Eden. "You stopped it."
 
 "He did," Lysette said. "Late."
 
-Okoru looked at Eden again. Her stare stayed too long. Eden put the practice blade back on the rack and took his place in line.
+Harrow looked at Eden again. Her stare stayed too long. Eden put the practice blade back on the rack and took his place in line.
 
 Lysette came beside him. She did not look at him.
 

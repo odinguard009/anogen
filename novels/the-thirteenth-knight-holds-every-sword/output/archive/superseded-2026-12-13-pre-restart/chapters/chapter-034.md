@@ -2,7 +2,7 @@
 
 The cistern lay under the Wall, forty steps below the old gate, and it had been there so long that nobody could say who had dug it.
 
-Okoru said the Wall Army had sealed it in the first year of the war. Dace said it had been sealed twice and reopened once, and that the last time a sergeant had gone down the steps with a lamp, nobody had seen the lamp come back up. Felix said it was the most beautiful thing he had ever seen, and he said it in a whisper, looking down into the dark, as if the water might hear him.
+Harrow said the Wall Army had sealed it in the first year of the war. Dace said it had been sealed twice and reopened once, and that the last time a sergeant had gone down the steps with a lamp, nobody had seen the lamp come back up. Felix said it was the most beautiful thing he had ever seen, and he said it in a whisper, looking down into the dark, as if the water might hear him.
 
 "Why is it always a hole?" he whispered.
 
@@ -32,7 +32,7 @@ It was singing to them. It was singing the way a bell sings when someone has str
 
 The silence, Eden thought, was the thing that it was singing. The silence had come up out of the water as a tide does, and everything it touched stopped talking.
 
-"Hold the rope," said Okoru, and went first.
+"Hold the rope," said Harrow, and went first.
 
 "Still hate holes," Felix whispered.
 
@@ -40,25 +40,25 @@ The silence, Eden thought, was the thing that it was singing. The silence had co
 
 * * *
 
-They went down in a line, Okoru, then Rowan, then Lysette with her register tied to her belt and her hand on the wall, then Felix, then Eden at the back with the rifle slung across his chest and Inead in its sheath at his hip.
+They went down in a line, Harrow, then Rowan, then Lysette with her register tied to her belt and her hand on the wall, then Felix, then Eden at the back with the rifle slung across his chest and Inead in its sheath at his hip.
 
 The steps were slick. The air smelled of iron and old rain. The stair lamps threw their shadows out long and thin, so that every man on the stair had three shadows. Eden found himself watching his own, which moved a fraction behind him, as if it were tired.
 
 At the bottom of the steps, the water came up to their ankles.
 
-It was colder than anything Eden had ever felt. It bit through the leather of his boots and up his shins, and for one breath he could not feel his feet at all. Then the feeling came back, sharp and angry, and he saw Okoru lift his iron hand and point at the far wall.
+It was colder than anything Eden had ever felt. It bit through the leather of his boots and up his shins, and for one breath he could not feel his feet at all. Then the feeling came back, sharp and angry, and he saw Harrow lift his iron hand and point at the far wall.
 
 There was a rope there, stretched taut from a bracket above the water to a bracket on the far side, and a line of pale iron rings running along it.
 
-"**[Thread Line]**," said Okoru, very quietly. He did not say it to anyone. He only said it to the water, and his mouth made the shape of the name, and then he raised the iron fingers and something bright and fine unspooled from his wrist.
+"**[Thread Line]**," said Harrow, very quietly. He did not say it to anyone. He only said it to the water, and his mouth made the shape of the name, and then he raised the iron fingers and something bright and fine unspooled from his wrist.
 
-It ran out across the cistern, fine as a spider's silk, light and gray and so fine that Eden could barely see it. It touched the far rings, one by one, and drew tight, and when Okoru closed his fingers the whole line hummed like a bowstring.
+It ran out across the cistern, fine as a spider's silk, light and gray and so fine that Eden could barely see it. It touched the far rings, one by one, and drew tight, and when Harrow closed his fingers the whole line hummed like a bowstring.
 
 "That's a rope?" he whispered.
 
-"It is if you want to live," Okoru said.
+"It is if you want to live," Harrow said.
 
-"It will hold," said Okoru. "Walk on it. Do not look down."
+"It will hold," said Harrow. "Walk on it. Do not look down."
 
 Rowan walked on it first. He balanced the way a man walks a fence rail, arms out, grinning through his teeth. Lysette followed, one foot in front of the other, with her eyes on the far wall and her register pressed against her chest. Felix went after her with a whispered curse that Eden would never repeat.
 
@@ -96,9 +96,9 @@ The light hit the node's surface and the flesh hissed. Steam rose off the water 
 
 It was not diving. It was dragging itself down, slowly, with its ridges and its scars, and the water was rising round the steps like a tide coming in.
 
-"Back," Okoru said.
+"Back," Harrow said.
 
-"Steps," said Okoru. His voice carried, thin and distant, as though the words had been pushed through a wall. "Back to the steps. It is coming up under us."
+"Steps," said Harrow. His voice carried, thin and distant, as though the words had been pushed through a wall. "Back to the steps. It is coming up under us."
 
 They ran. The water was at their knees. It pulled at their coats, dragged at their boots, and tried to take them off their feet. Felix went down with a splash, lost his spear to the water, and came up choking. Lysette caught him by the collar and pulled him onto the lowest step. Her register went under and came up again, black and streaming.
 
@@ -110,7 +110,7 @@ The node broke the surface right in front of him.
 
 It came up in a rush of gray flesh and black water. Its mouth, which had not been there a moment before, opened wide. The silence came out of it in a blast of cold wind.
 
-Okoru threw his iron hand up and the threads snapped out across the water. Three of them caught the node's trailing limb at the wrist and wrapped it twice. Okoru pulled back, hard. The limb jerked, bent wrong, and slammed into the cistern's side hard enough to shake stone grit from the arch.
+Harrow threw his iron hand up and the threads snapped out across the water. Three of them caught the node's trailing limb at the wrist and wrapped it twice. Harrow pulled back, hard. The limb jerked, bent wrong, and slammed into the cistern's side hard enough to shake stone grit from the arch.
 
 Rowan stepped forward through the steam and threw his light out flat across the surface. It struck the node's ridges and burst into a sheet of pale gold, and the flesh cracked and split like old ice. He spun on one heel, drove his palm down, and the light sank into the wound and spread.
 
@@ -124,13 +124,13 @@ The water was black and cold, and it filled his mouth and nose. He kicked and cl
 
 The blade hit something soft and sank in.
 
-He broke the surface coughing, and the air was full of steam, and Rowan was on the steps with his hand raised, the light blazing from his palm. Okoru stood beside him, iron fingers spread wide, and a dozen fine threads had sprung up from the water like grass under a mower's blade, all of them drawn taut around the node's back.
+He broke the surface coughing, and the air was full of steam, and Rowan was on the steps with his hand raised, the light blazing from his palm. Harrow stood beside him, iron fingers spread wide, and a dozen fine threads had sprung up from the water like grass under a mower's blade, all of them drawn taut around the node's back.
 
 Eden could see his shadow on the water. It was lagging behind him, a half-beat slow, the way it had done on the stairs. He did not have time to wonder why.
 
 "Now!" shouted Lysette, from the stair, and her voice came through the singing like a bell.
 
-The node's second arm came round in a flat sweep that would have taken Okoru's head off his shoulders. Okoru ducked. He dropped flat on the step and rolled. The arm passed over him and smashed into the stone. He came up on one knee, threw his iron hand forward, and the threads snapped tight across the limb's elbow. Eden dove off the step and kicked hard for the shallows.
+The node's second arm came round in a flat sweep that would have taken Harrow's head off his shoulders. Harrow ducked. He dropped flat on the step and rolled. The arm passed over him and smashed into the stone. He came up on one knee, threw his iron hand forward, and the threads snapped tight across the limb's elbow. Eden dove off the step and kicked hard for the shallows.
 
 He slid through the shallows and drove his shoulder into the joint from the side. He felt it give. He grabbed the limb by its wrist and twisted it. He pulled it sideways. Rowan's light poured over the back of the node, and Felix hacked at the threads with a broken oar. The arm buckled. Water exploded upward in a white column. Lysette stamped on the step and caught the rope from the rail. She pulled the second thread tight, and the limb went slack for one long breath.
 
@@ -144,7 +144,7 @@ It sank slowly, the way it had come up. Its ridges sank under the black water. I
 
 Sound came back in a rush.
 
-Eden heard the drip of water off the steps. He heard Felix coughing and swearing, and Rowan laughing in a high unsteady voice, and the thread singing softly where Okoru had let it go slack. He heard his own breath, loud and ragged, and the slap of his boots on the wet stone.
+Eden heard the drip of water off the steps. He heard Felix coughing and swearing, and Rowan laughing in a high unsteady voice, and the thread singing softly where Harrow had let it go slack. He heard his own breath, loud and ragged, and the slap of his boots on the wet stone.
 
 He heard Lysette say, very quietly, "There."
 
@@ -166,7 +166,7 @@ He looked up at the stair. She was standing with her register held against her c
 
 "My spear is gone," he said.
 
-"The spear did its job," Okoru said.
+"The spear did its job," Harrow said.
 
 "It died badly," Felix said.
 
@@ -176,7 +176,7 @@ He looked up at the stair. She was standing with her register held against her c
 
 "And it died in a bathtub. Respect the name."
 
-Okoru climbed onto the steps and sat down heavily. He did not look at Eden. He looked at the threads, still hanging over the water.
+Harrow climbed onto the steps and sat down heavily. He did not look at Eden. He looked at the threads, still hanging over the water.
 
 "That thread," he said to nobody. He flexed his iron fingers.
 

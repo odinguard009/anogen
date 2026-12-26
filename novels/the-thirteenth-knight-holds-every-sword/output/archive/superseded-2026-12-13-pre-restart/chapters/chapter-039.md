@@ -142,7 +142,7 @@ Rowan's whole face lit up.
 
 * * *
 
-Okoru told the story on the Monday night, when the snow had started again outside and the squad had come in from the walk with their boots full of slush, when the squad was tired and the stove was lit and no one had the energy to argue about anything.
+Harrow told the story on the Monday night, when the snow had started again outside and the squad had come in from the walk with their boots full of slush, when the squad was tired and the stove was lit and no one had the energy to argue about anything.
 
 He did not tell it to anyone in particular. He sat on the bench by the door with his iron hand in his lap and his good hand round a tin cup, and he spoke to the stove, slowly, as if the words were heavy.
 
@@ -150,11 +150,11 @@ He did not tell it to anyone in particular. He sat on the bench by the door with
 
 Felix, who had been lying with his boots on the table, sat up.
 
-"One-armed man," said Okoru. "Held the cistern with threads while every bell on the wall rang by itself. No one rang them. They just rang. Sixty bells, one after another, and none of the men on the walk could move. The bells did not stop until the water went still."
+"One-armed man," said Harrow. "Held the cistern with threads while every bell on the wall rang by itself. No one rang them. They just rang. Sixty bells, one after another, and none of the men on the walk could move. The bells did not stop until the water went still."
 
 "Did he live?" Rowan whispered.
 
-Okoru said nothing for a while. He drank his tea. The stove ticked.
+Harrow said nothing for a while. He drank his tea. The stove ticked.
 
 "Drink your tea," he said at last.
 
@@ -162,7 +162,7 @@ Okoru said nothing for a while. He drank his tea. The stove ticked.
 
 "It means drink your tea," Clara whispered back.
 
-Okoru looked at her over the rim of his cup, and his mouth moved, very slightly, in something that was almost a smile.
+Harrow looked at her over the rim of his cup, and his mouth moved, very slightly, in something that was almost a smile.
 
 * * *
 

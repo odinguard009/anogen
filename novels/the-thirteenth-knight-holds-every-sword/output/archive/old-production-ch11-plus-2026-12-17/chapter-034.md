@@ -28,7 +28,7 @@ The first Veil saw them at the top of the steps and swung round. Its boots slid 
 
 The impact knocked the breath out of him. The Veil went down under the glass rim with a crack of bone. Rowan planted his boot on its chest and drove the point of his spear, **[Oris]**, through the grey cloth. It stopped moving. He pulled the spear free and turned.
 
-The second Veil had come off the barrel. It ran at Ilse, its claws out, its face set in a blank grey mask. Ilse set her spear and held it, the way Okoru had taught them, the butt braced against the stair wall. The Veil hit the point and screamed without a sound. It pushed forward. The spear bent, and the Veil fell on the steel.
+The second Veil had come off the barrel. It ran at Ilse, its claws out, its face set in a blank grey mask. Ilse set her spear and held it, the way Harrow had taught them, the butt braced against the stair wall. The Veil hit the point and screamed without a sound. It pushed forward. The spear bent, and the Veil fell on the steel.
 
 Felix shot the third Veil in the head before it reached the bottom step.
 

@@ -6,7 +6,7 @@ The graded run began at six on Monday evening.
 
 Squad Nine stood in the Undercroft entry with five other groups. The maze doors were shut. The false walls had been reset. Timed constructs waited somewhere in the dark with their limiters set to Year 5 spec.
 
-Okoru stood at the front with a clipboard.
+Harrow stood at the front with a clipboard.
 
 "Third place," Rowan whispered. "We can do third."
 
@@ -304,7 +304,7 @@ Clara hit its wrist with [Mora]. Felix fired into the exposed joint. Lysette fir
 
 They burst through the seam into the finish hall.
 
-Four other squads were already there. Okoru looked up from her clipboard. "Squad Nine," she said. "Third."
+Four other squads were already there. Harrow looked up from her clipboard. "Squad Nine," she said. "Third."
 
 Rowan bent over with his hands on his knees.
 
@@ -332,7 +332,7 @@ He looked up at the gallery above the finish hall.
 
 A man in a staff coat stood at the rail.
 
-Dark-red trim at the collar. He was not watching Okoru. He was not watching the clock.
+Dark-red trim at the collar. He was not watching Harrow. He was not watching the clock.
 
 He was watching Rowan. Eden blinked. The gallery was empty.
 

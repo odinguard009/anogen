@@ -66,7 +66,7 @@ He moved down the line of blankets. A soldier he did not know lifted two fingers
 
 The work was simple. Simple was good.
 
-Near the wall, Okoru was sitting on a stone with her pike across her knees. Her coat was torn at the shoulder. Dry blood marked her sleeve.
+Near the wall, Harrow was sitting on a stone with her pike across her knees. Her coat was torn at the shoulder. Dry blood marked her sleeve.
 
 "You are still counting," she said when she saw him.
 
@@ -78,7 +78,7 @@ Near the wall, Okoru was sitting on a stone with her pike across her knees. Her 
 
 He did not sit.
 
-Okoru, tall and one-armed with cropped black hair, watched him for a moment, then looked back at the yard.
+Harrow, tall and one-armed with cropped black hair, watched him for a moment, then looked back at the yard.
 
 "The seam is quiet," she said.
 
@@ -90,7 +90,7 @@ She tapped the pike once against the stone. "Then close it."
 
 Eden moved on.
 
-Okoru was helping soldiers lift a beam off a dead Husk. Felix sat on an overturned bucket with [Thessa] across his knees, staring at nothing. Lysette stood near the officers' table with a cup in her hands she had not drunk from.
+Harrow was helping soldiers lift a beam off a dead Husk. Felix sat on an overturned bucket with [Thessa] across his knees, staring at nothing. Lysette stood near the officers' table with a cup in her hands she had not drunk from.
 
 Master Halvard Strent, with neat gray-brown hair and a mild face, was there too.
 
@@ -286,7 +286,7 @@ She took it.
 
 He stayed close anyway.
 
-Okoru sat with her back to the wall and cleaned her pike with a rag. Felix had the shield beside him again. He kept touching the strap, then stopping, then touching it again.
+Harrow sat with her back to the wall and cleaned her pike with a rag. Felix had the shield beside him again. He kept touching the strap, then stopping, then touching it again.
 
 Lysette, with her silver braid and watchful eyes, sat down last.
 
@@ -354,7 +354,7 @@ She stood up before anyone could answer.
 
 She left her cup on the stone.
 
-Okoru watched her go, then looked at Eden.
+Harrow watched her go, then looked at Eden.
 
 She did not ask.
 

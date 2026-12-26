@@ -13,7 +13,7 @@ Not every chapter carries every genre. The whole story must keep each genre pres
 - **Horror**: dread, the gray, the grafted, the dead. ONLY in battle chapters and in ambience (narration that sets the scene). Never in dialogue, never in a comic chapter, and never as the chapter's main mood outside battle. Guard: horror cues must not occur in dialogue, and not in comic-typed chapters.
 - **Romance**: the pairs and stages in input/modules/romance/romance-plan.md. Guard: romance_check.py (existing).
 - **Mystery**: open questions that the story keeps and pays. Every chapter ends with at least one open question in its summary (open: field), and each arc pays off what it opens. Guard: summaries open-field check.
-- **Shounen**: growth through training, duels, exhibitions, rivals and promises; friendship as the engine (the circle; the lists; Okoru's drill; Han; the exhibition). Guard: growth-cue window.
+- **Shounen**: growth through training, duels, exhibitions, rivals and promises; friendship as the engine (the circle; the lists; Harrow's drill; Han; the exhibition). Guard: growth-cue window.
 
 ## Rules
 G1. Each genre has a window guard (ten chapters). A window that lacks a genre's minimum is a WARNING, and the audit names it.

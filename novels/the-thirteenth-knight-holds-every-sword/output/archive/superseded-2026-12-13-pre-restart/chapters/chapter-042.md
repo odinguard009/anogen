@@ -44,7 +44,7 @@ Lysette marked the register with her pencil, one neat tick at a time, and then s
 
 "Fix it," she said.
 
-Okoru, who had been sitting on the step with his iron hand in his lap and his tea in the other, looked up at the sound of it and shook his head slowly. He did not say anything. He only stood, and walked along the row of tents with his boots crunching in the frost, and tapped each tent pole once with the knuckle of his good hand as he passed. Eden watched him do it and did not know why. When Okoru came back, he sat down again and looked at the register as if it had done something wrong.
+Harrow, who had been sitting on the step with his iron hand in his lap and his tea in the other, looked up at the sound of it and shook his head slowly. He did not say anything. He only stood, and walked along the row of tents with his boots crunching in the frost, and tapped each tent pole once with the knuckle of his good hand as he passed. Eden watched him do it and did not know why. When Harrow came back, he sat down again and looked at the register as if it had done something wrong.
 
 * * *
 

@@ -74,7 +74,7 @@ He took the oil line out of his pack and laid another length.
 
 The pipe ran along the tunnel wall, black on gray. He covered it with loose stone where the floor was soft. He marked each joint with a small chalk dot. When he was done, he stood back and looked at the line. It was invisible if you did not know where to look. It would carry fire from the camp to the tunnel mouth if anyone ever opened the valve.
 
-He had not told anyone the whole plan yet. Okoru, one-armed and broad, knew about the line. Ysolde, dark hair pinned back, coat neat, did not. He would write the report in the morning and the report would say *for lamps*, and that would be true and not true, and he would live with it.
+He had not told anyone the whole plan yet. Harrow, one-armed and broad, knew about the line. Ysolde, dark hair pinned back, coat neat, did not. He would write the report in the morning and the report would say *for lamps*, and that would be true and not true, and he would live with it.
 
 They went deeper.
 

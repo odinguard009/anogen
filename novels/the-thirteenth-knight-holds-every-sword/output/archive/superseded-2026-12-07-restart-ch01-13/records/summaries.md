@@ -27,20 +27,20 @@ One `## Ch N - Title` block per chapter, replaced by tools/bk.py.
 ## Ch 4 Arms Class
 - hook: Lysette says "You are the calmest person I know. I think that's wrong."
 - Lunch: Seraphine teases Eden as "the sleeper" (old-friend tone), steals Felix's bread; Lysette bristles.
-- Arms class (Okoru): Lysette vs Seraphine bout (two short guns vs compact rotary-barrel gun in red hatbox) shows Seraphine closes gap; Rowan (riot shield + short sword) vs Clara ([Mora] close, [Renn] holstered).
+- Arms class (Harrow): Lysette vs Seraphine bout (two short guns vs compact rotary-barrel gun in red hatbox) shows Seraphine closes gap; Rowan (riot shield + short sword) vs Clara ([Mora] close, [Renn] holstered).
 - Eden paired with Rowan and only blocks; stray practice-blade tip hits Lysette's shoulder; Eden's body reacts (cold stomach, two-second count/log) while he is late to ordinary mistakes.
-- Lysette notices the delayed-but-danger-fast reaction; Okoru watches Eden too long.
+- Lysette notices the delayed-but-danger-fast reaction; Harrow watches Eden too long.
 
 ## Ch 5 Undercroft Drill
 - hook: the cracked core is packed with gray dust.
 - Undercroft drill: rigged construct (limiter cut, doubled core plate) targets Lysette in stone-circle maze; Rowan/Clara held across maze.
 - Lysette fights well and long, breaks arms/leg options, uses [Recall Step] (first use) to step into replayed footprints into blind spot.
 - Construct pins Lysette at north wall as oiled false wall timer nears three minutes; Eden uses jammed practice bar and wall timing (no powers) to pull her clear.
-- Jammed joint locks; construct's core dies on Lysette's crack; Okoru finds gray dust and doubts "by feel".
+- Jammed joint locks; construct's core dies on Lysette's crack; Harrow finds gray dust and doubts "by feel".
 
 ## Ch 6 Quiet Squad
 - hook: the requisition for the construct's core was signed by a master who died last year.
-- Okoru posts Squad Nine (Lysette 4, Rowan 2, Clara 3, Eden 8, Felix 19) as strongest mix on paper; Lysette assigned to supervise Eden; Rowan's bread-name jokes refused.
+- Harrow posts Squad Nine (Lysette 4, Rowan 2, Clara 3, Eden 8, Felix 19) as strongest mix on paper; Lysette assigned to supervise Eden; Rowan's bread-name jokes refused.
 - Chapel corridor practice: Rowan's light matches a scraped-face fresco of a lost royal house (plant, unnamed); wilted flowers revive where Clara sits (plant).
 - Eden quietly checks Undercroft construct requisition in records office and finds limiter/core signed off by a master who died last year.
 
@@ -85,5 +85,5 @@ One `## Ch N - Title` block per chapter, replaced by tools/bk.py.
 ## Ch 13 Lamp-House Rules
 - hook: Lysette says "The Thirteenth Vigil was here. I will find out who opens the doors."
 - Eden (Vigil) ends a Veil wearing the Long Stair lamp technician at the third bell, leaves scene clean.
-- Next morning Committee investigates lamp-house death: Lysette's [Witness] replay shows a black figure and a black gap the size of a door; she reports to Okoru.
+- Next morning Committee investigates lamp-house death: Lysette's [Witness] replay shows a black figure and a black gap the size of a door; she reports to Harrow.
 - Plant: washed-out square on wall where duty roster used to hang (missing). Clara/Rowan comedy (ghost rules/shouting).

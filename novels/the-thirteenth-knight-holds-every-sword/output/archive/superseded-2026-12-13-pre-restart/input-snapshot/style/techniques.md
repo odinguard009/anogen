@@ -33,7 +33,7 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 
 - Eden's reading as Void Heir (first on page) | ch 36 (Inead and the Door at the garrison Veil)
 
-- Okoru's Stitch | ch 46 (binds a cut-off student's wound and a Husk's leg)
+- Harrow's Stitch | ch 46 (binds a cut-off student's wound and a Husk's leg)
 
 - Clara's Green Line | ch 46
 
@@ -50,7 +50,7 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 #### Planned first uses added 2026-11-29 (owner order)
 
 - Class and job in plain words, then job gauge | ch 2, 4, 6, 11, 31 | yes (one body-feeling sentence each, see bible/systems.md, job gauge) | yes (not a level or number)
-- Spirit beast: Okoru's brass bear mark on the iron forearm | ch 4 | yes (three claw lines, seen only; the bear is mechanical and not called) | n/a
+- Spirit beast: Harrow's brass bear mark on the iron forearm | ch 4 | yes (three claw lines, seen only; the bear is mechanical and not called) | n/a
 - **[Rill]** (Lysette's left short black gun, washed-out grip, one notch on the left grip) | ch 4 | planned | short range; slow to draw; one heavy slug per gun
 - **[Tesk]** (Lysette's right short black gun, washed-out grip, no notch) | ch 4 | planned | the same limit as [Rill]; the two guns are fired one after the other, never together
 - **[Oris]** (Rowan's short steel sword, gold band near the grip, warm before his light) | ch 6 | planned | the band makes him easy to see
@@ -60,7 +60,7 @@ Format: `name | owner | first on page ch N | described: yes/partly/no | limit sh
 - **[Kest]** (Valerius's square-guard sword, crown seal on the pommel) | ch 16 | planned | one breath per wall
 - **[Liss]** (Seraphine's compact rotary-barrel submachine gun, red thread round the grip) | ch 4 | planned | lifted from the hatbox by hand; the Mischief swap only after ch 35
 - **[Garr]** (Duke's axe, a round dent the size of a coin) | ch 28 | planned | loud; leaves him open
-- **[Tuun]** (Okoru's iron forearm, claw lines) | ch 32 | planned | one arm, one knot
+- **[Tuun]** (Harrow's iron forearm, claw lines) | ch 32 | planned | one arm, one knot
 - **[Nyn]** (Ysolde's indigo cards, one blank both sides) and **[Iri]** (Hildegard's three gray orbs) | ch 40 | planned | one reading a day / hum stops when sight goes
 - Gray-eye tell on a Veil in clean light | ch 3, 13, 36, 45 | planned | one breath only; sun and fire do not work
 - Black soldiers used to pin/disarm (not kill) | ch 3, 22, 23, 45-46, 50 | planned | never kill humans
@@ -204,9 +204,9 @@ Note: Witness first use moved from planned ch 13 to ch 12 (the boat-store replay
 - Arc 18: alumni festival (805), the Duke "retires" for one day (810), cooking contest of three nations (818), the Pillars' farewell feast (824), four weddings (828, 830 for two couples, 832), epilogue (835).
 
 #### Study notes from the reference novel (owner upload, 2026-11-30; patterns only, nothing copied)
-- Dry reversal lines that cut an assumption: a short "No, wrong." after a question the reader half-expects to be answered. Use for Felix, Seraphine, Okoru, Merrow.
+- Dry reversal lines that cut an assumption: a short "No, wrong." after a question the reader half-expects to be answered. Use for Felix, Seraphine, Harrow, Merrow.
 - Set up a grand claim, then drop it on something plain: "a weapon that is the best and the worst". Use in the police's or the Duke's grand speeches, then a plain answer.
-- A helper with a comic side act (a rotund creature that entertains children; a sidekick who scratches its head). For us: the Duke's bear in slippers, Okoru's cat on the water barrel, Greta's ladle.
+- A helper with a comic side act (a rotund creature that entertains children; a sidekick who scratches its head). For us: the Duke's bear in slippers, Harrow's cat on the water barrel, Greta's ladle.
 - A chorus of over-eager admirers, and the protagonist's grudging care for them. For us: the cadets and the boys at the gate, and Eden's counting of Rowan and Clara.
 - The lead's outburst is a human sound, not a joke: "Man... This is way too hard!" For us it goes to Rowan or Felix. Eden never does it.
 - Self-mocking names for effort ("revival training"). For us: Felix's names for his practice, Seraphine's hat drills.
@@ -217,7 +217,7 @@ Why it happened (audit of chapters 1-121 and the outlines): (1) no outline line 
 Rules, each enforced by a tool or a prompt:
 R1. Every outline chapter line has a `comedy:` field naming who speaks the beat, the object or gag, and where in the scene. Use `comedy: none (tense chapter; dry aside after the danger only)` only for the battle, death and graft-horror chapters. Enforced by validate.py (WARNING per missing line, arc-1/2/3 files now; block-format outlines for arcs 4-18 must carry one comedy beat per block).
 R2. Density: a non-tense chapter has at least 6 smile lines (measured by tools/feel_check.py); tense chapters at least 3. Any six consecutive chapters together have at least 18. Enforced by feel_check.py through validate.py (WARNING below 3 per chapter, window below 3 total today; raise to the 6 and 18 targets after the sweep).
-R3. Comedy comes from the voices in input/modules/genres/comedy-voices.json (canon characters only) and from the lexicon objects. Eden never has a comic voice; his line is one plain answer while others laugh. No new named jokes that the canon does not already hold (Duke's bear in slippers, Okoru's cat, Greta's ladle, Felix's almonds, Seraphine's hats, Rowan's bread).
+R3. Comedy comes from the voices in input/modules/genres/comedy-voices.json (canon characters only) and from the lexicon objects. Eden never has a comic voice; his line is one plain answer while others laugh. No new named jokes that the canon does not already hold (Duke's bear in slippers, Harrow's cat, Greta's ladle, Felix's almonds, Seraphine's hats, Rowan's bread).
 R4. A comic beat is one to four lines inside an existing scene. It never adds a scene unless the outline marks the chapter `type: comic`, and it never sits inside a tense or grief moment (the Vault, the Wound, the graft horror, Lysette's blank page, the Hush reveals, Rowan's refusal, the first sitting's Theodora question). It goes before or after the key beat.
 R5. Writer step: after drafting, run `python3 tools/feel_check.py N`. If the chapter is below its floor, add comic beats from R3 inside existing scenes, then re-run check_chapter.py and feel_check.py. Never pad.
 R6. Critic step: confirm the outline's `comedy:` beat is realized in the text, and count one smile line the critic can quote. A missing beat is a failed chapter until fixed.
@@ -232,13 +232,13 @@ Test for every beat: would the character say this on that day, in that room, to 
 - One beat, plain words, then the scene moves on. No second joke on the same beat. No character explains his own joke.
 - Do not put the wit in narration as a clever line. Narration stays plain; the laugh is in dialogue or in a concrete detail.
 - No cute nicknames, no catchphrases, no "as a joke, mostly" set-ups, no characters trading quips in a row.
-- Never make a serious character a clown to get a laugh. Okoru is dry, Ysolde is exact, Valerius is tired; their lines are funny only because they are true to them.
+- Never make a serious character a clown to get a laugh. Harrow is dry, Ysolde is exact, Valerius is tired; their lines are funny only because they are true to them.
 - Eden stays flat. Others react; he answers with one plain line, or none.
 - Density is the floor (R2), not a quota to fill. Two natural lines beat five strained ones.
 
 Examples (invented for this story; not from any reference novel):
-FORCED: "Do walls get tired?" asked Felix. "Ask the wall!" said Okoru, and everybody laughed for a long time.
-NATURAL: Felix leaned his shoulder on the stone and sighed. "This wall has been standing here since before my grandmother." Okoru did not look round. "Then it has earned a rest. Lift your elbow."
+FORCED: "Do walls get tired?" asked Felix. "Ask the wall!" said Harrow, and everybody laughed for a long time.
+NATURAL: Felix leaned his shoulder on the stone and sighed. "This wall has been standing here since before my grandmother." Harrow did not look round. "Then it has earned a rest. Lift your elbow."
 FORCED: Seraphine: "I have a joke about a hat!" Felix: "Oh, no." Seraphine: "Why did the hat cross the road?" (three lines of set-up for a joke nobody wants)
 NATURAL: Seraphine: "My hat is missing a button." Felix: "It has never had one. That is what you said last year." She put the hat on anyway, a little crooked, and kept walking.
 FORCED: The Duke bellowed a ballad about a nap, and the whole staff applauded, and Greta laughed until she cried.

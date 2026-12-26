@@ -38,19 +38,19 @@ Rowan looked at her. "I am reading it normal."
 
 Rowan lowered his voice to a whisper. "Half price is still good."
 
-"Cheap stone costs somewhere else," Okoru said.
+"Cheap stone costs somewhere else," Harrow said.
 
 He had come in from the yard with his iron hand in his pocket and a box of nails under his good arm. He did not put the box down. He stood in the doorway and looked at the contract on the desk, and his face did not change.
 
 Rowan frowned. "Where?"
 
-"If I knew," Okoru said, "I would be standing in a better office."
+"If I knew," Harrow said, "I would be standing in a better office."
 
-Before he went, he stopped in the doorway. "You watching the road for a reason?" Okoru asked.
+Before he went, he stopped in the doorway. "You watching the road for a reason?" Harrow asked.
 
 "Delivery window," Eden said.
 
-Okoru grunted. "Then watch with your eyes, not your mouth."
+Harrow grunted. "Then watch with your eyes, not your mouth."
 
 He went out again with the box, and the door swung shut behind him.
 
@@ -184,17 +184,17 @@ The truck rolled slowly past the gate with its wheels crunching on the frozen gr
 
 The truck stopped at the lower gate, where a ramp led down toward the cellar. The driver jumped down and lifted the tailgate. Two men in gray coats began to unload the crates, sliding them down the ramp one at a time, and the wood groaned under their weight.
 
-Okoru was there already. He had come up the road from the yard without anyone seeing him, and he stood at the foot of the ramp with his iron hand loose at his side, watching the crates go past.
+Harrow was there already. He had come up the road from the yard without anyone seeing him, and he stood at the foot of the ramp with his iron hand loose at his side, watching the crates go past.
 
 "Bad stone can burn a room." He said it almost to himself.
 
 Rowan's head snapped round. "Burn?"
 
-"Or worse," said Okoru.
+"Or worse," said Harrow.
 
-One of the crates slipped on the ramp. The lid split. A small gray stone rolled out onto the gravel and stopped at Okoru's boot, and in its center there was a fine, bright line, like a hair caught in glass.
+One of the crates slipped on the ramp. The lid split. A small gray stone rolled out onto the gravel and stopped at Harrow's boot, and in its center there was a fine, bright line, like a hair caught in glass.
 
-Okoru did not touch it. He looked at it for a while, then lifted his boot and set it down very gently on the far side of the stone, and walked on.
+Harrow did not touch it. He looked at it for a while, then lifted his boot and set it down very gently on the far side of the stone, and walked on.
 
 "That's enough," he said, over his shoulder.
 
@@ -206,7 +206,7 @@ Rowan looked at the ramp, and at the crates, and then at Eden. "We should tell s
 
 "Not here," said Eden. "We take what we saw."
 
-Okoru lifted another box onto his shoulder. "You kids heard nothing from me."
+Harrow lifted another box onto his shoulder. "You kids heard nothing from me."
 
 "We heard nothing," said Felix.
 
@@ -274,6 +274,6 @@ Felix let out a breath. "I hate when you do that."
 
 Eden folded the leaflet and put it in his coat, against the scarf, and did not answer. The paper was stiff and cold, and it crackled faintly when he moved.
 
-"Come on," he said instead. "We need to show Okoru the page."
+"Come on," he said instead. "We need to show Harrow the page."
 
 They went back up the road toward the yard, and the truck was gone from the lower gate, and only the wet tracks of its wheels remained on the gravel, six of them in a neat pair of lines, leading up the hill toward the school.

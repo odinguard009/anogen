@@ -1,6 +1,6 @@
 # Chapter 4: Arms Class
 
-> "In arms class, a student learns what the body can do before the mouth explains it." - Master Okoru
+> "In arms class, a student learns what the body can do before the mouth explains it." - Master Harrow
 
 The dining hall was still full when Eden came in at noon.
 
@@ -120,7 +120,7 @@ A tall one-armed woman stood at the center line with a chalk stick in her hand. 
 
 Eden knew her as Master Tesfane Okoru, the arms teacher.
 
-"Pairs," Okoru said.
+"Pairs," Harrow said.
 
 The room moved.
 
@@ -146,7 +146,7 @@ Seraphine moved in fast. Lysette stepped again, trying to make room. The burst c
 
 Lysette tried one more shot. Seraphine was already inside her reach. The compact gun's barrel clicked against Lysette's wrist guard.
 
-"Stop," Okoru said.
+"Stop," Harrow said.
 
 Both girls lowered their weapons.
 
@@ -156,11 +156,11 @@ Seraphine smiled. Lysette's face stayed calm. Her eyes did not.
 
 Lysette said nothing. She holstered the two short guns with careful hands. Careful meant angry.
 
-Okoru looked at the chalk marks on Lysette's sleeve. "You gave ground to draw. She bought the space. If you need distance, make it before your hands move."
+Harrow looked at the chalk marks on Lysette's sleeve. "You gave ground to draw. She bought the space. If you need distance, make it before your hands move."
 
 Lysette nodded once.
 
-"Again," Okoru said.
+"Again," Harrow said.
 
 Lysette raised the two short guns. This time she shifted her feet first, making room before the draw. Seraphine came in anyway, red box snapping open, rotary barrel turning.
 
@@ -184,7 +184,7 @@ She stayed close, quick feet and small cuts. Rowan blocked. Clara slipped aside.
 
 Clara came in again. Rowan met her with the shield edge. The hit was solid. Clara stepped back, breathed, and came in from the other side. Rowan turned late. Her blade tapped his ribs.
 
-"Good," Okoru said.
+"Good," Harrow said.
 
 Rowan nodded and reset his feet.
 
@@ -194,13 +194,13 @@ It was simple work. Good work.
 
 Clara's breathing stayed even. Rowan's did not. He wiped his forehead with the back of his wrist and lifted the shield again anyway.
 
-Okoru's eyes moved over them. "Rowan. Less shoulder," she said. "Clara. Don't wait for his feet. Read his hips."
+Harrow's eyes moved over them. "Rowan. Less shoulder," she said. "Clara. Don't wait for his feet. Read his hips."
 
 They nodded.
 
 Clara rolled [Mora] once in her hand, light and close to her body. [Renn] stayed holstered at her side, untouched. She did not reach for it. She did not need to.
 
-Okoru pointed at Eden. "You. With Rowan Tallis."
+Harrow pointed at Eden. "You. With Rowan Tallis."
 
 Eden stepped onto the mat.
 
@@ -250,7 +250,7 @@ Rowan laughed, breathless. "You're hard to hit."
 
 "That's also true."
 
-Okoru watched from the side. She did not correct him. She did not praise him either.
+Harrow watched from the side. She did not correct him. She did not praise him either.
 
 "Again," she told the class.
 
@@ -302,7 +302,7 @@ Lysette waved him off. "It's practice," she said.
 
 She rolled her shoulder once. Her eyes came back to Eden.
 
-Okoru's gaze passed over Eden.
+Harrow's gaze passed over Eden.
 
 Then came back.
 

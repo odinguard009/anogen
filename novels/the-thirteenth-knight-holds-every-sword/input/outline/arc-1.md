@@ -6,17 +6,17 @@
 Central theme: Keeping names and people alive when the system would rather forget them.
 - Status: prep (beat sheet ready 2026-12-22)
 
-## Ringkasan
-Arc 1 dibuka dengan misi rahasia 13th Vigil (Eden) di Norhaven off-grounds: berburu penyamar/Veil terkait missing faces. Eden menunjukkan metode kerja (intel/pola -> umpan -> cordon bayangan -> pisah warga -> strike cepat -> amankan bukti -> vanish). Tim: Void Pillar + Void Knight/shadow soldiers. Corvine muncul dan bertarung bersama Eden pada misi ini (sebelum Arc 2). Setelah itu kasus berlanjut ke Mawgate/missing faces dengan Squad Nine.
+## Summary
+Arc 1 dibuka with misi rahasia 13th Vigil (Eden) in Norhaven off-grounds: berburu penyamar/Veil terkait missing faces. Eden menunjukkan metode kerja (intel/pola -> umpan -> cordon bayangan -> pisah warga -> strike cepat -> amankan bukti -> vanish). Tim: Void Pillar + Void Knight/shadow soldiers. Corvine muncul and bertarung bersama Eden on misi this (before Arc 2). After that kasus berlanjut to Mawgate/missing faces with Squad Nine.
 
-## Beats wajib
-- CH-011 (opening): misi 13th Vigil, Eden memimpin Void Pillar + Void Knight/shadow soldiers. Corvine fight cameo (sebelum Arc 2) terpenuhi.
-- Solo battle main cast sebelum Arc 1/2 selesai: Clara solo jelas CH-029, Felix solo jelas CH-033 (Arc 1). Eden/Lysette/Rowan juga punya solo.
+## Beats required
+- CH-011 (opening): misi 13th Vigil, Eden memimpin Void Pillar + Void Knight/shadow soldiers. Corvine fight cameo (before Arc 2) terpenuhi.
+- Solo battle main cast before Arc 1/2 selesai: Clara solo jelas CH-029, Felix solo jelas CH-033 (Arc 1). Eden/Lysette/Rowan also punya solo.
 - Full-team Squad Nine battle minimal 1: CH-024, CH-043.
 - No Unbind/Overbloom in Arc 1. Mana/aura/Aevaseed only.
 
 ## Guard
-- Rahasia total: tidak ada saksi yang mengaitkan Eden Wren.
+- Rahasia total: not exists saksi that mengaitkan Eden Wren.
 - Ikuti canon v4 (Aevum, mana, aura), world-lock, war registry.
 
 ## Chapters (prep rows; detail: process/records/arc-1-beat-sheet.md)

@@ -46,7 +46,7 @@ It was. The newspapers had caught at last, and the branches had begun to crack a
 
 * * *
 
-They drank the tea from the big iron pot that Okoru had carried out from the kitchen. It was thin and bitter and had been boiled three times, and it tasted of the pot.
+They drank the tea from the big iron pot that Harrow had carried out from the kitchen. It was thin and bitter and had been boiled three times, and it tasted of the pot.
 
 "This is terrible," Eden said, holding the cup up to the light.
 
@@ -76,11 +76,11 @@ Felix grinned at her. It was a real grin this time, and it did not hide anything
 
 * * *
 
-Okoru came out last with the teapot, and sat on an upturned bucket with his iron hand resting on his knee. He said very little. Once, when the talk turned to the south road, he said that there were more markers along it than there were men to read them, and that the old ones had been put up by people who had known the names of everyone who died there.
+Harrow came out last with the teapot, and sat on an upturned bucket with his iron hand resting on his knee. He said very little. Once, when the talk turned to the south road, he said that there were more markers along it than there were men to read them, and that the old ones had been put up by people who had known the names of everyone who died there.
 
-No one asked him how he knew. Clara nodded slowly, as if he had said something she had been waiting to hear for a long time. Rowan, for once, did not say anything clever in answer. He only passed the teapot back to Okoru and sat very still, listening to the fire.
+No one asked him how he knew. Clara nodded slowly, as if he had said something she had been waiting to hear for a long time. Rowan, for once, did not say anything clever in answer. He only passed the teapot back to Harrow and sat very still, listening to the fire.
 
-The talk moved slowly, the way a fire does. It went to the cistern, and the node, and whether Rowan's light had really burned the thing or only made it cough. It went to Okoru's thread, and whether a man with one arm could ever hold a line on his own. It went to the courier's forms, and Felix's list of unknown Husks, and the box of buckles Eden had carried back past the stair. Felix read out his list in a serious voice, one word at a time, and when he came to *unknown* for the third time, Rowan laughed so hard that he had to lie down on the frost.
+The talk moved slowly, the way a fire does. It went to the cistern, and the node, and whether Rowan's light had really burned the thing or only made it cough. It went to Harrow's thread, and whether a man with one arm could ever hold a line on his own. It went to the courier's forms, and Felix's list of unknown Husks, and the box of buckles Eden had carried back past the stair. Felix read out his list in a serious voice, one word at a time, and when he came to *unknown* for the third time, Rowan laughed so hard that he had to lie down on the frost.
 
 No one said the word *mirror*. No one said *sergeant*. Eden kept his eyes on the fire.
 

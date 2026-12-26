@@ -1,5 +1,6 @@
 # Style profile: canon craft rules for this novel (input/style/style-pack.md is the one style source and wins; input/rules/world-lock.md wins over both for world facts)
 Kind: STYLE | Owns: point of view, voice and reading level of this novel | Not here: story content
+Code: STY-002
 
 ## 1. LEVEL AND SENTENCE SHAPE (owner order 2026-11-29: single source = input/style/style-pack.md)
 Language stays very simple (CEFR A1-A2; the owner finds B1 too hard). Style, rhythm, paragraph length, narrator remarks, feelings, dialogue and words are defined ONLY in style-pack.md; this section no longer repeats them. Older rules that said "mean 9-12", "no sentence over 18 words", "NO ANALOGY DESCRIPTION" and "NO MOOD METAPHORS" are REMOVED because they pushed writers into chopped, flat prose. What stays: everyday words, no idioms that need explaining, glossed new words, one name per thing, the plain word map, **[Name]** labels.
@@ -11,7 +12,7 @@ Language stays very simple (CEFR A1-A2; the owner finds B1 too hard). Style, rhy
 4. PICTURE RULE: every scene opens with one connected paragraph of 3-4 sentences (no one-line drip, owner order 2026-12-15): where, when, the light, one sound or smell, who is there. Each named person gets 2 visible traits (face, hair, clothes, size) and one way of moving or talking on first appearance. In long scenes, say again where people stand. Monsters get size, color and shape compared to a thing everyone knows.
 5. FIGHT PICTURE: before action, say where each person stands, how far (in steps) and what is around. Then one clear move per sentence. In the dark, say how the hero knows (sound, touch, a match).
 6. SAY THE PLAN: when Eden does something clever, one plain sentence says what he wants and why, before or right after, as observed action or a flat thought ("Eden needed light. Light makes edges. Edges make doors.").
-7. Chapter length 2000-3000 words (owner order 2026-12-17: floor 2000 stays; hard max 3000; aim 2100-2600). Description replaces side details, never story events.
+7. Chapter length 2500-4000 words (min 2500, max 4000, no padding; aim 2600-3400). Description replaces side details, never story events.
 
 ## 3. POV AND VOICE (owner order 2026-11-26: CLOSE THIRD PERSON; replaces first person everywhere)
 - Close third person, past tense, one point of view per scene, no head-hopping inside a scene. The camera follows Eden from OUTSIDE: what he does, looks at, counts, says, and what others do and say about him.
@@ -49,7 +50,7 @@ STYLE SOURCE: input/style/style-pack.md is the only style sample. The old first-
 The first time a named character uses a weapon, armor, relic or ability on the page, describe it in 2-4 plain sentences INSIDE the action: (1) what it looks like, (2) how the body uses it, (3) what it does to the target or space, (4) its limit or cost. Later uses add only what is new. Check input/style/techniques.md before writing a use; add the line after a first use.
 
 ## 8. CANON FOLLOWED EXACTLY
-- Aura, mana, Tenet, class/job and spell words: input/bible/systems.md (one word, one meaning; no ranks; standing of the circle: section 17). Tech: bible/systems.md (1980s level plus mana engineering: motor-cars, telephones, trams, mana-lamps, steam presses; at most 2 new tech terms per chapter; a gun never decides a knight's fight — Lysette's two short guns only place the shot Witness found). Capital letters and grammar: input/style/capitalization.md.  Dates: bible/timeline.md (it wins). Reveals: input/outline/reveals.md (hint, doubt, evidence, confirm, in order, with gaps; never early). Unbind never appears without earlier hints. Lysette's look: characters.md.
+- Aura, mana, Aevum/Aevaseed, class/job and spell words: input/bible/systems.md (one word, one meaning; no ranks; standing of the circle: section 17). Tech: bible/systems.md (1980s level plus mana engineering: motor-cars, telephones, trams, mana-lamps, steam presses; at most 2 new tech terms per chapter; a gun never decides a knight's fight — Lysette's two short guns only place the shot Witness found). Capital letters and grammar: input/style/capitalization.md.  Dates: bible/timeline.md (it wins). Reveals: input/outline/reveals.md (hint, doubt, evidence, confirm, in order, with gaps; never early). Unbind never appears without earlier hints. Lysette's look: characters.md.
 
 ## 9. SCENE FEEL AND ARMOR (permanent)
 - Pick each scene's mood in 2-3 words (tense, warm, sad, funny, cold, quiet-before-trouble) and let place, light, sound, sentence speed, verbs and hands carry it. One scene, one main mood; a change needs a clear turn. Tense: short fast sentences, close small details. Warm or sad: slower, objects, pauses. Funny: timing and a straight face. Cold: what is missing. Comedy never breaks a serious scene.

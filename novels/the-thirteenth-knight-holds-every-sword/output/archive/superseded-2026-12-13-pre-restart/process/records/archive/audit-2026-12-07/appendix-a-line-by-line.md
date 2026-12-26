@@ -20,7 +20,7 @@
 004.4/004.37 Seraphine "Yesterday you were absent" but ch2 (Tue) he attended; ch4=Wed
 004.28-34 bread dialogue incoherent
 004.57 "Nora lamps" typo for mana lamps
-004.59 Okoru "broad and gray-haired" vs 004.90 "tall one-armed cropped black hair" same chapter
+004.59 Harrow "broad and gray-haired" vs 004.90 "tall one-armed cropped black hair" same chapter
 004.79-80 shield "Seraphine had set on floor" appears from nowhere; fight unclear
 004.99 scratch mentioned before introduced (004.127)
 004.103 typo "Edenlet"
@@ -38,7 +38,7 @@ SYSTEMIC: appearance-tag injection "Name, adj and adj, verb" (N13 mechanical); "
 005.76 / 005.9 false wall / greased panel trap logic unclear; who set it?
 005.96-.99 duplicated line "The construct shuddered." / re-fire; padding repetition of bounce lines 005.41-.48
 005.100,.110,.117 construct leaks "gray dust" (gray dust = Hushborn remains only per world-lock s3); 005.117 "same gray as the exchange" contradicts 003.83 "no gray dust"
-005.102 Okoru "solidly built" (3rd description of her: broad gray-haired / tall one-armed / solid)
+005.102 Harrow "solidly built" (3rd description of her: broad gray-haired / tall one-armed / solid)
 005.119 near-death sabotage, "Again tomorrow": no police/infirmary/lockdown (world-lock s10 real security)
 005.129 "signed for the part and left no name" self-contradiction; threads.md says hook is ch6
 debts.md "[paid ch 5] handkerchief returned" - ch5 has no handkerchief scene (check ch6+)
@@ -47,9 +47,9 @@ debts.md "[paid ch 5] handkerchief returned" - ch5 has no handkerchief scene (ch
 006.4-5 squad lists posted Nov, "board wiped over summer" (term began 1 Sept); 006.88 "known us four days" vs long-time classmates
 006.39-40 Lysette "Five years, same year" / Felix "He never told me" nonsense; 006.24 orphan speech fragment in dialogue
 006.64-70 Rowan "My mother had a picture... at the fort" then "the fort had a picture" (orphan canon)
-006.93 Okoru tall/one-armed/black hair (right) vs ch4 broad gray-haired
-006.108-116 Okoru knows he checked requisition records; ch5.8 says "yesterday" (before drill) vs ch6 "yesterday" again; 006.156 "hour" vs Felix "ten minutes"
-006.136-139 Okoru "names repeat" / Lysette "my family records do not repeat" non sequitur; Felix calls teacher a liar to her face
+006.93 Harrow tall/one-armed/black hair (right) vs ch4 broad gray-haired
+006.108-116 Harrow knows he checked requisition records; ch5.8 says "yesterday" (before drill) vs ch6 "yesterday" again; 006.156 "hour" vs Felix "ten minutes"
+006.136-139 Harrow "names repeat" / Lysette "my family records do not repeat" non sequitur; Felix calls teacher a liar to her face
 006.158 duplicated sentence "He looked once at the green banner" x2; 006.160 over-long moral ending
 007.19 "dark-eyed gaze" (Eden has GOLD eyes) CONTRADICTION
 007.41 "attendance warrant, missed spell grammar twice and forms once this week" on a Monday + Lysette said she would see he attends
@@ -109,9 +109,9 @@ debts.md "[paid ch 5] handkerchief returned" - ch5 has no handkerchief scene (ch
 016.38/43 vs 016.56 Valerius walls both solid (blade sticks) and non-solid (blade passes through)
 016.51 & 016.65 same "point stopped a finger from the knee" twice; 016.68-69 duplicate "The bell rang."
 016.102 "gray dust from his sleeve" in duel yard (chalk) - gray dust misused
-017.4 broken punct "small with a dark braid,." ; 017.5 "dark-eyed gaze" AGAIN (gold eyes canon); 017.6 Okoru "broad"
+017.4 broken punct "small with a dark braid,." ; 017.5 "dark-eyed gaze" AGAIN (gold eyes canon); 017.6 Harrow "broad"
 017.30/039 duplicate "He let him press again."; 017.42-45 "One finger" x6 padding
-017.31-38 punches/kicks/blood in "Ladder duel is not a brawl" (Okoru 016.15)
+017.31-38 punches/kicks/blood in "Ladder duel is not a brawl" (Harrow 016.15)
 017.60 Valerius: "My father knows who you are. So do I." = open ledger issue (knowledge.md): implies he knows; 018.75-78 Lysette+Rowan know the line though it was said low (017.55) 
 017.64 cut "longer, three knuckles" vs 016.81 two knuckles
 017.82 Lysette repeats ch4.140 line verbatim ("You are the calmest person I know. I think that's wrong.")
@@ -161,7 +161,7 @@ debts.md "[paid ch 5] handkerchief returned" - ch5 has no handkerchief scene (ch
 026.126-127 handkerchief washed only now vs ch2.43 (washed night 1) / debts.md paid ch5
 026.134 "quiet for a Saturday" but morning after Ball (Sat 12 Dec night) = Sunday; 027.49 "Finals began on Wednesday" vs timeline finals Mon 14-Fri 18 Dec
 027.39 Eden "did not know what happened in PR110" - Eden himself executed Corentin Hollen Oct PR110 (secrets.md)
-027.57-58 duplicate; 027.59 typo "Okla - Okoru -"; 027.75 Okoru "solidly built" again
+027.57-58 duplicate; 027.59 typo "Okla - Harrow -"; 027.75 Harrow "solidly built" again
 027.80,027.104 "first time anyone wrote his two true lines" vs public class reading since Sept
 021.83-99/027.108-124 Lysette's brother alive & "keeps ledgers" (outline wants "came home and could not dance") vs bible: Corentin dead PR110, a Veil, Eden killed it; chapters never reconcile; "Hollen affair PR110" 
 028.8,030.50 Argentine crest on car at public station / police salute crest -> hidden-heir secrecy broken; 
@@ -177,21 +177,21 @@ debts.md "[paid ch 5] handkerchief returned" - ch5 has no handkerchief scene (ch
 030.61 Duke sleeps in hotel though family town house in Crown Quarter; 030.65-66 duplicate plan lines; 030.69 stray "'The car,' he said." tail
 030.93 Greta "should have taken the helm" but he did (030.41)
 ## ch31-35
-031.7 order lists "no supervising knight" but 031.29 Okoru accompanies them
+031.7 order lists "no supervising knight" but 031.29 Harrow accompanies them
 031.25-31 nonsense cadet dialogue ("Choir's silence apply to jokes?"), 031.30 garbled
 031.34,031.43 "fires a lead ball" / "ball of lead" = musket-era ammo vs 1980s tech (musket banned world-lock s2)
 031.35 broken tag "Valerius, straight-backed with neat pale-gold hair,."
 031.59-61 duplicate Husk-hand-cut sequence; 031.60 "It came apart" then keeps climbing
 031.64 orphan line "'They are dead,' Rowan said." ; 031.69 typo "a the school pin"; 031.71 duplicate sentence; 031.86 duplicate sentence
-032.32 [Tavu] ok per glossary; BIBLE: Okoru is "she" in appearance.md/characters.md but "he"/"his threads" in equipment.md & kits.md (gender inconsistency in canon)
-032.62-72 Mirelle emerges from gap in black armor in front of squad+Okoru: no witness reacts ever; "met once in the Vigil halls" (she is Eden's subordinate Pillar); 032.71-72 duplicate exit
+032.32 [Tavu] ok per glossary; BIBLE: Harrow is "she" in appearance.md/characters.md but "he"/"his threads" in equipment.md & kits.md (gender inconsistency in canon)
+032.62-72 Mirelle emerges from gap in black armor in front of squad+Harrow: no witness reacts ever; "met once in the Vigil halls" (she is Eden's subordinate Pillar); 032.71-72 duplicate exit
 032.84-92 cliffhanger (descend into cracked wall, "something looked back") DROPPED: ch33 opens at king inspection with no mention; threads.md policy says cliffhangers resolve in 3 chapters
 033.17 garbled "Stand at where you are posteds"; 033.42 mentions envelope/scarf before they appear (033.44,.51)
 033.62-65 King says "Your mother would have hated the cold" PUBLICLY to "Cadet Wren" (cover/secrecy; Lysette overhears 033.83)
 033.64-115 red scarf (Ember motif) given to Eden - symbol collision
 033.70 second envelope unresolved
 034.12 total silence (cannot speak) but 034.29,.61-63,.79-81 characters speak aloud
-034.89,034.118-123 node "fell into own shadow ... gone" then "saw the shape sink" contradiction; node never resolved; squad (Okoru, Lysette, Rowan, Clara) watches Door opening, never reacts
+034.89,034.118-123 node "fell into own shadow ... gone" then "saw the shape sink" contradiction; node never resolved; squad (Harrow, Lysette, Rowan, Clara) watches Door opening, never reacts
 034.16 Umra armor + 034.140 bread "in his coat" floating
 034.151 silhouette "taller than the clouds" on horizon at ch34: titans planned ch598 (threads.md #30) - unplanned early hint
 035.5 storekeeper = "old groundskeeper from the school" (ch31 same man unrecognized)
@@ -211,7 +211,7 @@ GLOBAL: "Silverfell" appears in ZERO chapters (ch28-30 set there) -> N12/world-l
 037.4,037.100-37.183 office "off the west hall", roof + APPLE TREE + window: Hallowcrest locations while squad is posted at the Southern Wall (ch31-36,39); 038.89 "wall posting had ended that morning... back in Hallowcrest" contradicts ch39-50 still at Wall (timeline: Wall until 1 Feb)
 037.105 Eden knows "first name from her story on the roof" - Corentin first named in ch38.37
 037.107 file says "no charges, case closed" vs 038.48 "Crown said traitor"; 037.113-115 Eden cannot remember face vs secrets.md "known by Eden (face only)"
-037.156-162 Okoru leaves twice/duplicate; 037.180-193 ending duplicated (Felix leaves then dialogue continues)
+037.156-162 Harrow leaves twice/duplicate; 037.180-193 ending duplicated (Felix leaves then dialogue continues)
 038.31 duplicate sentence; 038.76 "On the seventh night, she found him. On the fourth night, Clara sat..." garbled order; 038.116-119 duplicate ending (apple tree)
 038.37-50 Lysette says brother dead/executed, "I told everyone" vs ch21/027/037.91 she presented him alive; no explanation
 039.9 speaker garble ("kept writing. 'Why does Lysette hate you?' he asked.")
@@ -230,7 +230,7 @@ SYSTEMIC: broken-possessive tag glitch ("Name, attrs,'s ...") count to be measur
 041.20,.35 duplicate Vesk lines ("alive" / "Grafted humans" two speeches back-to-back, 041.34-35)
 041.44 lowercase sentence start "the sealed gear" (script artifact); 041.104 duplicate "Something looked away" after 041.100
 041.6/.7 "dark boy" (Vesk) ok per canon? but Vesk "one of the Twelve Pillars Eden knew" = Eden knows Pillars at Wall - violates N3 hidden identity (secrets: Eden is Vigil leader, hidden) ; 041.39 "Ysolde ... did not [know about line]" - Ysolde not at Wall
-041.13 appearance tag "Eden, his dark-brown hair neat" injected mid-action (mechanical); 041.39 tags for Okoru/Ysolde in one sentence: Okoru and Ysolde at Wall? (Okoru "one-armed" - Okoru gender/arms)
+041.13 appearance tag "Eden, his dark-brown hair neat" injected mid-action (mechanical); 041.39 tags for Harrow/Ysolde in one sentence: Harrow and Ysolde at Wall? (Harrow "one-armed" - Harrow gender/arms)
 041.31 "Twenty-three trips" - marks counted 23 yet Eden "counted" = convenient; 041.114 "bellwire message ... Ysolde had sent in the package" - package never described as carrying bellwire message (040.71-75 socks)
 041.46 sergeant "wide face" vs Pell 036 "broad face": same descriptor reused for unrelated NPC
 041.108 curly apostrophes "Vesk’s" "Eden’s" (typographic inconsistency vs straight elsewhere = glitch)
@@ -268,7 +268,7 @@ SYSTEMIC: broken-possessive tag glitch ("Name, attrs,'s ...") count to be measur
 046.28-32 Door used in front of whole yard via truck shadow, Felix "saw" (046.39) - N hide-Door rule; "He dragged the opening across the yard" = new Door ability (drag) never named; Husks fall into "black opening": destination never explained (048.52, 049.172)
 046.52-66 Rowan [Ithe] shield burst w/ cost "Cold" (same Chill cost as Umra) - check kits.md; 046.65 "said Ithe in my head" unclear
 046.72 Clara [Wyl] "green line through snow" ok? 047.46 Clara heals w/ green but 043.35 tea-colored light: healer light color inconsistent (tea vs green)
-046.104 Okoru "tall, one-armed ... her iron-capped knuckles": fights one-armed, kick+punch; "she" vs earlier gender conflicts (check)
+046.104 Harrow "tall, one-armed ... her iron-capped knuckles": fights one-armed, kick+punch; "she" vs earlier gender conflicts (check)
 046.149-165 Valerius arrives w/ Squad One from "south road" - fine; Valerius "frost" on shield rim (046.151) + 048.29 "frost on officer's sword ... did not look at it" = Valerius has [Umra]-like Chill; unexplained; 046.155 Valerius "straight-backed neat pale-gold hair"
 046.165-167 Felix "Late"/"Also late" joke OK
 046.196 Perrin called "the laundry boy" in same list as Perrin (cadet 043) - cook lists "Perrin. The laundry boy. And one more" = 3 ppl; later 047.100 "Perrin and one more" count mismatch; 050.116 conscript boy alive vs 046.209 conscript boy (Clara saves) unnamed

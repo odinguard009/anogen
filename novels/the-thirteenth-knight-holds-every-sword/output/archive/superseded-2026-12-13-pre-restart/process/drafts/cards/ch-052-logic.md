@@ -9,13 +9,13 @@
   - Eden at the gate post, because he counts wheels; without: no count.
   - Rowan at the far post, because he is the lookout; without: no early warning.
   - Felix with the page, because he writes the record; without: no proof.
-  - Okoru at the ramp, because he knows the stone; without: no warning about burning.
+  - Harrow at the ramp, because he knows the stone; without: no warning about burning.
 - Props:
   - seam because it shows the crack; without: no sign it is bad.
   - the leaflet because it is the company's voice; without: no sign of how they recruit.
 - Machine: none.
-- Chain: count the wheels -> the tarp and seam -> the crate slips -> Okoru's warning -> the leaflet.
-- Dialogue: Eden: "Because something is wrong with it." Okoru: "Bad stone can burn a room."
+- Chain: count the wheels -> the tarp and seam -> the crate slips -> Harrow's warning -> the leaflet.
+- Dialogue: Eden: "Because something is wrong with it." Harrow: "Bad stone can burn a room."
 - Close: Felix writes the line; Eden keeps the leaflet.
 - Terms: the seam; the stone; the Lanternhouse booth.
-- Risk: the reader may not know what a seam means; Okoru's line explains it.
+- Risk: the reader may not know what a seam means; Harrow's line explains it.

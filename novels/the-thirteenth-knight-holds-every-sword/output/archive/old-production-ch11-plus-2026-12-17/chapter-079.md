@@ -37,7 +37,7 @@ She did not turn round. "He is still here."
 
 * * *
 
-Eden moved to the far barrier. He went slowly, through the thickening crowd, touching shoulders and saying excuse me in the polite voice he had learned from Okoru's yard. A man in a brown coat turned, glared, and let him pass. A woman with a sleeping baby stepped aside. Felix's face appeared at the edge of the crowd, and then Rowan's, and Eden shook his head at them both. Stay back.
+Eden moved to the far barrier. He went slowly, through the thickening crowd, touching shoulders and saying excuse me in the polite voice he had learned from Harrow's yard. A man in a brown coat turned, glared, and let him pass. A woman with a sleeping baby stepped aside. Felix's face appeared at the edge of the crowd, and then Rowan's, and Eden shook his head at them both. Stay back.
 
 The boy with the flag was twelve or so, with a freckled face and a paper flag on a stick. He was staring at the dead Veil with his mouth open. Eden stopped beside him.
 

@@ -215,7 +215,7 @@ Rules: Pillars are Void shadow commanders, not humans. They may command lesser V
 - Per chapter: read outline beat + state/summaries/knowledge/bible/rules -> draft scene-first (2000-2500) -> manual clarity/canon pass -> `check_chapter.py --strict` -> `gate.py` -> update summaries/state -> commit+push chapter+records only.
 - Do not stop between chapters except hard blocker (e.g. GitHub 403) or owner instruction. If context is full, checkpoint and continue.
 - Rewrites preserve plot beats/continuity unless the beat is the bug; fix with minimal ripple.
-## 21. Security model and breach table (plot fix, owner order 2026-12-08: "logis, tidak ada plothole")
+## 21. Security model and breach table (plot fix, owner order 2026-12-08: "logis, not exists plothole")
 Purpose: every breach in the story must name its vector, the normal check it passed, and the tightening that follows. Applies to all arcs. Canon anchors in sections 4, 4b and 10 still win.
 
 ### 21a. The two kinds of enemy

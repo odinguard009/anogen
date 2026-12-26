@@ -80,7 +80,7 @@ It was not Husks. It was men.
 
 They came up in a rush, six or seven at first, and then more, dragging themselves over the lip of the crack and into the snow. They wore burnt coats, black and stinking, and their faces were gray and scarred. One of them had an arm that was swollen to twice its size and was the color of old slate, and its fingers were long and hooked like the claws of a bird.
 
-At the front of them walked a man named Desmond Harrow, a Crown deserter with hard gray eyes and a gaunt face. He did not run. He walked, calmly, with one hand held loosely at his side, and he smiled at the cadets on the rise as if he were pleased to see them.
+At the front of them walked a man named Desmond Okoru, a Crown deserter with hard gray eyes and a gaunt face. He did not run. He walked, calmly, with one hand held loosely at his side, and he smiled at the cadets on the rise as if he were pleased to see them.
 
 "Cadets," he said. "Good. I was told there might be officers."
 

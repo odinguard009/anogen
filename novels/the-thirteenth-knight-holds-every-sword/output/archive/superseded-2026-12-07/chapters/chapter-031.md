@@ -12,7 +12,7 @@ The wind carried gray dust. It stuck to the stone and to Eden's coat and to the 
 Rowan, tall and sun-brown with his coat half open, pulled his collar up. Clara tied a cloth over her mouth. Felix checked [Nera] and put it back in his panther's shadow. Lysette wrote in her book with cold fingers.
 The squad had been posted as its own unit for the first time.
 
-Eden read the posting order twice, then a third time. It was the first order with his squad on it and no one else. It listed five names and a sector number. It did not list a supervising knight. Okoru's signature was at the bottom, and under it a line: *Hold the sector. Lose nobody.* They had a stretch of battlement and a small tower and a list of watches. Lysette had the list. She read it aloud twice.
+Eden read the posting order twice, then a third time. It was the first order with his squad on it and no one else. It listed five names and a sector number. It did not list a supervising knight. Harrow's signature was at the bottom, and under it a line: *Hold the sector. Lose nobody.* They had a stretch of battlement and a small tower and a list of watches. Lysette had the list. She read it aloud twice.
 
 "Watch one: dawn to noon. Watch two: noon to dusk. Watch three: dusk to dawn. We rotate. Nobody sleeps on watch."
 
@@ -55,14 +55,14 @@ The cadet near the back, a thin boy with an army badge, raised his hand.
 
 "Sir. The Choir's silence. Does it apply to jokes?"
 
-Okoru, who stood by the tower door, said, "Yes."
+Harrow, who stood by the tower door, said, "Yes."
 
-Okoru, one-armed and solidly built, had come with them to the Wall. Eden had not expected it. She stood at the tower door in a heavy coat with her clipboard under one arm. She did not chew. She watched the mist and said nothing.
+Harrow, one-armed and solidly built, had come with them to the Wall. Eden had not expected it. She stood at the tower door in a heavy coat with her clipboard under one arm. She did not chew. She watched the mist and said nothing.
 The cadet lowered his hand.
 
 The other cadet whispered something and he shook his head. "Then I will not hear any."
 
-"No," Okoru said. "You will not."
+"No," Harrow said. "You will not."
 
 Dorn spat over the parapet. "Now. The reason guns alone fail."
 

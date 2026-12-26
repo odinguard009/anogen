@@ -88,7 +88,7 @@ He had seen the way Clara stood when Rowan talked. He had seen the way Rowan tur
 
 He was glad for them. It was a plain gladness, without envy. Then he thought of Lysette on the roof with her notebook, and the gladness went quiet.
 
-In the afternoon, Okoru called the squad to the tower room.
+In the afternoon, Harrow called the squad to the tower room.
 
 On the way, Eden passed Lysette in the corridor. She had her book under her arm. She looked at him for half a step and then looked at the window.
 
@@ -104,13 +104,13 @@ She stopped too, but she did not turn.
 
 "Then I will see you at the wall."
 
-She went on. Eden stood in the corridor for a moment and then went to the tower room. Okoru was the arms teacher Eden had known for years, and she had a way of telling a story that sounded like a report.
+She went on. Eden stood in the corridor for a moment and then went to the tower room. Harrow was the arms teacher Eden had known for years, and she had a way of telling a story that sounded like a report.
 
 "I will tell you an old Wall story," she said. "It is on the wall stones, if you can read them."
 
 The squad sat. Eden sat at the back.
 
-The tower room was small and warm. A lamp burned on the table. Okoru stood by the map wall with her hands behind her back. She did not read the story from a book. She told it from memory, the way soldiers told things.
+The tower room was small and warm. A lamp burned on the table. Harrow stood by the map wall with her hands behind her back. She did not read the story from a book. She told it from memory, the way soldiers told things.
 "A hundred years ago, the cistern under the south wall cracked. Water went into the lower works. The bells on the wall began to ring by themselves."
 
 The room was quiet.
@@ -150,7 +150,7 @@ Eden thought about the cistern under the wall and the bells he had heard at the 
 
 "I have seen the wall stones. They show a man with one arm and a thread. The rest is the story." She looked at the squad. "The lesson is not the thread. The lesson is that one person held a thing everyone else had given up on."
 
-Eden thought of the cistern with the Choir in it. He thought of Okoru's iron fingers and the lines they pulled across the black water.
+Eden thought of the cistern with the Choir in it. He thought of Harrow's iron fingers and the lines they pulled across the black water.
 
 After the story, the squad was dismissed. Eden did not go back to the dormitory. He went to the stores and took a coil of oil line from the shelf.
 
@@ -162,7 +162,7 @@ The supply sergeant looked at him. "Oil line?"
 
 "I have the chief's mark."
 
-The sergeant looked at the paper Eden showed him. It was a stores slip with Okoru's stamp. Okoru had given it to him that morning for the tower lamps.
+The sergeant looked at the paper Eden showed him. It was a stores slip with Harrow's stamp. Harrow had given it to him that morning for the tower lamps.
 
 "Three coils," the sergeant said.
 
@@ -180,7 +180,7 @@ He stopped once and listened. The lower works were quiet. Too quiet. He counted 
 
 At the lower stair he sat down on the steps and looked back at the line in the gravel. It was black and thin. It looked like nothing. It was a path for fire, if fire was ever needed.
 
-He had asked the supply sergeant for the oil line "for lamps", and the sergeant had given it without a second look. That was true. It was also not the whole truth. Okoru had not asked, and he had not told. That was how he worked. He laid the line first and explained later.
+He had asked the supply sergeant for the oil line "for lamps", and the sergeant had given it without a second look. That was true. It was also not the whole truth. Harrow had not asked, and he had not told. That was how he worked. He laid the line first and explained later.
 
 He washed his hands at the pump. The water was freezing. He dried them on his coat. The coil was lighter now. He put the empty spool in his pocket.
 It took two hours.
@@ -207,9 +207,9 @@ Eden let go of the rail. The lower works were dark below him. The oil line ran t
 
 *Close enough for the old bells to ring, dark boy.*
 
-Eden stood on the stair for a moment. Then he went up to the tower to find Okoru.
+Eden stood on the stair for a moment. Then he went up to the tower to find Harrow.
 
-The tower room was lit by one lamp and smelled of pencil and cold stone. The map lay on the table with its corners weighted by stones. Okoru was reading a report and marking it with a pencil.
+The tower room was lit by one lamp and smelled of pencil and cold stone. The map lay on the table with its corners weighted by stones. Harrow was reading a report and marking it with a pencil.
 
 She was alone at the table with a map spread out. Eden put the small stone on the corner of the map.
 
@@ -219,7 +219,7 @@ She was alone at the table with a map spread out. Eden put the small stone on th
 
 "The tunnels under the wall are closer than this map says."
 
-Okoru looked at him. "How do you know?"
+Harrow looked at him. "How do you know?"
 
 "I counted."
 
@@ -227,7 +227,7 @@ Okoru looked at him. "How do you know?"
 
 "I counted the distance."
 
-Okoru looked at the map for a while. Then she took a pencil and drew a line on it, close to the wall, and looked at the line with her mouth flat.
+Harrow looked at the map for a while. Then she took a pencil and drew a line on it, close to the wall, and looked at the line with her mouth flat.
 
 "Tomorrow," she said, "we walk the lower works."
 

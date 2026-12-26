@@ -44,8 +44,8 @@ One `## Ch N - Title` block per chapter, replaced by tools/bk.py.
 - hook: the warrant needs a Crown Police countersignature, and her mother's office signs it | open: Who typed the family-leave letters on the Committee typewriter? | debts: none | knows: per knowledge.md | first-use: none noted
 
 ## Ch 11 - Fine
-- pov: eden. goal: arms class with Instructor Okoru (Eden's want: be good and unremarkable with an issued academy lance). conflict: Okoru pairs him with Valerius; Eden loses on purpose and badly enough that Okoru says "Fine." and sends him to the wall; Felix's Trail on the lake path shows new boot marks to the boat-store's new brass lock. payoff: Felix tells the squad; Lysette's warrant comes back countersigned.
-- hook: the lock is not a school lock | open: Why did Okoru test Eden with Valerius, and what did he see? | debts: none | knows: per knowledge.md | first-use: none noted
+- pov: eden. goal: arms class with Instructor Harrow (Eden's want: be good and unremarkable with an issued academy lance). conflict: Harrow pairs him with Valerius; Eden loses on purpose and badly enough that Harrow says "Fine." and sends him to the wall; Felix's Trail on the lake path shows new boot marks to the boat-store's new brass lock. payoff: Felix tells the squad; Lysette's warrant comes back countersigned.
+- hook: the lock is not a school lock | open: Why did Harrow test Eden with Valerius, and what did he see? | debts: none | knows: per knowledge.md | first-use: none noted
 
 ## Ch 12 - Warrant
 - pov: lysette. goal: open the boat-store under Lysette's attendance warrant before the replacement guard arrives. conflict: a guard in a copied Royal Guard coat refuses; Lysette reads the warrant aloud; Rowan holds the door with his shield; Clara finds Ione and Tomas drugged in the rafters; the guard runs. payoff: two students alive (the students' own win); Lysette's [Witness] replays the last minutes: the guard's hand on a lantern wire.

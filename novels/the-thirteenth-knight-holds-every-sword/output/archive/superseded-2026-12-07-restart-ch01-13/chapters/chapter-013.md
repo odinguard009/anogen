@@ -142,7 +142,7 @@ The lamp-house was brighter in daylight.
 
 Rain had dried into pale marks on the glass roof. The lamps sat in their rows, cold now. The wrench lay on the table where Eden had left it.
 
-Master Okoru stood by the door with his arms folded. Lysette Hollen stood in the middle of the room with her black notebook open.
+Master Harrow stood by the door with his arms folded. Lysette Hollen stood in the middle of the room with her black notebook open.
 
 Clara held her hands together at her chest. Rowan stood too close to the lamp row.
 
@@ -174,7 +174,7 @@ Lysette closed her eyes for one second.
 
 Rowan took one step back. "I can be out from here."
 
-Okoru pointed at the wall.
+Harrow pointed at the wall.
 
 Rowan went to the wall.
 
@@ -216,7 +216,7 @@ And Lysette was very good.
 
 "Boot scrape," she said. "Two directions."
 
-Okoru grunted.
+Harrow grunted.
 
 Lysette touched the edge of the lamp table. "Something hit here. Hard."
 
@@ -282,9 +282,9 @@ She was putting the room together.
 
 "The Thirteenth Vigil was here," she said.
 
-Okoru's face did not change.
+Harrow's face did not change.
 
-"Can you hold that replay?" Okoru asked.
+"Can you hold that replay?" Harrow asked.
 
 "Long enough to show," Lysette said. "Not long enough to keep." 
 
@@ -292,7 +292,7 @@ Lysette opened her notebook and wrote.
 
 "A figure in black," she said. "A black gap in the frame. The size of a door. No lamp damage except this table. No fire. No civilian witnesses."
 
-She looked at Okoru.
+She looked at Harrow.
 
 She looked down at the marks again.
 
@@ -312,23 +312,23 @@ Clara swallowed. "Like a door?"
 
 Lysette did not answer that.
 
-She turned to Okoru.
+She turned to Harrow.
 
 "Permission to show this Testimony to the office," she said.
 
-Okoru nodded once. "Do it."
+Harrow nodded once. "Do it."
 
 Lysette closed the notebook.
 
-Okoru looked at the students by the door. "You saw nothing. You touched nothing. You say nothing clever in the hall."
+Harrow looked at the students by the door. "You saw nothing. You touched nothing. You say nothing clever in the hall."
 
 Rowan opened his mouth.
 
-Okoru looked at him.
+Harrow looked at him.
 
 Rowan closed his mouth.
 
-"Good," Okoru said.
+"Good," Harrow said.
 
 Lysette looked around the room again, sharper now.
 
@@ -348,7 +348,7 @@ Lysette stared at it.
 
 "The duty roster used to hang there," she said.
 
-Okoru looked. "It did."
+Harrow looked. "It did."
 
 "It is not there now."
 
@@ -372,7 +372,7 @@ Lysette snapped her notebook shut.
 
 The words were quiet.
 
-They were not for Rowan. Not for Clara. Not even for Okoru.
+They were not for Rowan. Not for Clara. Not even for Harrow.
 
 Eden heard them anyway.
 
@@ -420,7 +420,7 @@ He stayed one breath longer at the foot of the stair and looked up.
 
 The lamp-house door was shut again. From below it looked harmless. Just another room above a stair.
 
-Lysette was up there with Okoru, making her report.
+Lysette was up there with Harrow, making her report.
 
 She would do it cleanly. She would give them the replay, the marks, the missing roster, the black gap.
 

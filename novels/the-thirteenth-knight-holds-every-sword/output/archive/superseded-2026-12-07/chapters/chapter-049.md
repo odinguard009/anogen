@@ -10,7 +10,7 @@ The camp yard had gone strange around them.
 
 The line still fought behind Eden. He could hear steel, shots, and Husk screams. But in this patch of snow and smoke, people had stopped to watch.
 
-Felix, narrow-shouldered and quick-eyed, stood ten steps away with [Thessa] up. Rowan had Clara, small with a dark braid, behind him. Okoru, tall and one-armed with cropped black hair, held the step. Lysette was closer, rifle in both hands, face pale in the firelight.
+Felix, narrow-shouldered and quick-eyed, stood ten steps away with [Thessa] up. Rowan had Clara, small with a dark braid, behind him. Harrow, tall and one-armed with cropped black hair, held the step. Lysette was closer, rifle in both hands, face pale in the firelight.
 
 Too many eyes.
 
@@ -280,7 +280,7 @@ People moved.
 
 The spell, if there had been one, broke into noise and work.
 
-Rowan, tall and sun-brown with his coat half open, ran to the boy. Okoru barked at two soldiers to lift a beam. Someone dragged the teacher's body away.
+Rowan, tall and sun-brown with his coat half open, ran to the boy. Harrow barked at two soldiers to lift a beam. Someone dragged the teacher's body away.
 
 Lysette, silver-haired and straight-backed, was still on her knees in the snow.
 
@@ -298,7 +298,7 @@ Only the snow kept falling through the smoke.
 
 Behind them the fight was still going.
 
-A Husk broke through the line and ran at the step. Rowan met it with [Oris] and knocked it flat. Felix shot it before it could rise. Another came. Okoru stabbed it through the neck and kicked it back into the seam.
+A Husk broke through the line and ran at the step. Rowan met it with [Oris] and knocked it flat. Felix shot it before it could rise. Another came. Harrow stabbed it through the neck and kicked it back into the seam.
 
 Lysette stood up at last.
 

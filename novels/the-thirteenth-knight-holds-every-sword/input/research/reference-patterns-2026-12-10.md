@@ -1,6 +1,9 @@
-> ARSIP / NOT FOR ACTIVE DRAFT. Jangan dipakai sebagai canon drafting aktif kecuali diminta owner.
+> ARSIP / NOT FOR ACTIVE DRAFT. Do not dipakai sebagai canon drafting aktif kecuali diminta owner.
 
 # Reference reading: patterns from two web novels (2026-12-10)
+
+> V4 align (2026-12-19): istilah old dipetakan to Aevum v4 (Aevaseed/Trait; senjata old Lysette -> [Tollis]). Arc/chapter old = legacy reference.
+
 Kind: REFERENCE | Owns: patterns observed in the owner's two reference novels (no text, no names, no scenes copied) | Not here: proposals and decisions -> input/proposals.md; style rules -> input/style/style-pack.md
 
 Sources (owner uploads, not stored in the repo): *The Academy's Weapon Replicator* (AWR) epub chapters 101-130 (30 chapters, about 31,000 words) and *Holy Emperor's Grandson is a Necromancer* (HEG) epub chapters 101-125 (25 epub files = the novel's own chapters 057-069, each in two parts, about 47,000 words). Read in full by the assistant on 2026-12-10, plus ch 1-50 of each measured by script and sampled. Patterns only (E8): every line below is a paraphrase.

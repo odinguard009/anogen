@@ -136,8 +136,8 @@ Kind: DECISION | Owns: dated history of decisions (not a source of canon) | Not 
 - reveal-guard.json: the Eden-Lysette declaration guard now starts at 450. romance-pairs.json: 'kiss' and 'kissed' are no longer explicit words (a first kiss is allowed; the other explicit words stay banned).
 
 ## 2026-11-30 Owner's rewrite order and the rule for revise or rewrite (locked setting 9)
-- Owner, verbatim (Indonesian): "Oke, merge dengan main github juga. Setelah itu putuskan untuk merivisi atau menulis kembali bab yang sudah ada. Pastikan kualitas terbaik. Kerjakan" and "Mungkin akan lebih romantis jija setelah adegan berciuman ada sedikit kata".
-- Earlier standing order (2026-11-30): "Jika sudah siap semua lanjut revisi semua bab dan rilis ulang ... Misal lebih baik jika menulis ulang semua bab maka tulis ulang semua bab."
+- Owner, verbatim (Indonesian): "Oke, merge with main github also. After that putuskan for merivisi or menulis kembali bab that already exists. Pastikan kualitas terbaik. Kerjakan" and "Mungkin will more romantis jija after adegan berciuman exists sedikit kata".
+- Earlier standing order (2026-11-30): "If already siap semua lanjut revisi semua bab and rilis ulang ... Misal more baik if menulis ulang semua bab maka tulis ulang semua bab."
 - Rule: a chapter is REWRITTEN in full when its rewrite card adds a new beat (a missing romance seed, a PR or Reckoning line, a genre gap, an audit flat passage). A chapter is REVISED in place when its card only asks for facts or a single line. Every rewrite or revision must pass tools/check_chapter.py --strict and tools/rewrite_diff.py N NEW OLD (no ERROR) before promotion.
 - Pilot (ch 1): the full draft was rejected by the advisor (it dropped the handkerchief payoff and made continuity errors). Ch 1 was REVISED in place instead: the PR explanation (past tense, close third), Lysette's glance at the stairs (romance L0 seed), and 'early November' (2 Nov is not the second week).
 - The kiss note: after the first kiss at ch 500, a few plain words between Eden and Lysette (owner note, 2026-11-30). Recorded in outline arc-11 block 496-500 and romance-plan.md E7.
@@ -147,7 +147,7 @@ Kind: DECISION | Owns: dated history of decisions (not a source of canon) | Not 
 - Reverted the renames in ch 25, 28 and 48 for the same reason. The horror cues that remain in ch 91, 92 and 98 are plot clues from the reveal ladder and are not changed by this decision.
 
 ## 2026-11-30 PERMANENT owner setting: quality over speed
-- Owner order (Indonesian): "Bereskan dulu semuanya sebelum produksi bab berikutnya. Jika harus memilih keputusan, maka pilih keputusan yang berorientasi pada kualitas, ini adalah setting permanen."
+- Owner order (Indonesian): "Bereskan dulu semuanya before produksi bab berikutnya. If must memilih keputusan, maka pilih keputusan that berorientasi on kualitas, this adalah setting permanen."
 - Meaning: before writing any new chapter, clear every open item (debts, romance and genre gaps, weekday mismatches, critic re-reviews, summaries). When a decision is needed, choose the quality-oriented option: real scenes over checker tricks, real payoffs over relabelling, rewrite over patching when a card asks for new beats. Record every such choice here.
 
 ## 2026-11-30 Quality decisions before chapter 122 (owner setting: quality over speed)
@@ -381,7 +381,7 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - NOT verified: the era check was a word search of the outline and bible (too modern and too old terms), not a full read of every line.
 
 ## 2026-12-01 Owner approved all proposals (P1-P17)
-- Owner: "saya setujui semua proposal, atur saja agar cerita berkualitas". P1-P17 are canon. Quality choice made for the last open romance windows: ch 424 now carries the three pairs as spoken memory at the Vault door (Eden answers who he is without his friends), so the last window names every pair without putting absent people in the scene. romance_check: 6 findings left, all plan milestones that read written chapter text (only ch 1 exists).
+- Owner: "saya setujui semua proposal, atur saja so that cerita berkualitas". P1-P17 are canon. Quality choice made for the last open romance windows: ch 424 now carries the three pairs as spoken memory at the Vault door (Eden answers who he is without his friends), so the last window names every pair without putting absent people in the scene. romance_check: 6 findings left, all plan milestones that read written chapter text (only ch 1 exists).
 
 ## 2026-12-01 Nations in 1980 logic (owner's third setting order)
 - bible/world.md: new subsection "The world in 1980 logic" (pattern, the fixed Assembly count, 14 nation entries with a plot rule each, logic checks). Verandel untouched.
@@ -389,7 +389,7 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Ch 290 "the shore is ash" changed to "burnt black" (the word ash is reserved for the Ashen Crowns).
 - Checked: the Sandneck bargain (arc 6), the Volkhovar embargo (arc 7), the Isthmus Company (arcs 8, 11), Orduhan cavalry (arc 14) fit the new pattern. Not verified: arcs 10-18 lines were scanned by nation name only, not read in full.
 
-## 2026-12-01 Pre-chapter plot-hole audit (owner order: "cek lagi plotline ... sebelum kita mengerjakan bab")
+## 2026-12-01 Pre-chapter plot-hole audit (owner order: "cek lagi plotline ... before kita mengerjakan bab")
 - Reveal-guard: Rowan Lirenne first_allowed 107, Merrow regent 149; outline lines in arcs 1-3 that named them earlier were reworded (ch 110/133/137/145 and arc-1 ch 6/15/27/44).
 - Hald opens as the Seventh Pillar at ch 80 (arc 2); Teth debut moved to ch 80 in systems.md. Ch 94: PM Marrick reads the cabinet's draft, the king signs.
 - Era sweep (both "too modern" and "too old"): courier by car, mana press, TV and camera rows modernised.
@@ -415,9 +415,9 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Arcs 8, 10-18: no line-level contradictions found in what was read (dates, Pillar order, Assembly counts, wedding count, Valerius/Vehra and Gorrath timelines agree). Arcs 10-18 are block outlines; chapter lines are not written yet, so line-level checks apply when they are expanded.
 
 ## 2026-12-02 Style lock opened by owner order
-- Owner: "Terapkan secara penuh, buka semua kunci jika perlu" (avoid-ai-writing). `engine/writer-guide.md` got one paragraph about the AI-tell gate step; locks rehashed. No style-pack text changed; chapters are not rewritten (forward only, E7).
+- Owner: "Terapkan secara penuh, buka semua kunci if perlu" (avoid-ai-writing). `engine/writer-guide.md` got one paragraph about the AI-tell gate step; locks rehashed. No style-pack text changed; chapters are not rewritten (forward only, E7).
 
-## 2026-12-02 Input audit (owner order: "audit juga semua file input di folder 13th knight")
+## 2026-12-02 Input audit (owner order: "audit also semua file input di folder 13th knight")
 - Contract headers: every bible, rules, style, module and top-level input file has its Kind/Owns line (layout_check 0 errors); outline arc files follow their own format.
 - Era: horses are animals only (world-lock section 2). Two slips fixed: ch 30 "asks Bertram for a horse" -> "the car"; ch 156 "a horse is already at the stable door" -> "a car ... at the gate with its engine running" (and its comedy line). No other horse, steam, telegraph, musket or old-light word found in input/.
 - bible/timeline.md said the mana orb assessment is held in the first week of September; ch 57 holds one in February. Added a mid-year re-assessment (third week of February, for students the assessor flags).
@@ -426,7 +426,7 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Checked and found consistent: thirteen nations and 13 votes (world.md, groups.md, premise, series, arc 3), ages and dates in characters.md and timeline.md against the outline, N1-N11 in novel.md against the outline (Gate labels, arc and chapter totals, four couples), banned.md against the new AI-tell gate (overlap on "tapestry", "a testament to", "not X but Y").
 - Not done: I did not re-read every line of the 880 KB input folder (kits.md, creatures.md, equipment.md, glossary.md, systems.md and world.md were read in part or checked by search only). Line-level checks exist for the outline (gate, plants, reveal scan, setting audit).
 
-## 2026-12-02 Production-readiness pass (owner order: "bereskan dan perbaiki dulu semua masalah")
+## 2026-12-02 Production-readiness pass (owner order: "bereskan and perbaiki dulu semua masalah")
 - Name check: every capitalized word in outline lines 1-425 that is absent from the bible was listed; only two real gaps: ch 138 "Garth's receipt" (no such name; now "the poison receipt (ch 106)") and ch 352 "Kesharran coat" (the duelist is Akizane per world.md; now "Akizane coat"). Label check: every [Label] in lines 1-425 is defined in bible/ or style/ (0 missing).
 - Pillar chapters in bible/kits.md (80, 240, 300, 350, 380, 410, 390/515, 735, 745, 760) agree with the outline and reveals.md.
 - Romance: the 6 milestone warnings come from romance_check reading WRITTEN chapters; each milestone has its outline line (V0 ch 131, F2 ch 147, S0 ch 10, L0 ch 6, L4 ch 128, S3 ch 142). They clear when those chapters exist.
@@ -490,7 +490,7 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Few new scenes fall between ch 250 and 450 because arcs 6-9 are full chapter lines already shaped by earlier orders and the gate checks them; arcs 10-17 are block outlines. Assistant's choice; the owner can order more there.
 - Legion ladder (systems.md commander set pieces): Legions 2-5 now wake at 549 (before 560, where "the last four" rise). The 560 line said "all Pillars" but only ten are opened by then; changed to the ten opened Pillars.
 - Kept-weapon hints and doubt are now in the block lines: ch 548 (arc 12), 612 (arc 14), 688 (arc 15), 765 (arc 17).
-- GitHub releases arc-1 to arc-5 (and tags): deletion was refused with HTTP 403 ("not permitted for this session type"; tags: "write access not permitted through this proxy"). Not worked around. The owner deletes them by hand on github.com. Engine state and chapters were not reset ("ulang dari awal" read as the release page only).
+- GitHub releases arc-1 to arc-5 (and tags): deletion was refused with HTTP 403 ("not permitted for this session type"; tags: "write access not permitted through this proxy"). Not worked around. The owner deletes them by hand on github.com. Engine state and chapters were not reset ("ulang from awal" read as the release page only).
 - Not verified: scene fit with the exact dates in bible/timeline.md; arcs 12-17 were read by search and block text only.
 
 ## 2026-12-02 (fourth): a set piece in every arc
@@ -679,7 +679,7 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Ch 17 Valerius line changed to "You hide something. I will find out what." to respect knowledge.md (father line is OWNER DECISION PENDING). Ch 15 Piers moved on the night of 16-17 Nov, matching ch 13.
 
 ## 2026-12-08 owner decision: Valerius's father line (ch 17)
-- Owner approved: "tidak apa, saya izinkan. itu maklum karena dia pangeran" (Valerius, as Crown Prince, may suspect Eden's identity).
+- Owner approved: "not apa, saya izinkan. that maklum because dia pangeran" (Valerius, as Crown Prince, may suspect Eden's identity).
 - Ch 17 row restored to "My father knows who you are. So do I." Valerius suspects; no confirmation before S1 at 160; never S2 before Lysette's reveal. knowledge.md and secrets.md updated.
 
 ## 2026-12-08 collision and hole check (arc 1 ch 4-50)
@@ -770,12 +770,12 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Found while writing the pilot: arc 2 ch 94 names "Lysette Ward" (canon: Lysette Hollen). Arc 2 needs the same canon audit as arc 1 before or during the rewrite.
 
 ## 2026-12-10 - Pilot approved; rewrite order (owner)
-- Owner on the pilot (ch 5, 23, 94): "Sudah enak, lanjut". Read with D6 A (rewrite ch 1-96 after the pilot is approved) as the explicit rewrite order. HOLD cleared for the rewrite only; new chapters 97+ wait until 1-96 are rewritten.
+- Owner on the pilot (ch 5, 23, 94): "Already enak, lanjut". Read with D6 A (rewrite ch 1-96 after the pilot is approved) as the explicit rewrite order. HOLD cleared for the rewrite only; new chapters 97+ wait until 1-96 are rewritten.
 - Method: in batches of 10, in chapter order: repair the outline lines of the batch (step 3 recipes) -> rewrite_cards -> draft -> four passes -> gate -> bk; the owner spot-reads one chapter per batch. The rest of arcs 3-4's outline is repaired before chapter 101 is written.
 - 2026-12-10: ch 1 rewritten and promoted. Owner: rewriting with the Opus model is too expensive; the repo is prepared so another AI can continue (process/records/rewrite-plan.md). "Lysette Ward" added to the canon_fix list and repaired in ch 94.
 
 ## 2026-12-10 - D2 changed to B by the owner (reveal order)
-- Owner read chapter 1: "terlalu dini untuk mengungkapkan rahasia Eden"; wants the reader to learn the secret along the story (surprise, not boredom). D2 is now B: the reader stays outside the secret until the planned reveals. style-pack section 1 and writing-standard rule 44 changed. Ch 1 rewritten: the Vigil and the duke lines removed; Eden's thoughts show his caution only. Pilot ch 5 line removed. Still to fix (rewrite queue): ch 3 ("He was the Thirteenth Vigil"), ch 5 (promoted version), ch 9 ("Eden knew her from the Thirteenth Vigil"), and check every rewritten chapter 2-23 for identity hints.
+- Owner read chapter 1: "terlalu dini for mengungkapkan rahasia Eden"; wants the reader to learn the secret along the story (surprise, not boredom). D2 is now B: the reader stays outside the secret until the planned reveals. style-pack section 1 and writing-standard rule 44 changed. Ch 1 rewritten: the Vigil and the duke lines removed; Eden's thoughts show his caution only. Pilot ch 5 line removed. Still to fix (rewrite queue): ch 3 ("He was the Thirteenth Vigil"), ch 5 (promoted version), ch 9 ("Eden knew her from the Thirteenth Vigil"), and check every rewritten chapter 2-23 for identity hints.
 - 2026-12-10: ch 1-23 reader-first rewrite done; releases 1-10 and 1-20 uploaded; ch 24-96 remain (outline repair first).
 
 ## 2026-12-11 surname exemption for Argentine (arc 1 ch 50)
@@ -783,7 +783,7 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 
 - 2026-12-13: Owner ordered the old output archived for a fresh start. Moved output chapters, books, reading page and old process records/drafts/cache/checks to output/archive/superseded-2026-12-13-pre-restart/. input/ was not changed. One timeline line (input/bible/timeline.md:59) named a removed checks script; reworded to say so.
 
-## 2026-12-13: rebuild v5 integrated (owner order: package 13th_knight_rebuild_v5 and its master prompt; "poles lagi semua input dan pastikan semua hal di repo siap untuk memulai produksi")
+## 2026-12-13: rebuild v5 integrated (owner order: package 13th_knight_rebuild_v5 and its master prompt; "poles lagi semua input and pastikan semua hal di repo siap for memulai produksi")
 - Branch canon/production-overhaul, cut from claude/sync-github-local-repo-20dcab (which already contains main plus the 2026-12-13 archive commits, so nothing of the owner's same-day archive order is lost).
 - Register: input/rules/world-lock.md section 24 (LOCKED / ADOPTED / PROPOSED / OPEN / RETIRED). Continuity register with severities: process/records/plot-audit.md. Owner questions and proposals: input/proposals.md section R.
 - Main decisions and their authority: no fixed chapter total (owner); Chapter 1 back-alley Veil opening plus the rooftop first meeting (owner, doc 19); the reader learns the stranger is Eden only at arc 1 ch 42 (owner doc 19; N6 amended; advisor-recommended design); Eden's declared school job "Lancer" (assistant, to protect the secret; owner confirm R3); limits on every power (owner; the 2026-12-02 no-limit order is retired); one Gate mechanic through Inead with [Vault Conduit] at Evrin (owner + advisor); Vault Cards defined with a lifecycle (owner definition; mechanism ADOPTED, confirm R5); the Aster line dispersed (owner; origin PROPOSED); Liora's lattice in Umra, [Keeper's Mantle] at Evrin (owner; names ADOPTED); Rowan's long spear and broad shield (owner); World Warden Index with four anchors (owner); Volkhovar's Eight Banners exist, names PROPOSED (package); national force dossiers (package, names PROPOSED); Hushborn command and limits (package, ADOPTED); Vein Recoil (ADOPTED), Well Accord and Sable Basin (PROPOSED); timeline to PR 128, Eden about 34 (owner); romance by arc (owner); sixteen arcs with beat sheets, arc 1 carded (44 chapters, provisional).
@@ -845,7 +845,7 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 
 ### 2026-12-14: owner orders (Vault Card, Liora's death, battle minimum, chapter review)
 - VAULT CARD (owner order): the card is a storage-box key. Listed holders (not only the owner) call stored weapons, items and armor straight into their hands, for knights and Hallowcrest students on duty. Anything that is not alive and does not spoil may be stored; living things, food, drink, reagents, and anything with a use date are refused. The per-call charge is removed; the security tiers stay (standard = listed holder + seal word). Applied: systems.md "Vault Cards and custody", glossary, world-lock section 24, canon-facts pin. Storage stays inside one vein network (a choice kept from R5: owner may remove).
-- LIORA'S DEATH (owner order: "lebih kompleks; Tailor tidak masuk Silverfell dan sekolah"): the Tailor cannot enter Silverfell. On the birthday night Liora sealed Eden in the glasshouse first. The Tailor then set a fire at the Saltmill bridge two miles north (an Ashen cell paid in grafts, a Hush tide under the water) and sent for the house physician, Wendell, whose body he wore. Liora went out to hold the bridge and the injured; she died there as the last Veil broke. Applied: timeline.md PR 104, characters.md (Glasshouse Forge, Her death), creatures.md (Tailor). Official cause unchanged: sudden mana-wither. Pins at 175 and 425 unchanged.
+- LIORA'S DEATH (owner order: "more kompleks; Tailor not masuk Silverfell and sekolah"): the Tailor cannot enter Silverfell. On the birthday night Liora sealed Eden in the glasshouse first. The Tailor then set a fire at the Saltmill bridge two miles north (an Ashen cell paid in grafts, a Hush tide under the water) and sent for the house physician, Wendell, whose body he wore. Liora went out to hold the bridge and the injured; she died there as the last Veil broke. Applied: timeline.md PR 104, characters.md (Glasshouse Forge, Her death), creatures.md (Tailor). Official cause unchanged: sudden mana-wither. Pins at 175 and 425 unchanged.
 - BATTLE MINIMUM 600 -> 500 action words, no upper limit (owner order). Applied: tools/check_chapter.py battle_check, engine/battle.md, engine/writing-standard.md, engine/writer-guide.md, roles/writer.md, AGENTS.md E12. Engine lock rehashed with tools/rehash_lock.py (logged).
 - CHAPTERS 1-20 (by opencode iceman on main): all lengths are 2000-2450 words, inside the band. Chapter 17 lines 157 and 161 still say a Vault Card is "not a key you can hand around" and "bound to one person": they conflict with the new rule. Not edited (chapters change only on a writing or rewrite order). Padding review of ch 1-22 is NOT done yet; it needs a rewrite order.
 
@@ -874,7 +874,7 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 
 ### 2026-12-14: full canon sweep (advisor consulted before the sweep and again after it), retired facts guarded
 - Retired facts now guarded by process/checks/rebuild_canon.py (RETIRED list, exempt: proposals, decisions, plot audit, archive) with planted tests in tools/test_tools.py. Covers: Strent as Tailor; Liora's boy; sends regards; Tailor's lullaby; thirty-one or dozens of Veils; Piers Holt; address/contract and mana-keyed/bound-to-one Vault Card wording; city watch office; 600-word battle minimum; chapters 600/563/588 pins; Wendell as a body the Tailor wears; old chapter 30 Duke interlude; Sunward Guard.
-- Fixed: Veil kill count (over two hundred); the Tailor stays outside Solmarch (wording now matches the owner's "kalau bisa"); the Hush regards Eden as unrelated to the Black Reaper and the Thirteenth Vigil (owner's words); groups.md seal line; characters.md Duke scene; creatures.md vessel line and Liora's killer (a Solmarch cell Veil); reveals.md (Strent innocent; Tailor's ending marked OWNER CALL); arc-11 and arc-2 Tailor lines; appearance.md "avoids lamps" removed; secrets.md Ysolde line (duty sheet in the box).
+- Fixed: Veil kill count (over two hundred); the Tailor stays outside Solmarch (wording now matches the owner's "kalau can"); the Hush regards Eden as unrelated to the Black Reaper and the Thirteenth Vigil (owner's words); groups.md seal line; characters.md Duke scene; creatures.md vessel line and Liora's killer (a Solmarch cell Veil); reveals.md (Strent innocent; Tailor's ending marked OWNER CALL); arc-11 and arc-2 Tailor lines; appearance.md "avoids lamps" removed; secrets.md Ysolde line (duty sheet in the box).
 - Arc 1 v6: Eden's Umra has no Tolls (Tolls teach on other Raiments; primer item 3 amended); ch 2 class and job via Clara's reading; ch 8 Pella's body never found; cracked mana stones replace black powder (systems.md: powder fails near mana); ch 22 Pale patch in the cold store; ch 26 POV Felix (Vigil out of Eden's view); wall-chapter cut-aways (rows 32-34); Lysette knows from ch 42.
 - Process records reset to baseline (state, knowledge, threads, summaries, debts, rewrite plan and queue). The iceman copies are in output/archive/superseded-2026-12-14-ch1-22/process-records/.
 - AGENTS.md item 7 updated (arc 1 re-carded v6).
@@ -1137,7 +1137,7 @@ Ledger built from the bible: 1609 facts (11 categories, RAHASIA facts with their
 ## 2026-12-15 Chapter 1 "Paper Lamp" (first chapter of arc 1, written on the owner's writing order)
 Alley scene is seen by Corby only; the hooded fighter is not named there, and no armor or lance label appears on the roof page (reader secret ladder). Lamp Ball is explained by Lysette: small paper lamp is the invitation, yes goes on a slip to the Committee, big lamp floated on the Ball night. Lysette's register shows three family-leave names from the Year 5 list (not Squad Nine seats: only Piers Lund's seat is Squad Nine's). Chapter length 2476 words (ceiling 3000, chapter 1 only).
 
-## 2026-12-15 Corrections to chapters 2-5 before any release (owner order: kerjakan bab dan selesaikan arc 1, pastikan kualitas)
+## 2026-12-15 Corrections to chapters 2-5 before any release (owner order: kerjakan bab and selesaikan arc 1, pastikan kualitas)
 Chapters 2 to 5 were recorded, then an advisor review found defects that the gate did not catch. Corrected in the same batch (none released yet; chapters 1-10 release on the partial-release order): ch 2 tip box holds only the duty sheet, Clara reads her own orb line, the rule reads "every squad" and Squad Nine has four students plus Lysette; ch 3 the matron scene is cut (it added canon), the call gets the hospital question, Pella's late nod in the yard is the seed; ch 4 the boat-store lamp exchange is restored (frames and paper kept there, floated, then the glass atrium) and the yes slips are cream card, not invitation card; ch 5 the clerk keeps the honest slips in a grey folder and sends copies, the envelope holds the box copy, and "Do you want the original back?" is her taunt.
 Ledger: CHR-135 (Strent, RAHASIA from arc 2) gets explicit key "Ashen forger", so his appearance in arc 1 as an honest secretary does not trip the ledger. Strent's hand is copied only in arc 2 per the bible.
 Intro/name rule: the check reads "squad" followed by a space and a word; "every squad," with a comma passes. No exception list was changed.
@@ -1153,13 +1153,13 @@ Intro/name rule: the check reads "squad" followed by a space and a word; "every 
 - Released on GitHub as tag `chapters-1-10` (EPUB and DOCX, cumulative from chapter 1, target commit 1c5a0142). DOC was not built: no LibreOffice on this machine, so DOCX is the Word file (owner order in /goal: every 10 chapters, each from chapter 1).
 - World Architect pass after chapter 10: world_scan found three names not in the ledger (Supervisor, Gran, Mama); added as KANON (ACA-058, CHR-201, CUL-043). Ledger check 0 errors. No conflicts found with proposals.md or the world laws. Pass recorded at chapter 10.
 
-## 2026-12-15 Chapters 9-20 (arc 1 production, owner order: kerjakan bab dan selesaikan arc 1)
+## 2026-12-15 Chapters 9-20 (arc 1 production, owner order: kerjakan bab and selesaikan arc 1)
 - Chapters 9-20 written one at a time under the gate, each recorded with bk.py and its summary, state and hook tag. Story decisions by the Planner (owner order 2026-12-14), logged in each chapter summary.
 - Release 2 on GitHub: tag `chapters-1-20` (EPUB and DOCX, cumulative from chapter 1, target commit a50df936). The first release attempt through release_upto.py failed on a transient http2 error and the tag was then created by hand with the same files and the full commit SHA; release_upto.py needs no change.
 - World Architect pass after chapter 20: Hanne, Count Merrow, the Sergeant, the Majesty term, and the word Fine added to the ledger (CHR-202 to CHR-204, ACA-059, CUL-044). Ledger check 0 errors.
 - Known issue for the arc-end rewrite pass (not changed now, needs a rewrite order): chapter 19 narration says "not English" once, a meta word; fix it when chapter 19 is rewritten.
 
-## 2026-12-15 Chapters 21-30 (arc 1, owner order: kerjakan bab dan selesaikan arc 1)
+## 2026-12-15 Chapters 21-30 (arc 1, owner order: kerjakan bab and selesaikan arc 1)
 - Chapters 21 to 30 written one at a time under the gate and recorded with bk.py, each with a summary, state and hook tag. Story decisions by the Planner.
 - Ch 22 and 25 and 26: battle chapters; the battle check counts action paragraphs; the armor and Pale rules kept; Felix sees a hood, not a face (ch 26).
 - Ch 24: the atrium falls to a false fire order, and the Veils come up through the drain; the fuse runs under the glass hall (ch 23 plan).
@@ -1330,7 +1330,7 @@ Kind: RECORD | Owns: findings of the full read of chapters 1-57 against the bibl
 - Rooftop Eden-Lysette flashback (owner direction): Ch1 is not first meeting; first truly noticed moment was ~1 month before Ch1 (early Oct PR 112). Lyss cried because Rowan said he likes Clara and will ask her to Winter Ball when time comes; Eden asleep dreaming war; Eden offered mother's handkerchief (silver feather); Lyss startled; after this Lyss started checking rooftop repeatedly (matches Ch1).
 - Future cards/plotlines must include: `power_progress`, `battle_matchup`, `romance_beat`, `family_presence`, `reveal_guard`, `carry_payoff`.
 ## 2026-12-18 Owner instruction - plan quality
-- Sebelum memberi saran/rencana ke owner, agent harus cek 2-3 kali dan memastikan saran/rencana itu sudah yang paling optimal, terbaik, dan terbagus (jelas, aman, logis, sesuai canon, bisa dieksekusi).
-- 2026-12-18 owner direction: glossary/canon terms must use consistent capitalization (contoh: `Vault Card`, bukan `vault card`). Tidak ada batasan jumlah penggunaan istilah/glossary dalam satu bab; gunakan seperlunya. profile.md diperbarui.
-- 2026-12-18 owner direction: setiap penggunaan sihir, nama sihir ditulis dengan aturan yang sama seperti nama jurus/teknik (bold-bracket **[Name]** sesuai style-pack/capitalization). Tambahkan ke audit/revisi Arc 0-1 sebagai magic visibility + naming pass.
+- Before memberi saran/rencana ke owner, agent must cek 2-3 kali and memastikan saran/rencana that already that paling optimal, terbaik, and terbagus (jelas, aman, logis, sesuai canon, can dieksekusi).
+- 2026-12-18 owner direction: glossary/canon terms must use consistent capitalization (contoh: `Vault Card`, bukan `vault card`). Tidak exists batasan jumlah penggunaan istilah/glossary in satu bab; gunakan seperlunya. profile.md diperbarui.
+- 2026-12-18 owner direction: setiap penggunaan sihir, nama sihir ditulis with aturan that sama seperti nama jurus/teknik (bold-bracket **[Name]** sesuai style-pack/capitalization). Tambahkan ke audit/revisi Arc 0-1 sebagai magic visibility + naming pass.
 

@@ -6,7 +6,7 @@ The cistern was under the wall, and the wall was under the sky, and the sky was 
 
 Eden, his school coat buttoned to the throat, went down the iron ladder first. The shaft was narrow and wet. Water dripped from the stone and ran down his collar. Below, the dark opened into a wide room. The cistern.
 
-The others came after him. Okoru, then Lysette, then Rowan and Clara. Felix, dark-haired and narrow-shouldered, stayed at the top of the ladder with his rifle across his back, because someone had to hold the way out.
+The others came after him. Harrow, then Lysette, then Rowan and Clara. Felix, dark-haired and narrow-shouldered, stayed at the top of the ladder with his rifle across his back, because someone had to hold the way out.
 
 The cistern was a circle of black water. Stone steps went down into it from three sides. The ceiling was lost in the dark above. The water was still and deep and it made no sound.
 
@@ -22,7 +22,7 @@ It was not a body. It was a thing the size of a small room, round and soft, with
 
 No one spoke. They could not. The silence lay over the cistern like a lid.
 
-Okoru signed. *Steps. Hold. I go.*
+Harrow signed. *Steps. Hold. I go.*
 
 Eden signed back. *I go first.*
 
@@ -68,7 +68,7 @@ Three more came out of the water. He met the first with the wing. The second wra
 
 The node heaved. Its tendrils whipped across the steps. Eden took one on the shoulder and hit the wall. Another wrapped his wrist. He pulled. It pulled. His arm shook.
 
-Okoru threw a thread. It caught the tendril and cut it. Eden fell free.
+Harrow threw a thread. It caught the tendril and cut it. Eden fell free.
 
 He crossed the step and drove the lance into the node's side. It was soft, like striking a wet sack. The lance went in and stuck. The node screamed without sound. The water rose.
 
@@ -80,7 +80,7 @@ He gasped. No sound came out. The silence swallowed even that.
 
 Lysette fired. The slug struck the tendril. It jerked. Eden pulled free and stepped back.
 
-The node's tendrils came out of the water in a wave. Okoru touched the stone with her iron fingers. Threads came out of them and caught the tendrils and bound them to the step rail. The tendrils pulled. The threads held.
+The node's tendrils came out of the water in a wave. Harrow touched the stone with her iron fingers. Threads came out of them and caught the tendrils and bound them to the step rail. The tendrils pulled. The threads held.
 
 Rowan, tall and sun-brown with his coat half open, put the shield in front of Clara. Clara put her hand on the stone and green light ran into the water, and the tendrils near the steps slowed.
 
@@ -90,7 +90,7 @@ Lysette fired at the node. One slug. Two. The node shuddered in the water. She r
 
 The node answered with a sweep of gray tendrils across the steps. The water heaved. The stone under Eden's boots went slick.
 
-"Back," Okoru said.
+"Back," Harrow said.
 
 She knelt at the edge and pressed her iron fingers to the stone.
 
@@ -110,7 +110,7 @@ Eden went last.
 
 The thread bridge dipped under his weight. Cold water touched his boot.
 
-The node rose higher in the water. Its tendrils struck at the threads. Okoru pulled the lines tight and the bridge jerked but held.
+The node rose higher in the water. Its tendrils struck at the threads. Harrow pulled the lines tight and the bridge jerked but held.
 
 A tendril wrapped around Eden's boot.
 
@@ -130,15 +130,15 @@ It threw a tendril across the steps. Rowan blocked it with the shield. The impac
 
 Another tendril came from below. Lysette fired into it. Gray fluid burst and fell into the water.
 
-Okoru's threads tightened around its side. A tendril snapped. Another broke.
+Harrow's threads tightened around its side. A tendril snapped. Another broke.
 
-The node pulled against the lines. Okoru's boots slid on the stone. She dropped to one knee and held.
+The node pulled against the lines. Harrow's boots slid on the stone. She dropped to one knee and held.
 
 "Cut it!" she shouted without sound, only her mouth moving.
 
 Eden moved.
 
-He ran along the thread bridge and slashed a tendril reaching for Okoru. The blade cut through it. The end fell into the water.
+He ran along the thread bridge and slashed a tendril reaching for Harrow. The blade cut through it. The end fell into the water.
 
 A second tendril whipped at him. He ducked. It caught his shoulder and spun him. He hit the stone on one knee and drove Exa into the tendril before it could pull.
 
@@ -148,7 +148,7 @@ The node struck at him again. Eden rolled left and the tentacle smashed the ston
 
 He came up and cut the tentacle in two.
 
-Another tendril grabbed the thread bridge. Okoru pulled hard. The thread held. Eden slashed the tendril off the line.
+Another tendril grabbed the thread bridge. Harrow pulled hard. The thread held. Eden slashed the tendril off the line.
 
 Eden looked at the node's shadow. It lay on the cistern wall, round and fat.
 
@@ -204,13 +204,13 @@ The node swung a tendril at Lysette. She dropped flat and the tendril hit the wa
 
 Rowan grabbed the tendril with both hands and held it long enough for Clara to get back.
 
-Okoru's threads cut into the node's flesh. More gray fluid poured into the water.
+Harrow's threads cut into the node's flesh. More gray fluid poured into the water.
 
 Eden slammed the lance butt into a tendril near his knee. It recoiled. He stomped the end into the stone.
 
 Another tendril came. Eden cut it. Another. He cut that too.
 
-Lysette fired twice. Rowan blocked a strike. Clara pulled Okoru back from the edge.
+Lysette fired twice. Rowan blocked a strike. Clara pulled Harrow back from the edge.
 
 Eden drove Exa into the node's flesh and ripped it free. The node jerked. He slashed again. Gray fluid splashed his boots.
 
@@ -222,7 +222,7 @@ Lysette fired again. The shot hit the node's body.
 
 Rowan lunged and struck a tendril with his shield.
 
-Okoru, tall and one-armed with cropped black hair, pulled the threads tighter.
+Harrow, tall and one-armed with cropped black hair, pulled the threads tighter.
 
 The node thrashed against all of it.
 
@@ -246,7 +246,7 @@ Eden saw the shape sink down through the black water, slow and pale, its tendril
 
 The silence broke.
 
-It broke all at once. The water gurgled. The stone dripped. Okoru's breath came out loud. Lysette said something short and sharp. Rowan laughed once, and the laugh echoed off the cistern ceiling and came back three times.
+It broke all at once. The water gurgled. The stone dripped. Harrow's breath came out loud. Lysette said something short and sharp. Rowan laughed once, and the laugh echoed off the cistern ceiling and came back three times.
 
 Sound rushed in like water into an empty boat.
 
@@ -272,7 +272,7 @@ Rowan lowered his hand. His palm was smoking slightly. Clara took it and green l
 
 "I notice some things."
 
-Okoru let the threads down. They came back to her hand one by one, thin and wet. She wound them around her fingers.
+Harrow let the threads down. They came back to her hand one by one, thin and wet. She wound them around her fingers.
 
 Lysette climbed off the threads onto the steps. She looked at the black water, then at Eden.
 
@@ -286,7 +286,7 @@ Everyone looked at it.
 
 Rowan said, "That is the first drowning of the week."
 
-Clara laughed. Lysette made a sound. Even Okoru's mouth moved.
+Clara laughed. Lysette made a sound. Even Harrow's mouth moved.
 
 Eden watched the bread sink. Then he pulled his coat straight.
 
@@ -302,6 +302,6 @@ On the southern horizon, a silhouette stood against the red. It was taller than 
 
 Eden kept his hand on the parapet.
 
-Okoru came beside him. She looked at the horizon and said nothing.
+Harrow came beside him. She looked at the horizon and said nothing.
 
 The silhouette did not move again.

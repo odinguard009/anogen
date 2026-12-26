@@ -1,5 +1,6 @@
 # Style pack: the ONE style source (LOCKED, owner order 2026-11-29, rule E7; replaces the old LEVEL / plain-reading style rules)
 Kind: STYLE | Owns: the one style source (hash-locked) | Not here: story content
+Code: STY-001
 
 Read this file before any other style file. If another file disagrees with this one, this file wins. Goal (owner): the story must be as easy and fast to read as *Holy Emperor's Grandson is a Necromancer* and *The Academy's Weapon Replicator* (pace and clarity references ONLY; never copy their words, names or scenes; patterns in input/research/reference-patterns-2026-12-10.md). Language stays very simple (CEFR A1-A2): the owner finds B1 too hard.
 
@@ -8,7 +9,7 @@ READER FIRST (owner order 2026-12-10, decisions D1-D7 in input/proposals.md): ea
 ## 1. Voice (owner order 2026-12-10, D1 A, D2 B (changed the same day), D3 A)
 - Close third person, past tense, deadpan. EDEN THINKS ON THE PAGE: what he notices, what he wants in this scene, his plan, his guess, a dry comment, in plain sentences, at least once every 150 words of narration, folded into the paragraph around it. He states facts, not feelings ("That was a bad sign." "He wanted the paper, not the fight." "There were three guards, but two were asleep, and that suited him."). His emotions stay understated (canon: they went flat), but his mind is never hidden.
 - The narrator may add a plain remark whenever it helps the reader. No clever or literary sentences.
-- THE SECRET STAYS HIDDEN FROM THE READER TOO (D2 B, owner order 2026-12-10: "terlalu dini" for chapter 1): the reader learns that Eden is the Thirteenth Vigil and the Argentine heir only as the story reveals it (see the reveal ladder in input/rules/reveal-guard.json and process/records/knowledge.md). Until then Eden's thoughts show his plans and his caution, never his identity. Never write "the Thirteenth Vigil", "the Vigil" as his role, "the Argentine heir", "his father is a duke" in narration or in his thoughts before the planned reveal chapter. Surprise is the point: the reader should feel the hidden man slowly appear.
+- THE SECRET STAYS HIDDEN (reveal ladder): the reader learns Eden is the Thirteenth Vigil / Argentine heir only as the story reveals it (see reveal-guard.json and chapter cards). Until then Eden's thoughts show plans and caution, never identity. Never write "the Thirteenth Vigil", "the Vigil" as his role, "the Argentine heir", or "his father is a duke" in narration or thoughts before the planned reveal chapter/card. Surprise is earned.
 - WITNESS SCENES (D3): after a scene break, a short scene may follow an enemy, a bystander or a friend who sees Eden's feat and fears or admires "the unknown knight" or the Vigil legend. They never learn it is Eden. Viewpoint changes ONLY at a scene break, one viewpoint per scene.
 - Humor: dry lines in dialogue, in Eden's thoughts and in a narrator remark, even inside danger. No riddles.
 
@@ -53,13 +54,13 @@ READER FIRST (owner order 2026-12-10, decisions D1-D7 in input/proposals.md): ea
 - Plain word map: group (not lance) for a student team; a black opening (not Door) for Eden's power, "tap" for the trigger; grey dust for enemy remains, ash only for fire; school head, doctor, lamp man.
 
 ## 6. Powers, weapons, armor (canon rules stay)
-- Battle naming rule (owner order 2026-12-17): in action scenes, use canon item/technique names naturally when known/allowed ([Oris], [Sunward], [Rill], [Tesk], [Nera], [Mora], [Witness], [Dawnbreak], [Green Cradle], [Shadow Reach], etc.). Name the technique at the moment of use; do not spam every movement. Never expose identity reveals before reveal-guard allows. Technique/item names may be used from chapter 2 onward (owner order 2026-12-17), but do not use them in a way that states Eden is the Thirteenth before ch18.
+- Battle naming rule: in action scenes, use canon item/technique names naturally when known/allowed ([Oris], [Sunward], [Rill], [Tollis], [Nera], [Mora], [Witness], [Dawnbreak], [Green Cradle], [Shadow Reach], etc.). Name the technique at the moment of use; do not spam every movement. Never expose identity reveals before reveal-guard/card allows. Technique/item names may be used from chapter 2 onward, but never state Eden is the Thirteenth before the planned reveal chapter/card.
 - Named weapons, powers, spells/magic techniques, jobs, classes: **[Name]** in bold brackets, in narration and in dialogue (input/style/capitalization.md). This includes spell names whenever magic is used. After first use use the plain phrase from input/bible/glossary.md section 6c.
 - First use of a power or weapon: 2-4 plain sentences: what it looks like, what the body does, what it does to the target, its limit. Say what the reader SEES.
 - Armor-up and fights follow input/bible/equipment.md and engine/battle.md.
 
 ## 7. Chapter shape
-- 2000-3000 words, never padded. Real beats only. Scene breaks: `* * *`.
+- 2500-4000 words per chapter (min 2500, no padding). Real beats only. Scene breaks: `* * *`.
 - First line `# Chapter N: Title` (title 1-3 words, never starting with The/A/An, never repeated; world-lock.md section 7). End on an action, an object, or a line of dialogue; no moral.
 - No sex, no ecchi, no harem (hard limit).
 
@@ -82,7 +83,7 @@ READER FIRST (owner order 2026-12-10, decisions D1-D7 in input/proposals.md): ea
 - **Look and aura.** Every armor, weapon, spirit beast, technique, ability and Unbind must look cool and carry visible aura: light, a shimmer, a hum, a cold pressure, a bending shadow, a line of gold. Show it once at first use in one or two SIMPLE sentences (bright, dark, cold, gold line, flash, hum), then a short sign each time after. Never cute, never clumsy. Eden's gear comes first.
 - **Armor applies at once.** Armor does not go on piece by piece. One flash, one hard sound, and the body is covered (Garo-style). The armor's pattern (base colour, accent pattern, light or texture) shows at that moment. Never write a plate-by-plate sequence.
 - **Gear storage belongs to the user.** Exa and Umra come up out of Eden's shadow and go back into it; Inead opens as gold light from the Vault beside his hand (bible/systems.md). No case, sling or bag. Every other user keeps gear in the way set in input/bible/equipment.md (for example Felix's rifle rides in his panther's shadow; Seraphine's gun lives in a red hatbox).
-- **Spirit beasts.** Mechanical magical animals, never human-shaped, with no centaur mode. Called only when needed, alone or with the armor. Their modes are mount, armor layer, vehicle or weapon (input/bible/creatures.md).
+- **Spirit beasts.** Mechanical-mythic beasts, no human face; humanoid form only if canon-locked (rare), never casual. No centaur mode. Called only when needed, alone or with the armor. Their modes are mount, armor layer, vehicle or weapon (input/bible/creatures.md).
 - **Void Knights.** Melsche, the Tutor, the Twelve Pillars and the Sleeping Legion soldiers are souls, not living people. They wear black armor always, in sleep and dreams too, and the armor never comes off. Never call them alive, a man or a boy (input/bible/creatures.md).
 - Simple words still win. Describe the look with plain nouns and verbs. Do not stack adjectives. One picture per sentence.
 

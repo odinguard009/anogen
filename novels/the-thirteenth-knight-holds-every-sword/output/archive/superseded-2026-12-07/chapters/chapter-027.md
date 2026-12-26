@@ -114,7 +114,7 @@ Eden finished early. He stacked his papers, left them on the desk, and walked ou
 
 He left before the others. The proctor looked up, and then down.
 
-The practical tests were in the yard on Thursday. Snow had fallen in the night, thin and gray. The yard was cold. Okla - Okoru - stood at the north wall with her clipboard.
+The practical tests were in the yard on Thursday. Snow had fallen in the night, thin and gray. The yard was cold. Okla - Harrow - stood at the north wall with her clipboard.
 
 "Squad Nine," she said. "Wren first."
 
@@ -122,13 +122,13 @@ Eden fought three practice constructs. The first was slow and heavy. He blocked,
 
 He lost that one.
 
-Okoru wrote on her clipboard. She did not look surprised.
+Harrow wrote on her clipboard. She did not look surprised.
 
 Lysette fought next. She used her two pistols, one after the other, and won. Seraphine, red ribbon bright in her pale-gold hair, fought with her submachine gun and won faster. Rowan took a heavy blow on the shield and kept going. Clara, slight and dark-braided, healed a bleeding cadet without being asked. Felix shot a target at fifty steps and did not miss.
 
 By the time the bell rang, Eden's arms were tired and the snow had turned to slush.
 
-Okoru called him over before he left the yard.
+Harrow called him over before he left the yard.
 
 "Wren."
 
@@ -146,7 +146,7 @@ He stopped.
 
 Eden said nothing.
 
-Okoru, one-armed and solidly built, looked at him for a moment. Then she wrote something and sent him on. He did not ask what it said.
+Harrow, one-armed and solidly built, looked at him for a moment. Then she wrote something and sent him on. He did not ask what it said.
 
 On Friday the finals board went up in the west hall.
 

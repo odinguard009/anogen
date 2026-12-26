@@ -90,7 +90,7 @@ His mother's cover name Wren belongs to an extinct Thornmere house. In ch 7 a Ci
 - Crown of Morvanne: "the Ferryman", a gentle-voiced poisoner.
 - Crown of Thornmere: empty seat; they hope to fill it (with Eden, ironically).
 - Crown of Lirenne: empty; reserved for Rowan.
-- Crown of Gallowmarch: Desmond Harrow, grafted fanatic; dies at ch 50 delivering the Tailor's message.
+- Crown of Gallowmarch: Desmond Okoru, grafted fanatic; dies at ch 50 delivering the Tailor's message.
 - Allies of convenience: the Iron Faction and the Lanternhouse Compact (bible/world.md).
 
 #### Reveal ladder

@@ -596,7 +596,7 @@ Dull work.
 
 Footwork. Guard. Turn. Again.
 
-Okoru shouted until his voice went rough.
+Harrow shouted until his voice went rough.
 
 Rowan did well because Rowan always did well when the task was simple.
 

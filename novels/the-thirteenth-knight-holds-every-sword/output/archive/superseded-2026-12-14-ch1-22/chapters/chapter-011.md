@@ -2,7 +2,7 @@
 
 The arms yard at Hallowcrest was cold on Monday morning, and the frost on the stone lines made every step sound sharper than it should. Eden Wren stood in the second row with an issued academy lance in both hands and tried to look like a student who belonged there. Instructor Tesfane Okoru walked in front of the class with his one hand behind his back, the empty sleeve pinned flat.
 
-"Feet," Okoru said. The class moved.
+"Feet," Harrow said. The class moved.
 
 "Hands." The class moved again.
 
@@ -13,32 +13,32 @@ Not too bad. That was the work.
 
 Around him, students breathed out white air and tried to look ready. Rowan was two rows over, too eager. Felix stood beside Eden, loose and easy, like the cold had not been invited to touch him. Crown Prince Valerius Aurenmark stood in the first row, straight-backed, clean gloves, eyes forward.
 
-Of course. Okoru stopped in front of Eden.
+Of course. Harrow stopped in front of Eden.
 
-Eden looked at the man's boots. "Name," Okoru said.
+Eden looked at the man's boots. "Name," Harrow said.
 
 "Eden Wren." "Lift."
 
-Eden lifted the lance. Okoru watched the angle of his wrists.
+Eden lifted the lance. Harrow watched the angle of his wrists.
 
-He watched everything. That was the problem with Okoru.
+He watched everything. That was the problem with Harrow.
 
 He did not shout much.
 He did not need to. His eyes did the shouting.
 
-"Lower," Okoru said. Eden lowered the lance.
+"Lower," Harrow said. Eden lowered the lance.
 
-Okoru moved on. Eden breathed once.
+Harrow moved on. Eden breathed once.
 
 Felix leaned in a little. "You look like you're holding a broom," Felix whispered.
 
 "That's the plan," Eden whispered back. Felix smiled.
 
-"Bad plan." "Quiet," Okoru said without looking.
+"Bad plan." "Quiet," Harrow said without looking.
 
 Felix went still. Eden almost smiled.
 
-Almost. Okoru walked to the rack and tapped one blunt lance head with his scarred knuckles.
+Almost. Harrow walked to the rack and tapped one blunt lance head with his scarred knuckles.
 
 The sound was clean.
 
@@ -46,17 +46,17 @@ The sound was clean.
 
 Rowan raised his hand. "How much more?"
 
-Okoru looked at him. Rowan lowered his hand.
+Harrow looked at him. Rowan lowered his hand.
 
-"Good question," Felix murmured. Okoru's eyes moved across the rows.
+"Good question," Felix murmured. Harrow's eyes moved across the rows.
 
 "Valerius Aurenmark," he said. Valerius stepped forward.
 
 "Yes, sir." "Good footwork. Bad habit of waiting for praise."
 
-A few students made the mistake of laughing. Okoru did not look at them.
+A few students made the mistake of laughing. Harrow did not look at them.
 
-The laughter died on its own. "Eden Wren," Okoru said.
+The laughter died on its own. "Eden Wren," Harrow said.
 
 Eden's stomach went tight. "Yes, sir."
 
@@ -70,7 +70,7 @@ The yard suddenly felt smaller. He knew Valerius's reach.
 He knew his weight.
 He knew the way he liked to test the first touch and then punish the second. He knew too much.
 
-So he had to know less. "Salute," Okoru said.
+So he had to know less. "Salute," Harrow said.
 
 Eden and Valerius lifted their lances. Wood touched wood.
 
@@ -89,11 +89,11 @@ He made it look natural. Valerius saw the opening and took it.
 
 Of course he did. He turned Eden's lance aside and tapped the blunt head into Eden's ribs.
 
-"Point," Okoru said. Eden stepped back.
+"Point," Harrow said. Eden stepped back.
 
 His ribs hurt. Good.
 
-Pain made the lie easier. "Again," Okoru said.
+Pain made the lie easier. "Again," Harrow said.
 
 They reset. Eden told himself to be boring.
 
@@ -107,7 +107,7 @@ This time Eden blocked too wide. Valerius slid under and struck his shoulder.
 
 Felix looked at Eden like he wanted to say something rude and useful. Eden kept his eyes down.
 
-"Again," Okoru said. The third time, Eden tried to make it prettier.
+"Again," Harrow said. The third time, Eden tried to make it prettier.
 
 That was a mistake. He moved by habit.
 
@@ -123,21 +123,21 @@ Valerius hit him in the chest hard enough to knock him back. Eden hit the frost 
 
 The yard went quiet. Cold bit through his palms.
 
-Okoru walked over. He looked down at Eden.
+Harrow walked over. He looked down at Eden.
 
 Eden waited. He could feel the class watching.
 
 He could feel Valerius watching. He could feel his own heart trying to run ahead of him.
 
-Okoru's hand flexed once. "Fine," he said.
+Harrow's hand flexed once. "Fine," he said.
 
 The class flinched. It was not a kind word.
 
-It was worse. It was the word Okoru used when he had seen enough.
+It was worse. It was the word Harrow used when he had seen enough.
 
 Eden stayed on the ground for one beat too many. Then he got up.
 
-"Wall," Okoru said. "Yes, sir."
+"Wall," Harrow said. "Yes, sir."
 
 Eden picked up his lance and went to the wall. He stood with the other boys who had been sent there.
 
@@ -168,11 +168,11 @@ Valerius moved like the yard belonged to him. His feet were clean.
 His hands were clean.
 His face gave nothing away. He won in four moves.
 
-Okoru said nothing. That was praise from him.
+Harrow said nothing. That was praise from him.
 
 Felix went next. He lasted longer.
 He talked too much.
-He got hit in the thigh and laughed. "Wall," Okoru said.
+He got hit in the thigh and laughed. "Wall," Harrow said.
 
 Felix bowed like he had meant it. "An honor," Felix said.
 
@@ -188,9 +188,9 @@ He rushed in too hard. He almost won by accident.
 
 Then he tripped over his own foot and blamed the frost. The class laughed.
 
-Even Okoru's mouth moved. Maybe.
+Even Harrow's mouth moved. Maybe.
 
-By the time Okoru ended the class, Eden's hands were numb. "Put the lances back," Okoru said. "If you drop one, I will hear it in my sleep."
+By the time Harrow ended the class, Eden's hands were numb. "Put the lances back," Harrow said. "If you drop one, I will hear it in my sleep."
 
 The class moved to the rack. Eden set his lance down carefully.
 
@@ -210,7 +210,7 @@ Felix came up beside Eden. "That was painful to watch," Felix said.
 
 "Not for you." "For me too," Eden said.
 
-Felix snorted. "Come on," he said. "Walk before Okoru finds a reason to make us run."
+Felix snorted. "Come on," he said. "Walk before Harrow finds a reason to make us run."
 
 * * *
 

@@ -1,0 +1,57 @@
+# Pacing map, arc 1 (ch 1-44; rebuilt 2026-12-15 from the rows of outline/arc-1.md, which wins on chapter numbers, types and goals)
+Kind: PLAN | Owns: rhythm between chapters | Not here: world facts
+
+Ch 1: tense (battle)
+Ch 2: calm (calm)
+Ch 3: tense (mystery)
+Ch 4: calm (calm)
+Ch 5: tense (mystery)
+Ch 6: tense (battle)
+Ch 7: calm (calm)
+Ch 8: tense (battle)
+Ch 9: tense (mystery)
+Ch 10: emotional (emotional)
+Ch 11: calm (calm)
+Ch 12: tense (mystery)
+Ch 13: tense (mystery)
+Ch 14: comic (comic)
+Ch 15: tense (mystery)
+Ch 16: emotional (emotional)
+Ch 17: tense (mystery)
+Ch 18: calm (calm)
+Ch 19: comic (comic)
+Ch 20: calm (political)
+Ch 21: emotional (romance)
+Ch 22: tense (battle)
+Ch 23: tense (mystery)
+Ch 24: tense (battle)
+Ch 25: tense (battle)
+Ch 26: tense (battle)
+Ch 27: calm (calm)
+Ch 28: emotional (emotional)
+Ch 29: emotional (emotional)
+Ch 30: emotional (emotional)
+Ch 31: calm (calm)
+Ch 32: tense (battle)
+Ch 33: comic (comic)
+Ch 34: tense (battle)
+Ch 35: comic (comic)
+Ch 36: tense (battle)
+Ch 37: emotional (emotional)
+Ch 38: tense (mystery)
+Ch 39: emotional (emotional)
+Ch 40: tense (battle)
+Ch 41: tense (battle)
+Ch 42: tense (battle)
+Ch 43: tense (battle)
+Ch 44: calm (calm)
+
+## Arcs 2-16 rhythm (planning rule)
+- Each arc follows the cycle in bible/timeline.md: active period, consequence period, ordinary period, pressure period; the cycle is not a formula.
+- A light chapter every 5-8 chapters, never inside a key emotional or tense scene.
+- A quiet chapter is allowed whenever it changes a relationship, a place or a choice; it is not filler.
+- Battles: about two or three chapters per set piece, with an aftermath chapter.
+- Arc 7 (The Quiet Season) and arc 16 (Names Returned) are mostly quiet by design, with anchor scenes each season.
+
+## Arc 2 rhythm (ch 45-90; rows in arc-2.md section 5)
+Ch 45 tense (mystery), 46 calm (political), 47 calm, 48 calm (comic), 49 emotional, 50 calm (political), 51 tense (mystery), 52 tense (mystery), 53 calm (political), 54 calm, 55 emotional, 56 emotional, 57 calm (political), 58 calm, 59 tense (mystery), 60 calm (comic), 61 emotional, 62 calm (political), 63 tense (mystery), 64 calm, 65 calm (political), 66 calm, 67 tense (battle), 68 tense (battle), 69 emotional, 70 tense (mystery), 71 calm, 72 calm (political), 73 calm, 74 emotional, 75 emotional, 76 calm (political), 77 calm, 78 tense (battle), 79 tense (battle), 80 tense (mystery), 81 calm, 82 calm, 83 calm (comic), 84 emotional, 85 calm, 86 tense (mystery), 87 calm (political), 88 calm (political), 89 calm (twist), 90 calm.

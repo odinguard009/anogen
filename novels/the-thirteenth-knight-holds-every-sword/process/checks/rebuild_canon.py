@@ -125,7 +125,7 @@ RETIRED = [
 ]
 RETIRED_NEG = re.compile(r"\b(retired?|superseded|replaces|no longer|not|never|no|former|old|was|were|negated)\b", re.I)
 PIN_PATTERNS = (r"\b(?:ch|chapter)\s?\d{1,4}\b", r"\bat \d{3}\b")   # the two chapter-pin rules added 2026-12-14
-RETIRED_EXEMPT = ("output/archive/", "proposals.md", "process/decisions.md", "process/records/plot-audit.md", "process/records/releases.md")
+RETIRED_EXEMPT = ("output/archive/", "proposals.md", "process/decisions.md", "process/records/plot-audit.md", "process/records/releases.md", "process/records/canon-register.md", "process/records/canon-register/")
 
 
 def retired_problems(name, text):

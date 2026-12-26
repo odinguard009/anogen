@@ -3,8 +3,8 @@ Kind: FACT | Owns: kinds of beings that are not named characters (monsters, spir
 
 
 ## CORE (read first)
-- **Veil:** makhluk predator penyamar; ghoul-like (sembunyi/stalk/nest/ambil mangsa terisolasi), bukan serangan buta random. Minum bayangan untuk meniru wajah; korban harus hidup sampai proses selesai. Tidak diketahui publik.
-- Detail jenis/perilaku lengkap ada di bawah; patuhi world-lock.
+- **Veil:** makhluk predator penyamar; ghoul-like (sembunyi/stalk/nest/ambil mangsa terisolasi), bukan serangan buta random. Minum bayangan for meniru wajah; korban must hidup until proses selesai. Tidak diketahui publik.
+- Detail jenis/perilaku lengkap exists in bawah; patuhi world-lock.
 
 ## DETAIL (full reference)
 

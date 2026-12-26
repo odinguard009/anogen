@@ -5516,7 +5516,7 @@
    "text": "Ada empat lapis, selalu urutannya sama: MANA -> AURA -> TENET -> CLASS/JOB.",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > Ringkasan untuk Odin",
+   "source": "bible/systems.md > Summary for Odin",
    "terms": [
     "Ada"
    ],
@@ -5525,10 +5525,10 @@
   {
    "id": "MAG-011",
    "cat": "mana",
-   "text": "MANA = bahan bakar. Disimpan di \"inti\" di belakang tulang dada. Mana orb hanya mengukur besar tangki, bukan kekuatan, bukan peringkat.",
+   "text": "MANA = bahan bakar. Disimpan di \"inti\" di belakang tulang dada. Mana orb only mengukur besar tangki, bukan kekuatan, bukan peringkat.",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > Ringkasan untuk Odin",
+   "source": "bible/systems.md > Summary for Odin",
    "terms": [
     "Disimpan",
     "Mana"
@@ -5538,10 +5538,10 @@
   {
    "id": "MAG-012",
    "cat": "mana",
-   "text": "AURA = lapisan tekanan tak terlihat di sekitar tubuh ksatria terlatih. Menepis yang cepat dan ringan (peluru), tetapi tembus oleh yang lambat dan berat (baut busur silang, kapak, peluru meriam).",
+   "text": "AURA = lapisan tekanan tak terlihat di sekitar tubuh ksatria terlatih. Menepis that cepat and ringan (peluru), tetapi tembus by that lambat and berat (baut busur silang, kapak, peluru meriam).",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > Ringkasan untuk Odin",
+   "source": "bible/systems.md > Summary for Odin",
    "terms": [
     "Menepis"
    ],
@@ -5550,10 +5550,10 @@
   {
    "id": "MON-013",
    "cat": "monster",
-   "text": "Aura juga menahan rasa panik dan dingin Hush, dan bisa dirasakan orang lain. Orang biasa hampir tidak punya, karena butuh latihan bertahun-tahun.",
+   "text": "Aura also menahan rasa panik and dingin Hush, and can dirasakan orang lain. Orang biasa hampir not punya, because butuh latihan bertahun-tahun.",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > Ringkasan untuk Odin",
+   "source": "bible/systems.md > Summary for Odin",
    "terms": [
     "Aura",
     "Hush",
@@ -5564,15 +5564,15 @@
   {
    "id": "MAG-013",
    "cat": "mana",
-   "text": "TENET = kekuatan khusus yang langka: hanya sebagian orang yang punya (perintah owner 2026-12-14). Satu kekuatan unik, lahir dari keyakinan terdalam orang yang \"menyala\" (Witness Lysette, Verdict Valerius). Bukan level. Kebanyakan ksatria tidak punya.",
+   "text": "TENET = kekuatan khusus that langka: only sebagian orang that punya (perintah owner 2026-12-14). Satu kekuatan unik, lahir from keyakinan terdalam orang that \"menyala\" (Witness Lysette, Verdict Valerius). Not level. Kebanyakan ksatria not punya.",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > Ringkasan untuk Odin",
+   "source": "bible/systems.md > Summary for Odin",
    "terms": [
     "Satu",
     "Witness Lysette",
     "Verdict Valerius",
-    "Bukan",
+    "Not",
     "Kebanyakan"
    ],
    "links": [
@@ -5582,14 +5582,14 @@
   {
    "id": "MAG-014",
    "cat": "mana",
-   "text": "CLASS/JOB = peran yang \"dibaca\" planet saat orang mendaftar sebagai calon ksatria. Class = jenis petarung; Job = peran yang sedang dijalani. Job memberi nama pada skill yang dilatih. Bukan level.",
+   "text": "CLASS/JOB = peran that \"dibaca\" planet when orang mendaftar sebagai calon ksatria. Class = jenis petarung; Job = peran that sedang dijalani. Job memberi nama on skill that dilatih. Not level.",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > Ringkasan untuk Odin",
+   "source": "bible/systems.md > Summary for Odin",
    "terms": [
     "Class",
     "Job",
-    "Bukan"
+    "Not"
    ],
    "links": [
     "MAG-013"
@@ -5598,10 +5598,10 @@
   {
    "id": "MAG-015",
    "cat": "mana",
-   "text": "Bacaan class/job hanya terlihat oleh pemiliknya (dan pembaca). Arsip kerajaan hanya mencatat job yang didaftarkan.",
+   "text": "Bacaan class/job only terlihat by pemiliknya (and pembaca). Arsip kerajaan only mencatat job that didaftarkan.",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > Ringkasan untuk Odin",
+   "source": "bible/systems.md > Summary for Odin",
    "terms": [
     "Bacaan",
     "Arsip"
@@ -5613,10 +5613,10 @@
   {
    "id": "POL-059",
    "cat": "politik",
-   "text": "Eden mendaftarkan job Lancer di Crown Register dan berlatih dengan tombak akademi. Bacaan aslinya (hanya ia yang melihat): Black Lancer dan White Swordsman (tombak Exa, pedang Inead); sebagai the Thirteenth bacaannya menjadi Void Heir.",
+   "text": "Eden mendaftarkan job Lancer di Crown Register and berlatih with tombak akademi. Bacaan aslinya (only ia that melihat): Black Lancer and White Swordsman (tombak Exa, pedang Inead); sebagai the Thirteenth bacaannya menjadi Void Heir.",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > Ringkasan untuk Odin",
+   "source": "bible/systems.md > Summary for Odin",
    "terms": [
     "Lancer",
     "Crown Register",
@@ -5637,10 +5637,10 @@
   {
    "id": "MAG-016",
    "cat": "mana",
-   "text": "Mantra (ward, bolt, sigil) = pola mana yang dipelajari; masuk ke dalam skill sebuah job.",
+   "text": "Mantra (ward, bolt, sigil) = pola mana that dipelajari; masuk ke in skill sebuah job.",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > Ringkasan untuk Odin",
+   "source": "bible/systems.md > Summary for Odin",
    "terms": [
     "Mantra"
    ],
@@ -5649,10 +5649,10 @@
   {
    "id": "POL-060",
    "cat": "politik",
-   "text": "Relik dan Raiment = perlengkapan pinjaman dengan kemauan sendiri dan harga sendiri (Tolls). Kekuatan dewa (Door, Gate, Throne) berada di luar tumpukan.",
+   "text": "Relik and Raiment = perlengkapan pinjaman with kemauan sendiri and harga sendiri (Tolls). Kekuatan dewa (Door, Gate, Throne) berada di luar tumpukan.",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > Ringkasan untuk Odin",
+   "source": "bible/systems.md > Summary for Odin",
    "terms": [
     "Relik",
     "Raiment",
@@ -5667,10 +5667,10 @@
   {
    "id": "MAG-017",
    "cat": "mana",
-   "text": "Tidak ada tabel level. Pertarungan diputuskan oleh pasangan lawan, medan, persiapan, harga, dan kecerdikan.",
+   "text": "Tidak exists tabel level. Pertarungan diputuskan by pasangan lawan, medan, persiapan, harga, and kecerdikan.",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > Ringkasan untuk Odin",
+   "source": "bible/systems.md > Summary for Odin",
    "terms": [
     "Tidak",
     "Pertarungan"
@@ -5680,10 +5680,10 @@
   {
    "id": "MAG-018",
    "cat": "mana",
-   "text": "Senjata api ada, tetapi medan mana merusak mesiu dan pemicu, dan aura menepis peluru. Jadi ksatria tetap penting (lihat bible/systems.md).",
+   "text": "Senjata api exists, tetapi medan mana merusak mesiu and pemicu, and aura menepis peluru. Jadi ksatria still penting (lihat bible/systems.md).",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > Ringkasan untuk Odin",
+   "source": "bible/systems.md > Summary for Odin",
    "terms": [
     "Senjata",
     "Jadi"
@@ -5696,7 +5696,7 @@
    "text": "Planet punya kesadaran: Aiwa, ibu semua makhluk, termasuk Sepuluh Dewa. Registri adalah dia. Ini rahasia besar; terungkap jauh nanti.",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > Ringkasan untuk Odin",
+   "source": "bible/systems.md > Summary for Odin",
    "terms": [
     "Planet",
     "Aiwa",
@@ -5709,10 +5709,10 @@
   {
    "id": "MAG-019",
    "cat": "mana",
-   "text": "Penulis wajib memakai 10 aturan pertarungan dan daftar cek 6 butir di bawah.",
+   "text": "Penulis required memakai 10 aturan pertarungan and daftar cek 6 butir di bawah.",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > Ringkasan untuk Odin",
+   "source": "bible/systems.md > Summary for Odin",
    "terms": [
     "Penulis"
    ],
@@ -5721,22 +5721,22 @@
   {
    "id": "MAG-020",
    "cat": "mana",
-   "text": "Setiap kekuatan yang muncul pertama kali wajib dijelaskan (rupa, cara pakai, efek, batas).",
+   "text": "Every kekuatan that muncul pertama kali required dijelaskan (rupa, cara pakai, efek, batas).",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > Ringkasan untuk Odin",
+   "source": "bible/systems.md > Summary for Odin",
    "terms": [
-    "Setiap"
+    "Every"
    ],
    "links": []
   },
   {
    "id": "MAG-021",
    "cat": "mana",
-   "text": "Serangan khas tiap tokoh ditulis sebagai label tebal [Nama] saat serangan terjadi (bagian 13). Maksimal 1-2 per bab.",
+   "text": "Serangan khas tiap tokoh ditulis sebagai label tebal [Nama] when serangan terjadi (bagian 13). Maksimal 1-2 per bab.",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > Ringkasan untuk Odin",
+   "source": "bible/systems.md > Summary for Odin",
    "terms": [
     "Serangan",
     "[Nama]",
@@ -5747,10 +5747,10 @@
   {
    "id": "MAG-022",
    "cat": "mana",
-   "text": "Kebangkitan puncak bernama UNBIND (bagian 14): langka, bukan peringkat. Dipicu keyakinan yang dipilih lagi dengan harga nyata, lalu chant pendek dan nama Awakening diucapkan (nama Awakening BUKAN nama tengah; nama tengah tetap rahasia). Contoh: Eden = Evrin, Lysette = Auda, Valerius = Esk. Arc dan pemicu tiap Unbind: bible/kits.md.",
+   "text": "Kebangkitan puncak bernama UNBIND (bagian 14): langka, bukan peringkat. Dipicu keyakinan that dipilih lagi with harga nyata, lalu chant pendek and nama Awakening diucapkan (nama Awakening BUKAN nama tengah; nama tengah still rahasia). Contoh: Eden = Evrin, Lysette = Auda, Valerius = Esk. Arc and pemicu tiap Unbind: bible/kits.md.",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > Ringkasan untuk Odin",
+   "source": "bible/systems.md > Summary for Odin",
    "terms": [
     "Kebangkitan",
     "Dipicu",
@@ -5771,10 +5771,10 @@
   {
    "id": "MAG-023",
    "cat": "mana",
-   "text": "\"Door\" dan \"Gate\" hanya nama. Kekuatan Eden yang sebenarnya: (a) memerintah ksatria bayangan lewat Pilar yang sudah terbuka (Legiun Tidur di belakangnya), (b) memanggil relik dari Vault Sepiroth yang sudah ia temui dan yang menerimanya. Keduanya punya batas dan harga (bagian 15k).",
+   "text": "\"Door\" and \"Gate\" only nama. Kekuatan Eden that sebenarnya: (a) memerintah ksatria bayangan lewat Pilar that already terbuka (Legiun Tidur di belakangnya), (b) memanggil relik from Vault Sepiroth that already ia temui and that menerimanya. Keduanya punya batas and harga (bagian 15k).",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > Ringkasan untuk Odin",
+   "source": "bible/systems.md > Summary for Odin",
    "terms": [
     "Door",
     "Gate",
@@ -5789,10 +5789,10 @@
   {
    "id": "MON-014",
    "cat": "monster",
-   "text": "Armor dibuat untuk melawan Invader (Hush) supaya pemakainya tidak terkena efek sampingnya: darah beracun, bisu, kabut ingatan, dingin. Memakai armor adegan besar seperti Garo: panggil, plat menutup, helm terakhir, ada batas waktu (Tolls). Lihat bagian 16.",
+   "text": "Armor dibuat for melawan Invader (Hush) supaya pemakainya not terkena efek sampingnya: darah beracun, bisu, kabut ingatan, dingin. Memakai armor adegan besar seperti Garo: panggil, plat menutup, helm terakhir, exists batas waktu (Tolls). Lihat bagian 16.",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > Ringkasan untuk Odin",
+   "source": "bible/systems.md > Summary for Odin",
    "terms": [
     "Armor",
     "Invader",

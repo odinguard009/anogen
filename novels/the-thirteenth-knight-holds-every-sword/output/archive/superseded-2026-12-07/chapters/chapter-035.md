@@ -45,11 +45,11 @@ Behind him, Felix looked at the crate with real pain.
 
 Ysolde's courier arrived at noon.
 
-The courier was a thin young woman in a gray coat with a satchel full of forms. She found Okoru by the tower and spoke in a clear, cold voice.
+The courier was a thin young woman in a gray coat with a satchel full of forms. She found Harrow by the tower and spoke in a clear, cold voice.
 
 "The Crown requires Form 13-B for every Husk killed or otherwise disposed of on this stretch of wall. One form per Husk. Countersigned by the commanding officer."
 
-Okoru, one-armed and solidly built, looked at the satchel. "Every Husk."
+Harrow, one-armed and solidly built, looked at the satchel. "Every Husk."
 
 "Every one, commander."
 
@@ -57,11 +57,11 @@ Okoru, one-armed and solidly built, looked at the satchel. "Every Husk."
 
 "Then there will be nineteen forms."
 
-"There will be nineteen forms," Okoru repeated.
+"There will be nineteen forms," Harrow repeated.
 
-The courier nodded and went on to the next post. Okoru stood with her clipboard and looked at the sky for a while.
+The courier nodded and went on to the next post. Harrow stood with her clipboard and looked at the sky for a while.
 
-"There will be a form for the form," Okoru said.
+"There will be a form for the form," Harrow said.
 
 "There is always a form for the form," Dorn said from the stair.
 

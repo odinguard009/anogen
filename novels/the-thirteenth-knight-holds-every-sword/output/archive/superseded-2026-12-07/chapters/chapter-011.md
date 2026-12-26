@@ -6,7 +6,7 @@ The graded run began at six on Monday evening.
 
 Squad Nine stood in the Undercroft entry with five other groups. The maze doors were shut. The false walls had been reset. Timed constructs waited somewhere in the dark with their limiters in place.
 
-Okoru, one-armed and solidly built, stood at the front with a clipboard.
+Harrow, one-armed and solidly built, stood at the front with a clipboard.
 
 "Third place," Rowan whispered. "We can do third."
 

@@ -161,7 +161,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Dawnbreak
 - December
 - Desmond
-- Desmond Harrow
+- Desmond Okoru
 - Devouring
 - Dietrich
 - Discipline Committee
@@ -473,7 +473,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Odile
 - Okafor-Dunst
 - Okarune
-- Okoru
+- Harrow
 - Old Biscuit
 - Old Observatory
 - Ombrevar
@@ -844,7 +844,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - [Rootspear] = Lysette's kept relic: a pale ash spear that roots and holds ground.
 - [Bronze Palm] = Clara's kept relic: a bronze glove that heals at once and reaches one pace past her hand.
 - [Plumb Line] = Valerius's kept relic: a plumb weight whose line no Hushborn can cross.
-- [Spool Hook] = Okoru's kept relic: a hooked pole with wire that hauls what it caught.
+- [Spool Hook] = Harrow's kept relic: a hooked pole with wire that hauls what it caught.
 - [Warden Bell] = Ishani's kept relic: a silver hand bell that draws a ward ring of ink three paces wide.
 - [Recall Step] = Lysette steps into a replayed enemy's footprints and comes out in his blind spot.
 - [Dawn Wall] = Rowan's wall of gold light from Sunward.
@@ -853,13 +853,13 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - [Writ of Binding] = Valerius names a man, he cannot raise his weapon.
 - [Thread Tie] = Seraphine's red thread ties a man to something.
 - [Dream Ink] = Ishani's drawn lines turn solid.
-- [Thread Line] = Okoru's threads become a cable.
+- [Thread Line] = Harrow's threads become a cable.
 - [Exa] = black lance that opens tall black wings to protect Eden and folds back into a lance; never a shield.
 - [Inead] = gold sword that shows a Veil's gray body.
 - [Dawnbreak] = Rowan's gold light that burns Husks.
 - [Witness] = Lysette replays the last minutes of a place as ghost-light.
 - [Trail] = Felix sees the path anything has taken.
-- [Stitch] = Okoru binds wounds and limbs with threads.
+- [Stitch] = Harrow binds wounds and limbs with threads.
 - [Injunction] = Valerius's sword drags a line that becomes a wall.
 - [Shadow Swing] = Eden's pivot on the front foot.
 - [Roof Cut] = both wings flat overhead, Inead drawn under them in one cut.
@@ -869,7 +869,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - [Grask] = a grafted arm swells gray and grabs.
 - [Hrak] = a grafted arm swells gray and grabs (Ilsabet's).
 - [Name Answer] = Gorrath's thirteen voices from thirteen shadows.
-- [Tavu] = Okoru's threads bind a limb.
+- [Tavu] = Harrow's threads bind a limb.
 - [Osk] = Felix's one silent rifle shot down a path he hears.
 - [Citation] = Lysette fires one short heavy slug at the exact spot a replay showed was hurt.
 - [Rill] = Lysette's two short black guns; washed-out grips, one notch on the left; short range. Two guns, not batons.

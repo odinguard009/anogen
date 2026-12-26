@@ -25,8 +25,8 @@ import sys
 
 from common import REPO, ROOT, STORY, OPS, read, RULES, RECORDS
 
-SKIP_DIRS = {"research", "tests", ".git", "__pycache__", "archive", "chapters", "books", "drafts", "cache", "node_modules", ".github"}
-SKIP_NAMES = {"world-lock.json", "world-lock.md", "run-log.md", "decisions.md", "blocked.md",
+SKIP_DIRS = {"research", "tests", ".git", "__pycache__", "archive", "chapters", "books", "drafts", "cache", "node_modules", ".github", "aevum-plan", "canon-register"}
+SKIP_NAMES = {"world-lock.json", "canon-register.md", "canon-register.jsonl", "world-lock.md", "run-log.md", "decisions.md", "blocked.md",
               "usage.jsonl", "audit.json", "engine.json", "lock.json",
               "summaries.md", "canon-facts.json", "setting_audit.py", "world_check.py", "canon_check.py",
               "test_tools.py", "canon_dates.py", "canon_repair.py", "knowledge.md", "index.md",

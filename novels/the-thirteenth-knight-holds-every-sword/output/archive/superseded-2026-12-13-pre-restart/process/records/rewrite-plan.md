@@ -2,7 +2,7 @@
 Kind: RECORD | Owns: the step-by-step plan and status of the Reader-first rewrite of ch 1-96, for any AI | Not here: the reasons -> input/proposals.md; the rules -> input/style/style-pack.md and engine/writing-standard.md section J
 
 ## Why (one paragraph)
-The owner found the novel hard to read and its scenes hard to picture. A study against two reference web novels (input/proposals.md, input/research/reference-patterns-2026-12-10.md) found: the narrator never says what Eden thinks, wants or plans; facts are chopped into fragments without "but / so / because"; conflicts are carried by documents and machines instead of people. The owner chose D1 A (Eden thinks on the page), D2 B (CHANGED 2026-12-10: the reader stays outside Eden's secret until the planned reveals; see style-pack section 1), D3 A (witness scenes at scene breaks), D4 B (length stays 2000-2500), D5 A (repair the outline first), D6 A (rewrite ch 1-96), D7 A (rule diet). He read three pilot chapters and approved: "Sudah enak, lanjut".
+The owner found the novel hard to read and its scenes hard to picture. A study against two reference web novels (input/proposals.md, input/research/reference-patterns-2026-12-10.md) found: the narrator never says what Eden thinks, wants or plans; facts are chopped into fragments without "but / so / because"; conflicts are carried by documents and machines instead of people. The owner chose D1 A (Eden thinks on the page), D2 B (CHANGED 2026-12-10: the reader stays outside Eden's secret until the planned reveals; see style-pack section 1), D3 A (witness scenes at scene breaks), D4 B (length stays 2000-2500), D5 A (repair the outline first), D6 A (rewrite ch 1-96), D7 A (rule diet). He read three pilot chapters and approved: "Already enak, lanjut".
 
 ## Status
 - DONE 2026-12-10: ch 1-23 rewritten or promoted under Reader first (ch 1-17 and 18-22 by hand, ch 23 from the approved pilot). Gate PASS, canon 0 error.
@@ -34,7 +34,7 @@ C. AFTER THE BATCH: update threads.md, knowledge.md, the bible and timeline only
 - check_chapter: at most 16 distinct capitalized names/terms (each "Eden" and "Eden Wren" counts once); "like a" at most 6; "nobody" at most 5; "for a long moment" is banned; "did not / said nothing" beats at most 6.
 - A chapter marked `type: battle` in the outline needs 600 words of real action; a hazard that is not a fight should be `type: threat` (ch 5 was changed so).
 - Recall Step needs a replay a minute old at most (bible/systems.md); Witness is not named before its first planned use.
-- Canon: Okoru is one-armed; Exa is a lance with two plated wings, never a shield; Seraphine has illusions, swaps and a red thread, no wings; the Ashen (never "Embers"); King Theodric; Duke Aldous; Lysette Hollen (arc 2 had "Lysette Ward", now in the canon_fix list).
+- Canon: Harrow is one-armed; Exa is a lance with two plated wings, never a shield; Seraphine has illusions, swaps and a red thread, no wings; the Ashen (never "Embers"); King Theodric; Duke Aldous; Lysette Hollen (arc 2 had "Lysette Ward", now in the canon_fix list).
 - Reveal guard: Eden may THINK that he is the Thirteenth Vigil and that his father is a duke; nobody may say it to him or hear him say it (input/rules/reveal-guard.json lists the exact forbidden phrases).
 - Never edit the locked style files, check_chapter.py or style-lock.sha256 without the owner's order; never weaken a check to pass a chapter.
 

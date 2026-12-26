@@ -54,11 +54,11 @@ Felix came sprinting down the east walkway, shouldering past a soldier who had f
 
 A chalk pot rolled off the parapet beside Lysette and burst on the stone. White chalk powder sprayed across her boots. She did not flinch. She dropped to one knee and took a long stick of chalk from her coat. She drew a hard line across the walkway between herself and the crenel. Anything that crossed it would have to step through her sign.
 
-Eden stepped over the broken pot, ducked a swinging arm, and slammed the rifle stock into a Husk's knee. He spun, fired once into its open side, and turned back to the crenel. The walkway shook. A heavy Husk came up the outer face in three quick lunges, and its shoulders cracked the top course of stone as it hauled itself through the gap. Okoru was already moving. He ducked under the swinging arm, turned his iron hand, and the thread snapped taut across the Husk's throat. The creature gagged. Okoru pulled back hard, and it lurched, and Eden stepped in and drove the rifle barrel into its eye, and it stopped moving.
+Eden stepped over the broken pot, ducked a swinging arm, and slammed the rifle stock into a Husk's knee. He spun, fired once into its open side, and turned back to the crenel. The walkway shook. A heavy Husk came up the outer face in three quick lunges, and its shoulders cracked the top course of stone as it hauled itself through the gap. Harrow was already moving. He ducked under the swinging arm, turned his iron hand, and the thread snapped taut across the Husk's throat. The creature gagged. Harrow pulled back hard, and it lurched, and Eden stepped in and drove the rifle barrel into its eye, and it stopped moving.
 
 * * *
 
-Okoru came along the walkway from the east end at a run.
+Harrow came along the walkway from the east end at a run.
 
 He was the Wall Army's medic, a broad man with one arm, the other one a black iron limb that ended in four long fingers. He moved fast on the wet stone, and he did not look at the Husk until he was close enough to touch it.
 
@@ -68,9 +68,9 @@ He raised the iron hand. From the wrist, a fine gray thread unspooled, thin as a
 
 The Husk jerked. It tried to climb. The thread held.
 
-Okoru's lips made the name of his thread power, **[Tavu]**, the medic's thread. Eden saw his lips move, and saw the thread tighten, pulling the gray leg taut against the stone.
+Harrow's lips made the name of his thread power, **[Tavu]**, the medic's thread. Eden saw his lips move, and saw the thread tighten, pulling the gray leg taut against the stone.
 
-Okoru pulled, and his mouth made the name again, **[Tavu]**, without any sound at all.
+Harrow pulled, and his mouth made the name again, **[Tavu]**, without any sound at all.
 
 The Husk came over the parapet in a single heavy slide, its flesh folding as it came, and landed on the walkway at Eden's feet. It did not stand up. The thread had bound its leg to the stone of the crenel, and it lay on its side and writhed and could not get loose.
 
@@ -78,7 +78,7 @@ Eden stepped back. He raised the rifle and fired into the Husk's chest twice, th
 
 A fourth Husk came over the west crenel while the first one was still falling. Eden saw the claw go up and he threw himself sideways, and the claw raked the stone where his head had been. He rolled, came up on his knees, and struck the thing's joint with the rifle barrel. He struck again. He dodged a second claw, grabbed the arm at the wrist, and pulled until the joint popped. He felt the flesh give under the iron, and he kicked the body back over the lip before it could find its footing. Eden lunged for the lip of the wall and caught a handful of gray claw, then let it go.
 
-Okoru lowered the iron hand. The thread slid back into the wrist with a faint, dry whisper.
+Harrow lowered the iron hand. The thread slid back into the wrist with a faint, dry whisper.
 
 Felix came along the walkway a moment later, hatless, his coat torn at one elbow and a grin on his face that he could not quite keep off. He held up three fingers, then pointed at the east end and made a face of enormous disgust. Eden understood at once. Felix had shot three Husks on the east face. One of them had hung from the crenel by its hair, and Felix had not yet decided whether he was proud or sick. He wrote the word *hat* on the chalk line with a flourish, and then rubbed it out, because Lysette had seen him do it.
 
@@ -130,7 +130,7 @@ Lysette nodded once, and wrote something in her register, and closed the book. T
 
 They counted the Husks that night, in the stone room under the gate. Dace did it himself, with a stick of chalk on a slate, and he did not hurry.
 
-Twenty-three on the south face. Four on the east, where Felix had shot three of them and had lost his hat in the process. One on the walkway, bound by a thread and then shot in the chest, which Okoru had insisted on counting twice.
+Twenty-three on the south face. Four on the east, where Felix had shot three of them and had lost his hat in the process. One on the walkway, bound by a thread and then shot in the chest, which Harrow had insisted on counting twice.
 
 "Mirelle?" asked Felix, in the quiet voice he used when he was tired.
 

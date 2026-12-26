@@ -8,7 +8,7 @@ Eden wanted one thing before the lake run was locked in: find the wrong slip.
 
 After the cut wire on the lake, he did not trust clean paper anymore. Someone had already tried to make an accident look normal. Paper was how normal got written down.
 
-The door opened, and Okoru came in with a roll of paper under his arm.
+The door opened, and Harrow came in with a roll of paper under his arm.
 
 He was the arms master from class, dark-skinned, white at the temples, with brass marks on his coat and no patience in his face. He shut the door with his heel.
 
@@ -16,13 +16,13 @@ He was the arms master from class, dark-skinned, white at the temples, with bras
 
 Lysette straightened. "I have the register."
 
-"Good," Okoru said. "Then write while I talk."
+"Good," Harrow said. "Then write while I talk."
 
 Felix, in the chair by the window, leaned toward Eden. "This is how he says good morning."
 
-Okoru heard him. He did not look over.
+Harrow heard him. He did not look over.
 
-"Five students to a squad," Okoru said. "One rope. One lantern. One person on the shore count."
+"Five students to a squad," Harrow said. "One rope. One lantern. One person on the shore count."
 
 He flattened the roll on the table. Names sat in rows with rank numbers beside them.
 
@@ -38,7 +38,7 @@ It was one way to keep him under a lamp. Lysette would call it supervision. Eden
 
 "Supervise who?" Lysette asked.
 
-"Squad four," Okoru said.
+"Squad four," Harrow said.
 
 Felix made a sound through his nose.
 
@@ -48,11 +48,11 @@ Felix made a sound through his nose.
 
 "You made a sound."
 
-Okoru kept reading. "Rowan Tallis. Clara Wynn. Felix Durn."
+Harrow kept reading. "Rowan Tallis. Clara Wynn. Felix Durn."
 
 Felix sat up. "I am in the same squad?"
 
-"You are," Okoru said.
+"You are," Harrow said.
 
 "Good. I can watch the rope."
 
@@ -60,11 +60,11 @@ Felix sat up. "I am in the same squad?"
 
 Felix sat back.
 
-Okoru rolled the paper up. "The sixth desk stays empty. The office gave me five names."
+Harrow rolled the paper up. "The sixth desk stays empty. The office gave me five names."
 
 "Which office?" Lysette asked.
 
-"The one that gave me five names," Okoru said, and left.
+"The one that gave me five names," Harrow said, and left.
 
 The empty chair by the wall stayed empty. Felix stared at it. "Maybe the sixth one is a ghost."
 
@@ -234,9 +234,9 @@ That was the worst part. Rowan nodded slowly, as if that made sense. It did not.
 
 "Then I will not stand by lantern nine," he said.
 
-"You will do what Okoru tells you," Lysette said. Then, after a beat: "And I will stand where I can see you."
+"You will do what Harrow tells you," Lysette said. Then, after a beat: "And I will stand where I can see you."
 
-Eden was glad she said it. He would be there too, whatever Okoru decided. Lysette did not need to know all of his reasons.
+Eden was glad she said it. He would be there too, whatever Harrow decided. Lysette did not need to know all of his reasons.
 
 Felix bumped his shoulder on the way out of the room. "Dead masters and lakes," he said quietly. "My kind of Friday."
 

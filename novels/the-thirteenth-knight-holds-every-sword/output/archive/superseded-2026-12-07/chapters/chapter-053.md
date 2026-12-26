@@ -176,7 +176,7 @@ No gray seam on the outside. No crack he could see.
 
 That meant nothing.
 
-Bad stone did not always show from the outside. Okoru, tall and one-armed with cropped black hair, had said that.
+Bad stone did not always show from the outside. Harrow, tall and one-armed with cropped black hair, had said that.
 
 He closed the case.
 

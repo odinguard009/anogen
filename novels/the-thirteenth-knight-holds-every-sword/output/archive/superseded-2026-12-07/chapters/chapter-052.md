@@ -24,13 +24,13 @@ Lysette, silver-haired and watchful, was not in the yard.
 
 That was the first useful thing.
 
-Okoru, tall and one-armed with cropped black hair, stood by the weapon rack with a practice pike and a look that said she had seen enough mornings to know when one was wrong.
+Harrow, tall and one-armed with cropped black hair, stood by the weapon rack with a practice pike and a look that said she had seen enough mornings to know when one was wrong.
 
 Eden went to her.
 
 "You read the offer," he said.
 
-Okoru did not look at him. She tested the pike's shaft with her thumb.
+Harrow did not look at him. She tested the pike's shaft with her thumb.
 
 "Yes."
 
@@ -40,13 +40,13 @@ Okoru did not look at him. She tested the pike's shaft with her thumb.
 
 "What reason?"
 
-Okoru set the pike back.
+Harrow set the pike back.
 
 "Bad cut. Bad mine. Bad mana. Sometimes all three."
 
 Felix leaned on the rack. "And sometimes just bad luck."
 
-"Luck does not crack the same way twice," Okoru said.
+"Luck does not crack the same way twice," Harrow said.
 
 That made Felix quiet.
 
@@ -208,7 +208,7 @@ He touched it with the tip of his pencil, not his hand.
 
 The gray dust was fine. It clung to the wood.
 
-Okoru came around the corner behind them.
+Harrow came around the corner behind them.
 
 She looked down once.
 
@@ -216,13 +216,13 @@ She looked down once.
 
 "How bad?" Felix asked.
 
-Okoru's mouth tightened.
+Harrow's mouth tightened.
 
 "Bad enough to sweat," she said. "Bad enough to crack. If they put that in a lamp line, the line can burn."
 
 Rowan looked sick. "In the school?"
 
-"In any building," Okoru said.
+"In any building," Harrow said.
 
 Clara folded her arms around herself.
 
@@ -384,7 +384,7 @@ Felix threw the apple core into the rubbish heap.
 
 Eden thought of Lysette's notebook.
 
-He thought of Okoru's face when she said bad stone.
+He thought of Harrow's face when she said bad stone.
 
 "Someone who writes things down," he said.
 

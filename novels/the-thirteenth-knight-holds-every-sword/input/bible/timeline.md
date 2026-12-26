@@ -1,8 +1,8 @@
 # Timeline
 Kind: FACT | Owns: calendar rules and fixed dated events | Not here: chapter plans -> outline/; chapter history -> process/records/
 
-> V4 align (2026-12-19): istilah lama "Tenet" dipetakan ke Aevaseed Trait
-> (Aevum v4). [Tesk] retired -> [Tollis]. Cek world-lock/systems untuk
+> V4 align (2026-12-19): istilah old "Tenet" dipetakan to Aevaseed Trait
+> (Aevum v4). [Tesk] retired -> [Tollis]. Cek world-lock/systems for
 > aturan final.
 
 
@@ -11,9 +11,9 @@ Canon note (2026-12-06): Eden is reincarnation of Emperor Melsche and leader of 
 
 
 ### STRUKTUR AKTIF (v4 rebuild, 2026-12-19)
-- Struktur aktif: **Arc 0-20 (21 arc), max 1000 chapter**. Arc 0-2 lama (bab awal arsip) diarsip.
+- Struktur aktif: **Arc 0-20 (21 arc), max 1000 chapter**. Arc 0-2 old (bab awal arsip) diarsip.
 - Arc 0 starts 31 Oct PR 112 (TL-00, late autumn) to 9 Nov PR 112. Eden born 3 Mar PR 94.
-- Timeline detail di bawah dipertahankan sebagai anchor/lore; jika ada konflik dengan Arc 0-20/world-lock v4, **world-lock/series v4 menang**.
+- Timeline detail in bawah dipertahankan sebagai anchor/lore; if exists konflik with Arc 0-20/world-lock v4, **world-lock/series v4 menang**.
 
 | Arc | Window (PR) | Note |
 |---:|---|---|
@@ -147,7 +147,7 @@ Liora goes out to the bridge to hold the injured people. Vennaq kills her there 
 - Why Wren is safe (owner audit 2026-12-14, corrected): Wendell is the Argentine house physician until PR 104, when he warns the Duke and is killed by his own cell as a traitor, so his reports are void after that. Before he turned he reported household routines, never faces. The public heir has been raised in the north since PR 107, and Eden Wren enters Hallowcrest at PR 108 under the forged Thornmere cover, which the council can find only as a dead house.
 - PR 108 (14): enters Hallowcrest as Eden Wren, scholarship ward. Headmistress Ostwald is told his name and power.
 - PR 110: the Thirteenth Vigil executes "traitor" Corentin Hollen (a Veil).
-- PR 112: Year 5 begins 1 Sept. Arc 0 opens Sat 31 Oct PR 112 (Tallow Row off-grounds Veil fight) and Mon 2 Nov rooftop scene. (Legacy schedule ref) Arc 1 lama opens Tue 10 Nov PR 112 (off-grounds Veil fight near Phone Exchange on Tallow Row) and Wed 11 Nov rooftop callback, before the Winter Ball (Sat 12 Dec). Eden is 18 (born 3 March PR 94). Day-by-day anchors: outline/arc-1.md.
+- PR 112: Year 5 begins 1 Sept. Arc 0 opens Sat 31 Oct PR 112 (Tallow Row off-grounds Veil fight) and Mon 2 Nov rooftop scene. (Legacy schedule ref) Arc 1 old opens Tue 10 Nov PR 112 (off-grounds Veil fight near Phone Exchange on Tallow Row) and Wed 11 Nov rooftop callback, before the Winter Ball (Sat 12 Dec). Eden is 18 (born 3 March PR 94). Day-by-day anchors: outline/arc-1.md.
 - PR 114, 26 June: graduation (end of arc 3). Eden is 20.
 
 ### Arc 1 missing students (decided 2026-12-08; placed by the rebuild 2026-12-13)

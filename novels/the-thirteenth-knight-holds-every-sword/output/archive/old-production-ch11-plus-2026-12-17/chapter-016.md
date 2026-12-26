@@ -22,7 +22,7 @@ She had come across the yard with an apple in each hand, and she was tossing one
 
 He took it. The apple was crisp and sour, and it cleared something in his head for a moment, which he had not expected. He did not say so. Seraphine would only have laughed and told him he was becoming sentimental about fruit. He leaned against the bench beside her and looked at the chalk.
 
-"Okoru says you are testing the new boy today," Seraphine said. "He says the boy is the only one in the class who does not look at his feet when he is nervous."
+"Harrow says you are testing the new boy today," Seraphine said. "He says the boy is the only one in the class who does not look at his feet when he is nervous."
 
 "I am testing a boy who lost his footing on sand twice last week," Valerius said. "I want to see if he falls the same way when it is not sand."
 
@@ -36,7 +36,7 @@ Valerius did not answer. He finished the apple and dropped the core in the bin b
 
 * * *
 
-Eden came out onto the yard a few minutes before the first bell. He wore his practice coat and carried the grey lance that Okoru had lent him for the week. There was a fresh bruise on the side of his jaw from the day before, and he had not tried to hide it. He walked slowly, the way he always did, and he stopped at the chalk and looked down at it, as if it were a puzzle he had not yet solved.
+Eden came out onto the yard a few minutes before the first bell. He wore his practice coat and carried the grey lance that Harrow had lent him for the week. There was a fresh bruise on the side of his jaw from the day before, and he had not tried to hide it. He walked slowly, the way he always did, and he stopped at the chalk and looked down at it, as if it were a puzzle he had not yet solved.
 
 "Morning, Eden," Valerius said.
 
@@ -86,9 +86,9 @@ Seraphine laughed from the bench. Valerius did not laugh. He was looking at the 
 
 "Who taught you to move like that?" Valerius asked.
 
-Eden's face did not change. "Okoru, on the first day of term."
+Eden's face did not change. "Harrow, on the first day of term."
 
-"Okoru does not teach footwork like that."
+"Harrow does not teach footwork like that."
 
 "No," Eden said. "He teaches it the way he teaches everything. Breath, word, hand. I only practised it more than the others."
 

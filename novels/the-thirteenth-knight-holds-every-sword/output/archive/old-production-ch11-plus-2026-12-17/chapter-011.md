@@ -1,12 +1,12 @@
 # Chapter 11: Aura Block
 
-The arms yard was colder on Monday than it had been all month. A thin wind came in off the lake and blew the sand into small swirls across the square. The lockers along the wall stood open, and the practice shields hung from their hooks like a row of tin plates. Okoru stood by the lockers in his grey coat with the sleeve pinned up, and he watched the class walk in with the flat patience of a man who had seen every trick a student could play.
+The arms yard was colder on Monday than it had been all month. A thin wind came in off the lake and blew the sand into small swirls across the square. The lockers along the wall stood open, and the practice shields hung from their hooks like a row of tin plates. Harrow stood by the lockers in his grey coat with the sleeve pinned up, and he watched the class walk in with the flat patience of a man who had seen every trick a student could play.
 
-"Pairs," Okoru said. "Practice shield in the left hand, practice lance in the right. You will block, you will strike, and you will be honest about both. Find a partner."
+"Pairs," Harrow said. "Practice shield in the left hand, practice lance in the right. You will block, you will strike, and you will be honest about both. Find a partner."
 
 Felix had already found his partner. He had found the broom by the door, which was not a partner at all, and he was holding it up like a lance and making small threatening noises at the lockers.
 
-"Mr Felix," Okoru said, without turning round. The yard went quiet for a moment, and then the wind picked up the sand again. "Put down the broom."
+"Mr Felix," Harrow said, without turning round. The yard went quiet for a moment, and then the wind picked up the sand again. "Put down the broom."
 
 "It is a very good broom, sir."
 
@@ -20,21 +20,21 @@ Clara was not looking at him. She had walked over to him once already, before th
 
 Valerius stood there with a practice lance in one hand and a shield on his other arm. He looked as calm as he had at the chalk line. There was no sign of the strain Lysette had seen from the window, except for a faint stiffness in the way he held his neck.
 
-"Okoru," Valerius said. "I asked for him."
+"Harrow," Valerius said. "I asked for him."
 
-Okoru glanced at the two of them, then at Eden. He did not look surprised. "Fine," he said, and he moved on to the next pair without another word.
+Harrow glanced at the two of them, then at Eden. He did not look surprised. "Fine," he said, and he moved on to the next pair without another word.
 
-Eden took one of the practice shields from its hook. It was heavier than it looked, and the grip had been worn smooth by a hundred hands before his. He set it on his left arm and stood in the stance Okoru had taught on the first day of term. Feet apart, weight low, the shield held just in front of the chest, the edge angled to meet a blow.
+Eden took one of the practice shields from its hook. It was heavier than it looked, and the grip had been worn smooth by a hundred hands before his. He set it on his left arm and stood in the stance Harrow had taught on the first day of term. Feet apart, weight low, the shield held just in front of the chest, the edge angled to meet a blow.
 
 Valerius came in fast.
 
 The lance struck the shield with a hollow crack, and the impact ran up Eden's arm into his shoulder. He stepped back half a pace. He did not fall. Valerius came again, a high cut, and Eden turned the shield into it and let the lance skid off the rim.
 
-"Hold," Okoru called from across the yard. "Look at the aura. Look at the edge of his shield. Look."
+"Hold," Harrow called from across the yard. "Look at the aura. Look at the edge of his shield. Look."
 
 Eden looked. There was a faint shimmer along the rim of the practice shield, a thin line of pale light like heat over a stove. Valerius's lance had a shimmer too, a deeper gold at its tip. Where the two met, the gold pushed against the pale line, and the pale line held.
 
-"That is the aura block," Okoru said. "The blow must beat the aura before it can touch the body. If the aura holds, the blow stops. If the blow is stronger, the aura breaks and the blow lands. Most of you have never seen the line. You will see it by the end of the week. Carry on."
+"That is the aura block," Harrow said. "The blow must beat the aura before it can touch the body. If the aura holds, the blow stops. If the blow is stronger, the aura breaks and the blow lands. Most of you have never seen the line. You will see it by the end of the week. Carry on."
 
 Valerius struck again, harder. The gold pressed on the pale line. The shield rang, and the line bent, and it held.
 
@@ -92,7 +92,7 @@ Eden looked at him.
 
 Eden said nothing either.
 
-Okoru came down the line with his hands behind his back, and he stopped by the bench. "Fine," he said, to Felix and to the two students beside him and to the pair by the lockers. "Good. Fine."
+Harrow came down the line with his hands behind his back, and he stopped by the bench. "Fine," he said, to Felix and to the two students beside him and to the pair by the lockers. "Good. Fine."
 
 Then he walked on, and the word hung in the cold air like a bell that nobody meant to ring.
 
@@ -106,7 +106,7 @@ There were boot marks in the mud.
 
 The boot marks were fresh. He could see that from the sharp edges of each print and the wet sheen at the bottom of the hollows. They were large, heavy boots with a deep square heel, and they came from the direction of the school and ran toward the boat-store in a single line. Whoever had made them had walked quickly and had not tried to hide it.
 
-Eden crouched beside the path and looked at the prints. He measured the distance between them with his eyes, the way Okoru had taught the class to measure a step, and he counted. The walker had been taking long, easy strides, the stride of a grown man who knew exactly where he was going. Then he stood up and followed them.
+Eden crouched beside the path and looked at the prints. He measured the distance between them with his eyes, the way Harrow had taught the class to measure a step, and he counted. The walker had been taking long, easy strides, the stride of a grown man who knew exactly where he was going. Then he stood up and followed them.
 
 They led to the boat-store door. They stopped on the step, where the mud was thickest. Two prints stood side by side there, and the heels pressed deep, as if the walker had stood still for a while, looking at the padlock on the door.
 

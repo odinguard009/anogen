@@ -44,11 +44,11 @@ Dace had done it himself, with two Wall Army men and a load of stone and iron, a
 
 "Third row is done," a runner said, coming up the lane with his cap in his hand. "No more movement under the plates."
 
-"Good," said Okoru. He was sitting on a stack of sandbags near the medic tent with his iron hand in his lap and a cup of coffee in his good one. "Now go to bed and do not dream of anything."
+"Good," said Harrow. He was sitting on a stack of sandbags near the medic tent with his iron hand in his lap and a cup of coffee in his good one. "Now go to bed and do not dream of anything."
 
 "I will try," said Eden.
 
-Okoru looked up at him. His face was tired and gray and very kind. He had not slept either. Nobody in the camp had, except the children, who had slept through the whole night in a heap behind the kitchen stove. "Try harder," he said.
+Harrow looked up at him. His face was tired and gray and very kind. He had not slept either. Nobody in the camp had, except the children, who had slept through the whole night in a heap behind the kitchen stove. "Try harder," he said.
 
 * * *
 

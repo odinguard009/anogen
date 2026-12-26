@@ -4,7 +4,7 @@ The south face of the Wall was the highest stretch of the camp's defences, a lon
 
 "It is a cold morning for a wall," Dace said, spitting. "Hold it, lads. Hold it till the bell."
 
-Rowan had drawn the kit from the chest before the first light, the way Okoru had taught them. The kit was in his hand now, and it would stay there. His armor was already on, called in the dark before the first light: deep red plate, ridged and edged with gold, with a crest on the helm like a small flame.
+Rowan had drawn the kit from the chest before the first light, the way Harrow had taught them. The kit was in his hand now, and it would stay there. His armor was already on, called in the dark before the first light: deep red plate, ridged and edged with gold, with a crest on the helm like a small flame.
 
 His shield, **[Sunward]**, hung from his left arm on its new leather straps. His spear, **[Oris]**, rested along his shoulder, its gold band cold under his fingers. He had checked both of them three times, and then a fourth, because the shield's glass face was the only thing between him and a cold drop off the wall, and he had decided long ago that he did not intend to be the boy who dropped it.
 

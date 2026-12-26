@@ -8,7 +8,7 @@ The crowd was bigger now. Word had gone through the school that the prince had a
 
 Eden, his gaze flat, took the practice lance from the rack. The same cracked shaft. He had not replaced it. The crack was a fact he knew.
 
-Valerius, neat-haired and rigid-backed, stood north of the line. Eden stood south. The judges took their bench again. Okoru, one-armed and broad, returned to the west wall. This time she did not chew.
+Valerius, neat-haired and rigid-backed, stood north of the line. Eden stood south. The judges took their bench again. Harrow, one-armed and broad, returned to the west wall. This time she did not chew.
 
 The prince's blade was clean. He held it differently now, lower and closer to the body. He had been told to try. He meant it.
 
@@ -44,7 +44,7 @@ He came again. High, low, high. Eden blocked the first and ducked the second. Th
 
 Valerius followed. His blade cut at Eden's hip. Eden turned. The edge slid off the shaft. Valerius grabbed the shaft with one hand and pulled. Eden let himself be pulled. He came inside the prince's reach and hit him in the chest with his shoulder. Valerius dropped the shaft. Eden swung the butt at his leg. Valerius jumped and kicked. His boot struck Eden's forearm. The lance tipped.
 
-They broke apart. Both were breathing hard now. The judges leaned forward on the bench. Okoru put her clipboard down.
+They broke apart. Both were breathing hard now. The judges leaned forward on the bench. Harrow put her clipboard down.
 
 Valerius changed his footing. He came at Eden from the left, where the wall was close. Eden turned. The prince cut at his hand. Eden pulled the hand back. The blade struck the shaft instead. Valerius drove forward. Eden hit the wall.
 
@@ -115,7 +115,7 @@ The prince's hand tightened on the blade grip. Then he let it go. He did not dro
 
 The judges wrote their lines. The clerk with the cough kept his eyes on his paper. Rowan, at the wall, let out a breath. Felix said something to him and Rowan shook his head.
 
-Okoru picked her clipboard back up. She looked at Eden for one beat, then wrote a single line. Eden wondered what it said. He did not go to look.
+Harrow picked her clipboard back up. She looked at Eden for one beat, then wrote a single line. Eden wondered what it said. He did not go to look.
 
 "My father knows who you are," he said. "So do I. Next time I'll make you show them."
 
@@ -171,9 +171,9 @@ Felix, dark-haired and lean, was waiting at the gate. He had a bun in his hand a
 
 "You saw."
 
-"Everyone saw. Okoru stopped chewing again."
+"Everyone saw. Harrow stopped chewing again."
 
-"Okoru."
+"Harrow."
 
 "Her too." Felix gave him the bun. "Eaten today?"
 
@@ -189,7 +189,7 @@ Felix's face went through several expressions. "You said that last time."
 
 Felix stared. Then he laughed and clapped Eden on the shoulder, exactly where the prince's blade had not hit.
 
-At the gate, Eden looked back once. Valerius was gone. The judges were collecting their papers. The chalk line was scuffed and broken. The yard was empty except for Okoru, who stood at the west wall with her clipboard and watched Eden leave.
+At the gate, Eden looked back once. Valerius was gone. The judges were collecting their papers. The chalk line was scuffed and broken. The yard was empty except for Harrow, who stood at the west wall with her clipboard and watched Eden leave.
 
 She did not write anything down.
 

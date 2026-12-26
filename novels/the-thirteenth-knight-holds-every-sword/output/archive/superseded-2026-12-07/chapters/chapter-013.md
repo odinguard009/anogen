@@ -152,13 +152,13 @@ Rowan, tall and sun-brown with his coat half open, went quiet. He had stopped sh
 
 Lysette shut the book. The ghost-light went out.
 
-She wrote for a while. Then she turned to Okoru, who had arrived with her clipboard.
+She wrote for a while. Then she turned to Harrow, who had arrived with her clipboard.
 
 "I have a Testimony," Lysette said.
 
-Okoru, one-armed and solidly built, took the page.
+Harrow, one-armed and solidly built, took the page.
 
-She read it with her mouth flat. The first-year on the stair stopped talking for a moment, then started again. Okoru turned the paper sideways, as if the answer might be written in the margin.
+She read it with her mouth flat. The first-year on the stair stopped talking for a moment, then started again. Harrow turned the paper sideways, as if the answer might be written in the margin.
 
 "Where did you learn that word?" she asked.
 
@@ -166,7 +166,7 @@ She read it with her mouth flat. The first-year on the stair stopped talking for
 
 Lysette read from it. "A figure in black. Armor, covering the whole body. A black gap in the shadow, the size of a door. The technician reached into it. The figure was gone. Then the technician fell."
 
-Okoru looked at the page for a long beat. "This is not a student matter."
+Harrow looked at the page for a long beat. "This is not a student matter."
 
 "I know."
 
@@ -186,7 +186,7 @@ The room went quiet.
 
 Clara's hand went to [Mora]. Rowan looked at the roof again. The first-year on the stair made a small sound. A teacher told him to be quiet.
 
-Okoru did not move. Her clipboard stayed at her side. The word hung in the lamp-house longer than it should have.
+Harrow did not move. Her clipboard stayed at her side. The word hung in the lamp-house longer than it should have.
 
 Lysette's face did not change. People said the Thirteenth Vigil was a story told to frighten young knights. Lysette had just put a black gap into the middle of that story and given it a date.
 

@@ -17,7 +17,7 @@ The king.
 
 Eden, with dark-brown hair and a calm face, put his boots on. He pulled his coat straight. Around him, the soldiers did the same, and the room changed from a rest hall to a line of people who knew how to stand.
 
-Okoru, one-armed and solidly built, came in at the door. She looked at the squad.
+Harrow, one-armed and solidly built, came in at the door. She looked at the squad.
 
 She had changed her coat for a clean one. Her boots were polished. She looked like a teacher before an examination.
 
@@ -58,7 +58,7 @@ His Majesty, the king, walked the line. Eden kept his face still.
 
 "That is the best news I have heard this week."
 
-The king walked on. He stopped to speak to a soldier with a bandaged hand. He asked a mender about supplies. He nodded at Okoru. He did not look at Eden.
+The king walked on. He stopped to speak to a soldier with a bandaged hand. He asked a mender about supplies. He nodded at Harrow. He did not look at Eden.
 
 The bandaged soldier said the wall was cold and the food was good. The king said that was a fair report. The mender said the supplies were low on bandages. The king looked at his secretary. The secretary wrote it down.
 
@@ -146,7 +146,7 @@ The party went down the wall. The bellwire rang behind them. The soldiers stood 
 
 Then Dorn let his shoulders down. A soldier coughed. Someone laughed, once, and stopped. The wall came back to itself. A soldier picked up a dropped cup. Another spat over the parapet.
 
-Okoru walked along the line. She stopped at Felix. Dorn watched from the stair with his arms crossed. He had seen the sneeze. He had seen the king smile. He had not moved.
+Harrow walked along the line. She stopped at Felix. Dorn watched from the stair with his arms crossed. He had seen the sneeze. He had seen the king smile. He had not moved.
 
 "Sneeze," she said.
 
@@ -160,7 +160,7 @@ Felix went red again. "It was an accident."
 
 "There was gray dust in my nose."
 
-Okoru looked at him for a moment. Then she wrote something on her clipboard and moved on.
+Harrow looked at him for a moment. Then she wrote something on her clipboard and moved on.
 
 Then, slowly, everyone relaxed.
 

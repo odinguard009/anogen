@@ -33,7 +33,7 @@ Use these cues ONCE, at the character's first mention in the novel (N13, owner o
 
 ## Antagonists / suspects / rivals
 23. **Ambrose Kell** (middle-aged, M) — Hair: dark, slicked back. Eyes: sharp brown. Face: practiced smile, clean-shaven. Build: medium, soft-handed. Posture: open salesman. Distinct: good coat, clean shoes, card case.
-24. **Desmond Harrow** (adult, M) — Hair: dark unkempt. Eyes: hard gray. Face: gaunt, scarred. Build: wiry. Posture: coiled. Distinct: ash/field grime.
+24. **Desmond Okoru** (adult, M) — Hair: dark unkempt. Eyes: hard gray. Face: gaunt, scarred. Build: wiry. Posture: coiled. Distinct: ash/field grime.
 25. **Ilsabet Rorke** (adult, F) — Hair: dark red-brown, tied back. Eyes: hard green. Face: sharp, worn. Build: lean, tough. Posture: ready. Distinct: practical field clothes.
 26. **Brenner** (upper-year challenger, M) — Hair: brown cropped. Eyes: brown. Face: bruised cheek, cocky grin. Build: bigger than Eden, strong. Posture: aggressive. Distinct: taped knuckles.
 27. **Pellan** (Year Six, M) — Hair: sandy brown. Eyes: light brown. Face: competitive. Build: taller, long reach. Posture: spear-ready. Distinct: practice spear.

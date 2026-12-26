@@ -144,15 +144,15 @@ Then she went very quiet.
 
 "Obviously," she said.
 
-"You look like a man who found his own grave," said Okoru, from the steps. He had come down from the barracks with his iron hand in his pocket and a cup of coffee in the other. He had clearly heard all of it. "Denied, of course. The whole file."
+"You look like a man who found his own grave," said Harrow, from the steps. He had come down from the barracks with his iron hand in his pocket and a cup of coffee in the other. He had clearly heard all of it. "Denied, of course. The whole file."
 
 "Of course," said Eden, and tried to smile.
 
-"Just paper," said Okoru, and drank his coffee. "Paper is always worse than blood. Blood at least you can wash off."
+"Just paper," said Harrow, and drank his coffee. "Paper is always worse than blood. Blood at least you can wash off."
 
 "I was not asking about paper."
 
-"No," Okoru said. "You were asking about the stamp. Everybody knows that."
+"No," Harrow said. "You were asking about the stamp. Everybody knows that."
 
 Lysette put her hand on Eden's arm. It was not a hard touch. She only held on, very lightly, the way she held a page when she meant to come back to it.
 

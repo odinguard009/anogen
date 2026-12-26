@@ -284,7 +284,7 @@ He put the file down and looked at the apple tree.
 
 Felix drank his tea.
 
-Okoru, one-armed and solidly built, came onto the roof with a paper in her hand. She read it aloud in her flat voice.
+Harrow, one-armed and solidly built, came onto the roof with a paper in her hand. She read it aloud in her flat voice.
 
 "Request for sealed Vigil file PR 110, submitted by Cadet Eden Wren. Denied. Obviously."
 
@@ -292,7 +292,7 @@ She looked at Eden.
 
 "Obviously," Eden said.
 
-Okoru folded the paper.
+Harrow folded the paper.
 
 "You want to know why the file came if the request was denied," she said.
 
@@ -308,7 +308,7 @@ Eden looked at the envelope.
 
 "Ysolde," he said.
 
-"Ysolde," Okoru said. She put the paper in her pocket and went down the stair.
+"Ysolde," Harrow said. She put the paper in her pocket and went down the stair.
 
 "The file came anyway," she said.
 
@@ -320,7 +320,7 @@ Eden looked at the sealed envelope on the grass.
 
 "I do not know," he said.
 
-Okoru looked at him for a moment. Then she left.
+Harrow looked at him for a moment. Then she left.
 
 Felix finished his tea.
 

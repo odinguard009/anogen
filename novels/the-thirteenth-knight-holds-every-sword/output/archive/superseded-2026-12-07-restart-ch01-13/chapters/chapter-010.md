@@ -108,7 +108,7 @@ Cleaned files were smooth. No rough edges. No teacher's annoyance. No childish m
 
 Eden's file was smooth.
 
-Then she remembered the way he had answered in spell grammar, six correct words and no hesitation. The way he had moved half a second late to everything except danger. The way Master Okoru had stared at him after the stray blade.
+Then she remembered the way he had answered in spell grammar, six correct words and no hesitation. The way he had moved half a second late to everything except danger. The way Master Harrow had stared at him after the stray blade.
 
 She remembered the roof too. The roof she was not supposed to know about. The boy asleep in grass that should not have been green.
 

@@ -396,7 +396,7 @@ He wanted his stones everywhere.
 
 Lysette, silver-haired and watchful, was in the committee room with the window open and two cups of tea gone cold.
 
-Okoru, tall and one-armed with cropped black hair, sat on the table, not in a chair.
+Harrow, tall and one-armed with cropped black hair, sat on the table, not in a chair.
 
 Rowan was there too, which meant he had followed someone and no one had stopped him.
 
@@ -420,13 +420,13 @@ That was answer enough.
 
 "No."
 
-Okoru picked up the card and held it by the edge.
+Harrow picked up the card and held it by the edge.
 
 "Soft hands," she said.
 
 Eden looked at her.
 
-"His," Okoru said. "Not dock hands. Not mine hands. Office hands."
+"His," Harrow said. "Not dock hands. Not mine hands. Office hands."
 
 Felix nodded. "He also offered Eden a job."
 
@@ -448,7 +448,7 @@ Lysette's eyes stayed on him.
 
 Felix held up six fingers. "Six words. I counted."
 
-Okoru made a sound that might have been approval.
+Harrow made a sound that might have been approval.
 
 Lysette took the card back.
 
@@ -484,7 +484,7 @@ She looked up.
 
 "In the showroom. Blue. Under a lamp. When the light moved, there was a gray seam inside it."
 
-Okoru's eyes sharpened.
+Harrow's eyes sharpened.
 
 "How long?" she asked.
 
@@ -494,7 +494,7 @@ Okoru's eyes sharpened.
 
 "Yes."
 
-Okoru slid off the table.
+Harrow slid off the table.
 
 "Bad cut," she said. "They hide bad cut with light."
 
@@ -546,7 +546,7 @@ Outside the window, the school bell rang.
 
 The meeting ended without anyone saying it was over.
 
-Rowan left first. Okoru took the card and said she would ask at the docks. Felix went to class.
+Rowan left first. Harrow took the card and said she would ask at the docks. Felix went to class.
 
 Lysette stayed by the window.
 

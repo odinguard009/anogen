@@ -8,7 +8,7 @@ Date: 2026-12-22
 ## Result
 `python tools/canon_check.py` => **CANON CHECK: 0 error(s), 0 other**
 
-## Warnings yang tadi muncul dan cara perbaikan
+## Warnings that tadi muncul and cara perbaikan
 
 ### A. Weekend dates (faktual) — fixed by explicit marker
 - outline ch 1: `Sun 1 to Mon 2 Nov PR 112` — ditandai `weekend: ok` di `input/outline/arc-0.md` (insiden Minggu malam -> Senin pagi, faktual).
@@ -20,11 +20,11 @@ Alasan: tanggal akhir pekan memang faktual; marker eksplisit (bukan diabaikan di
 - ch 3: Monday,Sunday (duty sheet "Sunday night into Monday morning") — accepted di `process/checks/weekday-accepted.txt`.
 - ch 4: Sunday (pertanyaan tentang exchange runner Sunday night) — accepted.
 - ch 10: Monday (slip "Last seen: Monday night") — accepted.
-Alasan: referensi faktual ke event lampau, bukan tanggal chapter yang salah.
+Alasan: referensi faktual ke event lampau, bukan tanggal chapter that salah.
 
 ### C. Calendar mapping info — resolved as side effect
-- 3 baris mapping (ch1/6/7) berasal dari `canon_repair.py` dry-run suggestions; hilang setelah `weekend: ok` ditambahkan.
+- 3 baris mapping (ch1/6/7) berasal from `canon_repair.py` dry-run suggestions; hilang after `weekend: ok` ditambahkan.
 
 ## Rule
-- Novel lolos canon_check hanya jika **0 errors AND 0 other/warnings**.
-- Warning baru tidak boleh diabaikan diam-diam. Perbaiki, atau exempt eksplisit dengan alasan faktual + evidence.
+- Novel lolos canon_check only if **0 errors AND 0 other/warnings**.
+- Warning new not boleh diabaikan diam-diam. Perbaiki, or exempt eksplisit with alasan faktual + evidence.

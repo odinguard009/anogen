@@ -93,3 +93,15 @@ Single world-rule source. Conflicts: this file wins for locks.
 - Main-cast Year 5 characters may be skilled with mana/aura and their known trait basics, but Unbind/Overbloom remain rare earned breakthroughs (not default). Do not stage Unbind/Overbloom before canon window.
 - When showing a trait use, make cause/effect visible (what the character does, what changes, what it costs). Name only canon-established trait labels; do not invent new trait names.
 
+
+## Name formatting (weapons/items/armor/spirits/techniques/magic/Aevaseed/Unbind/Overbloom)
+- Every named weapon, item, armor, spirit, technique/jurus, magic/Tenet power name, Aevaseed name, Unbind name, and Overbloom name MUST be written in square brackets and bold: **[Name]**.
+- Apply to all on-page name uses (including Aevaseed names, spirit names, Unbind names, Overbloom names). Do not leave these names as plain text.
+- Do not double-wrap names that already have brackets/bold.
+- Common words used as ordinary text are not formatted unless they are the actual named technique/magic/Aevaseed/Unbind/Overbloom reference in context.
+
+## Chanting formatting
+- Every chanting line (magic chant, Unbind chant, or any chant/incantation) MUST be: one sentence per line, **_italic and bold_**.
+- Do not put two chant sentences on the same line. Do not put chant inline with narration on the same paragraph line.
+- Use markdown `**_..._**` (bold+italic) for chant lines.
+

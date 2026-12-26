@@ -20,9 +20,9 @@ Rowan and Clara were west across the maze. Lysette stood alone in the stone circ
 
 The north wall rose behind her. Above the north passage, a false wall panel sat flush with the stone, its seams fresh with oil.
 
-Master Okoru stood above the gate with a timer in her hand.
+Master Harrow stood above the gate with a timer in her hand.
 
-"Three minutes," Okoru said. "Begin."
+"Three minutes," Harrow said. "Begin."
 
 The construct came out of the east passage.
 
@@ -118,7 +118,7 @@ The machine drove its shoulder into her. Lysette hit the ground, rolled, and cam
 
 The construct lunged. She slid under the arm, slashed the gun barrel across a cable, and scrambled back to her feet. She fired again and forced it back.
 
-"One minute," Okoru called.
+"One minute," Harrow called.
 
 Felix whistled.
 
@@ -170,7 +170,7 @@ The south gate stayed barred.
 
 Across the maze, Rowan's voice came again, nearer now but still blocked by stone. "Lysette?"
 
-"West line," Okoru said. "Hold."
+"West line," Harrow said. "Hold."
 
 Rowan swore.
 
@@ -202,7 +202,7 @@ If it opened while Lysette was pinned there, the moving stone would take her leg
 
 Eden moved.
 
-He did not call power. He did not reach for anything that would make Okoru look at him twice.
+He did not call power. He did not reach for anything that would make Harrow look at him twice.
 
 He grabbed a practice bar from the rack by the gate. Wood, iron-capped, used for jam drills.
 
@@ -314,7 +314,7 @@ Clara looked at him. "Please be quiet."
 
 Rowan closed his mouth.
 
-Okoru arrived last.
+Harrow arrived last.
 
 She stepped into the circle and looked at the jammed practice bar and the dead construct.
 
@@ -322,13 +322,13 @@ She crouched by the core and rubbed the gray dust between her thumb and finger.
 
 "Not by feel," she said.
 
-Okoru stood and tested the jammed shoulder joint with her hand. The metal did not move.
+Harrow stood and tested the jammed shoulder joint with her hand. The metal did not move.
 
 "You used the wall," she said.
 
 "The wall was moving," Eden said.
 
-Okoru held his eyes for a moment.
+Harrow held his eyes for a moment.
 
 "The limiter was cut," she said.
 
@@ -338,7 +338,7 @@ Okoru held his eyes for a moment.
 
 "Yes."
 
-Okoru looked at the gray dust on her thumb. "Drill over," she said. "Everyone out."
+Harrow looked at the gray dust on her thumb. "Drill over," she said. "Everyone out."
 
 Students began to move.
 

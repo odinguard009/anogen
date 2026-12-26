@@ -2,8 +2,8 @@
 Kind: STYLE | Owns: capital letters and bracket marks for names and powers | Not here: story content
 Code: STY-005
 
-> POINTER: Master gaya drafting = `style-pack.md`. Jika ada konflik detail,
-> ikuti `style-pack.md` lalu `rules/world-lock.md` untuk fakta dunia.
+> POINTER: Master gaya drafting = `style-pack.md`. If exists konflik detail,
+> ikuti `style-pack.md` lalu `rules/world-lock.md` for fakta dunia.
 
 Read this with `style-pack.md` before writing or judging a chapter. `style-pack.md` is the voice sample; this file is the rules for letters, names and grammar. If another file disagrees, these two win.
 

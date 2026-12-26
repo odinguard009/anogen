@@ -28,7 +28,7 @@ Soldiers came out of tents with swords, pikes, rifles, and no boots. Cadets ran 
 
 "Kitchen step!" he shouted. "Get the wounded to the kitchen step!"
 
-Lysette, her silver braid slipping over one shoulder, was already there, blood on her sleeve, dragging a cadet by the collar. Okoru stood above her on the step with a pike taken from a dead guard. Rowan had Clara behind him, one arm around her while she tried to stand.
+Lysette, her silver braid slipping over one shoulder, was already there, blood on her sleeve, dragging a cadet by the collar. Harrow stood above her on the step with a pike taken from a dead guard. Rowan had Clara behind him, one arm around her while she tried to stand.
 
 Felix, lean with dark messy hair, came out of the smoke with [Thessa] on his arm and the wounded cadet from the barracks behind him.
 
@@ -66,7 +66,7 @@ Eden reached the east lane where the circle had ended up. This was their piece o
 
 Rowan, broad-shouldered with messy light-brown hair, stepped up, [Oris] raised. The gold band on the shield caught the firelight.
 
-Lysette took the right with her rifle. Felix took the left with [Nera] and the borrowed shield. Okoru planted her pike at the step where Clara sat with her back to the wall.
+Lysette took the right with her rifle. Felix took the left with [Nera] and the borrowed shield. Harrow planted her pike at the step where Clara sat with her back to the wall.
 
 Clara's face was pale. Her hand was still pressed to her side.
 
@@ -130,7 +130,7 @@ Felix fired into it from the ground.
 
 "Thank you," he said to the shield, and then looked angry at himself for saying it.
 
-Okoru, tall and one-armed with cropped black hair, pulled him up by the coat.
+Harrow, tall and one-armed with cropped black hair, pulled him up by the coat.
 
 "Stand," she said.
 
@@ -142,9 +142,9 @@ The work made his hands cold.
 
 Umra's chill crept up from [Exa] into his fingers. He kept his grip and said nothing.
 
-A Husk climbed over the seam and leaped at Okoru.
+A Husk climbed over the seam and leaped at Harrow.
 
-Okoru drove the pike through its chest and pinned it to the ground.
+Harrow drove the pike through its chest and pinned it to the ground.
 
 Another came from her blind side.
 
@@ -152,7 +152,7 @@ Lysette shot it.
 
 "Count your left!" Lysette shouted.
 
-"I am counting!" Okoru shouted back.
+"I am counting!" Harrow shouted back.
 
 "Count louder!"
 
@@ -164,7 +164,7 @@ Clara flinched and pressed harder to her wound.
 
 Eden moved to the front again.
 
-He cut down one Husk, then another. A third caught his sleeve. He ripped free and stabbed it through the mouth. Gray dust filled his eyes. He blinked it away and blocked the next one with the lance shaft. The Husk bit at the wood. Eden kicked its knee and cut through its neck. Behind him Rowan slammed [Oris] into a Husk's chest. The shield's gold band flashed. Rowan drove forward and crushed the Husk against the tent pole. Felix fired twice. One shot missed in the smoke. The second hit. Lysette stepped over a fallen bucket, aimed, and fired into a Husk climbing over Okoru's pike.
+He cut down one Husk, then another. A third caught his sleeve. He ripped free and stabbed it through the mouth. Gray dust filled his eyes. He blinked it away and blocked the next one with the lance shaft. The Husk bit at the wood. Eden kicked its knee and cut through its neck. Behind him Rowan slammed [Oris] into a Husk's chest. The shield's gold band flashed. Rowan drove forward and crushed the Husk against the tent pole. Felix fired twice. One shot missed in the smoke. The second hit. Lysette stepped over a fallen bucket, aimed, and fired into a Husk climbing over Harrow's pike.
 
 "Left!" she called.
 
@@ -228,7 +228,7 @@ Then he laughed.
 
 He kicked the dead teacher aside.
 
-"Desmond Harrow," he said, like an introduction at a party. "A Crown from the south. I was told to bring your head back in a bag."
+"Desmond Okoru," he said, like an introduction at a party. "A Crown from the south. I was told to bring your head back in a bag."
 
 "Then bring a bigger bag," Eden said.
 

@@ -204,7 +204,7 @@ The cook grabbed him and pulled him in.
 
 A Husk ran at the line. Eden met it and cut through its neck. Another came behind it. Rowan drove his shield into its face and Clara pulled a child clear.
 
-Okoru, tall and one-armed with cropped black hair, was cut off near the stores.
+Harrow, tall and one-armed with cropped black hair, was cut off near the stores.
 
 She stood on a crate with two cadets behind her and three Husks below. One Husk grabbed for her leg. She kicked its hand away and struck its face with her iron-capped knuckles.
 
@@ -218,7 +218,7 @@ Eden ran in.
 
 He cut one Husk from behind. It dropped.
 
-Okoru drove her fist into the second. Bone cracked under the iron cap.
+Harrow drove her fist into the second. Bone cracked under the iron cap.
 
 Rowan slammed the third with his shield and pinned it against the crate. The Husk clawed at the shield rim. Rowan shoved harder and drove his sword through its neck.
 
@@ -226,15 +226,15 @@ The fourth Husk lunged at the cadet with the broom.
 
 Clara pulled the cadet back by the collar. The broom snapped in the Husk's hands.
 
-Eden caught the Husk by the shoulder and threw it down. Okoru jumped from the crate and stomped its head with both boots.
+Eden caught the Husk by the shoulder and threw it down. Harrow jumped from the crate and stomped its head with both boots.
 
-A fifth Husk crawled from under the stores table. Eden saw it late. It caught Okoru's ankle.
+A fifth Husk crawled from under the stores table. Eden saw it late. It caught Harrow's ankle.
 
-Okoru swore and kicked free. Eden drove [Inead] into the Husk's back. It went still.
+Harrow swore and kicked free. Eden drove [Inead] into the Husk's back. It went still.
 
 The cadets stared at them.
 
-"Run!" Okoru barked.
+"Run!" Harrow barked.
 
 They ran toward the kitchen step.
 

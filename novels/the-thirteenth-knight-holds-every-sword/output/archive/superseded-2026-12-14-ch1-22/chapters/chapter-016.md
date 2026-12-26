@@ -33,11 +33,11 @@ Valerius kept walking. "That would be childish," he said.
 
 The worst part was that she was sometimes right. Not this time.
 
-Probably not this time. By the arms yard bell, the lake was closed, the order was posted, and the class was lined up under Instructor Okoru's eye.
+Probably not this time. By the arms yard bell, the lake was closed, the order was posted, and the class was lined up under Instructor Harrow's eye.
 
 The morning was gray.
 The yard was hard.
-The chalk lines on the stone were fresh. Okoru walked the row with his one hand behind his back.
+The chalk lines on the stone were fresh. Harrow walked the row with his one hand behind his back.
 
 "Pairs," he said. Valerius already knew where this was going.
 
@@ -55,7 +55,7 @@ No. He disliked it.
 
 Hate was for important things. Eden lifted the practice lance and took his place.
 
-"Salute," Okoru said. Wood touched wood.
+"Salute," Harrow said. Wood touched wood.
 
 "Move." Valerius went in clean.
 
@@ -95,7 +95,7 @@ Not because Eden was bad. Because Eden was choosing to be bad.
 
 That was insulting. It was also interesting.
 
-Which was worse. "Eyes up," Okoru said.
+Which was worse. "Eyes up," Harrow said.
 
 Valerius realized his eyes had dropped to Eden's hands. He lifted them.
 
@@ -104,15 +104,15 @@ Not proud. Just looking.
 
 Like this was a chore. That made Valerius want to win harder.
 
-"Stop," Okoru said. They stopped.
+"Stop," Harrow said. They stopped.
 
 Valerius breathed through his nose. "Again," he said.
 
-Okoru looked at him. Valerius corrected himself.
+Harrow looked at him. Valerius corrected himself.
 
-"Sir." Okoru's eyes narrowed.
+"Sir." Harrow's eyes narrowed.
 
-"Again," Okoru said. They reset.
+"Again," Harrow said. They reset.
 
 This time Valerius came in faster. He drove Eden back three steps.
 
@@ -173,22 +173,22 @@ A line that stayed when it should not. But even small things took something.
 
 His head felt tight. He kept his face still.
 
-A prince did not wobble over one chalk line. Okoru watched him.
+A prince did not wobble over one chalk line. Harrow watched him.
 
 No praise.
 No anger. Just watching.
 
-"Again," Okoru said. Valerius blinked.
+"Again," Harrow said. Valerius blinked.
 
-"Sir?" "The class," Okoru said. "Not your trick."
+"Sir?" "The class," Harrow said. "Not your trick."
 
 Valerius's ears warmed. "It is not a trick."
 
-Okoru tapped the stone with his boot heel. The sound rang.
+Harrow tapped the stone with his boot heel. The sound rang.
 
 "Then make it useful," he said. "On a person. In time. Under pressure." Valerius swallowed.
 
-"Yes, sir." Okoru looked at Eden.
+"Yes, sir." Harrow looked at Eden.
 
 "You too," he said. "Stop falling like a sad chair." Felix made a noise.
 
@@ -216,7 +216,7 @@ Seraphine laughed hardest. Valerius did not.
 
 "Not funny," he said. "It was a little funny," Seraphine said.
 
-Okoru's voice cut across them. "Enough. Run."
+Harrow's voice cut across them. "Enough. Run."
 
 The class groaned. Valerius held Eden's gaze one second longer.
 
@@ -226,7 +226,7 @@ It did not. The class broke apart around them.
 
 Boys laughed.
 Lances knocked against the rack.
-Okoru shouted at someone for dropping a strap. Normal noise.
+Harrow shouted at someone for dropping a strap. Normal noise.
 
 Valerius stood in it and felt out of place. He had asked the right question.
 

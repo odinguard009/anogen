@@ -6,19 +6,19 @@
 Central theme: Trust is built in small routines before the dark asks for a bigger price.
 - Status: in_progress (CH-001 aktif; CH-002..010 prep)
 
-## Ringkasan
-Arc pembuka berbasis insiden Tallow Row (Norhaven): Eden (hooded stranger) membunuh makhluk penyamar, mengambil exchange duty sheet + Registry staff card, lalu kembali ke Hallowcrest sebagai Eden Wren. Lysette menarik Eden ke rutinitas sekolah. Squad Nine menyelidiki jejak Corby/Registry/duty sheet hingga menemukan pola penyamaran off-grounds. Kasus manusia ditutup; hook missing faces (Sera Iven) membuka Arc 1.
+## Summary
+Arc pembuka berbasis insiden Tallow Row (Norhaven): Eden (hooded stranger) membunuh makhluk penyamar, mengambil exchange duty sheet + Registry staff card, lalu kembali to Hallowcrest sebagai Eden Wren. Lysette menarik Eden to rutinitas sekolah. Squad Nine menyelidiki jejak Corby/Registry/duty sheet hingga menemukan pola penyamaran off-grounds. Kasus manusia ditutup; hook missing faces (Sera Iven) membuka Arc 1.
 
 ## Beats (kunci)
 - CH-001 (aktif): Tallow Row fight + rooftop Hallowcrest (Lysette/Eden).
 - CH-002..010: lihat process/records/arc-0-beat-sheet.md (rencana aktif).
 - WAR-001 S: Norhaven street break (gang vs patrol + evakuasi warga).
-- HEART-01: CH-009 (Lysette betulkan strap sarung tangan Eden saat hujan).
+- HEART-01: CH-009 (Lysette betulkan strap sarung tangan Eden when hujan).
 - Hook Arc 1: missing person Sera Iven / pola wajah pinjaman.
 
 ## Guard
 - Aevum v4 canon. No Veil label publik. No Tenet.
-- Semua battle/war off-grounds (Norhaven).
+- All battle/war off-grounds (Norhaven).
 - Eden = lance. Lysette = [Rill]+[Tollis].
 ## Chapter Rows
 Ch 1 | date: Sun 1 to Mon 2 Nov PR 112 | id: A0-01 | pov: Corby/Eden | type: action+mystery | goal: selamatkan korban/Tallow Row | conflict: makhluk penyamar | turn: calm before move -> hooded stranger kills mimic and takes evidence | payoff: makhluk mati, clue diambil | hook: Lysette paksa masuk kelas | htype: reveal | thread: main open | reveal: none | new: Tallow Row + Aevum Doctrine class hook | stakes: identity secret and missing-person trail | romance: ROM-001 0->0 | comedy: rooftop banter | world: Tallow Row Norhaven + Hallowcrest rooftop | weekend: ok

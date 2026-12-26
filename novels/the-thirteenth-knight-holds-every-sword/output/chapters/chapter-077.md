@@ -40,7 +40,7 @@ Eyes wide; face wet; crying; eden caught the wrist before the blade came down; t
 
 "I can't," the man choked.
 
-The sword kept pushing; not choice; compulsion. Eden turned his hip, trapped the arm, and drove the guard into the wall.
+The sword kept pushing; not choice; compulsion. Eden turned his hip, trapped the arm, and drove the guard into the wall, keeping his Aevaseed steady and his aura tight through shoulder and ribs so the force did not tear his own balance.
 
 "Sorry," Eden said.
 

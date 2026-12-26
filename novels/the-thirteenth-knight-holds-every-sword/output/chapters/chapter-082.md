@@ -314,7 +314,7 @@ Lysette shook her head. **[Corvine]** flicked his tail once and walked past them
 
 "Then walk."
 
-Felix walked while corvine followed, so that made it worse. Seraphine met them at the corner with a water flask and a clean cloth. Felix took the cloth and smiled at her, quick and tired.
+Felix walked while **[Corvine]** followed, so that made it worse. Seraphine met them at the corner with a water flask and a clean cloth. Felix took the cloth and smiled at her, quick and tired.
 
 "You're bleeding on my street," she said.
 

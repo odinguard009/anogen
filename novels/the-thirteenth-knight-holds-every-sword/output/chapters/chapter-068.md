@@ -98,7 +98,7 @@ He kept his breathing, Aevaseed steady, shallow and steady. The vent stink clung
 
 "Route first," said Eden's own voice from ahead.
 
-Eden froze, and vesk's eyes cut to him. The scouts went still. Eden had not spoken.
+Eden froze, and **[Vesk]**'s eyes cut to him. The scouts went still. Eden had not spoken.
 
 The voice came again, closer, from the right-hand channel.
 

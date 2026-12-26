@@ -32,7 +32,7 @@ Do not hit them. Do not scare them into the tram road. Do not lose the hand. The
 
 **[Corvine]** followed, and tarps slapped Eden's shoulder. A hanging bell rang once above him. The lane narrowed to two hand-trolleys' width and then less.
 
-The runner jumped a crate, and corvine went around it. Eden leaned in and felt black mane brush his wrist.
+The runner jumped a crate, and **[Corvine]** went around it. Eden leaned in and felt black mane brush his wrist.
 
 "Left," Felix said in the bead.
 
@@ -54,7 +54,7 @@ The crowd, the narrow lane, the bad angles all argued against a clean strike. He
 
 The boy saw it and swore. He ducked under a line of drying cloth and vanished into the onion lane. **[Corvine]** hated the onion lane, and the smell hit first.
 
-Then the sacks. The boy kicked one over on purpose. Onions rolled, and corvine's front hoof slid.
+Then the sacks. The boy kicked one over on purpose. Onions rolled, and **[Corvine]**'s front hoof slid.
 
 Eden shifted his weight and kept them up. The boy gained three steps.
 

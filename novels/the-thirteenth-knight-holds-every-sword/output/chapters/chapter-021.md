@@ -6,7 +6,7 @@ Mira Dosh did not trust maps that looked too clean. The one on the committee tab
 
 "Your arrows were lying," Mira replied.
 
-Eden stood at the window, watching the yard below. Rowan sat on the floor because the chair had made a threatening sound when he tried it. Clara sorted witness notes into stacks. Tomas was asleep sitting up with his eyes open, which was either talent or a medical problem.
+Eden stood at the window, watching the yard below, the dream from the night before still heavy behind his eyes. Rowan sat on the floor because the chair had made a threatening sound when he tried it. Clara sorted witness notes into stacks. Tomas was asleep sitting up with his eyes open, which was either talent or a medical problem.
 
 Lysette tapped the map.
 

@@ -11,7 +11,7 @@ Kind: RECORD | Owns: project record | Not here: canon facts -> input/bible/; cha
 | CR-1391 | BIBLE |  | Kind: FACT \| Owns: special rules of the world (magic, technology, law, sport or school rules): limits, costs, levels \| Not here: one person's abilities -> characters.md; items -> equipment.md |
 | CR-1392 | BIBLE |  | > **CORE (read first):** |
 | CR-1393 | BIBLE |  | > - **Vault Card / Heaven Vault (master rule):** item disimpan di dimensi Heaven Vault, bukan locker/rack/box fisik. Card menampilkan gambar+nama item. Summon: pemegang terdaftar + ucap seal word + satu tangan bebas. Hanya gear terdaftar. |
-| CR-1394 | BIBLE |  | > - **Veil (master rule):** Veil exists but not diketahui publik; laporan Form 13-B sealed. Tidak exists Veil di in area sekolah that dijaga kecuali breach vector that terdokumentasi di arc/plot. Ghoul-like: sembunyi/stalk/nest/ambil mangsa terisolasi. |
+| CR-1394 | BIBLE |  | > - **Veil (master rule):** Veil exists but not diketahui publik; laporan Form 13-B sealed. not exists Veil di in area sekolah that dijaga kecuali breach vector that terdokumentasi di arc/plot. Ghoul-like: sembunyi/stalk/nest/ambil mangsa terisolasi. |
 | CR-1395 | BIBLE |  | > - **Mana/Aura:** mana = bahan bakar teknik; aura = semua orang punya (kecuali kasus super langka). Kontrol/budget/risiko dipakai sebagai batas aksi. |
 | CR-1396 | BIBLE |  | > - **Tenet / Unbind:** Tenet = kebenaran that dipegang in (answer to kindled deepest belief). Unbind butuh Tenet that sama dipegang lagi when stakes nyata (earning/opening punya cost nyata). After earned, repeatable with kondisi terpenuhi; **without harga permanen per-use** (only fatigue/drain/risk normal). |
 | CR-1397 | BIBLE |  | > - **Lineday:** 2x/tahun (spring+autumn) when Aurel/Nox/Solis sejajar. |
@@ -60,7 +60,7 @@ Kind: RECORD | Owns: project record | Not here: canon facts -> input/bible/; cha
 | CR-1440 | BIBLE |  | 12. 'Door' and 'Gate' are only names. Eden's real powers: (a) command of shadow knights through his opened Pillars (the Sleeping Legions behind them are the Void Emperor's power), (b) calling relics from the Sepiroth Vault that he has met and that accept him (the Dragon's power). Both have limits and costs (section 15k). |
 | CR-1441 | BIBLE |  | 13. Armor is made against the Invaders (the Hush) so the wearer avoids their side effects: poison blood, silence, memory fog, cold. Armor applies at once, Garo-style. Tolls/costs follow Raiment rules (section 16); Tenets and Unbind have no fixed numeric limit. Most have no price to pay; a price is rare. They grow stronger the more they are used (owner 2026-12-16). |
 | CR-1442 | BIBLE |  | #### Summary for Odin |
-| CR-1443 | BIBLE |  | 1. Ada empat lapis, selalu urutannya sama: MANA -> AURA -> TENET -> CLASS/JOB. |
+| CR-1443 | BIBLE |  | 1. exists empat lapis, selalu urutannya sama: MANA -> AURA -> TENET -> CLASS/JOB. |
 | CR-1444 | BIBLE |  | 2. MANA = bahan bakar. Disimpan di "inti" di belakang tulang dada. Mana orb only mengukur besar tangki, bukan kekuatan, bukan peringkat. |
 | CR-1445 | BIBLE |  | 3. AURA = lapisan tekanan tak terlihat di sekitar tubuh ksatria terlatih. Menepis that cepat and ringan (peluru), tetapi tembus by that lambat and berat (baut busur silang, kapak, peluru meriam). |
 | CR-1446 | BIBLE |  | 4. Aura also menahan rasa panik and dingin Hush, and can dirasakan orang lain. Orang biasa hampir not punya, because butuh latihan bertahun-tahun. |
@@ -70,9 +70,9 @@ Kind: RECORD | Owns: project record | Not here: canon facts -> input/bible/; cha
 | CR-1450 | BIBLE |  | 8. Eden mendaftarkan job Lancer di Crown Register and berlatih with tombak akademi. Bacaan aslinya (only ia that melihat): Black Lancer and White Swordsman (tombak Exa, pedang Inead); sebagai the Thirteenth bacaannya menjadi Void Heir. |
 | CR-1451 | BIBLE |  | 9. Mantra (ward, bolt, sigil) = pola mana that dipelajari; masuk ke in skill sebuah job. |
 | CR-1452 | BIBLE |  | 10. Relik and Raiment = perlengkapan pinjaman with kemauan sendiri and harga sendiri (Tolls). Kekuatan dewa (Door, Gate, Throne) berada di luar tumpukan. |
-| CR-1453 | BIBLE |  | 11. Tidak exists tabel level. Pertarungan diputuskan by pasangan lawan, medan, persiapan, harga, and kecerdikan. |
-| CR-1454 | BIBLE |  | 12. Senjata api exists, tetapi medan mana merusak mesiu and pemicu, and aura menepis peluru. Jadi ksatria still penting (lihat bible/systems.md). |
-| CR-1455 | BIBLE |  | 13. Planet punya kesadaran: Aiwa, ibu semua makhluk, termasuk Sepuluh Dewa. Registri adalah dia. Ini rahasia besar; terungkap jauh nanti. |
+| CR-1453 | BIBLE |  | 11. not exists tabel level. Pertarungan diputuskan by pasangan lawan, medan, persiapan, harga, and kecerdikan. |
+| CR-1454 | BIBLE |  | 12. Senjata api exists, tetapi medan mana merusak mesiu and pemicu, and aura menepis peluru. so ksatria still penting (lihat bible/systems.md). |
+| CR-1455 | BIBLE |  | 13. Planet punya kesadaran: Aiwa, ibu semua makhluk, termasuk Sepuluh Dewa. Registri adalah dia. this rahasia besar; terungkap jauh nanti. |
 | CR-1456 | BIBLE |  | 14. Penulis required memakai 10 aturan pertarungan and daftar cek 6 butir di bawah. |
 | CR-1457 | BIBLE |  | 15. Every kekuatan that muncul pertama kali required dijelaskan (rupa, cara pakai, efek, batas). |
 | CR-1458 | BIBLE |  | 16. Serangan khas tiap tokoh ditulis sebagai label tebal **[Nama]** when serangan terjadi (bagian 13). Maksimal 1-2 per bab. |

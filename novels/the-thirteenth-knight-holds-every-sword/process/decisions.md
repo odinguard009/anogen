@@ -137,7 +137,7 @@ Kind: DECISION | Owns: dated history of decisions (not a source of canon) | Not 
 
 ## 2026-11-30 Owner's rewrite order and the rule for revise or rewrite (locked setting 9)
 - Owner, verbatim (Indonesian): "Oke, merge with main github also. After that putuskan for merivisi or menulis kembali bab that already exists. Pastikan kualitas terbaik. Kerjakan" and "Mungkin will more romantis jija after adegan berciuman exists sedikit kata".
-- Earlier standing order (2026-11-30): "If already siap semua lanjut revisi semua bab and rilis ulang ... Misal more baik if menulis ulang semua bab maka tulis ulang semua bab."
+- Earlier standing order (2026-11-30): "If already siap all lanjut revisi all bab and rilis ulang ... Misal more good if menulis ulang all bab maka tulis ulang all bab."
 - Rule: a chapter is REWRITTEN in full when its rewrite card adds a new beat (a missing romance seed, a PR or Reckoning line, a genre gap, an audit flat passage). A chapter is REVISED in place when its card only asks for facts or a single line. Every rewrite or revision must pass tools/check_chapter.py --strict and tools/rewrite_diff.py N NEW OLD (no ERROR) before promotion.
 - Pilot (ch 1): the full draft was rejected by the advisor (it dropped the handkerchief payoff and made continuity errors). Ch 1 was REVISED in place instead: the PR explanation (past tense, close third), Lysette's glance at the stairs (romance L0 seed), and 'early November' (2 Nov is not the second week).
 - The kiss note: after the first kiss at ch 500, a few plain words between Eden and Lysette (owner note, 2026-11-30). Recorded in outline arc-11 block 496-500 and romance-plan.md E7.
@@ -220,7 +220,7 @@ Kind: DECISION | Owns: dated history of decisions (not a source of canon) | Not 
 - Still open for the owner: Valerius ch 17 knowledge; who may know S2 after Lysette; Felix and Silverfell; reveal points; "Gray ..." place names; meaning of the 10% figurative limit (assumed: 10% of sentences).
 - Not touched: the published reading page URL and GitHub releases of the old arcs.
 
-## 2026-12-01 Factory refactor (owner: "Saya menyetujui semuanya. Lakukan semua saran anda" + separate engine and novel so several titles can run)
+## 2026-12-01 Factory refactor (owner: "I menyetujui semuanya. Lakukan all saran anda" + separate engine and novel so several titles can run)
 Owner order, plain words: do all review suggestions A1-A5, B, C, D, E, F, G (this includes A4, the hash-locked style files) and separate engine from novels. Setting 30 applies. Phases: P0 boundary and routing, P1 dead tools and one gate, P2 old batch path and critic gate, P3 one rules file per engine and per novel, P4 one bookkeeping block, P5 style files and bible, P6 second-novel test and CI loop. HOLD stays on throughout.
 - P0: `--novel <slug>` works on every tool (common.py, also passed to child tools); bk, promote_draft, rewrite_cards, rewrite_diff use common.ROOT instead of reading novels/active; ANOGEN_LOCK_SCOPE=novel gives one lock per novel (default stays global, setting 1 text unchanged until the owner decides); the novel's style-pack hash moved to novels/<slug>/style-lock.sha256 and policy_check reads every novels/*/style-lock.sha256.
 - P1 (G and D): deleted tools bench_memory, ctx_compare (and its CI step), usage_log, risk, review_pack, patch, log_run and their tests; scores.csv is no longer required per chapter (verify_batch, status). `promote_draft.py` renamed to `gate.py`: ONE command per chapter (strict check, rewrite guard, romance, world check, reveal guard 1-N, validate N-N; `--check` checks an existing chapter; prints one RESULT line). `bk.py` is the bookkeeping step (N SUMMARY_FILE STATE_FILE). Docs still name the deleted tools; they are rewritten in P2 and P3.
@@ -381,7 +381,7 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - NOT verified: the era check was a word search of the outline and bible (too modern and too old terms), not a full read of every line.
 
 ## 2026-12-01 Owner approved all proposals (P1-P17)
-- Owner: "saya setujui semua proposal, atur saja so that cerita berkualitas". P1-P17 are canon. Quality choice made for the last open romance windows: ch 424 now carries the three pairs as spoken memory at the Vault door (Eden answers who he is without his friends), so the last window names every pair without putting absent people in the scene. romance_check: 6 findings left, all plan milestones that read written chapter text (only ch 1 exists).
+- Owner: "I setujui all proposal, atur saja so that cerita berkualitas". P1-P17 are canon. Quality choice made for the last open romance windows: ch 424 now carries the three pairs as spoken memory at the Vault door (Eden answers who he is without his friends), so the last window names every pair without putting absent people in the scene. romance_check: 6 findings left, all plan milestones that read written chapter text (only ch 1 exists).
 
 ## 2026-12-01 Nations in 1980 logic (owner's third setting order)
 - bible/world.md: new subsection "The world in 1980 logic" (pattern, the fixed Assembly count, 14 nation entries with a plot rule each, logic checks). Verandel untouched.
@@ -415,9 +415,9 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Arcs 8, 10-18: no line-level contradictions found in what was read (dates, Pillar order, Assembly counts, wedding count, Valerius/Vehra and Gorrath timelines agree). Arcs 10-18 are block outlines; chapter lines are not written yet, so line-level checks apply when they are expanded.
 
 ## 2026-12-02 Style lock opened by owner order
-- Owner: "Terapkan secara penuh, buka semua kunci if perlu" (avoid-ai-writing). `engine/writer-guide.md` got one paragraph about the AI-tell gate step; locks rehashed. No style-pack text changed; chapters are not rewritten (forward only, E7).
+- Owner: "Terapkan secara penuh, buka all kunci if perlu" (avoid-ai-writing). `engine/writer-guide.md` got one paragraph about the AI-tell gate step; locks rehashed. No style-pack text changed; chapters are not rewritten (forward only, E7).
 
-## 2026-12-02 Input audit (owner order: "audit also semua file input di folder 13th knight")
+## 2026-12-02 Input audit (owner order: "audit also all file input di folder 13th knight")
 - Contract headers: every bible, rules, style, module and top-level input file has its Kind/Owns line (layout_check 0 errors); outline arc files follow their own format.
 - Era: horses are animals only (world-lock section 2). Two slips fixed: ch 30 "asks Bertram for a horse" -> "the car"; ch 156 "a horse is already at the stable door" -> "a car ... at the gate with its engine running" (and its comedy line). No other horse, steam, telegraph, musket or old-light word found in input/.
 - bible/timeline.md said the mana orb assessment is held in the first week of September; ch 57 holds one in February. Added a mid-year re-assessment (third week of February, for students the assessor flags).
@@ -426,7 +426,7 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Checked and found consistent: thirteen nations and 13 votes (world.md, groups.md, premise, series, arc 3), ages and dates in characters.md and timeline.md against the outline, N1-N11 in novel.md against the outline (Gate labels, arc and chapter totals, four couples), banned.md against the new AI-tell gate (overlap on "tapestry", "a testament to", "not X but Y").
 - Not done: I did not re-read every line of the 880 KB input folder (kits.md, creatures.md, equipment.md, glossary.md, systems.md and world.md were read in part or checked by search only). Line-level checks exist for the outline (gate, plants, reveal scan, setting audit).
 
-## 2026-12-02 Production-readiness pass (owner order: "bereskan and perbaiki dulu semua masalah")
+## 2026-12-02 Production-readiness pass (owner order: "bereskan and perbaiki dulu all masalah")
 - Name check: every capitalized word in outline lines 1-425 that is absent from the bible was listed; only two real gaps: ch 138 "Garth's receipt" (no such name; now "the poison receipt (ch 106)") and ch 352 "Kesharran coat" (the duelist is Akizane per world.md; now "Akizane coat"). Label check: every [Label] in lines 1-425 is defined in bible/ or style/ (0 missing).
 - Pillar chapters in bible/kits.md (80, 240, 300, 350, 380, 410, 390/515, 735, 745, 760) agree with the outline and reveals.md.
 - Romance: the 6 milestone warnings come from romance_check reading WRITTEN chapters; each milestone has its outline line (V0 ch 131, F2 ch 147, S0 ch 10, L0 ch 6, L4 ch 128, S3 ch 142). They clear when those chapters exist.
@@ -679,7 +679,7 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 - Ch 17 Valerius line changed to "You hide something. I will find out what." to respect knowledge.md (father line is OWNER DECISION PENDING). Ch 15 Piers moved on the night of 16-17 Nov, matching ch 13.
 
 ## 2026-12-08 owner decision: Valerius's father line (ch 17)
-- Owner approved: "not apa, saya izinkan. that maklum because dia pangeran" (Valerius, as Crown Prince, may suspect Eden's identity).
+- Owner approved: "not apa, I izinkan. that maklum because dia pangeran" (Valerius, as Crown Prince, may suspect Eden's identity).
 - Ch 17 row restored to "My father knows who you are. So do I." Valerius suspects; no confirmation before S1 at 160; never S2 before Lysette's reveal. knowledge.md and secrets.md updated.
 
 ## 2026-12-08 collision and hole check (arc 1 ch 4-50)
@@ -783,7 +783,7 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
 
 - 2026-12-13: Owner ordered the old output archived for a fresh start. Moved output chapters, books, reading page and old process records/drafts/cache/checks to output/archive/superseded-2026-12-13-pre-restart/. input/ was not changed. One timeline line (input/bible/timeline.md:59) named a removed checks script; reworded to say so.
 
-## 2026-12-13: rebuild v5 integrated (owner order: package 13th_knight_rebuild_v5 and its master prompt; "poles lagi semua input and pastikan semua hal di repo siap for memulai produksi")
+## 2026-12-13: rebuild v5 integrated (owner order: package 13th_knight_rebuild_v5 and its master prompt; "poles lagi all input and pastikan all hal di repo siap for memulai produksi")
 - Branch canon/production-overhaul, cut from claude/sync-github-local-repo-20dcab (which already contains main plus the 2026-12-13 archive commits, so nothing of the owner's same-day archive order is lost).
 - Register: input/rules/world-lock.md section 24 (LOCKED / ADOPTED / PROPOSED / OPEN / RETIRED). Continuity register with severities: process/records/plot-audit.md. Owner questions and proposals: input/proposals.md section R.
 - Main decisions and their authority: no fixed chapter total (owner); Chapter 1 back-alley Veil opening plus the rooftop first meeting (owner, doc 19); the reader learns the stranger is Eden only at arc 1 ch 42 (owner doc 19; N6 amended; advisor-recommended design); Eden's declared school job "Lancer" (assistant, to protect the secret; owner confirm R3); limits on every power (owner; the 2026-12-02 no-limit order is retired); one Gate mechanic through Inead with [Vault Conduit] at Evrin (owner + advisor); Vault Cards defined with a lifecycle (owner definition; mechanism ADOPTED, confirm R5); the Aster line dispersed (owner; origin PROPOSED); Liora's lattice in Umra, [Keeper's Mantle] at Evrin (owner; names ADOPTED); Rowan's long spear and broad shield (owner); World Warden Index with four anchors (owner); Volkhovar's Eight Banners exist, names PROPOSED (package); national force dossiers (package, names PROPOSED); Hushborn command and limits (package, ADOPTED); Vein Recoil (ADOPTED), Well Accord and Sable Basin (PROPOSED); timeline to PR 128, Eden about 34 (owner); romance by arc (owner); sixteen arcs with beat sheets, arc 1 carded (44 chapters, provisional).
@@ -837,7 +837,7 @@ Correction (2026-12-01): the Unbind clauses I first wrote into arc-5/6/7 did not
   - `process/records/appearance-guard.md` updated with canonical names + mandatory pre-draft lookup + check command.
 - Remaining validate errors are mostly process-debt (missing summaries/records, uncommitted state), not appearance/name canon mismatches.
 ### 2026-12-13: owner approves all proposals R1-R14; no time limit for Tenet or Unbind
-- Owner order: "saya setujui semua proposal". R1-R14 in input/proposals.md are approved as written (Recommended or ADOPTED option).
+- Owner order: "I setujui all proposal". R1-R14 in input/proposals.md are approved as written (Recommended or ADOPTED option).
 - Owner addition: Tenet and Unbind have NO time limit and NO use cap. Each real use deepens them (bankai-like); the growth shows on the page at arc beats.
 - Applied: kits.md (13 Unbind rows: base limit removed, time limit column = none, rule text); systems.md sections 3 (growth with use), 14 (no time limit, growth ladder), 14 Unbind list and limits summary; world.md (Awakenings line); brief.md (Unbind line).
 - Kept as a cost, not a limit: each Tenet's own price (for example Witness: headache, then nosebleed), the Tenet Law, the Unbind counters (silence, terrain, another Unbind, broken conviction), and normal fatigue. Owner did not say to remove these.
@@ -1331,6 +1331,6 @@ Kind: RECORD | Owns: findings of the full read of chapters 1-57 against the bibl
 - Future cards/plotlines must include: `power_progress`, `battle_matchup`, `romance_beat`, `family_presence`, `reveal_guard`, `carry_payoff`.
 ## 2026-12-18 Owner instruction - plan quality
 - Before memberi saran/rencana ke owner, agent must cek 2-3 kali and memastikan saran/rencana that already that paling optimal, terbaik, and terbagus (jelas, aman, logis, sesuai canon, can dieksekusi).
-- 2026-12-18 owner direction: glossary/canon terms must use consistent capitalization (contoh: `Vault Card`, bukan `vault card`). Tidak exists batasan jumlah penggunaan istilah/glossary in satu bab; gunakan seperlunya. profile.md diperbarui.
-- 2026-12-18 owner direction: setiap penggunaan sihir, nama sihir ditulis with aturan that sama seperti nama jurus/teknik (bold-bracket **[Name]** sesuai style-pack/capitalization). Tambahkan ke audit/revisi Arc 0-1 sebagai magic visibility + naming pass.
+- 2026-12-18 owner direction: glossary/canon terms must use consistent capitalization (contoh: `Vault Card`, bukan `vault card`). not exists batasan jumlah penggunaan istilah/glossary in satu bab; gunakan seperlunya. profile.md diperbarui.
+- 2026-12-18 owner direction: setiap penggunaan sihir, nama sihir ditulis with aturan that sama like nama jurus/teknik (bold-bracket **[Name]** sesuai style-pack/capitalization). Tambahkan ke audit/revisi Arc 0-1 sebagai magic visibility + naming pass.
 

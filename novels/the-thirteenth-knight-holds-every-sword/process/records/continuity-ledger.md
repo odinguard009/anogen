@@ -8,7 +8,7 @@ Status: active (Arc 0 full rewrite)
 - CH-002 (Tue 3 Nov PR 112): Hallowcrest class/yard. Lysette memaksa Eden masuk Aevum Doctrine and Field Law; kursi jendela disimpan. Squad Nine latihan kontrol di yard (Rowan/Clara/Piers/Mira/Tomas; Lysette supervisor; Felix hadir dekat line). Eden menahan diri but slip sekali. Notice board: missing exchange worker dekat Tallow Row. Eden masih menyimpan duty sheet + Registry staff card.
 - CH-003 (Wed 4 Nov PR 112): exchange office + tea warehouse lane. Duty sheet Tallow Row punya stamp Registry staff card not sah; Corby disebut. Ambush di lane: Felix disable penyerang (solo action). Route slips/stamp pad diamankan; duty sheet/card asli and Corby lolos. Saksi gagal ingat wajah pemberi perintah.
 - CH-004 (Thu 5 Nov PR 112): winter market. Nerrin saksi: wajah berubah when mana lamp flicker. WAR-001 S street break (Ember vs patrol+civilians). Rowan hold line solo beat; Eden lindungi Nerrin and kena luka bahu kecil. Corby not yet tertangkap.
-- CH-005 (Fri 6 Nov PR 112): evidence room. Registry staff card dingin abnormal, frost tipis, alarm minor; diisolasi. Route slip/stamp pad cocok. Lysette simpan salinan. Tidak exists battle.
+- CH-005 (Fri 6 Nov PR 112): evidence room. Registry staff card dingin abnormal, frost tipis, alarm minor; diisolasi. Route slip/stamp pad cocok. Lysette simpan salinan. no exists battle.
 
 - CH-006 (Sat 7 Nov PR 112): depot ambush. Wrong-face attacker melawan Lysette/Eden, pakai suara Corby, kabur. Route sketch North Lantern diamankan.
 - CH-007 (Sun 8 Nov PR 112): debrief Squad Nine; rencana North Lantern besok malam; inquiry notice Harrow.

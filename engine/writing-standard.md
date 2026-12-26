@@ -2,7 +2,7 @@
 
 Kind: RULE | Owns: the writing rules that apply to every novel in this factory, in one place | Not here: a novel's canon (its input/bible), a novel's own style details (its input/style/style-pack.md)
 
-Owner order 2026-12-08 (permanent, "tidak perlu minta lagi"): these rules are binding for every chapter written or rewritten from now on. Each rule says how it is checked. A rule with "by reading" has no tool; the writer must read the chapter and check it by hand.
+Owner order 2026-12-08 (permanent, "not perlu minta lagi"): these rules are binding for every chapter written or rewritten from now on. Each rule says how it is checked. A rule with "by reading" has no tool; the writer must read the chapter and check it by hand.
 
 ## A. Scope and process
 1. **One chapter at a time, in order.** Scene card, draft in `process/drafts/ch-NNN.md`, four revision passes by hand, gate, record. (roles/writer.md)

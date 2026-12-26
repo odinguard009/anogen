@@ -5513,12 +5513,12 @@
   {
    "id": "MAG-010",
    "cat": "mana",
-   "text": "Ada empat lapis, selalu urutannya sama: MANA -> AURA -> TENET -> CLASS/JOB.",
+   "text": "exists empat lapis, selalu urutannya sama: MANA -> AURA -> TENET -> CLASS/JOB.",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/systems.md > Summary for Odin",
    "terms": [
-    "Ada"
+    "exists"
    ],
    "links": []
   },
@@ -5667,12 +5667,12 @@
   {
    "id": "MAG-017",
    "cat": "mana",
-   "text": "Tidak exists tabel level. Pertarungan diputuskan by pasangan lawan, medan, persiapan, harga, and kecerdikan.",
+   "text": "not exists tabel level. Pertarungan diputuskan by pasangan lawan, medan, persiapan, harga, and kecerdikan.",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/systems.md > Summary for Odin",
    "terms": [
-    "Tidak",
+    "not",
     "Pertarungan"
    ],
    "links": []
@@ -5680,20 +5680,20 @@
   {
    "id": "MAG-018",
    "cat": "mana",
-   "text": "Senjata api exists, tetapi medan mana merusak mesiu and pemicu, and aura menepis peluru. Jadi ksatria still penting (lihat bible/systems.md).",
+   "text": "Senjata api exists, tetapi medan mana merusak mesiu and pemicu, and aura menepis peluru. so ksatria still penting (lihat bible/systems.md).",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/systems.md > Summary for Odin",
    "terms": [
     "Senjata",
-    "Jadi"
+    "so"
    ],
    "links": []
   },
   {
    "id": "GOD-009",
    "cat": "dewa",
-   "text": "Planet punya kesadaran: Aiwa, ibu semua makhluk, termasuk Sepuluh Dewa. Registri adalah dia. Ini rahasia besar; terungkap jauh nanti.",
+   "text": "Planet punya kesadaran: Aiwa, ibu semua makhluk, termasuk Sepuluh Dewa. Registri adalah dia. this rahasia besar; terungkap jauh nanti.",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/systems.md > Summary for Odin",
@@ -5702,7 +5702,7 @@
     "Aiwa",
     "Sepuluh Dewa",
     "Registri",
-    "Ini"
+    "this"
    ],
    "links": []
   },

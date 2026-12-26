@@ -28,7 +28,7 @@ Purpose: Short list of locks that must be followed so nothing is missed or contr
 - Name collision note: Eden's spirit beast is [Corvine] (Door-bound, secret). House Corvine / Varin Corvine is a separate antagonist noble line in Arc 1. Keep context explicit in prose to avoid confusion.
 
 ## Gear / Scene (LOCKED)
-- Naming format (LOCKED): nama pillar/karakter/dewa JANGAN pakai bracket `**[Name]**`. Bracket `**[Name]**` hanya untuk named weapon/item/armor/spirit-beast/technique/jurus/magic/Aevaseed/Unbind/Overbloom. Vesk/Gorrath/Mirelle/Nihl = Pillar/karakter (bukan spirit beast), jadi tanpa bracket. Corvine = spirit beast Eden (pakai bracket saat dipanggil/nama gear-spirit).
+- Naming format (LOCKED): pillar/character/deity names MUST NOT use `**[Name]**` brackets. `**[Name]**` brackets are only for named weapon/item/armor/spirit-beast/technique/move/magic/Aevaseed/Unbind/Overbloom. Vesk/Gorrath/Mirelle/Nihl = Pillar/character (not spirit beast), so no brackets. Corvine = Eden's spirit beast (use brackets when called/used as spirit-gear name).
 - Eden lance [Exa]: no built-in shield mode. Exa can form wing/guard (defense) but wings are not for flying; wings fold to the back when moving.
 - Eden sword [Inead]: Divine Sepiroth. Main function: copy item that exists in Heaven Vault and manifest 1 copy + 1 effect (law/ability/buff) per manifest; not living/soul. Summon via Vacuss Door/Heaven Vault context, not generic Vault Card.
 - Lysette dual handguns [Rill] + [Tollis].
@@ -58,6 +58,6 @@ Purpose: Short list of locks that must be followed so nothing is missed or contr
 - `novels/the-thirteenth-knight-holds-every-sword/input/bible/equipment.md`
 
 ## Writing quality / anti-filler (LOCKED)
-- Dilarang filler untuk mengejar wordcount. Jika kurang kata, tambah substansi: aksi, konsekuensi, fakta kanon, keputusan, emosi konkret, atau detail scene yang matter.
-- Karakter yang muncul harus punya Aevaseed/weapon/armor/ability yang jelas secara natural (tanpa lore dump). Saat fight/mission, tunjukkan jurus/ability nyata.
-- Eden (private/vigil/no-witness only): jangan jeda Exa terlalu jauh; pakai Inead lebih sering; gunakan [Gold Bolt] sebagai serangan jarak jauh saat relevan; gunakan [Shadow Reach] saat relevan. Gear secret tetap tidak dipakai di depan saksi publik.
+- No filler to chase wordcount. If words are short, add substance: action, consequence, canon fact, decision, concrete emotion, or scene detail that matters.
+- Characters who appear must have Aevaseed/weapon/armor/ability shown clearly and naturally (no lore dump). During fight/mission, show real moves/abilities.
+- Eden (private/vigil/no-witness only): do not leave Exa unused for too long; use Inead more often; use [Gold Bolt] as ranged attack when relevant; use [Shadow Reach] when relevant. Secret gear must never be used in front of public witnesses.

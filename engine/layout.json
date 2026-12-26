@@ -1087,6 +1087,20 @@
       "owns": "repo file ID inventory snapshot for traceability",
       "not_here": "canon/rules/content -> their home files",
       "title": "File inventory snapshot"
+    },
+    {
+      "path": "process/records/aevum-plan/canon-entity-inventory.md",
+      "kind": "WORK",
+      "owns": "ID inventory of canon entities (characters, gear, spirits, places, factions, arcs, rules) from all inputs",
+      "not_here": "active canon/rules -> input/bible/* and input/rules/*",
+      "title": "Canon entity inventory"
+    },
+    {
+      "path": "process/records/aevum-plan/power-system-master.md",
+      "kind": "WORK",
+      "owns": "Master Aevaseed power system tables (types, call/unbind/overbloom, gear integration, per-character) ",
+      "not_here": "active canon/rules -> input/bible/* and input/rules/*; chapter prose -> output/chapters/",
+      "title": "Power system master"
     }
   ]
 }

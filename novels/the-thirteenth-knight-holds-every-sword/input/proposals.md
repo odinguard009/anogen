@@ -35,7 +35,7 @@ P12. THE UNBIND CHAPTERS (resolved 2026-12-06). Unbind chapters 205-345 (king mo
 - P17. 1980S LOGIC. The era checklist and the reasons for missing items are in bible/systems.md (section Mana engineering): no microchips, rockets, satellites or nuclear power because a mana field fouls powder and fine circuits; guns and cannon do not end the war because of fouled powder, aura, wards, the Pale and the Choir. Veto any row.
 - Plot edits made for this order (all small): ch 94 (the cabinet drafts, the king signs), ch 160 (the Commissioner attends as head of the police), ch 301 (the king's order to the Marshal is a direct order, not through the Defense Minister), ch 306 (the Prime Minister cannot open the harbours; only the king's writ can).
 
-## OWNER APPROVAL (2026-12-01): "saya setujui semua proposal" - P1-P17 are approved. They are canon now; no veto is pending. Any later change needs a new owner order.
+## OWNER APPROVAL (2026-12-01): "I setujui all proposal" - P1-P17 are approved. They are canon now; no veto is pending. Any later change needs a new owner order.
 
 ## NEW ORDER 2026-12-01 (third): culture and politics of the nations follow the 1980 world. APPLIED by the assistant; the owner may veto
 - P18. Every nation except Verandel (already set) now has a 1980-pattern entry in bible/world.md ("The world in 1980 logic"): money, blocs, daily life, and a plot rule. Government forms are unchanged. Mana is treated as the world's oil (price shocks, embargoes, well grabs). Volkhovar leads a command-economy bloc and Norhaven a market bloc; Verandel, Qianlu, Saravant, Skarnheim and the Aurelis See are outside both and courted by both.
@@ -187,7 +187,7 @@ Rebuild and re-release all books; update the prompt for other AIs (they must rea
 
 ## R. Rebuild v5 (owner order 2026-12-13): items that need the owner, and items kept PROPOSED
 
-OWNER APPROVAL (2026-12-13): "saya setujui semua proposal" - R1-R14 are approved as written in their Recommended or ADOPTED option. Owner addition the same day: NO time limit and no use cap for any Tenet and any Unbind; both grow stronger with each use (bankai-like). Logged in process/decisions.md.
+OWNER APPROVAL (2026-12-13): "I setujui all proposal" - R1-R14 are approved as written in their Recommended or ADOPTED option. Owner addition the same day: NO time limit and no use cap for any Tenet and any Unbind; both grow stronger with each use (bankai-like). Logged in process/decisions.md.
 Register: input/rules/world-lock.md section 24. Each item has a recommendation; the ADOPTED default is already in the files, so production can start without an answer. Answer with "R2 A" etc.
 
 ### R1-R6: owner confirm (ADOPTED defaults in place)

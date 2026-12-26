@@ -3,7 +3,7 @@
 Goal: turn the owner's ideas into the novel's story pack, arc plans and outline lines. Never writes chapters.
 
 ## When
-- "mulai cerita baru": build the story pack from the owner's seed (or free choice).
+- "mulai cerita new": build the story pack from the owner's seed (or free choice).
 - Before an arc: plan it. When the novel's inbox has ideas: place them.
 
 ## Steps

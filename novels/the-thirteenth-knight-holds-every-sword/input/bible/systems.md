@@ -7,8 +7,8 @@ Kind: FACT | Owns: special rules of the world (magic, technology, law, sport or 
 
 > **CORE (read first):**
 > - **Vault Card / Heaven Vault (master rule):** item disimpan in dimensi Heaven Vault, bukan locker/rack/box fisik. Card menampilkan gambar+nama item. Summon: pemegang terdaftar + ucap seal word + satu tangan bebas. Hanya gear terdaftar.
-> - **Veil (master rule):** Veil exists but not diketahui publik; laporan Form 13-B sealed. Tidak exists Veil in in area sekolah that dijaga kecuali breach vector that terdokumentasi in arc/plot. Ghoul-like: sembunyi/stalk/nest/ambil mangsa terisolasi.
-> - **Mana/Aura:** mana = bahan bakar teknik; aura = semua orang punya (kecuali kasus super langka). Kontrol/budget/risiko dipakai sebagai batas aksi.
+> - **Veil (master rule):** Veil exists but not diketahui publik; laporan Form 13-B sealed. not exists Veil in in area sekolah that dijaga kecuali breach vector that terdokumentasi in arc/plot. Ghoul-like: sembunyi/stalk/nest/ambil mangsa terisolasi.
+> - **Mana/Aura:** mana = bahan bakar teknik; aura = all orang punya (kecuali kasus super langka). Kontrol/budget/risiko dipakai sebagai batas aksi.
 > - **Tenet / Unbind:** Tenet = kebenaran that dipegang in (answer to kindled deepest belief). Unbind butuh Tenet that sama dipegang lagi when stakes nyata (earning/opening punya cost nyata). After earned, repeatable with kondisi terpenuhi; **without harga permanen per-use** (only fatigue/drain/risk normal).
 > - **Lineday:** 2x/tahun (spring+autumn) when Aurel/Nox/Solis sejajar.
 > - Baca section detail in bawah for mekanik lengkap.
@@ -76,7 +76,7 @@ This file is the ONE power file: rules for everyone (sections 1-14, 16-19), Eden
 12. 'Door' and 'Gate' are only names. Eden's real powers: (a) command of shadow knights through his opened Pillars (the Sleeping Legions behind them are the Void Emperor's power), (b) calling relics from the Sepiroth Vault that he has met and that accept him (the Dragon's power). Both have limits and costs (section 15k).
 13. Armor is made against the Invaders (the Hush) so the wearer avoids their side effects: poison blood, silence, memory fog, cold. Armor applies at once, Garo-style. Tolls/costs follow Raiment rules (section 16); Tenets and Unbind have no fixed numeric limit. Most have no price to pay; a price is rare. They grow stronger the more they are used (owner 2026-12-16).
 #### Summary for Odin
-1. Ada empat lapis, selalu urutannya sama: MANA -> AURA -> TENET -> CLASS/JOB.
+1. exists empat lapis, selalu urutannya sama: MANA -> AURA -> TENET -> CLASS/JOB.
 2. MANA = bahan bakar. Disimpan in "inti" in belakang tulang dada. Mana orb only mengukur besar tangki, bukan kekuatan, bukan peringkat.
 3. AURA = lapisan tekanan tak terlihat in sekitar tubuh ksatria terlatih. Menepis that cepat and ringan (peluru), tetapi tembus by that lambat and berat (baut busur silang, kapak, peluru meriam).
 4. Aura also menahan rasa panik and dingin Hush, and can dirasakan orang lain. Orang biasa hampir not punya, because butuh latihan bertahun-tahun.
@@ -86,15 +86,15 @@ This file is the ONE power file: rules for everyone (sections 1-14, 16-19), Eden
 8. Eden mendaftarkan job Lancer in Crown Register and berlatih with tombak akademi. Bacaan aslinya (only ia that melihat): Black Lancer and White Swordsman (tombak Exa, pedang Inead); sebagai the Thirteenth bacaannya menjadi Void Heir.
 9. Mantra (ward, bolt, sigil) = pola mana that dipelajari; masuk to in skill sebuah job.
 10. Relik and Raiment = perlengkapan pinjaman with kemauan sendiri and harga sendiri (Tolls). Kekuatan dewa (Door, Gate, Throne) berada in luar tumpukan.
-11. Tidak exists tabel level. Pertarungan diputuskan by pasangan lawan, medan, persiapan, harga, and kecerdikan.
-12. Senjata api exists, tetapi medan mana merusak mesiu and pemicu, and aura menepis peluru. Jadi ksatria still penting (lihat bible/systems.md).
-13. Planet punya kesadaran: Aiwa, ibu semua makhluk, termasuk Sepuluh Dewa. Registri adalah dia. Ini rahasia besar; terungkap jauh nanti.
+11. not exists tabel level. Pertarungan diputuskan by pasangan lawan, medan, persiapan, harga, and kecerdikan.
+12. Senjata api exists, tetapi medan mana merusak mesiu and pemicu, and aura menepis peluru. so ksatria still penting (lihat bible/systems.md).
+13. Planet punya kesadaran: Aiwa, ibu all makhluk, termasuk Sepuluh Dewa. Registri adalah dia. this rahasia besar; terungkap jauh nanti.
 14. Penulis required memakai 10 aturan pertarungan and daftar cek 6 butir in bawah.
 15. Every kekuatan that muncul pertama kali required dijelaskan (rupa, cara pakai, efek, batas).
 16. Serangan khas tiap tokoh ditulis sebagai label tebal **[Nama]** when serangan terjadi (bagian 13). Maksimal 1-2 per bab.
-17. Kebangkitan puncak bernama UNBIND (bagian 14): langka, bukan peringkat. Dipicu when keyakinan dipilih lagi in momen berisiko/berharga nyata (harga when membuka/meraih Unbind, bukan biaya permanen tiap pemakaian), lalu chant pendek and nama Awakening diucapkan (nama Awakening BUKAN nama tengah; nama tengah still rahasia). After terbuka, Unbind can dipakai berulang (without harga permanen; only fatigue/drain/risiko adegan normal). Contoh: Eden = Evrin, Lysette = Auda, Valerius = Esk. Arc and pemicu tiap Unbind: bible/kits.md.
+17. Kebangkitan puncak bernama UNBIND (bagian 14): langka, bukan peringkat. Dipicu when keyakinan dipilih lagi in momen berisiko/berharga nyata (harga when membuka/meraih Unbind, bukan biaya permanen tiap pemakaian), then chant pendek and nama Awakening diucapkan (nama Awakening BUKAN nama tengah; nama tengah still rahasia). After terbuka, Unbind can dipakai berulang (without harga permanen; only fatigue/drain/risiko adegan normal). Contoh: Eden = Evrin, Lysette = Auda, Valerius = Esk. Arc and pemicu tiap Unbind: bible/kits.md.
 18. "Door" and "Gate" only nama. Kekuatan Eden that sebenarnya: (a) memerintah ksatria bayangan lewat Pilar that already terbuka (Legiun Tidur in belakangnya), (b) memanggil relik from Vault Sepiroth that already ia temui and that menerimanya. Keduanya punya batas and harga (bagian 15k).
-19. Armor dibuat for melawan Invader (Hush) supaya pemakainya not terkena efek sampingnya: darah beracun, bisu, kabut ingatan, dingin. Memakai armor adegan besar seperti Garo: panggil, plat menutup, helm terakhir, exists batas waktu (Tolls). Lihat bagian 16.
+19. Armor dibuat for melawan Invader (Hush) supaya pemakainya not terkena efek sampingnya: darah beracun, bisu, kabut ingatan, dingin. Memakai armor adegan besar like Garo: panggil, plat menutup, helm terakhir, exists batas waktu (Tolls). Lihat bagian 16.
 
 #### The stack (one line each)
 MANA (fuel) -> AURA (body field) -> TENET (one unique power) -> CLASS/JOB (registered role that names learned skills).

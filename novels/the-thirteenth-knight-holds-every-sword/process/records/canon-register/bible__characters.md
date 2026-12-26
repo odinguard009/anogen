@@ -15,7 +15,7 @@ Kind: RECORD | Owns: project record | Not here: canon facts -> input/bible/; cha
 | CR-1059 | BIBLE |  | > - **Lysette Hollen:** Inspector / Discipline Committee supervisor (top-10). Already kenal Eden from Arc 0; hubungan berkembang pelan. |
 | CR-1060 | BIBLE |  | > - **Felix Ashgrove:** teman dekat, ranger/sniper; bukan anggota still Squad Nine. |
 | CR-1061 | BIBLE |  | > - **Squad Nine (Arc 1):** Rowan Tallis (Y5 rank 12, spear+round shield), Clara Belmont (Y5 rank 48 healer), Piers Lund (support/spear second), Eden Wren (Ladder 88 lancer low profile), Mira Dosh (shield bearer), Tomas Hine (scout/runner). Lysette supervisor (Discipline Committee, not regular member). |
-| CR-1062 | BIBLE |  | > - Untuk detail penuh (gear/voices/secrets/kit) lihat section per karakter di bawah. Do not expose secret field ke teks publik. |
+| CR-1062 | BIBLE |  | > - for detail penuh (gear/voices/secrets/kit) lihat section per karakter di bawah. Do not expose secret field ke teks publik. |
 | CR-1063 | BIBLE |  | ## Cast list |
 | CR-1064 | BIBLE |  | ### Hidden allies (Void) |
 | CR-1065 | BIBLE |  | - **Vesk, the Ember-Eyed** (Pillar X): Void shadow commander/scout, a bound soul, no longer a living human. Opened from start. Wears shadows as disguises ([Mott]), uses knives, detects/smells Veils, sarcastic. Commands 1,200 Ember Watch scouts (canon roster). Obeys Eden only; takes orders from Eden and reports to Eden. May work near Ysolde only when Eden orders or allows it; never reports over Eden or keeps an independent chain to Ysolde. |

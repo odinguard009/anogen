@@ -10,7 +10,7 @@ Kind: RECORD | Owns: project record | Not here: canon facts -> input/bible/; cha
 | CR-2073 | BIBLE |  | # Creatures |
 | CR-2074 | BIBLE |  | Kind: FACT \| Owns: kinds of beings that are not named characters (monsters, spirits, gods) \| Not here: named characters -> characters.md |
 | CR-2075 | BIBLE |  | ## CORE (read first) |
-| CR-2076 | BIBLE |  | - **Veil:** makhluk predator penyamar; ghoul-like (sembunyi/stalk/nest/ambil mangsa terisolasi), bukan serangan buta random. Minum bayangan for meniru wajah; korban must hidup until proses selesai. Tidak diketahui publik. |
+| CR-2076 | BIBLE |  | - **Veil:** makhluk predator penyamar; ghoul-like (sembunyi/stalk/nest/ambil mangsa terisolasi), bukan serangan buta random. Minum bayangan for meniru wajah; korban must hidup until proses selesai. not diketahui publik. |
 | CR-2077 | BIBLE |  | - Detail jenis/perilaku lengkap exists di bawah; patuhi world-lock. |
 | CR-2078 | BIBLE |  | ## DETAIL (full reference) |
 | CR-2079 | BIBLE |  | ## Enemies |

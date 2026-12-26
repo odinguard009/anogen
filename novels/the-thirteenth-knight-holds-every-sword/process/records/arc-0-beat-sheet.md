@@ -565,7 +565,7 @@ Pengejaran hujan. Frost mark diambil sebagai sampel. Lysette curiga to Eden but 
 - POV: Eden
 
 ## Plot
-Corby ditangkap; human knot (drop/route) dthattup. Kasus resmi jadi gang ring. Eden hampir pergi but memilih tinggal. Slip missing person Sera Iven muncul.
+Corby ditangkap; human knot (drop/route) dthattup. Kasus resmi so gang ring. Eden hampir pergi but memilih tinggal. Slip missing person Sera Iven muncul.
 
 ## Battle Plan
 - B1 (off-grounds, tocil, >=400 if dipakai): penangkapan Corby/runner. If diontkan, still confrontation with physical risk.

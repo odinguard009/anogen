@@ -29,7 +29,7 @@ world: winter market/logistik kota + respons darurat sipil (WAR-001 S) | hook: s
 - Jumat 6 Nov PR 112, evidence room Hallowcrest: Lysette and Eden memeriksa Registry staff card, route slip, stamp pad.
 - Card menunjukkan suhu abnormal/frost tipis and memicu alarm minor; Lysette mengisolasi bukti and menyalin data.
 - Lysette mencurigai Eden tahu more banyak; mereka sepakat lanjut prosedur.
-world: prosedur evidence room 1980+mana (log, radio/telepon, detektor, isolasi bukti) | hook: card bereaksi dingin; rute North Lantern jadi target berikutnya | open: THR-ARC0-CORBY,THR-ARC0-DUTY-SHEET,THR-ARC0-VEIL,THR-ARC0-EDEN-SECRET | debts: sumber anomali not yet diketahui | knows: Lysette punya bukti anomali; Eden sadar bahaya | first-use: evidence room protocol, ash-frost indicator on card
+world: prosedur evidence room 1980+mana (log, radio/telepon, detektor, isolasi bukti) | hook: card bereaksi dingin; rute North Lantern so target berikutnya | open: THR-ARC0-CORBY,THR-ARC0-DUTY-SHEET,THR-ARC0-VEIL,THR-ARC0-EDEN-SECRET | debts: sumber anomali not yet diketahui | knows: Lysette punya bukti anomali; Eden sadar bahaya | first-use: evidence room protocol, ash-frost indicator on card
 
 
 ## Ch 6

@@ -52,7 +52,7 @@ Ch 84 | Sun 24 Jan PR 113 | Eden | Duke's Door | battle: yes | comedy: Felix say
 Ch 85 | Mon 25 Jan PR 113 | Eden | Lesson in Pain | battle: yes | comedy: Felix makes a tea-saucer pond and Piers attacks a Hushborn crawler with sweet rolls | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 86 | Tue 26 Jan PR 113 | Lysette | War-Sign | battle: yes | comedy: Piers offers to answer the door with an empty bread bag and mourns his dignity | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 87 | Wed 27 Jan PR 113 | Eden | Gate Closes Twice | battle: yes | comedy: Clara tries to make tea and loses to the cup | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
-Ch 88 | Thu 28 Jan PR 113 | Lysette | Names in Smoke | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 88 | Thu 28 Jan PR 113 | Lysette | Names in Smoke | battle: yes | comedy: none (tense chapter, dry aside after the danger only) | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 89 | Fri 29 Jan PR 113 | Eden | The Argentine Ledger | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 90 | Sat 30 Jan PR 113 | Clara | After the Sirens | battle: yes | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 91 | Sun 31 Jan PR 113 | Lysette | The Cost of a Name | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine

@@ -60,7 +60,7 @@ Ch 92 | Mon 1 Feb PR 113 | Eden | Family in Quiet | battle: none | comedy: Felix
 Ch 93 | Tue 2 Feb PR 113 | Eden | Back to School | battle: yes | comedy: none (tense chapter, dry aside after the danger only) | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 94 | Wed 3 Feb PR 113 | Lysette | Things We Carry | battle: yes | comedy: Felix is attacked by laundry again and loses to a basket | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 95 | Thu 4 Feb PR 113 | Mira | Ledger Sleeps | battle: yes | comedy: Felix asks to register a complaint with the school | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
-Ch 96 | Fri 5 Feb PR 113 | Eden | A Quiet Door | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
+Ch 96 | Fri 5 Feb PR 113 | Eden | Quiet Door | battle: none | comedy: Brother Nils scolds Pike and Felix in the same archive | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 97 | Sat 6 Feb PR 113 | Eden | The Duke's Promise | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 98 | Sun 7 Feb PR 113 | Eden | Back to the Rooftop | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine
 Ch 99 | Mon 8 Feb PR 113 | Lysette | The Open File | battle: none | romance: Eden/Lysette, Rowan/Clara, Felix/Seraphine

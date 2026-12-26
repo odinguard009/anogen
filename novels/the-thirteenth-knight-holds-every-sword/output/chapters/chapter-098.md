@@ -22,7 +22,7 @@ She did not look at him when she did it. She just stayed close enough that he co
 
 He almost laughed, then didn't, and the almost was enough. Aldous looked away like he had walked into a room he did not belong in. For once, Eden was grateful, and lysette's shoulder stayed where it was. The tenderness of it was small and clumsy, and it still made the stair feel less like a place to die.
 
-Then the bell rope above them twitched, and eden froze. The rope moved again, a small dry shiver, and lysette's hand went to her knife. Aldous stepped back from the window.
+Then the bell rope above them twitched, and Eden froze. The rope moved again, a small dry shiver, and Lysette's hand went to her knife, Aevaseed braced and aura tight for a close strike if the room turned wrong. Aldous stepped back from the window.
 
 A footstep sounded on the tower floor above, and not a pigeon. Someone was in the bell room, and eden pushed himself up. Pain flared and he swallowed it, and he mouthed *quiet*.
 

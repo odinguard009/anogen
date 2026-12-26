@@ -2,7 +2,7 @@
 
 *"No student enters the inner laundry passage after bell without a written pass,"* the sign on the wall said in peeling paint.
 
-Lysette Hollen broke the rule and kept going because the warden's shadow was already crossing the door window. Eden's hand was on the common short sword and Felix was holding his breath in a way that was not helpful at all. Lysette had one second to decide, so she grabbed a basket of wet uniforms from the bench and shoved it into Felix's arms, then told him to drop it on purpose.
+Lysette Hollen broke the rule and kept going because the warden's shadow was already crossing the door window. Eden's hand was on the common short sword, Aevaseed steady and aura held close so no mana leaked into a visible flare. Felix was holding his breath in a way that was not helpful at all. Lysette had one second to decide, so she grabbed a basket of wet uniforms from the bench and shoved it into Felix's arms, then told him to drop it on purpose.
 
 Felix looked horrified, but he dropped it. The basket hit the stone floor with a heavy slap, water and uniforms spilled everywhere, and the noise gave Lysette the cover she needed. She pulled the door open just enough to show Felix, the mess, and her own furious prefect face.
 

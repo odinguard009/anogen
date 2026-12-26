@@ -30,3 +30,7 @@ Purpose: store Power System / Item System / Battle System + Story Arc Overhaul p
 - [Inead] connected to Sepiroth: copy item from Heaven Vault + manifest 1 copy + 1 effect.
 - Public tiers: Common, Rare, Special, Relic, Legendary, Epic, Mythic, Divine.
 - Arc 0-20 (21 arcs), final boss Arc 19 = Ulmereth/Hollow Sovereign. Melsche is not a villain (Melsche bukan villain).
+
+## Inventory note
+
+Repo file inventory snapshot was generated during reconstruction (FILE-0001..FILE-1607). Regenerate via script when needed; do not store duplicate inventory file outside layout.

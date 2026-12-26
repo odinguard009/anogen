@@ -937,7 +937,6 @@
       "owns": "project record/plan file",
       "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
     },
-
     {
       "path": "process/records/arc-2-beat-sheet.md",
       "kind": "WORK",
@@ -1081,6 +1080,13 @@
       "kind": "RECORD",
       "owns": "project record/plan file",
       "not_here": "canon facts -> input/bible/; chapter prose -> output/chapters/"
+    },
+    {
+      "path": "process/records/aevum-plan/file-inventory.md",
+      "kind": "WORK",
+      "owns": "repo file ID inventory snapshot for traceability",
+      "not_here": "canon/rules/content -> their home files",
+      "title": "File inventory snapshot"
     }
   ]
 }

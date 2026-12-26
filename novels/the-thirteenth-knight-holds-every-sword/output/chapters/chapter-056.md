@@ -72,7 +72,11 @@ The bag skidded. Eden pulled **[Corvine]** around and dropped from the saddle be
 
 The courier came up with a knife. Eden stepped in and knocked the blade aside with the lance shaft. The knife sparked off stone. He shifted his weight, caught the man's wrist, and twisted just enough to make the fingers open.
 
-The knife fell. The courier lunged anyway, wild and close. Eden drove his shoulder into him and put him against the canal wall. It would have been easy to break the route there, one hard strike and done. He saw the man across the water lift his head at the noise.
+The knife fell.
+
+A second runner broke from the service alley toward the dropped bag. Eden let **[Exa]** dip into **[Corvine]**'s shadow and used **[Shadow Reach]**. The lance point came out of the alley shadow in front of the runner's boots and drove him into a hard stop.
+
+Before the man could turn, Eden called **[Inead]** through the dark and fired **[Gold Bolt]**. The gold lightning struck the wet stone at the runner's feet and threw him back with a burned stink of rain and grit. The bag stayed where it was. The courier lunged anyway, wild and close. Eden drove his shoulder into him and put him against the canal wall. It would have been easy to break the route there, one hard strike and done. He saw the man across the water lift his head at the noise.
 
 A bystander was close enough to hear. Close enough to remember. Eden took the slower hold. He pinned the courier's arm, swept one leg, and brought him down on his knees with the lance shaft across his back.
 

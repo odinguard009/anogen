@@ -256,6 +256,18 @@ He lay down in bed and stared at the ceiling. The scout had used Lysette's voice
 
 It had used Sera's, and it knew where to cut. Eden closed his eyes.
 
-He did not sleep. Every time he drifted, he heard Lysette say his name from the wrong dark. He would be ready.
+He did not mean to sleep.
 
-The room stayed quiet after that, and the work waited.
+The dark behind his eyes opened anyway.
+
+He stood on black stone under a sky with no stars. On one side a white guardian beast lay curled around a gate of pale light, pearl scales as large as shields, molten-silver eyes watching him without anger. The gate behind it held relics and names in its light, kept and sealed by an old will Eden did not know.
+
+On the other side a black-armored emperor sat on a broken throne of shadow, helm crowned in dark thorns, cloak still as smoke. The figure's gaze felt too familiar, as if Eden were looking at his own spine from outside his body. Melsche.
+
+The white gate held what had been kept. The black throne held silence and soldiers who had not forgotten their lord. Two old roots of Aevum, opposite and old, stood on either side of him, and the Aevaseed in him trembled at both.
+
+The guardian's voice was not sound, only weight: *Keeper and gate.* The emperor's voice was colder: *Void and return.*
+
+Eden tried to speak and woke with his hand gripping the sheet. His room was still dark and his shoulder throbbed under the bandage, but the dream left two truths behind: one power kept and opened, the other ruled the void and returned what would not die.
+
+Only a few people in the world would have known what any of that meant, and Eden was not ready to say it out loud.

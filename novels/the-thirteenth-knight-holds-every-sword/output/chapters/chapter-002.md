@@ -48,21 +48,19 @@ He wrote the words Aevaseed, mana, aura, then the older name for the source bene
 
 "The old doctrine says the Aevaseed was planted in humankind," he said.
 
-"The seed answers to the person, and the flow is what moves through it. Some of you think that means anyone with a loud voice can call themselves chosen, but the graveyards are full of loud voices."
+"The seed answers to the person, and the flow is what moves through it. In public doctrine we name only what can be taught safely: the Aevaseed is the root, mana is the fuel that moves outside and through tools, aura is the force that carries it inside the body. Older source names exist in restricted records, not in this classroom."
 
 Eden looked down at his hands on the desk. They looked like ordinary hands. He kept them still.
 
 Okoru went on, plain and exact.
 
-"An Aevaseed manifests through a trait. The trait is not a title. It is a behavior. You do not tell your power what it is by giving it a pretty name. You learn what it does and what it costs, and where it fails."
+"An Aevaseed manifests through a trait. The trait is not a title. It is a behavior. You do not tell your power what it is by giving it a pretty name. You learn what it does, what it costs, and where it fails. If your trait hardens skin, the cost may be heat and stiffness. If it sharpens sight, the cost may be pain behind the eyes. The effect matters, but the price matters first."
 
 A student in the front row raised a hand.
 
 "is mana the same as aura?"
 
-"Mana is the fuel," Okoru said.
-
-"Aura is how you force your body to carry it. Mix them up and you either burn out or break your own bones. The names are simple. The mistakes are not.
+"Mana is the fuel," Okoru said. "Aura is how you force your body to carry it. Mix them up and you either burn out or break your own bones. The same root can shape a tool, move force or body, or hold a line. Different use, different cost."
 
 "Mana runs the city too," he added, because one boy in the back looked bored. "Mana lamps, mana batteries, trams on the veinline, radios, lifts, locks. Same fuel, different tools. If you can only think of power as fire in your hands, you will miss the switch under your feet."
 

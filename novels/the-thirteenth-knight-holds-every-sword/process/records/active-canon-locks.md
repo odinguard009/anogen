@@ -56,3 +56,8 @@ Purpose: Short list of locks that must be followed so nothing is missed or contr
 - `novels/the-thirteenth-knight-holds-every-sword/input/rules/world-lock.md`
 - `novels/the-thirteenth-knight-holds-every-sword/input/bible/characters.md`
 - `novels/the-thirteenth-knight-holds-every-sword/input/bible/equipment.md`
+
+## Writing quality / anti-filler (LOCKED)
+- Dilarang filler untuk mengejar wordcount. Jika kurang kata, tambah substansi: aksi, konsekuensi, fakta kanon, keputusan, emosi konkret, atau detail scene yang matter.
+- Karakter yang muncul harus punya Aevaseed/weapon/armor/ability yang jelas secara natural (tanpa lore dump). Saat fight/mission, tunjukkan jurus/ability nyata.
+- Eden (private/vigil/no-witness only): jangan jeda Exa terlalu jauh; pakai Inead lebih sering; gunakan [Gold Bolt] sebagai serangan jarak jauh saat relevan; gunakan [Shadow Reach] saat relevan. Gear secret tetap tidak dipakai di depan saksi publik.

@@ -124,7 +124,7 @@ Eden's blood went cold. He gave the mark.
 
 The lamp in his hand flared once, bright and hard, then died. Darkness snapped shut over the footbridge. The cordon moved.
 
-Shadow soldiers dropped from the roofline to the far bank. Two more hit the near stones and cut the road back toward the market. Vesk landed on the iron rib above the bridge like a crow made of knives.
+Gorrath took the strongest post at the north road mouth, tower shield planted, his void knights locking the line behind him. Mirelle slipped along the far wall without sound, thin blade low, cutting the escape lane before the target understood there had been one. Shadow soldiers dropped from the roofline to the far bank. Two more hit the near stones and cut the road back toward the market. Vesk landed on the iron rib above the bridge like a crow made of knives.
 
 The thing under the bridge shrieked and ran. It came out fast, low, wearing a dock worker's face over the wrong smile. Its coat flapped wet around its legs. Its hands were too long in the fingers.
 
@@ -184,7 +184,7 @@ The shot went wild and cracked against the bridge rib. Eden did not slow. Vesk d
 
 The handler sobbed.
 
-The borrowed-face thing reached the road. It had nowhere left to go. The cordon had closed. Three masked knights stood in the rain-dark lane. Two more on the roof. Eden behind it.
+The borrowed-face thing reached the road. It had nowhere left to go. The cordon had closed. Gorrath's shield line held the north road, Mirelle's blade had already turned the side alley into a dead end, and three masked knights stood in the rain-dark lane. Two more on the roof. Eden behind it.
 
 The thing looked left, right, up. Then it smiled with Sera Iven's stolen mouth.
 

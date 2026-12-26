@@ -6,9 +6,9 @@ Eden kept walking after the academy hall trap, the borrowed whisper still in his
 
 Eden liked rain for one reason. It gave cover when he needed it. He stood in the stable lane behind the old veinline tram depot with his collar up and his breath shallow, hair plastered to his forehead and eyes narrowed against the wet. The mana lamps blurred in the rain. Patrol bells sounded duller through water.
 
-Corvine waited under the lean-to roof, black coat darkened by rain, red eyes narrowed with offense. Eden touched the saddle strap.
+Corvine waited under the lean-to roof, black coat darkened by rain, red eyes narrowed with offense. Eden touched the saddle strap. He had called the horse only because Lysette's window was tight and the route would not wait; the mana cost was not for a casual ride.
 
-"Just a short one," he said.
+"Short run. Back before the bell," he said.
 
 Corvine stepped deliberately into the nearest puddle and water splashed Eden's boot. Eden looked down. Corvine looked away.
 

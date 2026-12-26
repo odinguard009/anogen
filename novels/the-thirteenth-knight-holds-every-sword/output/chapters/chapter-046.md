@@ -162,7 +162,7 @@ Rowan turned, but he was too slow and the thing leaped. Clara threw the med case
 
 Vials flew and one broke as Clara swore. The thing landed, then Rowan tackled it and they rolled.
 
-Clara grabbed a broken vial, glass sharp in her hand. The Hushborn thing pinned Rowan as he held its wrists with [Sunward] braced between them.
+Clara grabbed a broken vial, glass sharp in her hand. The Hushborn thing pinned Rowan as he held its wrists with **[Sunward]** braced between them.
 
 "Clara!"
 
@@ -556,7 +556,7 @@ Lysette looked at the tag; v; corvine.
 
 She looked at Eden, and he met her eyes.
 
-"I know Vespera," he said.
+"I know **[Vesper]**a," he said.
 
 "I don't think it's her."
 
@@ -566,7 +566,7 @@ Eden hesitated.
 
 "She has family."
 
-Silence. Felix said, "The relay tag was V. Corvine."
+Silence. Felix said, "The relay tag was V. **[Corvine]**."
 
 "V can be many names."
 
@@ -578,7 +578,7 @@ Not only a mouth; a man with a ring too.
 
 A system, a house and Mira wrote it down.
 
-*Corvine lead: do not accuse, verify.* Lysette nodded.
+***[Corvine]** lead: do not accuse, verify.* Lysette nodded.
 
 "Verify."
 

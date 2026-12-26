@@ -9,6 +9,8 @@ import sys
 from common import CHAPTERS
 
 CUT = re.compile(r"[a-z][.!?] [a-z]{2,}")
+# Named weapons/items/armor/spirits/techniques/magic/Aevaseed/Unbind/Overbloom must be **[Name]**
+UNBOLD_BRACKET = re.compile(r"(?<!\*\*)\[([A-Z][A-Za-z0-9' :\-]+)\](?!\*\*)(?!\()")
 
 
 def check(n):
@@ -23,6 +25,10 @@ def check(n):
         m = CUT.search(l)
         if m and not l.startswith(">") and not re.search(r"\b(e\.g|i\.e|etc|a\.m|p\.m)\.", l):
             out.append(f"ch {n} line {i}: lower-case word after a full stop (cut or merged sentence): ...{l[max(0, m.start() - 20):m.end() + 15]}")
+        for m2 in UNBOLD_BRACKET.finditer(l):
+            name = m2.group(1)
+            if name in ("n",): continue
+            out.append(f"ch {n} line {i}: named item/skill/spirit/magic/Aevaseed/Unbind/Overbloom must be bold+bracketed **[Name]**: [{name}]")
     if len(lines) > 1 and lines[1].strip():
         out.append(f"ch {n}: no blank line after the heading")
     return out

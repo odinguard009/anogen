@@ -84,7 +84,7 @@ Eden nodded.
 
 "Yes."
 
-Mira grinned as Tomas looked terrified, but he nodded. Rowan cracked his knuckles, Clara checked her case and [Mora], and Felix loaded [Nera].
+Mira grinned as Tomas looked terrified, but he nodded. Rowan cracked his knuckles, Clara checked her case and **[Mora]**, and Felix loaded **[Nera]**.
 
 Piers packed sand while Lysette looked at them.
 
@@ -134,7 +134,7 @@ Felix was by the window, Lysette took the last chair, and Eden took the wall. Mo
 
 That night Lysette held a vigil, informal, just the squad in the committee room. Sera was on the couch, Mira on the floor, and Rowan by the door.
 
-Clara had tea, Felix had [Nera], and Tomas had a blanket. Piers had nothing to say, Eden was by the window, and Lysette was at the table.
+Clara had tea, Felix had **[Nera]**, and Tomas had a blanket. Piers had nothing to say, Eden was by the window, and Lysette was at the table.
 
 No one spoke for a long time. Then Sera said, "He was nice," meaning the patrol man.
 
@@ -156,13 +156,13 @@ Eden looked at her.
 
 The mouth, the system, the names.
 
-She opened the file: V. Corvine, relay, circle mark, gate, a chain.
+She opened the file: V. **[Corvine]**, relay, circle mark, gate, a chain.
 
 Human hands. She wrote, *Escalate to noble house inquiry.*
 
 It was a dangerous line, but she wrote it. Mira looked up.
 
-"Corvine?"
+"**[Corvine]**?"
 
 Lysette nodded. Eden's face didn't move.
 
@@ -210,7 +210,7 @@ Rowan cracked his knuckles.
 
 "Behind front."
 
-Felix tapped [Nera].
+Felix tapped **[Nera]**.
 
 "Roof to grate. Then down."
 
@@ -274,9 +274,9 @@ Eden sat by the window, watching, always.
 
 But he answered when called. He ate, he slept, sometimes.
 
-He stayed, and that was new. Vespera came once with guards and brought a file.
+He stayed, and that was new. **[Vesper]**a came once with guards and brought a file.
 
-It held old Corvine records, gate marks, circle and line. Lysette read, Mira copied and Eden watched Vespera.
+It held old **[Corvine]** records, gate marks, circle and line. Lysette read, Mira copied and Eden watched **[Vesper]**a.
 
 She watched back.
 
@@ -288,7 +288,7 @@ She watched back.
 
 Eden looked away, and Mira pretended not to listen.
 
-She failed. Vespera left, but the file stayed.
+She failed. **[Vesper]**a left, but the file stayed.
 
 It was a weapon made of paper, and Lysette liked paper. The captain's investigation moved, slow but moving.
 
@@ -574,7 +574,7 @@ Mira stayed behind a moment and looked at the board, twelve names.
 
 Seven seals and one ring man. It was a lot.
 
-It was not enough, so she wrote a small note: *arc 2: find Varin. find the rest.*
+It was not enough, so she wrote a small note: *Arc 2: find Varin. Find the rest.*
 
 She stuck it to the corner, and Lysette would see it and sigh.
 

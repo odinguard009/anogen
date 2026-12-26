@@ -62,7 +62,7 @@ A student in the front row raised a hand.
 
 "Mana is the fuel," Harrow said.
 
-"Aura is how you force your body to carry it. mix them up and you either burn out or break your own bones. The names are simple. The mistakes are not.
+"Aura is how you force your body to carry it. Mix them up and you either burn out or break your own bones. The names are simple. The mistakes are not.
 
 "Mana runs the city too," he added, because one boy in the back looked bored. "Mana lamps, mana batteries, trams on the veinline, radios, lifts, locks. Same fuel, different tools. If you can only think of power as fire in your hands, you will miss the switch under your feet."
 

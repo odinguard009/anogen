@@ -32,7 +32,7 @@ Rowan cracked his knuckles and said, "Front," while Clara checked her case.
 
 "Med."
 
-Felix checked [Nera] and said, "Cover."
+Felix checked **[Nera]** and said, "Cover."
 
 Tomas held rope and said, "Line," while Piers held sand.
 
@@ -488,7 +488,7 @@ Arc 1 ended, soft and real. Mira walked forward, together, always.
 
 The end of the beginning. The plan was set.
 
-Mira checked the rope, Tomas checked knots, and Clara checked vials. Felix checked [Nera]'s coil, Rowan checked [Sunward], and Piers checked sand.
+Mira checked the rope, Tomas checked knots, and Clara checked vials. Felix checked **[Nera]**'s coil, Rowan checked **[Sunward]**, and Piers checked sand.
 
 Lysette checked exits, Eden checked the dark, and Sera checked her cane. Bran held Lila's hand while the room was full and the board was full.
 

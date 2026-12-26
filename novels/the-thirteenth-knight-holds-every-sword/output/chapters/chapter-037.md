@@ -30,7 +30,7 @@ She expected him to argue. He didn't, and that worried her.
 
 "Two teams," she said.
 
-"team A: me, Rowan, Clara, Tomas at the weir, public-facing, to keep civilians clear. team B: Felix, Mira, Piers, Eden on chapel and laundry line for signal watch and route mapping."
+"Team A: me, Rowan, Clara, Tomas at the weir, public-facing, to keep civilians clear. Team B: Felix, Mira, Piers, Eden on chapel and laundry line for signal watch and route mapping."
 
 Piers saluted.
 
@@ -54,7 +54,7 @@ Lysette gave him the spare mana radio, its battery warm from her coat.
 
 She didn't trust that, but she trusted the squad. That had to be enough.
 
-They moved before noon. team A took the veinline tram to South Weir. The district was busy, too busy, with workers, trolleys, kids, and market noise.
+They moved before noon. Team A took the veinline tram to South Weir. The district was busy, too busy, with workers, trolleys, kids, and market noise.
 
 Rowan walked ahead, big and visible. Good. People moved around him.
 

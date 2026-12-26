@@ -164,7 +164,7 @@ It was also not enough. She looked at Eden. He was staring at the name Nera Vale
 
 "My rifle," Felix said.
 
-"It's [Nera]."
+"It's **[Nera]**."
 
 The room went colder. The thing below was listening.
 

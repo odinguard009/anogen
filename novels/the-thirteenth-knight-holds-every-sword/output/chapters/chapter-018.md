@@ -432,6 +432,6 @@ Lysette looked down and saw he was right. She sighed.
 
 Clara would scold her. Rowan would hover. Piers would ask if the scar would look heroic. Tomas would ask if scars were contagious. She could already see it. The thought should have annoyed her more than it did.
 
-They walked back toward Hallowcrest as the print row returned to normal. A binder boy carried paper bundles. A tram bell rang. Someone laughed at nothing. Lysette held the copied note in her pocket. tunnel tunnel Mawgate. Night shift.
+They walked back toward Hallowcrest as the print row returned to normal, past a binder boy carrying paper bundles, a tram bell, and someone laughing at nothing. Lysette held the copied note in her pocket: tunnel, then tunnel, Mawgate, night shift.
 
 And Lysette, against every rule in her body, was starting to understand why Eden kept running first.

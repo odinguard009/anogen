@@ -92,7 +92,7 @@ Rowan moved before anyone else. He ran into the flow and dropped his shield low 
 
 A gang man came through the broken stall with the chain. Rowan met him.
 
-He spoke the seal word and called [Sunward] from his Armor Vault Card. The broad ward-glass shield snapped into place in front of him. The chain came down hard. Rowan raised [Sunward] and took the blow. He let his Aevaseed settle, aura tightening through his shoulders and legs as he drew just enough mana to keep his feet under him. The impact rattled through the wood and metal rim. He slid back one step in the spilled grain, then held, breath burning.
+He spoke the seal word and called **[Sunward]** from his Armor Vault Card. The broad ward-glass shield snapped into place in front of him. The chain came down hard. Rowan raised **[Sunward]** and took the blow. He let his Aevaseed settle, aura tightening through his shoulders and legs as he drew just enough mana to keep his feet under him. The impact rattled through the wood and metal rim. He slid back one step in the spilled grain, then held, breath burning.
 
 The gang man swung again. Rowan shoved forward, shield first, and drove the man into a crate stack. Apples burst under their boots. Eden moved to the left. Nerrin was still by the fruit stall, frozen with the pencil in his hand.
 
@@ -128,13 +128,13 @@ The patrol officer with the mana-rifle fired a warning shot into the air. The so
 
 "Do not let them push into the bread side. Clara, keep the children moving. Eden, with me."
 
-Rowan took another chain hit on [Sunward]. The steel rim bent. He grunted and stayed up.
+Rowan took another chain hit on **[Sunward]**. The steel rim bent. He grunted and stayed up.
 
 "I can hold!" he said. A second gang man slammed into him from the side. Rowan's boots slid. For a moment the line bowed. Eden ran in.
 
 He hit the side attacker low, shoulder first, and drove him away from Rowan's flank. The man swung wild. Eden caught the arm, turned with the momentum, and put him down on the stones. Pain flared in Eden's back where the old wound pulled.
 
-He kept his grip. Rowan shoved the chain man back with one hard [Sunward] strike. The man fell over a crate and did not get up quickly. The first battle ended in breaths and broken stalls.
+He kept his grip. Rowan shoved the chain man back with one hard **[Sunward]** strike. The man fell over a crate and did not get up quickly. The first battle ended in breaths and broken stalls.
 
 But the market did not settle, because more shouting came from the north road. Not gang voices, but patrol whistles, a truck horn, and the sound of running boots too many to count. Lysette looked past the stalls.
 
@@ -152,7 +152,7 @@ Eden saw the shape of it at once. No duel, just a moving crush.
 
 "Evac first."
 
-Rowan planted himself at the mouth of the bread lane with Mira beside him. [Sunward] took the first impact as fleeing civilians poured through behind them. Rowan braced, boots grinding against stone, mana tight in his arms and aura hard over his shoulders.
+Rowan planted himself at the mouth of the bread lane with Mira beside him. **[Sunward]** took the first impact as fleeing civilians poured through behind them. Rowan braced, boots grinding against stone, mana tight in his arms and aura hard over his shoulders.
 
 A woman dropped a bag of flour as a man tried to pull a trolley back into the crush. Tomas shoved the trolley forward instead and nearly lost his own footing when Lysette shouted, "Leave it! People first!"
 
@@ -168,7 +168,7 @@ Rowan shouted. Clara dragged a woman with a cut arm behind the stall. Tomas wave
 
 "Then be four!"
 
-A gang runner tried to cut through the evac line with a knife. Rowan hit him with [Sunward]'s edge, not enough to kill, enough to stop. The runner fell. Mira kicked the knife away.
+A gang runner tried to cut through the evac line with a knife. Rowan hit him with **[Sunward]**'s edge, not enough to kill, enough to stop. The runner fell. Mira kicked the knife away.
 
 Another man threw a crate. It shattered near Clara. Eden stepped in front of her without thinking. The crate edge scraped his shoulder and ripped cloth. He felt skin tear. He stayed on his feet.
 
@@ -184,9 +184,9 @@ Clara looked up.
 
 The patrol officer heard her, hesitated, then moved. For a few hard minutes the street became a narrow battle of bodies, shields, batons, and panic. No magic lights. No clean lines. Just people trying not to be crushed.
 
-An Ember terrorist man with a chain rushed the bread lane. Rowan took the hit on [Sunward] and felt his knees dip. Mira braced behind him, shoulder to his back, boots scraping. The second hit came harder. Rowan's arm went numb.
+An Ember terrorist man with a chain rushed the bread lane. Rowan took the hit on **[Sunward]** and felt his knees dip. Mira braced behind him, shoulder to his back, boots scraping. The second hit came harder. Rowan's arm went numb.
 
-"Still here," Rowan said through his teeth. The third hit cracked [Sunward]'s rim. Rowan stepped forward instead of back.
+"Still here," Rowan said through his teeth. The third hit cracked **[Sunward]**'s rim. Rowan stepped forward instead of back.
 
 He slammed the shield into the chain man's chest, drove him off balance, and hooked the man's ankle with his own boot. The man fell into a crate of onions. Before he could rise, Rowan put the shield edge down beside his throat, close enough to stop him without crushing.
 

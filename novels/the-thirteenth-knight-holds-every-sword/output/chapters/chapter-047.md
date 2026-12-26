@@ -188,7 +188,7 @@ She would not pay more if she could help it. She looked at the map. The mouth.
 
 The names, the door. Tomorrow the city might help.
 
-Tonight it was them. Lysette picked up [Rill] and said, "Check gear."
+Tonight it was them. Lysette picked up **[Rill]** and said, "Check gear."
 
 The squad moved. A machine made of tired kids and bad jokes. She loved them.
 
@@ -260,9 +260,9 @@ Lysette smiled.
 
 "Of course."
 
-Mira, behind her, had her bag. Clara had her case. Rowan had [Sunward].
+Mira, behind her, had her bag. Clara had her case. Rowan had **[Sunward]**.
 
-Felix had [Nera], Tomas had rope, and Piers had sand.
+Felix had **[Nera]**, Tomas had rope, and Piers had sand.
 
 Eden had nothing, which meant he had everything. The captain did not notice.
 
@@ -308,7 +308,7 @@ Piers last. The hall was awake, with voices everywhere.
 
 The patrol man, Jori, was on the ground. A Hushborn over him, wearing a borrowed face. Rowan hit it.
 
-Rowan hit with [Sunward] and the thing broke as Jori screamed.
+Rowan hit with **[Sunward]** and the thing broke as Jori screamed.
 
 Clara dropped to him.
 
@@ -370,7 +370,7 @@ But he was there. The captain looked at everything: the gate.
 
 The names, the ring, the relay.
 
-"Corvine," he said. Lysette nodded.
+"**[Corvine]**," he said. Lysette nodded.
 
 "That's dangerous."
 
@@ -562,13 +562,13 @@ That night the squad met with Lysette.
 
 No one thought they were.
 
-"Gate is sealed and patrol is in, but the man with the ring is out there. Vespera says her cousin Varin is missing."
+"Gate is sealed and patrol is in, but the man with the ring is out there. **[Vesper]**a says her cousin Varin is missing."
 
 Varin.
 
 The name, the ring man, and Mira wrote it down.
 
-*Varin Corvine, ring, ink smell, gate mark.* Felix said, "I'll track the relay purchases," and Clara said,
+*Varin **[Corvine]**, ring, ink smell, gate mark.* Felix said, "I'll track the relay purchases," and Clara said,
 
 "I'll watch for memory cases."
 

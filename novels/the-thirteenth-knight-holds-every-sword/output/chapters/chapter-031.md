@@ -72,13 +72,13 @@ Lysette lifted a hand for silence.
 
 The echo came again, one step and then a pause.
 
-Then a step that matched no one. Clara's fingers tightened around the med kit. Rowan shifted [Sunward], his broad ward-glass shield.
+Then a step that matched no one. Clara's fingers tightened around the med kit. Rowan shifted **[Sunward]**, his broad ward-glass shield.
 
 Eden looked down into the dark. The lamp light reached only so far. Beyond it, something moved.
 
 A shape climbed the steps, human-sized but moving at the wrong pace.
 
-Lysette raised [Rill] and called, "Stop." The thing stopped. Then it spoke in Tomas's voice.
+Lysette raised **[Rill]** and called, "Stop." The thing stopped. Then it spoke in Tomas's voice.
 
 "Help me."
 
@@ -104,15 +104,15 @@ Eden kicked its knee and it hissed as another shape moved below.
 
 Then another came as Mira shouted, "More!"
 
-Felix fired [Nera] from above.
+Felix fired **[Nera]** from above.
 
 The mana shot cracked in the tunnel. The sound was brutal. The first thing fell back.
 
-The second came up fast. Rowan shoved past Piers and planted [Sunward] on the narrow stair.
+The second came up fast. Rowan shoved past Piers and planted **[Sunward]** on the narrow stair.
 
 "Get behind!" he roared.
 
-The second thing hit [Sunward] and Rowan slid down one step.
+The second thing hit **[Sunward]** and Rowan slid down one step.
 
 "Rowan!"
 
@@ -120,9 +120,9 @@ Clara cried.
 
 "I'm good!"
 
-He wasn't. Eden grabbed the rim of [Sunward] and braced.
+He wasn't. Eden grabbed the rim of **[Sunward]** and braced.
 
-Lysette fired [Rill] past them. The shot hit the tunnel wall and threw sparks. Too tight.
+Lysette fired **[Rill]** past them. The shot hit the tunnel wall and threw sparks. Too tight.
 
 "Can't shoot clean!" Felix called.
 

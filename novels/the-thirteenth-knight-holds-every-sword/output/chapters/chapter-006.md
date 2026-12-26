@@ -82,7 +82,7 @@ She stood. The movement was clean and sudden. No hesitation, no speech.
 
 The man bolted. The woman turned.
 
-Her smile widened in a way no human smile should. Lysette moved first. She let her Aevaseed steady her, mana ready and aura tight around her hands. She crossed the yard in three fast steps, breathed the seal word, and called [Rill], her left mana pistol, from her Weapon Vault Card. She fired a warning shot into the crate beside the woman. The shot cracked wood and sent splinters into the air.
+Her smile widened in a way no human smile should. Lysette moved first. She let her Aevaseed steady her, mana ready and aura tight around her hands. She crossed the yard in three fast steps, breathed the seal word, and called **[Rill]**, her left mana pistol, from her Weapon Vault Card. She fired a warning shot into the crate beside the woman. The shot cracked wood and sent splinters into the air.
 
 "Paper down!"
 
@@ -226,7 +226,7 @@ Piers picked up the dropped crate hook and then thought better of it when Mira l
 
 "Was not planning to," Tomas said quickly.
 
-Lysette lowered [Rill] slowly. Eden stood with the common short sword in his hands, winded and sore, heart thudding against bruised ribs.
+Lysette lowered **[Rill]** slowly. Eden stood with the common short sword in his hands, winded and sore, heart thudding against bruised ribs.
 
 A dented bucket by the wall caught the drips from a loose pipe.
 

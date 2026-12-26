@@ -52,7 +52,7 @@ She gave him a look that said trying was not enough. Fair.
 
 Eden went in low. He moved along the bench line and kept his breath even. The ward pitch rose and fell with each hit to the anchor. He let that rhythm enter him.
 
-Not as panic, and as timing, and he did not call a storm. He did not call a name. He let [Exa] answer as a short lance in his hand, plain and controlled. The first ward-breaker turned at the sound of his boot. Eden drove the lance butt into the man's wrist. The chisel flew.
+Not as panic, and as timing, and he did not call a storm. He did not call a name. He let **[Exa]** answer as a short lance in his hand, plain and controlled. The first ward-breaker turned at the sound of his boot. Eden drove the lance butt into the man's wrist. The chisel flew.
 
 The man screamed, and the ward pitch jumped. Eden froze for half a breath. Order, not panic.
 
@@ -96,7 +96,7 @@ He dropped the lance. He ran. The cracked anchor screamed in mana pitch, higher 
 
 Pull too much and break the square. Pull too little and watch it fall. He chose the middle. The ward snapped inward.
 
-Eden threw both arms up and called [Exa] to hold. Not a wing to fly, not a blade. A shield. The wing-block opened behind his shoulders in a hard arc of light, static and strained, and took the first burst of force.
+Eden threw both arms up and called **[Exa]** to hold. Not a wing to fly, not a blade. A shield. The wing-block opened behind his shoulders in a hard arc of light, static and strained, and took the first burst of force.
 
 The backlash hit him like a hammer. Pain tore across his back, and his knees almost went. He held.
 

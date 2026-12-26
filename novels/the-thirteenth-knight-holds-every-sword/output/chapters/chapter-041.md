@@ -58,7 +58,7 @@ He didn't mention the circle mark again because they all knew.
 
 "We don't breach the gate. We confirm, we look for survivors, and we come back."
 
-Rowan tapped [Sunward], Clara checked the med case and [Mora]'s Item Vault Card, and Felix loaded [Nera].
+Rowan tapped **[Sunward]**, Clara checked the med case and **[Mora]**'s Item Vault Card, and Felix loaded **[Nera]**.
 
 Mira chalked the wall. Piers whispered, "I hate this."
 "Noted," Tomas said.
@@ -254,7 +254,7 @@ He knew that kind of courage: small, stubborn, not loud. The kind people missed.
 
 Lysette walked ahead with tight shoulders, and she had not slept. Eden could tell by the way she checked every corner twice.
 
-Rowan carried the med pack because Clara had ordered him to. Clara carried the actual med pack because she didn't trust him not to put sandwiches in it. Felix had [Nera] in case form.
+Rowan carried the med pack because Clara had ordered him to. Clara carried the actual med pack because she didn't trust him not to put sandwiches in it. Felix had **[Nera]** in case form.
 
 Piers carried rope. Tomas carried chalk and a lamp. The squad moved through the laundry yard like a strange work crew.
 
@@ -502,7 +502,7 @@ SERA, ALIVE, CONFIRMED. Mira had underlined it three times. Eden touched the thr
 
 Then he went out into the rain. The squad was waiting. Rowan with his shield.
 
-Clara with the case, Felix with [Nera], and Mira with chalk.
+Clara with the case, Felix with **[Nera]**, and Mira with chalk.
 
 Tomas with rope, Piers with sand, and Lysette with the key.
 
@@ -554,7 +554,7 @@ It was a small lie, maybe.
 
 She would try. Felix sat on the roof and watched the rain. The chapel yard below was a dark square.
 
-He checked [Nera], coil full and sight clear.
+He checked **[Nera]**, coil full and sight clear.
 
 He thought of Seraphine. *Stay alive.* He should have sent the card.
 
@@ -580,7 +580,7 @@ She sat beside him and they watched the yard.
 
 Mira pulled the blanket over both of them. Felix didn't complain. Below, the hatch waited.
 
-The rain kept falling. Felix rested his hand on [Nera]. Tomorrow would be loud.
+The rain kept falling. Felix rested his hand on **[Nera]**. Tomorrow would be loud.
 
 Tonight was quiet. He took the quiet. Lysette sent a runner to the north patrol post.
 

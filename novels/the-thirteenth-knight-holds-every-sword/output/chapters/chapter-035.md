@@ -14,7 +14,7 @@ Piers held up a bucket.
 
 Tomas held up another bucket and said, "I brought more water."
 
-Felix held [Nera] and looked done with life.
+Felix held **[Nera]** and looked done with life.
 
 Lysette Hollen stood at the front with a hand lamp.
 
@@ -82,7 +82,7 @@ Something moved in the smoke. A Hushborn wearing a borrowed face came out of it.
 
 No, three of them. Lysette shouted, "Back to hatch!"
 
-The first thing lunged and Rowan slammed [Sunward] into it, the impact echoing through the tunnel.
+The first thing lunged and Rowan slammed **[Sunward]** into it, the impact echoing through the tunnel.
 
 Smoke shook as Felix fired once, and the shot hit stone.
 
@@ -110,11 +110,11 @@ He missed and soaked Felix. Felix wiped his face.
 
 "I will remember this," he said.
 
-Lysette fired [Rill] at the tunnel floor. The mana shot cracked stone and forced one shape back.
+Lysette fired **[Rill]** at the tunnel floor. The mana shot cracked stone and forced one shape back.
 
 "Move!"
 
-Clara dragged Piers by the collar. Rowan backed up, [Sunward] up. A Hushborn climbed over the shield.
+Clara dragged Piers by the collar. Rowan backed up, **[Sunward]** up. A Hushborn climbed over the shield.
 
 Eden surged forward. He hit it with both hands. Mana into arms.
 
@@ -414,7 +414,7 @@ It was real, and Eden looked surprised while Lysette looked away.
 
 "Go sleep," she said. This time, he did. Lysette made them debrief in the yard.
 
-No one wanted to go back inside. The sky was grey and honest. Felix sat on the step cleaning mud from [Nera]. Rowan stretched his shoulder and winced. Piers squeezed water from his shirt. Tomas stared at the hatch.
+No one wanted to go back inside. The sky was grey and honest. Felix sat on the step cleaning mud from **[Nera]**. Rowan stretched his shoulder and winced. Piers squeezed water from his shirt. Tomas stared at the hatch.
 
 Mira drew the tunnel from memory.
 

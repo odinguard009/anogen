@@ -158,7 +158,7 @@ Mira covered the boy's head.
 
 The thing climbed over the bench. Felix's shot cracked. The mana round hit the locker beside the thing's head.
 
-Sparks flew as the thing flinched. Lysette fired [Rill], one pistol shot and then the other hand stayed free.
+Sparks flew as the thing flinched. Lysette fired **[Rill]**, one pistol shot and then the other hand stayed free.
 
 The shot took its shoulder. It spun. Eden came in low and drove his knee into its stomach.
 
@@ -176,9 +176,9 @@ Then melted. Not fully, but enough.
 
 Residue, cloth, and a locker key. The locker room went silent. Mira stood over it, shaking.
 
-The broken mop handle fell from her hands. Eden breathed hard. Lysette lowered [Rill].
+The broken mop handle fell from her hands. Eden breathed hard. Lysette lowered **[Rill]**.
 
-Felix kept his Aevaseed steady and held [Nera], his mana-lock sniper rifle, up until the residue stopped moving. Clara crawled out from behind the bench with the first-year.
+Felix kept his Aevaseed steady and held **[Nera]**, his mana-lock sniper rifle, up until the residue stopped moving. Clara crawled out from behind the bench with the first-year.
 
 "Are you hurt?" Clara asked him.
 

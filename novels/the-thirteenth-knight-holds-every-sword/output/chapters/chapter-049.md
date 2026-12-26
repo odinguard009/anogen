@@ -146,7 +146,7 @@ The captain fired at empty air while Eden grabbed Tomas.
 
 They ran as the hall collapsed into chaos. There were Hushborn, borrowed faces, whispers, and stone cracking.
 
-Felix fired [Nera], Lysette fired [Rill], and Rowan swung [Sunward]. Clara dragged the captain, Mira marked, and Piers threw sand. Tomas ran with his fear running with him, but he ran.
+Felix fired **[Nera]**, Lysette fired **[Rill]**, and Rowan swung **[Sunward]**. Clara dragged the captain, Mira marked, and Piers threw sand. Tomas ran with his fear running with him, but he ran.
 
 They hit the crawl, then out to the drain. Grate, then air, but one patrol man was missing. The captain was on his knees, pale.
 

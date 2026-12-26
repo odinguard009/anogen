@@ -8,13 +8,13 @@ I kept my back to a brick wall and watched the mouth of the alley.
 
 Piers' route sketch had led us here: a line from the depot yard, through a service lane behind the tram stop, then into this narrow cut between a closed tea house and a linen store. On paper it looked simple. In the rain, with footsteps echoing off stone, every doorway looked like a place someone could borrow.
 
-Lysette stood under the lamp nearest the tram line, rain sliding off the edge of her [Sablerune Coat]. She did not raise her voice because she did not need to.
+Lysette stood under the lamp nearest the tram line, rain sliding off the edge of her **[Sablerune Coat]**. She did not raise her voice because she did not need to.
 
 "Positions stay tight," she said into the mana radio clipped at her collar, then gave the orders in one breath:
 
 "Rowan hold the street side, Mira keep the tram stop clear, Tomas cordon the back exit, Piers with me, Felix eyes up, and Clara stay mobile."
 
-Rowan had [Sunward], his ward-glass shield, out from his Armor Vault Card, and Clara's med kit from her Item Vault Card hung under her coat. Felix checked [Nera]'s latch after drawing the rifle from his Weapon Vault Card before we moved.
+Rowan had **[Sunward]**, his ward-glass shield, out from his Armor Vault Card, and Clara's med kit from her Item Vault Card hung under her coat. Felix checked **[Nera]**'s latch after drawing the rifle from his Weapon Vault Card before we moved.
 
 The radio crackled and gave back a row of short confirmations.
 

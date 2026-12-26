@@ -323,7 +323,7 @@ Mira tapped the drain line.
 
 "I mark the route. If it loops, I catch it."
 
-Rowan raised [Sunward], his ward-glass shield, and let his Aevaseed brace his stance behind the mana ward in the glass.
+Rowan raised **[Sunward]**, his ward-glass shield, and let his Aevaseed brace his stance behind the mana ward in the glass.
 
 "Front."
 
@@ -358,7 +358,7 @@ Lysette looked at the names: Sera, Leni, the others.
 
 "we cut the bells," and everyone nodded.
 
-Mira erased one corner of the board and rewrote it cleaner. Clara checked the med kit. Felix checked [Nera].
+Mira erased one corner of the board and rewrote it cleaner. Clara checked the med kit. Felix checked **[Nera]**.
 
 Rowan rolled his shoulders. Tomas tied and retied the rope. Piers packed sand.
 
@@ -430,7 +430,7 @@ Mira hit him with a folder.
 "Awake?"
 "Painfully."
 
-Rowan bounced on his heels while Clara checked his bandage and Felix checked [Nera].
+Rowan bounced on his heels while Clara checked his bandage and Felix checked **[Nera]**.
 
 Tomas checked the rope, Lysette checked the map, and Eden checked the exits.
 
@@ -556,7 +556,7 @@ Felix cut the thread, and the line went dead. One.
 
 They moved to the second and cut it. Two.
 
-The third was near the laundry drain. Mira marked the path. Rowan guarded with [Sunward] braced.
+The third was near the laundry drain. Mira marked the path. Rowan guarded with **[Sunward]** braced.
 
 Clara watched the street. Tomas and Piers carried the tools. Eden knelt at the box.
 

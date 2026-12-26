@@ -8,7 +8,7 @@ He told himself he was only checking the garden drain and the embankment road. H
 
 North Lantern at night was quieter than day but never still. A tram clattered far off. A radio played behind a closed window. Somewhere near the canal a dog barked once and gave up. The river smell came up through the streets, wet stone and rust.
 
-Eden kept his coat collar up and his mana low. He had no armor tonight. No hooded shape, no Vesk, no soldiers. Just Eden Wren, Year 5 student, off grounds without permission, hair damp at the forehead and plain school coat buttoned tight over the scars he never showed.
+Eden kept his coat collar up and his mana low. He had no armor tonight. No hooded shape, no **[Vesk]**, no soldiers. Just Eden Wren, Year 5 student, off grounds without permission, hair damp at the forehead and plain school coat buttoned tight over the scars he never showed.
 
 If patrol caught him, Lysette would kill him. If he did nothing, the thing that had worn her voice might come back. He reached the embankment road.
 

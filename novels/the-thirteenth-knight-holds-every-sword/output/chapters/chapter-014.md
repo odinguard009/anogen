@@ -20,7 +20,7 @@ Clara asked gently, and the woman flinched at her own name.
 
 "Yes?"
 
-"I'm Clara Belmont. year five medical track, attached to discipline committee observation. Can I sit with you?"
+"I'm Clara Belmont. Year five medical track, attached to discipline committee observation. Can I sit with you?"
 
 The woman looked at Clara's apron, then at the Hallowcrest crest, then at Rowan.
 
@@ -140,7 +140,7 @@ Clara put the pen down. She made herself breathe first. In clinic work, panic mo
 
 The woman nodded, shaky.
 
-Clara tapped the small Item Vault Card clipped inside her apron pocket. A soft click answered her spark, and her med kit opened on the cot in a neat fold of bandage rolls, tonic vials, and a palm-size mana lamp for pupil checks. [Mora], her green-grained staff, rested in its case unless she needed it. She had packed it herself. The school issued kits, but students filled them with their own habits.
+Clara tapped the small Item Vault Card clipped inside her apron pocket. A soft click answered her spark, and her med kit opened on the cot in a neat fold of bandage rolls, tonic vials, and a palm-size mana lamp for pupil checks. **[Mora]**, her green-grained staff, rested in its case unless she needed it. She had packed it herself. The school issued kits, but students filled them with their own habits.
 
 She took the mana lamp and turned the dial down until the light was warm, not sharp.
 

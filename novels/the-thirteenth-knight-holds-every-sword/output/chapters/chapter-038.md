@@ -52,7 +52,7 @@ The bell wire ran overhead. Water dripped as Eden touched the wall.
 
 Scratch marks and faces, not carved well.
 
-Like someone had tried to remember a face with a knife. Clara's breath shook. Rowan kept his Aevaseed braced, [Sunward] up.
+Like someone had tried to remember a face with a knife. Clara's breath shook. Rowan kept his Aevaseed braced, **[Sunward]** up.
 
 Lysette's mana lamp shook once.
 
@@ -88,9 +88,9 @@ Small and fast, it went for Clara.
 
 Eden moved. He caught it mid-leap and they hit the wall.
 
-Claws scraped his arm as Rowan slammed [Sunward] down. The thing shrieked.
+Claws scraped his arm as Rowan slammed **[Sunward]** down. The thing shrieked.
 
-Another came from the drain. Lysette fired [Rill]. The shot lit the tunnel white.
+Another came from the drain. Lysette fired **[Rill]**. The shot lit the tunnel white.
 
 The second thing fell as the first twisted under Eden. It bit his sleeve.
 
@@ -340,7 +340,7 @@ Everyone checked rope. Everyone checked the person beside them. Clara touched Ed
 
 Rowan rolled his shoulders. His shield was scratched from the last time.
 
-He tapped it once. Still solid. Felix loaded a fresh coil into [Nera].
+He tapped it once. Still solid. Felix loaded a fresh coil into **[Nera]**.
 
 The click was clean. Mira tucked chalk into every pocket. Piers had three buckets.
 
@@ -404,7 +404,7 @@ Tomas lay beside him.
 
 Rowan offered Clara a hand up.
 
-She took it. Felix unloaded [Nera] and checked the coil. Mira looked at her chalk-stained hands.
+She took it. Felix unloaded **[Nera]** and checked the coil. Mira looked at her chalk-stained hands.
 
 "At least the map is better," she said. Eden looked at the hatch. Better map.
 
@@ -474,7 +474,7 @@ Lysette nodded.
 
 The room settled into tired silence. Piers snored.
 
-Mira's pencil moved while Rowan's breathing slowed and Clara counted supplies. Felix cleaned [Nera] while Eden watched the door, and outside Norhaven's bells rang. It was normal for now as they sealed the hatch again.
+Mira's pencil moved while Rowan's breathing slowed and Clara counted supplies. Felix cleaned **[Nera]** while Eden watched the door, and outside Norhaven's bells rang. It was normal for now as they sealed the hatch again.
 
 This time with two chains. Lysette locked both. She gave one key to Felix.
 

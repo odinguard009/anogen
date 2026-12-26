@@ -303,7 +303,7 @@ He didn't mind. That afternoon, Lysette called them to the yard.
 
 No tunnels and no hatches, just rope, signals and movement.
 
-Rowan practiced [Sunward] turns. Clara practiced drag carries. Felix practiced low-light aim with [Nera] and spent coils.
+Rowan practiced **[Sunward]** turns. Clara practiced drag carries. Felix practiced low-light aim with **[Nera]** and spent coils.
 
 Mira practiced chalk marks at speed. Piers and Tomas practiced hauling. Eden practiced listening.
 

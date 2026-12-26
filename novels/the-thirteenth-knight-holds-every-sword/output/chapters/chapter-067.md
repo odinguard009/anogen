@@ -128,7 +128,7 @@ The courtesy hid teeth. Eden felt it in the way the captain stood, in the way Pe
 
 This was not training, and it was a question. How much are you? Who taught you?
 
-What breaks when pressed? the captain saluted with the lance. Eden returned it. The salute was plain.
+What breaks when pressed? The captain saluted with the lance. Eden returned it. The salute was plain.
 
 So was the line in Eden's chest. Do not show too much, and do not lose. The captain came in first.
 

@@ -336,7 +336,7 @@ Rowan said, "Without," and Lysette admitted,
 
 "Probably without."
 
-Felix checked [Nera], Clara packed the case, Mira packed chalk, and Tomas packed rope.
+Felix checked **[Nera]**, Clara packed the case, Mira packed chalk, and Tomas packed rope.
 
 Piers packed sand while Eden packed nothing visible. Lysette watched him and he caught her.
 

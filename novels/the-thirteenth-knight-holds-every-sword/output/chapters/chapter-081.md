@@ -140,7 +140,7 @@ Felix came in from the side room.
 
 "Glows when you stare at it. Dies when you trust it."
 
-Lysette wrote it down. Eden checked [Exa]'s ring under his sleeve. Still there while still quiet, and no overuse. No hero moves. He was not taking the night by force. He was taking it by route. He stepped into the side room alone, and a lamp. A table, so a pile of old canvas. Enough shadow, and he set his palm on the floor, and shadow answered.
+Lysette wrote it down. Eden checked **[Exa]**'s ring under his sleeve. Still there while still quiet, and no overuse. No hero moves. He was not taking the night by force. He was taking it by route. He stepped into the side room alone, and a lamp. A table, so a pile of old canvas. Enough shadow, and he set his palm on the floor, and shadow answered.
 
 Slow, so controlled. He let it spread under the table, then pull back. No deeper, and no reach for the thing that waited under strain. He did not need power, so he needed doors. A small Vacuss mark on the inner wall would do. He pressed two fingers to the stone, and the mark took. A hidden catch point, so one breath in. One out, and he sealed it, and his head throbbed.
 
@@ -156,31 +156,31 @@ Eden picked up a rope coil.
 
 "Then don't make me carry this conversation."
 
-Felix let it go while but he stayed close. That was Felix's way. Corvine waited in the lower yard, and Eden had staged him under the tarped shed. Saddle ready, so kit bags ready. No crest, and no noise, and a black horse in a dark city. Useful while he went down alone. The yard was cold. Corvine lifted his head, and Eden pressed a hand to the horse's neck.
+Felix let it go while but he stayed close. That was Felix's way. **[Corvine]** waited in the lower yard, and Eden had staged him under the tarped shed. Saddle ready, so kit bags ready. No crest, and no noise, and a black horse in a dark city. Useful while he went down alone. The yard was cold. **[Corvine]** lifted his head, and Eden pressed a hand to the horse's neck.
 
 "Courier work," he said.
 
-Corvine blinked slowly, and not impressed.
+**[Corvine]** blinked slowly, and not impressed.
 
 "Intercept if needed."
 
-A flick of the ear while better. Eden checked the strap, so checked the bundle. Checked the small knife at the saddle for cut rope, not flesh. He rested his forehead against the black mane for one breath. The city above was quiet, so the wrong kind. He went back up, and he checked the yard once more before dawn. Corvine stood in the dark shed, black against black. Only the eye gave him away. Eden checked the hooves. The strap, and the kit bag knots. He did not call the horse for small errands; a spirit summoning took mana, and tomorrow would take more.
+A flick of the ear while better. Eden checked the strap, so checked the bundle. Checked the small knife at the saddle for cut rope, not flesh. He rested his forehead against the black mane for one breath. The city above was quiet, so the wrong kind. He went back up, and he checked the yard once more before dawn. **[Corvine]** stood in the dark shed, black against black. Only the eye gave him away. Eden checked the hooves. The strap, and the kit bag knots. He did not call the horse for small errands; a spirit summoning took mana, and tomorrow would take more.
 
-He added one more thing. A small water skin tied where he could reach it from the saddle. Courier work meant distance while distance meant thirst. Simple. He stood back while corvine looked ready. Eden did not feel ready. He felt tired and tight and awake in the wrong places. That would have to do. He walked Corvine out once, slow, along the back wall. No saddle creak, so no metal tap. He had wrapped the loose buckle in cloth, and the city would hear enough tomorrow.
+He added one more thing. A small water skin tied where he could reach it from the saddle. Courier work meant distance while distance meant thirst. Simple. He stood back while corvine looked ready. Eden did not feel ready. He felt tired and tight and awake in the wrong places. That would have to do. He walked **[Corvine]** out once, slow, along the back wall. No saddle creak, so no metal tap. He had wrapped the loose buckle in cloth, and the city would hear enough tomorrow.
 
-It did not need to hear him tonight. At the wall corner he stopped. Listened while wind, and a drain. A far siren, so nothing else, so he mounted. Corvine took the first steps with that smooth weight that never felt like a normal horse. Too quiet while too sure, so good. Eden guided him through the narrow service gap. A mounted courier in a lockdown needed speed, and an intercept needed timing.
+It did not need to hear him tonight. At the wall corner he stopped. Listened while wind, and a drain. A far siren, so nothing else, so he mounted. **[Corvine]** took the first steps with that smooth weight that never felt like a normal horse. Too quiet while too sure, so good. Eden guided him through the narrow service gap. A mounted courier in a lockdown needed speed, and an intercept needed timing.
 
-Timing needed a route with no surprises. He tested the turn, so tested the stop. Tested the short run to the gate shadow, and Corvine answered each one. He brought Corvine back around and tested the stop once more on loose stone. No slip, and no panic. The horse trusted the route faster than people did, and tonight Eden needed that. Eden dismounted.
+Timing needed a route with no surprises. He tested the turn, so tested the stop. Tested the short run to the gate shadow, and **[Corvine]** answered each one. He brought **[Corvine]** back around and tested the stop once more on loose stone. No slip, and no panic. The horse trusted the route faster than people did, and tonight Eden needed that. Eden dismounted.
 
 He left a chalk mark under the loose brick. Small while low, so for him. Then he rubbed dirt over it until only he would know where to look. He checked the shed beam. If he had to leave fast, the saddle would hang here. If he had to leave faster, he would go bare. He hated bare, and bare meant no kit.
 
-He hung the saddle. He hid the kit bag behind the feed bin. He tied the tarp down. Everything in place, and nothing proud. Just ready enough. He stood with Corvine one more moment. The horse's breath was warm in the cold yard. A small living thing in a city turning into paper and sirens. Eden rested his hand on the neck.
+He hung the saddle. He hid the kit bag behind the feed bin. He tied the tarp down. Everything in place, and nothing proud. Just ready enough. He stood with **[Corvine]** one more moment. The horse's breath was warm in the cold yard. A small living thing in a city turning into paper and sirens. Eden rested his hand on the neck.
 
 "Tomorrow we run clean," he said.
 
-Corvine flicked an ear while no promise. Eden did not need one. He needed the route, and he needed the legs. He needed the city not to hear them coming. He went back up the steps with the yard dust on his boots. At the top he looked once toward the east. The lane was dark, so the cache was there.
+**[Corvine]** flicked an ear while no promise. Eden did not need one. He needed the route, and he needed the legs. He needed the city not to hear them coming. He went back up the steps with the yard dust on his boots. At the top he looked once toward the east. The lane was dark, so the cache was there.
 
-The tower was there while the plan was there. It still felt thin. Thin plans were all they had, and he touched the [Exa] ring under his sleeve again. Still there, so he did not pull it. No overuse, and no loud answer. If he used too much before the real break, there would be nothing left when people needed him. That was the choice, so people, not pride. He opened the armory door and went in. Eden stood in the yard a moment longer, and the city around the academy was too quiet.
+The tower was there while the plan was there. It still felt thin. Thin plans were all they had, and he touched the **[Exa]** ring under his sleeve again. Still there, so he did not pull it. No overuse, and no loud answer. If he used too much before the real break, there would be nothing left when people needed him. That was the choice, so people, not pride. He opened the armory door and went in. Eden stood in the yard a moment longer, and the city around the academy was too quiet.
 
 No market wheels while no late songs. No drunk laughter. Just a far dog and the occasional boot, and lockdown before lockdown. The kind of quiet that made every sound feel watched. He looked at his hands, so steady enough. The mark on his palm from the crushed tag had faded to a dull line. The new headache from the wall mark sat behind his eyes.
 

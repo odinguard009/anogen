@@ -64,7 +64,7 @@ She hated it. But she would not promise what she couldn't carry.
 
 Not anymore. They prepared all afternoon. Clara packed bandages, tonic, splints, antidotes.
 
-Tomas coiled rope. Rowan checked [Sunward]. Felix cleaned [Nera] and packed two coils.
+Tomas coiled rope. Rowan checked **[Sunward]**. Felix cleaned **[Nera]** and packed two coils.
 
 Mira drew the breach map three times. Piers filled buckets with sand. No one stopped him.
 
@@ -302,7 +302,7 @@ Piers complained, but Lysette made him eat anyway while Eden ate bread.
 
 It tasted like dust, but he ate it while Rowan ate too much.
 
-Clara allowed it. Mira couldn't eat, so she held the bread, then gave it to Tomas, who ate it quietly while Felix checked [Nera] one more time.
+Clara allowed it. Mira couldn't eat, so she held the bread, then gave it to Tomas, who ate it quietly while Felix checked **[Nera]** one more time.
 
 The coil clicked as he looked at Eden.
 
@@ -454,7 +454,7 @@ The voices in the dark got louder, calling names: Sera, Mira, Lysette, Eden. His
 
 The real Sera was in his hands. He pulled and stone broke. Sera came free, Rowan caught her, and the crawl behind the wall exploded with movement.
 
-Pale hands, too many. Lysette fired [Rill], then [Tollis], one shot at a time.
+Pale hands, too many. Lysette fired **[Rill]**, then **[Tollis]**, one shot at a time.
 
 The muzzle flash lit the room, and Eden saw the door at the back of the side room, the stone door, the one with the circle mark. It was opening, slow.
 

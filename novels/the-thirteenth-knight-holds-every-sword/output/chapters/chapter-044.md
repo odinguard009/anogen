@@ -188,7 +188,7 @@ A Hushborn wearing a borrowed face pulled itself from behind a pillar, then anot
 
 Four. Lysette swore and shouted, "Back to the crawl!"
 
-Rowan planted [Sunward].
+Rowan planted **[Sunward]**.
 
 "Go first!"
 
@@ -196,7 +196,7 @@ Clara grabbed Tomas's camera line and yanked.
 
 "Pull it!"
 
-The box scraped stone as the first Hushborn lunged. Rowan hit it with [Sunward] and drove it back.
+The box scraped stone as the first Hushborn lunged. Rowan hit it with **[Sunward]** and drove it back.
 
 The impact rang through the hall. Names whispered louder. Clara stumbled.
 
@@ -232,11 +232,11 @@ Eden drove his knee into it. It went still. Not dead.
 
 Nothing down here seemed dead. Clara grabbed the vials: one, two, three, all there.
 
-She shoved them into her coat while Rowan backed up with two Hushborn on [Sunward] and he slid.
+She shoved them into her coat while Rowan backed up with two Hushborn on **[Sunward]** and he slid.
 
 "Rowan!"
 
-Clara yelled as Lysette fired [Rill] again and one face fell.
+Clara yelled as Lysette fired **[Rill]** again and one face fell.
 
 The other climbed the shield and its mouth opened as Clara's voice came out.
 

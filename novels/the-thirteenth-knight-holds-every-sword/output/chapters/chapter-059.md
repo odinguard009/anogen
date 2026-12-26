@@ -206,9 +206,9 @@ His head ached behind the eyes, the price of reaching too far into a place that 
 
 He hated dream knowledge. It never came with a clean map. He sat up slowly. Something warm and rough touched his boot.
 
-Eden looked down. Corvine's shadow-form had pushed partway out from under the bunk, not full horse, not full spirit. Just enough to exist. The beast's muzzle pressed against his boot and licked once, slow and judgmental.
+Eden looked down. **[Corvine]**'s shadow-form had pushed partway out from under the bunk, not full horse, not full spirit. Just enough to exist. The beast's muzzle pressed against his boot and licked once, slow and judgmental.
 
-Eden stared. Corvine licked the boot again.
+Eden stared. **[Corvine]** licked the boot again.
 
 "Why," Eden whispered.
 
@@ -218,7 +218,7 @@ The shadow horse gave a low huff, as if the answer was obvious and disappointing
 
 "I'm awake."
 
-Corvine's red eyes blinked once and sank back into the shadow under the bed. The room was ordinary again, bunk wood and cold water and dust in the light. The warning was not, and he knew it would follow him into daylight. Eden stood, rolled his shoulders, and felt the headache answer. He drank from the water jug by the window and waited for the nausea to pass. It did not pass all the way. He dressed anyway.
+**[Corvine]**'s red eyes blinked once and sank back into the shadow under the bed. The room was ordinary again, bunk wood and cold water and dust in the light. The warning was not, and he knew it would follow him into daylight. Eden stood, rolled his shoulders, and felt the headache answer. He drank from the water jug by the window and waited for the nausea to pass. It did not pass all the way. He dressed anyway.
 
 On the bunk beside his, Tomas muttered something about bread in his sleep and rolled over. Eden almost envied him. Sleep without gates looked like a kind of wealth.
 

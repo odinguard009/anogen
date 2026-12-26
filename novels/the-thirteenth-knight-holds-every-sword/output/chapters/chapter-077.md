@@ -30,7 +30,7 @@ The lock clicked; the door opened; warm oil-lamp light spilled over the floor. N
 
 ## House Entry
 
-The hall was narrow; old carpet; coat hooks. A table with three cups and no steam, and eden listened. Breathing; not one person; more, and lysette raised two fingers, and eden nodded. He moved first; no [Exa]; not yet, and tight halls, and oil lamps. Too much fire risk; his hands were enough; he could feel the house around him. Close walls, and low ceiling.
+The hall was narrow; old carpet; coat hooks. A table with three cups and no steam, and eden listened. Breathing; not one person; more, and lysette raised two fingers, and eden nodded. He moved first; no **[Exa]**; not yet, and tight halls, and oil lamps. Too much fire risk; his hands were enough; he could feel the house around him. Close walls, and low ceiling.
 
 One bad swing would break a lamp. One broken lamp would turn the whole hall into a throat full of smoke. Lysette stayed half a step behind his shoulder; close enough to cover; far enough not to tangle. They had learned that distance the hard way; eden pointed at the floor; a wet boot mark. Then another, and someone had come in from the back.
 
@@ -102,21 +102,21 @@ She lowered him; breath; still there, and she looked at Eden.
 
 Eden nodded; he hated the sound most; not the fighting. The crying. Compulsion stole the body and left the person awake inside it. He pulled the tag from the cleaver guard's collar; warm; he crushed it. The man went slack. The kitchen smelled like oil, iron, and tea leaves.
 
-Eden wiped blood from his forearm with a cloth; not deep; just a line. He took one breath, and then another. Lysette was already checking the next door; the hall beyond the kitchen bent left; narrower. A stair going up, and a closet under it. Eden heard breath from the closet; he touched Lysette's wrist; she stopped. He called [Exa] to his hand, and the Vault Card answered at his wrist.
+Eden wiped blood from his forearm with a cloth; not deep; just a line. He took one breath, and then another. Lysette was already checking the next door; the hall beyond the kitchen bent left; narrower. A stair going up, and a closet under it. Eden heard breath from the closet; he touched Lysette's wrist; she stopped. He called **[Exa]** to his hand, and the Vault Card answered at his wrist.
 
-With one free hand to his Weapon Vault Card, Eden called [Exa] by seal. It came into his grip in one clean pull; not the point; he kept the long head angled back. Shaft-first, and tight hall. He slid the closet door open with the shaft; a guard burst out; spear tip first. Eden turned the spear aside with [Exa]'s shaft. Wood cracked against wood.
+With one free hand to his Weapon Vault Card, Eden called **[Exa]** by seal. It came into his grip in one clean pull; not the point; he kept the long head angled back. Shaft-first, and tight hall. He slid the closet door open with the shaft; a guard burst out; spear tip first. Eden turned the spear aside with **[Exa]**'s shaft. Wood cracked against wood.
 
-He stepped inside the man's reach, and too close for a spear. He hooked the spear shaft down with [Exa], trapped it against the floor, and drove his shoulder into the guard's chest. The guard hit the stair post, and the spear dropped. The man swung fists; crying; always crying; eden caught one wrist; pinned the other with [Exa]'s shaft across the chest.
+He stepped inside the man's reach, and too close for a spear. He hooked the spear shaft down with **[Exa]**, trapped it against the floor, and drove his shoulder into the guard's chest. The guard hit the stair post, and the spear dropped. The man swung fists; crying; always crying; eden caught one wrist; pinned the other with **[Exa]**'s shaft across the chest.
 
 "Sleep," he said.
 
-He struck the jaw with the heel of his hand; the guard slid down the post; eden held him. Lysette crouched and pulled the collar, and another tag. She crushed it with her shock rod handle; the guard's breath eased; lysette looked at [Exa].
+He struck the jaw with the heel of his hand; the guard slid down the post; eden held him. Lysette crouched and pulled the collar, and another tag. She crushed it with her shock rod handle; the guard's breath eased; lysette looked at **[Exa]**.
 
 "That fit in here?"
 
 "Barely," Eden said.
 
-He sent [Exa] back through the Vault Card; the weight left his hand; the hall felt bigger by one inch.
+He sent **[Exa]** back through the Vault Card; the weight left his hand; the hall felt bigger by one inch.
 
 "Good," Lysette said. "I was about to start charging you for door frames too."
 

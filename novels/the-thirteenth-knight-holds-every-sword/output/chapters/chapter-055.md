@@ -138,19 +138,19 @@ That left the one thing Eden did not trust paper to hold, because the gate was c
 
 He still wanted to see the roads himself. Eden looked once down the lane, once up at the office windows, and once at the strip of shadow under the delivery truck. No one. He breathed in slowly. The air tasted of ash and iron.
 
-"Corvine," he said.
+"**[Corvine]**," he said.
 
 The shadow under the truck thickened. It did not smoke or flare. It simply became darker, as if the morning had forgotten how to touch that one patch of stone. Cold rose from it, light and clean. A shape pushed up through the dark the way a fish broke water.
 
-Hooves first. Then legs of black metal plates, jointed and silent. Then the long body, the saddle ridge, the armored neck. Corvine came out of the shadow in one smooth motion and stood in the lane, taller than Eden's shoulder, steamless breath leaving its muzzle in a faint gray haze.
+Hooves first. Then legs of black metal plates, jointed and silent. Then the long body, the saddle ridge, the armored neck. **[Corvine]** came out of the shadow in one smooth motion and stood in the lane, taller than Eden's shoulder, steamless breath leaving its muzzle in a faint gray haze.
 
 The mechanical horse's eyes lit with a low red glow. Eden put his hand against the side of its neck. The metal was cold under his palm, but not dead. Under the plates he could feel the faint hum that meant the spirit was present, bound, and listening.
 
 "Easy," he said.
 
-Corvine flicked one ear plate toward the street. Eden checked the windows again. Still no one. The office clerk's voice came faintly through the wall, reading numbers.
+**[Corvine]** flicked one ear plate toward the street. Eden checked the windows again. Still no one. The office clerk's voice came faintly through the wall, reading numbers.
 
-He gathered his coat, set his boot in the stirrup, and pulled himself up. The saddle took his weight with a soft shift of plates. Corvine stood still, waiting. Eden closed his eyes for one breath and let his Aevaseed settle, his mana spread out, thin and careful. Not a push. Not a flare, and just a listen.
+He gathered his coat, set his boot in the stirrup, and pulled himself up. The saddle took his weight with a soft shift of plates. **[Corvine]** stood still, waiting. Eden closed his eyes for one breath and let his Aevaseed settle, his mana spread out, thin and careful. Not a push. Not a flare, and just a listen.
 
 The city came back to him in pieces: tram lines humming under stone, the weak pulse of mana lamps, and the old ash-frost stain near the closed drain two streets away. He felt warm bodies behind walls too, ordinary and alive. There were no borrowed voices and no gate pressure, and he did not feel a crowd of wrong faces.
 
@@ -158,29 +158,29 @@ Good. He leaned forward.
 
 "Walk," he said.
 
-Corvine moved. The horse stepped from the lane into a narrower cut between warehouses, hooves making almost no sound on the wet stone. Eden kept low over its neck. Where the road opened, he guided Corvine back into shadow and let the darker strips of wall and awning swallow them.
+**[Corvine]** moved. The horse stepped from the lane into a narrower cut between warehouses, hooves making almost no sound on the wet stone. Eden kept low over its neck. Where the road opened, he guided **[Corvine]** back into shadow and let the darker strips of wall and awning swallow them.
 
 They passed the closed chapel yard from three streets away. Watch officers stood at the barricade with clipboards and tired faces. A priest tied fresh white cloth around the warning post. None of them looked up.
 
 From the saddle, the city looked different. Rooftops made lines. Alleys became routes instead of traps. The distance between one bad place and another became something he could measure.
 
-That was useful. It was also dangerous, because useful things made him want to keep them. Corvine turned down a slope toward the canal road. Eden felt the spirit's gait change before he saw the reason: a loose sheet of paper skittered across the stones ahead, caught in a wheel rut.
+That was useful. It was also dangerous, because useful things made him want to keep them. **[Corvine]** turned down a slope toward the canal road. Eden felt the spirit's gait change before he saw the reason: a loose sheet of paper skittered across the stones ahead, caught in a wheel rut.
 
-A normal thing. Eden still tightened his knees. Corvine slowed, not spooked, just listening. The red glow in its eyes held steady.
+A normal thing. Eden still tightened his knees. **[Corvine]** slowed, not spooked, just listening. The red glow in its eyes held steady.
 
 Eden waited one count. Two, and no movement. No breath that did not belong.
 
 He let the horse pass. The drain grate by the canal was closed with iron bands and fresh wax. Eden dismounted, touched the wax with two fingers, and pushed a thread of mana into it. The closure held. The stone beneath it was cold and dead.
 
-No echo. No pull, and he remounted. By the time he turned Corvine back toward the office row, sweat had gathered at the base of his neck despite the winter air. The summoning had been short. The ride had been shorter, and it still took something. His mana sat lower in his chest now, thin and scraped, and the familiar pressure behind his eyes warned him not to be clever twice.
+No echo. No pull, and he remounted. By the time he turned **[Corvine]** back toward the office row, sweat had gathered at the base of his neck despite the winter air. The summoning had been short. The ride had been shorter, and it still took something. His mana sat lower in his chest now, thin and scraped, and the familiar pressure behind his eyes warned him not to be clever twice.
 
 "Enough," he murmured.
 
-Corvine stepped into the shadow behind the delivery truck. Eden swung down. He touched the horse's neck once.
+**[Corvine]** stepped into the shadow behind the delivery truck. Eden swung down. He touched the horse's neck once.
 
 "Back."
 
-The plates loosened into dark. The red eyes dimmed. Corvine folded downward and sank into Eden's shadow as if the stone had opened and closed around it.
+The plates loosened into dark. The red eyes dimmed. **[Corvine]** folded downward and sank into Eden's shadow as if the stone had opened and closed around it.
 
 The lane was empty again. Eden stood there for a moment with his hand on his own knee. He breathed through the tiredness until it looked like ordinary fatigue. Then he picked up a crate lid from beside the truck, tucked it under his arm for no reason except that returning with nothing felt suspicious, and walked back toward the records office.
 

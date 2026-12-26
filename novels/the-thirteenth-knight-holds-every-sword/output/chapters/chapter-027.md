@@ -2,7 +2,7 @@
 
 The report office had no windows. Eden sat on a hard bench outside it and listened to rain in the wall pipes. That was the kind of room Norhaven used when it wanted truth to feel small.
 
-Lysette was inside with the sealed tag, the cloth sample, and three copies of last night's report. Felix sat beside Eden with [Nera]'s case at his feet. Mira paced. Clara had gone to check Rowan. Piers and Tomas were pretending not to eavesdrop from the end of the hall.
+Lysette was inside with the sealed tag, the cloth sample, and three copies of last night's report. Felix sat beside Eden with **[Nera]**'s case at his feet. Mira paced. Clara had gone to check Rowan. Piers and Tomas were pretending not to eavesdrop from the end of the hall.
 
 They were eavesdropping. Eden looked at his hands, and they were clean now.
 

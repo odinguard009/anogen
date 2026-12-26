@@ -20,7 +20,7 @@ Both were pale, both were alive, and Clara moved first.
 
 The woman nodded and the child hid in her coat.
 
-Rowan stood by the door with [Sunward], his broad ward-glass shield. Eden checked the corners. Felix watched the window. Piers and Tomas stayed outside with the mana radio. Lysette took the table. Mira checked the stove.
+Rowan stood by the door with **[Sunward]**, his broad ward-glass shield. Eden checked the corners. Felix watched the window. Piers and Tomas stayed outside with the mana radio. Lysette took the table. Mira checked the stove.
 
 Cold. Clara knelt by the cot. She tapped her Item Vault Card and opened her med kit.
 
@@ -58,11 +58,11 @@ Rowan roared.
 
 "Clara!"
 
-He slammed [Sunward] between Clara and the woman.
+He slammed **[Sunward]** between Clara and the woman.
 
-The thing hit [Sunward], the family photos fell, and glass broke. The room changed as the stove burst open and smoke poured out.
+The thing hit **[Sunward]**, the family photos fell, and glass broke. The room changed as the stove burst open and smoke poured out.
 
-A trap. Lysette fired [Rill] as Felix kicked the window.
+A trap. Lysette fired **[Rill]** as Felix kicked the window.
 
 "Out!"
 
@@ -70,7 +70,7 @@ Eden grabbed the back of Clara's coat and pulled her. The child-thing slashed.
 
 Clara felt claws cut her sleeve. She kicked the thing in the chest. It fell.
 
-The woman-thing climbed over [Sunward]. Rowan shoved.
+The woman-thing climbed over **[Sunward]**. Rowan shoved.
 
 "Go!"
 
@@ -86,11 +86,11 @@ A claw pinned her hair, but she slammed the case into the thing's face and it sh
 
 Clara kicked up, her boot caught its chin, and she scrambled out.
 
-Eden was there to pull her behind him while Rowan hit the thing with [Sunward].
+Eden was there to pull her behind him while Rowan hit the thing with **[Sunward]**.
 
-Lysette fired [Rill] and the thing fell, but the child-thing leaped at Felix.
+Lysette fired **[Rill]** and the thing fell, but the child-thing leaped at Felix.
 
-Felix used [Nera] as a bar when Piers burst in through the door.
+Felix used **[Nera]** as a bar when Piers burst in through the door.
 
 "Bad time to help?!"
 

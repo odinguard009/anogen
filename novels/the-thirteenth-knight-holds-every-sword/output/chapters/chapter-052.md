@@ -14,7 +14,7 @@ Students ran while teachers called out and bells rang as the thing rose, tall an
 
 "Eden!" Lysette called, but he didn't stop.
 
-He ran to draw it, not to fight. The mouth turned and saw him, *Eden*, and it knew him, of course. Rowan hit the thing from the side with [Sunward], but it was like hitting water and he bounced as Clara dragged students.
+He ran to draw it, not to fight. The mouth turned and saw him, *Eden*, and it knew him, of course. Rowan hit the thing from the side with **[Sunward]**, but it was like hitting water and he bounced as Clara dragged students.
 
 Tomas carried a first-year while Piers threw sand, but it did nothing. Felix fired and the shot went in with no effect. Mira saw the circle mark on the stone, glowing, and shouted, "The mark!"
 
@@ -98,7 +98,7 @@ Piers saluted, and the squad gathered for lunch, not for war.
 
 There was bread, cheese, bad soup and sun. Mira sat with twelve names all here and the rest for later, and she ate. The captain closed the case officially.
 
-Gas collapse, unauthorized excavation, missing persons found, and Varin Corvine wanted. Mira hated it, but it worked as the city moved, people came home, and the school opened. The squad got medals, and Piers wore his to sleep.
+Gas collapse, unauthorized excavation, missing persons found, and Varin **[Corvine]** wanted. Mira hated it, but it worked as the city moved, people came home, and the school opened. The squad got medals, and Piers wore his to sleep.
 
 Mira threw hers in a drawer, then took it out and put it on the board above the names.
 

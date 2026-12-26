@@ -262,7 +262,7 @@ Piers looked offended.
 
 "Go," Lysette snapped.
 
-They moved. The alley behind the tea house was narrower than the front street, damp and boxed in by brick. A service stair climbed to the second floor. The mana-lamp above it was dead. Felix went first, quiet for a boy with [Nera] held under his coat, summoned from his Weapon Vault Card before they moved. Lysette kept one hand free, [Rill]'s card ready. Mira followed, boots light. Eden took the rear.
+They moved. The alley behind the tea house was narrower than the front street, damp and boxed in by brick. A service stair climbed to the second floor. The mana-lamp above it was dead. Felix went first, quiet for a boy with **[Nera]** held under his coat, summoned from his Weapon Vault Card before they moved. Lysette kept one hand free, **[Rill]**'s card ready. Mira followed, boots light. Eden took the rear.
 
 He kept his Aevaseed steady, his mana low and let aura settle under his skin. Not enough to glow. Just enough to sharpen breath and balance. In a tight place, panic wasted more energy than power did. Felix reached the stair and looked up.
 

@@ -8,7 +8,7 @@ The morning was cold and clear. Norhaven roofs were slick with old frost. Smoke 
 
 Lysette had approved a daylight watch. No descent, no bait, just eyes. Eden and Rowan watched the chapel door. Lysette and Mira took the street. Clara and Tomas stayed at the clinic with a radio. Piers was in class where he could do the least damage.
 
-Felix lay on the roof with [Nera] assembled and his coat collar up. The rifle's weight was familiar. He checked the coil.
+Felix lay on the roof with **[Nera]** assembled and his coat collar up. The rifle's weight was familiar. He checked the coil.
 
 Full. He checked the line, and it was clear.
 
@@ -58,7 +58,7 @@ The man fell, and Felix exhaled.
 
 Shoulder bleeding, still moving, and tough.
 
-He grabbed the flare tube again. Felix cursed. He cycled [Nera].
+He grabbed the flare tube again. Felix cursed. He cycled **[Nera]**.
 
 The coil whined. Too slow. The man aimed at the chapel.
 
@@ -76,13 +76,13 @@ A bell rang somewhere. Felix coughed as he heard footsteps.
 
 Close. He dropped low. A blade cut through smoke where his neck had been.
 
-Felix rolled. He came up with [Nera] as a club. The rifle stock hit something.
+Felix rolled. He came up with **[Nera]** as a club. The rifle stock hit something.
 
-A grunt came as the borrowed-face Hushborn swung again, and Felix blocked with [Nera]'s body.
+A grunt came as the borrowed-face Hushborn swung again, and Felix blocked with **[Nera]**'s body.
 
 Metal rang. His arms shook. The man was stronger than he looked.
 
-Felix kicked his knee. The man stumbled. Felix reversed [Nera], cycled by touch, and fired point blank.
+Felix kicked his knee. The man stumbled. Felix reversed **[Nera]**, cycled by touch, and fired point blank.
 
 The shot took the man's leg. The man went down screaming. Smoke swirled.
 
@@ -94,7 +94,7 @@ The student dropped. The second shape behind the student was not a student. It w
 
 It reached for the kid. Felix threw himself forward. He tackled the student out of the way.
 
-Claws scraped his coat. He hit stone hard, and [Nera] slid.
+Claws scraped his coat. He hit stone hard, and **[Nera]** slid.
 
 Gone. The borrowed clerk-face came down on him. Felix grabbed its wrists.
 
@@ -116,7 +116,7 @@ It kept smiling. Felix hit it again and again.
 
 The thing grabbed his throat. Pressure, dark spots.
 
-Felix reached. His fingers touched metal: [Nera].
+Felix reached. His fingers touched metal: **[Nera]**.
 
 He dragged it in. The thing leaned close and whispered in Seraphine's voice, "Missed me?"
 
@@ -166,7 +166,7 @@ Eden nodded. No pity, just understanding.
 
 That was worse. Felix sat up, and his ankle hurt.
 
-His face burned. His hands shook as he looked at [Nera].
+His face burned. His hands shook as he looked at **[Nera]**.
 
 The coil was spent. He had one more shot in him, maybe. He had used it.
 
@@ -224,7 +224,7 @@ Rowan brought him water. Tomas brought him his coat. Piers brought him a sweet b
 
 "Thanks," he said; piers lit up again; annoying.
 
-Warm. Lysette came in last. She set [Nera] on the table.
+Warm. Lysette came in last. She set **[Nera]** on the table.
 
 The rifle looked wrong in the clean clinic light. Too honest.
 
@@ -294,7 +294,7 @@ He opened his eyes.
 
 "Yeah," he said to the empty room. He had.
 
-Next time he would hit faster. He picked up [Nera]. The clinic lamp hummed.
+Next time he would hit faster. He picked up **[Nera]**. The clinic lamp hummed.
 
 Outside, rain started as Felix stood. Roof again tomorrow.
 
@@ -306,7 +306,7 @@ He fired and fired and the coil kept emptying. When he woke, his hands were clen
 
 He sat up. His cheek hurt, but that was good.
 
-Real. He checked [Nera]. The coil had taken enough charge.
+Real. He checked **[Nera]**. The coil had taken enough charge.
 
 One shot. Not enough for comfort, still enough for one choice.
 
@@ -356,7 +356,7 @@ Noisy. Alive. Felix looked at them and felt the tight thing in his chest loosen.
 
 The borrowed voice had used Seraphine to hurt him. It had failed. Not because he was strong.
 
-Because there were people behind him. He picked up [Nera].
+Because there were people behind him. He picked up **[Nera]**.
 
 "Alright," he said.
 
@@ -468,7 +468,7 @@ They walked back across the yard.
 
 Felix looked at the hatch once more. The cat had been right. Something was down there.
 
-Waiting, listening. He touched [Nera]'s stock.
+Waiting, listening. He touched **[Nera]**'s stock.
 
 Let it listen. Next time he would not jump alone. Next time he would bring the whole roof down on it.
 
@@ -504,7 +504,7 @@ Eden didn't answer. Felix looked at him and said, "Yeah, you do."
 
 He went back to the table. The squad moved around the room in tired circles. No one said hero.
 
-Good. Felix hated that word as he picked up [Nera].
+Good. Felix hated that word as he picked up **[Nera]**.
 
 The coil was charged. The day was starting, and the hatch was still there.
 

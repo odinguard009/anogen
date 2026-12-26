@@ -50,7 +50,7 @@ Mira frowned and asked, "Drain route?"
 
 Felix smiled a little.
 
-He took the compact mana-lock sniper rifle [Nera] from the case at his back. It came apart into pieces for carry, but he kept it assembled in the under-tram shadows where no one sensible looked. The metal was dull mana-steel, built for work, not parade. He checked the coil with a thumb. Full enough.
+He took the compact mana-lock sniper rifle **[Nera]** from the case at his back. It came apart into pieces for carry, but he kept it assembled in the under-tram shadows where no one sensible looked. The metal was dull mana-steel, built for work, not parade. He checked the coil with a thumb. Full enough.
 
 A folded notice sat in his coat pocket beside a strip of cleaning cloth. Seraphine's name was on the notice, printed under a city bulletin about southern road patrol rotations. She was still out there somewhere doing loud, impossible work and making it look easy. Felix had read the line three times that morning before folding it away.
 
@@ -64,7 +64,7 @@ Mira had not believed him, and she was right not to. He pushed the thought down.
 
 The tram line above them shook as another car passed. Felix counted the seconds between wheel clatter and line spark. Six minutes by schedule. Four by Norhaven habit. The maintenance boards on the pillar were old, painted over twice. Old cable, new lock. New lock, old screws.
 
-Someone had repaired this panel recently and tried to make it look forgotten. His item vault card hung inside his coat, warm from his body. He had pulled [Nera]'s case out before they came under the line; no point flashing a weapon vault card in public and making patrol curious.
+Someone had repaired this panel recently and tried to make it look forgotten. His item vault card hung inside his coat, warm from his body. He had pulled **[Nera]**'s case out before they came under the line; no point flashing a weapon vault card in public and making patrol curious.
 
 Mira saw the check and asked, "Expecting trouble?"
 
@@ -118,7 +118,7 @@ Pain flashed white and Felix tasted blood, but he kept hold.
 
 Mira came in from the side and tried to sweep the man's legs. The man jumped her sweep and kicked her shoulder. Mira hit the puddle hard and spat, "Rude!"
 
-The saboteur ripped free and ran again. Felix raised [Nera]. The lane was too tight. A tram platform sat beyond the pillars. He could hear children. He could hear a vendor bell.
+The saboteur ripped free and ran again. Felix raised **[Nera]**. The lane was too tight. A tram platform sat beyond the pillars. He could hear children. He could hear a vendor bell.
 
 No shot. He lowered the muzzle and ran. His boots splashed through oily water. The saboteur vaulted a cable box and cut left toward the maintenance ladder.
 
@@ -138,7 +138,7 @@ The man's grin twitched. He yanked the panel open.
 
 Behind it was not wiring. It was a narrow drop shaft with ladder rungs and old signal bells hanging on a wire. A route.
 
-The saboteur grabbed the rung. Felix had one clean line. He braced [Nera] against his shoulder, breath in, mana pushed through the coil. The rifle hummed low. Not a lethal shot. He took the man's thigh, above the knee.
+The saboteur grabbed the rung. Felix had one clean line. He braced **[Nera]** against his shoulder, breath in, mana pushed through the coil. The rifle hummed low. Not a lethal shot. He took the man's thigh, above the knee.
 
 The crack echoed under the tram line. The saboteur screamed and fell back from the ladder. The hook clattered away.
 
@@ -164,7 +164,7 @@ The man laughed through the pain.
 
 He was right about one thing. The sound had already gone.
 
-Felix kept him down anyway. His own breath came rough. The nosebleed dripped into his lip. He could feel his mana settling after the shot, the coil in [Nera] cooling against his arm. One shot was cheap. One shot in the wrong place was expensive.
+Felix kept him down anyway. His own breath came rough. The nosebleed dripped into his lip. He could feel his mana settling after the shot, the coil in **[Nera]** cooling against his arm. One shot was cheap. One shot in the wrong place was expensive.
 
 He had made the right shot. He needed to remember that before the pain made him doubt it. Tomas ran up, pale.
 
@@ -180,7 +180,7 @@ Piers arrived with the chestnuts, looked at the bleeding man, and almost dropped
 
 "No one is allowed to miss with my nose," Felix said.
 
-He lowered [Nera] and breathed. The mana drain was small but real. His shoulder ached from the brace. His nose throbbed. He kept his Aevaseed steady, his aura tight around the pain so his hands would not shake.
+He lowered **[Nera]** and breathed. The mana drain was small but real. His shoulder ached from the brace. His nose throbbed. He kept his Aevaseed steady, his aura tight around the pain so his hands would not shake.
 
 The saboteur spat blood and laughed, a wet, scared sound.
 

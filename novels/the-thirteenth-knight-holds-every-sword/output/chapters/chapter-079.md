@@ -258,7 +258,7 @@ Lysette's eyes narrowed.
 
 "Because that's where I can move fastest."
 
-Not the whole truth; not Vigil; not Corvine, and not the names under the names, and one practical truth. Lysette held his gaze; she could have pushed; she did not.
+Not the whole truth; not Vigil; not **[Corvine]**, and not the names under the names, and one practical truth. Lysette held his gaze; she could have pushed; she did not.
 
 "East side," she said.
 

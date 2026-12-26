@@ -8,7 +8,7 @@ That was the point.
 
 "Human side first," she said.
 
-The squad stood around the desk in the empty club room. Rowan had brought bread again. Clara had brought clean bandages and the expression of someone who would tackle Eden if he lied about pain. Piers had a pencil behind his ear and no idea where it came from. Tomas had the route copied in his own hand, neater than the original. Mira leaned by the door. Felix sat on the windowsill with [Nera] leaned beside his boot.
+The squad stood around the desk in the empty club room. Rowan had brought bread again. Clara had brought clean bandages and the expression of someone who would tackle Eden if he lied about pain. Piers had a pencil behind his ear and no idea where it came from. Tomas had the route copied in his own hand, neater than the original. Mira leaned by the door. Felix sat on the windowsill with **[Nera]** leaned beside his boot.
 
 Eden stood a little apart, as always. Lysette looked at him once, at the fresh knot on his wrist that had held through the night, then back to the papers.
 
@@ -154,7 +154,7 @@ Tomas said, and Mira added, "That worked."
 
 "It was not a plan!"
 
-"Plans are overrated," Piers said. Felix came down the stair with [Nera] still on his back.
+"Plans are overrated," Piers said. Felix came down the stair with **[Nera]** still on his back.
 
 "Can we stop improvising in front of the criminal?"
 

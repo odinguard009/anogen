@@ -26,7 +26,7 @@ Clara checked his bandage and told him, "Don't flex."
 
 "You're flexing at the bread," she answered.
 
-Felix sat by the radio with a towel over his bruised nose and [Nera] propped within reach. He looked like he wanted to sleep for a year and settle one more thing first. Eden stood near the wall with a dry coat now and the same tired eyes.
+Felix sat by the radio with a towel over his bruised nose and **[Nera]** propped within reach. He looked like he wanted to sleep for a year and settle one more thing first. Eden stood near the wall with a dry coat now and the same tired eyes.
 
 Lysette watched him. He had said, *I've heard it do that.* Not *I heard it tonight*.
 
@@ -270,7 +270,7 @@ Lysette looked at them as Rowan snored once and Clara did not wake.
 
 Lysette took another blanket and put it over Clara. She did not make it a moment. She made it practical.
 
-People recovered better when warm. Felix was awake in the study room, cleaning [Nera] with slow careful movements.
+People recovered better when warm. Felix was awake in the study room, cleaning **[Nera]** with slow careful movements.
 
 "You're supposed to be asleep," Lysette said.
 

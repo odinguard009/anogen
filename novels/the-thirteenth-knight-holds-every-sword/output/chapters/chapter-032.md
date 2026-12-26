@@ -492,7 +492,7 @@ Lysette approved the plan with a tired stare.
 
 Mira saluted. Felix packed the bell.
 
-The school darkened around them while, somewhere below, the lines waited. Felix touched [Nera]'s case.
+The school darkened around them while, somewhere below, the lines waited. Felix touched **[Nera]**'s case.
 
 Tomorrow they would ring the wrong bell. He hoped the dark hated it. On the way out, Mira paused by the stair.
 
@@ -522,7 +522,7 @@ No pity. She just walked up the stairs. Felix followed.
 
 The bell stayed in the box. The line stayed quiet. He still felt it in his teeth.
 
-A listening city. He hated cities that listened. Back in the dorm he took apart [Nera]'s coil housing and cleaned it.
+A listening city. He hated cities that listened. Back in the dorm he took apart **[Nera]**'s coil housing and cleaned it.
 
 Routine: oil, cloth, check, refit. The motions calmed him.
 
@@ -532,11 +532,11 @@ The last one was new. He had come to Hallowcrest to watch Eden and keep his dist
 
 Mira was on the roof with him. Piers threw tea. Tomas wrote lists.
 
-Clara patched people. Rowan stood in front of them with [Sunward] never far from his hand. Lysette carried the weight and pretended it was light.
+Clara patched people. Rowan stood in front of them with **[Sunward]** never far from his hand. Lysette carried the weight and pretended it was light.
 
 And Eden... he carried something else, though Felix didn't know what.
 
-He knew the shape of a secret when he saw one. He set [Nera] down. Tomorrow.
+He knew the shape of a secret when he saw one. He set **[Nera]** down. Tomorrow.
 
 He would watch. He would map, and he would cut.
 

@@ -68,7 +68,7 @@ Lysette looked at the order sheet again. Four changes, so a moving click. A spli
 
 ## Painted Line
 
-They moved along the tram cut. The rails ran under the barricade and out the other side like metal ribs. A painted white line crossed the stone. Fresh while thick while a city marker. Do not pass without stamp. Corvine stood on the far side of it. Eden was not on him, and no visible rider. No visible Eden. Just the black horse-spirit waiting in the shadow of a mail box, kit bags strapped down. Lysette stopped while felix stopped while the comm bead clicked once. Eden's voice, low.
+They moved along the tram cut. The rails ran under the barricade and out the other side like metal ribs. A painted white line crossed the stone. Fresh while thick while a city marker. Do not pass without stamp. **[Corvine]** stood on the far side of it. Eden was not on him, and no visible rider. No visible Eden. Just the black horse-spirit waiting in the shadow of a mail box, kit bags strapped down. Lysette stopped while felix stopped while the comm bead clicked once. Eden's voice, low.
 
 "Runner cell. Three. Maybe four. Coming from tram side."
 
@@ -192,13 +192,13 @@ Felix huffed.
 
 "Yes."
 
-She put the notebook away, so the device was silent now. The rhythm stayed in her ear anyway. Click, and click-click, so click. She hated that the mind kept patterns. She also needed it to. Lysette looked across the painted line, and Corvine still stood there. Waiting. A city runner tried to cross toward him. Corvine did not move. The runner crossed the white line, and Corvine took one step back.
+She put the notebook away, so the device was silent now. The rhythm stayed in her ear anyway. Click, and click-click, so click. She hated that the mind kept patterns. She also needed it to. Lysette looked across the painted line, and **[Corvine]** still stood there. Waiting. A city runner tried to cross toward him. **[Corvine]** did not move. The runner crossed the white line, and **[Corvine]** took one step back.
 
-The runner stepped forward. Corvine took one step back again. The runner pointed.
+The runner stepped forward. **[Corvine]** took one step back again. The runner pointed.
 
 "Move, horse!"
 
-Corvine stared at the painted line. Then at the runner, so then at the line. He would not cross it, and Felix blinked.
+**[Corvine]** stared at the painted line. Then at the runner, so then at the line. He would not cross it, and Felix blinked.
 
 "Is he.. respecting the line?"
 
@@ -210,9 +210,9 @@ Felix looked at the black horse.
 
 "It's paint."
 
-Corvine snorted, so the runner gave up. Lysette turned away before the laugh escaped. Not now, and not here. But it stayed in her chest. A small stupid thing, so useful. She looked back at the runners, and one was awake. Bleeding from the nose, so watching her. Eden came through the side passage then. Hood down, and hands visible.
+**[Corvine]** snorted, so the runner gave up. Lysette turned away before the laugh escaped. Not now, and not here. But it stayed in her chest. A small stupid thing, so useful. She looked back at the runners, and one was awake. Bleeding from the nose, so watching her. Eden came through the side passage then. Hood down, and hands visible.
 
-No Corvine, so no dramatic entry. He crouched by the awake runner. The runner flinched, and Eden took the knife from the man's belt slowly. Then the wire, so then the second clicker. He set them on the stone.
+No **[Corvine]**, so no dramatic entry. He crouched by the awake runner. The runner flinched, and Eden took the knife from the man's belt slowly. Then the wire, so then the second clicker. He set them on the stone.
 
 "Don't," Eden said.
 
@@ -296,11 +296,11 @@ Procedure while cover, so practical trust. Lysette handed him the copied sketch 
 
 "Go," she said.
 
-Eden nodded. Across the line, Corvine finally stepped over the paint. One hoof. Then another, and as if the city had personally offended him. Felix stared.
+Eden nodded. Across the line, **[Corvine]** finally stepped over the paint. One hoof. Then another, and as if the city had personally offended him. Felix stared.
 
 "Now he crosses?"
 
-Lysette shook her head. Corvine flicked his tail once and walked past them like he had won a legal argument. Felix pointed at him.
+Lysette shook her head. **[Corvine]** flicked his tail once and walked past them like he had won a legal argument. Felix pointed at him.
 
 "That horse is a problem."
 

@@ -66,7 +66,7 @@ Mira nodded.
 
 They moved the box to the records annex through narrow stairs and wet stone. A lamp that flickered when the wind hit the upper vent. Felix Ashgrove waited at the bottom with his coat collar up.
 
-"No [Nera]," he said.
+"No **[Nera]**," he said.
 
 "I know," Mira said.
 

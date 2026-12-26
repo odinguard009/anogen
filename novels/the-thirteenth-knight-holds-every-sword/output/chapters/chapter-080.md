@@ -246,31 +246,31 @@ The runner nodded and went. Lysette watched him disappear into the lane. The lan
 
 ## East Side
 
-Eden moved through the east service lane before the first full patrol. Corvine's hooves made no sound on the wet stone. The black horse-spirit moved like he knew the city had become a trap. He probably did, and Eden wore plain dark clothes. No crest, so no academy mark. A hood low enough to be forgettable. Corvine carried two sealed kit bags and one wrapped bundle, and not weapons for show.
+Eden moved through the east service lane before the first full patrol. **[Corvine]**'s hooves made no sound on the wet stone. The black horse-spirit moved like he knew the city had become a trap. He probably did, and Eden wore plain dark clothes. No crest, so no academy mark. A hood low enough to be forgettable. **[Corvine]** carried two sealed kit bags and one wrapped bundle, and not weapons for show.
 
 Tools, so rope. Hooks, and smoke tags, and a folded map. He left the first cache behind a loose wall stone. The second under the drain bridge. The third at the old kiln. Small, and hidden while useful while he checked each place twice. Once for reach. Once for sight lines, and a cache that could be seen was a gift.
 
-A cache that could not be reached in panic was useless. Corvine waited at each stop, ears flicking, body still. The horse hated the sirens. Eden could feel it in the way the muscles under the black coat stayed tight.
+A cache that could not be reached in panic was useless. **[Corvine]** waited at each stop, ears flicking, body still. The horse hated the sirens. Eden could feel it in the way the muscles under the black coat stayed tight.
 
 "Easy," Eden said.
 
-Corvine did not relax, so fair. The city did not deserve easy. Eden mounted again and took the lane by shadow, and he kept to service walls. Low roofs, so dead corners. The places people forgot when they drew official maps. Lockdown changed law, and it did not change stone. Stone still had gaps while he used them. He hated this part. Preparation meant he believed the bad thing was coming, and he did believe it.
+**[Corvine]** did not relax, so fair. The city did not deserve easy. Eden mounted again and took the lane by shadow, and he kept to service walls. Low roofs, so dead corners. The places people forgot when they drew official maps. Lockdown changed law, and it did not change stone. Stone still had gaps while he used them. He hated this part. Preparation meant he believed the bad thing was coming, and he did believe it.
 
-A small clash broke out near the east barricade. Two runners while one guard while shouting, and a bottle thrown. Not war, so not yet. The shape of war, and Eden stayed in shadow, and Corvine shifted under him. Eden touched the horse's neck.
+A small clash broke out near the east barricade. Two runners while one guard while shouting, and a bottle thrown. Not war, so not yet. The shape of war, and Eden stayed in shadow, and **[Corvine]** shifted under him. Eden touched the horse's neck.
 
 "Wait."
 
-The guard pushed one runner back. The other ran while a city patrol arrived. Noise, and orders, so no blood, so good. Eden turned Corvine away, and no hero moves, and not now. He circled once more to be sure. The patrol had it, so the runners were gone. The guard was angry, not hurt. A woman at the barricade picked up her dropped pass papers.
+The guard pushed one runner back. The other ran while a city patrol arrived. Noise, and orders, so no blood, so good. Eden turned **[Corvine]** away, and no hero moves, and not now. He circled once more to be sure. The patrol had it, so the runners were gone. The guard was angry, not hurt. A woman at the barricade picked up her dropped pass papers.
 
 Her hands shook while the city was not burning. It was tightening. That could be worse, and tight things snapped. Eden watched from the dark until the patrol moved on. Then he rode. Every closed road made the next choice narrower. That was what lockdown did, and it turned a city into a board. And someone else thought they were moving the pieces. He took the roof line back. From above he saw the city in lockdown. Sirens, and pass points.
 
-Rope lines, so kits moving. People standing still, and the whole city held its breath. He reached the old signal tower and tied Corvine in the dark below it. The horse bumped his shoulder, and Eden rested his forehead against Corvine's mane. The summon and the ride had shaved his mana down again; he would not call Corvine for anything less than this.
+Rope lines, so kits moving. People standing still, and the whole city held its breath. He reached the old signal tower and tied **[Corvine]** in the dark below it. The horse bumped his shoulder, and Eden rested his forehead against **[Corvine]**'s mane. The summon and the ride had shaved his mana down again; he would not call **[Corvine]** for anything less than this.
 
 "Stay," he said.
 
-Corvine snorted, so which meant maybe. Eden checked the saddle straps, and checked the kit bags, and checked the wrapped bundle. Everything in place, and if the city broke open tonight, this tower would matter. If it did not, then he had hidden rope and smoke tags in a ruin for nothing. He could live with that. He would rather live with that than need them and have nothing.
+**[Corvine]** snorted, so which meant maybe. Eden checked the saddle straps, and checked the kit bags, and checked the wrapped bundle. Everything in place, and if the city broke open tonight, this tower would matter. If it did not, then he had hidden rope and smoke tags in a ruin for nothing. He could live with that. He would rather live with that than need them and have nothing.
 
-He looked up at the tower. Old stone, so broken signal arm. A place no one watched, and that was why it worked. He gave Corvine one last pat.
+He looked up at the tower. Old stone, so broken signal arm. A place no one watched, and that was why it worked. He gave **[Corvine]** one last pat.
 
 "Stay," he said again.
 

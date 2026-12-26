@@ -108,7 +108,7 @@ For Eden's folder.
 
 Lysette threw the mana lamp.
 
-The lamp hit the window frame and burst into white light and oil. The runner flinched, shielded his eyes, and lost one step. Lysette took that step. She slammed into him shoulder-first and both of them went down on the wet stones. Rainwater soaked her sleeve at once, and the stone scraped her knee, but she kept her eyes on the tube.
+The lamp hit the window frame and burst into white light and oil. The runner flinched, shielded his eyes, and lost one step. Lysette took that step. She kept her Aevaseed steady and pulled aura tight through shoulder and legs, spending only a thin push of mana for balance on the slick stone. She slammed into him shoulder-first and both of them went down on the wet stones. Rainwater soaked her sleeve at once, and the stone scraped her knee, but she kept her eyes on the tube.
 
 The paper tube rolled toward the drain as the watcher from the front street jumped the back wall. Lysette saw him land, saw the stamp ink on his cuff, saw the knife in his hand. He was not a clerk and not a runner but the cleaner, the one sent to make loose ends quiet. That made him worse than the others because he was not here to grab paper. He was here to decide who walked away.
 

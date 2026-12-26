@@ -16,7 +16,7 @@ Clara pulled the cloth back anyway. The cut along his side was angry and red, no
 
 Rowan's ears went pink. Mira made a sound that might have been a laugh if she had remembered how.
 
-Clara worked fast with warm water and green **[Mora]** light. The healing spell was small and steady, the kind she could do while tired. It closed the worst of the bleeding and left the ache behind. She liked pain that stayed honest. It kept boys from running.
+Clara worked fast with warm water and green **[Mora]** light. She kept her Aevaseed steady, let mana move only where the wound needed it, and held her aura tight in her palms. The healing spell was small and steady, the kind she could do while tired. It closed the worst of the bleeding and left the ache behind. She liked pain that stayed honest. It kept boys from running.
 
 Rowan watched her hands and tried to sit still, which for him counted as effort. He smelled of rain and iron and the stupid smoke from the lane. Clara saw the moment he wanted to make a joke and chose not to, and that worried her more than the cut because when Rowan went quiet, something was really wrong.
 

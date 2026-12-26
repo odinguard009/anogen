@@ -8,6 +8,8 @@ The room was wrong before he saw it; cold chalk; wet stone. A desk too small for
 
 Find one thing that belonged; hold it; do not let the dream move you first. He held the crack, and the room settled. The method was simple; simple did not mean easy; in dreams the mind wanted to obey the room. If the room said drown, you breathed water, and if the room said fall, you fell. If the room said kneel, you knelt; the anchor cut that; one detail. One true edge, and that corner crack.
 
+He kept his Aevaseed steady even here, mana low and aura close, because a void dream answered emotion before it answered thought. That was the danger of an old echo: power could feel like permission.
+
 He traced it with his eyes; top to bottom; a split in slate. Rough, and real. The ash flakes fell around it and did not touch it; eden breathed; once. Twice, and his feet felt the stone. Cold; also real enough; he stayed standing. That was the first win, and the chalk board was covered in ash.
 
 Not dust; ash; it fell in slow white flakes and did not reach the floor. A figure stood by the board, and hood. No face; the same presence as before; tutor, and the voice came from everywhere and nowhere.

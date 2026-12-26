@@ -204,7 +204,7 @@ Mira moved before fear could.
 
 She slammed the lamp hood into the runner's ledger board and knocked it up into his chin. The board clattered. The key flew. The runner lunged for her wrist and caught it.
 
-He was stronger than he looked. Mira twisted, hooked her heel behind his ankle, and drove him back into the alcove wall. It was not a clean fight. It was elbows, breath, and bad space. The runner's shoulder hit the stone and he still did not let go. His free hand reached for the key on the floor.
+He was stronger than he looked. Mira twisted, hooked her heel behind his ankle, and drove him back into the alcove wall. She kept her Aevaseed braced and aura tight through elbows and hips, spending mana in short bursts so she did not gas out in the narrow space. It was not a clean fight. It was elbows, breath, and bad space. The runner's shoulder hit the stone and he still did not let go. His free hand reached for the key on the floor.
 
 Mira drove her knee into his thigh and got her wrist half free. He answered by slamming her back against the opposite wall. The packet in her coat dug into her ribs. If she lost the packet, the whole night became nothing but bruises.
 

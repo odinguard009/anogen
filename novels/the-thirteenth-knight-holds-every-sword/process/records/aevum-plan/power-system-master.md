@@ -14,17 +14,43 @@ Sources: aevum-plan/readme.md, input/bible/systems.md, input/bible/kits.md, inpu
 | PSM-005 | Cost always exists | No permanent per-use price by default. Normal costs: mana, stamina, focus, heat/cold/Chill, recoil, exposure risk. |
 | PSM-006 | No lore dump | Power is explained through action, consequence, and concrete limits. |
 
-## 1) 3-Type Taxonomy (locked concept)
+## 1) Core System Terms (Aevum v4)
 
-| ID | Type | Code | Essence | Primary effect | Typical use | Limits/costs | Strong against (situational) | Weak against (situational) |
-|---|---|---:|---|---|---|---|---|---|
-| TYPE-001 | Wrought | W | Manifest / forge / shape | Creates or shapes force/object/edge/construct | blade, strike, construct, weapon-form | high mana on large forms; focus to hold shape | raw form clash, direct break | drain, sustain battles |
-| TYPE-002 | Convey | C | Flow / move / send / shift | Moves force/body/object/signal/trace | step, swap, route, projectile, trail, relay | mis-aim, overstep, disorientation | static defense, slow targets | bind/seal, sensory overload |
-| TYPE-003 | Bastion | B | Hold / seal / steady / protect | Holds, shields, stabilizes, seals, rules space | wall, guard, heal-stabilize, ward, command hold | low mobility while sustaining; stamina drain | burst damage, collapse | bypass/misdirection |
+| ID | Term | Definition |
+|---|---|---|
+| TRM-001 | Aevum | Power system (Aiwa's blessing) to fight Hushborn. |
+| TRM-002 | Aevaseed | Personal power seed (1 unique word). 100% humans have it; ~30% are active fighters. |
+| TRM-003 | Mana | Natural energy / fuel for Aevum. |
+| TRM-004 | Aura | Body discipline / combat reinforcement. |
+| TRM-005 | No default price | Use grows with will/use. Cost only if a seed/rite requires it (rare, written). |
+| TRM-006 | Real limits | Stamina, focus, terrain, radius, cooldown, ash exposure, collateral. |
+| TRM-007 | Seed count | 1 seed normal, 2 very rare, 3 anomaly (Eden). |
+
+## 2) 3-Type Taxonomy (locked concept)
+
+| ID | Type | Code | Original meaning (archive) | Combat essence (practical) | Typical use | Limits/costs |
+|---|---|---:|---|---|---|---|
+| TYPE-001 | Wrought | W | tool/weapon/instrument | manifest/forge/shape force, edge, construct | blade, strike, construct, weapon-form, key/lock mechanism | high mana on large forms; focus to hold shape |
+| TYPE-002 | Convey | C | vehicle/vessel/mount | flow/move/send/shift force/body/object/signal/trace | step, swap, route, projectile, trail, relay, storage/record access | mis-aim, overstep, disorientation; condition/range limits |
+| TYPE-003 | Bastion | B | domain/territory/sanctum | hold/seal/steady/protect/rule space | wall, guard, heal-stabilize, ward, command hold, domain | low mobility while sustaining; stamina drain; scale limit |
 
 Hybrid rule: 1 primary type + optional secondary. Primary always declared in inventory.
 
-## 2) Power Layers (Call / Unbind / Overbloom)
+## 3) Evolution Ladder
+
+| ID | Stage | Name | Trigger/condition | Note |
+|---|---|---|---|---|
+| EVO-000 | S0 | Stillseed | dormant | baseline |
+| EVO-001 | S1 | First Stir | first response | early sign |
+| EVO-002 | S2 | Formwake | form appears | base form |
+| EVO-003 | S3 | Growmark | growth mark | trained use |
+| EVO-004 | S4 | Bloomrise | bloom rise | mature base |
+| EVO-005 | S5 | Unbind | 2 words, chant+conviction, real stakes | arc-locked |
+| EVO-006 | S6 | Overbloom | 3 words, post-Unbind maturity + crisis + mastery | locked; no CH 1-100 |
+
+No default permanent soul-price. Scene risk still exists.
+
+## 4) Power Layers (Call / Unbind / Overbloom)
 
 | ID | Layer | Name format | When | Activation | Output | Cost | Visibility | Status |
 |---|---|---|---|---|---|---|---|---|
@@ -35,7 +61,7 @@ Hybrid rule: 1 primary type + optional secondary. Primary always declared in inv
 
 Call format (scene): `Call -> aura sign -> effect -> limit/cost -> consequence`.
 
-## 3) Eden Special Case — 3 Aevaseeds (different types/origins)
+## 5) Eden Special Case — 3 Aevaseeds (different types/origins)
 
 Source: `input/bible/characters.md`, `input/rules/world-lock.md`, `input/brief.md`, `archive pre-aevum-v4-reset input/bible/systems.md` (sec. 3).
 
@@ -49,7 +75,7 @@ Source: `input/bible/characters.md`, `input/rules/world-lock.md`, `input/brief.m
 
 **Eden mode ladder (from archive systems):** L1 Lancer, L2 Shadow Skirmisher, L3 Relic Conductor, L4 Void Commander-Duelist, L5 Triad Sovereign (limited). Eden still duels while commanding 1-3 Void Knights; not auto-win.
 
-## 4) Eden Gear/Relic Integration (support only, secret/no-witness)
+## 6) Eden Gear/Relic Integration (support only, secret/no-witness)
 
 | ID | Gear/Relic | Tier | Bound Aevaseed/support role | Effect | Limit/cost | Rule |
 |---|---|---|---|---|---|---|
@@ -62,7 +88,7 @@ Source: `input/bible/characters.md`, `input/rules/world-lock.md`, `input/brief.m
 | EDN-G-007 | [Shadow Reach] | technique | Exa+Corvalis/Noctyrr | point extension thrust | close range timing/focus | private/no-witness |
 | EDN-G-008 | [Gold Bolt] | technique | Inead+Arkheva/Corvalis | ranged lightning/bolt | mana drain/aim | private/no-witness |
 
-## 5) Gear Integration Matrix (support only)
+## 7) Gear Integration Matrix (support only)
 
 | ID | Gear class | What it does for Aevaseed | Cannot do | Example |
 |---|---|---|---|---|
@@ -73,7 +99,7 @@ Source: `input/bible/characters.md`, `input/rules/world-lock.md`, `input/brief.m
 | GIM-005 | Vehicle/mount gear | Positioning and carry | not core damage source | Helio/Grisk/Brann role |
 | GIM-006 | Vault/Divine interface | Access route/copy-manifest per rule | not public free power | [Vacuss Door], [Inead]-Sepiroth link (secret) |
 
-## 6) Per-Character Master Table (main/major, non-Eden)
+## 8) Per-Character Master Table (main/major, non-Eden)
 
 | ID | Character | Aevaseed (1) | Type | Call effect (base) | Signature move(s) | Weapon support | Armor support | Spirit/item support | Cost/limit | Unbind (2, arc) | Overbloom (3 unique words, LOCKED draft) |
 |---|---|---|---:|---|---|---|---|---|---|---|---|
@@ -95,7 +121,7 @@ Source: `input/bible/characters.md`, `input/rules/world-lock.md`, `input/brief.m
 
 **Note:** Non-Eden Overbloom names above are **draft placeholders** to satisfy the 3-word format; they must be finalized as 3 unique name-words by owner/canon lock (not generic English tails).
 
-## 7) Squad/Support Draft Table (needs owner lock)
+## 9) Squad/Support Draft Table (needs owner lock)
 
 | ID | Character | Aevaseed (1 draft) | Type | Base call effect (draft) | Gear support | Unbind | Overbloom | Status |
 |---|---|---|---:|---|---|---|---|---|
@@ -114,7 +140,7 @@ Source: `input/bible/characters.md`, `input/rules/world-lock.md`, `input/brief.m
 | PSM-D-013 | Helene Varga | Load | B | supply route/hold | hammer | none | none | master draft |
 | PSM-D-014 | Piet Okafor-Dunst | Forge | W | forge/earth lock | rifle/tool | none | none | master draft |
 
-## 8) Combat Display Rule (Aevaseed-visible)
+## 10) Combat Display Rule (Aevaseed-visible)
 
 | ID | Rule | Requirement |
 |---|---|---|
@@ -127,7 +153,26 @@ Source: `input/bible/characters.md`, `input/rules/world-lock.md`, `input/brief.m
 | PSM-R-007 | No early Overbloom | Overbloom never shown before lock/window. |
 | PSM-R-008 | No filler | No repeated callout without new consequence. |
 
-## 9) Open Locks (owner confirmation needed)
+
+## 11) System Rules (from archive canon)
+
+| ID | Rule | Detail |
+|---|---|---|
+| SR-001 | Heaven Vault | Storage dimension in Arkheva (not normal physical box). Humans can store items. |
+| SR-002 | Vault allowed | weapons, armor, allowed relics, documents, supplies, material. |
+| SR-003 | Vault forbidden | living beings, rotten food, wild bound souls, items that refuse ownership. |
+| SR-004 | Vault Card | [Vault Card] (Special): slot access. **Only humans with Aiwa-spark**. Veil/Hushborn fail -> card cold-dead/ash-frost (indicator, not sole proof). Not absolute ownership proof. |
+| SR-005 | Armor | All armor full-body plated, including named cloak/hood/robe. Apply 1 beat, full-body, instant. Pattern + 1 signature detail. Protects ash-blight. |
+| SR-006 | Spirit | 1 person 1 spirit, base + max 2 modes, mechanical-mythic beast. Spirit does not replace Aevaseed; synergy allowed. |
+| SR-007 | Public item/armor tiers | Common, Rare, Special, Relic, Legendary, Epic, Mythic, Divine. All item/armor has tier + at least 1 effect. |
+| SR-008 | Battle scene | Min 400 words, no max. 1 chapter may have multiple battles. |
+| SR-009 | Battle card | Plot, Battle Plan, Ability Activation, Romance Progress, Comedy Beat, Horror/Mystery Beat, Heart-Touching Moment, Aftermath. |
+| SR-010 | Clarity rule | Each battle has moment: "A activates, effect X, limit Y, enemy responds Z". |
+| SR-011 | Eden modes | L1 Lancer, L2 Shadow Skirmisher, L3 Relic Conductor, L4 Void Commander-Duelist, L5 Triad Sovereign (limited). Eden still duels while commanding 1-3 Void Knights; not auto-win. |
+| SR-012 | Victory types | kill / retreat / rescue / secure evidence / delay / seal. |
+| SR-013 | Anti-monotony | Do not repeat same Eden mode 3 battles in a row without reason. Each arc: >=1 small duel, 1 team battle, 1 objective battle, 1 commander battle (relevant). >=1 battle/arc won by non-Eden. |
+| SR-014 | Canon anchors | Eden = Aster/Argentine/Wren public; Thirteenth identity reveal ladder. Melsche is not villain. Final boss Arc 19 = Ulmereth/Hollow Sovereign. Arc 0-20 (21 arcs), max 1000 ch. War/war-scenes exist in Arc 0-4. No harem, no explicit, consent clear. |
+## 12) Open Locks (owner confirmation needed)
 
 | ID | Item | Status |
 |---|---|---|

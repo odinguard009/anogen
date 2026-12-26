@@ -248,7 +248,9 @@ The runner nodded and went. Lysette watched him disappear into the lane. The lan
 
 Eden moved through the east service lane before the first full patrol. **[Corvine]**'s hooves made no sound on the wet stone. The black horse-spirit moved like he knew the city had become a trap. He probably did, and Eden wore plain dark clothes. No crest, so no academy mark. A hood low enough to be forgettable. **[Corvine]** carried two sealed kit bags and one wrapped bundle, and not weapons for show.
 
-Tools, so rope. Hooks, and smoke tags, and a folded map. He left the first cache behind a loose wall stone. The second under the drain bridge. The third at the old kiln. Small, and hidden while useful while he checked each place twice. Once for reach. Once for sight lines, and a cache that could be seen was a gift.
+Tools, rope, hooks, smoke tags, and a folded map. He left the first cache behind a loose wall stone. The second under the drain bridge. The third at the old kiln. Small, hidden, useful. He checked each place twice: once for reach, once for speed.
+
+At the drain bridge he stopped in a dead lane and tested the third cache the hard way. He kept his Aevaseed tight, called **[Exa]** into his hand, and used **[Shadow Reach]** through the bridge shadow to tap the wrapped hook bundle from the far side. The angle worked. He pulled **[Exa]** back, called **[Inead]**, and fired one **[Gold Bolt]** into a broken brick across the water to gauge range. The gold lightning snapped and faded. The mana drain was real, so he ended it there.
 
 A cache that could not be reached in panic was useless. **[Corvine]** waited at each stop, ears flicking, body still. The horse hated the sirens. Eden could feel it in the way the muscles under the black coat stayed tight.
 

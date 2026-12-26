@@ -22,7 +22,7 @@ Purpose: Short list of locks that must be followed so nothing is missed or contr
 - Vault Card = wide storage system; only Aiwa-spark users. Categories: Item / Weapon / Armor / Spirit / etc. Call by category.
 - Spirit Vault Card: can store spirit/soul/body (Eden's case: unique, can be released again). Usually spirit beast cannot be stored in normal vault card.
 - Eden (secret): can store living body in Vault Card; human/spirit beast; functionally unlimited, but use sparingly to avoid repetition.
-- Vacuss Door / Sepiroth Gate = Eden's access to Heaven Vault (Liora built from Sepiroth technology) and the Gate to Sepiroth. Only Eden. Not a Vault Card category.
+- Noctyrr Gate / Sepiroth Gate = Eden's access to Heaven Vault (Liora built from Sepiroth technology) and the Gate to Sepiroth. Only Eden. Not a Vault Card category.
 - Exa, Inead, Corvine, Umra have Eden-only storage access (do not blur with other characters' access).
 - In Arc 0/1, show Vault Card use naturally at least once when relevant (without lore dump).
 - Name collision note: Eden's spirit beast is [Corvine] (Door-bound, secret). House Corvine / Varin Corvine is a separate antagonist noble line in Arc 1. Keep context explicit in prose to avoid confusion.
@@ -30,7 +30,7 @@ Purpose: Short list of locks that must be followed so nothing is missed or contr
 ## Gear / Scene (LOCKED)
 - Naming format (LOCKED): pillar/character/deity names MUST NOT use `**[Name]**` brackets. `**[Name]**` brackets are only for named weapon/item/armor/spirit-beast/technique/move/magic/Aevaseed/Unbind/Overbloom. Vesk/Gorrath/Mirelle/Nihl = Pillar/character (not spirit beast), so no brackets. Corvine = Eden's spirit beast (use brackets when called/used as spirit-gear name).
 - Eden lance [Exa]: no built-in shield mode. Exa can form wing/guard (defense) but wings are not for flying; wings fold to the back when moving.
-- Eden sword [Inead]: Divine Sepiroth. Main function: copy item that exists in Heaven Vault and manifest 1 copy + 1 effect (law/ability/buff) per manifest; not living/soul. Summon via Vacuss Door/Heaven Vault context, not generic Vault Card.
+- Eden sword [Inead]: Divine Sepiroth. Main function: copy item that exists in Heaven Vault and manifest 1 copy + 1 effect (law/ability/buff) per manifest; not living/soul. Summon via Noctyrr Gate/Heaven Vault context, not generic Vault Card.
 - Lysette dual handguns [Rill] + [Tollis].
 - Armor = full body armor (metal/plate) that covers the body (not a modern vest).
 

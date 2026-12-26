@@ -483,7 +483,7 @@ Kind: RECORD | Owns: project record | Not here: canon facts -> input/bible/; cha
 | CR-3970 | BIBLE |  | - Mawgates |
 | CR-3971 | BIBLE |  | - Melsche |
 | CR-3972 | BIBLE |  | - Melsche |
-| CR-3973 | BIBLE |  | - Vacuss Door |
+| CR-3973 | BIBLE |  | - Noctyrr Gate |
 | CR-3974 | BIBLE |  | - Mender |
 | CR-3975 | BIBLE |  | - Mending |
 | CR-3976 | BIBLE |  | - Medical Corps |
@@ -936,7 +936,7 @@ Kind: RECORD | Owns: project record | Not here: canon facts -> input/bible/; cha
 | CR-4423 | BIBLE |  | - Ward = a spell that guards a place, made of words. |
 | CR-4424 | BIBLE |  | - Ward-plate = steel plate that stops a ball when aura is raised. |
 | CR-4425 | BIBLE |  | - Mana-lock = the spell in a gun that fires the ball. |
-| CR-4426 | BIBLE |  | - Vacuss Door = the Emperor of Void's whole shadow ability (the overall power name), not a single move/jurus name. |
+| CR-4426 | BIBLE |  | - Noctyrr Gate = the Emperor of Void's whole shadow ability (the overall power name), not a single move/jurus name. |
 | CR-4427 | BIBLE |  | #### Attacks and moves |
 | CR-4428 | BIBLE |  | - [Wing Catch] = lance opens its wings to catch and steer a blade against the shaft. |
 | CR-4429 | BIBLE |  | - [Shadow Reach] = Exa's point goes into one shadow and comes out of any other. |
@@ -1019,14 +1019,14 @@ Kind: RECORD | Owns: project record | Not here: canon facts -> input/bible/; cha
 | CR-4506 | BIBLE |  | clean light \| a mana-lamp at full white, a ward-lamp's white light, or Inead's gold light |
 | CR-4507 | BIBLE |  | Hierarch \| a general-class Hushborn with a human-level mind and one theme; twelve seats (seats I-XII) |
 | CR-4508 | BIBLE |  | Tharn \| Hierarch behind the Mawgate nest; felt in arc 1, blocked in arc 1 |
-| CR-4509 | BIBLE |  | the Void \| the Emperor's boundary behind Vacuss Door, reached from Eden's shadow; holds Door gear and the Void Knights (bible/systems.md) |
+| CR-4509 | BIBLE |  | the Void \| the Emperor's boundary behind Noctyrr Gate, reached from Eden's shadow; holds Door gear and the Void Knights (bible/systems.md) |
 | CR-4510 | BIBLE |  | the Vault \| Sepiroth's Gate vault of holy weapons and Raiments; called by the Gate (bible/systems.md) |
 | CR-4511 | BIBLE |  | the Stillwater \| where great-spirit beasts rest between calls; called by a bond memory (bible/systems.md) |
 | CR-4512 | BIBLE |  | Void Knight \| a soul (never living) of the Emperor of Void's circle or legions; always in black armor with no face; the armor never comes off (bible/creatures.md) |
 | CR-4513 | BIBLE |  | spirit contract \| a promise: a memory given, a sense received, broken by a lie or a hurt done to an innocent; the spirit beast is mechanical and called only when needed |
 | CR-4514 | BIBLE |  | spirit form \| a spirit beast's base form, mount, armor layer, or transform (vehicle or weapon); the beast is never human-shaped and has no centaur mode |
 | CR-4515 | BIBLE |  | #### Capital letters (short rule) |
-| CR-4516 | BIBLE |  | Named gear, powers, techniques, jobs, classes and moves are always **[Name]** in bold brackets, in narration and in dialogue. Common nouns stay lowercase: knight, job, class, gauge, mana, aura, group. Creature kinds keep capitals: Veil, Husk, Hushborn, Choir, Stalker, Mawgate, Hierarch. "Door" alone is never the power; write "a black opening" or Vacuss Door. Tap is the movement; knock is only a real door or [Name Answer]. Full rules: input/style/capitalization.md. |
+| CR-4516 | BIBLE |  | Named gear, powers, techniques, jobs, classes and moves are always **[Name]** in bold brackets, in narration and in dialogue. Common nouns stay lowercase: knight, job, class, gauge, mana, aura, group. Creature kinds keep capitals: Veil, Husk, Hushborn, Choir, Stalker, Mawgate, Hierarch. "Door" alone is never the power; write "a black opening" or Noctyrr Gate. Tap is the movement; knock is only a real door or [Name Answer]. Full rules: input/style/capitalization.md. |
 | CR-4517 | BIBLE |  | #### Added 2026-11-29 (arc 1 production) |
 | CR-4518 | BIBLE |  | - Cinder = a thin, hungry Ember runner. Cinders pass cards and leaflets for the Ashen Crowns. |
 | CR-4519 | BIBLE |  | - Thornmere = an old place name. A black card with a pressed red flower and the words "Remember Thornmere" is a message from the Ashen side. |

@@ -96,7 +96,7 @@ Eden slid on the stone, shoulder scraping tar. He held on anyway, and the rope b
 
 Eden let the rope go for half a second, then surged up inside the kick and drove his shoulder into the man's hip. They slammed into the chimney stack. Loose mortar broke under the impact. Eden reached into the shadow at his side.
 
-Vacuss answered, not a door and not a room, just a short pull. He slid through the rain-dark space beside the chimney and came out behind the man. The world lurched and his stomach turned. Short, but too short was still enough.
+Noctyrr answered, not a door and not a room, just a short pull. He slid through the rain-dark space beside the chimney and came out behind the man. The world lurched and his stomach turned. Short, but too short was still enough.
 
 Eden hooked an arm around the man's neck and dropped his weight. They fell hard. The spotter clawed at Eden's sleeve. Eden tightened the hold, counted three breaths, and felt the body go slack.
 
@@ -166,7 +166,7 @@ Before he left, Eden crouched by the chimney stack. He took a piece of chalk fro
 
 "Right."
 
-He mounted carefully. His ankle throbbed. His mana was low from the short Vacuss pull and the sensing thread. Cold had settled into his fingers.
+He mounted carefully. His ankle throbbed. His mana was low from the short Noctyrr pull and the sensing thread. Cold had settled into his fingers.
 
 He rode the dark roof line back toward the depot with the city below him and the rhyme still in his ears. The ride back was slower. **[Corvine]** chose every puddle again, either from spite or pain. Eden no longer had the energy to argue. Rainwater ran from his hair into his collar. His ankle throbbed with each shift of weight.
 

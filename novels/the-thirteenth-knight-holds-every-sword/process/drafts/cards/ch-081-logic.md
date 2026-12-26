@@ -14,7 +14,7 @@ Kind: CARD | Arc: 2 | Chapter: 81
 - none (prep/tension).
 
 ## Ability activation (Eden/others)
-- Eden: shadow/Vacuss prep (secret) + Corvine staging; checks Exa ring/no overuse plan.
+- Eden: shadow/Noctyrr prep (secret) + Corvine staging; checks Exa ring/no overuse plan.
 
 ## Romance progress (all active pairs)
 - ROM-001 Eden/Lysette: 4->5 practical trust before violence.

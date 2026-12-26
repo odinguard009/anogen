@@ -1,184 +1,270 @@
-# Power System Master (Aevaseed-Centric, v4 Draft)
-Kind: WORK | Owns: master power-system tables (Aevaseed poros utama) | Not here: active canon locks -> input/rules/world-lock.md; active bible -> input/bible/*; chapter prose -> output/chapters/
-Status: DRAFT RECONSTRUCTION (detail-complete planning reference). Must be reviewed then locked into bible/world-lock before chapter retrofit.
-Sources: aevum-plan/readme.md, input/bible/systems.md, input/bible/kits.md, input/bible/glossary.md, input/bible/combat.md, input/bible/equipment.md, input/rules/world-lock.md, input/bible/characters.md, input/brief.md, archive pre-aevum-v4-reset systems.md, owner direction (2026-12-26).
+# Power System Master — Aevum v5 (Aevaseed-Centric, Formless Anchor)
+Kind: WORK | Owns: master Aevum v5 power-system tables (Aevaseed anchor, conduit map, evolution, tracking) | Not here: active canon locks -> input/rules/world-lock.md; active bible -> input/bible/*; chapter prose -> output/chapters/
+Status: DRAFT v5 (for owner lock before bible/chapter retrofit). Replaces v4 draft type-confused model.
+Sources: aevum-plan readme, input/bible/{systems,characters,kits,glossary,combat,equipment}.md, input/rules/world-lock.md, archive pre-aevum-v4-reset systems.md, owner directions (2026-12-26).
 
-## 0) Core Principle (non-negotiable)
-
-| ID | Principle | Rule |
+## 0) Core Decisions (v5)
+| ID | Decision | Rule |
 |---|---|---|
-| PSM-001 | Aevaseed is the main axis | Every active power (attack/defense/heal/sense/move/domain) comes from the character's Aevaseed. |
-| PSM-002 | Gear is support only | Weapon/armor/spirit beast/item/Vault Card are conduits/support that stabilize, shape, aim, extend, store, or protect Aevaseed use. Gear has no independent power without the user. |
-| PSM-003 | Name-call identity | Aevaseed is called by name when used seriously (Bleach-like call). The name focuses will/mana/aura into effect. |
-| PSM-004 | Bleach + Infinity Dendrogram blend | Aevaseed gives named identity/manifestation (Bleach); jobs/classes/skills/tiers/gear loadout give role progression and tactical constraints (Infinity Dendrogram feel). |
-| PSM-005 | Cost always exists | No permanent per-use price by default. Normal costs: mana, stamina, focus, heat/cold/Chill, recoil, exposure risk. |
-| PSM-006 | No lore dump | Power is explained through action, consequence, and concrete limits. |
+| V5-001 | Aevaseed is the only power source | Aevaseed is a formless inner anchor (name + trait + will + resonance + limit). It has no fixed combat shape by itself. |
+| V5-002 | Conduits give form | Weapon/armor/spirit beast/item/Vault interface/body-technique shape Aevaseed into visible effect. No suitable conduit = weak/unstable output. |
+| V5-003 | Gear is support, not source | Conduits stabilize/shape/aim/extend/store/protect. They do not generate power without the user's Aevaseed. |
+| V5-004 | No active B/W/C combat type | Old W/C/B labels are archive-only notes; not active combat typing. (Owner option 1). |
+| V5-005 | Call is action | Aevaseed Call = action (say the 1-word name) when using power seriously. Not a growth stage. |
+| V5-006 | Growth axis only | S0 Stillseed -> S1 First Stir -> S2 Formwake -> S3 Growmark -> S4 Bloomrise -> S5 Unbind -> S6 Overbloom. |
+| V5-007 | Naming | Aevaseed = 1 unique word. Unbind = 2 unique words. Overbloom = 3 unique words. Evolved gear names grow longer by stage (max 3 words). |
+| V5-008 | Cost | No permanent per-use price default. Real costs: mana, stamina, focus, heat/cold/Chill, ash exposure, collateral, cooldown, radius. |
+| V5-009 | Noctyrr Gate removed | Term "Noctyrr Gate" is retired. Eden's void-door access is expressed through **Noctyrr** (door/domain function) / Noctyrr Gate. (Owner note; canon rename to be applied consistently.) |
+| V5-010 | Eden 3 Aevaseeds | Eden has 3 Aevaseeds: Noctyrr (Melsche legacy), Arkheva (Sepiroth), Corvalis (Eden). Confirmed record. |
 
-## 1) Core System Terms (Aevum v4)
-
+## 1) Core Terms
 | ID | Term | Definition |
 |---|---|---|
 | TRM-001 | Aevum | Power system (Aiwa's blessing) to fight Hushborn. |
-| TRM-002 | Aevaseed | Personal power seed (1 unique word). 100% humans have it; ~30% are active fighters. |
-| TRM-003 | Mana | Natural energy / fuel for Aevum. |
-| TRM-004 | Aura | Body discipline / combat reinforcement. |
-| TRM-005 | No default price | Use grows with will/use. Cost only if a seed/rite requires it (rare, written). |
-| TRM-006 | Real limits | Stamina, focus, terrain, radius, cooldown, ash exposure, collateral. |
-| TRM-007 | Seed count | 1 seed normal, 2 very rare, 3 anomaly (Eden). |
+| TRM-002 | Aevaseed | Personal formless power anchor (1 unique word). 100% humans have it; ~30% active fighters. |
+| TRM-003 | Mana | Natural energy / fuel. |
+| TRM-004 | Aura | Body discipline / combat reinforcement / pressure sign. |
+| TRM-005 | Conduit | Gear/spirit/item/armor/weapon/body method that gives Aevaseed form. |
+| TRM-006 | Resonance | Match quality between Aevaseed and conduit (affects stability/output/evolution). |
+| TRM-007 | Real limits | Stamina, focus, terrain, radius, cooldown, ash exposure, collateral, compatibility. |
+| TRM-008 | Seed count | 1 normal, 2 very rare, 3 anomaly (Eden). |
 
-## 2) 3-Type Taxonomy (locked concept)
+## 2) Growth Stages (single axis)
+| ID | Stage | Name | Use/action allowed | Typical sign | Story tracking note |
+|---|---|---|---|---|---|
+| EVO-000 | S0 | Stillseed | none/passive trait | latent | unknown/normal |
+| EVO-001 | S1 | First Stir | accidental flicker | aura flicker | awakens |
+| EVO-002 | S2 | Formwake | basic call + simple conduit effect | stable sign | Year 5 baseline target |
+| EVO-003 | S3 | Growmark | trained call/technique | controlled output | trained cadet |
+| EVO-004 | S4 | Bloomrise | advanced call + combo conduit | strong signature | veteran/elite student |
+| EVO-005 | S5 | Unbind | 2-word true release (chant+conviction) | full aura/domain | arc-locked |
+| EVO-006 | S6 | Overbloom | 3-word over-limit evolution | bloom/backlash | locked (no CH 1-100) |
 
-| ID | Type | Code | Original meaning (archive) | Combat essence (practical) | Typical use | Limits/costs |
-|---|---|---:|---|---|---|---|
-| TYPE-001 | Wrought | W | tool/weapon/instrument | manifest/forge/shape force, edge, construct | blade, strike, construct, weapon-form, key/lock mechanism | high mana on large forms; focus to hold shape |
-| TYPE-002 | Convey | C | vehicle/vessel/mount | flow/move/send/shift force/body/object/signal/trace | step, swap, route, projectile, trail, relay, storage/record access | mis-aim, overstep, disorientation; condition/range limits |
-| TYPE-003 | Bastion | B | domain/territory/sanctum | hold/seal/steady/protect/rule space | wall, guard, heal-stabilize, ward, command hold, domain | low mobility while sustaining; stamina drain; scale limit |
-
-Hybrid rule: 1 primary type + optional secondary. Primary always declared in inventory.
-
-## 3) Evolution Ladder
-
-| ID | Stage | Name | Trigger/condition | Note |
-|---|---|---|---|---|
-| EVO-000 | S0 | Stillseed | dormant | baseline |
-| EVO-001 | S1 | First Stir | first response | early sign |
-| EVO-002 | S2 | Formwake | form appears | base form |
-| EVO-003 | S3 | Growmark | growth mark | trained use |
-| EVO-004 | S4 | Bloomrise | bloom rise | mature base |
-| EVO-005 | S5 | Unbind | 2 words, chant+conviction, real stakes | arc-locked |
-| EVO-006 | S6 | Overbloom | 3 words, post-Unbind maturity + crisis + mastery | locked; no CH 1-100 |
-
-No default permanent soul-price. Scene risk still exists.
-
-## 4) Power Layers (Call / Unbind / Overbloom)
-
-| ID | Layer | Name format | When | Activation | Output | Cost | Visibility | Status |
-|---|---|---|---|---|---|---|---|---|
-| LYR-001 | L0 Dormant | Aevaseed exists unnamed in effect | before training/awakening | passive | minimal trait | none/small | hidden | baseline |
-| LYR-002 | L1 Aevaseed Call (Base) | 1 unique word (`**[Aevaseed: Name]**` / call line) | Arc 1+ (after intro) | call name + aura sign + mana focus | base signature effect | mana/stamina/focus | can be shown naturally | DRAFT TO LOCK |
-| LYR-003 | L2 Unbind (Peak) | 2 unique words (`**[Unbind: Name]**`) | arc-locked trigger only | real-stakes conviction + chant 1-3 lines + name | full release / big domain effect | heavy drain/fatigue/risk, no permanent per-use price | major scene only | LOCKED by arc |
-| LYR-004 | L3 Overbloom (Over-limit) | 3 unique words (`**[Overbloom: Name]**`) — 3 unique name-words, no generic English tail | post-Unbind maturity + crisis + mastery | overdrive trigger + name | evolved/bloomed effect beyond safe limit | severe backlash (aura burn, Chill/bleed/faint, cooldown); no permanent per-use price default | forbidden early | **LOCKED: no on-page CH 1-100** |
-
-Call format (scene): `Call -> aura sign -> effect -> limit/cost -> consequence`.
-
-## 5) Eden Special Case — 3 Aevaseeds (different types/origins)
-
-Source: `input/bible/characters.md`, `input/rules/world-lock.md`, `input/brief.md`, `archive pre-aevum-v4-reset input/bible/systems.md` (sec. 3).
-
-| ID | Aevaseed (1 word) | Code | Origin / Owner legacy | Core function | Gear conduit / integration | Base call effect (Aevaseed) | Limits/cost | Unbind (2 words) | Overbloom (3 unique words) |
-|---|---|---:|---|---|---|---|---|---|---|
-| EDN-AE-001 | **Noctyrr** (The Nocturne Citadel) | B | Melsche legacy (not villain) | Void territory; shadow radius 1 km (can grow per arc, cap 30 km) becomes door; summon bound Void Knight/Pillar | [Exa] wing/guard (block/hold only), shadow route; [Umra] defense/shadow blend; [Corvine] Door-bound mobility; Void Knight relay | shadow domain, door-step, conceal, summon-route, hold/close space | Chill/cold strain, focus, no-witness/secret; overuse faint/bleed; radius control cost | **Evrin Veythrun** (Arc 11) | **Veythrun Noctyra Solveth** |
-| EDN-AE-002 | **Arkheva** (The Heaven-Vault Ark) | C | Sepiroth | Ark storage/record dimension; access Heaven Vault; [Inead] vault conduit | [Inead] (copy item in Heaven Vault + manifest 1 copy + 1 effect), [Vacuss Door]/Vault Card access context; weapon/item relay | store/retrieve/copy-route, vault call, record access, conduit recall | mana drain, access rules (human/Aiwa-spark/Veil), no living/soul copy, temp copy only, relic may refuse | **Seraphar Vaultwind** (Arc 11 window, locked timing) | **Seraphar Caelvoss Arkmir** |
-| EDN-AE-003 | **Corvalis** (The Heart Lock-Key) | W | Eden (own) | Key/permission/sync for the two seeds; lawful seal/unseal; Eden core trait | [Exa] lance form/thrust/Shadow Reach; [Inead] cut edge; syncs Noctyrr+Arkheva outputs | lock/unlock/sync, cut-seam, key thrust, authorize manifest | focus/mana drain; cannot brute-force without right condition; trait-bound | **Corven Asterlock** (Arc 11 window, locked timing) | **Corven Latchyr Aevrone** |
-
-**Eden trait (Corvalis, main):** "I protect by understanding. I do not need to be seen." (source: `input/bible/characters.md`)
-
-**Eden mode ladder (from archive systems):** L1 Lancer, L2 Shadow Skirmisher, L3 Relic Conductor, L4 Void Commander-Duelist, L5 Triad Sovereign (limited). Eden still duels while commanding 1-3 Void Knights; not auto-win.
-
-## 6) Eden Gear/Relic Integration (support only, secret/no-witness)
-
-| ID | Gear/Relic | Tier | Bound Aevaseed/support role | Effect | Limit/cost | Rule |
+## 3) Action Layers (how power is used)
+| ID | Layer | Format | Activation | Output | Cost | Notes |
 |---|---|---|---|---|---|---|
-| EDN-G-001 | [Exa] | Divine (Melsche line) | conduit for Corvalis/Noctyrr | E1 Void Rend, E2 Wing Guard (block/hold only), E3 Pillar Call (locked) | wing active = cannot move freely; must fold to move; no flight | secret/no-witness |
-| EDN-G-002 | [Inead] | Divine (Sepiroth conduit) | conduit for Arkheva/Corvalis | E1 Vault Copy (copy item in Heaven Vault + manifest 1 copy + 1 effect), E2 Conduit Recall, E3 Ark Decree (locked) | no living/soul copy; temp copy; original stays in vault; relic may refuse | secret/no-witness |
-| EDN-G-003 | [Umra] | Relic/armor | Bastion support for Noctyrr/Corvalis | full-body shadow guard, ash-blight protection | mana/focus drain | secret/no-witness |
-| EDN-G-004 | [Corvine] | Spirit beast (Door-bound) | Convey support for Noctyrr | mobility/ram/route | mana cost to summon; secret | secret/no-witness |
-| EDN-G-005 | [Vacuss Door] / Sepiroth Gate | Divine access | Arkheva/Noctyrr route | access Heaven Vault / Gate to Sepiroth (Eden only) | not Vault Card category; reveal locked | Eden only |
-| EDN-G-006 | [Vault Card] | Special item | Arkheva access support | store/access slots | human Aiwa-spark only; Veil/Hushborn fail -> ash-frost | not ownership proof |
-| EDN-G-007 | [Shadow Reach] | technique | Exa+Corvalis/Noctyrr | point extension thrust | close range timing/focus | private/no-witness |
-| EDN-G-008 | [Gold Bolt] | technique | Inead+Arkheva/Corvalis | ranged lightning/bolt | mana drain/aim | private/no-witness |
+| ACT-001 | Passive trait | none | always/triggered | subtle | low | character flavor |
+| ACT-002 | Aevaseed Call | 1 unique word | call name + will + mana | base signature through conduit | mana/stamina/focus | main on-page use |
+| ACT-003 | Technique | named move (`**[Move]**`) | call/skill + conduit | shaped application | varies | e.g. [Shadow Reach], [Gold Bolt] |
+| ACT-004 | Unbind | 2 words (`**[Unbind: ...]**`) | real-stakes conviction + chant + name | full release | heavy drain/risk | arc-locked |
+| ACT-005 | Overbloom | 3 words (`**[Overbloom: ...]**`) | post-Unbind maturity+crisis+mastery | over-limit evolution | severe backlash/cooldown | locked |
 
-## 7) Gear Integration Matrix (support only)
+Scene rule: `Call -> aura sign -> conduit -> effect -> limit/cost -> consequence`.
 
-| ID | Gear class | What it does for Aevaseed | Cannot do | Example |
-|---|---|---|---|---|
-| GIM-001 | Weapon | Channels shape/direction/range of Aevaseed | cannot generate Aevaseed by itself | [Exa] channels thrust/Shadow Reach; [Rill] channels shot bind |
-| GIM-002 | Armor | Stabilizes body, protects during output, anchors aura | cannot replace Aevaseed source | [Umra] guards shadow output; [Crimson Bastion] anchors dawn line |
-| GIM-003 | Spirit beast | Mobility/sense/partner relay/load sharing | cannot replace user will | [Corvine] route mobility; [Vesper] sense relay |
-| GIM-004 | Item/tool | Storage, focus, utility, access | cannot create power alone | [Vault Card] stores/accesses; [Nyn] channels name read |
-| GIM-005 | Vehicle/mount gear | Positioning and carry | not core damage source | Helio/Grisk/Brann role |
-| GIM-006 | Vault/Divine interface | Access route/copy-manifest per rule | not public free power | [Vacuss Door], [Inead]-Sepiroth link (secret) |
-
-## 8) Per-Character Master Table (main/major, non-Eden)
-
-| ID | Character | Aevaseed (1) | Type | Call effect (base) | Signature move(s) | Weapon support | Armor support | Spirit/item support | Cost/limit | Unbind (2, arc) | Overbloom (3 unique words, LOCKED draft) |
-|---|---|---|---:|---|---|---|---|---|---|---|---|
-| PSM-C-002 | Lysette Maren Hollen | Auda | C/B | witness trace/replay/bind evidence | Recall Step, Pin, Citation, Witness | [Rill], [Tollis] | [Sablerune Coat] | [Vesper] | needs trace/condition; headache/mana drain | Auda Serenith (3) | Auda Serenith Vowtrace (draft) |
-| PSM-C-003 | Rowan Tallis | Tirra | B/W | dawn light barrier/push | First Light, Dawn Wall, Noonbringer | [Oris], [Sunward] | [Crimson Bastion] | [Helio] | weak when hungry/cold/exhausted; stamina drain | Tirra Eldrune (4) | Tirra Eldrune Solmarch (draft) |
-| PSM-C-004 | Clara Belmont | Ressa | B | stabilize/heal/green line | Stitchless Heal, Green Line, Wellspring | [Mora] | [Mirrorbloom Robe] | [Thistlehare] | cannot revive dead; pain echo/mana drain | Ressa Mirenne (4) | Ressa Mirenne Lifebloom (draft) |
-| PSM-C-005 | Felix Ashgrove | Vant | C | path/trail/sense lock | Back-Trail, Snare Line, Osk, Long Trail | [Nera] | [Greenwild Hood] | [Murk] | needs fresh trace/condition; tunnel vision | Vant Oeluri (6) | Vant Oeluri Pathweave (draft) |
-| PSM-C-006 | Seraphine Aurenmark | Vael | C | swap/decoy/attention split | Switcheroo, Curtain Call, Thread Tie | [Liss] | [Scarlet Mimic] | [Rusk] | disorient/mana drain; exposed by honest light | Vael Sarrowen (8) | Vael Sarrowen Veilshift (draft) |
-| PSM-C-007 | Valerius Aurenmark | Esk | B/W | verdict/bind/command pressure | Injunction, Sentence of Silence, Writ of Binding | [Kest] | [Iron Edict Plate] | [Gallow] | must declare clearly; binds self too | Esk Thorvane (5) | Esk Thorvane Lawbrand (draft) |
-| PSM-C-008 | Ishani of Saravant | Ilm | C/B | sleep/dream door/calm | Lullaby Line, Paper Door, Dream Ink | [Veth] | [Lullaby Shroud] | [Thalin] | sight/consent limits; mental drain | Ilm Soravine (10) | Ilm Soravine Dreamveil (draft) |
-| PSM-C-009 | Duke Aldous Argentine | Durn | W/B | iron sentence/command | Ninth Bell, Sevar's hush, warrior charge | [Garr] | [Sevar] | [Grisk] | must declare target/deadline; body strain | Durn Kessarin (6) | Durn Kessarin Ironcrown (draft) |
-| PSM-C-010 | King Theodric IV | Orrin | B | oath ward/lawful cut | Paladin ward, Tamu draw | [Tamu] | [Crown Stagplate] | [Eilen] | lawful condition required | Orrin Caldwyn (14) | Orrin Caldwyn Oathcrown (draft) |
-| PSM-C-011 | Ysolde Lisle | Cathra | C | read/seal/restore name | Card Line, Blank Card, name read | [Nyn] | [Starfall Cloak] | [Sensu] | consent/ethic boundary; fatigue | Cathra Ivenmere (7) | Cathra Ivenmere Nameseal (draft) |
-| PSM-C-012 | Tesfane Okoru | Hesk | W/B | pull/hold/rescue force | Iron Fist, Thread Line, Undercroft Pull | [Tuun] | [Undercroft Mail] | [Brann] | one-arm strain; load limit | Hesk Morgaun (9) | Hesk Morgaun Graspforge (draft) |
-| PSM-C-013 | Hildegard Ostwald | Mirren | B | ward/rule/room hold | Ward, Dry Sentence, Orb Lamp | [Iri] | [Ward-Glass Robe] | [Nocte] | one-room scale limit; focus drain | Mirren Sallowine (9) | Mirren Sallowine Wardveil (draft) |
-| PSM-C-014 | Hiraga Ren | Osen | W | honest cut on false thing | Kage cut, Still Line, Honest Cut | [Kagehira] | [Kagehira Lamellar] | [Karasu] | cannot cut people; moral load | Osen Aruvane (7) | Osen Aruvane Truecut (draft) |
-| PSM-C-015 | Irina Tovar | Ulva | C/B | ground/body trace read | Ground Read, Last Step | ward-tags/tools | [Ward-Tag Coat] | [Sten] | ground must retain trace; grief/fatigue | Ulva Dremmar (8) | Ulva Dremmar Gravemark (draft) |
-| PSM-C-016 | Sigrun Vold | Frenna | B | winter wall/hold line | Winter Wall, Shield Hold | [Isen] | [Runeshield Plate] | [Rost] | low mobility while planted; stamina | Frenna Skorvald (9) | Frenna Skorvald Winterwall (draft) |
-
-**Note:** Non-Eden Overbloom names above are **draft placeholders** to satisfy the 3-word format; they must be finalized as 3 unique name-words by owner/canon lock (not generic English tails).
-
-## 9) Squad/Support Draft Table (needs owner lock)
-
-| ID | Character | Aevaseed (1 draft) | Type | Base call effect (draft) | Gear support | Unbind | Overbloom | Status |
-|---|---|---|---:|---|---|---|---|---|
-| PSM-D-001 | Piers | Pip | C | signal/route ping, fast coordination mark | [Tollis], bell/tool | TBD | TBD (3 unique words) | NEEDS OWNER LOCK |
-| PSM-D-002 | Mira Vale | Myn | C/B | pattern lock, recall thread | ledger/pen/lens | TBD | TBD (3 unique words) | NEEDS OWNER LOCK |
-| PSM-D-003 | Tomas | Bram | B | brace/carry/hold line | pack/shield tool | TBD | TBD (3 unique words) | NEEDS OWNER LOCK |
-| PSM-D-004 | Sera | Lio | C | quick step/evac route | light gear/boots | TBD | TBD (3 unique words) | NEEDS OWNER LOCK |
-| PSM-D-005 | Oren | Joss | W/B | latch/pin/brace structure | tools/gauntlet | TBD | TBD (3 unique words) | NEEDS OWNER LOCK |
-| PSM-D-006 | Beatrix Hollen | Cuff | B | bind/writ pressure | mana-lock pistol | none | none | master draft |
-| PSM-D-007 | Gideon Valdis | Wall | B | barrier line/hold | shield | none | none | master draft |
-| PSM-D-008 | Rosalind Mereaux | Tide | C | current/sign/route | cutlass | none | none | master draft |
-| PSM-D-009 | Fennick Ashgrove | Mark | C | wind-mark/track | bowgun | none | none | master draft |
-| PSM-D-010 | Cyprian Vey | Glyph | W/B | ward glyph/contain | staff | none | none | master draft |
-| PSM-D-011 | Agnete Rosk | Mercy | B | triage/stabilize field | halberd | none | none | master draft |
-| PSM-D-012 | Matthias Kord | Gale | C | sky route/strike | spear | none | none | master draft |
-| PSM-D-013 | Helene Varga | Load | B | supply route/hold | hammer | none | none | master draft |
-| PSM-D-014 | Piet Okafor-Dunst | Forge | W | forge/earth lock | rifle/tool | none | none | master draft |
-
-## 10) Combat Display Rule (Aevaseed-visible)
-
-| ID | Rule | Requirement |
-|---|---|---|
-| PSM-R-001 | Show source | Name Aevaseed/call when power matters. |
-| PSM-R-002 | Show sign | Aura/heat/cold/light/shadow/sound sign appears. |
-| PSM-R-003 | Show effect | One concrete effect on target/space/body. |
-| PSM-R-004 | Show cost | Mana/stamina/focus/Chill/injury risk shown. |
-| PSM-R-005 | Show conduit | Gear/spirit used as conduit, not source. |
-| PSM-R-006 | Keep secret constraints | Eden secret gear only no-witness/private/Vigil. |
-| PSM-R-007 | No early Overbloom | Overbloom never shown before lock/window. |
-| PSM-R-008 | No filler | No repeated callout without new consequence. |
-
-
-## 11) System Rules (from archive canon)
-
+## 4) Zirconia Mana Metal & Conduit Evolution (NEW CANON DRAFT)
 | ID | Rule | Detail |
 |---|---|---|
-| SR-001 | Heaven Vault | Storage dimension in Arkheva (not normal physical box). Humans can store items. |
-| SR-002 | Vault allowed | weapons, armor, allowed relics, documents, supplies, material. |
-| SR-003 | Vault forbidden | living beings, rotten food, wild bound souls, items that refuse ownership. |
-| SR-004 | Vault Card | [Vault Card] (Special): slot access. **Only humans with Aiwa-spark**. Veil/Hushborn fail -> card cold-dead/ash-frost (indicator, not sole proof). Not absolute ownership proof. |
-| SR-005 | Armor | All armor full-body plated, including named cloak/hood/robe. Apply 1 beat, full-body, instant. Pattern + 1 signature detail. Protects ash-blight. |
-| SR-006 | Spirit | 1 person 1 spirit, base + max 2 modes, mechanical-mythic beast. Spirit does not replace Aevaseed; synergy allowed. |
-| SR-007 | Public item/armor tiers | Common, Rare, Special, Relic, Legendary, Epic, Mythic, Divine. All item/armor has tier + at least 1 effect. |
-| SR-008 | Battle scene | Min 400 words, no max. 1 chapter may have multiple battles. |
-| SR-009 | Battle card | Plot, Battle Plan, Ability Activation, Romance Progress, Comedy Beat, Horror/Mystery Beat, Heart-Touching Moment, Aftermath. |
-| SR-010 | Clarity rule | Each battle has moment: "A activates, effect X, limit Y, enemy responds Z". |
-| SR-011 | Eden modes | L1 Lancer, L2 Shadow Skirmisher, L3 Relic Conductor, L4 Void Commander-Duelist, L5 Triad Sovereign (limited). Eden still duels while commanding 1-3 Void Knights; not auto-win. |
-| SR-012 | Victory types | kill / retreat / rescue / secure evidence / delay / seal. |
-| SR-013 | Anti-monotony | Do not repeat same Eden mode 3 battles in a row without reason. Each arc: >=1 small duel, 1 team battle, 1 objective battle, 1 commander battle (relevant). >=1 battle/arc won by non-Eden. |
-| SR-014 | Canon anchors | Eden = Aster/Argentine/Wren public; Thirteenth identity reveal ladder. Melsche is not villain. Final boss Arc 19 = Ulmereth/Hollow Sovereign. Arc 0-20 (21 arcs), max 1000 ch. War/war-scenes exist in Arc 0-4. No harem, no explicit, consent clear. |
-## 12) Open Locks (owner confirmation needed)
+| ZIR-001 | Zirconia mana metal | Special metal that can react with user's Aevaseed resonance. |
+| ZIR-002 | Growth/evolution | Item/weapon/armor/spirit body made from zirconia mana metal can grow, adapt, and evolve with user's Aevaseed stage and mastery. |
+| ZIR-003 | Spirit body requirement | Spirit bodies must be made from zirconia mana metal so spirit and user can grow/evolve together. |
+| ZIR-004 | Heaven Vault compatibility | Only items made from zirconia mana metal can be stored in Heaven Vault and summoned via [Vault Card]. |
+| ZIR-005 | Reason (secret) | Zirconia comes from earth core and is part of Aiwa. **Secret:** known only by certain clans/people. **Public:** treated as normal rule/norm. |
+| ZIR-006 | Non-zirconia | Non-zirconia items cannot be stored in Heaven Vault/Vault Card. |
+| ZIR-007 | Blacksmith vital | Blacksmiths are vital in Elysmar; only they can reforge/repair/retemper items/weapons/armor/spirit bodies when damaged or when evolving. |
+| ZIR-008 | Name evolution | As conduit evolves, its name can evolve to longer form (max 3 words). Stage/name growth must be recorded in canon/plot tracking. |
+| ZIR-009 | Damage/evolution state | Damaged conduit may lose resonance until repaired/reforged by blacksmith. |
 
-| ID | Item | Status |
+### Conduit Evolution Template (max 3 words)
+| ID | Conduit state | Name length | Condition | Effect |
+|---|---|---:|---|---|
+| GEV-001 | Dormant/Base | 1 word | base zirconia item bonded/attuned | base conduit |
+| GEV-002 | Awakened/Evolved | 2 words | Aevaseed growth + blacksmith reforge/rite + real combat use | new effect/unlocked mode |
+| GEV-003 | Ascended/Overbloom-linked | 3 words | S5/S6 resonance + crisis + master blacksmith rite | peak effect; heavy cost; rare |
+
+## 5) Eden — 3 Aevaseeds (formless anchors)
+| ID | Aevaseed (1) | Origin | Formless trait/domain | Main conduits | Call effect examples | Limits/cost | Unbind (2) | Overbloom (3) |
+|---|---|---|---|---|---|---|---|---|
+| EDN-AE-001 | Noctyrr | Melsche legacy (not villain) | void territory, shadow door, bound summon-route, conceal/hold | [Exa], [Umra], [Corvine], Noctyrr Gate route | shadow domain, door-step, conceal, summon-route | Chill/focus/radius; secret/no-witness; overuse faint/bleed | Evrin Veythrun | Veythrun Noctyra Solveth |
+| EDN-AE-002 | Arkheva | Sepiroth | vault/record/access/copy-route | [Inead], [Vault Card], Heaven Vault access | store/retrieve/copy-route, conduit recall | mana; Aiwa-spark/Veil rule; no living/soul copy; temp copy; relic may refuse | Seraphar Vaultwind | Seraphar Caelvoss Arkmir |
+| EDN-AE-003 | Corvalis | Eden | key/sync/seal/authorize, understanding-protect trait | [Exa], [Inead], sync with Noctyrr+Arkheva | lock/unlock/sync, cut-seam, key thrust | focus/syarat benar; mana | Corven Asterlock | Corven Latchyr Aevrone |
+
+Trait (Corvalis): "I protect by understanding. I do not need to be seen."
+
+## 6) Eden Gear Map (conduit evolution tracking)
+| ID | Gear | Base (1 word) | Evolved (2 words, draft) | Ascended (3 words, draft) | Aevaseed link | Function | Rule |
+|---|---|---|---|---|---|---|---|
+| EDN-G-001 | [Exa] | Exa | Exa Rend (draft) | Exa Rend Halcyon (draft) | Corvalis/Noctyrr | lance/thrust/wing guard (block/hold only)/Pillar Call locked | secret/no-witness; zirconia mana metal |
+| EDN-G-002 | [Inead] | Inead | Inead Recall (draft) | Inead Recall Arkdecree (draft) | Arkheva/Corvalis | vault copy/recall/cut conduit | secret/no-witness; zirconia mana metal |
+| EDN-G-003 | [Umra] | Umra | Umra Duskwreath (draft) | Umra Duskwreath Aegis (draft) | Noctyrr/Corvalis | full-body shadow armor/guard | secret/no-witness; zirconia mana metal |
+| EDN-G-004 | [Corvine] | Corvine | Corvine Dreadram (draft) | Corvine Dreadram Nightmarch (draft) | Noctyrr | spirit mount/ram/route | secret/no-witness; zirconia spirit body |
+| EDN-G-005 | Noctyrr Gate | Noctyrr | Noctyrr Gate (draft) | Noctyrr Gate Sovereign (draft) | Noctyrr | void-door access (replaces Noctyrr Gate term) | Eden only; secret |
+| EDN-G-006 | [Vault Card] | Vault Card | Vault Card Sigil (draft) | Vault Card Sigil Aevum (draft) | Arkheva conduit access | store/summon zirconia items | Aiwa-spark humans only |
+
+## 7) Character Power Table — Main Cast (tracking)
+| ID | Character | Aevaseed (1) | Core trait (formless) | Main conduits | Current S | Shown S | Call/tech examples | Unbind (2, arc) | Overbloom (3, locked) |
+|---|---|---|---|---|---:|---:|---|---|---|
+| CH-001 | Eden (Eden Wren) | Noctyrr/Arkheva/Corvalis | void-door + vault-access + key/sync | Exa,Inead,Umra,Corvine,Vault Card | S4 (secret) | S2 (public) | Noctyrr/Arkheva/Corvalis calls; [Shadow Reach],[Gold Bolt] | Evrin Veythrun / Seraphar Vaultwind / Corven Asterlock (arc 11 window) | Veythrun Noctyra Solveth / Seraphar Caelvoss Arkmir / Corven Latchyr Aevrone |
+| CH-002 | Lysette Maren Hollen | Auda | witness/trace/truth-bind | Rill,Tollis,Sablerune Coat,Vesper | S2 | S2 | Auda; Recall Step/Pin/Citation | Auda Serenith (3) | Auda Serenith Vowtrace (draft) |
+| CH-003 | Rowan Tallis | Tirra | dawn barrier/push/hold | Oris,Sunward,Crimson Bastion,Helio | S2 | S2 | Tirra; First Light/Dawn Wall | Tirra Eldrune (4) | Tirra Eldrune Solmarch (draft) |
+| CH-004 | Clara Belmont | Ressa | heal/stabilize/living line | Mora,Mirrorbloom Robe,Thistlehare | S2 | S2 | Ressa; Green Line/Wellspring | Ressa Mirenne (4) | Ressa Mirenne Lifebloom (draft) |
+| CH-005 | Felix Ashgrove | Vant | path/trail/sense lock | Nera,Greenwild Hood,Murk | S2 | S2 | Vant; Back-Trail/Snare Line | Vant Oeluri (6) | Vant Oeluri Pathweave (draft) |
+| CH-006 | Seraphine Aurenmark | Vael | swap/decoy/attention split | Liss,Scarlet Mimic,Rusk | S2 | S2 | Vael; Switcheroo/Curtain Call | Vael Sarrowen (8) | Vael Sarrowen Veilshift (draft) |
+| CH-007 | Valerius Aurenmark | Esk | verdict/bind/command pressure | Kest,Iron Edict Plate,Gallow | S3 | S3 | Esk; Injunction/Writ of Binding | Esk Thorvane (5) | Esk Thorvane Lawbrand (draft) |
+| CH-008 | Ishani of Saravant | Ilm | dream/sleep/calm/door | Veth,Lullaby Shroud,Thalin | S2 | S2 | Ilm; Lullaby Line/Paper Door | Ilm Soravine (10) | Ilm Soravine Dreamveil (draft) |
+| CH-009 | Tesfane Okoru | Hesk | pull/hold/rescue force | Tuun,Undercroft Mail,Brann | S3 | S3 | Hesk; Thread Line/Undercroft Pull | Hesk Morgaun (9) | Hesk Morgaun Graspforge (draft) |
+| CH-010 | Hildegard Ostwald | Mirren | ward/rule/room hold | Iri,Ward-Glass Robe,Nocte | S3 | S3 | Mirren; Ward/Dry Sentence | Mirren Sallowine (9) | Mirren Sallowine Wardveil (draft) |
+| CH-011 | Hiraga Ren | Osen | honest cut on false thing | Kagehira,Kagehira Lamellar,Karasu | S2 | S2 | Osen; Kage cut/Still Line | Osen Aruvane (7) | Osen Aruvane Truecut (draft) |
+| CH-012 | Irina Tovar | Ulva | ground/body trace read | ward-tags,Ward-Tag Coat,Sten | S2 | S2 | Ulva; Ground Read/Last Step | Ulva Dremmar (8) | Ulva Dremmar Gravemark (draft) |
+| CH-013 | Sigrun Vold | Frenna | winter wall/hold line | Isen,Runeshield Plate,Rost | S2 | S2 | Frenna; Winter Wall | Frenna Skorvald (9) | Frenna Skorvald Winterwall (draft) |
+
+## 8) Squad / Support / Masters (tracking)
+| ID | Character | Aevaseed (1) | Core trait (formless) | Main conduits | Current S | Shown S | Call/tech (draft) | Unbind | Overbloom |
+|---|---|---|---|---|---:|---:|---|---|---|
+| CH-014 | Piers | Pip (draft lock) | signal/route ping | Tollis/bell tool | S2 | S2 | Pip ping | TBD | TBD |
+| CH-015 | Mira Vale | Myn (draft) | pattern lock/recall | ledger/pen/lens | S2 | S2 | Myn recall | TBD | TBD |
+| CH-016 | Tomas | Bram (draft) | brace/carry/hold | pack/shield tool | S2 | S2 | Bram brace | TBD | TBD |
+| CH-017 | Sera | Lio (draft) | quick step/evac | light gear/boots | S2 | S2 | Lio step | TBD | TBD |
+| CH-018 | Oren | Joss (draft) | latch/pin/brace | tools/gauntlet | S2 | S2 | Joss pin | TBD | TBD |
+| CH-019 | Duke Aldous Argentine | Durn | iron sentence/command | Garr,Sevar,Grisk | S5 | S4 | Durn; Ninth Bell | Durn Kessarin (6) | Durn Kessarin Ironcrown (draft) |
+| CH-020 | King Theodric IV | Orrin | oath ward/lawful cut | Tamu,Crown Stagplate,Eilen | S5 | S4 | Orrin; Tamu draw | Orrin Caldwyn (14) | Orrin Caldwyn Oathcrown (draft) |
+| CH-021 | Ysolde Lisle | Cathra | read/seal/restore name | Nyn,Starfall Cloak,Sensu | S4 | S3 | Cathra; Card Line | Cathra Ivenmere (7) | Cathra Ivenmere Nameseal (draft) |
+| CH-022 | Beatrix Hollen | Cuff (draft) | bind/writ pressure | mana-lock pistol | S4 | S3 | Cuff bind | none | none |
+| CH-023 | Gideon Valdis | Wall (draft) | barrier line/hold | shield | S4 | S4 | Wall hold | none | none |
+| CH-024 | Rosalind Mereaux | Tide (draft) | current/sign/route | cutlass | S4 | S3 | Tide sign | none | none |
+| CH-025 | Fennick Ashgrove | Mark (draft) | wind-mark/track | bowgun | S4 | S3 | Mark track | none | none |
+| CH-026 | Cyprian Vey | Glyph (draft) | ward glyph/contain | staff | S5 | S4 | Glyph ward | none | none |
+| CH-027 | Agnete Rosk | Mercy (draft) | triage/stabilize field | halberd | S4 | S3 | Mercy hold | none | none |
+| CH-028 | Matthias Kord | Gale (draft) | sky route/strike | spear | S4 | S3 | Gale strike | none | none |
+| CH-029 | Helene Varga | Load (draft) | supply route/hold | hammer | S3 | S3 | Load brace | none | none |
+| CH-030 | Piet Okafor-Dunst | Forge (draft) | forge/earth lock | rifle/tool | S4 | S3 | Forge lock | none | none |
+| CH-031 | Bertram Quell | Shade (draft) | silent step/erase trace | Bren | S3 | S2 | Shade step | none | none |
+| CH-032 | Greta Vos | Key (draft) | access/door control | Sera | S3 | S2 | Key open | none | none |
+| CH-033 | Ilse Brandmeier | none | teacher/correction | book | S1 | S1 | none | none | none |
+| CH-034 | Halvard Strent | none | noncombatant | none | S0 | S0 | none | none | none |
+
+## 9) Antagonist / Pillar / Hushborn (different systems)
+| ID | Entity | Aevaseed/power (draft) | Core trait | Conduit/body | Current S | Shown S | Notes |
+|---|---|---|---|---|---:|---:|---|
+| AN-001 | Nihl (Pillar I) | Nihil (draft) | void cut/mirror | Nihra blade, void body | S5 | S4 | mirror to Eden |
+| AN-002 | Oriane (Pillar II) | Herald (draft) | command banner/order | banner staff | S5 | S4 |  |
+| AN-003 | Ombrevar (Pillar III) | Deep (draft) | deep-rank command | greatsword | S5 | S4 |  |
+| AN-004 | Kaedros (Pillar IV) | Break (draft) | siegebreak | hammer | S5 | S4 |  |
+| AN-005 | Lysandre (Pillar V) | Mend (draft) | chill mend | body/hand | S5 | S4 |  |
+| AN-006 | Sefa (Pillar VI) | Gatepath (draft) | door route | door-map | S5 | S4 |  |
+| AN-007 | Hald (Pillar VII) | Longshot (draft) | range mark | long rifle | S4 | S4 |  |
+| AN-008 | Mirelle (Pillar VIII) | Hush (draft) | silent cut | thin blade | S4 | S3 |  |
+| AN-009 | Gorrath (Pillar IX) | Gorr (draft, rename needed) | wall/guard | great shield | S4 | S3 | avoid name collision |
+| AN-010 | Vesk (Pillar X) | Ember (draft) | scout/shadow | knife | S4 | S3 |  |
+| AN-011 | Oreth (Pillar XI) | Bar (draft) | gate bar seal | gate-bar | S4 | S3 |  |
+| AN-012 | Idrun (Pillar XII) | Bell (draft) | bell toll/end | bell-staff/blade | S4 | S3 |  |
+| AN-013 | Ulmereth / Hollow Sovereign | Hollow (draft) | void sovereign consume | body/domain | S6+ | S5 | Final boss Arc 19 |
+| AN-014 | Dragomira (Vehra host) | Throne (draft) | dominion/ice | crown/axe forms | S5 | S4 | God power, not normal Unbind |
+| AN-015 | Ilsabet Rorke | Gryle (draft link) | frost strike/graft burst | Gryle | S4 | S3 | antagonist-turned-ally path |
+
+### Hushborn / Ashen (different power system)
+| ID | Class | Power source | Behavior | Counter/limit | Note |
+|---|---|---|---|---|---|
+| HB-001 | Ashen Beast (low) | ash/hush corruption, no Aevaseed call | instinct attack, swarm | steel/mana/light/conduit strikes; ash-blight risk | not human Aevaseed system |
+| HB-002 | Ashen Elite | denser ash core | tactic/ambush | coordinated team + conduit |  |
+| HB-003 | Veil/Hushborn mimic | ash + mimic trait | impersonation/infiltration | Aiwa-spark/Vault Card reaction, evidence, witness | no human soul-rights |
+| HB-004 | Hollowbrand commander | hollow core/domain | command field | seal/retreat/kill objective by plan | boss-tier |
+| HB-005 | Hollow Sovereign | sovereign hollow core | consume/overwrite | Triad-level only (late arc) | Ulmereth final boss |
+
+## 10) Gear / Conduit Master Map (main + key support)
+| ID | Owner | Conduit | Type | Zirconia | Aevaseed resonance | Base function | Evolution name path (max 3, draft) |
+|---|---|---|---|---|---|---|---|
+| GM-001 | Eden | Exa | weapon | yes | Corvalis/Noctyrr | thrust/rend/wing guard | Exa -> Exa Rend -> Exa Rend Halcyon |
+| GM-002 | Eden | Inead | weapon | yes | Arkheva/Corvalis | vault copy/recall/cut conduit | Inead -> Inead Recall -> Inead Recall Arkdecree |
+| GM-003 | Eden | Umra | armor | yes | Noctyrr/Corvalis | full-body guard/shadow blend | Umra -> Umra Duskwreath -> Umra Duskwreath Aegis |
+| GM-004 | Eden | Corvine | spirit body | yes (required) | Noctyrr | mount/ram/route | Corvine -> Corvine Dreadram -> Corvine Dreadram Nightmarch |
+| GM-005 | Lysette | Rill | weapon | yes | Auda | trace/bind shot | Rill -> Rill Trace -> Rill Trace Verdict |
+| GM-006 | Lysette | Tollis | weapon | yes | Auda | second bind/support shot | Tollis -> Tollis Mark -> Tollis Mark Verdict |
+| GM-007 | Lysette | Sablerune Coat | armor | yes | Auda | stabilizer/full-body | Sablerune Coat -> Sablerune Wardcoat -> Sablerune Wardcoat Aegis |
+| GM-008 | Lysette | Vesper | spirit | yes | Auda | sense relay | Vesper -> Vesper Relay -> Vesper Relay Witness |
+| GM-009 | Rowan | Oris | weapon | yes | Tirra | dawn thrust | Oris -> Oris Dawn -> Oris Dawn Piercer |
+| GM-010 | Rowan | Sunward | shield | yes | Tirra | shield/line | Sunward -> Sunward Bastion -> Sunward Bastion Aegis |
+| GM-011 | Rowan | Crimson Bastion | armor | yes | Tirra | anchor | Crimson Bastion -> Crimson Bastion Wall -> Crimson Bastion Wall Aegis |
+| GM-012 | Rowan | Helio | spirit | yes | Tirra | mount/carry | Helio -> Helio Stride -> Helio Stride Dawn |
+| GM-013 | Clara | Mora | weapon/tool | yes | Ressa | heal focus | Mora -> Mora Bloom -> Mora Bloom Wellspring |
+| GM-014 | Clara | Mirrorbloom Robe | armor | yes | Ressa | vital stabilizer | Mirrorbloom Robe -> Mirrorbloom Wardrobe -> Mirrorbloom Wardrobe Aegis |
+| GM-015 | Clara | Thistlehare | spirit | yes | Ressa | carry/support | Thistlehare -> Thistlehare Bloom -> Thistlehare Bloom Keeper |
+| GM-016 | Felix | Nera | weapon | yes | Vant | path shot | Nera -> Nera Trail -> Nera Trail Seeker |
+| GM-017 | Felix | Greenwild Hood | armor | yes | Vant | stealth/stabilize | Greenwild Hood -> Greenwild Veilhood -> Greenwild Veilhood Aegis |
+| GM-018 | Felix | Murk | spirit | yes | Vant | stealth mobility | Murk -> Murk Stalk -> Murk Stalk Shadow |
+| GM-019 | Seraphine | Liss | weapon | yes | Vael | swap shot | Liss -> Liss Wink -> Liss Wink Curtain |
+| GM-020 | Seraphine | Scarlet Mimic | armor | yes | Vael | misdirection | Scarlet Mimic -> Scarlet Mimic Veil -> Scarlet Mimic Veil Aegis |
+| GM-021 | Seraphine | Rusk | spirit | yes | Vael | swap aid | Rusk -> Rusk Flip -> Rusk Flip Double |
+| GM-022 | Valerius | Kest | weapon | yes | Esk | verdict edge | Kest -> Kest Edict -> Kest Edict Sentence |
+| GM-023 | Valerius | Iron Edict Plate | armor | yes | Esk | anchor | Iron Edict Plate -> Iron Edict Aegis -> Iron Edict Aegis Law |
+| GM-024 | Valerius | Gallow | spirit | yes | Esk | pressure/mount | Gallow -> Gallow March -> Gallow March Decree |
+| GM-025 | Ishani | Veth | weapon | yes | Ilm | dream needle | Veth -> Veth Lull -> Veth Lull Dreamgate |
+| GM-026 | Ishani | Lullaby Shroud | armor | yes | Ilm | focus | Lullaby Shroud -> Lullaby Veilshroud -> Lullaby Veilshroud Aegis |
+| GM-027 | Ishani | Thalin | spirit | yes | Ilm | circle/layer | Thalin -> Thalin Drift -> Thalin Drift Slumber |
+| GM-028 | Tesfane | Tuun | weapon | yes | Hesk | pull/hold | Tuun -> Tuun Grip -> Tuun Grip Anchor |
+| GM-029 | Tesfane | Undercroft Mail | armor | yes | Hesk | anchor | Undercroft Mail -> Undercroft Ironmail -> Undercroft Ironmail Aegis |
+| GM-030 | Tesfane | Brann | spirit | yes | Hesk | haul | Brann -> Brann Haul -> Brann Haul Bastion |
+| GM-031 | Hildegard | Iri | weapon/tool | yes | Mirren | ward node | Iri -> Iri Ward -> Iri Ward Sentence |
+| GM-032 | Hildegard | Ward-Glass Robe | armor | yes | Mirren | focus | Ward-Glass Robe -> Ward-Glass Wardrobe -> Ward-Glass Wardrobe Aegis |
+| GM-033 | Hildegard | Nocte | spirit | yes | Mirren | relay/lamp | Nocte -> Nocte Lamp -> Nocte Lamp Vigil |
+| GM-034 | Ren | Kagehira | weapon | yes | Osen | honest cut | Kagehira -> Kagehira Still -> Kagehira Still Truthcut |
+| GM-035 | Ren | Kagehira Lamellar | armor | yes | Osen | support | Kagehira Lamellar -> Kagehira Lamellar Ward -> Kagehira Lamellar Ward Aegis |
+| GM-036 | Ren | Karasu | spirit | yes | Osen | scout | Karasu -> Karasu Wing -> Karasu Wing Scout |
+| GM-037 | Irina | Ward-Tag Coat | armor | yes | Ulva | sensor anchor | Ward-Tag Coat -> Ward-Tag Wardcoat -> Ward-Tag Wardcoat Aegis |
+| GM-038 | Irina | Sten | spirit | yes | Ulva | ground sense | Sten -> Sten Root -> Sten Root Trace |
+| GM-039 | Sigrun | Isen | weapon | yes | Frenna | wall strike | Isen -> Isen Wall -> Isen Wall Winter |
+| GM-040 | Sigrun | Runeshield Plate | armor | yes | Frenna | anchor | Runeshield Plate -> Runeshield Aegis -> Runeshield Aegis Winter |
+| GM-041 | Sigrun | Rost | spirit | yes | Frenna | bearer | Rost -> Rost March -> Rost March Wall |
+| GM-042 | Aldous | Garr | weapon | yes | Durn | sentence strike | Garr -> Garr Sentence -> Garr Sentence Iron |
+| GM-043 | Aldous | Sevar | armor | yes | Durn | domain amplifier | Sevar -> Sevar Bastion -> Sevar Bastion Aegis |
+| GM-044 | Aldous | Grisk | spirit | yes | Durn | charge | Grisk -> Grisk Charge -> Grisk Charge Iron |
+| GM-045 | King Theodric | Tamu | weapon | yes | Orrin | oath cut | Tamu -> Tamu Oath -> Tamu Oath Crown |
+| GM-046 | King Theodric | Crown Stagplate | armor | yes | Orrin | anchor | Crown Stagplate -> Crown Stagplate Aegis -> Crown Stagplate Aegis Oath |
+| GM-047 | King Theodric | Eilen | spirit | yes | Orrin | ward/mount | Eilen -> Eilen Ward -> Eilen Ward Crown |
+| GM-048 | Ysolde | Nyn | weapon/item | yes | Cathra | name read/seal | Nyn -> Nyn Card -> Nyn Card Name |
+| GM-049 | Ysolde | Starfall Cloak | armor | yes | Cathra | focus | Starfall Cloak -> Starfall Wardcloak -> Starfall Wardcloak Aegis |
+| GM-050 | Ysolde | Sensu | spirit | yes | Cathra | carrier | Sensu -> Sensu Fold -> Sensu Fold Script |
+
+## 11) Plot Card / Summary Integration (tracking)
+| ID | Field | Required in | Purpose |
+|---|---|---|---|
+| TRK-001 | Characters present | plot card + chapter summary | who appears |
+| TRK-002 | Aevaseed used (name) | plot card + summary | enforce Aevaseed-as-axis |
+| TRK-003 | Call/Technique/Unbind/Overbloom | plot card + summary | power action log |
+| TRK-004 | Conduit used (weapon/armor/spirit/item) | plot card + summary | show gear as support |
+| TRK-005 | Cost/limit shown | plot card + summary | no free power |
+| TRK-006 | Current S / Shown S | plot card (private) + summary note if relevant | growth/performance tracking |
+| TRK-007 | Evolution/reforge event | plot card + records | blacksmith/reforge/evolution log |
+| TRK-008 | Secret/no-witness check | plot card | Eden secret safety |
+| TRK-009 | Hushborn type/rule used | plot card | keep different system consistent |
+
+Plot card block:
+```text
+POWER TRACK
+- Characters: ...
+- Aevaseed call(s): ...
+- Conduit(s): ...
+- Effect + cost/limit: ...
+- S-level (real/shown): ...
+- Evolution/reforge: ...
+- Secret/no-witness: yes/no
+```
+
+## 12) Heaven Vault / Armor / Spirit / Battle Rules (v5 integrated)
+| ID | Rule | Detail |
 |---|---|---|
-| OPEN-001 | For non-Eden existing Unbind users: use first Unbind word as Aevaseed 1-word call/seed name? | default yes |
-| OPEN-002 | Overbloom = 3 unique words, locked (no CH 1-100)? | yes (format from archive) |
-| OPEN-003 | Approve Squad 9 draft Aevaseed names (Pip/Myn/Bram/Lio/Joss)? | draft |
-| OPEN-004 | Finalize non-Eden Overbloom 3 unique words (replace draft placeholders). | draft |
-| OPEN-005 | Finalize Pillar/antagonist Aevaseed names (Gorrath collision). | draft |
-| OPEN-006 | Sacred names (Melsche/Sepiroth) remain locked/TBD. | locked |
+| SR-001 | Heaven Vault | Storage dimension in Arkheva (not normal physical box). |
+| SR-002 | Vault allowed (v5) | Only zirconia mana metal items/gear/spirit bodies can be stored/summoned via Vault Card. |
+| SR-003 | Vault forbidden | living beings, rotten food, wild bound souls, items that refuse ownership, non-zirconia items. |
+| SR-004 | Vault Card | [Vault Card] (Special): access slot. Only humans with Aiwa-spark. Veil/Hushborn fail -> ash-frost (indicator, not sole proof). |
+| SR-005 | Armor | Full-body plated armor (including named cloak/hood/robe). Apply 1 beat, full-body, instant. Pattern + 1 signature detail. Protects ash-blight. |
+| SR-006 | Spirit | 1 person 1 spirit, base + max 2 modes, mechanical-mythic beast. Spirit does not replace Aevaseed; synergy only. Spirit body = zirconia mana metal. |
+| SR-007 | Public item/armor tiers | Common, Rare, Special, Relic, Legendary, Epic, Mythic, Divine. All items have tier + at least 1 effect. |
+| SR-008 | Blacksmith | Only blacksmiths can reforge/repair/retemper zirconia conduits and spirit bodies. |
+| SR-009 | Battle clarity | Each battle: "A activates (Aevaseed call), conduit X, effect Y, limit/cost Z, enemy responds W". |
+| SR-010 | Battle scope | Min 400 words, no max. 1 chapter may have multiple battles. Victory: kill/retreat/rescue/secure evidence/delay/seal. |
+| SR-011 | Eden mode ladder | L1 Lancer, L2 Shadow Skirmisher, L3 Relic Conductor, L4 Void Commander-Duelist, L5 Triad Sovereign (limited). Not auto-win. |
+| SR-012 | Anti-monotony | No same Eden mode 3 battles in row without reason. Each arc: >=1 small duel, 1 team battle, 1 objective battle, 1 commander battle. >=1 battle/arc won by non-Eden. |
+| SR-013 | Canon anchors | Eden = Aster/Argentine/Wren public; Thirteenth identity reveal ladder. Melsche not villain. Final boss Arc 19 = Ulmereth/Hollow Sovereign. Arc 0-20 (21 arcs), max 1000 ch. War/war-scenes Arc 0-4. No harem, no explicit, consent clear. |
+
+## 13) Open Locks (must confirm)
+| ID | Item | Note |
+|---|---|---|
+| OPEN-001 | Noctyrr vs Noctryn spelling | Canon records use Noctyrr; user said Noctryn. Confirm final spelling. |
+| OPEN-002 | Noctyrr Gate removal mapping | Replace with Noctyrr Gate / Noctyrr door access everywhere. |
+| OPEN-003 | Non-Eden Aevaseed 1-word names | default = first word of Unbind; confirm. |
+| OPEN-004 | Non-Eden Overbloom 3-word names | placeholders only; need final unique names. |
+| OPEN-005 | Gear evolution names (2/3 words) | drafts only; need final lock. |
+| OPEN-006 | S-level baselines | table is draft baseline; confirm per character/arc. |
+| OPEN-007 | Zirconia secret scope | which clans/people know (canon list) must be locked. |
+| OPEN-008 | Vault rule migration | old: humans can store items. v5: only zirconia mana metal items can be stored/summoned. Needs canon migration note. |
+| OPEN-009 | Non-zirconia legacy items | how to treat existing non-zirconia items in story (cannot vault / retrofit material canon). |

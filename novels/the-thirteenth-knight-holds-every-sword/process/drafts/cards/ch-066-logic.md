@@ -14,7 +14,7 @@ Kind: CARD | Arc: 2 | Chapter: 66
 - B1 (>=400) recon ambush: Eden+Corvine vs rooftop spotters. A: break watch line. X: spotters split. Y: no civilian notice. Z: slick roofs and tram cables.
 
 ## Ability activation (Eden/others)
-- Eden: Corvine mounted mobility + shadow/Vacuss movement (short) + lance vault; varied kit rotation.
+- Eden: Corvine mounted mobility + shadow/Noctyrr movement (short) + lance vault; varied kit rotation.
 
 ## Romance progress (all active pairs)
 - ROM-001 Eden/Lysette: 3->4 Lysette receives timed report and relaxes slightly.

@@ -1,69 +1,78 @@
-# Terms and Rules (Aevum v4 Power System)
-Kind: WORK | Owns: Aevum v4 term/rule plan (draft reference, ID-inventoried) | Not here: active canon locks -> input/rules/world-lock.md; active bible facts -> input/bible/*; chapter prose -> output/chapters/
-Status: DRAFT RECONSTRUCTION (rebuild after missing detail files). Source anchors: readme.md, systems.md, kits.md, world-lock.md, owner direction (Aevaseed poros utama; Bleach+Infinite Dendrogram blend; 3 tipe W/C/B).
+# Terms and Rules — Aevum v5
+Kind: WORK | Owns: Aevum v5 term/rule plan (ID-inventoried) | Not here: active canon locks -> input/rules/world-lock.md; active bible -> input/bible/*; chapter prose -> output/chapters/
+Status: DRAFT v5. Replaces v4 draft. Active model: formless Aevaseed + conduit. No active B/W/C combat typing.
 
 ## TRM — Terms
-
 | ID | Term | Definition | Notes |
 |---|---|---|---|
-| TRM-001 | Aevaseed | Core inner power seed. Main axis of all power. | 1 unique word per character. |
-| TRM-002 | Mana | Energy fuel. | Measured/felt as capacity; empty = weak/faint. |
-| TRM-003 | Aura | Visible/felt pressure/will/sign of Aevaseed. | Shows control, intent, burden. |
-| TRM-004 | Aevaseed Call | Calling the Aevaseed name to activate base effect. | Bleach-like call; required for serious action. |
-| TRM-005 | Unbind | Full true-name release of Aevaseed (peak awakening). | 2 unique words; arc-locked; chant + aura. |
-| TRM-006 | Overbloom | Evolution/overdrive above Unbind. | 3 unique name-words (no generic English tail); **LOCKED: not on-page CH 1-100** until canon window is locked. |
-| TRM-007 | Wrought (W) | Manifest/shape/forge type. | One of 3 types. |
-| TRM-008 | Convey (C) | Flow/move/send/shift-position/trace type. | One of 3 types. |
-| TRM-009 | Bastion (B) | Hold/close/steady/seal/stabilize type. | One of 3 types. |
-| TRM-010 | Gear Support | Weapon/armor/spirit beast/item as conduit, not power source. | Amplifies/channels Aevaseed. |
-| TRM-011 | Vault Card | Heaven Vault access/storage card (human/Aiwa-spark only). | Veil fails -> ash-frost. |
-| TRM-012 | Heaven Vault | Relic-item storage/domain. | Access via Inead/Vault Card per rules. |
-| TRM-013 | Veil | Human mana identity/layer; Vault Card requirement. | Non-human/Veil fail = ash-frost risk. |
+| TRM-001 | Aevaseed | Formless inner power anchor. Main axis of all power. | 1 unique word per seed. |
+| TRM-002 | Mana | Energy fuel. | Empty = weak/faint. |
+| TRM-003 | Aura | Visible/felt pressure/will/sign. | Control/intent/burden. |
+| TRM-004 | Aevaseed Call | Action: call Aevaseed name to activate base effect through conduit. | Required for serious use. |
+| TRM-005 | Unbind | Full true-name release (peak). | 2 unique words; arc-locked; chant + aura. |
+| TRM-006 | Overbloom | Over-limit evolution above Unbind. | 3 unique words; **LOCKED no CH 1-100**. |
+| TRM-007 | Conduit | Weapon/armor/spirit beast/item/body method giving Aevaseed form. | Support only, not source. |
+| TRM-008 | Resonance | Aevaseed-conduit compatibility. | Affects stability/output/evolution. |
+| TRM-009 | Zirconia mana metal | Metal that reacts with Aevaseed resonance; enables evolution. | Spirit bodies must use it. Vault-compatible only. |
+| TRM-010 | Blacksmith | Reforges/repairs/retempers zirconia conduits/spirit bodies. | Vital role in Elysmar. |
+| TRM-011 | Heaven Vault | Arkheva storage dimension. | Zirconia-compatible items only (v5 draft). |
+| TRM-012 | Vault Card | Access/summon card for zirconia items. | Human Aiwa-spark only; Veil/Hushborn fail -> ash-frost. |
+| TRM-013 | Noctyrr Gate | Eden void-door access through Noctyrr. | Replaces retired "Noctyrr Gate" term. |
 | TRM-014 | Ash-blight | Ash/frost danger from Hush/Veil failure. | Full-body armor protects. |
-| TRM-015 | Chill | Void cold cost on Eden/Void-linked use. | Not permanent per-use price, but real risk. |
+| TRM-015 | Chill | Void cold cost on Eden/Void-linked use. | Real risk, not permanent price. |
 
 ## SYS — System Rules
-
 | ID | Rule | Detail |
 |---|---|---|
-| SYS-001 | Aevaseed is main axis | All technique/attack/defense/heal/sense comes from Aevaseed. Gear has no power without user. |
-| SYS-002 | 3-type taxonomy | Each Aevaseed has 1 primary type: Wrought/Convey/Bastion; optional minor secondary, primary stays. |
-| SYS-003 | Call before serious use | Serious action shows Aevaseed name call + aura sign + effect + cost. |
-| SYS-004 | Gear support only | Weapon=shape/direction channel; Armor=stabilizer/guard; Spirit beast=mobility/sense/partner conduit; Item=utility/storage. |
-| SYS-005 | Unbind lock | Unbind only at existing arc trigger (kits.md). Chant 1-3 lines + name. No permanent per-use price; normal fatigue/drain/risk. |
-| SYS-006 | Overbloom lock | Overbloom exists as design layer, but **forbidden on-page CH 1-100**. Needs window+cost+sign locked. 3 unique name-words per Overbloom. |
-| SYS-007 | No filler explanation | Explain effect/cost through action/consequence, not lore dump. |
-| SYS-008 | Secret/no-witness | Eden secret gear (Exa/Inead/Umra/Corvine/Vault/true reading/13th Vigil) hanya private/Vigil/no-witness. |
-| SYS-009 | Bracket format | Named weapon/item/armor/spirit-beast/technique/move/magic/Aevaseed/Unbind/Overbloom use `**[Name]**`. Characters/pillars/deities do not. |
-| SYS-010 | Public tier | Common, Rare, Special, Relic, Legendary, Epic, Mythic, Divine. |
-| SYS-011 | Full-body armor rule | Armor combat = full-body plate/coverage for ash-blight protection. |
-| SYS-012 | Exa rule | [Exa] wings block/hold only, not flight/movement; must fold to lance to move. |
-| SYS-013 | Inead rule | [Inead] connected to Sepiroth: copy item from Heaven Vault + manifest 1 copy + 1 effect (per readme lock). |
-| SYS-014 | Vault Card rule | Humans only (Aiwa-spark). Veil fails -> ash-frost. |
+| SYS-001 | Aevaseed main axis | All power comes from Aevaseed. Gear has no power without user. |
+| SYS-002 | Formless anchor | Aevaseed has no fixed combat shape; conduit gives form. |
+| SYS-003 | No active B/W/C type | W/C/B are archive notes only, not active combat typing. |
+| SYS-004 | Call before serious use | Serious action shows Aevaseed name call + aura sign + conduit + effect + cost. |
+| SYS-005 | Unbind lock | Unbind only at existing arc trigger. Chant 1-3 lines + name. No permanent per-use price. |
+| SYS-006 | Overbloom lock | Overbloom forbidden on-page CH 1-100. 3 unique words. Needs window+cost+sign locked. |
+| SYS-007 | Zirconia evolution | Zirconia conduits evolve with Aevaseed growth; spirit bodies must be zirconia mana metal. |
+| SYS-008 | Vault zirconia rule | Only zirconia mana metal items can be stored in Heaven Vault/summoned via Vault Card. Secret reason: zirconia from earth core, part of Aiwa. Public: normal norm. |
+| SYS-009 | Blacksmith vital | Only blacksmiths can reforge/repair/retemper zirconia conduits and spirit bodies. |
+| SYS-010 | Secret/no-witness | Eden secret gear (Exa/Inead/Umra/Corvine/Noctyrr Gate/Vault/true reading/13th Vigil) only private/Vigil/no-witness. |
+| SYS-011 | Bracket format | Named weapon/item/armor/spirit-beast/technique/move/magic/Aevaseed/Unbind/Overbloom use `**[Name]**`. Characters/pillars/deities do not. |
+| SYS-012 | Full-body armor | Full-body plated armor for ash-blight protection. |
+| SYS-013 | Exa rule | [Exa] wings block/hold only, not flight/movement; must fold to move. |
+| SYS-014 | Inead rule | [Inead] connected to Sepiroth: copy Vault item + manifest 1 copy + 1 effect (no living/soul). |
+| SYS-015 | Vault Card rule | Humans only (Aiwa-spark). Veil fails -> ash-frost. |
+| SYS-016 | Eden 3-Aevaseed anomaly | Noctyrr (Melsche legacy), Arkheva (Sepiroth), Corvalis (Eden). Each has own Unbind/Overbloom. |
+| SYS-017 | S-level tracking | Every character tracked by real S / shown S in plot card/summary. |
+| SYS-018 | Hushborn different system | Hushborn/Ashen use corruption-core system, not human Aevaseed call system. |
 
-| SYS-015 | Eden 3-Aevaseed anomaly | Eden has 3 Aevaseeds (different types/origins): Noctyrr (B, Melsche legacy), Arkheva (C, Sepiroth), Corvalis (W, Eden). Each has own Unbind/Overbloom. |
-| SYS-016 | Corvalis trait | Corvalis main trait: "I protect by understanding. I do not need to be seen." |
-
-## TIER — Power/Item Tiers
-
-| ID | Tier | Use |
+## EVO — Evolution
+| ID | Stage | Name |
 |---|---|---|
-| TIER-001 | Common | basic item/skill |
-| TIER-002 | Rare | trained item/skill |
-| TIER-003 | Special | personal signature |
-| TIER-004 | Relic | heritage/Vault-linked relic |
-| TIER-005 | Legendary | named high relic |
-| TIER-006 | Epic | arc-level power |
-| TIER-007 | Mythic | god/ancient-tier |
-| TIER-008 | Divine | sovereign/creator-tier |
+| EVO-000 | S0 | Stillseed |
+| EVO-001 | S1 | First Stir |
+| EVO-002 | S2 | Formwake |
+| EVO-003 | S3 | Growmark |
+| EVO-004 | S4 | Bloomrise |
+| EVO-005 | S5 | Unbind (2 words) |
+| EVO-006 | S6 | Overbloom (3 words, locked) |
 
-## BTL — Battle Rules (core)
+## TIER — Public item/armor tiers
+| ID | Tier |
+|---|---|
+| TIER-001 | Common |
+| TIER-002 | Rare |
+| TIER-003 | Special |
+| TIER-004 | Relic |
+| TIER-005 | Legendary |
+| TIER-006 | Epic |
+| TIER-007 | Mythic |
+| TIER-008 | Divine |
 
+## BTL — Battle Rules
 | ID | Rule | Detail |
 |---|---|---|
-| BTL-001 | Action = source+cost | Every major action shows Aevaseed source + cost. |
-| BTL-002 | Gear shows support | When gear is used, show what it channels from Aevaseed. |
-| BTL-003 | No free win | Victory requires tradeoff (mana, position, injury, time). |
-| BTL-004 | Type interaction | W beats raw form clash by shaping, C beats static by movement, B beats burst by holding (situational). |
+| BTL-001 | Action = source+conduit+cost | Every major action shows Aevaseed source + conduit + cost. |
+| BTL-002 | Clarity | "A activates call, conduit X, effect Y, limit/cost Z, enemy responds W". |
+| BTL-003 | No free win | Victory needs tradeoff. |
+| BTL-004 | Victory types | kill/retreat/rescue/secure evidence/delay/seal. |
 | BTL-005 | Secret combat | Eden secret gear only in no-witness/private/Vigil. |
-| BTL-006 | Overbloom forbidden early | Do not show Overbloom before window lock. |
+| BTL-006 | Overbloom forbidden early | No Overbloom before lock/window. |
+| BTL-007 | Hushborn rules | Use Hushborn system, not Aevaseed call. |

@@ -35,7 +35,7 @@ Kind: CARD | Arc: 2 | Chapter: 70
 - Archive smoke damage; political suspicion rises.
 
 ## Disclosure level
-- Public: theft attempt. Secret: Vacuss step unseen.
+- Public: theft attempt. Secret: Noctyrr step unseen.
 
 ## Progression log (battle/character)
 - Lysette 6->7 (protective counter-politics); gain: dossier saved; cost: suspicion. Mira 4->5 (evidence grab under fire); cost: smoke cough. Tomas 3->4 (aisle block); cost: sprained wrist.

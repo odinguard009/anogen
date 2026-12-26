@@ -22,9 +22,9 @@ Single world-rule source. Conflicts: this file wins for locks.
 - Mana fields disturb gunpowder/fine circuits; firearms/cannons do not end wars because of aura/wards/Pale/Choir.
 
 ## 2c) Storage / Vault Lock
-- Vacuss Door (Eden's Void Door) = Eden-exclusive power. Not a Vault Card.
+- Noctyrr Gate (Eden's Void Door) = Eden-exclusive power. Not a Vault Card.
 - Sepiroth Gate (Eden's Heaven Vault Ark Gate) = Eden-exclusive power. Not a Vault Card.
-- Exa, Inead, Corvine, Umra are stored in Eden-exclusive storage (Vacuss Door/Sepiroth Gate per function).
+- Exa, Inead, Corvine, Umra are stored in Eden-exclusive storage (Noctyrr Gate/Sepiroth Gate per function).
 - Inead via Sepiroth Vault. Sepiroth Vault = Sepiroth-exclusive vault inside Ark Heaven Vault.
 - Stillwater = spirit dimension. A spirit soul already contracted to a human may return to Stillwater, but the spirit's mechanical body must remain stored in Heaven Vault.
 - Vault Card is used for Heaven Vault access. Vault Card categories: Item Vault Card, Weapon Vault Card, Armor Vault Card, Spirit Vault Card, etc. (by content/access type).
@@ -109,6 +109,6 @@ Single world-rule source. Conflicts: this file wins for locks.
 - An academy teacher may teach at most 2 subjects, and those subjects must be related (same domain). No teacher teaches many unrelated subjects.
 
 ## Capitalization of special terms/glossary
-- Capitalize special Anogen/world terms and glossary concepts when used as named terms: **Aevaseed**, **Trait** (when referring to Aevaseed Trait), **Aevum Doctrine**, **Field Law**, **Unbind**, **Overbloom**, **Wrought**, **Convey**, **Bastion**, **Vault Card**, **Item/Weapon/Armor/Spirit Vault Card**, **Vault Gate**, **Vacuss Door**, **Sepiroth Gate**. 
+- Capitalize special Anogen/world terms and glossary concepts when used as named terms: **Aevaseed**, **Trait** (when referring to Aevaseed Trait), **Aevum Doctrine**, **Field Law**, **Unbind**, **Overbloom**, **Wrought**, **Convey**, **Bastion**, **Vault Card**, **Item/Weapon/Armor/Spirit Vault Card**, **Vault Gate**, **Noctyrr Gate**, **Sepiroth Gate**. 
 - Do not leave these as lowercase (`aevum doctrine`, `field law`, `vault card`) when they refer to the named concept.
 - Keep ordinary common nouns lowercase unless they are a named term.

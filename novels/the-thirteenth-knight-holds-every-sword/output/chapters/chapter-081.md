@@ -142,7 +142,7 @@ Felix came in from the side room.
 
 Lysette wrote it down. Eden checked **[Exa]**'s ring under his sleeve. Still there while still quiet, and no overuse. No hero moves. He was not taking the night by force. He was taking it by route. He stepped into the side room alone, and a lamp. A table, so a pile of old canvas. Enough shadow, and he set his palm on the floor, and shadow answered.
 
-Slow, so controlled. He let it spread under the table, then pull back. No deeper, and no reach for the thing that waited under strain. He did not need power, so he needed doors. A small Vacuss mark on the inner wall would do. He pressed two fingers to the stone, and the mark took. A hidden catch point, so one breath in. One out, and he sealed it, and his head throbbed.
+Slow, so controlled. He let it spread under the table, then pull back. No deeper, and no reach for the thing that waited under strain. He did not need power, so he needed doors. A small Noctyrr mark on the inner wall would do. He pressed two fingers to the stone, and the mark took. A hidden catch point, so one breath in. One out, and he sealed it, and his head throbbed.
 
 A small cost. He took it and stopped there. Not pride, so not panic, and just enough. When he came out, Felix was looking at him.
 

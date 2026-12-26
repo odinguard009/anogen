@@ -35,7 +35,7 @@ Veil, Husk, Hushborn, Choir, Stalker, Mawgate, Hierarch, Ashen Crown, Cinder, Em
 
 - A real door is "door", lowercase: "He opened the door."
 - Eden's power is a black opening. On first use: **[Door]** with the plain sentence. After that: "a black opening". Never "Door" on its own in narration.
-- The full proper name is **Vacuss Door**. **Sepiroth Gate** is the other proper name. "Gate" alone is only the short name of that power, never an ordinary gate.
+- The full proper name is **Noctyrr Gate**. **Sepiroth Gate** is the other proper name. "Gate" alone is only the short name of that power, never an ordinary gate.
 - "Tap" is the movement that starts a power. "Knock" is only for a real door, or when a character quotes the relic's old wording. No power or name uses the word "knock".
 
 ## 6. Gear names and labels
@@ -62,7 +62,7 @@ Write a hyphen only where canon has one: Ward-plate, mana-lock, mana-stone, vein
 1. Every named thing in brackets, in narration and in dialogue.
 2. Title case inside brackets, small words lower.
 3. Common nouns lowercase; creature kinds capital.
-4. "Door" only in **[Door]** or Vacuss Door; black opening everywhere else.
+4. "Door" only in **[Door]** or Noctyrr Gate; black opening everywhere else.
 5. "Tap" for the power, "knock" only for a real door.
 6. Gear names match `bible/equipment.md`; no new spelling.
 7. Sentence case, past tense, agreement, its/it's, then/than.

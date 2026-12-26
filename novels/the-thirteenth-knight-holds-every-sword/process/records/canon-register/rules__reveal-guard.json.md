@@ -16,11 +16,11 @@ Kind: RECORD | Owns: project record | Not here: canon facts -> input/bible/; cha
 | CR-0615 | RULE | entries[0].patterns[1] | \\bthe (Thirteenth\|Black Thirteen)\\b[^\\n]{0,40}\\b(was\|is) Eden\\b |
 | CR-0616 | RULE | entries[0].patterns[2] | \\bVoid Heir\\b |
 | CR-0617 | RULE | entries[1].id | eden_secret_gear_names |
-| CR-0618 | RULE | entries[1].secret | Eden secret gear/technique names (Umra/Inead/Vacuss Door/Vault Gate) may appear from chapter 2 onward (owner order 2026-12-17). Identity link remains gated by eden_thirteenth. |
+| CR-0618 | RULE | entries[1].secret | Eden secret gear/technique names (Umra/Inead/Noctyrr Gate/Vault Gate) may appear from chapter 2 onward (owner order 2026-12-17). Identity link remains gated by eden_thirteenth. |
 | CR-0619 | RULE | entries[1].first_allowed | 2 |
 | CR-0620 | RULE | entries[1].patterns[0] | \\[Umra\\] |
 | CR-0621 | RULE | entries[1].patterns[1] | \\[Inead\\] |
-| CR-0622 | RULE | entries[1].patterns[2] | \\[Vacuss Door\\] |
+| CR-0622 | RULE | entries[1].patterns[2] | \\[Noctyrr Gate\\] |
 | CR-0623 | RULE | entries[1].patterns[3] | \\[Vault Gate\\] |
 | CR-0624 | RULE | entries[2].id | hush_flesh |
 | CR-0625 | RULE | entries[2].secret | Gray grafts are Hush flesh from the Tailor |

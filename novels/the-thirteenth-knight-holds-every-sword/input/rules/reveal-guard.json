@@ -15,12 +15,12 @@
     },
     {
       "id": "eden_secret_gear_names",
-      "secret": "Eden secret gear/technique names (Umra/Inead/Vacuss Door/Vault Gate) may appear from chapter 2 onward (owner order 2026-12-17). Identity link remains gated by eden_thirteenth.",
+      "secret": "Eden secret gear/technique names (Umra/Inead/Noctyrr Gate/Vault Gate) may appear from chapter 2 onward (owner order 2026-12-17). Identity link remains gated by eden_thirteenth.",
       "first_allowed": 2,
       "patterns": [
         "\\[Umra\\]",
         "\\[Inead\\]",
-        "\\[Vacuss Door\\]",
+        "\\[Noctyrr Gate\\]",
         "\\[Vault Gate\\]"
       ],
       "grandfathered": []

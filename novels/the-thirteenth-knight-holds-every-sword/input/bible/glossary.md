@@ -513,7 +513,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Mawgates
 - Melsche
 - Melsche
-- Vacuss Door
+- Noctyrr Gate
 - Mender
 - Mending
 - Medical Corps
@@ -975,7 +975,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 - Ward = a spell that guards a place, made of words.
 - Ward-plate = steel plate that stops a ball when aura is raised.
 - Mana-lock = the spell in a gun that fires the ball.
-- Vacuss Door = the Emperor of Void's whole shadow ability (the overall power name), not a single move/jurus name.
+- Noctyrr Gate = the Emperor of Void's whole shadow ability (the overall power name), not a single move/jurus name.
 
 #### Attacks and moves
 - [Wing Catch] = lance opens its wings to catch and steer a blade against the shaft.
@@ -1064,7 +1064,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 | clean light | a mana-lamp at full white, a ward-lamp's white light, or Inead's gold light |
 | Hierarch | a general-class Hushborn with a human-level mind and one theme; twelve seats (seats I-XII) |
 | Tharn | Hierarch behind the Mawgate nest; felt in arc 1, blocked in arc 1 |
-| the Void | the Emperor's boundary behind Vacuss Door, reached from Eden's shadow; holds Door gear and the Void Knights (bible/systems.md) |
+| the Void | the Emperor's boundary behind Noctyrr Gate, reached from Eden's shadow; holds Door gear and the Void Knights (bible/systems.md) |
 | the Vault | Sepiroth's Gate vault of holy weapons and Raiments; called by the Gate (bible/systems.md) |
 | the Stillwater | where great-spirit beasts rest between calls; called by a bond memory (bible/systems.md) |
 | Void Knight | a soul (never living) of the Emperor of Void's circle or legions; always in black armor with no face; the armor never comes off (bible/creatures.md) |
@@ -1072,7 +1072,7 @@ Plain meaning first. Use the short word on the page; the bracketed name is only 
 | spirit form | a spirit beast's base form, mount, armor layer, or transform (vehicle or weapon); the beast is never human-shaped and has no centaur mode |
 
 #### Capital letters (short rule)
-Named gear, powers, techniques, jobs, classes and moves are always **[Name]** in bold brackets, in narration and in dialogue. Common nouns stay lowercase: knight, job, class, gauge, mana, aura, group. Creature kinds keep capitals: Veil, Husk, Hushborn, Choir, Stalker, Mawgate, Hierarch. "Door" alone is never the power; write "a black opening" or Vacuss Door. Tap is the movement; knock is only a real door or [Name Answer]. Full rules: input/style/capitalization.md.
+Named gear, powers, techniques, jobs, classes and moves are always **[Name]** in bold brackets, in narration and in dialogue. Common nouns stay lowercase: knight, job, class, gauge, mana, aura, group. Creature kinds keep capitals: Veil, Husk, Hushborn, Choir, Stalker, Mawgate, Hierarch. "Door" alone is never the power; write "a black opening" or Noctyrr Gate. Tap is the movement; knock is only a real door or [Name Answer]. Full rules: input/style/capitalization.md.
 
 #### Added 2026-11-29 (arc 1 production)
 - Cinder = a thin, hungry Ember runner. Cinders pass cards and leaflets for the Ashen Crowns.

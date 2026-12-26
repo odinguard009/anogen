@@ -67,8 +67,8 @@ Kind: RECORD | Owns: project record | Not here: canon facts -> input/bible/; cha
 | CR-0555 | RULE | facts[18].what | Vesk obeys Eden only and does not report over Eden |
 | CR-0556 | RULE | facts[18].pattern | Obeys Eden only |
 | CR-0557 | RULE | facts[19].file | input/bible/glossary.md |
-| CR-0558 | RULE | facts[19].what | Vacuss Door is the Emperor of Void's overall shadow ability name, not a single move |
-| CR-0559 | RULE | facts[19].pattern | Vacuss Door = the Emperor of Void's whole shadow ability |
+| CR-0558 | RULE | facts[19].what | Noctyrr Gate is the Emperor of Void's overall shadow ability name, not a single move |
+| CR-0559 | RULE | facts[19].pattern | Noctyrr Gate = the Emperor of Void's whole shadow ability |
 | CR-0560 | RULE | facts[20].file | input/novel.md |
 | CR-0561 | RULE | facts[20].what | no fixed chapter total (owner order 2026-12-13) |
 | CR-0562 | RULE | facts[20].pattern | There is no fixed chapter total |

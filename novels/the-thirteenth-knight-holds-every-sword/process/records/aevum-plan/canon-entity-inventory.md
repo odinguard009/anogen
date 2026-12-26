@@ -1,7 +1,7 @@
 # Canon Entity Inventory (Aevum v4)
 Kind: WORK | Owns: ID inventory of canon entities from all inputs (guard against missing files) | Not here: active canon/rules -> input/bible/* and input/rules/*; chapter prose -> output/chapters/
 Status: DRAFT RECONSTRUCTION / INVENTORY SNAPSHOT. Sources: input/bible/kits.md, systems.md, characters.md, glossary.md, creatures.md, equipment.md, combat.md, world.md, magic.md, geography.md, history.md, timeline.md, input/rules/world-lock.md, input/outline/*, process/records/aevum-plan/*.
-Rule: Every entity gets an ID. Aevaseed is the main power axis; gear/spirit/armor/item are support conduits.
+Rule: Every entity gets an ID. Aevaseed is the main formless power axis; gear/spirit/armor/item are support conduits. v5: no active B/W/C combat typing. Zirconia mana metal = conduit evolution + Vault compatibility. Noctyrr Gate term retired -> Noctyrr Gate.
 
 ## CHR — Characters
 
@@ -66,7 +66,7 @@ Rule: Every entity gets an ID. Aevaseed is the main power axis; gear/spirit/armo
 | ID | Aevaseed (1 word) | Type | Origin | Function | Unbind (2 words) | Overbloom (3 unique words) | Gear conduit |
 |---|---|---:|---|---|---|---|---|
 | EDEN-AE-001 | Noctyrr (The Nocturne Citadel) | B | Melsche legacy (not villain) | Void territory; shadow radius 1 km (grows per arc, cap 30 km) becomes door; summon bound Void Knight/Pillar | Evrin Veythrun | Veythrun Noctyra Solveth | [Exa], [Umra], [Corvine], shadow route |
-| EDEN-AE-002 | Arkheva (The Heaven-Vault Ark) | C | Sepiroth | Ark storage/record dimension; Heaven Vault access; [Inead] vault conduit | Seraphar Vaultwind | Seraphar Caelvoss Arkmir | [Inead], [Vacuss Door], Vault Card context |
+| EDEN-AE-002 | Arkheva (The Heaven-Vault Ark) | C | Sepiroth | Ark storage/record dimension; Heaven Vault access; [Inead] vault conduit | Seraphar Vaultwind | Seraphar Caelvoss Arkmir | [Inead], [Noctyrr Gate], Vault Card context |
 | EDEN-AE-003 | Corvalis (The Heart Lock-Key) | W | Eden | Key/permission/sync for the two seeds; lawful seal/unseal | Corven Asterlock | Corven Latchyr Aevrone | [Exa], [Inead], sync role |
 
 ## GEAR — Weapons/Armor/Items/Spirits (named, bracketed)
@@ -128,7 +128,7 @@ Rule: Every entity gets an ID. Aevaseed is the main power axis; gear/spirit/armo
 | GEAR-053 | [Sera] | Key/weapon | Greta | Access conduit | |
 | GEAR-054 | [Gryle] | Weapon | Ilsabet Rorke | Frost conduit | |
 | GEAR-055 | [Vault Card] | Item/system card | Human Aiwa-spark users | Storage/access support | Human-only. |
-| GEAR-056 | [Vacuss Door] | Gate access | Eden only | Heaven Vault/Gate conduit | Secret. |
+| GEAR-056 | [Noctyrr Gate] | Gate access | Eden only | Heaven Vault/Gate conduit | Secret. |
 | GEAR-057 | [Gold Bolt] | Technique (ranged) | Eden (Inead) | Ranged lightning/bolt manifestation | Secret/private use when relevant. |
 | GEAR-058 | [Shadow Reach] | Technique | Eden (Exa) | Thrust extension conduit | Secret/private use when relevant. |
 
@@ -136,10 +136,10 @@ Rule: Every entity gets an ID. Aevaseed is the main power axis; gear/spirit/armo
 
 | ID | Rule | Source |
 |---|---|---|
-| RULE-001 | Aevaseed is main power axis; gear/spirit/armor/item are support conduits. | owner direction + aevum-plan |
-| RULE-002 | 3 Aevaseed types: Wrought (W), Convey (C), Bastion (B). | aevum-plan/readme |
+| RULE-001 | Aevaseed is main formless power axis; gear/spirit/armor/item are support conduits. | owner direction + aevum-plan v5 |
+| RULE-002 | Old W/C/B types are archive-only notes; no active B/W/C combat typing. Aevaseed is formless anchor. | owner decision option 1 |
 | RULE-003 | Aevaseed = 1 unique word; Unbind = 2 unique words; Overbloom = 3 unique words (3 unique name-words, no generic English tail). | aevum-plan/readme + archive systems.md |
-| RULE-004 | Call name shown in serious action (Bleach-like). | owner direction |
+| RULE-004 | Call name shown in serious action (Bleach-like). Call is action, not growth stage. | owner direction |
 | RULE-005 | Unbind arc-locked per character. | kits.md |
 | RULE-006 | Overbloom locked/not on-page CH 1-100 until window+cost+sign locked. | owner decision (safe) |
 | RULE-007 | No permanent per-use price; fatigue/drain/risk normal. | systems/world-lock |
@@ -148,6 +148,11 @@ Rule: Every entity gets an ID. Aevaseed is the main power axis; gear/spirit/armo
 | RULE-010 | Every file/entity must be inventoried with ID. | owner direction |
 | RULE-011 | No filler for wordcount; add substance. | active-canon-locks |
 | RULE-012 | Bracket `**[Name]**` only for named weapon/item/armor/spirit-beast/technique/move/magic/Aevaseed/Unbind/Overbloom. | active-canon-locks |
+
+| RULE-013 | Zirconia mana metal reacts with Aevaseed resonance; conduits/spirit bodies evolve; blacksmith reforges/repairs. | owner direction v5 |
+| RULE-014 | Only zirconia mana metal items can be stored in Heaven Vault/summoned via Vault Card; zirconia from earth core part of Aiwa (secret). | owner direction v5 |
+| RULE-015 | Noctyrr Gate term retired; use Noctyrr Gate / Noctyrr door access. | owner direction v5 |
+| RULE-016 | S-level tracking (real/shown) required in plot card/summary. | owner direction v5 |
 
 ## ARC — Arc inventory (21 arcs)
 

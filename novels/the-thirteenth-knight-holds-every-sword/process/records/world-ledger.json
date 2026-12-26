@@ -6255,13 +6255,13 @@
   {
    "id": "POL-063",
    "cat": "politik",
-   "text": "God powers: Vacuss Door, Sepiroth Gate, Valkyrie arts, Throne powers. They sit where a Tenet would sit but are not Tenets. They have their own prices.",
+   "text": "God powers: Noctyrr Gate, Sepiroth Gate, Valkyrie arts, Throne powers. They sit where a Tenet would sit but are not Tenets. They have their own prices.",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/systems.md > 5. Gear and god powers (outside the stack)",
    "terms": [
     "God",
-    "Vacuss Door",
+    "Noctyrr Gate",
     "Sepiroth Gate",
     "Valkyrie",
     "Throne",
@@ -6524,12 +6524,12 @@
   {
    "id": "MAG-050",
    "cat": "mana",
-   "text": "Vacuss Door (Eden); god power, Emperor's gift; the SHADOW LEGIONS: he commands shadow knights through his opened Pillars (section 15); shadow doors are only their exits and his roads; needs a shadow for every exit; full clean light leaves no exit; reach grows only as Pillars open; every soldier hurt is felt as cold; deep or long use brings the Chill (section 15k)",
+   "text": "Noctyrr Gate (Eden); god power, Emperor's gift; the SHADOW LEGIONS: he commands shadow knights through his opened Pillars (section 15); shadow doors are only their exits and his roads; needs a shadow for every exit; full clean light leaves no exit; reach grows only as Pillars open; every soldier hurt is felt as cold; deep or long use brings the Chill (section 15k)",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/systems.md > 8. Mapping every existing power",
    "terms": [
-    "Vacuss Door",
+    "Noctyrr Gate",
     "Emperor",
     "Pillars",
     "Chill"
@@ -8212,14 +8212,14 @@
   {
    "id": "CUL-018",
    "cat": "budaya",
-   "text": "(Name on the page: [Vacuss Door], owner order 2026-12-01. \"Vacuss Door\" is the Emperor's own name for the same power and is used only in Emperor-era lore.)",
+   "text": "(Name on the page: [Noctyrr Gate], owner order 2026-12-01. \"Noctyrr Gate\" is the Emperor's own name for the same power and is used only in Emperor-era lore.)",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/systems.md > 15. Eden's two real powers (owner order 2026-11-25",
    "terms": [
     "Name",
-    "[Vacuss Door]",
-    "Vacuss Door",
+    "[Noctyrr Gate]",
+    "Noctyrr Gate",
     "Emperor"
    ],
    "links": [
@@ -8459,12 +8459,12 @@
   {
    "id": "MAG-117",
    "cat": "mana",
-   "text": "Vacuss Door is not his: it is the Emperor of Void's power, poured into the unborn Eden in PR 93 together with the Emperor's whole essence, to wrap the half-Valkyrie child in \"nothing\" so Elysmar's Rejection could not unmake him. Absence cannot be refused.",
+   "text": "Noctyrr Gate is not his: it is the Emperor of Void's power, poured into the unborn Eden in PR 93 together with the Emperor's whole essence, to wrap the half-Valkyrie child in \"nothing\" so Elysmar's Rejection could not unmake him. Absence cannot be refused.",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/systems.md > 15c. Why two powers, one soul, one Tenet (from bib",
    "terms": [
-    "Vacuss Door",
+    "Noctyrr Gate",
     "Emperor",
     "Void",
     "Valkyrie",
@@ -8518,7 +8518,7 @@
    "text": "He cuts doors into shadows. What sleeps in the Void comes through, or the door's frame becomes a weapon.",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > 15d. Vacuss Door in detail (theme: every ending is",
+   "source": "bible/systems.md > 15d. Noctyrr Gate in detail (theme: every ending is",
    "terms": [
     "What",
     "Void"
@@ -8531,7 +8531,7 @@
    "text": "A door opens in any shadow large enough for what must pass through it. In full clean light there is no shadow and no door (owner order 2026-12-13 restores this limit). [Shadow Reach] follows the same rule.",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > 15d. Vacuss Door in detail (theme: every ending is",
+   "source": "bible/systems.md > 15d. Noctyrr Gate in detail (theme: every ending is",
    "terms": [
     "[Shadow Reach]"
    ],
@@ -8546,7 +8546,7 @@
    "text": "Dark lance (daily form): the door's frame drawn out as a short black lance (1.5 m, matte, faintly cold). One tap on the iron ring: the wings open as two tall black wings, each a curved, pointed, leaf-shaped plate taller than Eden with a cracked gold-grained face; they swing forward and meet in front of him as one pointed oval that covers him from boots to above his head, the lance shaft rising behind.",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > 15d. Vacuss Door in detail (theme: every ending is",
+   "source": "bible/systems.md > 15d. Noctyrr Gate in detail (theme: every ending is",
    "terms": [
     "Dark"
    ],
@@ -8558,7 +8558,7 @@
    "text": "Summons step out of shadows. Soldiers and Pillars cost no mana, but his reach is limited by his opened Pillars and his attention (15k). A legion wakes only through the Pillar that commands it.",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > 15d. Vacuss Door in detail (theme: every ending is",
+   "source": "bible/systems.md > 15d. Noctyrr Gate in detail (theme: every ending is",
    "terms": [
     "Summons",
     "Soldiers",
@@ -8576,7 +8576,7 @@
    "text": "The Emperor's law, kept by the Door: summoned knights never kill humans (they disarm, drive, wall off). Against Hushborn they kill freely. Eden learns why in arc 12 (reveal plan).",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > 15d. Vacuss Door in detail (theme: every ending is",
+   "source": "bible/systems.md > 15d. Noctyrr Gate in detail (theme: every ending is",
    "terms": [
     "The Emperor",
     "Door",
@@ -8594,7 +8594,7 @@
    "text": "Cost: the Chill. Deep use cools his feelings for hours. Warmth slowly undoes it.",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > 15d. Vacuss Door in detail (theme: every ending is",
+   "source": "bible/systems.md > 15d. Noctyrr Gate in detail (theme: every ending is",
    "terms": [
     "Cost",
     "Chill",
@@ -8609,7 +8609,7 @@
    "text": "The dream of endless war: the Emperor's memories of aeons of war across worlds, leaking as the seal thins. Suffocating. Quiet only near Lysette (the reason, Liora's feather, is in the reveal plan).",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > 15d. Vacuss Door in detail (theme: every ending is",
+   "source": "bible/systems.md > 15d. Noctyrr Gate in detail (theme: every ending is",
    "terms": [
     "Emperor",
     "Suffocating",
@@ -8626,7 +8626,7 @@
    "text": "Later moves (placed by the arc outlines): Shadow Step (shadow-to-shadow step in sight), Shadow Swallow (close a door on an attack and swallow it; the Chill rises with what it holds), Dusk Throne (the Emperor's true form, late story).",
    "status": "RENCANA",
    "earliest": 0,
-   "source": "bible/systems.md > 15d. Vacuss Door in detail (theme: every ending is",
+   "source": "bible/systems.md > 15d. Noctyrr Gate in detail (theme: every ending is",
    "terms": [
     "Later",
     "Shadow Step",
@@ -8751,12 +8751,12 @@
   {
    "id": "GEO-022",
    "cat": "geografi",
-   "text": "Vacuss Door (shadow soldiers); a shadow for every exit; an opened Pillar for every company beyond a few dozen; no mana; attention (each soldier he steers is a thread of focus); a hurt soldier is felt as cold; at the start: the three opened Pillars and their 5,000 (Vesk 1,200, Gorrath 3,000, Mirelle 800); a few dozen steered closely, a few hundred as a plain wall; more as Pillars open; full clean light (no exit);",
+   "text": "Noctyrr Gate (shadow soldiers); a shadow for every exit; an opened Pillar for every company beyond a few dozen; no mana; attention (each soldier he steers is a thread of focus); a hurt soldier is felt as cold; at the start: the three opened Pillars and their 5,000 (Vesk 1,200, Gorrath 3,000, Mirelle 800); a few dozen steered closely, a few hundred as a plain wall; more as Pillars open; full clean light (no exit);",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/systems.md > 15k. Eden's two powers: limits and costs (owner or",
    "terms": [
-    "Vacuss Door",
+    "Noctyrr Gate",
     "Pillar",
     "Pillars",
     "Vesk",
@@ -10511,13 +10511,13 @@
   {
    "id": "ECO-072",
    "cat": "ekonomi",
-   "text": "The Void behind Vacuss Door is the Emperor's boundary of ending. The registry cannot read beings it did not birth (bible/systems.md, registry line).",
+   "text": "The Void behind Noctyrr Gate is the Emperor's boundary of ending. The registry cannot read beings it did not birth (bible/systems.md, registry line).",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/systems.md > Why gear comes from another place (the in-world re",
    "terms": [
     "The Void",
-    "Vacuss Door",
+    "Noctyrr Gate",
     "Emperor"
    ],
    "links": [
@@ -10730,13 +10730,13 @@
   {
    "id": "ECO-077",
    "cat": "ekonomi",
-   "text": "The Void (behind Vacuss Door, reached from Eden's shadow); Door gear: [Exa] (lance and wings), [Umra] (black armor, gold seams). The Void Knights' armor and the Sleeping Legions.; Eden speaks the piece's name in his shadow. A dark shape rises from a shadow big enough to hold it, and sinks back when released.; a dark rise out of the floor, a short hum, the gold seams flash once; no clock;",
+   "text": "The Void (behind Noctyrr Gate, reached from Eden's shadow); Door gear: [Exa] (lance and wings), [Umra] (black armor, gold seams). The Void Knights' armor and the Sleeping Legions.; Eden speaks the piece's name in his shadow. A dark shape rises from a shadow big enough to hold it, and sinks back when released.; a dark rise out of the floor, a short hum, the gold seams flash once; no clock;",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/systems.md > The three realms, plus two smaller categories",
    "terms": [
     "The Void",
-    "Vacuss Door",
+    "Noctyrr Gate",
     "Door",
     "[Exa]",
     "[Umra]",
@@ -11865,13 +11865,13 @@
   {
    "id": "MAG-188",
    "cat": "mana",
-   "text": "Chill: the cost of the Vacuss Door. It numbs feeling for hours; warmth undoes it slowly.",
+   "text": "Chill: the cost of the Noctyrr Gate. It numbs feeling for hours; warmth undoes it slowly.",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/systems.md > Limits and costs",
    "terms": [
     "Chill",
-    "Vacuss Door"
+    "Noctyrr Gate"
    ],
    "links": []
   },
@@ -14563,7 +14563,7 @@
   {
    "id": "GOD-041",
    "cat": "dewa",
-   "text": "Eden Aster Argentine (Verandel, 18). Melsche (by gift, unique) + Sepiroth (Gate, passed from his mother Liora, its previous host, at her death). Vacuss Door and Sepiroth Gate. Toll: the Chill; core drain. Known: see secrets.md. The only person ever to hold two.",
+   "text": "Eden Aster Argentine (Verandel, 18). Melsche (by gift, unique) + Sepiroth (Gate, passed from his mother Liora, its previous host, at her death). Noctyrr Gate and Sepiroth Gate. Toll: the Chill; core drain. Known: see secrets.md. The only person ever to hold two.",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/creatures.md > The hosts",
@@ -14574,7 +14574,7 @@
     "Sepiroth",
     "Gate",
     "Liora",
-    "Vacuss Door",
+    "Noctyrr Gate",
     "Sepiroth Gate",
     "Toll",
     "Chill",
@@ -15241,7 +15241,7 @@
   {
    "id": "GOD-045",
    "cat": "dewa",
-   "text": "They are NOT living people. Each is a SOUL. A soul was either trapped in Melsche's power when the Void closed, or it CHOSE to stay inside the Void and its Door (the Vacuss Door, bible/systems.md section 15) rather than pass on. Nothing that lives can be made a Void Knight; only a soul can stay.",
+   "text": "They are NOT living people. Each is a SOUL. A soul was either trapped in Melsche's power when the Void closed, or it CHOSE to stay inside the Void and its Door (the Noctyrr Gate, bible/systems.md section 15) rather than pass on. Nothing that lives can be made a Void Knight; only a soul can stay.",
    "status": "KANON",
    "earliest": 0,
    "source": "ch 42",
@@ -15249,7 +15249,7 @@
     "Melsche",
     "Void",
     "Door",
-    "Vacuss Door",
+    "Noctyrr Gate",
     "Nothing",
     "Void Knight"
    ],
@@ -16032,13 +16032,13 @@
   {
    "id": "MON-206",
    "cat": "monster",
-   "text": "Tells: shadow does not move with breath (Vacuss Door senses it at a glance); true gray form in Inead's light; cannot speak the victim's middle name; the eyes go flat gray for ONE breath in clean light (a mana-lamp at full white, a ward-lamp's white light, or Inead's gold light; ordinary sun and fire do not do it); animals that loved the victim avoid it. Say \"the eyes went gray\", never \"ash\".",
+   "text": "Tells: shadow does not move with breath (Noctyrr Gate senses it at a glance); true gray form in Inead's light; cannot speak the victim's middle name; the eyes go flat gray for ONE breath in clean light (a mana-lamp at full white, a ward-lamp's white light, or Inead's gold light; ordinary sun and fire do not do it); animals that loved the victim avoid it. Say \"the eyes went gray\", never \"ash\".",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/creatures.md > Veils",
    "terms": [
     "Tells",
-    "Vacuss Door",
+    "Noctyrr Gate",
     "Inead",
     "Say"
    ],
@@ -21484,7 +21484,7 @@
   {
    "id": "CUL-032",
    "cat": "budaya",
-   "text": "Labels: every named weapon, ability, skill, Unbind and job is written in bold brackets on the page ([Name]). The Sepiroth Gate is labelled [Vault Gate] until the reveal plan allows the name Sepiroth (reveal-guard sepiroth_name), then [Sepiroth Gate]. The Door is labelled [Vacuss Door] (systems.md section 15).",
+   "text": "Labels: every named weapon, ability, skill, Unbind and job is written in bold brackets on the page ([Name]). The Sepiroth Gate is labelled [Vault Gate] until the reveal plan allows the name Sepiroth (reveal-guard sepiroth_name), then [Sepiroth Gate]. The Door is labelled [Noctyrr Gate] (systems.md section 15).",
    "status": "RENCANA",
    "earliest": 0,
    "source": "bible/kits.md > Rules for kits",
@@ -21497,7 +21497,7 @@
     "Sepiroth",
     "[Sepiroth Gate]",
     "The Door",
-    "[Vacuss Door]"
+    "[Noctyrr Gate]"
    ],
    "links": [
     "CUL-008",
@@ -21601,7 +21601,7 @@
   {
    "id": "FAC-141",
    "cat": "faksi",
-   "text": "Tenet. None on the Tenet stack (systems.md section 5): his powers are the Door (Void, [Vacuss Door]) and the Gate (Vault, [Vault Gate] until the reveal plan allows Sepiroth), god powers outside the stack. Public belief: a rare twin-Tenet of Argentine blood (known only to those who know he is an Argentine). TRUE (SECRET until arc 15, reveal-guard eden_hearth): [Hearth], his own Tenet, dormant and unread until arc 15.",
+   "text": "Tenet. None on the Tenet stack (systems.md section 5): his powers are the Door (Void, [Noctyrr Gate]) and the Gate (Vault, [Vault Gate] until the reveal plan allows Sepiroth), god powers outside the stack. Public belief: a rare twin-Tenet of Argentine blood (known only to those who know he is an Argentine). TRUE (SECRET until arc 15, reveal-guard eden_hearth): [Hearth], his own Tenet, dormant and unread until arc 15.",
    "status": "RAHASIA",
    "earliest": 15,
    "source": "bible/kits.md > Eden Aster Argentine (public: Eden Wren)",
@@ -21609,7 +21609,7 @@
     "Tenet",
     "Door",
     "Void",
-    "[Vacuss Door]",
+    "[Noctyrr Gate]",
     "Gate",
     "Vault",
     "[Vault Gate]",

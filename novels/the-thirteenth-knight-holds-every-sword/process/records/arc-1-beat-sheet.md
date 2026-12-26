@@ -18,7 +18,7 @@ Canon: Aevum v4 (world-lock.md, systems.md, characters.md), active-canon-locks.m
 - Eden Wren no/not bby terhubung publik to hooded stranger/13th Vigil.
 - CH-011: operasi 13th Vigil rahasia (Eden + Void Pillar + Void Knight/shadow soldiers). Corvine fight cameo senot yet Arc 2. No witness identifies Eden Wren.
 - Veil label no/not dipakai publik.
-- Vacuss Door/Sepiroth Gate/true names no/not diungkap to publik Arc 1.
+- Noctyrr Gate/Sepiroth Gate/true names no/not diungkap to publik Arc 1.
 - Storage: Vault Card kategori Item/Weapon/Armor/Spirit only for Aiwa-spark bearer (show natural). Eden-exclusive storage still rahasia.
 - 1980+mana tech only.
 

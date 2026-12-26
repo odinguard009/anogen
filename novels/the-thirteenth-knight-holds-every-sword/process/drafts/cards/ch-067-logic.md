@@ -14,7 +14,7 @@ Kind: CARD | Arc: 2 | Chapter: 67
 - B1 (>=400) controlled duel test against household guard (non-lethal). A: hold boundary. X: guard presses hard. Y: no public heir reveal. Z: courtyard rules.
 
 ## Ability activation (Eden/others)
-- Eden: weapon discipline with plain lance style (no signature reveal), aura control, footwork; no Exa/Inead/Vacuss.
+- Eden: weapon discipline with plain lance style (no signature reveal), aura control, footwork; no Exa/Inead/Noctyrr.
 
 ## Romance progress (all active pairs)
 - ROM-001 Eden/Lysette: 3->4 Lysette hears of near-duel and scolds Eden gently.

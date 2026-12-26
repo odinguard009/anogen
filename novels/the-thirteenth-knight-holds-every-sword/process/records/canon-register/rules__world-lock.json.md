@@ -59,7 +59,7 @@ Kind: RECORD | Owns: project record | Not here: canon facts -> input/bible/; cha
 | CR-0340 | RULE | retired_names.Concord | Assembly |
 | CR-0341 | RULE | retired_names.Duke of Silverfell | Duke Argentine |
 | CR-0342 | RULE | retired_names.Melchsee | Melsche |
-| CR-0343 | RULE | retired_names.Melsche Door | Vacuss Door |
+| CR-0343 | RULE | retired_names.Melsche Door | Noctyrr Gate |
 | CR-0344 | RULE | retired_names.Order Council | Council of Masters |
 | CR-0345 | RULE | retired_names.Lance | Squad |
 | CR-0346 | RULE | retired_names.Warrant | Flicker (Unbind stage) |

@@ -37,7 +37,7 @@ Status: prep / not final prose. Chapter cards must still be created per chapter 
 Rotate combat/problem-solving modes; do not repeat the same solution pattern in consecutive chapters:
 - [Exa] lance: thrust/control/spacing.
 - Exa wing-block/hold (defense only), fold to move (no flight).
-- Shadow/Vacuss movement (secret, controlled).
+- Shadow/Noctyrr movement (secret, controlled).
 - Corvine mounted combat/mobility.
 - [Inead]/Divine Sepiroth contact only when canon-safe and rare (no spam; rule-of-use respected).
 - Unarmed restraint/takedown (13th Vigil capture).
@@ -93,7 +93,7 @@ Rotate combat/problem-solving modes; do not repeat the same solution pattern in 
 - One chapter per cycle (main agent writes; subagent read-only scout/audit/QA only).
 - No guess-canon. Verify with bible/world-lock/records.
 - No identity leak: Eden Wren must not be publicly linked to 13th Vigil / hooded stranger / Argentine heir.
-- Corvine/Exa/Inead/Vacuss/Sepiroth remain Eden-exclusive unless canon explicitly says otherwise.
+- Corvine/Exa/Inead/Noctyrr/Sepiroth remain Eden-exclusive unless canon explicitly says otherwise.
 - No Unbind/Overbloom before permitted canon window; no "Tenet"; no default permanent price.
 - Before/after production and before release: `canon_check`, `calendar_check`, `validate` = 0 warnings/errors.
 

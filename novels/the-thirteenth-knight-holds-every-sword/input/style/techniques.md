@@ -170,4 +170,4 @@ NATURAL: The Duke began to sing. Greta put the ladle down on the table, very har
 - arc 1 first use **[Umra]**: "One flash. One hard sound." Black plate covers him from boots to helm in one beat; gold seam; white thread where a face should be; the air goes cold and quiet.
 - arc 1 first use **[Exa]**: Eden speaks the name into his own shadow; the lance rises; the wings meet in front of him as a shield-like door ("It was not a shield. It was a door that could stand.").
 - arc 1 first use **[Inead]**: a gold line opens beside his hand as a blade of small motes; plain gray grip; it hums once.
-- arc 1 first use **[Vacuss Door]**: a black opening cut into the cable shadow on the floor; it breathes cold air up into the room.
+- arc 1 first use **[Noctyrr Gate]**: a black opening cut into the cable shadow on the floor; it breathes cold air up into the room.

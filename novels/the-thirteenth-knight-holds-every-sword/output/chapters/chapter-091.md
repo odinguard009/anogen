@@ -24,7 +24,7 @@ Eden's jaw tightened. "I'm not making speeches."
 
 Lysette saw the small twitch at the corner of Mira's mouth. Even now, the old duke could still hit the exact nerve.
 
-"He's right," Clara said, not looking up from the bandage. "You keep moving like the cut is a rumor."
+"He's right," Clara said, not looking up from the bandage as she kept her Aevaseed steady and her mana warm in her hands. "You keep moving like the cut is a rumor."
 
 "It is a rumor," Eden said.
 

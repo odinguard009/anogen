@@ -22,7 +22,7 @@ Rowan, pale and propped against the cabinet, gave Felix a tired grin. "You deser
 
 The banter was thin, but it held the room together while Clara cut the old wrap away. Eden looked at the ceiling crack so he would not look at Lysette. The ceiling crack was easier.
 
-The pain came up sharp when Clara cleaned the cut. Eden kept his jaw locked and counted the breaths until the worst of it passed. He had learned that trick young. If you counted, you did not make noise. If you did not make noise, people did not ask questions.
+The pain came up sharp when Clara cleaned the cut. She kept her Aevaseed steady, mana controlled so the cleaning spell did not burn. Eden held his own Aevaseed tight and counted the breaths until the worst of it passed. He had learned that trick young. If you counted, you did not make noise. If you did not make noise, people did not ask questions.
 
 Clara saw the counting anyway. "Stop doing that," she said.
 
@@ -202,7 +202,7 @@ Lysette froze because the wrong person had said her name.
 
 Pike reached under the desk.
 
-Lysette kicked the side gate open. "Eden, move!"
+Lysette kicked the side gate open, Aevaseed braced and aura hard through her leg. "Eden, move!"
 
 Eden grabbed the nearest box and threw it into Pike's arms. Files burst into the air. Names and dates rained down like dead leaves.
 

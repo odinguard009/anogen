@@ -63,6 +63,12 @@ def story_shape_problems(text, name='outline'):
     return []
 
 
+def _pre_rebuild_mode():
+    existing = chapter_numbers()
+    archive = ROOT / 'output' / 'archive'
+    has_pre = any(p.name.startswith('pre-rebuild-') for p in archive.glob('*')) if archive.exists() else False
+    return has_pre and existing == [1]
+
 def check(lo, hi):
     R = []  # (level, where, message)
 
@@ -70,12 +76,15 @@ def check(lo, hi):
         R.append((level, where, msg))
 
     nums = chapter_numbers()
+    pre_rebuild = _pre_rebuild_mode()
     if len(nums) != len(set(nums)):
         add("ERROR", "chapters", "duplicate chapter numbers")
-    if nums:
+    if nums and not pre_rebuild:
         gaps = sorted(set(range(nums[0], nums[-1] + 1)) - set(nums))
         if gaps:
             add("ERROR", "chapters", f"gap in numbering: missing {gaps[:10]}")
+    if pre_rebuild:
+        add("INFO", "chapters", "pre-rebuild mode: chapter-001 active, chapters 002+ archived (owner decision 2026-12-27)")
     for name in JSON_FILES:
         p = OPS / name
         if p.exists():
@@ -96,6 +105,8 @@ def check(lo, hi):
     for n in range(lo, hi + 1):
         p = chapter_path(n)
         if not p.exists():
+            if pre_rebuild and n > 1:
+                continue
             add("ERROR", f"ch {n}", "file missing")
             continue
         checked += 1

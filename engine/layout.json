@@ -457,7 +457,7 @@
       "title": "Romance plan"
     },
     {
-      "path": "input/modules/romance/romance-pairs.json",
+      "path": "input/_archive/2026-12-27/modules/romance/romance-pairs.json",
       "kind": "RULE",
       "owns": "pairs and stage limits for the romance check",
       "not_here": "prose",

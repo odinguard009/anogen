@@ -18,7 +18,13 @@ import sys
 from common import STORY, chapter_files, read, novel_cfg, OUTLINE, MODDIR
 
 CFG = MODDIR / "romance" / "romance-pairs.json"
-NAMES = tuple(novel_cfg().get("cast", []))
+if not CFG.exists():
+    CFG = STORY / "_archive" / "2026-12-27" / "modules" / "romance" / "romance-pairs.json"
+_cast = novel_cfg().get("cast", [])
+if isinstance(_cast, dict):
+    NAMES = tuple(_cast.keys())
+else:
+    NAMES = tuple(_cast)
 
 
 def load():

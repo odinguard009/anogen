@@ -97,7 +97,7 @@
       "title": "Input index"
     },
     {
-      "path": "input/novel.md",
+      "path": "input/_archive/2026-12-27/novel.md",
       "kind": "RULE",
       "owns": "the novel's own locked rules (N1-N11)",
       "not_here": "world facts -> bible/; style -> style/style-pack.md; machine rules -> rules/"

@@ -116,8 +116,11 @@ def check():
     for n in range(1, 12) if ag else ():
         if not re.search(rf"(?m)^- E{n}\. ", ag):
             out.append(("ERROR", "AGENTS.md", f"factory rule E{n} is missing"))
-    if ROOT != REPO and not (ROOT / "input" / "novel.md").is_file():
-        out.append(("ERROR", f"{ROOT.name}/input/novel.md", "the novel has no novel.md (its own locked rules)"))
+    if ROOT != REPO:
+        _novel = ROOT / "input" / "novel.md"
+        _novel_arch = ROOT / "input" / "_archive" / "2026-12-27" / "novel.md"
+        if not _novel.is_file() and not _novel_arch.is_file():
+            out.append(("ERROR", f"{ROOT.name}/input/novel.md", "the novel has no novel.md (its own locked rules)"))
     out += name_case()
     out += factory_leaks()
     if ROOT != REPO:

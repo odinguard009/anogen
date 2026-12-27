@@ -141,7 +141,7 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 
 ### Fase 3.7 â€” Production Format Upgrade (FORMATS ONLY, sampai optimal)
 **Goal:** buat format produksi yang lengkap, jelas, dan memudahkan penulisan. (Bukan replan arc, bukan tulis chapter.)
-**Timing:** setelah 3.6 hijau. **Fokus Fase 3 berakhir di sini.**
+**Timing:** setelah 3.6 hijau. **Fase 3 baru dianggap selesai setelah 3.0–3.7 + semua DoD Fase 3 hijau total.**
 **Actions (buat/update template saja)**
 - **Plot card (per chapter) â€” template final:**
   - ID/header: chapter, arc, date/time, location(s), POV, cast present.
@@ -160,8 +160,10 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 - **Rules:** templates reference MASTER_CANON IDs; no duplicate canon facts; simple to fill during production.
 **Gate:** format/layout consistency; no tool break; templates reviewed/polished.
 
-## Fase 4 â€” Arc/Plot Draft + Chapter Rebuild (SETELAH FASE 3 SELESAI)
-> Fase 4 belum dieksekusi sekarang. Sebelum eksekusi Fase 4, wajib buat draft arc & plot dulu dan disetujui owner.
+## Fase 4 — Arc/Plot Draft + Chapter Rebuild (HANYA SETELAH FASE 3 100% SELESAI)
+> Fase 4 belum dieksekusi sekarang.
+> **Syarat masuk Fase 4 (wajib semua):** Fase 3.0–3.7 selesai total; semua canon/rules/locks/derived/templates/gates/archive/sync hijau; tidak ada item Fase 3 pending.
+> Sebelum eksekusi Fase 4, wajib buat draft arc & plot dulu dan disetujui owner.
 
 ### Fase 4.0 â€” Arc/Plot Draft (20 Arcs) + Lock Restructure (DRAFT FIRST)
 **Goal:** susun draft arc/plot baru untuk 20 arc, lalu kunci setelah review owner.
@@ -193,7 +195,8 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 - CH 001 tidak diubah kecuali owner minta eksplisit.
 **Gate per batch/chapter:** gate.py (promotion) + validate range + canon_check + calendar_check + format_check = 0/0.
 
-## Fase 5 â€” QA / Template Packaging / Release (jika diminta)
+## Fase 5 — QA / Template Packaging / Release (HANYA SETELAH FASE 4 SELESAI)
+> Syarat masuk Fase 5: Fase 4 selesai + semua gate hijau + owner minta release.
 **Goal:** stabil dan jadi template novel berikutnya.
 **Actions**
 - Full recheck affected range.
@@ -332,27 +335,44 @@ Never treat machine file as canon.
 | Over-archive | Never archive TOOL-CONFIG/DERIVED-KEEP until confirmed unused. |
 | Accidental git noise | No push; never add `.serena/`; inspect status before commit. |
 
-## 6) Definition of Done (Anogen template-ready)
-- [ ] master-canon.md is complete and only canon source.
-- [ ] All absorbed inputs archived under `input/_archive/2026-12-27/`.
-- [ ] Only derived/tool-config files remain active under `input/`.
-- [ ] Derived JSONs synced from MASTER_CANON and drift-check passes.
-- [ ] canon_check/calendar_check/validate/format_check green.
-- [ ] Production templates upgraded (Fase 3.7, formats only).
-- [ ] 20-arc plot/lock draft created and owner-approved (Fase 4.0).
-- [ ] Chapter rebuild completed for agreed scope with 0/0 gates (CH 001 kept).
-- [ ] Process/docs point to MASTER_CANON.
-- [ ] Release gate exists and passes.
-- [ ] Anti-filler policy + relationship-level schema + Aktif Agent mode documented.
-- [ ] `process/records/relationships.md` created (DPN-002 confirmed).
-- [ ] Template checklist documented for next novel.
+## 6) Definition of Done
 
+### 6A) DoD Fase 3 (WAJIB TOTAL sebelum Fase 4)
+- [ ] `master-canon.md` lengkap, final, dan jadi satu-satunya sumber canon.
+- [ ] Semua input canon-relevant sudah diserap ke master-canon (arc baseline, style, modules, proposals index, glossary, tool rules, research index).
+- [ ] Dependency map selesai (`dependency-map.md`) dan semua tool-coupled path diketahui.
+- [ ] Semua file ABSORB->ARCHIVE dipindah ke `input/_archive/2026-12-27/` (setelah verifikasi aman). Jika tool-coupled, refactor path dulu lalu arsip.
+- [ ] Hanya file DERIVED-KEEP / TOOL-CONFIG yang tetap aktif di `input/`.
+- [ ] `input/readme.md` menjelaskan struktur final (master-canon = source, input = derived/tool-config/archive).
+- [ ] Semua derived JSON/MD (world-lock, reveal-guard, canon-facts, guards, world-lock.md, active-canon-locks.md) sinkron dari master-canon dan diberi marker derived.
+- [ ] `sync_master_canon.py --check` lulus (drift 0). (Generator penuh dipakai jika sudah aman; minimal check harus nyata.)
+- [ ] `canon_check`, `calendar_check`, `validate 1-100`, `format_check` hijau (0 error/0 warning).
+- [ ] `setting_audit`, `layout_check` hijau.
+- [ ] `release_gate.py` ada dan lulus.
+- [ ] `battle_check`/`canon_check`/`ci` sudah di-extend sesuai aturan canon baru (deterministik; no false-positive blocker).
+- [ ] Template produksi lengkap: plot card, summary, arc tracker, relationship tracker, gate checklist.
+- [ ] `process/records/relationships.md` dibuat (DPN-002 confirmed).
+- [ ] Anti-filler policy + relationship scale + Aktif Agent mode terdokumentasi.
+- [ ] Tidak ada konflik canon terbuka (atau semua konflik dicatat dan diputuskan owner; keputusan diterapkan).
+- [ ] Tidak ada item Fase 3 yang "ditunda ke Fase 4/5".
+
+### 6B) DoD Fase 4 (setelah 3A total)
+- [ ] Draft arc/plot 20 arc (Fase 4.0) dibuat, direview, dan di-approve owner.
+- [ ] Lock restructure (reveal-guard/world-lock/active-canon-locks) selesai sesuai arc draft.
+- [ ] Chapter rebuild selesai untuk scope yang disetujui (CH 001 tetap kecuali owner minta) dengan 0/0 gates.
+
+### 6C) DoD Fase 5 (setelah 4B)
+- [ ] Full recheck range affected hijau.
+- [ ] Release gate hijau.
+- [ ] Template/checklist novel berikutnya terdokumentasi.
+- [ ] Release hanya jika owner minta (DPN-001 resolved).
 ## 7) Execution Commitments (assistant)
-- I will follow phases in order (3.0 -> 3.1 -> 3.2 -> 3.3 -> 3.4 -> 3.5 -> 3.6 -> 3.7) for current Fase 3 focus, then stop for owner review before Fase 4.
-- Fase 4 execution requires: 4.0 arc/plot draft + lock restructure approved by owner first.
+- I will follow phases in order (3.0 -> 3.1 -> 3.2 -> 3.3 -> 3.4 -> 3.5 -> 3.6 -> 3.7) until Fase 3 is 100% complete, then stop for owner review before Fase 4.
+- **No Fase 3 item is deferred to Fase 4/5.** All canon/rules/derived/templates/gates/archive/sync/locks must be complete before Fase 4 starts.
+- Fase 4 execution requires: Fase 3 DoD 6A fully green + 4.0 arc/plot draft + lock restructure approved by owner.
 - I will not skip dependency map.
-- I will not archive tool-coupled files before confirming replacements/needs.
-- I will not mass-edit/rebuild chapters before Fase 3 green and 4.0 approved.
+- I will not archive tool-coupled files before confirming replacements/needs; I will refactor/verify first.
+- I will not mass-edit/rebuild chapters before Fase 3 100% green and 4.0 approved.
 - I will keep CH 001 unchanged (DPN-003 confirmed).
 - I will not use filler to chase wordcount; I will add substance or cut.
 - I will not spawn subagents unless owner activates "Aktif Agent" mode.

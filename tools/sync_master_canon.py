@@ -47,6 +47,19 @@ def check():
     if 'legacy-name Rill+Tollis' in cft: errs.append('canon-facts.json: stale legacy-name Rill+Tollis')
     for needle in ['Asterion Xulvyr Nocthrone','Noctyrr Veythrun','Zerphinia-only']:
         if needle not in master: errs.append(f'master-canon.md missing locked marker: {needle}')
+    # canon-facts sanity
+    cf = load_json(CANON_FACTS)
+    facts = cf.get('facts', []) if isinstance(cf, dict) else []
+    if isinstance(facts, list):
+        blob = json.dumps(facts, ensure_ascii=False)
+        if 'Tollis' in blob: errs.append('canon-facts.json: stale Tollis in facts')
+        if 'Tesk' not in blob: errs.append('canon-facts.json: expected Tesk fact missing')
+    # world-lock.md derived note
+    wlmd = NOVEL / 'input' / 'rules' / 'world-lock.md'
+    if wlmd.exists():
+        txt = wlmd.read_text(encoding='utf-8')
+        if 'DERIVED/REFERENCE NOTE' not in txt:
+            errs.append('world-lock.md: missing derived/reference note')
     return errs
 
 def write_mode():

@@ -144,6 +144,8 @@ def check(base):
         out.append(("WARNING", dup[0][0][0], f"{len(dup)} long line(s) (80+ chars) appear in two input files, for example in {', '.join(dup[0][0])}: '{dup[0][1][:60]}...'"))
     # inbox items marked done need a pointer
     ib = base / "input" / "inbox.md"
+    if not ib.is_file():
+        ib = base / "input" / "_archive" / "2026-12-27" / "inbox.md"
     if ib.is_file():
         m = re.search(r"(?ms)^##\s+Processed\s*$(.*)", ib.read_text(encoding="utf-8"))
         bad = [l for l in (m.group(1).splitlines() if m else []) if l.strip().startswith("- ") and "->" not in l and "see:" not in l.lower()]

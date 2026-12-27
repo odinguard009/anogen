@@ -110,7 +110,7 @@
       "title": "Story brief"
     },
     {
-      "path": "input/inbox.md",
+      "path": "input/_archive/2026-12-27/inbox.md",
       "kind": "ORDER",
       "owns": "queue of the owner's ideas and changes of direction, dated",
       "not_here": "processed content -> its home file (leave a pointer)",

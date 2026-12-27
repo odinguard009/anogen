@@ -48,6 +48,10 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 - Archive absorbed inputs with clear index.
 - Add dependency map so tool-coupled files are never moved by mistake.
 - Use IDs from MASTER_CANON in plot cards/summaries/process records.
+- Extend existing gates (`battle_check`, `canon_check`, guards) instead of creating duplicate tools.
+- Add `release_gate.py` orchestrator + CI parity.
+- Add anti-filler writing policy and relationship-level tracking schema.
+- Add "Aktif Agent" mode protocol (off by default).
 
 ## 3) Phase Plan (execute in order)
 
@@ -114,8 +118,19 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
   - `--write`: regenerate derived JSON files from MASTER_CANON.
   - `--check`: fail if derived JSON differs from MASTER_CANON-generated output.
 - Document usage in MASTER_CANON + input/README.
-- (Optional) wire `--check` into local gate routine.
+- Wire `--check` into local gate routine / CI.
 **Gate:** `python tools/sync_master_canon.py --check` + canon_check + calendar_check + validate 1-100 = 0/0.
+
+### Fase 3.6 — Gate/Workflow Optimization (no duplicate tools)
+**Goal:** strengthen gates without adding redundant tools.
+**Actions (extend existing tools)**
+- **Keep as-is:** `gate.py` (chapter promotion gate), `scene_logic_check.py` (logic), `battle_check.py` (battle/action), `canon_check.py`, `validate.py`, `ci.py`.
+- **Extend `canon_check.py` / derived guards:** rules for Vault Zerphinia-only, Noctyrr Gate remnants, Eden Unbind/Overbloom locked names, Unbind/Overbloom window, Arc 17+ dragon armor window, 300s limit mention where required, relic-pact condition (deterministic checks only where text markers exist).
+- **Extend `battle_check.py`:** optional/gradual "power clarity" rule for action scenes: when power is used, check presence of Aevaseed Call/conduit/effect/cost-limit markers in nearby context (heuristic, WARN first then ERROR after calibration).
+- **Add `tools/release_gate.py` (orchestrator only, no new checker logic):** runs sync_master_canon --check + canon_check + calendar_check + validate A-B + format_check A-B + export/build dry check + asset/tag policy check. Single command before release.
+- **CI parity:** add sync_master_canon --check and selected release checks to `ci.py` (or make ci call release_gate in check mode).
+- **Do NOT add** `logic.py` / `action.py` duplicates; improve `scene_logic_check.py` / `battle_check.py`.
+**Gate:** tool tests/targeted runs green; canon_check/calendar_check/validate 0/0.
 
 ### Fase 4 — Chapter Retrofit (only after 3.x green)
 **Goal:** align existing chapters to locked canon decisions.
@@ -133,8 +148,102 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 **Goal:** stable template for future novels.
 **Actions**
 - Full recheck 1-100.
-- Create a reusable "novel template" checklist from this structure (MASTER_CANON + derived JSON + sync check + gates + archive rule).
+- Run release gate (sync --check + canon + calendar + validate + format + build/export checks).
+- Create a reusable "novel template" checklist from this structure (MASTER_CANON + derived JSON + sync check + gates + archive rule + anti-filler + relationship scale + Aktif Agent mode).
 - Release only when owner requests.
+
+## 3A) Writing Quality Policy — Anti-Filler (LOCKED)
+**Problem:** writing filler just to reach minimum word count (e.g. 2500) creates bloat, repetition, and fake progress.
+**Rule (must follow):** word count is filled by story substance, not padding.
+
+| ID | Rule |
+|---|---|
+| WQ-001 | Minimum words are a byproduct of complete scene coverage, not a target to pad. |
+| WQ-002 | Every paragraph must do at least one: advance plot, reveal character, show decision, show consequence, add concrete world detail used by scene, raise tension, or pay off/setup a hook. |
+| WQ-003 | Forbidden filler patterns: repeating same emotion/observation in new words, empty atmosphere loops, overlong internal monologue with no decision, recap of what reader just saw, generic "he felt/did" padding, decorative similes that do not carry meaning. |
+| WQ-004 | If chapter is under target, add substance: new beat, sharper conflict, consequence, sensory/action detail tied to POV, dialogue with subtext, tactical/logistical step, or reveal-safe mystery progression. Never add synonym-padding. |
+| WQ-005 | Battle/action scenes must use real moves: Aevaseed Call, conduit, effect, cost/limit, enemy response, terrain/objective change. |
+| WQ-006 | "Show, then move" cadence: each scene ends with changed state (information, position, relationship, resource, injury, promise, threat). |
+| WQ-007 | Pre-draft micro-outline (internal): Scene goal -> obstacle -> action -> consequence -> hook. If a paragraph doesn't serve this chain, cut/replace. |
+| WQ-008 | Self-check before gate: "Which sentence can be removed without losing meaning/progress?" Remove those. If short, add a real beat. |
+
+**Practical checklist (per chapter)**
+- [ ] New fact/progress exists (plot/state changed)
+- [ ] No repeated beat in different words
+- [ ] Dialogue/actions have consequence
+- [ ] Scene end state is different from start
+- [ ] Word count reached through substance
+
+## 3B) Relationship Level System (Persona-inspired, adapted for novel)
+**Source study (Megami Tensei Wiki, fetched 2026-12-27):**
+- *Persona 5 Confidant* (https://megamitensei.fandom.com/wiki/Confidant): relationship mechanic with named Confidants; progression by events/Confidant points; ranks grant abilities/benefits; up to Rank 10. P5 Confidants are generally positive progression (no normal P3-style reverse/break loop).
+- *Persona 3/4 Social Link* (https://megamitensei.fandom.com/wiki/Social_Link): 10 ranks per link; P3 can reverse/break under conditions (neglect, double-booking, wrong answers); P4 limited/reduced reversal/break cases.
+**Adaptation decision:** novel needs both positive and negative relationship states (not only game-like positive rank-up). Use symmetric scale **-10..+10**, 0 neutral. Inspired by Persona rank progression, adapted for narrative continuity (no gameplay points/UI).
+
+### Scale
+| Score | Band | Meaning (narrative) | Typical behavior |
+|---:|---|---|---|
+| -10 | Nemesis | wants destruction/ruin | lethal intent, betrayal on sight |
+| -8 to -9 | Hostile | active enemy hatred | sabotage, violence, no trust |
+| -6 to -7 | Antagonistic | strong opposition | obstructs, blames, refuses cooperation |
+| -4 to -5 | Distrustful | expects harm/deceit | withholds info, tests harshly |
+| -2 to -3 | Cold | dislike/resentment | curt, avoids, minimal help |
+| -1 | Wary | slight negative bias | cautious, skeptical |
+| 0 | Neutral | no strong bond | transactional/professional |
+| +1 | Aware | slight positive bias | polite, gives chance |
+| +2 to +3 | Acquaintance/Friendly | basic goodwill | small help, casual trust |
+| +4 to +5 | Trusted | reliable ally | shares info, backs up in risk |
+| +6 to +7 | Close | strong personal bond | sacrifices time/safety, emotional openness |
+| +8 to +9 | Devoted | deep loyalty/love-level trust | prioritizes other, high-stakes support |
+| +10 | Bonded/Soulbound | unbreakable trust (earned) | life-defining loyalty; still not mind-control |
+
+### Rules
+| ID | Rule |
+|---|---|
+| RELS-001 | Score range is integer `-10..+10`, `0` default for no prior bond. |
+| RELS-002 | Change is event-based (not random): betrayal, rescue, honesty, shared hardship, insult, protection, broken promise, etc. |
+| RELS-003 | Most scenes change by `-2..+2`. Extreme events may change by `-3..-4` / `+3..+4` with clear cause. No jump from -8 to +8 in one scene. |
+| RELS-004 | Relationship is directional when needed (`A->B` can differ from `B->A`), but default track is pairwise mutual note if symmetric. |
+| RELS-005 | Score must be shown through behavior/dialogue choices, not number-dumping to reader. Numbers live in records. |
+| RELS-006 | Romance requires consent + story buildup; score supports but does not replace character agency. No harem. |
+| RELS-007 | Major relationship changes logged in chapter summary/plot card (`REL Δ`: who, from->to, reason, chapter). |
+| RELS-008 | Canon anchors in `bible/relationships.md` / MASTER_CANON must not be contradicted without changelog.
+
+### Tracking template (process record)
+| Char A | Char B | Score (A->B / B->A) | Band | Last change | Reason | Chapter |
+|---|---|---:|---|---:|---|---|
+
+## 3C) "Aktif Agent" Mode (subagent optimization plan)
+**Default:** OFF (normal mode). No subagent orchestration unless owner explicitly activates.
+**Activation trigger (owner instruction):** phrases like "Aktif Agent", "aktifkan agent", "pakai agent/subagent". 
+**Deactivation:** "Nonaktif Agent", "matikan agent", "normal mode".
+
+### When OFF (normal)
+- Work directly in main session.
+- No unnecessary subagent spawning.
+- Use tools directly for read/check/edit.
+
+### When ON (Aktif Agent)
+Use subagents only for parallel, non-overlapping, high-value tasks. Main agent remains orchestrator and final verifier.
+
+| ID | Use case | Agent type | What to pass | Output expected |
+|---|---|---|---|---|
+| AG-001 | Repo-wide audit / dead files / reference map | `explore` or `general` (read-only) | exact scope, paths, question, "report only" | file list + evidence |
+| AG-002 | Parallel canon scan by domain | `general` | MASTER_CANON section, target files, conflict question | conflicts table |
+| AG-003 | Batch chapter diagnosis (separate ranges) | `general` | chapter range, checks to run, no edits | issues per chapter |
+| AG-004 | Draft prose for independent chapters/scenes (only when owner asks) | `general` | full canon context, plot card, style rules, anti-filler rules | draft text |
+| AG-005 | Post-write review gate | `general` | chapter path/range, checklist | pass/fail findings |
+
+### Rules (Aktif Agent)
+| ID | Rule |
+|---|---|
+| AGM-001 | Never spawn subagent for trivial single-file reads/edits. |
+| AGM-002 | Maximize parallelism only for independent scopes (no same-file overlap). |
+| AGM-003 | Main agent must pass full context: canon locks, file paths, IDs, constraints, "no push/no .serena/no filler". |
+| AGM-004 | Subagent output is advisory; main agent verifies with actual files/gates before accepting. |
+| AGM-005 | No subagent may be treated as having MCP/codebase-memory access unless confirmed; provide evidence in prompt. |
+| AGM-006 | For canon-sensitive edits, main agent applies final edits (or verifies line-by-line) to avoid drift. |
+| AGM-007 | Always report what subagents were used and result status. |
 
 ## 4) Conflict Handling (mandatory)
 When MASTER_CANON and machine files conflict:
@@ -163,12 +272,16 @@ Never treat machine file as canon.
 - [ ] canon_check/calendar_check/validate/format_check green.
 - [ ] Chapter retrofit completed for affected ranges with 0/0 gates.
 - [ ] Process/docs point to MASTER_CANON.
+- [ ] Release gate exists and passes.
+- [ ] Anti-filler policy + relationship-level schema + Aktif Agent mode documented.
 - [ ] Template checklist documented for next novel.
 
 ## 7) Execution Commitments (assistant)
-- I will follow phases in order (3.0 -> 3.1 -> 3.2 -> 3.3 -> 3.4 -> 3.5 -> 4 -> 5).
+- I will follow phases in order (3.0 -> 3.1 -> 3.2 -> 3.3 -> 3.4 -> 3.5 -> 3.6 -> 4 -> 5).
 - I will not skip dependency map.
 - I will not archive tool-coupled files before confirming replacements/needs.
 - I will not mass-edit chapters before rule migration is green.
+- I will not use filler to chase wordcount; I will add substance or cut.
+- I will not spawn subagents unless owner activates "Aktif Agent" mode.
 - I will report conflicts/blocks immediately with options.
 - I will keep changes small, auditable, and gate-verified.

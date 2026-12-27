@@ -64,3 +64,9 @@ Owner note: "Cek lagi semua, jangan salah dan melewatkan apapun"
 ## Owner Approval (2026-12-27 follow-up 5)
 - Owner: "oke saya setuju semua. masukan dan poles lagi. jangan salah dan melewatkan apapun"
 - Approved/locked: OPN-010, OPN-011, OPN-012, OPN-013, OPN-019, OPN-020, DRA-011/012 3-word rename.
+
+## Owner Review (2026-12-27 follow-up 6 / plan polish)
+1. Minta solusi optimal untuk kebiasaan menulis filler demi mengejar batas kata minimal (mis. 2500). Kata harus diisi cerita/progress/logika, tidak ditambah-tambahkan/bertele-tele.
+2. Minta level hubungan antar karakter (ide Persona 5), skala -10 (paling buruk) sampai 10 (paling baik), 0 netral. Minta skema dan pelajari sumber.
+3. Minta mode "Aktif Agent": hanya jalan saat owner mengizinkan penggunaan agent. Susun rencana penggunaan agent/subagent saat mode aktif; jika tidak diaktifkan tetap normal.
+4. Setuju masukkan optimasi gate/workflow (sync_master_canon --check, extend battle/canon checks, release gate orchestrator) ke MASTER_PLAN.

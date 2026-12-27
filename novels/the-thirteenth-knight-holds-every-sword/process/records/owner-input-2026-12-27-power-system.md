@@ -25,3 +25,16 @@ Kind: RECORD | Owns: owner decisions for Aevum/power canon | Not here: final can
 
 - Owner request (2026-12-27, follow-up): "gunakan semua file input 13th knight sebagai sumber. i mean SEMUANYA tanpa ada yang terlewat, agar master canon semakin lengkap" + "kerjakan semua fase pengerjaan master_canon sampai selesai dan beres. jika ada konflik canon beritahu saya, akan saya putuskan satu persatu. pastikan anda tidak melakukan kesalahan apapun dan melewatkan hal sekecil apapun, kerjakan sedetail mungkin. asah terus sampai mencapai hasil paling optimal dan maksimal."
 - Action taken: MASTER_CANON v1.0 Fase 1 completed (WRLD/CHAR/POWR/STRY/SRC inventory). All 68 input files inventoried in SRC-001..SRC-068. Conflicts listed as CFX-001..CFX-009 for owner decision. No bible/world-lock/chapter migration done yet (safe, pending decisions).
+
+## Owner Decisions (2026-12-27 follow-up, conflict resolution)
+1. CFX-001 (Lysette pistol name): **Tesk** (final). Replace Tollis.
+2. CFX-002 (Vault rule): **A, Zerphinia item only**. Hard Zerphinia-only for Vault Card/Heaven Vault storage+summon.
+3. CFX-003 (power model): **Aevum v5** (accept v5 direction).
+4. CFX-004/OPN-002 rule override: **Hapus aturan Aevaseed = kata pertama Unbind**. Nama Aevaseed, Unbind, Overbloom bebas asal unik untuk setiap karakter; tidak peduli posisi (awal/akhir) di Unbind/Overbloom.
+5. CFX-005: **Ya**. Nama power system Hushborn = **Hollowbrand**.
+6. CFX-006: **Ya setuju**. Bersihkan sisa istilah Noctyrr Gate -> Noctyrr Gate.
+7. CFX-007: **Ya setuju**. Spirit body wajib Zerphinia mana-metal / Zerphinia-cored.
+8. CFX-008: **Semua nama harus unik dan tidak generik**.
+9. CFX-009 / Dragon armor: Manifest mechanical armor dan pemakaian dragon armor digunakan di **Arc 17 ke atas**. Evolusi power setiap **4 arc sekali** untuk semua karakter utama.
+
+Owner note: "Cek lagi semua, jangan salah dan melewatkan apapun"

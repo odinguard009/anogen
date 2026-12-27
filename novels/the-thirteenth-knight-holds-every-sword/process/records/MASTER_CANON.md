@@ -84,39 +84,40 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 | CHG-005 | 2026-12-27 | OPN-006 baseline locked | S-real/S-shown baseline accepted | LOCKED |
 | CHG-006 | 2026-12-27 | Mana metal name corrected | Zirconia -> Zerphinia (canon) | LOCKED |
 | CHG-007 | 2026-12-27 | MASTER_CANON v1.0 Fase 1 draft | full WRLD/CHAR/POWR/STRY tables expanded | DRAFT |
+| CHG-008 | 2026-12-27 | Owner conflict resolutions applied | Tesk final; Vault hard Zerphinia-only A; Aevum v5 accepted; naming free/unique rule (OPN-002 overridden); Hollowbrand system yes; Noctyrr Gate cleanup yes; spirit body Zerphinia yes; all names unique/non-generic; dragon armor Arc 17+; evolution every 4 arcs | LOCKED |
 
 ## 1.5 Open Decisions
 | ID | Topic | Question | Default/proposal | Status |
 |---|---|---|---|---|
 | OPN-001 | Noctyrr spelling | Noctyrr or Noctryn? | Noctyrr | LOCKED |
-| OPN-002 | Non-Eden Aevaseed 1-word name | Use first word of Unbind as Aevaseed name? | Yes (non-Eden) | LOCKED |
+| OPN-002 | Non-Eden Aevaseed 1-word name | Use unique (not position-bound) as Aevaseed name? | No (overridden) | OVERRIDDEN (owner 2026-12-27): Aevaseed/Unbind/Overbloom names free as long as unique per character; position does not matter. |
 | OPN-003 | Overbloom 3 unique words | Final 3 unique words (no generic English tail)? | Yes | LOCKED-FORMAT |
 | OPN-004 | Gear evolution 2/3 words | Final 2/3-word names? | Yes | LOCKED-FORMAT |
-| OPN-005 | Vault Zerphinia-only | Only Zerphinia mana-metal items stored/summoned via Vault Card? | Yes | LOCKED (see CFX-002) |
+| OPN-005 | Vault Zerphinia-only | Only Zerphinia mana-metal items stored/summoned via Vault Card? | Yes, hard Zerphinia-only | LOCKED (owner 2026-12-27, option A) |
 | OPN-006 | S-real/S-shown baseline | Baseline accepted? | Yes | LOCKED |
 | OPN-007 | Zerphinia knowledge | Public or secret? | Public | LOCKED |
-| OPN-008 | Mechanical dragon armor will-bearers | All will-bearers, Arc 16-20? | Yes | LOCKED (scope detail OPEN) |
+| OPN-008 | Mechanical dragon armor will-bearers | All will-bearers, Arc 17+? | Yes | LOCKED (owner 2026-12-27): manifest/use Arc 17+ |
 | OPN-009 | Hushborn system name | Hollowbrand? | Yes | LOCKED-NAME |
-| OPN-010 | Overbloom final names | Approve proposed 3-word unique names for all Unbind users? | See POWR-OVR table | OPEN |
+| OPN-010 | Overbloom final names | Approve proposed 3-word unique names for all Unbind users? | See POWR-OVR table | OPEN (must be unique, not generic) |
 | OPN-011 | Gear evolution final names | Approve proposed 2/3-word evolution names? | See POWR-GEAR table | OPEN |
 | OPN-012 | Hollowbrand mechanics | Approve Hollowbrand tiers/cost/counter model? | See POWR-HB table | OPEN |
 | OPN-013 | Will-bearer dragon armor names | Approve armor names/owners list? | See POWR-DRA table | OPEN |
 | OPN-014 | Eden Aevaseed exception | Keep Eden seeds Noctyrr/Arkheva/Corvalis even though Unbind first words differ? | Yes (exception) | OPEN |
-| OPN-015 | Lysette pistol name | Tesk (kits) or Tollis (equipment)? | Tollis | OPEN (CFX-001) |
-| OPN-016 | Vault material scope | Hard Zerphinia-only or conduit-only? | A: hard Zerphinia-only | OPEN (CFX-002) |
+| OPN-015 | Lysette pistol name | Tesk (kits) or Tesk (equipment)? | Tesk | LOCKED (owner 2026-12-27) |
+| OPN-016 | Vault material scope | Hard Zerphinia-only or conduit-only? | A: hard Zerphinia-only | LOCKED (owner 2026-12-27) |
 
 ## 1.6 Canon Conflicts (owner decision needed)
 | ID | Conflict | Current canon | Owner/new direction | Impact | Proposed resolution | Status |
 |---|---|---|---|---|---|---|
-| CFX-001 | Lysette right pistol name | kits.md `[Tesk]`; equipment.md `[Tollis]` | master draft used Tollis | gear/glossary/chapters | Pick one. Recommend **Tollis** (equipment) and align kits/glossary. | CONFLICT |
-| CFX-002 | Vault contents material rule | world-lock/systems: stores weapons/armor/tools/ammo/sealed supplies/inert mana items; no Zerphinia-only restriction; no living/perishable/person/beast/soul-bound. | OPN-005: only Zerphinia mana-metal items stored/summoned via Vault Card. | Vault behavior, supplies/ammo, migration | A) hard Zerphinia-only (owner stated). B) Zerphinia-only for weapon/armor/spirit conduit; other listed inert categories kept by exception. Need confirm. | CONFLICT |
-| CFX-003 | Power model | bible/systems.md uses Aevum+Tenet/Class/Job/Mana/Aura stack. | v5: formless Aevaseed main axis, conduit support, Call action, no active B/W/C combat typing. | systems/kits/chapters | Keep bible active until Fase 3 migration; master marks v5 as TARGET. | CONFLICT-MIGRATION |
-| CFX-004 | Eden Aevaseed vs Unbind first word | Eden seeds: Noctyrr/Arkheva/Corvalis. Unbinds: Evrin Veythrun/Seraphar Vaultwind/Corven Asterlock. | OPN-002 non-Eden only. | naming | Lock Eden as explicit exception. | CONFLICT |
-| CFX-005 | Hollowbrand term overlap | no current canon use as system; WRLD-038 master said "Ashen Crowns / Hollowbrand". | Hollowbrand = Hushborn system name. | naming clarity | Hollowbrand = system only; Ashen Crowns = faction; Hollow Marshals/Sovereign/Gate = titles. | CONFLICT-MINOR |
-| CFX-006 | Noctyrr Gate remnants | some active texts still contain `[Noctyrr Gate]`. | Noctyrr Gate locked. | migration cleanup | Replace in Fase 3. | CONFLICT-MIGRATION |
-| CFX-007 | Spirit body material | spirits described mechanical-mythic; Zerphinia not always explicit. | v5 draft: spirit bodies must be Zerphinia mana-metal. | all spirits | Recommend: spirit bodies are Zerphinia mana-metal/Zerphinia-cored. Confirm. | CONFLICT |
-| CFX-008 | Overbloom generic tails | draft names used Witness/Dawn/Bloom etc. | OPN-003 no generic English tail. | all Overbloom names | Replace with unique 3-word names (POWR-OVR proposals). | CONFLICT-RESOLVABLE |
-| CFX-009 | Will-bearer scope | term not formally defined. | all will-bearers can manifest mechanical dragon armor (Arc 16-20). | armor owner list | Define as mortal host/carrier of Sovereign will (active/legacy-designated). Confirm list. | CONFLICT |
+| CFX-001 | Lysette right pistol name | kits.md `[Tesk]`; equipment.md `[Tesk]` | master draft used Tesk | gear/glossary/chapters | **Tesk** final. Align equipment/glossary on migration. | RESOLVED (owner 2026-12-27) |
+| CFX-002 | Vault contents material rule | world-lock/systems: stores weapons/armor/tools/ammo/sealed supplies/inert mana items; no Zerphinia-only restriction; no living/perishable/person/beast/soul-bound. | OPN-005: only Zerphinia mana-metal items stored/summoned via Vault Card. | Vault behavior, supplies/ammo, migration | **A) hard Zerphinia-only** (owner 2026-12-27). Migration needed. | RESOLVED (owner 2026-12-27) |
+| CFX-003 | Power model | bible/systems.md uses Aevum+Tenet/Class/Job/Mana/Aura stack. | v5: formless Aevaseed main axis, conduit support, Call action, no active B/W/C combat typing. | systems/kits/chapters | **Aevum v5 accepted** (owner 2026-12-27). Migrate in Fase 3. | RESOLVED-DIRECTION |
+| CFX-004 | Naming rule conflict | OPN-002 forced Aevaseed=first Unbind word. | Owner override: names free, unique per character, position irrelevant. | naming system | OPN-002 overridden. New rule: Aevaseed/Unbind/Overbloom names free as long as unique and non-generic. | RESOLVED (owner 2026-12-27) |
+| CFX-005 | Hollowbrand term overlap | no current canon use as system; WRLD-038 master said "Ashen Crowns / Hollowbrand". | Hollowbrand = Hushborn system name. | naming clarity | **Yes**. Hollowbrand = system only; Ashen Crowns = faction. | RESOLVED (owner 2026-12-27) |
+| CFX-006 | Noctyrr Gate remnants | some active texts still contain `[Noctyrr Gate]`. | Noctyrr Gate locked. | migration cleanup | **Yes**, clean in Fase 3. | RESOLVED (owner 2026-12-27) |
+| CFX-007 | Spirit body material | spirits described mechanical-mythic; Zerphinia not always explicit. | v5 draft: spirit bodies must be Zerphinia mana-metal. | all spirits | **Yes**. Spirit body must be Zerphinia mana-metal / Zerphinia-cored. | RESOLVED (owner 2026-12-27) |
+| CFX-008 | Generic/non-unique names | draft names used generic tails. | All names must be unique and not generic. | all name tables | **Locked rule**: all Aevaseed/Unbind/Overbloom/gear-evolution names must be unique and non-generic. | RESOLVED (owner 2026-12-27) |
+| CFX-009 | Dragon armor window/scope | term not formally defined; window Arc 17+ draft. | Manifest/use mechanical dragon armor Arc 17+. Will-bearers can manifest mechanical armor. | armor owner list/window | **Arc 17+** (owner 2026-12-27). Scope still needs host mapping confirmation. | RESOLVED-WINDOW (owner 2026-12-27) |
 
 ---
 # 2. WRLD — World
@@ -246,7 +247,7 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 | ID | Name | Category | Affiliation | Role/Class | Aevaseed (1) | Main conduits | S-real | S-shown | Unbind (2, arc) | Overbloom (3, proposal) | Status |
 |---|---|---|---|---|---|---|---:|---:|---|---|---|
 | CHR-001 | Eden Aster Argentine (Eden Wren) | Protagonist | Thirteenth Vigil/Squad 9 | Lancer (public) / Void Heir | Noctyrr/Arkheva/Corvalis | Exa,Inead,Umra,Corvine,Vault Card | S4 | S2 | Evrin Veythrun / Seraphar Vaultwind / Corven Asterlock (11) | Veythrun Noctyra Solveth / Seraphar Caelvoss Arkmir / Corven Latchyr Aevrone | LOCKED(names) |
-| CHR-002 | Lysette Maren Hollen | Protagonist | Squad 9/Discipline Committee | Inquisitor | Auda | Rill,Tollis(or Tesk,CFX-001),Sablerune Coat,Vesper | S2 | S2 | Auda Serenith (3) | Auda Serenith Quelloris (proposal) | LOCKED |
+| CHR-002 | Lysette Maren Hollen | Protagonist | Squad 9/Discipline Committee | Inquisitor | Auda | Rill,Tesk(or Tesk,CFX-001),Sablerune Coat,Vesper | S2 | S2 | Auda Serenith (3) | Auda Serenith Quelloris (proposal) | LOCKED |
 | CHR-003 | Rowan Tallis | Protagonist | Squad 9 | Vanguard | Tirra | Oris,Sunward,Crimson Bastion,Helio | S2 | S2 | Tirra Eldrune (4) | Tirra Eldrune Solvaris (proposal) | LOCKED |
 | CHR-004 | Clara Belmont | Protagonist | Squad 9 | Mender/Field Healer | Ressa | Mora,Renn,Mirrorbloom Robe,Thistlehare | S2 | S2 | Ressa Mirenne (4) | Ressa Mirenne Viridane (proposal) | LOCKED |
 | CHR-005 | Felix Ashgrove | Protagonist | Eden friend / Year 5 | Ranger/Marksman-Tracker | Vant | Nera,Greenwild Hood,Murk | S2 | S2 | Vant Oeluri (6) | Vant Oeluri Noctrail (proposal) | LOCKED |
@@ -393,8 +394,9 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 | PWR-009 | B/W/C | Old W/C/B = archive note only; not active combat typing. | DRAFT(v5 target, CFX-003) |
 | PWR-010 | Naming | Aevaseed 1 word; Unbind 2; Overbloom 3. Gear evolution name up to 3 words. | LOCKED(format) |
 | PWR-011 | Anti-filler | show call/conduit/effect/cost through action. | LOCKED |
-| PWR-012 | Eden exception | Eden has 3 Aevaseeds (Noctyrr/Arkheva/Corvalis) not derived from Unbind first words. | OPEN(confirm OPN-014) |
+| PWR-012 | Name freedom rule | Aevaseed/Unbind/Overbloom names are free as long as unique per character and non-generic; position/word-reuse not required. | LOCKED (owner 2026-12-27, overrides OPN-002) |
 | PWR-013 | Clarity rule | Each major action: "A activates (Aevaseed call), conduit X, effect Y, limit/cost Z, enemy responds W". | LOCKED |
+| PWR-014 | Power evolution cadence | Every main character gets power evolution every 4 arcs. | LOCKED (owner 2026-12-27) |
 
 ## 4.2 S-Real / S-Shown Tracker
 | ID | Character | S-real baseline | S-shown baseline | Notes | Status |
@@ -431,21 +433,21 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 | ID | Character | Aevaseed (1) | Derived from | Core trait (formless) | Status |
 |---|---|---|---|---|---|
 | ASM-001 | Eden | Noctyrr/Arkheva/Corvalis | special | void/vault/key-sync | LOCKED |
-| ASM-002 | Lysette Maren Hollen | Auda | first word of Unbind Auda Serenith | witness/trace/truth-bind | DRAFT(rule-locked) |
-| ASM-003 | Rowan Tallis | Tirra | Tirra Eldrune | dawn barrier/push/hold | DRAFT |
-| ASM-004 | Clara Belmont | Ressa | Ressa Mirenne | heal/stabilize/living line | DRAFT |
-| ASM-005 | Felix Ashgrove | Vant | Vant Oeluri | path/trail/sense lock | DRAFT |
-| ASM-006 | Seraphine Aurenmark | Vael | Vael Sarrowen | swap/decoy/attention split | DRAFT |
-| ASM-007 | Valerius Aurenmark | Esk | Esk Thorvane | verdict/bind/command pressure | DRAFT |
-| ASM-008 | Ishani of Saravant | Ilm | Ilm Soravine | dream/sleep/calm/door | DRAFT |
-| ASM-009 | Duke Aldous Argentine | Durn | Durn Kessarin | iron sentence/command | DRAFT |
-| ASM-010 | King Theodric IV | Orrin | Orrin Caldwyn | oath ward/lawful cut | DRAFT |
-| ASM-011 | Ysolde Lisle | Cathra | Cathra Ivenmere | read/seal/restore name | DRAFT |
-| ASM-012 | Tesfane Okoru | Hesk | Hesk Morgaun | pull/hold/rescue force | DRAFT |
-| ASM-013 | Hildegard Ostwald | Mirren | Mirren Sallowine | ward/rule/room hold | DRAFT |
-| ASM-014 | Hiraga Ren | Osen | Osen Aruvane | honest cut on false thing | DRAFT |
-| ASM-015 | Irina Tovar | Ulva | Ulva Dremmar | ground/body trace read | DRAFT |
-| ASM-016 | Sigrun Vold | Frenna | Frenna Skorvald | winter wall/hold line | DRAFT |
+| ASM-002 | Lysette Maren Hollen | Auda | unique (not position-bound) | witness/trace/truth-bind | DRAFT |
+| ASM-003 | Rowan Tallis | Tirra | unique (not position-bound) | dawn barrier/push/hold | DRAFT |
+| ASM-004 | Clara Belmont | Ressa | unique (not position-bound) | heal/stabilize/living line | DRAFT |
+| ASM-005 | Felix Ashgrove | Vant | unique (not position-bound) | path/trail/sense lock | DRAFT |
+| ASM-006 | Seraphine Aurenmark | Vael | unique (not position-bound) | swap/decoy/attention split | DRAFT |
+| ASM-007 | Valerius Aurenmark | Esk | unique (not position-bound) | verdict/bind/command pressure | DRAFT |
+| ASM-008 | Ishani of Saravant | Ilm | unique (not position-bound) | dream/sleep/calm/door | DRAFT |
+| ASM-009 | Duke Aldous Argentine | Durn | unique (not position-bound) | iron sentence/command | DRAFT |
+| ASM-010 | King Theodric IV | Orrin | unique (not position-bound) | oath ward/lawful cut | DRAFT |
+| ASM-011 | Ysolde Lisle | Cathra | unique (not position-bound) | read/seal/restore name | DRAFT |
+| ASM-012 | Tesfane Okoru | Hesk | unique (not position-bound) | pull/hold/rescue force | DRAFT |
+| ASM-013 | Hildegard Ostwald | Mirren | unique (not position-bound) | ward/rule/room hold | DRAFT |
+| ASM-014 | Hiraga Ren | Osen | unique (not position-bound) | honest cut on false thing | DRAFT |
+| ASM-015 | Irina Tovar | Ulva | unique (not position-bound) | ground/body trace read | DRAFT |
+| ASM-016 | Sigrun Vold | Frenna | unique (not position-bound) | winter wall/hold line | DRAFT |
 | ASM-017 | Piers | Pip | draft | signal/route ping | DRAFT |
 | ASM-018 | Mira Dosh | Myn | draft | pattern lock/recall | DRAFT |
 | ASM-019 | Tomas Hine | Bram | draft | brace/carry/hold | DRAFT |
@@ -484,7 +486,7 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 | GRR-005 | Eden | Noctyrr Gate | divine interface | n/a | Noctyrr | void-door access (replaces Vacuss Door) | Noctyrr Gateward | Noctyrr Gateward Sovereign | DRAFT |
 | GRR-006 | Eden | Vault Card | item | yes/compatible | Arkheva | store/summon Zerphinia items (per CFX-002 decision) | Vault Card Sigil | Vault Card Sigil Aevum | DRAFT |
 | GRR-007 | Lysette | Rill | weapon | yes | Auda | trace/bind shot | Rill Trace | Rill Trace Quelloris | LOCKED base |
-| GRR-008 | Lysette | Tollis/Tesk | weapon | yes | Auda | second bind/support shot | Tollis Mark | Tollis Mark Quelloris | CONFLICT(CFX-001) |
+| GRR-008 | Lysette | Tesk/Tesk | weapon | yes | Auda | second bind/support shot | Tesk Mark | Tesk Mark Quelloris | CONFLICT(CFX-001) |
 | GRR-009 | Lysette | Sablerune Coat | armor | yes | Auda | stabilizer full-body | Sablerune Wardcoat | Sablerune Wardcoat Aegis | LOCKED base |
 | GRR-010 | Lysette | Vesper | spirit | yes | Auda | sense relay | Vesper Relay | Vesper Relay Witnessmark | LOCKED base |
 | GRR-011 | Rowan | Oris | weapon | yes | Tirra | dawn thrust | Oris Dawn | Oris Dawn Solvaris | LOCKED base |
@@ -534,8 +536,8 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 |---|---|---|---|
 | ZRP-001 | Zerphinia is mana-metal (canon spelling). Refined from mana-vein ore/crystal deposits. | LOCKED | world.md/equipment/glossary |
 | ZRP-002 | Zerphinia reacts with Aevaseed resonance; can grow/evolve with user. | DRAFT(v5) | owner |
-| ZRP-003 | Spirit bodies must be Zerphinia mana-metal (or Zerphinia-cored) for co-evolution. | OPEN(CFX-007) | owner draft |
-| ZRP-004 | Only Zerphinia mana-metal items can be stored in Heaven Vault and summoned via Vault Card. | LOCKED(owner)/CONFLICT(CFX-002) | owner OPN-005 |
+| ZRP-003 | Spirit bodies must be Zerphinia mana-metal (or Zerphinia-cored) for co-evolution. | LOCKED (owner 2026-12-27) | owner |
+| ZRP-004 | Only Zerphinia mana-metal items can be stored in Heaven Vault and summoned via Vault Card. | LOCKED (owner 2026-12-27, option A) | owner OPN-005 |
 | ZRP-005 | Zerphinia comes from earth core and is part of Aiwa. Public knowledge. | LOCKED | owner OPN-007 |
 | ZRP-006 | Blacksmiths are vital; only they can reforge/repair/retemper Zerphinia conduits/spirit bodies. | DRAFT(v5) | owner |
 | ZRP-007 | Damaged conduit may lose resonance until reforged. | DRAFT | aevum-plan |
@@ -573,26 +575,26 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 | ID | Rule | Value | Status |
 |---|---|---|---|
 | DRA-001 | All will-bearers can manifest mechanical dragon armor. | Canon. | LOCKED(owner 2026-12-27) |
-| DRA-002 | Use window | Arc 16-20 only. | LOCKED(owner 2026-12-27) |
+| DRA-002 | Use window | Arc 17+ only. | LOCKED(owner 2026-12-27) |
 | DRA-003 | Material/form | Mechanical dragon armor (Zerphinia-cored / divine-mechanical form; final material rule TBD). | DRAFT |
 | DRA-004 | Activation | high-stakes will resonance + consent/trigger condition (TBD). | DRAFT |
 | DRA-005 | Limit/cost | heavy mana/stamina/focus; short duration; no free win; cannot bypass reveal locks. | DRAFT |
 
 ### Will-Bearer / Armor List (PROPOSAL for CFX-009/OPN-013)
-| ID | Will-bearer / Host | Sovereign will | Dragon Armor name (PROPOSAL) | Arc 16-20 use note | Status |
+| ID | Will-bearer / Host | Sovereign will | Dragon Armor name (PROPOSAL) | Arc 17+ use note | Status |
 |---|---|---|---|---|---|
-| DRA-010 | Eden Aster Argentine | Melsche heir/hearth (special) + covenant path | [Eclipse Sovereign] (existing) / Eden personal form TBD | Arc 16-20 key battles | DRAFT |
-| DRA-011 | Sepiroth (god-form) | Sepiroth (own) | [Solacryn] (existing) | Arc 16-20 divine scenes | LOCKED(name) |
-| DRA-012 | Melsche (god-form) | Melsche (own) | [Umbraxis] (existing) | Arc 16-20 divine scenes | LOCKED(name) |
-| DRA-013 | Clara Belmont | Myrrhen | [Verdant Myrdrake] (proposal) | Arc 16-20 | PROPOSAL |
-| DRA-014 | Rowan Tallis | Ashkar | [Dawn Ashdrake] (proposal) | Arc 16-20 | PROPOSAL |
-| DRA-015 | Ishani of Saravant | Niveth | [Somnus Nivdrake] (proposal) | Arc 16-20 | PROPOSAL |
-| DRA-016 | King Theodric IV / throne line (confirm) | Aurelune? (needs confirm) | [Aurelion Regidrake] (proposal) | Arc 16-20 | CONFLICT(SOV mapping) |
-| DRA-017 | Han Shuzhen | Kaelthos | [Kael Formdrake] (proposal) | Arc 16-20 | PROPOSAL |
-| DRA-018 | Empress Dragomira (or successor host) | Vehra | [Vehra Loomdrake] (proposal) | Arc 16-20 | PROPOSAL |
-| DRA-019 | Admiral Kirana | Thalos | [Thalos Tidedrake] (proposal) | Arc 16-20 | PROPOSAL |
-| DRA-020 | Lysette Hollen | Aurelune (dormant line per canon) | [Aurelune Lumedrake] (proposal) | Arc 16-20 | CONFLICT(mapping) |
-| DRA-021 | Ambrose Kell / Kaurveth host | Kaurveth (corrupted) | [Kaurveth Mawdrake] (proposal) | Arc 16-20 antagonist | CONFLICT(host) |
+| DRA-010 | Eden Aster Argentine | Melsche heir/hearth (special) + covenant path | [Eclipse Sovereign] (existing) / Eden personal form TBD | Arc 17+ key battles | DRAFT |
+| DRA-011 | Sepiroth (god-form) | Sepiroth (own) | [Solacryn] (existing) | Arc 17+ divine scenes | LOCKED(name) |
+| DRA-012 | Melsche (god-form) | Melsche (own) | [Umbraxis] (existing) | Arc 17+ divine scenes | LOCKED(name) |
+| DRA-013 | Clara Belmont | Myrrhen | [Verdant Myrdrake] (proposal) | Arc 17+ | PROPOSAL |
+| DRA-014 | Rowan Tallis | Ashkar | [Dawn Ashdrake] (proposal) | Arc 17+ | PROPOSAL |
+| DRA-015 | Ishani of Saravant | Niveth | [Somnus Nivdrake] (proposal) | Arc 17+ | PROPOSAL |
+| DRA-016 | King Theodric IV / throne line (confirm) | Aurelune? (needs confirm) | [Aurelion Regidrake] (proposal) | Arc 17+ | CONFLICT(SOV mapping) |
+| DRA-017 | Han Shuzhen | Kaelthos | [Kael Formdrake] (proposal) | Arc 17+ | PROPOSAL |
+| DRA-018 | Empress Dragomira (or successor host) | Vehra | [Vehra Loomdrake] (proposal) | Arc 17+ | PROPOSAL |
+| DRA-019 | Admiral Kirana | Thalos | [Thalos Tidedrake] (proposal) | Arc 17+ | PROPOSAL |
+| DRA-020 | Lysette Hollen | Aurelune (dormant line per canon) | [Aurelune Lumedrake] (proposal) | Arc 17+ | CONFLICT(mapping) |
+| DRA-021 | Ambrose Kell / Kaurveth host | Kaurveth (corrupted) | [Kaurveth Mawdrake] (proposal) | Arc 17+ antagonist | CONFLICT(host) |
 
 > Note: Sovereign-to-host mapping must be rechecked against `bible/creatures.md` before lock. I marked uncertain mappings as CONFLICT.
 
@@ -735,31 +737,41 @@ Total input files: 68 (all inventoried).
 ## 7.1 Status Fase
 | ID | Fase | Hasil | Status |
 |---|---|---|---|
-| FAS-001 | Fase 0 Kunci input | OPN-001..009,011,012 locked; Zerphinia canon name fixed; Arc 16-20 locked. | DONE |
+| FAS-001 | Fase 0 Kunci input | OPN-001..009,011,012 locked; Zerphinia canon name fixed; Arc 17+ locked. | DONE |
 | FAS-002 | Fase 1 MASTER_CANON WRLD | Cosmology, geography, timeline, factions, law/society, world systems, secrets/reveal locks ditabelkan. | DONE (v1 draft) |
 | FAS-003 | Fase 1 MASTER_CANON CHAR | 58 karakter utama/pilar/dewa/antagonis + 50 appearance anchors + relasi kunci. | DONE (v1 draft) |
 | FAS-004 | Fase 1 MASTER_CANON POWR | Aevum v5 target, S-real/S-shown baseline, Eden 3 seeds, Aevaseed map, Unbind/Overbloom proposal, conduit/gear, Zerphinia/Vault, Hollowbrand, Dragon Armor. | DONE (v1 draft) |
 | FAS-005 | Fase 1 MASTER_CANON STRY | Arc plan 0-20, tracking fields, POWER TRACK template. | DONE (v1 draft) |
 | FAS-006 | Fase 1 MASTER_CANON SRC | Semua 68 file input terinventarisasi. | DONE |
-| FAS-007 | Fase 2 Lock drafts | Overbloom final names, gear evolution final, Hollowbrand mechanics, dragon armor mapping, will-bearer scope, CFX-001/002/004/007/009. | OPEN (owner decisions) |
+| FAS-007 | Fase 2 Lock drafts | Konflik CFX-001..008 + window Arc 17+ + evolution-4-arc rule di-lock. Sisa: host mapping, final names, Hollowbrand mechanics, dragon armor names. | PARTIAL (decisions applied) |
 | FAS-008 | Fase 3 Migrasi ke bible/world-lock | Belum dilakukan (menunggu lock konflik). | PENDING |
 | FAS-009 | Fase 4 Retrofit chapter | Belum dilakukan. | PENDING |
 | FAS-010 | Fase 5 QA/Release | Belum dilakukan. | PENDING |
 
-## 7.2 Konflik yang perlu keputusan owner (satu per satu)
-| ID | Keputusan dibutuhkan | Opsi rekomendasi |
+## 7.2 Keputusan owner (resolved 2026-12-27)
+| ID | Keputusan | Hasil |
 |---|---|---|
-| DEC-001 | CFX-001 nama pistol kanan Lysette: `Tesk` atau `Tollis`? | **Tollis** (sesuai equipment.md) |
-| DEC-002 | CFX-002 Vault rule: A) hard Zerphinia-only untuk semua isi Vault Card, atau B) Zerphinia-only untuk weapon/armor/spirit conduit tapi ammo/supply/inert boleh? | **A** sesuai keputusan owner OPN-005 (perlu migrasi canon) |
-| DEC-003 | CFX-004 Eden exception: Aevaseed Eden tetap Noctyrr/Arkheva/Corvalis (bukan Evrin/Seraphar/Corven)? | **Ya, exception** |
-| DEC-004 | CFX-007 spirit body: wajib Zerphinia mana-metal / Zerphinia-cored? | **Ya** |
-| DEC-005 | CFX-009 will-bearer scope: semua host/will Sovereign yang mortal = will-bearer? (termasuk Clara/Myrrhen, Rowan/Ashkar, Ishani/Niveth, Kirana/Thalos, Han/Kaelthos, Dragomira/Vehra, Kell/Kaurveth, Lysette/Aurelune dormant, Theodric line confirm) | Perlu konfirmasi mapping dari creatures.md |
-| DEC-006 | OPN-010 Overbloom proposal 3 kata unik (tabel OVR) disetujui? | Approve / revise per nama |
-| DEC-007 | OPN-011 Gear evolution 2/3 kata proposal disetujui? | Approve / revise per item |
-| DEC-008 | OPN-012 Hollowbrand tier/ability/cost disetujui? | Approve / revise |
-| DEC-009 | OPN-013 Dragon armor names/mapping disetujui? | Approve / revise |
+| DEC-001 | CFX-001 pistol kanan Lysette | **Tesk** (final) |
+| DEC-002 | CFX-002 Vault rule | **A — hard Zerphinia-only** (semua isi Vault Card/Heaven Vault) |
+| DEC-003 | CFX-003 power model | **Aevum v5 accepted** |
+| DEC-004 | CFX-004 / OPN-002 | **OVERRIDDEN**: nama Aevaseed/Unbind/Overbloom bebas, asal unik & non-generic; posisi kata tidak wajib |
+| DEC-005 | CFX-005 Hollowbrand | **Ya** (nama sistem power Hushborn) |
+| DEC-006 | CFX-006 Noctyrr Gate remnants | **Ya**, bersihkan saat Fase 3 |
+| DEC-007 | CFX-007 spirit body material | **Ya**, Zerphinia mana-metal / Zerphinia-cored |
+| DEC-008 | CFX-008 naming quality | **Semua nama unik dan tidak generik** |
+| DEC-009 | CFX-009 dragon armor window | **Arc 17+** (manifest/use). Will-bearer mapping masih perlu konfirmasi detail. |
+| DEC-010 | New rule | **Evolusi power setiap 4 arc sekali untuk semua karakter utama** |
 
-## 7.3 Catatan penting
+## 7.3 Konflik tersisa (OPEN)
+| ID | Konflik | Status |
+|---|---|---|
+| CFX-009M | Mapping Sovereign->will-bearer host (Lysette/Aurelune, Theodric line, Kaurveth host, dll.) | OPEN (perlu cek `bible/creatures.md`) |
+| OPN-010 | Finalisasi Overbloom names (unik/non-generic, bebas posisi) | OPEN |
+| OPN-011 | Finalisasi gear evolution names | OPEN |
+| OPN-012 | Finalisasi mekanik Hollowbrand | OPEN |
+| OPN-013 | Finalisasi nama dragon armor per will-bearer | OPEN |
+
+## 7.4 Catatan penting
 | ID | Catatan | Status |
 |---|---|---|
 | NTE-001 | MASTER_CANON ini sudah tabel+ID untuk semua item (PROJ-008). | DONE |

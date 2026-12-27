@@ -217,14 +217,14 @@
       "title": "Banned phrases"
     },
     {
-      "path": "input/style/capitalization.md",
+      "path": "input/_archive/2026-12-27/style/capitalization.md",
       "kind": "STYLE",
       "owns": "capital letters and bracket marks for names and powers",
       "not_here": "story content",
       "title": "Capitalization"
     },
     {
-      "path": "input/style/techniques.md",
+      "path": "input/_archive/2026-12-27/style/techniques.md",
       "kind": "STYLE",
       "owns": "novel-specific writing techniques (first-use description, humor, intrigue)",
       "not_here": "story content; fixed rules of the world -> bible/",

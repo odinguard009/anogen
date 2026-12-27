@@ -117,7 +117,7 @@
       "title": "Idea inbox"
     },
     {
-      "path": "input/proposals.md",
+      "path": "input/_archive/2026-12-27/proposals.md",
       "kind": "ORDER",
       "owns": "proposals waiting for the owner's decision (from audits and reference novels); nothing here is canon",
       "not_here": "approved content -> its home file",

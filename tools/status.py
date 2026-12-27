@@ -22,7 +22,10 @@ def main():
     print(f"Batch: {b['mode']} / {b['status']} {b.get('stop_reason', '')}".rstrip())
     nx = engine_state.compute_next()
     print(f"Inbox: {len(inbox.unprocessed_ideas())} unprocessed idea(s)")
-    prop = read(STORY / "proposals.md")
+    _prop = STORY / "proposals.md"
+    if not _prop.exists():
+        _prop = STORY / "_archive" / "2026-12-27" / "proposals.md"
+    prop = read(_prop)
     if prop.strip():
         print(f"Proposals pending: {sum(1 for l in prop.splitlines() if l.lstrip().startswith(('-', '*')))} entries in input/proposals.md (owner decides)")
     print("Schedule: none (the factory runs only when the owner orders it)")

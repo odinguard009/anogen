@@ -546,6 +546,8 @@ def cmd_propose(sid):
         if not p.exists() or "TODO-SYNTH" in read(p):
             sys.exit(f"REFUSED: report/{key}.md is missing or still has TODO-SYNTH (run synthesize, then merge the notes into patterns).")
     prop = STORY / "proposals.md"
+    if not prop.exists() and (STORY / "_archive" / "2026-12-27" / "proposals.md").exists():
+        prop = STORY / "_archive" / "2026-12-27" / "proposals.md"
     m = meta_of(sid)
     block = [f"\n## Proposals from reference novel {sid} '{m['title']}' ({time.strftime('%Y-%m-%d')})",
              "Status: WAITING FOR THE OWNER. Nothing below is canon. Patterns only; no names, scenes or sentences of the source may enter this novel.\n"]

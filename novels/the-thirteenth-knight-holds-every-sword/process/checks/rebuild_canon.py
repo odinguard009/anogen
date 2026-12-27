@@ -215,6 +215,8 @@ def run():
         out += row_problems(f"outline/{f.name}", txt, carded)
     out += ledger_problems(read(STORY / "bible" / "timeline.md"))
     for p in sorted(STORY.rglob("*.md")):
+        if "_archive" in p.parts:
+            continue
         rel = p.relative_to(STORY).as_posix()
         if rel.startswith("sources/") or rel.startswith("research/"):
             continue

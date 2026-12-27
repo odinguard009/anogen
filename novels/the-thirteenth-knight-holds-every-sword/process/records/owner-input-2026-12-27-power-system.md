@@ -44,3 +44,5 @@ Owner note: "Cek lagi semua, jangan salah dan melewatkan apapun"
 ## Owner Input (2026-12-27 follow-up 2)
 1. Kaurveth redemption: setelah Kaurveth dikalahkan, coba pindahkan host-nya ke salah satu karakter utama (opsi redemption arc). (Catatan: ini konflik dengan catatan ending creatures saat ini "Kaurveth given an ending through him; Kell survives, emptied..." -> perlu keputusan canon.)
 2. Nama dragon armor terlalu generic; samakan keunikan nama dengan nama armor Eden ([Eclipse Sovereign]/[Solacryn]/[Umbraxis] style — unik, non-generic).
+
+- OPN-017 decision: **B**. Kaurveth redemption: setelah Kaurveth dikalahkan, host/will dipindahkan ke **Felix** (karakter utama).

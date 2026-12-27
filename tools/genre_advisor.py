@@ -26,7 +26,16 @@ from common import ROOT, STORY, OPS, chapter_files, read, load_json, BIBLE, OUTL
 
 CFG = MODDIR / "genres" / "genres.json"
 OUTLINE = OUTLINE
-STORY_FILES = [STORY / "brief.md", BIBLE / "premise.md", OUTLINE / "series.md"]
+_brief = STORY / "brief.md"
+if not _brief.exists():
+    _brief = STORY / "_archive" / "2026-12-27" / "brief.md"
+_series = OUTLINE / "series.md"
+if not _series.exists():
+    _series = STORY / "_archive" / "2026-12-27" / "outline" / "series.md"
+_premise = BIBLE / "premise.md"
+if not _premise.exists():
+    _premise = STORY / "_archive" / "2026-12-27" / "bible" / "premise.md"
+STORY_FILES = [_brief, _premise, _series]
 
 
 def entries():

@@ -103,7 +103,7 @@
       "not_here": "world facts -> bible/; style -> style/style-pack.md; machine rules -> rules/"
     },
     {
-      "path": "input/brief.md",
+      "path": "input/_archive/2026-12-27/brief.md",
       "kind": "ORDER",
       "owns": "the owner's original request and size limits, in the owner's words",
       "not_here": "new ideas -> inbox.md; settings -> modules.json",

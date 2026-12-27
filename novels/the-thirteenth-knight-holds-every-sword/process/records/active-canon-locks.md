@@ -1,6 +1,6 @@
 # Active Canon Locks (READ BEFORE WRITING)
 Kind: RECORD | Owns: active lock summary (derived pointer) | Not here: full canon -> process/records/master-canon.md
-Status: DERIVED from master-canon.md v1.1 (2026-12-27). Do not hand-edit canon facts; update MASTER_CANON then sync.
+Status: DERIVED from master-canon.md v1.1 (2026-12-27). Do not hand-edit canon facts; update master-canon.md then sync.
 
 ## How to use (required)
 - Before drafting a chapter: read this file + `process/records/master-canon.md` relevant sections + derived rules in `input/rules/`.
@@ -11,7 +11,7 @@ Status: DERIVED from master-canon.md v1.1 (2026-12-27). Do not hand-edit canon f
 ## Character (do not invent)
 - Eden Wystan Wren = Eden Wren, 18, Year 5, Hallowcrest, relative of Great Family Wren, not the main heir.
 - Lysette Hollen, 18, Year 5 (discipline committee leader / prefect).
-- Rowan Tallis, Clara Belmont, Felix Ashgrove, Piers Lund, Mira Dosh, Tomas Hine: 18, Year 5 (check MASTER_CANON / bible for role/detail).
+- Rowan Tallis, Clara Belmont, Felix Ashgrove, Piers Lund, Mira Dosh, Tomas Hine: 18, Year 5 (check master-canon.md / archived bible for role/detail).
 - Do not renumber age/year/rank/family name.
 - Eden and Lysette first meet/converse on the rooftop in CH1. No pre-CH1 meeting, no pre-CH1 handkerchief-memory flashback. (CR-7375)
 
@@ -46,7 +46,7 @@ Status: DERIVED from master-canon.md v1.1 (2026-12-27). Do not hand-edit canon f
 ## Dragon Armor / Relic (LOCKED)
 - Mechanical dragon armor: Arc 17+ only. Max 300 seconds. Requires pact/agreement with host AND recovered Sovereign relic.
 - Relic can be weapon/armor/item (not core-only). Relic has special power without host; far stronger with rightful host.
-- OPN-017: Kaurveth redemption path -> host/will moves to Felix after defeat (details drafted in MASTER_CANON).
+- OPN-017: Kaurveth redemption path -> host/will moves to Felix after defeat (details drafted in master-canon.md).
 
 ## World / Tech
 - Aevum + 1980+ mana engineering. No microchip, no digital computer, no internet, no mobile phone, no satellite, no rocket, no nuke, no space travel.

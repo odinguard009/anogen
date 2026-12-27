@@ -277,7 +277,10 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
         sections.append(precheck.build(n, peek=peek))
         add("Idea inbox", "\n".join(f"- {i}" for i in __import__('inbox').unprocessed_ideas()), 3000)
     if want_s:
-        prof, style_omitted = style_for(read(STYLE / "profile.md"), "\n".join(outline_lines(n, 5)), style)
+        _prof = STYLE / "profile.md"
+        if not _prof.exists():
+            _prof = STORY / "_archive" / "2026-12-27" / "style" / "profile.md"
+        prof, style_omitted = style_for(read(_prof), "\n".join(outline_lines(n, 5)), style)
         LAST["style_omitted"] = style_omitted
         add("Style pack", read(STYLE / "style-pack.md"), 16000)
         add("Style profile", prof, 20000)

@@ -59,10 +59,11 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 **Goal:** know every input file and every tool dependency before moving anything.
 **Actions**
 - Inventory all files under `novels/the-thirteenth-knight-holds-every-sword/input/` and relevant `engine/tools/process` references.
-- Create MASTER_CANON section (or record table) mapping each file to: `ABSORBED` / `DERIVED-KEEP` / `TOOL-CONFIG` / `PROCESS-KEEP` / `ARCHIVE`.
-- Identify scripts that read fixed paths (`canon_check.py`, `validate.py`, format/style guards, release scripts, layout).
+- Create dependency map table (MASTER_CANON section or `process/records/DEPENDENCY_MAP.md`) mapping each file to: `ABSORBED` / `DERIVED-KEEP` / `TOOL-CONFIG` / `PROCESS-KEEP` / `ARCHIVE`.
+- Identify scripts that read fixed paths (`canon_check.py`, `validate.py`, format/style guards, release scripts, layout, build/export).
 - Confirm which JSON schema/keys are required by tools.
-**Deliverable:** `MASTER_PLAN.md` (this file) + dependency map table (in MASTER_CANON or companion record).
+- Mark "do not move before replacement" for tool-coupled files.
+**Deliverable:** `MASTER_PLAN.md` + dependency map table + tool-coupled file list.
 **Gate:** no behavior change; canon_check/calendar_check still 0/0.
 
 ### Fase 3.1 — Complete MASTER_CANON (absorb remaining input content)
@@ -129,6 +130,7 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 - **Extend `battle_check.py`:** optional/gradual "power clarity" rule for action scenes: when power is used, check presence of Aevaseed Call/conduit/effect/cost-limit markers in nearby context (heuristic, WARN first then ERROR after calibration).
 - **Add `tools/release_gate.py` (orchestrator only, no new checker logic):** runs sync_master_canon --check + canon_check + calendar_check + validate A-B + format_check A-B + export/build dry check + asset/tag policy check. Single command before release.
 - **CI parity:** add sync_master_canon --check and selected release checks to `ci.py` (or make ci call release_gate in check mode).
+- **Release policy conflict (must resolve before implementation):** current `release_upto.py` refuses overwrite existing tag; owner previously asked "clobber/replace aset lama". Recommended safe rule: keep no-clobber default; allow explicit `--replace-assets` for same cumulative tag only when owner requests; never delete unrelated tags/releases; always log URL/assets. (Needs owner confirmation at Fase 5 implementation.)
 - **Do NOT add** `logic.py` / `action.py` duplicates; improve `scene_logic_check.py` / `battle_check.py`.
 **Gate:** tool tests/targeted runs green; canon_check/calendar_check/validate 0/0.
 
@@ -173,6 +175,12 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 - [ ] Dialogue/actions have consequence
 - [ ] Scene end state is different from start
 - [ ] Word count reached through substance
+- [ ] No "padding paragraph" (would be cut without losing meaning)
+
+**Enforcement points**
+- Pre-draft: 3-5 beat outline (goal/obstacle/action/consequence/hook).
+- Draft: write beats first, then expand only where consequence/emotion/action is under-shown.
+- Pre-gate: manual anti-filler pass (WQ-008). Optional future lint heuristic (advisory only, not hard gate) for repeated phrases/low-progress long passages.
 
 ## 3B) Relationship Level System (Persona-inspired, adapted for novel)
 **Source study (Megami Tensei Wiki, fetched 2026-12-27):**
@@ -210,8 +218,13 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 | RELS-008 | Canon anchors in `bible/relationships.md` / MASTER_CANON must not be contradicted without changelog.
 
 ### Tracking template (process record)
-| Char A | Char B | Score (A->B / B->A) | Band | Last change | Reason | Chapter |
-|---|---|---:|---|---:|---|---|
+Create/maintain: `process/records/relationships.md` (table, ID per row `REL-###`), and mirror major anchors in MASTER_CANON.
+
+| ID | Char A | Char B | Score A->B | Score B->A | Band | Last change | Reason | Chapter | Status |
+|---|---|---|---:|---:|---|---:|---|---:|---|
+| REL-001 | ... | ... | 0 | 0 | Neutral | 0->0 | baseline | - | DRAFT |
+
+**Logging rule:** when a scene meaningfully changes relationship, update table + add `REL Δ` line in chapter summary/plot card.
 
 ## 3C) "Aktif Agent" Mode (subagent optimization plan)
 **Default:** OFF (normal mode). No subagent orchestration unless owner explicitly activates.
@@ -225,6 +238,7 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 
 ### When ON (Aktif Agent)
 Use subagents only for parallel, non-overlapping, high-value tasks. Main agent remains orchestrator and final verifier.
+Activation must be explicit in the current conversation turn (not assumed from old messages).
 
 | ID | Use case | Agent type | What to pass | Output expected |
 |---|---|---|---|---|
@@ -254,6 +268,12 @@ When MASTER_CANON and machine files conflict:
 5. Record changelog entry.
 Never treat machine file as canon.
 
+## 4A) Pending Owner Decisions (block only their implementation)
+| ID | Decision | Recommended default | Why pending |
+|---|---|---|---|
+| DPN-001 | Release overwrite policy | Keep no-clobber default; allow explicit `--replace-assets` same-tag only when owner requests | Existing tool refuses overwrite, but owner asked replace old assets. Must be one safe rule. |
+| DPN-002 | Relationship record location | `process/records/relationships.md` + anchors in MASTER_CANON | Needs confirmation before creation. |
+
 ## 5) Risk Controls
 | Risk | Control |
 |---|---|
@@ -274,6 +294,7 @@ Never treat machine file as canon.
 - [ ] Process/docs point to MASTER_CANON.
 - [ ] Release gate exists and passes.
 - [ ] Anti-filler policy + relationship-level schema + Aktif Agent mode documented.
+- [ ] Relationship tracking file created after DPN-002 confirmation.
 - [ ] Template checklist documented for next novel.
 
 ## 7) Execution Commitments (assistant)

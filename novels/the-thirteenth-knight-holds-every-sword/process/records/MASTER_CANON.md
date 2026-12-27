@@ -41,6 +41,7 @@ Last updated: 2026-12-26
 | PROJ-026 | No git push unless owner asks; never commit `.serena/` | LOCKED | owner instruction |
 | PROJ-027 | Story decisions by planner logic/quality; log in decisions/records | LOCKED | AGENTS |
 | PROJ-028 | Chapter format: `# Chapter N: Title`, scene break `* * *` | LOCKED | AGENTS |
+| PROJ-029 | Name spelling rule | If owner misspells/forgets a canon name, assistant uses correct canon spelling automatically. | LOCKED | owner 2026-12-27 |
 
 ## 1.3 Terms & Glossary (key)
 | ID | Term | Meaning | Status | Note |
@@ -51,34 +52,51 @@ Last updated: 2026-12-26
 | PROJ-033 | Overbloom | Over-limit evolution (3 unique words), locked no CH 1-100 | LOCKED | format from archive; use locked |
 | PROJ-034 | Noctyrr Gate | Eden void-door access through Noctyrr (replaces Vacuss Door term) | DRAFT(locked by owner instruction 2026-12-26) | confirm final naming |
 | PROJ-035 | Vacuss Door | RETIRED term | RETIRED | replaced by Noctyrr Gate |
-| PROJ-036 | Zirconia mana metal | Conduit/ spirit-body metal that resonates with Aevaseed; Vault-compatible | DRAFT | owner instruction; needs bible lock |
+| PROJ-036 | Zirconia Mana Metal | Conduit/ spirit-body metal that resonates with Aevaseed; Vault-compatible; earth-core/Aiwa origin is public knowledge | LOCKED(owner 2026-12-27, term spelling confirm) | owner decision |
 | PROJ-037 | Aiwa-spark | Human spark required for Vault Card | LOCKED | systems/world-lock |
 
 ## 1.4 Changelog & Open Decisions
+
+### OPN-006 explanation (S-real / S-shown)
+- **S-real** = level kekuatan sebenarnya (kemampuan asli karakter saat itu).
+- **S-shown** = level yang sengaja ditampilkan ke orang lain.
+- Contoh: Eden S-real S4 tapi S-shown S2 (dia pura-pura masih lemah/normal). Year 5 normal S2.
+- Gunanya: agar battle/power growth konsisten, tidak lompat-lompat, dan rahasia Eden tetap aman.
+- Dicatat di plot card/summary per chapter/battle (bukan wajib ditulis eksplisit ke pembaca).
+
 ### Changelog
 | ID | Date | Change | Old -> New | Status |
 |---|---|---|---|---|
 | PROJ-040 | 2026-12-26 | Reveal locks moved | eden_hearth/aiwa_planet 755, melsche_nexus 800 -> 951 (Arc 20) | LOCKED(owner) |
 | PROJ-041 | 2026-12-26 | Vacuss Door term replaced in active files | Vacuss/Vaccus Door -> Noctyrr Gate | DRAFT(needs lore-text polish) |
 | PROJ-042 | 2026-12-26 | Aevum v5 draft created | type-mixed model -> formless Aevaseed + conduit | DRAFT |
+| PROJ-043 | 2026-12-27 | Owner locked OPN-001..005,007-009 | Noctyrr locked; Aevaseed=first Unbind word; Overbloom/gear names 3-word format locked; Vault zirconia-only locked; Zirconia public; Dragon armor will-bearers canon for last 5 arcs; Hollowbrand named | LOCKED |
 
 ### Open Decisions
 | ID | Topic | Question | Default draft | Status |
 |---|---|---|---|---|
-| OPN-001 | Noctyrr spelling | Noctyrr (canon record) or Noctryn (owner message)? | Noctyrr | OPEN |
-| OPN-002 | Non-Eden Aevaseed 1-word name | Use first word of Unbind as Aevaseed name? | Yes | OPEN |
-| OPN-003 | Non-Eden Overbloom names | Final 3 unique words (no generic English tail). | draft placeholders only | OPEN |
-| OPN-004 | Gear evolution names | Final 2/3-word names for evolved conduits. | draft | OPEN |
-| OPN-005 | Zirconia vault migration | Migrate old "humans can store items" to "only zirconia mana metal items can be stored/summoned". | Yes | OPEN |
-| OPN-006 | S-level baselines | Confirm real/shown S per character per arc. | Eden real S4 shown S2; Year5 S2 | OPEN |
-| OPN-007 | Zirconia secret scope | Which clans/people know zirconia is earth-core/Aiwa part? | TBD | OPEN |
-| OPN-008 | Dragon/armor canon | "All guardians except Melsche dragons" / "all will-bearers have mechanical dragon armor" = canon? | NO (not recorded) | OPEN |
-| OPN-009 | Hushborn named system | "Hollow..." named power system (user memory) not found in repo. | find/confirm | OPEN |
+| OPN-001 | Noctyrr spelling | Noctyrr (canon record) or Noctryn (owner message)? | Noctyrr | LOCKED (owner 2026-12-27). Rule: if owner misspells/forgets name, assistant uses correct canon spelling. |
+| OPN-002 | Non-Eden Aevaseed 1-word name | Use first word of Unbind as Aevaseed name? | Yes | LOCKED (owner 2026-12-27) |
+| OPN-003 | Non-Eden Overbloom names | Final 3 unique words (no generic English tail). | Yes, format locked; names TBD | LOCKED-FORMAT (owner 2026-12-27) |
+| OPN-004 | Gear evolution names | Final 2/3-word names for evolved conduits. | Yes | LOCKED-FORMAT (owner 2026-12-27) |
+| OPN-005 | Zirconia vault migration | Migrate old "humans can store items" to "only zirconia mana metal items can be stored/summoned". | Yes | LOCKED (owner 2026-12-27). Term spelling to confirm: "Zirconia Mana Metal". |
+| OPN-006 | S-level baselines | Confirm real/shown S per character per arc. | Eden real S4 shown S2; Year5 S2 (draft baseline) | OPEN (needs owner confirmation after explanation) |
+| OPN-007 | Zirconia knowledge | Public knowledge or secret? | Public knowledge | LOCKED (owner 2026-12-27): zirconia origin is public knowledge. |
+| OPN-008 | Mechanical dragon armor for will-bearers | Add canon? | Yes. Use for last 5 arcs. | LOCKED (owner 2026-12-27) — detail drafting needed. |
+| OPN-009 | Hushborn power system | Create named system. | Hollowbrand | LOCKED-NAME (owner 2026-12-27) — system details to draft. |
 
 ---
 # 2. WRLD — World
 
 ## 2.1 Cosmology & Lore
+
+### Throne / Will-Bearer Dragon Armor (new canon)
+| ID | Fact | Status |
+|---|---|---|
+| WRLD-013 | All Throne-bearers / will-bearers can manifest mechanical dragon armor (canon). | LOCKED (owner 2026-12-27) |
+| WRLD-014 | Mechanical dragon armor use window: last 5 arcs (Arc 16-20 / confirm exact arc range). | DRAFT (owner said last 5 arcs) |
+| WRLD-015 | Existing recorded examples: [Solacryn] (Sepiroth), [Umbraxis] (Melsche), [Eclipse Sovereign] (combined, Eden). Other bearers need named armor designs. | DRAFT |
+
 | ID | Fact | Status | Evidence |
 |---|---|---|---|
 | WRLD-001 | Elysmar is the world; Aiwa is planet's mind/mother of all beings (registry). | LOCKED | systems.md/creatures.md |
@@ -127,7 +145,7 @@ Last updated: 2026-12-26
 | WRLD-041 | aiwa_planet (planet alive: Aiwa) | 951 (Arc 20) | LOCKED(owner 2026-12-26) | reveal-guard |
 | WRLD-042 | melsche_nexus (Melsche from Nexus/exiled) | 951 (Arc 20) | LOCKED(owner 2026-12-26) | reveal-guard |
 | WRLD-043 | Eden secret gear true use | private/no-witness only | LOCKED | active-canon-locks |
-| WRLD-044 | Zirconia origin (earth core, part of Aiwa) | secret (certain clans/people) | DRAFT | owner 2026-12-26 |
+| WRLD-044 | Zirconia origin (earth core, part of Aiwa) | public knowledge | LOCKED (owner 2026-12-27) | owner decision |
 
 ---
 # 3. CHAR — Characters
@@ -253,7 +271,7 @@ Last updated: 2026-12-26
 | POWR-030 | Zirconia mana metal reacts with Aevaseed resonance; can grow/evolve with user. | DRAFT(owner) |
 | POWR-031 | Spirit body must be zirconia mana metal for co-evolution. | DRAFT(owner) |
 | POWR-032 | Only zirconia mana metal items can be stored in Heaven Vault and summoned via Vault Card. | DRAFT(owner, migration needed) |
-| POWR-033 | Secret: zirconia comes from earth core and is part of Aiwa. Public: normal norm. | DRAFT(owner) |
+| POWR-033 | Zirconia comes from earth core and is part of Aiwa. Public knowledge. | LOCKED (owner 2026-12-27) |
 | POWR-034 | Blacksmiths are vital; only they can reforge/repair/retemper zirconia conduits/spirit bodies. | DRAFT(owner) |
 | POWR-035 | Damaged conduit may lose resonance until reforged. | DRAFT |
 | POWR-036 | Vault Card only for humans with Aiwa-spark; Veil/Hushborn fail -> ash-frost. | LOCKED |
@@ -268,6 +286,16 @@ Last updated: 2026-12-26
 | HSB-005 | Hollow Sovereign (Ulmereth) | sovereign hollow core | consume/overwrite | Triad-level late arc | LOCKED(name/role) |
 | HSB-006 | Hollow Gate | living Wound-mouth (Titan) | gate/wound threat | arc 15 event | LOCKED |
 | HSB-007 | Hollow Marshals | field title below Hierarch | lead 2+ seat legions | cut off/misled | LOCKED |
+
+### Hollowbrand (Hushborn Power System) — DRAFT v0.1
+| ID | Rule | Status |
+|---|---|---|
+| HSB-030 | System name | Hollowbrand (Hushborn power system, distinct from human Aevaseed). | LOCKED-NAME |
+| HSB-031 | Source | Ash/Hush corruption + hollow core (not Aevaseed, not mana-aura call). | DRAFT |
+| HSB-032 | Use | Hushborn manifest by corruption class/core; no Aevaseed Call/Unbind/Overbloom. | DRAFT |
+| HSB-033 | Growth | by corruption depth/core size/consumption (to be fully designed). | OPEN |
+| HSB-034 | Counter | Aevaseed/conduit attacks, light, evidence, Aiwa-spark reactions, seal/containment. | DRAFT |
+
 
 ### 12 Hierarch Seats (Hushborn top generals)
 | ID | Seat | Name | Legion/domain | Limit | Counter | First arc | Status |

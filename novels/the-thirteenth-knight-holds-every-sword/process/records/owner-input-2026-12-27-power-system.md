@@ -79,3 +79,10 @@ Owner note: "Cek lagi semua, jangan salah dan melewatkan apapun"
 1. Lock juga perlu disusun lagi sambil menyusun arc baru.
 2. Format plot card, summary, dan file produksi lain perlu update format yang lebih lengkap dan memudahkan penulisan.
 (Konteks sebelumnya: owner ok tulis ulang semua chapter kecuali chapter 0001; ingin 20 arc disusun baru setelah fase 3 selesai.)
+
+## Owner Review (2026-12-27 follow-up 9) — CONFIRMED
+1. DPN-003: YA. "Chapter 0001" = CH 001 tetap anchor; rebuild mulai CH 002.
+2. DPN-002: YA. Relationship record = `process/records/relationships.md` + anchor di MASTER_CANON.
+3. Fase 3.8 dipindah di atas 3.7 dan hanya buat formatnya saja sampai optimal.
+4. Fase 3.7 dimasukkan ke Fase 4. Sebelum mengeksekusi Fase 4, buat draf arc dan plot dulu.
+5. Fokus sekarang di Fase 3. Jangan jalankan plan dulu. Cek ulang minimal 2x, asah/poles sampai maksimal.

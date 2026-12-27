@@ -4,7 +4,12 @@ Status: LOCKED (plan) — execute only by phases in order
 Last updated: 2026-12-27
 Owner approval: user agreed to single-source MASTER_CANON + derived machine files + archive inputs (2026-12-27)
 
-## 0) Non-Negotiables (must not violate)
+## 0) Current Focus
+- **FOKUS SEKARANG: FASE 3 (3.0–3.7).**
+- Fase 4/5 belum dijalankan.
+- Sebelum eksekusi Fase 4: wajib buat **draft arc & plot (Fase 4.0)** dulu dan dapat approval owner.
+
+## 0A) Non-Negotiables (must not violate)
 | ID | Rule | Status |
 |---|---|---|
 | MPL-001 | MASTER_CANON.md is the ONLY authoritative/editable canon source. | LOCKED |
@@ -26,7 +31,7 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 | C. Engine/Tool Config | Runtime/tool configuration | `engine/layout.json`, tool scripts/config needed by runtime | YES only for tool/config needs, not canon |
 | D. Process Records | Work/audit artifacts | `process/records/*`, plot cards, summaries, drafts, audits | YES (operational), must reference MASTER_CANON IDs |
 | E. Archive | Historical input snapshots | `input/_archive/<YYYY-MM-DD>/...` | NO (read-only archive) |
-| F. Chapters/Output | Story output | `output/chapters/*` | YES only in Fase 4 retrofit with gates |
+| F. Chapters/Output | Story output | `output/chapters/*` | YES only in Fase 4 rebuild with gates (CH 001 locked) |
 
 ## 2) What to Keep / Fix / Improve
 ### Keep (already good)
@@ -69,7 +74,7 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 ### Fase 3.1 — Complete MASTER_CANON (absorb remaining input content)
 **Goal:** MASTER_CANON fully covers all canon-relevant input.
 **Actions (add sections, table+ID)**
-- Arc detail 0-20 baseline (goal/conflict/key beats/reveal/end state) from `outline/arc-0..20.md` + `series.md` (baseline only; final replan happens in Fase 3.7).
+- Arc detail 0-20 baseline (goal/conflict/key beats/reveal/end state) from `outline/arc-0..20.md` + `series.md` (baseline only; final arc/plot draft happens in Fase 4.0).
 - Style/format rules from `style/*` (style-pack, capitalization, techniques, profile, audience, banned names/words).
 - Module/genre/romance rules from `modules/*` (genre/romance plan).
 - Proposals/decision history from `proposals.md`, `proposals-audit.md` (LOCKED/REJECTED/OPEN historical record).
@@ -130,59 +135,71 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 - **Extend `battle_check.py`:** optional/gradual "power clarity" rule for action scenes: when power is used, check presence of Aevaseed Call/conduit/effect/cost-limit markers in nearby context (heuristic, WARN first then ERROR after calibration).
 - **Add `tools/release_gate.py` (orchestrator only, no new checker logic):** runs sync_master_canon --check + canon_check + calendar_check + validate A-B + format_check A-B + export/build dry check + asset/tag policy check. Single command before release.
 - **CI parity:** add sync_master_canon --check and selected release checks to `ci.py` (or make ci call release_gate in check mode).
-- **Release policy conflict (must resolve before implementation):** current `release_upto.py` refuses overwrite existing tag; owner previously asked "clobber/replace aset lama". Recommended safe rule: keep no-clobber default; allow explicit `--replace-assets` for same cumulative tag only when owner requests; never delete unrelated tags/releases; always log URL/assets. (Needs owner confirmation at Fase 5 implementation.)
+- **Release policy conflict (must resolve before implementation):** current `release_upto.py` refuses overwrite existing tag; owner previously asked "clobber/replace aset lama". Recommended safe rule: keep no-clobber default; allow explicit `--replace-assets` for same cumulative tag only when owner requests; never delete unrelated tags/releases; always log URL/assets. (Needs owner confirmation at Fase 5 implementation, DPN-001.)
 - **Do NOT add** `logic.py` / `action.py` duplicates; improve `scene_logic_check.py` / `battle_check.py`.
 **Gate:** tool tests/targeted runs green; canon_check/calendar_check/validate 0/0.
 
-### Fase 3.7 — Arc/Plot Replan (20 Arcs) + Lock Restructure
-**Goal:** rebuild story structure for 20 arcs (clean, post-canon-lock).
-**Timing:** after Fase 3.0-3.6 green.
-**Actions**
-- Replan Arc 0-20 in MASTER_CANON (table+ID): arc goal, conflict, antagonist pressure, key beats, relic discovery/transfer, power evolution (every 4 arcs), dragon armor/relic milestones (Arc 17+), reveal windows, end-state, chapter range target.
-- Restructure locks together with arc plan:
+### Fase 3.7 — Production Format Upgrade (FORMATS ONLY, sampai optimal)
+**Goal:** buat format produksi yang lengkap, jelas, dan memudahkan penulisan. (Bukan replan arc, bukan tulis chapter.)
+**Timing:** setelah 3.6 hijau. **Fokus Fase 3 berakhir di sini.**
+**Actions (buat/update template saja)**
+- **Plot card (per chapter) — template final:**
+  - ID/header: chapter, arc, date/time, location(s), POV, cast present.
+  - Beat plan: scene goal / obstacle / action / consequence / hook (per scene).
+  - Canon refs: MASTER_CANON IDs used (CHAR/WRLD/POWR/RELC/OVR/GRR etc.).
+  - Power: Aevaseed call, conduit, effect, cost/limit, enemy response, state change.
+  - POWER TRACK: Characters; Aevaseed call(s); Conduit(s); Effect+cost/limit; S-real/S-shown; Evolution/reforge; Secret/no-witness yes/no.
+  - Relationship: REL Δ (who, A->B/B->A, before->after, reason).
+  - Continuity: debts opened/paid, promises, injuries/resources, handoff to next chapter.
+  - Safety: reveal/secret lock check, no forbidden leak, anti-filler check.
+- **Summary (per chapter) — template final:**
+  - factual beats (what happened), state changes (time/place/injury/resource/knowledge), REL Δ, debts opened/paid, ending hook.
+- **Arc tracker template:** arc goal/conflict, chapter range, milestone (relic found/transfer, evolution per 4 arcs, Unbind/Overbloom window, dragon armor eligibility), reveal window, end-state.
+- **Relationship record:** `process/records/relationships.md` (DPN-002 CONFIRMED) with columns: ID, Char A, Char B, Score A->B, Score B->A, Band, Last change, Reason, Chapter, Status.
+- **Chapter gate checklist (pre-gate):** anti-filler (WQ), canon IDs, power clarity, REL Δ logged, reveal safe, format ok.
+- **Rules:** templates reference MASTER_CANON IDs; no duplicate canon facts; simple to fill during production.
+**Gate:** format/layout consistency; no tool break; templates reviewed/polished.
+
+## Fase 4 — Arc/Plot Draft + Chapter Rebuild (SETELAH FASE 3 SELESAI)
+> Fase 4 belum dieksekusi sekarang. Sebelum eksekusi Fase 4, wajib buat draft arc & plot dulu dan disetujui owner.
+
+### Fase 4.0 — Arc/Plot Draft (20 Arcs) + Lock Restructure (DRAFT FIRST)
+**Goal:** susun draft arc/plot baru untuk 20 arc, lalu kunci setelah review owner.
+**Actions (draft dulu)**
+- Draft Arc 0-20 plan di MASTER_CANON (table+ID): arc goal, conflict, antagonist pressure, key beats, chapter range target, relic discovery/transfer (RLC), power evolution every 4 arcs, Unbind/Overbloom windows, dragon armor/relic milestones (Arc 17+), reveal windows, end-state.
+- Draft lock restructure bersamaan:
   - `reveal-guard` (what can appear when)
-  - `world-lock` / canon locks (Unbind/Overbloom windows, relic/dragon rules, secret constraints)
+  - `world-lock` / canon locks (windows/rules/secret constraints)
   - `active-canon-locks` pointer/derived summary
-- After replan: regenerate derived JSON locks from MASTER_CANON (sync --check).
-- Keep CH 001 as anchor unless owner explicitly approves change (DPN-003).
-- Mark old arc plan as superseded (archive/record), not silently mixed.
-**Gate:** canon_check + calendar_check 0/0; sync --check 0/0.
+- Mark old 16-arc/old arc assumptions as superseded (archive/record), not mixed silently.
+- Present draft to owner for review/approval.
+- **No chapter rebuild before owner approves arc/plot draft + locks.**
+**Gate (when executed):** canon_check + calendar_check 0/0; sync --check 0/0.
 
-### Fase 3.8 — Production Format Upgrade (templates)
-**Goal:** make writing records complete and easy to use during production.
-**Actions (update templates)**
-- **Plot card (per chapter):** chapter ID, arc, date/time, location, POV, cast present, scene goal/obstacle/action/consequence/hook, Aevaseed call/conduit/cost-limit, POWER TRACK, REL Δ, reveal/secret safety check, debts opened/paid, continuity hooks, next-chapter handoff.
-- **Summary (per chapter):** factual beat summary + state changes (location/time/injury/resource/reveal), REL Δ, debts, hook.
-- **Arc tracker:** per-arc milestones (relic, evolution, Unbind/Overbloom, dragon armor eligibility), chapter coverage.
-- **Relationship record:** `process/records/relationships.md` (REL-### table) after DPN-002 confirmation.
-- **Gate checklist card:** pre-gate anti-filler + canon + format + power clarity.
-**Rule:** templates reference MASTER_CANON IDs; no duplicate canon facts.
-**Gate:** format/layout consistency; no tool break.
-
-### Fase 4 — Rebuild/Rewrite Chapters (post 3.7/3.8)
-**Goal:** produce clean chapters aligned to MASTER_CANON and new 20-arc plan.
-**Default scope (pending DPN-003):** keep CH 001; rebuild/rewrite CH 002 onward.
-**Batches (proposal)**
-- 4A: CH 002-020 (pilot, establish new voice/format/anti-filler discipline)
-- 4B: CH 021-054
-- 4C: CH 055-100
-- 4D+: continue per new 20-arc plan
+### Fase 4.1 — Chapter Rebuild/Rewrite (setelah 4.0 disetujui)
+**Goal:** tulis ulang chapter bersih sesuai MASTER_CANON + arc/plot draft yang sudah disetujui.
+**Scope (DPN-003 CONFIRMED):** CH 001 tetap; rebuild mulai CH 002 onward.
+**Batches (proposal, bisa menyesuaikan arc plan baru)**
+- 4.1A: CH 002-020 (pilot, kunci voice/format/anti-filler)
+- 4.1B: CH 021-054
+- 4.1C: CH 055-100
+- 4.1D+: lanjut sesuai 20-arc plan
 **Rules**
-- Use plot card template before drafting.
-- No filler (WQ rules). Wordcount from substance.
-- Show power clearly (Aevaseed Call + conduit + effect + cost/limit).
-- Apply relationship scale through behavior; log REL Δ.
-- No reveal leaks; respect lock windows.
-- CH 001 unchanged unless owner explicitly requests.
-**Gate per batch/chapter:** gate.py for chapter promotion + validate range + canon_check + calendar_check + format_check = 0/0.
+- Plot card wajib sebelum draft.
+- No filler (WQ). Wordcount dari substansi.
+- Power clarity: Aevaseed Call + conduit + effect + cost/limit + respons musuh.
+- Relationship lewat behavior; log REL Δ.
+- No reveal leaks; patuh lock windows.
+- CH 001 tidak diubah kecuali owner minta eksplisit.
+**Gate per batch/chapter:** gate.py (promotion) + validate range + canon_check + calendar_check + format_check = 0/0.
 
-### Fase 5 — QA / Template Packaging / Release (if requested)
-**Goal:** stable template for future novels.
+## Fase 5 — QA / Template Packaging / Release (jika diminta)
+**Goal:** stabil dan jadi template novel berikutnya.
 **Actions**
 - Full recheck affected range.
 - Run release gate (sync --check + canon + calendar + validate + format + build/export checks).
-- Create a reusable "novel template" checklist from this structure (MASTER_CANON + derived JSON + sync check + gates + archive rule + anti-filler + relationship scale + Aktif Agent mode).
-- Release only when owner requests.
+- Create reusable "novel template" checklist (MASTER_CANON + derived JSON + sync check + gates + archive rule + anti-filler + relationship scale + Aktif Agent mode + production templates).
+- Release only when owner requests (resolve DPN-001 first).
 
 ## 3A) Writing Quality Policy — Anti-Filler (LOCKED)
 **Problem:** writing filler just to reach minimum word count (e.g. 2500) creates bloat, repetition, and fake progress.
@@ -299,18 +316,18 @@ When MASTER_CANON and machine files conflict:
 Never treat machine file as canon.
 
 ## 4A) Pending Owner Decisions (block only their implementation)
-| ID | Decision | Recommended default | Why pending |
+| ID | Decision | Recommended default | Status |
 |---|---|---|---|
-| DPN-001 | Release overwrite policy | Keep no-clobber default; allow explicit `--replace-assets` same-tag only when owner requests | Existing tool refuses overwrite, but owner asked replace old assets. Must be one safe rule. |
-| DPN-002 | Relationship record location | `process/records/relationships.md` + anchors in MASTER_CANON | Needs confirmation before creation. |
-| DPN-003 | CH 001 treatment during rebuild | Keep CH 001 as anchor; rebuild from CH 002 onward | Owner said "except chapter 0001"; confirm means CH 001. |
+| DPN-001 | Release overwrite policy | Keep no-clobber default; allow explicit `--replace-assets` same-tag only when owner requests | PENDING (confirm at Fase 5 implementation) |
+| DPN-002 | Relationship record location | `process/records/relationships.md` + anchors in MASTER_CANON | CONFIRMED (owner 2026-12-27) |
+| DPN-003 | CH 001 treatment during rebuild | Keep CH 001 as anchor; rebuild from CH 002 onward | CONFIRMED (owner 2026-12-27: "kecuali chapter 0001" = CH 001 tetap) |
 
 ## 5) Risk Controls
 | Risk | Control |
 |---|---|
 | Tool breaks due to moved path | Fase 3.0 dependency map first; keep DERIVED-KEEP paths stable. |
 | Hidden canon drift | MASTER_CANON-only edit rule + sync --check. |
-| Chapter regressions | No chapter edits before 3.x; batch retrofit with gates. |
+| Chapter regressions | No chapter edits before Fase 3 green + 4.0 approved; batch rebuild with gates. |
 | Schema break in JSON | Preserve schema/keys; change values only; test tools after each file. |
 | Over-archive | Never archive TOOL-CONFIG/DERIVED-KEEP until confirmed unused. |
 | Accidental git noise | No push; never add `.serena/`; inspect status before commit. |
@@ -321,21 +338,22 @@ Never treat machine file as canon.
 - [ ] Only derived/tool-config files remain active under `input/`.
 - [ ] Derived JSONs synced from MASTER_CANON and drift-check passes.
 - [ ] canon_check/calendar_check/validate/format_check green.
-- [ ] 20-arc plot/lock replan completed (Fase 3.7).
-- [ ] Production templates upgraded (Fase 3.8).
-- [ ] Chapter rebuild completed for agreed scope with 0/0 gates.
+- [ ] Production templates upgraded (Fase 3.7, formats only).
+- [ ] 20-arc plot/lock draft created and owner-approved (Fase 4.0).
+- [ ] Chapter rebuild completed for agreed scope with 0/0 gates (CH 001 kept).
 - [ ] Process/docs point to MASTER_CANON.
 - [ ] Release gate exists and passes.
 - [ ] Anti-filler policy + relationship-level schema + Aktif Agent mode documented.
-- [ ] Relationship tracking file created after DPN-002 confirmation.
+- [ ] `process/records/relationships.md` created (DPN-002 confirmed).
 - [ ] Template checklist documented for next novel.
 
 ## 7) Execution Commitments (assistant)
-- I will follow phases in order (3.0 -> 3.1 -> 3.2 -> 3.3 -> 3.4 -> 3.5 -> 3.6 -> 3.7 -> 3.8 -> 4 -> 5).
+- I will follow phases in order (3.0 -> 3.1 -> 3.2 -> 3.3 -> 3.4 -> 3.5 -> 3.6 -> 3.7) for current Fase 3 focus, then stop for owner review before Fase 4.
+- Fase 4 execution requires: 4.0 arc/plot draft + lock restructure approved by owner first.
 - I will not skip dependency map.
 - I will not archive tool-coupled files before confirming replacements/needs.
-- I will not mass-edit/rebuild chapters before 3.x and 3.7/3.8 foundations are ready.
-- I will keep CH 001 unchanged unless owner explicitly confirms otherwise.
+- I will not mass-edit/rebuild chapters before Fase 3 green and 4.0 approved.
+- I will keep CH 001 unchanged (DPN-003 confirmed).
 - I will not use filler to chase wordcount; I will add substance or cut.
 - I will not spawn subagents unless owner activates "Aktif Agent" mode.
 - I will report conflicts/blocks immediately with options.

@@ -70,3 +70,12 @@ Owner note: "Cek lagi semua, jangan salah dan melewatkan apapun"
 2. Minta level hubungan antar karakter (ide Persona 5), skala -10 (paling buruk) sampai 10 (paling baik), 0 netral. Minta skema dan pelajari sumber.
 3. Minta mode "Aktif Agent": hanya jalan saat owner mengizinkan penggunaan agent. Susun rencana penggunaan agent/subagent saat mode aktif; jika tidak diaktifkan tetap normal.
 4. Setuju masukkan optimasi gate/workflow (sync_master_canon --check, extend battle/canon checks, release gate orchestrator) ke MASTER_PLAN.
+
+## Owner Review (2026-12-27 follow-up 7)
+1. Fase 4/5 dipertanyakan: owner tidak apa-apa menulis ulang semua chapter kecuali chapter 0001 (kemungkinan maksud CH 001; perlu konfirmasi). 
+2. Ingin susun ulang plot dan arc lagi karena perubahan 16 arc -> 20 arc; 20 arc disusun baru setelah fase 3 dan lain sebagainya selesai.
+
+## Owner Review (2026-12-27 follow-up 8)
+1. Lock juga perlu disusun lagi sambil menyusun arc baru.
+2. Format plot card, summary, dan file produksi lain perlu update format yang lebih lengkap dan memudahkan penulisan.
+(Konteks sebelumnya: owner ok tulis ulang semua chapter kecuali chapter 0001; ingin 20 arc disusun baru setelah fase 3 selesai.)

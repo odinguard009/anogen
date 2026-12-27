@@ -7,7 +7,8 @@
     "combat",
     "equipment",
     "genres",
-    "romance"
+    "romance",
+    "rewrite_plan"
   ],
   "settings": {
     "chapter_words_min": "2500",

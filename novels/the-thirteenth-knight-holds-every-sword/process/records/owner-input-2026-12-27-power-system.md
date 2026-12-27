@@ -49,3 +49,9 @@ Owner note: "Cek lagi semua, jangan salah dan melewatkan apapun"
 
 - OPN-018 decision: **LOCKED**. Eden combined dragon armor = **[Asterion Xulvyr]** (replaces Eclipse Sovereign).
 - Owner request: asah ulang semua hal, jangan salah dan melewatkan apapun.
+
+## Owner Review (2026-12-27 follow-up 3)
+1. GRR-005 (Noctyrr Gate) dan GRR-006 (Vault Card) tidak perlu ada sebagai gear conduit row; Vault Card bukan hanya Eden tapi semua petarung. Nama Unbind dan Overbloom harus selalu ada nama Aevaseed di dalamnya (Unbind/Overbloom terasa seperti ekstensi/evolusi Aevaseed).
+2. Banyak weapon/armor/item personal masih generik (contoh GRR-019, GRR-022, GRR-025, dll). Ganti jadi nama unik.
+3. Seperti Bleach: saat Aevaseed, Unbind, dan Overbloom pertama kali muncul, di belakang nama selalu ada arti keren. Contoh: [Noctyrr] (Void Door), [Arkheva] (Heavens Gate).
+4. Dragon manifestation dan dragon armor limit waktu 300 detik. Dragon yang bisa manifest hanya yang telah membuat kesepakatan dengan host mereka, plus telah recover relic mereka. Sebar relic dewa ke semua arc (beberapa arc ditemukan/dipindah-tangankan sampai ke host masing-masing). Exa adalah Relic Melsche dan Inead adalah relic Sepiroth; awalnya Eden tidak tahu, rahasia terbuka saat akan awakening.

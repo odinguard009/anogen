@@ -210,7 +210,7 @@
       "title": "Audience"
     },
     {
-      "path": "input/style/banned.md",
+      "path": "input/_archive/2026-12-27/style/banned.md",
       "kind": "STYLE",
       "owns": "banned phrases and words",
       "not_here": "story content",

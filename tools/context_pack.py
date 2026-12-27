@@ -281,7 +281,10 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
         LAST["style_omitted"] = style_omitted
         add("Style pack", read(STYLE / "style-pack.md"), 16000)
         add("Style profile", prof, 20000)
-        add("Banned phrases", read(STYLE / "banned.md"), 2500)
+        _b = STYLE / "banned.md"
+        if not _b.exists():
+            _b = STORY / "_archive" / "2026-12-27" / "style" / "banned.md"
+        add("Banned phrases", read(_b), 2500)
     if want_d:
         ep = epigraph_for(n)
         if ep:

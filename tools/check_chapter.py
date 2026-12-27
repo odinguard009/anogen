@@ -20,7 +20,10 @@ more most other some about after before above below between through during while
 
 
 def load_banned():
-    txt = read(STYLE / "banned.md")
+    _b = STYLE / "banned.md"
+    if not _b.exists():
+        _b = STORY / "_archive" / "2026-12-27" / "style" / "banned.md"
+    txt = read(_b)
     m = re.search(r"^##\s+Phrases\s*$(.*?)(?=^##\s|\Z)", txt, re.S | re.M)
     lines = m.group(1).splitlines() if m else read(TOOLS / "banned_default.txt").splitlines()
     out = []

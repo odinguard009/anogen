@@ -90,7 +90,7 @@
   ],
   "files": [
     {
-      "path": "input/index.md",
+      "path": "input/_archive/2026-12-27/index.md",
       "kind": "CONFIG",
       "owns": "read-first index for active/optional/archive input files; navigation only, no canon",
       "not_here": "canon/rules/style/plot content -> their home files",

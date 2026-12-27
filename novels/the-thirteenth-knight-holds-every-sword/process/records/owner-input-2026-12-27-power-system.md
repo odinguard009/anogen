@@ -55,3 +55,8 @@ Owner note: "Cek lagi semua, jangan salah dan melewatkan apapun"
 2. Banyak weapon/armor/item personal masih generik (contoh GRR-019, GRR-022, GRR-025, dll). Ganti jadi nama unik.
 3. Seperti Bleach: saat Aevaseed, Unbind, dan Overbloom pertama kali muncul, di belakang nama selalu ada arti keren. Contoh: [Noctyrr] (Void Door), [Arkheva] (Heavens Gate).
 4. Dragon manifestation dan dragon armor limit waktu 300 detik. Dragon yang bisa manifest hanya yang telah membuat kesepakatan dengan host mereka, plus telah recover relic mereka. Sebar relic dewa ke semua arc (beberapa arc ditemukan/dipindah-tangankan sampai ke host masing-masing). Exa adalah Relic Melsche dan Inead adalah relic Sepiroth; awalnya Eden tidak tahu, rahasia terbuka saat akan awakening.
+
+## Owner Review (2026-12-27 follow-up 4)
+1. Terlalu banyak kata "Oath" dalam arti nama Aevaseed/Unbind/Overbloom. Variasikan.
+2. Relic tidak harus bentuk core; bisa senjata seperti Melsche atau Sepiroth. Relic punya kekuatan khusus walau tidak digunakan oleh Host, tapi akan lebih kuat lagi jika digunakan oleh Host.
+3. Nama armor naga harus 3 kata sebagai indikasi armor/item tingkat tertinggi.

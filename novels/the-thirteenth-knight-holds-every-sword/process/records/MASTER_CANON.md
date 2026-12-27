@@ -86,9 +86,10 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 | CHG-007 | 2026-12-27 | MASTER_CANON v1.0 Fase 1 draft | full WRLD/CHAR/POWR/STRY tables expanded | DRAFT |
 | CHG-008 | 2026-12-27 | Owner conflict resolutions applied | Tesk final; Vault hard Zerphinia-only A; Aevum v5 accepted; naming free/unique rule (OPN-002 overridden); Hollowbrand system yes; Noctyrr Gate cleanup yes; spirit body Zerphinia yes; all names unique/non-generic; dragon armor Arc 17+; evolution every 4 arcs | LOCKED |
 | CHG-009 | 2026-12-27 | Dragon armor names de-genericized + Kaurveth redemption input | Armor names replaced with unique mythic names; redemption/host-transfer idea recorded as OPEN (CFX-010/OPN-017) | DRAFT |
-| CHG-010 | 2026-12-27 | OPN-017 decided B + Eclipse Sovereign rename proposal | Kaurveth host/will moves to Felix after defeat; Eden combined armor rename proposed as [Asterion Xulvyr] | LOCKED/DRAFT |
-| CHG-011 | 2026-12-27 | OPN-018 locked | Eden combined dragon armor renamed to [Asterion Xulvyr] | LOCKED |
+| CHG-010 | 2026-12-27 | OPN-017 decided B + Eclipse Sovereign rename proposal | Kaurveth host/will moves to Felix after defeat; Eden combined armor rename proposed as [Asterion Xulvyr Nocthrone] | LOCKED/DRAFT |
+| CHG-011 | 2026-12-27 | OPN-018 locked | Eden combined dragon armor renamed to [Asterion Xulvyr Nocthrone] | LOCKED |
 | CHG-012 | 2026-12-27 | Owner review follow-up 3 applied | Removed GRR-005/006 rows; Vault Card universal for all Aiwa-spark fighters; Unbind/Overbloom must contain Aevaseed name (PWR-012/010/004/005 updated); first-appearance meaning rule added (PWR-017) with Aevaseed meanings; generic gear renamed to unique names; dragon manifestation 300s + pact+relic condition (PWR-018/019/020, DRA-004/005/006); relic distribution RLC table added; Exa=Relic Melsche, Inead=Relic Sepiroth (Eden unaware until awakening); Eden Unbind/Overbloom rename proposed (CFX-011/OPN-019) | DRAFT/LOCKED-mix |
+| CHG-013 | 2026-12-27 | Owner review follow-up 4 applied | Diversified meanings (removed repeated Oath); relics can be weapon/armor/item not only core; relic has special power without host and stronger with rightful host (DRA-008/PWR-021); dragon armor names set to 3 words | DRAFT/LOCKED-mix |
 
 ## 1.5 Open Decisions
 | ID | Topic | Question | Default/proposal | Status |
@@ -396,7 +397,7 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 | PWR-007 | Costs | mana, stamina, focus, heat/cold/Chill, ash exposure, collateral, cooldown, radius. | LOCKED(core) |
 | PWR-008 | Formula | Aevaseed (source) + Call (control) + Conduit (form) + Cost/Limit | DRAFT(v5 target) |
 | PWR-009 | B/W/C | Old W/C/B = archive note only; not active combat typing. | DRAFT(v5 target, CFX-003) |
-| PWR-010 | Naming format | Aevaseed 1 word; Unbind 2 words and must include Aevaseed name; Overbloom 3 words and must include Aevaseed name. Gear evolution name up to 3 words. All names unique, non-generic. | LOCKED (owner 2026-12-27) |
+| PWR-010 | Naming format | Aevaseed 1 word; Unbind 2 words and must include Aevaseed name; Overbloom 3 words and must include Aevaseed name. Gear evolution name up to 3 words. Dragon armor name 3 words. All names unique, non-generic. | LOCKED (owner 2026-12-27) |
 | PWR-011 | Anti-filler | show call/conduit/effect/cost through action. | LOCKED |
 | PWR-012 | Name freedom rule | Aevaseed/Unbind/Overbloom names are free as long as unique per character and non-generic. Unbind/Overbloom must contain Aevaseed name; position free. (overrides OPN-002) | LOCKED (owner 2026-12-27) |
 | PWR-013 | Clarity rule | Each major action: "A activates (Aevaseed call), conduit X, effect Y, limit/cost Z, enemy responds W". | LOCKED |
@@ -405,7 +406,8 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 | PWR-017 | First-appearance meaning rule | On first appearance of Aevaseed/Unbind/Overbloom, show meaning in text after name: `[Name]` (Meaning). Example: `[Noctyrr]` (Void Door), `[Arkheva]` (Heavens Gate). Meaning must be short, unique-feeling, cool. | LOCKED (owner 2026-12-27) |
 | PWR-018 | Dragon manifestation limit | Dragon manifestation and dragon armor max duration 300 seconds. | LOCKED (owner 2026-12-27) |
 | PWR-019 | Dragon manifestation conditions | Dragon can manifest only after pact/agreement with host AND host has recovered that Sovereign's relic. Without both, no manifestation. | LOCKED (owner 2026-12-27) |
-| PWR-020 | Relic distribution rule | Sovereign relics are distributed across arcs (found/transferred) until they reach rightful hosts. Exa = Relic of Melsche; Inead = Relic of Sepiroth. Eden initially does not know; truth revealed at awakening. | LOCKED (owner 2026-12-27) |
+| PWR-020 | Relic distribution rule | Sovereign relics are distributed across arcs (found/transferred) until they reach rightful hosts. Relic form can be weapon/armor/item (not only core). Exa = Relic of Melsche; Inead = Relic of Sepiroth. Eden initially does not know; truth revealed at awakening. | LOCKED (owner 2026-12-27) |
+| PWR-021 | Relic power rule | Relic has special power even without rightful host; with rightful host, power is much stronger and fully resonant. | LOCKED (owner 2026-12-27) |
 
 ## 4.2 S-Real / S-Shown Tracker
 | ID | Character | S-real baseline | S-shown baseline | Notes | Status |
@@ -452,7 +454,7 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 | ASM-009 | Valerius Aurenmark | Esk | Iron Verdict | verdict/bind/command pressure | DRAFT |
 | ASM-010 | Ishani of Saravant | Ilm | Dream Veil | dream/sleep/calm/door | DRAFT |
 | ASM-011 | Duke Aldous Argentine | Durn | Iron Decree | iron sentence/command | DRAFT |
-| ASM-012 | King Theodric IV | Orrin | Crown Oath | oath ward/lawful cut | DRAFT |
+| ASM-012 | King Theodric IV | Orrin | Crown Mandate | oath ward/lawful cut | DRAFT |
 | ASM-013 | Ysolde Lisle | Cathra | Name Ledger | read/seal/restore name | DRAFT |
 | ASM-014 | Tesfane Okoru | Hesk | Grave Pull | pull/hold/rescue force | DRAFT |
 | ASM-015 | Hildegard Ostwald | Mirren | Ward Bell | ward/rule/room hold | DRAFT |
@@ -473,21 +475,21 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 | OVR-001 | Eden | Noctyrr | Noctyrr Veythrun | Void Door Unshackled | 11 | Noctyrr Veythrun Solveth | Void Door Sovereign Night | PROPOSAL (replaces Evrin Veythrun; needs owner confirm) |
 | OVR-002 | Eden | Arkheva | Arkheva Seraphar | Heavens Gate Unsealed | 11 | Arkheva Seraphar Caelvoss | Heavens Gate Sovereign Record | PROPOSAL (replaces Seraphar Vaultwind) |
 | OVR-003 | Eden | Corvalis | Corvalis Asterlock | Heart Lock Unbound | 11 | Corvalis Asterlock Latchyr | Heart Lock Sovereign Seal | PROPOSAL (replaces Corven Asterlock) |
-| OVR-004 | Lysette | Auda | Auda Serenith | Truth Ear Still Oath | 3 | Auda Serenith Quelloris | Truth Ear Still Oath Absolute | PROPOSAL |
-| OVR-005 | Rowan | Tirra | Tirra Eldrune | Dawn Wall Old Oath | 4 | Tirra Eldrune Solvaris | Dawn Wall Old Oath Sunrise | PROPOSAL |
+| OVR-004 | Lysette | Auda | Auda Serenith | Truth Ear Hushed Verdict | 3 | Auda Serenith Quelloris | Truth Ear Hushed Verdict Absolute | PROPOSAL |
+| OVR-005 | Rowan | Tirra | Tirra Eldrune | Dawn Wall Unbroken | 4 | Tirra Eldrune Solvaris | Dawn Wall Unbroken Sunrise | PROPOSAL |
 | OVR-006 | Clara | Ressa | Ressa Mirenne | Living Thread Gentle Bloom | 4 | Ressa Mirenne Viridane | Living Thread Gentle Bloom Everlife | PROPOSAL |
-| OVR-007 | Valerius | Esk | Esk Thorvane | Iron Verdict Thunder Oath | 5 | Esk Thorvane Judicar | Iron Verdict Thunder Oath Lawfall | PROPOSAL |
+| OVR-007 | Valerius | Esk | Esk Thorvane | Iron Verdict Storm Edict | 5 | Esk Thorvane Judicar | Iron Verdict Storm Edict Lawfall | PROPOSAL |
 | OVR-008 | Felix | Vant | Vant Oeluri | Trail Eye Shadow Path | 6 | Vant Oeluri Noctrail | Trail Eye Shadow Path Nightmark | PROPOSAL |
 | OVR-009 | Seraphine | Vael | Vael Sarrowen | Mirror Wink Scarlet Veil | 8 | Vael Sarrowen Mirravel | Mirror Wink Scarlet Veil Thousandfold | PROPOSAL |
 | OVR-010 | Ishani | Ilm | Ilm Soravine | Dream Veil Silent Garden | 10 | Ilm Soravine Somnurel | Dream Veil Silent Garden Slumber | PROPOSAL |
 | OVR-011 | Duke Aldous | Durn | Durn Kessarin | Iron Decree Stone March | 6 | Durn Kessarin Ferrumarch | Iron Decree Stone March Unbroken | PROPOSAL |
-| OVR-012 | King Theodric | Orrin | Orrin Caldwyn | Crown Oath Royal Line | 14 | Orrin Caldwyn Regnivar | Crown Oath Royal Line Sovereign | PROPOSAL |
+| OVR-012 | King Theodric | Orrin | Orrin Caldwyn | Crown Mandate Royal Line | 14 | Orrin Caldwyn Regnivar | Crown Mandate Royal Line Sovereign | PROPOSAL |
 | OVR-013 | Ysolde | Cathra | Cathra Ivenmere | Name Ledger Hidden Script | 7 | Cathra Ivenmere Scriptel | Name Ledger Hidden Script Archive | PROPOSAL |
 | OVR-014 | Tesfane | Hesk | Hesk Morgaun | Grave Pull Deep Hold | 9 | Hesk Morgaun Gravhold | Grave Pull Deep Hold Undying | PROPOSAL |
 | OVR-015 | Hildegard | Mirren | Mirren Sallowine | Ward Bell Old Watch | 9 | Mirren Sallowine Custodra | Ward Bell Old Watch Keeper | PROPOSAL |
 | OVR-016 | Hiraga Ren | Osen | Osen Aruvane | True Edge Clear Dawn | 7 | Osen Aruvane Kireth | True Edge Clear Dawn Severance | PROPOSAL |
 | OVR-017 | Irina Tovar | Ulva | Ulva Dremmar | Deep Trace Earth March | 8 | Ulva Dremmar Telluris | Deep Trace Earth March Worldstep | PROPOSAL |
-| OVR-018 | Sigrun Vold | Frenna | Frenna Skorvald | Frost Keep North Oath | 9 | Frenna Skorvald Borealis | Frost Keep North Oath Wintercrown | PROPOSAL |
+| OVR-018 | Sigrun Vold | Frenna | Frenna Skorvald | Frost Keep North Vigil | 9 | Frenna Skorvald Borealis | Frost Keep North Vigil Wintercrown | PROPOSAL |
 
 ## 4.6 Conduits / Gear (base + evolution proposal)
 > Note: Vault Card is universal (all Aiwa-spark fighters), not a personal Eden-only conduit row. Noctyrr Gate is a canon interface term (TRM-007), not listed as personal gear conduit row.
@@ -590,11 +592,12 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 |---|---|---|---|
 | DRA-001 | All will-bearers can manifest mechanical dragon armor. | Canon. | LOCKED(owner 2026-12-27) |
 | DRA-002 | Use window | Arc 17+ only. | LOCKED(owner 2026-12-27) |
-| DRA-003 | Material/form | Mechanical dragon armor (Zerphinia-cored / divine-mechanical form). | DRAFT |
+| DRA-003 | Material/form | Mechanical dragon armor (Zerphinia-cored / divine-mechanical form). Name = 3 words (highest-tier indicator). | DRAFT |
 | DRA-004 | Activation conditions | Dragon can manifest only after (1) pact/agreement with host and (2) host has recovered that Sovereign's relic. Both required. | LOCKED(owner 2026-12-27) |
 | DRA-005 | Limit/cost | Max duration **300 seconds** per manifestation/armor use. Heavy mana/stamina/focus; cooldown; no free win; cannot bypass reveal locks. | LOCKED(owner 2026-12-27) |
-| DRA-006 | Relic rule | Each Sovereign relic is scattered/found/transferred across arcs until it reaches rightful host. Relic recovery is required before manifestation. | LOCKED(owner 2026-12-27) |
+| DRA-006 | Relic rule | Each Sovereign relic is scattered/found/transferred across arcs until it reaches rightful host. Relic recovery is required before manifestation. Relic form is not limited to core (can be weapon/armor/item). | LOCKED(owner 2026-12-27) |
 | DRA-007 | Eden relics | Exa = Relic of Melsche. Inead = Relic of Sepiroth. Eden initially does not know their relic nature; truth revealed at awakening. | LOCKED(owner 2026-12-27) |
+| DRA-008 | Relic power rule | Relic has special power even when not used by its host. When used by rightful host, power becomes far stronger/resonant. | LOCKED(owner 2026-12-27) |
 
 ### Sovereign Host Mapping (canon, from creatures.md)
 | ID | Sovereign | Mortal host / will-bearer | Notes | Status |
@@ -615,30 +618,30 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 |---|---|---|---|---|---|---|---|
 | RLC-001 | Melsche | Exa (locked) | halberd-lance conduit | Pre-story in Eden/Aster line; carried by Eden unknowingly | Eden (already bearer) | Arc 17 awakening reveals Exa is Melsche relic | LOCKED(name)/DRAFT(path) |
 | RLC-002 | Sepiroth | Inead (locked) | longsword conduit | Pre-story in Aster line; passed through Liora line; carried by Eden unknowingly | Eden (Gate bearer) | Arc 17 awakening reveals Inead is Sepiroth relic | LOCKED(name)/DRAFT(path) |
-| RLC-003 | Myrrhen | [Myrvael Core] (proposal) | living-seed core | Arc 4 found in ruined sanctum -> Arc 8 transferred under Vigil escort -> Arc 12 reaches Clara at Wellspring | Clara (pact Arc 12) | Arc 17 | PROPOSAL |
-| RLC-004 | Kaelthos | [Kaelith Spire] (proposal) | stone-heart fragment | Arc 3 appears in Qianlu envoy relic -> Arc 6 contested/returned -> Arc 10 reaches Han Shuzhen | Han Shuzhen | Arc 17 | PROPOSAL |
-| RLC-005 | Vehra | [Vehryn Spindle] (proposal) | fate-spindle core | Arc 5 found in Volkhovar archive -> Arc 9 stolen/recovered -> Arc 13 reaches Valerius after host jump | Dragomira/Valerius (per jump) | Arc 17 | PROPOSAL |
-| RLC-006 | Ashkar | [Ashrune Ember] (proposal) | sun-ember core | Arc 2 trace in old forge record -> Arc 7 unearthed -> Arc 11 reaches Rowan | Rowan | Arc 17 | PROPOSAL |
-| RLC-007 | Niveth | [Nivrel Lumen] (proposal) | dream-mirror core | Arc 6 dream ruin clue -> Arc 10 recovered in Saravant -> Arc 14 reaches Ishani | Ishani | Arc 17 | PROPOSAL |
-| RLC-008 | Thalos | [Thalor Pearl] (proposal) | tide-pearl core | Arc 4 sea ruin -> Arc 9 pirate transfer -> Arc 15 reaches Kirana | Kirana | Arc 17 | PROPOSAL |
-| RLC-009 | Aurelune | [Aureth Sigil] (proposal) | seed-sigil core | Arc 1/3 docket traces -> Arc 8 recovered -> Arc 14 reaches Lysette (Seedtime) | Lysette | Arc 17 | PROPOSAL |
-| RLC-010 | Kaurveth | [Kaurgol Maw] (proposal) | hunger-maw core | Arc 5 black-market trace -> Arc 13 seized in conflict -> Arc 16/17 bound then transferred after defeat | Ambrose Kell -> Felix (OPN-017 B) | Arc 17 | PROPOSAL |
+| RLC-003 | Myrrhen | [Myrvael] (proposal) | living-seed relic (can manifest as weapon/item) | Arc 4 found in ruined sanctum -> Arc 8 transferred under Vigil escort -> Arc 12 reaches Clara at Wellspring | Clara (pact Arc 12) | Arc 17 | PROPOSAL |
+| RLC-004 | Kaelthos | [Kaelith Spire] (proposal) | stone-spire relic weapon | Arc 3 appears in Qianlu envoy relic -> Arc 6 contested/returned -> Arc 10 reaches Han Shuzhen | Han Shuzhen | Arc 17 | PROPOSAL |
+| RLC-005 | Vehra | [Vehryn Spindle] (proposal) | fate-spindle relic | Arc 5 found in Volkhovar archive -> Arc 9 stolen/recovered -> Arc 13 reaches Valerius after host jump | Dragomira/Valerius (per jump) | Arc 17 | PROPOSAL |
+| RLC-006 | Ashkar | [Ashrune Brand] (proposal) | sun-ember relic weapon | Arc 2 trace in old forge record -> Arc 7 unearthed -> Arc 11 reaches Rowan | Rowan | Arc 17 | PROPOSAL |
+| RLC-007 | Niveth | [Nivrel Mirror] (proposal) | dream-mirror relic | Arc 6 dream ruin clue -> Arc 10 recovered in Saravant -> Arc 14 reaches Ishani | Ishani | Arc 17 | PROPOSAL |
+| RLC-008 | Thalos | [Thalor Trident] (proposal) | tide-trident relic weapon | Arc 4 sea ruin -> Arc 9 pirate transfer -> Arc 15 reaches Kirana | Kirana | Arc 17 | PROPOSAL |
+| RLC-009 | Aurelune | [Aureth Sigil] (proposal) | seed-sigil relic | Arc 1/3 docket traces -> Arc 8 recovered -> Arc 14 reaches Lysette (Seedtime) | Lysette | Arc 17 | PROPOSAL |
+| RLC-010 | Kaurveth | [Kaurgol Maw] (proposal) | hunger-maw relic (weapon/chain form) | Arc 5 black-market trace -> Arc 13 seized in conflict -> Arc 16/17 bound then transferred after defeat | Ambrose Kell -> Felix (OPN-017 B) | Arc 17 | PROPOSAL |
 
-### Will-Bearer / Mechanical Dragon Armor (Arc 17+, PROPOSAL names)
+### Will-Bearer / Mechanical Dragon Armor (Arc 17+, 3-word names, PROPOSAL)
 | ID | Will-bearer / Host | Sovereign will | Mechanical Dragon Armor name (PROPOSAL, unique/non-generic) | Arc 17+ use note | Status |
 |---|---|---|---|---|---|
-| DRA-010 | Eden Aster Argentine | Melsche (special) + Sepiroth Gate bearer | [Asterion Xulvyr] | Arc 17+ key battles | LOCKED(name existing) |
-| DRA-011 | Sepiroth (god-form) | Sepiroth (own) | [Solacryn] (existing) | Arc 17+ divine scenes | LOCKED(name) |
-| DRA-012 | Melsche (god-form) | Melsche (own) | [Umbraxis] (existing) | Arc 17+ divine scenes | LOCKED(name) |
-| DRA-013 | Clara Belmont | Myrrhen | [Sylvaen Marrowgale] | Arc 17+ | PROPOSAL |
-| DRA-014 | Rowan Tallis | Ashkar | [Solbrand Aurix] | Arc 17+ | PROPOSAL |
-| DRA-015 | Ishani of Saravant | Niveth | [Oneirath Noctil] | Arc 17+ | PROPOSAL |
-| DRA-016 | Han Shuzhen | Kaelthos | [Ferrakos Lithrend] | Arc 17+ | PROPOSAL |
-| DRA-017 | Empress Dragomira | Vehra (pre-jump) | [Ordivael Threnyx] | Arc 17+ (before/if present) | PROPOSAL |
-| DRA-018 | Valerius Aurenmark | Vehra (post-jump arc 13) | [Dictarion Vhalos] | Arc 17+ | PROPOSAL |
-| DRA-019 | Admiral Kirana | Thalos | [Thalrion Abyssare] | Arc 17+ | PROPOSAL |
-| DRA-020 | Lysette Maren Hollen | Aurelune | [Aurevyn Primora] | Arc 17+ | PROPOSAL |
-| DRA-021 | Felix Ashgrove (post-transfer) / Ambrose Kell (pre-transfer) | Kaurveth | [Voragor Nethrul] | Arc 17+ redemption context (OPN-017=B, Felix) | PROPOSAL |
+| DRA-010 | Eden Aster Argentine | Melsche (special) + Sepiroth Gate bearer | [Asterion Xulvyr Nocthrone] | Arc 17+ key battles | LOCKED(name existing) |
+| DRA-011 | Sepiroth (god-form) | Sepiroth (own) | [Solacryn Aurvault Aegyros] (existing) | Arc 17+ divine scenes | LOCKED(name) |
+| DRA-012 | Melsche (god-form) | Melsche (own) | [Umbraxis Noxvow Sovereyn] (existing) | Arc 17+ divine scenes | LOCKED(name) |
+| DRA-013 | Clara Belmont | Myrrhen | [Sylvaen Marrowgale Verdaxis] | Arc 17+ | PROPOSAL |
+| DRA-014 | Rowan Tallis | Ashkar | [Solbrand Aurix Pyrelion] | Arc 17+ | PROPOSAL |
+| DRA-015 | Ishani of Saravant | Niveth | [Oneirath Noctil Somnareth] | Arc 17+ | PROPOSAL |
+| DRA-016 | Han Shuzhen | Kaelthos | [Ferrakos Lithrend Gravemant] | Arc 17+ | PROPOSAL |
+| DRA-017 | Empress Dragomira | Vehra (pre-jump) | [Ordivael Threnyx Fatelace] | Arc 17+ (before/if present) | PROPOSAL |
+| DRA-018 | Valerius Aurenmark | Vehra (post-jump arc 13) | [Dictarion Vhalos Edictrex] | Arc 17+ | PROPOSAL |
+| DRA-019 | Admiral Kirana | Thalos | [Thalrion Abyssare Maelvow] | Arc 17+ | PROPOSAL |
+| DRA-020 | Lysette Maren Hollen | Aurelune | [Aurevyn Primora Lumenwyr] | Arc 17+ | PROPOSAL |
+| DRA-021 | Felix Ashgrove (post-transfer) / Ambrose Kell (pre-transfer) | Kaurveth | [Voragor Nethrul Mawreign] | Arc 17+ redemption context (OPN-017=B, Felix) | PROPOSAL |
 
 > Note: Sovereign-to-host mapping resolved from `bible/creatures.md` (SOV-001..010, CFX-009M). OPN-017=B sets Kaurveth post-defeat transfer to Felix (timing DRAFT).
 

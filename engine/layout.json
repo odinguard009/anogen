@@ -576,7 +576,7 @@
       "title": "Foreshadowing book"
     },
     {
-      "path": "input/proposals-audit.md",
+      "path": "input/_archive/2026-12-27/proposals-audit.md",
       "kind": "PLAN",
       "owns": "conflicts the World Architect found that touch an approved decision, written as proposals; work continues without waiting",
       "not_here": "the decisions themselves -> input/proposals.md; world facts -> process/records/world-ledger.json",

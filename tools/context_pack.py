@@ -171,6 +171,9 @@ def outline_lines(n, count=3):
     od = OUTLINE
     if od.is_dir():
         files = sorted(od.glob("arc-*.md")) + sorted(od.glob("volume*.md"))
+        arc_archive = STORY / "_archive" / "2026-12-27" / "outline"
+        if arc_archive.exists():
+            files += sorted(arc_archive.glob("arc-*.md"))
     found = {}
     for f in files:
         for line in read(f).splitlines():

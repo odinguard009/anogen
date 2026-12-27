@@ -60,7 +60,10 @@ def card(n):
     deb = (RECORDS / "debts.md").read_text(encoding="utf-8")
     dl = [l for l in deb.split(chr(10)) if l.startswith("- [open]") and debt_hit(l, n)]
     lines += ["## Open debts this chapter plants or is due for"] + [f"- {x.lstrip('- ')}" for x in dl] + [""]
-    rp = (MODDIR / "romance" / "romance-plan.md").read_text(encoding="utf-8").split("\n") if module_on("romance") else []
+    rp_path = MODDIR / "romance" / "romance-plan.md"
+    if module_on("romance") and not rp_path.exists():
+        rp_path = STORY / "_archive" / "2026-12-27" / "modules" / "romance" / "romance-plan.md"
+    rp = rp_path.read_text(encoding="utf-8").split("\n") if module_on("romance") and rp_path.exists() else []
     rl = [l for l in rp if re.search(r"\((\d+)-(\d+)\)", l) and rng_has(l, n)] + [l for l in rp if re.search(r"\b(?:L\d|F\d|S\d|E\d|V\d|R\d|L0|F0)\b", l) and re.search(r"\(\s*(\d+)", l) and rng_has(l, n)]
     lines += ["## Romance stages in range (romance-plan.md)"] + [f"- {x.strip().lstrip('- ')}" for x in dict.fromkeys(rl)] + [""]
     rg = json.loads((RULES / "reveal-guard.json").read_text(encoding="utf-8"))

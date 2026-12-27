@@ -448,7 +448,7 @@
       "slot": "genres"
     },
     {
-      "path": "input/modules/romance/romance-plan.md",
+      "path": "input/_archive/2026-12-27/modules/romance/romance-plan.md",
       "kind": "PLAN",
       "owns": "romance stages per pair",
       "not_here": "fixed bonds -> bible/relationships.md",

@@ -125,7 +125,10 @@ def parse_outline():
 
 def twist_rows():
     rows = []
-    for f in [OUTLINE / "reveals.md"]:
+    _rev = OUTLINE / "reveals.md"
+    if not _rev.exists():
+        _rev = STORY / "_archive" / "2026-12-27" / "outline" / "reveals.md"
+    for f in [_rev]:
         rel = f.relative_to(ROOT).as_posix()
         for i, ln in enumerate(read(f).splitlines(), 1):
             s = ln.strip()

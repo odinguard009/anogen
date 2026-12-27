@@ -131,7 +131,12 @@ def retrieve(n, budget=3000):
     terms = rare_terms(all_terms, canon)
     items = []
     items += table_items(RECORDS / "threads.md", "process/records/threads.md", n, terms, canon, slice(1, 4))
-    items += table_items(OUTLINE / "reveals.md", "input/outline/reveals.md", n, terms, canon, slice(1, None))
+    _rev = OUTLINE / "reveals.md"
+    _rev_label = "input/outline/reveals.md"
+    if not _rev.exists():
+        _rev = STORY / "_archive" / "2026-12-27" / "outline" / "reveals.md"
+        _rev_label = "input/_archive/2026-12-27/outline/reveals.md"
+    items += table_items(_rev, _rev_label, n, terms, canon, slice(1, None))
     items += timeline_items(n, terms, canon)
     items += summary_items(n, terms, canon)
     items.sort(key=lambda x: (-x[0], x[1]))

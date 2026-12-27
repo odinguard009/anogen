@@ -184,7 +184,10 @@ def outline_lines(n, count=3):
 
 def pacing_lines(n):
     out = []
-    for line in read(OUTLINE / "pacing.md").splitlines():
+    _pacing = OUTLINE / "pacing.md"
+    if not _pacing.exists():
+        _pacing = STORY / "_archive" / "2026-12-27" / "outline" / "pacing.md"
+    for line in read(_pacing).splitlines():
         m = PACING_RE.match(line)
         if m and n - 6 <= int(m.group(1)) <= n + 3:
             out.append(line.strip())

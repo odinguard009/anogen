@@ -26,9 +26,9 @@ Status: DECIDED (K0-A, K1-A, K2-A, K3-A, K4-B, K5-A) - execution pending
 **Masalah:** Fase 4 harus jelas di-pause sampai update Anogen selesai.
 **Keputusan owner:** **K3-A** - tulis eksplisit: "PAUSE Fase 4 execution until Anogen update complete; resume Fase 4.1 only after update gates green + owner confirmation".
 
-## K4 - Normalisasi label "MASTER_CANON"
-**Masalah:** teks `MASTER_CANON` uppercase masih muncul di beberapa dokumen.
-**Keputusan owner:** **K4-B** - ganti massal semua string `MASTER_CANON` menjadi `master-canon.md` (sudah diterapkan ke file aktif md/json/txt; perlu verifikasi tidak merusak makna/JSON).
+## K4 - Normalisasi label "master-canon.md (uppercase label)"
+**Masalah:** teks `master-canon.md (uppercase label)` uppercase masih muncul di beberapa dokumen.
+**Keputusan owner:** **K4-B** - ganti massal semua string `master-canon.md (uppercase label)` menjadi `master-canon.md` (sudah diterapkan ke file aktif md/json/txt; perlu verifikasi tidak merusak makna/JSON).
 
 ## K5 - AI-tell Node missing
 **Masalah:** `ai_tells.py` bergantung Node; jika Node hilang hasil NOTE, bukan ERROR.

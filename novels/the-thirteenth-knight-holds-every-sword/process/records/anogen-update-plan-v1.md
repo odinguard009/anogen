@@ -41,7 +41,7 @@ Membuat Anogen benar-benar siap pakai untuk rebuild Fase 4: canon tidak drift, w
 **DoD:** template memaksa disiplin.
 
 ### A4. Normalisasi referensi (K4-B)
-- Ganti massal string `MASTER_CANON` -> `master-canon.md` pada file aktif (md/json/txt scope yang dipilih).
+- Ganti massal string `master-canon.md (uppercase label)` -> `master-canon.md` pada file aktif (md/json/txt scope yang dipilih).
 - Verifikasi JSON tetap valid; verifikasi makna kalimat tidak rusak.
 **Bukti:** cek JSON parse + rg sisa string.
 

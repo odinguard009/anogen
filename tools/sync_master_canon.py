@@ -3,7 +3,7 @@
 Usage:
   python tools/sync_master_canon.py --check
   python tools/sync_master_canon.py --write  (metadata-only scaffold)
-MASTER_CANON (process/records/master-canon.md) wins.
+master-canon.md wins.
 """
 import json, sys
 from pathlib import Path
@@ -121,9 +121,9 @@ def main():
     if mode == '--write': write_mode()
     errs = check()
     if errs:
-        print(f'SYNC_MASTER_CANON: {len(errs)} issue(s)')
+        print(f'SYNC master-canon: {len(errs)} issue(s)')
         for e in errs: print('ERROR:', e)
         sys.exit(1)
-    print('SYNC_MASTER_CANON: OK')
+    print('SYNC master-canon: OK')
 
 if __name__ == '__main__': main()

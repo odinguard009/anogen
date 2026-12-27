@@ -19,8 +19,8 @@ OWNER = re.compile(r"\b(lance|Exa|shaft|ring)\b", re.I)
 ARMOR = re.compile(r"\bplates? (ran|came|closed|slid) over\b|\bplates? ran over him\b|\bplates came up\b", re.I)
 AURA = re.compile(r"\b(frost|cold|lamp|shadow|light|hum|dim)", re.I)
 FIGURE = re.compile(r"\b(hands?|teeth|heart|eyes|breath|fingers|mouth|arms?) of (the )?(dark|night|wind|cold|shadow|storm|void|death)\b", re.I)
-# Power-clarity (WARN only): when a fight/action paragraph clearly uses power, ask for call/conduit/cost-limit cues.
-POWER_CUE = re.compile(r"\b(Aevaseed|Aevum|Void Chain|relic core|dragon armor|manifested|Unbind|Overbloom|mana surged|mana core|Chill)\b", re.I)
+# Power-clarity: when a fight/action paragraph clearly uses power, ask for call/conduit/cost-limit cues.
+POWER_CUE = re.compile(r"\b(Void Chain|relic core|dragon armor|manifested|Unbind|Overbloom|mana surged|mana core)\b", re.I)
 COST_CUE = re.compile(r"\b(cost|drain|drained|strain|strained|toll|limit|cooldown|breath|stamina|mana|focus|Chill|blur|pain|fatigue|backlash|shudder)\b", re.I)
 CALL_CUE = re.compile(r"\b(called|call|summon|summoned|manifest|manifested|invoked|invoke|pulled|drew)\b", re.I)
 
@@ -73,9 +73,8 @@ def main():
     bad = 0
     for n in range(lo, hi + 1):
         for line in check(n):
-            # PWR1 is advisory WARN until calibrated (plan Fase 3.6)
-            is_warn_only = line.startswith("PWR1 ")
-            if is_warn_only or not enforce:
+            # PWR1 is now enforced under --enforce (owner decision 2026-12-27, 4B)
+            if not enforce:
                 print("WARN: " + line)
             else:
                 print("ERROR: " + line)

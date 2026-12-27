@@ -84,7 +84,7 @@ Last updated: 2026-12-26
 | OPN-005 | Zerphinia vault migration | Migrate old "humans can store items" to "only Zerphinia mana-metal items can be stored/summoned". | Yes | LOCKED (owner 2026-12-27). Term spelling to confirm: "Zerphinia (mana-metal)". |
 | OPN-006 | S-level baselines | Confirm real/shown S per character per arc. | Eden real S4 shown S2; Year5 S2/S2; Valerius/Tesfane/Hildegard S3; masters S4-S5 (draft by role) | LOCKED-BASELINE (owner 2026-12-27), per-arc detail DRAFT |
 | OPN-007 | Zerphinia knowledge | Public knowledge or secret? | Public knowledge | LOCKED (owner 2026-12-27): Zerphinia origin is public knowledge. |
-| OPN-008 | Mechanical dragon armor for will-bearers | Add canon? | Yes. Use for last 5 arcs. | LOCKED (owner 2026-12-27) — detail drafting needed. |
+| OPN-008 | Mechanical dragon armor for will-bearers | Add canon? | Yes. Use for last 5 arcs. | LOCKED (owner 2026-12-27): Arc 16-20. |
 | OPN-009 | Hushborn power system | Create named system. | Hollowbrand | LOCKED-NAME (owner 2026-12-27) — system details to draft. |
 
 ---
@@ -96,7 +96,7 @@ Last updated: 2026-12-26
 | ID | Fact | Status |
 |---|---|---|
 | WRLD-013 | All Throne-bearers / will-bearers can manifest mechanical dragon armor (canon). | LOCKED (owner 2026-12-27) |
-| WRLD-014 | Mechanical dragon armor use window: last 5 arcs (Arc 16-20 / confirm exact arc range). | DRAFT (owner said last 5 arcs) |
+| WRLD-014 | Mechanical dragon armor use window: Arc 16-20. | LOCKED (owner 2026-12-27) |
 | WRLD-015 | Existing recorded examples: [Solacryn] (Sepiroth), [Umbraxis] (Melsche), [Eclipse Sovereign] (combined, Eden). Other bearers need named armor designs. | DRAFT |
 
 | ID | Fact | Status | Evidence |

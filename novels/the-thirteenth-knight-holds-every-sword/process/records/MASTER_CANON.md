@@ -71,6 +71,7 @@ Last updated: 2026-12-26
 | PROJ-041 | 2026-12-26 | Vacuss Door term replaced in active files | Vacuss/Vaccus Door -> Noctyrr Gate | DRAFT(needs lore-text polish) |
 | PROJ-042 | 2026-12-26 | Aevum v5 draft created | type-mixed model -> formless Aevaseed + conduit | DRAFT |
 | PROJ-043 | 2026-12-27 | Owner locked OPN-001..005,007-009 | Noctyrr locked; Aevaseed=first Unbind word; Overbloom/gear names 3-word format locked; Vault zirconia-only locked; Zirconia public; Dragon armor will-bearers canon for last 5 arcs; Hollowbrand named | LOCKED |
+| PROJ-044 | 2026-12-27 | OPN-006 baseline locked | S-real/S-shown baseline accepted | LOCKED-BASELINE |
 
 ### Open Decisions
 | ID | Topic | Question | Default draft | Status |
@@ -80,7 +81,7 @@ Last updated: 2026-12-26
 | OPN-003 | Non-Eden Overbloom names | Final 3 unique words (no generic English tail). | Yes, format locked; names TBD | LOCKED-FORMAT (owner 2026-12-27) |
 | OPN-004 | Gear evolution names | Final 2/3-word names for evolved conduits. | Yes | LOCKED-FORMAT (owner 2026-12-27) |
 | OPN-005 | Zirconia vault migration | Migrate old "humans can store items" to "only zirconia mana metal items can be stored/summoned". | Yes | LOCKED (owner 2026-12-27). Term spelling to confirm: "Zirconia Mana Metal". |
-| OPN-006 | S-level baselines | Confirm real/shown S per character per arc. | Eden real S4 shown S2; Year5 S2 (draft baseline) | OPEN (needs owner confirmation after explanation) |
+| OPN-006 | S-level baselines | Confirm real/shown S per character per arc. | Eden real S4 shown S2; Year5 S2/S2; Valerius/Tesfane/Hildegard S3; masters S4-S5 (draft by role) | LOCKED-BASELINE (owner 2026-12-27), per-arc detail DRAFT |
 | OPN-007 | Zirconia knowledge | Public knowledge or secret? | Public knowledge | LOCKED (owner 2026-12-27): zirconia origin is public knowledge. |
 | OPN-008 | Mechanical dragon armor for will-bearers | Add canon? | Yes. Use for last 5 arcs. | LOCKED (owner 2026-12-27) — detail drafting needed. |
 | OPN-009 | Hushborn power system | Create named system. | Hollowbrand | LOCKED-NAME (owner 2026-12-27) — system details to draft. |

@@ -16,3 +16,6 @@ Kind: RECORD | Owns: owner decisions for Aevum/power canon | Not here: final can
 - Owner wants single-source master canon (`MASTER_CANON.md`), organized by domain.
 - Owner wants Aevaseed as main axis; gear/conduit as support.
 - Vacuss Door term retired -> Noctyrr Gate.
+
+- OPN-006 (S-real/S-shown baseline): **Yes, use proposed baseline**. Eden real S4/shown S2; Year 5 baseline S2/S2; Valerius/Tesfane/Hildegard S3; masters S4-S5 (draft by role) — to be detailed per arc.
+- Owner request: update plan, sharpen until optimal, do not miss anything, especially world components.

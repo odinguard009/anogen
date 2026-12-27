@@ -13,10 +13,10 @@ Status: DRAFT v5. Replaces v4 draft. Active model: formless Aevaseed + conduit. 
 | TRM-006 | Overbloom | Over-limit evolution above Unbind. | 3 unique words; **LOCKED no CH 1-100**. |
 | TRM-007 | Conduit | Weapon/armor/spirit beast/item/body method giving Aevaseed form. | Support only, not source. |
 | TRM-008 | Resonance | Aevaseed-conduit compatibility. | Affects stability/output/evolution. |
-| TRM-009 | Zirconia mana metal | Metal that reacts with Aevaseed resonance; enables evolution. | Spirit bodies must use it. Vault-compatible only. |
-| TRM-010 | Blacksmith | Reforges/repairs/retempers zirconia conduits/spirit bodies. | Vital role in Elysmar. |
-| TRM-011 | Heaven Vault | Arkheva storage dimension. | Zirconia-compatible items only (v5 draft). |
-| TRM-012 | Vault Card | Access/summon card for zirconia items. | Human Aiwa-spark only; Veil/Hushborn fail -> ash-frost. |
+| TRM-009 | Zerphinia mana-metal | Metal that reacts with Aevaseed resonance; enables evolution. | Spirit bodies must use it. Vault-compatible only. |
+| TRM-010 | Blacksmith | Reforges/repairs/retempers Zerphinia conduits/spirit bodies. | Vital role in Elysmar. |
+| TRM-011 | Heaven Vault | Arkheva storage dimension. | Zerphinia-compatible items only (v5 draft). |
+| TRM-012 | Vault Card | Access/summon card for Zerphinia items. | Human Aiwa-spark only; Veil/Hushborn fail -> ash-frost. |
 | TRM-013 | Noctyrr Gate | Eden void-door access through Noctyrr. | Replaces retired "Noctyrr Gate" term. |
 | TRM-014 | Ash-blight | Ash/frost danger from Hush/Veil failure. | Full-body armor protects. |
 | TRM-015 | Chill | Void cold cost on Eden/Void-linked use. | Real risk, not permanent price. |
@@ -30,9 +30,9 @@ Status: DRAFT v5. Replaces v4 draft. Active model: formless Aevaseed + conduit. 
 | SYS-004 | Call before serious use | Serious action shows Aevaseed name call + aura sign + conduit + effect + cost. |
 | SYS-005 | Unbind lock | Unbind only at existing arc trigger. Chant 1-3 lines + name. No permanent per-use price. |
 | SYS-006 | Overbloom lock | Overbloom forbidden on-page CH 1-100. 3 unique words. Needs window+cost+sign locked. |
-| SYS-007 | Zirconia evolution | Zirconia conduits evolve with Aevaseed growth; spirit bodies must be zirconia mana metal. |
-| SYS-008 | Vault zirconia rule | Only zirconia mana metal items can be stored in Heaven Vault/summoned via Vault Card. Secret reason: zirconia from earth core, part of Aiwa. Public: normal norm. |
-| SYS-009 | Blacksmith vital | Only blacksmiths can reforge/repair/retemper zirconia conduits and spirit bodies. |
+| SYS-007 | Zerphinia evolution | Zerphinia conduits evolve with Aevaseed growth; spirit bodies must be Zerphinia mana-metal. |
+| SYS-008 | Vault Zerphinia rule | Only Zerphinia mana-metal items can be stored in Heaven Vault/summoned via Vault Card. Secret reason: Zerphinia from earth core, part of Aiwa. Public: normal norm. |
+| SYS-009 | Blacksmith vital | Only blacksmiths can reforge/repair/retemper Zerphinia conduits and spirit bodies. |
 | SYS-010 | Secret/no-witness | Eden secret gear (Exa/Inead/Umra/Corvine/Noctyrr Gate/Vault/true reading/13th Vigil) only private/Vigil/no-witness. |
 | SYS-011 | Bracket format | Named weapon/item/armor/spirit-beast/technique/move/magic/Aevaseed/Unbind/Overbloom use `**[Name]**`. Characters/pillars/deities do not. |
 | SYS-012 | Full-body armor | Full-body plated armor for ash-blight protection. |

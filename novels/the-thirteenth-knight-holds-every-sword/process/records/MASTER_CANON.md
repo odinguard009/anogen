@@ -52,7 +52,7 @@ Last updated: 2026-12-26
 | PROJ-033 | Overbloom | Over-limit evolution (3 unique words), locked no CH 1-100 | LOCKED | format from archive; use locked |
 | PROJ-034 | Noctyrr Gate | Eden void-door access through Noctyrr (replaces Vacuss Door term) | DRAFT(locked by owner instruction 2026-12-26) | confirm final naming |
 | PROJ-035 | Vacuss Door | RETIRED term | RETIRED | replaced by Noctyrr Gate |
-| PROJ-036 | Zirconia Mana Metal | Conduit/ spirit-body metal that resonates with Aevaseed; Vault-compatible; earth-core/Aiwa origin is public knowledge | LOCKED(owner 2026-12-27, term spelling confirm) | owner decision |
+| PROJ-036 | Zerphinia (mana-metal) | Conduit/ spirit-body metal that resonates with Aevaseed; Vault-compatible; earth-core/Aiwa origin is public knowledge | LOCKED(owner 2026-12-27, term spelling confirm) | owner decision |
 | PROJ-037 | Aiwa-spark | Human spark required for Vault Card | LOCKED | systems/world-lock |
 
 ## 1.4 Changelog & Open Decisions
@@ -70,8 +70,9 @@ Last updated: 2026-12-26
 | PROJ-040 | 2026-12-26 | Reveal locks moved | eden_hearth/aiwa_planet 755, melsche_nexus 800 -> 951 (Arc 20) | LOCKED(owner) |
 | PROJ-041 | 2026-12-26 | Vacuss Door term replaced in active files | Vacuss/Vaccus Door -> Noctyrr Gate | DRAFT(needs lore-text polish) |
 | PROJ-042 | 2026-12-26 | Aevum v5 draft created | type-mixed model -> formless Aevaseed + conduit | DRAFT |
-| PROJ-043 | 2026-12-27 | Owner locked OPN-001..005,007-009 | Noctyrr locked; Aevaseed=first Unbind word; Overbloom/gear names 3-word format locked; Vault zirconia-only locked; Zirconia public; Dragon armor will-bearers canon for last 5 arcs; Hollowbrand named | LOCKED |
+| PROJ-043 | 2026-12-27 | Owner locked OPN-001..005,007-009 | Noctyrr locked; Aevaseed=first Unbind word; Overbloom/gear names 3-word format locked; Vault Zerphinia-only locked; Zerphinia public; Dragon armor will-bearers canon for last 5 arcs; Hollowbrand named | LOCKED |
 | PROJ-044 | 2026-12-27 | OPN-006 baseline locked | S-real/S-shown baseline accepted | LOCKED-BASELINE |
+| PROJ-045 | 2026-12-27 | Mana metal name corrected | Zirconia (wrong draft name) -> Zerphinia (canon) | LOCKED |
 
 ### Open Decisions
 | ID | Topic | Question | Default draft | Status |
@@ -80,9 +81,9 @@ Last updated: 2026-12-26
 | OPN-002 | Non-Eden Aevaseed 1-word name | Use first word of Unbind as Aevaseed name? | Yes | LOCKED (owner 2026-12-27) |
 | OPN-003 | Non-Eden Overbloom names | Final 3 unique words (no generic English tail). | Yes, format locked; names TBD | LOCKED-FORMAT (owner 2026-12-27) |
 | OPN-004 | Gear evolution names | Final 2/3-word names for evolved conduits. | Yes | LOCKED-FORMAT (owner 2026-12-27) |
-| OPN-005 | Zirconia vault migration | Migrate old "humans can store items" to "only zirconia mana metal items can be stored/summoned". | Yes | LOCKED (owner 2026-12-27). Term spelling to confirm: "Zirconia Mana Metal". |
+| OPN-005 | Zerphinia vault migration | Migrate old "humans can store items" to "only Zerphinia mana-metal items can be stored/summoned". | Yes | LOCKED (owner 2026-12-27). Term spelling to confirm: "Zerphinia (mana-metal)". |
 | OPN-006 | S-level baselines | Confirm real/shown S per character per arc. | Eden real S4 shown S2; Year5 S2/S2; Valerius/Tesfane/Hildegard S3; masters S4-S5 (draft by role) | LOCKED-BASELINE (owner 2026-12-27), per-arc detail DRAFT |
-| OPN-007 | Zirconia knowledge | Public knowledge or secret? | Public knowledge | LOCKED (owner 2026-12-27): zirconia origin is public knowledge. |
+| OPN-007 | Zerphinia knowledge | Public knowledge or secret? | Public knowledge | LOCKED (owner 2026-12-27): Zerphinia origin is public knowledge. |
 | OPN-008 | Mechanical dragon armor for will-bearers | Add canon? | Yes. Use for last 5 arcs. | LOCKED (owner 2026-12-27) — detail drafting needed. |
 | OPN-009 | Hushborn power system | Create named system. | Hollowbrand | LOCKED-NAME (owner 2026-12-27) — system details to draft. |
 
@@ -146,7 +147,7 @@ Last updated: 2026-12-26
 | WRLD-041 | aiwa_planet (planet alive: Aiwa) | 951 (Arc 20) | LOCKED(owner 2026-12-26) | reveal-guard |
 | WRLD-042 | melsche_nexus (Melsche from Nexus/exiled) | 951 (Arc 20) | LOCKED(owner 2026-12-26) | reveal-guard |
 | WRLD-043 | Eden secret gear true use | private/no-witness only | LOCKED | active-canon-locks |
-| WRLD-044 | Zirconia origin (earth core, part of Aiwa) | public knowledge | LOCKED (owner 2026-12-27) | owner decision |
+| WRLD-044 | Zerphinia origin (earth core, part of Aiwa) | public knowledge | LOCKED (owner 2026-12-27) | owner decision |
 
 ---
 # 3. CHAR — Characters
@@ -240,14 +241,14 @@ Last updated: 2026-12-26
 | POWR-022 | Corvalis | Eden | key/sync/seal/authorize (protect by understanding) | Exa,Inead,sync Noctyrr+Arkheva | Corven Asterlock | Corven Latchyr Aevrone | LOCKED |
 
 ## 4.2 Conduits (core set)
-| ID | Name | Type | Owner | Zirconia | Function | Evo 1 | Evo 2 (draft) | Evo 3 (draft) | Status |
+| ID | Name | Type | Owner | Zerphinia | Function | Evo 1 | Evo 2 (draft) | Evo 3 (draft) | Status |
 |---|---|---|---|---|---|---|---|---|---|
 | GRR-001 | Exa | weapon | Eden | yes | lance/thrust/wing guard(block/hold)/Pillar Call locked | Exa | Exa Rend | Exa Rend Halcyon | LOCKED base |
 | GRR-002 | Inead | weapon | Eden | yes | vault copy/recall/cut conduit; no living/soul copy | Inead | Inead Recall | Inead Recall Arkdecree | LOCKED base |
 | GRR-003 | Umra | armor | Eden | yes | full-body shadow guard | Umra | Umra Duskwreath | Umra Duskwreath Aegis | LOCKED base |
 | GRR-004 | Corvine | spirit beast | Eden | yes (required) | mount/ram/route | Corvine | Corvine Dreadram | Corvine Dreadram Nightmarch | LOCKED base |
 | GRR-005 | Noctyrr Gate | divine interface | Eden | n/a | void-door access (replaces Vacuss Door) | Noctyrr Gate | - | - | DRAFT(rename) |
-| GRR-006 | Vault Card | item | Aiwa-spark humans | yes/compatible rule | store/summon zirconia items | Vault Card | Vault Card Sigil | Vault Card Sigil Aevum | DRAFT |
+| GRR-006 | Vault Card | item | Aiwa-spark humans | yes/compatible rule | store/summon Zerphinia items | Vault Card | Vault Card Sigil | Vault Card Sigil Aevum | DRAFT |
 | GRR-007 | Rill | weapon | Lysette | yes | trace/bind shot | Rill | Rill Trace | Rill Trace Verdict | LOCKED base |
 | GRR-008 | Tollis | weapon | Lysette | yes | support bind shot | Tollis | Tollis Mark | Tollis Mark Verdict | LOCKED base |
 | GRR-009 | Sablerune Coat | armor | Lysette | yes | stabilizer full-body | Sablerune Coat | Sablerune Wardcoat | Sablerune Wardcoat Aegis | LOCKED base |
@@ -266,14 +267,14 @@ Last updated: 2026-12-26
 | GRR-022 | Scarlet Mimic | armor | Seraphine | yes | misdirection | Scarlet Mimic | Scarlet Mimic Veil | Scarlet Mimic Veil Aegis | LOCKED base |
 | GRR-023 | Rusk | spirit | Seraphine | yes | swap aid | Rusk | Rusk Flip | Rusk Flip Double | LOCKED base |
 
-## 4.3 Zirconia, Blacksmith & Vault
+## 4.3 Zerphinia, Blacksmith & Vault
 | ID | Rule | Status |
 |---|---|---|
-| POWR-030 | Zirconia mana metal reacts with Aevaseed resonance; can grow/evolve with user. | DRAFT(owner) |
-| POWR-031 | Spirit body must be zirconia mana metal for co-evolution. | DRAFT(owner) |
-| POWR-032 | Only zirconia mana metal items can be stored in Heaven Vault and summoned via Vault Card. | DRAFT(owner, migration needed) |
-| POWR-033 | Zirconia comes from earth core and is part of Aiwa. Public knowledge. | LOCKED (owner 2026-12-27) |
-| POWR-034 | Blacksmiths are vital; only they can reforge/repair/retemper zirconia conduits/spirit bodies. | DRAFT(owner) |
+| POWR-030 | Zerphinia mana-metal reacts with Aevaseed resonance; can grow/evolve with user. | DRAFT(owner) |
+| POWR-031 | Spirit body must be Zerphinia mana-metal for co-evolution. | DRAFT(owner) |
+| POWR-032 | Only Zerphinia mana-metal items can be stored in Heaven Vault and summoned via Vault Card. | DRAFT(owner, migration needed) |
+| POWR-033 | Zerphinia comes from earth core and is part of Aiwa. Public knowledge. | LOCKED (owner 2026-12-27) |
+| POWR-034 | Blacksmiths are vital; only they can reforge/repair/retemper Zerphinia conduits/spirit bodies. | DRAFT(owner) |
 | POWR-035 | Damaged conduit may lose resonance until reforged. | DRAFT |
 | POWR-036 | Vault Card only for humans with Aiwa-spark; Veil/Hushborn fail -> ash-frost. | LOCKED |
 

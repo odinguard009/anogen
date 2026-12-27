@@ -6,9 +6,9 @@ Kind: RECORD | Owns: owner decisions for Aevum/power canon | Not here: final can
 - OPN-002 (Aevaseed 1-word non-Eden): **Yes** — first word of Unbind becomes Aevaseed 1-word name.
 - OPN-003 (Overbloom 3 unique words non-Eden): **Yes** — final format 3 unique words.
 - OPN-004 (Gear evolution 2/3 words): **Yes**.
-- OPN-005 (Vault rule zirconia-only): **Yes**. Owner unsure of metal name ("zirconia mana metal" used in draft; confirm/correct spelling if wrong).
+- OPN-005 (Vault rule Zerphinia-only): **Yes**. Owner unsure of metal name ("Zerphinia mana-metal" used in draft; confirm/correct spelling if wrong).
 - OPN-006 (S-real/S-shown baseline): Owner asked for explanation (see reply).
-- OPN-007 (Zirconia secret scope): **Public knowledge** (not secret). Previous draft marked secret — changed by owner decision.
+- OPN-007 (Zerphinia secret scope): **Public knowledge** (not secret). Previous draft marked secret — changed by owner decision.
 - OPN-008 (Dragon/mechanical dragon armor all will-bearers): **Yes, add canon**. Use for last 5 arcs.
 - OPN-009 (Hushborn power system name): **Create power system named Hollowbrand**.
 

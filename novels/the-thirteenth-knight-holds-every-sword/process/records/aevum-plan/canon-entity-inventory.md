@@ -1,7 +1,7 @@
 # Canon Entity Inventory (Aevum v4)
 Kind: WORK | Owns: ID inventory of canon entities from all inputs (guard against missing files) | Not here: active canon/rules -> input/bible/* and input/rules/*; chapter prose -> output/chapters/
 Status: DRAFT RECONSTRUCTION / INVENTORY SNAPSHOT. Sources: input/bible/kits.md, systems.md, characters.md, glossary.md, creatures.md, equipment.md, combat.md, world.md, magic.md, geography.md, history.md, timeline.md, input/rules/world-lock.md, input/outline/*, process/records/aevum-plan/*.
-Rule: Every entity gets an ID. Aevaseed is the main formless power axis; gear/spirit/armor/item are support conduits. v5: no active B/W/C combat typing. Zirconia mana metal = conduit evolution + Vault compatibility. Noctyrr Gate term retired -> Noctyrr Gate.
+Rule: Every entity gets an ID. Aevaseed is the main formless power axis; gear/spirit/armor/item are support conduits. v5: no active B/W/C combat typing. Zerphinia mana-metal = conduit evolution + Vault compatibility. Noctyrr Gate term retired -> Noctyrr Gate.
 
 ## CHR — Characters
 
@@ -149,8 +149,8 @@ Rule: Every entity gets an ID. Aevaseed is the main formless power axis; gear/sp
 | RULE-011 | No filler for wordcount; add substance. | active-canon-locks |
 | RULE-012 | Bracket `**[Name]**` only for named weapon/item/armor/spirit-beast/technique/move/magic/Aevaseed/Unbind/Overbloom. | active-canon-locks |
 
-| RULE-013 | Zirconia mana metal reacts with Aevaseed resonance; conduits/spirit bodies evolve; blacksmith reforges/repairs. | owner direction v5 |
-| RULE-014 | Only zirconia mana metal items can be stored in Heaven Vault/summoned via Vault Card; zirconia from earth core part of Aiwa (secret). | owner direction v5 |
+| RULE-013 | Zerphinia mana-metal reacts with Aevaseed resonance; conduits/spirit bodies evolve; blacksmith reforges/repairs. | owner direction v5 |
+| RULE-014 | Only Zerphinia mana-metal items can be stored in Heaven Vault/summoned via Vault Card; Zerphinia from earth core part of Aiwa (secret). | owner direction v5 |
 | RULE-015 | Noctyrr Gate term retired; use Noctyrr Gate / Noctyrr door access. | owner direction v5 |
 | RULE-016 | S-level tracking (real/shown) required in plot card/summary. | owner direction v5 |
 

@@ -51,15 +51,15 @@ Sources: aevum-plan readme, input/bible/{systems,characters,kits,glossary,combat
 
 Scene rule: `Call -> aura sign -> conduit -> effect -> limit/cost -> consequence`.
 
-## 4) Zirconia Mana Metal & Conduit Evolution (NEW CANON DRAFT)
+## 4) Zerphinia (mana-metal) & Conduit Evolution (NEW CANON DRAFT)
 | ID | Rule | Detail |
 |---|---|---|
-| ZIR-001 | Zirconia mana metal | Special metal that can react with user's Aevaseed resonance. |
-| ZIR-002 | Growth/evolution | Item/weapon/armor/spirit body made from zirconia mana metal can grow, adapt, and evolve with user's Aevaseed stage and mastery. |
-| ZIR-003 | Spirit body requirement | Spirit bodies must be made from zirconia mana metal so spirit and user can grow/evolve together. |
-| ZIR-004 | Heaven Vault compatibility | Only items made from zirconia mana metal can be stored in Heaven Vault and summoned via [Vault Card]. |
-| ZIR-005 | Reason (secret) | Zirconia comes from earth core and is part of Aiwa. **Secret:** known only by certain clans/people. **Public:** treated as normal rule/norm. |
-| ZIR-006 | Non-zirconia | Non-zirconia items cannot be stored in Heaven Vault/Vault Card. |
+| ZIR-001 | Zerphinia mana-metal | Special metal that can react with user's Aevaseed resonance. |
+| ZIR-002 | Growth/evolution | Item/weapon/armor/spirit body made from Zerphinia mana-metal can grow, adapt, and evolve with user's Aevaseed stage and mastery. |
+| ZIR-003 | Spirit body requirement | Spirit bodies must be made from Zerphinia mana-metal so spirit and user can grow/evolve together. |
+| ZIR-004 | Heaven Vault compatibility | Only items made from Zerphinia mana-metal can be stored in Heaven Vault and summoned via [Vault Card]. |
+| ZIR-005 | Reason (secret) | Zerphinia comes from earth core and is part of Aiwa. **Secret:** known only by certain clans/people. **Public:** treated as normal rule/norm. |
+| ZIR-006 | Non-Zerphinia | Non-Zerphinia items cannot be stored in Heaven Vault/Vault Card. |
 | ZIR-007 | Blacksmith vital | Blacksmiths are vital in Elysmar; only they can reforge/repair/retemper items/weapons/armor/spirit bodies when damaged or when evolving. |
 | ZIR-008 | Name evolution | As conduit evolves, its name can evolve to longer form (max 3 words). Stage/name growth must be recorded in canon/plot tracking. |
 | ZIR-009 | Damage/evolution state | Damaged conduit may lose resonance until repaired/reforged by blacksmith. |
@@ -67,7 +67,7 @@ Scene rule: `Call -> aura sign -> conduit -> effect -> limit/cost -> consequence
 ### Conduit Evolution Template (max 3 words)
 | ID | Conduit state | Name length | Condition | Effect |
 |---|---|---:|---|---|
-| GEV-001 | Dormant/Base | 1 word | base zirconia item bonded/attuned | base conduit |
+| GEV-001 | Dormant/Base | 1 word | base Zerphinia item bonded/attuned | base conduit |
 | GEV-002 | Awakened/Evolved | 2 words | Aevaseed growth + blacksmith reforge/rite + real combat use | new effect/unlocked mode |
 | GEV-003 | Ascended/Overbloom-linked | 3 words | S5/S6 resonance + crisis + master blacksmith rite | peak effect; heavy cost; rare |
 
@@ -83,12 +83,12 @@ Trait (Corvalis): "I protect by understanding. I do not need to be seen."
 ## 6) Eden Gear Map (conduit evolution tracking)
 | ID | Gear | Base (1 word) | Evolved (2 words, draft) | Ascended (3 words, draft) | Aevaseed link | Function | Rule |
 |---|---|---|---|---|---|---|---|
-| EDN-G-001 | [Exa] | Exa | Exa Rend (draft) | Exa Rend Halcyon (draft) | Corvalis/Noctyrr | lance/thrust/wing guard (block/hold only)/Pillar Call locked | secret/no-witness; zirconia mana metal |
-| EDN-G-002 | [Inead] | Inead | Inead Recall (draft) | Inead Recall Arkdecree (draft) | Arkheva/Corvalis | vault copy/recall/cut conduit | secret/no-witness; zirconia mana metal |
-| EDN-G-003 | [Umra] | Umra | Umra Duskwreath (draft) | Umra Duskwreath Aegis (draft) | Noctyrr/Corvalis | full-body shadow armor/guard | secret/no-witness; zirconia mana metal |
-| EDN-G-004 | [Corvine] | Corvine | Corvine Dreadram (draft) | Corvine Dreadram Nightmarch (draft) | Noctyrr | spirit mount/ram/route | secret/no-witness; zirconia spirit body |
+| EDN-G-001 | [Exa] | Exa | Exa Rend (draft) | Exa Rend Halcyon (draft) | Corvalis/Noctyrr | lance/thrust/wing guard (block/hold only)/Pillar Call locked | secret/no-witness; Zerphinia mana-metal |
+| EDN-G-002 | [Inead] | Inead | Inead Recall (draft) | Inead Recall Arkdecree (draft) | Arkheva/Corvalis | vault copy/recall/cut conduit | secret/no-witness; Zerphinia mana-metal |
+| EDN-G-003 | [Umra] | Umra | Umra Duskwreath (draft) | Umra Duskwreath Aegis (draft) | Noctyrr/Corvalis | full-body shadow armor/guard | secret/no-witness; Zerphinia mana-metal |
+| EDN-G-004 | [Corvine] | Corvine | Corvine Dreadram (draft) | Corvine Dreadram Nightmarch (draft) | Noctyrr | spirit mount/ram/route | secret/no-witness; Zerphinia spirit body |
 | EDN-G-005 | Noctyrr Gate | Noctyrr | Noctyrr Gate (draft) | Noctyrr Gate Sovereign (draft) | Noctyrr | void-door access (replaces Noctyrr Gate term) | Eden only; secret |
-| EDN-G-006 | [Vault Card] | Vault Card | Vault Card Sigil (draft) | Vault Card Sigil Aevum (draft) | Arkheva conduit access | store/summon zirconia items | Aiwa-spark humans only |
+| EDN-G-006 | [Vault Card] | Vault Card | Vault Card Sigil (draft) | Vault Card Sigil Aevum (draft) | Arkheva conduit access | store/summon Zerphinia items | Aiwa-spark humans only |
 
 ## 7) Character Power Table — Main Cast (tracking)
 | ID | Character | Aevaseed (1) | Core trait (formless) | Main conduits | Current S | Shown S | Call/tech examples | Unbind (2, arc) | Overbloom (3, locked) |
@@ -161,7 +161,7 @@ Trait (Corvalis): "I protect by understanding. I do not need to be seen."
 | HB-005 | Hollow Sovereign | sovereign hollow core | consume/overwrite | Triad-level only (late arc) | Ulmereth final boss |
 
 ## 10) Gear / Conduit Master Map (main + key support)
-| ID | Owner | Conduit | Type | Zirconia | Aevaseed resonance | Base function | Evolution name path (max 3, draft) |
+| ID | Owner | Conduit | Type | Zerphinia | Aevaseed resonance | Base function | Evolution name path (max 3, draft) |
 |---|---|---|---|---|---|---|---|
 | GM-001 | Eden | Exa | weapon | yes | Corvalis/Noctyrr | thrust/rend/wing guard | Exa -> Exa Rend -> Exa Rend Halcyon |
 | GM-002 | Eden | Inead | weapon | yes | Arkheva/Corvalis | vault copy/recall/cut conduit | Inead -> Inead Recall -> Inead Recall Arkdecree |
@@ -243,13 +243,13 @@ POWER TRACK
 | ID | Rule | Detail |
 |---|---|---|
 | SR-001 | Heaven Vault | Storage dimension in Arkheva (not normal physical box). |
-| SR-002 | Vault allowed (v5) | Only zirconia mana metal items/gear/spirit bodies can be stored/summoned via Vault Card. |
-| SR-003 | Vault forbidden | living beings, rotten food, wild bound souls, items that refuse ownership, non-zirconia items. |
+| SR-002 | Vault allowed (v5) | Only Zerphinia mana-metal items/gear/spirit bodies can be stored/summoned via Vault Card. |
+| SR-003 | Vault forbidden | living beings, rotten food, wild bound souls, items that refuse ownership, non-Zerphinia items. |
 | SR-004 | Vault Card | [Vault Card] (Special): access slot. Only humans with Aiwa-spark. Veil/Hushborn fail -> ash-frost (indicator, not sole proof). |
 | SR-005 | Armor | Full-body plated armor (including named cloak/hood/robe). Apply 1 beat, full-body, instant. Pattern + 1 signature detail. Protects ash-blight. |
-| SR-006 | Spirit | 1 person 1 spirit, base + max 2 modes, mechanical-mythic beast. Spirit does not replace Aevaseed; synergy only. Spirit body = zirconia mana metal. |
+| SR-006 | Spirit | 1 person 1 spirit, base + max 2 modes, mechanical-mythic beast. Spirit does not replace Aevaseed; synergy only. Spirit body = Zerphinia mana-metal. |
 | SR-007 | Public item/armor tiers | Common, Rare, Special, Relic, Legendary, Epic, Mythic, Divine. All items have tier + at least 1 effect. |
-| SR-008 | Blacksmith | Only blacksmiths can reforge/repair/retemper zirconia conduits and spirit bodies. |
+| SR-008 | Blacksmith | Only blacksmiths can reforge/repair/retemper Zerphinia conduits and spirit bodies. |
 | SR-009 | Battle clarity | Each battle: "A activates (Aevaseed call), conduit X, effect Y, limit/cost Z, enemy responds W". |
 | SR-010 | Battle scope | Min 400 words, no max. 1 chapter may have multiple battles. Victory: kill/retreat/rescue/secure evidence/delay/seal. |
 | SR-011 | Eden mode ladder | L1 Lancer, L2 Shadow Skirmisher, L3 Relic Conductor, L4 Void Commander-Duelist, L5 Triad Sovereign (limited). Not auto-win. |
@@ -265,6 +265,6 @@ POWER TRACK
 | OPEN-004 | Non-Eden Overbloom 3-word names | placeholders only; need final unique names. |
 | OPEN-005 | Gear evolution names (2/3 words) | drafts only; need final lock. |
 | OPEN-006 | S-level baselines | table is draft baseline; confirm per character/arc. |
-| OPEN-007 | Zirconia secret scope | which clans/people know (canon list) must be locked. |
-| OPEN-008 | Vault rule migration | old: humans can store items. v5: only zirconia mana metal items can be stored/summoned. Needs canon migration note. |
-| OPEN-009 | Non-zirconia legacy items | how to treat existing non-zirconia items in story (cannot vault / retrofit material canon). |
+| OPEN-007 | Zerphinia secret scope | which clans/people know (canon list) must be locked. |
+| OPEN-008 | Vault rule migration | old: humans can store items. v5: only Zerphinia mana-metal items can be stored/summoned. Needs canon migration note. |
+| OPEN-009 | Non-Zerphinia legacy items | how to treat existing non-Zerphinia items in story (cannot vault / retrofit material canon). |

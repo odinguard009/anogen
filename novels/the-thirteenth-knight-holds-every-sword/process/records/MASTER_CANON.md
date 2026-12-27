@@ -1,18 +1,22 @@
-# MASTER_CANON — The Thirteenth Knight Holds Every Sword
+﻿# MASTER_CANON — The Thirteenth Knight Holds Every Sword
 Kind: WORK | Owns: single-source master canon (all domains) | Not here: chapter prose -> output/chapters/; drafts -> process/drafts/
-Status: v0.1 DRAFT MASTER (owner review required). This file is intended to become the only final source after lock.
-Last updated: 2026-12-26
+Status: v1.0 DRAFT-MASTER (Fase 1 complete, conflicts OPEN for owner decision). Single source target after locks.
+Last updated: 2026-12-27
+Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/` (70 files, see SRC inventory) + key process records.
 
 ## 0) USAGE RULES (MANDATORY)
-| ID | Rule | Value |
-|---|---|---|
-| PROJ-001 | Single source | After LOCKED here, other files are archive/material, not final source. |
-| PROJ-002 | ID | Format `PREFIX-###` unique, never reused. |
-| PROJ-003 | Status | `LOCKED` / `DRAFT` / `OPEN` / `RETIRED`. |
-| PROJ-004 | Konflik | `LOCKED` > `DRAFT` > `OPEN`. `RETIRED` forbidden to use. |
-| PROJ-005 | Open rule | Undecided items go to `1.4 Open Decisions`, not active canon. |
-| PROJ-006 | Evidence | Every important entry has short source/evidence. |
-| PROJ-007 | No silent contradiction | Canon changes must be recorded in `1.4 Changelog`. |
+| ID | Rule | Value | Status |
+|---|---|---|---|
+| PROJ-001 | Single source | After LOCKED here, other files are archive/material, not final source. | LOCKED |
+| PROJ-002 | ID | Format `PREFIX-###` unique, never reused. | LOCKED |
+| PROJ-003 | Status | `LOCKED` / `DRAFT` / `OPEN` / `RETIRED` / `CONFLICT`. | LOCKED |
+| PROJ-004 | Konflik | `LOCKED` > `DRAFT` > `OPEN`. `RETIRED` forbidden to use. | LOCKED |
+| PROJ-005 | Open rule | Undecided items go to Open Decisions/Conflicts, not active canon. | LOCKED |
+| PROJ-006 | Evidence | Every important entry has short source/evidence. | LOCKED |
+| PROJ-007 | No silent contradiction | Canon changes must be recorded in Changelog. | LOCKED |
+| PROJ-008 | Table + ID rule | MASTER_CANON must be written in table form; every item must have an ID number. | LOCKED (owner 2026-12-27) |
+| PROJ-009 | Gate | Before/after production: canon_check + calendar_check + validate = 0 error 0 warning. | LOCKED |
+| PROJ-010 | No push/serena | No git push unless owner asks; never commit `.serena/`. | LOCKED |
 
 ---
 # 1. PROJ — Project & Reference
@@ -20,411 +24,748 @@ Last updated: 2026-12-26
 ## 1.1 Identity & Scope
 | ID | Field | Value | Status | Source |
 |---|---|---|---|---|
-| PROJ-010 | Title | The Thirteenth Knight Holds Every Sword | LOCKED | input/modules.json |
-| PROJ-011 | Author | Anogen | LOCKED | input/modules.json |
-| PROJ-012 | Language | English (story); owner chat may be Indonesian | LOCKED | repo rules |
-| PROJ-013 | Genre | Fantasy / academy / mystery / war / political / progression | DRAFT | bible/genres |
-| PROJ-014 | Premise | Eden (Eden Wren / Eden Aster Argentine) carries 3 Aevaseeds (Noctyrr/Arkheva/Corvalis) and fights Hushborn/Hollowbrand while protecting names/truth. | LOCKED | input/brief.md, premise.md |
-| PROJ-015 | Scope | Arc 0-20 (21 arcs), max 1000 chapters | LOCKED | systems/archive notes |
-| PROJ-016 | Chapter range | Arc 0 001-010, Arc 1 011-060, Arc 2 061-100, Arc 3 101-150, Arc 4 151-200, Arc 5 201-250, Arc 6 251-300, Arc 7 301-350, Arc 8 351-400, Arc 9 401-450, Arc 10 451-500, Arc 11 501-550, Arc 12 551-600, Arc 13 601-650, Arc 14 651-700, Arc 15 701-750, Arc 16 751-800, Arc 17 801-850, Arc 18 851-900, Arc 19 901-950, Arc 20 951-1000 | DRAFT | file inventory / series plan |
-| PROJ-017 | Current production | CH 1-100 on-page (Arc 0-2), gates green | LOCKED | validate/canon/calendar 2026-12-26 |
+| PRJ-001 | Title | The Thirteenth Knight Holds Every Sword | LOCKED | input/modules.json, brief.md |
+| PRJ-002 | Author | Anogen | LOCKED | input/modules.json |
+| PRJ-003 | Language | English (story). Owner chat may be Indonesian. All repo files English except tool data patterns. | LOCKED | repo rules |
+| PRJ-004 | Genre | Fantasy / academy / mystery / war / political / progression | DRAFT | bible/premise.md, genres |
+| PRJ-005 | Premise | Eden (Eden Wren / Eden Aster Argentine) carries 3 Aevaseeds (Noctyrr/Arkheva/Corvalis) and fights Hushborn/Hollowbrand while protecting names/truth. | LOCKED | input/brief.md, premise.md, world-lock |
+| PRJ-006 | Scope | Arc 0-20 (21 arcs), max 1000 chapters; working target ~810 (provisional). | LOCKED/DRAFT | series.md, world-lock |
+| PRJ-007 | Current production | CH 1-100 on-page (Arc 0-2). Gates last verified green. | LOCKED | records |
+| PRJ-008 | Branch/worktree | `D:\Dino Personal File\Anogen\.claude\worktrees\sync-github-local-repo-20dcab`, branch `prod/arc-1` | LOCKED | owner context |
+| PRJ-009 | Release rule | GitHub cumulative release from CH-001 each 10 chapters (EPUB+DOCX, 2 assets), tag/title “By Opencode”, clobber/replace old assets. | LOCKED | owner instruction |
+| PRJ-010 | No filler | Do not add filler for wordcount. Add action/consequence/canon fact/decision/concrete emotion/scene detail. | LOCKED | active-canon-locks |
+| PRJ-011 | Format | Chapter `# Chapter N: Title`; scene break `* * *`; 2500-4000 words. | LOCKED | style-pack, AGENTS |
 
 ## 1.2 Rules
 | ID | Rule | Status | Source |
 |---|---|---|---|
-| PROJ-020 | No harem / no explicit / consent clear | LOCKED | world-lock/active locks |
-| PROJ-021 | No real person/place names on page | LOCKED | AGENTS/E11 |
-| PROJ-022 | Bracket `**[Name]**` only for named weapon/item/armor/spirit-beast/technique/move/magic/Aevaseed/Unbind/Overbloom. Character/pillar/deity names NO brackets. | LOCKED | active-canon-locks |
-| PROJ-023 | Gates before/after production: canon_check + calendar_check + validate = 0 error 0 warning | LOCKED | active-canon-locks |
-| PROJ-024 | No filler for wordcount; add substance (action/consequence/canon/emotion/decision) | LOCKED | active-canon-locks |
-| PROJ-025 | Eden secret gear (Exa/Inead/Umra/Corvine/Noctyrr Gate/Vault/true reading/Thirteenth Vigil) only private/Vigil/no-witness | LOCKED | active-canon-locks |
-| PROJ-026 | No git push unless owner asks; never commit `.serena/` | LOCKED | owner instruction |
-| PROJ-027 | Story decisions by planner logic/quality; log in decisions/records | LOCKED | AGENTS |
-| PROJ-028 | Chapter format: `# Chapter N: Title`, scene break `* * *` | LOCKED | AGENTS |
-| PROJ-029 | Name spelling rule | If owner misspells/forgets a canon name, assistant uses correct canon spelling automatically. | LOCKED | owner 2026-12-27 |
+| RUL-001 | No harem / no explicit / consent clear | LOCKED | world-lock/active locks |
+| RUL-002 | No real person/place names on page | LOCKED | AGENTS/E11 |
+| RUL-003 | Bracket `**[Name]**` only for named weapon/item/armor/spirit-beast/technique/move/magic/Aevaseed/Unbind/Overbloom. Character/pillar/deity names NO brackets. | LOCKED | active-canon-locks |
+| RUL-004 | Vesk/Gorrath/Mirelle/Nihl = Pillar/character (no brackets). Corvine = Eden spirit beast (brackets when named spirit-gear). | LOCKED | owner instruction |
+| RUL-005 | Eden secret gear (Exa/Inead/Umra/Corvine/Noctyrr Gate/Vault/true reading/Thirteenth Vigil) only private/Vigil/no-witness. | LOCKED | active-canon-locks |
+| RUL-006 | Eden private combat clarity: use Inead often, [Gold Bolt] ranged when relevant, [Shadow Reach] when relevant; don't leave Exa unused too long. | LOCKED | owner instruction |
+| RUL-007 | Characters who appear must have Aevaseed/weapon/armor/ability shown clearly and naturally; use ability in fight/mission. | LOCKED | active-canon-locks |
+| RUL-008 | No Unbind before canon arc window. No Overbloom on-page CH 1-100. | LOCKED | systems/world-lock |
+| RUL-009 | No Veil truth public leak. No reveal-locked secret before allowed chapter. | LOCKED | reveal-guard |
+| RUL-010 | Name spelling rule: if owner misspells/forgets canon name, assistant uses correct canon spelling. | LOCKED | owner 2026-12-27 |
+| RUL-011 | S-real/S-shown tracked in plot card/summary; not required to explain to reader every time. | LOCKED | owner 2026-12-27 |
+| RUL-012 | Do not invent facts. Verify first. | LOCKED | AGENTS/active-canon-locks |
 
 ## 1.3 Terms & Glossary (key)
 | ID | Term | Meaning | Status | Note |
 |---|---|---|---|---|
-| PROJ-030 | Aevaseed | Formless inner power anchor (1 unique word) | DRAFT(v5) | replaces active mixed type model |
-| PROJ-031 | Aevaseed Call | Action calling Aevaseed name for serious use | DRAFT(v5) | action, not stage |
-| PROJ-032 | Unbind | Peak release (2 unique words), arc-locked | LOCKED | existing kits |
-| PROJ-033 | Overbloom | Over-limit evolution (3 unique words), locked no CH 1-100 | LOCKED | format from archive; use locked |
-| PROJ-034 | Noctyrr Gate | Eden void-door access through Noctyrr (replaces Vacuss Door term) | DRAFT(locked by owner instruction 2026-12-26) | confirm final naming |
-| PROJ-035 | Vacuss Door | RETIRED term | RETIRED | replaced by Noctyrr Gate |
-| PROJ-036 | Zerphinia (mana-metal) | Conduit/ spirit-body metal that resonates with Aevaseed; Vault-compatible; earth-core/Aiwa origin is public knowledge | LOCKED(owner 2026-12-27, term spelling confirm) | owner decision |
-| PROJ-037 | Aiwa-spark | Human spark required for Vault Card | LOCKED | systems/world-lock |
+| TRM-001 | Aevaseed | Formless inner power anchor (1 unique word). Main axis. | DRAFT(v5) | owner Aevum v5 direction |
+| TRM-002 | Aevaseed Call | Action: call 1-word Aevaseed name for serious use. Not growth stage. | DRAFT(v5) | action layer |
+| TRM-003 | Conduit | Weapon/armor/spirit/item/interface/body method giving Aevaseed form. | DRAFT(v5) | not power source |
+| TRM-004 | Unbind | 2 unique words, arc-locked, chant+conviction, real stakes. | LOCKED | existing canon |
+| TRM-005 | Overbloom | 3 unique words, post-Unbind maturity+crisis+mastery. No CH 1-100. | LOCKED | format/window |
+| TRM-006 | Noctyrr | Eden's void Aevaseed name. | LOCKED | OPN-001 |
+| TRM-007 | Noctyrr Gate | Eden void-door access through Noctyrr. Replaces Vacuss Door. | LOCKED(rename) | active-canon-locks |
+| TRM-008 | Vacuss Door | Retired term. | RETIRED | replaced by Noctyrr Gate |
+| TRM-009 | Zerphinia | Mana-metal; conduit/spirit-body metal; resonates with Aevaseed; Vault-compatible. Public knowledge. | LOCKED | owner + bible |
+| TRM-010 | Vault Card | Aiwa-spark access card to Heaven Vault slot; summon/store by rules. | LOCKED(base) | world-lock/systems |
+| TRM-011 | Aiwa-spark | Human spark required for Vault Card. | LOCKED | systems/world-lock |
+| TRM-012 | Hollowbrand | Hushborn power system name (distinct from Aevaseed). | LOCKED-NAME | owner OPN-009 |
+| TRM-013 | S-real | Actual real power level. | LOCKED | OPN-006 |
+| TRM-014 | S-shown | Power level shown publicly/in scene. | LOCKED | OPN-006 |
+| TRM-015 | Will-bearer | Mortal host/carrier of a Sovereign will (Throne-bearer context). | DRAFT | definition needs lock (CFX-009) |
+| TRM-016 | Hushborn | Main name for creatures from the Hush. | LOCKED | creatures/world-lock |
+| TRM-017 | Veil | Face-stealing Hushborn; public does not know. | LOCKED | creatures/world-lock |
+| TRM-018 | Ash-blight | Ash/frost danger from Hush/Veil failure. | LOCKED | world-lock/systems |
 
-## 1.4 Changelog & Open Decisions
-
-### OPN-006 explanation (S-real / S-shown)
-- **S-real** = level kekuatan sebenarnya (kemampuan asli karakter saat itu).
-- **S-shown** = level yang sengaja ditampilkan ke orang lain.
-- Contoh: Eden S-real S4 tapi S-shown S2 (dia pura-pura masih lemah/normal). Year 5 normal S2.
-- Gunanya: agar battle/power growth konsisten, tidak lompat-lompat, dan rahasia Eden tetap aman.
-- Dicatat di plot card/summary per chapter/battle (bukan wajib ditulis eksplisit ke pembaca).
-
-### Changelog
+## 1.4 Changelog
 | ID | Date | Change | Old -> New | Status |
 |---|---|---|---|---|
-| PROJ-040 | 2026-12-26 | Reveal locks moved | eden_hearth/aiwa_planet 755, melsche_nexus 800 -> 951 (Arc 20) | LOCKED(owner) |
-| PROJ-041 | 2026-12-26 | Vacuss Door term replaced in active files | Vacuss/Vaccus Door -> Noctyrr Gate | DRAFT(needs lore-text polish) |
-| PROJ-042 | 2026-12-26 | Aevum v5 draft created | type-mixed model -> formless Aevaseed + conduit | DRAFT |
-| PROJ-043 | 2026-12-27 | Owner locked OPN-001..005,007-009 | Noctyrr locked; Aevaseed=first Unbind word; Overbloom/gear names 3-word format locked; Vault Zerphinia-only locked; Zerphinia public; Dragon armor will-bearers canon for last 5 arcs; Hollowbrand named | LOCKED |
-| PROJ-044 | 2026-12-27 | OPN-006 baseline locked | S-real/S-shown baseline accepted | LOCKED-BASELINE |
-| PROJ-045 | 2026-12-27 | Mana metal name corrected | Zirconia (wrong draft name) -> Zerphinia (canon) | LOCKED |
+| CHG-001 | 2026-12-26 | Reveal locks moved | eden_hearth/aiwa_planet 755, melsche_nexus 800 -> 951 (Arc 20) | LOCKED |
+| CHG-002 | 2026-12-26 | Vacuss Door term replaced in active files | Vacuss/Vaccus Door -> Noctyrr Gate | LOCKED(rename) |
+| CHG-003 | 2026-12-26 | Aevum v5 draft created | type-mixed model -> formless Aevaseed + conduit | DRAFT |
+| CHG-004 | 2026-12-27 | Owner locked OPN-001..005,007-009 | Noctyrr/Zerphinia/Vault rule/Overbloom format/gear format/dragon armor window/Hollowbrand | LOCKED |
+| CHG-005 | 2026-12-27 | OPN-006 baseline locked | S-real/S-shown baseline accepted | LOCKED |
+| CHG-006 | 2026-12-27 | Mana metal name corrected | Zirconia -> Zerphinia (canon) | LOCKED |
+| CHG-007 | 2026-12-27 | MASTER_CANON v1.0 Fase 1 draft | full WRLD/CHAR/POWR/STRY tables expanded | DRAFT |
 
-### Open Decisions
-| ID | Topic | Question | Default draft | Status |
+## 1.5 Open Decisions
+| ID | Topic | Question | Default/proposal | Status |
 |---|---|---|---|---|
-| OPN-001 | Noctyrr spelling | Noctyrr (canon record) or Noctryn (owner message)? | Noctyrr | LOCKED (owner 2026-12-27). Rule: if owner misspells/forgets name, assistant uses correct canon spelling. |
-| OPN-002 | Non-Eden Aevaseed 1-word name | Use first word of Unbind as Aevaseed name? | Yes | LOCKED (owner 2026-12-27) |
-| OPN-003 | Non-Eden Overbloom names | Final 3 unique words (no generic English tail). | Yes, format locked; names TBD | LOCKED-FORMAT (owner 2026-12-27) |
-| OPN-004 | Gear evolution names | Final 2/3-word names for evolved conduits. | Yes | LOCKED-FORMAT (owner 2026-12-27) |
-| OPN-005 | Zerphinia vault migration | Migrate old "humans can store items" to "only Zerphinia mana-metal items can be stored/summoned". | Yes | LOCKED (owner 2026-12-27). Term spelling to confirm: "Zerphinia (mana-metal)". |
-| OPN-006 | S-level baselines | Confirm real/shown S per character per arc. | Eden real S4 shown S2; Year5 S2/S2; Valerius/Tesfane/Hildegard S3; masters S4-S5 (draft by role) | LOCKED-BASELINE (owner 2026-12-27), per-arc detail DRAFT |
-| OPN-007 | Zerphinia knowledge | Public knowledge or secret? | Public knowledge | LOCKED (owner 2026-12-27): Zerphinia origin is public knowledge. |
-| OPN-008 | Mechanical dragon armor for will-bearers | Add canon? | Yes. Use for last 5 arcs. | LOCKED (owner 2026-12-27): Arc 16-20. |
-| OPN-009 | Hushborn power system | Create named system. | Hollowbrand | LOCKED-NAME (owner 2026-12-27) — system details to draft. |
+| OPN-001 | Noctyrr spelling | Noctyrr or Noctryn? | Noctyrr | LOCKED |
+| OPN-002 | Non-Eden Aevaseed 1-word name | Use first word of Unbind as Aevaseed name? | Yes (non-Eden) | LOCKED |
+| OPN-003 | Overbloom 3 unique words | Final 3 unique words (no generic English tail)? | Yes | LOCKED-FORMAT |
+| OPN-004 | Gear evolution 2/3 words | Final 2/3-word names? | Yes | LOCKED-FORMAT |
+| OPN-005 | Vault Zerphinia-only | Only Zerphinia mana-metal items stored/summoned via Vault Card? | Yes | LOCKED (see CFX-002) |
+| OPN-006 | S-real/S-shown baseline | Baseline accepted? | Yes | LOCKED |
+| OPN-007 | Zerphinia knowledge | Public or secret? | Public | LOCKED |
+| OPN-008 | Mechanical dragon armor will-bearers | All will-bearers, Arc 16-20? | Yes | LOCKED (scope detail OPEN) |
+| OPN-009 | Hushborn system name | Hollowbrand? | Yes | LOCKED-NAME |
+| OPN-010 | Overbloom final names | Approve proposed 3-word unique names for all Unbind users? | See POWR-OVR table | OPEN |
+| OPN-011 | Gear evolution final names | Approve proposed 2/3-word evolution names? | See POWR-GEAR table | OPEN |
+| OPN-012 | Hollowbrand mechanics | Approve Hollowbrand tiers/cost/counter model? | See POWR-HB table | OPEN |
+| OPN-013 | Will-bearer dragon armor names | Approve armor names/owners list? | See POWR-DRA table | OPEN |
+| OPN-014 | Eden Aevaseed exception | Keep Eden seeds Noctyrr/Arkheva/Corvalis even though Unbind first words differ? | Yes (exception) | OPEN |
+| OPN-015 | Lysette pistol name | Tesk (kits) or Tollis (equipment)? | Tollis | OPEN (CFX-001) |
+| OPN-016 | Vault material scope | Hard Zerphinia-only or conduit-only? | A: hard Zerphinia-only | OPEN (CFX-002) |
+
+## 1.6 Canon Conflicts (owner decision needed)
+| ID | Conflict | Current canon | Owner/new direction | Impact | Proposed resolution | Status |
+|---|---|---|---|---|---|---|
+| CFX-001 | Lysette right pistol name | kits.md `[Tesk]`; equipment.md `[Tollis]` | master draft used Tollis | gear/glossary/chapters | Pick one. Recommend **Tollis** (equipment) and align kits/glossary. | CONFLICT |
+| CFX-002 | Vault contents material rule | world-lock/systems: stores weapons/armor/tools/ammo/sealed supplies/inert mana items; no Zerphinia-only restriction; no living/perishable/person/beast/soul-bound. | OPN-005: only Zerphinia mana-metal items stored/summoned via Vault Card. | Vault behavior, supplies/ammo, migration | A) hard Zerphinia-only (owner stated). B) Zerphinia-only for weapon/armor/spirit conduit; other listed inert categories kept by exception. Need confirm. | CONFLICT |
+| CFX-003 | Power model | bible/systems.md uses Aevum+Tenet/Class/Job/Mana/Aura stack. | v5: formless Aevaseed main axis, conduit support, Call action, no active B/W/C combat typing. | systems/kits/chapters | Keep bible active until Fase 3 migration; master marks v5 as TARGET. | CONFLICT-MIGRATION |
+| CFX-004 | Eden Aevaseed vs Unbind first word | Eden seeds: Noctyrr/Arkheva/Corvalis. Unbinds: Evrin Veythrun/Seraphar Vaultwind/Corven Asterlock. | OPN-002 non-Eden only. | naming | Lock Eden as explicit exception. | CONFLICT |
+| CFX-005 | Hollowbrand term overlap | no current canon use as system; WRLD-038 master said "Ashen Crowns / Hollowbrand". | Hollowbrand = Hushborn system name. | naming clarity | Hollowbrand = system only; Ashen Crowns = faction; Hollow Marshals/Sovereign/Gate = titles. | CONFLICT-MINOR |
+| CFX-006 | Noctyrr Gate remnants | some active texts still contain `[Noctyrr Gate]`. | Noctyrr Gate locked. | migration cleanup | Replace in Fase 3. | CONFLICT-MIGRATION |
+| CFX-007 | Spirit body material | spirits described mechanical-mythic; Zerphinia not always explicit. | v5 draft: spirit bodies must be Zerphinia mana-metal. | all spirits | Recommend: spirit bodies are Zerphinia mana-metal/Zerphinia-cored. Confirm. | CONFLICT |
+| CFX-008 | Overbloom generic tails | draft names used Witness/Dawn/Bloom etc. | OPN-003 no generic English tail. | all Overbloom names | Replace with unique 3-word names (POWR-OVR proposals). | CONFLICT-RESOLVABLE |
+| CFX-009 | Will-bearer scope | term not formally defined. | all will-bearers can manifest mechanical dragon armor (Arc 16-20). | armor owner list | Define as mortal host/carrier of Sovereign will (active/legacy-designated). Confirm list. | CONFLICT |
 
 ---
 # 2. WRLD — World
 
 ## 2.1 Cosmology & Lore
-
-### Throne / Will-Bearer Dragon Armor (new canon)
-| ID | Fact | Status |
-|---|---|---|
-| WRLD-013 | All Throne-bearers / will-bearers can manifest mechanical dragon armor (canon). | LOCKED (owner 2026-12-27) |
-| WRLD-014 | Mechanical dragon armor use window: Arc 16-20. | LOCKED (owner 2026-12-27) |
-| WRLD-015 | Existing recorded examples: [Solacryn] (Sepiroth), [Umbraxis] (Melsche), [Eclipse Sovereign] (combined, Eden). Other bearers need named armor designs. | DRAFT |
-
 | ID | Fact | Status | Evidence |
 |---|---|---|---|
-| WRLD-001 | Elysmar is the world; Aiwa is planet's mind/mother of all beings (registry). | LOCKED | systems.md/creatures.md |
-| WRLD-002 | Ten Sovereigns (guardian gods) stood in Tenfold Covenant. | LOCKED | creatures.md |
-| WRLD-003 | Melsche = Emperor of Void, soul of Void, not born on Elysmar; god of Nexus exiled into void before Elysmar named. | LOCKED(secret) | secrets.md/proposals X1 |
-| WRLD-004 | Covenant Lid & Hearth (option 1): Melsche holds Void as lid over Hush source; Aiwa gives mortal hearth bloodline carrying Melsche's Nexus memory; Void takes only those who choose to stay; Eden is hearth/heir; inherits and passes to children. | LOCKED(secret) | secrets.md |
-| WRLD-005 | Aiwa met Melsche in void; inspired human shape from Melsche; Aiwa still maker/mother, guardian bodies source of humanity. | LOCKED(secret) | secrets.md X3c1 |
-| WRLD-006 | Melsche's true form human-shaped in Nexus; dragon mode only guise. | LOCKED(secret) | secrets.md X3c1 |
-| WRLD-007 | Myrrhen dissolved body into Elysmar as mana (life-current); mana is her body. | LOCKED | creatures.md |
-| WRLD-008 | Rejection: mana accepts what Myrrhen birthed; Valkyries/bound souls foreign; Eden lives because Void wraps him. | LOCKED | creatures.md |
-| WRLD-009 | Kaurveth corrupted by Ulmereth; body sunk beneath Void as Hush core; will bound in mortal line. | LOCKED | creatures.md |
-| WRLD-010 | Ulmereth is Origin Hushborn / Hollow Sovereign (final boss Arc 19). Melsche not villain. | LOCKED | systems/world-lock/timeline |
-| WRLD-011 | Eden is reincarnation of Melsche / leader of Thirteenth Vigil; 12 Pillars obey Eden/Emperor. | LOCKED | kits/world-lock |
-| WRLD-012 | Noctyrr/Arkheva/Corvalis are Eden's 3 Aevaseeds (B/C/W origin record; v5 treats as formless anchors). | LOCKED(record) | characters/world-lock/archive systems |
+| WRL-001 | Elysmar is the world; Aiwa is planet's mind/mother of all beings (registry). | LOCKED | systems.md/creatures.md/world.md |
+| WRL-002 | Ten Sovereigns (guardian gods) stood in Tenfold Covenant. | LOCKED | creatures.md |
+| WRL-003 | Melsche = Emperor of Void, soul of Void, not born on Elysmar; god of Nexus exiled into void before Elysmar named. Not dragon. | LOCKED(secret) | secrets.md/proposals/timeline |
+| WRL-004 | Covenant Lid & Hearth (option 1): Melsche holds Void as lid over Hush source; Aiwa gives mortal hearth bloodline carrying Melsche's Nexus memory; Void takes only those who choose to stay; Eden is hearth/heir; inherits and passes to children. | LOCKED(secret) | secrets.md |
+| WRL-005 | Aiwa met Melsche in void; inspired human shape from Melsche; Aiwa still maker/mother, guardian bodies source of humanity. | LOCKED(secret) | secrets.md X3c1 |
+| WRL-006 | Melsche's true form human-shaped in Nexus; dragon mode only guise. | LOCKED(secret) | secrets.md |
+| WRL-007 | Myrrhen dissolved body into Elysmar as mana (life-current); mana is her body. | LOCKED | creatures.md |
+| WRL-008 | Rejection: mana accepts what Myrrhen birthed; Valkyries/bound souls foreign; Eden lives because Void wraps him. | LOCKED | creatures.md |
+| WRL-009 | Kaurveth corrupted by Ulmereth; body sunk beneath Void as Hush core; will bound in mortal line. | LOCKED | creatures.md |
+| WRL-010 | Ulmereth is Origin Hushborn / Hollow Sovereign (final boss Arc 19). Melsche not villain. | LOCKED | world-lock/systems |
+| WRL-011 | Eden is reincarnation of Melsche / leader of Thirteenth Vigil; 12 Pillars obey Eden/Emperor. | LOCKED | kits/world-lock |
+| WRL-012 | Noctyrr/Arkheva/Corvalis are Eden's 3 Aevaseeds (formless anchors in v5). | LOCKED(record) | world-lock/characters |
+| WRL-013 | Aiwa arrives in Elysmar fleeing Ulmereth; makes covenant with Melsche; becomes planet's mind. | LOCKED | world-lock.json |
+| WRL-014 | Guardian dragons made from Aiwa's essence; only Melsche human-shaped among them. | LOCKED | world.md/creatures |
+| WRL-015 | First war: dragons fight Ulmereth; win but drained; Ulmereth wounds south pole and sleeps (root of Wound). | LOCKED | world.md/timeline |
+| WRL-016 | Second invasion era: Ulmereth stirs ~BR 1050, reopens wound; PR 93 summoning widens it. | LOCKED | timeline/world |
+| WRL-017 | Solar system: 1 sun Solis; 2 moons Aurel/Nox; 7 planets incl Elysmar (Cinderis,Verran,Elysmar,Kharos,Thalme,Orvane,Yser). | DRAFT | world.md |
+| WRL-018 | Lineday: 2x/year (spring+autumn) when Aurel/Nox/Solis align. | LOCKED | systems.md |
 
-## 2.2 History & Timeline (key)
-| ID | Event | Status | Evidence |
-|---|---|---|---|
-| WRLD-020 | Before Elysmar named: Melsche exiled from Nexus into void. | LOCKED(secret) | timeline/secrets |
-| WRLD-021 | Aiwa arrives in Elysmar fleeing Ulmereth, finds void, becomes planet mind, covenant with Melsche. | LOCKED | world-lock.json |
-| WRLD-022 | Guardian dragons made; first war; Ulmereth sleeps. | DRAFT/record | timeline |
-| WRLD-023 | Devouring: Kaurveth corrupted by Ulmereth eats south lands. | LOCKED | creatures |
-| WRLD-024 | Binding of Thrones (~BR 4050 context): gods' wills sealed into mortal souls; exceptions Melsche/Sepiroth. | LOCKED | creatures |
-| WRLD-025 | PR 93: Rite drags Melsche off throne; Melsche gives self to unborn Eden. | LOCKED | creatures/systems |
-| WRLD-026 | PR 104: Liora killed by Vennaq at Saltmill bridge. | LOCKED | creatures |
-| WRLD-027 | Arc 0-2 on-page: CH 1-100 complete. | LOCKED | production record |
+## 2.2 Geography & Places
+| ID | Place | Type | Key detail | Status | Evidence |
+|---|---|---|---|---|---|
+| GEO-001 | Elysmar | planet | 3x Earth's surface; 7 continents mirrored E-W; pop ~80% Earth due invasion. | LOCKED | world.md |
+| GEO-002 | Halveren | continent | north-center (Europe-analog note only). Verandel ~90%. | LOCKED | world.md |
+| GEO-003 | Kesharra | continent | largest, west; ~8% invasion SW islands/coasts. | LOCKED | world.md |
+| GEO-004 | Vastlund | continent | east across Gray Gulf; ~5% invasion southern isthmus. | LOCKED | world.md |
+| GEO-005 | Okarune | continent | south of Halveren; ~97% gray. | LOCKED | world.md |
+| GEO-006 | Selvara | continent | south-east; ~98% invasion. | LOCKED | world.md |
+| GEO-007 | Ruhnmara | continent | south-west; 100% fallen. | LOCKED | world.md |
+| GEO-008 | Glaceren | continent/pole | south pole; 100% since Breach. Wound site. | LOCKED | world.md |
+| GEO-009 | The Wound | world wound | south pole; Ulmereth wound; beneath Void/Hush source context. | LOCKED | world.md/creatures |
+| GEO-010 | The Pale | dead land | gray, silent, mana-eaten; 30% planet surface incl Pale seas. | LOCKED | world.md/creatures |
+| GEO-011 | Hallowcrest | academy/city | terraced plateau above Solmarch; main early setting. | LOCKED | world.md |
+| GEO-012 | Solmarch | capital | capital of Verandel, on slope to river. | LOCKED | world.md |
+| GEO-013 | Silverfell | palace | Argentine palace, gray stone on lake 2 days north of Solmarch. | LOCKED | world.md |
+| GEO-014 | Kettlewick / Gold Hearth | village/forge | Wystan Wren workshop; hour by car from Silverfell. | LOCKED | world.md/characters |
+| GEO-015 | Southern Wall / Teeth | fortification | black stone wall on Teeth strait; holds front. | LOCKED | world.md |
+| GEO-016 | Heaven Gate / Heaven Vault | divine realm | Sepiroth realm/Vault; outside Verandel's era. | LOCKED | world.md/systems |
+| GEO-017 | The Void | boundary realm | Melsche boundary; Noctyrr Gate access. | LOCKED | world.md |
+| GEO-018 | Maw | basin | sunken basin around Wound; no sea route in; land entry only. | DRAFT | glossary/world |
+| GEO-019 | Norhaven | district/city ref | appears in Arc 0 Tallow Row/North Lantern context. | DRAFT | arc-0/glossary |
+| GEO-020 | Tallow Row / North Lantern | city locations | Arc 0 opening/action locations. | LOCKED(arc0) | arc-0 |
 
-## 2.3 Locations & Factions
-| ID | Name | Type | Notes | Status |
+## 2.3 Timeline & History (key anchors)
+| ID | Date/Window | Event | Status | Evidence |
 |---|---|---|---|---|
-| WRLD-030 | Hallowcrest | academy/city | main early setting | LOCKED |
-| WRLD-031 | Solmarch | region | arc 1 context | LOCKED |
-| WRLD-032 | Heaven Gate / Heaven Vault | divine/storage realm | Sepiroth/Vault access | LOCKED |
-| WRLD-033 | The Void | Melsche boundary | Noctyrr Gate access | LOCKED |
-| WRLD-034 | Pale | corrupted region | ash/hush affected | LOCKED |
-| WRLD-035 | Wound (south pole) | world wound | Hush source/lid context | LOCKED |
-| WRLD-036 | Thirteenth Vigil | faction | Eden + 12 Pillars | LOCKED |
-| WRLD-037 | Squad 9 | squad | Eden/Lysette/Rowan/Clara/Felix/Piers/Mira/Tomas/Sera/Oren (+later) | LOCKED |
-| WRLD-038 | Ashen Crowns / Hollowbrand | antagonist faction | Hushborn/Veil network | LOCKED |
-| WRLD-039 | Vault Keepers / Registry House | institution | neutral custody/transfer; Vault Oath | LOCKED |
+| HIS-001 | before Elysmar named | Melsche exiled from Nexus into void. | LOCKED(secret) | timeline/secrets |
+| HIS-002 | before humans | Aiwa arrives fleeing Ulmereth; covenant with Melsche; dragons made; first war. | LOCKED | timeline |
+| HIS-003 | BR 4050 context | Binding of Thrones: gods' wills sealed into mortal souls; exceptions Melsche/Sepiroth. | LOCKED | timeline/creatures |
+| HIS-004 | long before BR 1050 | first humans from dragons' broken bodies. | LOCKED | timeline |
+| HIS-005 | BR 1050 | Breach: Wound reopens. Night the Relics Vanished. | LOCKED | timeline |
+| HIS-006 | PR 0 | Reckoning: Pale crosses onto human land. | LOCKED | timeline |
+| HIS-007 | PR 53-68 | Iron King Gerulf conquers Halveren. | LOCKED | timeline |
+| HIS-008 | PR 83 | Aldous meets Liora at Okarune front. | LOCKED | timeline |
+| HIS-009 | PR 93 | Rite of Far Door drags Melsche off throne; Melsche gives self to unborn Eden; Iron King dies. | LOCKED | timeline |
+| HIS-010 | PR 94-03-03 | Eden born. | LOCKED | timeline |
+| HIS-011 | PR 104 | Liora killed by Vennaq at Saltmill bridge; Eden sealed. | LOCKED | timeline/creatures |
+| HIS-012 | PR 106 | Seraphine kidnapped by Frost Hand; Eden saves her (age 12). | LOCKED | timeline |
+| HIS-013 | PR 107 | Thirteenth Vigil created. | LOCKED | timeline |
+| HIS-014 | PR 108 | Eden enters Hallowcrest as Eden Wren. | LOCKED | timeline |
+| HIS-015 | PR 110 | Corentin Hollen executed (Veil) by Vigil. | LOCKED | timeline |
+| HIS-016 | PR 112-10-31 to 11-09 | Arc 0 (CH 1-10). | LOCKED | arc-0/series |
+| HIS-017 | PR 112-11-10 to 113-02-01 | Arc 1 (CH 11-54). | LOCKED | arc-1/series |
+| HIS-018 | PR 112-12-27 to 113-02-09 | Arc 2 CH 55-100 window shown in outline. | DRAFT | arc-2 outline |
+| HIS-019 | PR 114-06-26 | Graduation (end Arc 3). | LOCKED | timeline/series |
+| HIS-020 | Arc 19 | Final boss: Ulmereth/Hollow Sovereign. | LOCKED | world-lock/series |
+| HIS-021 | Arc 20 (ch 951+) | Reveal locks (eden_hearth/aiwa_planet/melsche_nexus) allowed. | LOCKED | reveal-guard |
 
-## 2.4 Secrets & Reveal Locks
-| ID | Secret | First allowed | Status | Source |
-|---|---|---:|---|---|
-| WRLD-040 | eden_hearth (Hearth sleeps unread; awakens/used) | 951 (Arc 20) | LOCKED(owner 2026-12-26) | reveal-guard |
-| WRLD-041 | aiwa_planet (planet alive: Aiwa) | 951 (Arc 20) | LOCKED(owner 2026-12-26) | reveal-guard |
-| WRLD-042 | melsche_nexus (Melsche from Nexus/exiled) | 951 (Arc 20) | LOCKED(owner 2026-12-26) | reveal-guard |
-| WRLD-043 | Eden secret gear true use | private/no-witness only | LOCKED | active-canon-locks |
-| WRLD-044 | Zerphinia origin (earth core, part of Aiwa) | public knowledge | LOCKED (owner 2026-12-27) | owner decision |
+## 2.4 Factions, Institutions, Law, Society
+| ID | Name | Type | Key detail | Status | Evidence |
+|---|---|---|---|---|---|
+| FAC-001 | Thirteenth Vigil | secret faction | Eden + 12 Pillars. Hunt Veils. | LOCKED | groups |
+| FAC-002 | Squad 9 | academy squad | Eden, Rowan, Clara, Piers, Mira, Tomas + Lysette attached supervisor. | LOCKED | world/groups/relationships |
+| FAC-003 | Ashen Crowns | antagonist faction | heirs of 11 conquered kingdoms; terror network. | LOCKED | groups/creatures |
+| FAC-004 | Hollowbrand | power system name (not faction) | Hushborn power system. | LOCKED-NAME | owner OPN-009 |
+| FAC-005 | Vault Keepers / Registry House | institution | neutral custody/transfer; Vault Oath; oath breaker dies/soul returns to Aiwa. | LOCKED | systems/world-lock |
+| FAC-006 | Crown Police / Order of Balance | state body/order | investigation/arrests/prosecution. | LOCKED | groups |
+| FAC-007 | Royal Guard / Order of Throne | state body/order | king/palace/assembly guard. | LOCKED | groups |
+| FAC-008 | Wall Army / Order of Tower | state body/order | Southern Wall. | LOCKED | groups |
+| FAC-009 | Hallowcrest | academy | 6 years, entry 14, Ladder, Winter Ball, Twentieth Rule. | LOCKED | world.md |
+| FAC-010 | Council of Masters | order council | masters under king. | LOCKED | groups |
+| FAC-011 | Cabinet/Ministries | civil government | PM + 7 ministers; Household Office separate. | LOCKED | groups |
+| FAC-012 | Assembly of Nations | inter-nation body | 13 nations with Crown Wells + Tawanqar observer. | LOCKED | world/groups |
+| FAC-013 | Iron Faction | political antagonist | court nobles wanting war king/Void Host weapon. | LOCKED | groups |
+| FAC-014 | Emberhouse Compact | cartel | mana-stone monopoly/claim market. | LOCKED | groups/world |
+| FAC-015 | Frost Hand | Volkhovar covert unit | kidnapped Seraphine PR 106. | LOCKED | timeline/groups |
+
+## 2.5 World Systems (non-combat)
+| ID | Domain | Rule | Status | Evidence |
+|---|---|---|---|---|
+| WLD-001 | Era/tech | PR 112 = 1980s level + mana engineering. No microchip/digital computer/internet/mobile/satellite/rocket/nuke/space travel. | LOCKED | systems/world-lock |
+| WLD-002 | Mana engineering | mana stone, veinline, mana lamp, ward glass, bellwire, mana engine, mana-lock guns. | LOCKED | systems/world |
+| WLD-003 | Economy/trade | Zerphinia/vein mines/refineries/export routes strategic; crowns/charters/customs control. | LOCKED | world.md |
+| WLD-004 | Education | Hallowcrest 6 years; Year 5 field/Wall; Year 6 command; Twentieth Rule. | LOCKED | world.md/timeline |
+| WLD-005 | Faith | Lumen faith, old gods/tenets as faith/ritual/politics; not sermonized. Thirteenth/Veil truth secret. | LOCKED | world.md |
+| WLD-006 | Law/identity | Vault Oath, custody record, missing custody, no identity theft; middle name soul-bound. | LOCKED | systems/world-lock |
+| WLD-007 | Language | Common Tongue learned lingua franca; native languages distinct per nation/region. | LOCKED | world.md/glossary |
+| WLD-008 | Transport/comm | cars/buses/trams/trains/telephones/radio/TV; no sat/phone apps. Bellwire/radio for messages. | LOCKED | systems/world |
+| WLD-009 | Daily life | mana devices common; active spellcraft uncommon/trained. | LOCKED | systems.md |
+| WLD-010 | Medicine | hospitals/X-ray/surgery/antibiotics; healers rare and tire. | LOCKED | systems.md |
+| WLD-011 | Death/afterlife | death real; no revive dead. Soul/name rules strict. Hearth covenant may allow choice for soul in Void (secret). | LOCKED(secret/core) | secrets/systems |
+| WLD-012 | War limits | no mana bomb by Vein Recoil; powder fails near mana. | LOCKED | systems.md |
+| WLD-013 | Calendar | PR/BR, 12 months, 7-day week, bells (1st bell=06:00), Lineday 2x/year. | LOCKED | timeline/systems |
+| WLD-014 | Reveal locks | eden_hearth/aiwa_planet/melsche_nexus first allowed 951 (Arc 20). | LOCKED | reveal-guard |
+
+## 2.6 Secrets / Reveal Safety
+| ID | Secret | Who knows (limited) | First allowed | Status |
+|---|---|---|---:|---|
+| SEC-001 | Eden is Melsche hearth/heir reincarnation context | Eden/very limited secret circle (per canon) | 951 for nexus/aiwa/hearth reveals | LOCKED |
+| SEC-002 | Aiwa planet mind / covenant detail | very limited | 951 | LOCKED |
+| SEC-003 | Melsche from Nexus/exiled | very limited | 951 | LOCKED |
+| SEC-004 | Eden secret gear/Noctyrr Gate/Vault/true reading/Thirteenth Vigil | Eden + need-to-know secret keepers | private/no-witness | LOCKED |
+| SEC-005 | Veil face-theft truth | public does not know | never public casually | LOCKED |
+| SEC-006 | [Hearth] Tenet unread until arc 15 | secret | arc 15 | LOCKED |
 
 ---
 # 3. CHAR — Characters
 
 ## 3.1 Character Index (all named key characters)
-| ID | Name | Category | Affiliation | Role/Class | Aevaseed (1) | Main conduits | S-real | S-shown | Unbind (2, arc) | Overbloom (3) | Status |
+| ID | Name | Category | Affiliation | Role/Class | Aevaseed (1) | Main conduits | S-real | S-shown | Unbind (2, arc) | Overbloom (3, proposal) | Status |
 |---|---|---|---|---|---|---|---:|---:|---|---|---|
-| CHR-001 | Eden Aster Argentine (Eden Wren) | Protagonist | Thirteenth Vigil/Squad 9 | Knight-Lancer | Noctyrr/Arkheva/Corvalis | Exa,Inead,Umra,Corvine,Vault Card | S4 | S2 | Evrin Veythrun / Seraphar Vaultwind / Corven Asterlock (11 window) | Veythrun Noctyra Solveth / Seraphar Caelvoss Arkmir / Corven Latchyr Aevrone | LOCKED(names) DRAFT(S) |
-| CHR-002 | Lysette Maren Hollen | Protagonist | Squad 9 | Inspector | Auda | Rill,Tollis,Sablerune Coat,Vesper | S2 | S2 | Auda Serenith (3) | Auda Serenith Vowtrace (draft) | LOCKED |
-| CHR-003 | Rowan Tallis | Protagonist | Squad 9 | Shield | Tirra | Oris,Sunward,Crimson Bastion,Helio | S2 | S2 | Tirra Eldrune (4) | Tirra Eldrune Solmarch (draft) | LOCKED |
-| CHR-004 | Clara Belmont | Protagonist | Squad 9 | Medic | Ressa | Mora,Mirrorbloom Robe,Thistlehare | S2 | S2 | Ressa Mirenne (4) | Ressa Mirenne Lifebloom (draft) | LOCKED |
-| CHR-005 | Felix Ashgrove | Protagonist | Squad 9 | Scout/Ranger | Vant | Nera,Greenwild Hood,Murk | S2 | S2 | Vant Oeluri (6) | Vant Oeluri Pathweave (draft) | LOCKED |
-| CHR-006 | Seraphine Aurenmark | Protagonist | Squad 9/circle | Trapper-Scout | Vael | Liss,Scarlet Mimic,Rusk | S2 | S2 | Vael Sarrowen (8) | Vael Sarrowen Veilshift (draft) | LOCKED |
-| CHR-007 | Valerius Aurenmark | Major | Discipline Committee | Enforcer | Esk | Kest,Iron Edict Plate,Gallow | S3 | S3 | Esk Thorvane (5) | Esk Thorvane Lawbrand (draft) | LOCKED |
-| CHR-008 | Ishani of Saravant | Major | Hallowcrest | Mage | Ilm | Veth,Lullaby Shroud,Thalin | S2 | S2 | Ilm Soravine (10) | Ilm Soravine Dreamveil (draft) | LOCKED |
-| CHR-009 | Duke Aldous Argentine | Major/Master | Argentine | Judge | Durn | Garr,Sevar,Grisk | S5 | S4 | Durn Kessarin (6) | Durn Kessarin Ironcrown (draft) | LOCKED |
-| CHR-010 | King Theodric IV | Major/Master | Crown | Paladin | Orrin | Tamu,Crown Stagplate,Eilen | S5 | S4 | Orrin Caldwyn (14) | Orrin Caldwyn Oathcrown (draft) | LOCKED |
-| CHR-011 | Ysolde Lisle | Major | Crown | Occultist | Cathra | Nyn,Starfall Cloak,Sensu | S4 | S3 | Cathra Ivenmere (7) | Cathra Ivenmere Nameseal (draft) | LOCKED |
-| CHR-012 | Tesfane Okoru | Major | Warden | Warden | Hesk | Tuun,Undercroft Mail,Brann | S3 | S3 | Hesk Morgaun (9) | Hesk Morgaun Graspforge (draft) | LOCKED |
-| CHR-013 | Hildegard Ostwald | Major | Warden | Warden | Mirren | Iri,Ward-Glass Robe,Nocte | S3 | S3 | Mirren Sallowine (9) | Mirren Sallowine Wardveil (draft) | LOCKED |
-| CHR-014 | Hiraga Ren | Major | Akizane/newcomer | Swordsman | Osen | Kagehira,Kagehira Lamellar,Karasu | S2 | S2 | Osen Aruvane (7) | Osen Aruvane Truecut (draft) | LOCKED |
-| CHR-015 | Irina Tovar | Major | newcomer | Archivist | Ulva | Ward-Tag Coat,Sten | S2 | S2 | Ulva Dremmar (8) | Ulva Dremmar Gravemark (draft) | LOCKED |
-| CHR-016 | Sigrun Vold | Major | newcomer | Shield | Frenna | Isen,Runeshield Plate,Rost | S2 | S2 | Frenna Skorvald (9) | Frenna Skorvald Winterwall (draft) | LOCKED |
-| CHR-017 | Piers | Support | Squad 9 | Support | Pip (draft) | Tollis/bell | S2 | S2 | TBD | TBD | DRAFT |
-| CHR-018 | Mira Vale | Support | Squad 9 | Analyst | Myn (draft) | ledger/pen | S2 | S2 | TBD | TBD | DRAFT |
-| CHR-019 | Tomas | Support | Squad 9 | Support | Bram (draft) | pack/shield | S2 | S2 | TBD | TBD | DRAFT |
-| CHR-020 | Sera | Support | Squad 9 | Support | Lio (draft) | light gear | S2 | S2 | TBD | TBD | DRAFT |
-| CHR-021 | Oren | Support | Squad 9 | Support | Joss (draft) | tools | S2 | S2 | TBD | TBD | DRAFT |
-| CHR-022 | Beatrix Hollen | Master/Support | Crown Police | Inspector | Cuff (draft) | pistol | S4 | S3 | none | none | DRAFT |
+| CHR-001 | Eden Aster Argentine (Eden Wren) | Protagonist | Thirteenth Vigil/Squad 9 | Lancer (public) / Void Heir | Noctyrr/Arkheva/Corvalis | Exa,Inead,Umra,Corvine,Vault Card | S4 | S2 | Evrin Veythrun / Seraphar Vaultwind / Corven Asterlock (11) | Veythrun Noctyra Solveth / Seraphar Caelvoss Arkmir / Corven Latchyr Aevrone | LOCKED(names) |
+| CHR-002 | Lysette Maren Hollen | Protagonist | Squad 9/Discipline Committee | Inquisitor | Auda | Rill,Tollis(or Tesk,CFX-001),Sablerune Coat,Vesper | S2 | S2 | Auda Serenith (3) | Auda Serenith Quelloris (proposal) | LOCKED |
+| CHR-003 | Rowan Tallis | Protagonist | Squad 9 | Vanguard | Tirra | Oris,Sunward,Crimson Bastion,Helio | S2 | S2 | Tirra Eldrune (4) | Tirra Eldrune Solvaris (proposal) | LOCKED |
+| CHR-004 | Clara Belmont | Protagonist | Squad 9 | Mender/Field Healer | Ressa | Mora,Renn,Mirrorbloom Robe,Thistlehare | S2 | S2 | Ressa Mirenne (4) | Ressa Mirenne Viridane (proposal) | LOCKED |
+| CHR-005 | Felix Ashgrove | Protagonist | Eden friend / Year 5 | Ranger/Marksman-Tracker | Vant | Nera,Greenwild Hood,Murk | S2 | S2 | Vant Oeluri (6) | Vant Oeluri Noctrail (proposal) | LOCKED |
+| CHR-006 | Seraphine Aurenmark | Protagonist | circle | Red Blade/Trickster | Vael | Liss,Scarlet Mimic,Rusk | S2 | S2 | Vael Sarrowen (8) | Vael Sarrowen Mirravel (proposal) | LOCKED |
+| CHR-007 | Valerius Aurenmark | Major | Discipline Committee | Duelist/Commander | Esk | Kest,Iron Edict Plate,Gallow | S3 | S3 | Esk Thorvane (5) | Esk Thorvane Judicar (proposal) | LOCKED |
+| CHR-008 | Ishani of Saravant | Major | Hallowcrest (Year 6 context) | Niveth host / dream mage | Ilm | Veth,Lullaby Shroud,Thalin | S2 | S2 | Ilm Soravine (10) | Ilm Soravine Somnurel (proposal) | LOCKED |
+| CHR-009 | Duke Aldous Argentine | Major/Master | Argentine/Royal Guard | Knight-Duke | Durn | Garr,Sevar,Grisk | S5 | S4 | Durn Kessarin (6) | Durn Kessarin Ferrumarch (proposal) | LOCKED |
+| CHR-010 | King Theodric IV | Major/Master | Crown | King/Paladin | Orrin | Tamu,Oru,Crown Stagplate,Eilen | S5 | S4 | Orrin Caldwyn (14) | Orrin Caldwyn Regnivar (proposal) | LOCKED |
+| CHR-011 | Ysolde Lisle | Major | Crown/Intelligence | Occultist | Cathra | Nyn,Starfall Cloak,Sensu | S4 | S3 | Cathra Ivenmere (7) | Cathra Ivenmere Scriptel (proposal) | LOCKED |
+| CHR-012 | Tesfane Okoru | Major | Training Command/Hallowcrest | Warden | Hesk | Tuun,Undercroft Mail,Brann | S3 | S3 | Hesk Morgaun (9) | Hesk Morgaun Gravhold (proposal) | LOCKED |
+| CHR-013 | Hildegard Ostwald | Major | Hallowcrest | Headmistress/Bell Warden | Mirren | Iri,Ward-Glass Robe,Nocte | S3 | S3 | Mirren Sallowine (9) | Mirren Sallowine Custodra (proposal) | LOCKED |
+| CHR-014 | Hiraga Ren | Major | newcomer (Akizane) | Duelist/Blade of School | Osen | Kagehira,Kagehira Lamellar,Kiyosuru | S2 | S2 | Osen Aruvane (7) | Osen Aruvane Kireth (proposal) | LOCKED |
+| CHR-015 | Irina Tovar | Major | newcomer (Kelderan/Okarune) | Sentinel/Ground-Warden | Ulva | hook-staff,Ward-Tag Coat,Wickhound | S2 | S2 | Ulva Dremmar (8) | Ulva Dremmar Telluris (proposal) | LOCKED |
+| CHR-016 | Sigrun Vold | Major | newcomer (Skarnheim) | Warden/Shield of North | Frenna | short axe,Runeshield Plate,Rimebear | S2 | S2 | Frenna Skorvald (9) | Frenna Skorvald Borealis (proposal) | LOCKED |
+| CHR-017 | Piers Lund | Support | Squad 9 | support spear | Pip (draft) | kit TBD | S2 | S2 | TBD | TBD | DRAFT |
+| CHR-018 | Mira Dosh | Support | Squad 9 | shield bearer | Myn (draft) | kit TBD | S2 | S2 | TBD | TBD | DRAFT |
+| CHR-019 | Tomas Hine | Support | Squad 9 | scout/runner | Bram (draft) | kit TBD | S2 | S2 | TBD | TBD | DRAFT |
+| CHR-020 | Sera | Support | Arc 0 context / open | support | Lio (draft) | TBD | S2 | S2 | TBD | TBD | DRAFT |
+| CHR-021 | Oren | Support | Arc 0 context / open | support | Joss (draft) | TBD | S2 | S2 | TBD | TBD | DRAFT |
+| CHR-022 | Beatrix Hollen | Master/Support | Crown Police | Commissioner | Cuff (draft) | pistol | S4 | S3 | none | none | DRAFT |
 | CHR-023 | Gideon Valdis | Master | Wall Army | Lord Marshal | Wall (draft) | shield | S4 | S4 | none | none | DRAFT |
 | CHR-024 | Rosalind Mereaux | Master | Navy | Admiral | Tide (draft) | cutlass | S4 | S3 | none | none | DRAFT |
-| CHR-025 | Fennick Ashgrove | Master | Warden | Warden | Mark (draft) | bowgun | S4 | S3 | none | none | DRAFT |
+| CHR-025 | Fennick Ashgrove | Master | Rangers/Warden | Warden | Mark (draft) | bowgun | S4 | S3 | none | none | DRAFT |
 | CHR-026 | Cyprian Vey | Master | Mage Corps | Archmage | Glyph (draft) | staff | S5 | S4 | none | none | DRAFT |
 | CHR-027 | Agnete Rosk | Master | Medical Corps | Mother Superior | Mercy (draft) | halberd | S4 | S3 | none | none | DRAFT |
-| CHR-028 | Matthias Kord | Master | Air Cavalry | Commander | Gale (draft) | spear | S4 | S3 | none | none | DRAFT |
-| CHR-029 | Helene Varga | Master | Supply Corps | Commander | Load (draft) | hammer | S3 | S3 | none | none | DRAFT |
-| CHR-030 | Piet Okafor-Dunst | Master | Engineer Corps | Commander | Forge (draft) | rifle/tool | S4 | S3 | none | none | DRAFT |
-| CHR-031 | Bertram Quell | Support | Argentine | Household | Shade (draft) | Bren | S3 | S2 | none | none | DRAFT |
-| CHR-032 | Greta Vos | Support | Argentine | Household | Key (draft) | Sera | S3 | S2 | none | none | DRAFT |
-| CHR-033 | Ilse Brandmeier | Support | Hallowcrest | Teacher | none | none | S1 | S1 | none | none | LOCKED |
+| CHR-028 | Matthias Kord | Master | Air Cavalry | Captain-General | Gale (draft) | spear | S4 | S3 | none | none | DRAFT |
+| CHR-029 | Helene Varga | Master | Supply Corps | Steward | Load (draft) | hammer | S3 | S3 | none | none | DRAFT |
+| CHR-030 | Piet Okafor-Dunst | Master | Engineer Corps | Forgemaster | Forge (draft) | rifle/tool | S4 | S3 | none | none | DRAFT |
+| CHR-031 | Bertram Quell | Support | Argentine | butler/retainer | Shade (draft) | Bren (kit) | S3 | S2 | none | none | DRAFT |
+| CHR-032 | Greta Vos | Support | Argentine | head maid | Key (draft) | Sera (kit) | S3 | S2 | none | none | DRAFT |
+| CHR-033 | Ilse Brandmeier | Support | Hallowcrest | Spell Grammar professor | none | book | S1 | S1 | none | none | LOCKED |
 | CHR-034 | Halvard Strent | Support | Hallowcrest | Vice-headmaster | none | none | S0 | S0 | none | none | LOCKED |
-| CHR-035 | Liora (dead) | Past | Argentine/Valkyrie line | engineer/enchanter | - | Aster/Tamu/Inead legacy | - | - | none | none | LOCKED |
-| CHR-036 | Varin Corvine / House Corvine | Antagonist (human) | House Corvine | noble line | TBD | TBD | TBD | TBD | none | none | DRAFT |
-| CHR-037 | Ilsabet Rorke | Antagonist->ally | - | fighter | Gryle (draft) | Gryle | S4 | S3 | none | none | DRAFT |
+| CHR-035 | Liora | Past/dead | Argentine/Valkyrie line | smith/enchanter mother | - | Aster/Tamu/Oru legacy | - | - | none | none | LOCKED |
+| CHR-036 | Varin Corvine / House Corvine | Antagonist (human) | House Corvine | noble line (name collision watch) | TBD | TBD | TBD | TBD | none | none | DRAFT |
+| CHR-037 | Ilsabet Rorke | Antagonist->ally | Ashen Crowns remnant | Crown of Kaldmark | Gryle (draft link) | Gryle | S4 | S3 | none | none | DRAFT |
+| CHR-038 | Wystan Wren | Support | Kettlewick/Gold Hearth | Golden Hammer smith | - | forge | S3 | S2 | none | none | LOCKED |
+| CHR-039 | Count Lucan Merrow | Antagonist | Intelligence Service/Ashen Crowns | Regent/master | - | stiletto | S3 | S2 | none | none | LOCKED |
+| CHR-040 | Archduke Halberg | Antagonist | Iron Faction | court noble | - | none | S2 | S2 | none | none | LOCKED |
+| CHR-041 | Ambrose Kell | Antagonist | Emberhouse Compact | cartel front; Kaurveth host | - | none | S2 | S2 | none | none | LOCKED |
+| CHR-042 | Empress Dragomira | Antagonist/host | Volkhovar | empress; Vehra host | Throne(draft) | crown/axe forms | S5 | S4 | none (god-power) | none | LOCKED |
+| CHR-043 | Sepiroth | Sovereign god | Heaven Vault | Dragon of Heaven's Vault | n/a | vault/realm | S6+ | myth | n/a | n/a | LOCKED |
+| CHR-044 | Melsche | Sovereign god | Void/Nexus | Emperor of Void | n/a | void/Noctyrr origin | S6+ | myth | n/a | n/a | LOCKED(secret) |
+| CHR-045 | Aiwa | Planet mind/goddess | Elysmar | planet mind/mother | n/a | world body | S6+ | myth | n/a | n/a | LOCKED(secret) |
+| CHR-046 | Ulmereth | Final boss | Hush/Wound | Hollow Sovereign/Origin Hushborn | Hollow(draft) | domain/body | S6+ | S5 | n/a | n/a | LOCKED |
+| CHR-047 | Vesk | Pillar X | Thirteenth Vigil | Scout/Infiltrator | Ember (draft) | Nightcloak Shade, knife | S4 | S3 | n/a | n/a | LOCKED |
+| CHR-048 | Gorrath | Pillar IX | Thirteenth Vigil | Warden/Bulwark | Gorr (draft,collision) | Gatewall Plate, great shield | S4 | S3 | n/a | n/a | LOCKED |
+| CHR-049 | Mirelle | Pillar VIII | Thirteenth Vigil | Duelist/Silent Blade | Hush (draft) | Hushless Plate, thin blade | S4 | S3 | n/a | n/a | LOCKED |
+| CHR-050 | Hald | Pillar VII | Thirteenth Vigil | Ranger/Archer | Longshot(draft) | Longshade Plate,long rifle | S4 | S4 | n/a | n/a | LOCKED |
+| CHR-051 | Sefa | Pillar VI | Thirteenth Vigil | Pathfinder/Doorwright | Gatepath(draft) | Gateweave Shroud,door-map | S5 | S4 | n/a | n/a | LOCKED |
+| CHR-052 | Lysandre | Pillar V | Thirteenth Vigil | Mender/Chill-healer | Mend(draft) | Frostbloom Mail | S5 | S4 | n/a | n/a | LOCKED |
+| CHR-053 | Kaedros | Pillar IV | Thirteenth Vigil | Knight/Breaker | Break(draft) | Breakwall Plate,hammer | S5 | S4 | n/a | n/a | LOCKED |
+| CHR-054 | Ombrevar | Pillar III | Thirteenth Vigil | Commander/General | Deep(draft) | Tidecore Plate,greatsword | S5 | S4 | n/a | n/a | LOCKED |
+| CHR-055 | Oriane | Pillar II | Thirteenth Vigil | Commander/Herald | Herald(draft) | Herald Umbra,banner staff | S5 | S4 | n/a | n/a | LOCKED |
+| CHR-056 | Nihl | Pillar I | Thirteenth Vigil (rival->joins) | Void Knight (Eden mirror) | Nihil(draft) | Nihra, Void blade | S5 | S4 | n/a | n/a | LOCKED |
+| CHR-057 | Oreth | Pillar XI | Thirteenth Vigil | Gatewarden | Bar(draft) | Gatewarden Plate,gate-bar | S4 | S3 | n/a | n/a | LOCKED |
+| CHR-058 | Idrun | Pillar XII | Thirteenth Vigil | Bell-keeper/Last Ending | Bell(draft) | Bellknell Shroud,bell-staff/blade | S4 | S3 | n/a | n/a | LOCKED |
 
-## 3.2 Character Profiles (core, fill progressively)
-| ID | Name | Appearance cue | Personality/voice | Want/Fear | Notes | Status |
-|---|---|---|---|---|---|---|
-| CHR-P-001 | Eden | gray eyes, dark hair; plain cadet look in public | calm, observant, protective, carries burden quietly | protect without being owned by war; fear becoming tool | secret Thirteenth/3 Aevaseeds | LOCKED(core) |
-| CHR-P-002 | Lysette | copper-red hair, blue eyes | precise, lawful, evidence-first | truth by evidence; fear wrong accusation | Crown Police family | LOCKED(core) |
-| CHR-P-003 | Rowan | large, shield-bearing | kind, stands line | protect people behind him | dawn/light theme | LOCKED(core) |
-| CHR-P-004 | Clara | healer | gentle, stubborn care | save living; fear leaving wounded | cannot revive dead | LOCKED(core) |
-| CHR-P-005 | Felix | scout | quiet, practical pathfinder | go where needed and say so | trail/path sense | LOCKED(core) |
-| CHR-P-006 | Seraphine | red-glint theatrical | witty mask, hidden honesty | be seen as whole self | swap/misdirection | LOCKED(core) |
+## 3.2 Appearance Anchors (all 50 from appearance.md)
+| ID | Name | Anchor summary (first mention only) | Distinct trait | Status |
+|---|---|---|---|---|
+| APR-001 | Eden | dark black-brown hair, gold eyes (hidden), sharp-jawed calm, tall compact-muscular, old scars | one glove off only when angry | LOCKED |
+| APR-002 | Lysette | long silver hair braid, deep blue-violet eyes, pale, slim upright | small gold hoop left ear; notebook | LOCKED |
+| APR-003 | Rowan | messy light-brown hair, warm brown eyes, sun-browned grin, tall broad | long spear+broad shield | LOCKED |
+| APR-004 | Clara | dark-brown low braid, hazel-brown eyes, warm round features, small slight | healer satchel/staff | LOCKED |
+| APR-005 | Felix | dark messy hair, gray-green eyes, fair narrow dry | rifle case/marksman kit | LOCKED |
+| APR-006 | Valerius | pale-gold neat hair, blue eyes, sharp jaw, tall athletic | polished uniform/greatsword | LOCKED |
+| APR-007 | Seraphine | pale-gold hair with red ribbon, bright blue eyes, lively | red ribbon | LOCKED |
+| APR-008 | Tesfane Okoru | cropped black hair, dark brown eyes, dark skin scarred, one-armed | missing one arm | LOCKED |
+| APR-009 | Ysolde Lisle | dark pinned hair, gray eyes, pale tired composed | neat plain coat/papers | LOCKED |
+| APR-010 | Hildegard Ostwald | iron-gray hair, one clouded eye, lined dry | cane/old academy coat | LOCKED |
+| APR-011 | Duke Aldous | dark brown with gray temples, gold eyes, massive booming | noble coat/armor traces | LOCKED |
+| APR-012 | Bertram Quell | silver-gray combed, pale gray eyes, immaculate butler | spotless gloves/teaspoon | LOCKED |
+| APR-013 | Greta Vos | gray-brown bun, brown eyes, round strong forearms | ladle/apron/flour | LOCKED |
+| APR-014 | Pim | light brown short hair twin-maid, bright brown eyes, small wiry | maid uniform | LOCKED |
+| APR-015 | Odessa | light brown short hair twin-maid, bright brown eyes, small wiry | maid uniform | LOCKED |
+| APR-016 | Old Hammond | white wisps, watery blue eyes, stooped | stable coat | LOCKED |
+| APR-017 | Liora | long silver-gold hair, gold eyes, fierce-gentle, tall warrior-smith | feather motif | LOCKED |
+| APR-018 | King Theodric IV | dark with gray hair, tired blue eyes, broad | crown/ring | LOCKED |
+| APR-019 | Archduke Halberg | brushed-back gray, cold pale eyes, smooth political smile | expensive dark coat | LOCKED |
+| APR-020 | Minister Pell | thinning brown, nervous dark eyes, pinched | ink-stained fingers | LOCKED |
+| APR-021 | Halvard Strent | neat gray-brown, mild brown eyes, pleasant teacher mask | clean teacher coat | LOCKED |
+| APR-022 | Count Merrow | gray hair, pale calculating eyes, kind mask thin lips | cane/polished court clothes | LOCKED |
+| APR-023 | Ambrose Kell | dark slicked hair, sharp brown eyes, practiced smile | good coat/clean shoes/card case | LOCKED |
+| APR-024 | Desmond Harrow | dark unkempt, hard gray eyes, gaunt scarred | ash/field grime | LOCKED |
+| APR-025 | Ilsabet Rorke | dark red-brown tied back, hard green eyes, lean tough | practical field clothes | LOCKED |
+| APR-026 | Brenner | brown cropped, bruised cheek cocky grin, bigger than Eden | taped knuckles | LOCKED |
+| APR-027 | Pellan | sandy brown, light brown eyes, taller long reach | practice spear | LOCKED |
+| APR-028 | Vesk | no hair visible, ember-lit eyes, shadowed inhuman | void/shadow form | LOCKED |
+| APR-029 | Mirelle | long black low tie, dark eyes, pale still | dark coat | LOCKED |
+| APR-030 | Gorrath | dark cropped, iron gray eyes, huge broad | shield armor | LOCKED |
+| APR-031 | Corentin Hollen | silver hair, blue-violet family eyes, young once-kind | Hollen family look | LOCKED |
+| APR-032 | Ishani | dark purple-black hair, violet eyes, sharp playful | Saravant style | LOCKED |
+| APR-033 | The Tutor | dark neat hair, deep tired eyes, stern familiar | dream-court presence | LOCKED |
+| APR-034 | Sepiroth | vast gold eyes, immense dragon | vault scales | LOCKED |
+| APR-035 | Kaurveth | void-dark eyes, massive ruined divine | hunger/void | LOCKED |
+| APR-036 | Nihl | dark hair, cold eyes, tall still | first-pillar severity | LOCKED |
+| APR-037 | Academy assessor | gray at temples, sharp gray eyes, ink-stained fingers | clean office coat/record book | LOCKED |
+| APR-038 | Dock clerk | combed flat, dull brown eyes, pale tired | ink fingers/short sleeves | LOCKED |
+| APR-039 | Emberhouse show clerk | brown pinned hair, sales-bright eyes, fixed smile | white coat | LOCKED |
+| APR-040 | Dock worker (grafted) | dark under cap, wary eyes, wind-worn | metal graft lines under wrist | LOCKED |
+| APR-041 | Gate/yard captain | gray stubble, hard eyes, scarred | guard cloak/whistle | LOCKED |
+| APR-042 | Rowan's dorm medic | brown tied back, tired kind eyes, sturdy | rolled sleeves | LOCKED |
+| APR-043 | Senior records clerk | dark bun, narrow eyes, stern | ledger keys | LOCKED |
+| APR-044 | Lamp-house night watchman | thinning hair, sleepy eyes, stocky | lamp hook | LOCKED |
+| APR-045 | Arena judge | short gray, sharp eyes, sun-lined | judge flag | LOCKED |
+| APR-046 | Hallowcrest healer | light brown bun, kind eyes, brisk | clean apron | LOCKED |
+| APR-047 | City police officer (Hollen unit) | silver-flecked hair (some), gray eyes, hard | Crown Police coat | LOCKED |
+| APR-048 | Lysette's mother | silver hair, blue-violet eyes, stern tired | police coat | LOCKED |
+| APR-049 | Emberhouse guard | dark hair, flat eyes, broad | company badge | LOCKED |
+| APR-050 | Ember terrorist (dock cell) | dark rough cut, restless eyes, wiry | dark coat/knife | LOCKED |
 
 ## 3.3 Relationships (key)
 | ID | A | B | Type | Public | Secret/Note | Status |
 |---|---|---|---|---|---|---|
-| REL-001 | Eden | Lysette | partner/trust | squadmates | Eden secret identity hidden | LOCKED |
+| REL-001 | Eden | Lysette | partner/trust slow-burn | squadmates | first meeting CH1 rooftop; secret identity hidden | LOCKED |
 | REL-002 | Eden | Squad 9 | leader/member trust | squad | secret gear hidden | LOCKED |
 | REL-003 | Lysette | Beatrix Hollen | family | mother-daughter | - | LOCKED |
 | REL-004 | Felix | Fennick Ashgrove | family | father-son | - | LOCKED |
-| REL-005 | Eden | Aldous Argentine | family/public mask | adoptive/public noble context | deeper blood/secret context per canon | DRAFT |
-| REL-006 | Eden | Liora | family (dead) | mother figure legacy | Vault/Noctyrr/Arkheva lineage secrets | LOCKED |
-| REL-007 | Melsche | Eden | god-reincarnation/hearth covenant | unknown public | secret until Arc 20 locks | LOCKED(secret) |
-| REL-008 | Sepiroth | Eden | divine link/Vault | unknown public | reveal-locked | LOCKED(secret) |
+| REL-005 | Eden | Wystan Wren | grandfather-like | hidden meetings | Argentine hidden at Hallowcrest | LOCKED |
+| REL-006 | Eden | Liora | mother (dead) | legacy | bridge truth/Seal secrets | LOCKED |
+| REL-007 | Eden | Aldous Argentine | adoptive/public noble context | Duke/ward context | deeper secret context | DRAFT |
+| REL-008 | Eden | Melsche | god-reincarnation/hearth covenant | unknown public | secret until Arc 20 locks | LOCKED(secret) |
+| REL-009 | Eden | Sepiroth | divine link/Vault | unknown public | reveal-locked | LOCKED(secret) |
+| REL-010 | Rowan | Clara | romance slow-burn | squadmates | invitation arc 1 | LOCKED |
+| REL-011 | Felix | Seraphine | romance slow-burn | friends/circle | later confession | LOCKED |
+| REL-012 | Valerius | Ishani | rivals->partners | later | arc 3 meet | LOCKED |
+| REL-013 | Seraphine | Eden | crush/one-sided past | royal/circle | saved at 12; not harem | LOCKED |
+| REL-014 | Lysette | Rowan | first love outgrown | past | outgrown by arc 2 | LOCKED |
 
 ---
 # 4. POWR — Power & Conduits
 
-## 4.1 Aevum Core (v5 draft)
+## 4.1 Aevum Core (v5 TARGET)
 | ID | Rule | Value | Status |
 |---|---|---|---|
-| POWR-001 | Power source | Aevaseed is formless inner anchor (name+trait+will+resonance+limit). Main axis. | DRAFT(v5) |
-| POWR-002 | Conduit role | Weapon/armor/spirit/item/interface/body-technique gives form; no independent power. | DRAFT(v5) |
-| POWR-003 | Call | Aevaseed Call = action (say 1-word name) for serious use. | DRAFT(v5) |
-| POWR-004 | Unbind | 2 unique words, arc-locked, chant+conviction, real stakes. No permanent per-use price. | LOCKED |
-| POWR-005 | Overbloom | 3 unique words, post-Unbind maturity+crisis+mastery. No CH 1-100. | LOCKED(format/window) |
-| POWR-006 | Growth stages | S0 Stillseed, S1 First Stir, S2 Formwake, S3 Growmark, S4 Bloomrise, S5 Unbind, S6 Overbloom | LOCKED(names) |
-| POWR-007 | Costs | mana, stamina, focus, heat/cold/Chill, ash exposure, collateral, cooldown, radius | LOCKED(core) |
-| POWR-008 | Formula | Aevaseed (source) + Call (control) + Conduit (form) + Cost/Limit | DRAFT(v5) |
-| POWR-009 | B/W/C | Old W/C/B = archive note only; not active combat typing. | DRAFT(v5, owner chose option 1) |
-| POWR-010 | Naming | Aevaseed 1 word; Unbind 2; Overbloom 3. Gear evolution name up to 3 words. | LOCKED(format) |
-| POWR-011 | Anti-filler | show call/conduit/effect/cost through action. | LOCKED |
+| PWR-001 | Power source | Aevaseed is formless inner anchor (name+trait+will+resonance+limit). Main axis. | DRAFT(v5 target) |
+| PWR-002 | Conduit role | Weapon/armor/spirit/item/interface/body-technique gives form; no independent power. | DRAFT(v5 target) |
+| PWR-003 | Call | Aevaseed Call = action (say 1-word name) for serious use. Not a growth stage. | DRAFT(v5 target) |
+| PWR-004 | Unbind | 2 unique words, arc-locked, chant+conviction, real stakes. No permanent per-use price. | LOCKED |
+| PWR-005 | Overbloom | 3 unique words, post-Unbind maturity+crisis+mastery. No CH 1-100. | LOCKED(format/window) |
+| PWR-006 | Growth stages | S0 Stillseed, S1 First Stir, S2 Formwake, S3 Growmark, S4 Bloomrise, S5 Unbind, S6 Overbloom | LOCKED(names) |
+| PWR-007 | Costs | mana, stamina, focus, heat/cold/Chill, ash exposure, collateral, cooldown, radius. | LOCKED(core) |
+| PWR-008 | Formula | Aevaseed (source) + Call (control) + Conduit (form) + Cost/Limit | DRAFT(v5 target) |
+| PWR-009 | B/W/C | Old W/C/B = archive note only; not active combat typing. | DRAFT(v5 target, CFX-003) |
+| PWR-010 | Naming | Aevaseed 1 word; Unbind 2; Overbloom 3. Gear evolution name up to 3 words. | LOCKED(format) |
+| PWR-011 | Anti-filler | show call/conduit/effect/cost through action. | LOCKED |
+| PWR-012 | Eden exception | Eden has 3 Aevaseeds (Noctyrr/Arkheva/Corvalis) not derived from Unbind first words. | OPEN(confirm OPN-014) |
+| PWR-013 | Clarity rule | Each major action: "A activates (Aevaseed call), conduit X, effect Y, limit/cost Z, enemy responds W". | LOCKED |
 
-### Eden 3 Aevaseeds (special case)
-| ID | Aevaseed | Origin | Formless trait/domain | Main conduits | Unbind | Overbloom | Status |
-|---|---|---|---|---|---|---|---|
-| POWR-020 | Noctyrr | Melsche legacy | void territory/shadow door/bound summon-route/conceal-hold | Exa,Umra,Corvine,Noctyrr Gate | Evrin Veythrun | Veythrun Noctyra Solveth | LOCKED |
-| POWR-021 | Arkheva | Sepiroth | vault/record/access/copy-route | Inead,Vault Card,Heaven Vault | Seraphar Vaultwind | Seraphar Caelvoss Arkmir | LOCKED |
-| POWR-022 | Corvalis | Eden | key/sync/seal/authorize (protect by understanding) | Exa,Inead,sync Noctyrr+Arkheva | Corven Asterlock | Corven Latchyr Aevrone | LOCKED |
+## 4.2 S-Real / S-Shown Tracker
+| ID | Character | S-real baseline | S-shown baseline | Notes | Status |
+|---|---|---:|---:|---|---|
+| SLV-001 | Eden | S4 | S2 | secret; may show higher in no-witness Vigil. | LOCKED-BASELINE |
+| SLV-002 | Lysette | S2 | S2 | Year 5 baseline. | LOCKED-BASELINE |
+| SLV-003 | Rowan | S2 | S2 | Year 5 baseline. | LOCKED-BASELINE |
+| SLV-004 | Clara | S2 | S2 | Year 5 baseline. | LOCKED-BASELINE |
+| SLV-005 | Felix | S2 | S2 | Year 5 baseline. | LOCKED-BASELINE |
+| SLV-006 | Piers | S2 | S2 | Squad 9 baseline. | LOCKED-BASELINE |
+| SLV-007 | Mira Dosh | S2 | S2 | Squad 9 baseline. | LOCKED-BASELINE |
+| SLV-008 | Tomas Hine | S2 | S2 | Squad 9 baseline. | LOCKED-BASELINE |
+| SLV-009 | Sera | S2 | S2 | support baseline. | DRAFT |
+| SLV-010 | Oren | S2 | S2 | support baseline. | DRAFT |
+| SLV-011 | Seraphine | S2 | S2 | early circle. | LOCKED-BASELINE |
+| SLV-012 | Valerius | S3 | S3 | above Year 5 peers. | LOCKED-BASELINE |
+| SLV-013 | Tesfane Okoru | S3 | S3 | instructor/warden. | LOCKED-BASELINE |
+| SLV-014 | Hildegard Ostwald | S3 | S3 | headmistress/warden. | LOCKED-BASELINE |
+| SLV-015 | Duke Aldous | S5 | S4 | master; may hide full. | DRAFT |
+| SLV-016 | King Theodric IV | S5 | S4 | master. | DRAFT |
+| SLV-017 | Ysolde Lisle | S4 | S3 | covert. | DRAFT |
+| SLV-018 | Masters (general) | S4-S5 | varies | by role. | LOCKED-BASELINE |
+| SLV-019 | Pillars opened early (Vesk/Gorrath/Mirelle) | S4 | S3 | commanders. | DRAFT |
+| SLV-020 | Pillars senior (Sefa/Lysandre/Kaedros/Ombrevar/Oriane/Nihl) | S5 | S4 | general-class. | DRAFT |
 
-## 4.2 Conduits (core set)
-| ID | Name | Type | Owner | Zerphinia | Function | Evo 1 | Evo 2 (draft) | Evo 3 (draft) | Status |
+## 4.3 Eden 3 Aevaseeds (special)
+| ID | Aevaseed | Origin | Formless trait/domain | Main conduits | Call examples | Cost/limit | Unbind | Overbloom | Status |
 |---|---|---|---|---|---|---|---|---|---|
-| GRR-001 | Exa | weapon | Eden | yes | lance/thrust/wing guard(block/hold)/Pillar Call locked | Exa | Exa Rend | Exa Rend Halcyon | LOCKED base |
-| GRR-002 | Inead | weapon | Eden | yes | vault copy/recall/cut conduit; no living/soul copy | Inead | Inead Recall | Inead Recall Arkdecree | LOCKED base |
-| GRR-003 | Umra | armor | Eden | yes | full-body shadow guard | Umra | Umra Duskwreath | Umra Duskwreath Aegis | LOCKED base |
-| GRR-004 | Corvine | spirit beast | Eden | yes (required) | mount/ram/route | Corvine | Corvine Dreadram | Corvine Dreadram Nightmarch | LOCKED base |
-| GRR-005 | Noctyrr Gate | divine interface | Eden | n/a | void-door access (replaces Vacuss Door) | Noctyrr Gate | - | - | DRAFT(rename) |
-| GRR-006 | Vault Card | item | Aiwa-spark humans | yes/compatible rule | store/summon Zerphinia items | Vault Card | Vault Card Sigil | Vault Card Sigil Aevum | DRAFT |
-| GRR-007 | Rill | weapon | Lysette | yes | trace/bind shot | Rill | Rill Trace | Rill Trace Verdict | LOCKED base |
-| GRR-008 | Tollis | weapon | Lysette | yes | support bind shot | Tollis | Tollis Mark | Tollis Mark Verdict | LOCKED base |
-| GRR-009 | Sablerune Coat | armor | Lysette | yes | stabilizer full-body | Sablerune Coat | Sablerune Wardcoat | Sablerune Wardcoat Aegis | LOCKED base |
-| GRR-010 | Vesper | spirit | Lysette | yes | sense relay | Vesper | Vesper Relay | Vesper Relay Witness | LOCKED base |
-| GRR-011 | Oris | weapon | Rowan | yes | dawn thrust | Oris | Oris Dawn | Oris Dawn Piercer | LOCKED base |
-| GRR-012 | Sunward | shield | Rowan | yes | shield/line | Sunward | Sunward Bastion | Sunward Bastion Aegis | LOCKED base |
-| GRR-013 | Crimson Bastion | armor | Rowan | yes | anchor | Crimson Bastion | Crimson Bastion Wall | Crimson Bastion Wall Aegis | LOCKED base |
-| GRR-014 | Helio | spirit | Rowan | yes | mount/carry | Helio | Helio Stride | Helio Stride Dawn | LOCKED base |
-| GRR-015 | Mora | weapon/tool | Clara | yes | heal focus | Mora | Mora Bloom | Mora Bloom Wellspring | LOCKED base |
-| GRR-016 | Mirrorbloom Robe | armor | Clara | yes | vital stabilizer | Mirrorbloom Robe | Mirrorbloom Wardrobe | Mirrorbloom Wardrobe Aegis | LOCKED base |
-| GRR-017 | Thistlehare | spirit | Clara | yes | carry/support | Thistlehare | Thistlehare Bloom | Thistlehare Bloom Keeper | LOCKED base |
-| GRR-018 | Nera | weapon | Felix | yes | path shot | Nera | Nera Trail | Nera Trail Seeker | LOCKED base |
-| GRR-019 | Greenwild Hood | armor | Felix | yes | stealth/stabilize | Greenwild Hood | Greenwild Veilhood | Greenwild Veilhood Aegis | LOCKED base |
-| GRR-020 | Murk | spirit | Felix | yes | stealth mobility | Murk | Murk Stalk | Murk Stalk Shadow | LOCKED base |
-| GRR-021 | Liss | weapon | Seraphine | yes | swap shot | Liss | Liss Wink | Liss Wink Curtain | LOCKED base |
-| GRR-022 | Scarlet Mimic | armor | Seraphine | yes | misdirection | Scarlet Mimic | Scarlet Mimic Veil | Scarlet Mimic Veil Aegis | LOCKED base |
-| GRR-023 | Rusk | spirit | Seraphine | yes | swap aid | Rusk | Rusk Flip | Rusk Flip Double | LOCKED base |
+| EAS-001 | Noctyrr | Melsche legacy | void territory/shadow door/bound summon-route/conceal-hold | Exa,Umra,Corvine,Noctyrr Gate | Noctyrr; [Shadow Reach] | Chill/focus/radius; secret/no-witness; overuse faint/bleed | Evrin Veythrun | Veythrun Noctyra Solveth | LOCKED |
+| EAS-002 | Arkheva | Sepiroth | vault/record/access/copy-route | Inead,Vault Card,Heaven Vault | Arkheva; [Gold Bolt] | mana; Aiwa-spark/Veil rule; no living/soul copy; temp copy; relic may refuse | Seraphar Vaultwind | Seraphar Caelvoss Arkmir | LOCKED |
+| EAS-003 | Corvalis | Eden | key/sync/seal/authorize (protect by understanding) | Exa,Inead,sync Noctyrr+Arkheva | Corvalis; [Seam Cut] | focus/correct condition; mana | Corven Asterlock | Corven Latchyr Aevrone | LOCKED |
 
-## 4.3 Zerphinia, Blacksmith & Vault
-| ID | Rule | Status |
-|---|---|---|
-| POWR-030 | Zerphinia mana-metal reacts with Aevaseed resonance; can grow/evolve with user. | DRAFT(owner) |
-| POWR-031 | Spirit body must be Zerphinia mana-metal for co-evolution. | DRAFT(owner) |
-| POWR-032 | Only Zerphinia mana-metal items can be stored in Heaven Vault and summoned via Vault Card. | DRAFT(owner, migration needed) |
-| POWR-033 | Zerphinia comes from earth core and is part of Aiwa. Public knowledge. | LOCKED (owner 2026-12-27) |
-| POWR-034 | Blacksmiths are vital; only they can reforge/repair/retemper Zerphinia conduits/spirit bodies. | DRAFT(owner) |
-| POWR-035 | Damaged conduit may lose resonance until reforged. | DRAFT |
-| POWR-036 | Vault Card only for humans with Aiwa-spark; Veil/Hushborn fail -> ash-frost. | LOCKED |
-
-## 4.4 Hushborn Power (different system)
-| ID | Class | Source | Behavior | Counter/limit | Status |
+## 4.4 Aevaseed Map (all main/support named chars)
+| ID | Character | Aevaseed (1) | Derived from | Core trait (formless) | Status |
 |---|---|---|---|---|---|
-| HSB-001 | Ashen Beast | ash/hush corruption | instinct/swarm | steel/mana/light/conduit; ash-blight risk | DRAFT |
-| HSB-002 | Ashen Elite | denser ash core | tactic/ambush | coordinated team | DRAFT |
-| HSB-003 | Veil/Hushborn mimic | ash+mimic trait | impersonate/steal identity | Aiwa-spark/Vault Card reaction, evidence, witness | LOCKED(core) |
-| HSB-004 | Hollowbrand commander | hollow core/domain | command field | seal/retreat/kill objective | DRAFT |
-| HSB-005 | Hollow Sovereign (Ulmereth) | sovereign hollow core | consume/overwrite | Triad-level late arc | LOCKED(name/role) |
-| HSB-006 | Hollow Gate | living Wound-mouth (Titan) | gate/wound threat | arc 15 event | LOCKED |
-| HSB-007 | Hollow Marshals | field title below Hierarch | lead 2+ seat legions | cut off/misled | LOCKED |
+| ASM-001 | Eden | Noctyrr/Arkheva/Corvalis | special | void/vault/key-sync | LOCKED |
+| ASM-002 | Lysette Maren Hollen | Auda | first word of Unbind Auda Serenith | witness/trace/truth-bind | DRAFT(rule-locked) |
+| ASM-003 | Rowan Tallis | Tirra | Tirra Eldrune | dawn barrier/push/hold | DRAFT |
+| ASM-004 | Clara Belmont | Ressa | Ressa Mirenne | heal/stabilize/living line | DRAFT |
+| ASM-005 | Felix Ashgrove | Vant | Vant Oeluri | path/trail/sense lock | DRAFT |
+| ASM-006 | Seraphine Aurenmark | Vael | Vael Sarrowen | swap/decoy/attention split | DRAFT |
+| ASM-007 | Valerius Aurenmark | Esk | Esk Thorvane | verdict/bind/command pressure | DRAFT |
+| ASM-008 | Ishani of Saravant | Ilm | Ilm Soravine | dream/sleep/calm/door | DRAFT |
+| ASM-009 | Duke Aldous Argentine | Durn | Durn Kessarin | iron sentence/command | DRAFT |
+| ASM-010 | King Theodric IV | Orrin | Orrin Caldwyn | oath ward/lawful cut | DRAFT |
+| ASM-011 | Ysolde Lisle | Cathra | Cathra Ivenmere | read/seal/restore name | DRAFT |
+| ASM-012 | Tesfane Okoru | Hesk | Hesk Morgaun | pull/hold/rescue force | DRAFT |
+| ASM-013 | Hildegard Ostwald | Mirren | Mirren Sallowine | ward/rule/room hold | DRAFT |
+| ASM-014 | Hiraga Ren | Osen | Osen Aruvane | honest cut on false thing | DRAFT |
+| ASM-015 | Irina Tovar | Ulva | Ulva Dremmar | ground/body trace read | DRAFT |
+| ASM-016 | Sigrun Vold | Frenna | Frenna Skorvald | winter wall/hold line | DRAFT |
+| ASM-017 | Piers | Pip | draft | signal/route ping | DRAFT |
+| ASM-018 | Mira Dosh | Myn | draft | pattern lock/recall | DRAFT |
+| ASM-019 | Tomas Hine | Bram | draft | brace/carry/hold | DRAFT |
+| ASM-020 | Sera | Lio | draft | quick step/evac | DRAFT |
+| ASM-021 | Oren | Joss | draft | latch/pin/brace | DRAFT |
 
-### Hollowbrand (Hushborn Power System) — DRAFT v0.1
-| ID | Rule | Status |
-|---|---|---|
-| HSB-030 | System name | Hollowbrand (Hushborn power system, distinct from human Aevaseed). | LOCKED-NAME |
-| HSB-031 | Source | Ash/Hush corruption + hollow core (not Aevaseed, not mana-aura call). | DRAFT |
-| HSB-032 | Use | Hushborn manifest by corruption class/core; no Aevaseed Call/Unbind/Overbloom. | DRAFT |
-| HSB-033 | Growth | by corruption depth/core size/consumption (to be fully designed). | OPEN |
-| HSB-034 | Counter | Aevaseed/conduit attacks, light, evidence, Aiwa-spark reactions, seal/containment. | DRAFT |
+## 4.5 Unbind / Overbloom (proposal for 3-word unique names)
+| ID | Character | Unbind (2, canon) | Arc | Overbloom (3, PROPOSAL no generic tail) | Status |
+|---|---|---|---:|---|---|
+| OVR-001 | Eden (Noctyrr) | Evrin Veythrun | 11 | Veythrun Noctyra Solveth | LOCKED(name) |
+| OVR-002 | Eden (Arkheva) | Seraphar Vaultwind | 11 | Seraphar Caelvoss Arkmir | LOCKED(name) |
+| OVR-003 | Eden (Corvalis) | Corven Asterlock | 11 | Corven Latchyr Aevrone | LOCKED(name) |
+| OVR-004 | Lysette | Auda Serenith | 3 | Auda Serenith Quelloris | PROPOSAL |
+| OVR-005 | Rowan | Tirra Eldrune | 4 | Tirra Eldrune Solvaris | PROPOSAL |
+| OVR-006 | Clara | Ressa Mirenne | 4 | Ressa Mirenne Viridane | PROPOSAL |
+| OVR-007 | Valerius | Esk Thorvane | 5 | Esk Thorvane Judicar | PROPOSAL |
+| OVR-008 | Felix | Vant Oeluri | 6 | Vant Oeluri Noctrail | PROPOSAL |
+| OVR-009 | Seraphine | Vael Sarrowen | 8 | Vael Sarrowen Mirravel | PROPOSAL |
+| OVR-010 | Ishani | Ilm Soravine | 10 | Ilm Soravine Somnurel | PROPOSAL |
+| OVR-011 | Duke Aldous | Durn Kessarin | 6 | Durn Kessarin Ferrumarch | PROPOSAL |
+| OVR-012 | King Theodric | Orrin Caldwyn | 14 | Orrin Caldwyn Regnivar | PROPOSAL |
+| OVR-013 | Ysolde | Cathra Ivenmere | 7 | Cathra Ivenmere Scriptel | PROPOSAL |
+| OVR-014 | Tesfane | Hesk Morgaun | 9 | Hesk Morgaun Gravhold | PROPOSAL |
+| OVR-015 | Hildegard | Mirren Sallowine | 9 | Mirren Sallowine Custodra | PROPOSAL |
+| OVR-016 | Hiraga Ren | Osen Aruvane | 7 | Osen Aruvane Kireth | PROPOSAL |
+| OVR-017 | Irina Tovar | Ulva Dremmar | 8 | Ulva Dremmar Telluris | PROPOSAL |
+| OVR-018 | Sigrun Vold | Frenna Skorvald | 9 | Frenna Skorvald Borealis | PROPOSAL |
 
+## 4.6 Conduits / Gear (base + evolution proposal)
+| ID | Owner | Conduit | Type | Zerphinia | Aevaseed link | Function | Evo 2 (proposal) | Evo 3 (proposal) | Status |
+|---|---|---|---|---|---|---|---|---|---|
+| GRR-001 | Eden | Exa | weapon | yes | Corvalis/Noctyrr | lance/thrust/wing guard(block/hold)/Pillar Call locked | Exa Rend | Exa Rend Halcyon | LOCKED base |
+| GRR-002 | Eden | Inead | weapon | yes | Arkheva/Corvalis | vault copy/recall/cut conduit; no living/soul copy | Inead Recall | Inead Recall Arkdecree | LOCKED base |
+| GRR-003 | Eden | Umra | armor | yes | Noctyrr/Corvalis | full-body shadow guard | Umra Duskwreath | Umra Duskwreath Aegis | LOCKED base |
+| GRR-004 | Eden | Corvine | spirit beast | yes(required) | Noctyrr | mount/ram/route | Corvine Dreadram | Corvine Dreadram Nightmarch | LOCKED base |
+| GRR-005 | Eden | Noctyrr Gate | divine interface | n/a | Noctyrr | void-door access (replaces Vacuss Door) | Noctyrr Gateward | Noctyrr Gateward Sovereign | DRAFT |
+| GRR-006 | Eden | Vault Card | item | yes/compatible | Arkheva | store/summon Zerphinia items (per CFX-002 decision) | Vault Card Sigil | Vault Card Sigil Aevum | DRAFT |
+| GRR-007 | Lysette | Rill | weapon | yes | Auda | trace/bind shot | Rill Trace | Rill Trace Quelloris | LOCKED base |
+| GRR-008 | Lysette | Tollis/Tesk | weapon | yes | Auda | second bind/support shot | Tollis Mark | Tollis Mark Quelloris | CONFLICT(CFX-001) |
+| GRR-009 | Lysette | Sablerune Coat | armor | yes | Auda | stabilizer full-body | Sablerune Wardcoat | Sablerune Wardcoat Aegis | LOCKED base |
+| GRR-010 | Lysette | Vesper | spirit | yes | Auda | sense relay | Vesper Relay | Vesper Relay Witnessmark | LOCKED base |
+| GRR-011 | Rowan | Oris | weapon | yes | Tirra | dawn thrust | Oris Dawn | Oris Dawn Solvaris | LOCKED base |
+| GRR-012 | Rowan | Sunward | shield | yes | Tirra | shield/line | Sunward Bastion | Sunward Bastion Aegis | LOCKED base |
+| GRR-013 | Rowan | Crimson Bastion | armor | yes | Tirra | anchor | Crimson Bastion Wall | Crimson Bastion Wall Aegis | LOCKED base |
+| GRR-014 | Rowan | Helio | spirit | yes | Tirra | mount/carry | Helio Stride | Helio Stride Dawnrun | LOCKED base |
+| GRR-015 | Clara | Mora | weapon/tool | yes | Ressa | heal focus | Mora Bloomrest | Mora Bloomrest Viridane | LOCKED base |
+| GRR-016 | Clara | Mirrorbloom Robe | armor | yes | Ressa | vital stabilizer | Mirrorbloom Wardrobe | Mirrorbloom Wardrobe Aegis | LOCKED base |
+| GRR-017 | Clara | Thistlehare | spirit | yes | Ressa | carry/support | Thistlehare Bloom | Thistlehare Bloom Viridane | LOCKED base |
+| GRR-018 | Felix | Nera | weapon | yes | Vant | path shot | Nera Trail | Nera Trail Noctrail | LOCKED base |
+| GRR-019 | Felix | Greenwild Hood | armor | yes | Vant | stealth/stabilize | Greenwild Veilhood | Greenwild Veilhood Aegis | LOCKED base |
+| GRR-020 | Felix | Murk | spirit | yes | Vant | stealth mobility | Murk Stalk | Murk Stalk Noctrail | LOCKED base |
+| GRR-021 | Seraphine | Liss | weapon | yes | Vael | swap shot | Liss Wink | Liss Wink Mirravel | LOCKED base |
+| GRR-022 | Seraphine | Scarlet Mimic | armor | yes | Vael | misdirection | Scarlet Mimic Veil | Scarlet Mimic Veil Aegis | LOCKED base |
+| GRR-023 | Seraphine | Rusk | spirit | yes | Vael | swap aid | Rusk Flip | Rusk Flip Mirravel | LOCKED base |
+| GRR-024 | Valerius | Kest | weapon | yes | Esk | verdict edge | Kest Edict | Kest Edict Judicar | LOCKED base |
+| GRR-025 | Valerius | Iron Edict Plate | armor | yes | Esk | anchor | Iron Edict Aegis | Iron Edict Aegis Judicar | LOCKED base |
+| GRR-026 | Valerius | Gallow | spirit | yes | Esk | pressure/mount | Gallow March | Gallow March Judicar | LOCKED base |
+| GRR-027 | Ishani | Veth | weapon | yes | Ilm | dream needle | Veth Lull | Veth Lull Somnurel | LOCKED base |
+| GRR-028 | Ishani | Lullaby Shroud | armor | yes | Ilm | focus | Lullaby Veilshroud | Lullaby Veilshroud Aegis | LOCKED base |
+| GRR-029 | Ishani | Thalin | spirit | yes | Ilm | circle/layer | Thalin Drift | Thalin Drift Somnurel | LOCKED base |
+| GRR-030 | Tesfane | Tuun | weapon | yes | Hesk | pull/hold | Tuun Grip | Tuun Grip Gravhold | LOCKED base |
+| GRR-031 | Tesfane | Undercroft Mail | armor | yes | Hesk | anchor | Undercroft Ironmail | Undercroft Ironmail Aegis | LOCKED base |
+| GRR-032 | Tesfane | Brann | spirit | yes | Hesk | haul | Brann Haul | Brann Haul Gravhold | LOCKED base |
+| GRR-033 | Hildegard | Iri | weapon/tool | yes | Mirren | ward node | Iri Ward | Iri Ward Custodra | LOCKED base |
+| GRR-034 | Hildegard | Ward-Glass Robe | armor | yes | Mirren | focus | Ward-Glass Wardrobe | Ward-Glass Wardrobe Aegis | LOCKED base |
+| GRR-035 | Hildegard | Nocte | spirit | yes | Mirren | relay/lamp | Nocte Lamp | Nocte Lamp Custodra | LOCKED base |
+| GRR-036 | Ren | Kagehira | weapon | yes | Osen | honest cut | Kagehira Still | Kagehira Still Kireth | LOCKED base |
+| GRR-037 | Ren | Kagehira Lamellar | armor | yes | Osen | support | Kagehira Lamellar Ward | Kagehira Lamellar Ward Aegis | LOCKED base |
+| GRR-038 | Ren | Kiyosuru | spirit | yes | Osen | scout/flag | Kiyosuru Wing | Kiyosuru Wing Kireth | LOCKED base |
+| GRR-039 | Irina | Ward-Tag Coat | armor | yes | Ulva | sensor anchor | Ward-Tag Wardcoat | Ward-Tag Wardcoat Aegis | LOCKED base |
+| GRR-040 | Irina | Wickhound | spirit | yes | Ulva | ground sense | Wickhound Root | Wickhound Root Telluris | LOCKED base |
+| GRR-041 | Sigrun | Runeshield Plate | armor | yes | Frenna | anchor | Runeshield Aegis | Runeshield Aegis Borealis | LOCKED base |
+| GRR-042 | Sigrun | Rimebear | spirit | yes | Frenna | bearer | Rimebear March | Rimebear March Borealis | LOCKED base |
+| GRR-043 | Aldous | Garr | weapon | yes | Durn | sentence strike | Garr Sentence | Garr Sentence Ferrumarch | LOCKED base |
+| GRR-044 | Aldous | Sevar | armor | yes | Durn | domain amplifier | Sevar Bastion | Sevar Bastion Aegis | LOCKED base |
+| GRR-045 | Aldous | Grisk | spirit | yes | Durn | charge | Grisk Charge | Grisk Charge Ferrumarch | LOCKED base |
+| GRR-046 | King Theodric | Tamu | weapon | yes | Orrin | oath cut | Tamu Oath | Tamu Oath Regnivar | LOCKED base |
+| GRR-047 | King Theodric | Crown Stagplate | armor | yes | Orrin | anchor | Crown Stagplate Aegis | Crown Stagplate Aegis Regnivar | LOCKED base |
+| GRR-048 | King Theodric | Eilen | spirit | yes | Orrin | ward/mount | Eilen Ward | Eilen Ward Regnivar | LOCKED base |
+| GRR-049 | Ysolde | Nyn | weapon/item | yes | Cathra | name read/seal | Nyn Card | Nyn Card Scriptel | LOCKED base |
+| GRR-050 | Ysolde | Starfall Cloak | armor | yes | Cathra | focus | Starfall Wardcloak | Starfall Wardcloak Aegis | LOCKED base |
+| GRR-051 | Ysolde | Sensu | spirit | yes | Cathra | carrier | Sensu Fold | Sensu Fold Scriptel | LOCKED base |
 
-### 12 Hierarch Seats (Hushborn top generals)
-| ID | Seat | Name | Legion/domain | Limit | Counter | First arc | Status |
-|---|---:|---|---|---|---|---:|---|
-| HSB-010 | I | Tharn, the Nest-Keeper | Mawgate nests | needs nest in reach | close nest | 1 | LOCKED |
-| HSB-011 | II | Vennaq (killed Liora, PR 104) | flood-born Veils of marshes | needs water to move | drain marsh | 11 | LOCKED |
-| HSB-012 | III | Sorrow-of-Tides | tide-Veils | slow on dry land | dry ground | 3 | LOCKED |
-| HSB-013 | IV | Oss, the Faceless Hand | Veils copy loved face | one face at a time | middle name | 4 | LOCKED |
-| HSB-014 | V | Choir-Commander Ivrann | Choirs (silence) | sound only | hand signs | 6 | LOCKED |
-| HSB-015 | VI | Graft-Lord Dreme | grafts turn people | needs living host | cut graft | 7 | LOCKED |
-| HSB-016 | VII | Winter Scold | frost fields | fire burns frost | fire | 8 | LOCKED |
-| HSB-017 | VIII | The Sleepless Tithe | dream-harvesting | needs sleeper in sight | wake sleepers | 9 | LOCKED |
-| HSB-018 | IX | Stonehollow Maw | walls and bridges | cannot climb | ladders | 10 | LOCKED |
-| HSB-019 | X | Debt-Warden Lusk | signed words into debts | needs signed word | unsigned word | 12 | LOCKED |
-| HSB-020 | XI | Shade-Gerent Vasq | shadows carry Veils | fails in full lamps | full lamp | 13 | LOCKED |
-| HSB-021 | XII | Nightwake Orm (reserve) | takes field when line falls | sleeps at dawn | dawn | 14 | LOCKED |
+## 4.7 Zerphinia / Vault / Blacksmith
+| ID | Rule | Status | Evidence |
+|---|---|---|---|
+| ZRP-001 | Zerphinia is mana-metal (canon spelling). Refined from mana-vein ore/crystal deposits. | LOCKED | world.md/equipment/glossary |
+| ZRP-002 | Zerphinia reacts with Aevaseed resonance; can grow/evolve with user. | DRAFT(v5) | owner |
+| ZRP-003 | Spirit bodies must be Zerphinia mana-metal (or Zerphinia-cored) for co-evolution. | OPEN(CFX-007) | owner draft |
+| ZRP-004 | Only Zerphinia mana-metal items can be stored in Heaven Vault and summoned via Vault Card. | LOCKED(owner)/CONFLICT(CFX-002) | owner OPN-005 |
+| ZRP-005 | Zerphinia comes from earth core and is part of Aiwa. Public knowledge. | LOCKED | owner OPN-007 |
+| ZRP-006 | Blacksmiths are vital; only they can reforge/repair/retemper Zerphinia conduits/spirit bodies. | DRAFT(v5) | owner |
+| ZRP-007 | Damaged conduit may lose resonance until reforged. | DRAFT | aevum-plan |
+| ZRP-008 | Vault Card only for humans with Aiwa-spark; Veil/Hushborn fail -> ash-frost. | LOCKED | systems/world-lock |
+| ZRP-009 | Vault house/keepers/oath/custody records remain canon unless migrated by CFX-002. | LOCKED | systems |
+| ZRP-010 | Non-Zerphinia items cannot be stored in Heaven Vault/Vault Card (if CFX-002=A). | DRAFT | owner |
 
----
-# 2B. WRLD Appendix (locked lists)
+## 4.8 Hollowbrand — Hushborn Power System (DRAFT, CFX/OPN-012)
+| ID | Rule | Value | Status |
+|---|---|---|---|
+| HB-001 | System name | Hollowbrand | LOCKED-NAME |
+| HB-002 | Source | Ash/Hush corruption + hollow core. Not Aevaseed, not mana-aura call, no Aiwa-spark. | DRAFT |
+| HB-003 | Fuel | consumes mana, sound, names, memory, warmth, living matter, or identity traces depending on class. | DRAFT |
+| HB-004 | Manifestation | body mutates into ash-vein, mask, chitin, echo, frost, or hollow geometry. | DRAFT |
+| HB-005 | Growth | by corruption depth + core density + consumption + nest/gate support. No S0-S6 human stages. | DRAFT |
+| HB-006 | Ranks (Hollowbrand) | H0 Ashmark, H1 Huskbrand, H2 Stalkbrand, H3 Choirbrand, H4 Veilbrand, H5 Marshalbrand, H6 Hierarchbrand, H7 Sovereignbrand. | PROPOSAL |
+| HB-007 | Cost/limit | needs feeding/source; bright light/true name/evidence disrupts Veilbrand; holy/light/Zerphinia resonance harms; overfeed destabilizes core; separated from nest/relay weakens command. | DRAFT |
+| HB-008 | Counter | Aevaseed/conduit attacks, light, evidence, Aiwa-spark reactions, seal/containment, dry ground, fire (contextual), true middle-name check, cut relay/nest. | DRAFT |
+| HB-009 | No human rights claim | Veil identity theft is not human life-right extension; evidence/witness still required. | LOCKED(core) |
+| HB-010 | Relation to Hushborn classes | Hollowbrand is the power system; Husk/Stalker/Choir/Veil/Hierarch/Hollow Marshal/Hollow Sovereign/Gate are classes/titles. | PROPOSAL |
 
-## Ten Sovereigns (guardian gods)
-| ID | Name | Domain | Body/Will (key) | Status |
-|---|---|---|---|---|
-| SOV-001 | Melsche, the Emperor of Void | Ending | Void+Throne of Nothing; will never bound; gave self to unborn Eden. Not dragon (soul of Void, black armor). | LOCKED |
-| SOV-002 | Sepiroth, the Dragon of Heaven's Vault | Keeping | memory/Heaven Gate/Vault; will bound to Vault gate (Liora->Eden). Dragon. | LOCKED |
-| SOV-003 | Myrrhen, the Wellmother | Flow | body dissolved into Elysmar as mana; will bound in mortal line (Clara Belmont). | LOCKED |
-| SOV-004 | Kaelthos, the Forgefather | Form | body Halveren Crownspine (secret); will Han Shuzhen of Qianlu. | LOCKED |
-| SOV-005 | Vehra, the Weaver | Order | law/time/fate-threads; will Empress Dragomira; jumps to Valerius arc 13. | LOCKED |
-| SOV-006 | Ashkar, the First Flame | Light | will Rowan Tallis (Lirenne line). | LOCKED |
-| SOV-007 | Niveth, the Dreamer | Mind | dream/thought; will Ishani of Saravant. | LOCKED |
-| SOV-008 | Thalos, the Tide | Sea/weather | will Admiral Kirana of Jayavara. | LOCKED |
-| SOV-009 | Aurelune, the Gardener | Beginning | left seed; will Lysette Hollen (dormant). | LOCKED |
-| SOV-010 | Kaurveth, the Starving King | Want (corrupted) | guardian dragon corrupted by Ulmereth; body sunk as Hush core; will Ambrose Kell. | LOCKED |
+### Hollowbrand Class Table
+| ID | Class | Hollowbrand tier | Signature ability | Limit/cost | Counter | Status |
+|---|---|---|---|---|---|---|
+| HBC-001 | Ashen Beast (low) | H1 | claw/rush/swarm instinct | low mind, needs ash feed | steel/light/conduit | DRAFT |
+| HBC-002 | Stalker | H2 | ambush, still-hide, leap | poor sustained fight | light/formation | DRAFT |
+| HBC-003 | Choir | H3 | silence field, sound-eat | sound-dependent; brittle body | hand signs, ranged pressure | DRAFT |
+| HBC-004 | Veil (Hushborn mimic) | H4 | face/name theft, social infiltration | cannot say true middle name; ash-frost on Vault touch | Aiwa-spark/Vault Card reaction, evidence, witness | LOCKED(core) |
+| HBC-005 | Hollow Marshal | H5 | local command, relay pulse, cluster tactics | needs relay/nest/material | cut relay/nest, mislead | DRAFT |
+| HBC-006 | Hierarch | H6 | theme domain, human-level planning, legion command | theme-bound; needs anchor/prep | specific counter per seat + team objective | LOCKED(base) |
+| HBC-007 | Hollow Sovereign (Ulmereth) | H7 | consume/overwrite, void-hush dominion | late-arc only; contested by Triad/lid laws | Triad-level covenant/choice/last-door resolution | LOCKED(role) |
+| HBC-008 | Hollow Gate (Titan) | H7-titan | living wound-mouth/gate pressure | fixed/anchor-bound | seal/close route/campaign objective | LOCKED |
 
-## Twelve Pillars of Void (Thirteenth Vigil)
-| ID | No. | Name | Role | Armor | Weapon | Opened arc | Subordinates | Status |
-|---|---:|---|---|---|---|---:|---:|---|
-| PIL-001 | X | Vesk, the Ember-Eyed | Scout/Infiltrator | [Nightcloak Shade] | knife | start | 1200 | LOCKED |
-| PIL-002 | IX | Gorrath, the Bastion | Warden/Bulwark | [Gatewall Plate] | great shield | start | 3000 | LOCKED |
-| PIL-003 | VIII | Mirelle, the Quiet Blade | Duelist/Silent Blade | [Hushless Plate] | thin blade | start | 800 | LOCKED |
-| PIL-004 | VII | Hald, the Last Archer | Ranger/Archer | [Longshade Plate] | long rifle (bow) | 2 | 1000 | LOCKED |
-| PIL-005 | VI | Sefa, Cartographer of Doors | Pathfinder/Doorwright | [Gateweave Shroud] | door-map | 4 | 900 | LOCKED |
-| PIL-006 | V | Lysandre, the Mender | Mender/Chill-healer | [Frostbloom Mail] | none | 5 | 600 | LOCKED |
-| PIL-007 | IV | Kaedros, the Siegebreaker | Knight/Breaker | [Breakwall Plate] | hammer | 6 | 2500 | LOCKED |
-| PIL-008 | III | Ombrevar, Warden of the Deep Ranks | Commander/General | [Tidecore Plate] | greatsword | 8 | 4000 | LOCKED |
-| PIL-009 | II | Oriane, the Herald | Commander/Herald | [Herald Umbra] | banner staff | 10 | 1500 | LOCKED |
-| PIL-010 | I | Nihl, the First | Void Knight (Eden mirror) | [Nihra] | Void blade | rival 9/join 12 | 3000 | LOCKED |
-| PIL-011 | XI | Oreth, the Gatewarden | Warden/Gatewarden | [Gatewarden Plate] | gate-bar | 13 | 1200 | LOCKED |
-| PIL-012 | XII | Idrun, the Bell-keeper/Last Ending | Mender/Commander | [Bellknell Shroud] | bell-staff/long black blade | 14 | 2700 | LOCKED |
+## 4.9 Will-Bearer Mechanical Dragon Armor (LOCKED, details DRAFT)
+| ID | Rule | Value | Status |
+|---|---|---|---|
+| DRA-001 | All will-bearers can manifest mechanical dragon armor. | Canon. | LOCKED(owner 2026-12-27) |
+| DRA-002 | Use window | Arc 16-20 only. | LOCKED(owner 2026-12-27) |
+| DRA-003 | Material/form | Mechanical dragon armor (Zerphinia-cored / divine-mechanical form; final material rule TBD). | DRAFT |
+| DRA-004 | Activation | high-stakes will resonance + consent/trigger condition (TBD). | DRAFT |
+| DRA-005 | Limit/cost | heavy mana/stamina/focus; short duration; no free win; cannot bypass reveal locks. | DRAFT |
+
+### Will-Bearer / Armor List (PROPOSAL for CFX-009/OPN-013)
+| ID | Will-bearer / Host | Sovereign will | Dragon Armor name (PROPOSAL) | Arc 16-20 use note | Status |
+|---|---|---|---|---|---|
+| DRA-010 | Eden Aster Argentine | Melsche heir/hearth (special) + covenant path | [Eclipse Sovereign] (existing) / Eden personal form TBD | Arc 16-20 key battles | DRAFT |
+| DRA-011 | Sepiroth (god-form) | Sepiroth (own) | [Solacryn] (existing) | Arc 16-20 divine scenes | LOCKED(name) |
+| DRA-012 | Melsche (god-form) | Melsche (own) | [Umbraxis] (existing) | Arc 16-20 divine scenes | LOCKED(name) |
+| DRA-013 | Clara Belmont | Myrrhen | [Verdant Myrdrake] (proposal) | Arc 16-20 | PROPOSAL |
+| DRA-014 | Rowan Tallis | Ashkar | [Dawn Ashdrake] (proposal) | Arc 16-20 | PROPOSAL |
+| DRA-015 | Ishani of Saravant | Niveth | [Somnus Nivdrake] (proposal) | Arc 16-20 | PROPOSAL |
+| DRA-016 | King Theodric IV / throne line (confirm) | Aurelune? (needs confirm) | [Aurelion Regidrake] (proposal) | Arc 16-20 | CONFLICT(SOV mapping) |
+| DRA-017 | Han Shuzhen | Kaelthos | [Kael Formdrake] (proposal) | Arc 16-20 | PROPOSAL |
+| DRA-018 | Empress Dragomira (or successor host) | Vehra | [Vehra Loomdrake] (proposal) | Arc 16-20 | PROPOSAL |
+| DRA-019 | Admiral Kirana | Thalos | [Thalos Tidedrake] (proposal) | Arc 16-20 | PROPOSAL |
+| DRA-020 | Lysette Hollen | Aurelune (dormant line per canon) | [Aurelune Lumedrake] (proposal) | Arc 16-20 | CONFLICT(mapping) |
+| DRA-021 | Ambrose Kell / Kaurveth host | Kaurveth (corrupted) | [Kaurveth Mawdrake] (proposal) | Arc 16-20 antagonist | CONFLICT(host) |
+
+> Note: Sovereign-to-host mapping must be rechecked against `bible/creatures.md` before lock. I marked uncertain mappings as CONFLICT.
+
+## 4.10 Combat Rules (canonical summary)
+| ID | Rule | Status | Evidence |
+|---|---|---|---|
+| CMB-001 | Battle clarity: A activates (Aevaseed call), conduit X, effect Y, limit/cost Z, enemy responds W. | LOCKED | active-canon-locks |
+| CMB-002 | Min 400 words per battle, no max; 1 chapter may have multiple battles. | DRAFT(active plan) | aevum-plan |
+| CMB-003 | Victory types: kill/retreat/rescue/secure evidence/delay/seal. | LOCKED | systems/plan |
+| CMB-004 | Eden fights as commander first; cordon/Pillar/clock/order words. | DRAFT | combat.md |
+| CMB-005 | Eden no hide in shadow during front fights; Umra in one beat; short orders. | DRAFT | combat.md |
+| CMB-006 | Secret gear only no-witness/private/Vigil. | LOCKED | active-canon-locks |
+| CMB-007 | No Overbloom before lock/window. | LOCKED | systems/world-lock |
 
 ---
 # 5. STRY — Story & Progress
 
 ## 5.1 Arc Plan
-| ID | Arc | Range | Status | Main note |
-|---|---|---:|---|---|
-| ARC-000 | 0 | 001-010 | DONE | Setup |
-| ARC-001 | 1 | 011-060 | DONE | First Case / identity / 13th Vigil missions |
-| ARC-002 | 2 | 061-100 | DONE | Pressure |
-| ARC-003 | 3 | 101-150 | PLANNED | next |
-| ARC-004 | 4 | 151-200 | PLANNED | - |
-| ARC-005 | 5 | 201-250 | PLANNED | - |
-| ARC-006 | 6 | 251-300 | PLANNED | - |
-| ARC-007 | 7 | 301-350 | PLANNED | - |
-| ARC-008 | 8 | 351-400 | PLANNED | - |
-| ARC-009 | 9 | 401-450 | PLANNED | - |
-| ARC-010 | 10 | 451-500 | PLANNED | - |
-| ARC-011 | 11 | 501-550 | PLANNED | Eden Unbind window (canon) |
-| ARC-012 | 12 | 551-600 | PLANNED | - |
-| ARC-013 | 13 | 601-650 | PLANNED | - |
-| ARC-014 | 14 | 651-700 | PLANNED | - |
-| ARC-015 | 15 | 701-750 | PLANNED | - |
-| ARC-016 | 16 | 751-800 | PLANNED | - |
-| ARC-017 | 17 | 801-850 | PLANNED | - |
-| ARC-018 | 18 | 851-900 | PLANNED | - |
-| ARC-019 | 19 | 901-950 | PLANNED | Final boss: Ulmereth/Hollow Sovereign |
-| ARC-020 | 20 | 951-1000 | PLANNED | reveal locks moved here (owner 2026-12-26) |
+| ID | Arc | Range | Window (PR) | Status | Main note |
+|---|---:|---:|---|---|---|
+| ARC-000 | 0 | 001-010 | 31 Oct-9 Nov 112 | DONE | Rooftop before case |
+| ARC-001 | 1 | 011-054 | 10 Nov 112-1 Feb 113 | DONE | The Rooftop / missing students |
+| ARC-002 | 2 | 055-100 (plan slice) | 9 Feb-14 Aug 113 | DRAFT(plan) | Inheritance docket |
+| ARC-003 | 3 | 101-152 | Sep 113-Jun 114 | PLANNED | Thirteen Votes, One Name |
+| ARC-004 | 4 | 153-200 | Jul 114-Jun 115 | PLANNED | Order of Empty Arms |
+| ARC-005 | 5 | 201-250 | Jul 115-Jun 116 | PLANNED | Eight Banners |
+| ARC-006 | 6 | 251-300 | Jul 116-Jun 117 | PLANNED | Aster in Exile |
+| ARC-007 | 7 | 301-344 | Jul 117-Dec 118 | PLANNED | Quiet Season |
+| ARC-008 | 8 | 345-394 | 119 | PLANNED | Borrowed Face Season |
+| ARC-009 | 9 | 395-448 | 120 | PLANNED | Severed Lines |
+| ARC-010 | 10 | 449-500 | 121 | PLANNED | Twelve Seats |
+| ARC-011 | 11 | 501-548 | 122 | PLANNED | Vault That Remembers |
+| ARC-012 | 12 | 549-600 | Jan 123-Mar 124 | PLANNED | Name We Choose |
+| ARC-013 | 13 | 601-650 | Apr 124-Mar 125 | PLANNED | Living Accord |
+| ARC-014 | 14 | 651-708 | Apr 125-Mar 126 | PLANNED | Long Siege |
+| ARC-015 | 15 | 709-768 | Apr 126-Mar 127 | PLANNED | Last Door |
+| ARC-016 | 16 | 769-810 | Apr 127-Apr 128 | PLANNED | Names Returned |
+| ARC-017 | 17 | TBD | TBD | PLANNED | series reserve |
+| ARC-018 | 18 | TBD | TBD | PLANNED | series reserve |
+| ARC-019 | 19 | TBD | TBD | PLANNED | Final boss: Ulmereth/Hollow Sovereign |
+| ARC-020 | 20 | 951-1000 target | 121+ endgame reserve | PLANNED | hearth after names; reveal locks allowed |
 
-## 5.2 Tracking Templates
-### POWER TRACK (plot card / summary)
-```text
-POWER TRACK
-- Characters:
-- Aevaseed call(s):
-- Conduit(s):
-- Effect + cost/limit:
-- S-level (real/shown):
-- Evolution/reforge:
-- Secret/no-witness: yes/no
-```
-
-### Chapter tracker minimum
-| Field | Required |
-|---|---|
-| Chapter ID / range | yes |
-| Characters present | yes |
-| Aevaseed/Call/Technique/Unbind/Overbloom used | yes when power appears |
-| Conduit used | yes |
-| Cost/limit shown | yes |
-| S-real/S-shown note | yes for main fights |
-| Continuity hook/debt | yes |
-| Reveal/secret safety check | yes |
-
----
-# 6. Subcomponent Checklist (must be covered)
-| ID | Subcomponent | Covered in | Status |
+## 5.2 Beat / Tracking
+| ID | Field | Required | Note |
 |---|---|---|---|
-| CHK-001 | Law/justice/custody/oath | WRLD 2.3/2.4, POWR 4.3 | INCLUDED |
-| CHK-002 | Time/units/calendar | WRLD 2.2 (expand as needed) | PARTIAL |
-| CHK-003 | Transport/communication | WRLD 2.3, POWR 4.2 | PARTIAL |
-| CHK-004 | Education/training | WRLD 2.3, STRY | INCLUDED |
-| CHK-005 | Religion/faith | WRLD 2.1/2.4 | PARTIAL |
-| CHK-006 | Economy/ownership | WRLD 2.3, POWR 4.3 | PARTIAL |
-| CHK-007 | Ecology/creatures non-Hushborn | WRLD, POWR 4.2 | PARTIAL |
-| CHK-008 | Ethics/taboos | POWR 4.1, PROJ 1.2 | INCLUDED |
+| TRK-001 | Chapter ID/range | yes | |
+| TRK-002 | Characters present | yes | |
+| TRK-003 | Aevaseed/Call/Technique/Unbind/Overbloom used | yes when power appears | |
+| TRK-004 | Conduit used | yes | |
+| TRK-005 | Cost/limit shown | yes | |
+| TRK-006 | S-real/S-shown note | yes for main fights | |
+| TRK-007 | Evolution/reforge event | when happens | blacksmith |
+| TRK-008 | Secret/no-witness check | yes | Eden |
+| TRK-009 | Continuity hook/debt | yes | |
+| TRK-010 | Reveal/secret safety check | yes | |
 
-## 7. Migration Map (old -> master)
-| Old source | New home in MASTER_CANON |
+## 5.3 POWER TRACK template
+| ID | Template |
 |---|---|
-| input/bible/characters.md + kits.md | CHAR 3.1/3.2 |
-| input/bible/systems.md + aevum-plan/* | POWR 4.1-4.4 |
-| input/bible/equipment.md | POWR 4.2/4.3 |
-| input/bible/creatures.md | POWR 4.4 + WRLD 2.1 |
-| input/bible/world.md + geography/history/timeline | WRLD 2.1-2.3 |
-| input/rules/* | PROJ 1.2 + WRLD 2.4 |
-| process/records/* tracking | STRY 5.2 + PROJ 1.4 |
-| input/outline/* | STRY 5.1/5.2 |
+| TPL-001 | `POWER TRACK: Characters=...; Aevaseed call(s)=...; Conduit(s)=...; Effect+cost/limit=...; S-real/S-shown=...; Evolution/reforge=...; Secret/no-witness=yes/no` |
 
 ---
-*End of MASTER_CANON v0.1 (draft). Next: lock OPEN items, then migrate/replace old scattered canon references.*
+# 6. SRC — Source Inventory (ALL input files)
+| ID | Input file | Size (bytes) | Domain | Status |
+|---|---|---:|---|---|
+| SRC-001 | novels/the-thirteenth-knight-holds-every-sword/input/bible/appearance.md | 10543 | bible | READ/INVENTORIED |
+| SRC-002 | novels/the-thirteenth-knight-holds-every-sword/input/bible/characters.md | 33766 | bible | READ/INVENTORIED |
+| SRC-003 | novels/the-thirteenth-knight-holds-every-sword/input/bible/combat.md | 17812 | bible | READ/INVENTORIED |
+| SRC-004 | novels/the-thirteenth-knight-holds-every-sword/input/bible/creatures.md | 60152 | bible | READ/INVENTORIED |
+| SRC-005 | novels/the-thirteenth-knight-holds-every-sword/input/bible/equipment.md | 28201 | bible | READ/INVENTORIED |
+| SRC-006 | novels/the-thirteenth-knight-holds-every-sword/input/bible/glossary.md | 54387 | bible | READ/INVENTORIED |
+| SRC-007 | novels/the-thirteenth-knight-holds-every-sword/input/bible/groups.md | 35456 | bible | READ/INVENTORIED |
+| SRC-008 | novels/the-thirteenth-knight-holds-every-sword/input/bible/kits.md | 76905 | bible | READ/INVENTORIED |
+| SRC-009 | novels/the-thirteenth-knight-holds-every-sword/input/bible/premise.md | 971 | bible | READ/INVENTORIED |
+| SRC-010 | novels/the-thirteenth-knight-holds-every-sword/input/bible/relationships.md | 5635 | bible | READ/INVENTORIED |
+| SRC-011 | novels/the-thirteenth-knight-holds-every-sword/input/bible/secrets.md | 9014 | bible | READ/INVENTORIED |
+| SRC-012 | novels/the-thirteenth-knight-holds-every-sword/input/bible/systems.md | 132156 | bible | READ/INVENTORIED |
+| SRC-013 | novels/the-thirteenth-knight-holds-every-sword/input/bible/timeline.md | 19083 | bible | READ/INVENTORIED |
+| SRC-014 | novels/the-thirteenth-knight-holds-every-sword/input/bible/world.md | 52021 | bible | READ/INVENTORIED |
+| SRC-015 | novels/the-thirteenth-knight-holds-every-sword/input/brief.md | 1029 | misc | READ/INVENTORIED |
+| SRC-016 | novels/the-thirteenth-knight-holds-every-sword/input/inbox.md | 2937 | misc | READ/INVENTORIED |
+| SRC-017 | novels/the-thirteenth-knight-holds-every-sword/input/index.md | 1661 | misc | READ/INVENTORIED |
+| SRC-018 | novels/the-thirteenth-knight-holds-every-sword/input/modules.json | 553 | misc | READ/INVENTORIED |
+| SRC-019 | novels/the-thirteenth-knight-holds-every-sword/input/modules/.gitkeep | 2 | modules | READ/INVENTORIED |
+| SRC-020 | novels/the-thirteenth-knight-holds-every-sword/input/modules/genres/comedy-voices.json | 891 | modules | READ/INVENTORIED |
+| SRC-021 | novels/the-thirteenth-knight-holds-every-sword/input/modules/genres/genre-guard.json | 3276 | modules | READ/INVENTORIED |
+| SRC-022 | novels/the-thirteenth-knight-holds-every-sword/input/modules/genres/genres.json | 2216 | modules | READ/INVENTORIED |
+| SRC-023 | novels/the-thirteenth-knight-holds-every-sword/input/modules/genres/genres.md | 2957 | modules | READ/INVENTORIED |
+| SRC-024 | novels/the-thirteenth-knight-holds-every-sword/input/modules/romance/romance-pairs.json | 3886 | modules | READ/INVENTORIED |
+| SRC-025 | novels/the-thirteenth-knight-holds-every-sword/input/modules/romance/romance-plan.md | 4826 | modules | READ/INVENTORIED |
+| SRC-026 | novels/the-thirteenth-knight-holds-every-sword/input/novel.md | 830 | misc | READ/INVENTORIED |
+| SRC-027 | novels/the-thirteenth-knight-holds-every-sword/input/outline/arc-0.md | 6755 | outline | READ/INVENTORIED |
+| SRC-028 | novels/the-thirteenth-knight-holds-every-sword/input/outline/arc-1.md | 23651 | outline | READ/INVENTORIED |
+| SRC-029 | novels/the-thirteenth-knight-holds-every-sword/input/outline/arc-10.md | 368 | outline | READ/INVENTORIED |
+| SRC-030 | novels/the-thirteenth-knight-holds-every-sword/input/outline/arc-11.md | 348 | outline | READ/INVENTORIED |
+| SRC-031 | novels/the-thirteenth-knight-holds-every-sword/input/outline/arc-12.md | 362 | outline | READ/INVENTORIED |
+| SRC-032 | novels/the-thirteenth-knight-holds-every-sword/input/outline/arc-13.md | 352 | outline | READ/INVENTORIED |
+| SRC-033 | novels/the-thirteenth-knight-holds-every-sword/input/outline/arc-14.md | 369 | outline | READ/INVENTORIED |
+| SRC-034 | novels/the-thirteenth-knight-holds-every-sword/input/outline/arc-15.md | 357 | outline | READ/INVENTORIED |
+| SRC-035 | novels/the-thirteenth-knight-holds-every-sword/input/outline/arc-16.md | 366 | outline | READ/INVENTORIED |
+| SRC-036 | novels/the-thirteenth-knight-holds-every-sword/input/outline/arc-17.md | 360 | outline | READ/INVENTORIED |
+| SRC-037 | novels/the-thirteenth-knight-holds-every-sword/input/outline/arc-18.md | 353 | outline | READ/INVENTORIED |
+| SRC-038 | novels/the-thirteenth-knight-holds-every-sword/input/outline/arc-19.md | 379 | outline | READ/INVENTORIED |
+| SRC-039 | novels/the-thirteenth-knight-holds-every-sword/input/outline/arc-2.md | 9453 | outline | READ/INVENTORIED |
+| SRC-040 | novels/the-thirteenth-knight-holds-every-sword/input/outline/arc-20.md | 363 | outline | READ/INVENTORIED |
+| SRC-041 | novels/the-thirteenth-knight-holds-every-sword/input/outline/arc-3.md | 359 | outline | READ/INVENTORIED |
+| SRC-042 | novels/the-thirteenth-knight-holds-every-sword/input/outline/arc-4.md | 366 | outline | READ/INVENTORIED |
+| SRC-043 | novels/the-thirteenth-knight-holds-every-sword/input/outline/arc-5.md | 365 | outline | READ/INVENTORIED |
+| SRC-044 | novels/the-thirteenth-knight-holds-every-sword/input/outline/arc-6.md | 367 | outline | READ/INVENTORIED |
+| SRC-045 | novels/the-thirteenth-knight-holds-every-sword/input/outline/arc-7.md | 358 | outline | READ/INVENTORIED |
+| SRC-046 | novels/the-thirteenth-knight-holds-every-sword/input/outline/arc-8.md | 344 | outline | READ/INVENTORIED |
+| SRC-047 | novels/the-thirteenth-knight-holds-every-sword/input/outline/arc-9.md | 375 | outline | READ/INVENTORIED |
+| SRC-048 | novels/the-thirteenth-knight-holds-every-sword/input/outline/epigraphs.md | 234 | outline | READ/INVENTORIED |
+| SRC-049 | novels/the-thirteenth-knight-holds-every-sword/input/outline/pacing.md | 247 | outline | READ/INVENTORIED |
+| SRC-050 | novels/the-thirteenth-knight-holds-every-sword/input/outline/reveals.md | 396 | outline | READ/INVENTORIED |
+| SRC-051 | novels/the-thirteenth-knight-holds-every-sword/input/outline/series.md | 8430 | outline | READ/INVENTORIED |
+| SRC-052 | novels/the-thirteenth-knight-holds-every-sword/input/proposals.md | 75085 | misc | READ/INVENTORIED |
+| SRC-053 | novels/the-thirteenth-knight-holds-every-sword/input/proposals-audit.md | 1869 | misc | READ/INVENTORIED |
+| SRC-054 | novels/the-thirteenth-knight-holds-every-sword/input/research/.gitkeep | 2 | research | READ/INVENTORIED |
+| SRC-055 | novels/the-thirteenth-knight-holds-every-sword/input/research/reference-patterns-2026-12-10.md | 4855 | research | READ/INVENTORIED |
+| SRC-056 | novels/the-thirteenth-knight-holds-every-sword/input/rules/appearance-guard.json | 3913 | rules | READ/INVENTORIED |
+| SRC-057 | novels/the-thirteenth-knight-holds-every-sword/input/rules/canon-facts.json | 1806 | rules | READ/INVENTORIED |
+| SRC-058 | novels/the-thirteenth-knight-holds-every-sword/input/rules/lang-exceptions.json | 87 | rules | READ/INVENTORIED |
+| SRC-059 | novels/the-thirteenth-knight-holds-every-sword/input/rules/reveal-guard.json | 13184 | rules | READ/INVENTORIED |
+| SRC-060 | novels/the-thirteenth-knight-holds-every-sword/input/rules/text-guard.json | 9369 | rules | READ/INVENTORIED |
+| SRC-061 | novels/the-thirteenth-knight-holds-every-sword/input/rules/world-lock.json | 10163 | rules | READ/INVENTORIED |
+| SRC-062 | novels/the-thirteenth-knight-holds-every-sword/input/rules/world-lock.md | 9473 | rules | READ/INVENTORIED |
+| SRC-063 | novels/the-thirteenth-knight-holds-every-sword/input/style/audience.md | 3020 | style | READ/INVENTORIED |
+| SRC-064 | novels/the-thirteenth-knight-holds-every-sword/input/style/banned.md | 1772 | style | READ/INVENTORIED |
+| SRC-065 | novels/the-thirteenth-knight-holds-every-sword/input/style/capitalization.md | 5989 | style | READ/INVENTORIED |
+| SRC-066 | novels/the-thirteenth-knight-holds-every-sword/input/style/profile.md | 15925 | style | READ/INVENTORIED |
+| SRC-067 | novels/the-thirteenth-knight-holds-every-sword/input/style/style-pack.md | 16284 | style | READ/INVENTORIED |
+| SRC-068 | novels/the-thirteenth-knight-holds-every-sword/input/style/techniques.md | 17680 | style | READ/INVENTORIED |
+
+Total input files: 68 (all inventoried).
+
+---
+# 7. STATUS — Fase Pengerjaan Master Canon
+
+## 7.1 Status Fase
+| ID | Fase | Hasil | Status |
+|---|---|---|---|
+| FAS-001 | Fase 0 Kunci input | OPN-001..009,011,012 locked; Zerphinia canon name fixed; Arc 16-20 locked. | DONE |
+| FAS-002 | Fase 1 MASTER_CANON WRLD | Cosmology, geography, timeline, factions, law/society, world systems, secrets/reveal locks ditabelkan. | DONE (v1 draft) |
+| FAS-003 | Fase 1 MASTER_CANON CHAR | 58 karakter utama/pilar/dewa/antagonis + 50 appearance anchors + relasi kunci. | DONE (v1 draft) |
+| FAS-004 | Fase 1 MASTER_CANON POWR | Aevum v5 target, S-real/S-shown baseline, Eden 3 seeds, Aevaseed map, Unbind/Overbloom proposal, conduit/gear, Zerphinia/Vault, Hollowbrand, Dragon Armor. | DONE (v1 draft) |
+| FAS-005 | Fase 1 MASTER_CANON STRY | Arc plan 0-20, tracking fields, POWER TRACK template. | DONE (v1 draft) |
+| FAS-006 | Fase 1 MASTER_CANON SRC | Semua 68 file input terinventarisasi. | DONE |
+| FAS-007 | Fase 2 Lock drafts | Overbloom final names, gear evolution final, Hollowbrand mechanics, dragon armor mapping, will-bearer scope, CFX-001/002/004/007/009. | OPEN (owner decisions) |
+| FAS-008 | Fase 3 Migrasi ke bible/world-lock | Belum dilakukan (menunggu lock konflik). | PENDING |
+| FAS-009 | Fase 4 Retrofit chapter | Belum dilakukan. | PENDING |
+| FAS-010 | Fase 5 QA/Release | Belum dilakukan. | PENDING |
+
+## 7.2 Konflik yang perlu keputusan owner (satu per satu)
+| ID | Keputusan dibutuhkan | Opsi rekomendasi |
+|---|---|---|
+| DEC-001 | CFX-001 nama pistol kanan Lysette: `Tesk` atau `Tollis`? | **Tollis** (sesuai equipment.md) |
+| DEC-002 | CFX-002 Vault rule: A) hard Zerphinia-only untuk semua isi Vault Card, atau B) Zerphinia-only untuk weapon/armor/spirit conduit tapi ammo/supply/inert boleh? | **A** sesuai keputusan owner OPN-005 (perlu migrasi canon) |
+| DEC-003 | CFX-004 Eden exception: Aevaseed Eden tetap Noctyrr/Arkheva/Corvalis (bukan Evrin/Seraphar/Corven)? | **Ya, exception** |
+| DEC-004 | CFX-007 spirit body: wajib Zerphinia mana-metal / Zerphinia-cored? | **Ya** |
+| DEC-005 | CFX-009 will-bearer scope: semua host/will Sovereign yang mortal = will-bearer? (termasuk Clara/Myrrhen, Rowan/Ashkar, Ishani/Niveth, Kirana/Thalos, Han/Kaelthos, Dragomira/Vehra, Kell/Kaurveth, Lysette/Aurelune dormant, Theodric line confirm) | Perlu konfirmasi mapping dari creatures.md |
+| DEC-006 | OPN-010 Overbloom proposal 3 kata unik (tabel OVR) disetujui? | Approve / revise per nama |
+| DEC-007 | OPN-011 Gear evolution 2/3 kata proposal disetujui? | Approve / revise per item |
+| DEC-008 | OPN-012 Hollowbrand tier/ability/cost disetujui? | Approve / revise |
+| DEC-009 | OPN-013 Dragon armor names/mapping disetujui? | Approve / revise |
+
+## 7.3 Catatan penting
+| ID | Catatan | Status |
+|---|---|---|
+| NTE-001 | MASTER_CANON ini sudah tabel+ID untuk semua item (PROJ-008). | DONE |
+| NTE-002 | Semua 68 file input sudah diinventarisasi (SRC-001..SRC-068). | DONE |
+| NTE-003 | Belum ada migrasi ke bible/world-lock/chapters agar tidak retcon tanpa lock. | SAFE |
+| NTE-004 | CFX-002 adalah konflik terbesar (Vault Zerphinia-only vs canon aktif). Jangan retrofit chapter sebelum diputuskan. | OPEN |
+| NTE-005 | Active-canon-locks masih memuat "Vault Card = wide storage system..." dan "Vacuss/Vaccus Door" notes? perlu cek saat Fase 3. | TODO |
+
+*End of MASTER_CANON v1.0 draft (Fase 1 complete).*

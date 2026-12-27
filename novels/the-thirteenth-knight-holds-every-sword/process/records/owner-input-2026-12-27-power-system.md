@@ -22,3 +22,6 @@ Kind: RECORD | Owns: owner decisions for Aevum/power canon | Not here: final can
 
 - MASTER_CANON format rule: write in table form; every item must have an ID number for inventory/order.
 - Metal name final: **Zerphinia** (use Zerphinia only).
+
+- Owner request (2026-12-27, follow-up): "gunakan semua file input 13th knight sebagai sumber. i mean SEMUANYA tanpa ada yang terlewat, agar master canon semakin lengkap" + "kerjakan semua fase pengerjaan master_canon sampai selesai dan beres. jika ada konflik canon beritahu saya, akan saya putuskan satu persatu. pastikan anda tidak melakukan kesalahan apapun dan melewatkan hal sekecil apapun, kerjakan sedetail mungkin. asah terus sampai mencapai hasil paling optimal dan maksimal."
+- Action taken: MASTER_CANON v1.0 Fase 1 completed (WRLD/CHAR/POWR/STRY/SRC inventory). All 68 input files inventoried in SRC-001..SRC-068. Conflicts listed as CFX-001..CFX-009 for owner decision. No bible/world-lock/chapter migration done yet (safe, pending decisions).

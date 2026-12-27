@@ -491,7 +491,7 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 | GRR-005 | Eden | Noctyrr Gate | divine interface | n/a | Noctyrr | void-door access (replaces Vacuss Door) | Noctyrr Gateward | Noctyrr Gateward Sovereign | DRAFT |
 | GRR-006 | Eden | Vault Card | item | yes/compatible | Arkheva | store/summon Zerphinia items (per CFX-002 decision) | Vault Card Sigil | Vault Card Sigil Aevum | DRAFT |
 | GRR-007 | Lysette | Rill | weapon | yes | Auda | trace/bind shot | Rill Trace | Rill Trace Quelloris | LOCKED base |
-| GRR-008 | Lysette | Tesk | weapon | yes | Auda | second bind/support shot | Tesk Mark | Tesk Mark Quelloris | CONFLICT(CFX-001) |
+| GRR-008 | Lysette | Tesk | weapon | yes | Auda | second bind/support shot | Tesk Mark | Tesk Mark Quelloris | LOCKED base (name resolved) |
 | GRR-009 | Lysette | Sablerune Coat | armor | yes | Auda | stabilizer full-body | Sablerune Wardcoat | Sablerune Wardcoat Aegis | LOCKED base |
 | GRR-010 | Lysette | Vesper | spirit | yes | Auda | sense relay | Vesper Relay | Vesper Relay Witnessmark | LOCKED base |
 | GRR-011 | Rowan | Oris | weapon | yes | Tirra | dawn thrust | Oris Dawn | Oris Dawn Solvaris | LOCKED base |
@@ -615,7 +615,7 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 | DRA-020 | Lysette Maren Hollen | Aurelune | [Aurevyn Primora] | Arc 17+ | PROPOSAL |
 | DRA-021 | Felix Ashgrove (post-transfer) / Ambrose Kell (pre-transfer) | Kaurveth | [Voragor Nethrul] | Arc 17+ redemption context (OPN-017=B, Felix) | PROPOSAL |
 
-> Note: Sovereign-to-host mapping must be rechecked against `bible/creatures.md` before lock. I marked uncertain mappings as CONFLICT.
+> Note: Sovereign-to-host mapping resolved from `bible/creatures.md` (SOV-001..010, CFX-009M). OPN-017=B sets Kaurveth post-defeat transfer to Felix (timing DRAFT).
 
 ## 4.10 Combat Rules (canonical summary)
 | ID | Rule | Status | Evidence |

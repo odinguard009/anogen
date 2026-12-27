@@ -60,3 +60,7 @@ Owner note: "Cek lagi semua, jangan salah dan melewatkan apapun"
 1. Terlalu banyak kata "Oath" dalam arti nama Aevaseed/Unbind/Overbloom. Variasikan.
 2. Relic tidak harus bentuk core; bisa senjata seperti Melsche atau Sepiroth. Relic punya kekuatan khusus walau tidak digunakan oleh Host, tapi akan lebih kuat lagi jika digunakan oleh Host.
 3. Nama armor naga harus 3 kata sebagai indikasi armor/item tingkat tertinggi.
+
+## Owner Approval (2026-12-27 follow-up 5)
+- Owner: "oke saya setuju semua. masukan dan poles lagi. jangan salah dan melewatkan apapun"
+- Approved/locked: OPN-010, OPN-011, OPN-012, OPN-013, OPN-019, OPN-020, DRA-011/012 3-word rename.

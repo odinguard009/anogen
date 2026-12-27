@@ -103,3 +103,20 @@ Owner note: "Cek lagi semua, jangan salah dan melewatkan apapun"
 
 - 6 lokal detail: simpan `chapter-001` tetap aktif (boleh revisi kecil nanti, mis. tambah keterangan Veil/Hushborn). Arsipkan chapter 002-100.
 - 6 remote detail: hapus semua release+tag GitHub `by-opencode-*` (akan upload ulang setelah produksi baru).
+
+
+## Owner Decisions (2026-12-27 follow-up 12) — CONFIRMED
+1. Gate/validate: **B**. Ubah aturan validate supaya paham mode “pre-rebuild” (chapter 002-100 diarsip, chapter 001 aktif).
+2. ISS-002/ISS-014: **A** tetap. Kerjakan sampai tuntas (refactor tool path bertahap lalu arsip batch kecil sampai habis, sebelum Fase 4). Harus detail/hati-hati/tanpa salah.
+3. ISS-006/ISS-010: **A untuk file penting + B untuk arsip** (sesuai saran). Detail/hati-hati.
+4. ISS-001/ISS-015: **B**. Ketat sekarang (biasakan aturan ketat terbaru). Kalibrasi/strict dilakukan hati-hati.
+5. DPN-001/ISS-007: **B**. Boleh menimpa rilis lama. Prefer menimpa rilis paling baru saja saat ada review/update supaya tidak repot/membuang token. (Perlu implementasi aman sesuai niat ini.)
+6. ISS-005: **Ya** tetap setuju.
+
+
+## Owner Decisions (2026-12-27 follow-up 13) — CONFIRMED
+1. 3.3: **A**. Lanjut refactor+arsip batch kecil sampai habis (tool-coupled), dengan gate tiap batch.
+2. 3.6 sync_master_canon: **A** (scaffold+check kuat aman dulu). *(user also indicated A; full generator only when schema locked.)*
+3. 3.6 strict rules: **A**. Tambah rule bertahap yang deterministik saja.
+4. Validate pre-rebuild: **A**. Tetap sampai rebuild.
+5. Release overwrite: **Ya**. Timpa rilis paling baru saja saat review/update.

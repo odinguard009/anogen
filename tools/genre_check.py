@@ -35,7 +35,12 @@ def has_any(text, words):
 
 def outline_types():
     types = {}
-    for f in sorted(OUTLINE_DIR.glob("arc-*.md")):
+    _arc_files = sorted(OUTLINE_DIR.glob("arc-*.md")) + sorted((STORY / "_archive" / "2026-12-27" / "outline").glob("arc-*.md"))
+    _seen=set(); _af=[]
+    for _f in _arc_files:
+        if _f.name in _seen: continue
+        _seen.add(_f.name); _af.append(_f)
+    for f in _af:
         for line in read(f).split(chr(10)):
             m = re.match(r"^Ch (\d+) \|.*?\btype: ([a-z]+)", line)
             if m:
@@ -167,7 +172,12 @@ def outline_genre_check(lo=None, hi=None):
     cfg = load()
     genres = cfg.get("genres", {})
     lines = []
-    for f in sorted(OUTLINE_DIR.glob("arc-*.md")):
+    _arc_files = sorted(OUTLINE_DIR.glob("arc-*.md")) + sorted((STORY / "_archive" / "2026-12-27" / "outline").glob("arc-*.md"))
+    _seen=set(); _af=[]
+    for _f in _arc_files:
+        if _f.name in _seen: continue
+        _seen.add(_f.name); _af.append(_f)
+    for f in _af:
         for line in read(f).split(chr(10)):
             m = re.match(r"^Ch (\d+) \|", line)
             if m:

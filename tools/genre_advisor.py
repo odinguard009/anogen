@@ -49,7 +49,12 @@ def rx_for(e):
 
 def arc_files():
     out = {}
-    for f in OUTLINE.glob("arc-*.md"):
+    _arc_files = sorted(OUTLINE.glob("arc-*.md")) + sorted((STORY / "_archive" / "2026-12-27" / "outline").glob("arc-*.md"))
+    _seen=set(); _af=[]
+    for _f in _arc_files:
+        if _f.name in _seen: continue
+        _seen.add(_f.name); _af.append(_f)
+    for f in _af:
         m = re.match(r"arc-(\d+)\.md$", f.name)
         if m:
             out[int(m.group(1))] = f

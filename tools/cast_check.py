@@ -17,7 +17,7 @@ import re
 import sys
 from collections import Counter
 
-from common import RULES, OUTLINE, canon_tokens, chapter_files, body_text, read, load_json
+from common import RULES, OUTLINE, STORY, canon_tokens, chapter_files, body_text, read, load_json
 
 COMMON = set("""Monday Tuesday Wednesday Thursday Friday Saturday Sunday January February March April May June July August September
 October November December I Mr Mrs Sir Lady Lord Duke Count Archduke Captain Master Mother Father Chapter Miss Dame Princess Prince King
@@ -45,7 +45,12 @@ def narration(line):
 def outline_marks():
     """{chapter: set(character ids)} from `look-change:` fields of the outline lines."""
     marks = {}
-    for f in sorted(OUTLINE.glob("arc-*.md")):
+    _arc_files = sorted(OUTLINE.glob("arc-*.md")) + sorted((STORY / "_archive" / "2026-12-27" / "outline").glob("arc-*.md"))
+    _seen=set(); _af=[]
+    for _f in _arc_files:
+        if _f.name in _seen: continue
+        _seen.add(_f.name); _af.append(_f)
+    for f in _af:
         for ln in read(f).splitlines():
             m = re.match(r"^Ch (\d+) ", ln)
             lc = re.search(r"look-change:\s*([^|]+)", ln)

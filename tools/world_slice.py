@@ -15,7 +15,12 @@ import world_ledger as W
 
 def rows(lo, hi):
     out = []
-    for p in sorted(OUTLINE.glob("arc-*.md")):
+    _arc_files = sorted(OUTLINE.glob("arc-*.md")) + sorted((STORY / "_archive" / "2026-12-27" / "outline").glob("arc-*.md"))
+    _seen=set(); _af=[]
+    for _f in _arc_files:
+        if _f.name in _seen: continue
+        _seen.add(_f.name); _af.append(_f)
+    for p in _af:
         for line in read(p).split("\n"):
             m = re.match(r"^Ch (\d+) \|", line)
             if m and lo <= int(m.group(1)) <= hi:

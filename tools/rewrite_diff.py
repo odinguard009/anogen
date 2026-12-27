@@ -15,7 +15,7 @@ import re
 import sys
 from pathlib import Path
 
-from common import canon_names, novel_cfg, read, BIBLE, OUTLINE, RECORDS, DRAFTS, CHAPTERS
+from common import STORY, canon_names, novel_cfg, read, BIBLE, OUTLINE, RECORDS, DRAFTS, CHAPTERS
 from common import REPO as ROOT, ROOT as NOVEL  # the active novel (honours --novel and ANOGEN_NOVEL)
 STORY = NOVEL / "input"
 STOP = set("the and that with from this they them have been were what when which their there about into over under down only just very also then than said says".split())
@@ -50,7 +50,12 @@ def main():
             k = keys(d.split("|")[0])
             if k and not any(w in new.lower() for w in k):
                 out.append(("WARNING", f"debt planted at {n} not in text: {d[:80]}"))
-    for f in sorted((OUTLINE).glob("arc-*.md")):
+    _arc_files = sorted((OUTLINE).glob("arc-*.md")) + sorted((STORY / "_archive" / "2026-12-27" / "outline").glob("arc-*.md"))
+    _seen=set(); _af=[]
+    for _f in _arc_files:
+        if _f.name in _seen: continue
+        _seen.add(_f.name); _af.append(_f)
+    for f in _af:
         for line in f.read_text(encoding="utf-8").split("\n"):
             if re.match(rf"^Ch {int(n)} \|", line):
                 m = re.search(r"payoff: (.*?)(?= \| (?:hook|htype|pov|type|card|explain|romance|comedy|genre):|$)", line)

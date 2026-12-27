@@ -157,7 +157,12 @@ def main(argv):
     pins = load_pins()
     limits = (load_json(RULES / "text-guard.json", {}) or {}).get("card", {})
     errs = warns = 0
-    for f in sorted((STORY / "outline").glob("arc-*.md")):
+    _arc_files = sorted((STORY / "outline").glob("arc-*.md")) + sorted((STORY / "_archive" / "2026-12-27" / "outline").glob("arc-*.md"))
+    _seen=set(); _af=[]
+    for _f in _arc_files:
+        if _f.name in _seen: continue
+        _seen.add(_f.name); _af.append(_f)
+    for f in _af:
         for level, msg in card_problems(f.read_text(encoding="utf-8"), f.name, pins, limits):
             print(f"{level}: {msg}")
             errs += level == "ERROR"

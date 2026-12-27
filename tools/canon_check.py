@@ -25,9 +25,21 @@ def month_of(s):
     return None
 
 
+def _arc_files():
+    files = list(sorted((OUTLINE).glob("arc-*.md")))
+    arch = STORY / "_archive" / "2026-12-27" / "outline"
+    if arch.exists():
+        files += list(sorted(arch.glob("arc-*.md")))
+    # dedupe by name, prefer active
+    seen=set(); out=[]
+    for f in files:
+        if f.name in seen: continue
+        seen.add(f.name); out.append(f)
+    return out
+
 def outline_lines():
     rows = []
-    for f in sorted((OUTLINE).glob("arc-*.md")):
+    for f in _arc_files():
         for line in read(f).split(chr(10)):
             m = re.match(r"^Ch (\d+) \| date: ([^|]+)", line)
             if m:
@@ -42,7 +54,8 @@ def retired_check():
     _brief = STORY / "brief.md"
     if not _brief.exists():
         _brief = STORY / "_archive" / "2026-12-27" / "brief.md"
-    roots = [BIBLE, OUTLINE, _brief]
+    _outline_arch = STORY / "_archive" / "2026-12-27" / "outline"
+    roots = [BIBLE, OUTLINE, _brief] + ([_outline_arch] if _outline_arch.exists() else [])
     files = []
     for r in roots:
         files += list(r.glob("*.md")) if r.is_dir() else ([r] if r.exists() else [])
@@ -65,7 +78,7 @@ def milestone_check():
     _series = OUTLINE / "series.md"
     if not _series.exists():
         _series = STORY / "_archive" / "2026-12-27" / "outline" / "series.md"
-    files = list((BIBLE).glob("*.md")) + list((OUTLINE).glob("arc-*.md")) + [p for p in [_series] if p.exists()]
+    files = list((BIBLE).glob("*.md")) + _arc_files() + [p for p in [_series] if p.exists()]
     for ms in cfg.get("milestones", []):
         rx = re.compile(ms["pattern"], re.I)
         for f in files:

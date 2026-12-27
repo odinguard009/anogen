@@ -62,7 +62,12 @@ def battle_check(num, body):
     Findings are errors for every chapter (owner order 2026-11-29: production restarted, no legacy leniency)."""
     if not num:
         return [], []
-    outline = "\n".join(read(f) for f in sorted((OUTLINE).glob("arc-*.md")))
+    _arc_files = sorted((OUTLINE).glob("arc-*.md")) + sorted((STORY / "_archive" / "2026-12-27" / "outline").glob("arc-*.md"))
+    _seen=set(); _af=[]
+    for _f in _arc_files:
+        if _f.name in _seen: continue
+        _seen.add(_f.name); _af.append(_f)
+    outline = "\n".join(read(f) for f in _af)
     m = re.search(rf"^Ch {num} \|(.*)$", outline, re.M)
     if not m or "type: battle" not in m.group(1):
         return [], []

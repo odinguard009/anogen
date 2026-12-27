@@ -126,7 +126,12 @@ def check(lo, hi):
     nxt = (nums[-1] + 1) if nums else 1
     # outline vs text: every **[Label]** the outline promises for chapter N must appear in chapter N
     # (write "not used yet" right after a label in the outline when the chapter must NOT use it)
-    for om in re.finditer(r"^Ch (\d+) \|(.*)$", "\n".join(read(f) for f in sorted((OUTLINE).glob("arc-*.md"))), re.M):
+    _arc_files = sorted((OUTLINE).glob("arc-*.md")) + sorted((STORY / "_archive" / "2026-12-27" / "outline").glob("arc-*.md"))
+    _seen=set(); _af=[]
+    for _f in _arc_files:
+        if _f.name in _seen: continue
+        _seen.add(_f.name); _af.append(_f)
+    for om in re.finditer(r"^Ch (\d+) \|(.*)$", "\n".join(read(f) for f in _af), re.M):
         cn = int(om.group(1))
         if cn not in texts:
             continue
@@ -192,7 +197,12 @@ def check(lo, hi):
         if c >= 3:
             add("WARNING", "names", f"'{w}' appears {c} times in ch {lo}-{hi} but is not in the glossary Names list")
 
-    for f in sorted((STORY / 'outline').glob('arc-*.md')):
+    _arc_files2 = sorted((STORY / 'outline').glob('arc-*.md')) + sorted((STORY / '_archive' / '2026-12-27' / 'outline').glob('arc-*.md'))
+    _seen2=set(); _af2=[]
+    for _f in _arc_files2:
+        if _f.name in _seen2: continue
+        _seen2.add(_f.name); _af2.append(_f)
+    for f in _af2:
         for msg in htype_problems(read(f), f.name):
             add('ERROR', 'hooks', msg)
         for msg in story_shape_problems(read(f), f.name):
@@ -200,7 +210,12 @@ def check(lo, hi):
         for level, msg in card_check.card_problems(read(f), f.name, card_check.load_pins(), (load_json(STORY / 'rules' / 'text-guard.json', {}) or {}).get('card', {})):
             add(level, 'cards', msg)
     # E13: at most three open side threads per arc that has chapter rows (warning only)
-    arcs_with_rows = sum(1 for f in (STORY / 'outline').glob('arc-*.md')
+    _arc_files2b = list((STORY / 'outline').glob('arc-*.md')) + list((STORY / '_archive' / '2026-12-27' / 'outline').glob('arc-*.md'))
+    _seen2b=set(); _af2b=[]
+    for _f in _arc_files2b:
+        if _f.name in _seen2b: continue
+        _seen2b.add(_f.name); _af2b.append(_f)
+    arcs_with_rows = sum(1 for f in _af2b
                          if any(re.match(r"Ch \d+ \|", l) for l in read(f).split(chr(10))))
     try:
         open_threads = sum(1 for l in read(RECORDS / 'threads.md').split(chr(10)) if re.search(r"\|\s*open\b", l, re.I))
@@ -256,7 +271,12 @@ def check(lo, hi):
 def outline_comedy_warnings(lo, hi):
     """WARNING for every outline chapter line that carries no comedy beat (owner order 2026-11-30)."""
     out = []
-    for f in sorted((OUTLINE).glob("arc-*.md")):
+    _arc_files3 = sorted((OUTLINE).glob("arc-*.md")) + sorted((STORY / "_archive" / "2026-12-27" / "outline").glob("arc-*.md"))
+    _seen3=set(); _af3=[]
+    for _f in _arc_files3:
+        if _f.name in _seen3: continue
+        _seen3.add(_f.name); _af3.append(_f)
+    for f in _af3:
         for line in read(f).split(chr(10)):
             m = re.match(r"^Ch (\d+) \|", line)
             if not m:

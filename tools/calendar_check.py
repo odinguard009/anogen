@@ -14,7 +14,7 @@ import re
 import sys
 from collections import Counter
 
-from common import OUTLINE, RULES, chapter_files, read, load_json
+from common import STORY, OUTLINE, RULES, chapter_files, read, load_json
 
 DAYS = ["mon", "tue", "wed", "thu", "fri", "sat", "sun"]
 FULL = {"monday": 0, "tuesday": 1, "wednesday": 2, "thursday": 3, "friday": 4, "saturday": 5, "sunday": 6}
@@ -28,7 +28,12 @@ upon using wants were what when where which while whole whose would write wrote 
 def outline_dates():
     """{chapter: (set(weekday idx), first (month, day) or None, raw)} from every arc outline."""
     out = {}
-    for f in sorted(OUTLINE.glob("arc-*.md")):
+    _arc_files = sorted(OUTLINE.glob("arc-*.md")) + sorted((STORY / "_archive" / "2026-12-27" / "outline").glob("arc-*.md"))
+    _seen=set(); _af=[]
+    for _f in _arc_files:
+        if _f.name in _seen: continue
+        _seen.add(_f.name); _af.append(_f)
+    for f in _af:
         for ln in read(f).splitlines():
             m = re.match(r"^Ch (\d+) \|\s*date:\s*([^|]+)", ln)
             if not m:

@@ -114,7 +114,15 @@ def parse_summaries(names):
 def parse_outline():
     rows = []
     od = OUTLINE
-    for f in sorted(od.glob("arc-*.md")) if od.is_dir() else []:
+    _arc_files = sorted(od.glob("arc-*.md")) if od.is_dir() else []
+    _arch = STORY / "_archive" / "2026-12-27" / "outline"
+    if _arch.exists():
+        _arc_files += sorted(_arch.glob("arc-*.md"))
+    _seen=set(); _af=[]
+    for _f in _arc_files:
+        if _f.name in _seen: continue
+        _seen.add(_f.name); _af.append(_f)
+    for f in _af:
         rel = f.relative_to(ROOT).as_posix()
         for i, ln in enumerate(read(f).splitlines(), 1):
             m = re.match(r"^\s*(?:[-*]\s*)?(?:\*\*)?Ch\.?\s*(\d+)\b(.*)", ln)
@@ -145,7 +153,15 @@ def file_groups():
     arcs = load_json(OPS / "engine.json", {}).get("arcs", {})
     groups = [(rel, [ROOT / rel], (lambda rel=rel, typ=typ: parse_file(rel, typ, names, arcs))) for typ, rel in SOURCES]
     groups.append(("summaries", [RECORDS / "summaries.md"] + sorted((RECORDS / "archive").glob("summaries-*.md")), lambda: parse_summaries(names)))
-    groups.append(("outline", sorted((OUTLINE).glob("arc-*.md")), parse_outline))
+    _arc_files2 = sorted((OUTLINE).glob("arc-*.md"))
+    _arch2 = STORY / "_archive" / "2026-12-27" / "outline"
+    if _arch2.exists():
+        _arc_files2 += sorted(_arch2.glob("arc-*.md"))
+    _seen2=set(); _af2=[]
+    for _f in _arc_files2:
+        if _f.name in _seen2: continue
+        _seen2.add(_f.name); _af2.append(_f)
+    groups.append(("outline", _af2, parse_outline))
     groups.append(("twists", sorted((BIBLE).glob("twists-*.md")), twist_rows))
     return groups, names, arcs
 

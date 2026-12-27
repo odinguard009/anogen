@@ -116,7 +116,7 @@ It had a dwarf apple tree as tall as a door, four herb beds, a low stone wall ar
 
 Eden Wren, a student in his fifth year, lay in the grass behind the telescope with his coat over his face.
 
-It was the first day of the school week, a little before ten in the morning. Across the yard, in the long hall with the tall windows, his class had started Aevum Doctrine and Field Law, the Year 5 lesson on luminance conduct, threat protocol, and the public record. His chair was empty. The headmistress had signed a paper granting him a medical exemption, and the paper did not say what the illness was.
+It was the first day of the school week, a little before ten in the morning. Across the yard, in the long hall with the tall windows, his class had started Aevum doctrine and field law, the fifth-year lesson on luminance conduct, threat protocol, and the public record. His chair was empty. The headmistress had signed a paper granting him a medical exemption, and the paper did not say what the illness was.
 
 The illness was sleep. Eden could not do it anywhere else.
 
@@ -134,7 +134,7 @@ The smoke thinned when she cried. The nearest column leaned and broke, and the b
 
 Eden opened his eyes. It was dark under the coat and it smelled of wool and grass. He breathed in all the way down. It was the first full breath he had taken in three days, and he noticed that, the way he would notice a change in the weather.
 
-He let the Year 5 habit settle in: Aevaseed quiet, mana low, aura close to the skin. The basics were old, but they still worked.
+He let the fifth-year habit settle in: Aevaseed quiet, mana low, aura close to the skin. The basics were old, but they still worked.
 
 The crying was real.
 
@@ -316,7 +316,7 @@ She took a black notebook from her coat and opened it on her knee. The first thi
 
 "A report without a date is only a story."
 
-That was how they counted years in the Pale Reckoning, one hundred and twelve years since the count began after the Hushborn came and the Pale began eating the world's edges. People still said the year out loud when they wanted a fact to stay a fact.
+That was how they counted years in the Pale Reckoning, one hundred and twelve years since the count began after the Hushborn came and the pale began eating the world's edges. People still said the year out loud when they wanted a fact to stay a fact.
 
 "Were you asleep?" she asked, without looking up.
 
@@ -348,7 +348,7 @@ She looked at the telescope, the apple tree and the green grass, as if she were 
 
 She went to the roof door and opened it. The stairs behind her were cool and dark.
 
-"But your paper does not cover Aevum Doctrine and Field Law. A person who sleeps in a garden for six hours is in excellent health. The lesson is at nine; third row, by the window; i will keep the seat."
+"But your paper does not cover Aevum doctrine and field law. A person who sleeps in a garden for six hours is in excellent health. The lesson is at nine; third row, by the window; i will keep the seat."
 
 "I do not need the seat."
 

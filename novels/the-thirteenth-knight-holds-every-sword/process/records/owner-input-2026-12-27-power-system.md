@@ -46,3 +46,6 @@ Owner note: "Cek lagi semua, jangan salah dan melewatkan apapun"
 2. Nama dragon armor terlalu generic; samakan keunikan nama dengan nama armor Eden ([Eclipse Sovereign]/[Solacryn]/[Umbraxis] style — unik, non-generic).
 
 - OPN-017 decision: **B**. Kaurveth redemption: setelah Kaurveth dikalahkan, host/will dipindahkan ke **Felix** (karakter utama).
+
+- OPN-018 decision: **LOCKED**. Eden combined dragon armor = **[Asterion Xulvyr]** (replaces Eclipse Sovereign).
+- Owner request: asah ulang semua hal, jangan salah dan melewatkan apapun.

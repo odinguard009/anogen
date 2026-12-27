@@ -87,6 +87,7 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 | CHG-008 | 2026-12-27 | Owner conflict resolutions applied | Tesk final; Vault hard Zerphinia-only A; Aevum v5 accepted; naming free/unique rule (OPN-002 overridden); Hollowbrand system yes; Noctyrr Gate cleanup yes; spirit body Zerphinia yes; all names unique/non-generic; dragon armor Arc 17+; evolution every 4 arcs | LOCKED |
 | CHG-009 | 2026-12-27 | Dragon armor names de-genericized + Kaurveth redemption input | Armor names replaced with unique mythic names; redemption/host-transfer idea recorded as OPEN (CFX-010/OPN-017) | DRAFT |
 | CHG-010 | 2026-12-27 | OPN-017 decided B + Eclipse Sovereign rename proposal | Kaurveth host/will moves to Felix after defeat; Eden combined armor rename proposed as [Asterion Xulvyr] | LOCKED/DRAFT |
+| CHG-011 | 2026-12-27 | OPN-018 locked | Eden combined dragon armor renamed to [Asterion Xulvyr] | LOCKED |
 
 ## 1.5 Open Decisions
 | ID | Topic | Question | Default/proposal | Status |
@@ -601,7 +602,7 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 ### Will-Bearer / Mechanical Dragon Armor (Arc 17+, PROPOSAL names)
 | ID | Will-bearer / Host | Sovereign will | Mechanical Dragon Armor name (PROPOSAL, unique/non-generic) | Arc 17+ use note | Status |
 |---|---|---|---|---|---|
-| DRA-010 | Eden Aster Argentine | Melsche (special) + Sepiroth Gate bearer | [Asterion Xulvyr] (proposal, replaces Eclipse Sovereign) | Arc 17+ key battles | LOCKED(name existing) |
+| DRA-010 | Eden Aster Argentine | Melsche (special) + Sepiroth Gate bearer | [Asterion Xulvyr] | Arc 17+ key battles | LOCKED(name existing) |
 | DRA-011 | Sepiroth (god-form) | Sepiroth (own) | [Solacryn] (existing) | Arc 17+ divine scenes | LOCKED(name) |
 | DRA-012 | Melsche (god-form) | Melsche (own) | [Umbraxis] (existing) | Arc 17+ divine scenes | LOCKED(name) |
 | DRA-013 | Clara Belmont | Myrrhen | [Sylvaen Marrowgale] | Arc 17+ | PROPOSAL |

@@ -62,7 +62,10 @@ def milestone_check():
     """Milestone registry: every bible or outline line that gives a chapter for a named milestone must agree with the registry."""
     cfg = json.loads(read(RULES / "canon-facts.json", "{}") or "{}")
     out = []
-    files = list((BIBLE).glob("*.md")) + list((OUTLINE).glob("arc-*.md")) + [OUTLINE / "series.md"]
+    _series = OUTLINE / "series.md"
+    if not _series.exists():
+        _series = STORY / "_archive" / "2026-12-27" / "outline" / "series.md"
+    files = list((BIBLE).glob("*.md")) + list((OUTLINE).glob("arc-*.md")) + [p for p in [_series] if p.exists()]
     for ms in cfg.get("milestones", []):
         rx = re.compile(ms["pattern"], re.I)
         for f in files:

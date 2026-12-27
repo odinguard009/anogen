@@ -214,7 +214,7 @@ def check(lo, hi):
         amin, amax = setting_int("arc_min"), setting_int("arc_max")
         nmin, nmax = setting_int("novel_min_chapters"), setting_int("novel_max_chapters")
         arcs = [(int(a), int(s), int(e)) for a, s, e in re.findall(
-            r"(?m)^\|\s*(\d+)\s*\|\s*(\d+)-(\d+)\s*\|", read(OUTLINE / "series.md"))]
+            r"(?m)^\|\s*(\d+)\s*\|\s*(\d+)-(\d+)\s*\|", read(OUTLINE / "series.md") or read(STORY / "_archive" / "2026-12-27" / "outline" / "series.md"))]
         if arcs:
             total = arcs[-1][2]
             if not (nmin <= total <= nmax):

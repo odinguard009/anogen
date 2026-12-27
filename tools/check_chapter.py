@@ -151,7 +151,18 @@ def plain_check(num, body):
 _ABBREV = {"mr", "mrs", "ms", "dr", "st", "vs", "etc", "no"}
 _REPEAT_OK = {"had", "that", "is", "very", "no", "so", "ha", "knock", "tick", "boom", "well", "bye", "yes", "now"}
 _CFG = novel_cfg()
-_NAMES = "|".join(re.escape(x) for x in _CFG.get("cast", [])) or "(?!)"
+_cast = _CFG.get("cast", [])
+if isinstance(_cast, dict):
+    _cast_names = []
+    for k, v in _cast.items():
+        _cast_names.append(k)
+        # also allow first-name match for stray-word detection (e.g. "He Rowan asked")
+        first = k.split()[0] if k.split() else k
+        if first and first not in _cast_names:
+            _cast_names.append(first)
+else:
+    _cast_names = list(_cast)
+_NAMES = "|".join(re.escape(x) for x in _cast_names) or "(?!)"
 _EXEMPT = set(_CFG.get("surname_exempt", []))
 
 
@@ -338,6 +349,9 @@ def main():
     if share < 0.25 and wc > 500:
         notes.append(f"WARNING dialogue share {share:.0%} below the 25-40% guide (warning only, owner order 2026-11-26): do not pad; add a real exchange only if the scene needs it")
     names = set(re.findall(r"(?<=[a-z,;:] )[A-Z][a-z]+(?: [A-Z][a-z]+)*", body))
+    _nce = set(_CFG.get("name_count_exempt_terms", []))
+    if _nce:
+        names = {n for n in names if n not in _nce}
     if len(names) > 16 and story_language() != "de":   # German capitalizes every noun, so capitals do not mean names there
         issues.append(f"{len(names)} distinct capitalized names/terms (max 16, target 12): cut background names, see CLARITY AND PICTURE")
     glued = re.findall(r"\b[a-z]{2,}[A-Z][a-z]+\b|\b[a-z]{3,}\d+\b", re.sub(r"\*\*\[[^\]]*\]\*\*", "", body))

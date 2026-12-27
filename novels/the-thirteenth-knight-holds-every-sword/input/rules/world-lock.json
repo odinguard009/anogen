@@ -359,15 +359,20 @@
     "cloak_rule": "Eden's armor and all Twelve Pillar armors include a cloak. All master-rank armor sets (master knight/master of any class/order) include a cloak/mantle as part of the named armor."
   },
   "_note_2026_12_13": "Rebuild v5: the register of changed facts is world-lock.md section 24. 'Valkhovar' is a misspelling (owner: the empire is Volkhovar). 'Sunward Guard' is retired because [Sunward] is Rowan's shield.",
-  "_derived_from": "master-canon.md v1.1 (process/records/master-canon.md). Do not hand-edit canon facts; sync from MASTER_CANON.",
+  "_derived_from": "master-canon.md v1.1 (process/records/master-canon.md). Do not hand-edit canon facts; sync from master-canon.md.",
   "_derived_updated": "2026-12-27",
   "canon_sync_notes": {
-    "vault_card": "Hard Zerphinia-only. Vault Card usable by all Aiwa-spark fighters (not Eden-only). No living/perishable/soul-bound/person/beast. (MASTER_CANON ZRP-004/008/010, OPN-005 A)",
+    "vault_card": "Hard Zerphinia-only. Vault Card usable by all Aiwa-spark fighters (not Eden-only). No living/perishable/soul-bound/person/beast. (master-canon.md ZRP-004/008/010, OPN-005 A)",
     "aevaseed_rule": "Aevaseed 1 word; Unbind 2 words contains Aevaseed name; Overbloom 3 words contains Aevaseed name. Unique/non-generic. (PWR-010/012)",
     "dragon_armor": "Arc 17+ only; 300s max; requires pact+recovered relic. (DRA-001..008)",
     "relics": "Exa=Relic of Melsche; Inead=Relic of Sepiroth; Eden unaware until awakening. Relics can be weapon/armor/item; power works without host but stronger with rightful host. (PWR-020/021, DRA-006..008)",
     "hollowbrand": "Hushborn power system name = Hollowbrand. (HB-001)",
     "lysette_pistol": "[Tesk] (right pistol, locked).",
     "naming": "Bracket only for named weapon/item/armor/spirit-beast/technique/move/magic/Aevaseed/Unbind/Overbloom. No brackets for character/pillar/deity names."
-  }
+  },
+  "name_count_exempt_terms": [
+    "Field Law",
+    "Aevum Doctrine",
+    "Pale Reckoning"
+  ]
 }

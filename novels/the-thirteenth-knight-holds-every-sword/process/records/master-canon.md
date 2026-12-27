@@ -1,4 +1,4 @@
-# MASTER_CANON — The Thirteenth Knight Holds Every Sword
+# master-canon.md — The Thirteenth Knight Holds Every Sword
 Kind: WORK | Owns: single-source master canon (all domains) | Not here: chapter prose -> output/chapters/; drafts -> process/drafts/
 Status: v1.1 MASTER (Fase 1-2 locked by owner 2026-12-27). CFX-001..011 resolved. OPN-010..013/017/018/019/020 locked. Fase 3 migration pending.
 Last updated: 2026-12-27 (v1.1 locked)
@@ -14,7 +14,7 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 | PROJ-005 | Open rule | Undecided items go to Open Decisions/Conflicts, not active canon. | LOCKED |
 | PROJ-006 | Evidence | Every important entry has short source/evidence. | LOCKED |
 | PROJ-007 | No silent contradiction | Canon changes must be recorded in Changelog. | LOCKED |
-| PROJ-008 | Table + ID rule | MASTER_CANON must be written in table form; every item must have an ID number. | LOCKED (owner 2026-12-27) |
+| PROJ-008 | Table + ID rule | master-canon.md must be written in table form; every item must have an ID number. | LOCKED (owner 2026-12-27) |
 | PROJ-009 | Gate | Before/after production: canon_check + calendar_check + validate = 0 error 0 warning. | LOCKED |
 | PROJ-010 | No push/serena | No git push unless owner asks; never commit `.serena/`. | LOCKED |
 
@@ -83,7 +83,7 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 | CHG-004 | 2026-12-27 | Owner locked OPN-001..005,007-009 | Noctyrr/Zerphinia/Vault rule/Overbloom format/gear format/dragon armor window/Hollowbrand | LOCKED |
 | CHG-005 | 2026-12-27 | OPN-006 baseline locked | S-real/S-shown baseline accepted | LOCKED |
 | CHG-006 | 2026-12-27 | Mana metal name corrected | Zirconia -> Zerphinia (canon) | LOCKED |
-| CHG-007 | 2026-12-27 | MASTER_CANON v1.0 Fase 1 draft | full WRLD/CHAR/POWR/STRY tables expanded | DRAFT |
+| CHG-007 | 2026-12-27 | master-canon.md v1.0 Fase 1 draft | full WRLD/CHAR/POWR/STRY tables expanded | DRAFT |
 | CHG-008 | 2026-12-27 | Owner conflict resolutions applied | Tesk final; Vault hard Zerphinia-only A; Aevum v5 accepted; naming free/unique rule (OPN-002 overridden); Hollowbrand system yes; Noctyrr Gate cleanup yes; spirit body Zerphinia yes; all names unique/non-generic; dragon armor Arc 17+; evolution every 4 arcs | LOCKED |
 | CHG-009 | 2026-12-27 | Dragon armor names de-genericized + Kaurveth redemption input | Armor names replaced with unique mythic names; redemption/host-transfer idea recorded as OPEN (CFX-010/OPN-017) | DRAFT |
 | CHG-010 | 2026-12-27 | OPN-017 decided B + Eclipse Sovereign rename proposal | Kaurveth host/will moves to Felix after defeat; Eden combined armor rename proposed as [Asterion Xulvyr Nocthrone] | LOCKED/DRAFT |
@@ -786,11 +786,11 @@ Total input files: 68 (all inventoried).
 | ID | Fase | Hasil | Status |
 |---|---|---|---|
 | FAS-001 | Fase 0 Kunci input | OPN-001..009,011,012 locked; Zerphinia canon name fixed; Arc 17+ locked. | DONE |
-| FAS-002 | Fase 1 MASTER_CANON WRLD | Cosmology, geography, timeline, factions, law/society, world systems, secrets/reveal locks ditabelkan. | DONE (v1 draft) |
-| FAS-003 | Fase 1 MASTER_CANON CHAR | 58 karakter utama/pilar/dewa/antagonis + 50 appearance anchors + relasi kunci. | DONE (v1 draft) |
-| FAS-004 | Fase 1 MASTER_CANON POWR | Aevum v5 target, S-real/S-shown baseline, Eden 3 seeds, Aevaseed map, Unbind/Overbloom proposal, conduit/gear, Zerphinia/Vault, Hollowbrand, Dragon Armor. | DONE (v1 draft) |
-| FAS-005 | Fase 1 MASTER_CANON STRY | Arc plan 0-20, tracking fields, POWER TRACK template. | DONE (v1 draft) |
-| FAS-006 | Fase 1 MASTER_CANON SRC | Semua 68 file input terinventarisasi. | DONE |
+| FAS-002 | Fase 1 master-canon.md WRLD | Cosmology, geography, timeline, factions, law/society, world systems, secrets/reveal locks ditabelkan. | DONE (v1 draft) |
+| FAS-003 | Fase 1 master-canon.md CHAR | 58 karakter utama/pilar/dewa/antagonis + 50 appearance anchors + relasi kunci. | DONE (v1 draft) |
+| FAS-004 | Fase 1 master-canon.md POWR | Aevum v5 target, S-real/S-shown baseline, Eden 3 seeds, Aevaseed map, Unbind/Overbloom proposal, conduit/gear, Zerphinia/Vault, Hollowbrand, Dragon Armor. | DONE (v1 draft) |
+| FAS-005 | Fase 1 master-canon.md STRY | Arc plan 0-20, tracking fields, POWER TRACK template. | DONE (v1 draft) |
+| FAS-006 | Fase 1 master-canon.md SRC | Semua 68 file input terinventarisasi. | DONE |
 | FAS-007 | Fase 2 Lock drafts | Semua konflik/OPN yang dibahas (CFX-001..011, OPN-010..013/017/018/019/020) terkunci. | DONE (owner approved 2026-12-27) |
 | FAS-008 | Fase 3 Migrasi ke bible/world-lock | Belum dilakukan (menunggu lock konflik). | PENDING |
 | FAS-009 | Fase 4 Retrofit chapter | Belum dilakukan. | PENDING |
@@ -826,13 +826,13 @@ Total input files: 68 (all inventoried).
 ## 7.4 Catatan penting
 | ID | Catatan | Status |
 |---|---|---|
-| NTE-001 | MASTER_CANON ini sudah tabel+ID untuk semua item (PROJ-008). | DONE |
+| NTE-001 | master-canon.md ini sudah tabel+ID untuk semua item (PROJ-008). | DONE |
 | NTE-002 | Semua 68 file input sudah diinventarisasi (SRC-001..SRC-068). | DONE |
 | NTE-003 | Belum ada migrasi ke bible/world-lock/chapters agar tidak retcon tanpa lock. | SAFE |
 | NTE-004 | CFX-002 (Vault Zerphinia-only A) sudah diputuskan; migrasi canon aktif tetap wajib di Fase 3 sebelum retrofit chapter. | RESOLVED (keputusan locked, migration pending) |
 | NTE-005 | Cek active-canon-locks saat Fase 3: selaraskan Vault Card universal + Zerphinia-only + istilah Noctyrr Gate. | TODO (Fase 3) |
 
-*End of MASTER_CANON v1.0 draft (Fase 1 complete).*
+*End of master-canon.md v1.0 draft (Fase 1 complete).*
 
 ## 5.4 Arc Baseline (absorbed from outline files; FINAL REPLAN = Fase 4.0)
 | ID | Arc | Title/Label | Chapters | Period | Target | Location | Central theme (baseline) | Status |
@@ -881,8 +881,8 @@ Total: 21 arcs (0-20). Source: `input/outline/arc-*.md`. Final 20-arc draft to b
 | STY-011 | Violence/content | No explicit sexual content; consent clear; no harem. | RUL-001 | LOCKED |
 | STY-012 | Show rules naturally | Show canon rules through action/scene, not lore dump. | active-canon-locks | LOCKED |
 | STY-013 | Relationship logging | Meaningful relationship change logged as REL delta in summary/plot card; score in records not dumped to reader. | RELS-007 | LOCKED |
-| STY-014 | Capitalization | Follow `input/style/capitalization.md` and canon names in MASTER_CANON. | style/capitalization.md | ABSORBED-BASELINE |
-| STY-015 | Techniques | Follow `input/style/techniques.md` as craft guidance unless conflicts with MASTER_CANON locks. | style/techniques.md | ABSORBED-BASELINE |
+| STY-014 | Capitalization | Follow `input/style/capitalization.md` and canon names in master-canon.md. | style/capitalization.md | ABSORBED-BASELINE |
+| STY-015 | Techniques | Follow `input/style/techniques.md` as craft guidance unless conflicts with master-canon.md locks. | style/techniques.md | ABSORBED-BASELINE |
 | STY-016 | Audience/profile/banned | Follow `input/style/audience.md`, `profile.md`, `banned.md` for tone/voice constraints. | style/* | ABSORBED-BASELINE |
 
 ## 8.3 Modules / Genre / Romance (absorbed)

@@ -1,8 +1,8 @@
 # MASTER_PLAN â€” Anogen (13th Knight) Canon/Process Optimization
-Kind: WORK | Owns: execution plan for MASTER_CANON single-source migration + process/tool optimization | Not here: canon facts -> master-canon.md
+Kind: WORK | Owns: execution plan for master-canon.md single-source migration + process/tool optimization | Not here: canon facts -> master-canon.md
 Status: LOCKED (plan) â€” execute only by phases in order
 Last updated: 2026-12-27
-Owner approval: user agreed to single-source MASTER_CANON + derived machine files + archive inputs (2026-12-27)
+Owner approval: user agreed to single-source master-canon.md + derived machine files + archive inputs (2026-12-27)
 
 ## 0) Current Focus
 - **FOKUS SEKARANG: FASE 3 (3.0â€“3.7).**
@@ -14,14 +14,14 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 |---|---|---|
 | MPL-001 | master-canon.md is the ONLY authoritative/editable canon source. | LOCKED |
 | MPL-002 | Machine files (JSON guards/rules read by tools) are DERIVED only; never source of truth. | LOCKED |
-| MPL-003 | On conflict: MASTER_CANON wins. Fix MASTER_CANON first if wrong, then regenerate derived files. Never patch prose to match stale derived files. | LOCKED |
+| MPL-003 | On conflict: master-canon.md wins. Fix master-canon.md first if wrong, then regenerate derived files. Never patch prose to match stale derived files. | LOCKED |
 | MPL-004 | No git push unless owner explicitly asks. Never commit `.serena/`. | LOCKED |
 | MPL-005 | No chapter prose edits until the relevant canon/rule migration phase is complete and gates are green. | LOCKED |
 | MPL-006 | Gates required per phase: `python tools/canon_check.py` = 0/0 and `python tools/calendar_check.py` = 0/0 minimum. Add `python tools/validate.py 1-100` and `python tools/format_check.py` when phase can affect chapters/format/tool-read files. | LOCKED |
 | MPL-007 | One domain per step. No mass blind edits. No hidden retcons. | LOCKED |
 | MPL-008 | Archive, do not delete. Every moved input remains recoverable. | LOCKED |
 | MPL-009 | Preserve what already works (gates, release flow, layout conventions, chapter format). | LOCKED |
-| MPL-010 | Every canon change recorded in MASTER_CANON Changelog + owner-input record when owner decides. | LOCKED |
+| MPL-010 | Every canon change recorded in master-canon.md Changelog + owner-input record when owner decides. | LOCKED |
 
 ## 1) Target Architecture (final)
 | Layer | Role | Files | Editable? |
@@ -29,30 +29,30 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 | A. Canon Source | Single source of truth | `process/records/master-canon.md` | YES (only source) |
 | B. Derived Machine Files | Tool-readable mirrors generated from A | `input/rules/world-lock.json`, `input/rules/reveal-guard.json`, other guard JSONs used by tools (`text-guard.json`, `appearance-guard.json`, `lang-exceptions.json`) | NO manual edits (sync only) |
 | C. Engine/Tool Config | Runtime/tool configuration | `engine/layout.json`, tool scripts/config needed by runtime | YES only for tool/config needs, not canon |
-| D. Process Records | Work/audit artifacts | `process/records/*`, plot cards, summaries, drafts, audits | YES (operational), must reference MASTER_CANON IDs |
+| D. Process Records | Work/audit artifacts | `process/records/*`, plot cards, summaries, drafts, audits | YES (operational), must reference master-canon.md IDs |
 | E. Archive | Historical input snapshots | `input/_archive/<YYYY-MM-DD>/...` | NO (read-only archive) |
 | F. Chapters/Output | Story output | `output/chapters/*` | YES only in Fase 4 rebuild with gates (CH 001 locked) |
 
 ## 2) What to Keep / Fix / Improve
 ### Keep (already good)
-- MASTER_CANON v1.1 table+ID system and changelog discipline.
+- master-canon.md v1.1 table+ID system and changelog discipline.
 - Gate stack: `canon_check.py`, `calendar_check.py`, `validate.py`, `format_check.py`.
 - Layout convention (`engine/layout.json` Owns/Not-here/Kind/Status).
 - Release pattern (cumulative CH-001..N, EPUB+DOCX, 2 assets) when requested.
 - No-push/no-.serena discipline.
 
 ### Fix (broken/risky now)
-- Duplicate canon sources (`input/bible/*`, `input/outline/*`, old rules/notes can drift from MASTER_CANON).
-- Derived machine files may conflict with MASTER_CANON (Vault/Unbind/Eden names/dragon rules/Noctyrr Gate remnants).
+- Duplicate canon sources (`input/bible/*`, `input/outline/*`, old rules/notes can drift from master-canon.md).
+- Derived machine files may conflict with master-canon.md (Vault/Unbind/Eden names/dragon rules/Noctyrr Gate remnants).
 - Eden Unbind/Overbloom old names and old Vault/Zirconia/Vacuss remnants in active canon files.
 - Missing explicit sync/check mechanism for derived files.
 
 ### Improve (optimize)
-- Make MASTER_CANON the only editable canon source.
+- Make master-canon.md the only editable canon source.
 - Add sync/check script for derived JSON (`--write` / `--check`).
 - Archive absorbed inputs with clear index.
 - Add dependency map so tool-coupled files are never moved by mistake.
-- Use IDs from MASTER_CANON in plot cards/summaries/process records.
+- Use IDs from master-canon.md in plot cards/summaries/process records.
 - Extend existing gates (`battle_check`, `canon_check`, guards) instead of creating duplicate tools.
 - Add `release_gate.py` orchestrator + CI parity.
 - Add anti-filler writing policy and relationship-level tracking schema.
@@ -64,15 +64,15 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 **Goal:** know every input file and every tool dependency before moving anything.
 **Actions**
 - Inventory all files under `novels/the-thirteenth-knight-holds-every-sword/input/` and relevant `engine/tools/process` references.
-- Create dependency map table (MASTER_CANON section or `process/records/dependency-map.md`) mapping each file to: `ABSORBED` / `DERIVED-KEEP` / `TOOL-CONFIG` / `PROCESS-KEEP` / `ARCHIVE`.
+- Create dependency map table (master-canon.md section or `process/records/dependency-map.md`) mapping each file to: `ABSORBED` / `DERIVED-KEEP` / `TOOL-CONFIG` / `PROCESS-KEEP` / `ARCHIVE`.
 - Identify scripts that read fixed paths (`canon_check.py`, `validate.py`, format/style guards, release scripts, layout, build/export).
 - Confirm which JSON schema/keys are required by tools.
 - Mark "do not move before replacement" for tool-coupled files.
 **Deliverable:** `master-plan.md` + dependency map table + tool-coupled file list.
 **Gate:** no behavior change; canon_check/calendar_check still 0/0.
 
-### Fase 3.1 â€” Complete MASTER_CANON (absorb remaining input content)
-**Goal:** MASTER_CANON fully covers all canon-relevant input.
+### Fase 3.1 â€” Complete master-canon.md (absorb remaining input content)
+**Goal:** master-canon.md fully covers all canon-relevant input.
 **Actions (add sections, table+ID)**
 - Arc detail 0-20 baseline (goal/conflict/key beats/reveal/end state) from `outline/arc-0..20.md` + `series.md` (baseline only; final arc/plot draft happens in Fase 4.0).
 - Style/format rules from `style/*` (style-pack, capitalization, techniques, profile, audience, banned names/words).
@@ -84,13 +84,13 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 **Rule:** do not delete old inputs yet; mark as ABSORBED pending archive.
 **Gate:** canon_check + calendar_check 0/0.
 
-### Fase 3.2 â€” Build Derived Machine Files from MASTER_CANON
-**Goal:** machine files match MASTER_CANON exactly.
+### Fase 3.2 â€” Build Derived Machine Files from master-canon.md
+**Goal:** machine files match master-canon.md exactly.
 **Actions**
-- Sync/update `input/rules/world-lock.json` and `world-lock.md` from MASTER_CANON decisions.
+- Sync/update `input/rules/world-lock.json` and `world-lock.md` from master-canon.md decisions.
 - Sync/update `input/rules/reveal-guard.json`.
 - Sync/update tool-read guard JSONs only where needed (`text-guard`, `appearance-guard`, `lang-exceptions`) with schema preserved.
-- Add metadata/companion note: derived from MASTER_CANON v1.1 (do not hand-edit).
+- Add metadata/companion note: derived from master-canon.md v1.1 (do not hand-edit).
 - Resolve known stale items: Zerphinia-only Vault, Noctyrr Gate, Eden Unbind/Overbloom names, Kaurveth->Felix resolution, dragon armor Arc 17+/300s/pact+relic, Exa/Inead relic identity, Hollowbrand.
 **Gate per step:** canon_check + calendar_check 0/0. Run validate 1-100 after rule-file changes.
 
@@ -109,21 +109,21 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 **Gate:** canon_check + calendar_check + validate 1-100 = 0/0; verify tool paths still resolve.
 
 ### Fase 3.4 â€” Update References/Guardrails
-**Goal:** all workflow docs point to MASTER_CANON.
+**Goal:** all workflow docs point to master-canon.md.
 **Actions**
-- Update `process/records/active-canon-locks.md` to point to MASTER_CANON (or make it a short derived pointer).
+- Update `process/records/active-canon-locks.md` to point to master-canon.md (or make it a short derived pointer).
 - Update `engine/layout.json` entries for archived/moved files.
 - Update AGENTS/project notes where needed (without changing owner voice rules).
-- Ensure plot-card/summary templates reference MASTER_CANON IDs.
+- Ensure plot-card/summary templates reference master-canon.md IDs.
 **Gate:** layout check (if available) + canon_check/calendar_check/validate 0/0.
 
 ### Fase 3.5 â€” Sync/Drift Guard Tool (optimization)
 **Goal:** make drift impossible.
 **Actions**
 - Add `tools/sync_master_canon.py` with:
-  - `--write`: regenerate derived JSON files from MASTER_CANON.
-  - `--check`: fail if derived JSON differs from MASTER_CANON-generated output.
-- Document usage in MASTER_CANON + input/README.
+  - `--write`: regenerate derived JSON files from master-canon.md.
+  - `--check`: fail if derived JSON differs from master-canon.md-generated output.
+- Document usage in master-canon.md + input/README.
 - Wire `--check` into local gate routine / CI.
 **Gate:** `python tools/sync_master_canon.py --check` + canon_check + calendar_check + validate 1-100 = 0/0.
 
@@ -146,7 +146,7 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 - **Plot card (per chapter) â€” template final:**
   - ID/header: chapter, arc, date/time, location(s), POV, cast present.
   - Beat plan: scene goal / obstacle / action / consequence / hook (per scene).
-  - Canon refs: MASTER_CANON IDs used (CHAR/WRLD/POWR/RELC/OVR/GRR etc.).
+  - Canon refs: master-canon.md IDs used (CHAR/WRLD/POWR/RELC/OVR/GRR etc.).
   - Power: Aevaseed call, conduit, effect, cost/limit, enemy response, state change.
   - POWER TRACK: Characters; Aevaseed call(s); Conduit(s); Effect+cost/limit; S-real/S-shown; Evolution/reforge; Secret/no-witness yes/no.
   - Relationship: REL Î” (who, A->B/B->A, before->after, reason).
@@ -157,7 +157,7 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 - **Arc tracker template:** arc goal/conflict, chapter range, milestone (relic found/transfer, evolution per 4 arcs, Unbind/Overbloom window, dragon armor eligibility), reveal window, end-state.
 - **Relationship record:** `process/records/relationships.md` (DPN-002 CONFIRMED) with columns: ID, Char A, Char B, Score A->B, Score B->A, Band, Last change, Reason, Chapter, Status.
 - **Chapter gate checklist (pre-gate):** anti-filler (WQ), canon IDs, power clarity, REL Î” logged, reveal safe, format ok.
-- **Rules:** templates reference MASTER_CANON IDs; no duplicate canon facts; simple to fill during production.
+- **Rules:** templates reference master-canon.md IDs; no duplicate canon facts; simple to fill during production.
 **Gate:** format/layout consistency; no tool break; templates reviewed/polished.
 
 ## Fase 4 — Arc/Plot Draft + Chapter Rebuild (HANYA SETELAH FASE 3 100% SELESAI)
@@ -168,7 +168,7 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 ### Fase 4.0 â€” Arc/Plot Draft (20 Arcs) + Lock Restructure (DRAFT FIRST)
 **Goal:** susun draft arc/plot baru untuk 20 arc, lalu kunci setelah review owner.
 **Actions (draft dulu)**
-- Draft Arc 0-20 plan di MASTER_CANON (table+ID): arc goal, conflict, antagonist pressure, key beats, chapter range target, relic discovery/transfer (RLC), power evolution every 4 arcs, Unbind/Overbloom windows, dragon armor/relic milestones (Arc 17+), reveal windows, end-state.
+- Draft Arc 0-20 plan di master-canon.md (table+ID): arc goal, conflict, antagonist pressure, key beats, chapter range target, relic discovery/transfer (RLC), power evolution every 4 arcs, Unbind/Overbloom windows, dragon armor/relic milestones (Arc 17+), reveal windows, end-state.
 - Draft lock restructure bersamaan:
   - `reveal-guard` (what can appear when)
   - `world-lock` / canon locks (windows/rules/secret constraints)
@@ -179,7 +179,7 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 **Gate (when executed):** canon_check + calendar_check 0/0; sync --check 0/0.
 
 ### Fase 4.1 â€” Chapter Rebuild/Rewrite (setelah 4.0 disetujui)
-**Goal:** tulis ulang chapter bersih sesuai MASTER_CANON + arc/plot draft yang sudah disetujui.
+**Goal:** tulis ulang chapter bersih sesuai master-canon.md + arc/plot draft yang sudah disetujui.
 **Scope (DPN-003 CONFIRMED):** CH 001 tetap; rebuild mulai CH 002 onward.
 **Batches (proposal, bisa menyesuaikan arc plan baru)**
 - 4.1A: CH 002-020 (pilot, kunci voice/format/anti-filler)
@@ -201,7 +201,7 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 **Actions**
 - Full recheck affected range.
 - Run release gate (sync --check + canon + calendar + validate + format + build/export checks).
-- Create reusable "novel template" checklist (MASTER_CANON + derived JSON + sync check + gates + archive rule + anti-filler + relationship scale + Aktif Agent mode + production templates).
+- Create reusable "novel template" checklist (master-canon.md + derived JSON + sync check + gates + archive rule + anti-filler + relationship scale + Aktif Agent mode + production templates).
 - Release only when owner requests (resolve DPN-001 first).
 
 ## 3A) Writing Quality Policy â€” Anti-Filler (LOCKED)
@@ -265,10 +265,10 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 | RELS-005 | Score must be shown through behavior/dialogue choices, not number-dumping to reader. Numbers live in records. |
 | RELS-006 | Romance requires consent + story buildup; score supports but does not replace character agency. No harem. |
 | RELS-007 | Major relationship changes logged in chapter summary/plot card (`REL Î”`: who, from->to, reason, chapter). |
-| RELS-008 | Canon anchors in `bible/relationships.md` / MASTER_CANON must not be contradicted without changelog.
+| RELS-008 | Canon anchors in `bible/relationships.md` / master-canon.md must not be contradicted without changelog.
 
 ### Tracking template (process record)
-Create/maintain: `process/records/relationships.md` (table, ID per row `REL-###`), and mirror major anchors in MASTER_CANON.
+Create/maintain: `process/records/relationships.md` (table, ID per row `REL-###`), and mirror major anchors in master-canon.md.
 
 | ID | Char A | Char B | Score A->B | Score B->A | Band | Last change | Reason | Chapter | Status |
 |---|---|---|---:|---:|---|---:|---|---:|---|
@@ -293,7 +293,7 @@ Activation must be explicit in the current conversation turn (not assumed from o
 | ID | Use case | Agent type | What to pass | Output expected |
 |---|---|---|---|---|
 | AG-001 | Repo-wide audit / dead files / reference map | `explore` or `general` (read-only) | exact scope, paths, question, "report only" | file list + evidence |
-| AG-002 | Parallel canon scan by domain | `general` | MASTER_CANON section, target files, conflict question | conflicts table |
+| AG-002 | Parallel canon scan by domain | `general` | master-canon.md section, target files, conflict question | conflicts table |
 | AG-003 | Batch chapter diagnosis (separate ranges) | `general` | chapter range, checks to run, no edits | issues per chapter |
 | AG-004 | Draft prose for independent chapters/scenes (only when owner asks) | `general` | full canon context, plot card, style rules, anti-filler rules | draft text |
 | AG-005 | Post-write review gate | `general` | chapter path/range, checklist | pass/fail findings |
@@ -310,10 +310,10 @@ Activation must be explicit in the current conversation turn (not assumed from o
 | AGM-007 | Always report what subagents were used and result status. |
 
 ## 4) Conflict Handling (mandatory)
-When MASTER_CANON and machine files conflict:
+When master-canon.md and machine files conflict:
 1. Mark conflict (which field/file).
-2. Confirm MASTER_CANON is correct.
-3. Regenerate derived machine file from MASTER_CANON.
+2. Confirm master-canon.md is correct.
+3. Regenerate derived machine file from master-canon.md.
 4. Run sync --check + canon_check + calendar_check (+ validate as needed).
 5. Record changelog entry.
 Never treat machine file as canon.
@@ -322,14 +322,14 @@ Never treat machine file as canon.
 | ID | Decision | Recommended default | Status |
 |---|---|---|---|
 | DPN-001 | Release overwrite policy | Keep no-clobber default; allow explicit `--replace-assets` same-tag only when owner requests | PENDING (confirm at Fase 5 implementation) |
-| DPN-002 | Relationship record location | `process/records/relationships.md` + anchors in MASTER_CANON | CONFIRMED (owner 2026-12-27) |
+| DPN-002 | Relationship record location | `process/records/relationships.md` + anchors in master-canon.md | CONFIRMED (owner 2026-12-27) |
 | DPN-003 | CH 001 treatment during rebuild | Keep CH 001 as anchor; rebuild from CH 002 onward | CONFIRMED (owner 2026-12-27: "kecuali chapter 0001" = CH 001 tetap) |
 
 ## 5) Risk Controls
 | Risk | Control |
 |---|---|
 | Tool breaks due to moved path | Fase 3.0 dependency map first; keep DERIVED-KEEP paths stable. |
-| Hidden canon drift | MASTER_CANON-only edit rule + sync --check. |
+| Hidden canon drift | master-canon.md-only edit rule + sync --check. |
 | Chapter regressions | No chapter edits before Fase 3 green + 4.0 approved; batch rebuild with gates. |
 | Schema break in JSON | Preserve schema/keys; change values only; test tools after each file. |
 | Over-archive | Never archive TOOL-CONFIG/DERIVED-KEEP until confirmed unused. |

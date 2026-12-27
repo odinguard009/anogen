@@ -479,6 +479,30 @@
       "title": "Decisions"
     },
     {
+      "path": "process/records/fase-4-readiness-packet.md",
+      "kind": "WORK",
+      "owns": "Fase 4 readiness/approval packet and pause/resume status",
+      "not_here": "canon -> master-canon.md",
+      "title": "Fase 4 readiness packet",
+      "required": true
+    },
+    {
+      "path": "process/records/anogen-update-plan-v1.md",
+      "kind": "WORK",
+      "owns": "Anogen update execution plan before Fase 4 rebuild",
+      "not_here": "canon -> master-canon.md",
+      "title": "Anogen update plan",
+      "required": true
+    },
+    {
+      "path": "process/records/anogen-update-conflicts.md",
+      "kind": "RECORD",
+      "owns": "owner decisions/conflicts for Anogen update",
+      "not_here": "canon -> master-canon.md",
+      "title": "Anogen update conflicts",
+      "required": true
+    },
+    {
       "path": "process/records/summaries.md",
       "kind": "RECORD",
       "owns": "one block per written chapter with tags (written by bk.py)",

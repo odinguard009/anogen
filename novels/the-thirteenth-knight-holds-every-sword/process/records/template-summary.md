@@ -1,12 +1,12 @@
 # Template - Chapter Summary
 Kind: RECORD | Owns: factual chapter summary after draft/gate | Not here: canon -> master-canon.md
-Status: TEMPLATE (Fase 3.7). Fill after chapter is written/gated.
+Status: TEMPLATE (Fase 4 update). Fill after chapter is written/gated.
 
 ## CH-___ Summary
-- Arc: 
-- Date/Time: 
-- Location(s): 
-- POV/Cast: 
+- Arc: (ARC-___)
+- Date/Time:
+- Location(s): (LOC-___)
+- POV/Cast: (CHR-___)
 
 ## Factual Beats (what happened)
 1. 
@@ -21,11 +21,14 @@ Status: TEMPLATE (Fase 3.7). Fill after chapter is written/gated.
 - Promise/debt paid:
 
 ## Relationship
-- REL delta: 
+- REL delta: (REL-___ or CharA->CharB before->after)
 
 ## Ending Hook
 - 
 
 ## Gate Notes
-- validate/canon_check/calendar_check/format_check:
+- gate.py:
+- ai_tells:
+- canon_check/calendar_check:
+- validate/format_check:
 - Issues/conflicts:

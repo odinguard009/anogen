@@ -43,7 +43,7 @@ Last updated: 2026-12-27
 - `python tools/canon_check.py` -> 0 error(s), 0 other
 - `python tools/calendar_check.py` -> 0 error(s), 0 warning(s) (old-chapter debt)
 - `python tools/setting_audit.py` -> 0 error(s) in 182 live files
-- `python tools/sync_master_canon.py --check` -> SYNC_MASTER_CANON: OK
+- `python tools/sync_master_canon.py --check` -> SYNC_master-canon.md: OK
 - `python tools/validate.py 1-100` -> rerun after fixes (see terminal evidence in session; rerun in background requested)
 
 ## Files changed/created in Fase 3 execution

@@ -20,11 +20,11 @@ Kind: RECORD | Owns: owner decisions for Aevum/power canon | Not here: final can
 - OPN-006 (S-real/S-shown baseline): **Yes, use proposed baseline**. Eden real S4/shown S2; Year 5 baseline S2/S2; Valerius/Tesfane/Hildegard S3; masters S4-S5 (draft by role) â€” to be detailed per arc.
 - Owner request: update plan, sharpen until optimal, do not miss anything, especially world components.
 
-- MASTER_CANON format rule: write in table form; every item must have an ID number for inventory/order.
+- master-canon.md format rule: write in table form; every item must have an ID number for inventory/order.
 - Metal name final: **Zerphinia** (use Zerphinia only).
 
 - Owner request (2026-12-27, follow-up): "gunakan semua file input 13th knight sebagai sumber. i mean SEMUANYA tanpa ada yang terlewat, agar master canon semakin lengkap" + "kerjakan semua fase pengerjaan master_canon sampai selesai dan beres. jika ada konflik canon beritahu saya, akan saya putuskan satu persatu. pastikan anda tidak melakukan kesalahan apapun dan melewatkan hal sekecil apapun, kerjakan sedetail mungkin. asah terus sampai mencapai hasil paling optimal dan maksimal."
-- Action taken: MASTER_CANON v1.0 Fase 1 completed (WRLD/CHAR/POWR/STRY/SRC inventory). All 68 input files inventoried in SRC-001..SRC-068. Conflicts listed as CFX-001..CFX-009 for owner decision. No bible/world-lock/chapter migration done yet (safe, pending decisions).
+- Action taken: master-canon.md v1.0 Fase 1 completed (WRLD/CHAR/POWR/STRY/SRC inventory). All 68 input files inventoried in SRC-001..SRC-068. Conflicts listed as CFX-001..CFX-009 for owner decision. No bible/world-lock/chapter migration done yet (safe, pending decisions).
 
 ## Owner Decisions (2026-12-27 follow-up, conflict resolution)
 1. CFX-001 (Lysette pistol name): **Tesk** (final). Replace Tesk.
@@ -82,7 +82,7 @@ Owner note: "Cek lagi semua, jangan salah dan melewatkan apapun"
 
 ## Owner Review (2026-12-27 follow-up 9) â€” CONFIRMED
 1. DPN-003: YA. "Chapter 0001" = CH 001 tetap anchor; rebuild mulai CH 002.
-2. DPN-002: YA. Relationship record = `process/records/relationships.md` + anchor di MASTER_CANON.
+2. DPN-002: YA. Relationship record = `process/records/relationships.md` + anchor di master-canon.md.
 3. Fase 3.8 dipindah di atas 3.7 dan hanya buat formatnya saja sampai optimal.
 4. Fase 3.7 dimasukkan ke Fase 4. Sebelum mengeksekusi Fase 4, buat draf arc dan plot dulu.
 5. Fokus sekarang di Fase 3. Jangan jalankan plan dulu. Cek ulang minimal 2x, asah/poles sampai maksimal.

@@ -99,10 +99,22 @@ def normalize_utf8(path):
 
 
 def read(path, default=""):
+    p = Path(path)
     try:
-        text, bad = decode_mixed(Path(path).read_bytes())
+        text, bad = decode_mixed(p.read_bytes())
     except (FileNotFoundError, IsADirectoryError):
-        return default
+        # archive fallback for novel input files moved during Fase 3 cleanup
+        try:
+            s = str(p).replace('\\','/')
+            marker = '/input/'
+            if '/input/_archive/' not in s and marker in s:
+                base, rel = s.split(marker, 1)
+                alt = Path(base + '/input/_archive/2026-12-27/' + rel)
+                text, bad = decode_mixed(alt.read_bytes())
+            else:
+                return default
+        except (FileNotFoundError, IsADirectoryError):
+            return default
     if bad:
         print(f"WARNING: {path} is not valid UTF-8 ({bad} lines read as Windows-1252); run python3 tools/save.py to normalize it", file=sys.stderr)
     # A Windows checkout (core.autocrlf) makes every line end CRLF: paragraph splits on a blank line then find nothing and the checks go blind.

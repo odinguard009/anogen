@@ -14,6 +14,7 @@
     "chapter_words_max": "4000",
     "title": "The Thirteenth Knight Holds Every Sword",
     "author": "Anogen",
-    "title_note": "A fantasy serial about Eden Wren, the thirteenth knight of Hallowcrest, who carries every sword and the burden that comes with them."
+    "title_note": "A fantasy serial about Eden Wren, the thirteenth knight of Hallowcrest, who carries every sword and the burden that comes with them.",
+    "context_pack_max_chars": 120000
   }
 }

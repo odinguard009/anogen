@@ -285,7 +285,7 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
         _sp = STYLE / "style-pack.md"
         if not _sp.exists():
             _sp = STORY / "_archive" / "2026-12-27" / "style" / "style-pack.md"
-        add("Style pack", read(_sp), 16000)
+        add("Style pack", read(_sp), 17000)
         add("Style profile", prof, 20000)
         _b = STYLE / "banned.md"
         if not _b.exists():
@@ -326,7 +326,7 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
         gn = read(MODDIR / "genres" / "genres.md").strip() if module_on("genres") else ""
         add("Genres (owner decision 2026-11-30; binding)", gn, 3400, diffable=True)
     if want_s:
-        add("Characters", read(BIBLE / "characters.md"), 33000)
+        add("Characters", read(BIBLE / "characters.md"), 35000)
     if want_d:
         add("Last summaries", last_summaries(n), 5600)  # raised 2026-11-30: the last summaries of arc 3 need about 5 KB; owner informed
         if not no_tail:

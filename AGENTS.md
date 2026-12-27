@@ -21,7 +21,7 @@ Owner: Odin (not a coder). Talk to him in his chat language (`engine/owner.json`
 
 ## OpenCode mode (only when using OpenCode)
 - When the session is running in OpenCode, follow the novel workflow in `novels/the-thirteenth-knight-holds-every-sword/process/records/opencode-production-workflow.md` for production work on this novel.
-- Main agent only writes active canon/input/process/register/output files; subagents are read-only scout/audit/QA.
+- Main agent only writes active canon/input/process/register/output files; no subagent writes (read-only scout/audit/QA).
 - 1 chapter per cycle; no batch chapter production without explicit owner confirmation.
 - Use `novels/the-thirteenth-knight-holds-every-sword/process/records/arc-0-production-checklist.md` for Arc 0 readiness/DoD.
 - `python tools/canon_check.py` and `python tools/calendar_check.py` must pass with **0 errors AND 0 warnings/other** before continuing/release. Fix immediately; do not silently ignore or leave unresolved.

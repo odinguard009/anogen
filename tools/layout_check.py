@@ -96,9 +96,19 @@ def check(base):
         slot = spec.get("slot")
         must = spec.get("required", True) or (slot in slots)
         if not f.is_file():
-            if must:
+            # accept archive/active fallback (Fase 3 cleanup)
+            alt = None
+            if '/input/_archive/2026-12-27/' in path:
+                alt = base / path.replace('/input/_archive/2026-12-27/', '/input/')
+            elif path.startswith('input/'):
+                alt = base / ('input/_archive/2026-12-27/' + path[len('input/'):])
+            if alt is not None and alt.is_file():
+                f = alt
+            elif must:
                 out.append(("ERROR", path, "required file is missing" + (f" (slot '{slot}' is ordered in input/modules.json)" if slot else "")))
-            continue
+                continue
+            else:
+                continue
         if not must:
             out.append(("ERROR", path, f"optional slot '{slot}' is not ordered in input/modules.json (order it, or remove the file)"))
             continue

@@ -91,9 +91,14 @@ def mkroot(chapters=(), engine=None):
     root = Path(tempfile.mkdtemp(prefix="anogen-test2-"))
     for d in ("input/bible", "input/outline", "input/style", "input/rules", "output/chapters", "output/books", "process/records", "process/drafts", "process/cache"):
         (root / d).mkdir(parents=True)
-    shutil.copy(SRC / "input/brief.md", root / "input/brief.md")
-    shutil.copy(SRC / "input/style/banned.md", root / "input/style/banned.md")
-    shutil.copy(SRC / "input/style/profile.md", root / "input/style/profile.md")
+    def _src_copy(rel, dst):
+        s = SRC / rel
+        if not s.exists():
+            s = SRC / 'input' / '_archive' / '2026-12-27' / Path(rel).relative_to('input')
+        shutil.copy(s, dst)
+    _src_copy("input/brief.md", root / "input/brief.md")
+    _src_copy("input/style/banned.md", root / "input/style/banned.md")
+    _src_copy("input/style/profile.md", root / "input/style/profile.md")
     write(root / "input/inbox.md", "# Idea inbox\n\n## Unprocessed\n\n## Processed\n")
     write(root / "input/bible/glossary.md", "# Glossary\n\n## Names\n- Alvar\n- Brenna\n")
     write(root / "process/records/summaries.md", "# S\n")
@@ -1351,11 +1356,16 @@ def main():
     try:
         for d in ("input/bible", "input/outline", "input/style", "input/rules", "output/chapters", "output/books", "process/records", "process/drafts", "process/cache"):
             (root / d).mkdir(parents=True)
-        shutil.copy(SRC / "input/brief.md", root / "input/brief.md")
+        def _src_copy(rel, dst):
+            s = SRC / rel
+            if not s.exists():
+                s = SRC / 'input' / '_archive' / '2026-12-27' / Path(rel).relative_to('input')
+            shutil.copy(s, dst)
+        _src_copy("input/brief.md", root / "input/brief.md")
         write(root / "input/modules.json", (SRC / "input/modules.json").read_text(encoding="utf-8"))
-        shutil.copy(SRC / "input/inbox.md", root / "input/inbox.md")
-        shutil.copy(SRC / "input/style/banned.md", root / "input/style/banned.md")
-        shutil.copy(SRC / "input/style/profile.md", root / "input/style/profile.md")
+        _src_copy("input/inbox.md", root / "input/inbox.md")
+        _src_copy("input/style/banned.md", root / "input/style/banned.md")
+        _src_copy("input/style/profile.md", root / "input/style/profile.md")
         write(root / "input/bible/glossary.md", "# Glossary\n\n## Names\n- Alvar\n- Brenna\n\n## Terms\n\n### Name pool and naming rules\nIntro prose that must be ignored.\n#### Culture A\nAlvar, Brenna, Corwin\n#### Culture B\nDasha, Emrys\n")
         write(root / "input/bible/premise.md", "A test world.")
         write(root / "process/records/state.md", "Alvar is at the harbor.")

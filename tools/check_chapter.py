@@ -4,12 +4,11 @@
 Usage: check_chapter.py chapters/chapter-012.md [--strict]   (--strict: exit 1 when any ISSUE remains)
 """
 import difflib
-import json
 import re
 import sys
 from pathlib import Path
 
-from common import (chapter_word_range, story_language, STORY, TOOLS, RULES, body_text, load_json, canon_tokens, chapter_files, clean_body, heading_issue, BIBLE, STYLE, OUTLINE,
+from common import (chapter_word_range, story_language, STORY, TOOLS, body_text, canon_tokens, chapter_files, clean_body, heading_issue, BIBLE, STYLE, OUTLINE,
                      novel_cfg, read, sentences, setting_int, settings, words)
 
 STOP = set("""a an the and or but if then so of to in on at by for with from as is are was were be been being
@@ -20,10 +19,7 @@ more most other some about after before above below between through during while
 
 
 def load_banned():
-    _b = STYLE / "banned.md"
-    if not _b.exists():
-        _b = STORY / "_archive" / "2026-12-27" / "style" / "banned.md"
-    txt = read(_b)
+    txt = read(STYLE / "banned.md")
     m = re.search(r"^##\s+Phrases\s*$(.*?)(?=^##\s|\Z)", txt, re.S | re.M)
     lines = m.group(1).splitlines() if m else read(TOOLS / "banned_default.txt").splitlines()
     out = []
@@ -62,12 +58,7 @@ def battle_check(num, body):
     Findings are errors for every chapter (owner order 2026-11-29: production restarted, no legacy leniency)."""
     if not num:
         return [], []
-    _arc_files = sorted((OUTLINE).glob("arc-*.md")) + sorted((STORY / "_archive" / "2026-12-27" / "outline").glob("arc-*.md"))
-    _seen=set(); _af=[]
-    for _f in _arc_files:
-        if _f.name in _seen: continue
-        _seen.add(_f.name); _af.append(_f)
-    outline = "\n".join(read(f) for f in _af)
+    outline = "\n".join(read(f) for f in sorted((OUTLINE).glob("arc-*.md")))
     m = re.search(rf"^Ch {num} \|(.*)$", outline, re.M)
     if not m or "type: battle" not in m.group(1):
         return [], []
@@ -126,27 +117,7 @@ def plain_check(num, body):
             continue
         linked = re.search(rf"\b{first}(?: [A-Z][a-z]+)* {last}\b", body)
         if not linked:
-            # Skip when the linked full form would violate an active reveal guard for this chapter.
-            full = f"{first} {last}"
-            blocked = False
-            try:
-                rg = json.loads(read(RULES / "reveal-guard.json"))
-                for e in rg.get("entries", []):
-                    if int(e.get("first_allowed", 1)) <= (num or 0):
-                        continue
-                    for pat in e.get("patterns", []):
-                        try:
-                            if re.search(pat, full):
-                                blocked = True
-                                break
-                        except re.error:
-                            pass
-                    if blocked:
-                        break
-            except Exception:
-                blocked = False
-            if not blocked:
-                found.append(f"plain: surname '{last}' is never linked to '{first}' in this chapter: write '{first} {last}' once")
+            found.append(f"plain: surname '{last}' is never linked to '{first}' in this chapter: write '{first} {last}' once")
     # Readability grade (Flesch-Kincaid, approximate): a GUIDE only. A hard grade-6 ceiling pushed writers to chop sentences.
     soft = []
     def _syllables(w):
@@ -318,12 +289,7 @@ def main():
     for g in ngrams(cw, 5):
         seen[g] = seen.get(g, 0) + 1
     reps = [" ".join(g) for g, c in seen.items() if c > 1]
-    _rg_max = 3
-    try:
-        _rg_max = int((load_json(RULES / "text-guard.json", {}) or {}).get("repeated_5gram_max", 3))
-    except Exception:
-        _rg_max = 3
-    if len(reps) > _rg_max:
+    if len(reps) > 3:
         issues.append(f"{len(reps)} repeated 5-grams inside chapter, e.g. '{reps[0]}'")
 
     num = None
@@ -372,13 +338,8 @@ def main():
     if share < 0.25 and wc > 500:
         notes.append(f"WARNING dialogue share {share:.0%} below the 25-40% guide (warning only, owner order 2026-11-26): do not pad; add a real exchange only if the scene needs it")
     names = set(re.findall(r"(?<=[a-z,;:] )[A-Z][a-z]+(?: [A-Z][a-z]+)*", body))
-    _nt_max = 16
-    try:
-        _nt_max = int((load_json(RULES / "text-guard.json", {}) or {}).get("name_term_max", 16))
-    except Exception:
-        _nt_max = 16
-    if len(names) > _nt_max and story_language() != "de":   # German capitalizes every noun, so capitals do not mean names there
-        issues.append(f"{len(names)} distinct capitalized names/terms (max {_nt_max}, target 12): cut background names, see CLARITY AND PICTURE")
+    if len(names) > 16 and story_language() != "de":   # German capitalizes every noun, so capitals do not mean names there
+        issues.append(f"{len(names)} distinct capitalized names/terms (max 16, target 12): cut background names, see CLARITY AND PICTURE")
     glued = re.findall(r"\b[a-z]{2,}[A-Z][a-z]+\b|\b[a-z]{3,}\d+\b", re.sub(r"\*\*\[[^\]]*\]\*\*", "", body))
     if glued:
         issues.append("glued words or typos (missing space?): " + ", ".join(sorted(set(glued))[:6]))

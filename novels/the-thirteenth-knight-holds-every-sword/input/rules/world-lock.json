@@ -358,7 +358,7 @@
     "cloak_rule": "Eden's armor and all Twelve Pillar armors include a cloak. All master-rank armor sets (master knight/master of any class/order) include a cloak/mantle as part of the named armor."
   },
   "_note_2026_12_13": "Rebuild v5: the register of changed facts is world-lock.md section 24. 'Valkhovar' is a misspelling (owner: the empire is Volkhovar). 'Sunward Guard' is retired because [Sunward] is Rowan's shield.",
-  "_derived_from": "MASTER_CANON.md v1.1 (process/records/MASTER_CANON.md). Do not hand-edit canon facts; sync from MASTER_CANON.",
+  "_derived_from": "master-canon.md v1.1 (process/records/master-canon.md). Do not hand-edit canon facts; sync from MASTER_CANON.",
   "_derived_updated": "2026-12-27",
   "canon_sync_notes": {
     "vault_card": "Hard Zerphinia-only. Vault Card usable by all Aiwa-spark fighters (not Eden-only). No living/perishable/soul-bound/person/beast. (MASTER_CANON ZRP-004/008/010, OPN-005 A)",

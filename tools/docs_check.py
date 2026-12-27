@@ -26,10 +26,17 @@ def resolve(p):
             return True
     if ROOT != REPO:
         for f in NOVEL:
-            if (ROOT / f / p).exists() or (ROOT / f / p.split("/", 1)[-1]).exists() and "/" in p:
+            if (ROOT / f / p).exists() or ((ROOT / f / p.split("/", 1)[-1]).exists() and "/" in p):
                 return True
         if (ROOT / p).exists():
             return True
+        # archive fallback (Fase 3 cleanup)
+        if (ROOT / 'input' / '_archive' / '2026-12-27' / p).exists():
+            return True
+        if '/' in p:
+            tail = p.split('/', 1)[-1]
+            if (ROOT / 'input' / '_archive' / '2026-12-27' / tail).exists():
+                return True
     return False
 
 

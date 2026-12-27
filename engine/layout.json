@@ -189,7 +189,7 @@
       "not_here": "prose"
     },
     {
-      "path": "input/style/style-pack.md",
+      "path": "input/_archive/2026-12-27/style/style-pack.md",
       "kind": "STYLE",
       "owns": "the one style source (hash-locked)",
       "not_here": "story content",

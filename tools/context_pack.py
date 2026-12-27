@@ -282,7 +282,10 @@ def build(chapter=None, extra=(), peek=False, part="full", no_tail=False, increm
             _prof = STORY / "_archive" / "2026-12-27" / "style" / "profile.md"
         prof, style_omitted = style_for(read(_prof), "\n".join(outline_lines(n, 5)), style)
         LAST["style_omitted"] = style_omitted
-        add("Style pack", read(STYLE / "style-pack.md"), 16000)
+        _sp = STYLE / "style-pack.md"
+        if not _sp.exists():
+            _sp = STORY / "_archive" / "2026-12-27" / "style" / "style-pack.md"
+        add("Style pack", read(_sp), 16000)
         add("Style profile", prof, 20000)
         _b = STYLE / "banned.md"
         if not _b.exists():

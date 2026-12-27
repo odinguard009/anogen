@@ -16,6 +16,18 @@ CANON_FACTS = NOVEL / 'input' / 'rules' / 'canon-facts.json'
 
 def load_json(p): return json.loads(p.read_text(encoding='utf-8'))
 
+LOCKED_WORLD_NOTES = {
+  "vault_card": "Vault Card = universal Aiwa-spark access; hard Zerphinia-only for storage/summon. Eden exception: living body in Vault Card (human/spirit beast) sparingly.",
+  "aevaseed_rule": "Aevaseed 1 word. Unbind 2 words contains Aevaseed name. Overbloom 3 words contains Aevaseed name. No Tenet term.",
+  "dragon_armor": "Dragon armor Arc 17+ only, max 300s, requires pact/agreement + recovered Sovereign relic. Eden combined [Asterion Xulvyr Nocthrone].",
+}
+LOCKED_RETIRED = {
+  "Vacuss Door": "Noctyrr Gate",
+  "Tollis": "Tesk",
+  "Eclipse Sovereign": "Asterion Xulvyr Nocthrone (Eden combined dragon armor)",
+}
+
+
 def check():
     errs = []
     if not MASTER.exists(): return [f'MISSING {MASTER}']
@@ -35,7 +47,9 @@ def check():
     if 'Tollis' in cast_text:
         errs.append('world-lock.json: cast still has stale Tollis')
     rn = world.get('retired_names', {})
-    if rn.get('Vacuss Door') != 'Noctyrr Gate': errs.append('world-lock.json: retired_names missing Vacuss Door -> Noctyrr Gate')
+    for k,v in LOCKED_RETIRED.items():
+        if rn.get(k) != v:
+            errs.append(f'world-lock.json: retired_names missing {k} -> {v}')
     # stale checks (allow retired_names mapping entries)
     wt = WORLD.read_text(encoding='utf-8')
     # allow only the retired_names mapping line
@@ -83,13 +97,24 @@ def check():
     return errs
 
 def write_mode():
-    for p in [WORLD, REVEAL, CANON_FACTS]:
+    # world-lock.json
+    w = load_json(WORLD)
+    w['_derived_from'] = 'master-canon.md v1.1. Do not hand-edit canon facts; sync from master-canon.'
+    w['_derived_updated'] = '2026-12-27'
+    notes = w.setdefault('canon_sync_notes', {})
+    notes.update(LOCKED_WORLD_NOTES)
+    rn = w.setdefault('retired_names', {})
+    rn.update(LOCKED_RETIRED)
+    WORLD.write_text(json.dumps(w, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
+    print('UPDATED world-lock.json (metadata + locked notes/retired_names)')
+
+    for p in [REVEAL, CANON_FACTS]:
         d = load_json(p)
         d['_derived_from'] = 'master-canon.md v1.1. Do not hand-edit canon facts; sync from master-canon.'
         d['_derived_updated'] = '2026-12-27'
         p.write_text(json.dumps(d, ensure_ascii=False, indent=2) + '\n', encoding='utf-8', newline='\n')
         print('UPDATED metadata only:', p.name)
-    print('NOTE: full field generation from master-canon is TODO (scaffold).')
+    print('NOTE: full prose/field generation still limited to deterministic locked mappings; master-canon remains source.')
 
 def main():
     mode = sys.argv[1] if len(sys.argv) > 1 else '--check'

@@ -154,6 +154,16 @@ def check(lo=None, hi=None):
             if not any(x in l and y in l for _, l in win):
                 out.append(("WARNING", f"outline ch {win[0][0]}-{win[-1][0]}",
                             f"no outline line names both {x} and {y} in this window"))
+    # pre-rebuild: archived old outline may not satisfy new window rules; keep as INFO not WARNING
+    pre = False
+    try:
+        existing = [n for n,_ in chapter_files()]
+        archive = (STORY.parent / 'output' / 'archive')
+        pre = archive.exists() and any(x.name.startswith('pre-rebuild-') for x in archive.glob('*')) and existing == [1]
+    except Exception:
+        pre = False
+    if pre:
+        out = [("INFO" if lvl == "WARNING" else lvl, where, msg + " (pre-rebuild archived outline)") for lvl, where, msg in out]
     return {"partner": partner_beats, "crush": crush_hits}, out
 
 

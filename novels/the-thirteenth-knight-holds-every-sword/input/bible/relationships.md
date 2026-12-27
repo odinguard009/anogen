@@ -5,7 +5,7 @@ Kind: FACT | Owns: relationship canon | Not here: chapter prose
 Kind: FACT | Owns: bonds that exist at the start: family, history, rivalries | Not here: how bonds develop -> process/records/ and modules/romance
 
 > V4 align (2026-12-19): istilah old "Tenet" dipetakan to Aevaseed Trait
-> (Aevum v4). [Tesk] retired -> [Tollis]. Cek world-lock/systems for
+> (Aevum v4). [Tesk] retired -> [Tesk]. Cek world-lock/systems for
 > aturan final.
 
 

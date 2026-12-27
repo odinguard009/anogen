@@ -1,23 +1,23 @@
-# Owner Input — Power System / Canon Locks (2026-12-27)
-Kind: RECORD | Owns: owner decisions for Aevum/power canon | Not here: final canon -> MASTER_CANON.md / bible/world-lock
+# Owner Input â€” Power System / Canon Locks (2026-12-27)
+Kind: RECORD | Owns: owner decisions for Aevum/power canon | Not here: final canon -> master-canon.md / bible/world-lock
 
 ## Decisions
 - OPN-001 (Noctyrr vs Noctryn): **Noctyrr**. Rule: if owner misspells/forgets a name or spelling later, assistant picks the correct canon spelling.
-- OPN-002 (Aevaseed 1-word non-Eden): **Yes** — first word of Unbind becomes Aevaseed 1-word name.
-- OPN-003 (Overbloom 3 unique words non-Eden): **Yes** — final format 3 unique words.
+- OPN-002 (Aevaseed 1-word non-Eden): **Yes** â€” first word of Unbind becomes Aevaseed 1-word name.
+- OPN-003 (Overbloom 3 unique words non-Eden): **Yes** â€” final format 3 unique words.
 - OPN-004 (Gear evolution 2/3 words): **Yes**.
 - OPN-005 (Vault rule Zerphinia-only): **Yes**. Owner unsure of metal name ("Zerphinia mana-metal" used in draft; confirm/correct spelling if wrong).
 - OPN-006 (S-real/S-shown baseline): Owner asked for explanation (see reply).
-- OPN-007 (Zerphinia secret scope): **Public knowledge** (not secret). Previous draft marked secret — changed by owner decision.
+- OPN-007 (Zerphinia secret scope): **Public knowledge** (not secret). Previous draft marked secret â€” changed by owner decision.
 - OPN-008 (Dragon/mechanical dragon armor all will-bearers): **Yes, add canon**. Use for last 5 arcs.
 - OPN-009 (Hushborn power system name): **Create power system named Hollowbrand**.
 
 ## Notes
-- Owner wants single-source master canon (`MASTER_CANON.md`), organized by domain.
+- Owner wants single-source master canon (`master-canon.md`), organized by domain.
 - Owner wants Aevaseed as main axis; gear/conduit as support.
 - Vacuss Door term retired -> Noctyrr Gate.
 
-- OPN-006 (S-real/S-shown baseline): **Yes, use proposed baseline**. Eden real S4/shown S2; Year 5 baseline S2/S2; Valerius/Tesfane/Hildegard S3; masters S4-S5 (draft by role) — to be detailed per arc.
+- OPN-006 (S-real/S-shown baseline): **Yes, use proposed baseline**. Eden real S4/shown S2; Year 5 baseline S2/S2; Valerius/Tesfane/Hildegard S3; masters S4-S5 (draft by role) â€” to be detailed per arc.
 - Owner request: update plan, sharpen until optimal, do not miss anything, especially world components.
 
 - MASTER_CANON format rule: write in table form; every item must have an ID number for inventory/order.
@@ -27,7 +27,7 @@ Kind: RECORD | Owns: owner decisions for Aevum/power canon | Not here: final can
 - Action taken: MASTER_CANON v1.0 Fase 1 completed (WRLD/CHAR/POWR/STRY/SRC inventory). All 68 input files inventoried in SRC-001..SRC-068. Conflicts listed as CFX-001..CFX-009 for owner decision. No bible/world-lock/chapter migration done yet (safe, pending decisions).
 
 ## Owner Decisions (2026-12-27 follow-up, conflict resolution)
-1. CFX-001 (Lysette pistol name): **Tesk** (final). Replace Tollis.
+1. CFX-001 (Lysette pistol name): **Tesk** (final). Replace Tesk.
 2. CFX-002 (Vault rule): **A, Zerphinia item only**. Hard Zerphinia-only for Vault Card/Heaven Vault storage+summon.
 3. CFX-003 (power model): **Aevum v5** (accept v5 direction).
 4. CFX-004/OPN-002 rule override: **Hapus aturan Aevaseed = kata pertama Unbind**. Nama Aevaseed, Unbind, Overbloom bebas asal unik untuk setiap karakter; tidak peduli posisi (awal/akhir) di Unbind/Overbloom.
@@ -43,11 +43,11 @@ Owner note: "Cek lagi semua, jangan salah dan melewatkan apapun"
 
 ## Owner Input (2026-12-27 follow-up 2)
 1. Kaurveth redemption: setelah Kaurveth dikalahkan, coba pindahkan host-nya ke salah satu karakter utama (opsi redemption arc). (Catatan: ini konflik dengan catatan ending creatures saat ini "Kaurveth given an ending through him; Kell survives, emptied..." -> perlu keputusan canon.)
-2. Nama dragon armor terlalu generic; samakan keunikan nama dengan nama armor Eden ([Eclipse Sovereign]/[Solacryn]/[Umbraxis] style — unik, non-generic).
+2. Nama dragon armor terlalu generic; samakan keunikan nama dengan nama armor Eden ([Asterion Xulvyr Nocthrone (former name retired)]/[Solacryn]/[Umbraxis] style â€” unik, non-generic).
 
 - OPN-017 decision: **B**. Kaurveth redemption: setelah Kaurveth dikalahkan, host/will dipindahkan ke **Felix** (karakter utama).
 
-- OPN-018 decision: **LOCKED**. Eden combined dragon armor = **[Asterion Xulvyr]** (replaces Eclipse Sovereign).
+- OPN-018 decision: **LOCKED**. Eden combined dragon armor = **[Asterion Xulvyr]** (replaces Asterion Xulvyr Nocthrone (former name retired)).
 - Owner request: asah ulang semua hal, jangan salah dan melewatkan apapun.
 
 ## Owner Review (2026-12-27 follow-up 3)
@@ -80,7 +80,7 @@ Owner note: "Cek lagi semua, jangan salah dan melewatkan apapun"
 2. Format plot card, summary, dan file produksi lain perlu update format yang lebih lengkap dan memudahkan penulisan.
 (Konteks sebelumnya: owner ok tulis ulang semua chapter kecuali chapter 0001; ingin 20 arc disusun baru setelah fase 3 selesai.)
 
-## Owner Review (2026-12-27 follow-up 9) — CONFIRMED
+## Owner Review (2026-12-27 follow-up 9) â€” CONFIRMED
 1. DPN-003: YA. "Chapter 0001" = CH 001 tetap anchor; rebuild mulai CH 002.
 2. DPN-002: YA. Relationship record = `process/records/relationships.md` + anchor di MASTER_CANON.
 3. Fase 3.8 dipindah di atas 3.7 dan hanya buat formatnya saja sampai optimal.

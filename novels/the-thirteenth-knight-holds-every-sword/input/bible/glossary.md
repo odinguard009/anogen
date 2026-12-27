@@ -914,7 +914,7 @@ Registered names, one per line: `- Name | home file | meaning` (the checker read
 - Ivrann = Choir-Commander (seat V).
 - Solacryn = Sepiroth's gilt dragon: "sol" sun, "acryn" keeper.
 - Umbraxis = Melsche's dragon mode: "umbr" shadow, "axis" pivot; the lid that turns shadow.
-- Eclipse Sovereign = Eden's dual armor: Solacryn and Umbraxis reconciled for Eden's sake; the eclipse is the sun and the lid together.
+- Asterion Xulvyr Nocthrone = Eden's dual armor: Solacryn and Umbraxis reconciled for Eden's sake; the eclipse is the sun and the lid together.
 - Duskwreath = Umra's Mantle form at Evrin (arc 11). Halcyon Net = Umra's reading-lattice ability (reading where blows come from). Sepiroth Thread = Inead's interface when fully open. (Generic names retired.)
 - Ward-Plate V = Eden's public academy armor (Hallowcrest-issued, built-in wards, no Tolls).
 - Vault Beacon = Inead's lightning stored in a Vault item (arc 11).

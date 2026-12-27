@@ -19,7 +19,7 @@ Arc pembuka berbasis insiden Tallow Row (Norhaven): Eden (hooded stranger) membu
 ## Guard
 - Aevum v4 canon. No Veil label publik. No Tenet.
 - All battle/war off-grounds (Norhaven).
-- Eden = lance. Lysette = [Rill]+[Tollis].
+- Eden = lance. Lysette = [Rill]+[Tesk].
 ## Chapter Rows
 Ch 1 | date: Sun 1 to Mon 2 Nov PR 112 | id: A0-01 | pov: Corby/Eden | type: action+mystery | goal: selamatkan korban/Tallow Row | conflict: makhluk penyamar | turn: calm before move -> hooded stranger kills mimic and takes evidence | payoff: makhluk mati, clue diambil | hook: Lysette paksa masuk kelas | htype: reveal | thread: main open | reveal: none | new: Tallow Row + Aevum Doctrine class hook | stakes: identity secret and missing-person trail | romance: ROM-001 0->0 | comedy: rooftop banter | world: Tallow Row Norhaven + Hallowcrest rooftop | weekend: ok
 Ch 2 | date: Tue 3 Nov PR 112 | id: A0-02 | pov: Eden | type: school+setup | goal: survive class/squad | conflict: Lysette control + rumor Tallow Row | turn: calm before move -> Eden slips in spar and reveals control | payoff: seat saved, squad formed, notice board clue | hook: missing exchange worker notice | htype: reveal | thread: main hold | reveal: none | new: Aevum Doctrine class procedure | stakes: Eden loses anonymity; Tallow Row rumor rises | romance: ROM-001 0->0 | comedy: marker chaos | world: Aevum Doctrine and Field Law class procedure

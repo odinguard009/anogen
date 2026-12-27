@@ -63,7 +63,13 @@
     "Seed": "Omen (Unbind stage)",
     "Ten Pillars": "Twelve Pillars total only. Use 'opened Pillars' for those currently opened; never add an extra pillar.",
     "retainer": "Pillar",
-    "Sunward Guard": "Sanctuary Wardens"
+    "Sunward Guard": "Sanctuary Wardens",
+    "Vacuss Door": "Noctyrr Gate",
+    "Vaccus Door": "Noctyrr Gate",
+    "Vakkus Door": "Noctyrr Gate",
+    "Zirconia": "Zerphinia (mana-metal)",
+    "Eclipse Sovereign": "Asterion Xulvyr Nocthrone (Eden combined dragon armor)",
+    "Tollis": "Tesk"
   },
   "monster_main_name": "Hushborn",
   "banned_monster_names": [
@@ -76,7 +82,9 @@
   "title": {
     "min_words": 1,
     "max_words": 3,
-    "owner_titles": {"1": "The Rooftop"},
+    "owner_titles": {
+      "1": "The Rooftop"
+    },
     "banned_first_words": [
       "the",
       "a",
@@ -283,5 +291,16 @@
     "nations": "each nation has distinct military doctrine, weapon forms, armor silhouettes, and Zerphinia forging tradition",
     "cloak_rule": "Eden's armor and all Twelve Pillar armors include a cloak. All master-rank armor sets (master knight/master of any class/order) include a cloak/mantle as part of the named armor."
   },
-  "_note_2026_12_13": "Rebuild v5: the register of changed facts is world-lock.md section 24. 'Valkhovar' is a misspelling (owner: the empire is Volkhovar). 'Sunward Guard' is retired because [Sunward] is Rowan's shield."
+  "_note_2026_12_13": "Rebuild v5: the register of changed facts is world-lock.md section 24. 'Valkhovar' is a misspelling (owner: the empire is Volkhovar). 'Sunward Guard' is retired because [Sunward] is Rowan's shield.",
+  "_derived_from": "MASTER_CANON.md v1.1 (process/records/MASTER_CANON.md). Do not hand-edit canon facts; sync from MASTER_CANON.",
+  "_derived_updated": "2026-12-27",
+  "canon_sync_notes": {
+    "vault_card": "Hard Zerphinia-only. Vault Card usable by all Aiwa-spark fighters (not Eden-only). No living/perishable/soul-bound/person/beast. (MASTER_CANON ZRP-004/008/010, OPN-005 A)",
+    "aevaseed_rule": "Aevaseed 1 word; Unbind 2 words contains Aevaseed name; Overbloom 3 words contains Aevaseed name. Unique/non-generic. (PWR-010/012)",
+    "dragon_armor": "Arc 17+ only; 300s max; requires pact+recovered relic. (DRA-001..008)",
+    "relics": "Exa=Relic of Melsche; Inead=Relic of Sepiroth; Eden unaware until awakening. Relics can be weapon/armor/item; power works without host but stronger with rightful host. (PWR-020/021, DRA-006..008)",
+    "hollowbrand": "Hushborn power system name = Hollowbrand. (HB-001)",
+    "lysette_pistol": "[Tesk] (right pistol, locked).",
+    "naming": "Bracket only for named weapon/item/armor/spirit-beast/technique/move/magic/Aevaseed/Unbind/Overbloom. No brackets for character/pillar/deity names."
+  }
 }

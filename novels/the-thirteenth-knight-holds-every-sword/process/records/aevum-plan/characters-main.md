@@ -27,7 +27,7 @@ Status: DRAFT RECONSTRUCTION. Source anchors: readme.md, kits.md, systems.md, wo
 
 | ID | Character | Aevaseed (1 kata, draft) | Type | Base effect (draft) | Gear support | Unbind | Overbloom | Status |
 |---|---|---|---:|---|---|---|---|---|
-| CM-SQ-001 | Piers | Pip (draft) | C | signal/route ping | [Tollis], bell/tool | TBD | LOCKED | NEEDS OWNER LOCK |
+| CM-SQ-001 | Piers | Pip (draft) | C | signal/route ping | [Tesk], bell/tool | TBD | LOCKED | NEEDS OWNER LOCK |
 | CM-SQ-002 | Mira Vale | Myn (draft) | C/B | pattern lock/recall | ledger/pen | TBD | LOCKED | NEEDS OWNER LOCK |
 | CM-SQ-003 | Tomas | Bram (draft) | B | brace/carry/hold | pack/shield tool | TBD | LOCKED | NEEDS OWNER LOCK |
 | CM-SQ-004 | Sera | Lio (draft) | C | quick step/evac | light gear | TBD | LOCKED | NEEDS OWNER LOCK |

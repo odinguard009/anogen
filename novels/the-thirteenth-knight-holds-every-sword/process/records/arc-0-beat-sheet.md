@@ -260,7 +260,7 @@ Squad Nine menyelidiki exchange duty sheet + Registry staff card trail. Jejak me
 - B1 (off-grounds, >=400): tojar-tangkap runner/contact in alley. Objective: tangkap hidup, amankan bukti.
 
 ## Ability Activation
-- Lysette: [Rill] warning/precision shot (non-lethal). [Tollis] no/not required muncul.
+- Lysette: [Rill] warning/precision shot (non-lethal). [Tesk] no/not required muncul.
 - Felix: mark/route read + solo disable/capture moment (main-cast solo).
 - Eden: lance control non-lethal.
 
@@ -483,7 +483,7 @@ Patroli North Lantern: umpan suara minta tolong memancing tim. Duel with penyama
 
 ## Ability Activation
 - Eden: lance control; wings only if needed by canon-safe moment? (default no; toep lance). 
-- Lysette: [Rill]/[Tollis] sthatational.
+- Lysette: [Rill]/[Tesk] sthatational.
 - Rowan: [Sunward] block. Clara: medic. Felix: spot. Piers/Mira/Tomas: support/evac/cordon.
 
 ## Romance Progress
@@ -527,7 +527,7 @@ Pengejaran hujan. Frost mark diambil sebagai sampel. Lysette curiga to Eden but 
 - B1 (off-grounds, >=400): pursuit skirmish.
 
 ## Ability Activation
-- Lysette: [Rill] precision pressure; [Tollis] utility only if needed.
+- Lysette: [Rill] precision pressure; [Tesk] utility only if needed.
 - Eden: lance restraint, no reveal.
 
 ## Romance Progress

@@ -5,7 +5,7 @@
   "facts": [
     {
       "file": "input/bible/systems.md",
-      "what": "Aevum system used",
+      "what": "Aevum system used (v5 direction locked in master-canon)",
       "pattern": "Aevum"
     },
     {
@@ -25,8 +25,8 @@
     },
     {
       "file": "input/bible/equipment.md",
-      "what": "Lysette Rill+Tollis",
-      "pattern": "\\[Rill\\].*\\[Tollis\\]"
+      "what": "Lysette Rill+Tesk",
+      "pattern": "\\[Rill\\].*\\[Tesk\\]"
     },
     {
       "file": "input/bible/equipment.md",
@@ -63,5 +63,7 @@
       "what": "AEVUM V4 REBUILD",
       "pattern": "AEVUM V4 REBUILD"
     }
-  ]
+  ],
+  "_derived_from": "master-canon.md v1.1. Do not hand-edit canon facts; sync from master-canon.",
+  "_derived_updated": "2026-12-27"
 }

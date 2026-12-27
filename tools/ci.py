@@ -30,6 +30,7 @@ def steps(full, only):
         out.append((f"layout {s}", ["tools/layout_check.py", "--dir", f"novels/{s}"]))
     out += [("policy check", ["tools/policy_check.py"]), ("layout template", ["tools/layout_check.py", "--dir", "templates/novel"]),
             ("setting audit", ["tools/setting_audit.py"] + (["--novel", only] if only else [])), ("docs check", ["tools/docs_check.py"]),
+            ("sync master canon", ["tools/sync_master_canon.py", "--check"]),
             ("writer context pack not truncated", ["tools/context_pack.py", "--part", "full", "--peek"] + (["--novel", only] if only else []))]
     if full:
         out.append(("tool tests", ["tools/test_tools.py"]))

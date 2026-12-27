@@ -454,7 +454,7 @@ The voices in the dark got louder, calling names: Sera, Mira, Lysette, Eden. His
 
 The real Sera was in his hands. He pulled and stone broke. Sera came free, Rowan caught her, and the crawl behind the wall exploded with movement.
 
-Pale hands, too many. Lysette fired **[Rill]**, then **[Tollis]**, one shot at a time.
+Pale hands, too many. Lysette fired **[Rill]**, then **[Tesk]**, one shot at a time.
 
 The muzzle flash lit the room, and Eden saw the door at the back of the side room, the stone door, the one with the circle mark. It was opening, slow.
 

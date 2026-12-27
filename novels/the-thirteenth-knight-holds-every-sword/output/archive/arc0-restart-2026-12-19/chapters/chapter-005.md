@@ -96,7 +96,7 @@ Eden's stomach went cold.
 
 "Left!" Lysette snapped.
 
-She moved out from cover with [Rill] in her right hand and [Tollis] in her left, both low. "Drop the hook! Hands up!"
+She moved out from cover with [Rill] in her right hand and [Tesk] in her left, both low. "Drop the hook! Hands up!"
 
 The crate carrier swung the hook at Rowan.
 
@@ -300,7 +300,7 @@ The shot hit a crate near the man's path and threw splinters into the air. [Rill
 
 The man veered away from the sound and ran harder.
 
-Lysette came around the row with [Rill] raised and [Tollis] held low in her other hand, eyes sharp. "Where?"
+Lysette came around the row with [Rill] raised and [Tesk] held low in her other hand, eyes sharp. "Where?"
 
 "There!" Eden pointed.
 

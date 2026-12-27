@@ -1,5 +1,6 @@
 # World Lock (Aevum v4 rebuild)
 Kind: RULE | Owns: world lock rules | Not here: story prose
+> DERIVED/REFERENCE NOTE (2026-12-27): master-canon.md is the single canon source. This file is a human-readable mirror for tools/workflow; when conflict exists, master-canon wins and this file must be synced.
 Code: RUL-001
 Single world-rule source. Conflicts: this file wins for locks.
 

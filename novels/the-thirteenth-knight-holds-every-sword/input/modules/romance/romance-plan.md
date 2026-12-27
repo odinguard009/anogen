@@ -2,7 +2,7 @@
 Kind: PLAN | Owns: romance plan | Not here: chapter prose
 
 > V4 align (2026-12-19): istilah old dipetakan to Aevum v4 (Aevaseed/Trait;
-> senjata old Lysette -> [Tollis]). Arc/chapter old = legacy reference.
+> senjata old Lysette -> [Tesk]). Arc/chapter old = legacy reference.
 
 Kind: PLAN | Owns: romance stages per pair | Not here: fixed bonds -> bible/relationships.md
 

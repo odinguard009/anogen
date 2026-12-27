@@ -2,7 +2,7 @@
 
 # Reference reading: patterns from two web novels (2026-12-10)
 
-> V4 align (2026-12-19): istilah old dipetakan to Aevum v4 (Aevaseed/Trait; senjata old Lysette -> [Tollis]). Arc/chapter old = legacy reference.
+> V4 align (2026-12-19): istilah old dipetakan to Aevum v4 (Aevaseed/Trait; senjata old Lysette -> [Tesk]). Arc/chapter old = legacy reference.
 
 Kind: REFERENCE | Owns: patterns observed in the owner's two reference novels (no text, no names, no scenes copied) | Not here: proposals and decisions -> input/proposals.md; style rules -> input/style/style-pack.md
 

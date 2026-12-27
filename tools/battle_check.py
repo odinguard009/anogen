@@ -19,6 +19,10 @@ OWNER = re.compile(r"\b(lance|Exa|shaft|ring)\b", re.I)
 ARMOR = re.compile(r"\bplates? (ran|came|closed|slid) over\b|\bplates? ran over him\b|\bplates came up\b", re.I)
 AURA = re.compile(r"\b(frost|cold|lamp|shadow|light|hum|dim)", re.I)
 FIGURE = re.compile(r"\b(hands?|teeth|heart|eyes|breath|fingers|mouth|arms?) of (the )?(dark|night|wind|cold|shadow|storm|void|death)\b", re.I)
+# Power-clarity (WARN only): when a fight/action paragraph clearly uses power, ask for call/conduit/cost-limit cues.
+POWER_CUE = re.compile(r"\b(Aevaseed|Aevum|Void Chain|relic core|dragon armor|manifested|Unbind|Overbloom|mana surged|mana core|Chill)\b", re.I)
+COST_CUE = re.compile(r"\b(cost|drain|drained|strain|strained|toll|limit|cooldown|breath|stamina|mana|focus|Chill|blur|pain|fatigue|backlash|shudder)\b", re.I)
+CALL_CUE = re.compile(r"\b(called|call|summon|summoned|manifest|manifested|invoked|invoke|pulled|drew)\b", re.I)
 
 
 def sentences(par):
@@ -53,6 +57,12 @@ def check(n):
                 out.append(f"B1 ch {n}: figure for a body part or fighter: {s[:70]}")
         if open_at is not None:
             out.append(f"W2 ch {n}: wings open at the end of a paragraph, no fold: {ss[open_at][:70]}")
+        # WARN-only power clarity: strong power cue but no call/cost-limit cue in same paragraph.
+        par_text = " ".join(ss)
+        if POWER_CUE.search(par_text) and not (COST_CUE.search(par_text) and CALL_CUE.search(par_text)):
+            # avoid very short mentions
+            if len(par_text) > 120:
+                out.append(f"PWR1 ch {n}: power used but call/cost-limit clarity weak: {par_text[:90]}")
     return out
 
 
@@ -63,8 +73,13 @@ def main():
     bad = 0
     for n in range(lo, hi + 1):
         for line in check(n):
-            print(("ERROR: " if enforce else "WARN: ") + line)
-            bad += enforce
+            # PWR1 is advisory WARN until calibrated (plan Fase 3.6)
+            is_warn_only = line.startswith("PWR1 ")
+            if is_warn_only or not enforce:
+                print("WARN: " + line)
+            else:
+                print("ERROR: " + line)
+                bad += 1
     if not bad:
         print(f"battle: ok chapters {lo}-{hi}")
     return 1 if bad else 0

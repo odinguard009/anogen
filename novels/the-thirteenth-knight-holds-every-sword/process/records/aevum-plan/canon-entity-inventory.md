@@ -78,7 +78,7 @@ Rule: Every entity gets an ID. Aevaseed is the main formless power axis; gear/sp
 | GEAR-003 | [Umra] | Armor | Eden | Bastion/Shadow conduit; full-body defense | Secret/no-witness. |
 | GEAR-004 | [Corvine] | Spirit beast (Door-bound) | Eden | Convey/Bastion mobility conduit | Secret/no-witness. |
 | GEAR-005 | [Rill] | Handgun | Lysette | Convey conduit | |
-| GEAR-006 | [Tollis] | Handgun | Lysette | Convey/Bastion conduit | |
+| GEAR-006 | [Tesk] | Handgun | Lysette | Convey/Bastion conduit | |
 | GEAR-007 | [Sablerune Coat] | Armor | Lysette | Stabilizer | |
 | GEAR-008 | [Vesper] | Spirit | Lysette | Sense relay | |
 | GEAR-009 | [Oris] | Lance | Rowan | Wrought/Convey conduit | |
@@ -123,7 +123,7 @@ Rule: Every entity gets an ID. Aevaseed is the main formless power axis; gear/sp
 | GEAR-048 | [Isen] | Warhammer | Sigrun | Wall conduit | |
 | GEAR-049 | [Runeshield Plate] | Armor | Sigrun | Anchor | |
 | GEAR-050 | [Rost] | Spirit | Sigrun | Bearer | |
-| GEAR-051 | [Tollis] | Bell | Piers | Signal conduit | Squad 9 support. |
+| GEAR-051 | [Tesk] | Bell | Piers | Signal conduit | Squad 9 support. |
 | GEAR-052 | [Bren] | Blade | Bertram | Stealth conduit | |
 | GEAR-053 | [Sera] | Key/weapon | Greta | Access conduit | |
 | GEAR-054 | [Gryle] | Weapon | Ilsabet Rorke | Frost conduit | |

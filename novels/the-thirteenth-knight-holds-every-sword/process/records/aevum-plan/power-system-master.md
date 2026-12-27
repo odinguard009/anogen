@@ -94,7 +94,7 @@ Trait (Corvalis): "I protect by understanding. I do not need to be seen."
 | ID | Character | Aevaseed (1) | Core trait (formless) | Main conduits | Current S | Shown S | Call/tech examples | Unbind (2, arc) | Overbloom (3, locked) |
 |---|---|---|---|---|---:|---:|---|---|---|
 | CH-001 | Eden (Eden Wren) | Noctyrr/Arkheva/Corvalis | void-door + vault-access + key/sync | Exa,Inead,Umra,Corvine,Vault Card | S4 (secret) | S2 (public) | Noctyrr/Arkheva/Corvalis calls; [Shadow Reach],[Gold Bolt] | Evrin Veythrun / Seraphar Vaultwind / Corven Asterlock (arc 11 window) | Veythrun Noctyra Solveth / Seraphar Caelvoss Arkmir / Corven Latchyr Aevrone |
-| CH-002 | Lysette Maren Hollen | Auda | witness/trace/truth-bind | Rill,Tollis,Sablerune Coat,Vesper | S2 | S2 | Auda; Recall Step/Pin/Citation | Auda Serenith (3) | Auda Serenith Vowtrace (draft) |
+| CH-002 | Lysette Maren Hollen | Auda | witness/trace/truth-bind | Rill,Tesk,Sablerune Coat,Vesper | S2 | S2 | Auda; Recall Step/Pin/Citation | Auda Serenith (3) | Auda Serenith Vowtrace (draft) |
 | CH-003 | Rowan Tallis | Tirra | dawn barrier/push/hold | Oris,Sunward,Crimson Bastion,Helio | S2 | S2 | Tirra; First Light/Dawn Wall | Tirra Eldrune (4) | Tirra Eldrune Solmarch (draft) |
 | CH-004 | Clara Belmont | Ressa | heal/stabilize/living line | Mora,Mirrorbloom Robe,Thistlehare | S2 | S2 | Ressa; Green Line/Wellspring | Ressa Mirenne (4) | Ressa Mirenne Lifebloom (draft) |
 | CH-005 | Felix Ashgrove | Vant | path/trail/sense lock | Nera,Greenwild Hood,Murk | S2 | S2 | Vant; Back-Trail/Snare Line | Vant Oeluri (6) | Vant Oeluri Pathweave (draft) |
@@ -110,7 +110,7 @@ Trait (Corvalis): "I protect by understanding. I do not need to be seen."
 ## 8) Squad / Support / Masters (tracking)
 | ID | Character | Aevaseed (1) | Core trait (formless) | Main conduits | Current S | Shown S | Call/tech (draft) | Unbind | Overbloom |
 |---|---|---|---|---|---:|---:|---|---|---|
-| CH-014 | Piers | Pip (draft lock) | signal/route ping | Tollis/bell tool | S2 | S2 | Pip ping | TBD | TBD |
+| CH-014 | Piers | Pip (draft lock) | signal/route ping | Tesk/bell tool | S2 | S2 | Pip ping | TBD | TBD |
 | CH-015 | Mira Vale | Myn (draft) | pattern lock/recall | ledger/pen/lens | S2 | S2 | Myn recall | TBD | TBD |
 | CH-016 | Tomas | Bram (draft) | brace/carry/hold | pack/shield tool | S2 | S2 | Bram brace | TBD | TBD |
 | CH-017 | Sera | Lio (draft) | quick step/evac | light gear/boots | S2 | S2 | Lio step | TBD | TBD |
@@ -168,7 +168,7 @@ Trait (Corvalis): "I protect by understanding. I do not need to be seen."
 | GM-003 | Eden | Umra | armor | yes | Noctyrr/Corvalis | full-body guard/shadow blend | Umra -> Umra Duskwreath -> Umra Duskwreath Aegis |
 | GM-004 | Eden | Corvine | spirit body | yes (required) | Noctyrr | mount/ram/route | Corvine -> Corvine Dreadram -> Corvine Dreadram Nightmarch |
 | GM-005 | Lysette | Rill | weapon | yes | Auda | trace/bind shot | Rill -> Rill Trace -> Rill Trace Verdict |
-| GM-006 | Lysette | Tollis | weapon | yes | Auda | second bind/support shot | Tollis -> Tollis Mark -> Tollis Mark Verdict |
+| GM-006 | Lysette | Tesk | weapon | yes | Auda | second bind/support shot | Tesk -> Tesk Mark -> Tesk Mark Verdict |
 | GM-007 | Lysette | Sablerune Coat | armor | yes | Auda | stabilizer/full-body | Sablerune Coat -> Sablerune Wardcoat -> Sablerune Wardcoat Aegis |
 | GM-008 | Lysette | Vesper | spirit | yes | Auda | sense relay | Vesper -> Vesper Relay -> Vesper Relay Witness |
 | GM-009 | Rowan | Oris | weapon | yes | Tirra | dawn thrust | Oris -> Oris Dawn -> Oris Dawn Piercer |

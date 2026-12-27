@@ -1,18 +1,18 @@
-# MASTER_PLAN — Anogen (13th Knight) Canon/Process Optimization
-Kind: WORK | Owns: execution plan for MASTER_CANON single-source migration + process/tool optimization | Not here: canon facts -> MASTER_CANON.md
-Status: LOCKED (plan) — execute only by phases in order
+# MASTER_PLAN â€” Anogen (13th Knight) Canon/Process Optimization
+Kind: WORK | Owns: execution plan for MASTER_CANON single-source migration + process/tool optimization | Not here: canon facts -> master-canon.md
+Status: LOCKED (plan) â€” execute only by phases in order
 Last updated: 2026-12-27
 Owner approval: user agreed to single-source MASTER_CANON + derived machine files + archive inputs (2026-12-27)
 
 ## 0) Current Focus
-- **FOKUS SEKARANG: FASE 3 (3.0–3.7).**
+- **FOKUS SEKARANG: FASE 3 (3.0â€“3.7).**
 - Fase 4/5 belum dijalankan.
 - Sebelum eksekusi Fase 4: wajib buat **draft arc & plot (Fase 4.0)** dulu dan dapat approval owner.
 
 ## 0A) Non-Negotiables (must not violate)
 | ID | Rule | Status |
 |---|---|---|
-| MPL-001 | MASTER_CANON.md is the ONLY authoritative/editable canon source. | LOCKED |
+| MPL-001 | master-canon.md is the ONLY authoritative/editable canon source. | LOCKED |
 | MPL-002 | Machine files (JSON guards/rules read by tools) are DERIVED only; never source of truth. | LOCKED |
 | MPL-003 | On conflict: MASTER_CANON wins. Fix MASTER_CANON first if wrong, then regenerate derived files. Never patch prose to match stale derived files. | LOCKED |
 | MPL-004 | No git push unless owner explicitly asks. Never commit `.serena/`. | LOCKED |
@@ -26,7 +26,7 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 ## 1) Target Architecture (final)
 | Layer | Role | Files | Editable? |
 |---|---|---|---|
-| A. Canon Source | Single source of truth | `process/records/MASTER_CANON.md` | YES (only source) |
+| A. Canon Source | Single source of truth | `process/records/master-canon.md` | YES (only source) |
 | B. Derived Machine Files | Tool-readable mirrors generated from A | `input/rules/world-lock.json`, `input/rules/reveal-guard.json`, other guard JSONs used by tools (`text-guard.json`, `appearance-guard.json`, `lang-exceptions.json`) | NO manual edits (sync only) |
 | C. Engine/Tool Config | Runtime/tool configuration | `engine/layout.json`, tool scripts/config needed by runtime | YES only for tool/config needs, not canon |
 | D. Process Records | Work/audit artifacts | `process/records/*`, plot cards, summaries, drafts, audits | YES (operational), must reference MASTER_CANON IDs |
@@ -60,18 +60,18 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 
 ## 3) Phase Plan (execute in order)
 
-### Fase 3.0 — Dependency Map & Safety Audit (NO content migration)
+### Fase 3.0 â€” Dependency Map & Safety Audit (NO content migration)
 **Goal:** know every input file and every tool dependency before moving anything.
 **Actions**
 - Inventory all files under `novels/the-thirteenth-knight-holds-every-sword/input/` and relevant `engine/tools/process` references.
-- Create dependency map table (MASTER_CANON section or `process/records/DEPENDENCY_MAP.md`) mapping each file to: `ABSORBED` / `DERIVED-KEEP` / `TOOL-CONFIG` / `PROCESS-KEEP` / `ARCHIVE`.
+- Create dependency map table (MASTER_CANON section or `process/records/dependency-map.md`) mapping each file to: `ABSORBED` / `DERIVED-KEEP` / `TOOL-CONFIG` / `PROCESS-KEEP` / `ARCHIVE`.
 - Identify scripts that read fixed paths (`canon_check.py`, `validate.py`, format/style guards, release scripts, layout, build/export).
 - Confirm which JSON schema/keys are required by tools.
 - Mark "do not move before replacement" for tool-coupled files.
-**Deliverable:** `MASTER_PLAN.md` + dependency map table + tool-coupled file list.
+**Deliverable:** `master-plan.md` + dependency map table + tool-coupled file list.
 **Gate:** no behavior change; canon_check/calendar_check still 0/0.
 
-### Fase 3.1 — Complete MASTER_CANON (absorb remaining input content)
+### Fase 3.1 â€” Complete MASTER_CANON (absorb remaining input content)
 **Goal:** MASTER_CANON fully covers all canon-relevant input.
 **Actions (add sections, table+ID)**
 - Arc detail 0-20 baseline (goal/conflict/key beats/reveal/end state) from `outline/arc-0..20.md` + `series.md` (baseline only; final arc/plot draft happens in Fase 4.0).
@@ -84,7 +84,7 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 **Rule:** do not delete old inputs yet; mark as ABSORBED pending archive.
 **Gate:** canon_check + calendar_check 0/0.
 
-### Fase 3.2 — Build Derived Machine Files from MASTER_CANON
+### Fase 3.2 â€” Build Derived Machine Files from MASTER_CANON
 **Goal:** machine files match MASTER_CANON exactly.
 **Actions**
 - Sync/update `input/rules/world-lock.json` and `world-lock.md` from MASTER_CANON decisions.
@@ -94,7 +94,7 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 - Resolve known stale items: Zerphinia-only Vault, Noctyrr Gate, Eden Unbind/Overbloom names, Kaurveth->Felix resolution, dragon armor Arc 17+/300s/pact+relic, Exa/Inead relic identity, Hollowbrand.
 **Gate per step:** canon_check + calendar_check 0/0. Run validate 1-100 after rule-file changes.
 
-### Fase 3.3 — Archive Absorbed Inputs (single-source cleanup)
+### Fase 3.3 â€” Archive Absorbed Inputs (single-source cleanup)
 **Goal:** no duplicate active canon inputs remain.
 **Actions**
 - Create `input/_archive/2026-12-27/` and move absorbed duplicates:
@@ -105,10 +105,10 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
   - `input/brief.md`, `input/index.md`, `input/novel.md`, `input/inbox.md`, `input/proposals.md`, `input/proposals-audit.md`
   - any other ABSORBED input files
 - Keep in place only DERIVED-KEEP / TOOL-CONFIG files required by tools.
-- Add `input/README.md` pointer: "Canon source = process/records/MASTER_CANON.md. Files in this folder are derived machine files or archive only."
+- Add `input/README.md` pointer: "Canon source = process/records/master-canon.md. Files in this folder are derived machine files or archive only."
 **Gate:** canon_check + calendar_check + validate 1-100 = 0/0; verify tool paths still resolve.
 
-### Fase 3.4 — Update References/Guardrails
+### Fase 3.4 â€” Update References/Guardrails
 **Goal:** all workflow docs point to MASTER_CANON.
 **Actions**
 - Update `process/records/active-canon-locks.md` to point to MASTER_CANON (or make it a short derived pointer).
@@ -117,7 +117,7 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 - Ensure plot-card/summary templates reference MASTER_CANON IDs.
 **Gate:** layout check (if available) + canon_check/calendar_check/validate 0/0.
 
-### Fase 3.5 — Sync/Drift Guard Tool (optimization)
+### Fase 3.5 â€” Sync/Drift Guard Tool (optimization)
 **Goal:** make drift impossible.
 **Actions**
 - Add `tools/sync_master_canon.py` with:
@@ -127,7 +127,7 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 - Wire `--check` into local gate routine / CI.
 **Gate:** `python tools/sync_master_canon.py --check` + canon_check + calendar_check + validate 1-100 = 0/0.
 
-### Fase 3.6 — Gate/Workflow Optimization (no duplicate tools)
+### Fase 3.6 â€” Gate/Workflow Optimization (no duplicate tools)
 **Goal:** strengthen gates without adding redundant tools.
 **Actions (extend existing tools)**
 - **Keep as-is:** `gate.py` (chapter promotion gate), `scene_logic_check.py` (logic), `battle_check.py` (battle/action), `canon_check.py`, `validate.py`, `ci.py`.
@@ -139,31 +139,31 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 - **Do NOT add** `logic.py` / `action.py` duplicates; improve `scene_logic_check.py` / `battle_check.py`.
 **Gate:** tool tests/targeted runs green; canon_check/calendar_check/validate 0/0.
 
-### Fase 3.7 — Production Format Upgrade (FORMATS ONLY, sampai optimal)
+### Fase 3.7 â€” Production Format Upgrade (FORMATS ONLY, sampai optimal)
 **Goal:** buat format produksi yang lengkap, jelas, dan memudahkan penulisan. (Bukan replan arc, bukan tulis chapter.)
 **Timing:** setelah 3.6 hijau. **Fokus Fase 3 berakhir di sini.**
 **Actions (buat/update template saja)**
-- **Plot card (per chapter) — template final:**
+- **Plot card (per chapter) â€” template final:**
   - ID/header: chapter, arc, date/time, location(s), POV, cast present.
   - Beat plan: scene goal / obstacle / action / consequence / hook (per scene).
   - Canon refs: MASTER_CANON IDs used (CHAR/WRLD/POWR/RELC/OVR/GRR etc.).
   - Power: Aevaseed call, conduit, effect, cost/limit, enemy response, state change.
   - POWER TRACK: Characters; Aevaseed call(s); Conduit(s); Effect+cost/limit; S-real/S-shown; Evolution/reforge; Secret/no-witness yes/no.
-  - Relationship: REL Δ (who, A->B/B->A, before->after, reason).
+  - Relationship: REL Î” (who, A->B/B->A, before->after, reason).
   - Continuity: debts opened/paid, promises, injuries/resources, handoff to next chapter.
   - Safety: reveal/secret lock check, no forbidden leak, anti-filler check.
-- **Summary (per chapter) — template final:**
-  - factual beats (what happened), state changes (time/place/injury/resource/knowledge), REL Δ, debts opened/paid, ending hook.
+- **Summary (per chapter) â€” template final:**
+  - factual beats (what happened), state changes (time/place/injury/resource/knowledge), REL Î”, debts opened/paid, ending hook.
 - **Arc tracker template:** arc goal/conflict, chapter range, milestone (relic found/transfer, evolution per 4 arcs, Unbind/Overbloom window, dragon armor eligibility), reveal window, end-state.
 - **Relationship record:** `process/records/relationships.md` (DPN-002 CONFIRMED) with columns: ID, Char A, Char B, Score A->B, Score B->A, Band, Last change, Reason, Chapter, Status.
-- **Chapter gate checklist (pre-gate):** anti-filler (WQ), canon IDs, power clarity, REL Δ logged, reveal safe, format ok.
+- **Chapter gate checklist (pre-gate):** anti-filler (WQ), canon IDs, power clarity, REL Î” logged, reveal safe, format ok.
 - **Rules:** templates reference MASTER_CANON IDs; no duplicate canon facts; simple to fill during production.
 **Gate:** format/layout consistency; no tool break; templates reviewed/polished.
 
-## Fase 4 — Arc/Plot Draft + Chapter Rebuild (SETELAH FASE 3 SELESAI)
+## Fase 4 â€” Arc/Plot Draft + Chapter Rebuild (SETELAH FASE 3 SELESAI)
 > Fase 4 belum dieksekusi sekarang. Sebelum eksekusi Fase 4, wajib buat draft arc & plot dulu dan disetujui owner.
 
-### Fase 4.0 — Arc/Plot Draft (20 Arcs) + Lock Restructure (DRAFT FIRST)
+### Fase 4.0 â€” Arc/Plot Draft (20 Arcs) + Lock Restructure (DRAFT FIRST)
 **Goal:** susun draft arc/plot baru untuk 20 arc, lalu kunci setelah review owner.
 **Actions (draft dulu)**
 - Draft Arc 0-20 plan di MASTER_CANON (table+ID): arc goal, conflict, antagonist pressure, key beats, chapter range target, relic discovery/transfer (RLC), power evolution every 4 arcs, Unbind/Overbloom windows, dragon armor/relic milestones (Arc 17+), reveal windows, end-state.
@@ -176,7 +176,7 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 - **No chapter rebuild before owner approves arc/plot draft + locks.**
 **Gate (when executed):** canon_check + calendar_check 0/0; sync --check 0/0.
 
-### Fase 4.1 — Chapter Rebuild/Rewrite (setelah 4.0 disetujui)
+### Fase 4.1 â€” Chapter Rebuild/Rewrite (setelah 4.0 disetujui)
 **Goal:** tulis ulang chapter bersih sesuai MASTER_CANON + arc/plot draft yang sudah disetujui.
 **Scope (DPN-003 CONFIRMED):** CH 001 tetap; rebuild mulai CH 002 onward.
 **Batches (proposal, bisa menyesuaikan arc plan baru)**
@@ -188,12 +188,12 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 - Plot card wajib sebelum draft.
 - No filler (WQ). Wordcount dari substansi.
 - Power clarity: Aevaseed Call + conduit + effect + cost/limit + respons musuh.
-- Relationship lewat behavior; log REL Δ.
+- Relationship lewat behavior; log REL Î”.
 - No reveal leaks; patuh lock windows.
 - CH 001 tidak diubah kecuali owner minta eksplisit.
 **Gate per batch/chapter:** gate.py (promotion) + validate range + canon_check + calendar_check + format_check = 0/0.
 
-## Fase 5 — QA / Template Packaging / Release (jika diminta)
+## Fase 5 â€” QA / Template Packaging / Release (jika diminta)
 **Goal:** stabil dan jadi template novel berikutnya.
 **Actions**
 - Full recheck affected range.
@@ -201,7 +201,7 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 - Create reusable "novel template" checklist (MASTER_CANON + derived JSON + sync check + gates + archive rule + anti-filler + relationship scale + Aktif Agent mode + production templates).
 - Release only when owner requests (resolve DPN-001 first).
 
-## 3A) Writing Quality Policy — Anti-Filler (LOCKED)
+## 3A) Writing Quality Policy â€” Anti-Filler (LOCKED)
 **Problem:** writing filler just to reach minimum word count (e.g. 2500) creates bloat, repetition, and fake progress.
 **Rule (must follow):** word count is filled by story substance, not padding.
 
@@ -261,7 +261,7 @@ Owner approval: user agreed to single-source MASTER_CANON + derived machine file
 | RELS-004 | Relationship is directional when needed (`A->B` can differ from `B->A`), but default track is pairwise mutual note if symmetric. |
 | RELS-005 | Score must be shown through behavior/dialogue choices, not number-dumping to reader. Numbers live in records. |
 | RELS-006 | Romance requires consent + story buildup; score supports but does not replace character agency. No harem. |
-| RELS-007 | Major relationship changes logged in chapter summary/plot card (`REL Δ`: who, from->to, reason, chapter). |
+| RELS-007 | Major relationship changes logged in chapter summary/plot card (`REL Î”`: who, from->to, reason, chapter). |
 | RELS-008 | Canon anchors in `bible/relationships.md` / MASTER_CANON must not be contradicted without changelog.
 
 ### Tracking template (process record)
@@ -271,7 +271,7 @@ Create/maintain: `process/records/relationships.md` (table, ID per row `REL-###`
 |---|---|---|---:|---:|---|---:|---|---:|---|
 | REL-001 | ... | ... | 0 | 0 | Neutral | 0->0 | baseline | - | DRAFT |
 
-**Logging rule:** when a scene meaningfully changes relationship, update table + add `REL Δ` line in chapter summary/plot card.
+**Logging rule:** when a scene meaningfully changes relationship, update table + add `REL Î”` line in chapter summary/plot card.
 
 ## 3C) "Aktif Agent" Mode (subagent optimization plan)
 **Default:** OFF (normal mode). No subagent orchestration unless owner explicitly activates.
@@ -333,7 +333,7 @@ Never treat machine file as canon.
 | Accidental git noise | No push; never add `.serena/`; inspect status before commit. |
 
 ## 6) Definition of Done (Anogen template-ready)
-- [ ] MASTER_CANON.md is complete and only canon source.
+- [ ] master-canon.md is complete and only canon source.
 - [ ] All absorbed inputs archived under `input/_archive/2026-12-27/`.
 - [ ] Only derived/tool-config files remain active under `input/`.
 - [ ] Derived JSONs synced from MASTER_CANON and drift-check passes.

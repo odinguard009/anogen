@@ -52,7 +52,7 @@ He could also have explained why he moved like that.
 
 So he stayed behind the crate and waited.
 
-Lysette crouched two rows over, [Rill] in her right hand, [Tollis] in her left, both held low. The sight of her with one gun on each side still looked wrong in the quiet way that made sense after a second. No flourish. No drama. Just two plain tools and a person who knew where to point them.
+Lysette crouched two rows over, [Rill] in her right hand, [Tesk] in her left, both held low. The sight of her with one gun on each side still looked wrong in the quiet way that made sense after a second. No flourish. No drama. Just two plain tools and a person who knew where to point them.
 
 She caught him looking.
 
@@ -170,7 +170,7 @@ Tomas, from somewhere he should not have been, yelled, "Rope situation!"
 
 "Not now!" three people shouted at once.
 
-Lysette fired [Tollis] into the floor near the figure's foot.
+Lysette fired [Tesk] into the floor near the figure's foot.
 
 The shot chipped stone and threw up sparks.
 
@@ -338,7 +338,7 @@ No one spoke for a moment.
 
 Only rain.
 
-Lysette lowered [Tollis] first, then [Rill]. Her shoulders stayed tight.
+Lysette lowered [Tesk] first, then [Rill]. Her shoulders stayed tight.
 
 "Did you see his face?" she asked Eden.
 

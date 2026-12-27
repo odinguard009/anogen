@@ -1103,9 +1103,9 @@
       "title": "Power system master"
     },
     {
-      "path": "process/records/MASTER_CANON.md",
+      "path": "process/records/master-canon.md",
       "kind": "WORK",
-      "owns": "single-source master canon (all domains, v0.1 draft)",
+      "owns": "single-source master canon (all domains, v1.1 locked baseline + absorbed index)",
       "not_here": "chapter prose -> output/chapters/; drafts -> process/drafts/",
       "title": "Master canon"
     }

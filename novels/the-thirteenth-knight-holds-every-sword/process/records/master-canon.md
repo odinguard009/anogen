@@ -1,4 +1,4 @@
-﻿# MASTER_CANON — The Thirteenth Knight Holds Every Sword
+# MASTER_CANON — The Thirteenth Knight Holds Every Sword
 Kind: WORK | Owns: single-source master canon (all domains) | Not here: chapter prose -> output/chapters/; drafts -> process/drafts/
 Status: v1.1 MASTER (Fase 1-2 locked by owner 2026-12-27). CFX-001..011 resolved. OPN-010..013/017/018/019/020 locked. Fase 3 migration pending.
 Last updated: 2026-12-27 (v1.1 locked)
@@ -282,7 +282,7 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 | CHR-028 | Matthias Kord | Master | Air Cavalry | Captain-General | Gale (draft) | spear | S4 | S3 | none | none | DRAFT |
 | CHR-029 | Helene Varga | Master | Supply Corps | Steward | Load (draft) | hammer | S3 | S3 | none | none | DRAFT |
 | CHR-030 | Piet Okafor-Dunst | Master | Engineer Corps | Forgemaster | Forge (draft) | rifle/tool | S4 | S3 | none | none | DRAFT |
-| CHR-031 | Bertram Quell | Support | Argentine | butler/retainer | Shade (draft) | Bren (kit) | S3 | S2 | none | none | DRAFT |
+| CHR-031 | Bertram Quell | Support | Argentine | butler/aide | Shade (draft) | Bren (kit) | S3 | S2 | none | none | DRAFT |
 | CHR-032 | Greta Vos | Support | Argentine | head maid | Key (draft) | Sera (kit) | S3 | S2 | none | none | DRAFT |
 | CHR-033 | Ilse Brandmeier | Support | Hallowcrest | Spell Grammar professor | none | book | S1 | S1 | none | none | LOCKED |
 | CHR-034 | Halvard Strent | Support | Hallowcrest | Vice-headmaster | none | none | S0 | S0 | none | none | LOCKED |
@@ -439,7 +439,7 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 |---|---|---|---|---|---|---|---|---|---|---|
 | EAS-001 | Noctyrr | Void Door | Melsche legacy | void territory/shadow door/bound summon-route/conceal-hold | Exa (Relic of Melsche), Umra, Corvine; Noctyrr Gate interface | Noctyrr; [Shadow Reach] | Chill/focus/radius; secret/no-witness; overuse faint/bleed | Noctyrr Veythrun (Void Door Unshackled) | Noctyrr Veythrun Solveth (Void Door Sovereign Night) | LOCKED(seed)/PROPOSAL(unbind names) |
 | EAS-002 | Arkheva | Heavens Gate | Sepiroth | vault/record/access/copy-route | Inead (Relic of Sepiroth), Vault Card access | Arkheva; [Gold Bolt] | mana; Aiwa-spark/Veil rule; no living/soul copy; temp copy; relic may refuse | Arkheva Seraphar (Heavens Gate Unsealed) | Arkheva Seraphar Caelvoss (Heavens Gate Sovereign Record) | LOCKED(seed)/PROPOSAL(unbind names) |
-| EAS-003 | Corvalis | Heart Lock | Eden | key/sync/seal/authorize (protect by understanding) | Exa, Inead (sync Noctyrr+Arkheva) | Corvalis; [Seam Cut] | focus/correct condition; mana | Corvalis Asterlock (Heart Lock Unbound) | Corvalis Asterlock Latchyr (Heart Lock Sovereign Seal) | LOCKED(seed)/PROPOSAL(unbind names) |
+| EAS-003 | Corvalis | Heart Lock | Eden | key/sync/seal/authorize (protect by understanding) | Exa, Inead (sync Noctyrr+Arkheva) | Corvalis; [Seam Cut] | focus/correct condition; mana | Corvalis Asterlock (Heart Lock Unbound) | Corvalis Asterlock Latchyr (Heart Lock Sovereign Signet) | LOCKED(seed)/PROPOSAL(unbind names) |
 
 ## 4.4 Aevaseed Map (all main/support named chars)
 | ID | Character | Aevaseed (1) | First-appearance meaning (PROPOSAL) | Core trait (formless) | Status |
@@ -475,7 +475,7 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 |---|---|---|---|---|---:|---|---|---|
 | OVR-001 | Eden | Noctyrr | Noctyrr Veythrun | Void Door Unshackled | 11 | Noctyrr Veythrun Solveth | Void Door Sovereign Night | LOCKED (owner 2026-12-27) |
 | OVR-002 | Eden | Arkheva | Arkheva Seraphar | Heavens Gate Unsealed | 11 | Arkheva Seraphar Caelvoss | Heavens Gate Sovereign Record | LOCKED (owner 2026-12-27) |
-| OVR-003 | Eden | Corvalis | Corvalis Asterlock | Heart Lock Unbound | 11 | Corvalis Asterlock Latchyr | Heart Lock Sovereign Seal | LOCKED (owner 2026-12-27) |
+| OVR-003 | Eden | Corvalis | Corvalis Asterlock | Heart Lock Unbound | 11 | Corvalis Asterlock Latchyr | Heart Lock Sovereign Signet | LOCKED (owner 2026-12-27) |
 | OVR-004 | Lysette | Auda | Auda Serenith | Truth Ear Hushed Verdict | 3 | Auda Serenith Quelloris | Truth Ear Hushed Verdict Absolute | LOCKED (owner 2026-12-27) |
 | OVR-005 | Rowan | Tirra | Tirra Eldrune | Dawn Wall Unbroken | 4 | Tirra Eldrune Solvaris | Dawn Wall Unbroken Sunrise | LOCKED (owner 2026-12-27) |
 | OVR-006 | Clara | Ressa | Ressa Mirenne | Living Thread Gentle Bloom | 4 | Ressa Mirenne Viridane | Living Thread Gentle Bloom Everlife | LOCKED (owner 2026-12-27) |
@@ -833,3 +833,154 @@ Total input files: 68 (all inventoried).
 | NTE-005 | Cek active-canon-locks saat Fase 3: selaraskan Vault Card universal + Zerphinia-only + istilah Noctyrr Gate. | TODO (Fase 3) |
 
 *End of MASTER_CANON v1.0 draft (Fase 1 complete).*
+
+## 5.4 Arc Baseline (absorbed from outline files; FINAL REPLAN = Fase 4.0)
+| ID | Arc | Title/Label | Chapters | Period | Target | Location | Central theme (baseline) | Status |
+|---|---|---|---|---|---|---|---|---|
+| ARCB-001 | 0 | Arc 0 — Rooftop Before the Case |  |  |  |  | Trust is built in small routines before the dark asks for a bigger price. | BASELINE (superseded by 4.0 draft when approved) |
+| ARCB-002 | 1 | Arc 1 - Mawgate Night |  |  |  |  | Keeping names and people alive when the system would rather forget them. | BASELINE (superseded by 4.0 draft when approved) |
+| ARCB-003 | 2 | Arc 2 — The Inheritance Docket |  |  |  |  | A name can protect or trap the living, and Eden must keep people safe without letting paper, family, or fear own him. | BASELINE (superseded by 4.0 draft when approved) |
+| ARCB-004 | 3 | Arc 3 — Red Road War |  |  |  |  |  | BASELINE (superseded by 4.0 draft when approved) |
+| ARCB-005 | 4 | Arc 4 — The Empty Arsenal |  |  |  |  |  | BASELINE (superseded by 4.0 draft when approved) |
+| ARCB-006 | 5 | Arc 5 — Banners of False Dawn |  |  |  |  |  | BASELINE (superseded by 4.0 draft when approved) |
+| ARCB-007 | 6 | Arc 6 — The Black Ledger Sea |  |  |  |  |  | BASELINE (superseded by 4.0 draft when approved) |
+| ARCB-008 | 7 | Arc 7 — Aster in Exile |  |  |  |  |  | BASELINE (superseded by 4.0 draft when approved) |
+| ARCB-009 | 8 | Arc 8 — The Quiet Season |  |  |  |  |  | BASELINE (superseded by 4.0 draft when approved) |
+| ARCB-010 | 9 | Arc 9 — The Borrowed Face War |  |  |  |  |  | BASELINE (superseded by 4.0 draft when approved) |
+| ARCB-011 | 10 | Arc 10 — The Severed Lines |  |  |  |  |  | BASELINE (superseded by 4.0 draft when approved) |
+| ARCB-012 | 11 | Arc 11 — The Twelve Seats |  |  |  |  |  | BASELINE (superseded by 4.0 draft when approved) |
+| ARCB-013 | 12 | Arc 12 — A Vault That Remembers |  |  |  |  |  | BASELINE (superseded by 4.0 draft when approved) |
+| ARCB-014 | 13 | Arc 13 — The Name We Choose |  |  |  |  |  | BASELINE (superseded by 4.0 draft when approved) |
+| ARCB-015 | 14 | Arc 14 — The Living Accord |  |  |  |  |  | BASELINE (superseded by 4.0 draft when approved) |
+| ARCB-016 | 15 | Arc 15 — The Night Queen's Wake |  |  |  |  |  | BASELINE (superseded by 4.0 draft when approved) |
+| ARCB-017 | 16 | Arc 16 — The Long Siege of Dawn |  |  |  |  |  | BASELINE (superseded by 4.0 draft when approved) |
+| ARCB-018 | 17 | Arc 17 — The Door of Black Sun |  |  |  |  |  | BASELINE (superseded by 4.0 draft when approved) |
+| ARCB-019 | 18 | Arc 18 — The Ark of Last Names |  |  |  |  |  | BASELINE (superseded by 4.0 draft when approved) |
+| ARCB-020 | 19 | Arc 19 — The Hollow Sovereign |  |  |  |  |  | BASELINE (superseded by 4.0 draft when approved) |
+| ARCB-021 | 20 | Arc 20 — The Hearth After Names |  |  |  |  |  | BASELINE (superseded by 4.0 draft when approved) |
+
+Total: 21 arcs (0-20). Source: `input/outline/arc-*.md`. Final 20-arc draft to be created in Fase 4.0 after owner review.
+
+---
+# 8. ABSORBED INPUT (Fase 3.1 - source absorbed into master-canon)
+> These sections absorb remaining canon-relevant input so master-canon becomes single source. Original files remain until Fase 3.3 archive (after gates green).
+
+## 8.2 Style / Format / Writing Rules (absorbed)
+| ID | Rule | Value | Source | Status |
+|---|---|---|---|---|
+| STY-001 | Language | English prose; Indonesian only when owner asks. All repo files English except tool data patterns. | AGENTS/style | LOCKED |
+| STY-002 | Chapter format | `# Chapter N: Title` ; scene break `* * *` ; 2500-4000 words. | style-pack/AGENTS | LOCKED |
+| STY-003 | POV/tense | Close third person, past tense (per style pack). | style-pack.md | ABSORBED-BASELINE |
+| STY-004 | Anti-filler | No filler for wordcount. Every paragraph advances plot/character/decision/consequence/concrete detail/tension/payoff. | owner + MASTER_PLAN WQ-001..008 | LOCKED |
+| STY-005 | Power clarity | On power use: Aevaseed Call + conduit + effect + cost/limit + enemy response + state change. | active-canon-locks/PWR-013 | LOCKED |
+| STY-006 | Meaning on first appearance | Aevaseed/Unbind/Overbloom first appearance: `[Name]` (Meaning). | PWR-017 | LOCKED |
+| STY-007 | Bracket naming | Only named weapon/item/armor/spirit-beast/technique/move/magic/Aevaseed/Unbind/Overbloom use `**[Name]**`. No brackets for character/pillar/deity names. | RUL-003 | LOCKED |
+| STY-008 | No recap/filler loops | No repeated emotion/observation, no empty atmosphere loop, no synonym-padding. | WQ-003/004 | LOCKED |
+| STY-009 | Dialogue | Dialogue carries intent/subtext/consequence; no filler chatter. | style-pack | ABSORBED-BASELINE |
+| STY-010 | Forbidden real refs | No real person/place names on page. | RUL-002 | LOCKED |
+| STY-011 | Violence/content | No explicit sexual content; consent clear; no harem. | RUL-001 | LOCKED |
+| STY-012 | Show rules naturally | Show canon rules through action/scene, not lore dump. | active-canon-locks | LOCKED |
+| STY-013 | Relationship logging | Meaningful relationship change logged as REL delta in summary/plot card; score in records not dumped to reader. | RELS-007 | LOCKED |
+| STY-014 | Capitalization | Follow `input/style/capitalization.md` and canon names in MASTER_CANON. | style/capitalization.md | ABSORBED-BASELINE |
+| STY-015 | Techniques | Follow `input/style/techniques.md` as craft guidance unless conflicts with MASTER_CANON locks. | style/techniques.md | ABSORBED-BASELINE |
+| STY-016 | Audience/profile/banned | Follow `input/style/audience.md`, `profile.md`, `banned.md` for tone/voice constraints. | style/* | ABSORBED-BASELINE |
+
+## 8.3 Modules / Genre / Romance (absorbed)
+| ID | Item | Value | Source | Status |
+|---|---|---|---|---|
+| MOD-G-001 | Genre: action | Proxy terms: blade, lance, rifle, shot, fired, struck, lunged, parried... | modules/genres/genres.json | ABSORBED-BASELINE |
+| MOD-G-002 | Genre: adventure | Proxy terms: road, train, truck, bus, tunnel, bridge, quay, tram... | modules/genres/genres.json | ABSORBED-BASELINE |
+| MOD-G-003 | Genre: fantasy | Proxy terms: mana, Veil, Ember, Hush, Husk, Vault, Gate, Dragon... | modules/genres/genres.json | ABSORBED-BASELINE |
+| MOD-G-004 | Genre: horror | Proxy terms: gray\ dust, grafted, graft, stitch, seam, drowned, breathing, whisper... | modules/genres/genres.json | ABSORBED-BASELINE |
+| MOD-G-005 | Genre: shounen | Proxy terms: training, drill, practise, practice, exhibition, rival, tournament, rank... | modules/genres/genres.json | ABSORBED-BASELINE |
+| MOD-G-006 | Genre: comedy | Proxy terms: comedy:, laugh, joke, grin, snort, teas, pun\b, giggle | modules/genres/genres.json | ABSORBED-BASELINE |
+| MOD-G-007 | Genre: romance | Proxy terms: romance:, blush, kiss, crush, love, confess, hand in | modules/genres/genres.json | ABSORBED-BASELINE |
+| MOD-G-008 | Genre: mystery | Proxy terms: secret, clue, hidden, mystery, unknown, question, reveal, twist | modules/genres/genres.json | ABSORBED-BASELINE |
+| MOD-R-099 | Romance global | No harem. Consent clear. Relationship changes event-based and logged. | world-lock/MASTER_PLAN | LOCKED |
+
+## 8.4 Proposals / Decision History (absorbed index)
+| ID | Item | Value | Source | Status |
+|---|---|---|---|---|
+| PRP-H-001 | Proposal section | Audit 2026-12-01: decisions only the owner can make (each has a recommendation; nothing here is canon) | input/proposals.md | ARCHIVE-INDEX |
+| PRP-H-002 | Proposal section | DECIDED AND APPLIED (2026-12-01, under the owner's order to finish the plan to arc 9 and fix everything automatically; the owner may veto any item) | input/proposals.md | ARCHIVE-INDEX |
+| PRP-H-003 | Proposal section | NEW ORDER 2026-12-01 (second): state structure and 1980s logic. DECIDED AND APPLIED by the assistant; the owner may veto any item | input/proposals.md | ARCHIVE-INDEX |
+| PRP-H-004 | Proposal section | OWNER APPROVAL (2026-12-01): "I setujui all proposal" - P1-P17 are approved. They are canon now; no veto is pending. Any later change needs a new owner order. | input/proposals.md | ARCHIVE-INDEX |
+| PRP-H-005 | Proposal section | NEW ORDER 2026-12-01 (third): culture and politics of the nations follow the 1980 world. APPLIED by the assistant; the owner may veto | input/proposals.md | ARCHIVE-INDEX |
+| PRP-H-006 | Proposal section | Proposals from the plot audit (2026-12-08; owner decides, nothing here is applied) | input/proposals.md | ARCHIVE-INDEX |
+| PRP-H-007 | Proposal section | Proposals from the arc 4 audit (2026-12-08; owner decides) | input/proposals.md | ARCHIVE-INDEX |
+| PRP-H-008 | Proposal section | Proposals from the arc 5 audit (2026-12-08; owner decides) | input/proposals.md | ARCHIVE-INDEX |
+| PRP-H-009 | Proposal section | Decisions (2026-12-08, the owner gave the AI full story authority; each decision logged here) | input/proposals.md | ARCHIVE-INDEX |
+| PRP-H-010 | Proposal section | Readability study and repair plan (2026-12-10, polished after reading 55 reference chapters) | input/proposals.md | ARCHIVE-INDEX |
+| PRP-H-011 | Proposal section | R. Rebuild v5 (owner order 2026-12-13): items that need the owner, and items kept PROPOSED | input/proposals.md | ARCHIVE-INDEX |
+| PRP-H-012 | Proposal section | S. World reset decision (2026-12-14, PROPOSED, owner decides; nothing here is canon) | input/proposals.md | ARCHIVE-INDEX |
+| PRP-H-013 | Proposal section | T. Owner answers to the audit items R1-R21 (2026-12-14). Decided; these are canon defaults for the arc 1 re-card | input/proposals.md | ARCHIVE-INDEX |
+| PRP-H-014 | Proposal section | U. Owner design round (2026-12-14). PROPOSED unless marked; the owner confirms each item | input/proposals.md | ARCHIVE-INDEX |
+| PRP-H-015 | Proposal section | V. Evolution as a theme (owner idea 2026-12-14; PROPOSED; nothing here is canon until the owner confirms) | input/proposals.md | ARCHIVE-INDEX |
+| PRP-H-016 | Proposal section | W. Owner decisions 2026-12-14 (round 3). DECIDED items are applied; PROPOSED items need the owner's confirmation first. | input/proposals.md | ARCHIVE-INDEX |
+| PRP-H-017 | Proposal section | X. Cosmology (owner order 2026-12-14, round 4). PROPOSED; three questions to the owner before the migration | input/proposals.md | ARCHIVE-INDEX |
+| PRP-H-018 | Proposal section | Y. Drafts for the owner's round 5 (2026-12-14). DRAFT, reviewed by the advisor (fixes applied, not re-consulted). Nothing applied; the owner says yes first. | input/proposals.md | ARCHIVE-INDEX |
+| PRP-H-019 | Proposal section | Z. Round 7 drafts (2026-12-14). DRAFT, nothing applied. Reviews: advisor reviewed the drafts once (round 7, first consult); a second consult is due after CI. Ow | input/proposals.md | ARCHIVE-INDEX |
+| PRP-H-020 | Proposal section | AA. Owner's answers round 7 (2026-12-14). Labels are DECIDED unless marked APPLIED. | input/proposals.md | ARCHIVE-INDEX |
+| PRP-H-021 | Proposal section | AB. Owner's main request: the arc-by-arc plot table (round 7, PROPOSED, nothing applied) | input/proposals.md | ARCHIVE-INDEX |
+| PRP-H-022 | Proposal section | AC. Open items from the audit (2026-12-14). RESOLVED by the Planner under the owner's story delegation: O1 keep Okarune and the family-first custom; O2 the Maw  | input/proposals.md | ARCHIVE-INDEX |
+| PRP-H-023 | Proposal section | AD. Tenet and Unbind origin (2026-12-14, awaiting the owner) | input/proposals.md | ARCHIVE-INDEX |
+| PRP-H-024 | Proposal section | AE. The forge-people and academy tracks (2026-12-14; owner delegated the decision to the Planner: ADOPTED in the bible, see decisions.md) | input/proposals.md | ARCHIVE-INDEX |
+| PRP-REF-001 | Full proposals source | `input/proposals.md` (full history) + `input/proposals-audit.md` (audit) | input/proposals*.md | ARCHIVE-INDEX |
+| PRP-REF-002 | Owner decisions 2026-12-27 | All conflicts/OPN decisions recorded in master-canon sections 1.5/1.6/7.2 and owner-input record. | process/records/owner-input-2026-12-27-power-system.md | LOCKED |
+
+## 8.5 Glossary / Reference Index (absorbed)
+| ID | Item | Value | Source | Status |
+|---|---|---|---|---|
+| GLO-001 | Glossary term | Brenner  /  arc 2  /  upper-year challenger (appearance.md 26) | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-002 | Glossary term | Bren  /  arc 2  /  a teacher who wears a tall gray hat in the comic beat | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-003 | Glossary term | Dorn  /  arc 1 card  /  Sergeant Dorn, heavy gray-bearded wall sergeant, twenty years on the wall | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-004 | Glossary term | Halvek  /  arc 2  /  match judge (pair with Mern), gray wig, black coat | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-005 | Glossary term | Marta  /  arc 1  /  cooking club president | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-006 | Glossary term | Mern  /  arc 2  /  match judge (pair with Halvek), gray wig, black coat | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-007 | Glossary term | Pellan  /  arc 2  /  Year Six spear student (appearance.md 27) | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-008 | Glossary term | Voss  /  arc 1 card  /  Master Voss, a teacher officially dead a year; his signature turns up fresh (not Greta Vos) | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-009 | Glossary term | Mira Dosh  /  characters.md  /  Year 5 Squad Nine member, shield bearer (Arc 0-1) | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-010 | Glossary term | Sera Iven  /  arc 1  /  lantern shop worker, North Lantern; missing-person case trigger | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-011 | Glossary term | North Lantern  /  arc 0-1  /  Norhaven district/location name (shop/route/patrol desk) | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-012 | Glossary term | Lantern  /  arc 0-1  /  location token in North Lantern place names | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-013 | Glossary term | Bran  /  arc 1  /  Mawgate survivor (child) | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-014 | Glossary term | Lila  /  arc 1  /  Mawgate survivor (child) | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-015 | Glossary term | Iven  /  arc 1  /  surname in Sera Iven | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-016 | Glossary term | Weir  /  arc 1  /  South Weir gate/location name | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-017 | Glossary term | Varin  /  arc 1  /  Varin Corvine; Mawgate handler/family name in case | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-018 | Glossary term | Nerrin  /  arc 1  /  winter market witness (Arc 1 early) | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-019 | Glossary term | Kellan  /  arc 1  /  Kellan Ro; Mawgate survivor | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-020 | Glossary term | Nia  /  arc 1  /  Mawgate survivor | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-021 | Glossary term | Jori  /  arc 1  /  Jori Pell; Mawgate survivor | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-022 | Glossary term | Dalen  /  arc 1  /  Mawgate survivor | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-023 | Glossary term | Ruo  /  arc 1  /  Mawgate survivor | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-024 | Glossary term | Oren  /  arc 1  /  missing Mawgate victim (named but not found) | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-025 | Glossary term | Leni  /  arc 1  /  survivor/child name in Arc 1 records | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-026 | Glossary term | Vespera  /  characters/world  /  Vespera Vane; Vane family member | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-027 | Glossary term | Rhea  /  arc 1  /  survivor/character name in Arc 1 | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-028 | Glossary term | Pia  /  arc 1  /  Mawgate survivor | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-029 | Glossary term | Corvine  /  characters/creatures  /  Corvine (Okarune Raven), black mechanical horse spirit, Door-bound Eden | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-030 | Glossary term | Aevaseed  /  systems.md  /  core Aevum power seed/term (v4) | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-031 | Glossary term | Wess  /  arc 1  /  minor character name in Arc 1 | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-032 | Glossary term | Aevum  /  systems.md  /  power system name (v4) | input/bible/glossary.md | ABSORBED-INDEX |
+| GLO-033 | Glossary term | Hine  /  characters.md  /  surname of Tomas Hine | input/bible/glossary.md | ABSORBED-INDEX |
+
+## 8.6 Validation / Tool Rule Index (absorbed)
+| ID | Tool/Rule | What it checks | Status |
+|---|---|---|---|
+| VAL-001 | validate.py A-B | integrity, structure, summaries, outline promises, debts, reveal_guard, feel_check, setting audit etc. ERROR blocks. | KEEP |
+| VAL-002 | canon_check.py | canon contradictions / retired names / forbidden terms per world-lock rules. 0 errors 0 warnings required. | KEEP |
+| VAL-003 | calendar_check.py | calendar/timeline consistency. 0 errors 0 warnings required. | KEEP |
+| VAL-004 | format_check.py | format issues (scene breaks, cut sentences, etc.). | KEEP |
+| VAL-005 | gate.py N | chapter promotion gate: canon fix+check, strict chapter, rewrite guard, romance, world/lang/ai/intro/epigraph/format/battle/cast/appearance/rhythm/calendar/scene_logic/reveal/validate. | KEEP/EXTEND |
+| VAL-006 | scene_logic_check.py | scene logic card/causality checks. | KEEP |
+| VAL-007 | battle_check.py | battle/action clarity heuristics. | KEEP/EXTEND |
+| VAL-008 | release_gate.py (planned) | orchestrator: sync --check + canon + calendar + validate + format + build/export checks. | PLANNED 3.6 |
+| VAL-009 | sync_master_canon.py (planned) | derive/check machine JSON from master-canon. | PLANNED 3.5 |
+| VAL-010 | ci.py | repo-level CI checks (validate, reveal, layout, policy, setting audit, docs, context pack). | KEEP/EXTEND |
+
+## 8.7 Research Index (reference-only)
+| ID | File | Note | Status |
+|---|---|---|---|
+| RES-001 | input/research/.gitkeep | Reference material; not canon unless promoted into master-canon. | ARCHIVE-INDEX |
+| RES-002 | input/_archive/2026-12-27/reference-patterns-2026-12-10.md | Reference material; not canon unless promoted into master-canon. | ARCHIVED |

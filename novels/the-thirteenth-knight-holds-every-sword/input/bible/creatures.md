@@ -427,4 +427,4 @@ Rules: a Void Knight that is seen is a scout, not a secret; a shadow occupied by
 ## Dragon armor modes (Z5, accepted 2026-12-17)
 - **[Solacryn]**: Sepiroth's gilt dragon armor/mode (sun side).
 - **[Umbraxis]**: Melsche's void/black dragon armor/mode.
-- **[Eclipse Sovereign]**: combined armor when [Solacryn] and [Umbraxis] fold together around Eden (arc 15; see systems.md). Aster Keeper fusion (arcs 14-15) is Raiment change, not awakening.
+- **[Asterion Xulvyr Nocthrone]**: combined armor when [Solacryn] and [Umbraxis] fold together around Eden (arc 15; see systems.md). Aster Keeper fusion (arcs 14-15) is Raiment change, not awakening.

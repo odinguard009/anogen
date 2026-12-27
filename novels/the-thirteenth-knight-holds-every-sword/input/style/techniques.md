@@ -2,7 +2,7 @@
 Kind: STYLE | Owns: novel-specific writing techniques (first-use description, humor, intrigue) | Not here: story content; fixed rules of the world -> bible/
 
 > V4 align (2026-12-19): istilah old dipetakan to Aevum v4 (Aevaseed/Trait;
-> senjata old Lysette -> [Tollis]). Arc/chapter old = legacy reference.
+> senjata old Lysette -> [Tesk]). Arc/chapter old = legacy reference.
 
 > POINTER: Master gaya drafting = `style-pack.md`. If exists konflik detail,
 > ikuti `style-pack.md` lalu `rules/world-lock.md` for fakta dunia.

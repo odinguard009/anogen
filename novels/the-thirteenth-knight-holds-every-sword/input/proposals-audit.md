@@ -2,7 +2,7 @@
 Kind: PLAN | Owns: proposals audit | Not here: chapter prose
 
 > V4 align (2026-12-19): istilah old dipetakan to Aevum v4 (Aevaseed/Trait;
-> senjata old Lysette -> [Tollis]). Arc/chapter old = legacy reference.
+> senjata old Lysette -> [Tesk]). Arc/chapter old = legacy reference.
 
 Kind: PLAN | Owns: conflicts the World Architect found that touch an approved decision, written as proposals; work continues without waiting | Not here: the decisions themselves -> input/proposals.md; world facts -> process/records/world-ledger.json
 

@@ -2,7 +2,7 @@
 Kind: FACT | Owns: calendar rules and fixed dated events | Not here: chapter plans -> outline/; chapter history -> process/records/
 
 > V4 align (2026-12-19): istilah old "Tenet" dipetakan to Aevaseed Trait
-> (Aevum v4). [Tesk] retired -> [Tollis]. Cek world-lock/systems for
+> (Aevum v4). [Tesk] retired -> [Tesk]. Cek world-lock/systems for
 > aturan final.
 
 

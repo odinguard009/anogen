@@ -54,6 +54,26 @@ def check():
         blob = json.dumps(facts, ensure_ascii=False)
         if 'Tollis' in blob: errs.append('canon-facts.json: stale Tollis in facts')
         if 'Tesk' not in blob: errs.append('canon-facts.json: expected Tesk fact missing')
+        # referenced files should exist (deterministic drift guard)
+        for fct in facts:
+            fp = fct.get('file','')
+            if fp and not (NOVEL / fp).exists():
+                errs.append(f'canon-facts.json: referenced file missing: {fp}')
+    # world-lock deterministic canon markers
+    wt2 = WORLD.read_text(encoding='utf-8')
+    for needle in ['Noctyrr', 'Arkheva', 'Corvalis', 'Tesk', 'Zerphinia-only']:
+        if needle not in wt2:
+            errs.append(f'world-lock.json: missing locked marker: {needle}')
+    if 'Tollis' in wt2 and '"Tollis": "Tesk"' not in wt2:
+        # handled above but keep explicit
+        pass
+    for i,line in enumerate(wt2.splitlines(),1):
+        if 'Eclipse Sovereign' in line and 'retired_names' not in line and '"Eclipse Sovereign": "Asterion Xulvyr Nocthrone' not in line:
+            errs.append(f'world-lock.json: stale Eclipse Sovereign outside retired_names (line {i})')
+            break
+    # master-canon must contain key anchors
+    for needle in ['Asterion Xulvyr Nocthrone','Noctyrr Veythrun','Zerphinia-only','Sepiroth Gate','Noctyrr Gate','Hollowbrand']:
+        if needle not in master: errs.append(f'master-canon.md missing locked marker: {needle}')
     # world-lock.md derived note
     wlmd = NOVEL / 'input' / 'rules' / 'world-lock.md'
     if wlmd.exists():

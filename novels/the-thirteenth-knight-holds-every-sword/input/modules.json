@@ -17,5 +17,20 @@
     "author": "Anogen",
     "title_note": "A fantasy serial about Eden Wren, the thirteenth knight of Hallowcrest, who carries every sword and the burden that comes with them.",
     "context_pack_max_chars": 120000
+  },
+  "context": {
+    "style_cuts": [
+      {
+        "start": "(?m)^- ARMOR.*",
+        "end": "^## 10\\.",
+        "name": "armor / scene feel"
+      },
+      {
+        "start": "^## 10\\. BATTLES AND AURA",
+        "end": "^## 11\\.",
+        "name": "battle / aura"
+      }
+    ],
+    "situational_re": "fight|battle|duel|combat|war\\b|armor|aura|spell|sword"
   }
 }

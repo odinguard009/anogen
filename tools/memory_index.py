@@ -153,6 +153,21 @@ def twist_rows():
     return rows
 
 
+def _resolve(rel):
+    p = ROOT / rel
+    if p.exists():
+        return p
+    # archive fallback (Fase 3 cleanup)
+    s = str(p).replace('\\','/')
+    marker = '/input/'
+    if '/input/_archive/' not in s and marker in s:
+        base, tail = s.split(marker, 1)
+        alt = Path(base + '/input/_archive/2026-12-27/' + tail)
+        if alt.exists():
+            return alt
+    return p
+
+
 def file_groups():
     """[(source_key, files_for_hash, rows_fn)] so one changed file re-indexes alone."""
     names = canon_names()

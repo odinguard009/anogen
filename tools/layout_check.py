@@ -90,20 +90,26 @@ def entry_titles(text):
 def check(base):
     out = []
     slots = ordered_slots(base)
-    seen = set()
+    seen = set()  # actual existing paths
+    allowed = set(FILES.keys())
     for path, spec in FILES.items():
         f = base / path
         slot = spec.get("slot")
         must = spec.get("required", True) or (slot in slots)
+        actual_path = path
         if not f.is_file():
             # accept archive/active fallback (Fase 3 cleanup)
             alt = None
+            alt_path = None
             if '/input/_archive/2026-12-27/' in path:
-                alt = base / path.replace('/input/_archive/2026-12-27/', '/input/')
+                alt_path = path.replace('/input/_archive/2026-12-27/', '/input/')
+                alt = base / alt_path
             elif path.startswith('input/'):
-                alt = base / ('input/_archive/2026-12-27/' + path[len('input/'):])
+                alt_path = 'input/_archive/2026-12-27/' + path[len('input/'):]
+                alt = base / alt_path
             if alt is not None and alt.is_file():
                 f = alt
+                actual_path = alt_path
             elif must:
                 out.append(("ERROR", path, "required file is missing" + (f" (slot '{slot}' is ordered in input/modules.json)" if slot else "")))
                 continue
@@ -112,7 +118,12 @@ def check(base):
         if not must:
             out.append(("ERROR", path, f"optional slot '{slot}' is not ordered in input/modules.json (order it, or remove the file)"))
             continue
-        seen.add(path)
+        seen.add(actual_path)
+        # allow the counterpart location as not-extra
+        if '/input/_archive/2026-12-27/' in path:
+            allowed.add(path.replace('/input/_archive/2026-12-27/', '/input/'))
+        elif path.startswith('input/'):
+            allowed.add('input/_archive/2026-12-27/' + path[len('input/'):])
         text = f.read_text(encoding="utf-8")
         why = contract_ok(text, path, spec)
         if why:
@@ -126,7 +137,7 @@ def check(base):
         if not p.is_file() or "__pycache__" in p.parts:
             continue
         rel = p.relative_to(base).as_posix()
-        if rel in FILES or any(e.match(rel) for e in extra):
+        if rel in allowed or any(e.match(rel) for e in extra):
             continue
         out.append(("ERROR", rel, "file is not in engine/layout.json (put its content in its home file, or add a slot)"))
     for d in DIRS:
@@ -135,8 +146,13 @@ def check(base):
     # C3: one entry title, one home (FACT files only)
     owners = {}
     for path, spec in FILES.items():
-        if spec["kind"] == "FACT" and (base / path).is_file() and path in seen:
-            for t in set(entry_titles((base / path).read_text(encoding="utf-8"))):
+        _p = path
+        if '/input/_archive/2026-12-27/' in path and not (base/_p).is_file():
+            _p = path.replace('/input/_archive/2026-12-27/','/input/')
+        elif path.startswith('input/') and not (base/_p).is_file():
+            _p = 'input/_archive/2026-12-27/' + path[len('input/'):]
+        if spec["kind"] == "FACT" and (base / _p).is_file() and _p in seen:
+            for t in set(entry_titles((base / _p).read_text(encoding="utf-8"))):
                 owners.setdefault(t, []).append(path)
     for t, ps in sorted(owners.items()):
         if len(ps) > 1:

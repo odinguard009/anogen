@@ -90,34 +90,34 @@
   ],
   "files": [
     {
-      "path": "input/_archive/2026-12-27/index.md",
+      "path": "input/index.md",
       "kind": "CONFIG",
       "owns": "read-first index for active/optional/archive input files; navigation only, no canon",
       "not_here": "canon/rules/style/plot content -> their home files",
       "title": "Input index"
     },
     {
-      "path": "input/_archive/2026-12-27/novel.md",
+      "path": "input/novel.md",
       "kind": "RULE",
       "owns": "the novel's own locked rules (N1-N11)",
       "not_here": "world facts -> bible/; style -> style/style-pack.md; machine rules -> rules/"
     },
     {
-      "path": "input/_archive/2026-12-27/brief.md",
+      "path": "input/brief.md",
       "kind": "ORDER",
       "owns": "the owner's original request and size limits, in the owner's words",
       "not_here": "new ideas -> inbox.md; settings -> modules.json",
       "title": "Story brief"
     },
     {
-      "path": "input/_archive/2026-12-27/inbox.md",
+      "path": "input/inbox.md",
       "kind": "ORDER",
       "owns": "queue of the owner's ideas and changes of direction, dated",
       "not_here": "processed content -> its home file (leave a pointer)",
       "title": "Idea inbox"
     },
     {
-      "path": "input/_archive/2026-12-27/proposals.md",
+      "path": "input/proposals.md",
       "kind": "ORDER",
       "owns": "proposals waiting for the owner's decision (from audits and reference novels); nothing here is canon",
       "not_here": "approved content -> its home file",
@@ -189,42 +189,42 @@
       "not_here": "prose"
     },
     {
-      "path": "input/_archive/2026-12-27/style/style-pack.md",
+      "path": "input/style/style-pack.md",
       "kind": "STYLE",
       "owns": "the one style source (hash-locked)",
       "not_here": "story content",
       "title": "Style pack"
     },
     {
-      "path": "input/_archive/2026-12-27/style/profile.md",
+      "path": "input/style/profile.md",
       "kind": "STYLE",
       "owns": "point of view, voice and reading level of this novel",
       "not_here": "story content",
       "title": "Style profile"
     },
     {
-      "path": "input/_archive/2026-12-27/style/audience.md",
+      "path": "input/style/audience.md",
       "kind": "STYLE",
       "owns": "the target reader and reading level",
       "not_here": "story content",
       "title": "Audience"
     },
     {
-      "path": "input/_archive/2026-12-27/style/banned.md",
+      "path": "input/style/banned.md",
       "kind": "STYLE",
       "owns": "banned phrases and words",
       "not_here": "story content",
       "title": "Banned phrases"
     },
     {
-      "path": "input/_archive/2026-12-27/style/capitalization.md",
+      "path": "input/style/capitalization.md",
       "kind": "STYLE",
       "owns": "capital letters and bracket marks for names and powers",
       "not_here": "story content",
       "title": "Capitalization"
     },
     {
-      "path": "input/_archive/2026-12-27/style/techniques.md",
+      "path": "input/style/techniques.md",
       "kind": "STYLE",
       "owns": "novel-specific writing techniques (first-use description, humor, intrigue)",
       "not_here": "story content; fixed rules of the world -> bible/",
@@ -234,7 +234,7 @@
       "title": "Techniques"
     },
     {
-      "path": "input/_archive/2026-12-27/bible/premise.md",
+      "path": "input/bible/premise.md",
       "kind": "FACT",
       "owns": "the promise of the story: pitch, central question, tone",
       "not_here": "world -> world.md; ending direction -> outline/series.md",
@@ -246,7 +246,7 @@
       "title": "Premise"
     },
     {
-      "path": "input/_archive/2026-12-27/bible/world.md",
+      "path": "input/bible/world.md",
       "kind": "FACT",
       "owns": "places, societies, institutions, daily life",
       "not_here": "special rules -> systems.md; dated history -> timeline.md",
@@ -260,7 +260,7 @@
       "title": "World"
     },
     {
-      "path": "input/_archive/2026-12-27/bible/systems.md",
+      "path": "input/bible/systems.md",
       "kind": "FACT",
       "owns": "special rules of the world (magic, technology, law, sport or school rules): limits, costs, levels",
       "not_here": "one person's abilities -> characters.md; items -> equipment.md",
@@ -273,7 +273,7 @@
       "title": "Systems"
     },
     {
-      "path": "input/_archive/2026-12-27/bible/characters.md",
+      "path": "input/bible/characters.md",
       "kind": "FACT",
       "owns": "fixed profile of each named individual",
       "not_here": "current state -> process/records/state.md; hidden truths -> secrets.md; story beats -> outline/",
@@ -284,7 +284,7 @@
       "title": "Characters"
     },
     {
-      "path": "input/_archive/2026-12-27/bible/groups.md",
+      "path": "input/bible/groups.md",
       "kind": "FACT",
       "owns": "organizations and opposing parties",
       "not_here": "single characters -> characters.md",
@@ -295,7 +295,7 @@
       "title": "Groups"
     },
     {
-      "path": "input/_archive/2026-12-27/bible/kits.md",
+      "path": "input/bible/kits.md",
       "kind": "FACT",
       "owns": "the complete combat kit of each of the 50 main people (job, class, armor, weapons, Tenet, skills, Unbind, spirit) and the Pillar and Unbind tables",
       "not_here": "personality and look -> characters.md; fight scenes -> combat.md; the rules of Tenet, Unbind and jobs -> systems.md",
@@ -309,7 +309,7 @@
       "title": "Kits"
     },
     {
-      "path": "input/_archive/2026-12-27/bible/relationships.md",
+      "path": "input/bible/relationships.md",
       "kind": "FACT",
       "owns": "bonds that exist at the start: family, history, rivalries",
       "not_here": "how bonds develop -> process/records/ and modules/romance",
@@ -321,7 +321,7 @@
       "title": "Relationships"
     },
     {
-      "path": "input/_archive/2026-12-27/bible/secrets.md",
+      "path": "input/bible/secrets.md",
       "kind": "FACT",
       "owns": "hidden truths (what is true but not yet known)",
       "not_here": "who knows what -> process/records/knowledge.md; when it may appear -> rules/reveal-guard.json",
@@ -332,7 +332,7 @@
       "title": "Secrets"
     },
     {
-      "path": "input/_archive/2026-12-27/bible/timeline.md",
+      "path": "input/bible/timeline.md",
       "kind": "FACT",
       "owns": "calendar rules and fixed dated events",
       "not_here": "chapter plans -> outline/; chapter history -> process/records/",
@@ -355,7 +355,7 @@
       "title": "Glossary"
     },
     {
-      "path": "input/_archive/2026-12-27/bible/creatures.md",
+      "path": "input/bible/creatures.md",
       "kind": "FACT",
       "owns": "kinds of beings that are not named characters (monsters, spirits, gods)",
       "not_here": "named characters -> characters.md",
@@ -364,7 +364,7 @@
       "title": "Creatures"
     },
     {
-      "path": "input/_archive/2026-12-27/bible/combat.md",
+      "path": "input/bible/combat.md",
       "kind": "FACT",
       "owns": "rules and roles of fighting; fight cards",
       "not_here": "general magic rules -> systems.md",
@@ -382,14 +382,14 @@
       "title": "Equipment"
     },
     {
-      "path": "input/_archive/2026-12-27/outline/series.md",
+      "path": "input/outline/series.md",
       "kind": "PLAN",
       "owns": "map of arcs and the direction of the ending",
       "not_here": "per chapter -> arc-K.md",
       "title": "Series plan"
     },
     {
-      "path": "input/_archive/2026-12-27/outline/reveals.md",
+      "path": "input/outline/reveals.md",
       "kind": "PLAN",
       "owns": "plan of each reveal and twist: steps, chapters, order; planned deaths",
       "not_here": "the secret itself -> bible/secrets.md",
@@ -401,7 +401,7 @@
       "title": "Reveals plan"
     },
     {
-      "path": "input/_archive/2026-12-27/outline/pacing.md",
+      "path": "input/outline/pacing.md",
       "kind": "PLAN",
       "owns": "rhythm between chapters",
       "not_here": "world facts",
@@ -448,7 +448,7 @@
       "slot": "genres"
     },
     {
-      "path": "input/_archive/2026-12-27/modules/romance/romance-plan.md",
+      "path": "input/modules/romance/romance-plan.md",
       "kind": "PLAN",
       "owns": "romance stages per pair",
       "not_here": "fixed bonds -> bible/relationships.md",
@@ -457,7 +457,7 @@
       "title": "Romance plan"
     },
     {
-      "path": "input/_archive/2026-12-27/modules/romance/romance-pairs.json",
+      "path": "input/modules/romance/romance-pairs.json",
       "kind": "RULE",
       "owns": "pairs and stage limits for the romance check",
       "not_here": "prose",
@@ -514,7 +514,7 @@
       "title": "Knowledge"
     },
     {
-      "path": "input/_archive/2026-12-27/bible/appearance.md",
+      "path": "input/bible/appearance.md",
       "kind": "BIBLE",
       "owns": "physical appearance anchors for recurring characters (50 most frequent)",
       "not_here": "personality/backstory -> input/bible/characters.md",
@@ -576,7 +576,7 @@
       "title": "Foreshadowing book"
     },
     {
-      "path": "input/_archive/2026-12-27/proposals-audit.md",
+      "path": "input/proposals-audit.md",
       "kind": "PLAN",
       "owns": "conflicts the World Architect found that touch an approved decision, written as proposals; work continues without waiting",
       "not_here": "the decisions themselves -> input/proposals.md; world facts -> process/records/world-ledger.json",

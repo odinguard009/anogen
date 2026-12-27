@@ -234,7 +234,7 @@
       "title": "Techniques"
     },
     {
-      "path": "input/bible/premise.md",
+      "path": "input/_archive/2026-12-27/bible/premise.md",
       "kind": "FACT",
       "owns": "the promise of the story: pitch, central question, tone",
       "not_here": "world -> world.md; ending direction -> outline/series.md",
@@ -246,7 +246,7 @@
       "title": "Premise"
     },
     {
-      "path": "input/bible/world.md",
+      "path": "input/_archive/2026-12-27/bible/world.md",
       "kind": "FACT",
       "owns": "places, societies, institutions, daily life",
       "not_here": "special rules -> systems.md; dated history -> timeline.md",
@@ -260,7 +260,7 @@
       "title": "World"
     },
     {
-      "path": "input/bible/systems.md",
+      "path": "input/_archive/2026-12-27/bible/systems.md",
       "kind": "FACT",
       "owns": "special rules of the world (magic, technology, law, sport or school rules): limits, costs, levels",
       "not_here": "one person's abilities -> characters.md; items -> equipment.md",
@@ -273,7 +273,7 @@
       "title": "Systems"
     },
     {
-      "path": "input/bible/characters.md",
+      "path": "input/_archive/2026-12-27/bible/characters.md",
       "kind": "FACT",
       "owns": "fixed profile of each named individual",
       "not_here": "current state -> process/records/state.md; hidden truths -> secrets.md; story beats -> outline/",
@@ -284,7 +284,7 @@
       "title": "Characters"
     },
     {
-      "path": "input/bible/groups.md",
+      "path": "input/_archive/2026-12-27/bible/groups.md",
       "kind": "FACT",
       "owns": "organizations and opposing parties",
       "not_here": "single characters -> characters.md",
@@ -295,7 +295,7 @@
       "title": "Groups"
     },
     {
-      "path": "input/bible/kits.md",
+      "path": "input/_archive/2026-12-27/bible/kits.md",
       "kind": "FACT",
       "owns": "the complete combat kit of each of the 50 main people (job, class, armor, weapons, Tenet, skills, Unbind, spirit) and the Pillar and Unbind tables",
       "not_here": "personality and look -> characters.md; fight scenes -> combat.md; the rules of Tenet, Unbind and jobs -> systems.md",
@@ -309,7 +309,7 @@
       "title": "Kits"
     },
     {
-      "path": "input/bible/relationships.md",
+      "path": "input/_archive/2026-12-27/bible/relationships.md",
       "kind": "FACT",
       "owns": "bonds that exist at the start: family, history, rivalries",
       "not_here": "how bonds develop -> process/records/ and modules/romance",
@@ -321,7 +321,7 @@
       "title": "Relationships"
     },
     {
-      "path": "input/bible/secrets.md",
+      "path": "input/_archive/2026-12-27/bible/secrets.md",
       "kind": "FACT",
       "owns": "hidden truths (what is true but not yet known)",
       "not_here": "who knows what -> process/records/knowledge.md; when it may appear -> rules/reveal-guard.json",
@@ -332,7 +332,7 @@
       "title": "Secrets"
     },
     {
-      "path": "input/bible/timeline.md",
+      "path": "input/_archive/2026-12-27/bible/timeline.md",
       "kind": "FACT",
       "owns": "calendar rules and fixed dated events",
       "not_here": "chapter plans -> outline/; chapter history -> process/records/",
@@ -355,7 +355,7 @@
       "title": "Glossary"
     },
     {
-      "path": "input/bible/creatures.md",
+      "path": "input/_archive/2026-12-27/bible/creatures.md",
       "kind": "FACT",
       "owns": "kinds of beings that are not named characters (monsters, spirits, gods)",
       "not_here": "named characters -> characters.md",
@@ -364,7 +364,7 @@
       "title": "Creatures"
     },
     {
-      "path": "input/bible/combat.md",
+      "path": "input/_archive/2026-12-27/bible/combat.md",
       "kind": "FACT",
       "owns": "rules and roles of fighting; fight cards",
       "not_here": "general magic rules -> systems.md",
@@ -514,7 +514,7 @@
       "title": "Knowledge"
     },
     {
-      "path": "input/bible/appearance.md",
+      "path": "input/_archive/2026-12-27/bible/appearance.md",
       "kind": "BIBLE",
       "owns": "physical appearance anchors for recurring characters (50 most frequent)",
       "not_here": "personality/backstory -> input/bible/characters.md",

@@ -27,6 +27,12 @@ import sys
 from common import ROOT, OPS, STORY, REPO, canon_names, chapter_files, load_json, read, BIBLE, OUTLINE, RECORDS, CACHE
 
 DB = CACHE / "memory.sqlite"
+def _src(rel, typ):
+    p = ROOT / rel
+    if not p.exists() and rel.startswith('input/bible/'):
+        p = STORY / '_archive' / '2026-12-27' / 'bible' / Path(rel).name
+    return (typ, rel, p)
+
 SOURCES = [("thread", "process/records/threads.md"), ("debt", "process/records/debts.md"), ("secret", "input/bible/secrets.md"),
            ("event", "input/bible/timeline.md"), ("character", "input/bible/characters.md")]
 CH_RE = re.compile(r"\bch(?:apters?|\.)?\s*(\d+)", re.I)
@@ -151,7 +157,7 @@ def file_groups():
     """[(source_key, files_for_hash, rows_fn)] so one changed file re-indexes alone."""
     names = canon_names()
     arcs = load_json(OPS / "engine.json", {}).get("arcs", {})
-    groups = [(rel, [ROOT / rel], (lambda rel=rel, typ=typ: parse_file(rel, typ, names, arcs))) for typ, rel in SOURCES]
+    groups = [(rel, [_resolve(rel)], (lambda rel=rel, typ=typ: parse_file(rel, typ, names, arcs))) for typ, rel in SOURCES]
     groups.append(("summaries", [RECORDS / "summaries.md"] + sorted((RECORDS / "archive").glob("summaries-*.md")), lambda: parse_summaries(names)))
     _arc_files2 = sorted((OUTLINE).glob("arc-*.md"))
     _arch2 = STORY / "_archive" / "2026-12-27" / "outline"

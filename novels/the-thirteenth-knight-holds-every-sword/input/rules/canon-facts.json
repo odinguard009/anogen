@@ -4,22 +4,22 @@
   "_about": "Pinned facts for Aevum v4 rebuild (minimal, non-conflicting).",
   "facts": [
     {
-      "file": "input/bible/systems.md",
+      "file": "input/_archive/2026-12-27/bible/systems.md",
       "what": "Aevum system used (v5 direction locked in master-canon)",
       "pattern": "Aevum"
     },
     {
-      "file": "input/bible/systems.md",
+      "file": "input/_archive/2026-12-27/bible/systems.md",
       "what": "No Tenet term",
       "pattern": "Istilah \\*\\*Tenet dihapus\\*\\*"
     },
     {
-      "file": "input/bible/systems.md",
+      "file": "input/_archive/2026-12-27/bible/systems.md",
       "what": "Unbind 2 words Overbloom 3 words",
       "pattern": "Unbind\\*\\* \\(2 kata"
     },
     {
-      "file": "input/bible/systems.md",
+      "file": "input/_archive/2026-12-27/bible/systems.md",
       "what": "Eden identity mapping present",
       "pattern": "Eden = Aster/Argentine/Wren"
     },
@@ -39,12 +39,12 @@
       "pattern": "manifest 1 copy \\+ 1 effect"
     },
     {
-      "file": "input/bible/timeline.md",
+      "file": "input/_archive/2026-12-27/bible/timeline.md",
       "what": "Eden born 3 March PR 94",
       "pattern": "born 3 Mar PR 94"
     },
     {
-      "file": "input/bible/timeline.md",
+      "file": "input/_archive/2026-12-27/bible/timeline.md",
       "what": "Arc 0 starts PR 112",
       "pattern": "Arc 0 starts 31 Oct PR 112"
     },

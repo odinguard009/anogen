@@ -55,7 +55,8 @@ def retired_check():
     if not _brief.exists():
         _brief = STORY / "_archive" / "2026-12-27" / "brief.md"
     _outline_arch = STORY / "_archive" / "2026-12-27" / "outline"
-    roots = [BIBLE, OUTLINE, _brief] + ([_outline_arch] if _outline_arch.exists() else [])
+    _bible_arch = STORY / "_archive" / "2026-12-27" / "bible"
+    roots = [BIBLE, OUTLINE, _brief] + ([ _outline_arch] if _outline_arch.exists() else []) + ([_bible_arch] if _bible_arch.exists() else [])
     files = []
     for r in roots:
         files += list(r.glob("*.md")) if r.is_dir() else ([r] if r.exists() else [])
@@ -78,7 +79,9 @@ def milestone_check():
     _series = OUTLINE / "series.md"
     if not _series.exists():
         _series = STORY / "_archive" / "2026-12-27" / "outline" / "series.md"
-    files = list((BIBLE).glob("*.md")) + _arc_files() + [p for p in [_series] if p.exists()]
+    _bible_arch = STORY / "_archive" / "2026-12-27" / "bible"
+    _bfiles = list((BIBLE).glob("*.md")) + (list(_bible_arch.glob("*.md")) if _bible_arch.exists() else [])
+    files = _bfiles + _arc_files() + [p for p in [_series] if p.exists()]
     for ms in cfg.get("milestones", []):
         rx = re.compile(ms["pattern"], re.I)
         for f in files:

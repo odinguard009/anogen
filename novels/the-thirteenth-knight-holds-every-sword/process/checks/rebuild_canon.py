@@ -207,16 +207,21 @@ def anchors_stated(systems):
 
 def run():
     out = []
-    files = sorted((STORY / "outline").glob("arc-*.md"))
+    files = sorted((STORY / "outline").glob("arc-*.md")) + sorted((STORY / "_archive" / "2026-12-27" / "outline").glob("arc-*.md"))
     arc_files = {int(re.search(r"arc-(\d+)", f.name).group(1)) for f in files}
     for f in files:
         txt = read(f)
         carded = bool(re.search(r"(?m)^Ch \d+ \| date: .*\| id: ", txt))
         out += row_problems(f"outline/{f.name}", txt, carded)
-    out += ledger_problems(read(STORY / "bible" / "timeline.md"))
+    _tl = STORY / "bible" / "timeline.md"
+    if not _tl.exists():
+        _tl = STORY / "_archive" / "2026-12-27" / "bible" / "timeline.md"
+    out += ledger_problems(read(_tl))
     for p in sorted(STORY.rglob("*.md")):
         if "_archive" in p.parts:
-            continue
+            relp = p.as_posix()
+            if '/_archive/2026-12-27/bible/' not in relp and '/_archive/2026-12-27/outline/' not in relp:
+                continue
         rel = p.relative_to(STORY).as_posix()
         if rel.startswith("sources/") or rel.startswith("research/"):
             continue
@@ -226,8 +231,14 @@ def run():
         rel = "process/records/" + p.name
         out += retired_problems(rel, read(p))
     out += register_problems(read(STORY / "rules" / "world-lock.md"))
-    out += series_problems(read(STORY / "outline" / "series.md"), arc_files)
-    out += anchors_stated(read(STORY / "bible" / "systems.md"))
+    _ser = STORY / "outline" / "series.md"
+    if not _ser.exists():
+        _ser = STORY / "_archive" / "2026-12-27" / "outline" / "series.md"
+    out += series_problems(read(_ser), arc_files)
+    _sys = STORY / "bible" / "systems.md"
+    if not _sys.exists():
+        _sys = STORY / "_archive" / "2026-12-27" / "bible" / "systems.md"
+    out += anchors_stated(read(_sys))
     return out
 
 

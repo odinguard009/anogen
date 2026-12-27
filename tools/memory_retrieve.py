@@ -107,7 +107,13 @@ def summary_items(n, terms, canon):
 def memory_lines():
     """Every line/block the retriever can return; used to measure how common each name is."""
     out = []
-    for f in (RECORDS / "threads.md", BIBLE / "timeline.md", OUTLINE / "reveals.md"):
+    _timeline = BIBLE / "timeline.md"
+    if not _timeline.exists():
+        _timeline = STORY / "_archive" / "2026-12-27" / "bible" / "timeline.md"
+    _reveals = OUTLINE / "reveals.md"
+    if not _reveals.exists():
+        _reveals = STORY / "_archive" / "2026-12-27" / "outline" / "reveals.md"
+    for f in (RECORDS / "threads.md", _timeline, _reveals):
         out += [ln for ln in read(f).splitlines() if ln.strip()]
     arch = RECORDS / "archive"
     for f in (sorted(arch.glob("summaries-*.md")) if arch.is_dir() else []):

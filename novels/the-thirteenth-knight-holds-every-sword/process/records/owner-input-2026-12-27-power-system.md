@@ -40,3 +40,7 @@ Kind: RECORD | Owns: owner decisions for Aevum/power canon | Not here: final can
 Owner note: "Cek lagi semua, jangan salah dan melewatkan apapun"
 
 - Follow-up execution (Fase 2): CFX-009M host mapping resolved from `input/bible/creatures.md` (SOV-001..010): Melsche/Eden, Sepiroth/Eden(Gate from Liora), Myrrhen/Clara, Kaelthos/Han Shuzhen, Vehra/Dragomira then Valerius (arc 13), Ashkar/Rowan, Niveth/Ishani, Thalos/Kirana, Aurelune/Lysette, Kaurveth/Ambrose Kell. Dragon armor Arc 17+ proposal table DRA-010..021 added.
+
+## Owner Input (2026-12-27 follow-up 2)
+1. Kaurveth redemption: setelah Kaurveth dikalahkan, coba pindahkan host-nya ke salah satu karakter utama (opsi redemption arc). (Catatan: ini konflik dengan catatan ending creatures saat ini "Kaurveth given an ending through him; Kell survives, emptied..." -> perlu keputusan canon.)
+2. Nama dragon armor terlalu generic; samakan keunikan nama dengan nama armor Eden ([Eclipse Sovereign]/[Solacryn]/[Umbraxis] style — unik, non-generic).

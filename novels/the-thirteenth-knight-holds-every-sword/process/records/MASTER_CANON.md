@@ -85,6 +85,7 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 | CHG-006 | 2026-12-27 | Mana metal name corrected | Zirconia -> Zerphinia (canon) | LOCKED |
 | CHG-007 | 2026-12-27 | MASTER_CANON v1.0 Fase 1 draft | full WRLD/CHAR/POWR/STRY tables expanded | DRAFT |
 | CHG-008 | 2026-12-27 | Owner conflict resolutions applied | Tesk final; Vault hard Zerphinia-only A; Aevum v5 accepted; naming free/unique rule (OPN-002 overridden); Hollowbrand system yes; Noctyrr Gate cleanup yes; spirit body Zerphinia yes; all names unique/non-generic; dragon armor Arc 17+; evolution every 4 arcs | LOCKED |
+| CHG-009 | 2026-12-27 | Dragon armor names de-genericized + Kaurveth redemption input | Armor names replaced with unique mythic names; redemption/host-transfer idea recorded as OPEN (CFX-010/OPN-017) | DRAFT |
 
 ## 1.5 Open Decisions
 | ID | Topic | Question | Default/proposal | Status |
@@ -602,15 +603,15 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 | DRA-010 | Eden Aster Argentine | Melsche (special) + Sepiroth Gate bearer | [Eclipse Sovereign] (existing combined) | Arc 17+ key battles | LOCKED(name existing) |
 | DRA-011 | Sepiroth (god-form) | Sepiroth (own) | [Solacryn] (existing) | Arc 17+ divine scenes | LOCKED(name) |
 | DRA-012 | Melsche (god-form) | Melsche (own) | [Umbraxis] (existing) | Arc 17+ divine scenes | LOCKED(name) |
-| DRA-013 | Clara Belmont | Myrrhen | [Myrr Oathforge] | Arc 17+ | PROPOSAL |
-| DRA-014 | Rowan Tallis | Ashkar | [Ashkar Sunforge] | Arc 17+ | PROPOSAL |
-| DRA-015 | Ishani of Saravant | Niveth | [Niveth Dreamforge] | Arc 17+ | PROPOSAL |
-| DRA-016 | Han Shuzhen | Kaelthos | [Kaelthos Stoneforge] | Arc 17+ | PROPOSAL |
-| DRA-017 | Empress Dragomira | Vehra (pre-jump) | [Vehra Loomforge] | Arc 17+ (before/if present) | PROPOSAL |
-| DRA-018 | Valerius Aurenmark | Vehra (post-jump arc 13) | [Vehra Edictforge] | Arc 17+ | PROPOSAL |
-| DRA-019 | Admiral Kirana | Thalos | [Thalos Tideforge] | Arc 17+ | PROPOSAL |
-| DRA-020 | Lysette Maren Hollen | Aurelune | [Aurelune Seedforge] | Arc 17+ | PROPOSAL |
-| DRA-021 | Ambrose Kell | Kaurveth | [Kaurveth Hungerforge] | Arc 17+ antagonist context | PROPOSAL |
+| DRA-013 | Clara Belmont | Myrrhen | [Sylvaen Marrowgale] | Arc 17+ | PROPOSAL |
+| DRA-014 | Rowan Tallis | Ashkar | [Solbrand Aurix] | Arc 17+ | PROPOSAL |
+| DRA-015 | Ishani of Saravant | Niveth | [Oneirath Noctil] | Arc 17+ | PROPOSAL |
+| DRA-016 | Han Shuzhen | Kaelthos | [Ferrakos Lithrend] | Arc 17+ | PROPOSAL |
+| DRA-017 | Empress Dragomira | Vehra (pre-jump) | [Ordivael Threnyx] | Arc 17+ (before/if present) | PROPOSAL |
+| DRA-018 | Valerius Aurenmark | Vehra (post-jump arc 13) | [Dictarion Vhalos] | Arc 17+ | PROPOSAL |
+| DRA-019 | Admiral Kirana | Thalos | [Thalrion Abyssare] | Arc 17+ | PROPOSAL |
+| DRA-020 | Lysette Maren Hollen | Aurelune | [Aurevyn Primora] | Arc 17+ | PROPOSAL |
+| DRA-021 | Ambrose Kell | Kaurveth | [Voragor Nethrul] | Arc 17+ antagonist/redemption context (see OPN-017) | PROPOSAL |
 
 > Note: Sovereign-to-host mapping must be rechecked against `bible/creatures.md` before lock. I marked uncertain mappings as CONFLICT.
 
@@ -782,6 +783,7 @@ Total input files: 68 (all inventoried).
 | ID | Konflik | Status |
 |---|---|---|
 | CFX-009M | Mapping Sovereign->will-bearer host (Lysette/Aurelune, Theodric line, Kaurveth host, dll.) | RESOLVED (mapped from creatures.md; see SOV-001..010) |
+| CFX-010 | Kaurveth ending vs redemption | creatures: "Kaurveth given an ending through him; Kell survives, emptied..." Owner wants redemption option: after defeat move host to a main character. | OPEN (owner decision) |
 | OPN-010 | Finalisasi Overbloom names (unik/non-generic, bebas posisi) | OPEN |
 | OPN-011 | Finalisasi gear evolution names | OPEN |
 | OPN-012 | Finalisasi mekanik Hollowbrand | OPEN |

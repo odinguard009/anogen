@@ -154,7 +154,20 @@ def factory_leaks():
             cfg = json.loads(read(d, "{}") or "{}")
         except ValueError:
             continue
-        for w in list(cfg.get("cast", [])) + [cfg.get("monster_main_name", "")] + list(cfg.get("factory_banned", [])):
+        cast = cfg.get("cast", [])
+        if isinstance(cast, dict):
+            cast_names = []
+            for k, v in cast.items():
+                cast_names.append(k)
+                if isinstance(v, str):
+                    # include bracketed names like [Rill]
+                    import re as _re
+                    cast_names += _re.findall(r"\[([^\]]+)\]", v)
+                elif isinstance(v, dict):
+                    cast_names += [str(x) for x in v.get('names',[]) if x]
+        else:
+            cast_names = list(cast)
+        for w in cast_names + [cfg.get("monster_main_name", "")] + list(cfg.get("factory_banned", [])):
             if w and len(w) >= 4:
                 words.add(w)
     if not words:

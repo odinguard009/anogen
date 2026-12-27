@@ -86,3 +86,20 @@ Owner note: "Cek lagi semua, jangan salah dan melewatkan apapun"
 3. Fase 3.8 dipindah di atas 3.7 dan hanya buat formatnya saja sampai optimal.
 4. Fase 3.7 dimasukkan ke Fase 4. Sebelum mengeksekusi Fase 4, buat draf arc dan plot dulu.
 5. Fokus sekarang di Fase 3. Jangan jalankan plan dulu. Cek ulang minimal 2x, asah/poles sampai maksimal.
+
+
+## Owner Decisions (2026-12-27 follow-up 10) — CONFIRMED
+1. ISS-005: **A**. Setujui wording baru (`Heart Lock Sovereign Signet`, `butler/aide`).
+2. ISS-002/ISS-014: **A**. Refactor tool path bertahap lalu arsip batch kecil sampai habis (sebelum Fase 4).
+3. ISS-001/ISS-015: **A dulu lalu B**. Cukupkan scaffold + WARN sekarang, lalu ketatkan setelah pilot.
+4. ISS-003: **B**. Update `world-lock.json` cast ke format lebih lengkap + sesuaikan alat.
+5. ISS-006/ISS-010: **A**. Sync/update sekarang sampai sama dengan master-canon.
+6. DPN-001/ISS-007: Owner minta **hapus dan arsipkan dulu chapter dan rilis yang sekarang; nanti rilis ulang yang baru**. (Perlu detail aman: arsip lokal chapter dulu, lalu keputusan terpisah untuk hapus release/tag GitHub remote.)
+
+
+## Owner Decisions (2026-12-27 follow-up 11)
+- 6 lokal: YA, arsipkan chapter sekarang.
+- 6 remote: A, hapus release + tag GitHub untuk rilis lama (hanya chapter/rilis). Detail tag/pola masih perlu dikonfirmasi sebelum eksekusi remote.
+
+- 6 lokal detail: simpan `chapter-001` tetap aktif (boleh revisi kecil nanti, mis. tambah keterangan Veil/Hushborn). Arsipkan chapter 002-100.
+- 6 remote detail: hapus semua release+tag GitHub `by-opencode-*` (akan upload ulang setelah produksi baru).

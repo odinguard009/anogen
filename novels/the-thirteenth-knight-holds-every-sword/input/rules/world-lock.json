@@ -114,18 +114,84 @@
     "Mawgate": "tunnel",
     "Landlord": "voice"
   },
-  "cast": [
-    "Rowan",
-    "Eden",
-    "Lysette",
-    "Felix",
-    "Valerius",
-    "Clara",
-    "Harrow",
-    "Seraphine",
-    "Harman",
-    "Ishani"
-  ],
+  "cast": {
+    "Eden Wren": {
+      "role": "main protagonist / Thirteenth Vigil",
+      "age": 18,
+      "year": 5,
+      "house": "Hallowcrest",
+      "notes": "Aevaseed user [Noctyrr],[Arkheva],[Corvalis]; lance [Exa], sword [Inead]"
+    },
+    "Lysette Hollen": {
+      "role": "female lead / discipline committee leader",
+      "age": 18,
+      "year": 5,
+      "house": "Hallowcrest",
+      "notes": "pistols [Rill]+[Tesk]"
+    },
+    "Rowan Tallis": {
+      "role": "Year 5 friend",
+      "age": 18,
+      "year": 5,
+      "house": "Hallowcrest",
+      "notes": "[Oris] shield"
+    },
+    "Clara Belmont": {
+      "role": "Year 5 friend",
+      "age": 18,
+      "year": 5,
+      "house": "Hallowcrest",
+      "notes": "[Sunward]"
+    },
+    "Felix Ashgrove": {
+      "role": "Year 5 friend",
+      "age": 18,
+      "year": 5,
+      "house": "Hallowcrest",
+      "notes": "[Nera] long rifle"
+    },
+    "Piers Lund": {
+      "role": "Year 5 friend",
+      "age": 18,
+      "year": 5,
+      "house": "Hallowcrest",
+      "notes": "[Mora]"
+    },
+    "Mira Dosh": {
+      "role": "Year 5 friend",
+      "age": 18,
+      "year": 5,
+      "house": "Hallowcrest",
+      "notes": "support"
+    },
+    "Tomas Hine": {
+      "role": "Year 5 friend",
+      "age": 18,
+      "year": 5,
+      "house": "Hallowcrest",
+      "notes": "support"
+    },
+    "Vespera Vane": {
+      "role": "rival/support",
+      "notes": "[Emberfang]"
+    },
+    "Garrick Holt": {
+      "role": "knight/support",
+      "notes": "[Sentinel]"
+    },
+    "Aster Wren": {
+      "role": "family",
+      "notes": "Great Family Wren"
+    },
+    "Valerius Wren": {
+      "role": "family",
+      "notes": "Great Family Wren"
+    },
+    "Darian Wren": {
+      "role": "family",
+      "notes": "Great Family Wren"
+    }
+  },
   "surname_exempt": [
     "Eden",
     "Harrow",

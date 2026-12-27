@@ -38,3 +38,5 @@ Kind: RECORD | Owns: owner decisions for Aevum/power canon | Not here: final can
 9. CFX-009 / Dragon armor: Manifest mechanical armor dan pemakaian dragon armor digunakan di **Arc 17 ke atas**. Evolusi power setiap **4 arc sekali** untuk semua karakter utama.
 
 Owner note: "Cek lagi semua, jangan salah dan melewatkan apapun"
+
+- Follow-up execution (Fase 2): CFX-009M host mapping resolved from `input/bible/creatures.md` (SOV-001..010): Melsche/Eden, Sepiroth/Eden(Gate from Liora), Myrrhen/Clara, Kaelthos/Han Shuzhen, Vehra/Dragomira then Valerius (arc 13), Ashkar/Rowan, Niveth/Ishani, Thalos/Kirana, Aurelune/Lysette, Kaurveth/Ambrose Kell. Dragon armor Arc 17+ proposal table DRA-010..021 added.

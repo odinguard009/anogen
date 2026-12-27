@@ -395,6 +395,8 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 | PWR-010 | Naming | Aevaseed 1 word; Unbind 2; Overbloom 3. Gear evolution name up to 3 words. | LOCKED(format) |
 | PWR-011 | Anti-filler | show call/conduit/effect/cost through action. | LOCKED |
 | PWR-012 | Name freedom rule | Aevaseed/Unbind/Overbloom names are free as long as unique per character and non-generic; position/word-reuse not required. | LOCKED (owner 2026-12-27, overrides OPN-002) |
+| PWR-015 | Dragon armor cadence | Manifest/use mechanical dragon armor Arc 17+. | LOCKED (owner 2026-12-27) |
+| PWR-016 | Main-character evolution cadence | Power evolution every 4 arcs for all main characters. | LOCKED (owner 2026-12-27) |
 | PWR-013 | Clarity rule | Each major action: "A activates (Aevaseed call), conduit X, effect Y, limit/cost Z, enemy responds W". | LOCKED |
 | PWR-014 | Power evolution cadence | Every main character gets power evolution every 4 arcs. | LOCKED (owner 2026-12-27) |
 
@@ -486,7 +488,7 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 | GRR-005 | Eden | Noctyrr Gate | divine interface | n/a | Noctyrr | void-door access (replaces Vacuss Door) | Noctyrr Gateward | Noctyrr Gateward Sovereign | DRAFT |
 | GRR-006 | Eden | Vault Card | item | yes/compatible | Arkheva | store/summon Zerphinia items (per CFX-002 decision) | Vault Card Sigil | Vault Card Sigil Aevum | DRAFT |
 | GRR-007 | Lysette | Rill | weapon | yes | Auda | trace/bind shot | Rill Trace | Rill Trace Quelloris | LOCKED base |
-| GRR-008 | Lysette | Tesk/Tesk | weapon | yes | Auda | second bind/support shot | Tesk Mark | Tesk Mark Quelloris | CONFLICT(CFX-001) |
+| GRR-008 | Lysette | Tesk | weapon | yes | Auda | second bind/support shot | Tesk Mark | Tesk Mark Quelloris | CONFLICT(CFX-001) |
 | GRR-009 | Lysette | Sablerune Coat | armor | yes | Auda | stabilizer full-body | Sablerune Wardcoat | Sablerune Wardcoat Aegis | LOCKED base |
 | GRR-010 | Lysette | Vesper | spirit | yes | Auda | sense relay | Vesper Relay | Vesper Relay Witnessmark | LOCKED base |
 | GRR-011 | Rowan | Oris | weapon | yes | Tirra | dawn thrust | Oris Dawn | Oris Dawn Solvaris | LOCKED base |
@@ -580,21 +582,35 @@ Sources: ALL files under `novels/the-thirteenth-knight-holds-every-sword/input/`
 | DRA-004 | Activation | high-stakes will resonance + consent/trigger condition (TBD). | DRAFT |
 | DRA-005 | Limit/cost | heavy mana/stamina/focus; short duration; no free win; cannot bypass reveal locks. | DRAFT |
 
-### Will-Bearer / Armor List (PROPOSAL for CFX-009/OPN-013)
-| ID | Will-bearer / Host | Sovereign will | Dragon Armor name (PROPOSAL) | Arc 17+ use note | Status |
+### Sovereign Host Mapping (canon, from creatures.md)
+| ID | Sovereign | Mortal host / will-bearer | Notes | Status |
+|---|---|---|---|---|
+| SOV-001 | Melsche | Eden Aster Argentine (gift/reincarnation; special) | Melsche free/stayed as lid; essence given to unborn Eden. | LOCKED |
+| SOV-002 | Sepiroth | Eden Aster Argentine (Gate passed from Liora at death) | Sepiroth bound to gate, not person; Eden holds Gate. | LOCKED |
+| SOV-003 | Myrrhen | Clara Belmont | Dormant -> Wellspring arc 12. | LOCKED |
+| SOV-004 | Kaelthos | Han Shuzhen | Jade General. | LOCKED |
+| SOV-005 | Vehra | Empress Dragomira (then Valerius Aurenmark from arc 13) | host jumps arc 13. | LOCKED |
+| SOV-006 | Ashkar | Rowan Tallis | Dormant Dawnbreak. | LOCKED |
+| SOV-007 | Niveth | Ishani of Saravant | secret host. | LOCKED |
+| SOV-008 | Thalos | Admiral Kirana | known. | LOCKED |
+| SOV-009 | Aurelune | Lysette Maren Hollen | dormant Witness/Seedtime arc 14. | LOCKED |
+| SOV-010 | Kaurveth | Ambrose Kell | will bound in mortal line. | LOCKED |
+
+### Will-Bearer / Mechanical Dragon Armor (Arc 17+, PROPOSAL names)
+| ID | Will-bearer / Host | Sovereign will | Mechanical Dragon Armor name (PROPOSAL, unique/non-generic) | Arc 17+ use note | Status |
 |---|---|---|---|---|---|
-| DRA-010 | Eden Aster Argentine | Melsche heir/hearth (special) + covenant path | [Eclipse Sovereign] (existing) / Eden personal form TBD | Arc 17+ key battles | DRAFT |
+| DRA-010 | Eden Aster Argentine | Melsche (special) + Sepiroth Gate bearer | [Eclipse Sovereign] (existing combined) | Arc 17+ key battles | LOCKED(name existing) |
 | DRA-011 | Sepiroth (god-form) | Sepiroth (own) | [Solacryn] (existing) | Arc 17+ divine scenes | LOCKED(name) |
 | DRA-012 | Melsche (god-form) | Melsche (own) | [Umbraxis] (existing) | Arc 17+ divine scenes | LOCKED(name) |
-| DRA-013 | Clara Belmont | Myrrhen | [Verdant Myrdrake] (proposal) | Arc 17+ | PROPOSAL |
-| DRA-014 | Rowan Tallis | Ashkar | [Dawn Ashdrake] (proposal) | Arc 17+ | PROPOSAL |
-| DRA-015 | Ishani of Saravant | Niveth | [Somnus Nivdrake] (proposal) | Arc 17+ | PROPOSAL |
-| DRA-016 | King Theodric IV / throne line (confirm) | Aurelune? (needs confirm) | [Aurelion Regidrake] (proposal) | Arc 17+ | CONFLICT(SOV mapping) |
-| DRA-017 | Han Shuzhen | Kaelthos | [Kael Formdrake] (proposal) | Arc 17+ | PROPOSAL |
-| DRA-018 | Empress Dragomira (or successor host) | Vehra | [Vehra Loomdrake] (proposal) | Arc 17+ | PROPOSAL |
-| DRA-019 | Admiral Kirana | Thalos | [Thalos Tidedrake] (proposal) | Arc 17+ | PROPOSAL |
-| DRA-020 | Lysette Hollen | Aurelune (dormant line per canon) | [Aurelune Lumedrake] (proposal) | Arc 17+ | CONFLICT(mapping) |
-| DRA-021 | Ambrose Kell / Kaurveth host | Kaurveth (corrupted) | [Kaurveth Mawdrake] (proposal) | Arc 17+ antagonist | CONFLICT(host) |
+| DRA-013 | Clara Belmont | Myrrhen | [Myrr Oathforge] | Arc 17+ | PROPOSAL |
+| DRA-014 | Rowan Tallis | Ashkar | [Ashkar Sunforge] | Arc 17+ | PROPOSAL |
+| DRA-015 | Ishani of Saravant | Niveth | [Niveth Dreamforge] | Arc 17+ | PROPOSAL |
+| DRA-016 | Han Shuzhen | Kaelthos | [Kaelthos Stoneforge] | Arc 17+ | PROPOSAL |
+| DRA-017 | Empress Dragomira | Vehra (pre-jump) | [Vehra Loomforge] | Arc 17+ (before/if present) | PROPOSAL |
+| DRA-018 | Valerius Aurenmark | Vehra (post-jump arc 13) | [Vehra Edictforge] | Arc 17+ | PROPOSAL |
+| DRA-019 | Admiral Kirana | Thalos | [Thalos Tideforge] | Arc 17+ | PROPOSAL |
+| DRA-020 | Lysette Maren Hollen | Aurelune | [Aurelune Seedforge] | Arc 17+ | PROPOSAL |
+| DRA-021 | Ambrose Kell | Kaurveth | [Kaurveth Hungerforge] | Arc 17+ antagonist context | PROPOSAL |
 
 > Note: Sovereign-to-host mapping must be rechecked against `bible/creatures.md` before lock. I marked uncertain mappings as CONFLICT.
 
@@ -765,11 +781,11 @@ Total input files: 68 (all inventoried).
 ## 7.3 Konflik tersisa (OPEN)
 | ID | Konflik | Status |
 |---|---|---|
-| CFX-009M | Mapping Sovereign->will-bearer host (Lysette/Aurelune, Theodric line, Kaurveth host, dll.) | OPEN (perlu cek `bible/creatures.md`) |
+| CFX-009M | Mapping Sovereign->will-bearer host (Lysette/Aurelune, Theodric line, Kaurveth host, dll.) | RESOLVED (mapped from creatures.md; see SOV-001..010) |
 | OPN-010 | Finalisasi Overbloom names (unik/non-generic, bebas posisi) | OPEN |
 | OPN-011 | Finalisasi gear evolution names | OPEN |
 | OPN-012 | Finalisasi mekanik Hollowbrand | OPEN |
-| OPN-013 | Finalisasi nama dragon armor per will-bearer | OPEN |
+| OPN-013 | Finalisasi nama dragon armor per will-bearer | PROPOSAL (DRA-010..021, needs owner approve) |
 
 ## 7.4 Catatan penting
 | ID | Catatan | Status |

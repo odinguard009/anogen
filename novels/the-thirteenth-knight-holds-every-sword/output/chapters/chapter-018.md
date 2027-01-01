@@ -26,7 +26,7 @@ Marin nodded. Eden stayed near the wall, out of the way. Lysette had gone to fil
 
 Rowan leaned toward Eden and whispered, "She does that."
 
-Eden nodded. Clara cleaned the skin and spread salve over it. Her mana moved as she worked, a soft warmth under her palms, and not bright, and not showy. The kind of healing meant for pain and swelling, not for glory. Marin's breathing eased. Clara kept going. She checked the ankle wrap. She checked the scrape on his neck. She asked if he felt sick, if the room spun, if he could see clearly. Marin answered in small pieces.
+Eden nodded while Clara cleaned the skin and spread salve over it. Her mana moved as she worked, a soft warmth under her palms, quiet rather than showy. It was the kind of healing meant for pain and swelling, not for glory. Marin's breathing eased, and Clara kept going. She checked the ankle wrap and the scrape on his neck. She asked if he felt sick, if the room spun, if he could see clearly. Marin answered in small pieces.
 
 "Just tired," he said.
 
@@ -264,16 +264,16 @@ Mira did not push. Lysette closed her slate at last.
 
 "Morning report," she said quietly. "Then rest. All of us."
 
-Rowan made a sleepy sound of agreement, and Felix said nothing from the corridor, which meant he agreed too, while Eden leaned his head back against the wall. The infirmary lamp burned low. For tonight the boy was alive, Clara was warm under a blanket, and Squad Nine had a door between them and the dark. It was not victory. It was enough. The boy swallowed. Mira's face did not change, but she moved a little closer to the cot. Rowan sat on the floor with his back to the wall, making himself smaller than usual.
+Rowan made a sleepy sound of agreement while Felix said nothing from the corridor, which meant he agreed too. Eden leaned his head back against the wall as the infirmary lamp burned low. For tonight the boy was alive, Clara was warm under a blanket, and Squad Nine had a door between them and the dark. It was not victory. It was enough. The boy swallowed. Mira's face did not change, but she moved a little closer to the cot. Rowan sat on the floor with his back to the wall, making himself smaller than usual.
 
 "Do you want us to stay?" Rowan asked.
 
-Marin hesitated. Clara answered for him, and "A little while."
+Marin hesitated, and Clara answered for him. "A little while."
 
 So they stayed. Mira took the chair by the door. Rowan sat on the floor and tried to be quiet, which lasted four breaths. Eden leaned against the wall and watched the corridor through the gap. The academy was different at night, and less shouting, and more footsteps that meant something. Clara checked Marin's blanket and then let herself lean back in the chair. Her eyes closed. Mira looked over, and "Don't sleep there."
 
 "I'm not sleeping," Clara said.
 
-She was asleep in under a minute, and Rowan looked at Eden, so Eden put a finger to his lips. Rowan nodded with great seriousness and immediately bumped his elbow on the crate. Mira closed her eyes in pain. Marin watched them, and this time the smile came through. It was small. It was real. Eden felt something in his chest loosen. Not relief, and not fully. But the room was warm, and the boy was alive, and clara was breathing, and mira was on guard, and rowan was trying. For one night, that was enough to hold. He looked at Marin's wrist again. Finger marks. A number. Seven was late. The words came back. Eden kept his face still.
+She was asleep in under a minute, and Rowan looked at Eden, so Eden put a finger to his lips. Rowan nodded with great seriousness and immediately bumped his elbow on the crate, which made Mira close her eyes in pain while Marin watched them. This time the smile came through. It was small. It was real. Eden felt something in his chest loosen. Not relief, and not fully. But the room was warm, and the boy was alive, and clara was breathing, and mira was on guard, and rowan was trying. For one night, that was enough to hold. He looked at Marin's wrist again. Finger marks. A number. Seven was late. The words came back. Eden kept his face still.
 
 Outside the infirmary, the city had gone dark. Somewhere under that dark, a route still moved. He would carry that. Tonight, Clara could sleep.

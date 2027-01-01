@@ -56,11 +56,7 @@ The center stretched anyway.
 
 Clara had to take two quick steps to keep up with the crate. Felix fell half a pace behind because the rear line widened. Eden saw the gap open on the left inner side, between Mira's shield and Clara's shoulder.
 
-It was small.
-
-Small gaps were how people died.
-
-A wooden clapper snapped from behind the barrel.
+It was small. Small gaps were how people died. A wooden clapper snapped from behind the barrel.
 
 Durn's assistants threw sand bags from the ditch line. One thumped into the dirt where Clara would have been if the drill had been real. Another struck Piers in the leg.
 
@@ -138,9 +134,7 @@ On the third run Durn changed the drill without warning. An assistant shoved a b
 
 Mira adjusted before the gap became space. Clara stepped in behind the shield edge. Tomas dropped back half a pace on his own.
 
-The sand bag hit dirt.
-
-The fourth run came with noise. Two assistants banged wooden sticks together behind the posts to mimic shouting. Piers flinched toward the sound.
+The sand bag hit dirt. The fourth run came with noise. Two assistants banged wooden sticks together behind the posts to mimic shouting. Piers flinched toward the sound.
 
 "Eyes front," Lysette called from the side.
 
@@ -196,7 +190,7 @@ Rowan looked at Eden with a tired grin. "You hear that? You're the line-reader n
 
 "It is now," Piers said.
 
-Durn ignored them. "Run it once more. Same formation. If the gap opens, I fail the whole squad.
+Durn ignored them. "Run it once more in the same formation, and if the gap opens I fail the whole squad.
 
 "My arms are filing a legal case," Piers said.
 
@@ -218,11 +212,7 @@ Durn looked at Eden. "Aster."
 
 "You do not lead. You correct. That keeps people alive. Do not hide it so well that it becomes useless."
 
-The words landed harder than Eden wanted.
-
-He gave the only safe answer. "Yes, instructor."
-
-Lysette closed her slate.
+The words landed harder than Eden wanted. He gave the only safe answer. "Yes, instructor." Lysette closed her slate.
 
 When Durn dismissed them, the squad drifted toward the water barrel. Rowan filled a cup and handed it to Clara first, then Mira, then Tomas. He came to Eden last.
 

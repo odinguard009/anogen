@@ -64,7 +64,7 @@ He could do it without telling anyone why, and no one would think twice about a 
 
 He stood, checked the roofline, and moved back to the ladder. The cat watched him go as if he were the one trespassing. Eden climbed down, boots still in hand, and eased the dorm window shut behind him, and the latch clicked softly.
 
-He stood still and waited for the sound to pass. There were no footsteps in the hall, no voice, no knock.
+He stood still and waited for the sound to pass. There were no footsteps in the hall. No voice came, no knock.
 
 He set the boots under the desk where the damp would not leave marks on the floorboards by morning. The soles were dark with roof grit. He wiped them with an old cloth and tucked the cloth away. Small traces were how covers died, a smudge on a stair, mud in the wrong place, a question asked by someone who was only curious once, and he checked his hands next. A thin scrape marked one knuckle from the roof tile, and no blood. Nothing Clara would notice tomorrow unless she was looking for it. He washed the grit from his palms, dried them, and sat on the bed.
 

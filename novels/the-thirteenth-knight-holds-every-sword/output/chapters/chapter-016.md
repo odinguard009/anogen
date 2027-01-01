@@ -12,9 +12,9 @@ At first his fingers had been too fast because fast meant panic, and panic made 
 
 The code resolved in pieces.
 
-*CELL CONFIRMED, LOW RANK. DO NOT ENGAGE PUBLIC, TRACE ONLY.*
+*CELL CONFIRMED, LOW RANK; DO NOT ENGAGE PUBLIC; TRACE ONLY.*
 
-Eden read it twice. The message meant a low-rank cell, which fit the drain, the moved grate, the rough mark, the missing runner, the silence around all of it. It fit the pattern the master had put on the board too: missing people, hidden signs, ash where it should not be, eden looked down at the token, a low-rank cell still took lives. Low rank only meant the hand near the street, and it did not mean harmless. He had seen what low-rank hands could do when someone above them wanted a door opened, the runner might still be alive. The thought was dangerous because it made urgency feel like permission. He forced the thought into order, and trace only.
+Eden read it twice. The message meant a low-rank cell, which fit the drain, the moved grate and the rough mark, with the missing runner implied. It fit the pattern the master had put on the board too: missing people, hidden signs, ash where it should not be, eden looked down at the token, a low-rank cell still took lives. Low rank only meant the hand near the street, and it did not mean harmless. He had seen what low-rank hands could do when someone above them wanted a door opened, the runner might still be alive. The thought was dangerous because it made urgency feel like permission. He forced the thought into order, and trace only.
 
 Find where the route moved and who touched it, then learn what the cell was feeding. He pressed his thumb against the token and tapped back the receipt code.
 
@@ -22,7 +22,7 @@ Find where the route moved and who touched it, then learn what the cell was feed
 
 He kept the taps light because stone on stone would carry if someone was awake below. He used the soft pad of his thumb and counted the gaps by breath, since a careless answer could expose a channel faster than silence. The Vigil had lost people to carelessness, and not always in battle. Sometimes in small moments like this, when a tired hand moved too hard and the wrong wall had ears. Eden shifted his weight and checked the ladder line again, and still clear, and the token warmed again, and another message came through, slower.
 
-*NO NAMES, NO HERO WORK, KEEP COVER.*
+*NO NAMES; NO HERO WORK; KEEP COVER.*
 
 Eden almost smiled. The sender did not need to sign, and the caution said enough, and he tapped back.
 
@@ -42,7 +42,7 @@ The two lives were touching more often now. That was how mistakes happened. In c
 
 And if he kept the cover too well, the cell would keep moving, he hated that kind of math. The Vigil had warned him about this exact shape. A cover that works too well becomes a second life, and a second life grows roots. Roots make you hesitate when the order comes. He had told himself Hallowcrest was only a route, and in, and learn, and watch, and out. It was not feeling like that anymore.
 
-When Clara pushed food into his hands, when Rowan called him back into formation, when Lysette stood over a bad report and made it fair anyway, the cover gained weight. Weight could steady a person, and it could also drown him, a soft scrape sounded behind him. Eden's hand went to his knife, and he did not draw it.
+When Clara pushed food into his hands or Rowan called him back into formation, the cover gained weight. When Lysette stood over a bad report and made it fair anyway, it gained more. Weight could steady a person, and it could also drown him, a soft scrape sounded behind him. Eden's hand went to his knife, and he did not draw it.
 
 A cat stepped onto the roof ridge, paused, and stared at him with offended yellow eyes. It carried the smell of fish and old straw, eden let out a slow breath.
 
@@ -64,13 +64,13 @@ He could do it without telling anyone why, and no one would think twice about a 
 
 He stood, checked the roofline, and moved back to the ladder. The cat watched him go as if he were the one trespassing. Eden climbed down, boots still in hand, and eased the dorm window shut behind him, and the latch clicked softly.
 
-He stood still and waited for the sound to pass. There were no footsteps in the hall, no voice, no knock, no turn of a latch.
+He stood still and waited for the sound to pass. There were no footsteps in the hall, no voice, no knock.
 
 He set the boots under the desk where the damp would not leave marks on the floorboards by morning. The soles were dark with roof grit. He wiped them with an old cloth and tucked the cloth away. Small traces were how covers died, a smudge on a stair, mud in the wrong place, a question asked by someone who was only curious once, and he checked his hands next. A thin scrape marked one knuckle from the roof tile, and no blood. Nothing Clara would notice tomorrow unless she was looking for it. He washed the grit from his palms, dried them, and sat on the bed.
 
 The room was dark and quiet, he did not light the lamp. Darkness was safer, and it also made every sound sharper. Eden sat on the edge of the bed and listened for movement in the corridor, and a door closed far away, and someone coughed in sleep, and the building settled. He took the token from under his shirt and held it in his palm. It was plain stone again, with no glow, no mark, no proof, and that was the point.
 
-He lifted the loose floorboard under the bed frame and placed the token in the cloth pouch beside the cipher strip and the small notebook. The pouch held little: ink, paper, a thin wire hook, a folded map of Norhaven's lower streets, and a spare cloth wrap.
+He lifted the loose floorboard under the bed frame and placed the token in the cloth pouch beside the cipher strip and the small notebook. The pouch held little: ink, paper, a thin wire hook and a folded map of Norhaven's lower streets.
 
 Tools for a life he was not supposed to have here. He paused with the notebook in his hand. The drain mark was already drawn, and the boot spacing, the nail with the cloth strip, he added one line beneath it.
 

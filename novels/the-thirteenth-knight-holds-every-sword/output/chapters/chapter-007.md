@@ -4,7 +4,7 @@
 
 The rumor reached Eden in the washroom, between a complaint about cold water and a joke about breakfast porridge. He had not been looking for it, and that was the annoying part.
 
-Two second-year cadets stood by the drain basin, sleeves rolled, voices low in the way people used when they wanted to sound important without being overheard by instructors. "...near the old kiln road," one said. "Night watch heard screaming." The other answered that it was animals, but the first insisted animals did not leave ash marks on stone. Eden kept his hands in the basin and his face empty, scrubbed the soap from his knuckles, dried them, and left before the cadets noticed they had given him anything.
+Two second-year cadets stood by the drain basin, sleeves rolled, voices low in the way people used when they wanted to sound important without being overheard by instructors. "...near the old kiln road," one said. "Night watch heard screaming." The other answered that it was animals, but the first insisted animals did not leave ash marks on stone. Eden kept his hands in the basin and his face empty, scrubbed the soap from his knuckles and dried them, also left before the cadets noticed they had given him anything.
 
 Back in his room, the afternoon schedule lay open on his desk. Equipment care, formation review, curfew.
 
@@ -60,7 +60,7 @@ On the way he passed above a bakery yard where a lone apprentice was loading flo
 
 The brickworks sat at the edge of the kiln road like a broken tooth. Half the kilns had collapsed in the fire. The others stood blackened and hollow, their mouths open to the night. The ash trace was stronger here.
 
-Eden dropped into a side alley, landed soft, and listened.
+Eden dropped into a side alley and landed soft, also listened.
 
 He let Noctyrr's sense narrow to the nearest walls. The trace was there, but weak and stale. It clung to the stone the way old smoke clung to cloth. Real residue, wrong age.
 
@@ -94,7 +94,7 @@ The lantern-carrier turned, and the light hit his face. There were no bruised ve
 
 "Let me out, you idiots!"
 
-The voice was angry, drunk, and very alive.
+The voice was angry and drunk, also very alive.
 
 The first man swore. "Shut him up before the watch hears."
 
@@ -106,7 +106,7 @@ The sack kicked. The first man yelped and dropped the lantern. It rolled, flared
 
 Eden stayed frozen in the dark.
 
-The drunk inside the sack kept cursing, now about his missing boot. The second man hissed that they should have taken the easier mark by the river. Neither of them used Veil signs. Neither of them moved with trained caution. They were sloppy, loud, and scared of the city watch.
+The drunk inside the sack kept cursing, now about his missing boot. The second man hissed that they should have taken the easier mark by the river. Neither of them used Veil signs. Neither of them moved with trained caution. They were sloppy and loud, also scared of the city watch.
 
 Not Veil.
 
@@ -158,7 +158,7 @@ He climbed anyway, slow and quiet, making no mistakes.
 
 At the top of the wall he paused and listened. The dormitory windows were dark. The stable below was still. A night bird clicked once on the chapel roof and went quiet. He counted his own breaths until the urge to rush faded, then lowered himself to the drain pipe and down to his window ledge.
 
-He slipped back through his window, latched it, and sat on the bed with his cloak still on. The room felt too warm after the roof wind. He pulled the cloak off, folded it once, and listened for movement in the hall. Nothing moved; the dormitory slept.
+He slipped back through his window and latched it, also sat on the bed with his cloak still on. The room felt too warm after the roof wind. He pulled the cloak off, folded it once, and listened for movement in the hall. Nothing moved; the dormitory slept.
 
 He should have slept too, but instead he sat at the desk and opened the small notebook under the loose board.
 

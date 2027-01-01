@@ -2,7 +2,7 @@
 
 > "The street tells the truth before the witness does." — city watch saying
 
-The patrol order came after lunch, when the yard dust was still on their boots. Squad Nine gathered at the west gate with day packs, water skins, and the plain armbands used for city rotation. The sun sat high over Norhaven, bright enough to make the canal glare and hard enough to pull sweat from under leather straps. Lysette read the assignment slip twice before she looked up.
+The patrol order came after lunch, when the yard dust was still on their boots. Squad Nine gathered at the west gate with day packs and water skins, also the plain armbands used for city rotation. The sun sat high over Norhaven, bright enough to make the canal glare and hard enough to pull sweat from under leather straps. Lysette read the assignment slip twice before she looked up.
 
 "Three pairs," she said. "Market ring, canal walk, shrine lane. We check notice points, report hazards, and escort anyone who asks for watch support. No hero work."
 
@@ -34,7 +34,7 @@ Lysette's jaw tightened, and "The family posted again."
 
 The words sat in Eden's chest like a stone, and he had known. He had seen the mark under the drain and left it there because a clean report mattered more than a heroic mistake. Walking toward the same stairs in daylight with a squad armband felt stranger than sneaking there at night. The canal smell reached them before the stairs did. River mud, old fish, wet rope, rust. People near the water moved with their heads down, busy with work that did not need questions. The notice board at the top of the stairs had a fresh paper pinned over the old one.
 
-MISSING: APPRENTICE RUNNER, LAST SEEN BEFORE DAWN, CANAL STAIRS, and the ink was darker. The handwriting was steadier than the first notice. Someone had tried hard to make the letters clear. Lysette stopped in front of it, and rowan leaned in, and "No name again."
+MISSING: APPRENTICE RUNNER, LAST SEEN BEFORE DAWN and CANAL STAIRS, also the ink was darker. The handwriting was steadier than the first notice. Someone had tried hard to make the letters clear. Lysette stopped in front of it, and rowan leaned in, and "No name again."
 
 "Family asked for privacy," Lysette said.
 
@@ -98,7 +98,7 @@ Silence, then a sound, and a breath, quick and choked, and rowan's posture chang
 
 Lysette knocked again, gentler, and "We are from Hallowcrest patrol, and you are not in trouble, and can you speak?"
 
-A voice came through the wood, and thin, and young.
+A voice came through the wood and thin, also young.
 
 "Don't open it."
 
@@ -164,7 +164,7 @@ He got under Marin's arm and took the weight before the boy hit the floor. Marin
 
 "Don't be," Eden said.
 
-Lysette looked at the path, then at the stairs. "We take him to the watch post, and no, and closer, and temple infirmary station."
+Lysette looked at the path, then at the stairs. "We take him to the watch post and no, also closer, and temple infirmary station."
 
 "Temple is two streets up," Rowan called.
 

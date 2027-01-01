@@ -214,6 +214,6 @@ She was not accusing him. She was thinking.
 
 She looked out at the city roofs. "I don't like patterns I can't see."
 
-Eden knew the feeling. "We report through chain if we find something real," he said, and Lysette nodded. "Yes."
+Eden knew the feeling. "We report through chain if we find something real," he said, and Lysette nodded.
 
-The answer was right, but it still left a space between them as she turned from the window and walked to class while Eden stayed one breath longer. The canal was out there under the afternoon light, ordinary to everyone else. He carried the mark in his mind like a stone. The lesson had given the squad words for something most people wanted to keep as rumor. Veil. Hushborn. Ash. Pattern. It had also given him a problem. The drain mark was not history. He looked down at his hand, still clean now, and remembered the grit from the canal stone. Behind him, in the windowless room, the chalk words stayed on the board. Veil. Hushborn. One horn.
+"Yes." The answer was right, but it still left a space between them as she turned from the window and walked to class while Eden stayed one breath longer. The canal was out there under the afternoon light, ordinary to everyone else, and he carried the mark in his mind like a stone. The lesson had given the squad words for something most people wanted to keep as rumor. Veil. Hushborn. Ash. Pattern. It had also given him a problem. The drain mark was not history. He looked down at his hand, still clean now, and remembered the grit from the canal stone. Behind him, in the windowless room, the chalk words stayed on the board. Veil. Hushborn. One horn.

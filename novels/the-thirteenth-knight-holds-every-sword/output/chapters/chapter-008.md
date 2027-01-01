@@ -2,7 +2,7 @@
 
 > "A fair room is not one where no one lies. It is one where lies cost more than truth." — discipline committee note
 
-The notice board outside the dormitory office had a new strip of paper pinned crooked by morning.
+The notice board outside the dormitory office had a new strip of paper pinned crooked by morning. Eden read it with the night's frustration still tucked away where no one could see it, the discipline held and no victory claimed.
 
 MISSING: TWO SUPPLY RATION CRATES. REPORT TO DISCIPLINE ROOM THREE.
 

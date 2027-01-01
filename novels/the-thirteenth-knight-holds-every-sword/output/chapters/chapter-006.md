@@ -4,7 +4,7 @@
 
 The canteen at midday was louder than the yard and smelled better than the dorm corridor.
 
-Squad Nine carried the yard with them anyway. Rowan still had sand on his collar, Piers was complaining that his arms had been personally insulted by training, and Clara kept looking at Rowan's shoulder as if she could see through cloth by force of worry.
+The morning had left him feeling like he had spent hours balancing on a narrow edge. Squad Nine carried the yard with them anyway. Rowan still had sand on his collar, Piers was complaining that his arms had been personally insulted by training, and Clara kept looking at Rowan's shoulder as if she could see through cloth by force of worry.
 
 Eden followed them in with his tray and chose a seat at the end of the table where he could see the room. The hall was packed with first-years and older cadets in mixed lines. Steam rose from soup pots. Bread baskets moved from hand to hand. Someone at the next table was reenacting a bad sparring match with a spoon and nearly took out a cup.
 

@@ -6,7 +6,7 @@ Eden waited until the dormitory hall went quiet.
 
 It took longer than he wanted. Piers laughed at something in the common room two doors down, argued with Tomas about a squeaking chair, and finally gave up and went to his own room. A pair of upper-year cadets passed in the corridor talking about morning drills. Someone dropped a bucket in the washroom and swore softly.
 
-Eden sat on the edge of his bed with his boots on and counted breaths until the building settled into the slow rhythm of sleep.
+Eden sat on the edge of his bed with his boots on and counted breaths until the building settled into the slow rhythm of sleep. The afternoon lesson still sat in him, the thought of an Aevaseed as both promise and chain.
 
 His private room was small by design: one bed, one desk, one wardrobe, one narrow window with a latch that clicked too loudly if he lifted it the wrong way. He had learned the latch on the first night. He had also learned which floorboard near the door complained and which one stayed silent.
 

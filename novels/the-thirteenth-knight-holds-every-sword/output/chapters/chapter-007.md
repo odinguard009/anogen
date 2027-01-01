@@ -6,7 +6,7 @@ The rumor reached Eden in the washroom, between a complaint about cold water and
 
 Two second-year cadets stood by the drain basin, sleeves rolled, voices low in the way people used when they wanted to sound important without being overheard by instructors. "...near the old kiln road," one said. "Night watch heard screaming." The other answered that it was animals, but the first insisted animals did not leave ash marks on stone. Eden kept his hands in the basin and his face empty, scrubbed the soap from his knuckles and dried them, also left before the cadets noticed they had given him anything.
 
-Back in his room, the afternoon schedule lay open on his desk. Equipment care, formation review, curfew.
+Yesterday's canteen noise still clung to him like warmth after rain, a better problem than the dark, and he had not pushed it away. Back in his room, the afternoon schedule lay open on his desk. Equipment care, formation review, curfew.
 
 He went through the day anyway. He oiled the practice blade rack with Piers complaining at his side and Tomas making a game of counting dents. The oil smelled sharp and clean, and the repetitive motion should have been easy, but twice Eden caught himself staring at the blade in his hands without seeing it.
 

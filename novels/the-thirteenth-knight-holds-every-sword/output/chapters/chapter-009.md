@@ -4,6 +4,8 @@
 
 The mission board listed it in plain ink: *Escort supply hauler to mill road marker and return. Low risk. Squad Nine.*
 
+Eden read it and carried yesterday's thought with him like a stone in his pocket, the reminder that fair people noticed things.
+
 Rowan read the line twice and grinned. "Low risk. I love those words."
 
 "Do not love them," Mira said. "They make people stupid."

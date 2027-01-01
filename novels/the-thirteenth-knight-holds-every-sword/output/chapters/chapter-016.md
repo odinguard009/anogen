@@ -2,7 +2,7 @@
 
 > "A message that can be denied is sometimes safer than a sword." — Thirteenth Vigil field note
 
-The rooftop above the dormitory was forbidden after curfew, and that made it useful. Eden climbed the service ladder with his boots in his hands and his breath held until he cleared the last rung. The slate tiles were still damp from the afternoon rain. Below him the academy slept in uneven blocks of light and dark. A lantern burned in the warden office. Somewhere in the lower yard a dog barked once and went quiet. He sat behind the chimney stack and put his boots down.
+The rooftop above the dormitory was forbidden after curfew, and that made it useful. Lysette's practical words after the infirmary still sat with him, the kind of understanding that asked no questions and left no scene. Eden climbed the service ladder with his boots in his hands and his breath held until he cleared the last rung. The slate tiles were still damp from the afternoon rain. Below him the academy slept in uneven blocks of light and dark. A lantern burned in the warden office. Somewhere in the lower yard a dog barked once and went quiet. He sat behind the chimney stack and put his boots down.
 
 The city beyond the wall was a dark spread of roofs and canal lines. Norhaven at night looked honest from above. From this height you could not see the drain marks, the missing-person notices, or the way fear moved through narrow streets. Eden pulled the small slate token from inside his shirt. It was plain gray stone, no crest, no rune mark visible to ordinary eyes. To anyone else it would have looked like a broken game piece. He warmed it between his palms and waited, for a while there was nothing.
 

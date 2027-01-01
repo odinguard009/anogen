@@ -2,7 +2,7 @@
 
 > "Ask the question even when the answer is blood." — Thirteenth Vigil field note
 
-The warehouse by the rope bridge looked empty in daylight, so at midnight it still looked empty. Eden watched it from the roof of the tannery across the lane and counted what the daylight had lied about. A lamp glow behind the lower shutter. A bucket moved from the side door and set back in a different place. Two men carrying crates in too quiet, too careful. The place held no song, no cursing, none of the tired worker noise that should have been there, and workers complained, and these men did not. Eden lay flat on the cold roof tiles and waited.
+The warehouse by the rope bridge looked empty in daylight, so at midnight it still looked empty. Eden watched it from the roof of the tannery across the lane and counted what the daylight had lied about. A lamp glow behind the lower shutter. A bucket moved from the side door and set back in a different place. Two men carrying crates too quiet, too careful. The place held no song, no cursing, none of the tired worker noise that should have been there, and workers complained, and these men did not. Eden lay flat on the cold roof tiles and waited.
 
 The cold seeped through his sleeves, and he welcomed it. Cold kept him awake and kept his thoughts sharp. From here he could see the side door, the front loading bay, and the narrow strip of canal behind the building. Three exits if he counted the high window. He mapped them the way he always did. If the fight went wrong, he would leave by the canal. If the fight went right, he would still leave by the canal. No one would see him come or go.
 

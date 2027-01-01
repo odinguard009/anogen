@@ -140,11 +140,7 @@ Lysette met his eyes. "Yes."
 
 "Good," Felix said. "Because your face gets very severe when you are tired."
 
-Piers made a choking sound into his tea.
-
-Mira looked away, but her shoulder shook once.
-
-Lysette stared at Felix. "My face is normal."
+Piers made a choking sound into his tea. Mira looked away, but her shoulder shook once. Lysette stared at Felix. "My face is normal."
 
 "It is very normal," Clara said quickly.
 
@@ -318,11 +314,7 @@ Piers pointed his spoon. "Like a cat."
 
 "I am not a cat," Eden said.
 
-Tomas grinned. "A tired cat."
-
-Mira added, "On a roof."
-
-Rowan slapped the table. "Yes."
+Tomas grinned. "A tired cat." Mira added, "On a roof," and Rowan slapped the table. "Yes."
 
 Clara tried to rescue him and failed because she was smiling too much. "Let him sit how he wants."
 
@@ -350,13 +342,7 @@ Clara gathered the empty cups. Tomas stood to help before she asked. Piers tried
 
 When the cups were stacked, Rowan leaned his chair back on two legs.
 
-Lysette looked at the chair.
-
-Rowan looked at Lysette.
-
-He lowered the chair slowly.
-
-Felix clapped once, quietly. "Growth."
+Lysette looked at the chair, and Rowan looked at Lysette, then lowered the chair slowly. Felix clapped once, quietly. "Growth."
 
 Eden stood and brought his cup to the basin. The window showed his reflection over the dark yard. For a moment he saw himself as the others might see him: first-year, quiet, tired, part of the room. It was a useful cover, and it was also becoming something else.
 

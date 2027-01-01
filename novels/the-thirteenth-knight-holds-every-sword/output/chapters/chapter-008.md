@@ -1,6 +1,6 @@
 # Chapter 8: Missing Ration
 
-> "A fair room is not one where no one lies. It is one where lies cost more than truth." — Lysette Hollen
+> "A fair room is not one where no one lies. It is one where lies cost more than truth." — discipline committee note
 
 The notice board outside the dormitory office had a new strip of paper pinned crooked by morning.
 
@@ -18,7 +18,7 @@ Clara swatted Piers's sleeve before he could keep going. "People need those supp
 
 Eden stood behind them and read the notice once. Supply crates meant kitchen stores, which meant the side yard, which meant at least one door someone had unlocked when they should not have. He kept the thought to himself.
 
-Lysette Hollen came down the corridor with a slate under her arm and her hair tied back tighter than usual. The discipline committee band on her sleeve looked too formal for a missing-crate case, but she wore it the same way she wore everything: straight, clean, and without apology.
+Lysette came down the corridor with a slate under her arm and her hair tied back tighter than usual. The discipline committee band on her sleeve looked too formal for a missing-crate case, but she wore it the same way she wore everything: straight, clean, and without apology.
 
 "Squad Nine," she said.
 
@@ -50,7 +50,7 @@ The discipline room was small and bare. One table, four chairs, a window with a 
 
 Lysette took the chair behind the table. She did not sit like an officer above them. She sat like someone who had work to do and had decided to do it properly.
 
-"Names first," she said, though she already knew them. The clerk wrote as they spoke. Rowan Tallis. Clara Belmont. Mira Dosh. Piers Lund. Tomas Hine. Felix Ashgrove. Eden Aster.
+"Names first," she said, though she already knew them. The clerk wrote as they spoke, pen scratching in the quiet room. Rowan, Clara, Mira, Piers, Tomas, Felix. Eden Aster.
 
 When Lysette said Eden's name, she did not look up. That was worse than suspicion. It meant she had already placed him somewhere in her mind.
 
@@ -142,7 +142,7 @@ Rowan threw the pebble at him. Piers caught it against his chest and looked deep
 
 Eden stayed quiet and listened to the room behind the door. Lysette was not raising her voice. She was building the case one plain fact at a time.
 
-A few minutes passed. Then Lysette opened the door wider. "Aster. In."
+A few minutes passed. Then Lysette opened the door wider. "Next. In."
 
 Rowan looked up. "Why him?"
 

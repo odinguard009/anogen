@@ -76,7 +76,7 @@ He took out the small strip of paper from his pocket and copied the symbol by fe
 
 The lighter prints were spaced wrong for a willing walk, too close, then too far, then dragged. Someone had been pulled.
 
-He searched the mud beside the grate and found a small strip of cloth caught on a rust nail, brown and cheap, the kind used for runner wraps, and he left it there because taking it would remove proof while leaving it might let the watch find it if the watch looked. He made a note of the nail, the cloth, and the position of the grate instead, then forced himself to move on. He checked the symbol one last time. Three cuts. Hook line. Broken circle.
+He searched the mud beside the grate and found a small strip of cloth caught on a rust nail, brown and cheap, the kind used for runner wraps, and he left it there because taking it would remove proof while leaving it might let the watch find it if the watch looked. He made a note of the nail, the cloth, and the position of the grate instead, then forced himself to move on. He checked the symbol one last time: three cuts, a hook line, a broken circle.
 
 He tried to burn the shape into memory from every angle. If the paper got wet, if he lost it, if he never got back to this drain, the mark still needed to exist somewhere. The broken circle pulled at him.
 

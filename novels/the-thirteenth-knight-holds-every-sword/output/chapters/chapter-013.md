@@ -74,9 +74,9 @@ If he went in alone and found nothing, he burned the trail and gained nothing. I
 
 He took out the small strip of paper from his pocket and copied the symbol by feel, pressing the point of his knife lightly to mark the shape. He made the three cuts first, then the hook line, then the broken circle. He checked the angle twice. He checked the boot marks again, counted the stride gaps, and looked for blood.
 
-The lighter prints were spaced wrong for a willing walk. Too close, then too far, then dragged. Someone had been pulled.
+The lighter prints were spaced wrong for a willing walk, too close, then too far, then dragged. Someone had been pulled.
 
-He searched the mud beside the grate and found a small strip of cloth caught on a rust nail, brown and cheap, the kind used for runner wraps, and he left it there because taking it would remove proof. Leaving it would let the watch find it, if the watch looked, so he made a note of the nail, the cloth, and the position of the grate instead. He checked the symbol one last time. Three cuts. Hook line. Broken circle.
+He searched the mud beside the grate and found a small strip of cloth caught on a rust nail, brown and cheap, the kind used for runner wraps, and he left it there because taking it would remove proof while leaving it might let the watch find it if the watch looked. He made a note of the nail, the cloth, and the position of the grate instead. He checked the symbol one last time. Three cuts. Hook line. Broken circle.
 
 He tried to burn the shape into memory from every angle. If the paper got wet, if he lost it, if he never got back to this drain, the mark still needed to exist somewhere. The broken circle pulled at him.
 
@@ -84,7 +84,7 @@ Veil used circles in old rites. Broken circles meant interruption, claim, or pas
 
 A guess could send the wrong people to the wrong tunnel. A fact could save time when time mattered. The discipline felt thin against the thought of a runner in the dark. It still held, even when every part of him wanted to move. A dark smear marked the lower edge of the wall. It could have been rust. It was not rust. Eden breathed once through his nose and made himself stop. This was the place to mark, not the place to dive.
 
-He slid the grate back into place as he had found it, crooked corner and all. He erased his own knee print from the mud with his sleeve. A sound came from above. Voices. Eden flattened into the shadow under the drain arch. Two city watchmen walked to the top of the canal stairs, lantern light swinging.
+He slid the grate back into place as he had found it, crooked corner and all. He erased his own knee print from the mud with his sleeve. A sound came from above. Voices came with it, and Eden flattened into the shadow under the drain arch. Two city watchmen walked to the top of the canal stairs, lantern light swinging.
 
 "Nothing on this side," one said.
 

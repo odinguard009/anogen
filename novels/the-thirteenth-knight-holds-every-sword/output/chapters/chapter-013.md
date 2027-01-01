@@ -28,7 +28,7 @@ The ash trace thickened near a broken lantern hook. Eden touched the stone and r
 
 Water dripped and wood creaked somewhere in the cellar above, while far off a drunk sang half a song and forgot the rest. There was no scream and no struggle now, which was worse than noise.
 
-The path narrowed behind a fish cellar. The smell there was sharp enough to sting his eyes. He pressed his sleeve over his nose and checked the ground. Boot marks. Two sets, maybe three. One lighter, uneven, as if someone had been dragged or stumbling.
+The path narrowed behind a fish cellar. The smell there was sharp enough to sting his eyes. He pressed his sleeve over his nose and checked the ground. Boot marks showed two sets, maybe three. One was lighter and uneven, as if someone had been dragged or stumbling.
 
 The heavier prints went in clean. The lighter ones scuffed and slipped. At one point a heel had scraped hard against stone as if the owner had tried to stop. Eden crouched lower and measured the marks with his eyes. The dragged line ended where the stone turned wet. He followed the wet line to the drain wall. Eden's jaw tightened. He forced himself to slow down.
 
@@ -46,11 +46,11 @@ Dark water moved below, shallow and slow. The tunnel bent left after a few paces
 
 A symbol had been scratched into the stone just under the lip. Three short cuts, a hook line, and a circle broken at the bottom. Veil mark.
 
-He had seen marks like it in other towns, never the same and never random. Cells used signs to claim routes, warn each other, or mark a place that had been used. The broken circle made his stomach tighten. It was close to old signs he had seen near Hushborn routes, close enough to matter. Used for what? The missing runner fit too well. He thought of the notice board again: an apprentice runner, before dawn, canal stairs.
+He had seen marks like it in other towns, never the same and never random. Cells used signs to claim routes, warn each other, or mark a place that had been used. The broken circle made his stomach tighten because it was close to old signs he had seen near Hushborn routes, close enough to matter. Used for what? The missing runner fit too well. He thought of the notice board again: an apprentice runner, before dawn, canal stairs.
 
 A runner would know back routes. A runner would be easy to grab if someone waited near the steps. A runner would be missed, but not by people with enough power to tear the district open. The logic was ugly and clean.
 
-Eden stayed by the drain a moment longer and looked at the path as a whole. The cellar above. The drain below. The stairs behind. Three exits if you knew them. A trap if you did not.
+Eden stayed by the drain a moment longer and looked at the path as a whole. The cellar above, the drain below, the stairs behind. Three exits if you knew them, a trap if you did not.
 
 Anyone planning a grab here would want speed. Pull the target off the steps, down behind the cellar, through the grate. No screams carried far over canal water. By the time anyone looked, there would be only wet stone. He hated that he could see it so easily.
 
@@ -68,7 +68,7 @@ The drain was wide enough. The water was low. If he pulled the grate aside and f
 
 He pictured it: the grate scraping, the splash, the dark tunnel, the chance of a guard or a cult knife waiting around the first bend.
 
-He also pictured a city watchman hearing the sound and finding a Hallowcrest cadet in a drain at midnight. Eden pulled his hand back. No evidence. No witness line. No clean exit.
+He also pictured a city watchman hearing the sound and finding a Hallowcrest cadet in a drain at midnight. Eden pulled his hand back. There was no evidence, no witness line, no clean exit.
 
 If he went in alone and found nothing, he burned the trail and gained nothing. If he went in alone and found someone alive, he would have to fight in a tunnel with no cover story and no backup. If he found bodies, he would be the cadet standing over them when the watch came. The Vigil had rules for this. Record first. Confirm. Bring the thread to the right hand. He hated the rules when they moved slower than fear.
 
@@ -76,7 +76,7 @@ He took out the small strip of paper from his pocket and copied the symbol by fe
 
 The lighter prints were spaced wrong for a willing walk. Too close, then too far, then dragged. Someone had been pulled.
 
-He searched the mud beside the grate and found a small strip of cloth caught on a rust nail. Brown. Cheap. The kind used for runner wraps. Eden did not take it. Taking it would remove proof. Leaving it would let the watch find it, if the watch looked. He made a note of the nail, the cloth, and the position of the grate instead. He checked the symbol one last time. Three cuts. Hook line. Broken circle.
+He searched the mud beside the grate and found a small strip of cloth caught on a rust nail, brown and cheap, the kind used for runner wraps, and he did not take it. Taking it would remove proof. Leaving it would let the watch find it, if the watch looked. He made a note of the nail, the cloth, and the position of the grate instead. He checked the symbol one last time. Three cuts. Hook line. Broken circle.
 
 He tried to burn the shape into memory from every angle. If the paper got wet, if he lost it, if he never got back to this drain, the mark still needed to exist somewhere. The broken circle pulled at him.
 
@@ -106,15 +106,15 @@ He moved again, slower now. The city felt different after a trace. Every dark do
 
 If he chased every shadow, he would never make it back to the dormitory before dawn. He would come back with red eyes and no cover. Clara would notice. Felix would notice. Lysette would notice and ask the wrong right question. He kept to the planned route. From above, the canal looked harmless again, a dark line cut through sleeping stone.
 
-He paused on a laundry roof two streets away and looked back. No alarm. No running feet. No lantern turning toward him. The city had swallowed the moment. He hated how easy that was. A person could vanish near the canal and the stone would look the same by morning.
+He paused on a laundry roof two streets away and looked back. There was no alarm, no running feet, no lantern turning toward him. The city had swallowed the moment. He hated how easy that was. A person could vanish near the canal and the stone would look the same by morning.
 
 He dropped to the academy side street, crossed behind the stable wall, and climbed the drain pipe back to his window. His shoulder scraped brick. He ignored it.
 
 Back in his room, he latched the window and lit the lamp low. He opened the hidden notebook and copied the symbol carefully.
 
-*Canal stairs. Missing runner rumor matches. Ash-blight faint. Two or three tracks. Drag sign possible. Drain grate moved. Veil mark under lip. No entry. No witness.*
+*Canal stairs, missing runner rumor matches. Ash-blight faint, two or three tracks, drag sign possible. Drain grate moved, Veil mark under lip. No entry, no witness.*
 
-He drew the broken circle and the hook line. Then he sat back. One symbol was not proof. It was a thread. But threads were how people vanished.
+He drew the broken circle and the hook line, then sat back. One symbol was not proof. It was a thread. But threads were how people vanished.
 
 He thought of the Vigil dead drop under the shrine stone. He could pass this tonight and risk another crossing. He could pass it before dawn through the market route and be back before roll call. The second option was slower. It was also cleaner. Eden capped the pen and slid the notebook under the board. He washed the grit from his fingers in the basin. The water clouded, then cleared. In the dark he lay on his back and looked at the ceiling crack.
 

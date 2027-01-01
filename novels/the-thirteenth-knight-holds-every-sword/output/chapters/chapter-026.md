@@ -1,295 +1,325 @@
-# Chapter 26: Gang Violence
+# Chapter 26: Lines We Carry
 
-> "A clean report is not the same as a clean street." — city watch proverb
+> "A right choice can still leave blood on the floor." — academy ethics lecture note
 
-The watch post on Mill Street smelled of wet wool with ink and cheap tea. Eden stood in line with three dock workers and a baker's apprentice, all of them pretending not to listen to the man at the desk. The desk sergeant had a bruise on his knuckles and a face built for saying no, and he said it now.
+The watch post's report reached the academy before breakfast. Eden heard it from a pair of second-years at the basin, one tying his boots while the other yawned through the news.
 
-"Gang violence," the sergeant told the dock worker in front of Eden. "Wrong place, wrong hour. You're lucky you only lost a tooth."
+"Gang violence," the first said. "Mill Street bridge, and two dead, and city watch says dock scum."
 
-The dock worker opened his mouth. The sergeant slid a stamped paper across the desk.
+The other boy shrugged. "Always dock scum." Eden washed his face and kept his hands steady, and gang violence, and the same broom.
 
-"Sign."
+He had seen the back room at the watch post on the way to return a quartermaster slip. He had seen the canvas, the boot, the sergeant's hand closing the door. He had heard a younger watchman say ash and circle, and heard the older one bury both words. A cleaned story, a protected street. Veil did not need to own every guard. It only needed the right ones in the right chairs.
 
-The man signed, and the line moved. Eden kept his eyes down and his shoulders loose. He was in cadet uniform, clean collar, no blood, no night gear. Just another first-year sent on an errand. He had come because he needed to hear the lie from the source. When his turn came, the sergeant looked up.
+Eden pulled his sleeve down over the bandage on his shoulder and joined the flow of cadets toward the east hall.
 
-"Cadet?"
+Combat ethics class was held where the windows were high and the benches were hard enough to keep anyone from sleeping. Instructor Pellan stood at the front with no weapon and no notes, and that was always worse.
 
-"Message from the academy quartermaster," Eden said. He held out a folded request slip he had copied from the notice board that morning. Legitimate enough. Boring enough.
+"Morning," Pellan said.
 
-The sergeant took it, read the first line, and grunted.
+The class answered, and pellan looked over them. "Last night there was an incident near Mill Street bridge. The city watch has closed it, and that is not our lesson."
 
-"Supply runners. Always this early."
+Eden kept his eyes on the desk. Lysette, two rows ahead, went very still.
 
-"Yes, sir."
+"Our lesson is the choice you make before the incident is closed," Pellan said. "Before the report. Before anyone tells you what story to use."
 
-The sergeant reached for a stamp. Behind him, through the half-open door to the back room, Eden saw a canvas sheet on the floor. A boot stuck out from under it, and dark stain around the heel. Another shape lay beside it, covered by a watch cloak, and two bodies. The lane had held two Veil dead and one hired hand alive. So the watch had found the dead ones, and the third?, and eden kept his face blank. The sergeant followed his glance and kicked the door shut with his heel.
+He paced once across the front of the room. "Two duties, and rescue and pursuit," he said. "Save the victim, catch the threat. You all want to say both." A few cadets nodded.
 
-"Nothing for cadets," he said.
+Pellan pointed at them. "Wrong answer when you only have one body." The room quieted.
 
-"Of course," Eden said.
+"Scenario," Pellan said, then "Night patrol, and one attacker flees, and one civilian bleeds on the road. You can run or you can kneel, and pick."
 
-The sergeant stamped the slip and pushed it back. As Eden took it, a younger watchman came in from the rain with a bundle of rope. He dropped it on the side table.
+He let the silence stretch. Cadets looked at each other, some at their desks, the brave ones up.
 
-"Found this by the drain," the watchman said. "Same as the other lane jobs."
+Pellan pointed at a boy in the front row. "Answer." The boy stammered, "Catch the attacker, sir?"
 
-The sergeant didn't look at it.
+"Why?"
 
-"Bag it."
+"So he can't hurt anyone else."
 
-"There's ash on it too."
+"And the civilian?"
 
-"Bag it," the sergeant repeated.
+The boy hesitated, then asked whether someone else could help.
 
-The younger watchman hesitated.
+Pellan's stare stayed flat as he said there was no one else, only one body, and the boy's mouth shut. Pellan moved on to Rowan, who blinked and sat up. "I kneel."
 
-"The boy says there was—"
+"Why?"
 
-The sergeant's chair scraped back, and the room went quiet. Eden held the stamped slip very still, and the sergeant lowered his voice.
+"Because the civilian is right there," Rowan said. "If I run and they die, catching the other guy doesn't fix it."
 
-"The boy says he got free and ran. That's what he says. That's what goes in the report."
+Pellan's face gave nothing as he called on Lysette, and her answer came clean. "Secure the civilian first. Stop bleeding, call for support, mark direction of flight. Pursuit without support creates a second victim." Some cadets wrote that down, and Pellan looked at Eden. "Cadet."
 
-The younger watchman swallowed.
+Eden felt Lysette's attention shift by a fraction. He kept his voice level.
 
-"Yes, sir."
+"Outcome depends," he said.
 
-"And the rope is gang scrap. The ash is from the tannery. The bodies are dock scum who picked the wrong corner."
+"On?"
 
-The words came out smooth, and practiced. The younger watchman looked at the rope bundle again.
+"On who is bleeding and who is running," Eden said. "If the runner can kill ten more people tonight, pursuit matters. If the civilian dies in front of you, rescue matters. You choose by the body count you can prevent."
 
-"Sir, the ash mark isn't from a tannery. It's a circle. Broken on one side."
+The words sounded colder than he meant. They were still true.
 
-The sergeant stood, and he did not shout. He came around the desk, took the rope bundle, and dropped it into a sack himself.
+A few students turned while Rowan frowned and Lysette looked at him.
 
-"You're new," he said.
+Pellan did not react. "All three answers are useful," he said. "And all three are incomplete."
 
-"Yes, sir."
+He held up one finger. "Rowan chooses the life in front of him, and good instinct. Bad if the threat returns and burns the whole street."
 
-"Then learn how this street works. Dock gangs kill each other. People hear noise. By morning nobody saw anything. We keep the road open and the merchants calm."
+Second finger. "Lysette chooses procedure, and good structure. Bad when structure is too slow for blood."
 
-The younger watchman looked at the floor.
+Third finger. "Eden chooses outcome, and good math. Bad when you start thinking people are numbers."
 
-"Yes, sir."
+He let that land, then pointed at a fourth cadet. "You, and what did you pick?" The cadet swallowed. "Pursuit, sir."
 
-The sergeant tied the sack shut.
+"Why?"
 
-"No circle," he said. "No ash. No strange talk."
+"Because my father says a criminal who escapes is a failure on record."
 
-He looked up, and his eyes passed over Eden, and eden kept his face empty. The sergeant went back to his chair. Eden felt the cold settle behind his ribs, and not lazy, and protected, and he took one careful breath.
+Pellan's eyebrow moved. "Your father cares about paper, and the civilian cares about breathing, and know the difference." A few students shifted, and pellan looked at another. "You."
 
-"Sir," he said, because a cadet asking nothing would be strange, "is the bridge lane closed? Quartermaster wanted to know if the east route is clear."
+"Kneel," the girl said. "But I would hate it."
 
-The sergeant's eyes flicked to him. For a moment Eden thought he had pushed too far, then then the sergeant waved a hand.
+"Why?"
 
-"Bridge lane's open. Cleanup's done. Gang nonsense. Tell your quartermaster to stop worrying."
+"Because the attacker gets away."
 
-"Yes, sir."
+Pellan nodded. "Good, and hate is honest. Write down what you hate before it surprises you in the dark."
 
-Eden left. Outside, the rain had thinned to mist. The street moved around the watch post like water around a stone, and a fish seller shouted. Two children ran past with a wheel hoop. A woman pulled her laundry in from a line, and normal life. Two dead Veil in the back room, and a missing hired hand, and a report already cleaned. Eden walked until the watch post was behind him, then then he walked one street more. Only then did he let his jaw tighten, and gang violence. That was the label they used when they wanted the city to stop looking.
+Rowan leaned toward Eden and whispered, "I hate this class." Eden whispered back, "That's the point."
 
-He had seen the same trick in other places, and different city, same broom. Give the dead an ugly name and the living stop asking questions, and the ash circle mattered, then a new watchman had seen it. A sergeant had erased it in front of him, and that was not panic, and that was procedure. Veil did not need to hide every body. It only needed the right word on the paper. And someone in the watch post knew which word to use. The question was how high it went, and a sergeant could be bought, and a captain could be bought. A whole desk could be taught to look away.
+Pellan's eyes flicked to them without comment. He moved to the board and drew two marks with chalk, one circle for the civilian and one arrow for the fleeing threat.
 
-Eden did not have enough to name it, then he had enough to smell it. He reached the academy by second bell. The yard was loud with morning drills, and wooden swords clacked, and someone cursed. Instructor Pellan's voice cut through the noise once, sharp enough to straighten three backs. Eden returned the stamped slip to the quartermaster window and took the long way around the yard. Lysette was on the bench near the archive steps. She had a book open and was not reading it. When she saw him, she closed the book. Eden sat down at the other end of the bench, and not too close, and two cadets resting after errands.
+"Distance," he said. "Time, and blood loss, and terrain, and witnesses, and your squad, and your weapon, and your fear. Every one of these changes the answer."
 
-Lysette looked straight ahead.
+He tapped the circle. "If you kneel, do it with skill, and pressure, and tourniquet, and voice, and keep them awake."
 
-"You went early," she said.
+He tapped the arrow. "If you run, do it with sense. Do not chase into a narrow lane alone. Do not leave your squad blind. Do not trade one body for two."
 
-"Quartermaster errand," Eden said.
+He looked at the class again. "Most of you think heroism is a feeling, and it is not. It is a bad job done under pressure."
 
-"And?"
+Mira muttered from the side row, "That is the most depressing good advice I've heard."
 
-Eden watched a pair of seniors cross the yard.
+Clara, beside her, almost smiled as Eden took that in silence.
 
-"Watch post says gang violence."
+Pellan turned back to the class. "What if the civilian is already dead?" he asked, and rowan flinched. "Then you chase."
 
-Lysette's fingers tightened on the book spine.
+"What if you only think they're dead?"
 
-"That's fast."
+Rowan had no answer, then pellan looked at Lysette, and "Procedure?"
 
-"Too fast."
+"Check for breath," Lysette said. "If none, mark and pursue with signal."
 
-She turned her head slightly.
+"And if checking costs the distance?"
 
-"Did they mention the boy?"
+Lysette's jaw moved once. "Then I lose the attacker." Pellan nodded and said, "And you live with that."
 
-Eden kept his voice low.
+He looked at Eden. "What if the attacker is a child?"
 
-"They said he got free and ran."
+The question hit harder than Eden expected, and a child with a knife. A hired hand with fear in his eyes.
 
-Lysette breathed out. Relief moved across her face before she could hide it.
+Eden answered before he could soften it. "Disarm. Do not kill unless there is no other way."
 
-"Good," she said.
+Pellan held his gaze. "Even if the math says otherwise?" Eden's shoulder ached under the bandage. "Even then."
 
-The word was small, and it mattered. She looked down at the bench slats.
+Pellan gave a small nod, and not approval, and recognition.
 
-"I kept thinking I sent you to walk past that lane for nothing," she said.
+"Real answer," he said. "You make the choice you can carry. Then you build a team so you do not have to make it alone."
 
-"You didn't send me."
+He looked around the hall. "That is why squads exist."
 
-"I pointed."
+He tapped the desk once. "Rowan's instinct saves lives, and lysette's procedure saves squads, and eden's outcome saves cities, and alone, each one fails, and together, maybe less."
 
-Eden looked at the yard.
+Mira whispered, "Did he just compliment us and insult us?"
 
-"You pointed at paper," he said. "Paper doesn't make people disappear."
+"Yes," Felix whispered back.
 
-Lysette's mouth twitched, but there was no humor in it.
+Pellan heard them, then "Whisper quieter," he said, and he gave them the drill. "Pairs, and one wounded, one deciding, and no weapons, and you have ten breaths, and decide, act, explain." The benches moved, and rowan grabbed Eden's sleeve.
 
-"It makes targets," she said.
+"I'm wounded."
 
-He knew she meant herself. He also knew she meant him, and eden nodded.
+"You're loud," Eden said.
 
-"The report was already finished," he said. "The sergeant corrected a younger watchman in front of me. Rope becomes gang scrap. Ash becomes tannery waste. Bodies become dock scum."
+"That's a symptom."
 
-Lysette went still.
+Eden knelt beside him anyway and pressed two fingers to Rowan's wrist like the drill demanded.
 
-"Protected," she said.
+"Bleeding from the leg," Rowan said. "Also I'm very brave."
+
+"Be quiet."
+
+Lysette and Clara took the next bench, with Lysette speaking fast and low as Clara answered with hands already moving. Mira and Piers argued over who got to be wounded. Tomas knelt beside Felix and said, "I'll save you."
+
+Felix lay flat on the bench and said, "Please don't."
+
+Pellan walked between them and kicked a bench leg near Rowan. "Time pressure, and the attacker is coming back." Rowan grabbed Eden's arm. "Do you run?"
+
+Eden pressed the imaginary wound. "I stop the blood, and i drag you behind cover, and i shout for Lysette, and then I watch the lane." Rowan blinked. "That's.., and a lot."
+
+"That's the job."
+
+Pellan heard it. "Acceptable," he said. It was the closest thing to praise, and he pointed at Rowan. "Why not chase?"
+
+Rowan looked at Eden's hands on the imaginary wound and frowned. "Because if I run, he bleeds out."
+
+"Good," Pellan said. "You remembered the person."
+
+Then he pointed at Eden. "Why not chase after cover?"
+
+"Because the lane is narrow," Eden said. "If I run blind, I hit the same trap twice."
+
+Pellan nodded once. "Good, and you remembered the board."
+
+The class murmured. The difference was simple when he said it like that.
+
+Simple did not mean easy. Eden knew that better than he wanted to.
+
+Across the room he stopped at Lysette. "Why call before pursuit?"
+
+"Because one pair can fail," Lysette said. "A squad has more eyes."
+
+Pellan moved on. When he reached Tomas and Felix he found Felix still lying flat on the bench.
+
+"Well?" Pellan asked.
+
+Tomas said, "I chased." Felix opened one eye. "He left me on the bench."
+
+"You said don't save you."
+
+"That was sarcasm."
+
+Pellan stared at Tomas. "Your wounded is talking, and that means he is alive, and do not waste that." Tomas's ears went red again. "Yes, sir."
+
+The class ended with a written drill. Eden wrote what Pellan wanted while also writing the truth in his head.
+
+Last night he had knelt and cut at the same time, and he had saved the boy, and he had killed two Veil. He had let one hired hand live, and no procedure, and no clean line. Just the choice he could carry.
+
+When the bell rang, benches scraped and Lysette waited by the door.
+
+They walked into the corridor with the flow of students.
+
+"Mill Street bridge," Lysette said quietly.
 
 "Yes."
 
-She looked down at her hands. For a moment she looked older than sixteen, and then the look was gone.
+"The watch report is wrong."
 
-"That means our map matters," she said.
+Eden kept his eyes ahead. "Yes." Lysette's hand tightened around her book strap. "I went to the watch post before class. I asked if anyone needed witness statements." Eden looked at her. "That was risky."
 
-"It means someone wants the map to stay ours," Eden said.
+"So was last night," she said.
 
-Lysette's mouth tightened. She opened the book and slid a folded scrap of paper from between the pages, and not the full map, and a corner, and three marks copied in pencil with and bridge and drain, and service lane, and no names, and no dates. Eden looked at it once and gave it back.
+The words hung between them, and she did not know, and she could not know. But she was close enough to make his chest tighten.
 
-"You copied it," he said.
+"The desk sergeant said gang violence," Lysette went on. "He said case closed before I finished the sentence."
 
-"I copied enough," Lysette said. "The rest stays in my head."
+Eden nodded once, then "Same story." Lysette's mouth pressed thin, and "That means someone wanted it closed."
 
-"That's dangerous."
+"Yes."
 
-"So is forgetting."
+They reached the stairwell while students passed around them, loud about lunch and drills.
 
-She tapped the paper once before hiding it.
+Lysette lowered her voice. "My map was right, and three points, and bridge, and drain, and service lane. I was looking at paper while someone was on that bridge."
 
-"The bridge is where they take," she said. "The drain is where they move. The service lane is where they can be seen if someone is looking at the right time."
+Eden kept his face still. "You don't know that."
 
-Eden kept his face still, and that was close. Too close to the grate and the rope fibers.
+"I know the timing," Lysette said. "I know the watch moved too fast. I know the report is too clean."
 
-"That's a guess," he said.
+She looked at him and asked, "Did you go back there?" The question was direct.
 
-"It's a pattern," Lysette said. "Patterns are guesses that keep happening."
+Eden gave her the piece that would not break. "I passed near the watch post this morning, and quartermaster errand, and i heard the same report." Lysette studied him. He let her, then after a moment she nodded, and "All right."
 
-She was right, then he hated how right she was. He could not argue with that, and lysette tucked the paper away.
+The relief in her shoulders was small. She had decided to trust him, and eden carried that too.
 
-"I went to the archive before breakfast," she said. "The intake clerk said there was no disturbance near the bridge lane. Said it with a smile."
+Lysette looked down at the floor. "Rescue and pursuit," she said.
 
-Eden almost laughed, and it came out as breath.
+"Pellan's class."
 
-"Same smile," he said.
+"Not just class."
 
-Lysette's eyes sharpened.
+No, and not just class. Eden thought of the boy behind the rain barrel. He thought of the one-horn question and the dead man who had smiled with blood in his mouth.
 
-"You've seen that smile before."
+"I chose outcome," he said.
 
-He had, and too many times.
+Lysette nodded slowly. "I chose procedure. And this morning procedure got me a closed door." The honesty in it was sharp.
 
-"In other places," he said.
+Eden looked at her. "Procedure got you to the door, and that's not nothing."
 
-The half-truth sat between them. Lysette accepted it the way she accepted closed doors, and she did not like it, and she remembered it.
+"It felt like nothing."
 
-"There's more," she said.
+"It means you asked the right question in daylight."
 
-Eden waited.
+Lysette gave him a tired look. "You're bad at comfort."
 
-"A second-year courier complained in the archive line," Lysette said. "He said east route patrols were moved last night because of a broken lantern chain. Same reason as before."
+"Yes."
 
-Eden's stomach tightened with and same method and same lane, and same cover.
+"But sometimes useful."
 
-"That means they expected someone to use the bridge again," Lysette said.
+He took that. They stood in the stairwell a moment longer while boots passed below and someone laughed above, and the academy kept moving.
 
-Or they expected him, and eden kept his face still.
+Lysette spoke first. "If it happens again, I still start with the civilian."
 
-"Or they were cleaning up," he said.
+"I know."
 
-"Maybe," Lysette said. She did not sound convinced.
+"And you?"
 
-She looked at him.
+Eden thought of the bridge, the hook, the boy's bound hands. "I start with whoever dies first if I do nothing," he said, and lysette nodded.
 
-"Did you pass the lane?"
+It was not the same answer. It was not an enemy answer either.
 
-Eden chose the smallest truth.
+Rowan's voice came from above. "Hey! You two are making sad faces in a stairwell, and that's illegal."
 
-"I passed near it."
+Mira appeared beside him. "It's not illegal, and it's just annoying." Rowan leaned over the rail. "Food fixes it."
 
-"Before dawn?"
+Felix's voice drifted from behind them, then "Food fixes you." Piers laughed, and tomas called down, "Are we late?"
 
-"Before class."
+"You're always late," Clara said, though she was beside him.
 
-Her eyes narrowed.
+Lysette breathed out and the leader mask slipped back into place. "Coming," she said. She started up the stairs and Eden followed.
 
-"That's not what I asked."
+They found the rest of Squad 9 in the yard by the water barrel. Rowan was reenacting Pellan's class with a stick.
 
-The bench felt hard under his hands.
+"So then he points at me and I'm like, obviously save the person, because I'm not a monster."
 
-"I didn't go in," he said. "I didn't touch anything. I looked from the street."
+"You forgot the part where he called you incomplete," Felix said.
 
-It was true as far as it went. The night part stayed behind his teeth. Lysette held his gaze for one long breath.
+"It was a respectful incomplete."
 
-"Good," she said finally.
+Mira filled a cup and drank. "He called all of us incomplete."
 
-She believed him, and that was worse than suspicion, and he looked away first, then a bell rang across the yard. First-years began moving toward weapons class, and lysette stood.
+Tomas looked at Eden. "You meant what you said?" Eden nodded and said, "About the body count."
 
-"Don't go back there," she said.
+"Yes."
 
-It was not an order. It was not a request either, and eden looked up at her.
+Tomas frowned. "That's cold."
 
-"You went to the archive before breakfast," he said.
+"Sometimes," Eden said.
 
-"That's different."
+Rowan jabbed the stick into the dirt. "Yeah, but if someone's bleeding right there, I can't do math first."
 
-"It isn't."
+"You don't have to," Lysette said.
 
-Her jaw set. For a second he thought she would argue, and then she said, "Fine, and it's not different. That's why we don't do it twice the same way." Fair, and eden stood too.
+Everyone looked at her, and she set her books down. "That's the point, and rowan sees the person, and i see the steps, and eden sees the whole board. Clara sees who's about to collapse, and mira sees the line, and tomas moves, and felix notices what we miss, and piers carries." Piers brightened. "I do carry."
 
-"I have class," he said.
+"Yes," Lysette said. "We need that."
 
-"So do I."
+Rowan scratched his head. "So we all think wrong."
 
-She hesitated.
+"Not wrong," Clara said. "Just not enough alone."
 
-"Did you see anything else?"
+Felix shrugged. "That was disgustingly inspiring." Mira threw a cup of water at his boots. "Let her have one."
 
-The question was simple, and the answer was not. He saw the boot under the canvas. He saw the sergeant shut the door. He saw a woman at a window and heard a whisper in wood, and black shadow.
+The group broke into small noise. The friction eased, but it did not vanish.
 
-"No," Eden said.
+Eden could still feel it. Rowan would always run toward the cry. Lysette would always build the steps. Eden would always count what the dark would cost, and different lines, and same squad.
 
-Lysette searched his face, and eden let her. He had become good at giving people a calm surface, and she nodded once.
+Pellan had been right about one thing. They would fail alone.
 
-"All right," she said.
+Lysette picked up her books. "Class in ten minutes," she said.
 
-She walked toward class, and eden followed three steps behind, and the yard noise swallowed them. Piers ran past carrying two practice spears and almost dropped both, and tomas shouted after him, and mira laughed. Rowan was arguing with Felix about whether breakfast bread counted as training fuel, and normal. Eden held the normal in his hands like a hot cup, and it warmed nothing, then it kept him from looking cold. In weapons class he took a staff and moved through drills, and left, and right, and guard, and turn. The bruised shoulder pulled under his uniform, and he kept his breathing even, and pellan walked the line. When he passed Eden, his eyes paused for half a beat.
+Rowan groaned, and piers groaned louder. Mira shoved Rowan toward the hall. Tomas asked Felix if he really noticed what everyone missed.
 
-Not on Eden's face, and on the shoulder, and eden adjusted his grip, and pellan moved on with and no question and no mercy either. After drills he paired them for controlled strikes. Eden took the hits he had to take and gave back only what a first-year should give, and not too clean, and not too slow. The middle was harder than either edge. Rowan groaned beside him after a bad block.
+Felix said, "I noticed you still haven't tied your pack."
 
-"Why is wood heavier in the morning?" he asked.
+Tomas looked down, and his pack strap was loose, and he cursed and fixed it. Eden watched them go.
 
-"Because you complain before breakfast," Mira said.
+The squad noise rolled over the morning. It did not erase the bridge. It did not erase the closed report. It gave them one normal hour, and eden took it. He would need it before the next choice.
 
-"It was one complaint."
-
-"It was twelve," Felix said.
-
-The noise helped. It made Eden look like part of the same tired morning. After class, Eden washed at the basin and checked the bandage in the stall, and still clean. He changed the wrap, rolled the old one small, and pushed it deep into the waste bucket under other cloth. Back in the yard, Lysette was waiting with Clara, and clara looked between them.
-
-"You both look like you swallowed a secret," she said.
-
-Lysette said, "Breakfast was bad." Clara frowned, and "Breakfast was bread."
-
-"Exactly," Lysette said.
-
-Clara did not believe her, and she let it go anyway, and that was Clara. Eden took the opening and stepped away. He had one more thing to confirm, and the east route. If the watch post had cleaned the story, the street would be cleaned too, and not for truth, and for traffic. That was how protection looked when it was confident, and no panic, and no search. Just a neat road and a dead case. He took the outer path by the wall and looked down toward the lower city. From the academy hill, Mill Street was only a line of roofs and smoke.
-
-But the bridge lane was visible if you knew where to look, and he looked. A watch banner hung at the corner with and new and bright. Too bright for a place the city claimed not to care about. A cleanup crew moved below it, slow and visible, and not hiding, and performing. Eden watched until his hands went cold, and the protection was not subtle, then it did not need to be. A bought sergeant could bury one report. He could not hang a banner with move patrols and clean a lane before breakfast by himself. That meant the cover went higher than one desk. How high, Eden did not know, and high enough.
-
-The city had accepted the story, and gang violence, and case closed. He turned back toward the dormitory, and lysette had the map, and the watch had the lie. Eden had the part neither of them could see: the drain route, the dead Veil, the boy's shaking hands, and a whisper in wood. He carried all of it alone, and that was the rule, and lysette could know the pattern, then she could not know the night. If she knew, she would ask the next question, and then the next. Then she would stand too close to a drain mouth and a knife meant for someone else. Eden climbed the dormitory stairs and locked his door.
-
-He waited until the hall went quiet. Then he opened the ledger under the floorboard. The ash strip lay beside the old page, and dark cloth, broken circle. He did not touch it for long, then he wrote beneath last night's line.
-
-*Mill watch: gang violence cover, ash mark recognized and erased, protection confirmed.*
-
-The words looked small on the page, and they did not feel small. Protection meant Veil was not just in drains and warehouses. It was in stamps with desks and clean reports. Eden closed the ledger and pressed the board back into place. He lay back on the bed and stared at the ceiling, then tomorrow Lysette would bring more paper, then the city would bring more lies. He would have to move between both without leaving a shape anyone could name. Outside, somewhere below the hill, a watch banner snapped in the wind over a cleaned street, and lysette's map was right, and the watch post was wrong.
-
-And the space between those two facts was where people disappeared.
+The bridge was already a story in someone else's ink. The class had made one thing plain. When the next bad night came, Squad 9 would not choose the same way, and that could break them. It could also save them, if they learned to move as one before the blood forced the lesson.

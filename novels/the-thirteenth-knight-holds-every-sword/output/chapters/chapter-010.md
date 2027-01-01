@@ -4,15 +4,15 @@
 
 The rooftop above the dormitory was quiet after curfew.
 
-Eden sat with his back against the chimney stack and the city below him. Norhaven's lamps burned in thin lines along the main roads. The academy yards were dark. A single watch lantern moved along the outer wall and disappeared behind a tower. He had come up here to breathe.
+Eden sat with his back against the chimney stack and the city below him. the port city's lamps burned in thin lines along the main roads. The academy yards were dark. A single watch lantern moved along the outer wall and disappeared behind a tower. He had come up here to breathe.
 
-That was the lie he would have told if anyone asked. The truth was that the roof was the only place in Hallowcrest where he could hold both lives in his hands at once.
+That was the lie he would have told if anyone asked. The truth was that the roof was the only place in the academy where he could hold both lives in his hands at once.
 
-Below him was Squad Nine. Warm beds, sore shoulders, Rowan's snoring through a wall, Clara's bandage on his arm, Lysette's clean report from the escort mission.
+Below him was the squad. Warm beds, sore shoulders, Rowan's snoring through a wall, Clara's bandage on his arm, Lysette's clean report from the escort mission.
 
 Further out was the canal warehouse, the kiln road, the ash trace that had been real and the one that had not. The Vigil dead drop under the shrine stone. The question no one ever answered. He took the small notebook from inside his coat. The pages were plain. The writing was not.
 
-*Escort mission. Wild mana-beasts, no Veil mark. Squad performed well. Mira minor injury, Tomas minor injury. No exposure.*
+*Escort mission against wild mana-beasts, no Veil mark. Squad performed well, with minor injuries to two members. No exposure.*
 
 He paused, then added the next lines.
 
@@ -22,7 +22,7 @@ He did not write the name that mattered. He never did. Names on paper were dange
 
 He closed the notebook and held it flat against his knee. The wind moved over the roof tiles and tugged at his sleeve. He should have been inside. He should have been asleep. The bruise in his side had faded to a dull ache, and the scrape on his palm had closed, but the tiredness stayed behind his eyes like grit. He had learned to live around it.
 
-The escort mission had left its own kind of mark. Not the cut on his arm, not Mira's bruised shoulder, but the moment on the road when the second beast came out of the brush and every part of Squad Nine had moved at once. Mira had held, Rowan had turned, Clara had refused to let go, Tomas had struck, Piers had come back in even while afraid, and Lysette had called the line. Eden had moved too. That was the dangerous part.
+The escort mission had left its own kind of mark. The cut on his arm and a bruised shoulder mattered less than the moment on the road when the second beast came out of the brush and every part of the squad had moved at once. Mira had held, Rowan had turned, Clara had refused to let go, Tomas had struck, Piers had come back in even while afraid, and Lysette had called the line. Eden had moved too. That was the dangerous part.
 
 It was easy to hide when he was alone. On the road, with people he was starting to know, hiding became a choice he had to make in motion.
 
@@ -44,7 +44,7 @@ The quiet was easier with Rowan than it was with most people. Rowan filled rooms
 
 Eden said nothing.
 
-Rowan nudged a loose tile with his boot. "I mean on the road. You saw things before they happened. The brush. The stone under Tomas. The hauler wheel."
+He nudged a loose tile with his boot. "I mean on the road, you saw things before they happened. The brush, the loose stone, the hauler wheel."
 
 "Hauler," Eden said. Rowan blinked. "What?"
 
@@ -108,9 +108,9 @@ The canal thread was still open. The Vigil might have moved on it by now. They m
 
 The answer was almost always no. Eden stared at the ceiling crack until his eyes adjusted to the dark.
 
-He had come to Hallowcrest to build a cover that would hold. A cadet name, a schedule, a squad, a reason to be in Norhaven without anyone asking why he moved at night. It was working. That was the strange part.
+He had come to the academy to build a cover that would hold. A cadet name, a schedule, a squad, a reason to be in the port city without anyone asking why he moved at night. It was working. That was the strange part.
 
-Squad Nine was not just cover anymore. Rowan's grin, Clara's hands, Mira's steadiness, Tomas's quick eyes, Felix's quiet, Piers's ridiculous courage, Lysette's fairness. He turned on his side and faced the wall. Two lives did not become one just because he wanted them to.
+The squad was not just cover anymore. Grins, steady hands, quick eyes, quiet jokes, ridiculous courage, and fairness. He turned on his side and faced the wall. Two lives did not become one just because he wanted them to.
 
 In the morning he would wake early for Rowan's practice. He would stand in the yard and make his feet look ordinary. He would answer if Lysette asked him something. He would eat with the squad and complain when Piers stole food.
 
@@ -120,13 +120,13 @@ The two routines sat side by side in his mind, as ordinary as boots set by the b
 
 ---
 
-Lysette Hollen wrote her report at the desk in Discipline Room Three with the window cracked open and the corridor lamp buzzing outside. The escort form was simple. Route, time, cargo, contact, outcome, injuries. She filled it in with clean lines.
+Lysette wrote her report at the desk in the discipline room with the window cracked open and the corridor lamp buzzing outside. The escort form was simple. Route, time, cargo, contact, outcome, injuries. She filled it in with clean lines.
 
-*Squad Nine departed on time. Formation held. Two wild mana-beasts engaged on outer mill road. No civilian loss. No cargo loss. Minor injuries: Mira Dosh, shoulder scrape; Tomas Hine, forearm cut; Eden Aster, sleeve tear and surface graze. Squad responded with control.*
+*The squad departed on time. Formation held. Two wild mana-beasts engaged on outer mill road. No civilian loss. No cargo loss. Minor injuries: shoulder scrape, forearm cut, and one sleeve tear with a surface graze. Squad responded with control.*
 
 She stopped at Eden's name. It was the third time this week. The roof, the yard, the supply case, the road. She dipped her pen again.
 
-*Cadet Aster demonstrates unusual situational awareness. Timing and positioning consistently above expected first-year baseline. No rule violation observed. No misconduct observed.*
+*The cadet demonstrates unusual situational awareness. Timing and positioning consistently above expected first-year baseline. No rule violation observed. No misconduct observed.*
 
 She read the sentence back. It sounded suspicious. That was not what she meant. She crossed out the last line and wrote instead:
 
@@ -134,9 +134,9 @@ She read the sentence back. It sounded suspicious. That was not what she meant. 
 
 Better. She sat back and looked at the page.
 
-Lysette liked reports because reports made chaos sit still. A thing written down could be checked. A thing checked could be understood. Eden Aster did not sit still.
+Lysette liked reports because reports made chaos sit still. A thing written down could be checked. A thing checked could be understood. Eden did not sit still.
 
-He was never late, never loud, never pushing for attention. Yet when something went wrong, he was already where he needed to be. She thought through the road again, not as memory but as sequence.
+He was never late, never loud, never pushing for attention. Yet when something went wrong, he was already where he needed to be. She thought through the road again as sequence, step by step.
 
 The first beast came from the left brush. Eden had touched her sleeve before the sound fully broke. He had named the side and the movement. Then he had placed himself where the hauler could fail, near the wheel, near the decision point. When Tomas slipped, Eden moved before Lysette finished turning her head.
 
@@ -172,7 +172,7 @@ Lysette looked down at the tea. Praise always landed strangely. It felt like som
 
 For a moment she let herself sit without writing. The chair creaked while the lamp buzzed. Outside the window the academy roofs were dark and layered.
 
-She thought of Squad Nine at the canteen table, loud and tired and alive. Rowan stealing bread. Piers complaining. Clara watching everyone's hands. Mira pretending not to smile. Tomas talking with his mouth full. Felix quiet at the edge. Eden listening. They were becoming a squad. That mattered more than she wanted to admit.
+She thought of the squad at the canteen table, loud and tired and alive. Bread stolen, complaints thrown, hands checked, smiles hidden, jokes made through a full mouth, and one quiet listener at the edge. They were becoming a squad, and that mattered more than she wanted to admit.
 
 Outside, the corridor had gone quiet. In the office below, a clerk was still sorting intake slips. Lysette gathered them because leaving work half-done bothered her more than fatigue. One slip near the bottom was not an escort form. It was a city watch notice, copied in a hurry.
 
@@ -180,10 +180,10 @@ Outside, the corridor had gone quiet. In the office below, a clerk was still sor
 
 Lysette read it twice. Canal stairs. The words caught on something she could not name. A pattern not yet formed. She set the notice aside, separate from the routine forms. A discipline incident. A missing person. A city that looked calm from a rooftop. Lysette put the missing-person notice into a separate folder and wrote a short note on the corner of her slate.
 
-*Canal stairs. Before dawn. Ask city desk for follow-up.*
+*Canal stairs before dawn. Ask the city desk for follow-up.*
 
 It might be nothing. A runner could miss a shift for a hundred ordinary reasons. Debt, drink, a bad night. Still, the canal stairs were too close to the route from the mission gate. She did not like coincidences. Lysette put out the desk lamp and stood in the dim room. Tomorrow there would be classes, drills, and another set of small choices that became habits. She would watch. She would write things down. She would keep her squad alive. That was the job. That was the promise.
 
 When she left the office, the corridor was empty and cool. Her own room was two doors down, plain and narrow. She set her slate on the desk, checked the lock once, and lay down with her sword belt hanging within reach.
 
-Leadership was not a rank. It was the last person still paying attention. Outside the window, the academy slept. On the roof above, the wind moved over a loose tile and moved on. Below it, Eden Aster slept with one hand under his pillow and two lives in his chest, while morning waited to ask for both.
+Leadership was not a rank. It was the last person still paying attention. Outside the window, the academy slept. Somewhere below, a gate chain clinked once and went still. The sound faded into the old stone and was gone for good, at last. On the roof above, the wind moved over a loose tile and moved on. Below it, Eden Aster slept with one hand under his pillow and two lives in his chest, while morning waited to ask for both.

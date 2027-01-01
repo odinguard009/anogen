@@ -1,307 +1,89 @@
-# Chapter 27: Outside the Walls
+# Chapter 27: Quiet Room
 
-> "A clean route on paper is still dirt on the road." — Norhaven field saying
+> "Some names are kept in drawers because the mouth cannot carry them." — Cindralis family saying
 
-The notice board outside the operations hall was crowded by the time Squad 9 got there. Rowan arrived first and read the posting twice, as if the words might change, and they did not. He turned with a grin too big for the hour.
+Lysette waited until the dormitory went quiet. That took longer than it should have. Rowan and Piers argued about boot polish in the hall. Mira told them to die more softly. Felix said that was not how dying worked. Tomas laughed too loud, then apologized too loud, and Clara finally herded them toward their rooms with the tired patience of someone who had done it before. Lysette sat on her bed with her boots still on and listened to the noise fade through the wall. When the last door shut, the silence came in all at once.
 
-"We're going out," he said.
+She liked silence, and she was good at it. Silence made room for lists with schedules and clean decisions. Tonight it made room for the wrong thing. She stood, locked her door, and turned the lamp down until the flame was only a small gold tongue in the glass. The room looked smaller in low light. Bed with then desk and chair, and uniform hung on its hook. Her squad notes stacked in a neat square, and a cup with three pens. A polished buckle she had already polished twice, and everything in order. She still felt like something had been left open. Lysette knelt by the trunk at the foot of her bed and lifted the lid.
 
-Mira squinted at the board, and "Out where?"
+Under spare socks and a folded winter scarf, beneath the packet of letters she never answered on the first day she received them, there was a cloth wrap. She took it out with both hands. The cloth was old Cindralis blue, faded at the corners where fingers had touched it too many times. She did not unwrap it right away. She sat on the floor with it in her lap and let the weight settle. She had carried this from home when she entered the academy, and not because it was useful. Because some things were too heavy to leave behind. Her mother had seen her packing it.
 
-"Out there."
+She had not told Lysette to leave it. She had only touched the edge of the cloth once, then turned away and asked whether Lysette had enough socks. That was how Cindralis handled pain, and they made room around it. They did not name it if they could help it, and lysette loosened the knot. Inside was a small silver clasp for hair, shaped like a narrow leaf. The metal had dulled with age. One tine was bent, the way it had been since the day she found it on the hall table and no one had known where to put it, and corentin's.
 
-"That is not a place."
+Her older brother had worn it when he was trying to look older than he was. He used to push his hair back with it before training, then forget it there through dinner, then complain when their mother made him take it off. Lysette brushed her thumb over the bent tine, and the memory came clean. Corentin at sixteen, laughing with his mouth full, boots muddy, hair half-falling into his eyes anyway. Corentin telling her to stand straighter when she watched the cadets drill. Corentin promising, with all the easy confidence of an older brother, that monsters were for stories and border reports and other families.
 
-Piers elbowed in beside them and said, "Outside the walls?" Rowan tapped the paper.
+The clasp was cold in her hand, and the room was warm. Neither changed the fact that he was gone. There had been a day, months after the funeral, when Lysette had searched the old training yard behind the house because she was sure she had heard him laugh. It had been one of the younger cousins. The laugh had been close enough to hurt. She had stood there with a practice sword in her hand and smiled at the boy so no one would ask questions. That was the first time she understood what the family expected, and not lies, and just silence shaped well. She had learned to shape it early.
 
-"Outside the walls."
+She was still learning what it cost. She wrapped her fingers around the silver and pressed it to her palm, and the family story was simple. Everyone had agreed on it because simple stories were easier to survive. A border mission, then a monster attack with and bad luck and bad timing. No body brought home in one piece. A folded banner, a clean condolence letter, and a house that learned to walk around one empty chair. The officer had used careful words, then honorable, and sudden, and no suffering. Lysette had believed the honorable part. The rest had always felt too smooth. No suffering was something people said when they had not been there.
 
-Eden read the posting over Tomas's shoulder.
+Sudden was something people said when they did not want to describe the middle. She had never said that out loud. There was no point, then the story was the story, and lysette had been younger then, and old enough to remember. Young enough to be told what to feel. Be proud with then be strong and be grateful for his service. She had done all of that, and she still did. But some nights the pride and the strength did not cover the hole. They just sat on top of it. Lysette set the clasp on her knee and stared at the bent metal, and corentin had not been careless.
 
-*Squad 9, field assignment, western route. Briefing at second bell. Squad leader Lysette to report early.*
+That was the part no one said out loud, and he was loud, yes, and he forgot things. He came in late and smiled like rules were suggestions. But he was not careless where it mattered. He checked his straps, then he checked his sword, and he checked on her, and monsters did not care, and that was the family version. A monster had found him on a bad road, and the world had kept moving. That was the version that let people sleep. Lysette had tried to let it do the same for her, and most days she could.
 
-Lysette was already gone, and of course she was, and clara folded her arms, and "Missing supply team."
+Some days, when reports came in wrong or too clean, when people used neat words for ugly things, the old questions came back. What kind of monster, then why that road, and why no clear tracks. Why had the escort come back with eyes that would not meet her father's. She had been too young to press. Now she was old enough to know how to ask. She still did not have anyone she could ask safely. Lysette closed her hand around the clasp until the leaf edge pressed her skin. She could still hear the knock on the door. She could still see her mother's face when the officer spoke.
 
-"That can mean a lot of things," Felix said.
+She could still remember the way her own body had gone very still, as if stillness could make the words turn around and leave, and it had not. A soft sound came from the hall, and lysette's shoulders tightened. She opened her hand with breathed once and listened. Not a knock, then not footsteps, and only the old wood settling, and she let the breath out. Her body did not believe the room was safe as easily as her mind did. That had been true since the funeral.
 
-"It can mean raiders," Tomas said.
+She set the clasp on the blanket and reached for the small pillow at the head of the bed. When she pulled it toward her, another object slid out from behind it. A wooden practice token, chipped at one edge. Corentin had given it to her when she first said she wanted to enter the academy.
 
-"It can mean mud," Felix said.
+"You'll outrank me," he had said.
 
-"It can mean raiders in mud," Piers offered.
+She had told him not to be stupid. He had grinned and said he was older, so he was allowed. Lysette held the token in one hand and the clasp in the other. Two pieces of him, then small enough to hide, and heavy enough to hurt, and the lamp flame flickered. For a moment the shadow on the wall bent wrong. Lysette's breath caught, then the shadow straightened, and only the lamp, and only the dark. She pressed the heel of her hand to her eyes.
 
-Mira looked at him, and "Why are you like this?"
+"Enough," she whispered.
 
-"I'm helpful."
+The word did not help, then she saw him anyway, and not the family portrait version, and not the clean memorial version, and the nightmare version. Corentin in the dark, turning when she called his name, and the road behind him gone, and the trees too close. Something moving where a monster's shape should have been, all teeth and wrong angles and red. She never saw its face clearly. In the dream she always ran and never arrived. In the dream he always looked back like he had one more thing to say. She always woke before she heard it. Sometimes she tried to stay in the dream one breath longer.
 
-Eden said nothing, and a C-rank field mission with and western route and missing supply team, and real work, and real risk. The kind of mission where a mistake stopped being a lesson. Instructor Halden came out of the hall and the noise dropped.
+If she could hear the words, maybe the dream would change. If she could see the shape clearly, maybe it would become just a monster and nothing else, and it never did. The dream kept its own secrets better than any family. Lysette lowered her hand, then her cheeks were wet, and she hated that, and not because tears were shameful. Because they came when she had no use for them. A squad leader had use for schedules, and for route checks. For calm voices in briefing rooms. For standing between younger cadets and panic. A squad leader did not have use for shaking hands in a locked room.
 
-"Squad 9," he said. "Inside."
+She wiped her face with her sleeve and forced her breathing into count, and in with then out and in. Out, then the counts steadied her, and the grief stayed, and it always stayed. She had learned that in the first year after Corentin died. Grief did not leave because you became useful. It just learned to wait while you worked, and today she had worked. She had stood in a briefing room with a route packet in both hands and made her voice sound like command. She had assigned carry, medic, route, and scout. She had told Tomas to stay where she could see him. She had told Eden not to vanish.
 
-The briefing room was plain wood and map paper with and no banners and no speeches. A clay mug sat by the window, forgotten. Lysette stood near the table with her hands behind her back with and leader mode and eden saw it at once, and the straighter shoulders, and the still face. The way she had already placed herself where the room would look, and halden unrolled a route map.
+She had looked like a squad leader, and the mask fit, and that was the strange part. It fit because Corentin had once made her want to be this. He had been the one who tied her first practice strap too tight and laughed when she complained. He had been the one who told her to keep her chin up when older boys looked through her.
 
-"Western supply road," he said. "Three-transport team, seven personnel. Due at Norhaven two days ago. No arrival. No runner. No signal."
+"Squad leader Cindralis," he had said once, stealing a grape from her plate. "Sounds annoying. You'd be good at it."
 
-Rowan lifted a hand, and halden looked at him, and rowan lowered the hand, and "Sorry, and continue."
+She had thrown the grape back at him, and now she was here, and he was not. The thought made her throat tighten again. She pressed the cloth bundle once through the pillow. Being good at it did not bring him back. It did not answer the questions either. Someone knocked softly, then lysette went still, and the knock came again, careful.
 
-"A local watch post reported wheel tracks off-road near Miller's Bend," Halden said. "No bodies seen from the road. No smoke. Could be robbery. Could be breakdown. Could be worse."
+"Lysette?" Clara's voice.
 
-Tomas leaned forward, and "C-rank?"
+Lysette looked at the objects in her hands with and the clasp and the token. She wrapped them in the blue cloth with quick fingers and slid the bundle under her pillow.
 
-"C-rank," Halden said. "Confirmed."
+"One moment," she said.
 
-Felix made a small sound through his nose, and tomas ignored it, and halden's eyes moved across them.
+Her voice came out almost normal, and almost was enough. She stood, rubbed her sleeves once over her face, and opened the door. Clara stood in the hall in sleep clothes, hair loose, a cup in both hands.
 
-"Terms are simple. Locate the team. Recover people if alive. Recover cargo manifest if possible. Do not engage a larger force alone. Realistic violence permitted if you are attacked."
+"I made too much tea," Clara said.
 
-The room changed on that line, and permitted, and not drill, and not wooden swords. Mira's fingers tapped once against her thigh and stopped, and clara's face stayed calm, then piers swallowed and nodded too hard. Rowan looked excited and scared in the same breath. Tomas looked ready to run through the wall. Felix looked at Tomas like he wanted to tie him to a chair, and lysette said, "Rules of contact?"
-
-"Defend first," Halden said. "If civilians are present, protect them. If enemies run, do not chase blind. You are first-years, not heroes."
-
-Eden kept his eyes on the map with and not heroes and he had heard that before. Halden handed Lysette a thin mission folio.
-
-"Squad leader receives the route packet and reporting seal. You leave at noon. Back before dark tomorrow if the road is clear. If not, you send a flare and hold position."
-
-Lysette took it with both hands.
-
-"Yes, sir."
-
-Halden looked at her a moment longer.
-
-"You're same-year," he said. "That means your squad may forget you're in command when it gets loud. Don't let them."
-
-Lysette's jaw tightened.
-
-"I won't."
-
-"Good." Halden rolled the map halfway. "Quartermaster for gear. Medic for packs. Dismissed."
-
-They filed out into the hall, and the door shut, and tomas exhaled hard.
-
-"C-rank," he said. "Finally."
-
-Felix stared at him.
-
-"People are missing," Felix said.
-
-"I know."
-
-"You said finally."
-
-Tomas frowned. "I meant finally real work," but Felix looked away.
-
-"Say that quieter," he said.
-
-Tomas's ears went red. Mira stepped between them before the heat could rise.
-
-"Both of you can be annoying later," she said. "Gear first."
-
-Rowan clapped his hands once, and "Gear first, and i love gear first."
-
-"No you don't," Clara said.
-
-"I love the idea of gear first."
-
-Lysette lifted the mission folio.
-
-"Listen," she said.
-
-The squad quieted with and not perfect and not military, and but enough.
-
-"We have two hours," Lysette said. "Quartermaster, medic, then yard check. Rowan and Piers, carry and count. Clara and Mira, medic inventory. Felix, route copy. Tomas, with me for weapons sign-out. Eden, scout kit and rope."
-
-She gave orders quickly with and no hesitation and eden nodded.
+It was a bad lie, then lysette looked at the one cup, and clara's mouth shifted. "Fine. I made one cup and thought you might need it." Lysette should have said no, and she took the cup. The warmth seeped into her fingers. Clara did not look past her into the room. She did not ask why the lamp was low. She did not ask why Lysette's eyes were red. She just said, "Tomorrow is early."
 
 "Yes."
 
-Tomas blinked.
+"Try to sleep."
 
-"Why am I with you?"
+Lysette nodded. Clara hesitated.
 
-"Because you look like you're about to sprint to the western road alone," Lysette said.
+"You're doing well," she said. "As leader."
 
-Tomas shut his mouth, and felix almost smiled, and almost, and the weapons sign-out came first. Tomas followed Lysette to the rack with the stiff energy of someone trying not to look excited, and he failed. The armorer laid out practice-steel and field-steel side by side.
+The words landed in a place Lysette did not have armor for. She held the cup tighter.
 
-"First-years," he said. "C-rank escort and locate. You get field blades, dull tips replaced, edges real. Don't make me regret the paperwork."
+"I'm trying," she said.
 
-Tomas's eyes lit up. Felix, watching from behind them, muttered, "He looks like he got a birthday cake." Tomas heard him.
+Clara nodded once, satisfied with that.
 
-"It's a mission blade."
+"Good night."
 
-"It's still a blade," Felix said. "It cuts the same way if you're stupid."
+"Good night."
 
-Lysette took the sign-out sheet before Tomas could answer.
+The door closed. Lysette stood with the tea until the hall went quiet again. Then she sat on the bed and looked at the pillow. She did not unwrap the cloth again, and she did not need to. The shape of it was enough. Somewhere in the Cindralis house there was a sealed report. She had seen the edge of it once in her father's study, tucked under other papers, stamped and closed. When she asked, he had said it was border administration. Then he had looked at her mother's face and changed the subject, and maybe that was nothing, and maybe that was grief.
 
-"Two short swords, one spear, one bow, two staff sets, one scout knife," she said.
+Maybe that was what adults did when a dead child became paperwork. The not-knowing sat beside the grief and made it sharper. Lysette had become good at carrying sharp things without bleeding in public. Tonight she bled in private, where no one could mistake it for weakness and no one could turn it into comfort. Corentin was gone, then the family had a story, and the academy had a squad. And Lysette had a room with a locked door, a cup of tea, and a grief she could not put down. She drank the tea while it was still warm.
 
-The armorer nodded. Lysette passed Tomas his blade hilt-first, and tomas took it carefully. The excitement was still there, but his grip changed when the weight settled, and he felt it, and good. Eden took the scout knife last with and plain and short, then easy to hide under a cloak. He signed his name and kept his face neutral. The quartermaster window was a chaos of straps with buckles and bad tempers. The quartermaster shoved gear through the opening.
+The cup tasted of mint and smoke. Clara always burned the leaves a little. Lysette sat on the edge of the bed and let the warmth move through her hands. She thought about opening the door and calling Clara back. She did not, then there were things Clara could heal, and this was not one of them. She set the empty cup on the desk beside her squad notes. Tomorrow's notes, then route, and rations, and watch turns, and water. The small things that kept people alive. If she did those well, maybe no one in Squad 9 would become a folded banner and a clean letter, and the thought was unfair.
 
-"Cloaks. Two water skins each. Rope. Flint. Signal flare. Lamp oil. Don't lose the flare. Don't sell the flare. Don't light the flare because you're bored."
+It was also the only kind of prayer she trusted. Lysette lay down and pulled the blanket to her shoulder. The room settled around her with then wood creak and distant hall wind. Someone turning over in another room, then normal sounds, and her eyes closed. Sleep took her slowly, then it did not take her gently, and the road came back first. Dark trees with then mud and the smell of rain on iron. Corentin stood ahead with his back to her, hair tied with the silver leaf clasp.
 
-Piers raised a hand, and "Who would—"
+She called his name, then he turned, and the shape behind him moved. Too fast with then too wrong and not a beast's clear outline, and something else wearing the dark, and lysette ran.
 
-"Everyone," the quartermaster said.
+Her boots stuck in the mud, then she reached out, and corentin's mouth opened, and the sound never came. Lysette woke with a breath caught in her throat, and the dorm room was still. The lamp had burned down to almost nothing. Her hand was under the pillow, clenched around the wrapped blue cloth. She loosened her fingers one by one. Alive, then in bed, and at the academy, and not on that road. She stared at the ceiling until her breathing matched the room again. When she finally lay down on her side, she kept one hand under the pillow, fingers resting against the wrapped blue cloth.
 
-Piers lowered his hand. Eden checked rope coils by touch with and good weave and no fray. He took a grapnel hook, two short lines, and a smaller coil for his own belt, and scout kit, and normal, and useful, and invisible. He also took a plain hooded cloak with no house mark. It would cover his face in bad light and it would look like every other cloak in the supply rack. On a real road, ordinary was armor. He checked the cloak seam, the tie, the way the hood fell with and no tears and no shine. Nothing that would catch a lantern and remember him.
-
-Outside the walls meant no dormitory floorboard, and no easy hiding place. No second room to become someone else. If trouble came, he would have to be useful without being strange. That was its own kind of fight. At the medic window, Clara and Mira laid out supplies on the bench with and bandages and salve, and fever powder, and needle and thread with and splints and mira held up the needle.
-
-"If anyone gets stabbed, I'm blaming Tomas."
-
-"Why me?" Tomas said.
-
-"You have stab energy," Mira said.
-
-"That's not a real thing."
-
-"It is now."
-
-Clara counted bandages without looking up.
-
-"Take two extra," she said. "Road wounds get dirty."
-
-Lysette nodded.
-
-"Two extra."
-
-No argument, and eden watched her. Yesterday in the archive, she had looked like a student chasing paper, and now she was counting lives, and the shift was fast, and it suited her, and that was the problem, and leaders got seen, and seen people got hit first. Felix came back from the side table with a copied route strip and a piece of chalk.
-
-"Main road here," he said, tapping the map. "Miller's Bend here. If the transport left the road, it was either forced or stupid."
-
-"Or broken," Clara said.
-
-"Broken is a kind of stupid," Felix said.
-
-Mira elbowed him.
-
-"What?" he said. "I respect wheels. I just don't trust them."
-
-Tomas leaned over the map.
-
-"How far to Miller's Bend?"
-
-"Half a day if we don't waste time," Lysette said.
-
-Tomas nodded, already calculating with his feet, and felix saw it.
-
-"Do not run ahead," Felix said.
-
-"I wasn't going to run ahead."
-
-"You were thinking about it."
-
-Tomas scowled, and "You can't hear thoughts."
-
-"I can hear your legs," Felix said.
-
-Rowan snorted. Lysette didn't look up from the map.
-
-"Tomas," she said.
-
-"Yes."
-
-"You stay where I can see you."
-
-"Yes."
-
-It was not unkind, and it was command. Tomas accepted it with a stiff nod. Before the yard check, Lysette made them eat, and not a full meal, and bread, dried fruit, water.
-
-"Eat now," she said. "If this goes bad, nobody thinks about lunch."
-
-Piers bit into his bread like he had been waiting for permission. Rowan tried to talk with his mouth full. Mira threw a walnut at him, and he caught it.
-
-"See?" Rowan said. "Ready for field conditions."
-
-"You are a field condition," Mira said.
-
-Eden ate slowly and watched the gate, and western route, and missing team. A road outside Norhaven's walls meant distance from academy rules and distance from city lights, and it also meant fewer witnesses, and he kept his face plain. The yard check took the rest of the hour. They laid everything out on the stone: packs, water, rope, flare, medic kit, weapons, ration bread with oilcloth and lysette walked down the line.
-
-"Rowan. Piers. How much weight can you carry if someone is hurt?"
-
-Rowan patted his chest, and "Plenty." Lysette looked at Piers, and piers thought. "One person between us, if the road is flat, and if it's mud, less."
-
-"Good answer," Lysette said.
-
-Rowan looked offended, and "Mine was confident."
-
-"Confidence does not lift bodies," Clara said.
-
-Mira checked the medic kit again and tied the strap tighter.
-
-"Needle, thread, bandage, salve, splints, fever powder," she said. "If any of you get heroic, I will stitch you angry."
-
-"That's fair," Rowan said.
-
-Felix handed Lysette the route copy.
-
-"I marked the bend and the nearest watch post," he said. "If we need to send word, this is the fastest line."
-
-"Thank you," Lysette said.
-
-Felix gave a small nod. He looked calmer with work in his hands. Eden rolled his coil one more time and slid the hook under his cloak. The weight sat familiar against his side, and too familiar. He loosened his shoulders and made himself move like a student, and no silent steps, and no shadow habits, and just a first-year with rope, then lysette watched him tie the knot.
-
-"Scout kit only," she said.
-
-"Yes."
-
-"You see something, you tell me first."
-
-"Yes."
-
-Her eyes held his for a second. The same look from the archive with and don't vanish and eden nodded.
-
-"I'll tell you," he said.
-
-Around them, the squad noise rose and fell. Piers dropped a water skin and scrambled after it. Rowan tried to juggle two ration loaves and failed, and mira called him an idiot. Tomas asked Halden's passing aide if first-years got hazard pay. Felix told him to shut up, and it was messy and alive. Eden let the noise settle into him. This was the part he could protect in daylight. If the road went bad, the noise would be the first thing to disappear, and lysette gathered them in.
-
-"Last check," she said.
-
-They stood straighter.
-
-"Mission is C-rank," Lysette said. "Missing supply team. Western road. We locate, we help, we report. We do not split unless I say so. We do not chase. We do not play hero."
-
-Her gaze touched each of them. When it reached Tomas with she held it and tomas nodded once. When it reached Eden, she held it too, and eden kept his face open, and understood, and lysette looked over the squad.
-
-"C-rank means someone thinks we can handle it," she said. "It also means someone thinks we might get hurt."
-
-Tomas straightened, and rowan stopped smiling. Piers hugged the flare bag to his chest.
-
-"We stay together," Lysette said. "We follow the route. We don't chase glory. We come back."
-
-Eden felt the words land. He had heard another version from her under the archive arch, and no hero work with and different road and same rule. He adjusted the strap on his shoulder, and outside the walls, and a missing team. A road where things could go wrong quietly, and he looked at Lysette.
-
-"Understood," he said.
-
-Lysette met his eyes. For a moment he wondered if she saw the night under his answer, and then she nodded.
-
-"Good," she said. "Move out at noon."
-
-The gate bell rang at midday. Squad 9 gathered at the west arch with packs on and cloaks tied down. The guard at the post checked Lysette's folio with counted heads and looked at their faces one by one.
-
-"First field run?" he asked.
-
-"Yes," Lysette said.
-
-The guard's eyes lingered on Piers, then on Tomas, then on the whole line of them.
-
-"Western road's quiet until it isn't," he said. "Stay on it."
-
-Lysette nodded, and "We will." The gate opened. The sound was heavier than Eden expected, and wood, iron, chain. A city letting a piece of itself out. Rowan took a long breath like he was smelling adventure, and felix pulled his cloak tighter. Tomas stepped forward the moment the gap was wide enough, and lysette caught his sleeve.
-
-"With us," she said.
-
-Tomas stopped.
-
-"Right."
-
-They walked through. The road beyond the wall was pale dirt and wheel ruts, stretching between low fields and a line of bare trees. The city noise fell behind them by degrees, and eden looked back once. Norhaven's wall stood gray and solid in the noon light, and from here it looked safe, and he knew better. He turned forward and took his place in the line. Lysette set the order as they walked.
-
-"Rowan and Piers front carry. Clara and Mira middle with medic. Felix with me. Tomas left. Eden right and slightly back."
-
-Eden took the position, and scout place. He could see the line with the road edge and the tree line ahead. It also kept him half a step from every eye. Lysette had given it to him as a practical choice, and it was. The road dust rose under their boots. Somewhere ahead, a crow lifted from a fence post and flew toward the western fields. Tomas kept looking forward like the missing team might appear over the next rise. Felix kept checking the map strip, and rowan started humming, and mira told him to stop, and he hummed quieter. Eden watched the road and let the squad's voices stay at his back, and a C-rank mission.
-
-A missing supply team, and realistic violence permitted, and the words were simple. The road would decide what they meant. Eden touched the rope at his belt once, lightly, and no hidden blade, and no shadow gear, and no floorboard. Just rope, a plain knife, and the same hands. Outside the walls, that would have to be enough, and lysette raised her hand.
-
-"Squad 9," she said. "Move."
-
-They moved.
+If the nightmare came again, she would wake before the end, and she always did. In the dark, that felt less like mercy than punishment. She closed her eyes again anyway, and morning would need the leader. For tonight, the room could keep the truth. She let that be enough and held still until sleep came back around her.

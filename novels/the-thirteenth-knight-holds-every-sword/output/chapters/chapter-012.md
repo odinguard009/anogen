@@ -90,7 +90,7 @@ Felix took his cup and sniffed it. "If this kills me, I am haunting all of you."
 
 Mira sat down with her cup between both hands. The warmth seemed to loosen her shoulders. "The last run was better," she said.
 
-Rowan nodded. "Because I listened."
+Rowan nodded because he knew it was true. "Because I listened."
 
 "Because everyone listened," Lysette said.
 
@@ -126,7 +126,7 @@ Rowan leaned back and looked at Lysette. "So, squad leader. Do we get a speech?"
 
 Piers groaned. "Bad leader."
 
-Lysette set her cup down. "Fine. One rule."
+Lysette set her cup down and gave in. "Fine. One rule."
 
 Rowan pointed at Felix. "Told you."
 
@@ -198,7 +198,7 @@ Piers said, "My dog. He is smarter than me."
 
 "No argument," Tomas said.
 
-Rowan thought for a moment. "The noise. My house was always loud."
+Rowan thought for a moment. "The noise, because my house was always loud."
 
 Felix looked at his cup. "The road near home. You could see who was coming."
 
@@ -215,6 +215,84 @@ Tomas broke the quiet with a grin. "My home had terrible tea. This is better."
 "It is still grass," Piers said.
 
 Mira threw a pencil shaving at him.
+
+It missed and landed in Rowan's cup.
+
+Rowan stared at the cup. "I have been attacked."
+
+"Drink around it," Mira said.
+
+"That is not how cups work."
+
+Clara took the cup before Rowan could make a speech about injustice and poured him a fresh one. The easy care in the gesture made Eden look away.
+
+He was not used to rooms where someone noticed small problems and fixed them before they became sharp.
+
+Lysette watched the exchange, then looked at Eden again. "You gave the left-gap call early today," she said.
+
+The table quieted a little.
+
+Eden kept his voice flat. "I saw it."
+
+"That is not common," Lysette said.
+
+Rowan nodded. "It was annoying and useful, but still annoying."
+
+Felix smiled into his tea. "That is his whole style."
+
+Eden did not know what to do with the attention, so he did what he always did. He made it smaller. "Anyone would have seen it."
+
+"No," Mira said.
+
+The single word sat there.
+
+Clara saved him again, this time without seeming to try. "The point is we saw it together by the end. That is what matters."
+
+Lysette held Eden's eyes for one more second, then she nodded. "Yes. Together."
+
+The awkwardness eased, but it did not disappear. Eden could feel her still measuring, still filing the moment away.
+
+He would need to be careful.
+
+Piers yawned so wide his jaw cracked. "If we are done being emotional, can we talk about the important thing?"
+
+"Which is?" Tomas asked.
+
+"Breakfast tomorrow," Piers said. "If they serve that gray porridge again, I am staging a protest."
+
+"You can protest after drills," Lysette said.
+
+"So after I die," Piers said.
+
+"You are not dying in breakfast formation," Mira replied.
+
+Rowan leaned in. "What if the porridge kills him first?"
+
+"Then we bury him with honor," Tomas said.
+
+Piers looked touched. "Thank you."
+
+The laughter came back, lighter than before.
+
+Clara stood and began gathering cups again. This time Eden stood too and took the kettle before she could.
+
+"I can do it," Clara said.
+
+"I know," Eden said.
+
+He carried the kettle to the corner and wiped the small spill beside the mana plate. It was nothing. A small task. His hands liked small tasks when his mind had too many edges.
+
+When he turned back, Lysette was stacking cups with Clara. Their movements fell into an easy rhythm.
+
+Rowan was trying to balance a biscuit on Tomas's head. Mira watched with the expression of someone deciding whether to stop a crime. Felix had his eyes half closed, listening more than speaking.
+
+It looked ordinary.
+
+Eden memorized it anyway.
+
+Rooms like this did not last. He knew that too well.
+
+He took his cloak from the chair back and slung it over his shoulder.
 
 "That happened to my brother," Rowan said.
 
@@ -254,7 +332,7 @@ The teasing should have annoyed him. It did, a little. It also made something in
 
 Lysette set her cup down and looked around the table. "We did well today. Rowan, your calls were better by the last run."
 
-Rowan blinked. "Praise? From you?"
+Rowan blinked. "Praise, from you?"
 
 "Do not ruin it," Lysette said.
 
@@ -280,11 +358,7 @@ He lowered the chair slowly.
 
 Felix clapped once, quietly. "Growth."
 
-Eden stood and brought his cup to the basin. The window showed his reflection over the dark yard. For a moment he saw himself as the others might see him: first-year, quiet, tired, part of the room.
-
-It was a useful cover.
-
-It was also becoming something else.
+Eden stood and brought his cup to the basin. The window showed his reflection over the dark yard. For a moment he saw himself as the others might see him: first-year, quiet, tired, part of the room. It was a useful cover, and it was also becoming something else.
 
 Clara wiped her hands on a cloth. "Same time tomorrow? Tea, I mean."
 
@@ -329,3 +403,17 @@ Eden walked toward his own room with his hands in his pockets and the taste of m
 He told himself it was just tea, just noise, just a squad becoming useful.
 
 He knew better than to believe only that.
+
+In his room he set the cloak on the hook and sat on the bed without lying down. Through the wall he could still hear muffled voices from the common room, Rowan's laugh, Piers complaining, Clara saying someone's name. Eden looked at his hands.
+
+Calluses, a healed scrape, old faint marks no one here had asked about. Hands that had held a blade in dark alleys and now held a tea cup in a dormitory.
+
+He lay back and stared at the ceiling.
+
+For one night, at least, the room had been warm.
+
+He would take it.
+
+Tomorrow the yard would be hard again. The road might be worse.
+
+But tonight Squad Nine had laughed in the same room, and Eden Aster had stayed long enough to hear it.

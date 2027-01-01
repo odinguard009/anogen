@@ -18,7 +18,7 @@ Marin blinked at him. Rowan lowered his voice, and "I'm Rowan, and i'm the loud 
 
 Mira gave him a flat look. Marin's mouth moved, almost a smile. Clara dipped a cloth in warm water and wrung it out. "Can I check your wrist again?"
 
-Marin nodded. Eden stayed near the wall, out of the way. Lysette had gone to file the patrol report, and felix was on corridor duty. That left the four of them in the room with the healer novice and the quiet. Clara peeled the bandage back gently. The finger marks on Marin's wrist had darkened. Not enough to break bone, enough to tell a story. Mira's eyes fixed on the bruises. Rowan stopped fidgeting. Clara's touch stayed light, and "Tell me if this hurts."
+Marin nodded. Eden stayed near the wall, out of the way. Lysette had gone to file the patrol report, and felix was on corridor duty. That left the four of them in the room with the healer novice and the quiet. Clara peeled the bandage back gently. The finger marks on Marin's wrist had darkened. Not enough to break bone, enough to tell a story. Mira's eyes fixed on the bruises, and rowan stopped fidgeting. Clara's touch stayed light, and "Tell me if this hurts."
 
 "It hurts," Marin said.
 
@@ -26,21 +26,21 @@ Marin nodded. Eden stayed near the wall, out of the way. Lysette had gone to fil
 
 Rowan leaned toward Eden and whispered, "She does that."
 
-Eden nodded while Clara cleaned the skin and spread salve over it. Her mana moved as she worked, a soft warmth under her palms, quiet rather than showy. It was the kind of healing meant for pain and swelling, not for glory. Marin's breathing eased, and Clara kept going. She checked the ankle wrap and the scrape on his neck. She asked if he felt sick, if the room spun, if he could see clearly. Marin answered in small pieces.
+Eden nodded while Clara cleaned the skin and spread salve over it. Her mana moved as she worked, a soft warmth under her palms, quiet rather than showy. It was the kind of healing meant for pain and swelling, not for glory. Marin's breathing eased, and Clara kept going. She checked the ankle wrap and the scrape on his neck. She asked if he felt sick, if the room spun, if he could see clearly, and marin answered in small pieces.
 
 "Just tired," he said.
 
 "You can be tired," Clara said. "You're safe."
 
-She asked him to breathe in slowly. Marin tried and coughed. Clara shook her head, and "Smaller, and like this."
+She asked him to breathe in slowly, and marin tried and coughed. Clara shook her head, and "Smaller, and like this."
 
-She breathed with him, slow in, slow out. Her hand stayed near his shoulder, not trapping him. Mira watched the door. Rowan watched Clara with a look that said he wanted to help and did not know where to put his hands. After a few breaths, Marin's shoulders dropped.
+She breathed with him, slow in, slow out. Her hand stayed near his shoulder, not trapping him, and mira watched the door. Rowan watched Clara with a look that said he wanted to help and did not know where to put his hands. After a few breaths, Marin's shoulders dropped.
 
 "Again," Clara said.
 
-They did it again. The room settled by small degrees. Eden had seen healers work before. Most of them treated the wound and left the fear to someone else. Clara treated both as if they were the same injury. That was why it cost her so much. The word safe made his eyes flick to the door. Mira saw it. She shifted her stance so her body blocked more of the doorway. She did not make it a big thing, and she just became a wall. Marin's shoulders dropped a little. Eden watched all of it. This was what the squad looked like when no one was trying to impress anyone.
+They did it again. The room settled by small degrees. Eden had seen healers work before. Most of them treated the wound and left the fear to someone else. Clara treated both as if they were the same injury. That was why it cost her so much. The word safe made his eyes flick to the door, and mira saw it. She shifted her stance so her body blocked more of the doorway. She did not make it a big thing, and she just became a wall, and marin's shoulders dropped a little, and eden watched all of it. This was what the squad looked like when no one was trying to impress anyone.
 
-Clara finished the wrist and wrapped it again. When she tied the knot, her fingers slipped. She tried again. The knot slipped a second time. Mira stepped forward, and "Clara."
+Clara finished the wrist and wrapped it again. When she tied the knot, her fingers slipped, and she tried again. The knot slipped a second time, and mira stepped forward, and "Clara."
 
 "I'm fine," Clara said.
 
@@ -50,13 +50,13 @@ Clara pressed her lips together. The tiredness showed more when she stopped movi
 
 "I can finish," she said.
 
-Eden saw the faint tremor in her hand. Not fear. Drain. Healing took from the body, and everyone knew that. Clara acted like it took less from her than from others. It did not. Rowan picked up the water cup from the tray, and "Drink."
+Eden saw the faint tremor in her hand, and not fear, and drain. Healing took from the body, and everyone knew that. Clara acted like it took less from her than from others, and it did not. Rowan picked up the water cup from the tray, and "Drink."
 
 Clara blinked, and "That's for him."
 
 "There are more cups," Rowan said. He held it out until she took it.
 
-Clara drank. Her hand steadied a little.
+Clara drank, and her hand steadied a little.
 
 "Sit," Mira said.
 
@@ -64,13 +64,13 @@ Clara drank. Her hand steadied a little.
 
 "Sit down," Mira said, in the same voice she used when a drill line got stupid.
 
-Clara sat. The room went quiet for a moment except for Marin's breathing. Rowan looked proud of himself for helping and then confused by being proud. Eden almost smiled. The healer novice came back in, checked Marin's pulse, and nodded, and "He can rest here tonight. No moving him unless the captain orders it."
+Clara sat. The room went quiet for a moment except for Marin's breathing. Rowan looked proud of himself for helping and then confused by being proud, and eden almost smiled. The healer novice came back in, checked Marin's pulse, and nodded, and "He can rest here tonight. No moving him unless the captain orders it."
 
 Clara asked, "What about the swelling?"
 
 "I have wrapped it," the novice said. "You did the rest."
 
-Clara looked at Marin's ankle anyway. Eden could see the calculation on her face. She had enough mana left for one more pass, and maybe two. Enough to make herself feel useful, and enough to make tomorrow worse. She reached out. Mira caught her wrist.
+Clara looked at Marin's ankle anyway. Eden could see the calculation on her face. She had enough mana left for one more pass, and maybe two. Enough to make herself feel useful, and enough to make tomorrow worse, and she reached out, and mira caught her wrist.
 
 "Clara."
 
@@ -96,11 +96,11 @@ Rowan nodded hard, and "Two patients is too many, and i can only carry one."
 
 Rowan considered this, and "I can carry one carefully."
 
-Mira pointed at the chair. Clara sat back down. Eden moved to the table and poured another cup of water. He set it where Clara could reach it without making it a gesture. She looked at the cup, then at him.
+Mira pointed at the chair, and clara sat back down. Eden moved to the table and poured another cup of water. He set it where Clara could reach it without making it a gesture. She looked at the cup, then at him.
 
 "Thank you," she said.
 
-Eden nodded. Marin's eyes opened.
+Eden nodded, and marin's eyes opened.
 
 "Is she in trouble?" he asked.
 
@@ -120,7 +120,7 @@ Marin's eyes lifted. Rowan scratched the back of his neck, suddenly embarrassed 
 
 "That counts," Clara said.
 
-Mira said nothing, but she gave one small nod. Eden stayed by the wall. He thought of the canal drain, and the mark. The choice to not go in alone. If they had come one night later, there might have been no storage room, and no breathing boy, and no second chance. The thought made his jaw tighten. Clara noticed.
+Mira said nothing, but she gave one small nod, and eden stayed by the wall. He thought of the canal drain, and the mark. The choice to not go in alone. If they had come one night later, there might have been no storage room, and no breathing boy, and no second chance. The thought made his jaw tighten, and clara noticed.
 
 "Eden," she said.
 
@@ -148,7 +148,9 @@ Rowan pointed at her, and "You count crimes."
 
 "I count spills," Mira said.
 
-Rowan went anyway, slower this time, both hands on the bucket. Eden watched him leave and listened to the footsteps fade down the hall. The infirmary felt too open with the door swinging. Mira noticed the same thing. She moved her chair one inch to the side and had a clear line to the corridor. Eden took the other side. They did not discuss it. That was becoming a pattern too. When Rowan came back, he carried the bucket with both hands and his tongue slightly out in concentration. Mira watched him like a siege engineer watching a bad bridge. He made it to the table. Not a drop spilled. Rowan looked up, and "Did you see that?"
+Rowan went anyway, slower this time, both hands on the bucket. Eden watched him leave and listened to the footsteps fade down the hall. The infirmary felt too open with the door swinging, and mira noticed the same thing. She moved her chair one inch to the side and had a clear line to the corridor, and eden took the other side, and they did not discuss it. That was becoming a pattern too.
+
+When Rowan came back, he carried the bucket with both hands and his tongue slightly out in concentration. Mira watched him like a siege engineer watching a bad bridge. He made it to the table, and not a drop spilled. Rowan looked up, and "Did you see that?"
 
 "Yes," Eden said.
 
@@ -158,13 +160,13 @@ Clara's eyes were half open, and "I'm proud of you."
 
 Rowan beamed. He set the bucket down and wiped his hands on his trousers. "Also the night cook gave me two rolls because I looked pathetic."
 
-He pulled them from his pocket like treasure. Mira stared. "Why were they in your pocket?"
+He pulled them from his pocket like treasure, and mira stared. "Why were they in your pocket?"
 
 "Clean pocket," Rowan said.
 
 "That is not an answer," Mira said.
 
-Clara took one roll and broke it in half. She gave the bigger half to Marin. Marin hesitated.
+Clara took one roll and broke it in half. She gave the bigger half to Marin, and marin hesitated.
 
 "Eat," Clara said softly.
 
@@ -174,7 +176,7 @@ He ate slowly, like he was remembering how. Rowan gave the other roll to Clara.
 
 "You can eat now," Rowan said.
 
-Mira nodded. Clara took a bite. Eden looked away before the relief on his face could show too much. It was a stupid thing to feel relieved about. A roll, and a chair, and warm water. Small things were what kept people standing. Lysette came in near midnight. Her cloak was damp from mist and her slate was tucked under her arm. She looked at Marin first, then at Clara, then at Mira by the door.
+Mira nodded, and clara took a bite. Eden looked away before the relief on his face could show too much. It was a stupid thing to feel relieved about. A roll, and a chair, and warm water. Small things were what kept people standing, and lysette came in near midnight. Her cloak was damp from mist and her slate was tucked under her arm. She looked at Marin first, then at Clara, then at Mira by the door.
 
 "How is he?" she asked.
 
@@ -210,7 +212,7 @@ Marin's fingers tightened on the blanket.
 
 Marin nodded, though fear still sat in his eyes. Lysette softened her voice, and "Sleep, and we are here."
 
-The words were simple, and they worked better than promises. Marin's eyes closed again. Lysette stepped back and looked at Clara.
+The words were simple, and they worked better than promises, and marin's eyes closed again. Lysette stepped back and looked at Clara.
 
 "She needs a bed," she said.
 
@@ -228,17 +230,17 @@ Clara rubbed her eyes, and "I can stay."
 
 "You can lie down in the next cot," Lysette said.
 
-It was not a suggestion. Clara looked like she might argue. Rowan lifted the blanket from the spare cot and held it up with both hands, hopeful and useless at the same time. Clara gave in.
+It was not a suggestion. Clara looked like she might argue. Rowan lifted the blanket from the spare cot and held it up with both hands, hopeful and useless at the same time, and clara gave in.
 
 "Fine," she murmured.
 
-Mira helped her up, and clara swayed once. Eden moved before he thought about it and caught the edge of her elbow. Clara steadied.
+Mira helped her up, and clara swayed once. Eden moved before he thought about it and caught the edge of her elbow, and clara steadied.
 
 "Thank you," she said, embarrassed.
 
 "Chair to cot," Eden said.
 
-Mira gave him a look that meant she had seen it. He let go. Clara lay down on the spare cot and was asleep before Mira finished pulling the blanket over her. Mira stood over her for a moment.
+Mira gave him a look that meant she had seen it, and he let go. Clara lay down on the spare cot and was asleep before Mira finished pulling the blanket over her. Mira stood over her for a moment.
 
 "She burns too much," Mira said quietly.
 
@@ -250,13 +252,13 @@ Rowan sat back down on the floor, and "We should make a rule, and no heroic heal
 
 "She will break it," Felix said from the corridor.
 
-They all knew he was right. The room settled into a quieter shape. Mira took the chair by the door again. Lysette sat at the table with her slate but did not write. Felix stayed in the corridor, a shadow by the frame. Rowan leaned against the wall and fought sleep badly. Eden stood for a while, then sat on the floor beside the supply crate. He listened to the breathing in the room. Marin's was uneven but steady, and clara's was deep with exhaustion. Rowan's started to drift into a soft snore. Mira kicked Rowan's boot lightly. Rowan snorted and woke, and "I was guarding."
+They all knew he was right. The room settled into a quieter shape. Mira took the chair by the door again. Lysette sat at the table with her slate but did not write. Felix stayed in the corridor, a shadow by the frame. Rowan leaned against the wall and fought sleep badly. Eden stood for a while, then sat on the floor beside the supply crate. He listened to the breathing in the room. Marin's was uneven but steady, and clara's was deep with exhaustion. Rowan's started to drift into a soft snore, and mira kicked Rowan's boot lightly. Rowan snorted and woke, and "I was guarding."
 
 "You were snoring," Mira said.
 
 "I can do both," Rowan muttered.
 
-Lysette's mouth twitched. The tiny almost-smile came and went. Eden watched it happen and looked down at his hands. This was the part no report would hold. Not the patrol, and not the bruise, and not the number. This. The room where tired people stayed anyway. He had spent years moving through places where no one stayed unless there was coin or blood in it. Hallowcrest kept giving him another kind of room. He did not know what to do with that. Mira shifted in her chair and glanced at him, and "You should sleep too."
+Lysette's mouth twitched. The tiny almost-smile came and went. Eden watched it happen and looked down at his hands. This was the part no report would hold. Not the patrol, and not the bruise, and not the number, and this. The room where tired people stayed anyway. He had spent years moving through places where no one stayed unless there was coin or blood in it. Hallowcrest kept giving him another kind of room. He did not know what to do with that. Mira shifted in her chair and glanced at him, and "You should sleep too."
 
 "Later," Eden said.
 
@@ -264,16 +266,18 @@ Mira did not push. Lysette closed her slate at last.
 
 "Morning report," she said quietly. "Then rest. All of us."
 
-Rowan made a sleepy sound of agreement while Felix said nothing from the corridor, which meant he agreed too. Eden leaned his head back against the wall as the infirmary lamp burned low. For tonight the boy was alive, Clara was warm under a blanket, and Squad Nine had a door between them and the dark. It was not victory. It was enough. The boy swallowed. Mira's face did not change, but she moved a little closer to the cot. Rowan sat on the floor with his back to the wall, making himself smaller than usual.
+Rowan made a sleepy sound of agreement while Felix said nothing from the corridor, which meant he agreed too. Eden leaned his head back against the wall as the infirmary lamp burned low, and for tonight the boy was alive while Clara was warm under a blanket and Squad Nine had a door between them and the dark, and it was not victory, and it was enough, and the boy swallowed. Mira's face did not change, but she moved a little closer to the cot. Rowan sat on the floor with his back to the wall, making himself smaller than usual.
 
 "Do you want us to stay?" Rowan asked.
 
-Marin hesitated, and Clara answered for him. "A little while."
+Marin hesitated, and Clara answered for him, and "A little while."
 
-So they stayed. Mira took the chair by the door. Rowan sat on the floor and tried to be quiet, which lasted four breaths. Eden leaned against the wall and watched the corridor through the gap. The academy was different at night, and less shouting, and more footsteps that meant something. Clara checked Marin's blanket and then let herself lean back in the chair. Her eyes closed. Mira looked over, and "Don't sleep there."
+So they stayed. Mira took the chair by the door. Rowan sat on the floor and tried to be quiet, which lasted four breaths. Eden leaned against the wall and watched the corridor through the gap. The academy was different at night, and less shouting, and more footsteps that meant something. Clara checked Marin's blanket and then let herself lean back in the chair, and her eyes closed. Mira looked over, and "Don't sleep there."
 
 "I'm not sleeping," Clara said.
 
-She was asleep in under a minute, and Rowan looked at Eden, so Eden put a finger to his lips. Rowan nodded with great seriousness and immediately bumped his elbow on the crate, which made Mira close her eyes in pain while Marin watched them. This time the smile came through. It was small. It was real. Eden felt something in his chest loosen. Not relief, and not fully. But the room was warm, and the boy was alive, and clara was breathing, and mira was on guard, and rowan was trying. For one night, that was enough to hold. He looked at Marin's wrist again. Finger marks. A number. Seven was late. The words came back. Eden kept his face still.
+She was asleep in under a minute. Rowan looked at Eden, so Eden put a finger to his lips before Rowan nodded with great seriousness and immediately bumped his elbow on the crate. Mira closed her eyes in pain while Marin watched them, and this time the smile came through, and it was small, and it was real. Eden felt something in his chest loosen, and not relief, and not fully.
 
-Outside the infirmary, the city had gone dark. Somewhere under that dark, a route still moved. He would carry that. Tonight, Clara could sleep.
+But the room was warm, the boy was alive, Clara was breathing, Mira was on guard, and Rowan was trying. For one night, that was enough to hold. He looked at Marin's wrist again, and finger marks, and a number, and seven was late, and the words came back, and eden kept his face still.
+
+Outside the infirmary, the city had gone dark. Somewhere under that dark, a route still moved, and he would carry that, and tonight, Clara could sleep.

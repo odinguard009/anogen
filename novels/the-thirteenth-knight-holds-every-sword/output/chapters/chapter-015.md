@@ -14,13 +14,27 @@ Piers leaned toward Felix. "He means me."
 
 "He means everyone," Felix said. "But yes."
 
-Durn assigned pairs and rotated callers. Lysette would call halt for their lane. Mira and Rowan took first round. Clara watched with the water bucket. Tomas kept score on a slate. Eden and Piers waited their turn.
+Durn assigned pairs and rotated callers. Lysette would call halt for their lane. Mira and Rowan took first round. Clara watched with the water bucket. Tomas kept score on a slate. Felix stood at the lane edge as second watcher. Eden and Piers waited their turn.
+
+The drill was simple on paper. Two cadets exchanged three controlled moves. The caller could stop the round at any time. The cadets had to freeze the moment halt was called.
+
+Simple on paper meant nothing once pride entered a yard.
 
 The first rounds were clean.
 
 Mira and Rowan traded controlled strikes, wooden blades clacking. Lysette called halt. They stopped. Tomas marked the slate.
 
 Piers went against a cadet from another line and got tapped twice in the ribs. He complained loudly and accepted it.
+
+When Lysette called halt, Piers froze with his blade half raised and his mouth still open.
+
+"That counts as control," he said.
+
+"That counts as luck," Mira said.
+
+Tomas marked the slate and tried not to smile.
+
+Eden watched the lane, not the jokes. The drill was good. It trained the thing most cadets forgot when blood rose: the ability to stop.
 
 Then Durn called, "Eden. Pellan."
 
@@ -40,9 +54,15 @@ Pellan did not look at Durn. His eyes stayed on Eden.
 
 Eden took his stance.
 
+He kept his breathing slow and his shoulders loose. The point was not to win. The point was to look ordinary.
+
 The first exchange was simple. Pellan came in fast. Eden gave ground by half a step, turned the blade aside, and tapped Pellan's sleeve. Light contact.
 
 "Point," Tomas called.
+
+A few cadets nearby looked over.
+
+Pellan heard the attention and hated it.
 
 Pellan's smile tightened.
 
@@ -56,6 +76,8 @@ On the third pass he stopped pretending.
 
 He swung high, then reversed into a wild cut aimed at Eden's head after the angle had already gone dead. It was too hard for drill pace and too wide to control.
 
+Eden saw it before the blade fully turned. Shoulder load. Heel lift. No restraint.
+
 "Stop!" Lysette called.
 
 Pellan did not stop.
@@ -65,6 +87,12 @@ The blade came through.
 Eden moved.
 
 He stepped inside the swing, caught Pellan's wrist with one hand, and brought his own wooden blade up across the strike line. The impact shuddered through both arms. Eden turned his hips and pushed the wild force past his shoulder.
+
+For a heartbeat he had the opening to break Pellan's balance and drop him hard.
+
+He did not take it.
+
+He let the force run out instead.
 
 The practice blade hit the ground.
 
@@ -126,9 +154,31 @@ Rowan did not move.
 
 Pellan kept walking.
 
+He did not look back at Durn.
+
+He looked back at Eden.
+
+The look was quick and ugly and full of promise.
+
+Rowan saw it too. "That one collects grudges."
+
+"Let him collect them somewhere else," Mira said.
+
 Durn watched him go. "Back to drills. Lane three, reset."
 
 The yard noise returned slowly.
+
+Cadets in the next lane pretended to focus on their own swings. The whispers still moved.
+
+Eden heard pieces of it.
+
+"...swung after halt..."
+
+"...Aster caught him..."
+
+"...Pellan looked mad..."
+
+Gossip moved faster than clean facts.
 
 Eden rolled his wrist once. It ached where the impact had landed.
 

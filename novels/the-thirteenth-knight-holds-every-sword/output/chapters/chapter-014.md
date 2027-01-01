@@ -2,7 +2,7 @@
 
 > "History is where the dead leave warnings for people who would rather call them stories." — Hallowcrest archive inscription
 
-The history room had no windows. Eden took his seat with the canal drain still in his mind, keeping to the choice he had made: no report he could not explain, just class, drills, and another day of cover.
+The history room had no windows. Eden took his seat with the canal drain still in his mind, keeping to the routine choice he had made: no report he could not explain, only another day of cover.
 
 That was the first thing Eden noticed when Squad Nine filed in after breakfast. The walls were stone, the lamps were set in iron cages, and the air smelled of old paper and dust that had never fully left. A map of the old kingdoms hung behind the lectern, its borders faded by years of hands and smoke. Piers whispered, "Why does this room feel like a basement where secrets go to die?"
 

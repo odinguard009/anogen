@@ -6,7 +6,7 @@ The patrol order came after lunch, when the yard dust was still on their boots. 
 
 "Three pairs," she said. "Market ring, canal walk, shrine lane. We check notice points, report hazards, and escort anyone who asks for watch support. No hero work."
 
-The words landed close to last night's warning: no hero work, no noise, keep the dark quiet. Eden kept his face still.
+The words landed close to last night's warning: no heroes, no noise, keep the dark quiet. Eden kept his face still.
 
 Piers mouthed the last words like he had heard them in a dream. Mira took the shrine lane with Tomas. Clara and Felix got the market ring because Clara knew the apothecary stalls and Felix could talk his way through a crowd without starting a fight, and that left the canal walk, and lysette folded the slip, and "Eden, Rowan, with me."
 

@@ -4,7 +4,7 @@
 
 The mission board listed it in plain ink: *Escort supply hauler to mill road marker and return. Low risk. Squad Nine.*
 
-Eden read it and carried yesterday's thought with him like a stone in his pocket, the reminder that fair people noticed things.
+Eden read it as the evening crowd thinned, carrying yesterday's thought with him like a stone in his pocket.
 
 Rowan read the line twice and grinned. "Low risk. I love those words."
 

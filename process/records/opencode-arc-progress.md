@@ -1,48 +1,47 @@
-# OpenCode Arc Progress (Resume Checkpoint)
+# OpenCode Arc Progress Checkpoint
 
-> Tujuan: resume lossless antar turn. Update file ini setiap chapter selesai gate+commit dan setiap rilis.
+## STATUS: IN_PROGRESS
 
-## Status
-- STATUS: IN_PROGRESS
+## Scope
+- Novel: `the-thirteenth-knight-holds-every-sword`
 - Branch: `prod/arc-1`
 - Worktree: `D:\Dino Personal File\Anogen\.claude\worktrees\sync-github-local-repo-20dcab`
-- Novel: `the-thirteenth-knight-holds-every-sword`
-- Source of truth canon: `process/records/master-canon.md`
-- Beatsheet: `process/records/fase-4-3-story-beatsheet-arc-0-4.md`
-- Gate checklist: `process/records/opencode-chapter-gate-checklist.md`
+- Canon source: `novels/the-thirteenth-knight-holds-every-sword/process/records/master-canon.md`
+- Beatsheet: `novels/the-thirteenth-knight-holds-every-sword/process/records/fase-4-3-story-beatsheet-arc-0-4.md`
+
+## Rules
+- Main = sole writer/editor/final authority. QA optional read-only. Max 2 agents total. No parallel chapter writing.
+- Per chapter: `format_check` + `ai_tells` + `validate` = 0 errors before commit. Batch `canon_check`+`calendar_check` 0/0 every <=5 chapters and before release.
+- CH-001 seed baseline; CH-002+ full rebuild. 2500-3200 words, no filler. No `.serena/` commit.
+- Releases: cumulative EPUB+DOCX from CH1 every 10 chapters, tag `By Opencode` (naming `By-Opencode-001-0XX`). Verify assets. Re-release only latest/largest if fix needed.
+- Report to user only every 10 chapters/release milestone (to save context).
 
 ## Last verified
-- Last commit pushed: `48aa2044` (`arc1: ch28 rooftop wind`)
-- Chapters committed/gated (0 errors): CH-001..CH-028 (28/60)
-- Beat fixes applied: CH-026 rewritten to beat 026 (combat ethics class); CH-027 rewritten to beat 027 (Lysette dorm grief / Corentin nightmare / RSG-007)
-- Last full batch canon/calendar (verified earlier): `CANON CHECK: 0 error(s), 0 other` | `CALENDAR CHECK: 0 error(s), 0 warning(s)` (must re-run for 026-030 batch before 001-030 release)
-- GitHub releases verified (cumulative, EPUB+DOCX, tag By Opencode): 
+- Last commit pushed: `c70a4ffb` (`arc1: fix ch28-29 hook bridges`)
+- Chapters committed/gated (0 errors): CH-001..CH-030 (30/60)
+- Batch gates 026-030: `canon_check` 0 error(s), 0 other; `calendar_check` 0 error(s), 0 warning(s)
+- GitHub releases verified (cumulative, EPUB+DOCX, tag By Opencode):
   - `By-Opencode-001-010` https://github.com/odinguard009/anogen/releases/tag/By-Opencode-001-010
   - `By-Opencode-001-020` https://github.com/odinguard009/anogen/releases/tag/By-Opencode-001-020
+  - `By-Opencode-001-030` https://github.com/odinguard009/anogen/releases/tag/By-Opencode-001-030 (assets: chapters-1-30.epub, chapters-1-30.docx)
 
 ## WIP (not committed / not gated)
 - None.
 
 ## Missing
-- Chapters missing/not done: CH-029..CH-060 (32 chapters)
-- Releases missing: `001-030`, `001-040`, `001-050`, `001-060` (cumulative from CH1, EPUB+DOCX, tag `By Opencode`)
+- Chapters missing/not done: CH-031..CH-060 (30 chapters)
+- Releases missing: `001-040`, `001-050`, `001-060` (cumulative from CH1, EPUB+DOCX, tag `By Opencode`)
 
 ## Next exact step (resume here)
-1. Draft/gate CH-029 (beat 029: small dungeon simulation exam, Squad passes, Mira shields, Rowan pulls, Clara heals, Eden cuts safe route (no named move), Squad passes, paper rank still "88" for Eden, competence vs score gap; 2500-3200, format/ai_tells/validate 0 errors), commit+push.
-2. Draft/gate CH-030 (beat 030: canteen breathing beat after exam, Felix cynicism, shared food, bond rises; 2500-3200). Full per-chapter gates.
-3. Run batch gates for 026-030: `canon_check --range 26-30 --novel the-thirteenth-knight-holds-every-sword` and `calendar_check --range 26-30 --novel the-thirteenth-knight-holds-every-sword` must be 0/0; fix any issue.
-4. Build cumulative 001-030: `python tools/export.py --upto 30 --formats epub,docx --novel the-thirteenth-knight-holds-every-sword` (verify files start CH1).
-5. Publish GitHub release cumulative 001-030 (EPUB+DOCX) tag/name `By-Opencode-001-030`, verify assets. If fix requires re-release, re-release ONLY latest/largest (001-030).
-6. Repeat for 031-040->001-040, 041-050->001-050, 051-060->001-060.
-
-## Rules (must follow)
-- 2 agents max (Main writer/editor/final authority + optional QA read-only). No parallel chapter writing.
-- CH-001 seed baseline; CH-002+ full rebuild. 2500-3200 words/chapter. No filler.
-- Per-chapter gate before next: format_check + ai_tells + validate 0 errors. Batch canon_check+calendar_check 0/0 every <=5 / before release.
-- Master canon = source of truth. Beatsheet alignment required. Squad 9 = Eden, Rowan, Clara, Piers, Mira, Tomas, Felix, Lysette (squad leader/same-year).
-- Eden/Umra/Vigil/Noctyrr/Veil rules; BRV/LCT/RSG as per canon; no forbidden terms/names; no `.serena/` commit.
-- After finishing task: ask (1) apa ada yang kurang? (2) apa hasil sudah maksimal? Fix until both sudah.
+1. Draft/gate CH-031 (beat 031: Lysette pulls Eden into night archive work; ledger name routes; Veil access hint; near-miss almost caught by staff). 2500-3200, `format_check 31 31` + `ai_tells 31` + `validate 31 31` = 0 errors, commit+push.
+2. Draft/gate sequentially CH-032..CH-035 per beatsheet (032 market escort junior cadets, 033 social nobility etiquette/Isolde rumor, 034 Umra dispatch fragment "asset intact", 035 Rowan reckless training injury/Clara heals). Full per-chapter gates; commit+push each.
+3. Run batch `canon_check --range 31-35 --novel the-thirteenth-knight-holds-every-sword` and `calendar_check --range 31-35 --novel the-thirteenth-knight-holds-every-sword` = 0/0.
+4. Draft/gate CH-036..CH-040 per beatsheet (036 vice commander Neris Volt notice, 037 POV Neris battlefield aftermath/Umra, 038 library micro-clue Veil logistics, 039 rain ambush bridge, 040 curfew fallout/dorm raid scare). Full gates + commit+push each.
+5. Run batch canon/calendar 0/0 for 036-040 (and confirm 031-035 clean).
+6. Build cumulative 001-040: `python tools/export.py --upto 40 --formats epub,docx --novel the-thirteenth-knight-holds-every-sword`.
+7. Publish GitHub release `By-Opencode-001-040` (EPUB+DOCX, cumulative from CH1, tag By Opencode), verify assets. Re-release only latest/largest if needed.
+8. Repeat for 041-050 -> `001-050`, 051-060 -> `001-060`. When CH-060 + 001-060 verified, set `STATUS: DONE`.
 
 ## Update protocol
-- Update this file after every chapter commit and every release publish.
-- Record: last commit, last gated chapter, gate results, next exact beat/chapter, blocker (if any).
+- Update this file after every chapter commit and every release publish (last commit, last gated chapter, gate results, next beat/chapter, release links).
+- If interrupted mid-chapter, record WIP path + wordcount + which gates passed.

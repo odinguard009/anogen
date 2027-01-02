@@ -12,8 +12,8 @@
 - Gate checklist: `process/records/opencode-chapter-gate-checklist.md`
 
 ## Last verified
-- Last commit pushed: `d5ab5f40` (`arc1: fix ch27 lysette grief`)
-- Chapters committed/gated (0 errors): CH-001..CH-027 (27/60)
+- Last commit pushed: `d5ab5f40` (`arc1: fix ch27 lysette grief`) + pending commit for CH-028
+- Chapters committed/gated (0 errors): CH-001..CH-028 (28/60) after this commit
 - Beat fixes applied: CH-026 rewritten to beat 026 (combat ethics class); CH-027 rewritten to beat 027 (Lysette dorm grief / Corentin nightmare / RSG-007)
 - Last full batch canon/calendar (verified earlier): `CANON CHECK: 0 error(s), 0 other` | `CALENDAR CHECK: 0 error(s), 0 warning(s)` (must re-run for 026-030 batch before 001-030 release)
 - GitHub releases verified (cumulative, EPUB+DOCX, tag By Opencode): 
@@ -21,18 +21,18 @@
   - `By-Opencode-001-020` https://github.com/odinguard009/anogen/releases/tag/By-Opencode-001-020
 
 ## WIP (not committed / not gated)
-- `output/chapters/chapter-028.md` — beat 028 scaffolded (POV-Eden hidden, Hallowcrest rooftop, hears rumor of Lysette grief, almost reacts, holds back, remembers PR110 first Veil kill in brief internal flash, resolve hardens, silent guilt / BRV-009 setup). Current: ~757 words. NOT format/ai_tells/validate gated. DO NOT COMMIT.
+- None.
 
 ## Missing
-- Chapters missing/not done: CH-028..CH-060 (33 chapters)
+- Chapters missing/not done: CH-029..CH-060 (32 chapters)
 - Releases missing: `001-030`, `001-040`, `001-050`, `001-060` (cumulative from CH1, EPUB+DOCX, tag `By Opencode`)
 
 ## Next exact step (resume here)
-1. Expand `chapter-028.md` to 2500-3200 words per beat 028 + master canon, pass `format_check 28 28`, `ai_tells 28`, `validate 28 28` (0 errors), then commit+push.
-2. Draft/gate sequentially CH-029 (beat 029: small dungeon simulation exam, Squad passes, Eden rank still 88) and CH-030 (beat 030: canteen breathing beat, Felix cynicism, shared food). Full per-chapter gates.
-3. Run batch gates for 026-030 (and confirm 021-025 already clean): `canon_check --range ...` and `calendar_check --range ...` must be 0/0; fix any issue.
+1. Draft/gate CH-029 (beat 029: small dungeon simulation exam, Squad passes, Mira shields, Rowan pulls, Clara heals, Eden cuts safe route (no named move), Squad passes, paper rank still "88" for Eden, competence vs score gap; 2500-3200, format/ai_tells/validate 0 errors), commit+push.
+2. Draft/gate CH-030 (beat 030: canteen breathing beat after exam, Felix cynicism, shared food, bond rises; 2500-3200). Full per-chapter gates.
+3. Run batch gates for 026-030: `canon_check --range 26-30 --novel the-thirteenth-knight-holds-every-sword` and `calendar_check --range 26-30 --novel the-thirteenth-knight-holds-every-sword` must be 0/0; fix any issue.
 4. Build cumulative 001-030: `python tools/export.py --upto 30 --formats epub,docx --novel the-thirteenth-knight-holds-every-sword` (verify files start CH1).
-5. Publish GitHub release cumulative 001-030 (EPUB+DOCX) tag/name `By Opencode` (same naming convention as existing: `By-Opencode-001-030`), verify assets. If fix requires re-release, re-release ONLY latest/largest (001-030).
+5. Publish GitHub release cumulative 001-030 (EPUB+DOCX) tag/name `By-Opencode-001-030`, verify assets. If fix requires re-release, re-release ONLY latest/largest (001-030).
 6. Repeat for 031-040->001-040, 041-050->001-050, 051-060->001-060.
 
 ## Rules (must follow)

@@ -2,7 +2,9 @@
 
 > "A paper score measures the answer. The dungeon measures the body." — academy examiner note
 
-The simulation gate smelled of dust and old mana. Squad 9 stood in the holding lane with thirty other first-years, all of them trying to look like they were not nervous. The iron bars in front of them hummed with a low, caged sound. Beyond the bars, the exam dungeon shifted and reset, stone sliding into stone, and mira rolled her shoulders twice, and rowan bounced on his heels. Piers kept checking whether his rope was still attached to his own body. Tomas stared at the gate like it had insulted him personally. Felix read the rules board again, because Felix trusted rules more than people.
+The simulation gate smelled of dust and old mana. Eden still carried the rooftop wind in his collar from the night before, and the guilt with it. Squad 9 stood in the holding lane with thirty other first-years, all of them trying to look like they were not nervous. The iron bars in front of them hummed with a low, caged sound.
+
+Beyond the bars, the exam dungeon shifted and reset, stone sliding into stone, and mira rolled her shoulders twice, and rowan bounced on his heels. Piers kept checking whether his rope was still attached to his own body. Tomas stared at the gate like it had insulted him personally. Felix read the rules board again, because Felix trusted rules more than people.
 
 Clara stood close to Mira's side with the medic pack, and lysette held the squad slate, and eden watched the gate seams. The seams mattered more than the noise.
 

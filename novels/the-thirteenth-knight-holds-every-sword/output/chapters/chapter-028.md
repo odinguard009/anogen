@@ -16,7 +16,9 @@ When he closed his eyes, he saw the drain mouth. He saw the boy's bound hands. H
 
 "I'm not saying it bad. Just... people talk."
 
-The words drifted up and broke apart. Eden stayed still, then the name hit first, and cindralis, and lysette. He had seen her at drills that afternoon with and straight back and clean orders. Calm voice when Tomas forgot his line and when Rowan dropped a strap, and no crack, and no grief. Now the wind carried a different version. He turned his head a fraction toward the yard. The two cadets were already past the fountain. One laughed at something else and the moment moved on, and for them it was gossip. For Eden it was a stone in the chest. He knew grief when he heard it, and not from the words.
+The words drifted up and broke apart. It sounded like the kind of grief that came after a nightmare, the kind that made someone wake before the sound came out. Eden stayed still as the name hit first: Cindralis, Lysette.
+
+He had seen her at drills that afternoon with and straight back and clean orders. Calm voice when Tomas forgot his line and when Rowan dropped a strap, and no crack, and no grief. Now the wind carried a different version. He turned his head a fraction toward the yard. The two cadets were already past the fountain. One laughed at something else and the moment moved on, and for them it was gossip. For Eden it was a stone in the chest. He knew grief when he heard it, and not from the words.
 
 From the way people lowered their voices around it, as if sadness could hear them and come closer. He had done the same once with then different house and different city, and different loss, and same instinct. Say it softly and maybe it stays smaller than you, and he almost stood. The motion started in his shoulders before he caught it. The slate scraped under his sleeve, and he froze. Below, one of the cadets looked back toward the hall. Eden pressed himself flatter to the roof and let the shadow take the shape of him, and the cadet saw nothing, and he kept walking. Eden waited until their steps were gone before he let breath move again.
 

@@ -12,8 +12,8 @@
 - Gate checklist: `process/records/opencode-chapter-gate-checklist.md`
 
 ## Last verified
-- Last commit pushed: `d5ab5f40` (`arc1: fix ch27 lysette grief`) + pending commit for CH-028
-- Chapters committed/gated (0 errors): CH-001..CH-028 (28/60) after this commit
+- Last commit pushed: `48aa2044` (`arc1: ch28 rooftop wind`)
+- Chapters committed/gated (0 errors): CH-001..CH-028 (28/60)
 - Beat fixes applied: CH-026 rewritten to beat 026 (combat ethics class); CH-027 rewritten to beat 027 (Lysette dorm grief / Corentin nightmare / RSG-007)
 - Last full batch canon/calendar (verified earlier): `CANON CHECK: 0 error(s), 0 other` | `CALENDAR CHECK: 0 error(s), 0 warning(s)` (must re-run for 026-030 batch before 001-030 release)
 - GitHub releases verified (cumulative, EPUB+DOCX, tag By Opencode): 
